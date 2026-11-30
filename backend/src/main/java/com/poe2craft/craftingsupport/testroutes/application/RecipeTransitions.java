@@ -293,8 +293,10 @@ public final class RecipeTransitions {
       WorkbenchCurrency currency,
       Set<WorkbenchOmen> omens,
       WorkbenchSimulator workbench) {
-    if (currency.materialPolicy().kind() != WorkbenchDefinitions.MaterialKind.ESSENCE
-        || omens.size() != 1) return false;
+    if (currency.materialPolicy().kind() != WorkbenchDefinitions.MaterialKind.ESSENCE) return false;
+    if (omens.isEmpty())
+      return AbyssCraftingState.from(item, workbench.catalog()).removalCandidates(null).isEmpty();
+    if (omens.size() != 1) return false;
     var omen = omens.iterator().next();
     if (omen != WorkbenchOmen.SINISTRAL_CRYSTALLISATION
         && omen != WorkbenchOmen.DEXTRAL_CRYSTALLISATION) return false;

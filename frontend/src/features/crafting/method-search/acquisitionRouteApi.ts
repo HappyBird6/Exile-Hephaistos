@@ -68,6 +68,7 @@ export interface AcquisitionResult {
   states: ConcreteItem[]
   routes: AcquisitionRoute[]
   complete: boolean
+  coverageComplete?: boolean
   diagnostics?: {
     stage: string
     outcomeBudget: number
@@ -78,6 +79,10 @@ export interface AcquisitionResult {
       >
     } | null
   }
+}
+
+export function coverageComplete(result: AcquisitionResult) {
+  return result.coverageComplete ?? result.complete
 }
 
 export function acquisitionRouteQuery(request: CreateRequest | null) {
@@ -153,6 +158,7 @@ export async function readAcquisitionResponse(
       regular,
       lucky: result.routes.length - regular,
       complete: result.complete,
+      coverageComplete: coverageComplete(result),
       ...result.diagnostics,
     })
     if (result.diagnostics?.search?.actions) {

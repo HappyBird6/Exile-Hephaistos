@@ -4,7 +4,10 @@ import { craftStartMessages } from '../goal-filter/craftStartMessages'
 import { hasActiveTotalGoal } from '../goal-filter/types'
 import { isFlatRouteGoal } from '../goal-filter/testRouteGoal'
 import { loadStart } from '../goal-filter/savedStart'
-import { acquisitionRouteQuery } from '../method-search/acquisitionRouteApi'
+import {
+  acquisitionRouteQuery,
+  coverageComplete,
+} from '../method-search/acquisitionRouteApi'
 import { acquisitionRouteFilm } from '../method-search/acquisitionRouteFilm'
 import {
   readRouteGrades,
@@ -101,7 +104,7 @@ export default function AcquisitionOverviewPage() {
         <p role="status">
           {request && activeQuery.isPending
             ? messages.calculating
-            : changed && replay.data && !replay.data.complete
+            : changed && replay.data && !coverageComplete(replay.data)
               ? messages.unknown
               : messages.unavailable}
         </p>

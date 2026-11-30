@@ -126,6 +126,18 @@ class TestRouteControllerTest {
                     org.hamcrest.Matchers.hasItem("amulet:prefix:athlete-s"))));
   }
 
+  /** 상한이 있는 목표는 획득 탐색의 범위가 제한돼도 요청 처리는 완료된다. */
+  @Test
+  void finishedSearchReportsCoverageIndependently() throws Exception {
+    var input = body.deepCopy();
+    ((ObjectNode) input.path("item")).putArray("explicits");
+    ((ObjectNode) input.at("/goal/groups/0/entries/0/range")).put("max", 111);
+    request(input)
+        .andExpect(status().isOk())
+        .andExpect(jsonPath("$.complete").value(true))
+        .andExpect(jsonPath("$.coverageComplete").value(false));
+  }
+
   /** 82레벨 일반 태양의 목걸이에서 전체 방어 목표와 선택적인 명시 정신력 하한을 함께 보낸다. */
   private JsonNode solarDefenceRoutes(boolean withSpirit) throws Exception {
     var input = body.deepCopy();

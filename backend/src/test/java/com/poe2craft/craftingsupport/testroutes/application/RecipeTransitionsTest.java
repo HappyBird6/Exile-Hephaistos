@@ -18,6 +18,17 @@ class RecipeTransitionsTest {
   final String strength = "amulet:suffix:of-the-brute";
   final String defences = "amulet:prefix:essence-global-defences";
 
+  /** 빈 희귀 아이템에서 교체형 에센스를 곧바로 사용하는 후보는 확정적으로 불가능하다. */
+  @Test
+  void replacementEssenceWithoutRemovableAffixesHasNoOutcomes() {
+    var rare = item(ItemState.Rarity.RARE);
+    for (String essence : List.of("ESSENCE_BREACH", "PERFECT_ESSENCE_ENHANCEMENT")) {
+      var result = law.successors(rare, essence, Set.of(), Set.of(defences), 100);
+      assertThat(result.complete()).isTrue();
+      assertThat(result.outcomes()).isEmpty();
+    }
+  }
+
   /** 분열은 후보별로 같은 실제 분모를 유지한다. 숨겨진 칸과 목표 적중만 남긴 작은 예산을 함께 확인한다. */
   @Test
   void fractureDrawsFromEveryKnownExplicitBeforeRevealAndKeepsTheDenominatorWhenLimited() {

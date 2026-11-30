@@ -1,6 +1,7 @@
 package com.poe2craft.craftingsupport.testroutes.application;
 
 import com.fasterxml.jackson.annotation.JsonInclude;
+import com.fasterxml.jackson.annotation.JsonProperty;
 import com.poe2craft.configuration.BackendSettings;
 import com.poe2craft.craftingsupport.goal.application.GoalFilterService;
 import com.poe2craft.craftingsupport.goal.domain.GoalCatalog;
@@ -28,13 +29,19 @@ public final class TestRouteService {
   /** 경로의 cardIndex로 참조하는 옵션 번호표다. */
   public record Card(List<Option> options) {}
 
-  /** 검증한 카드와 경로를 돌려준다. complete는 카드 생성과 경로 평가가 모두 끝났을 때 참이다. */
+  /** 검증한 카드와 경로를 돌려준다. coverageComplete는 카드·경로 평가 범위를 모두 확인했는지 나타낸다. */
   public record View(
       List<Card> cards,
       List<RecipeRoutePlanner.Route> routes,
-      boolean complete,
+      boolean coverageComplete,
       List<ItemState> states,
-      Diagnostics diagnostics) {}
+      Diagnostics diagnostics) {
+    /** 동기 탐색이 정상 종료되어 결과가 반환되면 참이다. */
+    @JsonProperty("complete")
+    public boolean complete() {
+      return true;
+    }
+  }
 
   /** stage는 마지막 계산 단계, outcomeBudget은 적용된 예산, search는 실제 전이 평가 결과다. */
   public record Diagnostics(

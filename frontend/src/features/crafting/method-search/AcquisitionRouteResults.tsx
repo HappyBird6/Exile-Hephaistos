@@ -34,6 +34,7 @@ import {
 import {
   acquisitionRouteQuery,
   type AcquisitionResult,
+  coverageComplete,
   type AcquisitionRoute,
   type AcquisitionStep,
   type RouteOption,
@@ -274,7 +275,7 @@ function RouteList({
         summary = fractureCopy.branch + ' · ' + summary
     } else if (entry?.isPending) summary = messages.calculating
     else if (entry?.isError) summary = messages.error
-    else if (entry?.data?.complete) summary = copy.empty
+    else if (entry?.data && coverageComplete(entry.data)) summary = copy.empty
     return {
       index,
       route,
@@ -394,7 +395,7 @@ function RouteList({
   if (!base && result.routes.length)
     return (
       <>
-        {!result.complete && <p role="status">{messages.partial}</p>}
+        {!coverageComplete(result) && <p role="status">{messages.partial}</p>}
         <SessionPlansLayout
           sectionRef={section}
           filters={filters}
@@ -406,7 +407,9 @@ function RouteList({
     )
   if (!base)
     return (
-      <p role="status">{result.complete ? copy.empty : messages.unknown}</p>
+      <p role="status">
+        {coverageComplete(result) ? copy.empty : messages.unknown}
+      </p>
     )
   const card = result.cards[base.cardIndex]!
   const grades = choices[selection] ?? routeGrades(base)
@@ -541,7 +544,7 @@ function RouteList({
   )
   return (
     <>
-      {!result.complete && <p role="status">{messages.partial}</p>}
+      {!coverageComplete(result) && <p role="status">{messages.partial}</p>}
       <SessionPlansLayout
         sectionRef={section}
         filters={filters}

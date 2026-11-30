@@ -320,7 +320,13 @@ it('shows already-complete and incomplete empty results distinctly', async () =>
     screen.getByRole('button', { name: 'Next crafting step' }),
   ).toBeDisabled()
   first.unmount()
-  serve({ cards: [], routes: [], states: [], complete: false })
+  serve({
+    cards: [],
+    routes: [],
+    states: [],
+    complete: true,
+    coverageComplete: false,
+  })
   show()
   expect(await screen.findByText('Not fully calculated')).toBeInTheDocument()
   expect(
