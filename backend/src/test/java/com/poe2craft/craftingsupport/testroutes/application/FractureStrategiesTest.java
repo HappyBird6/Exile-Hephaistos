@@ -92,6 +92,26 @@ class FractureStrategiesTest {
     }
   }
 
+  /** 실제 완성률이 올라도 디바인 한도를 제외하면 동률인 전략은 숨기고, 제거 위험까지 낮춘 전략은 유지한다. */
+  @Test
+  void requiresAnAdvantageAfterRemovingTheDivineLimit() {
+    var plain = route(0, .21, null, bone, reveal);
+    var a = branch(ids.get(0), .15);
+    var b = branch(ids.get(1), .12);
+    var c = branch(ids.get(2), .08);
+    var routes = List.of(plain, a, b, c);
+    var scores = new IdentityHashMap<Route, Chance>();
+    for (var row : List.of(a, b, c)) scores.put(row, new Chance(.16, null));
+    scores.put(plain, new Chance(.48, null));
+    assertThat(FractureStrategies.recommend(start, routes, List.of(decision), true, scores))
+        .containsExactly(plain);
+    scores.put(plain, new Chance(.40, null));
+    var improved = FractureStrategies.recommend(start, routes, List.of(decision), true, scores);
+    assertThat(improved).hasSize(4);
+    assertThat(improved.getLast().fractureStrategy().successChance().probability())
+        .isCloseTo(.35, offset(1e-14));
+  }
+
   /** 일부 결과·비교 기준 또는 예산이 없으면 누락된 확률을 성공이나 영으로 취급하지 않는다. */
   @Test
   void suppressesMissingBranchesMissingComparisonAndUnknownBaseline() {

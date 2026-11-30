@@ -574,6 +574,9 @@ public final class RecipeRoutePlanner {
     Fraction parentLiveMass;
     // 분열 준비 수치를 맞춘 분포는 다음 행동으로 분열만 허용한다.
     boolean awaitingFracture;
+    // 분열 추천 비교에서만 준비 디바인의 반복 한도와 마지막 디바인의 소모량 효과를 제거한다.
+    Fraction preparationDivineSuccess = Fraction.ONE;
+    Fraction possibleDivineMass;
     Double divineUses;
     Double divineWithinLimit;
     final PreparationMass incoming;
@@ -679,6 +682,10 @@ public final class RecipeRoutePlanner {
   private final Map<Integer, Set<String>> augmentIds = new HashMap<>();
   private final Map<Integer, Set<String>> allowed = new TreeMap<>();
   private final int cardIndex;
+
+  /** 디바인 반복 한도만 제거한 완주 확률이다. 실제 경로의 확률과 비용은 별도로 유지한다. */
+  private final Map<Route, Chance> withoutDivineLimit = new IdentityHashMap<>();
+
   private final List<Route> routes = new ArrayList<>();
   private final Map<ItemState, Integer> stateIndices;
   private final List<Step> fixedSteps;
@@ -884,6 +891,7 @@ public final class RecipeRoutePlanner {
               List.of(new Route(i, List.of(), List.of(), 1.0, List.of())), true, List.of(), trace);
     }
     var routes = new ArrayList<Route>();
+    var withoutDivineLimit = new IdentityHashMap<Route, Chance>();
     var stateIndices = new LinkedHashMap<ItemState, Integer>();
     boolean complete = true;
     boolean unexaminedFractures = false;
@@ -919,6 +927,7 @@ public final class RecipeRoutePlanner {
         root.add(start, RevealTierMass.known(Fraction.ONE), null, search.stateGroups);
         search.explore(List.of(), root);
         routes.addAll(search.routes);
+        withoutDivineLimit.putAll(search.withoutDivineLimit);
         complete &= search.complete;
         unexaminedFractures |= search.unexaminedFractures;
         int used = allocation - search.remaining;
@@ -927,7 +936,8 @@ public final class RecipeRoutePlanner {
       }
     }
     var states = List.copyOf(stateIndices.keySet());
-    var selectedRoutes = FractureStrategies.recommend(start, routes, states, complete);
+    var selectedRoutes =
+        FractureStrategies.recommend(start, routes, states, complete, withoutDivineLimit);
     if (routes.size() != selectedRoutes.size()) {
       // 추천에서 제외된 분기의 예시 프레임은 전송하지 않는다.
       var indices = new LinkedHashMap<Integer, Integer>();
@@ -1670,6 +1680,16 @@ public final class RecipeRoutePlanner {
               representative.indices(stateIndices),
               bounds,
               representative.lucky));
+      if (fixedSteps == null
+          && (finalDivine || !current.preparationDivineSuccess.equals(Fraction.ONE))) {
+        var possible =
+            product(finalDivine ? current.possibleDivineMass : success, current.preparationFactor);
+        var normalized =
+            current.complete && possible != null
+                ? decimal(possible.divide(current.preparationDivineSuccess))
+                : null;
+        withoutDivineLimit.put(routes.getLast(), new Chance(normalized, null));
+      }
     }
     // 유한 예산이어도 긴 반복 분기만 우선하지 않도록 직접 획득한 후보를 준비 후보보다 먼저 본다.
     // 한 단계의 모든 부모 상태에서 동등한 경우에만 비싼 행동을 제거한다.
@@ -1697,6 +1717,7 @@ public final class RecipeRoutePlanner {
       var nextStates = child.getValue();
       var preparation = nextStates.incoming;
       nextStates.complete &= !skippedStates && preparation.complete;
+      nextStates.preparationDivineSuccess = current.preparationDivineSuccess;
       nextStates.preparationFactor = current.preparationFactor;
       nextStates.parentLiveMass = live;
       nextStates.parentLiveBounds = liveBounds;
@@ -1779,6 +1800,7 @@ public final class RecipeRoutePlanner {
             step.measured(
                 Chance.measured(hit, eventBounds.given(liveBounds)), null, step.maxUses());
       } else if (step.action().equals(WorkbenchCurrency.DIVINE.name())) {
+        nextStates.possibleDivineMass = divine.possibleMass(live, nextStates.complete);
         nextStates.divineUses = divine.expectedUses(live, nextStates.complete);
         nextStates.divineWithinLimit = divine.successWithinLimit(live, nextStates.complete);
       }
@@ -1869,6 +1891,7 @@ public final class RecipeRoutePlanner {
     var multiplier = success.divide(hit);
     var prepared = new Distribution(null);
     prepared.awaitingFracture = true;
+    prepared.preparationDivineSuccess = success;
     prepared.preparationFactor = current.preparationFactor;
     prepared.factorLow = current.factorLow;
     prepared.factorHigh = current.factorHigh;

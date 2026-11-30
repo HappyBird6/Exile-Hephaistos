@@ -48,5 +48,7 @@ class DivineRepeatEstimateTest {
     estimate.add(Fraction.of(1, 2), law(Fraction.ZERO), hit::equals);
     assertThat(estimate.expectedUses(Fraction.ONE, true)).isEqualTo(500.5);
     assertThat(estimate.successWithinLimit(Fraction.ONE, true)).isEqualTo(0.5);
+    assertThat(estimate.possibleMass(Fraction.ONE, true)).isEqualTo(Fraction.of(1, 2));
+    assertThat(estimate.possibleMass(Fraction.ONE, false)).isNull();
   }
 }

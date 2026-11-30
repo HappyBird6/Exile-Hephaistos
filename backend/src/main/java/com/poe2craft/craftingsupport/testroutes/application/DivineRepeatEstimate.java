@@ -18,6 +18,9 @@ final class DivineRepeatEstimate {
   /** 상태별 한도 내 적중률과 평균 사용량을 그 상태의 도달 질량으로 가중한 합이다. */
   private BigDecimal successes = BigDecimal.ZERO;
 
+  /** 한 번이라도 수치 적중이 가능한 부모들의 질량이다. */
+  private Fraction possible = Fraction.ZERO;
+
   private BigDecimal uses = BigDecimal.ZERO;
 
   /** 도달한 상태의 재굴림 분포가 미확정이면 기대값도 미확정이다. */
@@ -44,6 +47,7 @@ final class DivineRepeatEstimate {
       known = false;
       return;
     }
+    if (!hits.equals(Fraction.ZERO)) possible = possible.add(parentMass);
     double p = decimal(hits).doubleValue();
     // 작은 적중률도 1에서 차감하는 과정에서 0이 되지 않게 계산한다. 적중 불가능하면 같은 아이템에서 한도를 소진한다.
     double chance = p == 1 ? 1 : -Math.expm1(MAX_USES * Math.log1p(-p));
@@ -52,6 +56,11 @@ final class DivineRepeatEstimate {
     successes = successes.add(weight.multiply(BigDecimal.valueOf(chance)));
     uses = uses.add(weight.multiply(BigDecimal.valueOf(draws)));
     covered = covered.add(parentMass);
+  }
+
+  /** 반복 횟수만 무시했을 때 수치를 맞출 수 있는 부모의 질량을 반환한다. */
+  Fraction possibleMass(Fraction liveParentMass, boolean complete) {
+    return known && complete && covered.equals(liveParentMass) ? possible : null;
   }
 
   /** 필요한 시작 상태의 분포를 모두 확인했을 때 최대 1,000회 안에 목표에 도달하는 확률을 반환한다. */

@@ -109,6 +109,16 @@ public final class FractureStrategies {
   /** 일반 경로를 유지하고, 모든 추첨 결과가 완주 가능하며 무분열보다 엄격하게 유리한 전략의 결과별 경로만 남긴다. */
   static List<Route> recommend(
       ItemState start, List<Route> routes, List<ItemState> states, boolean complete) {
+    return recommend(start, routes, states, complete, Map.of());
+  }
+
+  /** 신성한 오브로 맞출 수 있는 수치는 반복 한도 안에 맞추기 쉬워지는 효과를 분열 이득에서 제외한다. */
+  static List<Route> recommend(
+      ItemState start,
+      List<Route> routes,
+      List<ItemState> states,
+      boolean complete,
+      Map<Route, Chance> withoutDivineLimit) {
     var ordinary = new ArrayList<Route>();
     var groups = new LinkedHashMap<Decision, List<Route>>();
     var depths = new TreeSet<Integer>();
@@ -131,11 +141,13 @@ public final class FractureStrategies {
     }
     if (groups.isEmpty()) return List.copyOf(ordinary);
     var originalBest = new HashMap<Integer, Mass>();
+    var craftingBest = new HashMap<Integer, Mass>();
     var comparable = new HashSet<History>();
     var histories = new HashSet<History>();
     groups.keySet().forEach(decision -> histories.add(decision.history));
     for (var route : ordinary) {
       // 같은 원본에서 뼈 등 준비를 처음부터 생략하는 대안도 분열보다 유리할 수 있다.
+      craftingBest.merge(route.cardIndex(), craftingMass(route, withoutDivineLimit), Mass::best);
       originalBest.merge(route.cardIndex(), Mass.of(route), Mass::best);
       for (int depth : depths.headSet(route.steps().size(), true)) {
         var history = History.at(route, depth);
@@ -153,6 +165,8 @@ public final class FractureStrategies {
           decision.item,
           entry.getValue(),
           originalBest.get(decision.history.card),
+          craftingBest.get(decision.history.card),
+          withoutDivineLimit,
           selected);
     }
     var output = new ArrayList<>(ordinary);
@@ -163,6 +177,12 @@ public final class FractureStrategies {
     return List.copyOf(output);
   }
 
+  /** 수치 재굴림 단계가 없는 경로에는 실제 완주 확률을 그대로 쓴다. */
+  private static Mass craftingMass(Route route, Map<Route, Chance> withoutDivineLimit) {
+    var chance = withoutDivineLimit.get(route);
+    return chance == null ? Mass.of(route) : Mass.of(chance);
+  }
+
   /** 특정 결정점의 가능한 모든 확정 결과마다 완주 확률의 하한이 가장 높은 경로 하나를 고른다. */
   private static void choose(
       String id,
@@ -170,11 +190,15 @@ public final class FractureStrategies {
       ItemState before,
       List<Route> candidates,
       Mass baseline,
+      Mass craftingBaseline,
+      Map<Route, Chance> withoutDivineLimit,
       Map<Route, Recommendation> selected) {
     var eligible = new LinkedHashSet<String>();
     before.explicits().stream().map(ModifierInstance::modifierId).forEach(eligible::add);
-    if (baseline.upper >= 1 || eligible.isEmpty() || eligible.size() != before.explicits().size())
-      return;
+    if (craftingBaseline.upper >= 1
+        || baseline.upper >= 1
+        || eligible.isEmpty()
+        || eligible.size() != before.explicits().size()) return;
     var branches = new LinkedHashMap<String, Route>();
     for (var route : candidates) {
       var step = route.steps().get(depth);
@@ -194,6 +218,11 @@ public final class FractureStrategies {
           hit,
           route,
           (a, b) -> {
+            int crafting =
+                Double.compare(
+                    craftingMass(a, withoutDivineLimit).lower,
+                    craftingMass(b, withoutDivineLimit).lower);
+            if (crafting != 0) return crafting > 0 ? a : b;
             double left = Mass.of(a).lower, right = Mass.of(b).lower;
             if (left != right) return left > right ? a : b;
             return a.steps().size() <= b.steps().size() ? a : b;
@@ -203,6 +232,7 @@ public final class FractureStrategies {
     var lower = BigDecimal.ZERO;
     var upper = BigDecimal.ZERO;
     var guaranteed = BigDecimal.ZERO;
+    var crafting = BigDecimal.ZERO;
     Mass commonReach = null;
     for (var branch : branches.values()) {
       var mass = Mass.of(branch);
@@ -210,11 +240,15 @@ public final class FractureStrategies {
       // 균등 추첨의 각 결과까지 도달한 질량은 같다. 서로 다른 시작 질량에서 얻은 후속 제작법을 섞지 않는다.
       if (commonReach != null && !commonReach.equals(reached)) return;
       commonReach = reached;
+      crafting =
+          crafting.add(
+              new BigDecimal(Math.nextDown(craftingMass(branch, withoutDivineLimit).lower)));
       lower = lower.add(BigDecimal.valueOf(mass.lower));
       upper = upper.add(BigDecimal.valueOf(mass.upper));
       // 이미 double로 반올림한 질량을 다시 합산한다. 비교에서 한 ULP씩 바깥으로 열어 표현 오차를 개선으로 오인하지 않는다.
       guaranteed = guaranteed.add(new BigDecimal(Math.nextDown(mass.lower)));
     }
+    if (crafting.compareTo(new BigDecimal(Math.nextUp(craftingBaseline.upper))) <= 0) return;
     if (guaranteed.compareTo(new BigDecimal(Math.nextUp(baseline.upper))) <= 0) return;
     var combined =
         lower.compareTo(upper) == 0

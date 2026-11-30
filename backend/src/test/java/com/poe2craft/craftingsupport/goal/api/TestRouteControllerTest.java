@@ -33,7 +33,6 @@ import com.poe2craft.shared.item.SolarAmulet;
 import com.poe2craft.shared.item.infrastructure.ItemCatalogLoader;
 import com.poe2craft.shared.ruleset.api.RulesetBoundary;
 import java.math.BigDecimal;
-import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
@@ -691,10 +690,10 @@ class TestRouteControllerTest {
         .andExpect(jsonPath("$.routes[0].steps[-1].action").value("DIVINE"));
   }
 
-  /** 이미 최댓값인 세 옵션 중 하나를 분열하면 냉기 공개 뒤 디바인이 변경할 수 있는 수치가 줄어든다. */
+  /** 디바인 소모를 줄이는 분열은 추천에서 제외하되 실제로 지정한 분열 결과와 전후 디바인은 재생할 수 있다. */
   @org.junit.jupiter.params.ParameterizedTest
   @org.junit.jupiter.params.provider.ValueSource(ints = {47, 50})
-  void recommendsTheWeightedFractureAndReplaysEachProtectedModifier(int initialSpirit)
+  void rejectsDivineOnlyFractureBenefitAndReplaysEachProtectedModifier(int initialSpirit)
       throws Exception {
     var held =
         List.of(
@@ -736,19 +735,35 @@ class TestRouteControllerTest {
             "amulet:suffix:of-tzteosh",
             600);
     double baseline = 1 - Math.pow(1 - 1.0 / 3000, 1000);
-    double total =
-        denominators.values().stream()
-            .mapToDouble(d -> 1 - Math.pow(1 - 1.0 / d, 1000))
-            .average()
-            .orElseThrow();
+    assertThat(result.required("routes"))
+        .isNotEmpty()
+        .noneMatch(route -> route.hasNonNull("fractureStrategy"));
+    assertThat(result.at("/routes/0/probability").doubleValue())
+        .isCloseTo(baseline, org.assertj.core.data.Offset.offset(1e-12));
     boolean needsDivine = initialSpirit < 50;
     double prepared = needsDivine ? 1 - Math.pow(599.0 / 600, 1000) : 1;
     int fractureIndex = needsDivine ? 2 : 1;
-    var seen = new HashSet<String>();
     var workbench = new WorkbenchSimulator(catalog, new CraftingEngine(catalog));
-    for (var route : result.required("routes")) {
-      if (!route.hasNonNull("fractureStrategy")) continue;
-      var strategy = route.required("fractureStrategy");
+    for (var id : denominators.keySet()) {
+      var fixed = input.deepCopy();
+      fixed.put("cardIndex", 0);
+      var selected = fixed.putArray("steps");
+      for (var step : result.at("/routes/0/steps")) {
+        if (step.path("action").asText().equals("REVEAL")) {
+          if (needsDivine) selected.addObject().put("action", "DIVINE").putArray("omens");
+          var lock =
+              selected.addObject().put("action", "FRACTURING").put("fracturedModifierId", id);
+          lock.putArray("omens");
+        }
+        selected.add(((ObjectNode) step).deepCopy().retain("action", "omens", "acquired", "lost"));
+      }
+      for (var step : selected) {
+        ((ObjectNode) step).withArray("acquired");
+        ((ObjectNode) step).withArray("lost");
+      }
+      var replay = response(grade(fixed));
+      assertThat(replay.required("routes")).hasSize(1);
+      var route = replay.at("/routes/0");
       var steps = route.required("steps");
       assertThat(steps)
           .extracting(step -> step.required("action").asText())
@@ -762,53 +777,28 @@ class TestRouteControllerTest {
             .isCloseTo(prepared * 600, org.assertj.core.data.Offset.offset(1e-10));
       }
       var fracture = steps.get(fractureIndex);
-      var id = fracture.required("fracturedModifierId").asText();
-      assertThat(seen.add(id)).isTrue();
       double conditional = 1 - Math.pow(1 - 1.0 / denominators.get(id), 1000);
       var tolerance = org.assertj.core.data.Offset.offset(1e-12);
       assertThat(fracture.at("/chance/probability").doubleValue()).isCloseTo(1.0 / 3, tolerance);
-      assertThat(strategy.at("/baselineChance/probability").doubleValue())
-          .isCloseTo(baseline, tolerance);
-      assertThat(strategy.at("/successChance/probability").doubleValue())
-          .isCloseTo(total * prepared, tolerance);
-      assertThat(strategy.at("/conditionalChance/probability").doubleValue())
-          .isCloseTo(conditional, tolerance);
       assertThat(route.required("probability").doubleValue())
           .isCloseTo(conditional * prepared / 3, tolerance);
+      assertThat(fracture.required("fracturedModifierId").asText()).isEqualTo(id);
       var frame =
-          result.required("states").required(route.at("/stateIndices/" + fractureIndex).asInt());
-      var item = json.treeToValue(frame, ItemState.class);
-      var slots = AbyssCraftingState.from(item, catalog);
-      var protectedSlot =
+          replay
+              .required("states")
+              .required(route.required("stateIndices").get(fractureIndex).asInt());
+      var slots = AbyssCraftingState.from(json.treeToValue(frame, ItemState.class), catalog);
+      var locked =
           slots.slots().stream()
-              .filter(s -> s.modifier() != null && s.modifier().fractured())
+              .filter(slot -> slot.modifier() != null && slot.modifier().fractured())
               .toList();
-      assertThat(protectedSlot)
+      assertThat(locked)
           .singleElement()
-          .satisfies(s -> assertThat(s.modifier().modifierId()).isEqualTo(id));
-      var annul = workbench.abyssPlan(slots, WorkbenchCurrency.ANNULMENT, Set.of());
-      assertThat(annul.branches())
+          .satisfies(slot -> assertThat(slot.modifier().modifierId()).isEqualTo(id));
+      assertThat(workbench.abyssPlan(slots, WorkbenchCurrency.ANNULMENT, Set.of()).branches())
           .hasSize(3)
-          .noneMatch(b -> b.removedSlotId().equals(protectedSlot.getFirst().id()));
-      var fixed = input.deepCopy();
-      fixed.set("cardIndex", route.required("cardIndex"));
-      var selected = fixed.putArray("steps");
-      for (var step : steps)
-        selected.add(
-            ((ObjectNode) step)
-                .deepCopy()
-                .retain("action", "omens", "acquired", "lost", "fracturedModifierId"));
-      var replay = response(grade(fixed));
-      assertThat(replay.required("routes")).hasSize(1);
-      assertThat(replay.at("/routes/0/probability").doubleValue())
-          .isCloseTo(conditional * prepared / 3, tolerance);
-      assertThat(
-              replay
-                  .required("states")
-                  .required(replay.at("/routes/0/stateIndices/" + fractureIndex).asInt()))
-          .isEqualTo(frame);
+          .noneMatch(branch -> branch.removedSlotId().equals(locked.getFirst().id()));
     }
-    assertThat(seen).containsExactlyInAnyOrderElementsOf(denominators.keySet());
   }
 
   /** 직접 목표인 상한을 보존하면서 희귀 정신력 접두를 얻는 경로를 검색하고 같은 단계로 다시 계산한다. */
