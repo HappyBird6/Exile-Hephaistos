@@ -60,7 +60,7 @@ public final class FractureStrategies {
   }
 
   /** 분열 전략은 같은 제작 이력으로 같은 실제 아이템에 도달한 결과끼리만 합산한다. */
-  private record Decision(History history, ItemState item) {}
+  private record Decision(History history, ItemState item, int fractureIndex) {}
 
   /** 확인한 완주 질량의 하한·상한이다. 출발점 이후의 조건부 확률로 바꿀 때만 나눈다. */
   private record Mass(double lower, double upper) {
@@ -117,12 +117,16 @@ public final class FractureStrategies {
       while (i < route.steps().size() && !isFracture(route.steps().get(i))) i++;
       if (i == route.steps().size()) ordinary.add(route);
       else if (complete) {
-        var before = i == 0 ? start : states.get(route.stateIndices().get(i - 1));
+        // 준비 디바인까지 생략한 동일 출발점과 비교한다. 추첨 후보 ID는 재굴림 전후 동일하다.
+        int decisionDepth = i > 0 && route.steps().get(i - 1).action().equals("DIVINE") ? i - 1 : i;
+        var before =
+            decisionDepth == 0 ? start : states.get(route.stateIndices().get(decisionDepth - 1));
         groups
             .computeIfAbsent(
-                new Decision(History.at(route, i), before), unused -> new ArrayList<>())
+                new Decision(History.at(route, decisionDepth), before, i),
+                unused -> new ArrayList<>())
             .add(route);
-        depths.add(i);
+        depths.add(decisionDepth);
       }
     }
     if (groups.isEmpty()) return List.copyOf(ordinary);
@@ -145,7 +149,7 @@ public final class FractureStrategies {
       if (!comparable.contains(decision.history)) continue;
       choose(
           "fracture-" + ++number,
-          decision.history.prefix.size(),
+          decision.fractureIndex,
           decision.item,
           entry.getValue(),
           originalBest.get(decision.history.card),

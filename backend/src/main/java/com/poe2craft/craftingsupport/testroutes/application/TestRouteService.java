@@ -78,7 +78,7 @@ public final class TestRouteService {
       List<RecipeRoutePlanner.Step> steps,
       WorkbenchCurrency qualityCatalyst) {
     // compile은 시작 아이템·목표·catalogVersion을 검증한 후 같은 필터 평가기를 재사용한다.
-    var evaluate = goals.compileTestRoute(item, goal);
+    var evaluate = goals.compileTestRouteEvaluation(item, goal);
     var minimumQuality = goal.general().quality();
     if (cardIndex == null) {
       for (int i = 0; i < goal.groups().size(); i++) {
@@ -116,7 +116,7 @@ public final class TestRouteService {
               .map(v -> GoalFilter.Issue.error(v.code().name(), "/item", v.message()))
               .toList());
     }
-    var initial = evaluate.apply(item);
+    var initial = evaluate.apply(item).status();
     if (initial == Status.UNKNOWN || initial == Status.UNSUPPORTED) {
       return new View(
           List.of(),
@@ -144,7 +144,15 @@ public final class TestRouteService {
       throw new GoalFilterService.InvalidGoal(
           List.of(
               GoalFilter.Issue.error("INVALID_CARD_INDEX", "/cardIndex", "Unknown target card.")));
-    Predicate<ItemState> matchesGoal = state -> evaluate.apply(state) == Status.MATCH;
+    Predicate<ItemState> matchesGoal = state -> evaluate.apply(state).status() == Status.MATCH;
+    Predicate<ItemState> heldValuesMatch =
+        state ->
+            evaluate.apply(state).groups().stream()
+                .flatMap(group -> group.entries().stream())
+                .allMatch(
+                    row ->
+                        row.presence() == GoalFilter.Presence.ABSENT
+                            || row.status() == Status.MATCH);
     var numerical = numericSourceStats(goal, goalCatalog);
     RecipeRoutePlanner.Result result;
     if (cardIndex == null) {
@@ -158,7 +166,8 @@ public final class TestRouteService {
               numerical != null && numerical.isEmpty(),
               minimumQuality,
               numerical,
-              qualityCatalyst);
+              qualityCatalyst,
+              heldValuesMatch);
     } else {
       var card = cards.get(cardIndex);
       cards = List.of(card);
@@ -173,7 +182,8 @@ public final class TestRouteService {
               minimumQuality,
               steps,
               numerical,
-              qualityCatalyst);
+              qualityCatalyst,
+              heldValuesMatch);
       // 이 응답은 한 가지 지정된 경로에 한정되므로 다른 후보의 미탐색 여부는 영향을 주지 않는다.
       complete = true;
     }

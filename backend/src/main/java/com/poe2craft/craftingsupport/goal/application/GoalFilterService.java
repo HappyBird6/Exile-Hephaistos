@@ -232,8 +232,14 @@ public final class GoalFilterService {
   /** 테스트 탭 전용 원본 수치 평가. 아이템에 이미 적용한 기폭제는 제작 상태와 스냅샷에 보존한다. */
   public java.util.function.Function<ItemState, Status> compileTestRoute(
       ItemState item, GoalFilter goal) {
-    var compiled = compileEvaluation(item, goal, true);
+    var compiled = compileTestRouteEvaluation(item, goal);
     return state -> compiled.apply(state).status();
+  }
+
+  /** 분열 직전에 보유한 목표 행만 검사할 수 있도록 각 행의 원본 수치 판정을 유지한다. */
+  public java.util.function.Function<ItemState, GoalEvaluator.Evaluation>
+      compileTestRouteEvaluation(ItemState item, GoalFilter goal) {
+    return compileEvaluation(item, goal, true);
   }
 
   /** Keeps every entry result for checkpoint classification without dropping the original AST. */

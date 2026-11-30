@@ -572,6 +572,8 @@ public final class RecipeRoutePlanner {
     RecipeProbabilityRange parentLiveBounds;
     Fraction parentDisplayedCap;
     Fraction parentLiveMass;
+    // 분열 준비 수치를 맞춘 분포는 다음 행동으로 분열만 허용한다.
+    boolean awaitingFracture;
     Double divineUses;
     Double divineWithinLimit;
     final PreparationMass incoming;
@@ -647,6 +649,7 @@ public final class RecipeRoutePlanner {
 
   private final Map<ItemState, Law> divineRolls = new HashMap<>();
   private int cachedDivineOutcomes;
+
   private final RecipeTransitions transitions;
   private final RecipeMoves moves;
   private final RecipeStateGroups stateGroups;
@@ -654,6 +657,7 @@ public final class RecipeRoutePlanner {
   private final ItemStateValidator slots;
   private final RouteCards.Card card;
   private final Predicate<ItemState> matchesGoal;
+  private final Predicate<ItemState> heldValuesMatch;
   private final boolean presenceOnly;
   private final Integer minimumQuality;
 
@@ -722,7 +726,9 @@ public final class RecipeRoutePlanner {
       boolean seekFirstChaos,
       Set<String> numericSourceStatIds,
       OmenBudget omenBudget,
-      SearchTrace trace) {
+      SearchTrace trace,
+      Predicate<ItemState> heldValuesMatch) {
+    this.heldValuesMatch = heldValuesMatch;
     this.trace = trace;
     this.omenBudget = omenBudget;
     this.seekFirstChaos = seekFirstChaos;
@@ -834,6 +840,31 @@ public final class RecipeRoutePlanner {
       Integer minimumQuality,
       Set<String> numericSourceStatIds,
       WorkbenchCurrency qualityCatalyst) {
+    return calculate(
+        simulator,
+        start,
+        cards,
+        matchesGoal,
+        outcomeBudget,
+        presenceOnly,
+        minimumQuality,
+        numericSourceStatIds,
+        qualityCatalyst,
+        null);
+  }
+
+  /** 보유 중인 목표 행의 수치를 함께 검사하여 분열 전 디바인 경로를 평가한다. */
+  static Result calculate(
+      WorkbenchSimulator simulator,
+      ItemState start,
+      List<RouteCards.Card> cards,
+      Predicate<ItemState> matchesGoal,
+      int outcomeBudget,
+      boolean presenceOnly,
+      Integer minimumQuality,
+      Set<String> numericSourceStatIds,
+      WorkbenchCurrency qualityCatalyst,
+      Predicate<ItemState> heldValuesMatch) {
     var trace = new SearchTrace();
     if (outcomeBudget < 1)
       throw new IllegalArgumentException("Positive route outcome budget required");
@@ -882,7 +913,8 @@ public final class RecipeRoutePlanner {
                 repeat,
                 numericSourceStatIds,
                 omenBudget,
-                trace);
+                trace,
+                heldValuesMatch);
         var root = new Distribution(null);
         root.add(start, RevealTierMass.known(Fraction.ONE), null, search.stateGroups);
         search.explore(List.of(), root);
@@ -1071,6 +1103,33 @@ public final class RecipeRoutePlanner {
       List<Step> selectedSteps,
       Set<String> numericSourceStatIds,
       WorkbenchCurrency qualityCatalyst) {
+    return evaluateFixed(
+        simulator,
+        start,
+        card,
+        matchesGoal,
+        outcomeBudget,
+        presenceOnly,
+        minimumQuality,
+        selectedSteps,
+        numericSourceStatIds,
+        qualityCatalyst,
+        null);
+  }
+
+  /** 보유 중인 목표 행의 수치를 함께 검사하여 분열 전 디바인 경로를 평가한다. */
+  static Result evaluateFixed(
+      WorkbenchSimulator simulator,
+      ItemState start,
+      RouteCards.Card card,
+      Predicate<ItemState> matchesGoal,
+      int outcomeBudget,
+      boolean presenceOnly,
+      Integer minimumQuality,
+      List<Step> selectedSteps,
+      Set<String> numericSourceStatIds,
+      WorkbenchCurrency qualityCatalyst,
+      Predicate<ItemState> heldValuesMatch) {
     var trace = new SearchTrace();
     if (outcomeBudget < 1)
       throw new IllegalArgumentException("Positive route outcome budget required");
@@ -1121,7 +1180,8 @@ public final class RecipeRoutePlanner {
               seek,
               numericSourceStatIds,
               omenBudget,
-              trace);
+              trace,
+              heldValuesMatch);
       var initial = new Distribution(null);
       initial.add(start, RevealTierMass.known(Fraction.ONE), null, planner.stateGroups);
       planner.explore(List.of(), initial);
@@ -1211,10 +1271,22 @@ public final class RecipeRoutePlanner {
     Boolean directCapRemoval = null;
     var divine = new DivineRepeatEstimate();
     boolean finalDivine =
-        !path.isEmpty() && path.getLast().action().equals(WorkbenchCurrency.DIVINE.name());
+        !current.awaitingFracture
+            && !path.isEmpty()
+            && path.getLast().action().equals(WorkbenchCurrency.DIVINE.name());
     boolean atFixedEnd = fixedSteps != null && path.size() == fixedSteps.size();
     var required = fixedSteps == null || atFixedEnd ? null : fixedSteps.get(path.size());
     var selected = required == null ? null : required.move();
+    boolean replayFracturePreparation =
+        required != null
+            && required.action().equals(WorkbenchCurrency.DIVINE.name())
+            && required.validGradeSelection()
+            && required.acquired().isEmpty()
+            && required.lost().isEmpty()
+            && required.omens().isEmpty()
+            && required.socketIndex() == null
+            && path.size() + 1 < fixedSteps.size()
+            && fixedSteps.get(path.size() + 1).fracturedModifierId() != null;
     boolean replayExalt =
         selected != null
             && RecipeMoves.baseMove(selected).action().equals(WorkbenchCurrency.EXALTED.name());
@@ -1237,8 +1309,12 @@ public final class RecipeRoutePlanner {
     int startingBudget = remaining;
     var sampleState = current.masses.values().iterator().next().witness.state();
     var sampleHeld = held(sampleState);
+    // 이미 뼈로 자리를 열었거나 분열에 진입했다면 예약된 가지를 끝까지 평가한다.
     boolean staging =
-        fixedSteps == null
+        !current.awaitingFracture
+            && !fracturedDuringRoute
+            && sampleState.desecrated().isEmpty()
+            && fixedSteps == null
             && card.options().size() >= 3
             && sampleHeld.values().stream().anyMatch(lowIds::contains)
             && card.options().stream()
@@ -1280,7 +1356,8 @@ public final class RecipeRoutePlanner {
               && item.explicits().stream()
                   .anyMatch(
                       m -> !m.fractured() && m.modifierId().equals(QualityLimitRules.BREACH_ID));
-      if (!needsQuality
+      if (!current.awaitingFracture
+          && !needsQuality
           && !needsCleanup
           && before.size() == allowed.size()
           && matchesGoal.test(item)) {
@@ -1463,12 +1540,24 @@ public final class RecipeRoutePlanner {
           && before.size() >= 3
           && (required == null
               || required.fracturedModifierId() != null
+              || replayFracturePreparation
               || boneIds.contains(required.action()))) {
         var extra = moves.fractureChoices(item, card, before);
         boolean identifiable =
             entry.getValue().exactItem
                 || item.explicits().stream().allMatch(m -> targets.contains(m.modifierId()));
-        if (identifiable && (fixedSteps != null || current.masses.size() == 1)) {
+        if (identifiable
+            && (current.awaitingFracture || fixedSteps != null || current.masses.size() == 1)) {
+          if (!current.awaitingFracture
+              && current.complete
+              && current.masses.size() == 1
+              && heldValuesMatch != null
+              && !presenceOnly
+              && (required == null || replayFracturePreparation)
+              && extra.stream().anyMatch(c -> c.purpose() == Purpose.FRACTURE)
+              && !heldValuesMatch.test(item)) {
+            prepareFracture(item, entry.getValue(), current, path, pending, before.size());
+          }
           for (var choice : extra) if (!choices.contains(choice)) choices.add(choice);
         } else {
           for (var choice : extra) {
@@ -1482,6 +1571,7 @@ public final class RecipeRoutePlanner {
           }
         }
       }
+      if (current.awaitingFracture) choices.removeIf(c -> c.purpose() != Purpose.FRACTURE);
       if (essenceSlot != null && essenceSlot.disposable())
         choices.removeIf(c -> !essenceSlot.replacements().contains(c.move()));
       // 방금 붙인 더미만 제거 가능하면 방향 지정은 제거 후보를 줄이지 않는다.
@@ -1722,6 +1812,88 @@ public final class RecipeRoutePlanner {
       }
       pending.add(new Pending(List.copyOf(next), child.getValue(), progress, nextSequence++));
     }
+  }
+
+  /** 동일 아이템의 완전한 디바인 재굴림 분포를 요청 안에서 공유한다. */
+  private Law divineLaw(ItemState item) {
+    Law law = divineRolls.get(item);
+    if (law == null) {
+      law = transitions.successors(item, "DIVINE", Set.of(), targets, remaining);
+      int work = Math.max(1, law.outcomes().size());
+      remaining -= work;
+      if (law.complete() && work <= MAX_CACHED_DIVINE_OUTCOMES - cachedDivineOutcomes) {
+        divineRolls.put(item, law);
+        cachedDivineOutcomes += work;
+      }
+    } else {
+      // 결과 열거만 재사용하고 이번 경로의 도달 확률·완주 판정은 아래에서 다시 계산한다.
+      remaining--;
+    }
+    return law;
+  }
+
+  /** 분열 직전에 보유한 목표 수치를 함께 만족할 때까지 반복한다. 적중 상태마다 실제 값과 조건부 질량을 보존한다. */
+  private void prepareFracture(
+      ItemState item,
+      Mass parent,
+      Distribution current,
+      List<Step> path,
+      Queue<Pending> pending,
+      int progress) {
+    var rolls = divineLaw(item);
+    var actionTrace =
+        trace.actions.computeIfAbsent(
+            WorkbenchCurrency.DIVINE.name(), ignored -> new ActionTrace());
+    trace.evaluatedChoices++;
+    actionTrace.trials++;
+    actionTrace.outcomes += rolls.outcomes().size();
+    if (!rolls.complete()) {
+      complete = false;
+      return;
+    }
+    var hits = new ArrayList<Outcome>();
+    Fraction hit = Fraction.ZERO;
+    for (var roll : rolls.outcomes()) {
+      if (roll.probability() == null) {
+        complete = false;
+        return;
+      }
+      if (heldValuesMatch.test(roll.state())) {
+        hits.add(roll);
+        hit = hit.add(roll.probability());
+      }
+    }
+    actionTrace.accepted += hits.size();
+    if (hit.equals(Fraction.ZERO)) return;
+    var success = hit.complement().pow(DivineRepeatEstimate.MAX_USES).complement();
+    var multiplier = success.divide(hit);
+    var prepared = new Distribution(null);
+    prepared.awaitingFracture = true;
+    prepared.preparationFactor = current.preparationFactor;
+    prepared.factorLow = current.factorLow;
+    prepared.factorHigh = current.factorHigh;
+    for (var roll : hits) {
+      prepared.add(
+          roll.state(),
+          parent.weight.times(roll.probability().multiply(multiplier)),
+          parent.witness,
+          stateGroups);
+    }
+    var total = prepared.totalWeight();
+    var range = RecipeProbabilityRange.event(total, true, current.rawCap, Fraction.ZERO);
+    prepared.rawCap = range.upper();
+    var displayed = range.displayed(current.factorLow, current.factorHigh, current.displayedCap);
+    prepared.displayedCap = displayed.upper();
+    var step =
+        new Step(new Move("DIVINE"), List.of(), List.of(), null, null)
+            .measured(
+                new Chance(decimal(hit), null), decimal(multiplier), DivineRepeatEstimate.MAX_USES)
+            .withProgress(
+                Chance.measured(product(total.exact(), current.preparationFactor), displayed),
+                false);
+    var next = new ArrayList<>(path);
+    next.add(step);
+    pending.add(new Pending(List.copyOf(next), prepared, progress, nextSequence++));
   }
 
   /** 실제 반환 후보가 생긴 절사 조합만 한 번 더 확인한다. 서로 다른 목표 후보는 같은 1회 분포를 공유한다. */
@@ -1983,19 +2155,7 @@ public final class RecipeRoutePlanner {
         preparation.firstKnown &= bounded.firstHits().complete();
         remaining -= Math.max(1, bounded.work());
       } else if (move.action().equals(WorkbenchCurrency.DIVINE.name()) && move.omens().isEmpty()) {
-        law = divineRolls.get(item);
-        if (law == null) {
-          law = transitions.successors(item, move.action(), move.omens(), targets, remaining);
-          int work = Math.max(1, law.outcomes().size());
-          remaining -= work;
-          if (law.complete() && work <= MAX_CACHED_DIVINE_OUTCOMES - cachedDivineOutcomes) {
-            divineRolls.put(item, law);
-            cachedDivineOutcomes += work;
-          }
-        } else {
-          // 결과 열거만 재사용하고 이번 경로의 도달 확률·완주 판정은 아래에서 다시 계산한다.
-          remaining--;
-        }
+        law = divineLaw(item);
       } else {
         var interested = replayHit ? selectedTargets : targets;
         if (move.action().equals(WorkbenchCurrency.ESSENCE_BREACH.name())

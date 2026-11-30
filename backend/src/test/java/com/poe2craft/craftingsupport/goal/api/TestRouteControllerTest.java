@@ -692,11 +692,14 @@ class TestRouteControllerTest {
   }
 
   /** 이미 최댓값인 세 옵션 중 하나를 분열하면 냉기 공개 뒤 디바인이 변경할 수 있는 수치가 줄어든다. */
-  @Test
-  void recommendsTheWeightedFractureAndReplaysEachProtectedModifier() throws Exception {
+  @org.junit.jupiter.params.ParameterizedTest
+  @org.junit.jupiter.params.provider.ValueSource(ints = {47, 50})
+  void recommendsTheWeightedFractureAndReplaysEachProtectedModifier(int initialSpirit)
+      throws Exception {
     var held =
         List.of(
-            new ModifierInstance("amulet:prefix:countess", Map.of(SolarAmulet.SPIRIT_STAT, 50L)),
+            new ModifierInstance(
+                "amulet:prefix:countess", Map.of(SolarAmulet.SPIRIT_STAT, (long) initialSpirit)),
             new ModifierInstance("amulet:prefix:athlete-s", Map.of(LIFE, 149L)),
             new ModifierInstance(
                 "amulet:suffix:of-tzteosh", Map.of("base_fire_damage_resistance_%", 45L)));
@@ -738,6 +741,9 @@ class TestRouteControllerTest {
             .mapToDouble(d -> 1 - Math.pow(1 - 1.0 / d, 1000))
             .average()
             .orElseThrow();
+    boolean needsDivine = initialSpirit < 50;
+    double prepared = needsDivine ? 1 - Math.pow(599.0 / 600, 1000) : 1;
+    int fractureIndex = needsDivine ? 2 : 1;
     var seen = new HashSet<String>();
     var workbench = new WorkbenchSimulator(catalog, new CraftingEngine(catalog));
     for (var route : result.required("routes")) {
@@ -746,8 +752,16 @@ class TestRouteControllerTest {
       var steps = route.required("steps");
       assertThat(steps)
           .extracting(step -> step.required("action").asText())
-          .containsExactly("Preserved_Collarbone", "FRACTURING", "REVEAL", "DIVINE");
-      var fracture = steps.get(1);
+          .containsExactlyElementsOf(
+              needsDivine
+                  ? List.of("Preserved_Collarbone", "DIVINE", "FRACTURING", "REVEAL", "DIVINE")
+                  : List.of("Preserved_Collarbone", "FRACTURING", "REVEAL", "DIVINE"));
+      if (needsDivine) {
+        assertThat(steps.get(1).at("/chance/probability").asDouble()).isEqualTo(1.0 / 600);
+        assertThat(steps.get(1).required("expectedUses").asDouble())
+            .isCloseTo(prepared * 600, org.assertj.core.data.Offset.offset(1e-10));
+      }
+      var fracture = steps.get(fractureIndex);
       var id = fracture.required("fracturedModifierId").asText();
       assertThat(seen.add(id)).isTrue();
       double conditional = 1 - Math.pow(1 - 1.0 / denominators.get(id), 1000);
@@ -756,11 +770,13 @@ class TestRouteControllerTest {
       assertThat(strategy.at("/baselineChance/probability").doubleValue())
           .isCloseTo(baseline, tolerance);
       assertThat(strategy.at("/successChance/probability").doubleValue())
-          .isCloseTo(total, tolerance);
+          .isCloseTo(total * prepared, tolerance);
       assertThat(strategy.at("/conditionalChance/probability").doubleValue())
           .isCloseTo(conditional, tolerance);
-      assertThat(route.required("probability").doubleValue()).isCloseTo(conditional / 3, tolerance);
-      var frame = result.required("states").required(route.at("/stateIndices/1").asInt());
+      assertThat(route.required("probability").doubleValue())
+          .isCloseTo(conditional * prepared / 3, tolerance);
+      var frame =
+          result.required("states").required(route.at("/stateIndices/" + fractureIndex).asInt());
       var item = json.treeToValue(frame, ItemState.class);
       var slots = AbyssCraftingState.from(item, catalog);
       var protectedSlot =
@@ -785,8 +801,11 @@ class TestRouteControllerTest {
       var replay = response(grade(fixed));
       assertThat(replay.required("routes")).hasSize(1);
       assertThat(replay.at("/routes/0/probability").doubleValue())
-          .isCloseTo(conditional / 3, tolerance);
-      assertThat(replay.required("states").required(replay.at("/routes/0/stateIndices/1").asInt()))
+          .isCloseTo(conditional * prepared / 3, tolerance);
+      assertThat(
+              replay
+                  .required("states")
+                  .required(replay.at("/routes/0/stateIndices/" + fractureIndex).asInt()))
           .isEqualTo(frame);
     }
     assertThat(seen).containsExactlyInAnyOrderElementsOf(denominators.keySet());
