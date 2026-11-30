@@ -1,6 +1,6 @@
 {
   "sourcePath": "frontend/src/features/crafting/numeric-display/attributeNumbers.ts",
-  "sourceSha256": "733c2e5cda17538309049d835cecbaf530649b264019a3775f1f1844dd57fa5b",
+  "sourceSha256": "01dd0830504f83d5b5a0032516d9540900a109b173050099a848876e6bc42353",
   "nodeVersion": "v24.19.0",
   "numberCases": [
     {
