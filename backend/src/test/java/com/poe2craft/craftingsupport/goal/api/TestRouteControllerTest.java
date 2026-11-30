@@ -654,6 +654,43 @@ class TestRouteControllerTest {
         call.andExpect(status().isOk()).andReturn().getResponse().getContentAsByteArray());
   }
 
+  /** 같은 목걸이에 이른 여러 제작 순서가 마지막 디바인 열거 예산을 반복 소진하지 않는다. */
+  @Test
+  void repeatedDivineStatesCompleteTheQualityAmuletSearch() throws Exception {
+    var input = body.deepCopy();
+    ((ObjectNode) input.required("item")).putArray("explicits");
+    ((ObjectNode) input.at("/goal/general")).put("quality", 40);
+    input.put("qualityCatalyst", "Necrotic_Catalyst");
+    var entries = ((ObjectNode) input.at("/goal/groups/0")).putArray("entries");
+    for (var stat :
+        List.of(
+            SolarAmulet.SPIRIT_STAT,
+            "minion_skill_gem_level_+",
+            "global_armour_evasion_energy_shield_+%",
+            "base_chaos_damage_resistance_%")) {
+      var row = ((ObjectNode) body.at("/goal/groups/0/entries/0")).deepCopy();
+      row.put("id", stat)
+          .put("statId", GoalCatalogIndex.id("explicit", stat))
+          .put("unit", stat.endsWith("%") ? "percent" : "flat");
+      var range = (ObjectNode) row.required("range");
+      switch (stat) {
+        case SolarAmulet.SPIRIT_STAT -> range.put("min", 47);
+        case "minion_skill_gem_level_+" -> range.put("min", 3);
+        case "base_chaos_damage_resistance_%" -> range.put("min", 23);
+        default -> range.putNull("min");
+      }
+      entries.add(row);
+    }
+    request(input)
+        .andExpect(status().isOk())
+        .andExpect(jsonPath("$.coverageComplete").value(true))
+        .andExpect(jsonPath("$.diagnostics.search.budgetSkippedStates").value(0))
+        .andExpect(
+            jsonPath("$.diagnostics.search.actions.FRACTURING.accepted")
+                .value(org.hamcrest.Matchers.greaterThan(0)))
+        .andExpect(jsonPath("$.routes[0].steps[-1].action").value("DIVINE"));
+  }
+
   /** 이미 최댓값인 세 옵션 중 하나를 분열하면 냉기 공개 뒤 디바인이 변경할 수 있는 수치가 줄어든다. */
   @Test
   void recommendsTheWeightedFractureAndReplaysEachProtectedModifier() throws Exception {

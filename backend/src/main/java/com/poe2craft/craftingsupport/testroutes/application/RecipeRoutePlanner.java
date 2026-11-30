@@ -642,6 +642,11 @@ public final class RecipeRoutePlanner {
     boolean complete = true;
   }
 
+  /** 같은 카드 안에서 완전히 열거한 무징조 신성한 오브 결과를 공유한다. 저장 한도는 결과 상태 수로 센다. */
+  private static final int MAX_CACHED_DIVINE_OUTCOMES = 512;
+
+  private final Map<ItemState, Law> divineRolls = new HashMap<>();
+  private int cachedDivineOutcomes;
   private final RecipeTransitions transitions;
   private final RecipeMoves moves;
   private final RecipeStateGroups stateGroups;
@@ -1977,6 +1982,20 @@ public final class RecipeRoutePlanner {
         firstLaws.put(trial, bounded.firstHits());
         preparation.firstKnown &= bounded.firstHits().complete();
         remaining -= Math.max(1, bounded.work());
+      } else if (move.action().equals(WorkbenchCurrency.DIVINE.name()) && move.omens().isEmpty()) {
+        law = divineRolls.get(item);
+        if (law == null) {
+          law = transitions.successors(item, move.action(), move.omens(), targets, remaining);
+          int work = Math.max(1, law.outcomes().size());
+          remaining -= work;
+          if (law.complete() && work <= MAX_CACHED_DIVINE_OUTCOMES - cachedDivineOutcomes) {
+            divineRolls.put(item, law);
+            cachedDivineOutcomes += work;
+          }
+        } else {
+          // 결과 열거만 재사용하고 이번 경로의 도달 확률·완주 판정은 아래에서 다시 계산한다.
+          remaining--;
+        }
       } else {
         var interested = replayHit ? selectedTargets : targets;
         if (move.action().equals(WorkbenchCurrency.ESSENCE_BREACH.name())
