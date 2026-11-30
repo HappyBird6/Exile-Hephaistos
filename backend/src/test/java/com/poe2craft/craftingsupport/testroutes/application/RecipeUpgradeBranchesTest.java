@@ -4,6 +4,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 
 import com.poe2craft.shared.crafting.domain.WorkbenchOmen;
 import com.poe2craft.shared.item.ItemState;
+import com.poe2craft.shared.item.ModifierDefinition.AffixType;
 import com.poe2craft.shared.item.ModifierInstance;
 import java.util.ArrayList;
 import java.util.List;
@@ -14,6 +15,113 @@ import org.junit.jupiter.api.Test;
 
 /** 승급의 실제 목표 적중과 준비만 끝난 결과를 같은 시작 상태에서 검증한다. */
 class RecipeUpgradeBranchesTest {
+  /** 접미가 가득 차면 기본 엑잘의 접두 더미를 교체해, 기존 미공개 접두를 마지막 공개까지 보존할 수 있다. */
+  @Test
+  void addsOnePrefixDummyAlongsideTheReservedRevealAndReplaysBothRemovalResults() {
+    var fixture = new RecipeTransitionsTest();
+    String melee = "amulet:suffix:of-battle";
+    String cold = "amulet:suffix:of-haast";
+    var base =
+        fixture
+            .item(ItemState.Rarity.RARE, melee, cold, fixture.strength)
+            .withDesecrated(
+                List.of(new ItemState.DesecratedSlot("reserved", AffixType.PREFIX, null)));
+    String essence = "PERFECT_ESSENCE_ENHANCEMENT";
+    String prefixRemoval = WorkbenchOmen.SINISTRAL_CRYSTALLISATION.id();
+    var options = new ArrayList<RouteCards.Option>();
+    for (var suffix : base.explicits()) {
+      options.add(
+          new RouteCards.Option(
+              options.size() + 1,
+              Map.of(
+                  suffix.modifierId(),
+                  List.of(new RouteCards.Source("B", null, RouteCards.Frequency.M)))));
+    }
+    options.add(
+        new RouteCards.Option(
+            4, Map.of(fixture.defences, List.of(new RouteCards.Source("C", essence, null)))));
+    options.add(
+        new RouteCards.Option(
+            5,
+            Map.of(
+                fixture.life, List.of(new RouteCards.Source("D", "Preserved_Collarbone", null)))));
+    var card = new RouteCards.Card(options, 0);
+    var targets = Set.of(melee, cold, fixture.strength, fixture.defences, fixture.life);
+    Predicate<ItemState> complete =
+        item ->
+            item.explicits().stream()
+                .map(ModifierInstance::modifierId)
+                .toList()
+                .containsAll(targets);
+    var search =
+        RecipeRoutePlanner.calculate(
+            fixture.workbench, base, List.of(card), complete, 100_000, true, null);
+    var keep =
+        search.routes().stream()
+            .filter(
+                r ->
+                    r.steps().stream()
+                        .map(RecipeRoutePlanner.Step::action)
+                        .toList()
+                        .equals(List.of("EXALTED", essence, "REVEAL")))
+            .filter(
+                r ->
+                    r.steps().getFirst().dummy()
+                        && r.steps().get(1).omens().equals(List.of(prefixRemoval)))
+            .toList();
+    assertThat(keep)
+        .singleElement()
+        .satisfies(
+            r -> {
+              assertThat(r.steps().getFirst().omens()).isEmpty();
+              assertThat(r.steps().get(1).consumedDesecratedSlot()).isFalse();
+              assertThat(r.steps().get(1).chance().probability()).isEqualTo(.5);
+              assertThat(r.probability()).isEqualTo(.5);
+              assertThat(search.states().get(r.stateIndices().get(1)).desecrated())
+                  .isEqualTo(base.desecrated());
+            });
+    var spend =
+        search.routes().stream()
+            .filter(
+                r ->
+                    r.steps().getFirst().action().equals(essence)
+                        && r.steps().getFirst().omens().equals(List.of(prefixRemoval))
+                        && r.steps().getFirst().consumedDesecratedSlot())
+            .filter(
+                r ->
+                    r.steps().stream()
+                        .map(RecipeRoutePlanner.Step::action)
+                        .toList()
+                        .equals(List.of(essence, "Preserved_Collarbone", "REVEAL")))
+            .findFirst()
+            .orElseThrow();
+    assertThat(spend.probability()).isOne();
+    assertThat(search.states().get(spend.stateIndices().getFirst()).desecrated()).isEmpty();
+    var legacy = new ArrayList<>(keep.getFirst().steps());
+    legacy.set(
+        0,
+        new RecipeRoutePlanner.Step(
+            "EXALTED",
+            List.of(WorkbenchOmen.SINISTRAL_EXALTATION.id()),
+            List.of(),
+            List.of(),
+            null));
+    for (var steps : List.of(keep.getFirst().steps(), spend.steps(), legacy)) {
+      var replay =
+          RecipeRoutePlanner.evaluateFixed(
+              fixture.workbench, base, card, complete, 100_000, true, null, steps);
+      assertThat(replay.routes())
+          .singleElement()
+          .satisfies(
+              r -> {
+                assertThat(r.probability())
+                    .isEqualTo(steps.getFirst().consumedDesecratedSlot() ? 1.0 : .5);
+                assertThat(r.steps().getFirst().omens()).isEqualTo(steps.getFirst().omens());
+                assertThat(complete.test(replay.states().get(r.stateIndices().getLast()))).isTrue();
+              });
+    }
+  }
+
   /** 냉기 승급은 의도한 획득이다. 추가 접미가 제거되면 냉기를 유지하며 냉기가 제거된 경우에만 다시 얻는다. */
   @Test
   void replacementKeepsOrLosesTheActualUpgradeEssenceGoal() {

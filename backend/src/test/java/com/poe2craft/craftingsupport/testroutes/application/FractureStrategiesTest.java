@@ -184,6 +184,27 @@ class FractureStrategiesTest {
         .containsExactly(unknown);
   }
 
+  /** 같은 카드에서 생략한 미확정 행동이 비교 상한을 바꿀 때에만 분열 추천을 보류한다. */
+  @Test
+  void boundsTheMissingOrdinaryPolicyOnItsOwnCard() {
+    var plain = route(0, .21, null, bone, reveal);
+    var routes =
+        List.of(plain, branch(ids.get(0), .15), branch(ids.get(1), .12), branch(ids.get(2), .08));
+    var other = route(1, null, new ProbabilityBounds(0, 1), bone);
+    var weaker = route(0, null, new ProbabilityBounds(0, .3), bone);
+    var stronger = route(0, null, new ProbabilityBounds(0, .4), bone);
+    var improved =
+        FractureStrategies.recommend(
+            start, routes, List.of(decision), true, Map.of(), List.of(other, weaker));
+    assertThat(improved).hasSize(4);
+    assertThat(improved.getLast().fractureStrategy().baselineChance().probabilityBounds())
+        .isEqualTo(new ProbabilityBounds(.21, .3));
+    assertThat(
+            FractureStrategies.recommend(
+                start, routes, List.of(decision), true, Map.of(), List.of(stronger)))
+        .containsExactly(plain);
+  }
+
   /** 같은 시작점에서 준비를 우회하는 무분열 경로, 준비 방향의 대표 수치가 다른 무분열 경로도 비교한다. */
   @Test
   void considersBypassAndDoesNotMatchOnDisplayAnnotations() {

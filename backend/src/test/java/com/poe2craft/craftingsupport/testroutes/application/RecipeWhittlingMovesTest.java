@@ -114,8 +114,11 @@ class RecipeWhittlingMovesTest {
                         fixture.life,
                         List.of(new RouteCards.Source("B", null, RouteCards.Frequency.M))))),
             0);
-    assertThat(new RecipeMoves(fixture.workbench).choices(hidden, card, Map.of()))
-        .noneMatch(c -> c.move().omens().contains(whittling));
+    var moves = new RecipeMoves(fixture.workbench);
+    var choices = new java.util.ArrayList<>(moves.choices(hidden, card, Map.of()));
+    assertThat(choices.removeAll(moves.unknownWhittling(hidden, choices))).isTrue();
+    assertThat(choices).noneMatch(c -> c.move().omens().contains(whittling));
+    assertThat(moves.unknownWhittling(hidden, choices)).isEmpty();
     assertThat(new RecipeMoves(fixture.workbench, true).choices(hidden, card, Map.of()))
         .anyMatch(c -> c.move().omens().contains(whittling));
     for (var omens : List.of(Set.of(whittling), left, right)) {

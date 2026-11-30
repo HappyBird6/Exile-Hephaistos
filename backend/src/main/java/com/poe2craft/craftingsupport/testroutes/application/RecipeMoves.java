@@ -323,7 +323,8 @@ final class RecipeMoves {
                     side,
                     slots,
                     held.values(),
-                    protectedIds);
+                    protectedIds,
+                    reserved.keySet().stream().anyMatch(n -> n != target));
             }
             default -> throw new IllegalArgumentException("Unknown acquisition source");
           }
@@ -336,25 +337,31 @@ final class RecipeMoves {
     // 공개는 마지막 옵션을 얻는 행동이다. 뼈가 먼저 부여한 미공개 슬롯은 그때까지 실제 작업대 상태에 남는다.
     if (held.size() + 1 < card.options().size())
       result.removeIf(c -> c.move().action().equals("REVEAL"));
-    // 미공개 슬롯의 제거 레벨이 가려진 절사는 새 경로에 추천하지 않는다. 지정 경로 재생에는 작업대의 미확정 판정을 유지한다.
-    if (!replay && item.desecrated().stream().anyMatch(s -> s.modifierId() == null)) {
-      var workbench = simulator.forItem(item);
-      var abyss = AbyssCraftingState.from(item, workbench.catalog());
-      var unavailable = new HashSet<Move>();
-      for (var choice : result) {
-        var move = choice.move();
-        if (move.omens().contains(WorkbenchOmen.WHITTLING) && !unavailable.contains(move)) {
-          var plan =
-              workbench.abyssPlan(abyss, WorkbenchCurrency.CHAOS, Set.copyOf(move.omenIds()));
-          if (!plan.available()
-              && ("UNREVEALED_MODIFIER_LEVEL_UNKNOWN".equals(plan.reason())
-                  || "ABYSS_OMEN_COMBINATION_UNSUPPORTED".equals(plan.reason())))
-            unavailable.add(move);
-        }
-      }
-      result.removeIf(choice -> unavailable.contains(choice.move()));
-    }
     return List.copyOf(result);
+  }
+
+  /** 실제로 남은 절사 중 작업대가 판정하지 못하는 선택들을 돌려준다. 고정 재생은 원래 작업대 전이로 판정한다. */
+  List<Choice> unknownWhittling(ItemState item, List<Choice> choices) {
+    if (item.desecrated().stream().noneMatch(s -> s.modifierId() == null)
+        || choices.stream().noneMatch(c -> c.move().omens().contains(WorkbenchOmen.WHITTLING)))
+      return List.of();
+    var workbench = simulator.forItem(item);
+    var abyss = AbyssCraftingState.from(item, workbench.catalog());
+    var unknown = new HashMap<Move, Boolean>();
+    return choices.stream()
+        .filter(
+            choice ->
+                choice.move().omens().contains(WorkbenchOmen.WHITTLING)
+                    && unknown.computeIfAbsent(
+                        choice.move(),
+                        move -> {
+                          var plan =
+                              workbench.abyssPlan(
+                                  abyss, WorkbenchCurrency.CHAOS, Set.copyOf(move.omenIds()));
+                          return !plan.available()
+                              && RecipeTransitions.unknownAbyssRejection(plan.reason());
+                        }))
+        .toList();
   }
 
   /** 같은 계열의 비목표 X가 막은 추첨이면, 절사로 바로 그 X를 제거하고 목표를 얻어 다른 옵션에 훼손을 남길 수 있다. */
@@ -825,9 +832,10 @@ final class RecipeMoves {
               Purpose.QUALITY_CAP_REMOVAL,
               Set.of()));
     }
-    // 미공개 훼손 슬롯은 절사 제거에 필요한 등장 레벨을 알 수 없다. 소멸에서는 실제 한 칸으로 센다.
-    if (held.size() == card.options().size()
-        || item.desecrated().stream().anyMatch(s -> s.modifierId() == null)) return result;
+    if (held.size() == card.options().size()) return result;
+    // 상한을 제거했다고 가정한 추첨 풀은 후보 생성에만 쓴다. 미공개 슬롯이 있는 절사는 별도로 미확정 처리한다.
+    var afterCap = slots.remove(capSlot.get().id(), null, workbench.catalog());
+    var capacity = validator.slots(afterCap.storedItem());
     var known = item.desecrated().isEmpty() ? item : slots.knownItem();
     var lowFallbacks = new HashMap<Integer, Boolean>();
     for (var omens : WhittlingRecovery.OMEN_COMBINATIONS) {
@@ -838,7 +846,8 @@ final class RecipeMoves {
         if (branch.remaining().explicits().stream().anyMatch(m -> m.modifierId().equals(cap)))
           continue;
         for (var candidate : branch.candidates())
-          if (candidate.weight() > 0) pool.add(candidate.id());
+          if (candidate.weight() > 0 && free(capacity, candidate.affixType()) > 0)
+            pool.add(candidate.id());
       }
       for (var option : card.options()) {
         if (held.containsKey(option.number())) continue;
@@ -891,10 +900,20 @@ final class RecipeMoves {
       if (workbench.pool(empty, WorkbenchCurrency.CHAOS, null).stream()
           .anyMatch(d -> d.weight() > 0 && drawTiers.contains(d.id()))) return true;
     }
+    if (item.desecrated().stream().anyMatch(slot -> slot.modifierId() == null)) {
+      var abyss = AbyssCraftingState.from(item, workbench.catalog());
+      return !Collections.disjoint(drawTiers, pendingReveal(item, card, true))
+          || workbench
+              .abyssPlan(abyss, WorkbenchCurrency.PERFECT_EXALTED, Set.of())
+              .branches()
+              .stream()
+              .flatMap(branch -> branch.candidates().stream())
+              .anyMatch(d -> d.weight() > 0 && drawTiers.contains(d.id()));
+    }
     if (workbench.recipePlan(known, WorkbenchCurrency.PERFECT_EXALTED, Set.of()).branches().stream()
         .flatMap(branch -> branch.candidates().stream())
         .anyMatch(d -> d.weight() > 0 && drawTiers.contains(d.id()))) return true;
-    // 이 시점에 남은 훼손 슬롯이 있으면 이미 공개한 슬롯이다. 미공개일 때는 절사 전체가 불가능하다.
+    // 공개한 훼손 옵션이 남아 있으면 두 번째 뼈를 쓸 수 없다.
     if (!item.desecrated().isEmpty()) return false;
     var bones = new HashMap<String, Set<String>>();
     goal.tiers()
@@ -976,7 +995,12 @@ final class RecipeMoves {
           AffixType.PREFIX,
           validator.slots(item),
           held.values(),
-          protectedIds);
+          protectedIds,
+          !item.desecrated().isEmpty()
+              && preferredReveals(item, card, held, pendingReveal(item, card, false), protectedIds)
+                  .keySet()
+                  .stream()
+                  .anyMatch(n -> n != capTarget));
     }
     return List.copyOf(result);
   }
@@ -990,7 +1014,8 @@ final class RecipeMoves {
       AffixType targetSide,
       ItemStateValidator.AffixSlots slots,
       Collection<String> heldGoals,
-      Set<String> protectedIds) {
+      Set<String> protectedIds,
+      boolean hasOtherRevealGoal) {
     add(result, target, new Move(currency.name()), false);
     if (currency.isAlloy() || currency.isLiquid()) {
       if (item.explicits().stream().allMatch(m -> m.fractured()))
@@ -1046,9 +1071,13 @@ final class RecipeMoves {
       boolean canPrepareSafeSide = safeSides.contains(otherSide) && free(slots, otherSide) > 0;
       boolean emptyRemovalSide =
           !hiddenSides.isEmpty() && !mutableSides.contains(side) && !guaranteedReplacement;
-      if ((canKeepAll && !emptyRemovalSide)
-          || hiddenSides.contains(side)
-          || (protectedSides.contains(side) && (safeReplacement || canPrepareSafeSide))
+      // 반대편에 확정 제물을 쓸 수 없다면 공개 예약과 같은 쪽에 한 칸을 더 붙여 그 칸만 제거하는 결과를 찾는다.
+      if (hiddenSides.contains(side)) {
+        if (!hasOtherRevealGoal
+            || guaranteedReplacement
+            || (canPrepareSafeSide && !mutableSides.contains(otherSide))) continue;
+      } else if (canKeepAll && !emptyRemovalSide) continue;
+      if ((protectedSides.contains(side) && (safeReplacement || canPrepareSafeSide))
           || expendableSides.contains(side)
           || free(slots, side) <= 0
           || (side != targetSide && !roomForTarget)) continue;
@@ -1056,6 +1085,9 @@ final class RecipeMoves {
           side == AffixType.PREFIX
               ? WorkbenchOmen.SINISTRAL_EXALTATION
               : WorkbenchOmen.DEXTRAL_EXALTATION;
+      // 반대쪽이 가득 차면 기본 엑잘도 같은 쪽에만 붙는다. 모든 부모에서 분포가 같을 때만 방향 징조를 생략한다.
+      if (free(slots, otherSide) == 0)
+        result.add(new Choice(target, new Move(WorkbenchCurrency.EXALTED.name()), true, next));
       result.add(new Choice(target, new Move(WorkbenchCurrency.EXALTED, omen), true, next));
     }
   }

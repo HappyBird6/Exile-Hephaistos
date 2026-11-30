@@ -9,6 +9,7 @@ import {
   currencyId,
   type NotationStep,
 } from '../session-notation/extractSessionNotation'
+import { sessionNotationMessages } from '../session-notation/messages'
 import { revealAction } from '../abyss-workbench/revealAction'
 import { abyssWorkbenchMessages } from '../abyss-workbench/messages'
 import {
@@ -539,30 +540,14 @@ function RouteList({
     return splits
       .map((i) => {
         const step = route.steps[i]!
-        const before = result.states[route.stateIndices[i - 1]!]
-        const after = result.states[route.stateIndices[i]!]
-        const removed = (before?.explicits ?? []).filter(
-          (m) => !after?.explicits.some((n) => m.modifierId === n.modifierId),
-        )
-        const names = removed.map((mod) => {
-          const definition = definitions[mod.modifierId]
-          return definition && before
-            ? localizedModifierText(
-                definition,
-                displayedModifierValues(before, definition, mod, 'explicits'),
-                locale,
-              )
-            : gameName(mod.modifierId, mod.modifierId, locale)
-        })
-        if (step.consumedDesecratedSlot)
-          names.push(abyssWorkbenchMessages[locale].hidden)
-        const removedLabels = names.length ? names : step.lost.map(String)
-        return (
-          stepLabel(step) +
-          (removedLabels.length
-            ? ' · ' + changes.removed + ' ' + removedLabels.join(', ')
-            : '')
-        )
+        const labels = step.lost.map(fractureCopy.removedTarget)
+        if (step.consumedDesecratedSlot) labels.push(fractureCopy.consumedSlot)
+        if (labels.length === 0) labels.push(fractureCopy.removedNonTarget)
+        return [
+          `${sessionNotationMessages[locale].step} ${i + 1}`,
+          stepLabel(step),
+          ...labels,
+        ].join(' · ')
       })
       .join(' → ')
   }

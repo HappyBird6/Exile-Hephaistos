@@ -145,15 +145,22 @@ class RecipeFracturePathTest {
       var candidates = moves.choices(state, card, Map.of(1, spirit, 2, melee, 3, cold));
       assertThat(candidates).anyMatch(choice -> choice.move().equals(suffixEssence));
       if (locked.equals(spirit)) {
-        assertThat(candidates)
-            .anyMatch(
-                choice ->
-                    choice.followup() != null
-                        && choice
-                            .followup()
-                            .omens()
-                            .contains(WorkbenchOmen.SINISTRAL_CRYSTALLISATION)
-                        && choice.move().omens().contains(WorkbenchOmen.SINISTRAL_EXALTATION));
+        // 접미는 근접·냉기·미공개 슬롯으로 가득 차서 기본 엑잘이 접두 더미를 확정한다.
+        var prefixFill =
+            candidates.stream()
+                .filter(
+                    choice ->
+                        choice.followup() != null
+                            && choice
+                                .followup()
+                                .omens()
+                                .contains(WorkbenchOmen.SINISTRAL_CRYSTALLISATION))
+                .map(RecipeMoves.Choice::move);
+        assertThat(prefixFill)
+            .containsExactlyInAnyOrder(
+                new RecipeMoves.Move(WorkbenchCurrency.EXALTED.name()),
+                new RecipeMoves.Move(
+                    WorkbenchCurrency.EXALTED, WorkbenchOmen.SINISTRAL_EXALTATION));
       } else {
         var replaced =
             fixture.law.successors(

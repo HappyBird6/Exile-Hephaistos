@@ -137,6 +137,65 @@ class TestRouteControllerTest {
         .andExpect(jsonPath("$.coverageComplete").value(false));
   }
 
+  /** 미공개 슬롯 때문에 절사 대상을 알 수 없으면 탐색과 그 절사를 지정한 재생이 모두 부분 검증으로 응답한다. */
+  @Test
+  void omittedHiddenWhittlingLeavesCoverageOpen() throws Exception {
+    var input = body.deepCopy();
+    var item = ((ObjectNode) input.required("item"));
+    item.putArray("explicits")
+        .add(
+            json.<JsonNode>valueToTree(
+                new ModifierInstance("amulet:prefix:azure", Map.of("base_maximum_mana", 25L))));
+    item.putArray("desecrated")
+        .add(
+            json.<JsonNode>valueToTree(
+                new ItemState.DesecratedSlot("open", ModifierDefinition.AffixType.SUFFIX, null)));
+    ((ObjectNode) input.at("/goal/groups/0/entries/0/range")).putNull("min");
+    var response =
+        request(input)
+            .andExpect(status().isOk())
+            .andExpect(jsonPath("$.complete").value(true))
+            .andExpect(jsonPath("$.coverageComplete").value(false))
+            .andExpect(jsonPath("$.routes").isNotEmpty())
+            .andReturn()
+            .getResponse();
+    assertThat(json.readTree(response.getContentAsByteArray()).required("routes"))
+        .allSatisfy(
+            route ->
+                assertThat(route.required("steps"))
+                    .noneMatch(step -> step.path("omens").toString().contains("Whittling")));
+    // 낮은 생명력이 같은 계열의 목표를 막아 즉시 완료할 수 있는 엑잘 경로도 사라진다.
+    var blocked = input.deepCopy();
+    var lowerTier = catalog.find("amulet:prefix:healthy").orElseThrow();
+    ((ObjectNode) blocked.required("item"))
+        .putArray("explicits")
+        .add(
+            json.<JsonNode>valueToTree(
+                new ModifierInstance(
+                    lowerTier.id(), Map.of(LIFE, lowerTier.stats().getFirst().min()))));
+    ((ObjectNode) blocked.at("/goal/groups/0/entries/0/range")).put("min", 80);
+    request(blocked)
+        .andExpect(status().isOk())
+        .andExpect(jsonPath("$.complete").value(true))
+        .andExpect(jsonPath("$.coverageComplete").value(false))
+        .andExpect(jsonPath("$.routes").isEmpty());
+    // 같은 하위 티어가 분열돼 있으면 교체할 수 없는 계열 충돌이므로 빈 결과를 확정할 수 있다.
+    ((ObjectNode) blocked.at("/item/explicits/0")).put("fractured", true);
+    request(blocked)
+        .andExpect(status().isOk())
+        .andExpect(jsonPath("$.coverageComplete").value(true))
+        .andExpect(jsonPath("$.routes").isEmpty());
+    input.put("cardIndex", 0);
+    var step = input.putArray("steps").addObject().put("action", "CHAOS");
+    step.putArray("omens").add("Omen_of_Whittling");
+    step.putArray("acquired").add(1);
+    step.putArray("lost");
+    grade(input)
+        .andExpect(status().isOk())
+        .andExpect(jsonPath("$.coverageComplete").value(false))
+        .andExpect(jsonPath("$.routes").isEmpty());
+  }
+
   /** 82레벨 일반 태양의 목걸이에서 전체 방어 목표와 선택적인 명시 정신력 하한을 함께 보낸다. */
   private JsonNode solarDefenceRoutes(boolean withSpirit) throws Exception {
     var input = body.deepCopy();

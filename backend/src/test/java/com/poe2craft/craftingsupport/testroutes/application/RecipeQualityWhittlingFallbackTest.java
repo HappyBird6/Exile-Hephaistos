@@ -111,6 +111,29 @@ class RecipeQualityWhittlingFallbackTest {
         .isEmpty();
   }
 
+  /** 품질 상한을 같은 쪽의 새 M으로 바꾸는 후보도 미공개 훼손이 있으면 미확정 절사로 추적한다. */
+  @Test
+  void hiddenSlotReportsUnknownCapWhittling() {
+    var start =
+        fixture
+            .item(ItemState.Rarity.RARE, BREACH_ID, fixture.strength)
+            .withDesecrated(List.of(new ItemState.DesecratedSlot("open", AffixType.SUFFIX, null)));
+    var card =
+        new RouteCards.Card(
+            List.of(
+                new RouteCards.Option(
+                    1,
+                    Map.of(
+                        fixture.life,
+                        List.of(new RouteCards.Source("B", null, RouteCards.Frequency.M))))),
+            0);
+    var moves = new RecipeMoves(fixture.workbench);
+    var choices = moves.qualityCleanup(start, card, Map.of(), false, true);
+    assertThat(moves.unknownWhittling(start, choices))
+        .isNotEmpty()
+        .allMatch(c -> c.purpose() == RecipeMoves.Purpose.QUALITY_CAP_REMOVAL && c.target() == 1);
+  }
+
   /** 채워진 접두와 이미 사용한 훼손 슬롯에서 희소 옵션을 보존하며 상한만 정신력으로 바꾸고 같은 실행을 재생한다. */
   @Test
   void searchesAndReplaysTheCapReplacementAfterTheOtherLowMethodsAreBlocked() {

@@ -1678,6 +1678,7 @@ it('filters the entire strategy when one possible continuation is unpriced or lu
 
 function fractureRemovalExample() {
   const { input, result } = fractureExample()
+  result.cards[0]!.options.push({ number: 2, modifierIds: ['cold'] })
   const hidden = {
     id: 'hidden-suffix',
     side: 'SUFFIX' as const,
@@ -1776,12 +1777,12 @@ it('uses each fracture once and prices each reached removal continuation, then s
   const removals = screen.getByRole('combobox', { name: 'Observed removal' })
   expect(
     within(removals).getByRole('option', {
-      name: /Removed .*Cold Resistance/i,
+      name: /Essence of the Breach · Removed target 2/i,
     }),
   ).toHaveValue('0')
   expect(
     within(removals).getByRole('option', {
-      name: /Removed Unrevealed desecrated modifier/i,
+      name: /Essence of the Breach · Consumed unrevealed desecrated slot/i,
     }),
   ).toHaveValue('4')
   expect(screen.getByText('Chance of this fracture · 1/4 · 25%')).toBeVisible()
@@ -1835,6 +1836,42 @@ it('replays only the chosen essence removal observation when grading a fracture 
   const steps = JSON.parse(String(post.mock.calls[0]![1].body)).steps
   expect(steps[1].consumedDesecratedSlot).toBe(true)
   expect(steps[0].fracturedModifierId).toBe('life')
+})
+
+it('labels every lost target and groups non-target removals without naming a representative modifier', async () => {
+  await setLocale('ko')
+  const { input, result } = fractureRemovalExample()
+  const targetLoss = result.routes[0]!
+  // One removed modifier can contribute to more than one target.
+  result.cards[0]!.options.push({ number: 3, modifierIds: ['cold'] })
+  targetLoss.steps[1]!.lost = [2, 3]
+  const nonTarget = structuredClone(targetLoss)
+  nonTarget.steps[1]!.lost = []
+  const before = result.states[nonTarget.stateIndices[0]!]!
+  const after = result.states[nonTarget.stateIndices[1]!]!
+  nonTarget.stateIndices[1] =
+    result.states.push({
+      ...after,
+      explicits: [
+        ...before.explicits.filter((m) => m.modifierId !== 's'),
+        after.explicits.find((m) => m.modifierId === breach)!,
+      ],
+    }) - 1
+  result.routes.push(nonTarget)
+  serve(result)
+  show(input)
+  const removals = await screen.findByRole('combobox', {
+    name: '제거된 옵션',
+  })
+  expect(
+    within(removals)
+      .getAllByRole('option')
+      .map((o) => o.textContent),
+  ).toEqual([
+    '단계 2 · 균열의 에센스 · 목표 2 제거 · 목표 3 제거',
+    '단계 2 · 균열의 에센스 · 미공개 훼손 슬롯 소모',
+    '단계 2 · 균열의 에센스 · 비목표 옵션 제거',
+  ])
 })
 
 it('charges the shared preparation and uses cumulative entry mass for later actions, including bounded reach', () => {
