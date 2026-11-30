@@ -1,8 +1,9 @@
+import { openWorkbenchPanel } from '../../shared/test/workbenchQueries'
 import { emptyGoal, addStat } from './goal-filter/editor'
 import { saveSupport } from './method-search/supportStorage'
 import { mockGoalFilterAdapter, fixtureContext } from './goal-filter/mock'
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
-import { fireEvent, render, screen, waitFor } from '@testing-library/react'
+import { act, fireEvent, render, screen, waitFor } from '@testing-library/react'
 import { expect, it, vi } from 'vitest'
 import { CraftingPage } from './CraftingPage'
 import { App } from '../../app/App'
@@ -56,17 +57,13 @@ async function show(fromTestTab = false) {
       {fromTestTab ? <App /> : <CraftingPage />}
     </QueryClientProvider>,
   )
+  if (fromTestTab) await act(() => vi.dynamicImportSettled())
 }
 it('shows the starting workflow without developer policy, recovery or family comparison panels', async () => {
   await show()
-  fireEvent.click(screen.getByRole('tab', { name: 'Craft Support' }))
-  await waitFor(
-    () =>
-      expect(
-        screen.getByRole('button', { name: 'Start Crafting' }),
-      ).toBeEnabled(),
-    { timeout: 10000 },
-  )
+  await openWorkbenchPanel(screen.getByRole('tab', { name: 'Craft Support' }))
+  const start = await screen.findByRole('button', { name: 'Start Crafting' })
+  await waitFor(() => expect(start).toBeEnabled(), { timeout: 10000 })
   expect(screen.getByRole('button', { name: 'Import item text' })).toBeVisible()
   expect(
     screen.queryByText('Advanced family / tier comparison'),
@@ -75,7 +72,7 @@ it('shows the starting workflow without developer policy, recovery or family com
     screen.queryByRole('button', { name: 'Compare currency sequences' }),
   ).not.toBeInTheDocument()
   expect(document.querySelector('.basic-paths')).toBeNull()
-  fireEvent.click(screen.getByRole('button', { name: 'Start Crafting' }))
+  fireEvent.click(start)
   expect(
     screen.queryByRole('heading', { name: 'Crafting paths' }),
   ).not.toBeInTheDocument()
@@ -108,15 +105,12 @@ it('uses keyboard navigation across workbench, support and history', async () =>
 
 it('opens the existing test tab and submits its selected base and goal to the route list', async () => {
   await show(true)
-  fireEvent.click(
+  await openWorkbenchPanel(
     await screen.findByRole('tab', { name: 'Craft Support Test' }),
   )
   expect(location.pathname).toBe('/support-test')
-  await waitFor(() =>
-    expect(
-      screen.getByRole('button', { name: 'Start Crafting' }),
-    ).toBeEnabled(),
-  )
+  const start = await screen.findByRole('button', { name: 'Start Crafting' })
+  await waitFor(() => expect(start).toBeEnabled())
   expect(
     screen.getByRole('tab', { name: 'Craft Support Test' }),
   ).toHaveAttribute('aria-selected', 'true')
@@ -150,7 +144,7 @@ it('opens the existing test tab and submits its selected base and goal to the ro
         ),
       ),
   ).toBe(false)
-  fireEvent.click(screen.getByRole('tab', { name: 'Craft Support' }))
+  await openWorkbenchPanel(screen.getByRole('tab', { name: 'Craft Support' }))
   await waitFor(() =>
     expect(screen.getByLabelText('Starting rarity')).toHaveValue('NORMAL'),
   )

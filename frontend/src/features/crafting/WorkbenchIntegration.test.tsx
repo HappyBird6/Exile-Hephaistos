@@ -1,3 +1,4 @@
+import { openWorkbenchPanel } from '../../shared/test/workbenchQueries'
 import { act } from '@testing-library/react'
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
 import {
@@ -93,9 +94,7 @@ it('uses one selector for right content and registers a material in ten bottom f
 })
 it('opens the left base menu independently from the text dialog', async () => {
   await show()
-  await act(async () => {
-    fireEvent.click(screen.getByRole('button', { name: 'Select base' }))
-  })
+  await openWorkbenchPanel(screen.getByRole('button', { name: 'Select base' }))
   expect(
     await screen.findByRole('dialog', { name: 'Select base' }),
   ).toBeVisible()
@@ -116,9 +115,7 @@ it('renames, favorites, deletes and restores the exact saved session', async () 
     ),
   )
   await show()
-  await act(async () => {
-    fireEvent.click(screen.getByRole('tab', { name: 'History' }))
-  })
+  await openWorkbenchPanel(screen.getByRole('tab', { name: 'History' }))
   fireEvent.click(
     await screen.findByRole('button', { name: /^Select session:/ }),
   )
@@ -165,9 +162,7 @@ it('preserves saved sessions when a metadata write fails', async () => {
   )
   localStorage.setItem(historyStorageKey, original)
   await show()
-  await act(async () => {
-    fireEvent.click(screen.getByRole('tab', { name: 'History' }))
-  })
+  await openWorkbenchPanel(screen.getByRole('tab', { name: 'History' }))
   const write = vi
     .spyOn(Storage.prototype, 'setItem')
     .mockImplementation(() => {
@@ -252,9 +247,7 @@ it('opens the favorites-only session view without rewriting the full saved histo
   localStorage.setItem(historyStorageKey, JSON.stringify(history))
   await show()
   const before = localStorage.getItem(historyStorageKey)
-  await act(async () => {
-    fireEvent.click(screen.getByRole('tab', { name: 'History' }))
-  })
+  await openWorkbenchPanel(screen.getByRole('tab', { name: 'History' }))
   await act(async () => {
     fireEvent.click(screen.getByRole('button', { name: 'Favorites' }))
   })
@@ -288,9 +281,7 @@ it('returns focus to the relocated base and edit buttons after overlay close and
   await show()
   const base = screen.getByRole('button', { name: 'Select base' })
   base.focus()
-  await act(async () => {
-    fireEvent.click(base)
-  })
+  await openWorkbenchPanel(base)
   const picker = await screen.findByRole('dialog', { name: 'Select base' })
   expect(base).toHaveAttribute('aria-expanded', 'true')
   expect(base).toHaveAttribute('aria-controls', picker.id)
@@ -340,9 +331,7 @@ it('starts a new craft from the relocated control and preserves the existing fil
   const revision = useItemDraft.getState().baseRevision
   await client.invalidateQueries({ queryKey: key, refetchType: 'none' })
   vi.stubGlobal('fetch', () => Promise.resolve(jsonResponse({}, 500)))
-  await act(async () => {
-    fireEvent.click(newCraft)
-  })
+  await openWorkbenchPanel(newCraft)
   const picker = await screen.findByRole('dialog', { name: 'Select base' })
   const confirm = within(picker).getByRole('button', { name: 'Select base' })
   await act(async () => fireEvent.click(confirm))

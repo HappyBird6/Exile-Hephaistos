@@ -1,3 +1,4 @@
+import { openWorkbenchPanel } from '../../../shared/test/workbenchQueries'
 import { freshCraftMessages } from '../session-library/freshCraftMessages'
 import {
   fixtureFetch,
@@ -153,7 +154,9 @@ describe('single canvas category selector and favorites inside the coordinate pl
       expect(style.getPropertyValue(overflowProperty)).toBe('auto')
     }
     scrollSurface(stash)
-    fireEvent.click(screen.getByRole('button', { name: 'Select base' }))
+    await openWorkbenchPanel(
+      screen.getByRole('button', { name: 'Select base' }),
+    )
     const picker = await screen.findByRole('dialog')
     const body = picker.querySelector('.wb-shelf-overlay__body')!
     const layout = picker.querySelector('.wb-base-picker')!
@@ -199,7 +202,7 @@ describe('single canvas category selector and favorites inside the coordinate pl
       'minmax(0,1fr)minmax(120px,0.8fr)',
     )
     fireEvent.keyDown(picker, { key: 'Escape' })
-    fireEvent.click(screen.getByRole('tab', { name: 'History' }))
+    await openWorkbenchPanel(screen.getByRole('tab', { name: 'History' }))
     await waitFor(() =>
       expect(document.querySelector('.wb-history-list')).toBeVisible(),
     )
@@ -525,7 +528,7 @@ describe('single canvas category selector and favorites inside the coordinate pl
     )
     await show()
     const opener = screen.getByRole('button', { name: 'Select base' })
-    fireEvent.click(opener)
+    await openWorkbenchPanel(opener)
     const picker = await screen.findByRole('dialog', { name: 'Select base' })
     expect(picker).toHaveStyle({
       left: '108px',
@@ -554,7 +557,7 @@ describe('single canvas category selector and favorites inside the coordinate pl
     fireEvent.pointerDown(document.body)
     expect(screen.queryByRole('dialog')).toBeNull()
     expect(opener).toHaveFocus()
-    fireEvent.click(screen.getByRole('tab', { name: 'History' }))
+    await openWorkbenchPanel(screen.getByRole('tab', { name: 'History' }))
     expect(screen.queryByRole('dialog')).toBeNull()
     await waitFor(() =>
       expect(document.querySelector('.wb-history-nav')).toBeVisible(),

@@ -1,4 +1,11 @@
 import { act, fireEvent, screen, within } from '@testing-library/react'
+import { vi } from 'vitest'
+
+/** Wait for the real lazy panel to load and commit before interacting with its contents. */
+export async function openWorkbenchPanel(trigger: HTMLElement) {
+  fireEvent.click(trigger)
+  await act(() => vi.dynamicImportSettled())
+}
 
 /** The single material selector now lives inside the canvas right panel. */
 export const outerMaterialTab = (name: string) =>

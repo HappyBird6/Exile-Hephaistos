@@ -84,6 +84,8 @@ it('places notation below the card and feedback below the stash and prioritizes 
   expect(localStorage.getItem(historyStorageKey)).toBe(before)
   expect(within(notation()).getAllByRole('listitem')).toHaveLength(1)
   fireEvent.mouseOver(icon.querySelector('img') ?? icon)
+  const augmentation = currencyButton('Orb of Augmentation')
+  act(() => augmentation.focus())
   expect(await screen.findByRole('tooltip')).toHaveTextContent('Exalted Orb')
   expect(panel.parentElement).toContainElement(screen.getByRole('tooltip'))
   expect(panel).toHaveAttribute('role', 'alert')
@@ -91,9 +93,11 @@ it('places notation below the card and feedback below the stash and prioritizes 
   expect(screen.queryByRole('tooltip')).toBeNull()
   expect(screen.queryByRole('checkbox', { name: 'Show tooltips' })).toBeNull()
   expect(document.querySelector('.workbench-feedback-panel')).toBeNull()
-  fireEvent.focusIn(icon)
+  act(() => within(notation()).getByRole('button', { name: 'Step 1' }).focus())
+  expect(screen.queryByRole('tooltip')).toBeNull()
+  act(() => augmentation.focus())
   expect(await screen.findByRole('tooltip')).toHaveTextContent(
-    'Orb of Transmutation',
+    'Orb of Augmentation',
   )
 })
 
@@ -200,15 +204,13 @@ it('jumps directly backward and forward without dropping future records, includi
   expect(
     within(notation()).getByRole('listitem', { name: 'Step 1' }),
   ).toHaveAttribute('aria-current', 'step')
-  second.focus()
-  fireEvent.focusIn(second)
+  act(() => second.focus())
   expect(second).toHaveFocus()
-  expect(await screen.findByRole('tooltip')).toHaveTextContent(
-    'Orb of Augmentation',
-  )
+  expect(screen.queryByRole('tooltip')).toBeNull()
   await act(async () => {
     fireEvent.click(second, { detail: 0 })
   })
+  expect(screen.queryByRole('tooltip')).toBeNull()
   expect(JSON.parse(localStorage.getItem(historyStorageKey)!).cursor).toBe(2)
   expect(
     within(notation()).getByRole('listitem', { name: 'Step 2' }),

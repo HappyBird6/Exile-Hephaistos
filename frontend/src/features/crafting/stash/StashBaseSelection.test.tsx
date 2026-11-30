@@ -1,3 +1,4 @@
+import { openWorkbenchPanel } from '../../../shared/test/workbenchQueries'
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
 import {
   fireEvent,
@@ -34,7 +35,7 @@ it('shows all before explicit selection and filters the selected/restored base w
   fireEvent.click(screen.getByRole('tab', { name: 'Catalysts' }))
   const list = () => document.querySelector('.workbench-stash__resources')!
   expect(list().querySelectorAll('button')).toHaveLength(26)
-  fireEvent.click(screen.getByRole('button', { name: 'Select base' }))
+  await openWorkbenchPanel(screen.getByRole('button', { name: 'Select base' }))
   fireEvent.click(
     within(
       await screen.findByRole('dialog', { name: 'Select base' }),

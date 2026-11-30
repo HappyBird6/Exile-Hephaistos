@@ -395,9 +395,14 @@ describe('right-hand controlled workbench stash', () => {
       { x: 5, y: 10 },
     )
     fireEvent.pointerOver(favorite(0))
+    expect(screen.queryByRole('tooltip')).toBeNull()
+    act(() => favorite(0).focus())
     expect(screen.getByRole('tooltip')).toHaveTextContent(
       'lowest level modifier',
     )
+    expect(
+      within(screen.getByRole('tooltip')).getByRole('link', { name: 'PoE2DB' }),
+    ).toHaveAttribute('href', expect.stringContaining('poe2db.tw'))
     expect(favorite(0)).not.toHaveAttribute('title')
     fireEvent.error(favorite(0).querySelector('img')!)
     expect(favorite(0)).toHaveTextContent('Image unavailable')

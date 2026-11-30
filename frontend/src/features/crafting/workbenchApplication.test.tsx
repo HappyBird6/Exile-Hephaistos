@@ -1,4 +1,7 @@
-import { currencyButton } from '../../shared/test/workbenchQueries'
+import {
+  currencyButton,
+  openWorkbenchPanel,
+} from '../../shared/test/workbenchQueries'
 import {
   act,
   fireEvent,
@@ -34,8 +37,8 @@ describe('Workbench application and shared transition validation', () => {
     await waitFor(() =>
       expect(screen.getByRole('button', { name: 'Select base' })).toBeEnabled(),
     )
-    await act(async () =>
-      fireEvent.click(screen.getByRole('button', { name: 'Select base' })),
+    await openWorkbenchPanel(
+      screen.getByRole('button', { name: 'Select base' }),
     )
     const level = await screen.findByRole('spinbutton', { name: 'Item level' })
     await act(async () => fireEvent.change(level, { target: { value: '70' } }))

@@ -53,10 +53,12 @@ async function open() {
       <CraftingPage />
     </QueryClientProvider>,
   )
-  await waitFor(() =>
-    expect(screen.getByRole('button', { name: 'Edit item' })).toBeEnabled(),
-  )
-  fireEvent.click(screen.getByRole('button', { name: 'Edit item' }))
+  const controls = document.querySelector<HTMLElement>(
+    '.workbench-item-controls',
+  )!
+  const edit = within(controls).getByRole('button', { name: 'Edit item' })
+  await waitFor(() => expect(edit).toBeEnabled())
+  fireEvent.click(edit)
   return screen.getByRole('textbox', { name: 'Item text copied from the game' })
 }
 const apply = () =>

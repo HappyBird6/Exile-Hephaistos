@@ -21,6 +21,7 @@ import {
   startFilm,
 } from '../../workbenchHistory'
 import {
+  openWorkbenchPanel,
   currencyButton,
   outerMaterialTab,
 } from '../../../../shared/test/workbenchQueries'
@@ -614,7 +615,7 @@ it('locks mutations synchronously, retains the selected tooltip and animates onl
     })
   }
   show()
-  fireEvent.click(screen.getByRole('button', { name: 'Select base' }))
+  await openWorkbenchPanel(screen.getByRole('button', { name: 'Select base' }))
   const level = await screen.findByRole('spinbutton', { name: 'Item level' })
   configure()
   const before = localStorage.getItem(historyStorageKey)
