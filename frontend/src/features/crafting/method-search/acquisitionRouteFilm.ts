@@ -159,6 +159,15 @@ export function acquisitionRouteFilm(
     )
       return null
     const previous = frames[index]!
+    if (
+      step.consumedDesecratedSlot &&
+      !previous.state.desecrated?.some(
+        (slot) =>
+          slot.modifierId === null &&
+          !state.desecrated?.some((remaining) => remaining.id === slot.id),
+      )
+    )
+      return null
     if (step.action === 'FRACTURING') {
       const locked = state.explicits.filter((mod) => mod.fractured)
       if (

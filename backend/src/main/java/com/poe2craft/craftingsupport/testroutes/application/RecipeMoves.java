@@ -278,7 +278,8 @@ final class RecipeMoves {
             case "E" -> {
               if (item.rarity() == ItemState.Rarity.NORMAL)
                 result.addAll(rarityPreparation(target, item));
-              else add(result, target, new Move(source.id()), false);
+              else if (WorkbenchCurrency.valueOf(source.id()).materialPolicy().allows(item))
+                add(result, target, new Move(source.id()), false);
             }
             case "D", "O" ->
                 bones.computeIfAbsent(source.id(), k -> new TreeSet<>()).add(tier.getKey());
@@ -335,6 +336,24 @@ final class RecipeMoves {
     // 공개는 마지막 옵션을 얻는 행동이다. 뼈가 먼저 부여한 미공개 슬롯은 그때까지 실제 작업대 상태에 남는다.
     if (held.size() + 1 < card.options().size())
       result.removeIf(c -> c.move().action().equals("REVEAL"));
+    // 미공개 슬롯의 제거 레벨이 가려진 절사는 새 경로에 추천하지 않는다. 지정 경로 재생에는 작업대의 미확정 판정을 유지한다.
+    if (!replay && item.desecrated().stream().anyMatch(s -> s.modifierId() == null)) {
+      var workbench = simulator.forItem(item);
+      var abyss = AbyssCraftingState.from(item, workbench.catalog());
+      var unavailable = new HashSet<Move>();
+      for (var choice : result) {
+        var move = choice.move();
+        if (move.omens().contains(WorkbenchOmen.WHITTLING) && !unavailable.contains(move)) {
+          var plan =
+              workbench.abyssPlan(abyss, WorkbenchCurrency.CHAOS, Set.copyOf(move.omenIds()));
+          if (!plan.available()
+              && ("UNREVEALED_MODIFIER_LEVEL_UNKNOWN".equals(plan.reason())
+                  || "ABYSS_OMEN_COMBINATION_UNSUPPORTED".equals(plan.reason())))
+            unavailable.add(move);
+        }
+      }
+      result.removeIf(choice -> unavailable.contains(choice.move()));
+    }
     return List.copyOf(result);
   }
 
@@ -980,14 +999,21 @@ final class RecipeMoves {
     }
     var mutableSides = EnumSet.noneOf(AffixType.class);
     var protectedSides = EnumSet.noneOf(AffixType.class);
+    var heldSides = EnumSet.noneOf(AffixType.class);
     var expendableSides = EnumSet.noneOf(AffixType.class);
     for (var mod : item.explicits()) {
       if (mod.fractured()) continue;
       var side = simulator.catalog().find(mod.modifierId()).orElseThrow().affixType();
       mutableSides.add(side);
       if (protectedIds.contains(mod.modifierId())) protectedSides.add(side);
-      if (!heldGoals.contains(mod.modifierId())) expendableSides.add(side);
+      if (heldGoals.contains(mod.modifierId())) heldSides.add(side);
+      else expendableSides.add(side);
     }
+    var hiddenSides = EnumSet.noneOf(AffixType.class);
+    for (var slot : item.desecrated()) {
+      if (slot.modifierId() == null) hiddenSides.add(slot.side());
+    }
+    mutableSides.addAll(hiddenSides);
     boolean roomForTarget = free(slots, targetSide) > 0;
     // 제거할 수 있는 속성이 없으면 새로 붙인 한 칸만 에센스가 교체한다.
     if (mutableSides.isEmpty() && item.desecrated().isEmpty() && roomForTarget) {
@@ -1002,6 +1028,15 @@ final class RecipeMoves {
     boolean safeReplacement = !Collections.disjoint(mutableSides, safeSides);
     // L을 지키는 직접 교체가 있어도 남은 제거 후보가 전부 목표라면 한 번의 더미로 보존 분기를 연다.
     boolean canKeepAll = !Collections.disjoint(expendableSides, safeSides);
+    // 미공개 자리는 제거할 수 있지만 잃으면 다시 훼손해야 한다. 다른 쪽에 확정 희생용 한 칸을
+    // 준비할 수 있다면 이 경로도 고려한다. 이미 일반 더미만 있는 쪽은 바로 에센스를 쓰면 된다.
+    boolean guaranteedReplacement =
+        safeSides.stream()
+            .anyMatch(
+                side ->
+                    expendableSides.contains(side)
+                        && !heldSides.contains(side)
+                        && !hiddenSides.contains(side));
     for (var removal :
         List.of(WorkbenchOmen.SINISTRAL_CRYSTALLISATION, WorkbenchOmen.DEXTRAL_CRYSTALLISATION)) {
       var next = new Move(currency, removal);
@@ -1009,7 +1044,10 @@ final class RecipeMoves {
       var side = removal.affix();
       var otherSide = side == AffixType.PREFIX ? AffixType.SUFFIX : AffixType.PREFIX;
       boolean canPrepareSafeSide = safeSides.contains(otherSide) && free(slots, otherSide) > 0;
-      if (canKeepAll
+      boolean emptyRemovalSide =
+          !hiddenSides.isEmpty() && !mutableSides.contains(side) && !guaranteedReplacement;
+      if ((canKeepAll && !emptyRemovalSide)
+          || hiddenSides.contains(side)
           || (protectedSides.contains(side) && (safeReplacement || canPrepareSafeSide))
           || expendableSides.contains(side)
           || free(slots, side) <= 0

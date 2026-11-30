@@ -45,7 +45,10 @@ public final class TestRouteController {
         || input.cardIndex() == null
         || input.cardIndex() < 0
         || input.steps() == null
-        || input.steps().stream().anyMatch(Objects::isNull)) throw new MalformedPayload();
+        || input.steps().stream().anyMatch(Objects::isNull)
+        // 생략된 관측은 false다. 명시적인 null이 Jackson의 primitive 기본값으로 재생되지 않게 한다.
+        || body.path("steps").findValues("consumedDesecratedSlot").stream()
+            .anyMatch(JsonNode::isNull)) throw new MalformedPayload();
     return routes.calculate(
         input.item(),
         input.goal(),

@@ -16,6 +16,10 @@ import { requestFixture } from '../path-tree/fixtures.test-support'
 import { rulesetHeader } from '../rulesetIdentity'
 import { acquisitionGroupKey } from './acquisitionRouteGroups'
 import { AcquisitionRouteResults } from './AcquisitionRouteResults'
+import { IDBFactory } from 'fake-indexeddb'
+import { webcrypto } from 'node:crypto'
+import { IndexedFilmRepository } from '../session-library/IndexedFilmRepository'
+import { fractureSessions } from './fractureStrategy'
 import { fixedRouteQuery } from './fixedRouteGrades'
 import {
   loadAcquisitionRoutes,
@@ -40,7 +44,18 @@ request.start.item = {
 request.goal.general.baseItemId = baseId
 request.start.provenance.rulesetIdentity = initialFixture.rulesetIdentity
 
+const breach = 'amulet:prefix:essence-maximum-quality'
+const qualityStat = 'local_maximum_quality_+'
 const definitions: Initial['modifiers'] = {
+  [breach]: {
+    id: breach,
+    name: 'of the Breach',
+    text: '+20% to Maximum Quality',
+    tier: 1,
+    affixType: 'PREFIX',
+    familyIds: ['LocalMaximumQuality'],
+    stats: [{ id: qualityStat, min: 20, max: 20 }],
+  },
   life: {
     id: 'life',
     name: 'Life',
@@ -70,6 +85,11 @@ const market = {
       prices: {
         'Flesh Catalyst': { name: 'Flesh Catalyst', exalted: 2, divine: 0.004 },
         'Exalted Orb': { name: 'Exalted Orb', exalted: 1, divine: 0.002 },
+        'Essence of the Breach': {
+          name: 'Essence of the Breach',
+          exalted: 8,
+          divine: 0.016,
+        },
         'Fracturing Orb': { name: 'Fracturing Orb', exalted: 10, divine: 0.02 },
         'Preserved Collarbone': {
           name: 'Preserved Collarbone',
@@ -1654,4 +1674,193 @@ it('filters the entire strategy when one possible continuation is unpriced or lu
     target: { value: '0' },
   })
   expect(within(list).queryAllByRole('listitem')).toHaveLength(0)
+})
+
+function fractureRemovalExample() {
+  const { input, result } = fractureExample()
+  const hidden = {
+    id: 'hidden-suffix',
+    side: 'SUFFIX' as const,
+    modifierId: null,
+  }
+  const values: Record<string, Record<string, number>> = {
+    life: { life: 11 },
+    cold: { cold: 9 },
+    p: { life: 18 },
+    s: { strength: 6 },
+  }
+  input.start.item.explicits.forEach((m) => {
+    m.values = values[m.modifierId]!
+  })
+  input.start.item.desecrated = [hidden]
+  for (const state of result.states) {
+    state.desecrated = [hidden]
+    state.explicits.forEach((m) => {
+      m.values = values[m.modifierId]!
+    })
+  }
+  const lock = result.states[0]!
+  const added = { modifierId: breach, values: { [qualityStat]: 20 } }
+  const removedCold =
+    result.states.push({
+      ...lock,
+      explicits: [
+        ...lock.explicits.filter((m) => m.modifierId !== 'cold'),
+        added,
+      ],
+    }) - 1
+  const removedSlot =
+    result.states.push({
+      ...lock,
+      explicits: [...lock.explicits, added],
+      desecrated: [],
+    }) - 1
+  const recovered =
+    result.states.push({
+      ...result.states[removedCold]!,
+      explicits: [
+        ...result.states[removedCold]!.explicits,
+        lock.explicits.find((m) => m.modifierId === 'cold')!,
+      ],
+    }) - 1
+  const rerolled =
+    result.states.push({
+      ...result.states[removedSlot]!,
+      explicits: result.states[removedSlot]!.explicits.map((m) =>
+        m.modifierId === 's' ? { ...m, values: { strength: 7 } } : m,
+      ),
+    }) - 1
+  const branch = result.routes[0]!
+  const essence = {
+    action: 'ESSENCE_BREACH',
+    omens: [],
+    acquired: [],
+    lost: [],
+    chance: { probability: 0.5 },
+    reachChance: { probability: 0.125 },
+  }
+  const first = {
+    ...branch,
+    probability: 0.05,
+    stateIndices: [0, removedCold, recovered],
+    steps: [
+      branch.steps[0]!,
+      { ...essence, lost: [2] },
+      { ...branch.steps[1]!, action: 'EXALTED' },
+    ],
+  }
+  const second = {
+    ...branch,
+    probability: 0.05,
+    stateIndices: [0, removedSlot, rerolled],
+    steps: [
+      branch.steps[0]!,
+      { ...essence, consumedDesecratedSlot: true },
+      { ...branch.steps[1]!, action: 'CHAOS' },
+    ],
+  }
+  result.routes[0] = first
+  result.routes.push(second)
+  return { input, result }
+}
+it('uses each fracture once and prices each reached removal continuation, then saves the selected witnessed leaf', async () => {
+  vi.stubGlobal('indexedDB', new IDBFactory())
+  vi.stubGlobal('crypto', webcrypto)
+  const { input, result } = fractureRemovalExample()
+  serve(result)
+  show(input)
+  const list = await screen.findByRole('list', { name: 'Crafting methods' })
+  expect(within(list).getAllByRole('listitem')).toHaveLength(1)
+  const locks = screen.getByRole('combobox', { name: 'Fractured modifier' })
+  expect(within(locks).getAllByRole('option')).toHaveLength(4)
+  const removals = screen.getByRole('combobox', { name: 'Observed removal' })
+  expect(
+    within(removals).getByRole('option', {
+      name: /Removed .*Cold Resistance/i,
+    }),
+  ).toHaveValue('0')
+  expect(
+    within(removals).getByRole('option', {
+      name: /Removed Unrevealed desecrated modifier/i,
+    }),
+  ).toHaveValue('4')
+  expect(screen.getByText('Chance of this fracture · 1/4 · 25%')).toBeVisible()
+  expect(screen.getByText('Completion after this fracture · 40%')).toBeVisible()
+  const cap = screen.getByRole('slider', { name: 'Maximum cost (ex)' })
+  fireEvent.change(cap, { target: { value: '1' } })
+  // 10 + (8 + 0.5 × 1 + 0.5 × 2)/4 + (1 + 2 + 2)/4.
+  expect(cap).toHaveAttribute('aria-valuetext', '13.625 ex')
+  fireEvent.change(removals, { target: { value: '4' } })
+  expect(locks).toHaveValue('0')
+  expect(screen.getByText('Selected branch · 20 ex · 5%')).toBeVisible()
+  expect(within(list).getByRole('link').getAttribute('href')).toMatch(
+    /&route=4$/,
+  )
+  fireEvent.click(
+    screen.getByRole('button', { name: 'Save to session library' }),
+  )
+  await waitFor(() =>
+    expect(new URL(location.href).searchParams.has('session')).toBe(true),
+  )
+  const library = new IndexedFilmRepository()
+  try {
+    const id = new URL(location.href).searchParams.get('session')
+    const saved = (await library.load()).films.find((film) => film.id === id)!
+    expect(saved.projectedRouteChance?.probability).toBe(0.05)
+    expect(saved.frames[1]?.state.desecrated).toHaveLength(1)
+    expect(saved.frames[2]?.state.desecrated ?? []).toHaveLength(0)
+    expect(
+      saved.frames[2]?.state.explicits.some((m) => m.modifierId === 'cold'),
+    ).toBe(true)
+    expect(saved.frames.at(-1)?.projectedCurrencies?.[0]?.currencyId).toBe(
+      'Chaos_Orb',
+    )
+  } finally {
+    await library.close()
+  }
+})
+it('replays only the chosen essence removal observation when grading a fracture leaf', async () => {
+  const { input, result } = fractureRemovalExample()
+  const leaf = result.routes[4]!
+  const returned = structuredClone(leaf)
+  returned.steps[2]!.action = 'GREATER_CHAOS'
+  delete returned.steps[1]!.consumedDesecratedSlot
+  const post = serve({ ...result, routes: [returned] })
+  const client = new QueryClient({
+    defaultOptions: { queries: { retry: false } },
+  })
+  await expect(
+    client.fetchQuery(fixedRouteQuery(input, result, 4, [1, 1, 2])),
+  ).rejects.toThrow('another method')
+  const steps = JSON.parse(String(post.mock.calls[0]![1].body)).steps
+  expect(steps[1].consumedDesecratedSlot).toBe(true)
+  expect(steps[0].fracturedModifierId).toBe('life')
+})
+
+it('charges the shared preparation and uses cumulative entry mass for later actions, including bounded reach', () => {
+  const { result } = fractureRemovalExample()
+  for (const route of result.routes) {
+    const fracture = route.steps[0]!
+    fracture.reachChance = { probability: 0.125 }
+    for (const step of route.steps.slice(1)) {
+      if (step.reachChance?.probability != null)
+        step.reachChance = { probability: step.reachChance.probability / 2 }
+    }
+    route.fractureStrategy!.stepIndex = 1
+    route.steps.unshift({
+      action: 'EXALTED',
+      acquired: [],
+      lost: [],
+      omens: [],
+      reachChance: { probability: 0.5 },
+    })
+  }
+  const strategy = () => fractureSessions(result, market.data.snapshot).get(0)!
+  expect(strategy().cost).toMatchObject({ exalted: 7.8125, incomplete: false })
+  for (const route of result.routes)
+    route.steps[0]!.reachChance = {
+      probability: null,
+      probabilityBounds: { lower: 0.4, upper: 0.6 },
+    }
+  expect(strategy().cost).toMatchObject({ exalted: 6.8125, incomplete: true })
 })

@@ -56,7 +56,7 @@ public final class RecipeRoutePlanner {
   /**
    * action과 omens는 제작 선택, acquired·lost는 목표 번호다. 순수 더미를 붙이는 단계는 dummy와 100%를, 반복 Divine에는 예상 사용량을
    * 담는다. chance는 이 단계의 조건부 적중률, reachChance는 시작부터 이 결과까지의 누적 확률이다. lucky는 실제 예시의 이 단계에서 일어난 우연
-   * 적중이다.
+   * 적중이다. consumedDesecratedSlot은 교체 에센스가 미공개 훼손 슬롯을 실제로 제거한 경우다.
    */
   public record Step(
       String action,
@@ -74,7 +74,8 @@ public final class RecipeRoutePlanner {
       @JsonInclude(JsonInclude.Include.NON_NULL) Integer repeatTarget,
       @JsonInclude(JsonInclude.Include.NON_NULL) Chance reachChance,
       @JsonInclude(JsonInclude.Include.NON_DEFAULT) boolean lucky,
-      @JsonInclude(JsonInclude.Include.NON_NULL) String fracturedModifierId) {
+      @JsonInclude(JsonInclude.Include.NON_NULL) String fracturedModifierId,
+      @JsonInclude(JsonInclude.Include.NON_DEFAULT) boolean consumedDesecratedSlot) {
     /** 측정된 서버 응답에는 등급 비교용 입력의 원본 화폐를 포함하지 않는다. */
     public Step(
         String action,
@@ -101,7 +102,8 @@ public final class RecipeRoutePlanner {
           null,
           null,
           false,
-          null);
+          null,
+          false);
     }
 
     /** 화폐 등급을 바꿔도 일반 추첨과 희소 티어를 노린 원래 추첨을 구별한다. */
@@ -129,7 +131,8 @@ public final class RecipeRoutePlanner {
           null,
           null,
           false,
-          null);
+          null,
+          false);
     }
 
     /** 지정 번호가 없던 고정 경로도 실제 획득 기록으로 다시 계산한다. */
@@ -181,7 +184,8 @@ public final class RecipeRoutePlanner {
           repeatTarget,
           null,
           false,
-          null);
+          null,
+          false);
     }
 
     /** 고정 경로 입력은 확률을 받지 않고 실제 작업대 분포에서 다시 계산한다. */
@@ -221,6 +225,7 @@ public final class RecipeRoutePlanner {
     /** 선택한 반복 한도와 원본 화폐가 실제로 비교 가능한 제작인지 확인한다. */
     public boolean validGradeSelection() {
       if (action == null || action.isBlank()) return false;
+      if (consumedDesecratedSlot && !replacementEssence(action)) return false;
       if (action.equals(WorkbenchCurrency.FRACTURING.name())) {
         return fracturedModifierId != null
             && !fracturedModifierId.isBlank()
@@ -258,12 +263,18 @@ public final class RecipeRoutePlanner {
           || !RecipeMoves.baseMove(previous.move())
               .action()
               .equals(WorkbenchCurrency.EXALTED.name())) return false;
-      return WorkbenchDefinitions.active().document().currencies().stream()
-          .anyMatch(
-              c ->
-                  c.id().name().equals(action)
-                      && c.materialPolicy().kind() == WorkbenchDefinitions.MaterialKind.ESSENCE
-                      && c.materialPolicy().mode() == WorkbenchDefinitions.MaterialMode.REPLACE);
+      return replacementEssence(action);
+    }
+
+    /** 검증된 재료 정의에서 기존 슬롯을 교체하는 에센스를 식별한다. */
+    private static boolean replacementEssence(String action) {
+      try {
+        var policy = WorkbenchCurrency.valueOf(action).materialPolicy();
+        return policy.kind() == WorkbenchDefinitions.MaterialKind.ESSENCE
+            && policy.mode() == WorkbenchDefinitions.MaterialMode.REPLACE;
+      } catch (IllegalArgumentException nonCurrencyAction) {
+        return false;
+      }
     }
 
     /** 같은 제작을 택한 상태 간에 공통인 행동과 관측 결과를 표현한다. */
@@ -289,7 +300,8 @@ public final class RecipeRoutePlanner {
           repeatTarget,
           null,
           false,
-          null);
+          null,
+          false);
     }
 
     /** 행동 전이를 묶은 후 해당 경로 분포의 확률과 기대 사용량을 붙인다. */
@@ -310,7 +322,8 @@ public final class RecipeRoutePlanner {
           repeatTarget,
           reachChance,
           lucky,
-          fracturedModifierId);
+          fracturedModifierId,
+          consumedDesecratedSlot);
     }
 
     /** 실제로 목표를 얻지 않은 더미 추가는 등급을 선택하지 않고, 경로에는 조건부 준비 확률 1을 곱한다. */
@@ -331,7 +344,8 @@ public final class RecipeRoutePlanner {
           null,
           reachChance,
           lucky,
-          fracturedModifierId);
+          fracturedModifierId,
+          consumedDesecratedSlot);
     }
 
     /** 표시용 3분류를 추가한다. 다음 단계나 전체 경로의 성공 확률은 별도로 유지한다. */
@@ -352,7 +366,8 @@ public final class RecipeRoutePlanner {
           repeatTarget,
           reachChance,
           lucky,
-          fracturedModifierId);
+          fracturedModifierId,
+          consumedDesecratedSlot);
     }
 
     /** 같은 관측의 누적 도달 확률과 반환할 실제 예시의 해당 단계 우연 적중 여부를 기록한다. */
@@ -373,7 +388,8 @@ public final class RecipeRoutePlanner {
           repeatTarget,
           reached,
           luckyHit,
-          fracturedModifierId);
+          fracturedModifierId,
+          consumedDesecratedSlot);
     }
 
     /** 분열로 고정된 실제 옵션을 기록한다. 같은 아이템을 계속 제작할 때의 관측·재생 키다. */
@@ -395,7 +411,31 @@ public final class RecipeRoutePlanner {
           repeatTarget,
           reachChance,
           lucky,
-          modifierId);
+          modifierId,
+          consumedDesecratedSlot);
+    }
+
+    /** 같은 목표를 얻더라도 에센스가 미공개 슬롯을 제거했는지에 따라 관측 결과와 재생을 나눈다. */
+    public Step withConsumedDesecratedSlot(boolean consumed) {
+      if (consumed == consumedDesecratedSlot) return this;
+      return new Step(
+          action,
+          omens,
+          acquired,
+          lost,
+          socketIndex,
+          chance,
+          expectedUses,
+          maxUses,
+          originalAction,
+          omenOutcomes,
+          repeatUntilHit,
+          dummy,
+          repeatTarget,
+          reachChance,
+          lucky,
+          fracturedModifierId,
+          consumed);
     }
 
     /** 클라이언트에서 돌아온 행동·징조와 실제 홈 위치만 재생 키에 포함한다. */
@@ -652,6 +692,43 @@ public final class RecipeRoutePlanner {
 
   private final Map<ItemState, Law> divineRolls = new HashMap<>();
   private int cachedDivineOutcomes;
+
+  /** 관측 이력은 달라도 같은 아이템에 같은 행동을 적용하면 완전한 작업대 분포를 재사용한다. */
+  private record RollRequest(
+      ItemState item,
+      String action,
+      Set<WorkbenchOmen> omens,
+      Set<String> interested,
+      boolean includeMisses) {}
+
+  private final LinkedHashMap<RollRequest, Law> transitionCache =
+      new LinkedHashMap<>(128, .75f, true);
+  private int cachedWork;
+
+  /** 탐색 예산에는 새로 열거한 결과 또는 한 번의 조회를 반영한다. 경로별 확률과 보존 판정은 매번 다시 적용한다. */
+  private Law cachedSuccessors(
+      ItemState item,
+      String action,
+      Set<WorkbenchOmen> omens,
+      Set<String> interested,
+      boolean includeMisses) {
+    var key = new RollRequest(item, action, omens, interested, includeMisses);
+    var law = transitionCache.get(key);
+    if (law != null) {
+      remaining--;
+      return law;
+    }
+    law = transitions.successors(item, action, omens, interested, remaining, includeMisses);
+    int work = Math.max(1, law.outcomes().size());
+    remaining -= work;
+    if (law.complete() && work > 1 && work <= 256) {
+      while (cachedWork + work > 4096)
+        cachedWork -= transitionCache.pollFirstEntry().getValue().outcomes().size();
+      transitionCache.put(key, law);
+      cachedWork += work;
+    }
+    return law;
+  }
 
   private final RecipeTransitions transitions;
   private final RecipeMoves moves;
@@ -1581,6 +1658,19 @@ public final class RecipeRoutePlanner {
           }
         }
       }
+      if (item.desecrated().isEmpty()
+          && choices.stream().anyMatch(c -> c.purpose() == Purpose.BONE)) {
+        // 예약을 잃은 뒤 변경된 실제 상태에서는 다시 뼈를 쓸 수 있다. 같은 상태와 뼈·징조로
+        // 되돌아온 경로는 두 번 세지 않는다. 임의 품질 작업은 물리 상태가 같아도 진전이 있다.
+        var witness = entry.getValue().witness;
+        for (int i = path.size() - 1; i >= 0; i--) {
+          var previous = path.get(i);
+          if (previous.action().equals(RecipeMoves.QUALITY_WORK)) break;
+          witness = witness.parent;
+          if (boneIds.contains(previous.action()) && witness.state().equals(item))
+            choices.removeIf(c -> c.purpose() == Purpose.BONE && c.move().equals(previous.move()));
+        }
+      }
       if (current.awaitingFracture) choices.removeIf(c -> c.purpose() != Purpose.FRACTURE);
       if (essenceSlot != null && essenceSlot.disposable())
         choices.removeIf(c -> !essenceSlot.replacements().contains(c.move()));
@@ -1710,6 +1800,7 @@ public final class RecipeRoutePlanner {
       if (required != null
           && (!step.acquired().equals(required.acquired())
               || !step.lost().equals(required.lost())
+              || step.consumedDesecratedSlot() != required.consumedDesecratedSlot()
               || !Objects.equals(step.fracturedModifierId(), required.fracturedModifierId())
               || (required.maxUses() != null
                   && !step.action().equals(WorkbenchCurrency.DIVINE.name())
@@ -1789,6 +1880,7 @@ public final class RecipeRoutePlanner {
                 eventBounds.given(liveBounds));
         step = step.measured(chance, qualityCatalyst == null ? null : 40.0, null);
       } else if (step.action().equals(WorkbenchCurrency.ESSENCE_BREACH.name())
+          || step.consumedDesecratedSlot()
           || step.fracturedModifierId() != null
           || !step.acquired().isEmpty()
           || !step.lost().isEmpty()
@@ -2199,7 +2291,7 @@ public final class RecipeRoutePlanner {
           for (var intent : intents) interested.addAll(intent.eligibleTiers());
           if (replayHit) interested.retainAll(selectedTargets);
         }
-        if (intents.stream().anyMatch(c -> c.purpose() == Purpose.BONE))
+        if (intents.stream().anyMatch(c -> c.purpose() == Purpose.BONE)) {
           law =
               transitions.prepareBone(
                   item,
@@ -2208,11 +2300,10 @@ public final class RecipeRoutePlanner {
                   interested,
                   remaining,
                   before.size() + 1 < allowed.size());
-        else
-          law =
-              transitions.successors(
-                  item, action, move.omens(), interested, remaining, prepares && !replayHit);
-        remaining -= Math.max(1, law.outcomes().size());
+          remaining -= Math.max(1, law.outcomes().size());
+        } else {
+          law = cachedSuccessors(item, action, move.omens(), interested, prepares && !replayHit);
+        }
       }
       var actionTrace = trace.actions.computeIfAbsent(move.action(), ignored -> new ActionTrace());
       actionTrace.trials++;
@@ -2230,7 +2321,7 @@ public final class RecipeRoutePlanner {
         for (Choice c : intents) {
           // 분열은 기존 목표의 보호 여부만 바꾸며 같은 번호의 소멸·품질 작업을 대체하지 않는다.
           if (c.purpose() == Purpose.FRACTURE) continue;
-          if (law.outcomes().stream().anyMatch(o -> reaches(c, before, o, protectedIds)))
+          if (law.outcomes().stream().anyMatch(o -> reaches(c, before, o, protectedIds, true)))
             safeTargets.add(c.target());
         }
       }
@@ -2457,10 +2548,22 @@ public final class RecipeRoutePlanner {
             && !move.action().equals(RecipeMoves.QUALITY_WORK)
             && Collections.disjoint(outcome.removedModifierIds(), before.values()))
         || !Collections.disjoint(outcome.removedModifierIds(), protectedIds)) return null;
-    if (!move.action().equals("REVEAL")
-        && item.desecrated().stream().anyMatch(s -> s.modifierId() == null)
-        && outcome.state().desecrated().stream().noneMatch(s -> s.modifierId() == null))
-      return null;
+    // 공개는 같은 슬롯 ID에 modifierId를 채운다. 에센스 교체는 해당 훼손 슬롯 ID 자체를 없앤다.
+    boolean consumedHidden = false;
+    if (!move.action().equals("REVEAL") && !item.desecrated().isEmpty()) {
+      var afterSlots = outcome.state().desecrated();
+      boolean missing =
+          item.desecrated().stream()
+              .anyMatch(
+                  old ->
+                      old.modifierId() == null
+                          && afterSlots.stream().noneMatch(next -> old.id().equals(next.id())));
+      if (missing) {
+        consumedHidden = Step.replacementEssence(move.action());
+        if (!consumedHidden && afterSlots.stream().noneMatch(s -> s.modifierId() == null))
+          return null;
+      }
+    }
     if (intents.stream().noneMatch(c -> reaches(c, before, outcome, protectedIds))) return null;
     if (move.action().equals(WorkbenchCurrency.FRACTURING.name())) {
       var fixed =
@@ -2488,7 +2591,8 @@ public final class RecipeRoutePlanner {
         after.keySet().stream().filter(n -> !before.containsKey(n) || lost.contains(n)).toList();
     if (move.omens().contains(WorkbenchOmen.WHITTLING) && acquired.isEmpty()) return null;
     return new Step(
-        move, acquired, lost, maxUses, repeatUntilHit ? intents.getFirst().target() : null);
+            move, acquired, lost, maxUses, repeatUntilHit ? intents.getFirst().target() : null)
+        .withConsumedDesecratedSlot(consumedHidden);
   }
 
   /** 첫 카오스 직전에 새로 만든 일반 한 칸은 추첨 목표에 해당해도 그대로 교체한다. 준비에서 확보한 L은 보존한다. */
@@ -2572,6 +2676,16 @@ public final class RecipeRoutePlanner {
   /** 준비 후 지정한 교체가 실제로 가능하고 L을 잃지 않는지 작업대의 완전한 제거 후보와 대조한다. */
   private boolean reaches(
       Choice choice, Map<Integer, String> before, Outcome outcome, Set<String> protectedIds) {
+    return reaches(choice, before, outcome, protectedIds, false);
+  }
+
+  /** 안전한 대안 여부를 판정할 때는 더미 추가뿐 아니라 바로 이어질 에센스의 모든 제거 결과에서 L을 보존해야 한다. */
+  private boolean reaches(
+      Choice choice,
+      Map<Integer, String> before,
+      Outcome outcome,
+      Set<String> protectedIds,
+      boolean requireSafeFollowup) {
     // 동률 시도는 허용하되 실제로 보유 목표를 지운 절사는 재부착해도 실패다. 안전한 대안 검사에도 같은 조건을 쓴다.
     if (choice.move().omens().contains(WorkbenchOmen.WHITTLING)
         && !Collections.disjoint(outcome.removedModifierIds(), before.values())) return false;
@@ -2621,30 +2735,45 @@ public final class RecipeRoutePlanner {
               .map(WorkbenchOmen::id)
               .collect(java.util.stream.Collectors.toSet());
       var plan = workbench.abyssPlan(abyss, currency, omens);
+      if (requireSafeFollowup
+          && plan.branches().stream()
+              .anyMatch(branch -> !keepsProtected(branch.remaining().knownItem(), protectedIds)))
+        return false;
       return plan.available()
           && plan.branches().stream()
               .anyMatch(
                   b ->
-                      b.remaining().slots().stream()
-                              .anyMatch(slot -> slot.desecrated() && slot.modifier() == null)
-                          && b.remaining().knownItem().explicits().stream()
-                              .map(m -> m.modifierId())
-                              .toList()
-                              .containsAll(protectedIds)
+                      // 준비한 일반 더미가 교체되는 분기에 실제 목표가 붙어야 한다.
+                      // 미공개 슬롯 자체를 쓰는 직접 에센스는 별도 행동으로 탐색한다.
+                      b.removedSlotId() != null
+                          && abyss.slots().stream()
+                              .anyMatch(
+                                  slot ->
+                                      slot.id().equals(b.removedSlotId())
+                                          && slot.modifier() != null)
+                          && keepsProtected(b.remaining().knownItem(), protectedIds)
                           && b.candidates().stream()
                               .anyMatch(m -> intendedTiers(choice).contains(m.id())));
     }
     var plan = workbench.recipePlan(next, currency, followup.omens());
+    if (requireSafeFollowup
+        && plan.branches().stream()
+            .anyMatch(branch -> !keepsProtected(branch.remaining(), protectedIds))) return false;
     return plan.status() == com.poe2craft.shared.crafting.domain.AutomaticCraftingPlan.Status.READY
         && plan.branches().stream()
             .anyMatch(
                 b ->
-                    b.remaining().explicits().stream()
-                            .map(m -> m.modifierId())
-                            .toList()
-                            .containsAll(protectedIds)
+                    keepsProtected(b.remaining(), protectedIds)
                         && b.candidates().stream()
                             .anyMatch(m -> intendedTiers(choice).contains(m.id())));
+  }
+
+  /** 작업대가 선택한 제거 이후에도 기존 보호 옵션이 모두 남았는지 검사한다. */
+  private static boolean keepsProtected(ItemState item, Set<String> protectedIds) {
+    return item.explicits().stream()
+        .map(ModifierInstance::modifierId)
+        .toList()
+        .containsAll(protectedIds);
   }
 
   /** 품질 상한 준비는 목표 번호 없이도 작업대에서 실제로 붙여야 하는 균열 접두를 검사한다. */

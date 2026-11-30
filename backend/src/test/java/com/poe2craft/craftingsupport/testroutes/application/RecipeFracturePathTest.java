@@ -2,8 +2,12 @@ package com.poe2craft.craftingsupport.testroutes.application;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
+import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
+import com.poe2craft.shared.crafting.domain.WorkbenchOmen;
 import com.poe2craft.shared.item.ItemState;
+import com.poe2craft.shared.item.ModifierDefinition;
 import com.poe2craft.shared.item.ModifierInstance;
+import com.poe2craft.shared.probability.Fraction;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
@@ -96,6 +100,102 @@ class RecipeFracturePathTest {
     assertThat(result.routes())
         .isNotEmpty()
         .allMatch(route -> route.steps().stream().noneMatch(s -> s.fracturedModifierId() != null));
+  }
+
+  /** 미공개 접미가 에센스에 소모될 수 있어도, 접두 정신력이 고정됐다면 접두 더미만 확실히 교체할 수 있다. */
+  @Test
+  void allowsTheFracturedPrefixDummyAndKeepsTheHiddenSuffixInTheEssenceDraw() {
+    String spirit = "amulet:prefix:countess";
+    String melee = "amulet:suffix:of-battle";
+    String cold = "amulet:suffix:of-haast";
+    var initial =
+        fixture
+            .item(ItemState.Rarity.RARE, spirit, melee, cold)
+            .withDesecrated(
+                List.of(
+                    new ItemState.DesecratedSlot(
+                        "bone", ModifierDefinition.AffixType.SUFFIX, null)));
+    var moves = new RecipeMoves(fixture.workbench);
+    var targets = List.of(spirit, melee, cold, fixture.defences);
+    var options = new ArrayList<RouteCards.Option>();
+    for (var target : targets) {
+      var sources =
+          target.equals(fixture.defences)
+              ? List.of(new RouteCards.Source("C", "PERFECT_ESSENCE_ENHANCEMENT", null))
+              : List.of(
+                  new RouteCards.Source(
+                      "B",
+                      null,
+                      target.equals(cold) ? RouteCards.Frequency.M : RouteCards.Frequency.L));
+      options.add(new RouteCards.Option(options.size() + 1, Map.of(target, sources)));
+    }
+    var card = new RouteCards.Card(options, 0);
+    var suffixEssence =
+        new RecipeMoves.Move(
+            WorkbenchCurrency.PERFECT_ESSENCE_ENHANCEMENT, WorkbenchOmen.DEXTRAL_CRYSTALLISATION);
+    var fracture = fixture.law.successors(initial, "FRACTURING", Set.of(), Set.copyOf(targets), 20);
+    for (var outcome : fracture.outcomes()) {
+      var state = outcome.state();
+      String locked =
+          state.explicits().stream()
+              .filter(ModifierInstance::fractured)
+              .findFirst()
+              .orElseThrow()
+              .modifierId();
+      var candidates = moves.choices(state, card, Map.of(1, spirit, 2, melee, 3, cold));
+      assertThat(candidates).anyMatch(choice -> choice.move().equals(suffixEssence));
+      if (locked.equals(spirit)) {
+        assertThat(candidates)
+            .anyMatch(
+                choice ->
+                    choice.followup() != null
+                        && choice
+                            .followup()
+                            .omens()
+                            .contains(WorkbenchOmen.SINISTRAL_CRYSTALLISATION)
+                        && choice.move().omens().contains(WorkbenchOmen.SINISTRAL_EXALTATION));
+      } else {
+        var replaced =
+            fixture.law.successors(
+                state, suffixEssence.action(), suffixEssence.omens(), Set.of(fixture.defences), 40);
+        assertThat(replaced.complete()).isTrue();
+        for (boolean consumed : List.of(true, false)) {
+          var mass =
+              replaced.outcomes().stream()
+                  .filter(result -> result.state().desecrated().isEmpty() == consumed)
+                  .map(RecipeTransitions.Outcome::probability)
+                  .reduce(Fraction.ZERO, Fraction::add);
+          assertThat(mass).isEqualTo(Fraction.of(1, 2));
+        }
+        // 접두 더미 추가 자체는 안전해도 그 다음 에센스가 정신력을 지울 수 있으면 우측 에센스는 여전히 유효하다.
+        var selected =
+            new RecipeRoutePlanner.Step(
+                    suffixEssence.action(),
+                    List.of(WorkbenchOmen.DEXTRAL_CRYSTALLISATION.id()),
+                    List.of(4),
+                    List.of(),
+                    null)
+                .withConsumedDesecratedSlot(true);
+        var replay =
+            RecipeRoutePlanner.evaluateFixed(
+                fixture.workbench,
+                state,
+                card,
+                item ->
+                    item.explicits().stream()
+                        .map(ModifierInstance::modifierId)
+                        .toList()
+                        .containsAll(targets),
+                100_000,
+                true,
+                null,
+                List.of(selected),
+                Set.of());
+        assertThat(replay.routes())
+            .singleElement()
+            .satisfies(route -> assertThat(route.probability()).isEqualTo(.5));
+      }
+    }
   }
 
   /** 같은 에센스 단계에서 서로 다른 더미가 제거되면 각자의 분열 분모를 임의의 예시 한 개로 정하지 않는다. */

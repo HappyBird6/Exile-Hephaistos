@@ -505,9 +505,6 @@ function RouteList({
   }
   const selectedRow = rows[selection]!
   const { summary, strategy } = selectedRow
-  const outcomes = strategy
-    ? visibleGroups.find((group) => group[0]?.strategy === strategy)
-    : undefined
   const meta = selected?.fractureStrategy
   const fractureIndex =
     selected?.steps.findIndex((step) => step.action === 'FRACTURING') ?? -1
@@ -531,6 +528,43 @@ function RouteList({
           locale,
         )
       : gameName(id, definition?.name ?? id, locale)
+  }
+  const selectedLeaves = fractureStep?.fracturedModifierId
+    ? strategy?.outcomes.get(fractureStep.fracturedModifierId)
+    : undefined
+
+  function observedRemovalLabels(index: number) {
+    const route = result.routes[index]!
+    const splits = strategies.get(index)?.removalSteps.get(route) ?? []
+    return splits
+      .map((i) => {
+        const step = route.steps[i]!
+        const before = result.states[route.stateIndices[i - 1]!]
+        const after = result.states[route.stateIndices[i]!]
+        const removed = (before?.explicits ?? []).filter(
+          (m) => !after?.explicits.some((n) => m.modifierId === n.modifierId),
+        )
+        const names = removed.map((mod) => {
+          const definition = definitions[mod.modifierId]
+          return definition && before
+            ? localizedModifierText(
+                definition,
+                displayedModifierValues(before, definition, mod, 'explicits'),
+                locale,
+              )
+            : gameName(mod.modifierId, mod.modifierId, locale)
+        })
+        if (step.consumedDesecratedSlot)
+          names.push(abyssWorkbenchMessages[locale].hidden)
+        const removedLabels = names.length ? names : step.lost.map(String)
+        return (
+          stepLabel(step) +
+          (removedLabels.length
+            ? ' · ' + changes.removed + ' ' + removedLabels.join(', ')
+            : '')
+        )
+      })
+      .join(' → ')
   }
   const status = replay?.isError ? (
     <p role="alert">
@@ -565,16 +599,31 @@ function RouteList({
                 <h3>{selected ? summary : title(base)}</h3>
               </div>
             </div>
-            {strategy && outcomes && (
+            {strategy && selectedLeaves && (
               <label className="acquisition-route-variants">
                 {fractureCopy.outcome}
                 <select
-                  value={selection}
+                  value={selectedLeaves[0]}
                   onChange={(e) => select(Number(e.target.value))}
                 >
-                  {outcomes.map((row) => (
-                    <option key={row.index} value={row.index}>
-                      {fractureLabel(row.route)}
+                  {[...strategy.outcomes.values()].map(([first]) => (
+                    <option key={first} value={first}>
+                      {fractureLabel(result.routes[first!]!)}
+                    </option>
+                  ))}
+                </select>
+              </label>
+            )}
+            {selectedLeaves && selectedLeaves.length > 1 && (
+              <label className="acquisition-route-variants">
+                {fractureCopy.removal}
+                <select
+                  value={selection}
+                  onChange={(event) => select(Number(event.target.value))}
+                >
+                  {selectedLeaves.map((index) => (
+                    <option key={index} value={index}>
+                      {observedRemovalLabels(index)}
                     </option>
                   ))}
                 </select>
@@ -672,6 +721,14 @@ function RouteList({
                       {steps.map((step, index) => (
                         <li key={index}>
                           <strong>{stepLabel(step)}</strong>
+                          {'consumedDesecratedSlot' in step &&
+                            step.consumedDesecratedSlot && (
+                              <>
+                                {' '}
+                                · {changes.removed}{' '}
+                                {abyssWorkbenchMessages[locale].hidden}
+                              </>
+                            )}
                           {step.lost.length > 0 && (
                             <>
                               {' '}
@@ -711,7 +768,9 @@ function RouteList({
           const options = [
             title(route),
             ...(!strategy && route.fractureStrategy
-              ? [fractureLabel(route)]
+              ? [fractureLabel(route), observedRemovalLabels(index)].filter(
+                  Boolean,
+                )
               : []),
             ...route.steps.filter((s) => s.socketIndex != null).map(stepLabel),
           ].join(' · ')

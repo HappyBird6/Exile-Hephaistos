@@ -449,6 +449,75 @@ class TestRouteControllerTest {
     grade(input).andExpect(status().isBadRequest());
   }
 
+  /** 같은 에센스와 목표 번호라도 원래 명시 옵션과 미공개 슬롯 중 무엇이 교체됐는지 별도로 재생한다. */
+  @Test
+  void replaysTheObservedHiddenSlotRemovalWithItsOwnProbability() throws Exception {
+    var input = body.deepCopy();
+    var original = input.at("/item/explicits/0/modifierId").textValue();
+    ((ObjectNode) input.required("item"))
+        .putArray("desecrated")
+        .addObject()
+        .put("id", "hidden")
+        .put("side", "PREFIX")
+        .putNull("modifierId");
+    ((ObjectNode) input.at("/goal/groups/0"))
+        .putArray("entries")
+        .add(
+            json.valueToTree(
+                new GoalFilter.Entry(
+                    "global",
+                    GoalCatalogIndex.id("explicit", "global_armour_evasion_energy_shield_+%"),
+                    "percent",
+                    new GoalFilter.Range(null, null),
+                    null,
+                    false)));
+    String essence = "PERFECT_ESSENCE_ENHANCEMENT";
+    var result = response(request(input));
+    var observed = new java.util.HashSet<Boolean>();
+    for (var route : result.required("routes")) {
+      if (route.required("steps").size() != 1) continue;
+      var step = route.at("/steps/0");
+      if (!essence.equals(step.path("action").textValue()) || !step.required("omens").isEmpty())
+        continue;
+      assertThat(step.required("acquired")).isEqualTo(json.createArrayNode().add(1));
+      assertThat(step.required("lost")).isEmpty();
+      assertThat(step.at("/chance/probability").doubleValue()).isEqualTo(0.5);
+      assertThat(route.required("probability").doubleValue()).isEqualTo(0.5);
+      boolean consumed = step.path("consumedDesecratedSlot").asBoolean();
+      assertThat(step.has("consumedDesecratedSlot")).isEqualTo(consumed);
+      assertThat(observed.add(consumed)).isTrue();
+      var state = result.required("states").required(route.at("/stateIndices/0").intValue());
+      assertThat(state.path("desecrated").isEmpty()).isEqualTo(consumed);
+      assertThat(state.required("explicits").findValuesAsText("modifierId").contains(original))
+          .isEqualTo(consumed);
+
+      input.set("cardIndex", route.required("cardIndex"));
+      var fixedStep =
+          ((ObjectNode) step)
+              .deepCopy()
+              .retain("action", "omens", "acquired", "lost", "consumedDesecratedSlot");
+      input.putArray("steps").add(fixedStep);
+      var replay = response(grade(input));
+      assertThat(replay.required("routes")).hasSize(1);
+      assertThat(replay.at("/routes/0/probability").doubleValue()).isEqualTo(0.5);
+      assertThat(
+              replay.required("states").required(replay.at("/routes/0/stateIndices/0").intValue()))
+          .isEqualTo(state);
+      if (!consumed) {
+        fixedStep.put("consumedDesecratedSlot", false);
+        assertThat(response(grade(input))).isEqualTo(replay);
+      }
+    }
+    assertThat(observed).containsExactlyInAnyOrder(false, true);
+    var invalid = (ObjectNode) input.at("/steps/0");
+    invalid.put("consumedDesecratedSlot", "true");
+    grade(input).andExpect(status().isBadRequest());
+    invalid.putNull("consumedDesecratedSlot");
+    grade(input).andExpect(status().isBadRequest());
+    invalid.put("consumedDesecratedSlot", true).put("action", "REVEAL");
+    grade(input).andExpect(status().isBadRequest());
+  }
+
   /** 사용자가 선택한 화폐 등급의 고정 경로만 재검증하는 API에 JSON을 보낸다. */
   private ResultActions grade(ObjectNode data) throws Exception {
     return mvc.perform(
@@ -688,6 +757,94 @@ class TestRouteControllerTest {
             jsonPath("$.diagnostics.search.actions.FRACTURING.accepted")
                 .value(org.hamcrest.Matchers.greaterThan(0)))
         .andExpect(jsonPath("$.routes[0].steps[-1].action").value("DIVINE"));
+  }
+
+  /** 보존된 접미가 소모된 결과를 재생해 같은 베이스의 새 뼈와 공개까지 확인한다. */
+  @Test
+  void reopensConsumedSuffixAndRevealsChaosResistance() throws Exception {
+    var input = body.deepCopy();
+    var held =
+        List.of(
+            new ModifierInstance("amulet:prefix:countess", Map.of(SolarAmulet.SPIRIT_STAT, 47L)),
+            new ModifierInstance("amulet:suffix:of-battle", Map.of("melee_skill_gem_level_+", 3L)),
+            new ModifierInstance(
+                "amulet:suffix:of-haast", Map.of("base_cold_damage_resistance_%", 41L)));
+    ((ObjectNode) input.required("item")).set("explicits", json.valueToTree(held));
+    var rows = ((ObjectNode) input.at("/goal/groups/0")).putArray("entries");
+    for (var stat :
+        List.of(
+            SolarAmulet.SPIRIT_STAT,
+            "global_armour_evasion_energy_shield_+%",
+            "base_chaos_damage_resistance_%",
+            "melee_skill_gem_level_+",
+            "base_cold_damage_resistance_%")) {
+      var row = ((ObjectNode) body.at("/goal/groups/0/entries/0")).deepCopy();
+      row.put("id", stat)
+          .put("statId", GoalCatalogIndex.id("explicit", stat))
+          .put("unit", stat.endsWith("%") ? "percent" : "flat");
+      var range = (ObjectNode) row.required("range");
+      if (stat.equals(SolarAmulet.SPIRIT_STAT)) range.put("min", 47);
+      else if (stat.equals("melee_skill_gem_level_+")) range.put("min", 3);
+      else if (stat.equals("base_cold_damage_resistance_%")) range.put("min", 41);
+      else range.putNull("min");
+      rows.add(row);
+    }
+    input.put("cardIndex", 0);
+    var steps = input.putArray("steps");
+    var bone =
+        Map.of(
+            "action",
+            "Preserved_Collarbone",
+            "omens",
+            List.of("Omen_of_Dextral_Necromancy"),
+            "acquired",
+            List.of(),
+            "lost",
+            List.of());
+    steps.add(json.<JsonNode>valueToTree(bone));
+    steps.add(
+        json.<JsonNode>valueToTree(
+            Map.of(
+                "action",
+                "FRACTURING",
+                "fracturedModifierId",
+                "amulet:suffix:of-battle",
+                "omens",
+                List.of(),
+                "acquired",
+                List.of(),
+                "lost",
+                List.of())));
+    steps.add(
+        json.<JsonNode>valueToTree(
+            Map.of(
+                "action",
+                "PERFECT_ESSENCE_ENHANCEMENT",
+                "omens",
+                List.of("Omen_of_Dextral_Crystallisation"),
+                "acquired",
+                List.of(2),
+                "lost",
+                List.of(),
+                "consumedDesecratedSlot",
+                true)));
+    steps.add(json.<JsonNode>valueToTree(bone));
+    steps.add(
+        json.<JsonNode>valueToTree(
+            Map.of(
+                "action",
+                "REVEAL",
+                "omens",
+                List.of(),
+                "acquired",
+                List.of(3),
+                "lost",
+                List.of())));
+    var result = response(grade(input));
+    assertThat(result.required("routes")).hasSize(1);
+    assertThat(result.at("/routes/0/probability").asDouble())
+        .isCloseTo(1.0 / 6, org.assertj.core.data.Offset.offset(1e-12));
+    assertThat(result.at("/routes/0/steps/2/consumedDesecratedSlot").asBoolean()).isTrue();
   }
 
   /** 디바인 소모를 줄이는 분열은 추천에서 제외하되 실제로 지정한 분열 결과와 전후 디바인은 재생할 수 있다. */

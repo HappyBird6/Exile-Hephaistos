@@ -3,6 +3,7 @@ import { costAccumulator } from '../currency-prices/decimalAmount'
 import type { CraftingCost } from '../currency-prices/cost'
 import type {
   AcquisitionResult,
+  AcquisitionStep,
   AcquisitionRoute,
   FractureStrategy,
 } from './acquisitionRouteApi'
@@ -18,51 +19,116 @@ type FractureSession = {
   assumesReveal: boolean
   cost: CraftingCost
   lucky: boolean
+  removalSteps: Map<AcquisitionRoute, number[]>
+  outcomes: Map<string, number[]>
 }
 
-/** Pay for the shared preparation and fracture once. Each outcome pays only for its own continuation. */
-function strategyCost(
+/** The material is chosen before its target, losses and slot consumption are observed. */
+function choiceKey(step: AcquisitionStep) {
+  return JSON.stringify([
+    step.action,
+    [...step.omens].sort(),
+    step.socketIndex,
+    step.repeatTarget,
+    step.repeatUntilHit ?? false,
+    step.maxUses,
+  ])
+}
+function outcomeKey(step: AcquisitionStep) {
+  return JSON.stringify([
+    [...step.acquired].sort((a, b) => a - b),
+    [...step.lost].sort((a, b) => a - b),
+    step.fracturedModifierId,
+    step.consumedDesecratedSlot ?? false,
+    step.dummy ?? false,
+  ])
+}
+
+type CostHistory = Map<string, Map<string, CostHistory>>
+
+/** A policy pays for an action once when its preceding observations are reached. */
+function strategyHistory(
   routes: AcquisitionRoute[],
-  stepIndex: number,
   market: PriceSnapshot | null | undefined,
-): CraftingCost {
-  const first = routes[0]!
-  const prefix = acquisitionRouteCost(
-    { ...first, steps: first.steps.slice(0, stepIndex + 1) },
-    market,
-  )
-  const exalted = costAccumulator()
-  const divine = costAccumulator()
-  // Sum in units of 1/N and divide once, so decimal prices do not cross a display boundary.
-  exalted.add(prefix.exalted, routes.length)
-  divine.add(prefix.divine, routes.length)
-  const unknown = new Set(prefix.unknown)
-  let incomplete = prefix.incomplete
-  let unknownUses = !!prefix.unknownUses
-  const retryMaterials = [...(prefix.retryMaterials ?? [])]
+) {
+  const root: CostHistory = new Map()
+  const visits = new Map<AcquisitionRoute, Map<string, CostHistory>[]>()
+  const exalted = costAccumulator(),
+    divine = costAccumulator()
+  const unknown = new Set<string>()
+  const retryMaterials: NonNullable<CraftingCost['retryMaterials']> = []
+  let incomplete = false,
+    hasCosts = false,
+    unknownUses = false
   for (const route of routes) {
-    const continuation = acquisitionRouteCost(
-      { ...route, steps: route.steps.slice(stepIndex + 1) },
-      market,
-    )
-    // The simulator chooses one of the eligible explicit modifiers uniformly.
-    exalted.add(continuation.exalted, 1)
-    divine.add(continuation.divine, 1)
-    incomplete ||= continuation.incomplete
-    unknownUses ||= !!continuation.unknownUses
-    continuation.unknown.forEach((id) => unknown.add(id))
-    if (continuation.retryMaterials)
-      retryMaterials.push(...continuation.retryMaterials)
+    let node = root
+    const choices: Map<string, CostHistory>[] = []
+    visits.set(route, choices)
+    route.steps.forEach((step, i) => {
+      const choice = choiceKey(step)
+      let children = node.get(choice)
+      if (!children) {
+        children = new Map()
+        node.set(choice, children)
+        const cost = acquisitionRouteCost({ ...route, steps: [step] }, market)
+        const previous = route.steps[i - 1]
+        // Early stored responses supplied the exact first fracture draw without a cumulative field.
+        const reach =
+          previous?.reachChance ??
+          (i === 1 && previous?.action === 'FRACTURING'
+            ? previous.chance
+            : undefined)
+        const lo =
+          i === 0
+            ? 1
+            : (reach?.probability ?? reach?.probabilityBounds?.lower ?? 0)
+        const hi =
+          i === 0
+            ? 1
+            : (reach?.probability ?? reach?.probabilityBounds?.upper ?? 1)
+        if (hi > 0 && cost.hasCosts) {
+          hasCosts = true
+          incomplete ||=
+            cost.incomplete ||
+            (lo !== hi && (cost.exalted > 0 || cost.divine > 0))
+          unknownUses ||= !!cost.unknownUses
+          cost.unknown.forEach((id) => unknown.add(id))
+          if (cost.retryMaterials) retryMaterials.push(...cost.retryMaterials)
+          exalted.add(cost.exalted, lo)
+          divine.add(cost.divine, lo)
+        }
+      }
+      choices.push(children)
+      const observation = outcomeKey(step)
+      let next = children.get(observation)
+      if (!next) {
+        next = new Map()
+        children.set(observation, next)
+      }
+      node = next
+    })
   }
-  return {
-    ...prefix,
-    exalted: exalted.total() / routes.length,
-    divine: divine.total() / routes.length,
+  // Each route records only the observations at which the chosen policy actually branches.
+  const removalSteps = new Map<AcquisitionRoute, number[]>()
+  for (const [route, choices] of visits) {
+    const after = route.fractureStrategy!.stepIndex
+    removalSteps.set(
+      route,
+      choices.flatMap((children, i) =>
+        i > after && children.size > 1 ? [i] : [],
+      ),
+    )
+  }
+  const cost: CraftingCost = {
+    exalted: exalted.total(),
+    divine: divine.total(),
     unknown: [...unknown],
     incomplete,
+    hasCosts,
     ...(unknownUses ? { unknownUses } : {}),
     ...(retryMaterials.length ? { retryMaterials } : {}),
   }
+  return { cost, removalSteps }
 }
 
 export function fractureSessions(
@@ -83,7 +149,14 @@ export function fractureSessions(
     const routes = indices.map((i) => result.routes[i]!)
     const { stepIndex, successChance, baselineChance } =
       routes[0]!.fractureStrategy!
-    const ids = new Set<string>()
+    const outcomes = new Map<string, number[]>()
+    for (const i of indices) {
+      const id = result.routes[i]!.steps[stepIndex]?.fracturedModifierId
+      if (!id) continue
+      const leaves = outcomes.get(id)
+      if (leaves) leaves.push(i)
+      else outcomes.set(id, [i])
+    }
     if (
       !validStepChance(successChance) ||
       !validStepChance(baselineChance) ||
@@ -93,15 +166,13 @@ export function fractureSessions(
         const id = step?.fracturedModifierId
         if (
           !id ||
-          ids.has(id) ||
           meta.stepIndex !== stepIndex ||
           !validStepChance(meta.conditionalChance) ||
           step.action !== 'FRACTURING' ||
           step.chance?.probability == null ||
-          Math.abs(step.chance.probability - 1 / routes.length) > 1e-12
+          Math.abs(step.chance.probability - 1 / outcomes.size) > 1e-12
         )
           return false
-        ids.add(id)
         return true
       })
     )
@@ -109,7 +180,8 @@ export function fractureSessions(
     const session = {
       key,
       chance: successChance,
-      cost: strategyCost(routes, stepIndex, market),
+      ...strategyHistory(routes, market),
+      outcomes,
       assumesReveal: routes.some((route) =>
         route.steps.some(assumesEligibleReveal),
       ),

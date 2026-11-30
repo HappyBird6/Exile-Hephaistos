@@ -25,6 +25,8 @@ export interface AcquisitionChance {
 export interface AcquisitionStep {
   /** The explicit modifier locked by this particular Fracturing Orb outcome. */
   fracturedModifierId?: string
+  /** Replacement essence removed the unrevealed desecrated slot in this outcome. */
+  consumedDesecratedSlot?: boolean
   dummy?: boolean
   /** The chosen example acquired a goal incidentally during this step's preparation. */
   lucky?: boolean

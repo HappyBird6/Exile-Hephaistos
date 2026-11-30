@@ -105,6 +105,19 @@ class RecipeWhittlingMovesTest {
         start.withDesecrated(
             List.of(
                 new ItemState.DesecratedSlot("open", ModifierDefinition.AffixType.PREFIX, null)));
+    var card =
+        new RouteCards.Card(
+            List.of(
+                new RouteCards.Option(
+                    1,
+                    Map.of(
+                        fixture.life,
+                        List.of(new RouteCards.Source("B", null, RouteCards.Frequency.M))))),
+            0);
+    assertThat(new RecipeMoves(fixture.workbench).choices(hidden, card, Map.of()))
+        .noneMatch(c -> c.move().omens().contains(whittling));
+    assertThat(new RecipeMoves(fixture.workbench, true).choices(hidden, card, Map.of()))
+        .anyMatch(c -> c.move().omens().contains(whittling));
     for (var omens : List.of(Set.of(whittling), left, right)) {
       var law = fixture.law.successors(hidden, "CHAOS", omens, targets, 100, false);
       assertThat(law.outcomes()).isEmpty();

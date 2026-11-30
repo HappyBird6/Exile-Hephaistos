@@ -46,7 +46,8 @@ class FractureStrategiesTest {
         null,
         new Chance(reached, null),
         false,
-        hit);
+        hit,
+        false);
   }
 
   /** 단계별 상태 번호 중 결정 직전 상태가 res.states의 0번을 가리키게 한다. */
@@ -90,6 +91,56 @@ class FractureStrategiesTest {
       assertThat(group.conditionalChance().probability())
           .isCloseTo(row.probability() * 6, offset(1e-14));
     }
+  }
+
+  /** 같은 에센스·징조의 제거 결과 후에만 복구 경로를 합치며 다른 징조·중복 순서의 확률은 더하지 않는다. */
+  @Test
+  void combinesOnlyExclusiveObservationsOfTheChosenReplacement() {
+    var plain = route(0, .29, null, bone, reveal);
+    var fracture = step("FRACTURING", 1.0 / 3, .5 / 3, ids.getFirst());
+    var removedSlot =
+        new Step("PERFECT_ESSENCE_ENHANCEMENT", List.of(), List.of(4), List.of(), null)
+            .withConsumedDesecratedSlot(true);
+    var removedCold =
+        new Step("PERFECT_ESSENCE_ENHANCEMENT", List.of(), List.of(4), List.of(2), null);
+    var anotherOmen =
+        new Step(
+            "PERFECT_ESSENCE_ENHANCEMENT",
+            List.of("Omen_of_Dextral_Crystallisation"),
+            List.of(4),
+            List.of(2),
+            null);
+    var aSlot = route(0, .075, null, bone, fracture, removedSlot, bone, reveal);
+    var aCold = route(0, .05, null, bone, fracture, removedCold, reveal);
+    var worse = route(0, .04, null, bone, fracture, removedCold, step("EXALTED", .1, .04, null));
+    var separate = route(0, .10, null, bone, fracture, anotherOmen, reveal);
+    var b = branch(ids.get(1), .10);
+    var c = branch(ids.get(2), .10);
+    var result =
+        FractureStrategies.recommend(
+            start,
+            List.of(plain, aSlot, aCold, worse, separate, b, c, aSlot),
+            List.of(decision),
+            true);
+    var chosen = result.stream().filter(r -> r.fractureStrategy() != null).toList();
+    assertThat(chosen)
+        .extracting(Route::probability)
+        .containsExactlyInAnyOrder(.075, .05, .10, .10);
+    for (var r : chosen) {
+      assertThat(r.fractureStrategy().successChance().probability()).isCloseTo(.325, offset(1e-14));
+      if (r.steps().get(1).fracturedModifierId().equals(ids.getFirst()))
+        assertThat(r.fractureStrategy().conditionalChance().probability())
+            .isCloseTo(.75, offset(1e-14));
+    }
+    var ordinarySlot = route(0, .20, null, bone, removedSlot, bone, reveal);
+    var ordinaryCold = route(0, .13, null, bone, removedCold, reveal);
+    assertThat(
+            FractureStrategies.recommend(
+                start,
+                List.of(plain, ordinarySlot, ordinaryCold, aSlot, aCold, b, c),
+                List.of(decision),
+                true))
+        .containsExactly(plain, ordinarySlot, ordinaryCold);
   }
 
   /** 실제 완성률이 올라도 디바인 한도를 제외하면 동률인 전략은 숨기고, 제거 위험까지 낮춘 전략은 유지한다. */

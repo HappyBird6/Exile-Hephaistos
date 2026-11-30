@@ -154,6 +154,7 @@ export function acquisitionGroupKey(
       omens: s.omens,
       socketIndex: s.socketIndex,
       fracturedModifierId: s.fracturedModifierId,
+      consumedDesecratedSlot: s.consumedDesecratedSlot === true,
       lost: s.lost,
       chance: s.chance,
       expectedUses: s.expectedUses,
