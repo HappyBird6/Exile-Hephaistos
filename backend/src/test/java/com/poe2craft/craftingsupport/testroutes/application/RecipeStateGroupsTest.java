@@ -40,9 +40,12 @@ class RecipeStateGroupsTest {
             Set.of("base_maximum_life"),
             false);
     assertThat(numeric.key(lower)).isNotEqualTo(numeric.key(upper));
+    assertThat(numeric.terminalKey(lower)).isNull();
     var fracture = new ModifierInstance(fixture.life, lower.explicits().getFirst().values(), true);
     var original = RecipeStateGroups.withAffixes(lower, lower.rarity(), List.of(fracture));
     assertThat(writing.key(original)).isSameAs(original);
+    assertThat(writing.terminalKey(original)).isNull();
+    assertThat(writing.terminalKey(lower)).isNotNull().isEqualTo(writing.terminalKey(upper));
     var draw = new RouteCards.Source("B", null, RouteCards.Frequency.M);
     var target =
         new RouteCards.Card(
@@ -97,6 +100,7 @@ class RecipeStateGroupsTest {
     assertThat(workbench.availability(variable, WorkbenchCurrency.DIVINE, Set.of()).available())
         .isTrue();
     assertThat(groups.key(fixed)).isNotEqualTo(groups.key(variable));
+    assertThat(groups.terminalKey(fixed)).isNotEqualTo(groups.terminalKey(variable));
   }
 
   /** 희귀 목표는 먼저 승급하고 현재 수치가 미달할 때만 마지막에 신성한 오브를 쓴다. */

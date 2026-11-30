@@ -100,6 +100,48 @@ class RecipeDeferredRecoveryTest {
     assertThat(fixed.routes()).isEmpty();
   }
 
+  /** 미공개 슬롯이 있고 같은 쪽에 L이 있어도, 검증된 방향 소멸의 성공 분기는 저장된 확률로 다시 실행된다. */
+  @Test
+  void replaysDirectionalAnnulmentWithAnUnknownWhittlingAlternative() {
+    String melee = "amulet:suffix:of-battle";
+    String chaos = "amulet:suffix:of-exile";
+    var start =
+        fixture
+            .item(ItemState.Rarity.RARE, melee, "amulet:suffix:of-anger")
+            .withDesecrated(
+                List.of(new ItemState.DesecratedSlot("reserved", AffixType.SUFFIX, null)));
+    var card =
+        new RouteCards.Card(
+            List.of(
+                new RouteCards.Option(
+                    1,
+                    Map.of(
+                        melee, List.of(new RouteCards.Source("B", null, RouteCards.Frequency.L)))),
+                new RouteCards.Option(
+                    2,
+                    Map.of(
+                        chaos, List.of(new RouteCards.Source("B", null, RouteCards.Frequency.M)))),
+                new RouteCards.Option(
+                    3, Map.of(COLD, List.of(new RouteCards.Source("D", BONE, null))))),
+            0);
+    var plan =
+        List.of(
+            step("ANNULMENT", List.of(WorkbenchOmen.DEXTRAL_ANNULMENT.id()), null),
+            step("EXALTED", List.of(WorkbenchOmen.DEXTRAL_EXALTATION.id()), 2),
+            step("REVEAL", List.of(), 3));
+    var fixed =
+        RecipeRoutePlanner.evaluateFixed(
+            fixture.workbench, start, card, completed(card), 2000, true, null, plan);
+    assertThat(fixed.routes())
+        .singleElement()
+        .satisfies(
+            route -> {
+              assertThat(route.steps().getFirst().chance().probability())
+                  .isCloseTo(1d / 3, offset(1e-12));
+              assertThat(route.probability()).isPositive();
+            });
+  }
+
   /** 실제 작업대의 점유한 숨은 칸과 같은 계열 차단까지 반영한 기본 엑잘 후보다. */
   private List<ModifierDefinition> exaltPool(ItemState item) {
     return fixture

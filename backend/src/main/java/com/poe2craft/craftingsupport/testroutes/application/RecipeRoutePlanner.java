@@ -16,13 +16,16 @@ import com.poe2craft.shared.crafting.domain.WorkbenchSimulator;
 import com.poe2craft.shared.item.BasicJewel;
 import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ItemStateValidator;
+import com.poe2craft.shared.item.ModifierDefinition;
 import com.poe2craft.shared.item.ModifierDefinition.AffixType;
 import com.poe2craft.shared.item.ModifierInstance;
 import com.poe2craft.shared.probability.Fraction;
 import java.math.BigDecimal;
 import java.math.MathContext;
 import java.util.*;
+import java.util.function.Function;
 import java.util.function.Predicate;
+import java.util.function.ToLongFunction;
 
 /**
  * 카드별로 작업대 전이를 따라가 실제 목표 획득·손실을 기록한다. 한 경로의 동일한 관측 결과에 이르는 확률은 합치지만 서로 다른 화폐 선택의 확률은 합치지 않는다. 계산
@@ -558,6 +561,15 @@ public final class RecipeRoutePlanner {
     /** 예산 때문에 전이를 평가하지 않은 상태 수. */
     public int budgetSkippedStates;
 
+    /** 현재 카드·탐색 모드에 배정한 작업량을 모두 쓴 뒤 생략한 부모 상태 수. */
+    public int allocationExhaustedStates;
+
+    /** 일반·럭키 중 다른 대기열에 예산이 남아 있어 현재 대기열에서 생략한 부모 상태 수. */
+    public int queueAllowanceSkippedStates;
+
+    /** 현재 대기열에 작업량이 남았지만 한 단계의 배분량을 소진해 생략한 부모 상태 수. */
+    public int stageAllowanceSkippedStates;
+
     /** 분열 비교 상한을 구하기 위해 실제로 조회한 카오스 풀 수. */
     public long whittlingBoundPoolReads;
 
@@ -590,7 +602,16 @@ public final class RecipeRoutePlanner {
 
   /** 첫 카오스에서 지울 옵션 수와 다음 에센스로 교체할 칸의 역할까지 같을 때만 상태를 합친다. */
   private record StateKey(
-      ItemState item, int disposableCount, EssenceSlot essenceSlot, Set<String> revealToRestore) {
+      ItemState item,
+      int disposableCount,
+      EssenceSlot essenceSlot,
+      Set<String> revealToRestore,
+      String finalRevealTier) {
+    /** 확정된 마지막 공개만 별도의 상태 키를 쓴다. 그 외 이력은 실제 상태와 기존 등가성 기준을 유지한다. */
+    StateKey(ItemState item, int disposableCount, EssenceSlot slot, Set<String> reserved) {
+      this(item, disposableCount, slot, reserved, null);
+    }
+
     StateKey(ItemState item, int disposableCount) {
       this(item, disposableCount, null, Set.of());
     }
@@ -607,8 +628,35 @@ public final class RecipeRoutePlanner {
     RETAINED_HIT
   }
 
-  /** modifierId는 바로 전 엑잘에서 붙은 옵션이고 replacements는 그 옵션을 교체할 수 있는 에센스·징조다. */
-  private record EssenceSlot(String modifierId, Set<Move> replacements, EssenceFiller filler) {
+  /** 에센스로 엑잘 더미를 제거하는 실제 분기다. 쪽·고정 결과 ID·제거 확률의 분모가 같아야 공유한다. */
+  private record Sacrifice(
+      AffixType side, String target, long denominator, int removableOldSlots) {}
+
+  /** modifierId가 없으면 더미 제거 분포가 검증된 그룹이다. exactBeforeExalt는 제거 후 원래 실물을 유일하게 복원하는지 나타낸다. */
+  private record EssenceSlot(
+      String modifierId,
+      Set<Move> replacements,
+      EssenceFiller filler,
+      Map<Move, Sacrifice> sacrifices,
+      boolean exactBeforeExalt) {
+    /** 개별 엑잘 결과는 이번에 붙은 실제 옵션을 보관한다. */
+    EssenceSlot(String modifierId, Set<Move> replacements, EssenceFiller filler) {
+      this(modifierId, replacements, filler, Map.of(), false);
+    }
+
+    /** 그룹의 대표 경로에서는 실제 엑잘 전후의 차이가 후속 에센스로 제거할 옵션이다. */
+    EssenceSlot forWitness(Witness witness) {
+      if (modifierId != null) return this;
+      var before = witness.parent.state().explicits();
+      var added =
+          witness.state().explicits().stream()
+              .filter(mod -> !before.contains(mod))
+              .findFirst()
+              .orElseThrow();
+      return new EssenceSlot(
+          added.modifierId(), replacements, filler, sacrifices, exactBeforeExalt);
+    }
+
     /** 더미로 준비한 이력에서는 해당 옵션을 보유 목표로 기록하지 않는다. */
     boolean disposable() {
       return filler != EssenceFiller.RETAINED_HIT;
@@ -710,6 +758,11 @@ public final class RecipeRoutePlanner {
   private final Map<ItemState, Law> divineRolls = new HashMap<>();
   private int cachedDivineOutcomes;
 
+  /** 이 카드에서 마지막 디바인으로 성공·실패한 실제 예시와 합산 확률을 재사용한다. */
+  private final Map<ItemState, Law> terminalDivineRolls = new HashMap<>();
+
+  private int cachedTerminalOutcomes;
+
   /** 관측 이력은 달라도 같은 아이템에 같은 행동을 적용하면 완전한 작업대 분포를 재사용한다. */
   private record RollRequest(
       ItemState item,
@@ -720,6 +773,11 @@ public final class RecipeRoutePlanner {
 
   private final LinkedHashMap<RollRequest, Law> transitionCache =
       new LinkedHashMap<>(128, .75f, true);
+
+  /** 요청별 LRU는 실제로 보관하는 작업대 결과 수로 제한한다. 큰 엑잘 분포가 작은 교체 분포에 밀리지 않게 한다. */
+  private final LinkedHashMap<RollRequest, Law> exaltCache = new LinkedHashMap<>(128, .75f, true);
+
+  private int cachedExaltOutcomes;
   private int cachedWork;
 
   /** 탐색 예산에는 새로 열거한 결과 또는 한 번의 조회를 반영한다. 경로별 확률과 보존 판정은 매번 다시 적용한다. */
@@ -730,7 +788,9 @@ public final class RecipeRoutePlanner {
       Set<String> interested,
       boolean includeMisses) {
     var key = new RollRequest(item, action, omens, interested, includeMisses);
-    var law = transitionCache.get(key);
+    boolean exalt = action.equals(WorkbenchCurrency.EXALTED.name());
+    var cache = exalt ? exaltCache : transitionCache;
+    var law = cache.get(key);
     if (law != null) {
       remaining--;
       return law;
@@ -739,10 +799,13 @@ public final class RecipeRoutePlanner {
     int work = Math.max(1, law.outcomes().size());
     remaining -= work;
     if (law.complete() && work > 1 && work <= 256) {
-      while (cachedWork + work > 4096)
-        cachedWork -= transitionCache.pollFirstEntry().getValue().outcomes().size();
-      transitionCache.put(key, law);
-      cachedWork += work;
+      int retained = exalt ? cachedExaltOutcomes : cachedWork;
+      int maximum = exalt ? 24000 : 4096;
+      while (retained + work > maximum)
+        retained -= cache.pollFirstEntry().getValue().outcomes().size();
+      cache.put(key, law);
+      if (exalt) cachedExaltOutcomes = retained + work;
+      else cachedWork = retained + work;
     }
     return law;
   }
@@ -805,6 +868,10 @@ public final class RecipeRoutePlanner {
 
   private final OmenBudget omenBudget;
   private int remaining;
+
+  /** 현재 경로를 전개하는 동안 다른 대기열에 남겨 둔 작업량. */
+  private int reservedForOtherQueue;
+
   private boolean complete = true;
 
   /** 동등 상태로 압축한 더미의 실제 ID를 관측할 수 없어 분열 권고 검증을 유보했는지 기록한다. */
@@ -1334,6 +1401,7 @@ public final class RecipeRoutePlanner {
       }
       var next = (takeLucky ? lucky : regular).remove();
       int allowance = remaining;
+      reservedForOtherQueue = budget - allowance;
       var children = new ArrayDeque<Pending>();
       int routesBefore = routes.size();
       long choicesBefore = trace.evaluatedChoices;
@@ -1477,7 +1545,8 @@ public final class RecipeRoutePlanner {
             .filter(m -> !m.fractured())
             .forEach(mod -> before.values().removeIf(mod.modifierId()::equals));
       }
-      var essenceSlot = entry.getKey().essenceSlot();
+      var stagedSlot = entry.getKey().essenceSlot();
+      var essenceSlot = stagedSlot == null ? null : stagedSlot.forWitness(entry.getValue().witness);
       var revealToRestore = entry.getKey().revealToRestore();
       if (essenceSlot != null && essenceSlot.disposable())
         before.values().removeIf(essenceSlot.modifierId()::equals);
@@ -1523,6 +1592,9 @@ public final class RecipeRoutePlanner {
       if (remaining == 0 || startingBudget - remaining >= stageAllowance) {
         complete = false;
         trace.budgetSkippedStates++;
+        if (remaining > 0) trace.stageAllowanceSkippedStates++;
+        else if (reservedForOtherQueue > 0) trace.queueAllowanceSkippedStates++;
+        else trace.allocationExhaustedStates++;
         skippedStates = true;
         continue;
       }
@@ -1681,7 +1753,9 @@ public final class RecipeRoutePlanner {
                       <= (item.catalystQuality() == null ? 0 : item.catalystQuality().amount()))
               && (before.size() == allowed.size()
                   || (before.size() + 1 == allowed.size()
-                      && choices.stream().anyMatch(c -> c.move().action().equals("REVEAL"))));
+                      && (choices.stream().anyMatch(c -> c.move().action().equals("REVEAL"))
+                          || (choices.isEmpty()
+                              && blockedFinalReveal(item, before, revealToRestore)))));
       // 모든 다른 조건을 갖춘 예약 경로는 마지막 공개를 바로 실행한다.
       if (onlyFinishing && before.size() + 1 == allowed.size() && !revealToRestore.isEmpty())
         choices.removeIf(c -> !c.move().action().equals("REVEAL"));
@@ -1795,6 +1869,11 @@ public final class RecipeRoutePlanner {
                 possibleWhittlingMass.plus(entry.getValue().weight.times(maximum));
           }
         }
+      } else if (selected != null && !protectedIds.isEmpty()) {
+        // 저장한 행동의 L 보존 대안도 탐색과 같은 검증된 풀에서 비교한다. 절사를 직접 고른 경우는 그 미확정 분포를 재생한다.
+        var selectedBase = RecipeMoves.baseMove(selected);
+        for (var unknown : moves.unknownWhittling(item, choices))
+          if (!RecipeMoves.baseMove(unknown.move()).equals(selectedBase)) choices.remove(unknown);
       }
       if (nextAnnulment != null) replayOpeningMiss(choices, item, before, selected, nextAnnulment);
       evaluatedParents++;
@@ -1813,6 +1892,7 @@ public final class RecipeRoutePlanner {
           omenParents,
           equivalentDirections,
           divine,
+          fixedSteps == null || path.size() + 1 == fixedSteps.size(),
           selected,
           selectedTargets,
           repeat,
@@ -2064,6 +2144,32 @@ public final class RecipeRoutePlanner {
     }
   }
 
+  /** 마지막 미보유 목표의 예약 티어가 모두 기존 옵션 계열에 막히면, 분열해도 그 계열은 남는다. */
+  private boolean blockedFinalReveal(
+      ItemState item, Map<Integer, String> held, Set<String> reserved) {
+    if (reserved.isEmpty()
+        || item.desecrated().stream().noneMatch(slot -> slot.modifierId() == null)) return false;
+    var lastGoal =
+        allowed.entrySet().stream()
+            .filter(e -> !held.containsKey(e.getKey()))
+            .findFirst()
+            .orElseThrow();
+    var tiers = new HashSet<>(reserved);
+    tiers.retainAll(lastGoal.getValue());
+    if (tiers.isEmpty()) return false;
+
+    var catalog = simulator.forItem(item).catalog();
+    var occupiedFamilies = new HashSet<String>();
+    for (var mod : item.explicits())
+      occupiedFamilies.addAll(catalog.find(mod.modifierId()).orElseThrow().familyIds());
+    for (var tier : tiers) {
+      var definition = catalog.find(tier).orElse(null);
+      if (definition == null || Collections.disjoint(definition.familyIds(), occupiedFamilies))
+        return false;
+    }
+    return true;
+  }
+
   /** 동일 아이템의 완전한 디바인 재굴림 분포를 요청 안에서 공유한다. */
   private Law divineLaw(ItemState item) {
     Law law = divineRolls.get(item);
@@ -2080,6 +2186,35 @@ public final class RecipeRoutePlanner {
       remaining--;
     }
     return law;
+  }
+
+  /** 마지막 디바인은 실제 굴림 전체를 검증한 뒤 목표 성공과 실패 각각의 첫 예시와 총 질량만 전개한다. */
+  private Law terminalDivineLaw(ItemState item) {
+    var cached = terminalDivineRolls.get(item);
+    if (cached != null) {
+      remaining--;
+      return cached;
+    }
+    var law = divineLaw(item);
+    if (!law.complete()) return law;
+    var groups = new LinkedHashMap<Boolean, Outcome>();
+    for (var outcome : law.outcomes()) {
+      if (outcome.probability() == null
+          || outcome.reveal() != null
+          || !outcome.removedModifierIds().isEmpty()) return law;
+      groups.merge(
+          matchesGoal.test(outcome.state()),
+          outcome,
+          (first, next) ->
+              new Outcome(first.state(), first.probability().add(next.probability()), Set.of()));
+    }
+    var summary = new Law(List.copyOf(groups.values()), true, law.removableModifierIds());
+    int size = Math.max(1, groups.size());
+    if (size <= MAX_CACHED_DIVINE_OUTCOMES - cachedTerminalOutcomes) {
+      terminalDivineRolls.put(item, summary);
+      cachedTerminalOutcomes += size;
+    }
+    return summary;
   }
 
   /** 분열 직전에 보유한 목표 수치를 함께 만족할 때까지 반복한다. 적중 상태마다 실제 값과 조건부 질량을 보존한다. */
@@ -2318,6 +2453,7 @@ public final class RecipeRoutePlanner {
       Map<Move, List<OmenParent>> omenParents,
       Map<Move, Integer> equivalentDirections,
       DivineRepeatEstimate divine,
+      boolean terminalDivine,
       Move selected,
       Set<String> selectedTargets,
       boolean repeat,
@@ -2412,7 +2548,7 @@ public final class RecipeRoutePlanner {
         preparation.firstKnown &= bounded.firstHits().complete();
         remaining -= Math.max(1, bounded.work());
       } else if (move.action().equals(WorkbenchCurrency.DIVINE.name()) && move.omens().isEmpty()) {
-        law = divineLaw(item);
+        law = terminalDivine ? terminalDivineLaw(item) : divineLaw(item);
       } else {
         var interested = replayHit ? selectedTargets : targets;
         if (move.action().equals(WorkbenchCurrency.ESSENCE_BREACH.name())
@@ -2616,7 +2752,7 @@ public final class RecipeRoutePlanner {
               outcome.state(),
               weight,
               prior.witness,
-              new StateKey(stateGroups.key(outcome.state()), 0, slot, reservation),
+              sacrificialKey(item, outcome.state(), slot, reservation, prior.exactItem),
               false,
               false,
               prior.exactItem);
@@ -2646,9 +2782,46 @@ public final class RecipeRoutePlanner {
                       : new EssenceSlot(
                           slot.modifierId(), slot.replacements(), EssenceFiller.RETAINED_HIT),
                   reservation);
-        child.add(outcome.state(), weight, prior.witness, key, luckyHit, dummy, prior.exactItem);
+        if (fixedSteps == null
+            && slot == null
+            && !reservation.isEmpty()
+            && boneIds.contains(move.action()))
+          key = finalRevealKey(outcome.state(), key, reservation);
+        // 이 그룹은 더미만 제거한 실물 작업대 분기가 엑잘 전 상태로 정확히 돌아오는 것을 검증했다.
+        boolean exact =
+            prior.exactItem
+                || (previousSlot != null
+                    && previousSlot.exactBeforeExalt()
+                    && outcome.removedModifierIds().contains(previousSlot.modifierId()));
+        child.add(outcome.state(), weight, prior.witness, key, luckyHit, dummy, exact);
       }
     }
+  }
+
+  /** 뼈의 방향과 제거 결과를 실물로 평가한 뒤, 예약한 마지막 공개와 수치 조정이 동일한 상태만 묶는다. */
+  private StateKey finalRevealKey(ItemState next, StateKey original, Set<String> reserved) {
+    if (!card.rarities().contains(next.rarity())
+        || next.desecrated().size() != 1
+        || next.desecrated().getFirst().modifierId() != null
+        || next.observations() != null
+        || next.sanctification() != null
+        || !next.installedAugments().isEmpty()
+        || (minimumQuality != null
+            && (!Objects.equals(minimumQuality, 40)
+                || !qualityHeld(next, qualityCatalyst)
+                || hasQualityCap(next)))) return original;
+    var comparison = stateGroups.terminalKey(next);
+    if (comparison == null) return original;
+    var acquired = held(next);
+    if (acquired.size() + 1 != allowed.size()) return original;
+    var lastGoal =
+        allowed.entrySet().stream()
+            .filter(e -> !acquired.containsKey(e.getKey()))
+            .findFirst()
+            .orElseThrow();
+    if (!lastGoal.getValue().containsAll(reserved)) return original;
+    var tier = transitions.singleRevealTier(next, reserved);
+    return tier == null ? original : new StateKey(comparison, 0, null, reserved, tier);
   }
 
   /** 절사의 제거 확률은 미상이어도 한 번 적중해야 후속 제작이 가능하다. 각 제거 후 카오스 추가 풀의 최대 적중률로 완주를 상계한다. */
@@ -2680,6 +2853,119 @@ public final class RecipeRoutePlanner {
                           || source.frequency() == RouteCards.Frequency.H)) return false;
     }
     return true;
+  }
+
+  /** 같은 엑잘 전후의 실물과 같은 교체 후보라면 다음 작업대 검증 결과도 같다. */
+  private record StagedDraw(ItemState before, ItemState staged, Set<Move> replacements) {}
+
+  /** 요청 내에서 최근 더미 준비의 검증 결과만 공유한다. 빈 맵은 그룹화할 수 없다는 뜻이다. */
+  private final LinkedHashMap<StagedDraw, Map<Move, Sacrifice>> stagedDraws =
+      new LinkedHashMap<>(128, .75f, true);
+
+  /** 후속 에센스로 엑잘 전 아이템을 복원하는 분기의 대상과 절대 확률을 작업대에서 검증한다. */
+  private StateKey sacrificialKey(
+      ItemState before,
+      ItemState staged,
+      EssenceSlot slot,
+      Set<String> reserved,
+      boolean exactParent) {
+    var original = new StateKey(stateGroups.key(staged), 0, slot, reserved);
+    // 공개된 훼손은 작업대에서 일반·훼손 표식을 복원하므로 그 슬롯은 자체 상태로 평가한다.
+    if (fixedSteps != null
+        || slot.filler() != EssenceFiller.NON_GOAL
+        || staged.desecrated().stream().anyMatch(hidden -> hidden.modifierId() != null))
+      return original;
+    var key = new StagedDraw(before, staged, slot.replacements());
+    var draws = stagedDraws.get(key);
+    if (draws == null) {
+      draws = sacrificeDraws(before, staged, slot);
+      if (stagedDraws.size() >= 1024) stagedDraws.pollFirstEntry();
+      stagedDraws.put(key, draws);
+    }
+    if (draws.isEmpty()) return original;
+    return new StateKey(
+        before,
+        0,
+        new EssenceSlot(null, slot.replacements(), slot.filler(), draws, exactParent),
+        reserved);
+  }
+
+  /** 더미를 지울 수 있는 각 후속 에센스에 대해 실제 작업대가 지원하는 고정 결과와 제거 분모를 확인한다. */
+  private Map<Move, Sacrifice> sacrificeDraws(
+      ItemState before, ItemState staged, EssenceSlot slot) {
+    var workbench = simulator.forItem(staged);
+    var catalog = workbench.catalog();
+    var side = catalog.find(slot.modifierId()).orElseThrow().affixType();
+    // 미공개 슬롯도 지울 수 있다면 더미 생존과 기존 목표 손실까지 개별 판단한다.
+    for (var move : slot.replacements()) {
+      if (!Step.replacementEssence(move.action())) return Map.of();
+      var omen = move.omens().stream().findFirst().orElse(null);
+      if (staged.desecrated().stream()
+          .anyMatch(hidden -> omen == null || hidden.side() == omen.affix())) return Map.of();
+    }
+    var abyss = staged.desecrated().isEmpty() ? null : AbyssCraftingState.from(staged, catalog);
+    var sacrifices = new HashMap<Move, Sacrifice>();
+    for (var move : slot.replacements()) {
+      var currency = WorkbenchCurrency.valueOf(move.action());
+      Sacrifice draw;
+      if (abyss == null) {
+        var plan = workbench.recipePlan(staged, currency, move.omens());
+        draw =
+            sacrificialDraw(
+                before,
+                side,
+                plan.branches(),
+                branch -> branch.remaining(),
+                branch -> branch.candidates(),
+                branch -> branch.probabilityDenominator());
+      } else {
+        var plan = workbench.abyssPlan(abyss, currency, Set.copyOf(move.omenIds()));
+        draw =
+            sacrificialDraw(
+                before,
+                side,
+                plan.branches(),
+                branch -> branch.remaining().storedItem(),
+                branch -> branch.candidates(),
+                branch -> branch.probabilityDenominator());
+      }
+      if (draw == null) return Map.of();
+      sacrifices.put(move, draw);
+    }
+    return Map.copyOf(sacrifices);
+  }
+
+  /** 같은 고정 옵션을 주는 모든 제거 분기에서 더미가 지워지는 절대 확률과 다른 제거 가능 옵션을 확인한다. */
+  private static <B> Sacrifice sacrificialDraw(
+      ItemState before,
+      AffixType side,
+      List<B> branches,
+      Function<B, ItemState> remainingItem,
+      Function<B, List<ModifierDefinition>> candidates,
+      ToLongFunction<B> denominator) {
+    long donorDenominator = 0;
+    String fixedTarget = null;
+    int removableOldSlots = 0;
+    for (var branch : branches) {
+      var possible = candidates.apply(branch);
+      if (possible.size() != 1) return null;
+      var id = possible.getFirst().id();
+      if (fixedTarget != null && !fixedTarget.equals(id)) return null;
+      fixedTarget = id;
+      var spare = remainingItem.apply(branch);
+      if (spare.equals(before)) {
+        if (donorDenominator != 0) return null;
+        long count = denominator.applyAsLong(branch);
+        donorDenominator = count > 0 ? count : branches.size();
+      } else {
+        // 징조별 L 보호 대안은 제거 분모와 함께 실제로 빠질 수 있는 각 기존 옵션도 비교한다.
+        for (int i = 0; i < before.explicits().size(); i++)
+          if (!spare.explicits().contains(before.explicits().get(i))) removableOldSlots |= 1 << i;
+      }
+    }
+    return donorDenominator == 0
+        ? null
+        : new Sacrifice(side, fixedTarget, donorDenominator, removableOldSlots);
   }
 
   /** 현재 준비로 새로 붙인 한 칸과, 기존 L을 보호하면서 이어갈 에센스를 식별한다. */

@@ -506,18 +506,38 @@ public final class RecipeTransitions {
     return prepared;
   }
 
+  /** 슬롯별로 실제 공개 가능한 티어를 구한다. 같은 티어의 실제 공개와 마지막 상태 비교가 이 목록을 공유한다. */
+  private static Map<String, String> eligibleRevealSlots(
+      AbyssCraftingState state, ItemCatalog catalog, Set<String> targets) {
+    var slots = new TreeMap<String, String>();
+    for (var slot : state.slots()) {
+      if (slot.desecrated() && slot.modifier() == null)
+        for (var id : state.eligibleRevealIds(slot.id(), catalog, targets))
+          slots.putIfAbsent(id, slot.id());
+    }
+    return slots;
+  }
+
+  /** 확정된 실제 공개 후보에 일반 획득과 같은 목표 경계 규칙을 적용한다. */
+  private Map<ModifierDefinition, Long> revealWeights(ItemCatalog catalog, Set<String> eligible) {
+    return boundaryWeights(
+        eligible.stream().map(id -> catalog.find(id).orElseThrow()).toList(), true);
+  }
+
+  /** 작업대의 실제 공개 분포가 조건부 티어 선택을 남기면 상태를 개별 검증한다. */
+  String singleRevealTier(ItemState item, Set<String> reserved) {
+    var catalog = simulator.forItem(item).catalog();
+    var slots = eligibleRevealSlots(AbyssCraftingState.from(item, catalog), catalog, reserved);
+    var weights = revealWeights(catalog, slots.keySet());
+    return weights.size() == 1 ? weights.keySet().iterator().next().id() : null;
+  }
+
   /** 이미 생성된 미공개 슬롯에서 선택 가능한 목표 티어를 공개한다. 공개 자체는 옵션을 제거하거나 새 슬롯을 만들지 않는다. */
   private Law reveal(ItemState item, Set<String> targets, WorkbenchSimulator workbench, int limit) {
     var catalog = workbench.catalog();
     var state = AbyssCraftingState.from(item, catalog);
-    var slotForTier = new TreeMap<String, String>();
-    for (var slot : state.slots()) {
-      if (!slot.desecrated() || slot.modifier() != null) continue;
-      for (var id : state.eligibleRevealIds(slot.id(), catalog, targets))
-        slotForTier.putIfAbsent(id, slot.id());
-    }
-    var eligible = slotForTier.keySet().stream().map(id -> catalog.find(id).orElseThrow()).toList();
-    var choices = boundaryWeights(eligible, true);
+    var slotForTier = eligibleRevealSlots(state, catalog, targets);
+    var choices = revealWeights(catalog, slotForTier.keySet());
     var group =
         choices.size() <= 1
             ? null

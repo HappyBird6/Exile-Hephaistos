@@ -17,6 +17,9 @@ final class RecipeStateGroups {
   /** 각 동등 클래스의 실제 대표 옵션을 상태 비교에만 사용한다. */
   private final Map<String, ModifierInstance> representatives = new HashMap<>();
 
+  /** 예약한 뼈가 이미 적용되고 공개 티어가 한 종류로 결정된 뒤, 목표 수치에 관여하지 않는 더미의 비교용 대표다. */
+  private final Map<String, ModifierInstance> terminalDummies = new HashMap<>();
+
   /** 수치·품질·제작 한도에 관여하는 옵션은 그대로 둔다. 임시 품질 상한을 절사할 때는 L 목표에도 제거 레벨 차이를 보존한다. */
   RecipeStateGroups(
       ItemCatalog catalog,
@@ -35,6 +38,15 @@ final class RecipeStateGroups {
                 s ->
                     (s.label().equals("B") || s.label().equals("A"))
                         && (qualityWhittling || s.frequency() != RouteCards.Frequency.L));
+    var goalFamilies = new HashSet<String>();
+    var goalStats = new HashSet<String>();
+    for (String id : targets) {
+      var target = catalog.find(id).orElseThrow();
+      goalFamilies.addAll(target.familyIds());
+      for (var stat : target.stats()) goalStats.add(target.goalSource(stat));
+    }
+    record Terminal(ModifierDefinition.AffixType side, boolean rerollable) {}
+    var terminal = new HashMap<Terminal, ModifierInstance>();
     var first = new HashMap<Equivalent, ModifierInstance>();
     for (var d : catalog.modifiers().values()) {
       if (d.layer() != ModifierDefinition.Layer.EXPLICIT
@@ -48,6 +60,12 @@ final class RecipeStateGroups {
       var mod = new ModifierInstance(d.id(), Map.of(stat.id(), stat.min()));
       if (AugmentCraftingRules.crafted(mod, catalog)
           || !QualitySanctification.targets(mod, catalog).contains(stat.id())) continue;
+      if (Collections.disjoint(goalFamilies, d.familyIds())
+          && !goalStats.contains(d.goalSource(stat))
+          && (presenceOnly || !numericStats.contains(d.goalSource(stat)))) {
+        var finish = new Terminal(d.affixType(), stat.max() > stat.min());
+        terminalDummies.put(d.id(), terminal.computeIfAbsent(finish, ignored -> mod));
+      }
       var key =
           new Equivalent(
               d.affixType(),
@@ -58,6 +76,20 @@ final class RecipeStateGroups {
               hasWhittling ? d.requiredItemLevel() : 0);
       representatives.put(d.id(), first.computeIfAbsent(key, k -> mod));
     }
+  }
+
+  /** 마지막 공개·수치 변경의 비교 키에서만 더미를 바꾼다. 합칠 수 있는 더미가 없으면 null이다. */
+  ItemState terminalKey(ItemState item) {
+    List<ModifierInstance> mods = null;
+    for (int i = 0; i < item.explicits().size(); i++) {
+      var current = item.explicits().get(i);
+      if (current.crafted() || current.fractured()) continue;
+      var substitute = terminalDummies.get(current.modifierId());
+      if (substitute == null) continue;
+      if (mods == null) mods = new ArrayList<>(item.explicits());
+      mods.set(i, substitute);
+    }
+    return mods == null ? null : withAffixes(item, item.rarity(), mods);
   }
 
   /** 장착·품질·훼손 상태와 시작 분열을 보존하는 동등성 키를 만든다. 교체·보호 판단과 출력은 이 키로 실행하지 않는다. */

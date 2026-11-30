@@ -670,15 +670,12 @@ class RecipeStepChanceTest {
     var card =
         new RouteCards.Card(
             List.of(new RouteCards.Option(1, Map.of(fixture.life, List.of(essence)))), 0);
+    Predicate<ItemState> enoughLife =
+        state ->
+            state.explicits().stream()
+                .anyMatch(m -> m.values().getOrDefault("base_maximum_life", 0L) >= 90);
     var result =
-        RecipeRoutePlanner.calculate(
-            fixture.workbench,
-            start,
-            List.of(card),
-            state ->
-                state.explicits().stream()
-                    .anyMatch(m -> m.values().getOrDefault("base_maximum_life", 0L) >= 90),
-            8000);
+        RecipeRoutePlanner.calculate(fixture.workbench, start, List.of(card), enoughLife, 8000);
     var route =
         result.routes().stream()
             .filter(r -> r.steps().size() == 2 && r.steps().getLast().action().equals("DIVINE"))
@@ -687,7 +684,21 @@ class RecipeStepChanceTest {
     assertThat(route.steps().getFirst().chance().probability()).isEqualTo(1);
     assertThat(route.steps().getLast().chance().probability()).isCloseTo(10d / 15, offset(1e-14));
     assertThat(selectedLife(result, route, 0)).isEqualTo(85);
-    assertThat(selectedLife(result, route, 1)).isBetween(90L, 99L);
+    var beforeDivine = result.states().get(route.stateIndices().getFirst());
+    var rolls =
+        new RecipeTransitions(fixture.workbench)
+            .successors(beforeDivine, "DIVINE", Set.of(), Set.of(fixture.life), 8000);
+    assertThat(rolls.complete()).isTrue();
+    assertThat(rolls.outcomes().size()).isGreaterThan(2);
+    var firstSuccess =
+        rolls.outcomes().stream()
+            .map(RecipeTransitions.Outcome::state)
+            .filter(enoughLife)
+            .findFirst()
+            .orElseThrow();
+    assertThat(result.states().get(route.stateIndices().getLast())).isEqualTo(firstSuccess);
+    var divine = result.trace().actions.get("DIVINE");
+    assertThat(divine.outcomes).isEqualTo(2 * divine.trials);
     assertThat(route.steps().getLast().expectedUses()).isEqualTo(1.5);
     assertThat(route.steps().getLast().maxUses()).isEqualTo(1000);
     assertThat(route.probability()).isCloseTo(1 - Math.pow(5d / 15, 1000), offset(1e-14));

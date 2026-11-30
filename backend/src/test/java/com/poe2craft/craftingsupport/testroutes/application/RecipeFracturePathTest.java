@@ -250,6 +250,17 @@ class RecipeFracturePathTest {
         RecipeRoutePlanner.calculate(
             fixture.workbench, before, List.of(card), matches, 100_000, true, null);
     assertThat(result.trace().budgetSkippedStates).isZero();
+    var limited =
+        RecipeRoutePlanner.calculate(
+            fixture.workbench, before, List.of(card), matches, 8, true, null);
+    var trace = limited.trace();
+    assertThat(limited.complete()).isFalse();
+    assertThat(trace.budgetSkippedStates)
+        .isPositive()
+        .isEqualTo(
+            trace.allocationExhaustedStates
+                + trace.queueAllowanceSkippedStates
+                + trace.stageAllowanceSkippedStates);
     assertThat(result.complete()).isFalse();
     assertThat(result.routes())
         .anySatisfy(

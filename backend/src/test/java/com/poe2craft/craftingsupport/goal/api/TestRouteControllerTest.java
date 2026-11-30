@@ -812,10 +812,10 @@ class TestRouteControllerTest {
         .andExpect(status().isOk())
         .andExpect(jsonPath("$.coverageComplete").value(true))
         .andExpect(jsonPath("$.diagnostics.search.budgetSkippedStates").value(0))
-        .andExpect(
-            jsonPath("$.diagnostics.search.actions.FRACTURING.accepted")
-                .value(org.hamcrest.Matchers.greaterThan(0)))
-        .andExpect(jsonPath("$.routes[0].steps[-1].action").value("DIVINE"));
+        // 이 4목표에서는 마지막 공개·디바인만 남으므로 분열이 후속 제거 위험을 줄일 수 없다.
+        .andExpect(jsonPath("$.routes[?(@.fractureStrategy)]").isEmpty())
+        .andExpect(jsonPath("$.routes[0].steps[-1].action").value("DIVINE"))
+        .andExpect(jsonPath("$.routes[0].steps[-1].maxUses").value(1000));
   }
 
   /** 보존된 접미가 소모된 결과를 재생해 같은 베이스의 새 뼈와 공개까지 확인한다. */
@@ -848,6 +848,15 @@ class TestRouteControllerTest {
       else range.putNull("min");
       rows.add(row);
     }
+    // 같은 베이스에 품질 40까지 요구하면 기존 목표가 실제 교체 위험에 놓여 분열에 이득이 있다.
+    var qualitySearch = input.deepCopy();
+    ((ObjectNode) qualitySearch.at("/goal/general")).put("quality", 40);
+    var searched = response(request(qualitySearch));
+    assertThat(searched.at("/diagnostics/search/budgetSkippedStates").intValue()).isZero();
+    assertThat(searched.at("/diagnostics/search/actions/FRACTURING/accepted").intValue())
+        .isPositive();
+    assertThat(searched.required("routes")).anyMatch(route -> route.hasNonNull("fractureStrategy"));
+
     input.put("cardIndex", 0);
     var steps = input.putArray("steps");
     var bone =

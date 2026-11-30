@@ -396,6 +396,10 @@ class RecipeTransitionsTest {
             law.successors(opened.state(), "Preserved_Collarbone", Set.of(), Set.of(life), 32)
                 .outcomes())
         .isEmpty();
+    assertThat(law.singleRevealTier(opened.state(), Set.of(life))).isEqualTo(life);
+    assertThat(law.singleRevealTier(opened.state(), Set.of(life, strength))).isEqualTo(life);
+    assertThat(law.singleRevealTier(opened.state(), Set.of(strength))).isNull();
+    assertThat(law.singleRevealTier(opened.state(), Set.of(life, "amulet:prefix:virile"))).isNull();
     var revealed = law.successors(opened.state(), "REVEAL", Set.of(), Set.of(life), 32);
     assertThat(revealed.complete()).isTrue();
     assertThat(revealed.outcomes())
