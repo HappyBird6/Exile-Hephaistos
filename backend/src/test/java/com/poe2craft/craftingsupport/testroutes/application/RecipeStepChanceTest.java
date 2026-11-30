@@ -4,18 +4,56 @@ import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.data.Offset.offset;
 
 import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
+import com.poe2craft.shared.crafting.domain.WorkbenchOmen;
 import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ModifierDefinition;
 import com.poe2craft.shared.probability.Fraction;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
+import java.util.function.Predicate;
 import org.junit.jupiter.api.Test;
 
 /** 단계 적중은 실제 이전 상태에 조건을 걸고, 제작 목표 수치와 티어 적중을 별도로 검증한다. */
 class RecipeStepChanceTest {
   private final RecipeTransitionsTest fixture = new RecipeTransitionsTest();
   private final RouteCards.Source base = new RouteCards.Source("B", null, RouteCards.Frequency.M);
+
+  /** 접미를 열려는 소멸은 접두를 지운 1/4을 실패로 남기며, 그 상태에서 소멸을 한 번 더 시도하지 않는다. */
+  @Test
+  void annulmentOnlyOpensTheSideOfThePendingDraw() {
+    var item =
+        fixture.item(
+            ItemState.Rarity.RARE,
+            fixture.life,
+            fixture.strength,
+            "amulet:suffix:of-battle",
+            "amulet:suffix:of-the-cloud");
+    String cold = "amulet:suffix:of-the-seal";
+    var card =
+        new RouteCards.Card(List.of(new RouteCards.Option(1, Map.of(cold, List.of(base)))), 0);
+    Predicate<ItemState> done =
+        state -> state.explicits().stream().anyMatch(m -> cold.equals(m.modifierId()));
+    var plain = new RecipeRoutePlanner.Step("ANNULMENT", List.of(), List.of(), List.of(), null);
+    var suffix =
+        new RecipeRoutePlanner.Step(
+            "ANNULMENT", List.of(WorkbenchOmen.DEXTRAL_ANNULMENT.id()), List.of(), List.of(), null);
+    var exalt = new RecipeRoutePlanner.Step("EXALTED", List.of(), List.of(1), List.of(), null);
+    for (var open : List.of(plain, suffix)) {
+      var result =
+          RecipeRoutePlanner.evaluateFixed(
+              fixture.workbench, item, card, done, 500, true, null, List.of(open, exalt));
+      var route = result.routes().getFirst();
+      assertThat(route.steps().getFirst().chance().probability())
+          .isEqualTo(open.omens().isEmpty() ? .75 : 1.0);
+      assertThat(result.states().get(route.stateIndices().getFirst()).explicits())
+          .anyMatch(m -> m.modifierId().equals(fixture.life));
+    }
+    var retry =
+        RecipeRoutePlanner.evaluateFixed(
+            fixture.workbench, item, card, done, 500, true, null, List.of(plain, suffix, exalt));
+    assertThat(retry.routes()).isEmpty();
+  }
 
   /** 미공개 훼손 접두가 한 칸을 차지한다. 마지막 칸의 목표는 획득하지만, 더미는 이후 교체 재료로 이어지지 않는다. */
   @Test

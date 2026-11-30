@@ -13,6 +13,48 @@ import org.junit.jupiter.api.Test;
 
 /** 절사 카오스의 허용 조합과 제거 대상, 분열·훼손 및 화폐 등급별 고정 경로 재생을 검증한다. */
 class RecipeWhittlingMovesTest {
+  /** 미확정 절사에 도달해도 분열 없는 비교가 필요 없는 카드에서는 카오스 풀을 조회하지 않는다. */
+  @Test
+  void measuresWhittlingBoundsOnlyOnCardsThatCouldRecommendFracture() {
+    var fixture = new RecipeTransitionsTest();
+    var start = fixture.item(ItemState.Rarity.RARE, "amulet:prefix:azure", fixture.strength);
+    for (boolean fractured : List.of(false, true)) {
+      var mod = start.explicits().getLast();
+      var item =
+          RecipeStateGroups.withAffixes(
+                  start,
+                  start.rarity(),
+                  List.of(
+                      start.explicits().getFirst(),
+                      new ModifierInstance(mod.modifierId(), mod.values(), fractured)))
+              .withDesecrated(
+                  List.of(
+                      new ItemState.DesecratedSlot(
+                          "hidden", ModifierDefinition.AffixType.SUFFIX, null)));
+      for (var frequency : List.of(RouteCards.Frequency.L, RouteCards.Frequency.M)) {
+        var medium = List.of(new RouteCards.Source("B", null, RouteCards.Frequency.M));
+        var card =
+            new RouteCards.Card(
+                List.of(
+                    new RouteCards.Option(
+                        1,
+                        Map.of(
+                            fixture.strength,
+                            List.of(new RouteCards.Source("B", null, frequency)))),
+                    new RouteCards.Option(2, Map.of(fixture.life, medium)),
+                    new RouteCards.Option(3, Map.of("amulet:suffix:of-battle", medium))),
+                0);
+        var result =
+            RecipeRoutePlanner.calculate(
+                fixture.workbench, item, List.of(card), end -> false, 500, true, null);
+        assertThat(result.complete()).isFalse();
+        if (fractured || frequency != RouteCards.Frequency.L)
+          assertThat(result.trace().whittlingBoundPoolReads).isZero();
+        else assertThat(result.trace().whittlingBoundPoolReads).isPositive();
+      }
+    }
+  }
+
   /** 무징조 카오스 후보는 반복을 시작할 수 있을 때만 제공하고, 더 많은 속성이 있는 아이템에서는 징조 교체를 유지한다. */
   @Test
   void plainChaosNeedsOneMutableOptionButOmenChaosRemainsAnAlternative() {

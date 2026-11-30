@@ -151,7 +151,7 @@ class SolarRareTestRoutesTest {
     }
   }
 
-  /** 일반 시작 5목표에서 보호용 접미는 임의의 한 칸으로 합치고, 실제 목표 적중과 재계산을 구분한다. */
+  /** 일반 시작 5목표에서 보호용 접미는 확정 준비하고, 다음 에센스가 더미와 미공개 슬롯 중 실제로 지운 칸을 확인한다. */
   @Test
   void sacrificialSuffixIsCertainAndIsConsumedByTheNextEssence() {
     var rows = new ArrayList<>(goal.groups().getFirst().entries());
@@ -165,7 +165,8 @@ class SolarRareTestRoutesTest {
             goal.general(),
             List.of(new GoalFilter.Group("five", GoalFilter.Type.AND, false, null, rows)));
     var view = service.calculate(solar, five);
-    boolean seen = false;
+    boolean removedDummy = false;
+    boolean removedHidden = false;
     for (var route : view.routes()) {
       for (int i = 0; i + 1 < route.steps().size(); i++) {
         var add = route.steps().get(i);
@@ -185,12 +186,23 @@ class SolarRareTestRoutesTest {
                 .filter(m -> !before.explicits().contains(m))
                 .findFirst()
                 .orElseThrow();
-        assertThat(view.states().get(route.stateIndices().get(i + 1)).explicits())
-            .doesNotContain(slot);
-        seen = true;
+        var replaced = view.states().get(route.stateIndices().get(i + 1));
+        if (use.consumedDesecratedSlot()) {
+          assertThat(after.desecrated())
+              .singleElement()
+              .satisfies(hidden -> assertThat(hidden.modifierId()).isNull());
+          assertThat(replaced.desecrated()).isEmpty();
+          assertThat(replaced.explicits()).containsAll(after.explicits());
+          removedHidden = true;
+        } else {
+          assertThat(replaced.explicits()).doesNotContain(slot);
+          assertThat(replaced.desecrated()).isEqualTo(after.desecrated());
+          removedDummy = true;
+        }
       }
     }
-    assertThat(seen).isTrue();
+    assertThat(removedDummy).isTrue();
+    assertThat(removedHidden).isTrue();
   }
 
   /** 명시 정신력 +47을 계속 보존한다. 여유 공간에서 준비한 뼈는 마지막 목표까지 미공개로 둘 수 있다. */

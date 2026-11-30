@@ -13,6 +13,7 @@ import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ItemStateValidator;
 import com.poe2craft.shared.item.ModifierDefinition.AffixType;
 import com.poe2craft.shared.item.ModifierInstance;
+import com.poe2craft.shared.probability.Fraction;
 import java.util.*;
 
 /** 카드의 허용 출처와 현재 작업대 상태에서 다음 화폐·징조 또는 준비 행동을 만든다. Choice의 target은 시도 목적이고 실제 획득 번호는 전이 뒤에 결정한다. */
@@ -65,6 +66,8 @@ final class RecipeMoves {
   enum Purpose {
     ORDINARY,
     DIRECT_UPGRADE,
+    /** 일반 추첨 목표 쪽에 빈칸을 만드는 소멸로, 그쪽의 실제 명시 옵션만 제거 결과로 인정한다. */
+    OPEN_SLOT,
     LOW_PREPARATION,
     /** 균열 접두를 붙일 자리를 마련할 때 실제로 지정한 제작 옵션이 제거된 분기다. */
     QUALITY_CLEAR,
@@ -179,7 +182,7 @@ final class RecipeMoves {
               Set.of()));
     if (item.explicits().size() != 3 || !item.desecrated().isEmpty()) return List.of();
 
-    var reserved = preferredReveals(item, card, held, Set.of(), protectedIds);
+    var reserved = preferredReveals(item, card, held, Set.of(), protectedIds, Set.of());
     var result = new LinkedHashSet<Choice>();
     for (var option : card.options()) {
       var tiers = reserved.get(option.number());
@@ -230,6 +233,17 @@ final class RecipeMoves {
       Map<Integer, String> held,
       boolean replayExalt,
       boolean reserveQualitySlot) {
+    return choices(item, card, held, replayExalt, reserveQualitySlot, Set.of());
+  }
+
+  /** 재뼈가 필요한 경로에서는 기존 미공개 슬롯에 배정된 티어 안에서만 다시 공개 목표를 고른다. */
+  List<Choice> choices(
+      ItemState item,
+      RouteCards.Card card,
+      Map<Integer, String> held,
+      boolean replayExalt,
+      boolean reserveQualitySlot,
+      Set<String> revealToRestore) {
     var result = new LinkedHashSet<Choice>();
     var slots = validator.slots(item);
     var pendingReveal = pendingReveal(item, card, false);
@@ -240,7 +254,7 @@ final class RecipeMoves {
             .filter(
                 o -> !o.tiers().isEmpty() && o.tiers().values().stream().allMatch(RecipeMoves::low))
             .toList();
-    var reserved = preferredReveals(item, card, held, pendingReveal, protectedIds);
+    var reserved = preferredReveals(item, card, held, pendingReveal, protectedIds, revealToRestore);
     boolean lowFirst = mandatory.stream().anyMatch(o -> !reserved.containsKey(o.number()));
     for (var opt : card.options()) {
       int target = opt.number();
@@ -364,6 +378,52 @@ final class RecipeMoves {
         .toList();
   }
 
+  /** 절사는 보유 목표를 제거하거나 마지막 미공개 슬롯을 잃은 상태에서 다음 단계로 이어갈 수 없다. */
+  static boolean allowsWhittlingRemoval(
+      Collection<String> held, Set<String> removed, boolean lostLastHidden) {
+    return !lostLastHidden && Collections.disjoint(held, removed);
+  }
+
+  /** 실제 관측에서 허용할 제거별로 카오스 추첨 풀을 확인한다. 제거 확률이 미확정이면 가장 유리한 결과의 적중률로 상한을 잡는다. */
+  Fraction whittlingHitUpperBound(
+      ItemState item,
+      Collection<String> held,
+      Set<String> tiers,
+      boolean preparation,
+      RecipeRoutePlanner.SearchTrace trace) {
+    var workbench = simulator.forItem(item);
+    var catalog = workbench.catalog();
+    var abyss = AbyssCraftingState.from(item, catalog);
+    boolean oneHidden = item.desecrated().stream().filter(s -> s.modifierId() == null).count() == 1;
+    Fraction maximum = Fraction.ZERO;
+    for (var slot : abyss.removalCandidates(null)) {
+      var removed = slot.modifier();
+      if (!allowsWhittlingRemoval(
+          held,
+          removed == null ? Set.of() : Set.of(removed.modifierId()),
+          removed == null && oneHidden)) continue;
+      if (preparation) return Fraction.ONE;
+      var remaining = abyss.remove(slot.id(), null, catalog);
+      var capacity = validator.slots(remaining.storedItem());
+      long total = 0, hits = 0;
+      trace.whittlingBoundPoolReads++;
+      for (var mod : workbench.pool(remaining.knownItem(), WorkbenchCurrency.CHAOS, null)) {
+        boolean full =
+            mod.affixType() == AffixType.PREFIX
+                ? capacity.remainingPrefixes() == 0
+                : capacity.remainingSuffixes() == 0;
+        if (full || mod.weight() <= 0) continue;
+        total += mod.weight();
+        if (tiers.contains(mod.id())) hits += mod.weight();
+      }
+      if (total > 0) {
+        var hit = Fraction.of(hits, total);
+        if (RecipeProbabilityRange.min(maximum, hit).equals(maximum)) maximum = hit;
+      }
+    }
+    return maximum;
+  }
+
   /** 같은 계열의 비목표 X가 막은 추첨이면, 절사로 바로 그 X를 제거하고 목표를 얻어 다른 옵션에 훼손을 남길 수 있다. */
   private void addWhittlingForBlockedDraw(
       Set<Choice> result, RouteCards.Option option, ItemState item, Map<Integer, String> held) {
@@ -404,13 +464,24 @@ final class RecipeMoves {
                                 .anyMatch(a -> a.augmentId().equals(source.id()))));
   }
 
+  /** 더미를 붙이기 전 미공개 슬롯에 예약했던 실제 목표 티어만 반환한다. 재훼손도 그 방향·목표를 복구해야 한다. */
+  Set<String> reservedHiddenTiers(ItemState item, RouteCards.Card card, Map<Integer, String> held) {
+    var reserved =
+        preferredReveals(
+            item, card, held, pendingReveal(item, card, false), heldLowTiers(card, held), Set.of());
+    var tiers = new HashSet<String>();
+    reserved.values().forEach(tiers::addAll);
+    return Set.copyOf(tiers);
+  }
+
   /** 현재 미보유 목표에서 실제 공개할 수 있는 옵션을 골라, 다른 방법으로 가장 얻기 어려운 목표에 마지막 공개를 배정한다. */
   private Map<Integer, Set<String>> preferredReveals(
       ItemState item,
       RouteCards.Card card,
       Map<Integer, String> held,
       Set<String> pendingReveal,
-      Set<String> protectedIds) {
+      Set<String> protectedIds,
+      Set<String> revealToRestore) {
     if (item.rarity() != ItemState.Rarity.RARE
         || (item.desecrated().isEmpty() && !item.conditions().isEmpty())) return Map.of();
     Map<Integer, Set<String>> preferred = new HashMap<>();
@@ -438,6 +509,8 @@ final class RecipeMoves {
     // 카드에 C만 있는 목표와 이미 확보한 목표에는 훼손 후보 검사를 수행할 필요가 없다.
     for (var option : card.options()) {
       if (held.containsKey(option.number())) continue;
+      if (!revealToRestore.isEmpty()
+          && Collections.disjoint(option.tiers().keySet(), revealToRestore)) continue;
       var sources = option.tiers().values().stream().flatMap(List::stream).toList();
       if (sources.stream().noneMatch(RouteCards.Source::reveal)) continue;
       boolean craftable = hasCraftAlternative(item, option, sources, protectedIds);
@@ -461,6 +534,7 @@ final class RecipeMoves {
         if (reservable == null) reservable = pendingReveal(item, card, true);
         tiers = revealTiers(option, item, reservable, fullBoardTiers, protectedIds, true);
       }
+      if (!revealToRestore.isEmpty()) tiers.retainAll(revealToRestore);
       if (tiers.isEmpty()) continue;
       if (rank < priority) {
         preferred.clear();
@@ -730,7 +804,7 @@ final class RecipeMoves {
       boolean upgrades =
           currency == WorkbenchCurrency.TRANSMUTATION || currency == WorkbenchCurrency.REGAL;
       // 마지막 공개 목표의 엑잘 추첨은 대체하지만, 최초 희귀 한 칸의 무징조 카오스 전략은 계속 독립적으로 비교한다.
-      if (useReveal && currency == WorkbenchCurrency.EXALTED) continue;
+      if (currency == WorkbenchCurrency.EXALTED && (useReveal || free(slots, side) == 0)) continue;
       if (currency == WorkbenchCurrency.CHAOS && reservingReveal && free(slots, side) > 0) {
         if (OneOptionPreparation.ready(item))
           addBaseDraw(result, target, new Move(currency.name()), false);
@@ -753,16 +827,23 @@ final class RecipeMoves {
       }
     }
     if (!useReveal && item.rarity() == ItemState.Rarity.RARE && free(slots, side) == 0) {
-      add(result, target, new Move(WorkbenchCurrency.ANNULMENT.name()), true);
-      add(
-          result,
-          target,
-          new Move(
-              WorkbenchCurrency.ANNULMENT,
-              side == AffixType.PREFIX
-                  ? WorkbenchOmen.SINISTRAL_ANNULMENT
-                  : WorkbenchOmen.DEXTRAL_ANNULMENT),
-          true);
+      var removable = new HashSet<String>();
+      for (var mod : item.explicits())
+        if (!mod.fractured()
+            && simulator.catalog().find(mod.modifierId()).orElseThrow().affixType() == side)
+          removable.add(mod.modifierId());
+      if (!removable.isEmpty()) {
+        var direction =
+            side == AffixType.PREFIX
+                ? WorkbenchOmen.SINISTRAL_ANNULMENT
+                : WorkbenchOmen.DEXTRAL_ANNULMENT;
+        for (var move :
+            List.of(
+                new Move(WorkbenchCurrency.ANNULMENT.name()),
+                new Move(WorkbenchCurrency.ANNULMENT, direction)))
+          result.add(
+              new Choice(target, move, true, null, Purpose.OPEN_SLOT, Set.copyOf(removable)));
+      }
     }
   }
 
@@ -997,7 +1078,8 @@ final class RecipeMoves {
           held.values(),
           protectedIds,
           !item.desecrated().isEmpty()
-              && preferredReveals(item, card, held, pendingReveal(item, card, false), protectedIds)
+              && preferredReveals(
+                      item, card, held, pendingReveal(item, card, false), protectedIds, Set.of())
                   .keySet()
                   .stream()
                   .anyMatch(n -> n != capTarget));

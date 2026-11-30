@@ -9,6 +9,7 @@ import com.poe2craft.craftingsupport.testroutes.application.RecipeRoutePlanner.R
 import com.poe2craft.craftingsupport.testroutes.application.RecipeRoutePlanner.Step;
 import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ModifierDefinition.AffixType;
+import com.poe2craft.shared.probability.Fraction;
 import java.util.*;
 import org.junit.jupiter.api.Test;
 
@@ -182,6 +183,48 @@ class FractureStrategiesTest {
     assertThat(
             FractureStrategies.recommend(start, List.of(unknown, a, b, c), List.of(decision), true))
         .containsExactly(unknown);
+  }
+
+  /** 보유 목표 셋과 마지막 미공개 슬롯에서는 절사할 자리가 없다. 비목표를 더하면 그 자리를 바꿀 확률만 무분열 비교에 들어간다. */
+  @Test
+  void hiddenRemovalCannotBlockAFractureButAnExpendableAffixCan() {
+    var moves = new RecipeMoves(fixture.workbench);
+    var trace = new RecipeRoutePlanner.SearchTrace();
+    var target = Set.of("amulet:suffix:of-haast");
+    var unavailable = moves.whittlingHitUpperBound(decision, ids, target, false, trace);
+    assertThat(unavailable).isEqualTo(Fraction.ZERO);
+    assertThat(moves.whittlingHitUpperBound(decision, ids, target, true, trace))
+        .isEqualTo(Fraction.ZERO);
+    assertThat(trace.whittlingBoundPoolReads).isZero();
+
+    var withExpendable =
+        fixture
+            .item(ItemState.Rarity.RARE, ids.get(0), ids.get(1), ids.get(2), "amulet:prefix:azure")
+            .withDesecrated(decision.desecrated());
+    var available = moves.whittlingHitUpperBound(withExpendable, ids, target, false, trace);
+    assertThat(trace.whittlingBoundPoolReads).isOne();
+    assertThat(available.numerator()).isPositive();
+    // 뼈까지 도달할 확률 1/2을 반영해, 허용·불허 두 상한 사이에 있는 분열 전략을 비교한다.
+    var cap = .5 * available.numerator().doubleValue() / available.denominator().doubleValue();
+    var plain = route(0, cap / 4, null, bone, reveal);
+    var routes =
+        List.of(
+            plain,
+            branch(ids.get(0), cap / 6),
+            branch(ids.get(1), cap / 6),
+            branch(ids.get(2), cap / 6));
+    var noChance =
+        route(0, null, new ProbabilityBounds(0, unavailable.numerator().doubleValue()), bone);
+    assertThat(
+            FractureStrategies.recommend(
+                start, routes, List.of(decision), true, Map.of(), List.of(noChance)))
+        .filteredOn(r -> r.fractureStrategy() != null)
+        .hasSize(3);
+    var possible = route(0, null, new ProbabilityBounds(0, cap), bone);
+    assertThat(
+            FractureStrategies.recommend(
+                start, routes, List.of(decision), true, Map.of(), List.of(possible)))
+        .containsExactly(plain);
   }
 
   /** 같은 카드에서 생략한 미확정 행동이 비교 상한을 바꿀 때에만 분열 추천을 보류한다. */

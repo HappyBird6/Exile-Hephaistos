@@ -2,8 +2,11 @@ package com.poe2craft.craftingsupport.testroutes.application;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
+import com.poe2craft.shared.crafting.domain.AbyssCraftingState;
+import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
 import com.poe2craft.shared.crafting.domain.WorkbenchOmen;
 import com.poe2craft.shared.item.ItemState;
+import com.poe2craft.shared.item.ModifierDefinition;
 import com.poe2craft.shared.item.ModifierDefinition.AffixType;
 import com.poe2craft.shared.item.ModifierInstance;
 import java.util.ArrayList;
@@ -97,6 +100,78 @@ class RecipeUpgradeBranchesTest {
             .orElseThrow();
     assertThat(spend.probability()).isOne();
     assertThat(search.states().get(spend.stateIndices().getFirst()).desecrated()).isEmpty();
+    var rebuilt =
+        search.routes().stream()
+            .filter(
+                r ->
+                    r.steps().stream()
+                        .map(RecipeRoutePlanner.Step::action)
+                        .toList()
+                        .equals(List.of("EXALTED", essence, "Preserved_Collarbone", "REVEAL")))
+            .filter(
+                r ->
+                    r.steps().getFirst().equals(keep.getFirst().steps().getFirst())
+                        && r.steps().get(1).omens().equals(List.of(prefixRemoval))
+                        && r.steps().get(1).consumedDesecratedSlot())
+            .toList();
+    // 생명력 목표를 엑잘에서 이미 얻은 질량은 별도 럭키 경로에 속한다. 낮은 생명력 티어가 남으면 마지막 공개를 막는다.
+    var exalt =
+        fixture
+            .workbench
+            .abyssPlan(
+                AbyssCraftingState.from(base, fixture.catalog), WorkbenchCurrency.EXALTED, Set.of())
+            .branches()
+            .getFirst();
+    var life = fixture.catalog.find(fixture.life).orElseThrow();
+    long total = exalt.candidates().stream().mapToLong(ModifierDefinition::weight).sum();
+    long unblocked =
+        exalt.candidates().stream()
+            .filter(d -> java.util.Collections.disjoint(d.familyIds(), life.familyIds()))
+            .mapToLong(ModifierDefinition::weight)
+            .sum();
+    double hiddenAndNonGoal = (total - life.weight()) / (2.0 * total);
+    double recovered = unblocked / (2.0 * total);
+    assertThat(recovered).isPositive().isLessThan(hiddenAndNonGoal);
+    assertThat(rebuilt)
+        .singleElement()
+        .satisfies(
+            r -> {
+              assertThat(r.steps().get(1).chance().probability()).isEqualTo(hiddenAndNonGoal);
+              assertThat(r.probability()).isEqualTo(recovered);
+              assertThat(r.steps().get(1).acquired()).containsExactly(4);
+              var staged = search.states().get(r.stateIndices().getFirst());
+              var after = search.states().get(r.stateIndices().get(1));
+              assertThat(after.desecrated()).isEmpty();
+              assertThat(after.explicits()).containsAll(staged.explicits());
+              assertThat(search.states().get(r.stateIndices().get(2)).desecrated())
+                  .singleElement()
+                  .satisfies(slot -> assertThat(slot.modifierId()).isNull());
+            });
+    var lucky =
+        search.routes().stream()
+            .filter(
+                r ->
+                    r.steps().size() == 2
+                        && r.steps().getFirst().action().equals("EXALTED")
+                        && r.steps().getFirst().acquired().equals(List.of(5))
+                        && r.steps().getFirst().omens().isEmpty()
+                        && r.steps().getLast().omens().equals(List.of(prefixRemoval))
+                        && r.steps().getLast().consumedDesecratedSlot())
+            .toList();
+    assertThat(lucky)
+        .singleElement()
+        .satisfies(
+            r -> {
+              assertThat(r.lucky()).isTrue();
+              assertThat(r.probability()).isEqualTo(life.weight() / (2.0 * total));
+            });
+    var noNewBone = new ArrayList<>(keep.getFirst().steps());
+    noNewBone.set(1, noNewBone.get(1).withConsumedDesecratedSlot(true));
+    assertThat(
+            RecipeRoutePlanner.evaluateFixed(
+                    fixture.workbench, base, card, complete, 100_000, true, null, noNewBone)
+                .routes())
+        .isEmpty();
     var legacy = new ArrayList<>(keep.getFirst().steps());
     legacy.set(
         0,
@@ -106,7 +181,13 @@ class RecipeUpgradeBranchesTest {
             List.of(),
             List.of(),
             null));
-    for (var steps : List.of(keep.getFirst().steps(), spend.steps(), legacy)) {
+    for (var steps :
+        List.of(
+            keep.getFirst().steps(),
+            spend.steps(),
+            legacy,
+            rebuilt.getFirst().steps(),
+            lucky.getFirst().steps())) {
       var replay =
           RecipeRoutePlanner.evaluateFixed(
               fixture.workbench, base, card, complete, 100_000, true, null, steps);
@@ -114,12 +195,82 @@ class RecipeUpgradeBranchesTest {
           .singleElement()
           .satisfies(
               r -> {
-                assertThat(r.probability())
-                    .isEqualTo(steps.getFirst().consumedDesecratedSlot() ? 1.0 : .5);
+                assertThat(r.probability()).isEqualTo(steps.getLast().reachChance().probability());
                 assertThat(r.steps().getFirst().omens()).isEqualTo(steps.getFirst().omens());
                 assertThat(complete.test(replay.states().get(r.stateIndices().getLast()))).isTrue();
               });
     }
+    // 재뼈가 접두 예약을 복구한 뒤에도 비어 있는 접미에 남은 목표를 붙이고 마지막에 공개할 수 있다.
+    var twoSuffixes =
+        RecipeStateGroups.withAffixes(
+            base,
+            base.rarity(),
+            base.explicits().stream()
+                .filter(m -> !m.modifierId().equals(fixture.strength))
+                .toList());
+    int strength =
+        options.stream()
+            .filter(o -> o.tiers().containsKey(fixture.strength))
+            .findFirst()
+            .orElseThrow()
+            .number();
+    // 새 뼈만 보면 M 힘이 H 생명력보다 우선이어도, 소모한 접두 슬롯의 원래 예약은 생명력이다.
+    var competing = new ArrayList<>(options);
+    var bone = new RouteCards.Source("D", "Preserved_Collarbone", null);
+    competing.set(
+        strength - 1,
+        new RouteCards.Option(
+            strength,
+            Map.of(
+                fixture.strength,
+                List.of(new RouteCards.Source("B", null, RouteCards.Frequency.M), bone))));
+    competing.set(
+        4,
+        new RouteCards.Option(
+            5,
+            Map.of(
+                fixture.life,
+                List.of(new RouteCards.Source("B", null, RouteCards.Frequency.H), bone))));
+    var fillStrength =
+        new RecipeRoutePlanner.Step(
+            "EXALTED",
+            List.of(WorkbenchOmen.DEXTRAL_EXALTATION.id()),
+            List.of(strength),
+            List.of(),
+            null);
+    var repair =
+        List.of(
+            legacy.getFirst(),
+            rebuilt.getFirst().steps().get(1),
+            new RecipeRoutePlanner.Step(
+                "Preserved_Collarbone",
+                List.of("Omen_of_Sinistral_Necromancy"),
+                List.of(),
+                List.of(),
+                null),
+            fillStrength,
+            keep.getFirst().steps().getLast());
+    var moreGoals =
+        RecipeRoutePlanner.evaluateFixed(
+            fixture.workbench,
+            twoSuffixes,
+            new RouteCards.Card(competing, 0),
+            complete,
+            100_000,
+            true,
+            null,
+            repair);
+    assertThat(moreGoals.routes())
+        .singleElement()
+        .satisfies(
+            r -> {
+              assertThat(r.probability()).isPositive();
+              assertThat(r.steps().stream().map(RecipeRoutePlanner.Step::acquired))
+                  .containsExactly(List.of(), List.of(4), List.of(), List.of(strength), List.of(5));
+              assertThat(moreGoals.states().get(r.stateIndices().get(3)).desecrated())
+                  .singleElement()
+                  .satisfies(s -> assertThat(s.modifierId()).isNull());
+            });
   }
 
   /** 냉기 승급은 의도한 획득이다. 추가 접미가 제거되면 냉기를 유지하며 냉기가 제거된 경우에만 다시 얻는다. */
