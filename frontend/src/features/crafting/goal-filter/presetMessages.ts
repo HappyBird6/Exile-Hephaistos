@@ -11,6 +11,7 @@ type Copy = {
   loaded: string
   duplicate: string
   incompatible: string
+  saveUnavailable: string
   error: string
 }
 export const presetMessages: Record<Locale, Copy> = {
@@ -25,7 +26,9 @@ export const presetMessages: Record<Locale, Copy> = {
     saved: 'Favorite saved.',
     loaded: 'Favorite loaded.',
     duplicate: 'This name is already in use.',
-    incompatible: 'These saved goal rows are unavailable.',
+    incompatible: 'These goal rows are unavailable for this item.',
+    saveUnavailable:
+      'Favorites cannot be saved here. Allow this site to store data in your browser and try again.',
     error: 'The favorite could not be saved or loaded.',
   },
   ko: {
@@ -39,7 +42,9 @@ export const presetMessages: Record<Locale, Copy> = {
     saved: '즐겨찾기를 저장했습니다.',
     loaded: '즐겨찾기를 불러왔습니다.',
     duplicate: '이미 사용 중인 이름입니다.',
-    incompatible: '다음 목표 행을 현재 아이템에 불러올 수 없습니다.',
+    incompatible: '현재 아이템에서 사용할 수 없는 목표 행입니다.',
+    saveUnavailable:
+      '이 환경에서는 즐겨찾기를 저장할 수 없습니다. 브라우저에서 이 사이트의 데이터 저장을 허용한 뒤 다시 시도하세요.',
     error: '즐겨찾기를 저장하거나 불러올 수 없습니다.',
   },
   'zh-CN': {
@@ -54,6 +59,8 @@ export const presetMessages: Record<Locale, Copy> = {
     loaded: '已加载收藏。',
     duplicate: '此名称已被使用。',
     incompatible: '以下目标行无法用于此物品。',
+    saveUnavailable:
+      '当前环境无法保存收藏。请允许此网站在浏览器中存储数据，然后重试。',
     error: '无法保存或加载收藏。',
   },
   'zh-TW': {
@@ -68,6 +75,8 @@ export const presetMessages: Record<Locale, Copy> = {
     loaded: '已載入收藏。',
     duplicate: '此名稱已被使用。',
     incompatible: '以下目標列無法用於此物品。',
+    saveUnavailable:
+      '目前環境無法儲存收藏。請允許此網站在瀏覽器中儲存資料後再試一次。',
     error: '無法儲存或載入收藏。',
   },
   ja: {
@@ -81,7 +90,9 @@ export const presetMessages: Record<Locale, Copy> = {
     saved: 'お気に入りに保存しました。',
     loaded: 'お気に入りを読み込みました。',
     duplicate: 'この名前は既に使われています。',
-    incompatible: 'このアイテムに読み込めない目標があります。',
+    incompatible: 'このアイテムでは次の目標を使用できません。',
+    saveUnavailable:
+      'この環境ではお気に入りを保存できません。ブラウザーでこのサイトのデータ保存を許可してから、もう一度お試しください。',
     error: 'お気に入りを保存または読み込みできませんでした。',
   },
   es: {
@@ -97,6 +108,8 @@ export const presetMessages: Record<Locale, Copy> = {
     duplicate: 'Este nombre ya está en uso.',
     incompatible:
       'Estas filas de objetivo no están disponibles para este objeto.',
+    saveUnavailable:
+      'Aquí no se pueden guardar favoritos. Permite que el sitio almacene datos en tu navegador y vuelve a intentarlo.',
     error: 'No se pudo guardar o cargar el favorito.',
   },
   ru: {
@@ -111,6 +124,8 @@ export const presetMessages: Record<Locale, Copy> = {
     loaded: 'Набор загружен.',
     duplicate: 'Это название уже используется.',
     incompatible: 'Следующие условия цели недоступны для этого предмета.',
+    saveUnavailable:
+      'Здесь нельзя сохранить избранное. Разрешите сайту сохранять данные в браузере и попробуйте ещё раз.',
     error: 'Не удалось сохранить или загрузить набор.',
   },
   th: {
@@ -124,7 +139,9 @@ export const presetMessages: Record<Locale, Copy> = {
     saved: 'บันทึกชุดโปรดแล้ว',
     loaded: 'โหลดชุดโปรดแล้ว',
     duplicate: 'มีการใช้ชื่อนี้แล้ว',
-    incompatible: 'ไม่สามารถโหลดเป้าหมายต่อไปนี้สำหรับไอเทมนี้ได้',
+    incompatible: 'เป้าหมายต่อไปนี้ใช้กับไอเทมนี้ไม่ได้',
+    saveUnavailable:
+      'ไม่สามารถบันทึกรายการโปรดได้ที่นี่ โปรดอนุญาตให้เว็บไซต์จัดเก็บข้อมูลในเบราว์เซอร์แล้วลองอีกครั้ง',
     error: 'ไม่สามารถบันทึกหรือโหลดชุดโปรดได้',
   },
 }

@@ -164,6 +164,67 @@ class FractureStrategiesTest {
         .isCloseTo(.35, offset(1e-14));
   }
 
+  /** 결과별 두 기준이 엇갈리면 두 극단 사이의 실제 조합만 무분열을 이길 수 있다. */
+  @Test
+  void choosesOneImplementablePolicyThatBeatsBothBaselines() {
+    var plain = route(0, .29, null, bone, reveal);
+    var aCraft = branch(ids.get(0), .05);
+    var bCraft = branch(ids.get(1), .05);
+    var aActual = branch(ids.get(0), .135);
+    var bActual = branch(ids.get(1), .133);
+    var c = branch(ids.get(2), .12);
+    var routes = List.of(plain, aCraft, bCraft, aActual, bActual, c);
+    var crafting = new IdentityHashMap<Route, Chance>();
+    crafting.put(plain, new Chance(.445, null));
+    crafting.put(aCraft, new Chance(.166, null));
+    crafting.put(bCraft, new Chance(.163, null));
+    crafting.put(aActual, new Chance(.14, null));
+    crafting.put(bActual, new Chance(.14, null));
+    crafting.put(c, new Chance(.16, null));
+    var result = FractureStrategies.recommend(start, routes, List.of(decision), true, crafting);
+    var chosen = result.stream().filter(r -> r.fractureStrategy() != null).toList();
+    // 둘 다 실제율 우선이면 한도 제외 .44, 둘 다 한도 제외 우선이면 실제율 .22로 탈락한다.
+    assertThat(chosen).hasSize(3);
+    assertThat(chosen.stream().map(Route::probability)).containsExactly(.05, .133, .12);
+    assertThat(chosen.getFirst().steps().get(1).fracturedModifierId()).isEqualTo(ids.get(0));
+    assertThat(chosen.getFirst().fractureStrategy().successChance().probability())
+        .isCloseTo(.303, offset(1e-14));
+    crafting.put(plain, new Chance(.47, null));
+    assertThat(FractureStrategies.recommend(start, routes, List.of(decision), true, crafting))
+        .containsExactly(plain);
+  }
+
+  /** 같은 교체 에센스가 무엇을 지웠는지 관측한 뒤에는 서로 다른 후속 정책을 선택할 수 있다. */
+  @Test
+  void retainsTwoDimensionalChoicesInsideExclusiveRemovalObservations() {
+    var plain = route(0, .265, null, bone, reveal);
+    var fracture = step("FRACTURING", 1d / 3, .5 / 3, ids.getFirst());
+    var left = new Step("PERFECT_ESSENCE_ENHANCEMENT", List.of(), List.of(4), List.of(1), null);
+    var right = new Step("PERFECT_ESSENCE_ENHANCEMENT", List.of(), List.of(4), List.of(2), null);
+    var leftCraft = route(0, .02, null, bone, fracture, left, reveal);
+    var leftActual = route(0, .07, null, bone, fracture, left, step("EXALTED", 1, .07, null));
+    var rightCraft = route(0, .02, null, bone, fracture, right, reveal);
+    var rightActual = route(0, .07, null, bone, fracture, right, step("EXALTED", 1, .07, null));
+    var b = branch(ids.get(1), .09);
+    var c = branch(ids.get(2), .09);
+    var routes = List.of(plain, leftCraft, rightCraft, leftActual, rightActual, b, c);
+    var crafting = new IdentityHashMap<Route, Chance>();
+    crafting.put(plain, new Chance(.325, null));
+    crafting.put(leftCraft, new Chance(.085, null));
+    crafting.put(rightCraft, new Chance(.08, null));
+    var result = FractureStrategies.recommend(start, routes, List.of(decision), true, crafting);
+    var chosen = result.stream().filter(r -> r.fractureStrategy() != null).toList();
+    assertThat(chosen).hasSize(4);
+    assertThat(chosen.get(0).steps().get(2).lost()).containsExactly(1);
+    assertThat(chosen.get(1).steps().get(2).lost()).containsExactly(2);
+    assertThat(chosen.get(0).steps().getLast().action()).isEqualTo("REVEAL");
+    assertThat(chosen.get(1).steps().getLast().action()).isEqualTo("EXALTED");
+    assertThat(chosen.getFirst().fractureStrategy().successChance().probability())
+        .isCloseTo(.27, offset(1e-14));
+    assertThat(chosen.getFirst().fractureStrategy().conditionalChance().probability())
+        .isCloseTo(.54, offset(1e-14));
+  }
+
   /** 일부 결과·비교 기준 또는 예산이 없으면 누락된 확률을 성공이나 영으로 취급하지 않는다. */
   @Test
   void suppressesMissingBranchesMissingComparisonAndUnknownBaseline() {
@@ -317,5 +378,21 @@ class FractureStrategiesTest {
             FractureStrategies.recommend(
                 start, List.of(overlaps, weak, b, c), List.of(decision), true))
         .containsExactly(overlaps);
+    var narrow =
+        route(
+            0,
+            null,
+            new ProbabilityBounds(.0125, Math.nextUp(.0125)),
+            bone,
+            step("FRACTURING", 1d / 3, .5 / 3, ids.getFirst()),
+            reveal);
+    var weaker = route(0, .1, null, bone, reveal);
+    var rounded =
+        FractureStrategies.recommend(start, List.of(weaker, narrow, b, c), List.of(decision), true)
+            .getLast()
+            .fractureStrategy()
+            .successChance();
+    assertThat(rounded.probability()).isNull();
+    assertThat(rounded.probabilityBounds().lower()).isLessThan(rounded.probabilityBounds().upper());
   }
 }

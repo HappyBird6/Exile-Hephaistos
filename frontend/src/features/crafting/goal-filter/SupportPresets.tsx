@@ -1,21 +1,25 @@
-import { useCallback, useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
+import { useQuery } from '@tanstack/react-query'
 import { accountScope, useAccount } from '../../account/auth'
 import type { Locale } from '../../../shared/i18n/i18n'
 import {
+  PresetStorageUnavailable,
   UnavailablePresetRows,
   listPresets,
   loadPreset,
   savePreset,
+  presetStorageName,
   type PresetStart,
   type SupportPreset,
 } from './supportPresetStorage'
 import { presetMessages } from './presetMessages'
-import type { GoalFilter } from './types'
+import type { Catalog, GoalFilter } from './types'
 
 type Props = {
   locale: Locale
   start: PresetStart | null
   goal: GoalFilter
+  catalog: Catalog | undefined
   onLoad: (preset: SupportPreset) => Promise<void>
 }
 
@@ -38,29 +42,49 @@ function PresetControls({
   identityReady,
   start,
   goal,
+  catalog,
   onLoad,
 }: Props & { owner: string | null; identityReady: boolean }) {
   const copy = presetMessages[locale]
   const [name, setName] = useState('')
   const [selected, choose] = useState('')
   const [notice, setNotice] = useState<
-    'saved' | 'loaded' | 'duplicate' | 'error' | null
+    'saved' | 'loaded' | 'duplicate' | 'saveUnavailable' | 'error' | null
   >(null)
   const [rows, setRows] = useState<string[]>([])
   const [loading, setLoading] = useState(false)
-  const read = useCallback(() => {
-    try {
-      return listPresets(owner)
-    } catch {
-      return null
-    }
-  }, [owner])
-  const [entries, setEntries] = useState(read)
+  const {
+    data: entries,
+    refetch,
+    isError,
+  } = useQuery({
+    queryKey: ['support-presets', owner],
+    queryFn: () => listPresets(owner),
+    networkMode: 'always',
+    retry: false,
+  })
+  const updates = useRef<BroadcastChannel | null>(null)
   useEffect(() => {
-    const refresh = () => setEntries(read())
-    window.addEventListener('storage', refresh)
-    return () => window.removeEventListener('storage', refresh)
-  }, [read])
+    const refresh = () => {
+      void refetch()
+    }
+    const channel =
+      typeof window.BroadcastChannel === 'function'
+        ? new BroadcastChannel(presetStorageName)
+        : null
+    updates.current = channel
+    channel?.addEventListener('message', refresh)
+    const legacyChanged = (event: StorageEvent) => {
+      if (event.key === null || event.key.startsWith(presetStorageName + ':'))
+        refresh()
+    }
+    window.addEventListener('storage', legacyChanged)
+    return () => {
+      channel?.close()
+      updates.current = null
+      window.removeEventListener('storage', legacyChanged)
+    }
+  }, [refetch])
   const options = (guest: boolean) =>
     entries
       ?.filter((entry) => entry.guest === guest)
@@ -77,6 +101,7 @@ function PresetControls({
           aria-label={copy.name}
           placeholder={copy.name}
           value={name}
+          disabled={loading}
           onChange={(event) => {
             setName(event.target.value)
             setNotice(null)
@@ -84,22 +109,41 @@ function PresetControls({
         />
         <button
           type="button"
-          disabled={!start || !name.trim() || !entries || loading}
-          onClick={() => {
-            if (!start || owner !== accountScope()) return
+          disabled={!start || !catalog || !name.trim() || !entries || loading}
+          onClick={async () => {
+            if (!start || !catalog || owner !== accountScope()) return
+            setLoading(true)
             setRows([])
             try {
-              const key = savePreset(owner, name, { start, goal })
+              const key = await savePreset(
+                owner,
+                name,
+                { start, goal },
+                catalog,
+                locale,
+              )
+              await refetch()
               if (!key) {
                 setNotice('duplicate')
                 return
               }
-              setEntries(read())
+              updates.current?.postMessage(null)
               choose(key)
               setName('')
               setNotice('saved')
-            } catch {
-              setNotice('error')
+            } catch (error) {
+              if (error instanceof UnavailablePresetRows) {
+                setRows(error.rows)
+                setNotice('error')
+              } else {
+                setNotice(
+                  error instanceof PresetStorageUnavailable
+                    ? 'saveUnavailable'
+                    : 'error',
+                )
+              }
+            } finally {
+              setLoading(false)
             }
           }}
         >
@@ -134,7 +178,9 @@ function PresetControls({
             if (owner !== accountScope()) return
             setLoading(true)
             try {
-              await onLoad(loadPreset(owner, selected))
+              const preset = await loadPreset(owner, selected)
+              if (owner !== accountScope()) return
+              await onLoad(preset)
               setNotice('loaded')
             } catch (error) {
               setRows(error instanceof UnavailablePresetRows ? error.rows : [])
@@ -147,17 +193,20 @@ function PresetControls({
           {copy.load}
         </button>
       </div>
-      {(!entries || notice) && (
+      {(isError || notice) && (
         <p
           role={
-            !entries || notice === 'error' || notice === 'duplicate'
+            isError ||
+            notice === 'error' ||
+            notice === 'duplicate' ||
+            notice === 'saveUnavailable'
               ? 'alert'
               : 'status'
           }
         >
           {notice === 'error' && rows.length
             ? copy.incompatible + ' ' + rows.join(', ')
-            : copy[entries && notice ? notice : 'error']}
+            : copy[notice ?? 'error']}
         </p>
       )}
     </fieldset>

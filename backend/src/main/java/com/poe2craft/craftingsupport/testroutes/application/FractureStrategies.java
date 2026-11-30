@@ -118,11 +118,28 @@ public final class FractureStrategies {
     CRAFTING_UPPER
   }
 
-  /** 같은 관측 시점에서 선택한 하나의 제작 방법과, 배타적인 관측 후 실제로 선택할 완주 경로들이다. */
-  private record Policy(List<Route> leaves, Mass actual, Mass crafting) {
+  /** leaves는 한 제작법의 배타적 완주 경로, actual과 crafting은 두 완주율, 두 proof는 엄격한 비교에 쓸 보수적 하한 합이다. */
+  private record Policy(
+      List<Route> leaves,
+      Mass actual,
+      Mass crafting,
+      BigDecimal actualProof,
+      BigDecimal craftingProof) {
     /** 완주 경로 하나에 이미 이전 관측의 누적 확률이 포함되어 있다. */
-    static Policy leaf(Route route, Map<Route, Chance> withoutDivineLimit) {
-      return new Policy(List.of(route), Mass.of(route), craftingMass(route, withoutDivineLimit));
+    static Policy leaf(Route route, Map<Route, Chance> withoutDivineLimit, Score score) {
+      var actual = Mass.of(route);
+      var crafting = craftingMass(route, withoutDivineLimit);
+      // 분열 하한 비교는 각 잎의 마지막 반올림까지 보수적으로 반영한다. 무분열 상한에는 필요 없다.
+      return new Policy(
+          List.of(route),
+          actual,
+          crafting,
+          score == Score.CRAFTING_LOWER
+              ? new BigDecimal(Math.nextDown(actual.lower))
+              : BigDecimal.ZERO,
+          score == Score.CRAFTING_LOWER
+              ? new BigDecimal(Math.nextDown(crafting.lower))
+              : BigDecimal.ZERO);
     }
 
     /** 같은 화폐·징조 선택 뒤 지워진 옵션이 다른 사건을 각각 한 번만 더한다. */
@@ -133,18 +150,24 @@ public final class FractureStrategies {
       var upper = BigDecimal.ZERO;
       var craftingLower = BigDecimal.ZERO;
       var craftingUpper = BigDecimal.ZERO;
+      var actualProof = BigDecimal.ZERO;
+      var craftingProof = BigDecimal.ZERO;
       for (var policy : observations) {
         leaves.addAll(policy.leaves);
         lower = lower.add(BigDecimal.valueOf(policy.actual.lower));
         upper = upper.add(BigDecimal.valueOf(policy.actual.upper));
         craftingLower = craftingLower.add(BigDecimal.valueOf(policy.crafting.lower));
         craftingUpper = craftingUpper.add(BigDecimal.valueOf(policy.crafting.upper));
+        actualProof = actualProof.add(policy.actualProof);
+        craftingProof = craftingProof.add(policy.craftingProof);
       }
       return new Policy(
           List.copyOf(leaves),
           new Mass(Math.min(1, lower.doubleValue()), Math.min(1, upper.doubleValue())),
           new Mass(
-              Math.min(1, craftingLower.doubleValue()), Math.min(1, craftingUpper.doubleValue())));
+              Math.min(1, craftingLower.doubleValue()), Math.min(1, craftingUpper.doubleValue())),
+          actualProof,
+          craftingProof);
     }
 
     /** 같은 관측에서 대체 가능한 행동은 합산하지 않고 비교 기준이 높은 것 하나만 남긴다. */
@@ -169,19 +192,74 @@ public final class FractureStrategies {
     }
   }
 
+  /** 무분열 대안은 기준 상한 하나를, 분열 후속 대안은 다른 방법이 두 하한 모두에서 앞서지 못한 정책들을 보존한다. */
+  private static final class Policies {
+    /** 분열의 두 하한을 보존할지, 무분열의 지정 상한 하나를 택할지 결정한다. */
+    private final Score score;
+
+    /** 실제 하한이 증가할수록 한도 제외 하한은 감소한다. 같은 좌표는 기존 짧은 경로 기준으로 합친다. */
+    private final NavigableMap<BigDecimal, Policy> byActual = new TreeMap<>();
+
+    /** 무분열 상한 비교에서만 사용한다. */
+    private Policy best;
+
+    private Policies(Score score) {
+      this.score = score;
+    }
+
+    /** 한쪽 하한만 유리한 정책은 남겨 다른 배타적 관측의 선택과 조합한다. */
+    private void add(Policy policy) {
+      if (score != Score.CRAFTING_LOWER) {
+        best = policy.better(best, score);
+        return;
+      }
+      var key = policy.actualProof;
+      var ceiling = byActual.ceilingEntry(key);
+      if (ceiling != null
+          && ceiling.getValue().craftingProof.compareTo(policy.craftingProof) >= 0) {
+        if (ceiling.getKey().compareTo(key) == 0
+            && ceiling.getValue().craftingProof.compareTo(policy.craftingProof) == 0)
+          byActual.put(key, policy.better(ceiling.getValue(), score));
+        return;
+      }
+      var lower = byActual.floorEntry(key);
+      while (lower != null && lower.getValue().craftingProof.compareTo(policy.craftingProof) <= 0) {
+        byActual.remove(lower.getKey());
+        lower = byActual.lowerEntry(lower.getKey());
+      }
+      byActual.put(key, policy);
+    }
+
+    /** 같은 관측에서 선택 가능한 서로 다른 실제 정책들이다. */
+    private List<Policy> alternatives() {
+      return score == Score.CRAFTING_LOWER ? List.copyOf(byActual.values()) : List.of(best);
+    }
+  }
+
+  /** 배타적 관측끼리만 각 선택을 조합한 뒤, 후속 비교에서 열등한 조합을 즉시 제거한다. */
+  private static List<Policy> combineAlternatives(
+      List<Policy> prior, List<Policy> next, Score score) {
+    if (prior.isEmpty()) return next;
+    var combined = new Policies(score);
+    for (var left : prior)
+      for (var right : next) combined.add(Policy.combine(List.of(left, right)));
+    return combined.alternatives();
+  }
+
   /** 같은 과거 선택·관측을 공유하는 경로에서 다음 선택별, 그 뒤의 제거 결과별로 평가한다. */
-  private static Policy bestPolicy(
+  private static List<Policy> policies(
       List<Route> routes,
       int depth,
       Score score,
       Map<Route, Chance> withoutDivineLimit,
       Set<String> essences) {
-    if (routes.size() == 1) return Policy.leaf(routes.getFirst(), withoutDivineLimit);
-    Policy best = null;
+    if (routes.size() == 1)
+      return List.of(Policy.leaf(routes.getFirst(), withoutDivineLimit, score));
+    var viable = new Policies(score);
     var choices = new LinkedHashMap<Observation, Map<Removal, List<Route>>>();
     for (var route : routes) {
       if (route.steps().size() == depth) {
-        best = Policy.leaf(route, withoutDivineLimit).better(best, score);
+        viable.add(Policy.leaf(route, withoutDivineLimit, score));
         continue;
       }
       var step = route.steps().get(depth);
@@ -194,12 +272,23 @@ public final class FractureStrategies {
           .add(route);
     }
     for (var outcomes : choices.values()) {
-      var policies = new ArrayList<Policy>();
-      for (var subset : outcomes.values())
-        policies.add(bestPolicy(subset, depth + 1, score, withoutDivineLimit, essences));
-      best = Policy.combine(policies).better(best, score);
+      if (score != Score.CRAFTING_LOWER) {
+        // 동일 무분열 선택의 각 관측에서 최댓값은 독립적이다. 전부 합한 뒤 한 번 반올림한다.
+        var observations = new ArrayList<Policy>(outcomes.size());
+        for (var subset : outcomes.values())
+          observations.add(
+              policies(subset, depth + 1, score, withoutDivineLimit, essences).getFirst());
+        viable.add(Policy.combine(observations));
+        continue;
+      }
+      List<Policy> combined = List.of();
+      for (var subset : outcomes.values()) {
+        var next = policies(subset, depth + 1, score, withoutDivineLimit, essences);
+        combined = combineAlternatives(combined, next, score);
+      }
+      combined.forEach(viable::add);
     }
-    return best;
+    return viable.alternatives();
   }
 
   /** 객체에 계산 상태를 저장하지 않는다. */
@@ -276,10 +365,13 @@ public final class FractureStrategies {
         (card, alternatives) -> {
           originalBest.put(
               card,
-              bestPolicy(alternatives, 0, Score.ACTUAL_UPPER, withoutDivineLimit, essences).actual);
+              policies(alternatives, 0, Score.ACTUAL_UPPER, withoutDivineLimit, essences)
+                  .getFirst()
+                  .actual);
           craftingBest.put(
               card,
-              bestPolicy(alternatives, 0, Score.CRAFTING_UPPER, withoutDivineLimit, essences)
+              policies(alternatives, 0, Score.CRAFTING_UPPER, withoutDivineLimit, essences)
+                  .getFirst()
                   .crafting);
         });
     var affectedCards = new HashSet<Integer>();
@@ -293,10 +385,11 @@ public final class FractureStrategies {
     for (int card : affectedCards) {
       var alternatives = ordinaryByCard.get(card);
       var baseline = originalBest.get(card);
-      var possible = bestPolicy(alternatives, 0, Score.ACTUAL_UPPER, withoutDivineLimit, essences);
+      var possible =
+          policies(alternatives, 0, Score.ACTUAL_UPPER, withoutDivineLimit, essences).getFirst();
       originalBest.put(card, new Mass(baseline.lower, possible.actual.upper));
       var crafting =
-          bestPolicy(alternatives, 0, Score.CRAFTING_UPPER, withoutDivineLimit, essences);
+          policies(alternatives, 0, Score.CRAFTING_UPPER, withoutDivineLimit, essences).getFirst();
       craftingBest.put(card, crafting.crafting);
     }
     var selected = new IdentityHashMap<Route, Recommendation>();
@@ -329,7 +422,7 @@ public final class FractureStrategies {
     return chance == null ? Mass.of(route) : Mass.of(chance);
   }
 
-  /** 특정 결정점의 가능한 모든 확정 결과마다 완주 확률의 하한이 가장 높은 경로 하나를 고른다. */
+  /** 같은 결정점의 모든 분열 결과에 실제 후속 정책을 배정하고, 두 무분열 상한을 엄격하게 넘는 조합을 고른다. */
   private static void choose(
       String id,
       int depth,
@@ -346,7 +439,8 @@ public final class FractureStrategies {
         || baseline.upper >= 1
         || eligible.isEmpty()
         || eligible.size() != before.explicits().size()) return;
-    var branches = new LinkedHashMap<String, List<Route>>();
+    // 같은 분열 결과 도달 질량을 공유하는 실제 이력만 하나의 전략 안에서 조합한다.
+    var byReach = new LinkedHashMap<Mass, Map<String, List<Route>>>();
     for (var route : candidates) {
       var step = route.steps().get(depth);
       String hit = step.fracturedModifierId();
@@ -361,47 +455,65 @@ public final class FractureStrategies {
           || step.reachChance() == null
           || !(reached.upper > 0)
           || mass.lower > Math.nextUp(reached.upper)) continue;
-      branches.computeIfAbsent(hit, unused -> new ArrayList<>()).add(route);
+      byReach
+          .computeIfAbsent(reached, unused -> new LinkedHashMap<>())
+          .computeIfAbsent(hit, unused -> new ArrayList<>())
+          .add(route);
     }
-    if (!branches.keySet().equals(eligible)) return;
-    var lower = BigDecimal.ZERO;
-    var upper = BigDecimal.ZERO;
-    var guaranteed = BigDecimal.ZERO;
-    var crafting = BigDecimal.ZERO;
-    Mass commonReach = null;
-    var policies = new ArrayList<Policy>();
-    for (var alternatives : branches.values()) {
-      var branch =
-          bestPolicy(alternatives, depth + 1, Score.CRAFTING_LOWER, withoutDivineLimit, essences);
-      var mass = branch.actual;
-      for (var leaf : branch.leaves) {
-        var reached = Mass.of(leaf.steps().get(depth).reachChance());
-        // 같은 분열 결과에서 이어지는 여러 복구도 동일하고 실제로 도달한 결정점이어야 한다.
-        if (commonReach != null && !commonReach.equals(reached)) return;
-        commonReach = reached;
-        crafting =
-            crafting.add(
-                new BigDecimal(Math.nextDown(craftingMass(leaf, withoutDivineLimit).lower)));
-        guaranteed = guaranteed.add(new BigDecimal(Math.nextDown(Mass.of(leaf).lower)));
+    var actualThreshold = new BigDecimal(Math.nextUp(baseline.upper));
+    var craftingThreshold = new BigDecimal(Math.nextUp(craftingBaseline.upper));
+    Policy winner = null;
+    Mass winnerReach = null;
+    for (var group : byReach.entrySet()) {
+      var reached = group.getKey();
+      var branches = group.getValue();
+      if (!branches.keySet().equals(eligible)) continue;
+      List<Policy> combined = List.of();
+      for (var alternatives : branches.values()) {
+        var options =
+            policies(alternatives, depth + 1, Score.CRAFTING_LOWER, withoutDivineLimit, essences)
+                .stream()
+                .filter(policy -> policy.actual.lower <= Math.nextUp(reached.upper))
+                .toList();
+        if (options.isEmpty()) {
+          combined = List.of();
+          break;
+        }
+        combined = combineAlternatives(combined, options, Score.CRAFTING_LOWER);
       }
-      if (mass.lower > Math.nextUp(commonReach.upper)) return;
-      policies.add(branch);
-      lower = lower.add(BigDecimal.valueOf(mass.lower));
-      upper = upper.add(BigDecimal.valueOf(mass.upper));
+      // 두 상한을 같은 정책이 넘을 때만 기존 선택 우선순위를 적용한다.
+      for (var candidate : combined) {
+        if (candidate.actualProof.compareTo(actualThreshold) <= 0
+            || candidate.craftingProof.compareTo(craftingThreshold) <= 0) continue;
+        if (candidate.better(winner, Score.CRAFTING_LOWER) == candidate) {
+          winner = candidate;
+          winnerReach = reached;
+        }
+      }
     }
-    if (crafting.compareTo(new BigDecimal(Math.nextUp(craftingBaseline.upper))) <= 0) return;
-    if (guaranteed.compareTo(new BigDecimal(Math.nextUp(baseline.upper))) <= 0) return;
+    if (winner == null) return;
+    var success = winner.actual;
+    // 작은 구간의 양 끝이 누적 중 같은 double로 반올림돼도 실제 확률이 확정된 것은 아니다.
+    boolean exact = winner.leaves.stream().map(Mass::of).allMatch(m -> m.lower == m.upper);
     var combined =
-        lower.compareTo(upper) == 0
-            ? new Chance(Math.min(1, lower.doubleValue()), null)
+        exact
+            ? success.wire()
             : new Mass(
-                    Math.max(0, Math.nextDown(lower.doubleValue())),
-                    Math.min(1, Math.nextUp(upper.doubleValue())))
+                    Math.max(0, Math.nextDown(success.lower)),
+                    Math.min(1, Math.nextUp(success.upper)))
                 .wire();
-    for (var branch : policies) {
+    var byHit = new LinkedHashMap<String, List<Policy>>();
+    for (var route : winner.leaves) {
+      String hit = route.steps().get(depth).fracturedModifierId();
+      byHit
+          .computeIfAbsent(hit, unused -> new ArrayList<>())
+          .add(Policy.leaf(route, withoutDivineLimit, Score.CRAFTING_LOWER));
+    }
+    for (var leaves : byHit.values()) {
+      var branch = Policy.combine(leaves);
       var recommendation =
           new Recommendation(
-              id, depth, combined, baseline.wire(), branch.actual.given(commonReach));
+              id, depth, combined, baseline.wire(), branch.actual.given(winnerReach));
       for (var leaf : branch.leaves) selected.put(leaf, recommendation);
     }
   }

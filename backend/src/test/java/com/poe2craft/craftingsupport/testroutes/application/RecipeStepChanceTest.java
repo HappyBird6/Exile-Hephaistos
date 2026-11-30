@@ -19,7 +19,7 @@ class RecipeStepChanceTest {
   private final RecipeTransitionsTest fixture = new RecipeTransitionsTest();
   private final RouteCards.Source base = new RouteCards.Source("B", null, RouteCards.Frequency.M);
 
-  /** 접미를 열려는 소멸은 접두를 지운 1/4을 실패로 남기며, 그 상태에서 소멸을 한 번 더 시도하지 않는다. */
+  /** 추천은 접미를 연 3/4만 사용하고, 저장된 재시도는 반대쪽 비목표가 지워진 1/4에서 다음 소멸과 엑잘을 재생한다. */
   @Test
   void annulmentOnlyOpensTheSideOfThePendingDraw() {
     var item =
@@ -52,7 +52,41 @@ class RecipeStepChanceTest {
     var retry =
         RecipeRoutePlanner.evaluateFixed(
             fixture.workbench, item, card, done, 500, true, null, List.of(plain, suffix, exalt));
-    assertThat(retry.routes()).isEmpty();
+    assertThat(retry.complete()).isTrue();
+    var saved = retry.routes().getFirst();
+    assertThat(saved.steps().getFirst().chance().probability()).isEqualTo(.25);
+    assertThat(saved.steps().get(1).chance().probability()).isOne();
+    assertThat(saved.steps().get(1).reachChance().probability()).isEqualTo(.25);
+    assertThat(retry.states().get(saved.stateIndices().getFirst()).explicits())
+        .extracting(m -> m.modifierId())
+        .containsExactlyInAnyOrder(
+            fixture.strength, "amulet:suffix:of-battle", "amulet:suffix:of-the-cloud");
+    // 후속 엑잘은 두 번째 소멸로 어떤 접미가 사라졌는지에 따른 실제 풀을 가중합한다.
+    var afterMiss = retry.states().get(saved.stateIndices().getFirst());
+    var followUp =
+        RecipeRoutePlanner.evaluateFixed(
+            fixture.workbench, afterMiss, card, done, 500, true, null, List.of(suffix, exalt));
+    assertThat(saved.probability())
+        .isCloseTo(.25 * followUp.routes().getFirst().probability(), offset(1e-14));
+    var found =
+        RecipeRoutePlanner.calculate(
+            fixture.workbench, item, List.of(card), done, 20000, true, null);
+    assertThat(found.routes())
+        .noneMatch(
+            r ->
+                r.steps().stream()
+                    .map(RecipeRoutePlanner.Step::action)
+                    .toList()
+                    .equals(List.of("ANNULMENT", "ANNULMENT", "EXALTED")));
+    assertThat(found.routes())
+        .anySatisfy(
+            r -> {
+              assertThat(r.steps())
+                  .extracting(RecipeRoutePlanner.Step::action)
+                  .containsExactly("ANNULMENT", "EXALTED");
+              assertThat(r.steps().getFirst().omens()).isEmpty();
+              assertThat(r.steps().getFirst().chance().probability()).isEqualTo(.75);
+            });
   }
 
   /** 미공개 훼손 접두가 한 칸을 차지한다. 마지막 칸의 목표는 획득하지만, 더미는 이후 교체 재료로 이어지지 않는다. */

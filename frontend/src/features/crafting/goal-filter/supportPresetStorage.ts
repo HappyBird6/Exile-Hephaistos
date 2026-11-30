@@ -27,21 +27,56 @@ export type PresetEditor = {
   ) => Promise<void>
 }
 
-const prefix = 'hephaistos.support-presets.v1:'
+export const presetStorageName = 'hephaistos.support-presets.v1'
 const namespace = (owner: string | null) =>
-  prefix +
+  presetStorageName +
+  ':' +
   (owner === null ? 'guest:' : 'account:' + encodeURIComponent(owner) + ':')
 
-export function listPresets(owner: string | null) {
+export class PresetStorageUnavailable extends Error {}
+
+function presetRequest<T>(
+  mode: IDBTransactionMode,
+  operation: (store: IDBObjectStore) => IDBRequest<T>,
+): Promise<T> {
+  if (!globalThis.indexedDB)
+    return Promise.reject(new PresetStorageUnavailable())
+  return new Promise((resolve, reject) => {
+    const opening = indexedDB.open(presetStorageName, 1)
+    opening.onupgradeneeded = () => opening.result.createObjectStore('presets')
+    opening.onerror = () => reject(opening.error)
+    opening.onsuccess = () => {
+      const db = opening.result
+      try {
+        const tx = db.transaction('presets', mode)
+        const request = operation(tx.objectStore('presets'))
+        tx.oncomplete = () => {
+          db.close()
+          resolve(request.result)
+        }
+        tx.onabort = () => {
+          db.close()
+          reject(tx.error ?? request.error)
+        }
+      } catch (error) {
+        db.close()
+        reject(error)
+      }
+    }
+  })
+}
+
+export async function listPresets(owner: string | null) {
   const scopes = owner === null ? [null] : [owner, null]
-  const entries: { key: string; name: string; guest: boolean }[] = []
-  for (let i = 0; i < localStorage.length; i++) {
-    const key = localStorage.key(i)
-    if (!key) continue
+  const entries = new Map<
+    string,
+    { key: string; name: string; guest: boolean }
+  >()
+  function include(key: string) {
     for (const scope of scopes) {
       const start = namespace(scope)
       if (key.startsWith(start)) {
-        entries.push({
+        entries.set(key, {
           key,
           name: key.slice(start.length),
           guest: scope === null,
@@ -50,27 +85,56 @@ export function listPresets(owner: string | null) {
       }
     }
   }
-  return entries.sort((a, b) => a.name.localeCompare(b.name))
+  for (let i = 0; i < localStorage.length; i++) {
+    const key = localStorage.key(i)
+    if (key) include(key)
+  }
+  if (globalThis.indexedDB) {
+    try {
+      const keys = await presetRequest('readonly', (store) =>
+        store.getAllKeys(),
+      )
+      for (const key of keys) if (typeof key === 'string') include(key)
+    } catch (error) {
+      if (!entries.size) throw error
+    }
+  }
+  return [...entries.values()].sort((a, b) => a.name.localeCompare(b.name))
 }
 
-export function savePreset(
+export async function savePreset(
   owner: string | null,
   name: string,
   preset: SupportPreset,
+  catalog: Catalog,
+  locale: Locale,
 ) {
   const key = namespace(owner) + name.trim()
   if (!name.trim()) throw new Error('Unnamed preset')
-  if (localStorage.getItem(key) !== null) return null
   validatePreset(preset)
-  localStorage.setItem(key, JSON.stringify(preset))
-  return key
+  const goal = currentPresetGoal(preset, catalog, locale)
+  const value = JSON.stringify({ ...preset, goal })
+  if (localStorage.getItem(key) !== null) return null
+  try {
+    await presetRequest('readwrite', (store) => store.add(value, key))
+    return key
+  } catch (error) {
+    if (error instanceof DOMException && error.name === 'ConstraintError')
+      return null
+    throw error
+  }
 }
 
-export function loadPreset(owner: string | null, key: string): SupportPreset {
+export async function loadPreset(
+  owner: string | null,
+  key: string,
+): Promise<SupportPreset> {
   if (!key.startsWith(namespace(owner)) && !key.startsWith(namespace(null)))
     throw new Error('Unavailable preset')
-  const raw = localStorage.getItem(key)
-  if (!raw) throw new Error('Missing preset')
+  const legacy = localStorage.getItem(key)
+  const raw: unknown =
+    legacy ?? (await presetRequest('readonly', (store) => store.get(key)))
+  if (typeof raw !== 'string') throw new Error('Missing preset')
   const preset = JSON.parse(raw) as SupportPreset
   validatePreset(preset)
   return preset

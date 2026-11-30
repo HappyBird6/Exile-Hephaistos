@@ -613,16 +613,6 @@ public final class RecipeRoutePlanner {
     boolean disposable() {
       return filler != EssenceFiller.RETAINED_HIT;
     }
-
-    /** 비목표 더미가 남아도 미공개 슬롯이 소모된 결과는 추적한다. 목표가 남은 결과는 엑잘 적중 이력에만 귀속한다. */
-    boolean accepts(Step step, Outcome outcome) {
-      boolean removed = outcome.removedModifierIds().contains(modifierId);
-      return switch (filler) {
-        case NON_GOAL -> removed || step.consumedDesecratedSlot();
-        case SACRIFICED_HIT -> removed;
-        case RETAINED_HIT -> !removed;
-      };
-    }
   }
 
   /** 같은 경로의 서로 다른 실제 아이템별 질량과, 그 경로에 빠진 분기가 있는지를 보존한다. */
@@ -1402,6 +1392,18 @@ public final class RecipeRoutePlanner {
     boolean atFixedEnd = fixedSteps != null && path.size() == fixedSteps.size();
     var required = fixedSteps == null || atFixedEnd ? null : fixedSteps.get(path.size());
     var selected = required == null ? null : required.move();
+    Move nextAnnulment = null;
+    if (selected != null
+        && selected.action().equals(WorkbenchCurrency.ANNULMENT.name())
+        && selected.omens().isEmpty()
+        && required.lost().isEmpty()
+        && path.size() + 1 < fixedSteps.size()) {
+      var next = fixedSteps.get(path.size() + 1).move();
+      if (next.action().equals(selected.action())
+          && next.omens().size() == 1
+          && next.omens().iterator().next().affix() != null) nextAnnulment = next;
+    }
+
     boolean replayFracturePreparation =
         required != null
             && required.action().equals(WorkbenchCurrency.DIVINE.name())
@@ -1794,6 +1796,7 @@ public final class RecipeRoutePlanner {
           }
         }
       }
+      if (nextAnnulment != null) replayOpeningMiss(choices, item, before, selected, nextAnnulment);
       evaluatedParents++;
       trace.evaluatedChoices += choices.size();
       extend(
@@ -2441,7 +2444,7 @@ public final class RecipeRoutePlanner {
                   Set.copyOf(move.omenIds()),
                   interested,
                   remaining,
-                  revealToRestore.isEmpty() && before.size() + 1 < allowed.size());
+                  before.size() + 1 < allowed.size());
           remaining -= Math.max(1, law.outcomes().size());
         } else {
           law = cachedSuccessors(item, action, move.omens(), interested, prepares && !replayHit);
@@ -2576,22 +2579,29 @@ public final class RecipeRoutePlanner {
         // 예약 복구용 뼈가 이미 맞춘 목표를 지우면 해당 결과는 실패다. 성공 분모에는 실제 제거 위험을 남긴다.
         if (!revealToRestore.isEmpty() && boneIds.contains(move.action()) && !step.lost().isEmpty())
           continue;
-        if (previousSlot != null
-            && previousSlot.replacements().contains(move)
-            && !previousSlot.accepts(step, outcome)) continue;
         var reservation = move.action().equals("REVEAL") ? Set.<String>of() : revealToRestore;
-        if (reservation.isEmpty()
-            && previousSlot != null
-            && previousSlot.filler() == EssenceFiller.NON_GOAL
-            && previousSlot.replacements().contains(move)
-            && step.consumedDesecratedSlot()) {
-          if (previousReservation == null) {
-            var beforeExalt = prior.witness.parent.state();
-            previousReservation = moves.reservedHiddenTiers(beforeExalt, card, held(beforeExalt));
+        if (previousSlot != null && previousSlot.replacements().contains(move)) {
+          boolean removed = outcome.removedModifierIds().contains(previousSlot.modifierId());
+          // 엑잘에서 적중한 옵션을 유지하거나 희생하는 두 이력에 같은 결과를 두 번 넣지 않는다.
+          if (previousSlot.filler() == EssenceFiller.RETAINED_HIT && removed
+              || previousSlot.filler() == EssenceFiller.SACRIFICED_HIT && !removed) continue;
+          if (previousSlot.filler() == EssenceFiller.NON_GOAL && !removed) {
+            if (!step.consumedDesecratedSlot()
+                && !recoverableEssenceLoss(step, before, outcome, previousSlot.modifierId()))
+              continue;
+            // 기존 M/H가 지워졌어도 미공개 슬롯의 예약은 유지하고, 같은 베이스에서 재획득 후 드러낸다.
+            if (reservation.isEmpty()) {
+              if (previousReservation == null) {
+                var beforeExalt = prior.witness.parent.state();
+                previousReservation =
+                    moves.reservedHiddenTiers(beforeExalt, card, held(beforeExalt));
+              }
+              if (previousReservation.isEmpty()) continue;
+              reservation = previousReservation;
+            }
           }
-          if (previousReservation.isEmpty()) continue;
-          reservation = previousReservation;
         }
+
         var slot =
             intents.stream().anyMatch(c -> c.followup() != null)
                 ? essenceSlot(
@@ -2648,6 +2658,28 @@ public final class RecipeRoutePlanner {
     for (var choice : choices) tiers.addAll(intendedTiers(choice));
     return moves.whittlingHitUpperBound(
         item, held.values(), tiers, choices.stream().anyMatch(Choice::preparation), trace);
+  }
+
+  /** 같은 쪽 더미와 미공개 슬롯이 모두 남고, 작업대가 실제로 기존 M/H를 지운 세 번째 결과인지 검사한다. */
+  private boolean recoverableEssenceLoss(
+      Step step, Map<Integer, String> before, Outcome outcome, String dummyId) {
+    if (step.lost().isEmpty()) return false;
+    var catalog = simulator.catalog();
+    var side = catalog.find(dummyId).orElseThrow().affixType();
+    if (outcome.state().desecrated().stream()
+        .noneMatch(slot -> slot.modifierId() == null && slot.side() == side)) return false;
+    for (var goal : card.options()) {
+      if (!step.lost().contains(goal.number())) continue;
+      var id = before.get(goal.number());
+      if (!outcome.removedModifierIds().contains(id)
+          || catalog.find(id).orElseThrow().affixType() != side
+          || goal.tiers().get(id).stream()
+              .noneMatch(
+                  source ->
+                      source.frequency() == RouteCards.Frequency.M
+                          || source.frequency() == RouteCards.Frequency.H)) return false;
+    }
+    return true;
   }
 
   /** 현재 준비로 새로 붙인 한 칸과, 기존 L을 보호하면서 이어갈 에센스를 식별한다. */
@@ -2780,6 +2812,40 @@ public final class RecipeRoutePlanner {
         && after.explicits().size() > before.explicits().size()
         && after.explicits().stream()
             .noneMatch(m -> !m.fractured() && lowIds.contains(m.modifierId()));
+  }
+
+  /** 저장된 슬롯 확보 재시도는 첫 소멸이 반대쪽 비목표를 제거해 다음 방향 소멸이 여전히 필요한 상태를 재생한다. */
+  private void replayOpeningMiss(
+      List<Choice> choices, ItemState item, Map<Integer, String> held, Move selected, Move next) {
+    var retried = new HashSet<Integer>();
+    boolean otherIntent = false;
+    for (var choice : choices) {
+      if (!choice.move().equals(next)) continue;
+      if (choice.purpose() == Purpose.OPEN_SLOT) retried.add(choice.target());
+      else otherIntent = true;
+    }
+    if (retried.isEmpty()) return;
+    var side = next.omens().iterator().next().affix();
+    var offSide = new HashSet<String>();
+    for (var mod : item.explicits()) {
+      if (!mod.fractured()
+          && !held.containsValue(mod.modifierId())
+          && simulator.catalog().find(mod.modifierId()).orElseThrow().affixType() != side)
+        offSide.add(mod.modifierId());
+    }
+    for (int i = 0; i < choices.size(); i++) {
+      var intent = choices.get(i);
+      if (!intent.move().equals(selected)
+          || intent.purpose() != Purpose.OPEN_SLOT
+          || !retried.contains(intent.target())) continue;
+      // 다음 소멸에 별도 목적도 있다면 첫 소멸이 원래 슬롯을 연 실제 결과도 유지한다.
+      var eligible = new HashSet<>(offSide);
+      if (otherIntent) eligible.addAll(intent.eligibleTiers());
+      choices.set(
+          i,
+          new Choice(
+              intent.target(), selected, true, null, Purpose.OPEN_SLOT, Set.copyOf(eligible)));
+    }
   }
 
   /** 기본 등급 경로에서 합법이었던 한 행동만 선택 등급으로 교체한다. 위험한 제거의 L 보호 여부를 검증할 대안만 함께 둔다. */

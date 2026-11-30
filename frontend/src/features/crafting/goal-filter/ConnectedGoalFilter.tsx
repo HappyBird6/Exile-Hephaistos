@@ -430,6 +430,7 @@ function ConnectedEditor({
           <SupportPresets
             locale={locale}
             goal={goal}
+            catalog={currentCatalog.data}
             start={
               invalidNumber || goal.general.baseItemId !== context.baseItemId
                 ? null

@@ -1,6 +1,7 @@
 package com.poe2craft.craftingsupport.testroutes.application;
 
 import com.poe2craft.shared.crafting.domain.AbyssCraftingState;
+import com.poe2craft.shared.crafting.domain.AugmentSocketRules;
 import com.poe2craft.shared.crafting.domain.DesecrationCurrency;
 import com.poe2craft.shared.crafting.domain.QualityLimitRules;
 import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
@@ -1180,7 +1181,8 @@ final class RecipeMoves {
       add(choices, target, new Move(augment), true);
       return;
     }
-    add(choices, target, new Move(WorkbenchCurrency.ARTIFICER.name()), true);
+    if (AugmentSocketRules.refusal(item).isEmpty())
+      add(choices, target, new Move(WorkbenchCurrency.ARTIFICER.name()), true);
     for (var socket : item.installedAugments()) {
       if (!socket.augmentId().equals(augment)
           && !AugmentCraftingRules.socketBound(socket.augmentId()))

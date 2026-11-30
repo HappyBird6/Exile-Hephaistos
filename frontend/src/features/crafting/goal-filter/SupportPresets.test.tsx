@@ -1,4 +1,8 @@
-import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
+import {
+  onlineManager,
+  QueryClient,
+  QueryClientProvider,
+} from '@tanstack/react-query'
 import {
   fireEvent,
   render,
@@ -7,6 +11,7 @@ import {
   within,
 } from '@testing-library/react'
 import { beforeEach, expect, it, vi } from 'vitest'
+import { IDBFactory, IDBObjectStore } from 'fake-indexeddb'
 import {
   fixtureFetch,
   initialFixture,
@@ -17,6 +22,7 @@ import { loadAccount } from '../../account/auth'
 import { concreteInitial } from '../workbenchApi'
 import { saveSupport } from '../method-search/supportStorage'
 import { CraftStart } from './CraftStart'
+import { SupportPresets } from './SupportPresets'
 import { craftStartMessages } from './craftStartMessages'
 import { emptyGoal } from './editor'
 import { loadStart } from './savedStart'
@@ -32,6 +38,42 @@ import {
 const id = baseIdForKey('solar')!
 const item = { ...concreteInitial(initialFixture), baseItemId: id }
 const goal = emptyGoal(item, 'test-catalog')
+const catalog: Catalog = {
+  version: 1,
+  catalogVersion: goal.catalogVersion,
+  context: {
+    snapshotId: item.snapshotId,
+    baseItemId: id,
+    itemLevel: item.itemLevel,
+  },
+  groupTypes: [
+    {
+      type: 'AND',
+      evaluation: 'SUPPORTED',
+      probability: 'UNKNOWN',
+      reasonCode: null,
+    },
+  ],
+  issues: [],
+  stats: [
+    {
+      statId: 'direct-cold',
+      label: 'Cold resistance',
+      unit: 'percent',
+      kind: 'EXPLICIT',
+      support: {
+        evaluation: 'SUPPORTED',
+        probability: 'UNKNOWN',
+        reasonCode: null,
+      },
+      eligible: true,
+      eligibilityReason: null,
+      sourceStatIds: ['cold'],
+      contributions: [],
+      sourceUrls: [],
+    },
+  ],
+}
 goal.groups[0]!.entries.push({
   id: 'cold',
   statId: 'direct-cold',
@@ -53,37 +95,189 @@ function preset(testQualityChoice: string | null = null): SupportPreset {
     goal,
   }
 }
-beforeEach(() => localStorage.clear())
+beforeEach(() => {
+  localStorage.clear()
+  vi.stubGlobal('indexedDB', new IDBFactory())
+})
 
 it.each([null, '', 'Eshs_Catalyst'])(
   'preserves the start, every goal row and the quality choice %s as a detached named set',
-  (choice) => {
+  async (choice) => {
     const input = preset(choice)
-    const key = savePreset(null, '  Solar setup  ', input)!
-    expect(listPresets(null)).toEqual([
+    const key = (await savePreset(
+      null,
+      '  Solar setup  ',
+      input,
+      catalog,
+      'en',
+    ))!
+    expect(await listPresets(null)).toEqual([
       { key, name: 'Solar setup', guest: true },
     ])
-    expect(loadPreset(null, key)).toEqual(input)
-    const restored = loadPreset(null, key)
+    expect(await loadPreset(null, key)).toEqual(input)
+    const restored = await loadPreset(null, key)
     restored.goal.groups[0]!.entries[0]!.range.min = 99
-    expect(savePreset(null, 'Solar setup', restored)).toBeNull()
-    expect(loadPreset(null, key)).toEqual(input)
+    expect(
+      await savePreset(null, 'Solar setup', restored, catalog, 'en'),
+    ).toBeNull()
+    expect(await loadPreset(null, key)).toEqual(input)
   },
 )
 
-it('lets a logged-in user load guest setups on this browser and isolates other accounts', () => {
-  const guest = savePreset(null, 'Guest', preset())!
-  const alice = savePreset('alice', 'Private', preset(''))!
-  const bob = savePreset('bob', 'Private', preset('Eshs_Catalyst'))!
-  expect(listPresets('alice').map((p) => p.key)).toEqual([guest, alice])
-  expect(listPresets('bob').map((p) => p.key)).toEqual([guest, bob])
-  expect(listPresets(null).map((p) => p.key)).toEqual([guest])
-  expect(loadPreset('alice', guest)).toEqual(preset())
-  expect(() => loadPreset('bob', alice)).toThrow()
-  expect(() => loadPreset(null, bob)).toThrow()
+it('lets a logged-in user load guest setups on this browser and isolates other accounts', async () => {
+  const guest = (await savePreset(null, 'Guest', preset(), catalog, 'en'))!
+  const alice = (await savePreset(
+    'alice',
+    'Private',
+    preset(''),
+    catalog,
+    'en',
+  ))!
+  const bob = (await savePreset(
+    'bob',
+    'Private',
+    preset('Eshs_Catalyst'),
+    catalog,
+    'en',
+  ))!
+  expect((await listPresets('alice')).map((p) => p.key)).toEqual([guest, alice])
+  expect((await listPresets('bob')).map((p) => p.key)).toEqual([guest, bob])
+  expect((await listPresets(null)).map((p) => p.key)).toEqual([guest])
+  expect(await loadPreset('alice', guest)).toEqual(preset())
+  await expect(loadPreset('bob', alice)).rejects.toThrow()
+  await expect(loadPreset(null, bob)).rejects.toThrow()
   localStorage.setItem(alice, '{"start": {}}')
-  expect(() => loadPreset('alice', alice)).toThrow()
-  expect(loadPreset('alice', guest)).toEqual(preset())
+  await expect(loadPreset('alice', alice)).rejects.toThrow()
+  expect(await loadPreset('alice', guest)).toEqual(preset())
+})
+
+it('allows only one simultaneous insert for the same owner and trimmed name', async () => {
+  const owner = 'alice:1'
+  const key = 'hephaistos.support-presets.v1:account:alice%3A1:Shared'
+  const inputs = [preset('Eshs_Catalyst'), preset()]
+  const keys = await Promise.all([
+    savePreset(owner, ' Shared ', inputs[0]!, catalog, 'en'),
+    savePreset(owner, 'Shared', inputs[1]!, catalog, 'en'),
+  ])
+  expect(keys.filter((stored) => stored === key)).toHaveLength(1)
+  expect(keys.filter((stored) => stored === null)).toHaveLength(1)
+  expect(await loadPreset(owner, key)).toEqual(inputs[keys.indexOf(key)])
+  expect(
+    await savePreset(null, 'Shared', preset(''), catalog, 'en'),
+  ).toBeTruthy()
+})
+
+it('uses the same eligibility rules for saving and restoring disabled rows, including stats already on the item', async () => {
+  const ineligible = {
+    ...catalog,
+    stats: [{ ...catalog.stats[0]!, eligible: false }],
+  }
+  const source = structuredClone(preset())
+  await expect(
+    savePreset(null, 'Cold', source, ineligible, 'en'),
+  ).rejects.toMatchObject({
+    rows: ['1 · Cold resistance'],
+  })
+  await expect(
+    savePreset(
+      null,
+      'Stale context',
+      source,
+      {
+        ...catalog,
+        context: { ...catalog.context, itemLevel: item.itemLevel - 1 },
+      },
+      'en',
+    ),
+  ).rejects.toThrow('Incompatible goal catalog')
+  expect(await listPresets(null)).toEqual([])
+  source.start.item.rarity = 'MAGIC'
+  source.start.item.explicits = [
+    { modifierId: 'cold-resistance', values: { cold: 20 } },
+  ]
+  const key = (await savePreset(null, 'Cold', source, ineligible, 'en'))!
+  const stored = await loadPreset(null, key)
+  expect(currentPresetGoal(stored, ineligible, 'en')).toEqual(source.goal)
+  expect(stored.start.item).toEqual(source.start.item)
+})
+
+it('keeps legacy favorites available without IndexedDB and leaves no name behind after an aborted write', async () => {
+  const key = 'hephaistos.support-presets.v1:guest:Existing'
+  localStorage.setItem(key, JSON.stringify(preset()))
+  expect(
+    await savePreset(null, 'Existing', preset(''), catalog, 'en'),
+  ).toBeNull()
+  const nativeAdd = IDBObjectStore.prototype.add
+  const add = vi
+    .spyOn(IDBObjectStore.prototype, 'add')
+    .mockImplementationOnce(function (this: IDBObjectStore, value, key) {
+      const request = nativeAdd.call(this, value, key)
+      this.transaction.abort()
+      return request
+    })
+  try {
+    await expect(
+      savePreset(null, 'New', preset(), catalog, 'en'),
+    ).rejects.toThrow()
+    expect(await listPresets(null)).toEqual([
+      { key, name: 'Existing', guest: true },
+    ])
+  } finally {
+    add.mockRestore()
+  }
+  expect(await savePreset(null, 'New', preset(), catalog, 'en')).toBeTruthy()
+  const blocked = vi.spyOn(indexedDB, 'open').mockImplementation(() => {
+    throw new DOMException('Blocked', 'SecurityError')
+  })
+  expect(await listPresets(null)).toEqual([
+    { key, name: 'Existing', guest: true },
+  ])
+  expect(await loadPreset(null, key)).toEqual(preset())
+  await expect(
+    savePreset(null, 'Blocked', preset(), catalog, 'en'),
+  ).rejects.toThrow()
+  blocked.mockRestore()
+  vi.stubGlobal('indexedDB', undefined)
+  await expect(
+    savePreset(null, 'Unavailable', preset(), catalog, 'en'),
+  ).rejects.toThrow()
+  expect(await loadPreset(null, key)).toEqual(preset())
+  expect(await listPresets(null)).toEqual([
+    { key, name: 'Existing', guest: true },
+  ])
+})
+
+it('saves and restores offline using the catalog already in the editor', async () => {
+  await loadAccount()
+  const onLoad = vi.fn().mockResolvedValue(undefined)
+  const client = new QueryClient()
+  onlineManager.setOnline(false)
+  try {
+    render(
+      <QueryClientProvider client={client}>
+        <SupportPresets
+          locale="en"
+          start={preset().start}
+          goal={goal}
+          catalog={catalog}
+          onLoad={onLoad}
+        />
+      </QueryClientProvider>,
+    )
+    fireEvent.change(screen.getByRole('textbox', { name: 'Favorite name' }), {
+      target: { value: 'Offline' },
+    })
+    const save = screen.getByRole('button', { name: 'Save favorite' })
+    await waitFor(() => expect(save).toBeEnabled())
+    fireEvent.click(save)
+    await screen.findByText('Favorite saved.')
+    fireEvent.click(screen.getByRole('button', { name: 'Load favorite' }))
+    await screen.findByText('Favorite loaded.')
+    expect(onLoad).toHaveBeenCalledWith(preset())
+  } finally {
+    onlineManager.setOnline(true)
+    client.clear()
+  }
 })
 
 it('loads the live starting item, disabled row values and catalyst into the test editor across bases without running a search', async () => {
@@ -118,26 +312,14 @@ it('loads the live starting item, disabled row values and catalyst into the test
             snapshotId: url.searchParams.get('snapshotId'),
             itemLevel: Number(url.searchParams.get('itemLevel')),
           },
-          groupTypes: [],
+          groupTypes: catalog.groupTypes,
           issues: [],
           stats: removeCold
             ? []
             : [
                 {
-                  statId: 'direct-cold',
-                  label: 'Cold resistance',
-                  unit: 'percent',
-                  kind: 'EXPLICIT',
-                  support: {
-                    evaluation: 'SUPPORTED',
-                    probability: 'SUPPORTED',
-                    reasonCode: null,
-                  },
-                  eligible: true,
-                  eligibilityReason: null,
-                  sourceStatIds: ['cold'],
-                  contributions: [],
-                  sourceUrls: [],
+                  ...catalog.stats[0]!,
+                  eligible: Number(url.searchParams.get('itemLevel')) >= 75,
                 },
               ],
         })
@@ -181,8 +363,8 @@ it('loads the live starting item, disabled row values and catalyst into the test
   await waitFor(() => expect(save).toBeEnabled())
   fireEvent.click(save)
   expect(await within(favorite).findByText('Favorite saved.')).toBeVisible()
-  const key = listPresets(null)[0]!.key
-  expect(loadPreset(null, key)).toMatchObject({
+  const key = (await listPresets(null))[0]!.key
+  expect(await loadPreset(null, key)).toMatchObject({
     start: {
       base: 'solar',
       item: { itemLevel: 76 },
@@ -192,7 +374,7 @@ it('loads the live starting item, disabled row values and catalyst into the test
       groups: [{ entries: [{ disabled: true, range: { min: 23, max: 32 } }] }],
     },
   })
-  const older = loadPreset(null, key)
+  const older = await loadPreset(null, key)
   older.start.rulesetIdentity = 'previous-ruleset'
   localStorage.setItem(key, JSON.stringify(older))
   fireEvent.click(screen.getByRole('button', { name: 'Reset goal' }))
@@ -209,6 +391,7 @@ it('loads the live starting item, disabled row values and catalyst into the test
   window.dispatchEvent(new Event('pagehide'))
   first.unmount()
   mount()
+  await screen.findByRole('option', { name: 'Cold jewellery' })
   fireEvent.change(
     await screen.findByRole('combobox', { name: 'Select a favorite' }),
     { target: { value: key } },
@@ -218,7 +401,9 @@ it('loads the live starting item, disabled row values and catalyst into the test
   expect(loadStart('support-test-start')?.rulesetIdentity).toBe(
     initialFixture.rulesetIdentity,
   )
-  expect(loadPreset(null, key).start.rulesetIdentity).toBe('previous-ruleset')
+  expect((await loadPreset(null, key)).start.rulesetIdentity).toBe(
+    'previous-ruleset',
+  )
   expect(
     screen.getByRole('combobox', { name: craftStartMessages.en.baseLabel }),
   ).toHaveValue('solar')
@@ -258,13 +443,26 @@ it('loads the live starting item, disabled row values and catalyst into the test
   expect(loadedRow.getByRole('checkbox')).not.toBeChecked()
   expect(loadedRow.getByPlaceholderText('Min')).toHaveValue('23')
   fireEvent.change(screen.getByRole('spinbutton'), { target: { value: '72' } })
+  fireEvent.change(screen.getByRole('textbox', { name: 'Favorite name' }), {
+    target: { value: 'Unusable at 72' },
+  })
+  await waitFor(() =>
+    expect(screen.getByRole('button', { name: 'Save favorite' })).toBeEnabled(),
+  )
+  fireEvent.click(screen.getByRole('button', { name: 'Save favorite' }))
+  expect(
+    await screen.findByText(
+      /These goal rows are unavailable.*1 · Cold resistance/,
+    ),
+  ).toBeVisible()
+  expect((await listPresets(null)).map((entry) => entry.name)).toEqual([
+    'Cold jewellery',
+  ])
   const raw = localStorage.getItem(key)
   removeCold = true
   fireEvent.click(screen.getByRole('button', { name: 'Load favorite' }))
   expect(
-    await screen.findByText(
-      /These saved goal rows are unavailable.*1 · direct-cold/,
-    ),
+    await screen.findByText(/These goal rows are unavailable.*1 · direct-cold/),
   ).toBeVisible()
   expect(screen.getByRole('spinbutton')).toHaveValue(72)
   expect(localStorage.getItem(key)).toBe(raw)

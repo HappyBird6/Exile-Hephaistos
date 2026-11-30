@@ -151,7 +151,7 @@ class SolarRareTestRoutesTest {
     }
   }
 
-  /** 일반 시작 5목표에서 보호용 접미는 확정 준비하고, 다음 에센스가 더미와 미공개 슬롯 중 실제로 지운 칸을 확인한다. */
+  /** 에센스가 더미·미공개 슬롯·기존 목표 중 지운 칸을 확인하고, 목표 손실은 같은 목표를 되찾아야 완주한다. */
   @Test
   void sacrificialSuffixIsCertainAndIsConsumedByTheNextEssence() {
     var rows = new ArrayList<>(goal.groups().getFirst().entries());
@@ -167,6 +167,7 @@ class SolarRareTestRoutesTest {
     var view = service.calculate(solar, five);
     boolean removedDummy = false;
     boolean removedHidden = false;
+    boolean recoveredGoal = false;
     for (var route : view.routes()) {
       for (int i = 0; i + 1 < route.steps().size(); i++) {
         var add = route.steps().get(i);
@@ -194,6 +195,46 @@ class SolarRareTestRoutesTest {
           assertThat(replaced.desecrated()).isEmpty();
           assertThat(replaced.explicits()).containsAll(after.explicits());
           removedHidden = true;
+        } else if (!use.lost().isEmpty()) {
+          assertThat(replaced.explicits()).contains(slot);
+          var side = catalog.find(slot.modifierId()).orElseThrow().affixType();
+          assertThat(after.desecrated())
+              .singleElement()
+              .satisfies(
+                  hidden -> {
+                    assertThat(hidden.modifierId()).isNull();
+                    assertThat(hidden.side()).isEqualTo(side);
+                  });
+          assertThat(replaced.desecrated()).isEqualTo(after.desecrated());
+          assertThat(use.lost()).hasSize(1);
+          int lost = use.lost().getFirst();
+          var options = view.cards().get(route.cardIndex()).options();
+          var tiers =
+              options.stream()
+                  .filter(o -> o.number() == lost)
+                  .findFirst()
+                  .orElseThrow()
+                  .modifierIds();
+          var original =
+              before.explicits().stream()
+                  .filter(m -> tiers.contains(m.modifierId()))
+                  .findFirst()
+                  .orElseThrow();
+          assertThat(after.explicits()).contains(original);
+          assertThat(catalog.find(original.modifierId()).orElseThrow().affixType()).isEqualTo(side);
+          assertThat(original.values().keySet())
+              .containsAnyOf(
+                  "base_cold_damage_resistance_%", "physical_damage_reduction_rating_+%");
+          assertThat(replaced.explicits()).noneMatch(m -> tiers.contains(m.modifierId()));
+          assertThat(route.steps().subList(i + 2, route.steps().size()))
+              .anyMatch(later -> later.acquired().contains(lost));
+          var end = view.states().get(route.stateIndices().getLast());
+          assertThat(options)
+              .allSatisfy(
+                  o ->
+                      assertThat(end.explicits())
+                          .anyMatch(m -> o.modifierIds().contains(m.modifierId())));
+          recoveredGoal = true;
         } else {
           assertThat(replaced.explicits()).doesNotContain(slot);
           assertThat(replaced.desecrated()).isEqualTo(after.desecrated());
@@ -203,6 +244,7 @@ class SolarRareTestRoutesTest {
     }
     assertThat(removedDummy).isTrue();
     assertThat(removedHidden).isTrue();
+    assertThat(recoveredGoal).isTrue();
   }
 
   /** 명시 정신력 +47을 계속 보존한다. 여유 공간에서 준비한 뼈는 마지막 목표까지 미공개로 둘 수 있다. */

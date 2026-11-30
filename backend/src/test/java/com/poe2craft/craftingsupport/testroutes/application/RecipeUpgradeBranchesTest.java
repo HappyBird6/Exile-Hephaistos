@@ -273,6 +273,136 @@ class RecipeUpgradeBranchesTest {
             });
   }
 
+  /** 같은 쪽 더미·미공개 슬롯·기존 목표 중 기존 M/H가 지워지면 그 옵션을 다시 얻은 경우만 완주한다. */
+  @Test
+  void replacementCanLoseAndRegainAnExistingGoalBesideTheReservedSlot() {
+    var fixture = new RecipeTransitionsTest();
+    String mana = "amulet:prefix:azure";
+    var suffixes = List.of(fixture.strength, "amulet:suffix:of-battle", "amulet:suffix:of-haast");
+    var base =
+        fixture
+            .item(ItemState.Rarity.RARE, mana, suffixes.get(0), suffixes.get(1), suffixes.get(2))
+            .withDesecrated(
+                List.of(new ItemState.DesecratedSlot("reserved", AffixType.PREFIX, null)));
+    var essence = "PERFECT_ESSENCE_ENHANCEMENT";
+    var goals = new ArrayList<RouteCards.Option>();
+    var ids =
+        List.of(
+            mana,
+            suffixes.get(0),
+            suffixes.get(1),
+            suffixes.get(2),
+            fixture.defences,
+            fixture.life);
+    for (int i = 0; i < ids.size(); i++) {
+      var source =
+          switch (i) {
+            case 4 -> new RouteCards.Source("C", essence, null);
+            case 5 -> new RouteCards.Source("D", "Preserved_Collarbone", null);
+            default -> new RouteCards.Source("B", null, RouteCards.Frequency.M);
+          };
+      goals.add(new RouteCards.Option(i + 1, Map.of(ids.get(i), List.of(source))));
+    }
+    var card = new RouteCards.Card(goals, 0);
+    Predicate<ItemState> reached =
+        item ->
+            item.explicits().stream().map(ModifierInstance::modifierId).toList().containsAll(ids);
+    var selected =
+        List.of(
+            new RecipeRoutePlanner.Step("EXALTED", List.of(), List.of(), List.of(), null),
+            new RecipeRoutePlanner.Step(
+                essence,
+                List.of(WorkbenchOmen.SINISTRAL_CRYSTALLISATION.id()),
+                List.of(5),
+                List.of(1),
+                null),
+            new RecipeRoutePlanner.Step(
+                "ANNULMENT",
+                List.of(WorkbenchOmen.SINISTRAL_ANNULMENT.id()),
+                List.of(),
+                List.of(),
+                null),
+            new RecipeRoutePlanner.Step("EXALTED", List.of(), List.of(1), List.of(), null),
+            new RecipeRoutePlanner.Step("REVEAL", List.of(), List.of(6), List.of(), null));
+    var replay =
+        RecipeRoutePlanner.evaluateFixed(
+            fixture.workbench, base, card, reached, 100_000, true, null, selected);
+    var recovered = replay.routes().getFirst();
+    var search =
+        RecipeRoutePlanner.calculate(
+            fixture.workbench, base, List.of(card), reached, 100_000, true, null);
+    assertThat(search.routes())
+        .anySatisfy(
+            r -> {
+              assertThat(r.steps())
+                  .extracting(RecipeRoutePlanner.Step::action)
+                  .containsExactlyElementsOf(
+                      selected.stream().map(RecipeRoutePlanner.Step::action).toList());
+              assertThat(r.steps().get(1).omens()).isEqualTo(selected.get(1).omens());
+              assertThat(r.steps().get(1).lost()).containsExactly(1);
+              assertThat(r.steps().get(2).omens()).isEqualTo(selected.get(2).omens());
+              assertThat(r.probability()).isEqualTo(recovered.probability());
+            });
+    var afterEssence = replay.states().get(recovered.stateIndices().get(1));
+    assertThat(afterEssence.desecrated()).isEqualTo(base.desecrated());
+    assertThat(afterEssence.explicits())
+        .extracting(ModifierInstance::modifierId)
+        .doesNotContain(mana);
+    assertThat(recovered.steps().get(1).consumedDesecratedSlot()).isFalse();
+    // 기존 마나를 잃는 에센스의 세 제거 대상은 기존 마나·미공개 슬롯·엑잘 더미다.
+    // 더미가 목표 생명력에 적중했다면 해당 질량은 별도 럭키 경로에서만 후속 에센스에 들어간다.
+    var firstPool =
+        fixture
+            .workbench
+            .abyssPlan(
+                AbyssCraftingState.from(base, fixture.catalog), WorkbenchCurrency.EXALTED, Set.of())
+            .branches()
+            .getFirst()
+            .candidates();
+    long firstTotal = firstPool.stream().mapToLong(ModifierDefinition::weight).sum();
+    long firstMiss =
+        firstPool.stream()
+            .filter(d -> !d.id().equals(fixture.life))
+            .mapToLong(ModifierDefinition::weight)
+            .sum();
+    assertThat(recovered.steps().get(1).chance().probability())
+        .isEqualTo(firstMiss / (3d * firstTotal));
+    assertThat(recovered.steps().get(2).chance().probability()).isEqualTo(1d / 3);
+    var open = replay.states().get(recovered.stateIndices().get(2));
+    var redraw =
+        fixture
+            .workbench
+            .abyssPlan(
+                AbyssCraftingState.from(open, fixture.catalog), WorkbenchCurrency.EXALTED, Set.of())
+            .branches()
+            .getFirst()
+            .candidates();
+    long manaWeight =
+        redraw.stream().filter(d -> d.id().equals(mana)).findFirst().orElseThrow().weight();
+    long redrawTotal = redraw.stream().mapToLong(ModifierDefinition::weight).sum();
+    assertThat(recovered.probability())
+        .isEqualTo((double) firstMiss * manaWeight / (9d * firstTotal * redrawTotal));
+    assertThat(reached.test(replay.states().get(recovered.stateIndices().getLast()))).isTrue();
+
+    var low = new ArrayList<>(goals);
+    low.set(
+        0,
+        new RouteCards.Option(
+            1, Map.of(mana, List.of(new RouteCards.Source("B", null, RouteCards.Frequency.L)))));
+    assertThat(
+            RecipeRoutePlanner.evaluateFixed(
+                    fixture.workbench,
+                    base,
+                    new RouteCards.Card(low, 0),
+                    reached,
+                    100_000,
+                    true,
+                    null,
+                    selected)
+                .routes())
+        .isEmpty();
+  }
+
   /** 냉기 승급은 의도한 획득이다. 추가 접미가 제거되면 냉기를 유지하며 냉기가 제거된 경우에만 다시 얻는다. */
   @Test
   void replacementKeepsOrLosesTheActualUpgradeEssenceGoal() {
