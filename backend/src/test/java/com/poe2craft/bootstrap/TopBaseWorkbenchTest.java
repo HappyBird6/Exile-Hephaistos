@@ -7,6 +7,7 @@ import com.poe2craft.shared.crafting.domain.CraftingEngine;
 import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
 import com.poe2craft.shared.crafting.domain.WorkbenchOmen;
 import com.poe2craft.shared.crafting.domain.WorkbenchSimulator;
+import com.poe2craft.shared.item.EquipmentCurrencyCatalog;
 import com.poe2craft.shared.item.ItemCatalog;
 import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ItemStateValidator;
@@ -53,13 +54,14 @@ class TopBaseWorkbenchTest {
   @ParameterizedTest
   @ValueSource(strings = {"soldier", "imperial"})
   void ordinaryCraftingDispatchQualityAndCrossBaseSafety(String key) {
-    var c = ItemCatalogLoader.loadTopBase(key);
-    assertThat(c.metadata().snapshotId().length()).isLessThanOrEqualTo(120);
+    var source = ItemCatalogLoader.loadTopBase(key);
+    assertThat(source.metadata().snapshotId().length()).isLessThanOrEqualTo(120);
     var service = service();
     var initial = service.initial(key, 82);
-    assertThat(initial.state().baseItemId()).isEqualTo(c.base().id());
+    assertThat(initial.state().baseItemId()).isEqualTo(source.base().id());
     assertThat(initial.qualityLimit().maximumQuality()).isEqualTo(20);
-    assertThat(c.compatibleSnapshotIds()).isEmpty();
+    assertThat(source.compatibleSnapshotIds()).isEmpty();
+    var c = EquipmentCurrencyCatalog.enrich(source);
     var state = normal(c);
     for (var action :
         List.of(
@@ -82,7 +84,11 @@ class TopBaseWorkbenchTest {
         .isEqualTo(old.base().id());
     assertThat(
             service
-                .apply(normal(old), WorkbenchCurrency.TRANSMUTATION, Set.of(), new Random(831))
+                .apply(
+                    normal(EquipmentCurrencyCatalog.enrich(old)),
+                    WorkbenchCurrency.TRANSMUTATION,
+                    Set.of(),
+                    new Random(831))
                 .applied())
         .isTrue();
   }
@@ -90,8 +96,8 @@ class TopBaseWorkbenchTest {
   @ParameterizedTest
   @ValueSource(strings = {"soldier", "imperial"})
   void exactPerfectPathsOmenAndClassRestrictions(String key) {
-    var c = ItemCatalogLoader.loadTopBase(key);
     var service = service();
+    var c = EquipmentCurrencyCatalog.enrich(ItemCatalogLoader.loadTopBase(key));
     var alchemy = service.apply(normal(c), WorkbenchCurrency.ALCHEMY, Set.of(), new Random(19));
     assertThat(alchemy.applied()).isTrue();
     var selected =

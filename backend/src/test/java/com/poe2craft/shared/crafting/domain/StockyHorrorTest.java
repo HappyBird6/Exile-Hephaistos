@@ -30,9 +30,8 @@ import org.junit.jupiter.api.Test;
  *       이름에 명시한 시나리오의 실제 결과·보존 상태를 기대값과 비교한다.
  *   <li>{@code crystallisationRestrictsRemovalAndPreservesOtherOmensAndFractures()}: 이름에 명시한 시나리오의
  *       실제 결과·보존 상태를 기대값과 비교한다.
- *   <li>{@code
- *       survivingFamilyFullSuffixAndLockedTargetBlockWithoutPruningButSoleUnlockedTargetCanReplace()}:
- *       이름에 명시한 시나리오의 실제 결과·보존 상태를 기대값과 비교한다.
+ *   <li>{@code fullSuffixRestrictsRemovalAndExistingCraftedTargetsRemainProtected()}: 이름에 명시한 시나리오의
+ *       실제 결과·보존 상태를 기대값과 비교한다.
  *   <li>{@code fracturedHorrorCannotBeRemovedAndDivineKeepsSixtyWithoutRollingIt()}: 이름에 명시한 시나리오의
  *       실제 결과·보존 상태를 기대값과 비교한다.
  *   <li>{@code
@@ -145,8 +144,7 @@ class StockyHorrorTest {
   }
 
   @Test
-  void
-      survivingFamilyFullSuffixAndLockedTargetBlockWithoutPruningButSoleUnlockedTargetCanReplace() {
+  void fullSuffixRestrictsRemovalAndExistingCraftedTargetsRemainProtected() {
     var full =
         f.rare(
             82,
@@ -155,9 +153,15 @@ class StockyHorrorTest {
             "stocky-mitts:suffix:of-the-brute",
             "stocky-mitts:suffix:of-the-penguin",
             "stocky-mitts:suffix:of-the-salamander");
+    var applied = f.simulator.apply(full, action, Set.of(), new Random(77));
+    assertThat(applied.applied()).isTrue();
+    var removed = applied.events().getFirst();
+    assertThat(f.catalog.find(removed.modifierId()).orElseThrow().affixType())
+        .isEqualTo(ModifierDefinition.AffixType.SUFFIX);
+    assertThat(removed.selectionProbability()).isEqualTo(1.0 / 3);
+    assertThat(applied.events().getLast().modifierId()).isEqualTo(target);
     for (var before :
         List.of(
-            full,
             f.rare(82, "", target, "stocky-mitts:prefix:sanguine"),
             f.rare(82, target, target),
             f.root)) {

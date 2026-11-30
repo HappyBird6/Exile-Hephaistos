@@ -33,21 +33,19 @@ import org.junit.jupiter.api.*;
 class ReviewedAmuletGoalTest {
   @TestFactory
   Stream<DynamicTest> everyRegisteredAmuletEvaluatesEveryCatalogStat() {
+    var cfg = new CatalogConfiguration();
+    var base = cfg.itemCatalog(cfg.workbenchDefinitions());
+    var wb = cfg.workbenchService(base, cfg.workbenchSimulator(base, cfg.craftingEngine(base)));
+    var definitions = GoalDefinitionsLoader.load();
+    var directStats = definitions.directStats();
+    var service =
+        new GoalFilterService(new GoalCatalogIndex(BundledGoalCatalogs.load(wb), definitions));
     return Stream.concat(Stream.of("solar"), ReviewedAmulets.BASES.keySet().stream().sorted())
         .map(
             key ->
                 DynamicTest.dynamicTest(
                     key,
                     () -> {
-                      var cfg = new CatalogConfiguration();
-                      var base = cfg.itemCatalog(cfg.workbenchDefinitions());
-                      var wb =
-                          cfg.workbenchService(
-                              base, cfg.workbenchSimulator(base, cfg.craftingEngine(base)));
-                      var service =
-                          new GoalFilterService(
-                              new GoalCatalogIndex(
-                                  BundledGoalCatalogs.load(wb), GoalDefinitionsLoader.load()));
                       var initial = wb.initial(key, 82);
                       var root = initial.state();
                       var catalog =
@@ -81,11 +79,17 @@ class ReviewedAmuletGoalTest {
                             .isFalse();
                       }
                       for (var stat : catalog.stats()) {
-                        // New source-only implicits remain visible but grant no inferred goal math.
-                        if (stat.kind() == GoalCatalog.Kind.IMPLICIT
-                            && !GoalDefinitionsLoader.load()
-                                .directStats()
-                                .containsKey(stat.sourceStatIds().getFirst())) {
+                        if (stat.kind() == GoalCatalog.Kind.PSEUDO) {
+                          assertThat(stat.support().evaluation()).isEqualTo(Capability.SUPPORTED);
+                          continue;
+                        }
+                        var raw = stat.sourceStatIds().getFirst();
+                        var definitionEntry = directStats.get(raw);
+                        // 검토되지 않은 단위는 명시·고정 옵션 모두 원문을 유지하며 수치를 유추하지 않는다.
+                        if (definitionEntry == null) {
+                          assertThat(stat.unit()).as(stat.statId()).isEqualTo("source");
+                          assertThat(stat.support().reasonCode())
+                              .isEqualTo("UNIT_OR_EFFECT_NOT_REVIEWED");
                           assertThat(stat.support().evaluation()).isEqualTo(Capability.UNSUPPORTED);
                           assertThat(stat.support().probability())
                               .isEqualTo(Capability.UNSUPPORTED);
@@ -94,15 +98,9 @@ class ReviewedAmuletGoalTest {
                         assertThat(stat.support().evaluation())
                             .as(key + ":" + stat.statId())
                             .isEqualTo(Capability.SUPPORTED);
-                        if (stat.kind() == GoalCatalog.Kind.PSEUDO) continue;
-                        var definitionEntry =
-                            GoalDefinitionsLoader.load()
-                                .directStats()
-                                .get(stat.sourceStatIds().getFirst());
                         if (Boolean.TRUE.equals(definitionEntry.evaluationOnly()))
                           assertThat(stat.support().probability())
                               .isEqualTo(Capability.UNSUPPORTED);
-                        var raw = stat.sourceStatIds().getFirst();
                         var definition =
                             initial.modifiers().values().stream()
                                 .filter(

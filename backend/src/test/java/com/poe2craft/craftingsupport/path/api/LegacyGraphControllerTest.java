@@ -11,6 +11,7 @@ import com.poe2craft.shared.crafting.api.CraftingCatalogController;
 import com.poe2craft.shared.crafting.domain.StateBucket;
 import com.poe2craft.shared.item.ItemCatalog;
 import com.poe2craft.shared.item.ManualRevealCatalog;
+import com.poe2craft.shared.item.ModifierDefinition;
 import com.poe2craft.shared.item.SolarAmulet;
 import com.poe2craft.shared.ruleset.api.RulesetBoundary;
 import java.util.List;
@@ -72,6 +73,11 @@ class LegacyGraphControllerTest {
 
   @Test
   void initialAndTransitionsUseTheBundledCatalog() throws Exception {
+    int prefixCount =
+        (int)
+            catalog.modifiers().values().stream()
+                .filter(d -> d.affixType() == ModifierDefinition.AffixType.PREFIX)
+                .count();
     mvc.perform(get("/api/v1/crafting/initial").param("itemLevel", "70"))
         .andExpect(status().isOk())
         .andExpect(jsonPath("$.state.itemLevel").value(70))
@@ -80,7 +86,7 @@ class LegacyGraphControllerTest {
         .andExpect(jsonPath("$.baseRules.magicSuffixes").value(catalog.base().magicSuffixes()))
         .andExpect(jsonPath("$.baseRules.rarePrefixes").value(catalog.base().rarePrefixes()))
         .andExpect(jsonPath("$.baseRules.rareSuffixes").value(catalog.base().rareSuffixes()))
-        .andExpect(jsonPath("$.metadata.prefixCount").value(85))
+        .andExpect(jsonPath("$.metadata.prefixCount").value(prefixCount))
         .andExpect(jsonPath("$.actions.length()").value(6))
         .andExpect(jsonPath("$.baseMaterialActions").isArray())
         .andExpect(

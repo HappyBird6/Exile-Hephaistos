@@ -53,6 +53,14 @@ class PathSearchContractTest {
       var output =
           json.readTree(json.writeValueAsBytes(json.treeToValue(example.get("value"), type)));
       assertThat(output).isEqualTo(example.get("value"));
+      if (type == Create.class) {
+        var legacyInput = example.get("value").deepCopy();
+        ((com.fasterxml.jackson.databind.node.ObjectNode) legacyInput.at("/start/item"))
+            .remove("desecrated");
+        var legacy = json.treeToValue(legacyInput, Create.class);
+        assertThat(legacy.start().item().desecrated()).isEmpty();
+        assertThat(json.readTree(json.writeValueAsBytes(legacy))).isEqualTo(output);
+      }
       roundTrips.add(example.deepCopy());
     }
     for (var point : fixture.path("oracle").path("observations")) {

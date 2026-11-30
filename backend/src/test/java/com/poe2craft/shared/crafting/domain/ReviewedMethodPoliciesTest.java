@@ -38,9 +38,12 @@ class ReviewedMethodPoliciesTest {
                 "USER_APPROVED_UNIFORM_CANDIDATES_NOT_GAME_WEIGHTS")
             .contains(policy)) continue;
         ItemCatalog catalog;
+        var source = "/catalog/" + directory.getFileName() + "/";
         try (var data = Files.newInputStream(file);
-            var raw = Files.newInputStream(directory.resolve("base.raw.json"));
-            var details = Files.newInputStream(directory.resolve("details.raw.json"))) {
+            var raw = getClass().getResourceAsStream(source + "base.raw.json");
+            var details = getClass().getResourceAsStream(source + "details.raw.json")) {
+          assertThat(raw).as("%sbase.raw.json", source).isNotNull();
+          assertThat(details).as("%sdetails.raw.json", source).isNotNull();
           catalog = ItemCatalogLoader.load(data, raw, details);
         }
         var model = BasicCurrencyTransitions.forMethodSearch(catalog, "uniform-catalog-audit");

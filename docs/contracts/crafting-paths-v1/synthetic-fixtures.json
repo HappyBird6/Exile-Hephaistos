@@ -27,7 +27,8 @@
             ],
             "conditions": [],
             "augmentSockets": null,
-            "catalystQuality": null
+            "catalystQuality": null,
+            "desecrated": []
           },
           "provenance": {
             "rulesetIdentity": "synthetic:ruleset-v1",
@@ -271,7 +272,8 @@
                 ],
                 "conditions": [],
                 "augmentSockets": null,
-                "catalystQuality": null
+                "catalystQuality": null,
+                "desecrated": []
               },
               "goalStatus": "NO_MATCH"
             },
@@ -294,7 +296,8 @@
                 ],
                 "conditions": [],
                 "augmentSockets": null,
-                "catalystQuality": null
+                "catalystQuality": null,
+                "desecrated": []
               },
               "goalStatus": "MATCH"
             }
@@ -543,7 +546,8 @@
                 ],
                 "conditions": [],
                 "augmentSockets": null,
-                "catalystQuality": null
+                "catalystQuality": null,
+                "desecrated": []
               },
               "goalStatus": "NO_MATCH"
             },
@@ -566,7 +570,8 @@
                 ],
                 "conditions": [],
                 "augmentSockets": null,
-                "catalystQuality": null
+                "catalystQuality": null,
+                "desecrated": []
               },
               "goalStatus": "MATCH"
             },
@@ -589,7 +594,8 @@
                 ],
                 "conditions": [],
                 "augmentSockets": null,
-                "catalystQuality": null
+                "catalystQuality": null,
+                "desecrated": []
               },
               "goalStatus": "NO_MATCH"
             }
@@ -925,7 +931,8 @@
                 ],
                 "conditions": [],
                 "augmentSockets": null,
-                "catalystQuality": null
+                "catalystQuality": null,
+                "desecrated": []
               },
               "goalStatus": "NO_MATCH"
             },
@@ -948,7 +955,8 @@
                 ],
                 "conditions": [],
                 "augmentSockets": null,
-                "catalystQuality": null
+                "catalystQuality": null,
+                "desecrated": []
               },
               "goalStatus": "MATCH"
             }
@@ -1012,7 +1020,8 @@
               ],
               "conditions": [],
               "augmentSockets": null,
-              "catalystQuality": null
+              "catalystQuality": null,
+              "desecrated": []
             },
             "goalStatus": "NO_MATCH"
           },
@@ -1035,7 +1044,8 @@
               ],
               "conditions": [],
               "augmentSockets": null,
-              "catalystQuality": null
+              "catalystQuality": null,
+              "desecrated": []
             },
             "goalStatus": "MATCH"
           }
@@ -1308,7 +1318,8 @@
                 ],
                 "conditions": [],
                 "augmentSockets": null,
-                "catalystQuality": null
+                "catalystQuality": null,
+                "desecrated": []
               },
               "goalStatus": "NO_MATCH"
             },
@@ -1331,7 +1342,8 @@
                 ],
                 "conditions": [],
                 "augmentSockets": null,
-                "catalystQuality": null
+                "catalystQuality": null,
+                "desecrated": []
               },
               "goalStatus": "MATCH"
             }
@@ -1597,7 +1609,8 @@
                 ],
                 "conditions": [],
                 "augmentSockets": null,
-                "catalystQuality": null
+                "catalystQuality": null,
+                "desecrated": []
               },
               "goalStatus": "NO_MATCH"
             },
@@ -1620,7 +1633,8 @@
                 ],
                 "conditions": [],
                 "augmentSockets": null,
-                "catalystQuality": null
+                "catalystQuality": null,
+                "desecrated": []
               },
               "goalStatus": "MATCH"
             },
@@ -1643,7 +1657,8 @@
                 ],
                 "conditions": [],
                 "augmentSockets": null,
-                "catalystQuality": null
+                "catalystQuality": null,
+                "desecrated": []
               },
               "goalStatus": "NO_MATCH"
             }
@@ -1927,7 +1942,8 @@
                 ],
                 "conditions": [],
                 "augmentSockets": null,
-                "catalystQuality": null
+                "catalystQuality": null,
+                "desecrated": []
               },
               "goalStatus": "NO_MATCH"
             },
@@ -1950,7 +1966,8 @@
                 ],
                 "conditions": [],
                 "augmentSockets": null,
-                "catalystQuality": null
+                "catalystQuality": null,
+                "desecrated": []
               },
               "goalStatus": "MATCH"
             },
@@ -1973,7 +1990,8 @@
                 ],
                 "conditions": [],
                 "augmentSockets": null,
-                "catalystQuality": null
+                "catalystQuality": null,
+                "desecrated": []
               },
               "goalStatus": "NO_MATCH"
             }
@@ -2272,7 +2290,8 @@
                 ],
                 "conditions": [],
                 "augmentSockets": null,
-                "catalystQuality": null
+                "catalystQuality": null,
+                "desecrated": []
               },
               "goalStatus": "NO_MATCH"
             },
@@ -2295,7 +2314,8 @@
                 ],
                 "conditions": [],
                 "augmentSockets": null,
-                "catalystQuality": null
+                "catalystQuality": null,
+                "desecrated": []
               },
               "goalStatus": "NO_MATCH"
             }
@@ -2747,7 +2767,8 @@
               ],
               "conditions": [],
               "augmentSockets": null,
-              "catalystQuality": null
+              "catalystQuality": null,
+              "desecrated": []
             },
             "goalStatus": "NO_MATCH"
           },
@@ -2770,7 +2791,8 @@
               ],
               "conditions": [],
               "augmentSockets": null,
-              "catalystQuality": null
+              "catalystQuality": null,
+              "desecrated": []
             },
             "goalStatus": "MATCH"
           }

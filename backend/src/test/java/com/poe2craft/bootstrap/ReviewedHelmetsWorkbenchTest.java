@@ -6,6 +6,7 @@ import com.poe2craft.shared.crafting.domain.CraftingEngine;
 import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
 import com.poe2craft.shared.crafting.domain.WorkbenchOmen;
 import com.poe2craft.shared.crafting.domain.WorkbenchSimulator;
+import com.poe2craft.shared.item.EquipmentCurrencyCatalog;
 import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ItemStateValidator;
 import com.poe2craft.shared.item.ModifierInstance;
@@ -28,7 +29,7 @@ class ReviewedHelmetsWorkbenchTest {
   @ParameterizedTest
   @ValueSource(strings = {"freebooter", "gladiatorial", "grinning"})
   void completePoolsSharedEvasionCraftingAndClassSpecificEssences(String key) {
-    var c = ItemCatalogLoader.loadTopBase(key);
+    var source = ItemCatalogLoader.loadTopBase(key);
     var solar = ItemCatalogLoader.loadDefault();
     var service =
         new CatalogConfiguration()
@@ -39,22 +40,23 @@ class ReviewedHelmetsWorkbenchTest {
           case "gladiatorial" -> 147;
           default -> 135;
         };
-    assertThat(c.modifiers()).hasSize(ordinary + 1);
-    assertThat(c.modifiers().values().stream().filter(d -> d.weight() > 0)).hasSize(ordinary);
+    assertThat(source.modifiers()).hasSize(ordinary + 1);
+    assertThat(source.modifiers().values().stream().filter(d -> d.weight() > 0)).hasSize(ordinary);
     assertThat(
-            c.modifiers().values().stream()
+            source.modifiers().values().stream()
                 .filter(d -> d.weight() > 0)
                 .map(d -> d.weight())
                 .distinct()
                 .count())
         .isGreaterThan(1);
-    assertThat(c.modifiers().values())
+    assertThat(source.modifiers().values())
         .anySatisfy(
             d -> {
               assertThat(d.id()).startsWith("polished-bracers:suffix:");
               assertThat(d.familyIds()).contains("EvasionAppliesToDeflection");
             });
     var initial = service.initial(key, 82);
+    var c = EquipmentCurrencyCatalog.enrich(source);
     assertThat(initial.state().implicits()).isEmpty();
     assertThat(initial.augmentSockets()).isZero();
     assertThat(initial.qualityLimit().maximumQuality()).isEqualTo(20);

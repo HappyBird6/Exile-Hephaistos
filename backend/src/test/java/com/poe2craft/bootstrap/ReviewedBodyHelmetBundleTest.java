@@ -6,6 +6,7 @@ import com.poe2craft.shared.crafting.domain.CraftingEngine;
 import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
 import com.poe2craft.shared.crafting.domain.WorkbenchOmen;
 import com.poe2craft.shared.crafting.domain.WorkbenchSimulator;
+import com.poe2craft.shared.item.EquipmentCurrencyCatalog;
 import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ItemStateValidator;
 import com.poe2craft.shared.item.ModifierInstance;
@@ -30,7 +31,7 @@ class ReviewedBodyHelmetBundleTest {
   @ValueSource(
       strings = {"slipstrike", "death-mail", "sleek", "vile", "wolfskin", "ancestral", "cryptic"})
   void completeSourcePoolsCraftingClassGatesAndLowItemLevel(String key) {
-    var c = ItemCatalogLoader.loadTopBase(key);
+    var source = ItemCatalogLoader.loadTopBase(key);
     boolean body = ReviewedBodies.BASES.containsKey(key);
     int ordinary =
         switch (key) {
@@ -42,10 +43,10 @@ class ReviewedBodyHelmetBundleTest {
           case "cryptic" -> 135;
           default -> throw new IllegalArgumentException(key);
         };
-    assertThat(c.modifiers()).hasSize(ordinary + (body ? 5 : 3));
-    assertThat(c.modifiers().values().stream().filter(d -> d.weight() > 0)).hasSize(ordinary);
+    assertThat(source.modifiers()).hasSize(ordinary + (body ? 5 : 3));
+    assertThat(source.modifiers().values().stream().filter(d -> d.weight() > 0)).hasSize(ordinary);
     assertThat(
-            c.modifiers().values().stream()
+            source.modifiers().values().stream()
                 .filter(d -> d.weight() > 0)
                 .map(d -> d.weight())
                 .distinct()
@@ -56,6 +57,7 @@ class ReviewedBodyHelmetBundleTest {
         new CatalogConfiguration()
             .workbenchService(solar, new WorkbenchSimulator(solar, new CraftingEngine(solar)));
     var initial = service.initial(key, 82);
+    var c = EquipmentCurrencyCatalog.enrich(source);
     assertThat(initial.state().baseItemId()).isEqualTo(c.base().id());
     assertThat(initial.state().implicits()).isEmpty();
     assertThat(initial.augmentSockets()).isZero();

@@ -24,8 +24,8 @@ import org.junit.jupiter.api.Test;
  * <ul>
  *   <li>{@code bothSourcedAffixesAndEveryUnlockedRemovalRemainReachableWithSeparateAssumptions()}:
  *       이름에 명시한 시나리오의 실제 결과·보존 상태를 기대값과 비교한다.
- *   <li>{@code fullAffixAndSurvivingSharedFamilyBlockRatherThanPruneOutcomesOrRemovalBranches()}:
- *       이름에 명시한 시나리오의 실제 결과·보존 상태를 기대값과 비교한다. 사용하는 예외: {@code AssertionError}.
+ *   <li>{@code fullAffixConstrainsRemovalWhileSurvivingSharedFamilyBlocks()}: 이름에 명시한 시나리오의 실제
+ *       결과·보존 상태를 기대값과 비교한다. 사용하는 예외: {@code AssertionError}.
  *   <li>{@code soleUnlockedMarkCanBeReplacedWithoutDuplicateFamilyAndUnrelatedOmensSurvive()}: 이름에
  *       명시한 시나리오의 실제 결과·보존 상태를 기대값과 비교한다.
  *   <li>{@code pairedCrystallisationIsRejectedBeforeDrawing()}: 이름에 명시한 시나리오의 실제 결과·보존 상태를 기대값과
@@ -106,7 +106,7 @@ class StockyAbyssTest {
   }
 
   @Test
-  void fullAffixAndSurvivingSharedFamilyBlockRatherThanPruneOutcomesOrRemovalBranches() {
+  void fullAffixConstrainsRemovalWhileSurvivingSharedFamilyBlocks() {
     var full =
         fixture.rare(
             82,
@@ -117,7 +117,25 @@ class StockyAbyssTest {
             "stocky-mitts:suffix:of-the-brute");
     var overlap = fixture.rare(82, "", targets.getFirst(), "stocky-mitts:suffix:of-the-brute");
     var locked = fixture.rare(82, targets.getFirst(), targets.getFirst());
-    for (var before : List.of(full, overlap, locked, fixture.root)) {
+    var reached = new HashSet<String>();
+    for (int seed = 0; seed < 32; seed++) {
+      var result = simulator.apply(full, action, Set.of(), new Random(seed * 104729L));
+      assertThat(result.applied()).isTrue();
+      var removed = result.events().getFirst();
+      var added = result.events().getLast();
+      reached.add(added.modifierId());
+      var side = fixture.catalog.find(added.modifierId()).orElseThrow().affixType();
+      assertThat(added.selectionProbability()).isEqualTo(0.5);
+      if (side == ModifierDefinition.AffixType.PREFIX) {
+        assertThat(fixture.catalog.find(removed.modifierId()).orElseThrow().affixType())
+            .isEqualTo(side);
+        assertThat(removed.selectionProbability()).isEqualTo(1.0 / 3);
+      } else {
+        assertThat(removed.selectionProbability()).isEqualTo(0.25);
+      }
+    }
+    assertThat(reached).containsExactlyInAnyOrderElementsOf(targets);
+    for (var before : List.of(overlap, locked, fixture.root)) {
       var result =
           simulator.apply(
               before,

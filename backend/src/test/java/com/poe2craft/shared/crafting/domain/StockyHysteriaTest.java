@@ -96,6 +96,21 @@ class StockyHysteriaTest extends StockyCraftingFixture {
   void blocksAnyUnverifiedRemovalBranchWithoutFilteringOrMutatingTheItem() {
     var magic =
         simulator.apply(root, WorkbenchCurrency.TRANSMUTATION, Set.of(), new Random(1)).state();
+    var full =
+        rare(
+            82,
+            "",
+            "stocky-mitts:prefix:sanguine",
+            "stocky-mitts:suffix:of-the-brute",
+            "stocky-mitts:suffix:of-the-penguin",
+            "stocky-mitts:suffix:of-the-salamander");
+    var applied = simulator.apply(full, action, Set.of(), new Random(1));
+    assertThat(applied.applied()).isTrue();
+    var removed = applied.events().getFirst();
+    assertThat(catalog.find(removed.modifierId()).orElseThrow().affixType())
+        .isEqualTo(ModifierDefinition.AffixType.SUFFIX);
+    assertThat(removed.selectionProbability()).isEqualTo(1.0 / 3);
+    assertThat(applied.events().getLast().modifierId()).isEqualTo(target);
     for (var before :
         List.of(
             root,
@@ -103,13 +118,6 @@ class StockyHysteriaTest extends StockyCraftingFixture {
             rare(82, ""),
             rare(44, "", "stocky-mitts:prefix:sanguine"),
             rare(82, target, target),
-            rare(
-                82,
-                "",
-                "stocky-mitts:prefix:sanguine",
-                "stocky-mitts:suffix:of-the-brute",
-                "stocky-mitts:suffix:of-the-penguin",
-                "stocky-mitts:suffix:of-the-salamander"),
             rare(82, "", "stocky-mitts:prefix:sanguine", target))) {
       var result = simulator.apply(before, action, Set.of(), new Random(1));
       assertThat(result.applied()).isFalse();

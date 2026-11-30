@@ -7,6 +7,7 @@ import com.poe2craft.shared.crafting.domain.CraftingEngine;
 import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
 import com.poe2craft.shared.crafting.domain.WorkbenchOmen;
 import com.poe2craft.shared.crafting.domain.WorkbenchSimulator;
+import com.poe2craft.shared.item.EquipmentCurrencyCatalog;
 import com.poe2craft.shared.item.ItemCatalog;
 import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ItemStateValidator;
@@ -62,7 +63,7 @@ class ReviewedGlovesWorkbenchTest {
   @ValueSource(
       strings = {"massive", "sirenscale", "adherent", "polished", "blacksteel-gloves", "war-wraps"})
   void fullPoolPublishedWeightCraftingAndLegacyIsolation(String key) {
-    var c = ItemCatalogLoader.loadTopBase(key);
+    var source = ItemCatalogLoader.loadTopBase(key);
     var service = service();
     var initial = service.initial(key, 82);
     int ordinary =
@@ -75,10 +76,10 @@ class ReviewedGlovesWorkbenchTest {
           case "war-wraps" -> 180;
           default -> throw new IllegalArgumentException(key);
         };
-    assertThat(c.modifiers()).hasSize(ordinary + 4);
-    assertThat(c.modifiers().values().stream().filter(d -> d.weight() > 0)).hasSize(ordinary);
+    assertThat(source.modifiers()).hasSize(ordinary + 4);
+    assertThat(source.modifiers().values().stream().filter(d -> d.weight() > 0)).hasSize(ordinary);
     assertThat(
-            c.modifiers().values().stream()
+            source.modifiers().values().stream()
                 .filter(d -> d.weight() > 0)
                 .map(d -> d.weight())
                 .distinct()
@@ -87,7 +88,8 @@ class ReviewedGlovesWorkbenchTest {
     assertThat(initial.qualityLimit().maximumQuality()).isEqualTo(20);
     assertThat(initial.state().implicits()).isEmpty();
     assertThat(initial.augmentSockets()).isZero();
-    assertThat(c.compatibleSnapshotIds()).isEmpty();
+    assertThat(source.compatibleSnapshotIds()).isEmpty();
+    var c = EquipmentCurrencyCatalog.enrich(source);
     var state = normal(c, 82);
     var first = service.apply(state, WorkbenchCurrency.TRANSMUTATION, Set.of(), new Random(77));
     long totalEligibleWeight =
@@ -142,8 +144,8 @@ class ReviewedGlovesWorkbenchTest {
   @ValueSource(
       strings = {"massive", "sirenscale", "adherent", "polished", "blacksteel-gloves", "war-wraps"})
   void sourceEssencesClassRefusalFracturesAndLowLevel(String key) {
-    var c = ItemCatalogLoader.loadTopBase(key);
     var service = service();
+    var c = EquipmentCurrencyCatalog.enrich(ItemCatalogLoader.loadTopBase(key));
     var suffix =
         c.modifiers().values().stream()
             .filter(
@@ -249,12 +251,16 @@ class ReviewedGlovesWorkbenchTest {
       assertThat(refused.applied()).isFalse();
       assertThat(refused.state()).isEqualTo(rare);
     }
+    var horror = service.apply(rare, WorkbenchCurrency.ESSENCE_HORROR, Set.of(), new Random(77));
+    assertThat(horror.applied()).isTrue();
+    assertThat(horror.events().getLast().modifierId())
+        .isEqualTo("stocky-mitts:suffix:essence-socketed-augment-effect");
+    assertThat(new ItemStateValidator(c).validate(horror.state())).isEmpty();
     for (var action :
         List.of(
             WorkbenchCurrency.PERFECT_ESSENCE_ICE,
             WorkbenchCurrency.PERFECT_ESSENCE_BODY,
             WorkbenchCurrency.ARTIFICER,
-            WorkbenchCurrency.ESSENCE_HORROR,
             WorkbenchCurrency.RUNIC_ALLOY,
             WorkbenchCurrency.CATALYST_FLESH)) {
       var refused = service.apply(rare, action, Set.of(), new Random(77));

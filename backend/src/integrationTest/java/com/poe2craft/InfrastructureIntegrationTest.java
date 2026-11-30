@@ -11,12 +11,16 @@ import com.poe2craft.shared.crafting.domain.StateBucket;
 import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
 import com.poe2craft.shared.item.ItemCatalog;
 import com.poe2craft.shared.item.SolarAmulet;
+import java.io.IOException;
+import java.util.ArrayList;
 import org.flywaydb.core.Flyway;
+import org.flywaydb.core.api.MigrationInfo;
 import org.jooq.DSLContext;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.autoconfigure.web.servlet.AutoConfigureMockMvc;
 import org.springframework.boot.test.context.SpringBootTest;
+import org.springframework.core.io.support.PathMatchingResourcePatternResolver;
 import org.springframework.data.redis.core.StringRedisTemplate;
 import org.springframework.test.context.DynamicPropertyRegistry;
 import org.springframework.test.context.DynamicPropertySource;
@@ -138,8 +142,18 @@ class InfrastructureIntegrationTest {
   }
 
   @Test
-  void emptyDatabaseMigratesAndRestartDoesNotReapplyMigration() {
-    assertThat(flyway.info().applied()).hasSize(4);
+  void emptyDatabaseMigratesAndRestartDoesNotReapplyMigration() throws IOException {
+    var resources = new PathMatchingResourcePatternResolver();
+    var expected = new ArrayList<String>();
+    for (var directory : java.util.List.of("migration", "testmigration")) {
+      var scripts = resources.getResources("classpath*:db/" + directory + "/V*.sql");
+      assertThat(scripts).as(directory).isNotEmpty();
+      for (var script : scripts) expected.add(script.getFilename());
+    }
+    assertThat(flyway.info().applied())
+        .extracting(MigrationInfo::getScript)
+        .containsExactlyInAnyOrderElementsOf(expected);
+    flyway.validate();
     assertThat(flyway.migrate().migrationsExecuted).isZero();
     assertThat(
             dsl.fetchCount(

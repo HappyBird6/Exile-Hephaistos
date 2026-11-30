@@ -4,7 +4,6 @@ import static org.assertj.core.api.Assertions.*;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.poe2craft.shared.item.infrastructure.ItemCatalogLoader;
-import com.poe2craft.shared.ruleset.SealedResources;
 import java.util.*;
 import org.junit.jupiter.api.Test;
 
@@ -75,7 +74,9 @@ class PublishedArmourWeightsTest {
       if (!RESTORED_POOLS.contains(base.pool())) continue;
       var catalog = ItemCatalogLoader.loadTopBase(base.key());
       assertThat(catalog.metadata().weightPolicy()).isEqualTo("POE2DB_AS_PUBLISHED");
-      try (var input = SealedResources.open("/catalog/" + base.pool() + "/base.raw.json")) {
+      try (var input =
+          getClass().getResourceAsStream("/catalog/" + base.pool() + "/base.raw.json")) {
+        assertThat(input).as("보존된 원본 %s", base.pool()).isNotNull();
         var source = mapper.readTree(input);
         for (var d : catalog.modifiers().values()) {
           if (d.weight() <= 0 || d.layer() != ModifierDefinition.Layer.EXPLICIT) continue;

@@ -108,7 +108,7 @@ class StockyWorkbenchTest {
   @Test
   void fullPoolSupportsOrdinaryCraftingFractureAndModelledRerolls() throws Exception {
     var service = service();
-    var catalog = stocky();
+    var catalog = service.simulator(initial(service)).catalog();
     for (int seed = 0; seed < 40; seed++) {
       var random = new Random(seed);
       var rare = service.apply(initial(service), WorkbenchCurrency.ALCHEMY, Set.of(), random);
@@ -117,7 +117,7 @@ class StockyWorkbenchTest {
       assertThat(rare.state().explicits()).hasSize(4);
       assertThat(rare.ruleVersion())
           .isEqualTo(
-              "equipment-currency-v1-stocky-workbench-artificer-v26-homogenising-legacy-v1-legacy-five-v1-omen-composition-v2-fracture-whittling-v2-catalyst-max-v1-refined-sapphire-v1-quality-cap-preserve-v2-sanctification-unfractured-rounded-v3-user-selected-equipment-quality-maximum-v2-quality-infuser-once-plus-ten-v1");
+              "equipment-currency-v1-stocky-workbench-artificer-v26-homogenising-legacy-v1-legacy-five-v1-omen-composition-v2-fracture-whittling-v2-catalyst-max-v1-refined-sapphire-v1-quality-cap-preserve-v2-sanctification-unfractured-rounded-v3-user-selected-equipment-quality-maximum-v2-quality-infuser-once-plus-ten-v1-essence-full-side-v1-augment-weight-v1-resistance-magnitude-v1");
       var locked =
           service.apply(rare.state(), WorkbenchCurrency.FRACTURING, Set.of(), random).state();
       var fracture =
