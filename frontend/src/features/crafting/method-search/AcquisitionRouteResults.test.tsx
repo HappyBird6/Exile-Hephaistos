@@ -1078,31 +1078,40 @@ it.each([200, 422])(
   },
 )
 
-it('retries a temporary server failure with the same request', async () => {
-  await setLocale('en')
-  const fetch = vi
-    .fn<typeof globalThis.fetch>()
-    .mockImplementation(
-      async () => new Response('Unavailable', { status: 503 }),
-    )
-  vi.stubGlobal('fetch', fetch)
-  const recover = vi.fn()
-  show(request, recover)
-  fireEvent.click(await screen.findByRole('button', { name: 'Retry' }))
-  await waitFor(() => expect(fetch).toHaveBeenCalledTimes(2))
-  for (const [url, init] of fetch.mock.calls) {
-    expect(url).toBe('/api/v1/crafting/support/goal-filters/test-routes')
-    expect(init?.method).toBe('POST')
-    expect(new Headers(init?.headers).get(rulesetHeader)).toBe(
-      request.start.provenance.rulesetIdentity,
-    )
-    expect(JSON.parse(String(init?.body))).toEqual({
-      item: request.start.item,
-      goal: request.goal,
-    })
-  }
-  expect(recover).not.toHaveBeenCalled()
-})
+it.each([undefined, 'Flesh_Catalyst'])(
+  'retries a temporary server failure with the same request (catalyst: %s)',
+  async (catalyst) => {
+    await setLocale('en')
+    const fetch = vi
+      .fn<typeof globalThis.fetch>()
+      .mockImplementation(
+        async () => new Response('Unavailable', { status: 503 }),
+      )
+    vi.stubGlobal('fetch', fetch)
+    const recover = vi.fn()
+    const retryRequest = structuredClone(request)
+    if (catalyst) {
+      retryRequest.goal.general.quality = 40
+      retryRequest.qualityCatalyst = catalyst
+    }
+    show(retryRequest, recover)
+    fireEvent.click(await screen.findByRole('button', { name: 'Retry' }))
+    await waitFor(() => expect(fetch).toHaveBeenCalledTimes(2))
+    for (const [url, init] of fetch.mock.calls) {
+      expect(url).toBe('/api/v1/crafting/support/goal-filters/test-routes')
+      expect(init?.method).toBe('POST')
+      expect(new Headers(init?.headers).get(rulesetHeader)).toBe(
+        retryRequest.start.provenance.rulesetIdentity,
+      )
+      expect(JSON.parse(String(init?.body))).toEqual({
+        item: retryRequest.start.item,
+        goal: retryRequest.goal,
+        ...(catalyst ? { qualityCatalyst: catalyst } : {}),
+      })
+    }
+    expect(recover).not.toHaveBeenCalled()
+  },
+)
 
 it('rejects a response from another ruleset', async () => {
   vi.stubGlobal(
