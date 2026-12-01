@@ -84,6 +84,19 @@ export function loadStart(key = 'start') {
 }
 export function restoredStart(key = 'start') {
   const stored = loadStart(key)
+  if (!stored && key === 'support-test-start') {
+    const legacy = loadStart('start')
+    if (legacy)
+      return {
+        ...legacy,
+        editing: true,
+        started: false,
+        searchRequest: null,
+        testQualityChoice: null,
+        abstractQuality:
+          legacy.abstractQuality ?? (legacy.abstractQuality40 ? 40 : 0),
+      }
+  }
   const saved = stored
     ? {
         ...stored,

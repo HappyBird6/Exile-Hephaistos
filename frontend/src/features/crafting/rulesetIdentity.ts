@@ -10,8 +10,10 @@ export function rulesetHeaders(identity: string | undefined) {
   return { 'Content-Type': 'application/json', [rulesetHeader]: identity }
 }
 
+export class RulesetMismatchError extends Error {}
+
 export function verifyRulesetResponse(response: Response, identity: string) {
   if (response.headers.get(rulesetHeader) !== identity)
-    throw new Error(translate('ruleset.request_changed'))
+    throw new RulesetMismatchError(translate('ruleset.request_changed'))
 }
 import { translate } from '../../shared/i18n/i18n'

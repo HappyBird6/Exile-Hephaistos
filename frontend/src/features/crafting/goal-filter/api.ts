@@ -1,5 +1,6 @@
 import { craftingFetch as fetch } from '../../../shared/gameIdTransport'
 import {
+  RulesetMismatchError,
   rulesetHeaders,
   rulesetHeader,
   verifyRulesetResponse,
@@ -109,3 +110,11 @@ export async function readGoalFilterResponse<T>(
 
 // Bootstrap recovery and the goal editor must share the catalog's verified identity.
 export const httpGoalFilterAdapter = createHttpGoalFilterAdapter()
+
+export function isRulesetMismatch(error: unknown) {
+  return (
+    error instanceof RulesetMismatchError ||
+    (error instanceof GoalFilterApiError &&
+      error.issues.some((issue) => issue.code === 'RULESET_IDENTITY_MISMATCH'))
+  )
+}

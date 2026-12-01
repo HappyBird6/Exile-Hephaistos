@@ -83,6 +83,7 @@ export function CraftStart({
   activeOmens?: string[]
   maxMillis?: number
   results?: ComponentType<{
+    onRulesChanged?: () => void
     request: CreateRequest
     baseName: string
     definitions: Initial['modifiers']
@@ -1232,6 +1233,7 @@ export function CraftStart({
         draft.rootDefinitions && (
           <section ref={tree} tabIndex={-1} aria-label={copy.tree}>
             <Results
+              onRulesChanged={reloadCatalog}
               active={active}
               request={draft.searchRequest}
               definitions={draft.rootDefinitions}

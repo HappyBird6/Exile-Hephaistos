@@ -144,7 +144,7 @@ function serve(result: AcquisitionResult) {
   vi.stubGlobal('fetch', fetch)
   return fetch
 }
-function show(start = request) {
+function show(start = request, onRulesChanged = () => {}) {
   const client = new QueryClient({
     defaultOptions: { queries: { retry: false } },
   })
@@ -157,6 +157,7 @@ function show(start = request) {
     <QueryClientProvider client={client}>
       <CurrencyPriceContext.Provider value={market}>
         <AcquisitionRouteResults
+          onRulesChanged={onRulesChanged}
           request={start}
           definitions={definitions}
           baseName="Solar Amulet"
@@ -1054,6 +1055,28 @@ it('labels both socket replacement choices with the localized material and one-b
   expect(steps[0]).toHaveTextContent(/^아스트리드의 창의성 \(소켓 2\)$/)
   expect(steps[1]).not.toHaveTextContent('소켓')
 })
+
+it.each([200, 409])(
+  'recovers a ruleset mismatch without resending the obsolete request (%i)',
+  async (status) => {
+    await setLocale('en')
+    const fetch = vi.fn(
+      async () =>
+        new Response(JSON.stringify({ code: 'RULESET_IDENTITY_MISMATCH' }), {
+          status,
+          headers: { [rulesetHeader]: 'new-rules' },
+        }),
+    )
+    vi.stubGlobal('fetch', fetch)
+    const recover = vi.fn()
+    show(request, recover)
+    fireEvent.click(
+      await screen.findByRole('button', { name: 'Refresh catalog' }),
+    )
+    expect(recover).toHaveBeenCalledOnce()
+    expect(fetch).toHaveBeenCalledTimes(1)
+  },
+)
 
 it('rejects a response from another ruleset', async () => {
   vi.stubGlobal(

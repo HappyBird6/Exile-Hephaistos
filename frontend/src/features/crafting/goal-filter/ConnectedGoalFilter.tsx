@@ -9,6 +9,7 @@ import {
 import { goalSources } from '../method-search/graphDisplay'
 import { resetMessages } from './resetMessages'
 import {
+  hasImplicitGoal,
   readSupport,
   saveSupport,
   validGoal,
@@ -283,12 +284,22 @@ function ConnectedEditor({
       (compact ? readSupport(storageKey, validGoal) : null) ??
       savedRequestGoal ??
       (testQuality ? readSupport('support-test-goal', validGoal) : null)
+    const legacy = !saved && testQuality ? readSupport('goal', validGoal) : null
+    const compatible =
+      legacy &&
+      legacy.general.baseItemId === context.baseItemId &&
+      !hasImplicitGoal(legacy) &&
+      !hasActiveTotalGoal(legacy, initialCatalog)
+        ? legacy
+        : null
     const empty = emptyGoal(
       initialCatalog.context,
       initialCatalog.catalogVersion,
     )
     return createGoalFilterEditor(
-      testQuality ? flatEditorGoal(saved, empty) : (saved ?? empty),
+      testQuality
+        ? flatEditorGoal(saved ?? compatible, empty)
+        : (saved ?? empty),
     )
   })
   const goal = useStore(editor, (state) => state.goal)

@@ -10,7 +10,7 @@ import { App } from '../../app/App'
 import { useItemDraft } from './draft'
 import { fixtureFetch, jsonResponse } from '../../shared/test/craftingFixtures'
 
-async function show(fromTestTab = false) {
+async function show(fromTestTab = false, goalKey = 'support-test-flat-goal') {
   useItemDraft.getState().setBase(82, 'solar')
   const goalFixture = await mockGoalFilterAdapter.catalog(
     fixtureContext,
@@ -18,7 +18,7 @@ async function show(fromTestTab = false) {
   )
   const goal = emptyGoal({ baseItemId: 'solar' }, 'test-catalog')
   addStat(goal.groups[0]!, goalFixture.stats[0]!)
-  saveSupport('support-test-flat-goal', goal)
+  saveSupport(goalKey, goal)
 
   vi.stubGlobal(
     'fetch',
@@ -107,7 +107,7 @@ it('uses keyboard navigation across workbench, support and history', async () =>
 
 it('redirects the former test URL to Craft Support and submits its selected base and goal to the route list', async () => {
   history.replaceState(null, '', '/support-test')
-  await show(true)
+  await show(true, 'goal')
   await openWorkbenchPanel(
     await screen.findByRole('tab', { name: 'Craft Support' }),
   )

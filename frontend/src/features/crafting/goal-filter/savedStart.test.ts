@@ -24,6 +24,20 @@ it('restores editor items with omitted optional defaults and keeps the immutable
     searchRequest: request,
   }
   saveSupport('start', data)
+  expect(restoredStart('support-test-start')).toMatchObject({
+    item,
+    editing: true,
+    started: false,
+    searchRequest: null,
+  })
+  saveSupport('support-test-start', {
+    ...data,
+    text: 'new draft',
+    searchRequest: null,
+  })
+  expect(restoredStart('support-test-start')).toMatchObject({
+    text: 'new draft',
+  })
   expect(loadStart()).toEqual(data)
   expect(restoredStart()).toEqual({ ...data, abstractQuality: 0 })
   request.goal.groups[0]!.entries[0]!.statId =

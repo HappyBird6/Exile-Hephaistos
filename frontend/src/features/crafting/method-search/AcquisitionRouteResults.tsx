@@ -1,3 +1,4 @@
+import { supportLayoutMessages } from '../supportLayoutMessages'
 import { resolveRoute, useRouteKeys } from './routeIdentity'
 import { useQueries, useQuery, useQueryClient } from '@tanstack/react-query'
 import { useEffect, useMemo, useRef, useState } from 'react'
@@ -17,7 +18,7 @@ import {
   workbenchActionNames,
   type WorkbenchAction,
 } from '../currencyDefinitions'
-import { GoalFilterApiError } from '../goal-filter/api'
+import { isRulesetMismatch } from '../goal-filter/api'
 import { craftStartMessages } from '../goal-filter/craftStartMessages'
 import { localizedAction } from '../localizedCrafting'
 import { localizedModifierText } from '../localizedModifiers'
@@ -75,6 +76,7 @@ type Props = {
   request: CreateRequest
   definitions: Initial['modifiers']
   baseName: string
+  onRulesChanged?: () => void
   active: boolean
 }
 
@@ -107,6 +109,7 @@ export function AcquisitionRouteResults({
   definitions,
   baseName,
   active,
+  onRulesChanged,
 }: Props) {
   const { locale } = useI18n()
   const messages = pathTreeMessages[locale]
@@ -116,16 +119,21 @@ export function AcquisitionRouteResults({
   })
   const keys = useRouteKeys(query.data)
   if (query.isError) {
-    const changed =
-      query.error instanceof GoalFilterApiError &&
-      query.error.issues.some(
-        (issue) => issue.code === 'RULESET_IDENTITY_MISMATCH',
-      )
+    const changed = isRulesetMismatch(query.error)
     return (
       <p role="alert">
         {changed ? messages.changed : messages.error}{' '}
-        <button type="button" onClick={() => void query.refetch()}>
-          {craftStartMessages[locale].retry}
+        <button
+          type="button"
+          onClick={
+            changed && onRulesChanged
+              ? onRulesChanged
+              : () => void query.refetch()
+          }
+        >
+          {changed && onRulesChanged
+            ? supportLayoutMessages[locale].reload
+            : craftStartMessages[locale].retry}
         </button>
       </p>
     )
@@ -135,6 +143,7 @@ export function AcquisitionRouteResults({
     return <p role="status">{messages.unavailable}</p>
   return (
     <RouteList
+      onRulesChanged={onRulesChanged}
       keys={keys}
       key={request.clientRequestId + query.dataUpdatedAt}
       result={query.data}
@@ -146,12 +155,14 @@ export function AcquisitionRouteResults({
 }
 
 function RouteList({
+  onRulesChanged,
   keys,
   result,
   definitions: startingDefinitions,
   request,
   baseName,
 }: {
+  onRulesChanged?: (() => void) | undefined
   keys: string[]
   result: AcquisitionResult
   definitions: Initial['modifiers']
@@ -593,8 +604,17 @@ function RouteList({
   const status = replay?.isError ? (
     <p role="alert">
       {messages.error}{' '}
-      <button type="button" onClick={() => void replay.refetch()}>
-        {craftStartMessages[locale].retry}
+      <button
+        type="button"
+        onClick={
+          isRulesetMismatch(replay.error) && onRulesChanged
+            ? onRulesChanged
+            : () => void replay.refetch()
+        }
+      >
+        {isRulesetMismatch(replay.error) && onRulesChanged
+          ? supportLayoutMessages[locale].reload
+          : craftStartMessages[locale].retry}
       </button>
     </p>
   ) : (

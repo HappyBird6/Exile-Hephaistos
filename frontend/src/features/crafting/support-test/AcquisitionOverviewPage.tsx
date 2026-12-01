@@ -1,3 +1,4 @@
+import { isRulesetMismatch } from '../goal-filter/api'
 import { useRouteKeys, resolveRoute } from '../method-search/routeIdentity'
 import { useQuery, useQueryClient } from '@tanstack/react-query'
 import { useI18n } from '../../../shared/i18n/i18n'
@@ -110,9 +111,13 @@ export default function AcquisitionOverviewPage() {
       {request && activeQuery.isError ? (
         <p role="alert">
           {messages.error}{' '}
-          <button type="button" onClick={() => void activeQuery.refetch()}>
-            {craftStartMessages[locale].retry}
-          </button>
+          {isRulesetMismatch(activeQuery.error) ? (
+            <a href="/?workbench=support">{backLabel}</a>
+          ) : (
+            <button type="button" onClick={() => void activeQuery.refetch()}>
+              {craftStartMessages[locale].retry}
+            </button>
+          )}
         </p>
       ) : (
         <p role="status">

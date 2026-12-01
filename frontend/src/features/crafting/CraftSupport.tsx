@@ -1,1 +1,3 @@
-export { CraftStart as CraftSupport } from './goal-filter/CraftStart'
+import { memo } from 'react'
+import { CraftStart } from './goal-filter/CraftStart'
+export const CraftSupport = memo(CraftStart)

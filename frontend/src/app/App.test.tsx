@@ -1,3 +1,4 @@
+import { StrictMode } from 'react'
 import { currencyButton } from '../shared/test/workbenchQueries'
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
 import { act, fireEvent, render, screen, waitFor } from '@testing-library/react'
@@ -243,3 +244,19 @@ it.each(locales)(
     window.history.replaceState({}, '', previous)
   },
 )
+
+it('preserves the old overview destination through StrictMode effects', async () => {
+  history.replaceState(null, '', '/support-test/overview?route=2&grades=3#item')
+  render(
+    <StrictMode>
+      <QueryClientProvider client={client}>
+        <App />
+      </QueryClientProvider>
+    </StrictMode>,
+  )
+  await waitFor(() =>
+    expect(location.pathname + location.search + location.hash).toBe(
+      '/support/overview?route=2&grades=3#item',
+    ),
+  )
+})

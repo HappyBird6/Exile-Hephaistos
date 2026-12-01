@@ -166,10 +166,10 @@ function SupportRedirect() {
     const url = new URL(location.href)
     if (url.pathname === '/support-test/overview')
       url.pathname = '/support/overview'
-    else {
+    else if (url.pathname === '/support-test') {
       url.pathname = '/'
       url.searchParams.set('workbench', 'support')
-    }
+    } else return
     navigate(url.href, { replace: true, scroll: false })
   }, [])
   return null

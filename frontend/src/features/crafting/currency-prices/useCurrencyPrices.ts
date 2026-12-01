@@ -1,4 +1,4 @@
-import { useRef } from 'react'
+import { useCallback, useMemo, useRef } from 'react'
 import { performanceSettings as budget } from '../../../shared/performance'
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
 import { loadCurrencyPrices } from './api'
@@ -40,14 +40,21 @@ export function useCurrencyPrices(): CurrencyMarket {
         : budget.pricePollMs,
     refetchIntervalInBackground: false,
   })
-  return {
-    data: query.data,
-    pending: query.isPending,
-    refreshing:
-      mutation.isPending || query.isFetching || query.data?.refreshing === true,
-    error: query.isError || mutation.isError,
-    refresh: () => {
-      if (!mutation.isPending) mutation.mutate()
-    },
-  }
+  const { isPending, mutate } = mutation
+  const refresh = useCallback(() => {
+    if (!isPending) mutate()
+  }, [isPending, mutate])
+  const refreshing =
+    isPending || query.isFetching || query.data?.refreshing === true
+  const error = query.isError || mutation.isError
+  return useMemo(
+    () => ({
+      data: query.data,
+      pending: query.isPending,
+      refreshing,
+      error,
+      refresh,
+    }),
+    [query.data, query.isPending, refreshing, error, refresh],
+  )
 }

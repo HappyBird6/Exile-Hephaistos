@@ -420,6 +420,15 @@ function ReadyCraftingPage({
     )
   })
   useEffect(() => {
+    const url = new URL(location.href)
+    if (
+      view === 'support' &&
+      url.pathname === '/' &&
+      !url.searchParams.has('workbench')
+    ) {
+      url.searchParams.set('workbench', 'support')
+      navigate(url.href, { replace: true, scroll: false })
+    }
     saveSupport('workspace', view)
   }, [view])
   const [supportVisited, setSupportVisited] = useState(view === 'support')
