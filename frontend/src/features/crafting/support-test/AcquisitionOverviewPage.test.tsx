@@ -35,7 +35,7 @@ const params = new URLSearchParams({
   request: request.clientRequestId,
   route: '1',
 })
-const href = '/support-test/overview?' + params
+const href = '/support/overview?' + params
 
 afterEach(() => {
   window.history.replaceState(null, '', '/')
@@ -67,25 +67,28 @@ async function openOverview(url = href, client = new QueryClient()) {
   )
 }
 
-it('opens the selected session directly from its cached film', async () => {
-  const client = new QueryClient()
-  client.setQueryData(['plan-film', href], {
-    id: 'selected',
-    title: 'Selected session',
-    frames: [],
-  })
-  const fetch = vi.fn()
-  vi.stubGlobal('fetch', fetch)
-  await openOverview(href, client)
-  expect(
-    screen.getByRole('heading', { name: 'Selected session' }),
-  ).toBeVisible()
-  expect(screen.getByRole('link', { name: 'Return' })).toHaveAttribute(
-    'href',
-    '/support-test?' + params,
-  )
-  expect(fetch).not.toHaveBeenCalled()
-})
+it.each([href, href.replace('/support/', '/support-test/')])(
+  'opens the cached film stored at %s',
+  async (storedHref) => {
+    const client = new QueryClient()
+    client.setQueryData(['plan-film', storedHref], {
+      id: 'selected',
+      title: 'Selected session',
+      frames: [],
+    })
+    const fetch = vi.fn()
+    vi.stubGlobal('fetch', fetch)
+    await openOverview(href, client)
+    expect(
+      screen.getByRole('heading', { name: 'Selected session' }),
+    ).toBeVisible()
+    expect(screen.getByRole('link', { name: 'Return' })).toHaveAttribute(
+      'href',
+      '/?workbench=support&' + params,
+    )
+    expect(fetch).not.toHaveBeenCalled()
+  },
+)
 
 it.each(['total', 'NOT'])(
   'keeps a saved overview from recomputing a retired %s goal',
@@ -151,7 +154,7 @@ it.each(['request=older&route=0', 'request=older&route=-1'])(
     saveRequest()
     const fetch = vi.fn()
     vi.stubGlobal('fetch', fetch)
-    await openOverview('/support-test/overview?' + search)
+    await openOverview('/support/overview?' + search)
     expect(screen.getByRole('status')).toHaveTextContent('Not available')
     expect(fetch).not.toHaveBeenCalled()
   },
@@ -191,7 +194,7 @@ it.each([
     expect(screen.getByRole('heading', { name: 'Target 2 · 1' })).toBeVisible()
     expect(screen.getByRole('link', { name: 'Return' })).toHaveAttribute(
       'href',
-      url.replace('/overview?', '?'),
+      url.replace('/support/overview?', '/?workbench=support&'),
     )
     expect(fetch.mock.calls.map((call) => call[0])).toEqual([
       '/api/v1/crafting/support/goal-filters/test-routes',
@@ -293,7 +296,7 @@ async function link(base: Parameters<typeof routeKeys>[0], grade?: string) {
   const query = new URLSearchParams(params)
   query.set('routeKey', (await routeKeys(base))[1]!)
   if (grade) query.set('grades', grade)
-  return '/support-test/overview?' + query
+  return '/support/overview?' + query
 }
 
 it('finds the original recipe after insertion and replays only its grades', async () => {

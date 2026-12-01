@@ -52,7 +52,7 @@ export function acquisitionOverviewHref(
   if (routeKey) params.set('routeKey', routeKey)
   const selection = gradeSearch(grades)
   if (selection) params.set('grades', selection)
-  return '/support-test/overview?' + params
+  return '/support/overview?' + params
 }
 
 function materialId(action: string) {

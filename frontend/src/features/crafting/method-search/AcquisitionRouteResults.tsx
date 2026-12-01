@@ -447,6 +447,10 @@ function RouteList({
       }))
   const optionText = (option: RouteOption) =>
     acquisitionTierText(option.modifierIds, definitions, locale, option)
+  const goalLabel = (number: number) => {
+    const option = card.options.find((target) => target.number === number)
+    return option ? optionText(option) : String(number)
+  }
   const frameIndex = cursor ?? steps.length
   const selectedState = film?.frames[frameIndex]?.state
   const acquiredLabels = (selected?.steps[frameIndex - 1]?.acquired ?? []).map(
@@ -467,11 +471,21 @@ function RouteList({
             ),
             locale,
           )
-        : String(number)
+        : option
+          ? optionText(option)
+          : String(number)
     },
   )
-  const title = (route: AcquisitionRoute) =>
-    acquisitionRouteTitle(route, locale)
+  const title = (route: AcquisitionRoute) => {
+    const options = result.cards[route.cardIndex]?.options ?? []
+    const labels = route.order.map((number) => {
+      const goal = options.find((option) => option.number === number)
+      return goal && optionText(goal)
+    })
+    return labels.length && labels.every(Boolean)
+      ? labels.join(' → ')
+      : acquisitionRouteTitle(route, locale)
+  }
   const href = (index: number) =>
     acquisitionOverviewHref(
       request.clientRequestId,
@@ -480,7 +494,11 @@ function RouteList({
       keys[index],
     )
   function writeSelection(index: number | null, grades?: number[]) {
-    if (location.pathname !== '/support-test') return
+    if (
+      location.pathname !== '/' ||
+      new URLSearchParams(location.search).get('workbench') !== 'support'
+    )
+      return
     const url = new URL(location.href)
     url.searchParams.set('request', request.clientRequestId)
     if (index === null) url.searchParams.delete('route')
@@ -714,17 +732,6 @@ function RouteList({
                 <details>
                   <summary>{copy.order}</summary>
                   <div role="region" aria-label={copy.order}>
-                    <p>{title(base)}</p>
-                    {card.options.length > 0 && (
-                      <dl>
-                        {card.options.map((option) => (
-                          <div key={option.number}>
-                            <dt>{option.number}</dt>
-                            <dd>{optionText(option)}</dd>
-                          </div>
-                        ))}
-                      </dl>
-                    )}
                     {steps.length > 0 && (
                       <ol>
                         {steps.map((step, index) => (
@@ -741,13 +748,15 @@ function RouteList({
                             {step.lost.length > 0 && (
                               <>
                                 {' '}
-                                · {changes.removed} {step.lost.join(', ')}
+                                · {changes.removed}{' '}
+                                {step.lost.map(goalLabel).join(', ')}
                               </>
                             )}
                             {step.acquired.length > 0 && (
                               <>
                                 {' '}
-                                · {changes.added} {step.acquired.join(', ')}
+                                · {changes.added}{' '}
+                                {step.acquired.map(goalLabel).join(', ')}
                               </>
                             )}
                           </li>

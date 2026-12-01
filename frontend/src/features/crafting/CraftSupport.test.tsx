@@ -18,7 +18,7 @@ async function show(fromTestTab = false) {
   )
   const goal = emptyGoal({ baseItemId: 'solar' }, 'test-catalog')
   addStat(goal.groups[0]!, goalFixture.stats[0]!)
-  saveSupport(fromTestTab ? 'support-test-goal' : 'goal', goal)
+  saveSupport('support-test-flat-goal', goal)
 
   vi.stubGlobal(
     'fetch',
@@ -76,7 +76,9 @@ it('shows the starting workflow without developer policy, recovery or family com
   expect(
     screen.queryByRole('heading', { name: 'Crafting paths' }),
   ).not.toBeInTheDocument()
-  expect(screen.getByRole('region', { name: 'Crafting paths' })).toBeVisible()
+  expect(
+    await screen.findByText('No matching crafting route found.'),
+  ).toBeVisible()
   expect(
     vi
       .mocked(fetch)
@@ -103,17 +105,19 @@ it('uses keyboard navigation across workbench, support and history', async () =>
   expect(bench).toHaveFocus()
 })
 
-it('opens the existing test tab and submits its selected base and goal to the route list', async () => {
+it('redirects the former test URL to Craft Support and submits its selected base and goal to the route list', async () => {
+  history.replaceState(null, '', '/support-test')
   await show(true)
   await openWorkbenchPanel(
-    await screen.findByRole('tab', { name: 'Craft Support Test' }),
+    await screen.findByRole('tab', { name: 'Craft Support' }),
   )
-  expect(location.pathname).toBe('/support-test')
+  expect(location.search).toContain('workbench=support')
   const start = await screen.findByRole('button', { name: 'Start Crafting' })
   await waitFor(() => expect(start).toBeEnabled())
-  expect(
-    screen.getByRole('tab', { name: 'Craft Support Test' }),
-  ).toHaveAttribute('aria-selected', 'true')
+  expect(screen.getByRole('tab', { name: 'Craft Support' })).toHaveAttribute(
+    'aria-selected',
+    'true',
+  )
   expect(screen.getByLabelText('Starting item base')).toHaveValue('solar')
   expect(screen.getByRole('button', { name: 'Import item text' })).toBeVisible()
   expect(screen.queryByRole('button', { name: 'Send' })).toBeNull()
@@ -144,8 +148,4 @@ it('opens the existing test tab and submits its selected base and goal to the ro
         ),
       ),
   ).toBe(false)
-  await openWorkbenchPanel(screen.getByRole('tab', { name: 'Craft Support' }))
-  await waitFor(() =>
-    expect(screen.getByLabelText('Starting rarity')).toHaveValue('NORMAL'),
-  )
 })

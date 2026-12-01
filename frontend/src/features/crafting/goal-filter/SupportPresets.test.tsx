@@ -336,7 +336,7 @@ it('loads the live starting item, disabled row values and catalyst into the test
           new QueryClient({ defaultOptions: { queries: { retry: false } } })
         }
       >
-        <CraftStart active testResults={results} />
+        <CraftStart active results={results} />
       </QueryClientProvider>,
     )
 

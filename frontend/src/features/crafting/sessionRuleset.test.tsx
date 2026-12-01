@@ -24,7 +24,7 @@ async function setup() {
   )
   const goal = emptyGoal({ baseItemId: 'solar' }, 'test-catalog')
   addStat(goal.groups[0]!, goalFixture.stats[0]!)
-  saveSupport('goal', goal)
+  saveSupport('support-test-flat-goal', goal)
 
   const requests: { url: string; identity: string | null }[] = []
   vi.stubGlobal(

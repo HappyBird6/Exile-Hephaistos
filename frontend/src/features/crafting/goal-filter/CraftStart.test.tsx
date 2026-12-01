@@ -20,8 +20,8 @@ import { act } from '@testing-library/react'
 import { useEffect, useState } from 'react'
 import { emptyGoal } from './editor'
 import type { SearchGoalSnapshot } from './ConnectedGoalFilter'
-import type { PathTreeProps } from '../path-tree'
-import { AutomaticMethodSearch as MethodSearch } from '../method-search/AutomaticMethodSearch'
+import { createItemPresentation } from '../path-tree/presentation'
+import { AcquisitionRouteResults as MethodSearch } from '../method-search/AcquisitionRouteResults'
 import { ItemCard } from '../ItemCard'
 import { requestFixture } from '../path-tree/fixtures.test-support'
 import { locales, setLocale } from '../../../shared/i18n/i18n'
@@ -110,15 +110,26 @@ vi.mock('../basic-paths/api', async (original) => ({
     rulesetIdentity: initialFixture.rulesetIdentity,
   })),
 }))
-vi.mock('../method-search/AutomaticMethodSearch', async (original) => ({
+vi.mock('../method-search/AcquisitionRouteResults', async (original) => ({
   ...(await original<
-    typeof import('../method-search/AutomaticMethodSearch')
+    typeof import('../method-search/AcquisitionRouteResults')
   >()),
-  AutomaticMethodSearch: vi.fn(({ request, presentItem }: PathTreeProps) => (
-    <div className="craft-start-root">
-      <ItemCard item={presentItem(request.start.item, 'en')} />
-    </div>
-  )),
+  AcquisitionRouteResults: vi.fn(
+    ({
+      request,
+      definitions,
+      baseName,
+    }: React.ComponentProps<typeof MethodSearch>) => (
+      <div className="craft-start-root">
+        <ItemCard
+          item={createItemPresentation(
+            { name: baseName, itemClass: '' },
+            definitions,
+          )(request.start.item, 'en')}
+        />
+      </div>
+    ),
+  ),
 }))
 vi.mock('../itemTextApi', async (importOriginal) => ({
   ...(await importOriginal<typeof import('../itemTextApi')>()),
@@ -850,7 +861,7 @@ it('resets only the start immediately, preserves base and level, and reloads the
   chooseLifeGroup()
   const goal = emptyGoal({ baseItemId: ring.state.baseItemId }, 'test-catalog')
   goal.general.rarities = ['RARE']
-  saveSupport('goal', goal)
+  saveSupport('support-test-flat-goal', goal)
   const level = (screen.getByLabelText('Item level') as HTMLInputElement).value
   fireEvent.change(screen.getByLabelText('Target draft'), {
     target: { value: 'untouched' },
@@ -860,9 +871,9 @@ it('resets only the start immediately, preserves base and level, and reloads the
   expect(screen.getByLabelText('Starting item base')).toHaveValue('ring')
   expect(screen.getByLabelText('Item level')).toHaveValue(Number(level))
   expect(screen.getByLabelText('Target draft')).toHaveValue('untouched')
-  expect(readSupport('goal', validGoal)).toEqual(goal)
+  expect(readSupport('support-test-flat-goal', validGoal)).toEqual(goal)
   const saved = JSON.parse(
-    localStorage.getItem('hephaistos.support.v1:start')!,
+    localStorage.getItem('hephaistos.support.v1:support-test-start')!,
   ).data
   expect(saved.item.explicits).toEqual([])
   expect(saved.searchRequest).toBeNull()
@@ -881,7 +892,7 @@ it('goal reset immediately invalidates the committed calculation while preservin
   fireEvent.click(screen.getByRole('button', { name: 'Start Crafting' }))
   fireEvent(window, new Event('pagehide'))
   const before = JSON.parse(
-    localStorage.getItem('hephaistos.support.v1:start')!,
+    localStorage.getItem('hephaistos.support.v1:support-test-start')!,
   ).data.item
   expect(screen.getByRole('button', { name: /Hide settings/ })).toHaveAttribute(
     'aria-expanded',
@@ -895,7 +906,7 @@ it('goal reset immediately invalidates the committed calculation while preservin
   fireEvent.click(screen.getByRole('button', { name: /Edit settings/ }))
   fireEvent.click(screen.getByRole('button', { name: 'Reset goal' }))
   const saved = JSON.parse(
-    localStorage.getItem('hephaistos.support.v1:start')!,
+    localStorage.getItem('hephaistos.support.v1:support-test-start')!,
   ).data
   expect(saved.searchRequest).toBeNull()
   expect(saved.started).toBe(false)
@@ -907,7 +918,7 @@ it('goal reset immediately invalidates the committed calculation while preservin
 
 const reloadLabel = 'Refresh catalog'
 function restoredRulesDraft() {
-  saveSupport('start', {
+  saveSupport('support-test-start', {
     base: 'solar',
     text: 'previous item text',
     item: concreteInitial(solar),
@@ -1202,7 +1213,7 @@ it('sends the chosen catalyst only with Quality 40 and clears the choice when sw
         new QueryClient({ defaultOptions: { queries: { retry: false } } })
       }
     >
-      <CraftStart active testResults={receive} />
+      <CraftStart active results={receive} />
     </QueryClientProvider>,
   )
   const toggle = await screen.findByRole('button', { name: 'Quality 40' })
@@ -1290,7 +1301,7 @@ it('keeps the restored quality route through an unfinished catalog snapshot and 
         new QueryClient({ defaultOptions: { queries: { retry: false } } })
       }
     >
-      <CraftStart active testResults={Results} />
+      <CraftStart active results={Results} />
     </QueryClientProvider>,
   )
   expect(await screen.findByText(request.clientRequestId)).toBeVisible()

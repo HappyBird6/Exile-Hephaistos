@@ -1,6 +1,3 @@
-const SupportTestPage = lazy(
-  () => import('../features/crafting/support-test/SupportTestPage'),
-)
 const AcquisitionOverviewPage = lazy(
   () => import('../features/crafting/support-test/AcquisitionOverviewPage'),
 )
@@ -24,7 +21,7 @@ const CommunityDetail = lazy(() =>
     default: m.CommunityDetail,
   })),
 )
-import { useAppLocation } from '../shared/navigation/navigation'
+import { navigate, useAppLocation } from '../shared/navigation/navigation'
 import { AccountBootstrap } from '../features/account/AccountBootstrap'
 const AdminPage = lazy(() =>
   import('../features/admin/AdminPage').then((m) => ({ default: m.AdminPage })),
@@ -90,14 +87,13 @@ function AppContent() {
       </Suspense>
     )
 
-  if (location.pathname === '/support-test')
-    return (
-      <Suspense fallback={<p role="status">…</p>}>
-        <SupportTestPage />
-      </Suspense>
-    )
+  if (['/support-test', '/support-test/overview'].includes(location.pathname))
+    return <SupportRedirect />
 
-  if (location.pathname === '/support-test/overview')
+  if (
+    location.pathname === '/support/overview' &&
+    import.meta.env.VITE_CRAFT_SUPPORT_ENABLED !== 'false'
+  )
     return (
       <Suspense fallback={<p role="status">…</p>}>
         <AcquisitionOverviewPage />
@@ -163,4 +159,18 @@ function AppContent() {
       <CraftingPage />
     </Suspense>
   )
+}
+
+function SupportRedirect() {
+  useEffect(() => {
+    const url = new URL(location.href)
+    if (url.pathname === '/support-test/overview')
+      url.pathname = '/support/overview'
+    else {
+      url.pathname = '/'
+      url.searchParams.set('workbench', 'support')
+    }
+    navigate(url.href, { replace: true, scroll: false })
+  }, [])
+  return null
 }

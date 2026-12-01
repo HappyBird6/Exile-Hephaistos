@@ -21,20 +21,25 @@ import { historyMessages } from '../session-history/messages'
 import { SessionOverviewLayout } from '../session-history/SessionOverviewLayout'
 import { SessionOverviewPage } from '../session-history/SessionOverviewPage'
 import type { Film } from '../workbenchHistory'
-import { supportTestTabNames } from './messages'
 
 export default function AcquisitionOverviewPage() {
-  const { locale } = useI18n()
+  const { locale, t } = useI18n()
   const messages = pathTreeMessages[locale]
   const params = new URLSearchParams(location.search)
   const requestId = params.get('request')
   const indexText = params.get('route') ?? ''
   const hint = /^(0|[1-9]\d*)$/.test(indexText) ? Number(indexText) : NaN
   const valid = !!requestId && Number.isSafeInteger(hint)
-  const cached = useQueryClient().getQueryData<Film>([
-    'plan-film',
-    location.pathname + location.search,
-  ])
+  const client = useQueryClient()
+  const cached =
+    client.getQueryData<Film>([
+      'plan-film',
+      location.pathname + location.search,
+    ]) ??
+    client.getQueryData<Film>([
+      'plan-film',
+      '/support-test/overview' + location.search,
+    ])
   const saved =
     valid && !cached && params.has('routeKey')
       ? loadStart('support-test-start')?.searchRequest
@@ -73,7 +78,7 @@ export default function AcquisitionOverviewPage() {
           index,
         )))
   const activeQuery = changed ? replay : query
-  const backLabel = supportTestTabNames[locale]
+  const backLabel = t('workspace.support')
   const backParams = new URLSearchParams()
   if (valid && (cached || (index >= 0 && grades))) {
     backParams.set('request', requestId)
@@ -85,8 +90,8 @@ export default function AcquisitionOverviewPage() {
       backParams.set('grades', selectedGrades)
   }
   const backHref = backParams.size
-    ? '/support-test?' + backParams
-    : '/support-test'
+    ? '/?workbench=support&' + backParams
+    : '/?workbench=support'
   const title = historyMessages[locale].title
   if (film)
     return (

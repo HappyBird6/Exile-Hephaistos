@@ -11,11 +11,11 @@ import {
 } from '../../../shared/test/craftingFixtures'
 import { requestFixture } from '../path-tree/fixtures.test-support'
 import { concreteInitial } from '../workbenchApi'
-import { AutomaticMethodSearch } from '../method-search/AutomaticMethodSearch'
+import { AcquisitionRouteResults } from '../method-search/AcquisitionRouteResults'
 import type { PathTreeProps } from '../path-tree'
 
-vi.mock('../method-search/AutomaticMethodSearch', () => ({
-  AutomaticMethodSearch: vi.fn(({ request }: PathTreeProps) => (
+vi.mock('../method-search/AcquisitionRouteResults', () => ({
+  AcquisitionRouteResults: vi.fn(({ request }: PathTreeProps) => (
     <output>{request.start.provenance.rulesetIdentity}</output>
   )),
 }))
@@ -47,10 +47,10 @@ it.each(['valid', 'missing-base', 'invalid-item'])(
     const oldGoal = emptyGoal(context, 'old-catalog')
     addStat(oldGoal.groups[0]!, goalCatalog.stats[0]!)
     oldGoal.general.quality = 20
-    saveSupport('goal', oldGoal)
+    saveSupport('support-test-flat-goal', oldGoal)
     const originalItem = concreteInitial(initial)
     if (mode === 'invalid-item') originalItem.snapshotId = 'obsolete-snapshot'
-    saveSupport('start', {
+    saveSupport('support-test-start', {
       base: mode === 'missing-base' ? 'removed-base' : 'solar',
       text: 'old starting text',
       item: originalItem,
@@ -70,7 +70,7 @@ it.each(['valid', 'missing-base', 'invalid-item'])(
       route: [],
     })
     const startRecord = JSON.parse(
-      localStorage.getItem('hephaistos.support.v1:start')!,
+      localStorage.getItem('hephaistos.support.v1:support-test-start')!,
     ).data
     const record = localStorage.getItem('hephaistos.support.v1:run')
     const postIdentities: (string | null)[] = []
@@ -132,7 +132,7 @@ it.each(['valid', 'missing-base', 'invalid-item'])(
         </QueryClientProvider>,
       )
     const mounted = mount()
-    let reload = await screen.findByRole('button', {
+    const reload = await screen.findByRole('button', {
       name: 'Refresh catalog',
     })
     await waitFor(() => expect(reload).toBeEnabled())
@@ -140,14 +140,14 @@ it.each(['valid', 'missing-base', 'invalid-item'])(
       screen.getByRole('button', { name: 'Start Crafting' }),
     ).toBeDisabled()
     fireEvent.click(reload)
-    await waitFor(() => expect(reload).toBeEnabled())
     if (mode !== 'valid') {
+      await waitFor(() => expect(reload).toBeEnabled())
       expect(
         screen.getByRole('button', { name: 'Start Crafting' }),
       ).toBeDisabled()
       expect(screen.getAllByRole('alert').length).toBeGreaterThan(0)
       const kept = JSON.parse(
-        localStorage.getItem('hephaistos.support.v1:start')!,
+        localStorage.getItem('hephaistos.support.v1:support-test-start')!,
       ).data
       expect(kept.base).toBe(startRecord.base)
       expect(kept.item).toEqual(startRecord.item)
@@ -162,17 +162,13 @@ it.each(['valid', 'missing-base', 'invalid-item'])(
       ).toBeEnabled(),
     )
     const retained = JSON.parse(
-      localStorage.getItem('hephaistos.support.v1:start')!,
+      localStorage.getItem('hephaistos.support.v1:support-test-start')!,
     ).data
     expect(retained.item).toEqual(concreteInitial(initial))
     expect(retained.text).toBe('old starting text')
     expect(retained.rulesetIdentity).toBe('current-rules')
     mounted.unmount()
     mount()
-    reload = await screen.findByRole('button', { name: 'Refresh catalog' })
-    await waitFor(() => expect(reload).toBeEnabled())
-    fireEvent.click(reload)
-    await waitFor(() => expect(reload).toBeEnabled())
     expect(localStorage.getItem('hephaistos.support.v1:run')).toBe(record)
     await waitFor(() =>
       expect(
@@ -180,8 +176,8 @@ it.each(['valid', 'missing-base', 'invalid-item'])(
       ).toBeEnabled(),
     )
     fireEvent.click(screen.getByRole('button', { name: 'Start Crafting' }))
-    await waitFor(() => expect(AutomaticMethodSearch).toHaveBeenCalled())
-    const created = vi.mocked(AutomaticMethodSearch).mock.lastCall![0].request
+    await waitFor(() => expect(AcquisitionRouteResults).toHaveBeenCalled())
+    const created = vi.mocked(AcquisitionRouteResults).mock.lastCall![0].request
     expect(created.start.provenance.rulesetIdentity).toBe('current-rules')
     expect(created.goal.catalogVersion).toBe('current-catalog')
     expect(created.goal.general.quality).toBeNull()

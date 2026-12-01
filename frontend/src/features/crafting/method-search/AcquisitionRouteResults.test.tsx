@@ -249,13 +249,15 @@ it('requests the current item and goal, and describes the materials, gains and l
   const steps = within(detail).getAllByRole('listitem')
   expect(steps).toHaveLength(3)
   expect(steps[0]).toHaveTextContent('Exalted Orb')
-  expect(steps[0]).toHaveTextContent('Added 1')
-  expect(steps[1]).toHaveTextContent('Removed 1 · Added 2')
+  expect(steps[0]).toHaveTextContent(/Added .*maximum Life/)
+  expect(steps[1]).toHaveTextContent(
+    /Removed .*maximum Life · Added .*Cold Resistance/,
+  )
 })
 
 it('previews the selected final item and navigates its returned states and cumulative costs', async () => {
   const { first, second } = await showTwoRoutes()
-  expect(first).toHaveAccessibleName(/1 → 2.*27%/)
+  expect(first).toHaveAccessibleName(/maximum Life → .*Cold Resistance.*27%/)
   const card = () => screen.getByRole('article', { name: 'Item card' })
   const previous = screen.getByRole('button', {
     name: 'Previous crafting step',
@@ -289,13 +291,15 @@ it('previews the selected final item and navigates its returned states and cumul
     'href',
     expect.stringMatching(
       new RegExp(
-        '^/support-test/overview\\?request=' +
+        '^/support/overview\\?request=' +
           encodeURIComponent(request.clientRequestId) +
           '&route=0&routeKey=[^&]+$',
       ),
     ),
   )
-  expect(second).toHaveAccessibleName(/1 → 2 → 1.*3 ex · 0% – 100%/)
+  expect(second).toHaveAccessibleName(
+    /maximum Life → .*Cold Resistance → .*maximum Life.*3 ex · 0% – 100%/,
+  )
   fireEvent.click(second)
   expect(screen.getByLabelText('3 Exalted Orb')).toBeVisible()
   expect(card()).toHaveTextContent('+16 to maximum Life')
@@ -310,7 +314,7 @@ it('previews the selected final item and navigates its returned states and cumul
     'href',
     expect.stringMatching(
       new RegExp(
-        '^/support-test/overview\\?request=' +
+        '^/support/overview\\?request=' +
           encodeURIComponent(request.clientRequestId) +
           '&route=1&routeKey=[^&]+$',
       ),
@@ -648,7 +652,7 @@ it('reevaluates only the selected grades on the original method and keeps the ch
       : response(base),
   )
   vi.stubGlobal('fetch', post)
-  window.history.replaceState(null, '', '/support-test')
+  window.history.replaceState(null, '', '/?workbench=support')
   try {
     show()
     const list = await screen.findByRole('list', { name: 'Crafting methods' })
@@ -716,7 +720,7 @@ it('reevaluates only the selected grades on the original method and keeps the ch
       'href',
       expect.stringMatching(
         new RegExp(
-          '^/support-test/overview\\?request=' +
+          '^/support/overview\\?request=' +
             encodeURIComponent(request.clientRequestId) +
             '&route=0&routeKey=[^&]+&grades=3.1$',
         ),
@@ -875,7 +879,7 @@ it('can downgrade a scarce target’s default Perfect Exalted step, retain repea
     )
   })
   vi.stubGlobal('fetch', post)
-  window.history.replaceState(null, '', '/support-test')
+  window.history.replaceState(null, '', '/?workbench=support')
   try {
     show()
     const list = await screen.findByRole('list', { name: 'Crafting methods' })
@@ -1154,7 +1158,7 @@ it('hides an opened lucky route without retaining its cutoff or reopening it on 
     route: '0',
     routeKey: (await routeKeys(result))[0]!,
   })
-  window.history.replaceState(null, '', '/support-test?' + params)
+  window.history.replaceState(null, '', '/?workbench=support&' + params)
   try {
     const first = show()
     const list = await screen.findByRole('list', { name: 'Crafting methods' })
@@ -1431,7 +1435,7 @@ it('groups equal goal orders at their original chance and opens each original se
     key(routes[1]!, sameSide),
   )
   serve(result)
-  window.history.replaceState(null, '', '/support-test')
+  window.history.replaceState(null, '', '/?workbench=support')
   const client = new QueryClient()
   render(
     <QueryClientProvider client={client}>
@@ -1450,7 +1454,7 @@ it('groups equal goal orders at their original chance and opens each original se
   expect(new URLSearchParams(location.search).get('route')).toBe('1')
   expect(
     within(list).getByRole('button', { pressed: true }),
-  ).toHaveAccessibleName(/2 → 1.*25%$/)
+  ).toHaveAccessibleName(/Cold Resistance → .*maximum Life.*25%$/)
   expect(within(list).getByRole('link').getAttribute('href')).toContain(
     'route=1',
   )
@@ -1598,7 +1602,7 @@ it('shows one fracture strategy, filters by its weighted cost and overall chance
     'href',
     expect.stringMatching(
       new RegExp(
-        '^/support-test/overview\\?request=' +
+        '^/support/overview\\?request=' +
           encodeURIComponent(request.clientRequestId) +
           '&route=3&routeKey=[^&]+$',
       ),

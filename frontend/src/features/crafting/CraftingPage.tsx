@@ -1,4 +1,3 @@
-import { OpenCraftingSession } from './method-search/openCraftingSession'
 import { SiteFooter } from '../../shared/site/SiteFooter'
 import { workspacePath } from '../../shared/site/workspaceRoutes'
 import {
@@ -2153,7 +2152,7 @@ function ReadyCraftingPage({
             disabled={workbenchBusy}
             onSelect={(tab) => {
               if (mutationLocked()) return
-              if (tab === 'community' || tab === 'support-test') {
+              if (tab === 'community') {
                 navigate(workspacePath(tab))
                 return
               }
@@ -3153,11 +3152,7 @@ function ReadyCraftingPage({
       >
         {(supportVisited || view === 'support') && (
           <Suspense fallback={<span role="status">…</span>}>
-            <OpenCraftingSession.Provider
-              value={(film) => newCraftFromFrame({}, film.frames.at(-1)!, film)}
-            >
-              <CraftSupport active={view === 'support'} />
-            </OpenCraftingSession.Provider>
+            <CraftSupport active={view === 'support'} />
           </Suspense>
         )}
       </div>

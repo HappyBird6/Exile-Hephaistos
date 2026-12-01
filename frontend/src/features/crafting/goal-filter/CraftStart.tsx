@@ -1,23 +1,13 @@
-import { createPortal } from 'react-dom'
-import { SupportToolbarContext } from '../supportToolbar'
 import { supportLayoutMessages } from '../supportLayoutMessages'
 import { resetMessages } from './resetMessages'
-import { hasActiveTotalGoal } from './types'
 import { currentPresetGoal, type PresetEditor } from './supportPresetStorage'
 import { accountScope } from '../../account/auth'
 import { restoredStart } from './savedStart'
 import { readSupport, saveSupport } from '../method-search/supportStorage'
 import { canonical } from '../path-tree/validation'
 import { workspaceMessages } from '../method-search/workspaceMessages'
-import { AutomaticMethodSearch as MethodSearch } from '../method-search/AutomaticMethodSearch'
-import {
-  useCallback,
-  useContext,
-  useEffect,
-  useMemo,
-  useRef,
-  useState,
-} from 'react'
+import { AcquisitionRouteResults } from '../method-search/AcquisitionRouteResults'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { ComponentType, ReactNode } from 'react'
 import { useQuery, useQueryClient } from '@tanstack/react-query'
 import { httpGoalFilterAdapter } from './api'
@@ -36,7 +26,7 @@ import type { ItemCardData } from '../itemCardData'
 import { toItemCard } from '../itemCardData'
 import { ConnectedGoalFilter } from './ConnectedGoalFilter'
 import type { SearchGoalSnapshot } from './ConnectedGoalFilter'
-import { createPathSearchRequest, createItemPresentation } from '../path-tree'
+import { createPathSearchRequest } from '../path-tree'
 import type { CreateRequest } from '../path-tree'
 import { loadProvenance } from '../basic-paths/api'
 import { pathTreeMessages } from '../path-tree/messages'
@@ -86,21 +76,20 @@ export function CraftStart({
   active,
   activeOmens = [],
   maxMillis = 2000,
-  testResults: TestResults,
+  results: Results = AcquisitionRouteResults,
 }: {
   active: boolean
   children?: ReactNode
   activeOmens?: string[]
   maxMillis?: number
-  testResults?: ComponentType<{
+  results?: ComponentType<{
     request: CreateRequest
     baseName: string
     definitions: Initial['modifiers']
     active: boolean
   }>
 }) {
-  const storagePrefix = TestResults ? 'support-test-' : ''
-  const toolbar = useContext(SupportToolbarContext)
+  const storagePrefix = 'support-test-'
   const { t, locale, name } = useI18n()
   const client = useQueryClient()
   const [presetFooter, setPresetFooter] = useState<HTMLElement | null>(null)
@@ -148,7 +137,7 @@ export function CraftStart({
     setStorageFailed(
       !saveSupport(storagePrefix + 'start', {
         base: d.base,
-        ...(TestResults ? { testQualityChoice: d.testQualityChoice } : {}),
+        testQualityChoice: d.testQualityChoice,
         text: d.text,
         item: d.item,
         rulesetIdentity: d.rulesetIdentity,
@@ -160,7 +149,7 @@ export function CraftStart({
         searchRequest: d.searchRequest,
       }),
     )
-  }, [editor, storagePrefix, TestResults])
+  }, [editor, storagePrefix])
   useEffect(() => {
     let timer: ReturnType<typeof setTimeout>
     const unsubscribe = editor.subscribe(() => {
@@ -179,9 +168,7 @@ export function CraftStart({
     editor.setState({
       searchRequest: null,
       searchIssue: false,
-      ...(TestResults &&
-      value.base !== undefined &&
-      value.base !== editor.getState().base
+      ...(value.base !== undefined && value.base !== editor.getState().base
         ? { testQualityChoice: null, searchGoal: null }
         : {}),
       ...((value.base !== undefined && value.base !== editor.getState().base) ||
@@ -195,30 +182,27 @@ export function CraftStart({
       const d = editor.getState()
       const changed =
         d.searchRequest &&
-        (!TestResults || searchGoal.ready || searchGoal.edited) &&
+        (searchGoal.ready || searchGoal.edited) &&
         canonical(d.searchRequest.goal) !== canonical(searchGoal.goal)
       editor.setState({
         searchGoal,
         ...(changed ? { searchRequest: null, searchIssue: false } : {}),
       })
     },
-    [editor, TestResults],
+    [editor],
   )
   const testQuality = useMemo(
-    () =>
-      TestResults
-        ? {
-            choice: draft.testQualityChoice,
-            change: (choice: string | null) =>
-              editor.setState({
-                testQualityChoice: choice,
-                searchGoal: null,
-                searchRequest: null,
-                searchIssue: false,
-              }),
-          }
-        : undefined,
-    [TestResults, draft.testQualityChoice, editor],
+    () => ({
+      choice: draft.testQualityChoice,
+      change: (choice: string | null) =>
+        editor.setState({
+          testQualityChoice: choice,
+          searchGoal: null,
+          searchRequest: null,
+          searchIssue: false,
+        }),
+    }),
+    [draft.testQualityChoice, editor],
   )
   const request = useRef<AbortController | null>(null)
   const revision = useRef(0)
@@ -231,7 +215,6 @@ export function CraftStart({
   const dialog = useRef<HTMLDialogElement>(null)
   const preview = useRef<HTMLDivElement>(null)
   const tree = useRef<HTMLElement>(null)
-  const [run, setRun] = useState(0)
   const [importOpen, setImportOpen] = useState(false)
   function closeImport() {
     cancel()
@@ -742,7 +725,6 @@ export function CraftStart({
   return (
     <>
       <section className="craft-start" aria-label={copy.setup}>
-        {toolbar && createPortal(reloadControl, toolbar)}
         {storageFailed && (
           <p role="status">{workspaceMessages[locale].storage}</p>
         )}
@@ -819,7 +801,13 @@ export function CraftStart({
                     {supportLayoutMessages[locale].reset}
                   </button>
                 </header>
-                {!toolbar && reloadControl}
+                {(reloadFailed ||
+                  (draft.item && !currentRules) ||
+                  (provenance.data && !currentProvenance) ||
+                  (draft.searchGoal &&
+                    draft.searchGoal.catalogVersion !==
+                      draft.searchGoal.goal.catalogVersion)) &&
+                  reloadControl}
                 <div className="craft-start-base-selects">
                   <label>
                     {copy.type}
@@ -1125,7 +1113,6 @@ export function CraftStart({
                         activeOmens,
                       )
                       if (
-                        TestResults &&
                         searchRequest.goal.general.quality === 40 &&
                         draft.testQualityChoice
                       )
@@ -1144,7 +1131,6 @@ export function CraftStart({
                         selected?.initial.modifiers ?? null,
                       ),
                     })
-                    setRun((value) => value + 1)
                   }}
                 >
                   {copy.start}
@@ -1189,52 +1175,33 @@ export function CraftStart({
               <section className="craft-start-stats" aria-label={copy.target}>
                 {context && (
                   <ConnectedGoalFilter
-                    storageKey={
-                      TestResults
-                        ? 'support-test-flat-goal'
-                        : storagePrefix + 'goal'
-                    }
+                    storageKey="support-test-flat-goal"
                     testQuality={testQuality}
-                    presets={
-                      TestResults
-                        ? {
-                            start:
-                              currentRules &&
-                              draft.item &&
-                              draft.rulesetIdentity &&
-                              !checking &&
-                              !levelConflict &&
-                              !stateIssues.length &&
-                              !draft.issue
-                                ? {
-                                    base: draft.base,
-                                    item: draft.item,
-                                    text: draft.text,
-                                    levelEdited: draft.levelEdited,
-                                    rulesetIdentity: draft.rulesetIdentity,
-                                    testQualityChoice: draft.testQualityChoice,
-                                  }
-                                : null,
-                            footer: presetFooter,
-                            restore: restorePresetStart,
-                          }
-                        : undefined
-                    }
-                    savedRequestGoal={
-                      draft.searchRequest &&
-                      (TestResults ||
-                        hasActiveTotalGoal(draft.searchRequest.goal))
-                        ? draft.searchRequest.goal
-                        : undefined
-                    }
+                    presets={{
+                      start:
+                        currentRules &&
+                        draft.item &&
+                        draft.rulesetIdentity &&
+                        !checking &&
+                        !levelConflict &&
+                        !stateIssues.length &&
+                        !draft.issue
+                          ? {
+                              base: draft.base,
+                              item: draft.item,
+                              text: draft.text,
+                              levelEdited: draft.levelEdited,
+                              rulesetIdentity: draft.rulesetIdentity,
+                              testQualityChoice: draft.testQualityChoice,
+                            }
+                          : null,
+                      footer: presetFooter,
+                      restore: restorePresetStart,
+                    }}
+                    savedRequestGoal={draft.searchRequest?.goal}
                     allowQualityWork={
-                      TestResults
-                        ? basePolicy(context.baseItemId)
-                            ?.maximumQualityBreach === true
-                        : !!selected &&
-                          ['Amulets', 'Rings', 'Belts'].includes(
-                            selected.base[1],
-                          )
+                      basePolicy(context.baseItemId)?.maximumQualityBreach ===
+                      true
                     }
                     onResetGoal={invalidateCalculation}
                     onSearchGoalChange={onSearchGoalChange}
@@ -1247,12 +1214,10 @@ export function CraftStart({
                     compact
                   />
                 )}
-                {TestResults && (
-                  <footer
-                    ref={setPresetFooter}
-                    className="craft-start-stats-footer"
-                  />
-                )}
+                <footer
+                  ref={setPresetFooter}
+                  className="craft-start-stats-footer"
+                />
               </section>
             </div>
           </div>
@@ -1266,62 +1231,12 @@ export function CraftStart({
         draft.searchRequest &&
         draft.rootDefinitions && (
           <section ref={tree} tabIndex={-1} aria-label={copy.tree}>
-            {TestResults ? (
-              <TestResults
-                active={active}
-                request={draft.searchRequest}
-                definitions={draft.rootDefinitions}
-                baseName={draft.root.base!}
-              />
-            ) : (
-              <MethodSearch
-                active={active}
-                request={draft.searchRequest}
-                baseKey={draft.base}
-                inputGeneration={run}
-                abstractQuality40={draft.abstractQuality40}
-                abstractQuality={draft.abstractQuality}
-                presentItem={createItemPresentation(
-                  { name: draft.root.base!, itemClass: draft.root.itemClass },
-                  draft.rootDefinitions,
-                )}
-                onRecalculate={() => {
-                  update({ editing: true })
-                  requestAnimationFrame(() => startButton.current?.focus())
-                }}
-                onEditState={(item, context) => {
-                  if (
-                    item.rarity === 'UNIQUE' ||
-                    !qualityShape(item.catalystQuality) ||
-                    !supportsConcreteStateShape(item) ||
-                    item.baseItemId !== draft.item?.baseItemId
-                  ) {
-                    update({ searchIssue: true, editing: true })
-                    return
-                  }
-                  saveItem({
-                    ...item,
-                    rarity: item.rarity,
-                    catalystQuality: item.catalystQuality,
-                  })
-                  update({
-                    editing: true,
-                    levelEdited: false,
-                    abstractQuality40: context?.abstractQuality40 ?? false,
-                    abstractQuality:
-                      context?.abstractQuality ??
-                      (context?.abstractQuality40 ? 40 : 0),
-                  })
-                  requestAnimationFrame(() =>
-                    modifierRegion.current
-                      ?.querySelector<HTMLInputElement>(
-                        'input[role="combobox"]',
-                      )
-                      ?.focus(),
-                  )
-                }}
-              />
-            )}
+            <Results
+              active={active}
+              request={draft.searchRequest}
+              definitions={draft.rootDefinitions}
+              baseName={draft.root.base!}
+            />
           </section>
         )}
     </>
