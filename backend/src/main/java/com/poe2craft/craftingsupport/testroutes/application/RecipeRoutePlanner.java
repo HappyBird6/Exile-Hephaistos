@@ -6,7 +6,9 @@ import com.poe2craft.craftingsupport.testroutes.application.RecipeMoves.Move;
 import com.poe2craft.craftingsupport.testroutes.application.RecipeMoves.Purpose;
 import com.poe2craft.craftingsupport.testroutes.application.RecipeTransitions.Law;
 import com.poe2craft.craftingsupport.testroutes.application.RecipeTransitions.Outcome;
+import com.poe2craft.shared.crafting.domain.AbyssCraftingPlan;
 import com.poe2craft.shared.crafting.domain.AbyssCraftingState;
+import com.poe2craft.shared.crafting.domain.AutomaticCraftingPlan;
 import com.poe2craft.shared.crafting.domain.DesecrationCurrency;
 import com.poe2craft.shared.crafting.domain.QualityLimitRules;
 import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
@@ -2602,7 +2604,8 @@ public final class RecipeRoutePlanner {
         for (Choice c : intents) {
           // 분열은 기존 목표의 보호 여부만 바꾸며 같은 번호의 소멸·품질 작업을 대체하지 않는다.
           if (c.purpose() == Purpose.FRACTURE) continue;
-          if (law.outcomes().stream().anyMatch(o -> reaches(c, before, o, protectedIds, true)))
+          if (law.outcomes().stream()
+              .anyMatch(o -> reaches(c, before, o, protectedIds, true, null)))
             safeTargets.add(c.target());
         }
       }
@@ -2738,10 +2741,12 @@ public final class RecipeRoutePlanner {
           }
         }
 
+        var plans =
+            intents.stream().anyMatch(c -> c.followup() != null) ? new FollowupPlans() : null;
         var slot =
-            intents.stream().anyMatch(c -> c.followup() != null)
+            plans != null
                 ? essenceSlot(
-                    item, before, protectedIds, outcome, intents, !step.acquired().isEmpty())
+                    item, before, protectedIds, outcome, intents, !step.acquired().isEmpty(), plans)
                 : null;
         trace.actions.get(move.action()).accepted++;
         if (slot != null) {
@@ -2752,7 +2757,7 @@ public final class RecipeRoutePlanner {
               outcome.state(),
               weight,
               prior.witness,
-              sacrificialKey(item, outcome.state(), slot, reservation, prior.exactItem),
+              sacrificialKey(item, outcome.state(), slot, reservation, prior.exactItem, plans),
               false,
               false,
               prior.exactItem);
@@ -2868,7 +2873,8 @@ public final class RecipeRoutePlanner {
       ItemState staged,
       EssenceSlot slot,
       Set<String> reserved,
-      boolean exactParent) {
+      boolean exactParent,
+      FollowupPlans plans) {
     var original = new StateKey(stateGroups.key(staged), 0, slot, reserved);
     // 공개된 훼손은 작업대에서 일반·훼손 표식을 복원하므로 그 슬롯은 자체 상태로 평가한다.
     if (fixedSteps != null
@@ -2878,7 +2884,7 @@ public final class RecipeRoutePlanner {
     var key = new StagedDraw(before, staged, slot.replacements());
     var draws = stagedDraws.get(key);
     if (draws == null) {
-      draws = sacrificeDraws(before, staged, slot);
+      draws = sacrificeDraws(before, staged, slot, plans);
       if (stagedDraws.size() >= 1024) stagedDraws.pollFirstEntry();
       stagedDraws.put(key, draws);
     }
@@ -2892,9 +2898,8 @@ public final class RecipeRoutePlanner {
 
   /** 더미를 지울 수 있는 각 후속 에센스에 대해 실제 작업대가 지원하는 고정 결과와 제거 분모를 확인한다. */
   private Map<Move, Sacrifice> sacrificeDraws(
-      ItemState before, ItemState staged, EssenceSlot slot) {
-    var workbench = simulator.forItem(staged);
-    var catalog = workbench.catalog();
+      ItemState before, ItemState staged, EssenceSlot slot, FollowupPlans plans) {
+    var catalog = simulator.forItem(staged).catalog();
     var side = catalog.find(slot.modifierId()).orElseThrow().affixType();
     // 미공개 슬롯도 지울 수 있다면 더미 생존과 기존 목표 손실까지 개별 판단한다.
     for (var move : slot.replacements()) {
@@ -2903,13 +2908,12 @@ public final class RecipeRoutePlanner {
       if (staged.desecrated().stream()
           .anyMatch(hidden -> omen == null || hidden.side() == omen.affix())) return Map.of();
     }
-    var abyss = staged.desecrated().isEmpty() ? null : AbyssCraftingState.from(staged, catalog);
     var sacrifices = new HashMap<Move, Sacrifice>();
     for (var move : slot.replacements()) {
-      var currency = WorkbenchCurrency.valueOf(move.action());
       Sacrifice draw;
-      if (abyss == null) {
-        var plan = workbench.recipePlan(staged, currency, move.omens());
+      if (staged.desecrated().isEmpty()) {
+        var plan = plans.regular.get(move);
+        if (plan == null) return Map.of();
         draw =
             sacrificialDraw(
                 before,
@@ -2919,7 +2923,8 @@ public final class RecipeRoutePlanner {
                 branch -> branch.candidates(),
                 branch -> branch.probabilityDenominator());
       } else {
-        var plan = workbench.abyssPlan(abyss, currency, Set.copyOf(move.omenIds()));
+        var plan = plans.hidden.get(move);
+        if (plan == null) return Map.of();
         draw =
             sacrificialDraw(
                 before,
@@ -2968,6 +2973,15 @@ public final class RecipeRoutePlanner {
         : new Sacrifice(side, fixedTarget, donorDenominator, removableOldSlots);
   }
 
+  /** 한 엑잘 결과에서 확인한 후속 행동별 일반 및 미공개 작업대 계획을 교체 검사까지 보관한다. */
+  private static final class FollowupPlans {
+    /** 일반 작업대에서 확인한 계획. */
+    final Map<Move, AutomaticCraftingPlan> regular = new HashMap<>();
+
+    /** 미공개 슬롯 작업대에서 확인한 계획. */
+    final Map<Move, AbyssCraftingPlan> hidden = new HashMap<>();
+  }
+
   /** 현재 준비로 새로 붙인 한 칸과, 기존 L을 보호하면서 이어갈 에센스를 식별한다. */
   private EssenceSlot essenceSlot(
       ItemState item,
@@ -2975,13 +2989,14 @@ public final class RecipeRoutePlanner {
       Set<String> protectedIds,
       Outcome outcome,
       List<Choice> intents,
-      boolean acquiredGoal) {
+      boolean acquiredGoal,
+      FollowupPlans plans) {
     var added =
         outcome.state().explicits().stream().filter(m -> !item.explicits().contains(m)).findFirst();
     if (added.isEmpty() || lowIds.contains(added.get().modifierId())) return null;
     var replacements = new HashSet<Move>();
     for (var intent : intents)
-      if (intent.followup() != null && reaches(intent, held, outcome, protectedIds))
+      if (intent.followup() != null && reaches(intent, held, outcome, protectedIds, false, plans))
         replacements.add(intent.followup());
     return replacements.isEmpty()
         ? null
@@ -3206,7 +3221,7 @@ public final class RecipeRoutePlanner {
   /** 준비 후 지정한 교체가 실제로 가능하고 L을 잃지 않는지 작업대의 완전한 제거 후보와 대조한다. */
   private boolean reaches(
       Choice choice, Map<Integer, String> before, Outcome outcome, Set<String> protectedIds) {
-    return reaches(choice, before, outcome, protectedIds, false);
+    return reaches(choice, before, outcome, protectedIds, false, null);
   }
 
   /** 안전한 대안 여부를 판정할 때는 더미 추가뿐 아니라 바로 이어질 에센스의 모든 제거 결과에서 L을 보존해야 한다. */
@@ -3215,7 +3230,8 @@ public final class RecipeRoutePlanner {
       Map<Integer, String> before,
       Outcome outcome,
       Set<String> protectedIds,
-      boolean requireSafeFollowup) {
+      boolean requireSafeFollowup,
+      FollowupPlans plans) {
     // 동률 시도는 허용하되 실제로 보유 목표를 지운 절사는 재부착해도 실패다. 안전한 대안 검사에도 같은 조건을 쓴다.
     if (choice.move().omens().contains(WorkbenchOmen.WHITTLING)
         && !RecipeMoves.allowsWhittlingRemoval(
@@ -3266,6 +3282,7 @@ public final class RecipeRoutePlanner {
               .map(WorkbenchOmen::id)
               .collect(java.util.stream.Collectors.toSet());
       var plan = workbench.abyssPlan(abyss, currency, omens);
+      if (plans != null) plans.hidden.put(followup, plan);
       if (requireSafeFollowup
           && plan.branches().stream()
               .anyMatch(branch -> !keepsProtected(branch.remaining().knownItem(), protectedIds)))
@@ -3287,6 +3304,7 @@ public final class RecipeRoutePlanner {
                               .anyMatch(m -> intendedTiers(choice).contains(m.id())));
     }
     var plan = workbench.recipePlan(next, currency, followup.omens());
+    if (plans != null) plans.regular.put(followup, plan);
     if (requireSafeFollowup
         && plan.branches().stream()
             .anyMatch(branch -> !keepsProtected(branch.remaining(), protectedIds))) return false;

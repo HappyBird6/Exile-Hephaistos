@@ -39,6 +39,41 @@ class QualityAmuletRouteParityTest {
     return films;
   }
 
+  /** 순번 재배치는 허용하되 경로 교체와 중간 상태·확률·소모량의 변화는 검출한다. */
+  @Test
+  void comparisonPreservesOutcomesAndMultiplicity() throws Exception {
+    var original =
+        new ObjectMapper()
+            .readTree(
+                """
+        {"routes":[{"steps":[{"action":"EXALTED","chance":0.25,"expectedUses":4}],
+                    "stateIndices":[0,1]},{"steps":[],"stateIndices":[]}],
+         "states":[{"value":11},{"value":12}]}
+        """);
+    var baseline = films(original);
+    ObjectNode reordered = original.deepCopy();
+    var routes = reordered.withArray("routes");
+    var first = routes.remove(0);
+    routes.add(first);
+    var states = reordered.withArray("states");
+    states.add(states.remove(0));
+    ((ObjectNode) first).putArray("stateIndices").add(1).add(0);
+    assertThat(films(reordered)).isEqualTo(baseline);
+    routes.set(0, first.deepCopy());
+    assertThat(films(reordered)).isNotEqualTo(baseline);
+    for (String field : List.of("chance", "expectedUses")) {
+      ObjectNode changed = original.deepCopy();
+      ((ObjectNode) changed.at("/routes/0/steps/0")).put(field, 0);
+      assertThat(films(changed)).isNotEqualTo(baseline);
+    }
+    ObjectNode changed = original.deepCopy();
+    ((ObjectNode) changed.at("/states/0")).put("value", 12);
+    assertThat(films(changed)).isNotEqualTo(baseline);
+    changed = original.deepCopy();
+    changed.withArray("routes").remove(1);
+    assertThat(films(changed)).isNotEqualTo(baseline);
+  }
+
   /** 동일한 검색 입력과 운영 설정에서 경로 수, 단계, 수치 및 완전성을 검사한다. */
   @Test
   void matchesVerifiedHighBudgetRecipes() throws Exception {
