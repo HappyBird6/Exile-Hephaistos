@@ -43,11 +43,13 @@ export function acquisitionOverviewHref(
   requestId: string,
   routeIndex: number,
   grades?: readonly number[],
+  routeKey?: string,
 ) {
   const params = new URLSearchParams({
     request: requestId,
     route: String(routeIndex),
   })
+  if (routeKey) params.set('routeKey', routeKey)
   const selection = gradeSearch(grades)
   if (selection) params.set('grades', selection)
   return '/support-test/overview?' + params

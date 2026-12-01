@@ -1,3 +1,4 @@
+import { useRouteKeys, resolveRoute } from '../method-search/routeIdentity'
 import { useQuery, useQueryClient } from '@tanstack/react-query'
 import { useI18n } from '../../../shared/i18n/i18n'
 import { craftStartMessages } from '../goal-filter/craftStartMessages'
@@ -28,14 +29,16 @@ export default function AcquisitionOverviewPage() {
   const params = new URLSearchParams(location.search)
   const requestId = params.get('request')
   const indexText = params.get('route') ?? ''
-  const index = /^(0|[1-9]\d*)$/.test(indexText) ? Number(indexText) : NaN
-  const valid = !!requestId && Number.isSafeInteger(index)
+  const hint = /^(0|[1-9]\d*)$/.test(indexText) ? Number(indexText) : NaN
+  const valid = !!requestId && Number.isSafeInteger(hint)
   const cached = useQueryClient().getQueryData<Film>([
     'plan-film',
     location.pathname + location.search,
   ])
   const saved =
-    valid && !cached ? loadStart('support-test-start')?.searchRequest : null
+    valid && !cached && params.has('routeKey')
+      ? loadStart('support-test-start')?.searchRequest
+      : null
   const request =
     saved &&
     saved.clientRequestId === requestId &&
@@ -45,6 +48,8 @@ export default function AcquisitionOverviewPage() {
       : null
   const query = useQuery(acquisitionRouteQuery(request))
   const base = query.data
+  const keys = useRouteKeys(base)
+  const index = resolveRoute(keys, params.get('routeKey'))
   const recipe = base?.routes[index]
   const grades = recipe ? readRouteGrades(location.search, recipe) : null
   const changed = hasGradeOverride(recipe, grades)
@@ -70,14 +75,18 @@ export default function AcquisitionOverviewPage() {
   const activeQuery = changed ? replay : query
   const backLabel = supportTestTabNames[locale]
   const backParams = new URLSearchParams()
-  if (valid) {
+  if (valid && (cached || (index >= 0 && grades))) {
     backParams.set('request', requestId)
-    backParams.set('route', indexText)
+    backParams.set('route', index >= 0 ? String(index) : indexText)
+    if (params.has('routeKey'))
+      backParams.set('routeKey', params.get('routeKey')!)
     const selectedGrades = params.get('grades')
     if (selectedGrades && (cached || grades))
       backParams.set('grades', selectedGrades)
   }
-  const backHref = valid ? '/support-test?' + backParams : '/support-test'
+  const backHref = backParams.size
+    ? '/support-test?' + backParams
+    : '/support-test'
   const title = historyMessages[locale].title
   if (film)
     return (
@@ -102,7 +111,7 @@ export default function AcquisitionOverviewPage() {
         </p>
       ) : (
         <p role="status">
-          {request && activeQuery.isPending
+          {request && (activeQuery.isPending || (!!base && !keys))
             ? messages.calculating
             : changed && replay.data && !coverageComplete(replay.data)
               ? messages.unknown

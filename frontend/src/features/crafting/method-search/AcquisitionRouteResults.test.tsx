@@ -1,3 +1,4 @@
+import { routeKeys } from './routeIdentity'
 import {
   fireEvent,
   render,
@@ -286,9 +287,13 @@ it('previews the selected final item and navigates its returned states and cumul
     within(history).getByRole('link', { name: 'Session overview' }),
   ).toHaveAttribute(
     'href',
-    '/support-test/overview?request=' +
-      encodeURIComponent(request.clientRequestId) +
-      '&route=0',
+    expect.stringMatching(
+      new RegExp(
+        '^/support-test/overview\\?request=' +
+          encodeURIComponent(request.clientRequestId) +
+          '&route=0&routeKey=[^&]+$',
+      ),
+    ),
   )
   expect(second).toHaveAccessibleName(/1 → 2 → 1.*3 ex · 0% – 100%/)
   fireEvent.click(second)
@@ -303,9 +308,13 @@ it('previews the selected final item and navigates its returned states and cumul
     within(secondHistory).getByRole('link', { name: 'Session overview' }),
   ).toHaveAttribute(
     'href',
-    '/support-test/overview?request=' +
-      encodeURIComponent(request.clientRequestId) +
-      '&route=1',
+    expect.stringMatching(
+      new RegExp(
+        '^/support-test/overview\\?request=' +
+          encodeURIComponent(request.clientRequestId) +
+          '&route=1&routeKey=[^&]+$',
+      ),
+    ),
   )
   fireEvent.click(
     screen.getByRole('button', { name: 'Previous crafting step' }),
@@ -705,9 +714,13 @@ it('reevaluates only the selected grades on the original method and keeps the ch
       within(history).getByRole('link', { name: 'Session overview' }),
     ).toHaveAttribute(
       'href',
-      '/support-test/overview?request=' +
-        encodeURIComponent(request.clientRequestId) +
-        '&route=0&grades=3.1',
+      expect.stringMatching(
+        new RegExp(
+          '^/support-test/overview\\?request=' +
+            encodeURIComponent(request.clientRequestId) +
+            '&route=0&routeKey=[^&]+&grades=3.1$',
+        ),
+      ),
     )
     fireEvent.click(
       within(history).getByRole('button', {
@@ -1123,7 +1136,7 @@ it('hides an opened lucky route without retaining its cutoff or reopening it on 
     stateIndices: [0],
     steps: [{ action: 'EXALTED', acquired: [1], lost: [], omens: [] }],
   }
-  serve({
+  const result = {
     cards: [{ options: [{ number: 1, modifierIds: ['life'] }] }],
     states: [observed(17, null)],
     complete: true,
@@ -1134,10 +1147,12 @@ it('hides an opened lucky route without retaining its cutoff or reopening it on 
         probability: (95 - i) / 100,
       })),
     ],
-  })
+  }
+  serve(result)
   const params = new URLSearchParams({
     request: request.clientRequestId,
     route: '0',
+    routeKey: (await routeKeys(result))[0]!,
   })
   window.history.replaceState(null, '', '/support-test?' + params)
   try {
@@ -1581,9 +1596,13 @@ it('shows one fracture strategy, filters by its weighted cost and overall chance
   expect(screen.getByText('Selected branch · 12 ex · 25%')).toBeVisible()
   expect(within(list).getByRole('link')).toHaveAttribute(
     'href',
-    '/support-test/overview?request=' +
-      encodeURIComponent(request.clientRequestId) +
-      '&route=3',
+    expect.stringMatching(
+      new RegExp(
+        '^/support-test/overview\\?request=' +
+          encodeURIComponent(request.clientRequestId) +
+          '&route=3&routeKey=[^&]+$',
+      ),
+    ),
   )
   expect(within(list).getAllByRole('listitem')).toHaveLength(1)
 })
@@ -1795,7 +1814,7 @@ it('uses each fracture once and prices each reached removal continuation, then s
   expect(locks).toHaveValue('0')
   expect(screen.getByText('Selected branch · 20 ex · 5%')).toBeVisible()
   expect(within(list).getByRole('link').getAttribute('href')).toMatch(
-    /&route=4$/,
+    /&route=4&routeKey=/,
   )
   fireEvent.click(
     screen.getByRole('button', { name: 'Save to session library' }),
@@ -1900,4 +1919,17 @@ it('charges the shared preparation and uses cumulative entry mass for later acti
       probabilityBounds: { lower: 0.4, upper: 0.6 },
     }
   expect(strategy().cost).toMatchObject({ exalted: 6.8125, incomplete: true })
+})
+
+it('identifies a fracture leaf by its removal observation across reordering and repricing', async () => {
+  const { result } = fractureRemovalExample()
+  const before = await routeKeys(result)
+  const reordered = {
+    ...result,
+    routes: result.routes
+      .map((route) => ({ ...route, probability: 0.1 }))
+      .reverse(),
+  }
+  expect(await routeKeys(reordered)).toEqual([...before].reverse())
+  expect(new Set(before).size).toBe(before.length)
 })

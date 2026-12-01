@@ -1,3 +1,4 @@
+import { routeKeys } from '../method-search/routeIdentity'
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
 import { render, screen } from '@testing-library/react'
 import { afterEach, expect, it, vi } from 'vitest'
@@ -134,7 +135,7 @@ it.each([
       }),
     )
     vi.stubGlobal('fetch', fetch)
-    await openOverview()
+    await openOverview(await link(base))
     expect(
       await screen.findByRole('heading', { name: 'Target 2 · 1' }),
     ).toBeVisible()
@@ -184,12 +185,13 @@ it.each([
       ),
     )
     vi.stubGlobal('fetch', fetch)
-    await openOverview(href + '&grades=' + grade)
+    const url = await link(originalResult, grade)
+    await openOverview(url)
     expect(await screen.findByText(material)).toBeVisible()
     expect(screen.getByRole('heading', { name: 'Target 2 · 1' })).toBeVisible()
     expect(screen.getByRole('link', { name: 'Return' })).toHaveAttribute(
       'href',
-      '/support-test?' + params + '&grades=' + grade,
+      url.replace('/overview?', '?'),
     )
     expect(fetch.mock.calls.map((call) => call[0])).toEqual([
       '/api/v1/crafting/support/goal-filters/test-routes',
@@ -224,7 +226,7 @@ it.each([
         ),
       ),
     )
-    await openOverview(href + '&grades=3')
+    await openOverview(await link(result, '3'))
     expect(await screen.findByText(message)).toBeVisible()
     expect(screen.queryByText('Exalted_Orb')).toBeNull()
   },
@@ -250,7 +252,7 @@ it.each([undefined, 'Flesh_Catalyst'])(
       steps: [...baseRoute.steps, action],
       stateIndices: [0, 0],
     }
-    const base = { ...result, routes: [result.routes[0], withQuality] }
+    const base = { ...result, routes: [result.routes[0]!, withQuality] }
     const replay = {
       ...result,
       cards: [result.cards[1]],
@@ -277,12 +279,84 @@ it.each([undefined, 'Flesh_Catalyst'])(
       )
     })
     vi.stubGlobal('fetch', fetch)
-    await openOverview(href + '&grades=2.1')
+    await openOverview(await link(base, '2.1'))
     expect(await screen.findByText('3 frames')).toBeVisible()
     expect(
       screen.getByText(qualityCatalyst ?? 'UNSPECIFIED_CATALYST_40'),
     ).toBeVisible()
     if (qualityCatalyst) expect(screen.getByText('×40')).toBeVisible()
     expect(fetch).toHaveBeenCalledTimes(2)
+  },
+)
+
+async function link(base: Parameters<typeof routeKeys>[0], grade?: string) {
+  const query = new URLSearchParams(params)
+  query.set('routeKey', (await routeKeys(base))[1]!)
+  if (grade) query.set('grades', grade)
+  return '/support-test/overview?' + query
+}
+
+it('finds the original recipe after insertion and replays only its grades', async () => {
+  saveRequest()
+  const other = structuredClone(result.routes[1]!)
+  other.steps[0]!.action = 'CHAOS'
+  const reordered = {
+    ...result,
+    routes: [result.routes[0], other, result.routes[1]],
+  }
+  const fetch = vi.fn(async (url: string, init: RequestInit) => {
+    if (url.endsWith('/grade'))
+      expect(JSON.parse(String(init.body)).steps[0].action).toBe(
+        'PERFECT_EXALTED',
+      )
+    return new Response(
+      JSON.stringify(
+        url.endsWith('/grade') ? { ...result, routes: [] } : reordered,
+      ),
+      {
+        headers: { [rulesetHeader]: request.start.provenance.rulesetIdentity },
+      },
+    )
+  })
+  vi.stubGlobal('fetch', fetch)
+  await openOverview(await link(result, '3'))
+  await screen.findByText('Not available')
+  expect(fetch).toHaveBeenCalledTimes(2)
+})
+
+it('requires re-selection for an index-only bookmarked route', async () => {
+  saveRequest()
+  const fetch = vi.fn()
+  vi.stubGlobal('fetch', fetch)
+  await openOverview()
+  expect(screen.getByText('Not available')).toBeVisible()
+  expect(fetch).not.toHaveBeenCalled()
+})
+
+it.each(['removed', 'ambiguous', 'invalid grade'])(
+  'does not replay a %s selection',
+  async (problem) => {
+    saveRequest()
+    const candidate = result.routes[1]!
+    const routes =
+      problem === 'removed'
+        ? [result.routes[0]]
+        : problem === 'ambiguous'
+          ? [candidate, candidate]
+          : result.routes
+    const fetch = vi.fn(
+      async () =>
+        new Response(JSON.stringify({ ...result, routes }), {
+          headers: {
+            [rulesetHeader]: request.start.provenance.rulesetIdentity,
+          },
+        }),
+    )
+    vi.stubGlobal('fetch', fetch)
+    await openOverview(
+      await link(result, problem === 'invalid grade' ? '9' : '3'),
+    )
+    expect(await screen.findByText('Not available')).toBeVisible()
+    expect(fetch).toHaveBeenCalledTimes(1)
   },
 )

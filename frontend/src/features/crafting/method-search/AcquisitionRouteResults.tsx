@@ -1,3 +1,4 @@
+import { resolveRoute, useRouteKeys } from './routeIdentity'
 import { useQueries, useQuery, useQueryClient } from '@tanstack/react-query'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { gameName, getLocale, useI18n } from '../../../shared/i18n/i18n'
@@ -113,6 +114,7 @@ export function AcquisitionRouteResults({
     ...acquisitionRouteQuery(request),
     enabled: active,
   })
+  const keys = useRouteKeys(query.data)
   if (query.isError) {
     const changed =
       query.error instanceof GoalFilterApiError &&
@@ -128,10 +130,13 @@ export function AcquisitionRouteResults({
       </p>
     )
   }
-  if (!query.data) return <p role="status">{messages.calculating}</p>
+  if (!query.data || !keys) return <p role="status">{messages.calculating}</p>
+  if (keys.length !== query.data.routes.length)
+    return <p role="status">{messages.unavailable}</p>
   return (
     <RouteList
-      key={request.clientRequestId}
+      keys={keys}
+      key={request.clientRequestId + query.dataUpdatedAt}
       result={query.data}
       definitions={definitions}
       request={request}
@@ -141,11 +146,13 @@ export function AcquisitionRouteResults({
 }
 
 function RouteList({
+  keys,
   result,
   definitions: startingDefinitions,
   request,
   baseName,
 }: {
+  keys: string[]
   result: AcquisitionResult
   definitions: Initial['modifiers']
   request: CreateRequest
@@ -174,20 +181,25 @@ function RouteList({
   )
   const [preferred, setSelection] = useState<number | null>(() => {
     const params = new URLSearchParams(location.search)
-    const raw = params.get('route') ?? ''
-    const index = Number(raw)
-    return params.get('request') === request.clientRequestId &&
-      /^(0|[1-9]\d*)$/.test(raw) &&
-      result.routes[index]
+    const index = resolveRoute(keys, params.get('routeKey'))
+    return params.get('request') === request.clientRequestId && index >= 0
       ? index
       : null
+  })
+  const [needsSelection, setNeedsSelection] = useState(() => {
+    const params = new URLSearchParams(location.search)
+    return (
+      (params.has('route') || params.has('routeKey')) &&
+      (preferred === null ||
+        !readRouteGrades(location.search, result.routes[preferred]))
+    )
   })
   const [choices, setChoices] = useState<Record<number, number[]>>(() => {
     const params = new URLSearchParams(location.search)
     if (
       params.get('request') !== request.clientRequestId ||
       preferred === null ||
-      params.get('route') !== String(preferred)
+      params.get('routeKey') !== keys[preferred]
     )
       return {}
     const grades = readRouteGrades(location.search, result.routes[preferred])
@@ -461,19 +473,27 @@ function RouteList({
   const title = (route: AcquisitionRoute) =>
     acquisitionRouteTitle(route, locale)
   const href = (index: number) =>
-    acquisitionOverviewHref(request.clientRequestId, index, choices[index])
+    acquisitionOverviewHref(
+      request.clientRequestId,
+      index,
+      choices[index],
+      keys[index],
+    )
   function writeSelection(index: number | null, grades?: number[]) {
     if (location.pathname !== '/support-test') return
     const url = new URL(location.href)
     url.searchParams.set('request', request.clientRequestId)
     if (index === null) url.searchParams.delete('route')
     else url.searchParams.set('route', String(index))
+    if (index === null) url.searchParams.delete('routeKey')
+    else url.searchParams.set('routeKey', keys[index]!)
     const encoded = gradeSearch(grades)
     if (encoded) url.searchParams.set('grades', encoded)
     else url.searchParams.delete('grades')
     history.replaceState(history.state, '', url)
   }
   function select(index: number) {
+    setNeedsSelection(false)
     if (selection !== index) setCursor(null)
     setSelection(index)
     writeSelection(index, choices[index])
@@ -501,7 +521,8 @@ function RouteList({
         ? film
         : view &&
           acquisitionRouteFilm(request, view, entry ? 0 : index, locale, index)
-    if (example) cache.setQueryData(['plan-film', href(index)], example)
+    if (example && resolveRoute(keys, keys[index]!) === index)
+      cache.setQueryData(['plan-film', href(index)], example)
     select(index)
   }
   const selectedRow = rows[selection]!
@@ -568,172 +589,176 @@ function RouteList({
         sectionRef={section}
         filters={filters}
         detail={
-          <section
-            className="wb-history-preview session-plan-steps"
-            aria-label={sessionLibraryMessages[locale].finalState}
-            onClickCapture={(event) => {
-              if (
-                event.target instanceof Element &&
-                event.target.closest('a.session-overview-entry')
-              )
-                openOverview(selection)
-            }}
-          >
-            <div className="wb-history-preview__heading">
-              <div className="wb-history-title">
-                <h3>{selected ? summary : title(base)}</h3>
-              </div>
-            </div>
-            {strategy && selectedLeaves && (
-              <label className="acquisition-route-variants">
-                {fractureCopy.outcome}
-                <select
-                  value={selectedLeaves[0]}
-                  onChange={(e) => select(Number(e.target.value))}
-                >
-                  {[...strategy.outcomes.values()].map(([first]) => (
-                    <option key={first} value={first}>
-                      {fractureLabel(result.routes[first!]!)}
-                    </option>
-                  ))}
-                </select>
-              </label>
-            )}
-            {selectedLeaves && selectedLeaves.length > 1 && (
-              <label className="acquisition-route-variants">
-                {fractureCopy.removal}
-                <select
-                  value={selection}
-                  onChange={(event) => select(Number(event.target.value))}
-                >
-                  {selectedLeaves.map((index) => (
-                    <option key={index} value={index}>
-                      {observedRemovalLabels(index)}
-                    </option>
-                  ))}
-                </select>
-              </label>
-            )}
-            {meta && strategy && (
-              <p>
-                {fractureCopy.baseline} ·{' '}
-                {supportProbabilityText(meta.baselineChance, locale)}
-              </p>
-            )}
-            {fractureStep?.chance && (
-              <p>
-                {fractureCopy.roll} ·{' '}
-                {beforeFracture &&
-                  fractureStep.chance.probability ===
-                    1 / beforeFracture.explicits.length && (
-                    <>1/{beforeFracture.explicits.length} · </>
-                  )}
-                {supportProbabilityText(fractureStep.chance, locale)}
-              </p>
-            )}
-            {meta && (
-              <p>
-                {fractureCopy.completion} ·{' '}
-                {supportProbabilityText(meta.conditionalChance, locale)}
-              </p>
-            )}
-            {strategy && selected && (
-              <p>
-                {fractureCopy.branch} ·{' '}
-                {planTitle(selectedRow.branchCost, locale, chance(selected))}
-              </p>
-            )}
-            {film && <h4>{copy.example}</h4>}
-            <SessionDetail
-              film={film}
-              cursor={cursor ?? steps.length}
-              onNavigate={setCursor}
-              actions={
-                film && (
-                  <AcquisitionRouteActions
-                    key={href(selection) + '/' + (cursor ?? steps.length)}
-                    film={film}
-                    cursor={cursor ?? steps.length}
-                  />
+          needsSelection ? (
+            <p role="status">{messages.unavailable}</p>
+          ) : (
+            <section
+              className="wb-history-preview session-plan-steps"
+              aria-label={sessionLibraryMessages[locale].finalState}
+              onClickCapture={(event) => {
+                if (
+                  event.target instanceof Element &&
+                  event.target.closest('a.session-overview-entry')
                 )
-              }
-              {...(!film ? { item: status, pendingSteps } : {})}
-              stepControls={(frameIndex) => {
-                const action = steps[frameIndex - 1]!.action
-                const available = gradeActions(base.steps[frameIndex - 1]!)
-                return (
-                  available && (
-                    <RouteGradePicker
-                      choices={available}
-                      current={action}
-                      step={frameIndex}
-                      onSelect={(grade) => changeGrade(frameIndex - 1, grade)}
+                  openOverview(selection)
+              }}
+            >
+              <div className="wb-history-preview__heading">
+                <div className="wb-history-title">
+                  <h3>{selected ? summary : title(base)}</h3>
+                </div>
+              </div>
+              {strategy && selectedLeaves && (
+                <label className="acquisition-route-variants">
+                  {fractureCopy.outcome}
+                  <select
+                    value={selectedLeaves[0]}
+                    onChange={(e) => select(Number(e.target.value))}
+                  >
+                    {[...strategy.outcomes.values()].map(([first]) => (
+                      <option key={first} value={first}>
+                        {fractureLabel(result.routes[first!]!)}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+              )}
+              {selectedLeaves && selectedLeaves.length > 1 && (
+                <label className="acquisition-route-variants">
+                  {fractureCopy.removal}
+                  <select
+                    value={selection}
+                    onChange={(event) => select(Number(event.target.value))}
+                  >
+                    {selectedLeaves.map((index) => (
+                      <option key={index} value={index}>
+                        {observedRemovalLabels(index)}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+              )}
+              {meta && strategy && (
+                <p>
+                  {fractureCopy.baseline} ·{' '}
+                  {supportProbabilityText(meta.baselineChance, locale)}
+                </p>
+              )}
+              {fractureStep?.chance && (
+                <p>
+                  {fractureCopy.roll} ·{' '}
+                  {beforeFracture &&
+                    fractureStep.chance.probability ===
+                      1 / beforeFracture.explicits.length && (
+                      <>1/{beforeFracture.explicits.length} · </>
+                    )}
+                  {supportProbabilityText(fractureStep.chance, locale)}
+                </p>
+              )}
+              {meta && (
+                <p>
+                  {fractureCopy.completion} ·{' '}
+                  {supportProbabilityText(meta.conditionalChance, locale)}
+                </p>
+              )}
+              {strategy && selected && (
+                <p>
+                  {fractureCopy.branch} ·{' '}
+                  {planTitle(selectedRow.branchCost, locale, chance(selected))}
+                </p>
+              )}
+              {film && <h4>{copy.example}</h4>}
+              <SessionDetail
+                film={film}
+                cursor={cursor ?? steps.length}
+                onNavigate={setCursor}
+                actions={
+                  film && (
+                    <AcquisitionRouteActions
+                      key={href(selection) + '/' + (cursor ?? steps.length)}
+                      film={film}
+                      cursor={cursor ?? steps.length}
                     />
                   )
-                )
-              }}
-              resources={historyResources}
-              overviewHref={href(selection)}
-              itemClassName="wb-history-preview__item"
-            />
-            {acquiredLabels.length > 0 && (
-              <p>
-                {changes.added} {acquiredLabels.join(' · ')}
-              </p>
-            )}
-            {selected && !film?.projectedRouteChance && (
-              <p>
-                {copy.chance} · {chance(selected)}
-              </p>
-            )}
-            {card.options.length + steps.length > 0 && (
-              <details>
-                <summary>{copy.order}</summary>
-                <div role="region" aria-label={copy.order}>
-                  <p>{title(base)}</p>
-                  {card.options.length > 0 && (
-                    <dl>
-                      {card.options.map((option) => (
-                        <div key={option.number}>
-                          <dt>{option.number}</dt>
-                          <dd>{optionText(option)}</dd>
-                        </div>
-                      ))}
-                    </dl>
-                  )}
-                  {steps.length > 0 && (
-                    <ol>
-                      {steps.map((step, index) => (
-                        <li key={index}>
-                          <strong>{stepLabel(step)}</strong>
-                          {'consumedDesecratedSlot' in step &&
-                            step.consumedDesecratedSlot && (
+                }
+                {...(!film ? { item: status, pendingSteps } : {})}
+                stepControls={(frameIndex) => {
+                  const action = steps[frameIndex - 1]!.action
+                  const available = gradeActions(base.steps[frameIndex - 1]!)
+                  return (
+                    available && (
+                      <RouteGradePicker
+                        choices={available}
+                        current={action}
+                        step={frameIndex}
+                        onSelect={(grade) => changeGrade(frameIndex - 1, grade)}
+                      />
+                    )
+                  )
+                }}
+                resources={historyResources}
+                overviewHref={href(selection)}
+                itemClassName="wb-history-preview__item"
+              />
+              {acquiredLabels.length > 0 && (
+                <p>
+                  {changes.added} {acquiredLabels.join(' · ')}
+                </p>
+              )}
+              {selected && !film?.projectedRouteChance && (
+                <p>
+                  {copy.chance} · {chance(selected)}
+                </p>
+              )}
+              {card.options.length + steps.length > 0 && (
+                <details>
+                  <summary>{copy.order}</summary>
+                  <div role="region" aria-label={copy.order}>
+                    <p>{title(base)}</p>
+                    {card.options.length > 0 && (
+                      <dl>
+                        {card.options.map((option) => (
+                          <div key={option.number}>
+                            <dt>{option.number}</dt>
+                            <dd>{optionText(option)}</dd>
+                          </div>
+                        ))}
+                      </dl>
+                    )}
+                    {steps.length > 0 && (
+                      <ol>
+                        {steps.map((step, index) => (
+                          <li key={index}>
+                            <strong>{stepLabel(step)}</strong>
+                            {'consumedDesecratedSlot' in step &&
+                              step.consumedDesecratedSlot && (
+                                <>
+                                  {' '}
+                                  · {changes.removed}{' '}
+                                  {abyssWorkbenchMessages[locale].hidden}
+                                </>
+                              )}
+                            {step.lost.length > 0 && (
                               <>
                                 {' '}
-                                · {changes.removed}{' '}
-                                {abyssWorkbenchMessages[locale].hidden}
+                                · {changes.removed} {step.lost.join(', ')}
                               </>
                             )}
-                          {step.lost.length > 0 && (
-                            <>
-                              {' '}
-                              · {changes.removed} {step.lost.join(', ')}
-                            </>
-                          )}
-                          {step.acquired.length > 0 && (
-                            <>
-                              {' '}
-                              · {changes.added} {step.acquired.join(', ')}
-                            </>
-                          )}
-                        </li>
-                      ))}
-                    </ol>
-                  )}
-                </div>
-              </details>
-            )}
-          </section>
+                            {step.acquired.length > 0 && (
+                              <>
+                                {' '}
+                                · {changes.added} {step.acquired.join(', ')}
+                              </>
+                            )}
+                          </li>
+                        ))}
+                      </ol>
+                    )}
+                  </div>
+                </details>
+              )}
+            </section>
+          )
         }
       >
         {visibleGroups.map((group, rank) => {
@@ -765,7 +790,7 @@ function RouteList({
                 title={summary}
                 baseId={request.start.item.baseItemId}
                 baseName={baseName}
-                selected={index === selection}
+                selected={!needsSelection && index === selection}
                 selectLabel={`${rank + 1}. ${options} · ${summary}`}
                 metadata={
                   <small>
