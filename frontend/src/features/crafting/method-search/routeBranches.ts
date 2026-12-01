@@ -4,9 +4,16 @@ import type {
   AcquisitionStep,
   BranchOutcome,
 } from './acquisitionRouteApi'
+import type { DesecratedSlot } from '../workbenchApi'
 import { choiceKey } from './fractureStrategy'
 import { maximumQualityModifierId } from '../qualityLimit'
 import type { CreateRequest } from '../path-tree/types'
+
+type HiddenSlotConditions = readonly [
+  side: DesecratedSlot['side'],
+  minimumModifierLevel: number | null,
+  revealPool: string | null,
+]
 
 export type SessionBranch = {
   route: number
@@ -16,6 +23,7 @@ export type SessionBranch = {
   stateIndex: number
   removedQualityCap: boolean
   consumedSlot: boolean
+  remainingSlots: HiddenSlotConditions[]
   blocked?: boolean
   terminal: boolean
 }
@@ -41,6 +49,18 @@ export function routeBranches(
       choiceKey(route.steps[depth]!),
     ])
   }
+  // Slot IDs identify the removed instance. Subsequent reveal choices depend on the
+  // multiset of surviving conditions, including repeated slots with the same conditions.
+  const hiddenByState = (result.states ?? []).map((state) =>
+    (state?.desecrated ?? [])
+      .filter((slot) => slot.modifierId === null)
+      .map<HiddenSlotConditions>((slot) => [
+        slot.side,
+        slot.minimumModifierLevel ?? null,
+        slot.revealPool ?? null,
+      ])
+      .sort(),
+  )
   const temporaryCap = result.cards.map(
     (card) =>
       request.goal.general.quality === 40 &&
@@ -74,15 +94,16 @@ export function routeBranches(
             slot.modifierId === null &&
             !after.desecrated?.some((next) => next.id === slot.id),
         ))
+    const remainingSlots = hiddenByState[stateIndex] ?? []
     const key = JSON.stringify([
       [...event.acquired].sort((a, b) => a - b),
       [...event.lost].sort((a, b) => a - b),
       event.fracturedModifierId,
       consumedSlot,
-      after?.desecrated?.find((s) => s.modifierId === null)?.side,
+      remainingSlots,
       removedQualityCap,
     ])
-    return { key, removedQualityCap, consumedSlot }
+    return { key, removedQualityCap, consumedSlot, remainingSlots }
   }
   for (const point of result.branchPoints ?? []) {
     const route = result.routes[point.routeIndex]
@@ -93,12 +114,7 @@ export function routeBranches(
     let history = -1
     visits[index] = route.steps.map((event, depth) => {
       const stateIndex = route.stateIndices[depth]!
-      const { key, removedQualityCap, consumedSlot } = observe(
-        route,
-        depth,
-        event,
-        stateIndex,
-      )
+      const { key, ...observation } = observe(route, depth, event, stateIndex)
       const inputKey = input(route, depth)
       // Later steps inherit the fracture decision through their observed history.
       const decisionKey = JSON.stringify([
@@ -122,8 +138,7 @@ export function routeBranches(
           step: depth + 1,
           event,
           stateIndex,
-          removedQualityCap,
-          consumedSlot,
+          ...observation,
           terminal: false,
         })
       }
@@ -163,7 +178,7 @@ export function routeBranches(
           lost: example.lost,
           consumedDesecratedSlot: example.consumedDesecratedSlot,
         }
-        const { key, removedQualityCap, consumedSlot } = observe(
+        const { key, ...observation } = observe(
           route,
           i,
           event,
@@ -175,8 +190,7 @@ export function routeBranches(
             step: i + 1,
             stateIndex: example.stateIndex,
             event,
-            removedQualityCap,
-            consumedSlot,
+            ...observation,
             terminal: true,
             blocked: !!example.blocked,
           })

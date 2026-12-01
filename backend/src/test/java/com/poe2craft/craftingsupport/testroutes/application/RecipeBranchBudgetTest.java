@@ -3,9 +3,12 @@ package com.poe2craft.craftingsupport.testroutes.application;
 import static org.assertj.core.api.Assertions.assertThat;
 
 import com.poe2craft.craftingsupport.testroutes.application.RecipeRoutePlanner.Route;
+import com.poe2craft.shared.crafting.domain.CraftingEngine;
 import com.poe2craft.shared.crafting.domain.DesecrationCurrency;
+import com.poe2craft.shared.crafting.domain.WorkbenchSimulator;
 import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ModifierDefinition.AffixType;
+import com.poe2craft.shared.item.infrastructure.ItemCatalogLoader;
 import com.poe2craft.shared.probability.Fraction;
 import java.util.List;
 import java.util.Map;
@@ -35,17 +38,28 @@ class RecipeBranchBudgetTest {
   /** 시작 아이템과 완주 경로 사전에서 생명력을 목표로 주어진 예시 예산만큼 수집한다. */
   private RecipeBranchExamples.Examples collect(
       ItemState before, List<ItemState> states, List<Route> routes, int budget) {
+    return collect(fixture.workbench, fixture.life, before, states, routes, budget);
+  }
+
+  /** 같은 작업대와 목표에서 각기 다른 예시 예산을 적용한다. */
+  private static RecipeBranchExamples.Examples collect(
+      WorkbenchSimulator workbench,
+      String target,
+      ItemState before,
+      List<ItemState> states,
+      List<Route> routes,
+      int budget) {
     var card =
         new RouteCards.Card(
             List.of(
                 new RouteCards.Option(
                     1,
                     Map.of(
-                        fixture.life,
+                        target,
                         List.of(new RouteCards.Source("B", null, RouteCards.Frequency.L))))),
             0);
     return RecipeBranchExamples.collect(
-        fixture.workbench, before, List.of(card), routes, states, null, budget);
+        workbench, before, List.of(card), routes, states, null, budget);
   }
 
   /** 예산 0은 검증 상태만 보존하고 정확히 모든 결과를 열거한 한도의 중복 이력은 추가 예산을 쓰지 않는다. */
@@ -115,6 +129,59 @@ class RecipeBranchBudgetTest {
               assertThat(point.routeIndex()).isEqualTo(2);
               assertThat(point.outcomes()).hasSize(2);
             });
+  }
+
+  /** 마지막 후보인 접두를 지우면 접미는 여전히 가득 차 있다. 정확한 예산에서도 여섯 결과의 질량과 분기점이 보존된다. */
+  @Test
+  void exactBoneBudgetKeepsEveryEligibleRemovalOnAFullItem() {
+    String bone = "Preserved_Rib";
+    var catalog = ItemCatalogLoader.loadTopBase("ancestral");
+    var workbench = new WorkbenchSimulator(catalog, new CraftingEngine(catalog));
+    var law = new RecipeTransitions(workbench);
+    String target = "vile-robe:prefix:dazzling";
+    var explicits =
+        List.of(
+                "amulet:suffix:of-the-pupil", "stocky-mitts:suffix:of-the-whelpling",
+                "stocky-mitts:suffix:of-the-seal", "stocky-mitts:prefix:virile",
+                "stocky-mitts:prefix:teal", target)
+            .stream()
+            .map(id -> RecipeTransitionsTest.minimum(catalog.find(id).orElseThrow()))
+            .toList();
+    var before =
+        new ItemState(
+            catalog.metadata().snapshotId(),
+            catalog.base().id(),
+            82,
+            ItemState.Rarity.RARE,
+            List.of(),
+            explicits,
+            Set.of());
+    assertThat(before.explicits().getLast().modifierId()).isEqualTo(target);
+    var full = law.boneOutcomes(before, bone, Set.of(), 7);
+    assertThat(full.complete()).isTrue();
+    assertThat(full.outcomes())
+        .hasSize(6)
+        .allSatisfy(
+            outcome -> {
+              var id = outcome.removedModifierIds().iterator().next();
+              assertThat(outcome.probability()).isEqualTo(Fraction.of(1, 6));
+              assertThat(outcome.state().desecrated().getFirst().side())
+                  .isEqualTo(catalog.find(id).orElseThrow().affixType());
+            });
+    assertThat(full.outcomes())
+        .extracting(RecipeTransitions.Outcome::removedModifierIds)
+        .doesNotHaveDuplicates();
+    var states = List.of(full.outcomes().getFirst().state());
+    var routes = List.of(route(bone, 0));
+    var shortBudget = collect(workbench, target, before, states, routes, 5);
+    assertThat(shortBudget.stats()).isEqualTo(new RecipeBranchExamples.Stats(5, 5, 1, 5, true));
+    assertThat(shortBudget.points()).isEmpty();
+    assertThat(law.boneOutcomes(before, bone, Set.of(), 6)).isEqualTo(full);
+    var exact = collect(workbench, target, before, states, routes, 6);
+    var spare = collect(workbench, target, before, states, routes, 7);
+    assertThat(exact.stats()).isEqualTo(new RecipeBranchExamples.Stats(6, 6, 1, 6, false));
+    assertThat(exact.points()).hasSize(1).isEqualTo(spare.points());
+    assertThat(exact.states()).isEqualTo(spare.states());
   }
 
   /** 예산으로 세 번째 분열 결과를 생략하면 앞서 서로 다르게 관측된 두 결과도 온전한 분기점으로 표시할 수 없다. */

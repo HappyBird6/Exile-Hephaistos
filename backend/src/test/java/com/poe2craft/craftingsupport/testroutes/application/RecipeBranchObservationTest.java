@@ -28,7 +28,7 @@ class RecipeBranchObservationTest {
   void keepsBothPrefixRemovalStatesWhenOnlyOneCompletesQualityCleanup() {
     var start = qualityAmulet();
     var examples =
-        collect(start, emptyCard, 40, "ANNULMENT", Set.of(WorkbenchOmen.SINISTRAL_ANNULMENT));
+        collect(start, emptyCard, 40, "ANNULMENT", Set.of(WorkbenchOmen.SINISTRAL_ANNULMENT), 2);
     assertThat(examples.points()).hasSize(1);
     var outcomes = examples.points().getFirst().outcomes();
     assertThat(outcomes)
@@ -59,7 +59,8 @@ class RecipeBranchObservationTest {
             new RouteCards.Card(List.of(capGoal), 0),
             40,
             "ANNULMENT",
-            Set.of(WorkbenchOmen.SINISTRAL_ANNULMENT));
+            Set.of(WorkbenchOmen.SINISTRAL_ANNULMENT),
+            2);
     assertThat(examples.points()).hasSize(1);
     var outcomes = examples.points().getFirst().outcomes();
     assertThat(outcomes)
@@ -85,7 +86,8 @@ class RecipeBranchObservationTest {
             emptyCard,
             null,
             "ANNULMENT",
-            Set.of(WorkbenchOmen.SINISTRAL_ANNULMENT));
+            Set.of(WorkbenchOmen.SINISTRAL_ANNULMENT),
+            2);
     assertThat(examples.points()).isEmpty();
   }
 
@@ -98,7 +100,7 @@ class RecipeBranchObservationTest {
             .item(ItemState.Rarity.RARE, fixture.life)
             .withDesecrated(
                 List.of(new ItemState.DesecratedSlot("reserved", AffixType.PREFIX, null)));
-    var examples = collect(start, emptyCard, null, action, Set.of());
+    var examples = collect(start, emptyCard, null, action, Set.of(), 2);
     assertThat(examples.points()).hasSize(1);
     var outcomes = examples.points().getFirst().outcomes();
     assertThat(outcomes)
@@ -122,7 +124,7 @@ class RecipeBranchObservationTest {
     var start =
         fixture.item(ItemState.Rarity.RARE, fixture.life).withDesecrated(List.of(prefix, suffix));
     var examples =
-        collect(start, emptyCard, null, "ANNULMENT", Set.of(WorkbenchOmen.SINISTRAL_ANNULMENT));
+        collect(start, emptyCard, null, "ANNULMENT", Set.of(WorkbenchOmen.SINISTRAL_ANNULMENT), 2);
     assertThat(examples.points()).hasSize(1);
     var outcomes = examples.points().getFirst().outcomes();
     assertThat(outcomes)
@@ -134,6 +136,61 @@ class RecipeBranchObservationTest {
       assertThat(after.desecrated().contains(prefix)).isEqualTo(!outcome.consumedDesecratedSlot());
       assertThat(outcome.blocked()).isFalse();
     }
+  }
+
+  /** 같은 일반 접두 둘과 공개 조건이 다른 한 슬롯에서, 남은 공개 조건이 같은 제거만 합친다. */
+  @ParameterizedTest
+  @CsvSource({"SUFFIX,,", "PREFIX,40,", "PREFIX,,ALTERED"})
+  void distinguishesEveryRemainingRevealCondition(
+      AffixType side, Integer minimumLevel, String pool) {
+    var prefixA = new ItemState.DesecratedSlot("a", AffixType.PREFIX, null);
+    var prefixB = new ItemState.DesecratedSlot("b", AffixType.PREFIX, null);
+    var other = new ItemState.DesecratedSlot("other", side, null, minimumLevel, pool);
+    // 같은 조건의 a, b가 서로 다른 위치에 있어도 예시의 내부 슬롯 ID와 순서는 공개 가능성을 바꾸지 않는다.
+    for (var slots : List.of(List.of(prefixA, prefixB, other), List.of(prefixA, other, prefixB))) {
+      var start = fixture.item(ItemState.Rarity.RARE).withDesecrated(slots);
+      var examples = collect(start, emptyCard, null, "ANNULMENT", Set.of(), 3);
+      assertThat(examples.points()).hasSize(1);
+      var outcomes = examples.points().getFirst().outcomes();
+      assertThat(outcomes)
+          .allSatisfy(
+              outcome -> {
+                assertThat(outcome.consumedDesecratedSlot()).isTrue();
+                assertThat(outcome.blocked()).isFalse();
+              });
+      var remaining =
+          outcomes.stream()
+              .map(outcome -> examples.states().get(outcome.stateIndex()).desecrated())
+              .toList();
+      assertThat(remaining).allSatisfy(slotsAfter -> assertThat(slotsAfter).hasSize(2));
+      assertThat(remaining)
+          .extracting(slotsAfter -> slotsAfter.contains(other))
+          .containsExactlyInAnyOrder(true, false);
+    }
+  }
+
+  /** 접두와 접미가 모두 남아도 남은 개수가 다르면 같은 공개 조건으로 합칠 수 없다. */
+  @Test
+  void distinguishesRemainingCountsWhenBothSidesSurvive() {
+    var start =
+        fixture
+            .item(ItemState.Rarity.RARE)
+            .withDesecrated(
+                List.of(
+                    new ItemState.DesecratedSlot("p1", AffixType.PREFIX, null),
+                    new ItemState.DesecratedSlot("s1", AffixType.SUFFIX, null),
+                    new ItemState.DesecratedSlot("p2", AffixType.PREFIX, null),
+                    new ItemState.DesecratedSlot("s2", AffixType.SUFFIX, null)));
+    var examples = collect(start, emptyCard, null, "ANNULMENT", Set.of(), 4);
+    assertThat(examples.points()).hasSize(1);
+    var remaining =
+        examples.points().getFirst().outcomes().stream()
+            .map(outcome -> examples.states().get(outcome.stateIndex()).desecrated())
+            .toList();
+    assertThat(remaining).allSatisfy(slots -> assertThat(slots).hasSize(3));
+    assertThat(remaining)
+        .extracting(slots -> slots.stream().filter(slot -> slot.side() == AffixType.PREFIX).count())
+        .containsExactlyInAnyOrder(1L, 2L);
   }
 
   /** 상한과 비목표 생명력 접두를 이용해 이미 기폭제 40개를 적용한 아이템을 복원한다. */
@@ -151,20 +208,22 @@ class RecipeBranchObservationTest {
         new CatalystQuality(CatalystQuality.Type.FLESH, 40));
   }
 
-  /** 두 균등한 작업대 결과 중 하나가 경로에 실렸을 때 다른 관측이 실제 아이템 상태로 추가되는지 확인한다. */
+  /** 균등한 작업대 결과 중 하나가 경로에 실렸을 때 다른 관측이 실제 아이템 상태로 추가되는지 확인한다. */
   private RecipeBranchExamples.Examples collect(
       ItemState start,
       RouteCards.Card card,
       Integer quality,
       String action,
-      Set<WorkbenchOmen> omens) {
+      Set<WorkbenchOmen> omens,
+      int expectedDraws) {
     var workbench = new RecipeTransitions(fixture.workbench, true, Set.of(), card.options());
     var draw = workbench.successors(start, action, omens, Set.of(), 100);
     assertThat(draw.complete()).isTrue();
     assertThat(draw.outcomes())
-        .hasSize(2)
+        .hasSize(expectedDraws)
         .extracting(RecipeTransitions.Outcome::probability)
-        .containsOnly(Fraction.of(1, 2));
+        .containsOnly(Fraction.of(1, expectedDraws));
+    double chance = 1.0 / expectedDraws;
     var step =
         new RecipeRoutePlanner.Step(
             action,
@@ -172,10 +231,10 @@ class RecipeBranchObservationTest {
             List.of(),
             List.of(),
             null,
-            new RecipeRoutePlanner.Chance(0.5, null),
+            new RecipeRoutePlanner.Chance(chance, null),
             null,
             null);
-    var route = new RecipeRoutePlanner.Route(0, List.of(), List.of(step), 0.5, List.of(0));
+    var route = new RecipeRoutePlanner.Route(0, List.of(), List.of(step), chance, List.of(0));
     return RecipeBranchExamples.collect(
         fixture.workbench,
         start,

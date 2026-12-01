@@ -9,7 +9,7 @@ import {
 import { afterEach, expect, it, vi } from 'vitest'
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
 import { initialFixture } from '../../../shared/test/craftingFixtures'
-import type { ConcreteItem } from '../workbenchApi'
+import type { ConcreteItem, DesecratedSlot } from '../workbenchApi'
 import { setLocale } from '../../../shared/i18n/i18n'
 import type { Initial } from '../craftingApi'
 import { CurrencyPriceContext } from '../currency-prices/context'
@@ -368,6 +368,62 @@ it('shows already-complete and incomplete empty results distinctly', async () =>
     screen.queryByText('No matching crafting route found.'),
   ).not.toBeInTheDocument()
 })
+
+it.each([
+  { complete: true, limited: true, showNotice: true },
+  { complete: true, limited: false, showNotice: false },
+  { complete: true, limited: undefined, showNotice: false },
+  { complete: false, limited: true, showNotice: false },
+])(
+  'reports omitted sub-session examples once for completed search (coverage $complete, limited $limited)',
+  async ({ complete, limited, showNotice }) => {
+    await setLocale('en')
+    serve({
+      complete: true,
+      coverageComplete: complete,
+      cards: [{ options: [{ number: 1, modifierIds: ['life'] }] }],
+      states: [observed(15, null)],
+      routes: [
+        {
+          cardIndex: 0,
+          order: [1],
+          stateIndices: [0],
+          steps: [{ action: 'EXALTED', omens: [], acquired: [1], lost: [] }],
+          probability: 0.5,
+          lucky: true,
+        },
+      ],
+      ...(limited === undefined
+        ? {}
+        : {
+            diagnostics: {
+              stage: 'ROUTES_FOUND',
+              outcomeBudget: 100000,
+              search: null,
+              branchExamples: {
+                budget: 2,
+                used: 2,
+                inputsEvaluated: 1,
+                outcomesEnumerated: 2,
+                budgetLimited: limited,
+              },
+            },
+          }),
+    })
+    show()
+    const list = await screen.findByRole('list', { name: 'Crafting methods' })
+    const notice =
+      'Some sub-session examples were omitted because the calculation limit was reached.'
+    const partial = /Partial calculation/
+    expect(within(list).queryAllByRole('listitem')).toHaveLength(0)
+    expect(screen.queryAllByText(notice)).toHaveLength(showNotice ? 1 : 0)
+    expect(screen.queryAllByText(partial)).toHaveLength(complete ? 0 : 1)
+    fireEvent.click(screen.getByRole('checkbox', { name: 'Show lucky routes' }))
+    expect(within(list).getAllByRole('listitem')).toHaveLength(1)
+    expect(screen.queryAllByText(notice)).toHaveLength(showNotice ? 1 : 0)
+    expect(screen.queryAllByText(partial)).toHaveLength(complete ? 0 : 1)
+  },
+)
 
 it('keeps a zero success chance distinct from an unknown chance', async () => {
   await setLocale('en')
@@ -2388,4 +2444,147 @@ it('matches a verified annulment to its example when one of two unrevealed slots
   expect(children(1, 0)[0]?.branches).toMatchObject([
     { route: 0, consumedSlot: false, terminal: false },
   ])
+})
+
+function unrevealedRemovals(slots: DesecratedSlot[]) {
+  const input = structuredClone(request)
+  const item = observed(15, 9)
+  input.start.item = {
+    ...input.start.item,
+    rarity: 'RARE',
+    explicits: item.explicits.map((m) => ({ ...m, fractured: false })),
+    desecrated: slots,
+  }
+  const annul = { action: 'ANNULMENT', omens: [], lost: [], acquired: [] }
+  const states = [
+    { ...observed(null, 9), desecrated: slots },
+    ...slots.map((removed) => ({
+      ...item,
+      desecrated: slots.filter((slot) => slot !== removed),
+    })),
+  ]
+  const result: AcquisitionResult = {
+    cards: [{ options: [{ number: 1, modifierIds: ['cold'] }] }],
+    routes: [
+      {
+        cardIndex: 0,
+        order: [],
+        steps: [annul],
+        stateIndices: [0],
+        probability: 1 / (slots.length + item.explicits.length),
+      },
+    ],
+    states,
+    complete: true,
+    branchPoints: [
+      {
+        routeIndex: 0,
+        stepIndex: 0,
+        outcomes: states.map((_, stateIndex) => ({
+          stateIndex,
+          acquired: [],
+          lost: [],
+          consumedDesecratedSlot: stateIndex !== 0,
+        })),
+      },
+    ],
+  }
+  return { input, result, item }
+}
+
+it.each([
+  { name: 'minimum level', condition: { minimumModifierLevel: 40 as const } },
+  { name: 'reveal pool', condition: { revealPool: 'ULAMAN' } },
+])(
+  'distinguishes same-side hidden slots differing only in $name',
+  ({ condition }) => {
+    const a = { id: 'a', side: 'PREFIX' as const, modifierId: null }
+    const { result, input } = unrevealedRemovals([
+      a,
+      { ...a, id: 'b', ...condition },
+      { ...a, id: 'c', side: 'SUFFIX' },
+    ])
+    expect(
+      routeBranches(result, input)(0, 0)[0]?.branches.map((b) => b.stateIndex),
+    ).toEqual([1, 2, 3])
+  },
+)
+
+it('preserves the multiplicity of equivalent unrevealed slots', () => {
+  const prefix = { id: 'p1', side: 'PREFIX' as const, modifierId: null }
+  const suffix = { ...prefix, id: 's1', side: 'SUFFIX' as const }
+  const { result, input } = unrevealedRemovals([
+    prefix,
+    { ...prefix, id: 'p2' },
+    suffix,
+    { ...suffix, id: 's2' },
+  ])
+  // Both outcomes leave prefixes and suffixes. One has two suffixes, the other two prefixes.
+  expect(
+    routeBranches(result, input)(0, 0)[0]?.branches.map((b) => b.stateIndex),
+  ).toEqual([1, 3])
+})
+
+it('opens distinct annulment outcomes for the full set of remaining unrevealed slots', async () => {
+  const a = { id: 'a', side: 'PREFIX' as const, modifierId: null }
+  const b = {
+    ...a,
+    id: 'b',
+    minimumModifierLevel: 40 as const,
+    revealPool: 'ALTERED',
+  }
+  const c = { ...a, id: 'c', side: 'SUFFIX' as const }
+  const { result, input, item } = unrevealedRemovals([a, b, c])
+  const children = () => routeBranches(result, input)(0, 0)[0]?.branches
+  expect(children()?.map((branch) => branch.stateIndex)).toEqual([1, 2, 3])
+  // The same slot shapes from a verified continuation can have different IDs and order.
+  // A null wire default must also match its omitted form.
+  const equivalent = {
+    ...item,
+    desecrated: [
+      { ...c, id: 'new-c', minimumModifierLevel: null, revealPool: null },
+      { ...b, id: 'new-b' },
+    ],
+  }
+  const verifiedState = result.states.push(equivalent) - 1
+  const verified = {
+    ...result.routes[0]!,
+    stateIndices: [verifiedState],
+  }
+  result.routes.push(verified)
+  expect(children()).toMatchObject([
+    { route: 1, stateIndex: verifiedState, terminal: false },
+    { stateIndex: 2, terminal: true },
+    { stateIndex: 3, terminal: true },
+  ])
+  result.routes.pop()
+  await setLocale('en')
+  serve(result)
+  show(input)
+  const list = await screen.findByRole('list', { name: 'Crafting methods' })
+  fireEvent.click(within(list).getByRole('button', { name: /Sub-sessions/ }))
+  for (const [remaining, expectedSides] of [
+    ['P (Level ≥ 40, Altered Collarbone), S', ['Prefix', 'Suffix']],
+    ['P, S', ['Prefix', 'Suffix']],
+    ['P, P (Level ≥ 40, Altered Collarbone)', ['Prefix', 'Prefix']],
+  ] as const) {
+    const button = within(list).getByRole('button', {
+      name: (name) =>
+        name.includes('Consumed unrevealed') && name.endsWith(remaining),
+    })
+    fireEvent.click(button)
+    expect(button).toHaveAttribute('aria-pressed', 'true')
+    const detail = screen.getByRole('region', { name: 'Final item' })
+    const runes = within(detail).getAllByRole('img', {
+      name: 'Unrevealed desecrated modifier',
+    })
+    expect(
+      runes.map(
+        (rune) =>
+          rune.closest('.item-card__line')?.querySelector('.sr-only')
+            ?.textContent,
+      ),
+    ).toEqual(expectedSides)
+    expect(within(detail).getByText(/Unreachable/)).toBeVisible()
+  }
 })

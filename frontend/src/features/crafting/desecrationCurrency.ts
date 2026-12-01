@@ -16,6 +16,18 @@ export {
   boneRemainingOmens,
 } from './crafting-state/activeOmens'
 
+const poolByOmen: Readonly<Record<string, string>> = {
+  Omen_of_the_Liege: 'AMANAMU',
+  Omen_of_the_Sovereign: 'ULAMAN',
+  Omen_of_the_Blackblooded: 'KURGAL',
+}
+
+/** Use the localized source material to describe a hidden slot's reveal restriction. */
+export function revealPoolMaterial(pool: string) {
+  if (pool === 'ALTERED') return 'Altered_Collarbone'
+  return Object.keys(poolByOmen).find((id) => poolByOmen[id] === pool)
+}
+
 export const boneNames = {
   Preserved_Cranium: 'Preserved Cranium',
   Altered_Collarbone: 'Altered Collarbone',
@@ -137,12 +149,7 @@ export async function applyBone(
       observedSides.length > 6)
   )
     throw new Error(errorMessage)
-  const poolNames: Record<string, string> = {
-    Omen_of_the_Liege: 'AMANAMU',
-    Omen_of_the_Sovereign: 'ULAMAN',
-    Omen_of_the_Blackblooded: 'KURGAL',
-  }
-  const poolOmens = activeOmens.filter((id) => !!poolNames[id])
+  const poolOmens = activeOmens.filter((id) => Object.hasOwn(poolByOmen, id))
   const sideOmens = activeOmens.filter(
     (id) =>
       id === 'Omen_of_Sinistral_Necromancy' ||
@@ -243,7 +250,7 @@ export async function applyBone(
       (currency === 'Altered_Collarbone'
         ? 'ALTERED'
         : poolOmens[0]
-          ? poolNames[poolOmens[0]]
+          ? poolByOmen[poolOmens[0]]
           : null) ||
     fresh.length !== (putrefaction ? observedSides!.length : 1) ||
     fresh.some(

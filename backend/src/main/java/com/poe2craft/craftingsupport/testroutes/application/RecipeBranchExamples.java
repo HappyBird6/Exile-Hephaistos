@@ -35,6 +35,9 @@ public final class RecipeBranchExamples {
   /** 같은 카드·입력 상태·행동의 작업대 풀은 한 번만 평가한다. */
   private record Input(int card, int before, String action, List<String> omens) {}
 
+  /** 미공개 슬롯에서 공개할 수 있는 옵션을 정하는 접두·접미 방향, 최소 옵션 레벨과 후보 풀이다. */
+  private record RevealCondition(AffixType side, Integer minimumModifierLevel, String revealPool) {}
+
   /** 동일 목표 변화·분열 결과·미공개 슬롯 변화·임시 품질 상한 정리는 화면에서 실제 상태 하나로 예시한다. */
   private record Observation(
       List<Integer> acquired,
@@ -43,10 +46,24 @@ public final class RecipeBranchExamples {
       boolean consumed,
       boolean removedTemporaryQualityCap,
       boolean blocked,
-      AffixType side) {}
+      Map<RevealCondition, Integer> remainingRevealConditions) {}
 
   /** 인스턴스별 상태를 사용하지 않는다. */
   private RecipeBranchExamples() {}
+
+  /** 작업대 슬롯 ID와 저장 순서는 달라도 공개 조건별 남은 개수가 같으면 동일한 관측이다. */
+  private static Map<RevealCondition, Integer> remainingRevealConditions(ItemState item) {
+    if (item.desecrated().isEmpty()) return Map.of();
+    var counts = new HashMap<RevealCondition, Integer>();
+    for (var slot : item.desecrated()) {
+      if (slot.modifierId() == null) {
+        var condition =
+            new RevealCondition(slot.side(), slot.minimumModifierLevel(), slot.revealPool());
+        counts.merge(condition, 1, Integer::sum);
+      }
+    }
+    return Map.copyOf(counts);
+  }
 
   /** 반복 화폐의 중간 굴림과 확정 더미는 제작 기록에서 독립적인 분기점이 아니다. */
   private static boolean singleDraw(Step step) {
@@ -153,12 +170,6 @@ public final class RecipeBranchExamples {
                   .map(ModifierInstance::modifierId)
                   .findFirst()
                   .orElse(null);
-          var side =
-              after.desecrated().stream()
-                  .filter(s -> s.modifierId() == null)
-                  .map(ItemState.DesecratedSlot::side)
-                  .findFirst()
-                  .orElse(null);
           // 보호 목표 손실은 다른 탐색 분기가 미확정이어도 현재 제작의 확정 실패다.
           boolean blocked =
               !Collections.disjoint(
@@ -174,7 +185,7 @@ public final class RecipeBranchExamples {
                   hiddenLoss != RecipeMoves.HiddenSlotLoss.NONE,
                   removedCap,
                   blocked,
-                  side),
+                  remainingRevealConditions(after)),
               after);
         }
         if (examples.size() < 2) continue;

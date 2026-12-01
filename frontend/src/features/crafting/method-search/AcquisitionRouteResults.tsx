@@ -50,6 +50,8 @@ import {
   assumesEligibleReveal,
   qualityMaterialQuantity,
 } from './acquisitionRouteFilm'
+import { revealPoolMaterial } from '../desecrationCurrency'
+import { modifierPoolMessages } from '../modifier-pool/modifierPoolMessages'
 import { qualityWorkMessages } from './qualityWorkMessages'
 import { acquisitionRouteMessages } from './acquisitionRouteMessages'
 import { acquisitionTierText } from './acquisitionTierText'
@@ -149,15 +151,21 @@ export function AcquisitionRouteResults({
   if (keys.length !== query.data.routes.length)
     return <p role="status">{messages.unavailable}</p>
   return (
-    <RouteList
-      onRulesChanged={onRulesChanged}
-      keys={keys}
-      key={request.clientRequestId + query.dataUpdatedAt}
-      result={query.data}
-      definitions={definitions}
-      request={request}
-      baseName={baseName}
-    />
+    <>
+      {coverageComplete(query.data) &&
+        query.data.diagnostics?.branchExamples?.budgetLimited && (
+          <p role="status">{branchMessages[locale].examplesOmitted}</p>
+        )}
+      <RouteList
+        onRulesChanged={onRulesChanged}
+        keys={keys}
+        key={request.clientRequestId + query.dataUpdatedAt}
+        result={query.data}
+        definitions={definitions}
+        request={request}
+        baseName={baseName}
+      />
+    </>
   )
 }
 
@@ -649,7 +657,27 @@ function RouteList({
       const target = targets.find((option) => option.number === n)
       return target ? optionText(target) : String(n)
     }
-    if (b.consumedSlot) labels.push(fractureCopy.consumedSlot)
+    if (b.consumedSlot) {
+      labels.push(fractureCopy.consumedSlot)
+      if (b.remainingSlots.length) {
+        const remaining = b.remainingSlots.map(([side, level, pool]) => {
+          const constraints: string[] = []
+          if (level != null)
+            constraints.push(`${modifierPoolMessages[locale].level} ≥ ${level}`)
+          if (pool != null) {
+            const source = revealPoolMaterial(pool)
+            constraints.push(source ? materialLabel(source) : pool)
+          }
+          const affix = side === 'PREFIX' ? 'P' : 'S'
+          return constraints.length
+            ? `${affix} (${constraints.join(', ')})`
+            : affix
+        })
+        labels.push(
+          `${branchMessages[locale].remainingSlots} ${remaining.join(', ')}`,
+        )
+      }
+    }
     if (b.removedQualityCap)
       labels.push(branchMessages[locale].removedQualityCap)
     if (event.lost.length)

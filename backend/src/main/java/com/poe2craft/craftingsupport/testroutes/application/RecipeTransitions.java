@@ -474,7 +474,7 @@ public final class RecipeTransitions {
     return measuredBones(boneChoices(item, material, omens, catalog, Integer.MAX_VALUE));
   }
 
-  /** 예시 수집 한도에 도달하면 추가 제거·방향의 작업대 상태 생성을 중단한다. */
+  /** 작업대에서 허용된 제거·방향만 한도까지 모으고, 다음 적격 결과가 확인되면 열거를 중단한다. */
   private static BoneChoices boneChoices(
       ItemState item, String material, Set<String> omens, ItemCatalog catalog, int limit) {
     var removalsWithSides = new ArrayList<List<AbyssCraftingState>>();
@@ -495,12 +495,13 @@ public final class RecipeTransitions {
       for (String removed : removals) {
         var sides = new ArrayList<AbyssCraftingState>();
         for (var side : directions) {
-          if (generated == limit) {
-            if (!sides.isEmpty()) removalsWithSides.add(sides);
-            return new BoneChoices(removalsWithSides, false);
-          }
           try {
             var rolled = DesecrationCurrency.apply(item, material, side, removed, omens, catalog);
+            // 남은 방향이 모두 빈자리·공개 풀 검사에서 탈락하면 정확히 예산 안에 든 완전한 분포다.
+            if (generated == limit) {
+              if (!sides.isEmpty()) removalsWithSides.add(sides);
+              return new BoneChoices(removalsWithSides, false);
+            }
             // 가상 분기끼리 같은 상태를 비교할 수 있게 작업대의 임의 신규 슬롯 ID만 정규화한다.
             var slotsWithStableIds =
                 rolled.slots().stream()

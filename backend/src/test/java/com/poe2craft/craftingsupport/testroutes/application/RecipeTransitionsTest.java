@@ -831,7 +831,7 @@ class RecipeTransitionsTest {
   }
 
   /** 옵션 정의의 검증된 최소 수치 인스턴스를 생성한다. */
-  private static ModifierInstance minimum(ModifierDefinition definition) {
+  static ModifierInstance minimum(ModifierDefinition definition) {
     var values = new TreeMap<String, Long>();
     definition.stats().forEach(s -> values.put(s.id(), s.min()));
     return new ModifierInstance(definition.id(), values);
