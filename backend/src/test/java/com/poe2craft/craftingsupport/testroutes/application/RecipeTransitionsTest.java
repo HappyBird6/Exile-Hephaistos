@@ -111,7 +111,7 @@ class RecipeTransitionsTest {
     var route = new RecipeRoutePlanner.Route(0, List.of(), List.of(step), 0.5, List.of(0));
     var examples =
         RecipeBranchExamples.collect(
-            workbench, before, List.of(card), List.of(route, route), List.of(keepLife), 100);
+            workbench, before, List.of(card), List.of(route, route), List.of(keepLife), null, 100);
     assertThat(examples.states()).containsExactly(keepLife, lostLife);
     assertThat(examples.points())
         .singleElement()

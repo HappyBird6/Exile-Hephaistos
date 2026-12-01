@@ -3,6 +3,7 @@ package com.poe2craft.craftingsupport.testroutes.application;
 import com.fasterxml.jackson.annotation.JsonInclude;
 import com.poe2craft.craftingsupport.testroutes.application.RecipeRoutePlanner.Route;
 import com.poe2craft.craftingsupport.testroutes.application.RecipeRoutePlanner.Step;
+import com.poe2craft.shared.crafting.domain.QualityLimitRules;
 import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
 import com.poe2craft.shared.crafting.domain.WorkbenchOmen;
 import com.poe2craft.shared.crafting.domain.WorkbenchSimulator;
@@ -24,18 +25,23 @@ public final class RecipeBranchExamples {
       boolean consumedDesecratedSlot,
       @JsonInclude(JsonInclude.Include.NON_DEFAULT) boolean blocked) {}
 
-  /** states는 원래 경로 번호를 보존하고 새 예시만 뒤에 붙인 사전이다. */
-  record Examples(List<ItemState> states, List<Point> points) {}
+  /** budget은 요청별 예산, used는 빈 조회까지 포함한 사용량, 뒤 세 값은 고유 조회·생성 결과 수와 예산에 의한 생략 여부다. */
+  public record Stats(
+      int budget, int used, int inputsEvaluated, int outcomesEnumerated, boolean budgetLimited) {}
+
+  /** states는 원래 경로 번호를 보존하는 사전, points는 완전히 열거한 분기점, stats는 본 탐색과 별개인 예시 수집 진단이다. */
+  record Examples(List<ItemState> states, List<Point> points, Stats stats) {}
 
   /** 같은 카드·입력 상태·행동의 작업대 풀은 한 번만 평가한다. */
   private record Input(int card, int before, String action, List<String> omens) {}
 
-  /** 동일 목표 변화·분열 결과·미공개 슬롯 변화는 화면에서 실제 상태 하나로 예시한다. */
+  /** 동일 목표 변화·분열 결과·미공개 슬롯 변화·임시 품질 상한 정리는 화면에서 실제 상태 하나로 예시한다. */
   private record Observation(
       List<Integer> acquired,
       List<Integer> lost,
       String fractured,
       boolean consumed,
+      boolean removedTemporaryQualityCap,
       boolean blocked,
       AffixType side) {}
 
@@ -61,6 +67,7 @@ public final class RecipeBranchExamples {
       List<RouteCards.Card> cards,
       List<Route> routes,
       List<ItemState> original,
+      Integer minimumQuality,
       int budget) {
     var states = new ArrayList<>(original);
     var indices = new HashMap<ItemState, Integer>();
@@ -69,8 +76,14 @@ public final class RecipeBranchExamples {
     var points = new ArrayList<Point>();
     var currencies = new HashSet<String>();
     for (var currency : WorkbenchCurrency.values()) currencies.add(currency.name());
+    boolean qualityWork = Objects.equals(minimumQuality, 40);
+    var temporaryCaps =
+        cards.stream().map(card -> card.temporaryQualityCap(minimumQuality)).toList();
     var protectedTiers = cards.stream().map(RouteCards.Card::protectedTiers).toList();
     var transitions = new HashMap<Integer, RecipeTransitions>();
+    int remaining = budget, evaluated = 0, enumerated = 0;
+    boolean limited = false;
+    routes:
     for (int i = 0; i < routes.size(); i++) {
       var route = routes.get(i);
       var card = cards.get(route.cardIndex());
@@ -78,23 +91,47 @@ public final class RecipeBranchExamples {
         var step = route.steps().get(j);
         if (!singleDraw(step)) continue;
         int previous = j == 0 ? -1 : route.stateIndices().get(j - 1);
+        var before = previous < 0 ? start : original.get(previous);
+        boolean currency = currencies.contains(step.action());
+        if (!currency
+            && original.get(route.stateIndices().get(j)).desecrated().size()
+                <= before.desecrated().size()) continue;
         if (!seen.add(new Input(route.cardIndex(), previous, step.action(), step.omens())))
           continue;
-        var before = previous < 0 ? start : original.get(previous);
+        if (remaining == 0) {
+          limited = true;
+          break routes;
+        }
         var workbench =
             transitions.computeIfAbsent(
                 route.cardIndex(),
                 unused -> new RecipeTransitions(simulator, true, Set.of(), card.options()));
         RecipeTransitions.Law law;
-        if (currencies.contains(step.action())) {
+        if (currency) {
           var omens = EnumSet.noneOf(WorkbenchOmen.class);
           step.omens().forEach(id -> omens.add(WorkbenchOmen.fromId(id)));
-          law = workbench.successors(before, step.action(), omens, Set.of(), budget);
-        } else if (original.get(route.stateIndices().get(j)).desecrated().size()
-            > before.desecrated().size()) {
-          law = workbench.boneOutcomes(before, step.action(), Set.copyOf(step.omens()));
-        } else continue;
+          law = workbench.successors(before, step.action(), omens, Set.of(), remaining);
+        } else {
+          law = workbench.boneOutcomes(before, step.action(), Set.copyOf(step.omens()), remaining);
+        }
+        int count = law.outcomes().size();
+        evaluated++;
+        enumerated += count;
+        // 상태를 한 건도 만들지 못한 조회도 무제한 반복되지 않도록 한 단위를 쓴다.
+        remaining -= Math.max(1, count);
+        if (!law.complete()) {
+          if (count > 0 && remaining == 0) {
+            limited = true;
+            break routes;
+          }
+          continue;
+        }
         var examples = new LinkedHashMap<Observation, ItemState>();
+        boolean temporaryCap = temporaryCaps.get(route.cardIndex());
+        boolean temporaryCapPresent = temporaryCap && QualityLimitRules.hasBreach(before);
+        boolean protectCap = qualityWork && !temporaryCap;
+        boolean whittling = step.omens().contains(WorkbenchOmen.WHITTLING.id());
+        boolean replacementEssence = Step.replacementEssence(step.action());
         for (var outcome : law.outcomes()) {
           var after = outcome.state();
           var lost = new ArrayList<Integer>();
@@ -108,13 +145,8 @@ public final class RecipeBranchExamples {
                 && after.explicits().stream().anyMatch(m -> ids.contains(m.modifierId())))
               acquired.add(target.number());
           }
-          boolean consumed =
-              before.desecrated().stream()
-                  .anyMatch(
-                      slot ->
-                          slot.modifierId() == null
-                              && after.desecrated().stream()
-                                  .noneMatch(next -> next.id().equals(slot.id())));
+          var hiddenLoss = RecipeMoves.HiddenSlotLoss.between(before, after);
+          boolean removedCap = temporaryCapPresent && !QualityLimitRules.hasBreach(after);
           var fractured =
               after.explicits().stream()
                   .filter(ModifierInstance::fractured)
@@ -131,10 +163,19 @@ public final class RecipeBranchExamples {
           boolean blocked =
               !Collections.disjoint(
                       outcome.removedModifierIds(), protectedTiers.get(route.cardIndex()))
-                  || (step.omens().contains(WorkbenchOmen.WHITTLING.id())
-                      && (!lost.isEmpty() || (consumed && side == null)));
+                  || (protectCap
+                      && outcome.removedModifierIds().contains(QualityLimitRules.BREACH_ID))
+                  || hiddenLoss.blocks(whittling, !lost.isEmpty(), replacementEssence);
           examples.putIfAbsent(
-              new Observation(acquired, lost, fractured, consumed, blocked, side), after);
+              new Observation(
+                  acquired,
+                  lost,
+                  fractured,
+                  hiddenLoss != RecipeMoves.HiddenSlotLoss.NONE,
+                  removedCap,
+                  blocked,
+                  side),
+              after);
         }
         if (examples.size() < 2) continue;
         var outcomes = new ArrayList<Outcome>();
@@ -154,6 +195,9 @@ public final class RecipeBranchExamples {
         points.add(new Point(i, j, List.copyOf(outcomes)));
       }
     }
-    return new Examples(List.copyOf(states), List.copyOf(points));
+    return new Examples(
+        List.copyOf(states),
+        List.copyOf(points),
+        new Stats(budget, budget - remaining, evaluated, enumerated, limited));
   }
 }

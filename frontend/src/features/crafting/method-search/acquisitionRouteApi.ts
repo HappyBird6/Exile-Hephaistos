@@ -87,6 +87,13 @@ export interface AcquisitionResult {
   diagnostics?: {
     stage: string
     outcomeBudget: number
+    branchExamples?: {
+      budget: number
+      used: number
+      inputsEvaluated: number
+      outcomesEnumerated: number
+      budgetLimited: boolean
+    }
     search: {
       actions: Record<
         string,

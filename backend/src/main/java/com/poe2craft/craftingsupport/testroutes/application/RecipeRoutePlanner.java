@@ -272,7 +272,7 @@ public final class RecipeRoutePlanner {
     }
 
     /** 검증된 재료 정의에서 기존 슬롯을 교체하는 에센스를 식별한다. */
-    private static boolean replacementEssence(String action) {
+    static boolean replacementEssence(String action) {
       try {
         var policy = WorkbenchCurrency.valueOf(action).materialPolicy();
         return policy.kind() == WorkbenchDefinitions.MaterialKind.ESSENCE
@@ -912,7 +912,7 @@ public final class RecipeRoutePlanner {
     this.fixedSteps = fixedSteps;
     this.presenceOnly = presenceOnly;
     this.minimumQuality = minimumQuality;
-    temporaryQualityCap = Objects.equals(minimumQuality, 40) && !requiresQualityCap(card);
+    temporaryQualityCap = card.temporaryQualityCap(minimumQuality);
     this.qualityCatalyst = qualityCatalyst;
     this.simulator = simulator;
     slots = new ItemStateValidator(simulator.catalog());
@@ -1048,7 +1048,7 @@ public final class RecipeRoutePlanner {
       for (int i = 0; i < cards.size(); i++)
         if ((!Objects.equals(minimumQuality, 40)
                 || !ids.contains(QualityLimitRules.BREACH_ID)
-                || requiresQualityCap(cards.get(i)))
+                || cards.get(i).requiresQualityCap())
             && cards.get(i).options().stream()
                 .allMatch(o -> !Collections.disjoint(ids, o.tiers().keySet())))
           return new Result(
@@ -1205,7 +1205,7 @@ public final class RecipeRoutePlanner {
     // 직접 선택한 최대 품질 접두는 교체할 한 옵션으로 소비할 수 없다. 분열된 접두는 반복 중에도 유지된다.
     if (Objects.equals(minimumQuality, 40)
         && mutable.contains(QualityLimitRules.BREACH_ID)
-        && requiresQualityCap(card)) return false;
+        && card.requiresQualityCap()) return false;
     boolean missing = false;
     for (var option : card.options()) {
       if (option.tiers().entrySet().stream()
@@ -1549,7 +1549,7 @@ public final class RecipeRoutePlanner {
         before.values().removeIf(essenceSlot.modifierId()::equals);
       boolean needsQuality =
           qualityWork && !abstractQualityDone && !qualityHeld(item, qualityCatalyst);
-      boolean capPresent = qualityWork && hasQualityCap(item);
+      boolean capPresent = qualityWork && QualityLimitRules.hasBreach(item);
       boolean needsCleanup = temporaryQualityCap && !needsQuality && capPresent;
       boolean preserveCap = capPresent && !temporaryQualityCap;
       boolean mutableGoalCap =
@@ -1695,7 +1695,7 @@ public final class RecipeRoutePlanner {
               fixedSteps == null
                   && current.masses.values().stream()
                       .map(m -> m.witness.state())
-                      .filter(RecipeRoutePlanner::hasQualityCap)
+                      .filter(QualityLimitRules::hasBreach)
                       .anyMatch(
                           state ->
                               !AbyssCraftingState.from(state, simulator.catalog())
@@ -2134,8 +2134,8 @@ public final class RecipeRoutePlanner {
                 || step.action().equals(RecipeMoves.QUALITY_WORK)
                 || qualityHeld(nextItem, qualityCatalyst);
         // 품질 도달 및 임시 접두 제거도 진행한 단계다. 동일 보유 수의 다른 제작이 예산을 먼저 소진하지 않도록 한다.
-        if (done) progress += temporaryQualityCap && !hasQualityCap(nextItem) ? 2 : 1;
-        else if (hasQualityCap(nextItem)) progress++;
+        if (done) progress += temporaryQualityCap && !QualityLimitRules.hasBreach(nextItem) ? 2 : 1;
+        else if (QualityLimitRules.hasBreach(nextItem)) progress++;
       }
       pending.add(new Pending(List.copyOf(next), child.getValue(), progress, nextSequence++));
     }
@@ -2810,7 +2810,7 @@ public final class RecipeRoutePlanner {
         || (minimumQuality != null
             && (!Objects.equals(minimumQuality, 40)
                 || !qualityHeld(next, qualityCatalyst)
-                || hasQualityCap(next)))) return original;
+                || QualityLimitRules.hasBreach(next)))) return original;
     var comparison = stateGroups.terminalKey(next);
     if (comparison == null) return original;
     var acquired = held(next);
@@ -3051,26 +3051,14 @@ public final class RecipeRoutePlanner {
             && !move.action().equals(RecipeMoves.QUALITY_WORK)
             && Collections.disjoint(outcome.removedModifierIds(), before.values()))
         || !Collections.disjoint(outcome.removedModifierIds(), protectedIds)) return null;
-    // 공개는 같은 슬롯 ID에 modifierId를 채운다. 에센스 교체는 해당 훼손 슬롯 ID 자체를 없앤다.
-    boolean consumedHidden = false;
-    boolean lostLastHidden = false;
-    if (!move.action().equals("REVEAL") && !item.desecrated().isEmpty()) {
-      var afterSlots = outcome.state().desecrated();
-      boolean missing =
-          item.desecrated().stream()
-              .anyMatch(
-                  old ->
-                      old.modifierId() == null
-                          && afterSlots.stream().noneMatch(next -> old.id().equals(next.id())));
-      if (missing) {
-        consumedHidden = Step.replacementEssence(move.action());
-        lostLastHidden = afterSlots.stream().noneMatch(s -> s.modifierId() == null);
-      }
-    }
-    if (move.omens().contains(WorkbenchOmen.WHITTLING)) {
-      if (!RecipeMoves.allowsWhittlingRemoval(
-          before.values(), outcome.removedModifierIds(), lostLastHidden)) return null;
-    } else if (lostLastHidden && !consumedHidden) return null;
+    var hiddenLoss = RecipeMoves.HiddenSlotLoss.between(item, outcome.state());
+    boolean consumedHidden =
+        hiddenLoss != RecipeMoves.HiddenSlotLoss.NONE && Step.replacementEssence(move.action());
+    boolean whittling = move.omens().contains(WorkbenchOmen.WHITTLING);
+    if (hiddenLoss.blocks(
+        whittling,
+        whittling && !Collections.disjoint(before.values(), outcome.removedModifierIds()),
+        consumedHidden)) return null;
     if (intents.stream().noneMatch(c -> reaches(c, before, outcome, protectedIds))) return null;
     if (move.action().equals(WorkbenchCurrency.FRACTURING.name())) {
       var fixed =
@@ -3096,7 +3084,7 @@ public final class RecipeRoutePlanner {
             .toList();
     var acquired =
         after.keySet().stream().filter(n -> !before.containsKey(n) || lost.contains(n)).toList();
-    if (move.omens().contains(WorkbenchOmen.WHITTLING) && acquired.isEmpty()) return null;
+    if (whittling && acquired.isEmpty()) return null;
     return new Step(
             move, acquired, lost, maxUses, repeatUntilHit ? intents.getFirst().target() : null)
         .withConsumedDesecratedSlot(consumedHidden);
@@ -3231,7 +3219,8 @@ public final class RecipeRoutePlanner {
     // 동률 시도는 허용하되 실제로 보유 목표를 지운 절사는 재부착해도 실패다. 안전한 대안 검사에도 같은 조건을 쓴다.
     if (choice.move().omens().contains(WorkbenchOmen.WHITTLING)
         && !RecipeMoves.allowsWhittlingRemoval(
-            before.values(), outcome.removedModifierIds(), false)) return false;
+            !Collections.disjoint(before.values(), outcome.removedModifierIds()), false))
+      return false;
     if (!RecipeMoves.permits(
         choice, before, held(outcome.state()), outcome.removedModifierIds(), lowIds)) return false;
 
@@ -3326,18 +3315,6 @@ public final class RecipeRoutePlanner {
     return choice.target() == 0
         ? Set.of(QualityLimitRules.BREACH_ID)
         : allowed.get(choice.target());
-  }
-
-  /** 해당 카드가 최대 품질 접두 자체를 최종 명시 옵션으로 요구하는지 확인한다. */
-  private static boolean requiresQualityCap(RouteCards.Card card) {
-    return card.options().stream()
-        .anyMatch(o -> o.tiers().containsKey(QualityLimitRules.BREACH_ID));
-  }
-
-  /** 추상 품질 작업과 무관하게 실제 아이템에 남은 균열 접두를 검사한다. */
-  private static boolean hasQualityCap(ItemState item) {
-    return item.explicits().stream()
-        .anyMatch(m -> m.modifierId().equals(QualityLimitRules.BREACH_ID));
   }
 
   /** 실제 시작·후속 아이템이 요청한 종류로 품질 40을 이미 달성했는지 판정한다. */

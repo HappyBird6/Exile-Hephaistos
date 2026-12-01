@@ -50,23 +50,29 @@ class TestRouteControllerTest {
   /** HTTP 입력에 사용하는 작업대와 같은 검증된 카탈로그다. */
   private final ItemCatalog catalog = ItemCatalogLoader.loadDefault();
 
+  /** 기본 설정과 예시 예산 0의 HTTP 요청에 같은 아이템·목표 카탈로그를 적용한다. */
+  private final GoalCatalogIndex index =
+      new GoalCatalogIndex(List.of(catalog), GoalDefinitionsLoader.load());
+
   private final ObjectMapper json = new ObjectMapper();
   private final ObjectNode body;
   private final MockMvc mvc;
 
-  TestRouteControllerTest() {
-    var index = new GoalCatalogIndex(List.of(catalog), GoalDefinitionsLoader.load());
+  /** 주어진 탐색·예시 예산만 변경하여 운영과 동일한 컨트롤러를 사용한다. */
+  private MockMvc mvc(BackendSettings.TestRoutes settings) {
     var simulator = new WorkbenchSimulator(catalog, new CraftingEngine(catalog));
     var workbench = mock(CraftingOperations.class);
     when(workbench.baseSimulator(any())).thenReturn(simulator);
-    var settings = BackendSettings.defaults();
-    var service =
-        new TestRouteService(workbench, new GoalFilterService(index), settings.testRoutes());
-    mvc =
-        MockMvcBuilders.standaloneSetup(new TestRouteController(service, json))
-            .setControllerAdvice(new GoalFilterErrors(), new GameIdTransport(json, settings))
-            .addFilters(new RulesetBoundary(json))
-            .build();
+    var service = new TestRouteService(workbench, new GoalFilterService(index), settings);
+    return MockMvcBuilders.standaloneSetup(new TestRouteController(service, json))
+        .setControllerAdvice(
+            new GoalFilterErrors(), new GameIdTransport(json, BackendSettings.defaults()))
+        .addFilters(new RulesetBoundary(json))
+        .build();
+  }
+
+  TestRouteControllerTest() {
+    mvc = mvc(BackendSettings.defaults().testRoutes());
     var initial = SolarAmulet.initial(catalog);
     var item =
         new ItemState(
@@ -98,11 +104,57 @@ class TestRouteControllerTest {
   }
 
   private ResultActions request(ObjectNode data) throws Exception {
-    return mvc.perform(
+    return request(mvc, data);
+  }
+
+  /** 서로 다른 예시 예산을 가진 컨트롤러에 동일한 원본 JSON을 보낸다. */
+  private ResultActions request(MockMvc target, ObjectNode data) throws Exception {
+    return target.perform(
         post(URL)
             .header(RulesetBoundary.HEADER, RulesetBoundary.identity())
             .contentType(MediaType.APPLICATION_JSON)
             .content(json.writeValueAsBytes(data)));
+  }
+
+  /** 예시를 생략해도 규칙 헤더를 거친 실제 응답의 완주 경로·확률·비용·아이템·본 탐색 진단은 동일하다. */
+  @Test
+  void branchExampleBudgetNeverChangesVerifiedSearchResults() throws Exception {
+    var input = solarDefenceInput(true);
+    var settings = BackendSettings.defaults().testRoutes();
+    var disabled =
+        mvc(
+            new BackendSettings.TestRoutes(
+                settings.lowBelow(), settings.highFrom(), settings.outcomeBudget(), 0));
+    var withoutExamples =
+        json.readTree(
+            request(disabled, input)
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.routes").isNotEmpty())
+                .andExpect(jsonPath("$.diagnostics.branchExamples.used").value(0))
+                .andExpect(jsonPath("$.diagnostics.branchExamples.budgetLimited").value(true))
+                .andExpect(jsonPath("$.branchPoints").doesNotExist())
+                .andReturn()
+                .getResponse()
+                .getContentAsByteArray());
+    var withExamples =
+        json.readTree(
+            request(input)
+                .andExpect(status().isOk())
+                .andExpect(
+                    jsonPath("$.diagnostics.branchExamples.budget")
+                        .value(settings.branchExampleBudget()))
+                .andExpect(
+                    jsonPath("$.diagnostics.branchExamples.inputsEvaluated")
+                        .value(org.hamcrest.Matchers.greaterThan(0)))
+                .andReturn()
+                .getResponse()
+                .getContentAsByteArray());
+    for (String path :
+        List.of("/cards", "/routes", "/complete", "/coverageComplete", "/diagnostics/search"))
+      assertThat(withExamples.at(path)).isEqualTo(withoutExamples.requiredAt(path));
+    var verifiedStates = withoutExamples.required("states");
+    for (int i = 0; i < verifiedStates.size(); i++)
+      assertThat(withExamples.required("states").required(i)).isEqualTo(verifiedStates.get(i));
   }
 
   /** 양쪽 경계에 걸친 티어를 보존하고, 화면은 그 티어의 전체 수치 범위를 표시할 수 있다. */
@@ -196,8 +248,8 @@ class TestRouteControllerTest {
         .andExpect(jsonPath("$.routes").isEmpty());
   }
 
-  /** 82레벨 일반 태양의 목걸이에서 전체 방어 목표와 선택적인 명시 정신력 하한을 함께 보낸다. */
-  private JsonNode solarDefenceRoutes(boolean withSpirit) throws Exception {
+  /** 82레벨 일반 태양의 목걸이에서 전체 방어 목표와 선택적인 명시 정신력 하한을 함께 설정한다. */
+  private ObjectNode solarDefenceInput(boolean withSpirit) {
     var input = body.deepCopy();
     input.set("item", json.valueToTree(SolarAmulet.initial(catalog, 82, 15)));
     var entries = ((ObjectNode) input.at("/goal/groups/0")).putArray("entries");
@@ -221,7 +273,13 @@ class TestRouteControllerTest {
                   null,
                   false)));
     }
-    var response = request(input).andExpect(status().isOk()).andReturn().getResponse();
+    return input;
+  }
+
+  /** 동일한 HTTP 계약으로 목표 경로와 아이템 사전을 읽는다. */
+  private JsonNode solarDefenceRoutes(boolean withSpirit) throws Exception {
+    var response =
+        request(solarDefenceInput(withSpirit)).andExpect(status().isOk()).andReturn().getResponse();
     return json.readTree(response.getContentAsByteArray());
   }
 
@@ -280,6 +338,7 @@ class TestRouteControllerTest {
         .andExpect(header().string(RulesetBoundary.HEADER, RulesetBoundary.identity()))
         .andExpect(jsonPath("$.routes.length()").value(1))
         .andExpect(jsonPath("$.routes[0].steps[0].action").value("GREATER_EXALTED"))
+        .andExpect(jsonPath("$.diagnostics.branchExamples").doesNotExist())
         .andExpect(jsonPath("$.routes[0].steps[0].originalAction").doesNotExist())
         .andExpect(jsonPath("$.routes[0].steps[0].chance.probability").isNumber())
         .andExpect(jsonPath("$.routes[0].steps[0].reachChance.probability").isNumber())

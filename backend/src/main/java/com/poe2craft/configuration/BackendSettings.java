@@ -75,8 +75,12 @@ public record BackendSettings(
     @Valid @NotNull RequestProtection requestProtection,
     @Valid @NotNull AdminLogs adminLogs) {
 
-  /** lowBelow 미만은 L, highFrom 이상은 H로 분류하며 outcomeBudget은 한 요청이 검증할 제작 결과 수다. */
-  public record TestRoutes(double lowBelow, double highFrom, @Min(1) int outcomeBudget) {
+  /** lowBelow·highFrom은 L/H 경계, outcomeBudget은 본 탐색 예산, branchExampleBudget은 요청당 분기 예시 예산이다. */
+  public record TestRoutes(
+      double lowBelow,
+      double highFrom,
+      @Min(1) int outcomeBudget,
+      @Min(0) int branchExampleBudget) {
     /** 두 경계가 유효한 확률인지 시작 시 검사한다. */
     public TestRoutes {
       if (!(0 < lowBelow && lowBelow < highFrom && highFrom <= 1)) {

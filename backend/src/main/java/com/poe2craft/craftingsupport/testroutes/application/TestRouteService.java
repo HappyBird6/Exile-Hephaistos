@@ -54,9 +54,12 @@ public final class TestRouteService {
     }
   }
 
-  /** stage는 마지막 계산 단계, outcomeBudget은 적용된 예산, search는 실제 전이 평가 결과다. */
+  /** stage·outcomeBudget·search는 본 탐색의 단계·예산·실적, branchExamples는 후속 예시 수집을 실행한 경우의 실적이다. */
   public record Diagnostics(
-      String stage, int outcomeBudget, RecipeRoutePlanner.SearchTrace search) {}
+      String stage,
+      int outcomeBudget,
+      RecipeRoutePlanner.SearchTrace search,
+      @JsonInclude(JsonInclude.Include.NON_NULL) RecipeBranchExamples.Stats branchExamples) {}
 
   private final CraftingOperations workbench;
   private final GoalFilterService goals;
@@ -134,7 +137,7 @@ public final class TestRouteService {
           List.of(),
           false,
           List.of(),
-          new Diagnostics(initial.name(), settings.outcomeBudget(), null));
+          new Diagnostics(initial.name(), settings.outcomeBudget(), null, null));
     }
     var context = new GoalFilter.Context(item.snapshotId(), item.baseItemId(), item.itemLevel());
     var goalCatalog = goals.catalog(context);
@@ -148,7 +151,7 @@ public final class TestRouteService {
           List.of(),
           complete,
           List.of(),
-          new Diagnostics("NO_ELIGIBLE_CARDS", settings.outcomeBudget(), null));
+          new Diagnostics("NO_ELIGIBLE_CARDS", settings.outcomeBudget(), null, null));
     }
     var cards = generated.cards();
     if (cardIndex != null && (cardIndex < 0 || cardIndex >= cards.size()))
@@ -217,8 +220,14 @@ public final class TestRouteService {
     var examples =
         cardIndex == null
             ? RecipeBranchExamples.collect(
-                simulator, item, cards, result.routes(), result.states(), settings.outcomeBudget())
-            : new RecipeBranchExamples.Examples(result.states(), List.of());
+                simulator,
+                item,
+                cards,
+                result.routes(),
+                result.states(),
+                minimumQuality,
+                settings.branchExampleBudget())
+            : new RecipeBranchExamples.Examples(result.states(), List.of(), null);
     return new View(
         dictionary,
         result.routes(),
@@ -227,7 +236,8 @@ public final class TestRouteService {
         new Diagnostics(
             result.routes().isEmpty() ? "NO_VERIFIED_ROUTES" : "ROUTES_FOUND",
             settings.outcomeBudget(),
-            result.trace()),
+            result.trace(),
+            examples.stats()),
         examples.points());
   }
 

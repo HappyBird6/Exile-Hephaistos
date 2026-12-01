@@ -5,6 +5,8 @@ import type {
   BranchOutcome,
 } from './acquisitionRouteApi'
 import { choiceKey } from './fractureStrategy'
+import { maximumQualityModifierId } from '../qualityLimit'
+import type { CreateRequest } from '../path-tree/types'
 
 export type SessionBranch = {
   route: number
@@ -12,28 +14,23 @@ export type SessionBranch = {
   step: number
   event: AcquisitionStep
   stateIndex: number
+  removedQualityCap: boolean
+  consumedSlot: boolean
   blocked?: boolean
   terminal: boolean
 }
 
-function eventKey(step: AcquisitionStep, hiddenSide?: string) {
-  return JSON.stringify([
-    [...step.acquired].sort((a, b) => a - b),
-    [...step.lost].sort((a, b) => a - b),
-    step.fracturedModifierId,
-    !!step.consumedDesecratedSlot,
-    hiddenSide,
-  ])
-}
-
 // A choice is made before observing its outcome. Index histories once and only build
 // the children of a displayed path when needed. Different choices stay separate.
-export function routeBranches(result: AcquisitionResult) {
+export function routeBranches(
+  result: AcquisitionResult,
+  request: CreateRequest,
+) {
   type Decision = {
     continuations: Map<string, SessionBranch>
     examples: BranchOutcome[]
   }
-  const visits: Decision[][] = []
+  const visits: { decision: Decision; current: string }[][] = []
   const histories = new Map<string, number>()
   const decisions = new Map<string, Decision>()
   const examples = new Map<string, BranchOutcome[]>()
@@ -44,9 +41,48 @@ export function routeBranches(result: AcquisitionResult) {
       choiceKey(route.steps[depth]!),
     ])
   }
-  function side(index: number) {
-    return result.states[index]?.desecrated?.find((s) => s.modifierId === null)
-      ?.side
+  const temporaryCap = result.cards.map(
+    (card) =>
+      request.goal.general.quality === 40 &&
+      !card.options.some((o) =>
+        o.modifierIds.includes(maximumQualityModifierId),
+      ),
+  )
+  function observe(
+    route: AcquisitionRoute,
+    depth: number,
+    event: AcquisitionStep,
+    stateIndex: number,
+  ) {
+    const before =
+      depth === 0
+        ? request.start.item
+        : result.states[route.stateIndices[depth - 1]!]
+    const after = result.states[stateIndex]
+    const removedQualityCap =
+      !!temporaryCap[route.cardIndex] &&
+      !!after &&
+      !!before?.explicits.some(
+        (m) => m.modifierId === maximumQualityModifierId,
+      ) &&
+      !after.explicits.some((m) => m.modifierId === maximumQualityModifierId)
+    const consumedSlot =
+      !!event.consumedDesecratedSlot ||
+      (!!after &&
+        !!before?.desecrated?.some(
+          (slot) =>
+            slot.modifierId === null &&
+            !after.desecrated?.some((next) => next.id === slot.id),
+        ))
+    const key = JSON.stringify([
+      [...event.acquired].sort((a, b) => a - b),
+      [...event.lost].sort((a, b) => a - b),
+      event.fracturedModifierId,
+      consumedSlot,
+      after?.desecrated?.find((s) => s.modifierId === null)?.side,
+      removedQualityCap,
+    ])
+    return { key, removedQualityCap, consumedSlot }
   }
   for (const point of result.branchPoints ?? []) {
     const route = result.routes[point.routeIndex]
@@ -57,40 +93,51 @@ export function routeBranches(result: AcquisitionResult) {
     let history = -1
     visits[index] = route.steps.map((event, depth) => {
       const stateIndex = route.stateIndices[depth]!
-      const observation = eventKey(event, side(stateIndex))
+      const { key, removedQualityCap, consumedSlot } = observe(
+        route,
+        depth,
+        event,
+        stateIndex,
+      )
+      const inputKey = input(route, depth)
+      // Later steps inherit the fracture decision through their observed history.
       const decisionKey = JSON.stringify([
-        route.fractureStrategy?.decisionId,
+        event.action === 'FRACTURING'
+          ? route.fractureStrategy?.decisionId
+          : null,
         history,
-        input(route, depth),
+        inputKey,
       ])
       let decision = decisions.get(decisionKey)
       if (!decision) {
         decision = {
           continuations: new Map(),
-          examples: examples.get(input(route, depth)) ?? [],
+          examples: examples.get(inputKey) ?? [],
         }
         decisions.set(decisionKey, decision)
       }
-      if (!decision.continuations.has(observation)) {
-        decision.continuations.set(observation, {
+      if (!decision.continuations.has(key)) {
+        decision.continuations.set(key, {
           route: index,
           step: depth + 1,
           event,
           stateIndex,
+          removedQualityCap,
+          consumedSlot,
           terminal: false,
         })
       }
-      const next = JSON.stringify([decisionKey, observation, stateIndex])
+      const next = JSON.stringify([decisionKey, key, stateIndex])
       if (!histories.has(next)) histories.set(next, histories.size)
       history = histories.get(next)!
-      return decision
+      return { decision, current: key }
     })
   })
   return (routeIndex: number, from: number) => {
     const route = result.routes[routeIndex]!
     const groups: { step: number; branches: SessionBranch[] }[] = []
     for (let i = from; i < route.steps.length; i++) {
-      const decision = visits[routeIndex]![i]!
+      const { decision, current } = visits[routeIndex]![i]!
       const step = route.steps[i]!
       // A chosen reveal or a roll inside a repeat is not a distinct witnessed branch.
       if (
@@ -100,7 +147,6 @@ export function routeBranches(result: AcquisitionResult) {
         step.action === 'REVEAL'
       )
         continue
-      const current = eventKey(step, side(route.stateIndices[i]!))
       const options = new Map(decision.continuations)
       for (const example of decision.examples) {
         const state = result.states[example.stateIndex]
@@ -117,13 +163,20 @@ export function routeBranches(result: AcquisitionResult) {
           lost: example.lost,
           consumedDesecratedSlot: example.consumedDesecratedSlot,
         }
-        const key = eventKey(event, side(example.stateIndex))
+        const { key, removedQualityCap, consumedSlot } = observe(
+          route,
+          i,
+          event,
+          example.stateIndex,
+        )
         if (!options.has(key))
           options.set(key, {
             route: routeIndex,
             step: i + 1,
             stateIndex: example.stateIndex,
             event,
+            removedQualityCap,
+            consumedSlot,
             terminal: true,
             blocked: !!example.blocked,
           })

@@ -7,7 +7,7 @@ export type QualityLimit = {
   ruleVersion: 'quality-limit-v1'
   maximumQuality: number
 }
-const breach = 'amulet:prefix:essence-maximum-quality'
+export const maximumQualityModifierId = 'amulet:prefix:essence-maximum-quality'
 const stat = 'local_maximum_quality_+'
 
 // Source-reviewed cap only. This does not imply an applied quality amount or scaled stats.
@@ -22,7 +22,7 @@ export function maximumQuality(
     const d = definitions[instance.modifierId]
     if (
       basePolicy(state.baseItemId)?.maximumQualityBreach !== true ||
-      instance.modifierId !== breach ||
+      instance.modifierId !== maximumQualityModifierId ||
       d?.affixType !== 'PREFIX' ||
       d.familyIds.length !== 1 ||
       d.familyIds[0] !== 'LocalMaximumQuality' ||

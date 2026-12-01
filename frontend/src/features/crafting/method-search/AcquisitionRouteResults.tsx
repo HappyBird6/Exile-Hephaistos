@@ -197,7 +197,10 @@ function RouteList({
     () => fractureSessions(result, market),
     [result, market],
   )
-  const childrenOf = useMemo(() => routeBranches(result), [result])
+  const childrenOf = useMemo(
+    () => routeBranches(result, request),
+    [result, request],
+  )
   const [branchSelection, setBranchSelection] = useState<{
     root: number
     branch: SessionBranch
@@ -646,7 +649,9 @@ function RouteList({
       const target = targets.find((option) => option.number === n)
       return target ? optionText(target) : String(n)
     }
-    if (event.consumedDesecratedSlot) labels.push(fractureCopy.consumedSlot)
+    if (b.consumedSlot) labels.push(fractureCopy.consumedSlot)
+    if (b.removedQualityCap)
+      labels.push(branchMessages[locale].removedQualityCap)
     if (event.lost.length)
       labels.push(changes.removed + ' ' + event.lost.map(name).join(', '))
     if (event.acquired.length)

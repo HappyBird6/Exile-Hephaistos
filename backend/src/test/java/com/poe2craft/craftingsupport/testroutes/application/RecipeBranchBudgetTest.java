@@ -1,0 +1,147 @@
+package com.poe2craft.craftingsupport.testroutes.application;
+
+import static org.assertj.core.api.Assertions.assertThat;
+
+import com.poe2craft.craftingsupport.testroutes.application.RecipeRoutePlanner.Route;
+import com.poe2craft.shared.crafting.domain.DesecrationCurrency;
+import com.poe2craft.shared.item.ItemState;
+import com.poe2craft.shared.item.ModifierDefinition.AffixType;
+import com.poe2craft.shared.probability.Fraction;
+import java.util.List;
+import java.util.Map;
+import java.util.Set;
+import org.junit.jupiter.api.Test;
+
+/** 실제 분열·뼈 작업대를 통해 요청 전체의 고유 입력 예산과 검증된 상태 사전의 경계를 확인한다. */
+class RecipeBranchBudgetTest {
+  /** 검토된 목걸이의 카탈로그와 작업대 전이 생성기다. */
+  private final RecipeTransitionsTest fixture = new RecipeTransitionsTest();
+
+  /** 첫 단계의 상태 사전 인덱스를 가리키는 확률 화폐 한 번의 제작 기록을 만든다. */
+  private static Route route(String action, int stateIndex) {
+    var step =
+        new RecipeRoutePlanner.Step(
+            action,
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            new RecipeRoutePlanner.Chance(.5, null),
+            null,
+            null);
+    return new Route(0, List.of(), List.of(step), .5, List.of(stateIndex));
+  }
+
+  /** 시작 아이템과 완주 경로 사전에서 생명력을 목표로 주어진 예시 예산만큼 수집한다. */
+  private RecipeBranchExamples.Examples collect(
+      ItemState before, List<ItemState> states, List<Route> routes, int budget) {
+    var card =
+        new RouteCards.Card(
+            List.of(
+                new RouteCards.Option(
+                    1,
+                    Map.of(
+                        fixture.life,
+                        List.of(new RouteCards.Source("B", null, RouteCards.Frequency.L))))),
+            0);
+    return RecipeBranchExamples.collect(
+        fixture.workbench, before, List.of(card), routes, states, null, budget);
+  }
+
+  /** 예산 0은 검증 상태만 보존하고 정확히 모든 결과를 열거한 한도의 중복 이력은 추가 예산을 쓰지 않는다. */
+  @Test
+  void zeroAndExactBudgetsPreserveTheDictionaryAndDeduplicateInputs() {
+    var before = fixture.item(ItemState.Rarity.RARE, fixture.life, fixture.strength);
+    var keepLife = fixture.item(ItemState.Rarity.RARE, fixture.life);
+    var states = List.of(keepLife);
+    var annul = route("ANNULMENT", 0);
+    var routes = List.of(annul, annul);
+    var disabled = collect(before, states, routes, 0);
+    assertThat(disabled.stats()).isEqualTo(new RecipeBranchExamples.Stats(0, 0, 0, 0, true));
+    assertThat(disabled.states()).isEqualTo(states);
+    assertThat(disabled.points()).isEmpty();
+    assertThat(collect(before, states, List.of(), 0).stats().budgetLimited()).isFalse();
+
+    var exact = collect(before, states, routes, 2);
+    assertThat(exact.stats()).isEqualTo(new RecipeBranchExamples.Stats(2, 2, 1, 2, false));
+    assertThat(exact.states().getFirst()).isEqualTo(keepLife);
+    assertThat(exact.points()).singleElement().satisfies(p -> assertThat(p.outcomes()).hasSize(2));
+  }
+
+  /** 결과가 없는 조회도 한 단위이고, 다음 뼈가 도중에 중단되면 일부 방향만으로 분기를 구성하지 않는다. */
+  @Test
+  void emptyCurrencyProbeAndBoneShareOneBudgetAcrossRoutes() {
+    var before = fixture.item(ItemState.Rarity.RARE, fixture.life, fixture.strength);
+    String bone = "Preserved_Collarbone";
+    for (var side : List.of(AffixType.PREFIX, AffixType.SUFFIX)) {
+      var directed =
+          fixture.law.boneOutcomes(
+              before, bone, Set.of(DesecrationCurrency.directionOmen(side)), 1);
+      assertThat(directed.complete()).isTrue();
+      assertThat(directed.outcomes())
+          .singleElement()
+          .satisfies(
+              outcome -> {
+                assertThat(outcome.probability()).isEqualTo(Fraction.ONE);
+                assertThat(outcome.state().desecrated().getFirst().side()).isEqualTo(side);
+              });
+    }
+    var full = fixture.law.boneOutcomes(before, bone, Set.of(), 2);
+    assertThat(full.complete()).isTrue();
+    assertThat(full.outcomes())
+        .hasSize(2)
+        .allMatch(outcome -> Fraction.of(1, 2).equals(outcome.probability()));
+    var partial = fixture.law.boneOutcomes(before, bone, Set.of(), 1);
+    assertThat(partial.complete()).isFalse();
+    assertThat(partial.outcomes())
+        .singleElement()
+        .satisfies(outcome -> assertThat(outcome.probability()).isNull());
+    var states = List.of(before, full.outcomes().getFirst().state());
+    // 분열에는 최소 4옵션이 필요하여 첫 조회는 0건, 같은 조회는 중복이다.
+    var fracture = route("FRACTURING", 0);
+    var routes = List.of(fracture, fracture, route(bone, 1));
+    var emptyOnly = collect(before, states, routes, 1);
+    assertThat(emptyOnly.stats()).isEqualTo(new RecipeBranchExamples.Stats(1, 1, 1, 0, true));
+    var truncated = collect(before, states, routes, 2);
+    assertThat(truncated.stats()).isEqualTo(new RecipeBranchExamples.Stats(2, 2, 2, 1, true));
+    assertThat(truncated.points()).isEmpty();
+    assertThat(truncated.states()).isEqualTo(states);
+    var complete = collect(before, states, routes, 3);
+    assertThat(complete.stats()).isEqualTo(new RecipeBranchExamples.Stats(3, 3, 2, 2, false));
+    assertThat(complete.points())
+        .singleElement()
+        .satisfies(
+            point -> {
+              assertThat(point.routeIndex()).isEqualTo(2);
+              assertThat(point.outcomes()).hasSize(2);
+            });
+  }
+
+  /** 예산으로 세 번째 분열 결과를 생략하면 앞서 서로 다르게 관측된 두 결과도 온전한 분기점으로 표시할 수 없다. */
+  @Test
+  void incompleteEnumerationWithMultipleDistinctOutcomesNeverPublishesAPartialPoint() {
+    var before =
+        fixture.item(
+            ItemState.Rarity.RARE,
+            fixture.life,
+            fixture.strength,
+            fixture.defences,
+            "amulet:suffix:of-the-penguin");
+    var states =
+        List.of(
+            fixture
+                .law
+                .successors(before, "FRACTURING", Set.of(), Set.of(), 4)
+                .outcomes()
+                .getFirst()
+                .state());
+    var routes = List.of(route("FRACTURING", 0));
+    var truncated = collect(before, states, routes, 2);
+    assertThat(truncated.stats()).isEqualTo(new RecipeBranchExamples.Stats(2, 2, 1, 2, true));
+    assertThat(truncated.points()).isEmpty();
+    assertThat(truncated.states()).isEqualTo(states);
+    assertThat(collect(before, states, routes, 4).points())
+        .singleElement()
+        .satisfies(point -> assertThat(point.outcomes()).hasSize(4));
+  }
+}

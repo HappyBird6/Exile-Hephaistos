@@ -112,6 +112,8 @@ backend:
     high-from: 0.10
     # 요청 전체에서 열거하는 제작 결과 수. 소진 시 확인된 경로와 미완료 상태를 반환한다.
     outcome-budget: 100000
+    # 완주 경로 검증 후 모든 분기 예시에 함께 쓰는 결과 수. 빈 조회도 1건이며 0이면 예시 열거를 생략한다.
+    branch-example-budget: 4096
   cache:
     # 구형 전이 캐시에 보관할 상태·행동 조합 수.
     # 사용: bootstrap/LegacyGraphConfiguration.java → craftingsupport/path/application/TransitionCache.java

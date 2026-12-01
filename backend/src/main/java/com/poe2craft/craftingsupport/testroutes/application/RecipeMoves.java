@@ -379,10 +379,39 @@ final class RecipeMoves {
         .toList();
   }
 
+  /** 같은 슬롯의 공개와 실제 소모를 구분하고, 후속 제작이 가능한 제거인지 판정한다. */
+  enum HiddenSlotLoss {
+    /** 미공개 슬롯이 없어지지 않았다. */
+    NONE,
+    /** 미공개 슬롯을 잃었고 다른 미공개 슬롯이 남았다. */
+    SOME,
+    /** 마지막 미공개 슬롯까지 없어졌다. */
+    LAST;
+
+    /** 같은 ID에 옵션을 채우는 공개는 소모가 아니다. 없어진 미공개 슬롯과 남은 슬롯을 대조한다. */
+    static HiddenSlotLoss between(ItemState before, ItemState after) {
+      for (var slot : before.desecrated()) {
+        if (slot.modifierId() == null
+            && after.desecrated().stream().noneMatch(next -> next.id().equals(slot.id()))) {
+          return after.desecrated().stream().anyMatch(next -> next.modifierId() == null)
+              ? SOME
+              : LAST;
+        }
+      }
+      return NONE;
+    }
+
+    /** 절사의 보유 목표 제거와 복구할 수 없는 마지막 슬롯 소모는 확정 실패다. */
+    boolean blocks(boolean whittling, boolean removedHeld, boolean replacementEssence) {
+      return whittling
+          ? !allowsWhittlingRemoval(removedHeld, this == LAST)
+          : this == LAST && !replacementEssence;
+    }
+  }
+
   /** 절사는 보유 목표를 제거하거나 마지막 미공개 슬롯을 잃은 상태에서 다음 단계로 이어갈 수 없다. */
-  static boolean allowsWhittlingRemoval(
-      Collection<String> held, Set<String> removed, boolean lostLastHidden) {
-    return !lostLastHidden && Collections.disjoint(held, removed);
+  static boolean allowsWhittlingRemoval(boolean removedHeld, boolean lostLastHidden) {
+    return !lostLastHidden && !removedHeld;
   }
 
   /** 실제 관측에서 허용할 제거별로 카오스 추첨 풀을 확인한다. 제거 확률이 미확정이면 가장 유리한 결과의 적중률로 상한을 잡는다. */
@@ -400,9 +429,8 @@ final class RecipeMoves {
     for (var slot : abyss.removalCandidates(null)) {
       var removed = slot.modifier();
       if (!allowsWhittlingRemoval(
-          held,
-          removed == null ? Set.of() : Set.of(removed.modifierId()),
-          removed == null && oneHidden)) continue;
+          removed != null && held.contains(removed.modifierId()), removed == null && oneHidden))
+        continue;
       if (preparation) return Fraction.ONE;
       var remaining = abyss.remove(slot.id(), null, catalog);
       var capacity = validator.slots(remaining.storedItem());

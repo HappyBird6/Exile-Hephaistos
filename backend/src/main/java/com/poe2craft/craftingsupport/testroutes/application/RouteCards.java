@@ -3,6 +3,7 @@ package com.poe2craft.craftingsupport.testroutes.application;
 import com.poe2craft.craftingsupport.goal.domain.GoalCatalog;
 import com.poe2craft.craftingsupport.goal.domain.GoalFilter;
 import com.poe2craft.shared.crafting.domain.DesecrationCurrency;
+import com.poe2craft.shared.crafting.domain.QualityLimitRules;
 import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
 import com.poe2craft.shared.crafting.domain.WorkbenchDefinitions.MaterialMode;
 import com.poe2craft.shared.crafting.domain.WorkbenchSimulator;
@@ -47,6 +48,17 @@ public final class RouteCards {
 
   /** 동시에 유지할 옵션과 추가로 필요한 제작 한도 증강물 수, 목표가 허용하는 최종 희귀도다. */
   public record Card(List<Option> options, int requiredAstrids, Set<ItemState.Rarity> rarities) {
+    /** 최대 품질 접두를 직접 요구한 카드는 품질 작업 뒤에도 그 접두를 유지한다. */
+    boolean requiresQualityCap() {
+      return options.stream()
+          .anyMatch(option -> option.tiers().containsKey(QualityLimitRules.BREACH_ID));
+    }
+
+    /** 이 카드에서 품질 40을 위해 붙였다가 정리해야 하는 접두인지 판정한다. */
+    boolean temporaryQualityCap(Integer minimumQuality) {
+      return Objects.equals(minimumQuality, 40) && !requiresQualityCap();
+    }
+
     /** 에센스·소멸 등에서 제거되면 이 세션을 끝내는 L 목표 티어다. */
     Set<String> protectedTiers() {
       var ids = new HashSet<String>();

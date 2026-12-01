@@ -1998,12 +1998,13 @@ it('identifies a fracture leaf by its removal observation across reordering and 
 })
 
 it.each([
-  [true, false],
-  [false, false],
-  [false, true],
+  [true, false, false],
+  [false, false, false],
+  [false, true, false],
+  [false, true, true],
 ])(
-  'opens nested outcomes at their absolute history step and stops at the observed item (coverage %s, blocked %s)',
-  async (complete, blocked) => {
+  'opens nested outcomes at their absolute history step and stops at the observed item (coverage %s, blocked %s, consumed slot %s)',
+  async (complete, blocked, consumedSlot) => {
     const { input, result } = fractureRemovalExample()
     result.coverageComplete = complete
     // Main session fractures cold. The alternate life fracture branches again at the essence.
@@ -2030,9 +2031,13 @@ it.each([
     const end =
       result.states.push({
         ...beforeRemoval,
-        explicits: beforeRemoval.explicits.filter(
-          (m) => m.modifierId !== 'life',
-        ),
+        ...(consumedSlot
+          ? { desecrated: [] }
+          : {
+              explicits: beforeRemoval.explicits.filter(
+                (m) => m.modifierId !== 'life',
+              ),
+            }),
       }) - 1
     result.branchPoints = [
       {
@@ -2042,9 +2047,9 @@ it.each([
           {
             stateIndex: end,
             blocked,
-            lost: [1],
+            lost: consumedSlot ? [] : [1],
             acquired: [],
-            consumedDesecratedSlot: false,
+            consumedDesecratedSlot: consumedSlot,
           },
         ],
       },
@@ -2073,7 +2078,11 @@ it.each([
     )
     expect(screen.getByText('Step 4 / 5')).toBeVisible()
     fireEvent.click(
-      within(list).getByRole('button', { name: /Annulment.*Removed/i }),
+      within(list).getByRole('button', {
+        name: consumedSlot
+          ? /Annulment.*Consumed unrevealed/i
+          : /Annulment.*Removed/i,
+      }),
     )
     const notation = screen.getByRole('region', { name: 'History' })
     expect(within(notation).getAllByRole('listitem')).toHaveLength(6)
@@ -2089,11 +2098,11 @@ it.each([
 )
 
 it('keeps different omens, prior item states and repeat targets outside the observed outcome group', () => {
-  const { result } = fractureRemovalExample()
+  const { input, result } = fractureRemovalExample()
   const current = result.routes[0]!
   const alternate = result.routes[4]!
   const hasRemovalSplit = () =>
-    routeBranches(result)(0, 1).some((group) => group.step === 2)
+    routeBranches(result, input)(0, 1).some((group) => group.step === 2)
   expect(hasRemovalSplit()).toBe(true)
   alternate.steps[1] = { ...alternate.steps[1]!, omens: ['another-omen'] }
   expect(hasRemovalSplit()).toBe(false)
@@ -2110,4 +2119,273 @@ it('keeps different omens, prior item states and repeat targets outside the obse
     }
   }
   expect(hasRemovalSplit()).toBe(false)
+})
+
+it('opens either prefix removal during quality cleanup and identifies the temporary cap at the first step', async () => {
+  const input = structuredClone(request)
+  input.goal.general.quality = 40
+  input.qualityCatalyst = 'Flesh_Catalyst'
+  const catalystQuality = { type: 'FLESH' as const, amount: 40 }
+  const cap = {
+    modifierId: breach,
+    values: { [qualityStat]: 20 },
+    fractured: false,
+  }
+  const filler = { modifierId: 'life', values: { life: 11 }, fractured: false }
+  const cold = { modifierId: 'cold', values: { cold: 9 }, fractured: false }
+  input.start.item = {
+    ...input.start.item,
+    rarity: 'RARE',
+    explicits: [cap, filler, cold],
+    catalystQuality,
+  }
+  const item = {
+    ...input.start.item,
+    rarity: 'RARE' as const,
+    catalystQuality,
+  }
+  const annul = {
+    action: 'ANNULMENT',
+    acquired: [],
+    lost: [],
+    omens: ['Omen_of_Sinistral_Annulment'],
+  }
+  const cleanup: AcquisitionRoute = {
+    cardIndex: 0,
+    order: [],
+    probability: 0.5,
+    steps: [annul],
+    stateIndices: [0],
+  }
+  const result: AcquisitionResult = {
+    cards: [{ options: [{ number: 1, modifierIds: ['cold'] }] }],
+    states: [
+      { ...item, explicits: [filler, cold] },
+      { ...item, explicits: [cap, cold] },
+      { ...item, explicits: [cold] },
+    ],
+    routes: [
+      cleanup,
+      { ...cleanup, steps: [annul, annul], stateIndices: [1, 2] },
+    ],
+    branchPoints: [
+      {
+        routeIndex: 0,
+        stepIndex: 0,
+        outcomes: [0, 1].map((stateIndex) => ({
+          stateIndex,
+          acquired: [],
+          lost: [],
+          consumedDesecratedSlot: false,
+        })),
+      },
+    ],
+    complete: true,
+  }
+  const children = routeBranches(result, input)
+  expect(children(0, 0)[0]?.branches).toMatchObject([
+    { route: 1, stateIndex: 1, terminal: false, removedQualityCap: false },
+  ])
+  expect(children(1, 0)[0]?.branches).toMatchObject([
+    { route: 0, stateIndex: 0, terminal: false, removedQualityCap: true },
+  ])
+  input.goal.general.quality = null
+  expect(routeBranches(result, input)(0, 0)).toEqual([])
+  input.goal.general.quality = 40
+  await setLocale('en')
+  serve(result)
+  show(input)
+  const list = await screen.findByRole('list', { name: 'Crafting methods' })
+  for (const toggle of within(list).getAllByRole('button', {
+    name: /Sub-sessions/,
+  }))
+    fireEvent.click(toggle)
+  fireEvent.click(
+    within(list).getByRole('button', {
+      name: /Removed temporary maximum quality modifier/,
+    }),
+  )
+  expect(screen.getByText('Step 1 / 1')).toBeVisible()
+  expect(screen.getByText('Quality (Flesh): +40%')).toBeVisible()
+  fireEvent.click(
+    within(list).getByRole('button', { name: /Removed a non-target modifier/ }),
+  )
+  expect(screen.getByText('Step 1 / 2')).toBeVisible()
+  expect(screen.getByText('Quality (Flesh): +40%')).toBeVisible()
+  // The alternate outcome can also be an example without a verified continuation.
+  const exampleOnly = structuredClone(result)
+  exampleOnly.routes.shift()
+  expect(routeBranches(exampleOnly, input)(0, 0)[0]?.branches).toMatchObject([
+    { terminal: true, removedQualityCap: true, stateIndex: 0 },
+  ])
+  // When the cap itself is a goal, losing it is an ordinary target loss.
+  exampleOnly.cards[0]!.options.push({ number: 2, modifierIds: [breach] })
+  exampleOnly.branchPoints![0]!.outcomes[0]!.lost = [2]
+  expect(routeBranches(exampleOnly, input)(0, 0)[0]?.branches).toMatchObject([
+    { removedQualityCap: false, event: { lost: [2] } },
+  ])
+})
+
+it('opens verified essence outcomes both ways before a later fracture and keeps different fracture decisions separate', async () => {
+  const { input, result } = fractureRemovalExample()
+  const [fracturing, direct] = [result.routes[0]!, result.routes[4]!]
+  // Both routes need the essence modifier. Losing cold requires another craft.
+  result.cards[0]!.options.push({ number: 3, modifierIds: [breach] })
+  function setFracture(index: number, lock: string | null) {
+    const state = result.states[index]!
+    return (
+      result.states.push({
+        ...state,
+        explicits: state.explicits.map((m) => ({
+          ...m,
+          fractured: m.modifierId === lock,
+        })),
+      }) - 1
+    )
+  }
+  const essence = { ...fracturing.steps[1]!, acquired: [3] }
+  const afterEssence = fracturing.stateIndices[1]!
+  const full = fracturing.stateIndices[2]!
+  const beforeFracture = setFracture(afterEssence, null)
+  const strategy = { ...fracturing.fractureStrategy!, stepIndex: 1 }
+  const recover = { ...fracturing.steps[2]!, acquired: [2] }
+  const laterFracture = {
+    ...fracturing,
+    fractureStrategy: strategy,
+    steps: [essence, fracturing.steps[0]!, recover],
+    stateIndices: [beforeFracture, afterEssence, full],
+  }
+  const noFracture = {
+    cardIndex: 0,
+    order: [3],
+    probability: 0.5,
+    steps: [{ ...direct.steps[1]!, acquired: [3] }],
+    stateIndices: [setFracture(direct.stateIndices[1]!, null)],
+  }
+  // Even when two policies fracture the same modifier, later observations stay in their own policy.
+  const missed =
+    result.states.push({
+      ...result.states[afterEssence]!,
+      explicits: [
+        ...result.states[afterEssence]!.explicits,
+        { modifierId: 'other', values: {} },
+      ],
+    }) - 1
+  result.routes = [
+    laterFracture,
+    noFracture,
+    {
+      ...laterFracture,
+      fractureStrategy: { ...strategy, decisionId: 'different-policy' },
+      steps: [
+        essence,
+        { ...fracturing.steps[0]!, fracturedModifierId: 'p' },
+        recover,
+      ],
+      stateIndices: [
+        beforeFracture,
+        setFracture(afterEssence, 'p'),
+        setFracture(full, 'p'),
+      ],
+    },
+    {
+      ...laterFracture,
+      fractureStrategy: { ...strategy, decisionId: 'another-policy' },
+      steps: [
+        essence,
+        laterFracture.steps[1]!,
+        { ...recover, acquired: [] },
+        { action: 'ANNULMENT', omens: [], acquired: [], lost: [] },
+        recover,
+      ],
+      stateIndices: [beforeFracture, afterEssence, missed, afterEssence, full],
+    },
+  ]
+  result.branchPoints = [
+    {
+      routeIndex: 0,
+      stepIndex: 0,
+      outcomes: result.routes.slice(0, 2).map((route) => ({
+        stateIndex: route.stateIndices[0]!,
+        acquired: route.steps[0]!.acquired,
+        lost: route.steps[0]!.lost,
+        consumedDesecratedSlot: !!route.steps[0]!.consumedDesecratedSlot,
+      })),
+    },
+  ]
+  const children = routeBranches(result, input)
+  expect(children(0, 0)).toMatchObject([
+    { step: 1, branches: [{ route: 1, terminal: false }] },
+  ])
+  expect(children(1, 0)).toMatchObject([
+    { step: 1, branches: [{ route: 0, terminal: false }] },
+  ])
+  await setLocale('en')
+  serve({ ...result, routes: [laterFracture, noFracture] })
+  show(input)
+  const list = await screen.findByRole('list', { name: 'Crafting methods' })
+  for (const toggle of within(list).getAllByRole('button', {
+    name: /Sub-sessions/,
+  }))
+    fireEvent.click(toggle)
+  fireEvent.click(
+    within(list).getByRole('button', { name: /Essence.*Consumed unrevealed/i }),
+  )
+  expect(screen.getByText('Step 1 / 1')).toBeVisible()
+  fireEvent.click(
+    within(list).getByRole('button', { name: /Essence.*Removed/i }),
+  )
+  expect(screen.getByText('Step 1 / 3')).toBeVisible()
+})
+
+it('matches a verified annulment to its example when one of two unrevealed slots is consumed', () => {
+  const { input, result } = fractureRemovalExample()
+  const suffix = input.start.item.desecrated![0]!
+  const prefix = { ...suffix, id: 'hidden-prefix', side: 'PREFIX' as const }
+  input.start.item.desecrated = [suffix, prefix]
+  const before = {
+    ...input.start.item,
+    rarity: 'RARE' as const,
+    catalystQuality: null,
+  }
+  result.states = [
+    {
+      ...before,
+      explicits: before.explicits.filter((m) => m.modifierId !== 'p'),
+    },
+    { ...before, desecrated: [suffix] },
+  ]
+  const step = {
+    action: 'ANNULMENT',
+    omens: ['Omen_of_Sinistral_Annulment'],
+    acquired: [],
+    lost: [],
+  }
+  result.routes = [0, 1].map((stateIndex) => ({
+    cardIndex: 0,
+    steps: [step],
+    order: [],
+    probability: 0.5,
+    stateIndices: [stateIndex],
+  }))
+  result.branchPoints = [
+    {
+      routeIndex: 0,
+      stepIndex: 0,
+      outcomes: [0, 1].map((stateIndex) => ({
+        stateIndex,
+        acquired: [],
+        lost: [],
+        consumedDesecratedSlot: stateIndex === 1,
+      })),
+    },
+  ]
+  result.coverageComplete = false
+  const children = routeBranches(result, input)
+  expect(children(0, 0)[0]?.branches).toMatchObject([
+    { route: 1, consumedSlot: true, terminal: false },
+  ])
+  expect(children(1, 0)[0]?.branches).toMatchObject([
+    { route: 0, consumedSlot: false, terminal: false },
+  ])
 })

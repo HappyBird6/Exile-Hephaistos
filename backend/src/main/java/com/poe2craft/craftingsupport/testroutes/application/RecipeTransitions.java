@@ -2,6 +2,7 @@ package com.poe2craft.craftingsupport.testroutes.application;
 
 import com.poe2craft.shared.crafting.domain.*;
 import com.poe2craft.shared.item.*;
+import com.poe2craft.shared.item.ModifierDefinition.AffixType;
 import com.poe2craft.shared.probability.Fraction;
 import java.util.*;
 import java.util.function.BiPredicate;
@@ -176,23 +177,13 @@ public final class RecipeTransitions {
     }
     if (currency == WorkbenchCurrency.FRACTURING) {
       if (!omens.isEmpty()) return Law.empty(true);
-      var outcomes = workbench.fractureOutcomes(item);
+      var outcomes = workbench.fractureOutcomes(item, targetModifierIds, remainingOutcomes);
       if (outcomes.isEmpty()) return Law.empty(true);
       // 예산이 작아 목표 분기를 먼저 보더라도 확률 분모에는 모든 분열 후보가 남는다.
-      var p = Fraction.of(1, outcomes.size());
-      var measured =
-          outcomes.stream()
-              .sorted(
-                  Comparator.comparing(
-                      state ->
-                          state.explicits().stream()
-                              .noneMatch(
-                                  m ->
-                                      m.fractured() && targetModifierIds.contains(m.modifierId()))))
-              .limit(remainingOutcomes)
-              .map(state -> new Outcome(state, p, Set.of()))
-              .toList();
-      return new Law(measured, measured.size() == outcomes.size(), Set.of());
+      int candidates = item.explicits().size();
+      var p = Fraction.of(1, candidates);
+      var measured = outcomes.stream().map(state -> new Outcome(state, p, Set.of())).toList();
+      return new Law(measured, measured.size() == candidates, Set.of());
     }
     var abyss = item.desecrated().isEmpty() ? null : AbyssCraftingState.from(item, catalog);
     var known = abyss == null ? item : abyss.knownItem();
@@ -447,11 +438,16 @@ public final class RecipeTransitions {
   /** 제거·방향을 이미 결정한 실제 미공개 상태와 해당 작업대 분기 확률이다. */
   private record BoneState(AbyssCraftingState state, Fraction probability) {}
 
+  /** 같은 제거에서 가능한 방향별 상태와 모든 제거·방향을 검사했는지를 보관한다. */
+  private record BoneChoices(List<List<AbyssCraftingState>> removalsWithSides, boolean complete) {}
+
   /** 분기 예시에는 목표 예약에 실패한 방향·제거 결과도 실제 작업대 상태로 제공한다. */
-  Law boneOutcomes(ItemState item, String material, Set<String> omens) {
+  Law boneOutcomes(ItemState item, String material, Set<String> omens, int limit) {
+    if (limit < 1) return Law.empty(false);
     var catalog = simulator.forItem(item).catalog();
+    var choices = boneChoices(item, material, omens, catalog, limit);
     var outcomes =
-        boneStates(item, material, omens, catalog).stream()
+        measuredBones(choices).stream()
             .map(
                 branch ->
                     new Outcome(
@@ -459,7 +455,7 @@ public final class RecipeTransitions {
                         branch.probability(),
                         removed(item, branch.state().knownItem())))
             .toList();
-    return new Law(outcomes, true, Set.of());
+    return new Law(outcomes, choices.complete(), Set.of());
   }
 
   /** 무징조 뼈로 두 방향이 실제 가능한 경우만 방향 징조가 확률을 바꾼다. */
@@ -475,7 +471,14 @@ public final class RecipeTransitions {
   /** 재료 적용으로 열 수 있는 미공개 상태를 작업대에서 검사한다. 가득 찬 경우에는 제거할 슬롯별로 검사한다. */
   private static List<BoneState> boneStates(
       ItemState item, String material, Set<String> omens, ItemCatalog catalog) {
+    return measuredBones(boneChoices(item, material, omens, catalog, Integer.MAX_VALUE));
+  }
+
+  /** 예시 수집 한도에 도달하면 추가 제거·방향의 작업대 상태 생성을 중단한다. */
+  private static BoneChoices boneChoices(
+      ItemState item, String material, Set<String> omens, ItemCatalog catalog, int limit) {
     var removalsWithSides = new ArrayList<List<AbyssCraftingState>>();
+    int generated = 0;
     if (item.desecrated().isEmpty()) {
       var slots = new ItemStateValidator(catalog).slots(item);
       var before = AbyssCraftingState.from(item, catalog);
@@ -484,10 +487,18 @@ public final class RecipeTransitions {
           full
               ? before.removalCandidates(null).stream().map(AbyssCraftingState.Slot::id).toList()
               : List.of("");
+      var directions = new ArrayList<>(List.of(AffixType.PREFIX, AffixType.SUFFIX));
+      if (omens.contains(DesecrationCurrency.directionOmen(AffixType.PREFIX)))
+        directions.remove(AffixType.SUFFIX);
+      if (omens.contains(DesecrationCurrency.directionOmen(AffixType.SUFFIX)))
+        directions.remove(AffixType.PREFIX);
       for (String removed : removals) {
         var sides = new ArrayList<AbyssCraftingState>();
-        for (var side :
-            List.of(ModifierDefinition.AffixType.PREFIX, ModifierDefinition.AffixType.SUFFIX)) {
+        for (var side : directions) {
+          if (generated == limit) {
+            if (!sides.isEmpty()) removalsWithSides.add(sides);
+            return new BoneChoices(removalsWithSides, false);
+          }
           try {
             var rolled = DesecrationCurrency.apply(item, material, side, removed, omens, catalog);
             // 가상 분기끼리 같은 상태를 비교할 수 있게 작업대의 임의 신규 슬롯 ID만 정규화한다.
@@ -506,6 +517,7 @@ public final class RecipeTransitions {
                                 : s)
                     .toList();
             sides.add(new AbyssCraftingState(rolled.item(), slotsWithStableIds, rolled.offer()));
+            generated++;
           } catch (IllegalArgumentException unavailable) {
             // 이 제거·방향 조합에서만 베이스·분열·레벨·방향·슬롯 자격이 맞지 않았다.
           }
@@ -513,9 +525,17 @@ public final class RecipeTransitions {
         if (!sides.isEmpty()) removalsWithSides.add(sides);
       }
     }
+    return new BoneChoices(removalsWithSides, true);
+  }
+
+  /** 제거와 방향 후보를 모두 확인한 경우에만 원래 분모로 확률을 계산한다. */
+  private static List<BoneState> measuredBones(BoneChoices choices) {
     var prepared = new ArrayList<BoneState>();
-    for (var sides : removalsWithSides) {
-      var mass = Fraction.of(1, (long) removalsWithSides.size() * sides.size());
+    for (var sides : choices.removalsWithSides()) {
+      var mass =
+          choices.complete()
+              ? Fraction.of(1, (long) choices.removalsWithSides().size() * sides.size())
+              : null;
       for (var state : sides) prepared.add(new BoneState(state, mass));
     }
     return prepared;

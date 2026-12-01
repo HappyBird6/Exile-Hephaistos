@@ -43,6 +43,11 @@ public final class QualityLimitRules {
 
   private QualityLimitRules() {}
 
+  /** 실제 명시 옵션에 최대 품질을 20% 올리는 균열 접두가 있는지 확인한다. */
+  public static boolean hasBreach(ItemState state) {
+    return state.explicits().stream().anyMatch(modifier -> BREACH_ID.equals(modifier.modifierId()));
+  }
+
   public static Limit describe(ItemState state, ItemCatalog catalog) {
     if (state == null || !new ItemStateValidator(catalog).validate(state).isEmpty())
       throw new IllegalArgumentException("Unsupported state for quality limit");

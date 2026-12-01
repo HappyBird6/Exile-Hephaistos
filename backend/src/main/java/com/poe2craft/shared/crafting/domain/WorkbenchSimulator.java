@@ -1199,16 +1199,26 @@ public final class WorkbenchSimulator {
 
   /** 제작지원에서 공개 전에 가능한 분열 결과를 전부 반환한다. 각 실물 명시 옵션은 같은 확률로 한 번씩 들어간다. */
   public List<ItemState> fractureOutcomes(ItemState state) {
-    if (!state.conditions().isEmpty()
+    return fractureOutcomes(state, Set.of(), state.explicits().size());
+  }
+
+  /** 원래 후보 순서 안에서 목표 옵션을 우선하고 limit개까지만 실제 분열 상태를 생성한다. */
+  public List<ItemState> fractureOutcomes(ItemState state, Set<String> priorityIds, int limit) {
+    if (limit <= 0
+        || !state.conditions().isEmpty()
         || state.desecrated().stream().anyMatch(slot -> slot.modifierId() != null)
         || !availability(state, WorkbenchCurrency.FRACTURING, Set.of()).available())
       return List.of();
     var outcomes = new ArrayList<ItemState>();
-    for (int index = 0; index < state.explicits().size(); index++) {
-      var explicits = new ArrayList<>(state.explicits());
-      fractureAt(explicits, index);
-      var next = copy(state, state.rarity(), state.implicits(), explicits);
-      outcomes.add(qualityCapChangePolicy.afterAcceptedOperation(next, catalog));
+    for (boolean priority : priorityIds.isEmpty() ? List.of(false) : List.of(true, false)) {
+      for (int i = 0; i < state.explicits().size(); i++) {
+        if (priorityIds.contains(state.explicits().get(i).modifierId()) != priority) continue;
+        var explicits = new ArrayList<>(state.explicits());
+        fractureAt(explicits, i);
+        var next = copy(state, state.rarity(), state.implicits(), explicits);
+        outcomes.add(qualityCapChangePolicy.afterAcceptedOperation(next, catalog));
+        if (outcomes.size() == limit) return List.copyOf(outcomes);
+      }
     }
     return List.copyOf(outcomes);
   }
