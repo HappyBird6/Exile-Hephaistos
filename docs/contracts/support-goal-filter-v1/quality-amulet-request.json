@@ -1,0 +1,91 @@
+{
+  "item": {
+    "snapshotId": "equipment-currency-2d21d9327b80251a04263b39fc05cd4ee6b38fb7b194103b947f198d79b7120b",
+    "baseItemId": "Metadata/Items/Amulets/FourAmulet9",
+    "itemLevel": 82,
+    "rarity": "RARE",
+    "implicits": [
+      {
+        "modifierId": "solar-amulet:implicit:spirit",
+        "values": {
+          "base_spirit_from_equipment": 15
+        },
+        "fractured": false
+      }
+    ],
+    "conditions": [],
+    "explicits": [],
+    "augmentSockets": null,
+    "equipmentQuality": null
+  },
+  "goal": {
+    "version": 1,
+    "catalogVersion": "hephaistos-goal-v1-90dcf89fe020cb2c68d976768fe1df775ea7bff23a374c5b56269b7db5848c02",
+    "general": {
+      "baseItemId": "Metadata/Items/Amulets/FourAmulet9",
+      "rarities": [
+        "RARE"
+      ],
+      "itemLevel": {
+        "min": null,
+        "max": null
+      },
+      "quality": 40
+    },
+    "groups": [
+      {
+        "id": "group",
+        "type": "AND",
+        "disabled": false,
+        "range": null,
+        "entries": [
+          {
+            "id": "g0",
+            "statId": "hephaistos:v1:explicit:base_spirit_from_equipment",
+            "unit": "flat",
+            "range": {
+              "min": 47,
+              "max": null
+            },
+            "disabled": false,
+            "weight": null
+          },
+          {
+            "id": "g1",
+            "statId": "hephaistos:v1:explicit:minion_skill_gem_level_+",
+            "unit": "flat",
+            "range": {
+              "min": 3,
+              "max": null
+            },
+            "disabled": false,
+            "weight": null
+          },
+          {
+            "id": "g2",
+            "statId": "hephaistos:v1:explicit:global_armour_evasion_energy_shield_+%",
+            "unit": "percent",
+            "range": {
+              "min": null,
+              "max": null
+            },
+            "disabled": false,
+            "weight": null
+          },
+          {
+            "id": "g3",
+            "statId": "hephaistos:v1:explicit:base_chaos_damage_resistance_%",
+            "unit": "percent",
+            "range": {
+              "min": 23,
+              "max": null
+            },
+            "disabled": false,
+            "weight": null
+          }
+        ]
+      }
+    ]
+  },
+  "qualityCatalyst": "Necrotic_Catalyst"
+}
