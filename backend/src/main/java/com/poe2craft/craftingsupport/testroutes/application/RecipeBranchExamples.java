@@ -25,7 +25,13 @@ public final class RecipeBranchExamples {
       boolean consumedDesecratedSlot,
       @JsonInclude(JsonInclude.Include.NON_DEFAULT) boolean blocked) {}
 
-  /** budget은 요청별 예산, used는 빈 조회까지 포함한 사용량, 뒤 세 값은 고유 조회·생성 결과 수와 예산에 의한 생략 여부다. */
+  /**
+   * @param budget 요청별 예시 수집 예산
+   * @param used 예산 사용량. 결과가 없는 조회도 한 단위를 쓴다.
+   * @param inputsEvaluated 평가한 고유 입력 수
+   * @param outcomesEnumerated 예산에 반영한 전이 결과 수. 뼈의 한도 초과 확인용 결과는 제외한다.
+   * @param budgetLimited 예산 한도로 예시 수집을 생략했는지 여부
+   */
   public record Stats(
       int budget, int used, int inputsEvaluated, int outcomesEnumerated, boolean budgetLimited) {}
 

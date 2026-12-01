@@ -180,6 +180,7 @@ class RecipeBranchBudgetTest {
     var exact = collect(workbench, target, before, states, routes, 6);
     var spare = collect(workbench, target, before, states, routes, 7);
     assertThat(exact.stats()).isEqualTo(new RecipeBranchExamples.Stats(6, 6, 1, 6, false));
+    assertThat(spare.stats()).isEqualTo(new RecipeBranchExamples.Stats(7, 6, 1, 6, false));
     assertThat(exact.points()).hasSize(1).isEqualTo(spare.points());
     assertThat(exact.states()).isEqualTo(spare.states());
   }
