@@ -164,6 +164,17 @@ export async function craftingFetch(
       : {}),
   })
   const identity = response.headers.get(gameIdHeader)
+  // A ruleset rejection may precede dictionary negotiation. Its problem code uses no game IDs.
+  if (!response.ok && identity !== gameIdIdentity && currentRuleset !== null) {
+    const problem: unknown = await response
+      .clone()
+      .json()
+      .catch(() => null)
+    if (object(problem) && problem.code === 'RULESET_IDENTITY_MISMATCH') {
+      negotiatedRuleset = null
+      return response
+    }
+  }
   if (identity === null) {
     negotiatedRuleset = null
     if (compress)

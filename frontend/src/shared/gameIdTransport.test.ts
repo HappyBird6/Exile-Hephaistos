@@ -42,6 +42,32 @@ describe('identifier transport', () => {
     expect(JSON.parse(init.body)).toEqual(fixture.compact)
     expect(init.headers.get('X-Crafting-Ids-Body')).toBe('compact')
   })
+  it('preserves the ruleset problem when a compact request is rejected before negotiation', async () => {
+    const problem = { code: 'RULESET_IDENTITY_MISMATCH' }
+    const fetch = vi
+      .fn()
+      .mockResolvedValueOnce(
+        new Response('{}', {
+          headers: {
+            [gameIdHeader]: gameIdIdentity,
+            'X-Crafting-Ruleset': 'old',
+          },
+        }),
+      )
+      .mockResolvedValueOnce(
+        new Response(JSON.stringify(problem), { status: 409 }),
+      )
+    vi.stubGlobal('fetch', fetch)
+    await craftingFetch('/api/v1/crafting/workbench/initial')
+    const response = await craftingFetch(
+      '/api/v1/crafting/support/goal-filters/test-routes',
+      { method: 'POST', headers: { 'X-Crafting-Ruleset': 'old' }, body: '{}' },
+    )
+    expect(fetch.mock.calls[1]![1].headers.get('X-Crafting-Ids-Body')).toBe(
+      'compact',
+    )
+    expect(await response.json()).toEqual(problem)
+  })
   it('uses plain bodies with a server that does not acknowledge this wire revision', async () => {
     const fetch = vi.fn().mockImplementation(() =>
       Promise.resolve(
