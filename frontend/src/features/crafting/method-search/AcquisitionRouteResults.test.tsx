@@ -1056,7 +1056,7 @@ it('labels both socket replacement choices with the localized material and one-b
   expect(steps[1]).not.toHaveTextContent('소켓')
 })
 
-it.each([200, 409])(
+it.each([200, 422])(
   'recovers a ruleset mismatch without resending the obsolete request (%i)',
   async (status) => {
     await setLocale('en')
@@ -1077,6 +1077,17 @@ it.each([200, 409])(
     expect(fetch).toHaveBeenCalledTimes(1)
   },
 )
+
+it('retries a temporary server failure with the same request', async () => {
+  await setLocale('en')
+  const fetch = vi.fn(async () => new Response('Unavailable', { status: 503 }))
+  vi.stubGlobal('fetch', fetch)
+  const recover = vi.fn()
+  show(request, recover)
+  fireEvent.click(await screen.findByRole('button', { name: 'Retry' }))
+  await waitFor(() => expect(fetch).toHaveBeenCalledTimes(2))
+  expect(recover).not.toHaveBeenCalled()
+})
 
 it('rejects a response from another ruleset', async () => {
   vi.stubGlobal(
