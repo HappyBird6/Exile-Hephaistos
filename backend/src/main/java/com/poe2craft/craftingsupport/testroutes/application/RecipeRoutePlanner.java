@@ -2703,6 +2703,7 @@ public final class RecipeRoutePlanner {
           if (step != null) preparation.firstWeights.merge(step, firstWeight, RevealTierMass::plus);
         }
       }
+      boolean hasFollowup = intents.stream().anyMatch(c -> c.followup() != null);
       for (var outcome : law.outcomes()) {
         var weight = transitionMass(prior.weight, outcome);
         if (!law.complete()) preparation.covered = preparation.covered.plus(weight);
@@ -2741,10 +2742,10 @@ public final class RecipeRoutePlanner {
           }
         }
 
-        var plans =
-            intents.stream().anyMatch(c -> c.followup() != null) ? new FollowupPlans() : null;
+        // 고정 재생도 후속 에센스를 검증하지만, 더미 결과를 합치는 자동 탐색만 계획을 다시 읽는다.
+        var plans = hasFollowup && fixedSteps == null ? new FollowupPlans() : null;
         var slot =
-            plans != null
+            hasFollowup
                 ? essenceSlot(
                     item, before, protectedIds, outcome, intents, !step.acquired().isEmpty(), plans)
                 : null;

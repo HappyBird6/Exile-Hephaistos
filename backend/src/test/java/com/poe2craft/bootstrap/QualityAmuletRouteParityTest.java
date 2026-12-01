@@ -51,6 +51,11 @@ class QualityAmuletRouteParityTest {
          "states":[{"value":11},{"value":12}]}
         """);
     var baseline = films(original);
+    ObjectNode duplicateFirst = original.deepCopy();
+    duplicateFirst.withArray("routes").insert(0, original.at("/routes/0"));
+    ObjectNode duplicateSecond = original.deepCopy();
+    duplicateSecond.withArray("routes").add(original.at("/routes/1"));
+    assertThat(films(duplicateFirst)).isNotEqualTo(films(duplicateSecond));
     ObjectNode reordered = original.deepCopy();
     var routes = reordered.withArray("routes");
     var first = routes.remove(0);
