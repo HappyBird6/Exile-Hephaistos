@@ -28,6 +28,7 @@ export function SessionDetail({
   layout = 'stack',
   artwork,
   overviewHref,
+  terminalLabel,
 }: {
   film?: Film | null | undefined
   cursor: number
@@ -45,6 +46,7 @@ export function SessionDetail({
   showOverview?: boolean
   layout?: 'stack' | 'columns'
   artwork?: ReactNode
+  terminalLabel?: string
   overviewHref?: string
 }) {
   const { t } = useI18n()
@@ -153,6 +155,7 @@ export function SessionDetail({
           cursor={index}
           resources={resources}
           showOverview={showOverview}
+          {...(terminalLabel ? { terminalLabel } : {})}
           {...(overviewHref ? { overviewHref } : {})}
           {...(onNavigate ? { onNavigate } : {})}
           {...(stepControls ? { stepControls } : {})}

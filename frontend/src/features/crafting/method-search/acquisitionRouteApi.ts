@@ -65,7 +65,20 @@ export interface AcquisitionRoute {
   probabilityBounds?: ProbabilityBounds
 }
 
+export interface BranchOutcome {
+  blocked?: boolean
+  stateIndex: number
+  acquired: number[]
+  lost: number[]
+  consumedDesecratedSlot: boolean
+}
+
 export interface AcquisitionResult {
+  branchPoints?: {
+    routeIndex: number
+    stepIndex: number
+    outcomes: BranchOutcome[]
+  }[]
   cards: { options: RouteOption[] }[]
   states: ConcreteItem[]
   routes: AcquisitionRoute[]

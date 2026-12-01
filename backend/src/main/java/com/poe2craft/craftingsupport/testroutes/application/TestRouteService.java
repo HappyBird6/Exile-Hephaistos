@@ -35,7 +35,18 @@ public final class TestRouteService {
       List<RecipeRoutePlanner.Route> routes,
       boolean coverageComplete,
       List<ItemState> states,
-      Diagnostics diagnostics) {
+      Diagnostics diagnostics,
+      @JsonInclude(JsonInclude.Include.NON_EMPTY) List<RecipeBranchExamples.Point> branchPoints) {
+    /** 이전 응답과 동일하게 추가 관측이 없는 결과를 반환한다. */
+    public View(
+        List<Card> cards,
+        List<RecipeRoutePlanner.Route> routes,
+        boolean coverageComplete,
+        List<ItemState> states,
+        Diagnostics diagnostics) {
+      this(cards, routes, coverageComplete, states, diagnostics, List.of());
+    }
+
     /** 동기 탐색이 정상 종료되어 결과가 반환되면 참이다. */
     @JsonProperty("complete")
     public boolean complete() {
@@ -203,15 +214,21 @@ public final class TestRouteService {
                             .toList()))
             .toList();
     boolean alreadySatisfied = result.routes().stream().anyMatch(route -> route.steps().isEmpty());
+    var examples =
+        cardIndex == null
+            ? RecipeBranchExamples.collect(
+                simulator, item, cards, result.routes(), result.states(), settings.outcomeBudget())
+            : new RecipeBranchExamples.Examples(result.states(), List.of());
     return new View(
         dictionary,
         result.routes(),
         alreadySatisfied || (complete && result.complete()),
-        result.states(),
+        examples.states(),
         new Diagnostics(
             result.routes().isEmpty() ? "NO_VERIFIED_ROUTES" : "ROUTES_FOUND",
             settings.outcomeBudget(),
-            result.trace()));
+            result.trace()),
+        examples.points());
   }
 
   /** 직접 수치 조건만 있으면 그 원본 ID를 넘긴다. 다른 점수·파생 규칙은 모든 수치를 보존한다. */

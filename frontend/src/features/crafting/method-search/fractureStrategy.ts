@@ -24,7 +24,7 @@ type FractureSession = {
 }
 
 /** The material is chosen before its target, losses and slot consumption are observed. */
-function choiceKey(step: AcquisitionStep) {
+export function choiceKey(step: AcquisitionStep) {
   return JSON.stringify([
     step.action,
     [...step.omens].sort(),

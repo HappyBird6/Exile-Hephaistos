@@ -66,6 +66,13 @@ import {
 import { AcquisitionRouteActions } from './AcquisitionRouteActions'
 import { RouteGradePicker } from './RouteGradePicker'
 import { fractureSessions } from './fractureStrategy'
+import { SessionBranches } from './SessionBranches'
+import { branchMessages } from './branchMessages'
+import {
+  branchExampleRoute,
+  routeBranches,
+  type SessionBranch,
+} from './routeBranches'
 import { fractureMessages } from './fractureMessages'
 import { acquisitionGroupKey } from './acquisitionRouteGroups'
 import { AcquisitionRouteFilters } from './AcquisitionRouteFilters'
@@ -190,6 +197,11 @@ function RouteList({
     () => fractureSessions(result, market),
     [result, market],
   )
+  const childrenOf = useMemo(() => routeBranches(result), [result])
+  const [branchSelection, setBranchSelection] = useState<{
+    root: number
+    branch: SessionBranch
+  } | null>(null)
   const [preferred, setSelection] = useState<number | null>(() => {
     const params = new URLSearchParams(location.search)
     const index = resolveRoute(keys, params.get('routeKey'))
@@ -365,10 +377,13 @@ function RouteList({
     lower,
     priceCap,
   ])
-  const selection =
+  const mainSelection =
     visible.find((row) => row.index === preferred)?.index ??
     visible[0]?.index ??
     -1
+  const branch =
+    branchSelection?.root === mainSelection ? branchSelection.branch : null
+  const selection = branch?.route ?? mainSelection
   const cursor = position?.route === selection ? position.step : null
   function setCursor(step: number | null) {
     setPosition(step === null ? null : { route: selection, step })
@@ -404,7 +419,7 @@ function RouteList({
       }}
     />
   )
-  const replay = updated.get(selection)
+  const replay = branch ? undefined : updated.get(selection)
   const base = result.routes[selection]
   const replayData = replay?.data
   const changed = !!replay
@@ -436,7 +451,7 @@ function RouteList({
       </p>
     )
   const card = result.cards[base.cardIndex]!
-  const grades = choices[selection] ?? routeGrades(base)
+  const grades = (!branch && choices[selection]) || routeGrades(base)
   const steps = selected?.steps ?? fixedSteps(base, grades)
   const pendingSteps: NotationStep[] = film
     ? []
@@ -497,11 +512,11 @@ function RouteList({
       ? labels.join(' → ')
       : acquisitionRouteTitle(route, locale)
   }
-  const href = (index: number) =>
+  const href = (index: number, original = false) =>
     acquisitionOverviewHref(
       request.clientRequestId,
       index,
-      choices[index],
+      original ? undefined : choices[index],
       keys[index],
     )
   function writeSelection(index: number | null, grades?: number[]) {
@@ -522,12 +537,14 @@ function RouteList({
     history.replaceState(history.state, '', url)
   }
   function select(index: number) {
+    setBranchSelection(null)
     setNeedsSelection(false)
-    if (selection !== index) setCursor(null)
+    if (branch || selection !== index) setCursor(null)
     setSelection(index)
     writeSelection(index, choices[index])
   }
   function changeGrade(stepIndex: number, grade: number) {
+    setBranchSelection(null)
     setSelection(selection)
     const next = [...grades]
     next[stepIndex] = grade
@@ -540,22 +557,27 @@ function RouteList({
     })
     writeSelection(selection, override ? next : undefined)
   }
-  function openOverview(index: number) {
-    const entry = updated.get(index)
+  function openOverview(index: number, original = false) {
+    const entry = original ? undefined : updated.get(index)
     const view = entry
       ? entry.data && evaluatedRouteResult(result, index, entry.data)
       : result
     const example =
-      index === selection
+      index === selection && !branch?.terminal && (!branch || original)
         ? film
         : view &&
           acquisitionRouteFilm(request, view, entry ? 0 : index, locale, index)
     if (example && resolveRoute(keys, keys[index]!) === index)
-      cache.setQueryData(['plan-film', href(index)], example)
-    select(index)
+      cache.setQueryData(['plan-film', href(index, original)], example)
+    if (original) writeSelection(index)
+    else select(index)
   }
   const selectedRow = rows[selection]!
-  const { summary, strategy } = selectedRow
+  const { strategy } = selectedRow
+  const summary =
+    branch && updated.has(selection)
+      ? planTitle(baseCosts[selection]!, locale, chance(base))
+      : selectedRow.summary
   const meta = selected?.fractureStrategy
   const fractureIndex =
     selected?.steps.findIndex((step) => step.action === 'FRACTURING') ?? -1
@@ -601,6 +623,78 @@ function RouteList({
       })
       .join(' → ')
   }
+  function branchLabel(b: SessionBranch) {
+    const event = b.event
+    const labels: string[] = []
+    const state = result.states[b.stateIndex]
+    if (event.fracturedModifierId) {
+      const id = event.fracturedModifierId
+      const mod = state?.explicits.find((m) => m.modifierId === id)
+      const definition = definitions[id]
+      labels.push(
+        mod && definition && state
+          ? localizedModifierText(
+              definition,
+              displayedModifierValues(state, definition, mod, 'explicits'),
+              locale,
+            )
+          : gameName(id, definition?.name ?? id, locale),
+      )
+    }
+    const targets = result.cards[result.routes[b.route]!.cardIndex]!.options
+    const name = (n: number) => {
+      const target = targets.find((option) => option.number === n)
+      return target ? optionText(target) : String(n)
+    }
+    if (event.consumedDesecratedSlot) labels.push(fractureCopy.consumedSlot)
+    if (event.lost.length)
+      labels.push(changes.removed + ' ' + event.lost.map(name).join(', '))
+    if (event.acquired.length)
+      labels.push(changes.added + ' ' + event.acquired.map(name).join(', '))
+    if (!labels.length) {
+      const parent = result.routes[b.route]!
+      const old =
+        b.step === 1
+          ? request.start.item
+          : result.states[parent.stateIndices[b.step - 2]!]!
+      if (state?.desecrated?.length && !old.desecrated?.length) {
+        labels.push(
+          abyssWorkbenchMessages[locale].hidden +
+            ' (' +
+            (state.desecrated[0]!.side === 'PREFIX' ? 'P' : 'S') +
+            ')',
+        )
+      } else if (
+        old.explicits.some(
+          (m) =>
+            !state?.explicits.some((next) => next.modifierId === m.modifierId),
+        )
+      )
+        labels.push(fractureCopy.removedNonTarget)
+      else labels.push(branchMessages[locale].missed)
+    }
+    return [stepLabel(event), ...labels].join(' · ')
+  }
+  function selectBranch(root: number, b: SessionBranch) {
+    setNeedsSelection(false)
+    setSelection(root)
+    setBranchSelection({ root, branch: b })
+    setPosition({ route: b.route, step: b.step })
+    writeSelection(b.terminal ? root : b.route)
+    if (window.innerWidth <= 760)
+      section.current
+        ?.querySelector('.wb-history-preview')
+        ?.scrollIntoView?.({ block: 'nearest' })
+  }
+  const terminalFilm = branch?.terminal
+    ? acquisitionRouteFilm(
+        request,
+        { ...result, routes: [branchExampleRoute(result, branch)] },
+        0,
+        locale,
+        selection,
+      )
+    : null
   const status = replay?.isError ? (
     <p role="alert">
       {messages.error}{' '}
@@ -629,6 +723,29 @@ function RouteList({
         detail={
           needsSelection ? (
             <p role="status">{messages.unavailable}</p>
+          ) : branch?.terminal ? (
+            <section
+              className="wb-history-preview session-plan-steps"
+              aria-label={sessionLibraryMessages[locale].finalState}
+            >
+              <h3>{branchLabel(branch)}</h3>
+              {terminalFilm ? (
+                <SessionDetail
+                  film={terminalFilm}
+                  cursor={branch.step}
+                  resources={historyResources}
+                  showOverview={false}
+                  terminalLabel={
+                    branch.blocked || coverageComplete(result)
+                      ? branchMessages[locale].unreachable
+                      : messages.unknown
+                  }
+                  itemClassName="wb-history-preview__item"
+                />
+              ) : (
+                <p role="status">{messages.unavailable}</p>
+              )}
+            </section>
           ) : (
             <section
               className="wb-history-preview session-plan-steps"
@@ -638,7 +755,7 @@ function RouteList({
                   event.target instanceof Element &&
                   event.target.closest('a.session-overview-entry')
                 )
-                  openOverview(selection)
+                  openOverview(selection, !!branch)
               }}
             >
               <div className="wb-history-preview__heading">
@@ -735,7 +852,7 @@ function RouteList({
                   )
                 }}
                 resources={historyResources}
-                overviewHref={href(selection)}
+                overviewHref={href(selection, !!branch)}
                 itemClassName="wb-history-preview__item"
               />
               {acquiredLabels.length > 0 && (
@@ -792,7 +909,7 @@ function RouteList({
       >
         {visibleGroups.map((group, rank) => {
           const { index, route, active, summary, strategy } =
-            group.find((row) => row.index === selection) ?? group[0]!
+            group.find((row) => row.index === mainSelection) ?? group[0]!
           // Show just the material positions that distinguish variants with the same goal order.
           const differingSteps = strategy
             ? []
@@ -819,7 +936,7 @@ function RouteList({
                 title={summary}
                 baseId={request.start.item.baseItemId}
                 baseName={baseName}
-                selected={!needsSelection && index === selection}
+                selected={!needsSelection && !branch && index === mainSelection}
                 selectLabel={`${rank + 1}. ${options} · ${summary}`}
                 metadata={
                   <small>
@@ -842,6 +959,16 @@ function RouteList({
                   )
                 }
               />
+              {!updated.has(index) && (
+                <SessionBranches
+                  key={index}
+                  route={index}
+                  childrenOf={childrenOf}
+                  selected={index === mainSelection ? branch : null}
+                  label={branchLabel}
+                  onSelect={(b) => selectBranch(index, b)}
+                />
+              )}
               {!strategy && group.length > 1 && (
                 <label className="acquisition-route-variants">
                   {copy.variants.replace('{n}', String(group.length))}

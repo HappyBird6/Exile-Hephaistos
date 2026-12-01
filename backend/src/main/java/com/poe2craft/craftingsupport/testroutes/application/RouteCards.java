@@ -47,6 +47,20 @@ public final class RouteCards {
 
   /** 동시에 유지할 옵션과 추가로 필요한 제작 한도 증강물 수, 목표가 허용하는 최종 희귀도다. */
   public record Card(List<Option> options, int requiredAstrids, Set<ItemState.Rarity> rarities) {
+    /** 에센스·소멸 등에서 제거되면 이 세션을 끝내는 L 목표 티어다. */
+    Set<String> protectedTiers() {
+      var ids = new HashSet<String>();
+      for (var option : options)
+        option
+            .tiers()
+            .forEach(
+                (id, sources) -> {
+                  if (sources.stream().anyMatch(source -> source.frequency() == Frequency.L))
+                    ids.add(id);
+                });
+      return Set.copyOf(ids);
+    }
+
     /** 별도의 희귀도 조건 없이 옵션만 지정한 카드다. */
     public Card(List<Option> options, int requiredAstrids) {
       this(options, requiredAstrids, Set.of(ItemState.Rarity.values()));

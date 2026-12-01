@@ -73,6 +73,59 @@ class RecipeTransitionsTest {
         .isEmpty();
   }
 
+  /** 완주 목록에 없는 제거 결과도 작업대가 만든 상태로 남고, 같은 입력의 여러 경로는 관측 사전을 공유한다. */
+  @Test
+  void keepsTheActualAnnulledItemWhenOnlyOneOutcomeHasACompletion() {
+    var before = item(ItemState.Rarity.RARE, life, strength);
+    var actual = law.successors(before, "ANNULMENT", Set.of(), Set.of(), 100);
+    var keepLife =
+        actual.outcomes().stream()
+            .filter(o -> o.removedModifierIds().contains(strength))
+            .findFirst()
+            .orElseThrow()
+            .state();
+    var lostLife =
+        actual.outcomes().stream()
+            .filter(o -> o.removedModifierIds().contains(life))
+            .findFirst()
+            .orElseThrow()
+            .state();
+    var card =
+        new RouteCards.Card(
+            List.of(
+                new RouteCards.Option(
+                    1,
+                    Map.of(
+                        life, List.of(new RouteCards.Source("B", null, RouteCards.Frequency.L))))),
+            0);
+    var step =
+        new RecipeRoutePlanner.Step(
+            "ANNULMENT",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            new RecipeRoutePlanner.Chance(0.5, null),
+            null,
+            null);
+    var route = new RecipeRoutePlanner.Route(0, List.of(), List.of(step), 0.5, List.of(0));
+    var examples =
+        RecipeBranchExamples.collect(
+            workbench, before, List.of(card), List.of(route, route), List.of(keepLife), 100);
+    assertThat(examples.states()).containsExactly(keepLife, lostLife);
+    assertThat(examples.points())
+        .singleElement()
+        .satisfies(
+            point -> {
+              assertThat(point.routeIndex()).isZero();
+              assertThat(point.stepIndex()).isZero();
+              assertThat(point.outcomes())
+                  .containsExactlyInAnyOrder(
+                      new RecipeBranchExamples.Outcome(0, List.of(), List.of(), false, false),
+                      new RecipeBranchExamples.Outcome(1, List.of(), List.of(1), false, true));
+            });
+  }
+
   /** 목표 티어의 가중치를 더하되 새 수치는 입력 방향과 그 화폐의 실제 후보에서 고른다. 시작 보유 수치는 보존한다. */
   @Test
   void eachAcquisitionUsesTheAvailableTierBoundaryAndKeepsOtherValues() {

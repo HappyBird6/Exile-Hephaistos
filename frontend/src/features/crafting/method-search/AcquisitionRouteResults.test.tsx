@@ -21,6 +21,7 @@ import { IDBFactory } from 'fake-indexeddb'
 import { webcrypto } from 'node:crypto'
 import { IndexedFilmRepository } from '../session-library/IndexedFilmRepository'
 import { fractureSessions } from './fractureStrategy'
+import { routeBranches } from './routeBranches'
 import { fixedRouteQuery } from './fixedRouteGrades'
 import {
   loadAcquisitionRoutes,
@@ -1994,4 +1995,119 @@ it('identifies a fracture leaf by its removal observation across reordering and 
   }
   expect(await routeKeys(reordered)).toEqual([...before].reverse())
   expect(new Set(before).size).toBe(before.length)
+})
+
+it.each([
+  [true, false],
+  [false, false],
+  [false, true],
+])(
+  'opens nested outcomes at their absolute history step and stops at the observed item (coverage %s, blocked %s)',
+  async (complete, blocked) => {
+    const { input, result } = fractureRemovalExample()
+    result.coverageComplete = complete
+    // Main session fractures cold. The alternate life fracture branches again at the essence.
+    const cold = result.routes[1]!
+    result.routes[1] = result.routes[0]!
+    result.routes[0] = cold
+    const before =
+      result.states.push({
+        ...result.states[0]!,
+        explicits: input.start.item.explicits,
+      }) - 1
+    const prep = { action: 'EXALTED', acquired: [], lost: [], omens: [] }
+    for (const route of result.routes) {
+      route.steps.unshift(prep)
+      route.stateIndices.unshift(before)
+      route.fractureStrategy!.stepIndex = 1
+      route.steps.splice(2, 0, prep)
+      route.stateIndices.splice(2, 0, route.stateIndices[1]!)
+    }
+    // The main session has a second, independent split at step five.
+    cold.steps.push({ action: 'ANNULMENT', acquired: [], lost: [], omens: [] })
+    cold.stateIndices.push(cold.stateIndices.at(-1)!)
+    const beforeRemoval = result.states[cold.stateIndices.at(-1)!]!
+    const end =
+      result.states.push({
+        ...beforeRemoval,
+        explicits: beforeRemoval.explicits.filter(
+          (m) => m.modifierId !== 'life',
+        ),
+      }) - 1
+    result.branchPoints = [
+      {
+        routeIndex: 0,
+        stepIndex: 4,
+        outcomes: [
+          {
+            stateIndex: end,
+            blocked,
+            lost: [1],
+            acquired: [],
+            consumedDesecratedSlot: false,
+          },
+        ],
+      },
+    ]
+    serve(result)
+    show(input)
+    const list = await screen.findByRole('list', { name: 'Crafting methods' })
+    const expand = within(list).getByRole('button', { name: /Sub-sessions/ })
+    fireEvent.click(expand)
+    expect(within(list).getByLabelText('Step 2')).toBeVisible()
+    expect(within(list).getByLabelText('Step 5')).toBeVisible()
+    expect(within(list).queryByLabelText('Step 4')).toBeNull()
+    const life = within(list).getByRole('button', {
+      name: /Fracturing Orb.*maximum Life/i,
+    })
+    fireEvent.click(life)
+    expect(screen.getByText('Step 2 / 5')).toBeVisible()
+    fireEvent.click(
+      within(life.closest('li')!).getByRole('button', { name: /Sub-sessions/ }),
+    )
+    expect(within(list).getByLabelText('Step 4')).toBeVisible()
+    fireEvent.click(
+      within(list).getByRole('button', {
+        name: /Essence.*Consumed unrevealed/i,
+      }),
+    )
+    expect(screen.getByText('Step 4 / 5')).toBeVisible()
+    fireEvent.click(
+      within(list).getByRole('button', { name: /Annulment.*Removed/i }),
+    )
+    const notation = screen.getByRole('region', { name: 'History' })
+    expect(within(notation).getAllByRole('listitem')).toHaveLength(6)
+    expect(
+      within(notation).getByText(
+        complete || blocked ? '6. Unreachable' : '6. Not fully calculated',
+      ),
+    ).toBeVisible()
+    expect(within(notation).queryByRole('link')).toBeNull()
+    fireEvent.click(expand)
+    expect(within(list).queryByLabelText('Step 5')).toBeNull()
+  },
+)
+
+it('keeps different omens, prior item states and repeat targets outside the observed outcome group', () => {
+  const { result } = fractureRemovalExample()
+  const current = result.routes[0]!
+  const alternate = result.routes[4]!
+  const hasRemovalSplit = () =>
+    routeBranches(result)(0, 1).some((group) => group.step === 2)
+  expect(hasRemovalSplit()).toBe(true)
+  alternate.steps[1] = { ...alternate.steps[1]!, omens: ['another-omen'] }
+  expect(hasRemovalSplit()).toBe(false)
+  alternate.steps[1]!.omens = []
+  alternate.stateIndices[0] = result.routes[1]!.stateIndices[0]!
+  expect(hasRemovalSplit()).toBe(false)
+  alternate.stateIndices[0] = current.stateIndices[0]!
+  for (const route of [current, alternate]) {
+    route.steps[1] = {
+      ...route.steps[1]!,
+      action: 'CHAOS',
+      repeatUntilHit: true,
+      repeatTarget: route === current ? 1 : 2,
+    }
+  }
+  expect(hasRemovalSplit()).toBe(false)
 })

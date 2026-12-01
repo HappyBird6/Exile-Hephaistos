@@ -830,7 +830,7 @@ public final class RecipeRoutePlanner {
   private final WorkbenchCurrency qualityCatalyst;
 
   private final Set<String> targets = new TreeSet<>();
-  private final Set<String> lowIds = new HashSet<>();
+  private final Set<String> lowIds;
 
   /** 카드에서 실제로 사용할 수 있는 뼈 식별자다. */
   private final Set<String> boneIds = new HashSet<>();
@@ -923,6 +923,7 @@ public final class RecipeRoutePlanner {
     this.cardIndex = cardIndex;
     this.matchesGoal = matchesGoal;
     remaining = outcomeBudget;
+    lowIds = card.protectedTiers();
     for (var opt : card.options()) {
       allowed.put(opt.number(), opt.tiers().keySet());
       var augments = new HashSet<String>();
@@ -936,12 +937,6 @@ public final class RecipeRoutePlanner {
         }
       if (!augments.isEmpty()) augmentIds.put(opt.number(), augments);
       targets.addAll(opt.tiers().keySet());
-      opt.tiers()
-          .forEach(
-              (id, sources) -> {
-                if (sources.stream().anyMatch(s -> s.frequency() == RouteCards.Frequency.L))
-                  lowIds.add(id);
-              });
     }
     sameFirstChaosTargets =
         seekFirstChaos

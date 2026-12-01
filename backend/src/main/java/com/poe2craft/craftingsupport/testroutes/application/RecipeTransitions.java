@@ -447,6 +447,21 @@ public final class RecipeTransitions {
   /** 제거·방향을 이미 결정한 실제 미공개 상태와 해당 작업대 분기 확률이다. */
   private record BoneState(AbyssCraftingState state, Fraction probability) {}
 
+  /** 분기 예시에는 목표 예약에 실패한 방향·제거 결과도 실제 작업대 상태로 제공한다. */
+  Law boneOutcomes(ItemState item, String material, Set<String> omens) {
+    var catalog = simulator.forItem(item).catalog();
+    var outcomes =
+        boneStates(item, material, omens, catalog).stream()
+            .map(
+                branch ->
+                    new Outcome(
+                        branch.state().storedItem(),
+                        branch.probability(),
+                        removed(item, branch.state().knownItem())))
+            .toList();
+    return new Law(outcomes, true, Set.of());
+  }
+
   /** 무징조 뼈로 두 방향이 실제 가능한 경우만 방향 징조가 확률을 바꾼다. */
   static boolean bothBoneSides(ItemState item, String material, ItemCatalog catalog) {
     return boneStates(item, material, Set.of(), catalog).stream()

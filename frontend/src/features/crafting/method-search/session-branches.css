@@ -1,0 +1,49 @@
+.session-branches {
+  margin: 0.3rem 0 0.45rem 0.4rem;
+  min-width: 0;
+}
+.session-branches button {
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.session-branches__toggle {
+  background: transparent;
+  border: 0;
+  padding: 0.35rem 0.25rem;
+}
+.session-branches__group {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0.4rem;
+  margin-top: 0.3rem;
+}
+.session-branches__group ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.session-branches__step {
+  display: grid;
+  place-items: center;
+  align-self: stretch;
+  padding: 0.15rem 0.4rem;
+  color: #dbc390;
+  border-inline-start: 2px solid #77623e;
+  background: #201f1d;
+  font-variant-numeric: tabular-nums;
+}
+.session-branches__outcome {
+  width: 100%;
+  padding: 0.4rem 0.6rem;
+  margin-bottom: 0.18rem;
+  text-align: start;
+  overflow-wrap: anywhere;
+  background: #1c2026;
+  border: 1px solid #464b51;
+}
+.session-branches__outcome:hover,
+.session-branches__outcome[aria-pressed='true'] {
+  border-color: #ba9a57;
+  background: #29261e;
+}

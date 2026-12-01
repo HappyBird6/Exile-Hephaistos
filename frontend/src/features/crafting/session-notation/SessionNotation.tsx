@@ -38,6 +38,7 @@ export type SessionNotationProps = {
   onNewCraft?: () => void
   disabled?: boolean
   showOverview?: boolean
+  terminalLabel?: string
   overviewHref?: string
 }
 
@@ -109,6 +110,7 @@ export function SessionNotation({
   onNewCraft,
   disabled = false,
   showOverview = true,
+  terminalLabel,
   overviewHref,
 }: SessionNotationProps) {
   const { locale, name } = useI18n()
@@ -200,6 +202,11 @@ export function SessionNotation({
               </li>
             )
           })}
+          {terminalLabel && (
+            <li className="wb-session-notation__step">
+              {steps.length + 1}. {terminalLabel}
+            </li>
+          )}
         </ol>
       )}
       {notation.omittedFrames > 0 && (
