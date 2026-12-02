@@ -470,7 +470,11 @@ export function verifyCurrencyResult(
     baseAction === 'CHAOS' &&
     activeOmens.includes('Omen_of_Whittling')
   ) {
-    const candidates = whittlingCandidates(state, definitions, activeOmens)
+    const candidates = whittlingCandidates(
+      state,
+      definitions,
+      activeOmens,
+    ).modifiers
     const matching = workbenchOmens.filter(
       (o) => o.trigger === 'CHAOS' && activeOmens.includes(o.id),
     )

@@ -3,7 +3,6 @@ package com.poe2craft.craftingsupport.testroutes.application;
 import com.poe2craft.shared.crafting.domain.WorkbenchOmen;
 import com.poe2craft.shared.crafting.domain.WorkbenchSimulator;
 import com.poe2craft.shared.item.ItemState;
-import java.util.List;
 import java.util.Set;
 
 /** 절사 카오스 한 번의 제거 대상과 새 옵션별 질량을 실제 작업대의 후보와 가중치로 구한다. */
@@ -17,8 +16,6 @@ final class WhittlingOutcomeLaw {
     if (!RecipeMoves.baseMove(move).action().equals("CHAOS")
         || !move.omens().contains(WorkbenchOmen.WHITTLING))
       throw new IllegalArgumentException("Expected a Chaos Orb with an Omen of Whittling");
-    if (item.desecrated().stream().anyMatch(s -> s.modifierId() == null))
-      return new RecipeTransitions.Law(List.of(), false, Set.of());
     return new RecipeTransitions(simulator, true)
         .successors(item, move.action(), move.omens(), Set.of(), budget);
   }

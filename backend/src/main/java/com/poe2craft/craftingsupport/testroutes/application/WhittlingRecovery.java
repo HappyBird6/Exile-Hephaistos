@@ -7,6 +7,7 @@ import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
 import com.poe2craft.shared.crafting.domain.WorkbenchOmen;
 import com.poe2craft.shared.crafting.domain.WorkbenchSimulator;
 import com.poe2craft.shared.item.ItemState;
+import com.poe2craft.shared.item.ModifierDefinition;
 import java.util.Collections;
 import java.util.List;
 import java.util.Set;
@@ -65,31 +66,60 @@ final class WhittlingRecovery {
     if (targetIds.isEmpty()
         || after.explicits().stream().noneMatch(m -> m.modifierId().equals(addedId)))
       return Kind.UNKNOWN;
-    // 미공개 훼손 슬롯은 제거 후보의 요구 레벨이 검증되지 않아 절사 재시도를 판정할 수 없다.
-    if (after.desecrated().stream().anyMatch(s -> s.modifierId() == null)) return Kind.UNKNOWN;
     var workbench = simulator.forItem(after);
-    var known =
-        after.desecrated().isEmpty()
-            ? after
-            : AbyssCraftingState.from(after, workbench.catalog()).knownItem();
+    var abyss =
+        after.desecrated().isEmpty() ? null : AbyssCraftingState.from(after, workbench.catalog());
+    var known = abyss == null ? after : abyss.knownItem();
+    var hidden =
+        after.desecrated().stream().anyMatch(slot -> slot.modifierId() == null) ? abyss : null;
     String retryRemoval =
         requiredRemoval != null && !removedIds.contains(requiredRemoval)
             ? requiredRemoval
             : addedId;
     boolean uncertain = false;
     for (var retryOmens : OMEN_COMBINATIONS) {
-      // 제거할 옵션이 최저 요구 레벨 후보가 아니면 이 조합의 모든 교체 풀을 다시 만들 필요가 없다.
-      if (workbench.chaosRemovalCandidates(known, currency, retryOmens).stream()
-          .noneMatch(m -> m.modifierId().equals(retryRemoval))) continue;
-      var plan = workbench.recipePlan(known, currency, retryOmens);
-      if (plan.status() == AutomaticCraftingPlan.Status.UNSUPPORTED) uncertain = true;
-      for (var branch : plan.branches()) {
-        if (branch.remaining().explicits().stream()
-            .anyMatch(m -> m.modifierId().equals(retryRemoval))) continue;
-        if (branch.candidates().stream()
-            .anyMatch(d -> d.weight() > 0 && targetIds.contains(d.id()))) return Kind.RECOVERABLE;
-      }
+      var pool = replacementPool(workbench, known, hidden, currency, retryOmens, retryRemoval);
+      if (pool == null) uncertain = true;
+      else if (pool.stream().anyMatch(d -> d.weight() > 0 && targetIds.contains(d.id())))
+        return Kind.RECOVERABLE;
     }
     return uncertain ? Kind.UNKNOWN : Kind.FAILURE;
+  }
+
+  /** 지정 명시 옵션을 실제로 제거한 작업대 분기의 추가 후보만 조회한다. 미검증 계획은 null, 제거 불가는 빈 목록이다. */
+  static List<ModifierDefinition> replacementPool(
+      WorkbenchSimulator workbench,
+      ItemState item,
+      AbyssCraftingState hidden,
+      WorkbenchCurrency currency,
+      Set<WorkbenchOmen> omens,
+      String removalId) {
+    if (hidden != null) {
+      var removal =
+          hidden.chaosRemovalCandidates(omens, workbench.catalog()).stream()
+              .filter(
+                  slot -> slot.modifier() != null && slot.modifier().modifierId().equals(removalId))
+              .findFirst();
+      if (removal.isEmpty()) return List.of();
+      var plan =
+          workbench.abyssPlan(
+              hidden,
+              currency,
+              omens.stream()
+                  .map(WorkbenchOmen::id)
+                  .collect(java.util.stream.Collectors.toUnmodifiableSet()));
+      if (!plan.available() && RecipeTransitions.unknownAbyssRejection(plan.reason())) return null;
+      for (var branch : plan.branches())
+        if (removal.get().id().equals(branch.removedSlotId())) return branch.candidates();
+      return List.of();
+    }
+    if (workbench.chaosRemovalCandidates(item, currency, omens).stream()
+        .noneMatch(mod -> mod.modifierId().equals(removalId))) return List.of();
+    var plan = workbench.recipePlan(item, currency, omens);
+    if (plan.status() == AutomaticCraftingPlan.Status.UNSUPPORTED) return null;
+    for (var branch : plan.branches())
+      if (branch.remaining().explicits().stream()
+          .noneMatch(mod -> mod.modifierId().equals(removalId))) return branch.candidates();
+    return List.of();
   }
 }

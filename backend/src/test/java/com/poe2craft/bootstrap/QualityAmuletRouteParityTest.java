@@ -92,9 +92,14 @@ class QualityAmuletRouteParityTest {
             catalog, config.workbenchSimulator(catalog, config.craftingEngine(catalog)));
     var goals = new CraftingSupportConfiguration().goalFilterService(workbench);
     var service = new TestRouteService(workbench, goals, BackendSettings.defaults().testRoutes());
+    // 같은 제작 설정을 현재 카탈로그에서 새로 입력한 요청으로 재생한다.
+    var item = mapper.treeToValue(input.required("item"), ItemState.class);
+    var context = new GoalFilter.Context(item.snapshotId(), item.baseItemId(), item.itemLevel());
+    ((ObjectNode) input.required("goal"))
+        .put("catalogVersion", goals.catalog(context).catalogVersion());
     var view =
         service.calculate(
-            mapper.treeToValue(input.required("item"), ItemState.class),
+            item,
             mapper.treeToValue(input.required("goal"), GoalFilter.class),
             null,
             List.of(),

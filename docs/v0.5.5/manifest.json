@@ -1768,7 +1768,7 @@
     },
     {
       "path": "game-data/crafting/registry-v2.json",
-      "sha256": "70695ec832ea36236d8c8bacd47289d0e7e4963f58938b5bae8d2953151fb43c"
+      "sha256": "479013ef5c7acabe064268f1088e98357dfb070e3db46b919bed9cecdec77324"
     },
     {
       "path": "game-data/crafting/reveal/options.json",
@@ -1776,7 +1776,7 @@
     },
     {
       "path": "game-data/crafting/ruleset-v1.json",
-      "sha256": "c5e4bd9b484041d9fb7b72835610aca172b0542ead940966b13f443ee42fd710"
+      "sha256": "dd5c8f50d8e6aa35893d86ce38eea6450985d350d97c012c2176a82c76b1fe3c"
     },
     {
       "path": "game-data/crafting/supported-base-sets-v1.json",
@@ -2790,11 +2790,11 @@
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/registry-v2.json",
-      "sha256": "6edd9253e7128d35f96fd00689c30ca893b0b460c7996b921c6de75a230eed2f"
+      "sha256": "414880d531264a7f2ef36c9e3dd6058748c90744c4a9fca923f3f29cdd1f4f50"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/ruleset-v1.json",
-      "sha256": "c5e4bd9b484041d9fb7b72835610aca172b0542ead940966b13f443ee42fd710"
+      "sha256": "dd5c8f50d8e6aa35893d86ce38eea6450985d350d97c012c2176a82c76b1fe3c"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/supported-base-sets-v1.json",

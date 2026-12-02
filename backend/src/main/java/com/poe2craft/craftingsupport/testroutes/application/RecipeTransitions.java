@@ -14,9 +14,9 @@ import java.util.stream.Collectors;
  * 결과 수 제한으로 열거하지 못한 질량을 성공 후보에 재배분하지 않는다.
  */
 public final class RecipeTransitions {
-  /** 작업대가 미지원 조합이나 미공개 레벨을 반환한 경우 후보 결과를 확정할 수 없다. */
+  /** 작업대가 지원하지 않는 조합은 확정 실패와 구별한다. */
   static boolean unknownAbyssRejection(String reason) {
-    return reason.contains("UNSUPPORTED") || reason.equals("UNREVEALED_MODIFIER_LEVEL_UNKNOWN");
+    return reason.contains("UNSUPPORTED");
   }
 
   private final WorkbenchSimulator simulator;

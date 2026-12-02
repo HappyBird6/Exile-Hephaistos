@@ -127,6 +127,11 @@ it.each(bases)(
     expect(reviewedBasicJewel(hidden)).toBe(true)
     expect(verifiedHistoryState(hidden, initial)).toBe(true)
     expect(
+      whittlingCandidates(hidden, initial.modifiers, ['Omen_of_Whittling'])
+        .hiddenSlots,
+    ).toEqual([])
+
+    expect(
       reviewedBasicJewel({
         ...hidden,
         desecrated: [
@@ -185,7 +190,7 @@ it.each(bases)(
       ).toBe(false)
       const candidates = whittlingCandidates(item, initial.modifiers, [
         'Omen_of_Whittling',
-      ])
+      ]).modifiers
       expect(candidates.length).toBeGreaterThan(0)
       expect(
         candidates.every((id) => initial.modifiers[id]!.affixType !== side),
@@ -196,7 +201,7 @@ it.each(bases)(
           side === 'PREFIX'
             ? 'Omen_of_Sinistral_Erasure'
             : 'Omen_of_Dextral_Erasure',
-        ]),
+        ]).modifiers,
       ).toEqual([])
     }
   },

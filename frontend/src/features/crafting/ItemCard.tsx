@@ -46,7 +46,7 @@ function Lines({
               : undefined
         return (
           <div
-            key={line.id}
+            key={`${line.unrevealedDesecrated ? 'slot' : 'line'}:${line.id}`}
             className={`item-card__line item-card__line--${sanctified ? 'sanctified' : flags && /^(Corrupted|Twice Corrupted)$/.test(line.text.trim()) ? 'corrupted' : (line.kind ?? 'property')}${line.removalCandidate ? ' item-card__line--removal-candidate' : ''}${changes?.[line.id] ? ' item-card__line--' + changes[line.id] : ''}`}
             data-removal-candidate={line.removalCandidate ? line.id : undefined}
             data-fractured={

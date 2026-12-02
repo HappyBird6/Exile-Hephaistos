@@ -46,10 +46,10 @@ const before = {
 it('filters prefix first and highlights every minimum-level tie without fetching', () => {
   const fetch = vi.fn()
   vi.stubGlobal('fetch', fetch)
-  expect(whittlingCandidates(before, defs, ['Omen_of_Whittling'])).toEqual([
-    's',
-  ])
-  const ids = whittlingCandidates(before, defs, pair)
+  expect(
+    whittlingCandidates(before, defs, ['Omen_of_Whittling']).modifiers,
+  ).toEqual(['s'])
+  const ids = whittlingCandidates(before, defs, pair).modifiers
   expect(ids).toEqual(['p', 'p2'])
   render(
     <ItemCard
@@ -80,16 +80,46 @@ it('filters prefix first and highlights every minimum-level tie without fetching
   expect(fetch).not.toHaveBeenCalled()
 })
 
+it('uses the definition level for a revealed slot and level one for a still hidden slot', () => {
+  const state = {
+    ...before,
+    desecrated: [
+      {
+        id: 'revealed',
+        side: 'PREFIX' as const,
+        modifierId: 'p',
+        minimumModifierLevel: 40 as const,
+      },
+      {
+        id: 'hidden',
+        side: 'PREFIX' as const,
+        modifierId: null,
+        minimumModifierLevel: 40 as const,
+      },
+    ],
+  }
+  expect(whittlingCandidates(state, defs, pair)).toEqual({
+    modifiers: [],
+    hiddenSlots: ['hidden'],
+  })
+  expect(whittlingCandidates(state, defs, ['Omen_of_Whittling'])).toEqual({
+    modifiers: ['s'],
+    hiddenSlots: ['hidden'],
+  })
+})
+
 it('preserves unknown-level boundaries, excludes fractures and supports symmetric Dextral', () => {
   const missing = { ...defs.p! }
   delete missing.requiredItemLevel
-  expect(whittlingCandidates(before, { ...defs, p: missing }, pair)).toEqual([])
+  expect(
+    whittlingCandidates(before, { ...defs, p: missing }, pair).modifiers,
+  ).toEqual([])
   expect(
     whittlingCandidates(
       before,
       { ...defs, p: { ...defs.p!, requiredItemLevel: 0 } },
       pair,
-    ),
+    ).modifiers,
   ).toEqual([])
   expect(
     whittlingCandidates(
@@ -99,13 +129,13 @@ it('preserves unknown-level boundaries, excludes fractures and supports symmetri
       },
       defs,
       pair,
-    ),
+    ).modifiers,
   ).toEqual(['p2'])
   expect(
     whittlingCandidates(before, defs, [
       'Omen_of_Dextral_Erasure',
       'Omen_of_Whittling',
-    ]),
+    ]).modifiers,
   ).toEqual(['s'])
   expect(compatibleOmenPair(...(pair as [string, string]))).toBe(true)
   expect(

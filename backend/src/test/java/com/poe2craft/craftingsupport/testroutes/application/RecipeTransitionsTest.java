@@ -284,16 +284,35 @@ class RecipeTransitionsTest {
     }
   }
 
-  /** 미공개 옵션의 요구 레벨을 알 수 없는 입력은 계속 절사할 수 있다고 가정하지 않는다. */
+  /** 공개 풀의 최소 레벨이 높아도 미공개 접두는 1레벨 접미와 동률이며 각 제거 분모를 그대로 유지한다. */
   @Test
-  void whittlingWithHiddenLevelIsUnknown() {
-    var before = AbyssCraftingState.from(item(ItemState.Rarity.RARE, strength), catalog);
+  void whittlingSharesEqualMassBetweenLevelOneModifierAndHiddenSlot() {
     var hidden =
-        before.addUnrevealed("hidden", ModifierDefinition.AffixType.PREFIX, catalog).storedItem();
+        item(ItemState.Rarity.RARE, strength)
+            .withDesecrated(
+                List.of(
+                    new ItemState.DesecratedSlot(
+                        "hidden", ModifierDefinition.AffixType.PREFIX, null, 40, null)));
     var move = new RecipeMoves.Move(WorkbenchCurrency.CHAOS, WorkbenchOmen.WHITTLING);
     var result = WhittlingOutcomeLaw.calculate(workbench, hidden, move, 1_000);
-    assertThat(result.complete()).isFalse();
-    assertThat(result.outcomes()).isEmpty();
+    assertThat(result.complete()).isTrue();
+    assertThat(result.removableModifierIds()).containsExactly(strength);
+    for (boolean consumed : List.of(false, true)) {
+      var outcomes =
+          result.outcomes().stream()
+              .filter(o -> o.state().desecrated().isEmpty() == consumed)
+              .toList();
+      assertThat(outcomes)
+          .allSatisfy(
+              o ->
+                  assertThat(o.removedModifierIds())
+                      .isEqualTo(consumed ? Set.of() : Set.of(strength)));
+      assertThat(
+              outcomes.stream()
+                  .map(RecipeTransitions.Outcome::probability)
+                  .reduce(Fraction.ZERO, Fraction::add))
+          .isEqualTo(Fraction.of(1, 2));
+    }
   }
 
   /** 명시 옵션 ID마다 카탈로그의 최소 수치를 부여한다. */

@@ -572,8 +572,8 @@ public final class RecipeRoutePlanner {
     /** 현재 대기열에 작업량이 남았지만 한 단계의 배분량을 소진해 생략한 부모 상태 수. */
     public int stageAllowanceSkippedStates;
 
-    /** 분열 비교 상한을 구하기 위해 실제로 조회한 카오스 풀 수. */
-    public long whittlingBoundPoolReads;
+    /** 기존 응답과의 호환값이다. 절사 제거를 직접 계산하므로 비교용 상한 풀은 더 이상 조회하지 않는다. */
+    public final long whittlingBoundPoolReads = 0;
 
     /** 후속 경로와 완성 결과가 모두 없는 경로 수. */
     public int deadEnds;
@@ -899,12 +899,6 @@ public final class RecipeRoutePlanner {
   /** 같은 카드·탐색 모드에서 검증된 한 무분열 제작법의 완주 하한이다. 대체 경로들은 합산하지 않는다. */
   private Fraction ordinaryLower = Fraction.ZERO;
 
-  /** 아직 확률을 판정할 수 없는 절사 후보가 도달 가능한 상태에 남아 있었는지 기록한다. */
-  private boolean unexaminedWhittling;
-
-  /** 무분열 제작 중 미확정 절사에 진입할 수 있는 각 이력의 완주 상한이다. 사용자 경로로 반환하지 않는다. */
-  private final List<Route> ordinaryUpperBounds = new ArrayList<>();
-
   private long nextSequence;
 
   /** simulator·card·matchesGoal을 같은 시작 상태에 적용하고 outcomeBudget만큼 결과를 열거한다. */
@@ -1118,7 +1112,6 @@ public final class RecipeRoutePlanner {
     var stateIndices = new LinkedHashMap<ItemState, Integer>();
     boolean complete = true;
     boolean omittedAlternatives = false;
-    var ordinaryUpperBounds = new ArrayList<Route>();
     int budget = outcomeBudget;
     var omenBudget = new OmenBudget(outcomeBudget);
     for (int i = 0; i < cards.size(); i++) {
@@ -1156,10 +1149,7 @@ public final class RecipeRoutePlanner {
         complete &= search.complete;
         // 분열의 모든 결과가 완주해도 그 결정을 내리는 이력에 먼저 도달해야 한다.
         omittedAlternatives |=
-            search.unexaminedWhittling
-                || RecipeProbabilityRange.compare(search.omittedFractureUpper, search.ordinaryLower)
-                    > 0;
-        ordinaryUpperBounds.addAll(search.ordinaryUpperBounds);
+            RecipeProbabilityRange.compare(search.omittedFractureUpper, search.ordinaryLower) > 0;
         int used = allocation - search.remaining;
         budget -= used;
         share -= used;
@@ -1167,8 +1157,7 @@ public final class RecipeRoutePlanner {
     }
     var states = List.copyOf(stateIndices.keySet());
     var selectedRoutes =
-        FractureStrategies.recommend(
-            start, routes, states, complete, withoutDivineLimit, ordinaryUpperBounds);
+        FractureStrategies.recommend(start, routes, states, complete, withoutDivineLimit);
     if (routes.size() != selectedRoutes.size()) {
       // 추천에서 제외된 분기의 예시 프레임은 전송하지 않는다.
       var indices = new LinkedHashMap<Integer, Integer>();
@@ -1502,8 +1491,6 @@ public final class RecipeRoutePlanner {
   /** 동일 관측 경로의 실제 아이템을 함께 전개해, 먼저 달성한 상태에서 즉시 멈춘다. */
   private void expand(List<Step> path, Distribution current, Queue<Pending> pending, int waiting) {
     boolean skippedStates = false;
-    boolean omittedWhittlingHere = false;
-    var possibleWhittlingMass = RevealTierMass.known(Fraction.ZERO);
     Witness representative = null;
     Map<Integer, String> representativeTiers = Map.of();
     var successfulMass = RevealTierMass.known(Fraction.ZERO);
@@ -1918,32 +1905,6 @@ public final class RecipeRoutePlanner {
                     || c.move().omens().contains(WorkbenchOmen.DEXTRAL_CRYSTALLISATION));
       if (entry.getValue().exactItem)
         moves.discardFailedHiddenWhittling(item, before.values(), choices);
-      if (fixedSteps == null) {
-        var unknown = moves.unknownWhittling(item, choices);
-        if (!unknown.isEmpty()) {
-          omittedWhittlingHere = true;
-          unexaminedWhittling = true;
-          choices.removeAll(unknown);
-        }
-        if (compareFracture) {
-          // 한 이력에 판정 가능한 절사와 미확정 절사가 함께 있으면 둘 다 완주 상한에 포함한다.
-          if (choices.stream().anyMatch(c -> c.move().omens().contains(WorkbenchOmen.WHITTLING)))
-            possibleWhittlingMass = possibleWhittlingMass.plus(entry.getValue().weight);
-          else if (!unknown.isEmpty()) {
-            var maximum =
-                entry.getValue().exactItem
-                    ? whittlingHitUpperBound(item, before, unknown)
-                    : Fraction.ONE;
-            possibleWhittlingMass =
-                possibleWhittlingMass.plus(entry.getValue().weight.times(maximum));
-          }
-        }
-      } else if (selected != null && !protectedIds.isEmpty()) {
-        // 저장한 행동의 L 보존 대안도 탐색과 같은 검증된 풀에서 비교한다. 절사를 직접 고른 경우는 그 미확정 분포를 재생한다.
-        var selectedBase = RecipeMoves.baseMove(selected);
-        for (var unknown : moves.unknownWhittling(item, choices))
-          if (!RecipeMoves.baseMove(unknown.move()).equals(selectedBase)) choices.remove(unknown);
-      }
       if (nextAnnulment != null) replayOpeningMiss(choices, item, before, selected, nextAnnulment);
       evaluatedParents++;
       trace.evaluatedChoices += choices.size();
@@ -1968,27 +1929,6 @@ public final class RecipeRoutePlanner {
           required == null ? null : required.selectedRepeatTarget(),
           required == null ? null : required.maxUses(),
           required == null ? null : required.originalAction());
-    }
-    if (omittedWhittlingHere && compareFracture) {
-      // 같은 이력에서 이미 성공한 상태와 절사를 시도할 수 있는 상태를 합친다. 다른 에센스 관측과는 별도로 합산한다.
-      var cap =
-          RecipeProbabilityRange.event(
-                  successfulMass.plus(possibleWhittlingMass),
-                  current.complete,
-                  current.rawCap,
-                  Fraction.ZERO)
-              .displayed(current.factorLow, current.factorHigh, current.displayedCap)
-              .upper();
-      var bounds = new RecipeProbabilityRange(Fraction.ZERO, cap).wire();
-      var possible = new Route(cardIndex, List.of(), path, null, List.of(), bounds, false);
-      ordinaryUpperBounds.add(possible);
-      if (!Fraction.ONE.equals(current.preparationDivineSuccess)) {
-        var unlimited =
-            RecipeProbabilityRange.min(Fraction.ONE, cap.divide(current.preparationDivineSuccess));
-        withoutDivineLimit.put(
-            possible,
-            new Chance(null, new RecipeProbabilityRange(Fraction.ZERO, unlimited).wire()));
-      }
     }
     var live = liveMass.exact();
     var liveBounds =
@@ -2427,6 +2367,16 @@ public final class RecipeRoutePlanner {
         }
         for (var outcome : raw.outcomes()) {
           var mass = transitionMass(parent.prior.weight, outcome);
+          // 실제로 보유 목표나 마지막 미공개 슬롯을 제거하면 새 옵션에 관계없이 제작이 종료된다.
+          if (RecipeMoves.HiddenSlotLoss.between(item, outcome.state())
+              .blocks(
+                  true, !Collections.disjoint(heldGoals, outcome.removedModifierIds()), false)) {
+            for (var step : interests.keySet()) {
+              var counts = result.get(step);
+              counts.failure = counts.failure.plus(mass);
+            }
+            continue;
+          }
           var observed =
               observed(
                   move,
@@ -2686,7 +2636,12 @@ public final class RecipeRoutePlanner {
           // 분열은 기존 목표의 보호 여부만 바꾸며 같은 번호의 소멸·품질 작업을 대체하지 않는다.
           if (c.purpose() == Purpose.FRACTURE) continue;
           if (law.outcomes().stream()
-              .anyMatch(o -> reaches(c, before, o, protectedIds, true, null)))
+              .anyMatch(
+                  o ->
+                      (!c.move().omens().contains(WorkbenchOmen.WHITTLING)
+                              || RecipeMoves.HiddenSlotLoss.between(item, o.state())
+                                  != RecipeMoves.HiddenSlotLoss.LAST)
+                          && reaches(c, before, o, protectedIds, true, null)))
             safeTargets.add(c.target());
         }
       }
@@ -2927,15 +2882,6 @@ public final class RecipeRoutePlanner {
     if (!lastGoal.getValue().containsAll(reserved)) return original;
     var tier = transitions.singleRevealTier(next, reserved);
     return tier == null ? original : new StateKey(comparison, 0, null, reserved, tier);
-  }
-
-  /** 절사의 제거 확률은 미상이어도 한 번 적중해야 후속 제작이 가능하다. 각 제거 후 카오스 추가 풀의 최대 적중률로 완주를 상계한다. */
-  private Fraction whittlingHitUpperBound(
-      ItemState item, Map<Integer, String> held, List<Choice> choices) {
-    var tiers = new HashSet<String>();
-    for (var choice : choices) tiers.addAll(intendedTiers(choice));
-    return moves.whittlingHitUpperBound(
-        item, held.values(), tiers, choices.stream().anyMatch(Choice::preparation), trace);
   }
 
   /** 같은 쪽 더미와 미공개 슬롯이 모두 남고, 작업대가 실제로 기존 M/H를 지운 세 번째 결과인지 검사한다. */

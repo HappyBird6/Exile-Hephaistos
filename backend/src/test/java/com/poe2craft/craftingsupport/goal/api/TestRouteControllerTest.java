@@ -189,62 +189,63 @@ class TestRouteControllerTest {
         .andExpect(jsonPath("$.coverageComplete").value(false));
   }
 
-  /** 미공개 슬롯 때문에 절사 대상을 알 수 없으면 탐색과 그 절사를 지정한 재생이 모두 부분 검증으로 응답한다. */
+  /** 숨은 접미와 높은 접두가 있으면 좌측 절사는 접두를 교체한다. 자동 탐색과 등급 재생이 같은 경로를 계산한다. */
   @Test
-  void omittedHiddenWhittlingLeavesCoverageOpen() throws Exception {
+  void searchesAndReplaysWhittlingWithALevelOneHiddenSlot() throws Exception {
     var input = body.deepCopy();
-    var item = ((ObjectNode) input.required("item"));
-    item.putArray("explicits")
-        .add(
-            json.<JsonNode>valueToTree(
-                new ModifierInstance("amulet:prefix:azure", Map.of("base_maximum_mana", 25L))));
-    item.putArray("desecrated")
-        .add(
-            json.<JsonNode>valueToTree(
-                new ItemState.DesecratedSlot("open", ModifierDefinition.AffixType.SUFFIX, null)));
-    ((ObjectNode) input.at("/goal/groups/0/entries/0/range")).putNull("min");
-    var response =
-        request(input)
-            .andExpect(status().isOk())
-            .andExpect(jsonPath("$.complete").value(true))
-            .andExpect(jsonPath("$.coverageComplete").value(false))
-            .andExpect(jsonPath("$.routes").isNotEmpty())
-            .andReturn()
-            .getResponse();
-    assertThat(json.readTree(response.getContentAsByteArray()).required("routes"))
-        .allSatisfy(
-            route ->
-                assertThat(route.required("steps"))
-                    .noneMatch(step -> step.path("omens").toString().contains("Whittling")));
-    // 낮은 생명력이 같은 계열의 목표를 막아 즉시 완료할 수 있는 엑잘 경로도 사라진다.
-    var blocked = input.deepCopy();
+    var item = (ObjectNode) input.required("item");
     var lowerTier = catalog.find("amulet:prefix:healthy").orElseThrow();
-    ((ObjectNode) blocked.required("item"))
-        .putArray("explicits")
+    item.putArray("explicits")
         .add(
             json.<JsonNode>valueToTree(
                 new ModifierInstance(
                     lowerTier.id(), Map.of(LIFE, lowerTier.stats().getFirst().min()))));
-    ((ObjectNode) blocked.at("/goal/groups/0/entries/0/range")).put("min", 80);
-    request(blocked)
-        .andExpect(status().isOk())
-        .andExpect(jsonPath("$.complete").value(true))
-        .andExpect(jsonPath("$.coverageComplete").value(false))
-        .andExpect(jsonPath("$.routes").isEmpty());
-    // 같은 하위 티어가 분열돼 있으면 교체할 수 없는 계열 충돌이므로 빈 결과를 확정할 수 있다.
-    ((ObjectNode) blocked.at("/item/explicits/0")).put("fractured", true);
-    request(blocked)
+    item.putArray("desecrated")
+        .add(
+            json.<JsonNode>valueToTree(
+                new ItemState.DesecratedSlot("open", ModifierDefinition.AffixType.SUFFIX, null)));
+    ((ObjectNode) input.at("/goal/groups/0/entries/0/range")).put("min", 85);
+    var search = response(request(input));
+    assertThat(search.required("coverageComplete").booleanValue()).isTrue();
+    var route =
+        search
+            .required("routes")
+            .valueStream()
+            .filter(
+                r ->
+                    r.required("steps").size() == 1
+                        && r.at("/steps/0/action").asText().equals("CHAOS")
+                        && r.at("/steps/0/omens").toString().contains("Omen_of_Sinistral_Erasure"))
+            .findFirst()
+            .orElseThrow();
+    var after = search.required("states").required(route.at("/stateIndices/0").intValue());
+    assertThat(after.required("explicits").findValuesAsText("modifierId"))
+        .doesNotContain(lowerTier.id());
+    assertThat(after.required("desecrated")).isEqualTo(item.required("desecrated"));
+    var fixed = input.deepCopy();
+    fixed.set("cardIndex", route.required("cardIndex"));
+    var step =
+        ((ObjectNode) route.at("/steps/0"))
+            .deepCopy()
+            .retain("action", "omens", "acquired", "lost");
+    fixed.putArray("steps").add(step);
+    var replay = response(grade(fixed));
+    assertThat(replay.required("coverageComplete").booleanValue()).isTrue();
+    assertThat(replay.required("routes")).hasSize(1);
+    assertThat(replay.at("/routes/0/probability")).isEqualTo(route.required("probability"));
+    assertThat(replay.required("states").required(replay.at("/routes/0/stateIndices/0").intValue()))
+        .isEqualTo(after);
+    // 절사 단독으로는 1레벨 마지막 미공개 슬롯이 먼저 소모되어 이 제작 기록으로 이어지지 않는다.
+    step.putArray("omens").add("Omen_of_Whittling");
+    grade(fixed)
         .andExpect(status().isOk())
         .andExpect(jsonPath("$.coverageComplete").value(true))
         .andExpect(jsonPath("$.routes").isEmpty());
-    input.put("cardIndex", 0);
-    var step = input.putArray("steps").addObject().put("action", "CHAOS");
-    step.putArray("omens").add("Omen_of_Whittling");
-    step.putArray("acquired").add(1);
-    step.putArray("lost");
-    grade(input)
+    // 시작 접두까지 분열이면 그 계열의 높은 생명력 자체를 얻을 수 없다.
+    ((ObjectNode) input.at("/item/explicits/0")).put("fractured", true);
+    request(input)
         .andExpect(status().isOk())
-        .andExpect(jsonPath("$.coverageComplete").value(false))
+        .andExpect(jsonPath("$.coverageComplete").value(true))
         .andExpect(jsonPath("$.routes").isEmpty());
   }
 

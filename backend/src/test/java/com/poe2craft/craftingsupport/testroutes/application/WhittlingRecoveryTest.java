@@ -172,23 +172,28 @@ class WhittlingRecoveryTest {
         .isEqualTo(WhittlingRecovery.Kind.FAILURE);
   }
 
-  /** 미공개 훼손 슬롯의 등장 요구 레벨은 모르므로 실제 제거 분포가 확정될 때까지 미확정으로 유지한다. */
+  /** 남은 미공개 슬롯과 다른 쪽은 방향 지정으로 새 옵션을 지울 수 있고, 같은 쪽에서는 슬롯이 먼저 소모된다. */
   @Test
-  void unknownRequirementOfAnUnrevealedSlotDoesNotProveFailure() {
-    var item =
-        rare("prefix10")
-            .withDesecrated(
-                List.of(new ItemState.DesecratedSlot("hidden", AffixType.SUFFIX, null)));
-    assertThat(
-            WhittlingRecovery.classifyMiss(
-                workbench,
-                WorkbenchCurrency.CHAOS,
-                Set.of(WorkbenchOmen.WHITTLING),
-                item,
-                "prefix10",
-                Set.of("old"),
-                Set.of(),
-                Set.of("desired")))
-        .isEqualTo(WhittlingRecovery.Kind.UNKNOWN);
+  void aHiddenLevelOneSlotBlocksRetryOnlyOnTheSideOfTheMiss() {
+    for (var side : List.of(AffixType.PREFIX, AffixType.SUFFIX)) {
+      var item =
+          rare("prefix10")
+              .withDesecrated(
+                  List.of(new ItemState.DesecratedSlot("hidden", side, null, 40, null)));
+      assertThat(
+              WhittlingRecovery.classifyMiss(
+                  workbench,
+                  WorkbenchCurrency.CHAOS,
+                  Set.of(WorkbenchOmen.WHITTLING),
+                  item,
+                  "prefix10",
+                  Set.of("old"),
+                  Set.of(),
+                  Set.of("desired")))
+          .isEqualTo(
+              side == AffixType.PREFIX
+                  ? WhittlingRecovery.Kind.FAILURE
+                  : WhittlingRecovery.Kind.RECOVERABLE);
+    }
   }
 }

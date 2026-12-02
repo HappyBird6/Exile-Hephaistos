@@ -111,9 +111,9 @@ class RecipeQualityWhittlingFallbackTest {
         .isEmpty();
   }
 
-  /** 품질 상한을 같은 쪽의 새 M으로 바꾸는 후보도 미공개 훼손이 있으면 미확정 절사로 추적한다. */
+  /** 미공개 접미와 동률인 임시 품질 접두를 제거할 수 있는 절사 조합만 후보로 남는다. */
   @Test
-  void hiddenSlotReportsUnknownCapWhittling() {
+  void whittlingCanReplaceTheTemporaryCapAlongsideAHiddenSuffix() {
     var start =
         fixture
             .item(ItemState.Rarity.RARE, BREACH_ID, fixture.strength)
@@ -129,9 +129,13 @@ class RecipeQualityWhittlingFallbackTest {
             0);
     var moves = new RecipeMoves(fixture.workbench);
     var choices = moves.qualityCleanup(start, card, Map.of(), false, true);
-    assertThat(moves.unknownWhittling(start, choices))
-        .isNotEmpty()
-        .allMatch(c -> c.purpose() == RecipeMoves.Purpose.QUALITY_CAP_REMOVAL && c.target() == 1);
+    assertThat(choices)
+        .filteredOn(c -> c.move().omens().contains(WorkbenchOmen.WHITTLING))
+        .allMatch(c -> c.purpose() == RecipeMoves.Purpose.QUALITY_CAP_REMOVAL && c.target() == 1)
+        .extracting(c -> c.move().omens())
+        .containsExactlyInAnyOrder(
+            java.util.Set.of(WorkbenchOmen.WHITTLING),
+            java.util.Set.of(WorkbenchOmen.WHITTLING, WorkbenchOmen.SINISTRAL_ERASURE));
   }
 
   /** 채워진 접두와 이미 사용한 훼손 슬롯에서 희소 옵션을 보존하며 상한만 정신력으로 바꾸고 같은 실행을 재생한다. */

@@ -1,6 +1,5 @@
 package com.poe2craft.shared.crafting.domain;
 
-import com.poe2craft.shared.item.BasicJewel;
 import com.poe2craft.shared.item.ItemCatalog;
 import com.poe2craft.shared.item.ManualRevealCatalog;
 import com.poe2craft.shared.item.ModifierDefinition;
@@ -161,38 +160,28 @@ public final class AbyssCurrencyExecutor {
       var matching = simulator.triggeredOmens(action, omens);
       if (action.baseAction() == CraftingAction.CHAOS) {
         var effects = matching.stream().map(WorkbenchOmen::fromId).toList();
-        if (effects.contains(WorkbenchOmen.WHITTLING))
-          return blocked(state, action, omens, "UNREVEALED_MODIFIER_LEVEL_UNKNOWN");
+        if (effects.contains(WorkbenchOmen.WHITTLING)) {
+          var plan = simulator.abyssPlan(state, action, matching);
+          if (!plan.available()) return blocked(state, action, omens, plan.reason());
+          var next = simulator.applyAbyssPlan(state, action, plan, random);
+          return new Result(
+              next,
+              action,
+              true,
+              "",
+              List.copyOf(matching),
+              omens.stream().filter(id -> !matching.contains(id)).sorted().toList());
+        }
         if (effects.size() > 1
             || effects.stream()
                 .anyMatch(o -> action.minimumModifierLevel() > 0 && !o.supportsTieredCurrency()))
           return blocked(state, action, omens, "ABYSS_OMEN_COMBINATION_UNSUPPORTED");
         if (state.offer() != null)
           return blocked(state, action, omens, "RESOLVE_OFFER_BEFORE_CURRENCY");
-        var side = effects.isEmpty() ? null : effects.getFirst().affix();
-        var locked = BasicJewel.chaosLockedSides(state.storedItem(), catalog);
-        var removals =
-            state.removalCandidates(side).stream()
-                .filter(slot -> !locked.contains(slot.side()))
-                .toList();
-        if (removals.isEmpty()) return blocked(state, action, omens, "NO_ELIGIBLE_REMOVAL");
-        var addition =
-            action == WorkbenchCurrency.GREATER_CHAOS
-                ? WorkbenchCurrency.GREATER_EXALTED
-                : action == WorkbenchCurrency.PERFECT_CHAOS
-                    ? WorkbenchCurrency.PERFECT_EXALTED
-                    : WorkbenchCurrency.EXALTED;
-        var pools = new ArrayList<List<ModifierDefinition>>();
-        for (var removal : removals) {
-          var remaining = state.remove(removal.id(), side, catalog);
-          var pool = new AbyssProbabilityComparison(catalog).pool(remaining, addition, null);
-          if (pool.isEmpty()) return blocked(state, action, omens, "NO_ELIGIBLE_ADDITION");
-          pools.add(pool);
-        }
-        int selected = random.nextInt(removals.size());
-        var removal = removals.get(selected);
-        var remaining = state.remove(removal.id(), side, catalog);
-        var pool = pools.get(selected);
+        var plan = simulator.abyssChaosPlan(state, action, Set.copyOf(effects));
+        if (!plan.available()) return blocked(state, action, omens, plan.reason());
+        var branch = plan.branches().get(random.nextInt(plan.branches().size()));
+        var pool = branch.candidates();
         long draw = random.nextLong(pool.stream().mapToLong(ModifierDefinition::weight).sum());
         var chosen = pool.getLast();
         for (var candidate : pool) {
@@ -215,7 +204,7 @@ public final class AbyssCurrencyExecutor {
           if (!rolled.applied()) return blocked(state, action, omens, "NUMERIC_ROLL_UNAVAILABLE");
           instance = rolled.state().explicits().getFirst();
         }
-        var next = remaining.append(removal.id(), instance, catalog);
+        var next = branch.remaining().append(branch.removedSlotId(), instance, catalog);
         return new Result(
             next,
             action,

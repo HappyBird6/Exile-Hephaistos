@@ -10,6 +10,7 @@ import com.poe2craft.shared.crafting.application.CatalogCraftingService;
 import com.poe2craft.shared.crafting.domain.CraftingEngine;
 import com.poe2craft.shared.crafting.domain.StockyCraftingFixture;
 import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
+import com.poe2craft.shared.crafting.domain.WorkbenchOmen;
 import com.poe2craft.shared.crafting.domain.WorkbenchSimulator;
 import com.poe2craft.shared.item.ItemCatalog;
 import com.poe2craft.shared.item.ItemState;
@@ -196,6 +197,88 @@ class WorkbenchControllerTest {
         .andExpect(jsonPath("$.applied").value(true))
         .andExpect(jsonPath("$.modifierPool.reset").value(true))
         .andExpect(jsonPath("$.modifierPool.entries").isNotEmpty());
+  }
+
+  /** 미공개 접두 하나뿐인 상태에서 화폐 목록과 실제 훼손 실행이 같은 방향·등급을 허용하는지 확인한다. */
+  @Test
+  void actionsListMatchesHiddenWhittlingExecutionAndConcreteApplyKeepsItsInputContract()
+      throws Exception {
+    var root = SolarAmulet.initial(catalog);
+    var rare =
+        new ItemState(
+            root.snapshotId(),
+            root.baseItemId(),
+            82,
+            ItemState.Rarity.RARE,
+            root.implicits(),
+            java.util.List.of(),
+            java.util.Set.of());
+    var abyssCatalog = service.abyssCatalog(rare);
+    var abyss =
+        com.poe2craft.shared.crafting.domain.AbyssCraftingState.from(rare, abyssCatalog)
+            .addUnrevealed("hidden", ModifierDefinition.AffixType.PREFIX, abyssCatalog);
+    String dormant = WorkbenchOmen.BLESSED.id();
+    for (boolean prefix : java.util.List.of(true, false)) {
+      var side = prefix ? "Omen_of_Sinistral_Erasure" : "Omen_of_Dextral_Erasure";
+      var omens = java.util.List.of("Omen_of_Whittling", side, dormant);
+      mvc.perform(
+              post("/api/v1/crafting/workbench/actions")
+                  .header("X-Crafting-Ruleset", RulesetBoundary.identity())
+                  .contentType(MediaType.APPLICATION_JSON)
+                  .content(
+                      mapper.writeValueAsBytes(
+                          Map.of("state", abyss.storedItem(), "activeOmens", omens))))
+          .andExpect(status().isOk())
+          .andExpect(
+              jsonPath(
+                  "$[?(@.action == 'CHAOS')].available", org.hamcrest.Matchers.contains(prefix)))
+          .andExpect(
+              jsonPath(
+                  "$[?(@.action == 'GREATER_CHAOS')].available",
+                  org.hamcrest.Matchers.contains(prefix)))
+          .andExpect(
+              jsonPath(
+                  "$[?(@.action == 'PERFECT_CHAOS')].available",
+                  org.hamcrest.Matchers.contains(prefix)));
+      var execution =
+          mvc.perform(
+                  post("/api/v1/crafting/workbench/abyss/currency")
+                      .header("X-Crafting-Ruleset", RulesetBoundary.identity())
+                      .contentType(MediaType.APPLICATION_JSON)
+                      .content(
+                          mapper.writeValueAsBytes(
+                              Map.of("state", abyss, "action", "CHAOS", "activeOmens", omens))))
+              .andExpect(status().isOk())
+              .andExpect(jsonPath("$.applied").value(prefix));
+      if (prefix) {
+        execution
+            .andExpect(jsonPath("$.state.slots[0].modifier.modifierId").isNotEmpty())
+            .andExpect(
+                jsonPath(
+                    "$.consumedOmens",
+                    org.hamcrest.Matchers.containsInAnyOrder(side, "Omen_of_Whittling")))
+            .andExpect(jsonPath("$.remainingOmens", org.hamcrest.Matchers.contains(dormant)));
+      } else {
+        execution
+            .andExpect(jsonPath("$.state.slots[0].desecrated").value(true))
+            .andExpect(jsonPath("$.consumedOmens").isEmpty());
+      }
+    }
+    mvc.perform(
+            post("/api/v1/crafting/workbench/apply")
+                .header("X-Crafting-Ruleset", RulesetBoundary.identity())
+                .contentType(MediaType.APPLICATION_JSON)
+                .content(
+                    mapper.writeValueAsBytes(
+                        Map.of(
+                            "state",
+                            abyss.storedItem(),
+                            "action",
+                            "CHAOS",
+                            "activeOmens",
+                            java.util.List.of("Omen_of_Whittling")))))
+        .andExpect(status().isUnprocessableEntity())
+        .andExpect(jsonPath("$.code").value("UNSUPPORTED_ITEM_PROPERTIES"));
   }
 
   @Test
@@ -484,7 +567,7 @@ class WorkbenchControllerTest {
             .andExpect(status().isOk())
             .andExpect(jsonPath("$.applied").value(true))
             .andExpect(jsonPath("$.events[0].kind").value("FRACTURE"))
-            .andExpect(jsonPath("$.ledgerVersion").value("solar-uniform-assumptions-v15"))
+            .andExpect(jsonPath("$.ledgerVersion").value("solar-uniform-assumptions-v16"))
             .andReturn();
     var state =
         mapper.treeToValue(
@@ -535,7 +618,7 @@ class WorkbenchControllerTest {
         .andExpect(
             jsonPath("$.ruleVersion")
                 .value(
-                    "equipment-currency-v1-solar-workbench-abyss-essence-v25-homogenising-legacy-v1-legacy-five-v1-omen-composition-v2-fracture-whittling-v2-catalyst-max-v1-refined-sapphire-v1-quality-cap-preserve-v2-sanctification-unfractured-rounded-v3-user-selected-equipment-quality-maximum-v2-quality-infuser-once-plus-ten-v1-essence-full-side-v1-augment-weight-v1-resistance-magnitude-v1"));
+                    "equipment-currency-v1-solar-workbench-abyss-essence-v26-homogenising-legacy-v1-legacy-five-v1-omen-composition-v2-fracture-whittling-v3-catalyst-max-v1-refined-sapphire-v1-quality-cap-preserve-v2-sanctification-unfractured-rounded-v3-user-selected-equipment-quality-maximum-v2-quality-infuser-once-plus-ten-v1-essence-full-side-v1-augment-weight-v1-resistance-magnitude-v1"));
     mvc.perform(
             post("/api/v1/crafting/workbench/apply")
                 .header("X-Crafting-Ruleset", RulesetBoundary.identity())

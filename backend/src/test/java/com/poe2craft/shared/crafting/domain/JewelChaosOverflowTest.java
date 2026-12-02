@@ -128,6 +128,15 @@ class JewelChaosOverflowTest {
       slots.add(hidden);
       var start = new AbyssCraftingState(item(c, List.of()), slots, null);
       start.validate(c);
+      var whittling =
+          sim.abyssPlan(start, WorkbenchCurrency.CHAOS, Set.of(WorkbenchOmen.WHITTLING.id()));
+      assertThat(whittling.available()).isTrue();
+      assertThat(whittling.branches())
+          .allSatisfy(
+              branch ->
+                  assertThat(branch.remaining().slots())
+                      .containsAll(
+                          start.slots().stream().filter(slot -> slot.side() == locked).toList()));
       for (var action : CHAOS) {
         var result = executor.apply(start, action, Set.of(), new Random(2));
         assertThat(result.applied()).as(action + " " + locked).isTrue();

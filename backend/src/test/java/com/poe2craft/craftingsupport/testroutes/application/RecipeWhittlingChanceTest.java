@@ -93,6 +93,68 @@ class RecipeWhittlingChanceTest {
     }
   }
 
+  /** 1레벨 동률에서 마지막 슬롯 소모와 보유 목표 재부착은 실패하고, 더미를 지운 분기만 완주와 복구에 기여한다. */
+  @Test
+  void countsLastSlotLossAsFailureEvenWhenTheReplacementMeetsTheGoal() {
+    var simulator = workbench();
+    var start =
+        fixture
+            .item(ItemState.Rarity.RARE, List.of(fixture.mod("b", 1), fixture.mod("c", 1)))
+            .withDesecrated(
+                List.of(
+                    new ItemState.DesecratedSlot(
+                        "hidden", ModifierDefinition.AffixType.SUFFIX, null)));
+    var goals =
+        new RouteCards.Card(
+            List.of(
+                card.options().getFirst(),
+                new RouteCards.Option(
+                    2,
+                    Map.of(
+                        "b", List.of(new RouteCards.Source("B", null, RouteCards.Frequency.M))))),
+            0);
+    var chosen =
+        new RecipeRoutePlanner.Step(
+            "CHAOS", List.of(WorkbenchOmen.WHITTLING.id()), List.of(1), List.of(), null);
+    var fixed =
+        RecipeRoutePlanner.evaluateFixed(
+            simulator,
+            start,
+            goals,
+            RecipeWhittlingChanceTest::matches,
+            1000,
+            true,
+            null,
+            List.of(chosen));
+    assertThat(fixed.complete()).isTrue();
+    var route = fixed.routes().getFirst();
+    var odds = route.steps().getFirst().omenOutcomes();
+    // c를 지울 확률은 1/3이다. 그 뒤 목표 적중과 c 재부착은 각각 2/7이고, 높은 옵션은 b 또는 숨은 접미에 막힌다.
+    assertThat(odds.success().probability()).isCloseTo(2d / 21, offset(1e-14));
+    assertThat(odds.recoverable().probability()).isCloseTo(2d / 21, offset(1e-14));
+    assertThat(odds.failure().probability()).isCloseTo(17d / 21, offset(1e-14));
+    assertThat(route.probability()).isEqualTo(odds.success().probability());
+    var examples =
+        RecipeBranchExamples.collect(
+            simulator, start, List.of(goals), List.of(route), fixed.states(), null, 100);
+    var outcomes = examples.points().getFirst().outcomes();
+    assertThat(outcomes)
+        .anyMatch(o -> o.consumedDesecratedSlot() && o.acquired().equals(List.of(1)))
+        .anyMatch(
+            o ->
+                !o.consumedDesecratedSlot()
+                    && o.acquired().equals(List.of(1))
+                    && o.lost().isEmpty())
+        .anyMatch(o -> o.lost().equals(List.of(2)) && o.acquired().equals(List.of(2)));
+    assertThat(outcomes)
+        .allSatisfy(
+            o -> {
+              assertThat(o.blocked()).isEqualTo(o.consumedDesecratedSlot() || !o.lost().isEmpty());
+              assertThat(examples.states().get(o.stateIndex()).desecrated().isEmpty())
+                  .isEqualTo(o.consumedDesecratedSlot());
+            });
+  }
+
   /** 가득 찬 접두 세 개 중 기존 목표를 지우는 1/3은 새 목표나 원래 ID가 다시 붙어도 모두 실패다. */
   @org.junit.jupiter.params.ParameterizedTest
   @org.junit.jupiter.params.provider.EnumSource(RouteCards.Frequency.class)

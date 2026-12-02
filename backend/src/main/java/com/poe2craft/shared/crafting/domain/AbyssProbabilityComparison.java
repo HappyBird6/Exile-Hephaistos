@@ -49,8 +49,13 @@ public final class AbyssProbabilityComparison {
   private final AdditionRules additions;
 
   public AbyssProbabilityComparison(ItemCatalog catalog) {
+    this(catalog, new AdditionRules(catalog));
+  }
+
+  /** 같은 카탈로그의 작업대와 불변 추가 규칙을 공유해 티어 그룹을 다시 구성하지 않는다. */
+  AbyssProbabilityComparison(ItemCatalog catalog, AdditionRules additions) {
     this.catalog = Objects.requireNonNull(catalog);
-    additions = new AdditionRules(catalog);
+    this.additions = Objects.requireNonNull(additions);
   }
 
   /**

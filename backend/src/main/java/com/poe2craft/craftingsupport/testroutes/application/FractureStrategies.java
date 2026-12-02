@@ -307,17 +307,6 @@ public final class FractureStrategies {
       List<ItemState> states,
       boolean complete,
       Map<Route, Chance> withoutDivineLimit) {
-    return recommend(start, routes, states, complete, withoutDivineLimit, List.of());
-  }
-
-  /** 미확정 절사에 도달한 무분열 이력은 기준 확률의 상한 비교에만 포함한다. */
-  static List<Route> recommend(
-      ItemState start,
-      List<Route> routes,
-      List<ItemState> states,
-      boolean complete,
-      Map<Route, Chance> withoutDivineLimit,
-      List<Route> ordinaryUpperBounds) {
     var ordinary = new ArrayList<Route>();
     var groups = new LinkedHashMap<Decision, List<Route>>();
     var depths = new TreeSet<Integer>();
@@ -374,24 +363,6 @@ public final class FractureStrategies {
                   .getFirst()
                   .crafting);
         });
-    var affectedCards = new HashSet<Integer>();
-    for (var bound : ordinaryUpperBounds) {
-      var alternatives = ordinaryByCard.get(bound.cardIndex());
-      if (alternatives != null) {
-        alternatives.add(bound);
-        affectedCards.add(bound.cardIndex());
-      }
-    }
-    for (int card : affectedCards) {
-      var alternatives = ordinaryByCard.get(card);
-      var baseline = originalBest.get(card);
-      var possible =
-          policies(alternatives, 0, Score.ACTUAL_UPPER, withoutDivineLimit, essences).getFirst();
-      originalBest.put(card, new Mass(baseline.lower, possible.actual.upper));
-      var crafting =
-          policies(alternatives, 0, Score.CRAFTING_UPPER, withoutDivineLimit, essences).getFirst();
-      craftingBest.put(card, crafting.crafting);
-    }
     var selected = new IdentityHashMap<Route, Recommendation>();
     int number = 0;
     for (var entry : groups.entrySet()) {

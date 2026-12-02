@@ -31,8 +31,8 @@ import java.util.random.RandomGenerator;
  * <p>필드·상수:
  *
  * <ul>
- *   <li>{@code RULE_VERSION}: 버전; 초기값 {@code "solar-workbench-abyss-essence-v25"} ({@code String}).
- *   <li>{@code LEDGER_VERSION}: 버전; 초기값 {@code "solar-uniform-assumptions-v15"} ({@code String}).
+ *   <li>{@code RULE_VERSION}: 버전; 초기값 {@code "solar-workbench-abyss-essence-v26"} ({@code String}).
+ *   <li>{@code LEDGER_VERSION}: 버전; 초기값 {@code "solar-uniform-assumptions-v16"} ({@code String}).
  *   <li>{@code catalog}: 이 인스턴스가 사용하는 검증된 카탈로그 ({@code ItemCatalog}).
  *   <li>{@code MAX_SOCKET_SAMPLERS}: SAMPLERS; 초기값 {@code 32} ({@code int}).
  *   <li>{@code socketSamplers}: 최근 사용 순서로 보관하는 증강물 문맥별 실행기 캐시 ({@code Map<String,
@@ -194,8 +194,8 @@ import java.util.random.RandomGenerator;
  * </ul>
  */
 public final class WorkbenchSimulator {
-  public static final String RULE_VERSION = "solar-workbench-abyss-essence-v25";
-  public static final String LEDGER_VERSION = "solar-uniform-assumptions-v15";
+  public static final String RULE_VERSION = "solar-workbench-abyss-essence-v26";
+  public static final String LEDGER_VERSION = "solar-uniform-assumptions-v16";
   private final ItemCatalog catalog;
   private static final int MAX_SOCKET_SAMPLERS = 32;
   private final Map<String, WorkbenchSimulator> socketSamplers =
@@ -253,9 +253,9 @@ public final class WorkbenchSimulator {
         new WorkbenchMaterials(
             catalog, this.catalog, essenceTargetOverrides, replacementTargetOverrides);
     rolls = new WorkbenchRolls(this.catalog, coupledModifierIds);
-    abyss = new AbyssWorkbench(this.catalog, materials, rolls);
     Objects.requireNonNull(engine);
     additionRules = new AdditionRules(this.catalog);
+    abyss = new AbyssWorkbench(this.catalog, materials, rolls, additionRules);
     validator = new ItemStateValidator(this.catalog);
   }
 
@@ -351,7 +351,7 @@ public final class WorkbenchSimulator {
             ? ""
             : "equipment-currency-v1-")
         + baseRuleVersion()
-        + "-homogenising-legacy-v1-legacy-five-v1-omen-composition-v2-fracture-whittling-v2-catalyst-max-v1-refined-sapphire-v1"
+        + "-homogenising-legacy-v1-legacy-five-v1-omen-composition-v2-fracture-whittling-v3-catalyst-max-v1-refined-sapphire-v1"
         + (qualityCapChangePolicy == QualityCapChangePolicy.PRESERVE_EXISTING
             ? "-quality-cap-preserve-v2"
             : "-quality-cap-reject-v1")
@@ -457,6 +457,14 @@ public final class WorkbenchSimulator {
   public List<Availability> actions(ItemState state, Set<String> activeOmens) {
     validate(state);
     var omens = WorkbenchOmens.parseOmens(activeOmens);
+    // 화폐 목록은 저장된 슬롯 표현을 받아도 실제 훼손 화폐 실행과 같은 절사 계획을 보여 준다.
+    var concealed =
+        omens.contains(WorkbenchOmen.WHITTLING)
+                && state.desecrated().stream().anyMatch(slot -> slot.modifierId() == null)
+            ? AbyssCraftingState.from(state, catalog)
+            : null;
+    var chaosOmens =
+        concealed == null ? Set.<String>of() : triggeredOmens(WorkbenchCurrency.CHAOS, activeOmens);
     return Arrays.stream(WorkbenchCurrency.values())
         .filter(a -> !a.isLiquid() || BasicJewel.supportedCrafting(state.baseItemId()))
         .filter(
@@ -476,7 +484,13 @@ public final class WorkbenchSimulator {
                             materials.essenceTargets(a).stream(),
                             materials.replacementTargets(a).stream())
                         .allMatch(id -> catalog.find(id).isPresent()))
-        .map(a -> availability(state, a, omens))
+        .map(
+            a -> {
+              if (concealed == null || a.baseAction() != CraftingAction.CHAOS)
+                return availability(state, a, omens);
+              var plan = abyssPlan(concealed, a, chaosOmens);
+              return new Availability(a, plan.available(), plan.reason());
+            })
         .toList();
   }
 
@@ -2027,6 +2041,21 @@ public final class WorkbenchSimulator {
       Set<String> omens,
       RandomGenerator random) {
     return abyss.applyAbyss(state, action, omens, random);
+  }
+
+  /** 단일·반복 카오스에서 이미 발동 조건을 확인한 징조에 대해 슬롯별 실제 후보를 구한다. */
+  AbyssCraftingPlan abyssChaosPlan(
+      AbyssCraftingState state, WorkbenchCurrency action, Set<WorkbenchOmen> omens) {
+    return abyss.chaosPlan(state, action, omens);
+  }
+
+  /** 같은 실행에서 방금 계산한 훼손 계획을 그대로 사용하여 제거·추가·수치 추첨을 한 번 수행한다. */
+  AbyssCraftingState applyAbyssPlan(
+      AbyssCraftingState state,
+      WorkbenchCurrency action,
+      AbyssCraftingPlan plan,
+      RandomGenerator random) {
+    return abyss.applyPlan(state, action, plan, random, null);
   }
 
   public AbyssCraftingState applyCustomExalt(

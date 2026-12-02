@@ -14,7 +14,6 @@ import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ItemStateValidator;
 import com.poe2craft.shared.item.ModifierDefinition.AffixType;
 import com.poe2craft.shared.item.ModifierInstance;
-import com.poe2craft.shared.probability.Fraction;
 import java.util.*;
 
 /** 카드의 허용 출처와 현재 작업대 상태에서 다음 화폐·징조 또는 준비 행동을 만든다. Choice의 target은 시도 목적이고 실제 획득 번호는 전이 뒤에 결정한다. */
@@ -355,7 +354,7 @@ final class RecipeMoves {
     return List.copyOf(result);
   }
 
-  /** 미공개 슬롯의 레벨과 무관하게 모든 제거가 실패하는 절사만 추천과 고정 재생 후보에서 뺀다. */
+  /** 작업대의 최저 레벨 제거 후보가 모두 실패하는 절사만 추천과 고정 재생 후보에서 뺀다. */
   void discardFailedHiddenWhittling(ItemState item, Collection<String> held, List<Choice> choices) {
     if (item.desecrated().isEmpty()
         || choices.stream().noneMatch(c -> c.move().omens().contains(WorkbenchOmen.WHITTLING)))
@@ -368,56 +367,22 @@ final class RecipeMoves {
       choices.removeIf(choice -> choice.move().omens().contains(WorkbenchOmen.WHITTLING));
       return;
     }
-    // 미공개 슬롯이 추첨 순위를 바꿔도, 공개된 옵션 중 최저 레벨이 아닌 옵션은 제거할 수 없다.
     var workbench = simulator.forItem(item);
+    var abyss = AbyssCraftingState.from(item, workbench.catalog());
     var failed = new HashMap<Set<WorkbenchOmen>, Boolean>();
     choices.removeIf(
         choice ->
             choice.move().omens().contains(WorkbenchOmen.WHITTLING)
                 && failed.computeIfAbsent(
                     choice.move().omens(),
-                    omens -> {
-                      var side =
-                          omens.stream()
-                              .map(WorkbenchOmen::affix)
-                              .filter(Objects::nonNull)
-                              .findFirst()
-                              .orElse(null);
-                      boolean mayRemoveHidden =
-                          hidden.stream().anyMatch(slot -> side == null || slot.side() == side);
-                      if (mayRemoveHidden && allowsWhittlingRemoval(false, hidden.size() == 1))
-                        return false;
-                      return workbench
-                          .chaosRemovalCandidates(item, WorkbenchCurrency.CHAOS, omens)
-                          .stream()
-                          .noneMatch(
-                              mod ->
-                                  allowsWhittlingRemoval(held.contains(mod.modifierId()), false));
-                    }));
-  }
-
-  /** 실제로 남은 절사 중 작업대가 판정하지 못하는 선택들을 돌려준다. 고정 재생은 원래 작업대 전이로 판정한다. */
-  List<Choice> unknownWhittling(ItemState item, List<Choice> choices) {
-    if (item.desecrated().stream().noneMatch(s -> s.modifierId() == null)
-        || choices.stream().noneMatch(c -> c.move().omens().contains(WorkbenchOmen.WHITTLING)))
-      return List.of();
-    var workbench = simulator.forItem(item);
-    var abyss = AbyssCraftingState.from(item, workbench.catalog());
-    var unknown = new HashMap<Move, Boolean>();
-    return choices.stream()
-        .filter(
-            choice ->
-                choice.move().omens().contains(WorkbenchOmen.WHITTLING)
-                    && unknown.computeIfAbsent(
-                        choice.move(),
-                        move -> {
-                          var plan =
-                              workbench.abyssPlan(
-                                  abyss, WorkbenchCurrency.CHAOS, Set.copyOf(move.omenIds()));
-                          return !plan.available()
-                              && RecipeTransitions.unknownAbyssRejection(plan.reason());
-                        }))
-        .toList();
+                    omens ->
+                        abyss.chaosRemovalCandidates(omens, workbench.catalog()).stream()
+                            .noneMatch(
+                                slot ->
+                                    allowsWhittlingRemoval(
+                                        slot.modifier() != null
+                                            && held.contains(slot.modifier().modifierId()),
+                                        slot.modifier() == null && hidden.size() == 1))));
   }
 
   /** 같은 슬롯의 공개와 실제 소모를 구분하고, 후속 제작이 가능한 제거인지 판정한다. */
@@ -455,45 +420,6 @@ final class RecipeMoves {
     return !lostLastHidden && !removedHeld;
   }
 
-  /** 실제 관측에서 허용할 제거별로 카오스 추첨 풀을 확인한다. 제거 확률이 미확정이면 가장 유리한 결과의 적중률로 상한을 잡는다. */
-  Fraction whittlingHitUpperBound(
-      ItemState item,
-      Collection<String> held,
-      Set<String> tiers,
-      boolean preparation,
-      RecipeRoutePlanner.SearchTrace trace) {
-    var workbench = simulator.forItem(item);
-    var catalog = workbench.catalog();
-    var abyss = AbyssCraftingState.from(item, catalog);
-    boolean oneHidden = item.desecrated().stream().filter(s -> s.modifierId() == null).count() == 1;
-    Fraction maximum = Fraction.ZERO;
-    for (var slot : abyss.removalCandidates(null)) {
-      var removed = slot.modifier();
-      if (!allowsWhittlingRemoval(
-          removed != null && held.contains(removed.modifierId()), removed == null && oneHidden))
-        continue;
-      if (preparation) return Fraction.ONE;
-      var remaining = abyss.remove(slot.id(), null, catalog);
-      var capacity = validator.slots(remaining.storedItem());
-      long total = 0, hits = 0;
-      trace.whittlingBoundPoolReads++;
-      for (var mod : workbench.pool(remaining.knownItem(), WorkbenchCurrency.CHAOS, null)) {
-        boolean full =
-            mod.affixType() == AffixType.PREFIX
-                ? capacity.remainingPrefixes() == 0
-                : capacity.remainingSuffixes() == 0;
-        if (full || mod.weight() <= 0) continue;
-        total += mod.weight();
-        if (tiers.contains(mod.id())) hits += mod.weight();
-      }
-      if (total > 0) {
-        var hit = Fraction.of(hits, total);
-        if (RecipeProbabilityRange.min(maximum, hit).equals(maximum)) maximum = hit;
-      }
-    }
-    return maximum;
-  }
-
   /** 같은 계열의 비목표 X가 막은 추첨이면, 절사로 바로 그 X를 제거하고 목표를 얻어 다른 옵션에 훼손을 남길 수 있다. */
   private void addWhittlingForBlockedDraw(
       Set<Choice> result, RouteCards.Option option, ItemState item, Map<Integer, String> held) {
@@ -513,9 +439,18 @@ final class RecipeMoves {
               families, catalog.find(mod.modifierId()).orElseThrow().familyIds()))
         blockers.add(mod.modifierId());
     if (blockers.isEmpty()) return;
+    var hidden =
+        item.desecrated().stream().anyMatch(slot -> slot.modifierId() == null)
+            ? AbyssCraftingState.from(item, catalog)
+            : null;
     for (var omens : WhittlingRecovery.OMEN_COMBINATIONS) {
-      if (workbench.chaosRemovalCandidates(item, WorkbenchCurrency.CHAOS, omens).stream()
-          .anyMatch(m -> blockers.contains(m.modifierId())))
+      var removable =
+          hidden == null
+              ? workbench.chaosRemovalCandidates(item, WorkbenchCurrency.CHAOS, omens).stream()
+              : hidden.chaosRemovalCandidates(omens, catalog).stream()
+                  .map(AbyssCraftingState.Slot::modifier)
+                  .filter(Objects::nonNull);
+      if (removable.anyMatch(m -> blockers.contains(m.modifierId())))
         add(result, option.number(), new Move(WorkbenchCurrency.CHAOS.name(), omens, null), false);
     }
   }
@@ -984,22 +919,18 @@ final class RecipeMoves {
               Set.of()));
     }
     if (held.size() == card.options().size()) return result;
-    // 상한을 제거했다고 가정한 추첨 풀은 후보 생성에만 쓴다. 미공개 슬롯이 있는 절사는 별도로 미확정 처리한다.
-    var afterCap = slots.remove(capSlot.get().id(), null, workbench.catalog());
-    var capacity = validator.slots(afterCap.storedItem());
+    var hidden =
+        item.desecrated().stream().anyMatch(slot -> slot.modifierId() == null) ? slots : null;
     var known = item.desecrated().isEmpty() ? item : slots.knownItem();
     var lowFallbacks = new HashMap<Integer, Boolean>();
     for (var omens : WhittlingRecovery.OMEN_COMBINATIONS) {
-      if (workbench.chaosRemovalCandidates(known, WorkbenchCurrency.CHAOS, omens).stream()
-          .noneMatch(m -> m.modifierId().equals(cap))) continue;
+      // 동률이면 상한을 제거한 분기만 준비 후보로 사용한다. 각 결과의 분모에는 마지막 숨은 슬롯도 그대로 남는다.
+      var candidatesAfterCap =
+          WhittlingRecovery.replacementPool(
+              workbench, known, hidden, WorkbenchCurrency.CHAOS, omens, cap);
+      if (candidatesAfterCap == null || candidatesAfterCap.isEmpty()) continue;
       var pool = new HashSet<String>();
-      for (var branch : workbench.recipePlan(known, WorkbenchCurrency.CHAOS, omens).branches()) {
-        if (branch.remaining().explicits().stream().anyMatch(m -> m.modifierId().equals(cap)))
-          continue;
-        for (var candidate : branch.candidates())
-          if (candidate.weight() > 0 && free(capacity, candidate.affixType()) > 0)
-            pool.add(candidate.id());
-      }
+      for (var candidate : candidatesAfterCap) if (candidate.weight() > 0) pool.add(candidate.id());
       for (var option : card.options()) {
         if (held.containsKey(option.number())) continue;
         var eligible = new HashSet<String>();

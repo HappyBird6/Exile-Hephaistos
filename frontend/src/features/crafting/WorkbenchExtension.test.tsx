@@ -8,6 +8,7 @@ import { act, fireEvent, render, screen, waitFor } from '@testing-library/react'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { CraftingPage } from './CraftingPage'
 import { useItemDraft } from './draft'
+import { abyssFromConcrete } from './crafting-state/craftingState'
 import {
   fixtureFetch,
   initialFixture,
@@ -124,6 +125,63 @@ describe('Workbench extensions', () => {
     expect(
       screen.getByRole('article').querySelectorAll('[data-removal-candidate]'),
     ).toHaveLength(0)
+  })
+  it('highlights tied unrevealed slots on a restored item with the same slot and modifier ID', async () => {
+    const initial = {
+      ...initialFixture,
+      modifiers: {
+        ...initialFixture.modifiers,
+        p: { ...initialFixture.modifiers.p!, requiredItemLevel: 20 },
+        s: { ...initialFixture.modifiers.s!, requiredItemLevel: 1 },
+      },
+    }
+    const state: ConcreteItem = {
+      ...concreteInitial(initial),
+      rarity: 'RARE',
+      explicits: [
+        { modifierId: 'p', values: { life: 10 } },
+        { modifierId: 's', values: { strength: 5 } },
+      ],
+      desecrated: [
+        { id: 'p', side: 'SUFFIX', modifierId: null },
+        {
+          id: 'hidden-b',
+          side: 'SUFFIX',
+          modifierId: null,
+          minimumModifierLevel: 40,
+        },
+      ],
+    }
+    new LocalFilmRepository(window.localStorage).save(
+      startFilm(emptyFilms(), state, 'preview', initial.rulesetIdentity),
+    )
+    client.setQueryData(['crafting', 'initial', 'solar', 82, 'manual'], initial)
+    client.setQueryData(
+      ['abyss-v1', initial.rulesetIdentity, JSON.stringify(state), false],
+      abyssFromConcrete(state, initial),
+    )
+    vi.stubGlobal('fetch', fixtureFetch)
+    useItemDraft.getState().setActiveOmens(['Omen_of_Whittling'])
+    show()
+    const card = await screen.findByRole('article')
+    const highlighted = () =>
+      Array.from(
+        card.querySelectorAll<HTMLElement>('[data-removal-candidate]'),
+        (row) => row.dataset.removalCandidate,
+      ).sort()
+    expect(highlighted()).toEqual(['hidden-b', 'p', 's'])
+    expect(
+      card.querySelector('[data-removal-candidate="p"] [role="img"]'),
+    ).toBeInTheDocument()
+    act(() =>
+      useItemDraft
+        .getState()
+        .setActiveOmens(['Omen_of_Whittling', 'Omen_of_Sinistral_Erasure']),
+    )
+    expect(highlighted()).toEqual(['p'])
+    expect(
+      card.querySelector('[data-removal-candidate="p"] [role="img"]'),
+    ).toBeNull()
   })
   it('prevents unverified matching omen combinations and removes activation when the last favorite is replaced', async () => {
     vi.stubGlobal('fetch', fixtureFetch)

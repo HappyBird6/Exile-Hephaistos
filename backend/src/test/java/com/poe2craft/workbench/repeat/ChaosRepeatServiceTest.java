@@ -11,6 +11,7 @@ import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
 import com.poe2craft.shared.crafting.domain.WorkbenchOmen;
 import com.poe2craft.shared.crafting.domain.WorkbenchSimulator;
 import com.poe2craft.shared.item.ItemState;
+import com.poe2craft.shared.item.ModifierDefinition.AffixType;
 import com.poe2craft.shared.item.ModifierInstance;
 import java.util.*;
 import java.util.concurrent.*;
@@ -131,6 +132,45 @@ class ChaosRepeatServiceTest {
         assertThat(start).isEqualTo(abyss(hidden));
       }
     }
+  }
+
+  @Test
+  void repeatConsumesWhittlingOnceAndKeepsTheHigherLevelPrefixOnTheFirstRoll() {
+    var base = rare();
+    var mana = new ModifierInstance("amulet:prefix:azure", Map.of("base_maximum_mana", 25L));
+    var item =
+        new ItemState(
+            base.snapshotId(),
+            base.baseItemId(),
+            base.itemLevel(),
+            base.rarity(),
+            base.implicits(),
+            List.of(mana),
+            base.conditions());
+    var catalog = WORKBENCH.abyssCatalog(item);
+    var start =
+        AbyssCraftingState.from(item, catalog).addUnrevealed("hidden", AffixType.PREFIX, catalog);
+    var omens = Set.of(WorkbenchOmen.WHITTLING.id(), WorkbenchOmen.SINISTRAL_ERASURE.id());
+    var first =
+        service()
+            .run(
+                input(new Abyss(start), WorkbenchCurrency.CHAOS, 3, omens, ".*", "en"),
+                new Random(42));
+    assertThat(first.actualUses()).isOne();
+    assertThat(first.finalState().displayItem().desecrated()).isEmpty();
+    assertThat(first.finalState().displayItem().explicits()).hasSize(2).contains(mana);
+    var repeated =
+        service()
+            .run(
+                input(
+                    new Abyss(start), WorkbenchCurrency.CHAOS, 3, omens, "__never_matches__", "en"),
+                new Random(42));
+    assertThat(repeated.actualUses()).isEqualTo(3);
+    assertThat(repeated.consumedOmens())
+        .containsExactlyInAnyOrderEntriesOf(
+            Map.of(WorkbenchOmen.WHITTLING.id(), 1, WorkbenchOmen.SINISTRAL_ERASURE.id(), 1));
+    assertThat(repeated.remainingOmens()).isEmpty();
+    assertThat(repeated.finalState().displayItem().desecrated()).isEmpty();
   }
 
   @Test

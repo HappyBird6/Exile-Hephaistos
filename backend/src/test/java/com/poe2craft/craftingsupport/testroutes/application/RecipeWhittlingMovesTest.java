@@ -13,53 +13,12 @@ import org.junit.jupiter.api.Test;
 
 /** 절사 카오스의 허용 조합과 제거 대상, 분열·훼손 및 화폐 등급별 고정 경로 재생을 검증한다. */
 class RecipeWhittlingMovesTest {
-  /** 미확정 절사에 도달해도 분열 없는 비교가 필요 없는 카드에서는 카오스 풀을 조회하지 않는다. */
-  @Test
-  void measuresWhittlingBoundsOnlyOnCardsThatCouldRecommendFracture() {
-    var fixture = new RecipeTransitionsTest();
-    var start = fixture.item(ItemState.Rarity.RARE, "amulet:prefix:azure", fixture.strength);
-    for (boolean fractured : List.of(false, true)) {
-      var mod = start.explicits().getLast();
-      var item =
-          RecipeStateGroups.withAffixes(
-                  start,
-                  start.rarity(),
-                  List.of(
-                      start.explicits().getFirst(),
-                      new ModifierInstance(mod.modifierId(), mod.values(), fractured)))
-              .withDesecrated(
-                  List.of(
-                      new ItemState.DesecratedSlot(
-                          "hidden", ModifierDefinition.AffixType.SUFFIX, null)));
-      for (var frequency : List.of(RouteCards.Frequency.L, RouteCards.Frequency.M)) {
-        var medium = List.of(new RouteCards.Source("B", null, RouteCards.Frequency.M));
-        var card =
-            new RouteCards.Card(
-                List.of(
-                    new RouteCards.Option(
-                        1,
-                        Map.of(
-                            fixture.strength,
-                            List.of(new RouteCards.Source("B", null, frequency)))),
-                    new RouteCards.Option(2, Map.of(fixture.life, medium)),
-                    new RouteCards.Option(3, Map.of("amulet:suffix:of-battle", medium))),
-                0);
-        var result =
-            RecipeRoutePlanner.calculate(
-                fixture.workbench, item, List.of(card), end -> false, 500, true, null);
-        assertThat(result.complete()).isFalse();
-        if (fractured || frequency != RouteCards.Frequency.L)
-          assertThat(result.trace().whittlingBoundPoolReads).isZero();
-        else assertThat(result.trace().whittlingBoundPoolReads).isPositive();
-      }
-    }
-  }
-
   /** 보유 목표와 마지막 슬롯밖에 지울 수 없으면 등급 재생에서도 실패가 확정된다. 더미 및 두 번째 슬롯은 구별한다. */
   @Test
   void provesEmptyHiddenWhittlingOnlyIfEveryRemovalOnThatSideFails() {
     var fixture = new RecipeTransitionsTest();
     String dummy = "amulet:prefix:azure";
+    String life = "amulet:prefix:athlete-s";
     var held = List.of(fixture.strength);
     var suffix = new ItemState.DesecratedSlot("hidden", ModifierDefinition.AffixType.SUFFIX, null);
     var prefix = new ItemState.DesecratedSlot("other", ModifierDefinition.AffixType.PREFIX, null);
@@ -68,7 +27,7 @@ class RecipeWhittlingMovesTest {
         new RouteCards.Card(
             List.of(
                 new RouteCards.Option(1, Map.of(fixture.strength, source)),
-                new RouteCards.Option(2, Map.of(fixture.life, source))),
+                new RouteCards.Option(2, Map.of(life, source))),
             0);
     var start = fixture.item(ItemState.Rarity.RARE, dummy, fixture.strength);
     var moves = new RecipeMoves(fixture.workbench);
@@ -92,9 +51,27 @@ class RecipeWhittlingMovesTest {
                 null);
         var replay =
             RecipeRoutePlanner.evaluateFixed(
-                fixture.workbench, item, card, end -> false, 3000, true, null, List.of(selected));
-        assertThat(replay.routes()).isEmpty();
-        assertThat(replay.complete()).isEqualTo(!second);
+                fixture.workbench,
+                item,
+                card,
+                end -> end.explicits().stream().anyMatch(m -> m.modifierId().equals(life)),
+                3000,
+                true,
+                null,
+                List.of(selected));
+        assertThat(replay.complete()).isTrue();
+        if (second) {
+          assertThat(replay.routes())
+              .singleElement()
+              .satisfies(
+                  route -> {
+                    var after = replay.states().get(route.stateIndices().getLast());
+                    assertThat(after.desecrated()).containsExactly(prefix);
+                    assertThat(after.explicits())
+                        .extracting(ModifierInstance::modifierId)
+                        .contains(fixture.strength, life);
+                  });
+        } else assertThat(replay.routes()).isEmpty();
       }
     }
   }
@@ -162,9 +139,9 @@ class RecipeWhittlingMovesTest {
     }
   }
 
-  /** 분열 접두는 절사·좌측 말소로 제거할 수 없으며 미공개 훼손의 최저 레벨은 어느 조합으로도 확정하지 않는다. */
+  /** 분열 접두는 절사·좌측 말소로 제거할 수 없으며 1레벨 미공개 접두는 좌측에서만 제거된다. */
   @Test
-  void whittlingProtectsFracturesAndLeavesHiddenRemovalLevelsUnknown() {
+  void whittlingSkipsFracturesAndHonoursHiddenSlotDirection() {
     var fixture = new RecipeTransitionsTest();
     var start = fixture.item(ItemState.Rarity.RARE, "amulet:prefix:azure", fixture.strength);
     var prefix = start.explicits().getFirst();
@@ -188,29 +165,26 @@ class RecipeWhittlingMovesTest {
         .allSatisfy(
             o -> assertThat(o.state().explicits()).contains(fractured.explicits().getFirst()));
     var hidden =
-        start.withDesecrated(
+        fractured.withDesecrated(
             List.of(
-                new ItemState.DesecratedSlot("open", ModifierDefinition.AffixType.PREFIX, null)));
-    var card =
-        new RouteCards.Card(
-            List.of(
-                new RouteCards.Option(
-                    1,
-                    Map.of(
-                        fixture.life,
-                        List.of(new RouteCards.Source("B", null, RouteCards.Frequency.M))))),
-            0);
-    var moves = new RecipeMoves(fixture.workbench);
-    var choices = new java.util.ArrayList<>(moves.choices(hidden, card, Map.of()));
-    assertThat(choices.removeAll(moves.unknownWhittling(hidden, choices))).isTrue();
-    assertThat(choices).noneMatch(c -> c.move().omens().contains(whittling));
-    assertThat(moves.unknownWhittling(hidden, choices)).isEmpty();
-    assertThat(new RecipeMoves(fixture.workbench, true).choices(hidden, card, Map.of()))
-        .anyMatch(c -> c.move().omens().contains(whittling));
-    for (var omens : List.of(Set.of(whittling), left, right)) {
+                new ItemState.DesecratedSlot(
+                    "open", ModifierDefinition.AffixType.PREFIX, null, 40, null)));
+    for (var omens : List.of(left, right)) {
       var law = fixture.law.successors(hidden, "CHAOS", omens, targets, 100, false);
-      assertThat(law.outcomes()).isEmpty();
-      assertThat(law.complete()).isFalse();
+      assertThat(law.complete()).isTrue();
+      assertThat(law.outcomes())
+          .isNotEmpty()
+          .allSatisfy(
+              outcome -> {
+                assertThat(outcome.state().explicits()).contains(fractured.explicits().getFirst());
+                if (omens.equals(left)) {
+                  assertThat(outcome.state().desecrated()).isEmpty();
+                  assertThat(outcome.removedModifierIds()).isEmpty();
+                } else {
+                  assertThat(outcome.state().desecrated()).isEqualTo(hidden.desecrated());
+                  assertThat(outcome.removedModifierIds()).containsExactly(fixture.strength);
+                }
+              });
     }
   }
 

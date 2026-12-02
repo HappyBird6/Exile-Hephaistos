@@ -139,6 +139,13 @@ public record AbyssCraftingState(ItemState item, List<Slot> slots, Offer offer) 
       this(id, side, modifier, desecrated, null);
     }
 
+    /** 절사 제거 시 미공개 슬롯은 1레벨이고, 공개 후에는 실제 옵션의 요구 레벨을 쓴다. */
+    private int removalLevel(ItemCatalog catalog) {
+      return modifier == null
+          ? 1
+          : catalog.find(modifier.modifierId()).orElseThrow().requiredItemLevel();
+    }
+
     public Slot {
       if (revealPool != null
           && (!desecrated
@@ -480,6 +487,21 @@ public record AbyssCraftingState(ItemState item, List<Slot> slots, Offer offer) 
         .filter(s -> s.modifier() == null || !s.modifier().fractured())
         .filter(s -> side == null || s.side() == side)
         .toList();
+  }
+
+  /** 카오스에서 제거 가능한 슬롯을 반환한다. 방향과 잠금을 적용한 뒤 절사라면 최저 레벨 동률만 남긴다. */
+  public List<Slot> chaosRemovalCandidates(Set<WorkbenchOmen> omens, ItemCatalog catalog) {
+    var side =
+        omens.stream().map(WorkbenchOmen::affix).filter(Objects::nonNull).findFirst().orElse(null);
+    var eligible = removalCandidates(side);
+    if (BasicJewel.supportedCrafting(item.baseItemId())) {
+      var locked = BasicJewel.chaosLockedSides(storedItem(), catalog);
+      if (!locked.isEmpty())
+        eligible = eligible.stream().filter(s -> !locked.contains(s.side())).toList();
+    }
+    if (eligible.isEmpty() || !omens.contains(WorkbenchOmen.WHITTLING)) return eligible;
+    int lowest = eligible.stream().mapToInt(s -> s.removalLevel(catalog)).min().orElseThrow();
+    return eligible.stream().filter(s -> s.removalLevel(catalog) == lowest).toList();
   }
 
   public AbyssCraftingState remove(String slotId, AffixType side, ItemCatalog catalog) {

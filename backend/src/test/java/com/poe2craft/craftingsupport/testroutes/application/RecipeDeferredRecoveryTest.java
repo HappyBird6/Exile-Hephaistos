@@ -102,7 +102,7 @@ class RecipeDeferredRecoveryTest {
 
   /** 미공개 슬롯이 있고 같은 쪽에 L이 있어도, 검증된 방향 소멸의 성공 분기는 저장된 확률로 다시 실행된다. */
   @Test
-  void replaysDirectionalAnnulmentWithAnUnknownWhittlingAlternative() {
+  void replaysDirectionalAnnulmentWithALowerLevelHiddenWhittlingAlternative() {
     String melee = "amulet:suffix:of-battle";
     String chaos = "amulet:suffix:of-exile";
     var start =

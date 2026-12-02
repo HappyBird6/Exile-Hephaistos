@@ -2008,9 +2008,9 @@ function ReadyCraftingPage({
       ? initial.data?.state.baseItemId
       : undefined)
   const removalCandidates =
-    concrete && initial.data
+    concrete && initial.data && !storedFrame?.abyss?.offer
       ? whittlingCandidates(concrete, initial.data.modifiers, draft.activeOmens)
-      : []
+      : undefined
   const lastAffected =
     restoredValid && initial.data
       ? lastCurrencyAffectedOptions(
@@ -2151,7 +2151,8 @@ function ReadyCraftingPage({
                   lastCurrencyAffected: lastAffected.has(m.modifierId),
                   removalCandidate:
                     i >= concrete.implicits.length &&
-                    removalCandidates.includes(m.modifierId),
+                    (removalCandidates?.modifiers.includes(m.modifierId) ??
+                      false),
                   text: altHeld ? localizedModifierText(d) : displayText,
                   fractured: 'fractured' in m && Boolean(m.fractured),
                   detail:
@@ -2932,16 +2933,14 @@ function ReadyCraftingPage({
                         modifiers: [
                           ...card.modifiers,
                           ...(concrete?.desecrated ?? [])
-                            .filter(
-                              (slot) =>
-                                slot.modifierId === null &&
-                                !card.modifiers.some(
-                                  (line) => line.id === slot.id,
-                                ),
-                            )
+                            .filter((slot) => slot.modifierId === null)
                             .map((slot) => ({
                               id: slot.id,
                               lastCurrencyAffected: lastAffected.has(slot.id),
+                              removalCandidate:
+                                removalCandidates?.hiddenSlots.includes(
+                                  slot.id,
+                                ) ?? false,
                               text: abyssWorkbenchMessages[locale].hidden,
                               kind: 'desecrated' as const,
                               unrevealedDesecrated: true,
