@@ -51,6 +51,7 @@ export function planSync(
   baseline: Document[],
   local: Document[],
   remote: Document[],
+  onWrite?: (write: Document, serializedContent: string) => void,
 ) {
   const b = new Map(baseline.map((d) => [documentKey(d), d])),
     l = new Map(local.map((d) => [documentKey(d), d])),
@@ -78,11 +79,13 @@ export function planSync(
     }
     if (localChanged) {
       const source = ours ?? before!
-      writes.push({
+      const write = {
         ...source,
         version: theirs?.version ?? 0,
         content: ours?.content ?? null,
-      })
+      }
+      writes.push(write)
+      onWrite?.(write, lc)
       if (ours) next.push(ours)
     } else if (theirs) next.push(theirs)
   }

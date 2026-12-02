@@ -94,7 +94,11 @@ it('lets the owner retry an unclassified upload rejection from the session row',
       />,
     )
     fireEvent.click(screen.getByRole('button', { name: 'Retry' }))
-    expect(listener).toHaveBeenCalledOnce()
+    expect(listener).toHaveBeenCalledExactlyOnceWith(
+      expect.objectContaining({
+        detail: { owner: 'owner', retrySessionId: 'one' },
+      }),
+    )
     unmount()
   } finally {
     scope.mockRestore()

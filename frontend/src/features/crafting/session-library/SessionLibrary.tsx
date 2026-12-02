@@ -110,7 +110,9 @@ export function SessionLibrary({
                         type="button"
                         onClick={() =>
                           window.dispatchEvent(
-                            new Event('account-library-changed'),
+                            new CustomEvent('account-library-changed', {
+                              detail: { owner, retrySessionId: film.id },
+                            }),
                           )
                         }
                       >

@@ -8,8 +8,8 @@ import { accountMessages } from './messages'
 import './account.css'
 
 // Guests do not download session persistence/merge code before opening the workbench.
-async function syncLibrary(owner: string) {
-  return (await import('./librarySync')).syncLibrary(owner)
+async function syncLibrary(owner: string, retryId?: string) {
+  return (await import('./librarySync')).syncLibrary(owner, retryId)
 }
 async function browserMergeStatus(owner: string) {
   return (await import('./librarySync')).browserMergeStatus(owner)
@@ -90,10 +90,10 @@ function AccountWorkspace({
     let timer: number | undefined
     let active = true
     let failedAt = 0
-    const run = async () => {
+    const run = async (retryId?: string) => {
       if (document.visibilityState === 'hidden') return
       try {
-        const changed = await syncLibrary(owner)
+        const changed = await syncLibrary(owner, retryId)
         if (active) {
           setError(false)
           if (changed) setRefresh(true)
@@ -126,14 +126,26 @@ function AccountWorkspace({
         })
         .catch(() => setError(true))
     }
-    window.addEventListener('account-library-changed', schedule)
+    const libraryChanged = (event: Event) => {
+      if (
+        event instanceof CustomEvent &&
+        event.detail?.retrySessionId !== undefined
+      ) {
+        if (
+          event.detail.owner === owner &&
+          typeof event.detail.retrySessionId === 'string'
+        )
+          void run(event.detail.retrySessionId)
+      } else schedule()
+    }
+    window.addEventListener('account-library-changed', libraryChanged)
     window.addEventListener('focus', focus)
     const interval = window.setInterval(() => void run(), 30000)
     return () => {
       active = false
       clearTimeout(timer)
       clearInterval(interval)
-      window.removeEventListener('account-library-changed', schedule)
+      window.removeEventListener('account-library-changed', libraryChanged)
       window.removeEventListener('focus', focus)
     }
   }, [ready, owner])

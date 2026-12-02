@@ -55,3 +55,21 @@ it('resolves identity before mounting storage consumers and asks before importin
   )
   expect(screen.queryByRole('button', { name: 'Add to my account' })).toBeNull()
 })
+
+it('routes a session retry to its owning account and ID', async () => {
+  mocks.load.mockResolvedValue({ enabled: true, user: { id: 'account' } })
+  render(<AccountBootstrap>Workspace</AccountBootstrap>)
+  await screen.findByText('Workspace')
+  mocks.sync.mockClear()
+  for (const owner of ['old-account', 'account']) {
+    fireEvent(
+      window,
+      new CustomEvent('account-library-changed', {
+        detail: { owner, retrySessionId: 'selected' },
+      }),
+    )
+  }
+  await waitFor(() =>
+    expect(mocks.sync).toHaveBeenCalledExactlyOnceWith('account', 'selected'),
+  )
+})

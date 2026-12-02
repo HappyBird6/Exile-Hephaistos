@@ -73,22 +73,33 @@ function localDocuments(history: Films, owner: string): Document[] {
     })),
   ]
 }
-const running = new Map<string, Promise<boolean>>()
+const running = new Map<
+  string,
+  { retryId: string | undefined; promise: Promise<boolean> }
+>()
 function withSyncLock<T>(owner: string, run: () => Promise<T>): Promise<T> {
   return navigator.locks
     ? navigator.locks.request(`hephaistos-account-sync-${owner}`, run)
     : run()
 }
-export function syncLibrary(owner: string): Promise<boolean> {
+export function syncLibrary(owner: string, retryId?: string): Promise<boolean> {
   const current = running.get(owner)
-  if (current) return current
-  const pending = withSyncLock(owner, () => performSync(owner)).finally(() => {
+  if (current) {
+    if (current.retryId === retryId) return current.promise
+    // A row retry and a periodic sync have different work; serialize both intents.
+    return current.promise
+      .catch(() => {})
+      .then(() => syncLibrary(owner, retryId))
+  }
+  const pending = withSyncLock(owner, () =>
+    performSync(owner, retryId),
+  ).finally(() => {
     running.delete(owner)
   })
-  running.set(owner, pending)
+  running.set(owner, { retryId, promise: pending })
   return pending
 }
-async function performSync(owner: string): Promise<boolean> {
+async function performSync(owner: string, retryId?: string): Promise<boolean> {
   guard(owner)
   const repo = new IndexedFilmRepository(
     localStorage,
@@ -163,7 +174,34 @@ async function performSync(owner: string): Promise<boolean> {
     }
     const resolved = await preserveConflicts(meta.baseline, before, remote)
     guard(owner)
-    const plan = planSync(meta.baseline, resolved.local, remote)
+    const rejections = new Map(
+      meta.deviceOnly?.map((entry) => [entry.id, entry]),
+    )
+    const held = new Set<string>()
+    const plan = planSync(
+      meta.baseline,
+      resolved.local,
+      remote,
+      (write, json) => {
+        if (retryId !== undefined || write.kind !== 'session' || !write.content)
+          return
+        const entry = rejections.get(write.id)
+        if (!entry) return
+        if (
+          entry.documentTooLarge &&
+          serverLimit !== undefined &&
+          entry.serverLimit !== serverLimit
+        )
+          return
+        // planSync has already serialized the JSON for comparison. Key order does not affect
+        // UTF-8 byte length; ASCII-sized records often need no second byte buffer either.
+        if (
+          json.length >= entry.bytes ||
+          new TextEncoder().encode(json).byteLength >= entry.bytes
+        )
+          held.add(write.id)
+      },
+    )
     const outstanding = new Set(
       plan.writes
         .filter((w) => w.kind === 'session' && w.content)
@@ -175,19 +213,9 @@ async function performSync(owner: string): Promise<boolean> {
     publishDeviceOnly(owner, meta.deviceOnly)
     for (const write of plan.writes) {
       guard(owner)
-      const rejected =
-        write.kind === 'session' &&
-        meta.deviceOnly.find((s) => s.id === write.id)
-      const contentBytes = () =>
-        new TextEncoder().encode(JSON.stringify(write.content)).byteLength
-      if (
-        rejected &&
-        rejected.documentTooLarge &&
-        serverLimit !== undefined &&
-        rejected.serverLimit === serverLimit &&
-        contentBytes() >= rejected.bytes
-      )
-        continue
+      const rejected = write.kind === 'session' && rejections.has(write.id)
+      if (retryId !== undefined && (!rejected || write.id !== retryId)) continue
+      if (write.kind === 'session' && held.has(write.id)) continue
       meta.pending = write
       await saveMetadata(owner, meta)
       let result: Response
@@ -217,7 +245,8 @@ async function performSync(owner: string): Promise<boolean> {
           .filter((s) => s.id !== write.id)
           .concat({
             id: write.id,
-            bytes: contentBytes(),
+            bytes: new TextEncoder().encode(JSON.stringify(write.content))
+              .byteLength,
             documentTooLarge: error.documentTooLarge,
             ...(serverLimit === undefined ? {} : { serverLimit }),
           })
@@ -371,7 +400,7 @@ export async function clearSessions(scope: string | null) {
   if (scope) {
     guard(scope)
     await accountRequest('library/sessions/clear', { method: 'POST' }, scope)
-    await running.get(scope)?.catch(() => {})
+    await running.get(scope)?.promise.catch(() => {})
     await syncLibrary(scope)
   } else {
     const repo = new IndexedFilmRepository(

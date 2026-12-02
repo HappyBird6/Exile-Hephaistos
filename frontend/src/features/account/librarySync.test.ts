@@ -599,17 +599,43 @@ it('reconsiders the same local session when the server raises its size limit', a
   expect(useDeviceOnlySessions.getState().ids.size).toBe(0)
 })
 
-it('uploads a device-only session after just the request body limit is raised', async () => {
+it('holds proxy rejections through ordinary syncs and retries just the selected session', async () => {
   documentLimit = 400000
   requestLimit = 256 * 1024
-  await seed()
-  await edit('x'.repeat(320000))
-  await syncLibrary(owner)
-  expect(remote).toHaveLength(0)
-  expect(useDeviceOnlySessions.getState().retryable.has('original')).toBe(true)
-  requestLimit = 512 * 1024
-  await syncLibrary(owner)
-  expect(writes).toBe(2)
-  expect(remote[0]?.id).toBe('original')
-  expect(useDeviceOnlySessions.getState().ids.size).toBe(0)
+  const base = await seed()
+  const repo = new IndexedFilmRepository(localStorage, indexedDB, owner)
+  try {
+    await repo.load()
+    const large = { ...base.films[0]!, title: 'x'.repeat(320000) }
+    await repo.save({ ...base, films: [large, { ...large, id: 'second' }] })
+    await syncLibrary(owner)
+    expect(writes).toBe(2)
+    expect(remote).toHaveLength(0)
+    expect(useDeviceOnlySessions.getState().retryable).toEqual(
+      new Set(['original', 'second']),
+    )
+
+    requestLimit = 512 * 1024
+    await syncLibrary(owner)
+    await syncLibrary(owner)
+    expect(writes).toBe(2)
+    // A click during an ordinary sync must run once, even when its pass has already started.
+    await Promise.all([syncLibrary(owner), syncLibrary(owner, 'second')])
+    expect(writes).toBe(3)
+    expect(remote.map((d) => d.id)).toEqual(['second'])
+    expect(useDeviceOnlySessions.getState().ids).toEqual(new Set(['original']))
+
+    const saved = await repo.load()
+    await repo.save({
+      ...saved,
+      films: saved.films.map((f) =>
+        f.id === 'original' ? { ...f, title: 'smaller' } : f,
+      ),
+    })
+    await syncLibrary(owner)
+    expect(writes).toBe(4)
+    expect(remote.map((d) => d.id).sort()).toEqual(['original', 'second'])
+  } finally {
+    await repo.close()
+  }
 })
