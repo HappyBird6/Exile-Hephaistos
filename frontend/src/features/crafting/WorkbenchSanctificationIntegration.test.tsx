@@ -154,3 +154,127 @@ it.each([false, true])(
     ).toBeVisible()
   },
 )
+
+it('sanctifies a restored hidden slot item with unresolved Augment text and preserves its checkpoint', async () => {
+  useItemDraft.getState().setBase()
+  const sanctify = 'Omen_of_Sanctification'
+  const whittling = 'Omen_of_Whittling'
+  const hidden = {
+    id: 'explicit-0',
+    side: 'SUFFIX',
+    minimumModifierLevel: 40,
+    revealPool: 'ALTERED',
+  } as const
+  const modifier = { modifierId: 'p', values: { life: 17 } }
+  const observations = {
+    socketCount: null,
+    augmentEffects: ['Unknown installed modifier effect'],
+    grantedSkills: [],
+  }
+  const state: ConcreteItem = {
+    ...concreteInitial(initial),
+    rarity: 'RARE',
+    observations,
+    explicits: [modifier],
+    desecrated: [{ ...hidden, modifierId: null }],
+  }
+  const slots = [
+    { id: 'explicit-1', side: 'PREFIX', desecrated: false, modifier },
+    { ...hidden, modifier: null, desecrated: true },
+  ]
+  const sanctification = {
+    policy: sanctificationPolicy,
+    implicits: {},
+    explicits: { p: { life: 79 } },
+  }
+  const checkpoint = {
+    item: {
+      ...state,
+      explicits: [],
+      desecrated: [],
+      conditions: ['SANCTIFIED'],
+      sanctification,
+    },
+    slots,
+    offer: null,
+  }
+  const repo = new LocalFilmRepository(localStorage)
+  repo.save(startFilm(emptyFilms(), state, 'hidden', initial.rulesetIdentity))
+  const fetch = vi.fn((input: RequestInfo | URL, init?: RequestInit) => {
+    const url = String(input)
+    if (url.includes('/initial?')) return Promise.resolve(jsonResponse(initial))
+    if (url.endsWith('/abyss/import'))
+      return Promise.resolve(jsonResponse({}, 422))
+    if (url.endsWith('/abyss/validate'))
+      return Promise.resolve(jsonResponse(JSON.parse(String(init?.body)).state))
+    if (url.endsWith('/abyss/currency'))
+      return Promise.resolve(
+        jsonResponse({
+          state: checkpoint,
+          action: 'DIVINE',
+          applied: true,
+          reason: '',
+          consumedOmens: [sanctify],
+          remainingOmens: [whittling],
+        }),
+      )
+    return fixtureFetch(input, init)
+  })
+  vi.stubGlobal('fetch', fetch)
+  const mounted = show()
+  await screen.findByText(/17.*maximum Life/)
+  await waitFor(() => expect(outerMaterialTab('Omen')).toBeEnabled())
+  fireEvent.click(outerMaterialTab('Omen'))
+  fireEvent.contextMenu(currencyButton('Omen of Whittling'))
+  fireEvent.contextMenu(currencyButton('Omen of Sanctification'))
+  fireEvent.click(outerMaterialTab('Currency'))
+  fireEvent.click(currencyButton('Divine Orb'))
+  const apply = screen.getByRole('button', {
+    name: 'Use selected currency on the central item',
+  })
+  await waitFor(() => expect(apply).toBeEnabled())
+  fireEvent.click(apply)
+  expect(await screen.findByText('Sanctified')).toBeVisible()
+  expect(screen.getByText(/13.*maximum Life/)).toBeVisible()
+  const calls = fetch.mock.calls.filter(([url]) =>
+    String(url).endsWith('/abyss/currency'),
+  )
+  expect(calls).toHaveLength(1)
+  const request = calls[0]![1]!
+  expect(request.method).toBe('POST')
+  expect(new Headers(request.headers).get('X-Crafting-Ruleset')).toBe(
+    initial.rulesetIdentity,
+  )
+  expect(JSON.parse(String(request.body))).toMatchObject({
+    state: {
+      item: { rarity: 'RARE', observations, explicits: [] },
+      slots,
+      offer: null,
+    },
+    action: 'DIVINE',
+    activeOmens: [whittling, sanctify],
+  })
+  expect(useItemDraft.getState().activeOmens).toEqual([whittling])
+  expect(currentFrame(repo.load())).toMatchObject({
+    state: { ...state, conditions: ['SANCTIFIED'], sanctification },
+    abyss: checkpoint,
+    manual: { action: 'DIVINE', consumedOmens: [sanctify] },
+  })
+  mounted.unmount()
+  client.clear()
+  fetch.mockClear()
+  show()
+  expect(await screen.findByText('Sanctified')).toBeVisible()
+  expect(screen.getByText(/13.*maximum Life/)).toBeVisible()
+  await waitFor(() => {
+    const validation = fetch.mock.calls.find(([url]) =>
+      String(url).endsWith('/abyss/validate'),
+    )
+    expect(JSON.parse(String(validation?.[1]?.body ?? '{}'))).toEqual({
+      state: checkpoint,
+    })
+  })
+  expect(
+    screen.getByRole('button', { name: 'Desecrated Reveal' }),
+  ).toBeDisabled()
+})

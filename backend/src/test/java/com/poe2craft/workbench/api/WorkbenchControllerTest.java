@@ -1,22 +1,28 @@
 package com.poe2craft.workbench.api;
 
+import static org.assertj.core.api.Assertions.assertThat;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.*;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.*;
 
+import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
+import com.fasterxml.jackson.databind.node.ObjectNode;
 import com.poe2craft.bootstrap.CatalogConfiguration;
 import com.poe2craft.bootstrap.http.CraftingErrors;
 import com.poe2craft.shared.crafting.application.CatalogCraftingService;
+import com.poe2craft.shared.crafting.domain.AbyssCraftingState;
 import com.poe2craft.shared.crafting.domain.CraftingEngine;
 import com.poe2craft.shared.crafting.domain.StockyCraftingFixture;
 import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
 import com.poe2craft.shared.crafting.domain.WorkbenchOmen;
 import com.poe2craft.shared.crafting.domain.WorkbenchSimulator;
+import com.poe2craft.shared.item.CatalystQuality;
 import com.poe2craft.shared.item.ItemCatalog;
 import com.poe2craft.shared.item.ItemObservations;
 import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ModifierDefinition;
 import com.poe2craft.shared.item.ModifierInstance;
+import com.poe2craft.shared.item.QualitySanctification;
 import com.poe2craft.shared.item.SolarAmulet;
 import com.poe2craft.shared.item.text.ItemTextService;
 import com.poe2craft.shared.ruleset.api.RulesetBoundary;
@@ -29,6 +35,7 @@ import org.springframework.boot.test.autoconfigure.web.servlet.WebMvcTest;
 import org.springframework.context.annotation.Import;
 import org.springframework.http.MediaType;
 import org.springframework.test.web.servlet.MockMvc;
+import org.springframework.test.web.servlet.ResultActions;
 
 // Keep the real HTTP filters; mock only their external Redis dependency.
 /**
@@ -344,6 +351,195 @@ class WorkbenchControllerTest {
         org.assertj.core.api.Assertions.assertThat(current).isEqualTo(previous);
       previous = current;
     }
+  }
+
+  /** 미확인 증강물과 실제 접미 예약 슬롯이 있는 희귀 목걸이의 브라우저 작업대 상태를 구성한다. */
+  private AbyssCraftingState unresolvedSanctificationInput(boolean pendingOffer) {
+    var root = SolarAmulet.initial(catalog);
+    var clean =
+        new ItemState(
+                root.snapshotId(),
+                root.baseItemId(),
+                82,
+                ItemState.Rarity.RARE,
+                root.implicits(),
+                List.of(
+                    new ModifierInstance("amulet:prefix:rotund", Map.of("base_maximum_life", 85L)),
+                    new ModifierInstance(
+                        "amulet:suffix:of-the-brute", Map.of("additional_strength", 6L), true)),
+                Set.of(),
+                null,
+                new CatalystQuality(CatalystQuality.Type.FLESH, 30))
+            .withQualityInfused(true)
+            .withDesecrated(
+                List.of(
+                    new ItemState.DesecratedSlot(
+                        "explicit-0",
+                        ModifierDefinition.AffixType.SUFFIX,
+                        null,
+                        40,
+                        pendingOffer ? null : "ALTERED")));
+    var abyssCatalog = service.abyssCatalog(clean);
+    var state = AbyssCraftingState.from(clean, abyssCatalog);
+    if (pendingOffer) {
+      var candidates =
+          state.eligibleRevealIds("explicit-0", abyssCatalog).stream()
+              .limit(3)
+              .map(
+                  id -> {
+                    var values = new java.util.HashMap<String, Long>();
+                    abyssCatalog
+                        .find(id)
+                        .orElseThrow()
+                        .stats()
+                        .forEach(stat -> values.put(stat.id(), stat.min()));
+                    return new ModifierInstance(id, values);
+                  })
+              .toList();
+      state = state.observe("explicit-0", candidates, abyssCatalog);
+    }
+    var observations =
+        new ItemObservations(null, List.of("Unknown installed modifier effect"), List.of());
+    return new AbyssCraftingState(
+        state.item().withObservations(observations), state.slots(), state.offer());
+  }
+
+  /** 실제 규칙 헤더와 운영 JSON 직렬화를 사용하는 작업대 POST 요청이다. */
+  private ResultActions workbenchPost(String endpoint, Map<String, ?> body) throws Exception {
+    return mvc.perform(
+        post("/api/v1/crafting/workbench/" + endpoint)
+            .header(RulesetBoundary.HEADER, RulesetBoundary.identity())
+            .contentType(MediaType.APPLICATION_JSON)
+            .content(mapper.writeValueAsBytes(body)));
+  }
+
+  private JsonNode successBody(ResultActions response) throws Exception {
+    return mapper.readTree(
+        response.andExpect(status().isOk()).andReturn().getResponse().getContentAsByteArray());
+  }
+
+  /** 미확인 증강물과 미공개 슬롯이 있는 같은 아이템에서 신성화의 가용성·적용·품질 표시·복원을 확인한다. */
+  @Test
+  void sanctificationAvailabilityMatchesAbyssExecutionWithUnresolvedAugments() throws Exception {
+    var state = unresolvedSanctificationInput(false);
+    String sanctify = WorkbenchOmen.SANCTIFICATION.id();
+    String dormant = WorkbenchOmen.WHITTLING.id();
+    JsonNode input = mapper.readTree(mapper.writeValueAsBytes(state));
+    for (var omens :
+        List.of(
+            List.<String>of(), List.of(dormant), List.of(sanctify), List.of(dormant, sanctify))) {
+      boolean enabled = omens.contains(sanctify);
+      workbenchPost("actions", Map.of("state", state.storedItem(), "activeOmens", omens))
+          .andExpect(status().isOk())
+          .andExpect(
+              jsonPath(
+                  "$[?(@.action == 'DIVINE')].available", org.hamcrest.Matchers.contains(enabled)))
+          .andExpect(
+              jsonPath(
+                  "$[?(@.action == 'CHAOS')].available", org.hamcrest.Matchers.contains(false)));
+      var execution =
+          mvc.perform(
+              post("/api/v1/crafting/workbench/abyss/currency")
+                  .header(RulesetBoundary.HEADER, RulesetBoundary.identity())
+                  .header("X-Modifier-Pool-Revision", "unknown")
+                  .contentType(MediaType.APPLICATION_JSON)
+                  .content(
+                      mapper.writeValueAsBytes(
+                          Map.of("state", input, "action", "DIVINE", "activeOmens", omens))));
+      if (!enabled) {
+        execution.andExpect(status().isUnprocessableEntity());
+        continue;
+      }
+      var result = successBody(execution);
+      assertThat(result.required("applied").booleanValue()).isTrue();
+      assertThat(result.required("consumedOmens"))
+          .isEqualTo(mapper.createArrayNode().add(sanctify));
+      assertThat(result.required("remainingOmens"))
+          .isEqualTo(
+              mapper.valueToTree(omens.stream().filter(id -> !id.equals(sanctify)).toList()));
+      var entries = result.requiredAt("/modifierPool/entries");
+      assertThat(entries).isNotEmpty();
+      assertThat(entries)
+          .allSatisfy(
+              entry -> {
+                assertThat(entry.required("eligible").booleanValue()).isFalse();
+                assertThat(entry.required("reasons"))
+                    .isEqualTo(mapper.createArrayNode().add("STATE_RESTRICTION"));
+              });
+      var after = result.required("state");
+      var effects = after.requiredAt("/item/sanctification");
+      // 축성 배율과 봉인만 추가된다. 미공개 슬롯·분열 옵션·증강 원문·기폭제 등은 입력 전체와 대조한다.
+      ObjectNode expectedState = input.deepCopy();
+      var expectedItem = (ObjectNode) expectedState.required("item");
+      expectedItem.putArray("conditions").add("SANCTIFIED");
+      expectedItem.set("sanctification", effects);
+      assertThat(after).isEqualTo(expectedState);
+      assertThat(effects.required("policy").asText()).isEqualTo(QualitySanctification.POLICY);
+      assertThat(effects.required("implicits")).isEmpty();
+      assertThat(effects.required("explicits").propertyStream().map(Map.Entry::getKey))
+          .containsExactly("amulet:prefix:rotund");
+      var percent =
+          effects.requiredAt("/explicits/amulet:prefix:rotund/base_maximum_life").intValue();
+      assertThat(percent).isBetween(78, 122);
+      assertThat(successBody(workbenchPost("abyss/validate", Map.of("state", after))))
+          .isEqualTo(after);
+      var stored = mapper.treeToValue(after, AbyssCraftingState.class).storedItem();
+      assertThat(successBody(workbenchPost("abyss/import", Map.of("state", stored))))
+          .isEqualTo(after);
+      // 신성화 후 반올림한 뒤 기폭제 +30%를 반영한다. 저장된 생명력 85는 보존한다.
+      long rounded = (85 * percent + 50) / 100;
+      long expected = (rounded * 130 + 50) / 100;
+      workbenchPost("quality-display", Map.of("state", stored))
+          .andExpect(status().isOk())
+          .andExpect(
+              jsonPath(
+                  "$.modifiers[?(@.modifierId =="
+                      + " 'amulet:prefix:rotund')].originalValues.base_maximum_life",
+                  org.hamcrest.Matchers.contains(85)))
+          .andExpect(
+              jsonPath(
+                  "$.modifiers[?(@.modifierId =="
+                      + " 'amulet:prefix:rotund')].displayedValues.base_maximum_life",
+                  org.hamcrest.Matchers.contains((int) expected)));
+      workbenchPost(
+              "abyss/currency", Map.of("state", input, "action", "CHAOS", "activeOmens", omens))
+          .andExpect(status().isUnprocessableEntity());
+      var repeated =
+          successBody(
+              workbenchPost(
+                  "abyss/currency",
+                  Map.of("state", after, "action", "DIVINE", "activeOmens", omens)));
+      assertThat(repeated.required("applied").booleanValue()).isFalse();
+      assertThat(repeated.required("reason").asText()).isEqualTo("ITEM_CONDITION");
+      assertThat(repeated.required("remainingOmens"))
+          .isEqualTo(mapper.valueToTree(omens.stream().sorted().toList()));
+      assertThat(repeated.required("consumedOmens")).isEmpty();
+      assertThat(repeated.required("state")).isEqualTo(after);
+    }
+    // 미확인 효과의 신성화는 허용해도, 마법 아이템의 훼손 슬롯은 구조상 유효하지 않다.
+    ((ObjectNode) input.required("item")).put("rarity", "MAGIC");
+    workbenchPost(
+            "abyss/currency",
+            Map.of("state", input, "action", "DIVINE", "activeOmens", List.of(sanctify)))
+        .andExpect(status().isUnprocessableEntity());
+  }
+
+  /** 공개 제안을 확정하기 전에는 신성화가 실제 상태나 징조를 소비하지 않는다. */
+  @Test
+  void sanctificationPreservesPendingOfferAndEveryOmen() throws Exception {
+    var state = unresolvedSanctificationInput(true);
+    var omens = List.of(WorkbenchOmen.SANCTIFICATION.id(), WorkbenchOmen.WHITTLING.id());
+    var result =
+        successBody(
+            workbenchPost(
+                "abyss/currency",
+                Map.of("state", state, "action", "DIVINE", "activeOmens", omens)));
+    assertThat(result.required("applied").booleanValue()).isFalse();
+    assertThat(result.required("reason").asText()).isEqualTo("RESOLVE_OFFER_BEFORE_CURRENCY");
+    assertThat(result.required("consumedOmens")).isEmpty();
+    assertThat(result.required("remainingOmens")).isEqualTo(mapper.valueToTree(omens));
+    assertThat(result.required("state"))
+        .isEqualTo(mapper.readTree(mapper.writeValueAsBytes(state)));
   }
 
   @Test

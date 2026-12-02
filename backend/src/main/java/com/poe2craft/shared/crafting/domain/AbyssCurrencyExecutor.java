@@ -117,7 +117,10 @@ public final class AbyssCurrencyExecutor {
     Objects.requireNonNull(action);
     Objects.requireNonNull(random);
     var omens = activeOmens == null ? Set.<String>of() : Set.copyOf(activeOmens);
-    state.validate(catalog);
+    boolean sanctifying =
+        action == WorkbenchCurrency.DIVINE && omens.contains(WorkbenchOmen.SANCTIFICATION.id());
+    if (sanctifying) state.validateStructure(catalog);
+    else state.validate(catalog);
     if (!state.item().conditions().isEmpty())
       return blocked(state, action, omens, "ITEM_CONDITION");
     if (action == WorkbenchCurrency.ANNULMENT && omens.contains(WorkbenchOmen.LIGHT.id())) {
@@ -143,6 +146,21 @@ public final class AbyssCurrencyExecutor {
             || action == WorkbenchCurrency.ARTIFICER
             || action.catalystType() != null;
     try {
+      if (sanctifying) {
+        if (state.offer() != null)
+          return blocked(state, action, omens, "RESOLVE_OFFER_BEFORE_CURRENCY");
+        // 축성은 원래 수치와 슬롯을 보존하고 명시 옵션의 표시 배율만 추가한다.
+        var result = simulator.apply(state.storedItem(), action, omens, random);
+        if (!result.applied()) return blocked(state, action, omens, result.reason());
+        var next =
+            new AbyssCraftingState(
+                state.item().withSanctification(result.state().sanctification()),
+                state.slots(),
+                state.offer());
+        next.validate(catalog);
+        return new Result(
+            next, action, true, result.reason(), result.consumedOmens(), result.remainingOmens());
+      }
       if (action.baseAction() == CraftingAction.EXALTED)
         return exaltTransition(state, action, omens, random, null).outcome();
       // 미공개 슬롯은 분열의 사용 조건에 필요하므로 실제 슬롯을 보존한 상태로 작업대에 전달한다.

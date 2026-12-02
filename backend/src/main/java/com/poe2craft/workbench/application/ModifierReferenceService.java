@@ -321,8 +321,9 @@ public final class ModifierReferenceService {
                 input.installedAugments(),
                 input.qualityInfused())
             : input;
+    boolean sanctified = input.conditions().contains(ItemState.Condition.SANCTIFIED);
     var natural =
-        !dynamic
+        !dynamic || sanctified
             ? Set.<String>of()
             : (input.desecrated().stream().anyMatch(s -> s.modifierId() == null)
                     ? new AbyssProbabilityComparison(catalog)
@@ -332,7 +333,8 @@ public final class ModifierReferenceService {
     var hidden =
         abyss.slots().stream().filter(s -> s.desecrated() && s.modifier() == null).toList();
     var reveal = new HashSet<String>();
-    if (dynamic) for (var slot : hidden) reveal.addAll(abyss.eligibleRevealIds(slot.id(), catalog));
+    if (dynamic && !sanctified)
+      for (var slot : hidden) reveal.addAll(abyss.eligibleRevealIds(slot.id(), catalog));
     var targets = new TreeMap<String, List<String>>();
     simulator
         .referenceEssenceTargets()
@@ -398,6 +400,8 @@ public final class ModifierReferenceService {
       ModifierPoolResolver resolver,
       ModifierDefinition d,
       boolean replacingHidden) {
+    if (state.conditions().contains(ItemState.Condition.SANCTIFIED))
+      return List.of("STATE_RESTRICTION");
     int reservedPrefixes =
         (int)
             abyss.slots().stream()

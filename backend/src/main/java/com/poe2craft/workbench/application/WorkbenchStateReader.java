@@ -13,8 +13,8 @@ import java.util.Set;
 /**
  * 아이템 JSON을 제작 상태로 읽는다. json은 필드와 수치를 변환하고 simulator는 카탈로그로 아이템을 검증한다. concreteState는 일반 상태와 허용된 훼손
  * 속성을, abyssState와 optionalAbyssState는 필수·선택 훼손 상태를 읽는다. validateAbyssNumbers는 정수 범위를 검사한다.
- * abyssCandidates와 revealCandidate는 관측 후보 세 개와 공개 후보 한 개를 읽는다. UnsupportedItemProperties는 지원하지 않는
- * 속성을 구분하는 예외다.
+ * readAbyssState는 실행기가 화폐별 자격을 검증할 수 있도록 전송 형식을 확인한다. abyssCandidates와 revealCandidate는 관측 후보 세 개와
+ * 공개 후보 한 개를 읽는다. UnsupportedItemProperties는 지원하지 않는 속성을 구분하는 예외다.
  */
 public final class WorkbenchStateReader {
   /**
@@ -194,20 +194,22 @@ public final class WorkbenchStateReader {
   }
 
   public AbyssCraftingState abyssState(JsonNode input) {
+    var state = readAbyssState(input);
+    state.validate(simulator.abyssCatalog(state.item()));
+    return state;
+  }
+
+  /** 훼손 슬롯의 전송 형식을 검사한다. 화폐 실행기는 발동할 효과에 맞춰 전체 카탈로그 검증을 수행한다. */
+  AbyssCraftingState readAbyssState(JsonNode input) {
     try {
       if (input == null || !input.isObject())
         throw new IllegalArgumentException("Abyss state required");
       validateAbyssNumbers(input);
       concreteState(input.get("item"));
-      var state =
-          json.readerFor(AbyssCraftingState.class)
-              .with(
-                  com.fasterxml.jackson.databind.DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES)
-              .without(com.fasterxml.jackson.databind.DeserializationFeature.ACCEPT_FLOAT_AS_INT)
-              .readValue(ItemStateWireDefaults.normalized(input).traverse(json));
-      var result = (AbyssCraftingState) state;
-      result.validate(simulator.abyssCatalog(result.item()));
-      return result;
+      return json.readerFor(AbyssCraftingState.class)
+          .with(com.fasterxml.jackson.databind.DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES)
+          .without(com.fasterxml.jackson.databind.DeserializationFeature.ACCEPT_FLOAT_AS_INT)
+          .readValue(ItemStateWireDefaults.normalized(input).traverse(json));
     } catch (java.io.IOException invalid) {
       throw new IllegalArgumentException("Invalid Abyss state");
     }

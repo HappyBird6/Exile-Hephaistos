@@ -120,7 +120,7 @@ public final class AbyssWorkbenchService {
 
   public AbyssCurrencyExecutor.Result applyAbyssCurrency(
       JsonNode input, WorkbenchCurrency action, Set<String> activeOmens) {
-    return simulator.applyAbyssCurrency(states.abyssState(input), action, activeOmens, random);
+    return simulator.applyAbyssCurrency(states.readAbyssState(input), action, activeOmens, random);
   }
 
   public AbyssProbabilityComparison.Comparison compareAbyss(

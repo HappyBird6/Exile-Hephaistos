@@ -34,6 +34,7 @@ import java.util.*;
  *   <li>{@code storedItem()}: 저장된·아이템 값을 조회·구성한다. 반환: {@code ItemState}.
  *   <li>{@code validate(catalog)}: 입력의 구조·값·지원 조건을 검증한다. 입력: {@code catalog}(카탈로그). 사용하는 예외: {@code
  *       IllegalArgumentException}.
+ *   <li>{@code validateStructure(catalog)}: 화폐 사용 자격과 별도로 아이템·슬롯·공개 제안을 카탈로그와 대조한다.
  *   <li>{@code count(side)}: 개수 처리에서 {@code slots.stream}, {@code s.side}을(를) 사용한다. 입력: {@code
  *       side}(접두접미). 반환: {@code long}.
  *   <li>{@code addUnrevealed(id, side, catalog)}: Unrevealed을(를) 추가한다. 입력: {@code id}(식별자), {@code
@@ -276,10 +277,17 @@ public record AbyssCraftingState(ItemState item, List<Slot> slots, Offer offer) 
   }
 
   public void validate(ItemCatalog catalog) {
-    if (SocketAugmentText.hasUnresolvedCraftingEffects(item))
+    // 봉인된 아이템은 다시 제작할 수 없지만 미확인 증강 원문까지 보존해 복원할 수 있다.
+    if (!item.conditions().contains(ItemState.Condition.SANCTIFIED)
+        && SocketAugmentText.hasUnresolvedCraftingEffects(item))
       throw new IllegalArgumentException(
           "Installed Augment names and counts must be resolved before crafting; observations are"
               + " preserved.");
+    validateStructure(catalog);
+  }
+
+  /** 알려진 수치·관측값과 각 슬롯·공개 후보의 형식을 확인한다. 화폐 사용 자격은 따로 판정한다. */
+  void validateStructure(ItemCatalog catalog) {
     var known = knownItem();
     var validationItem = known;
     var validator = new ItemStateValidator(catalog);
@@ -483,7 +491,7 @@ public record AbyssCraftingState(ItemState item, List<Slot> slots, Offer offer) 
                         : s)
             .toList();
     var result = new AbyssCraftingState(item, next, null);
-    result.validate(catalog);
+    result.validateStructure(catalog);
     return result;
   }
 
