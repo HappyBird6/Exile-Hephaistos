@@ -672,6 +672,7 @@ function ReadyCraftingPage({
       : null
   const repeatRunning = applying !== null && pendingApplication?.repeat === true
   const applyingRequest = useRef<AbortController | null>(null)
+  const pendingCustomExalt = useRef<AbortController | null>(null)
   const augmentFocusRevision = useRef<number | null>(null)
   const placementRequest = useRef(0)
   const placementPending = useRef(false)
@@ -820,6 +821,16 @@ function ReadyCraftingPage({
   const appliedRepeatRequests = useRef(new Set<string>())
   useLayoutEffect(() => {
     latestRepeatContext.current = repeatContext
+    return () => {
+      const controller = pendingCustomExalt.current
+      if (!controller) return
+      pendingCustomExalt.current = null
+      controller.abort()
+      if (applyingRequest.current === controller) applyingRequest.current = null
+      setApplying((current) =>
+        current?.controller === controller ? null : current,
+      )
+    }
   }, [repeatContext])
   function isCurrentCraftContext(key: typeof repeatContext) {
     // A refetch can replace the checkpoint before React commits the new render.
@@ -1294,6 +1305,7 @@ function ReadyCraftingPage({
     }
     const controller = new AbortController()
     applyingRequest.current = controller
+    pendingCustomExalt.current = controller
     setApplying({ controller, revision: request.revision, repeat: false })
     try {
       const applied = await applyCustomExalt(
@@ -1309,6 +1321,8 @@ function ReadyCraftingPage({
         request.revision !== useItemDraft.getState().baseRevision
       )
         return
+      // The response has been accepted. Saving now owns the checkpoint.
+      pendingCustomExalt.current = null
       const next = recordCraft(
         filmState.history,
         request.context.state,
@@ -1333,6 +1347,8 @@ function ReadyCraftingPage({
       if (!controller.signal.aborted)
         setCustomExaltError(customExaltMessages[locale].error)
     } finally {
+      if (pendingCustomExalt.current === controller)
+        pendingCustomExalt.current = null
       if (applyingRequest.current === controller) applyingRequest.current = null
       setApplying((current) =>
         current?.controller === controller ? null : current,

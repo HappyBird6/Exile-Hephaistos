@@ -38,12 +38,15 @@ export function CustomExaltDialog({
     d.showModal()
     return () => {
       d.close()
-      if (
-        opener instanceof HTMLElement &&
-        opener.isConnected &&
-        document.activeElement === document.body
-      )
-        opener.focus()
+      // Expiring an in-flight choice unlocks its opener in the same React commit.
+      queueMicrotask(() => {
+        if (
+          opener instanceof HTMLElement &&
+          opener.isConnected &&
+          document.activeElement === document.body
+        )
+          opener.focus()
+      })
     }
   }, [])
   const choice = choices.data?.find((c) => c.modifierId === selected)
