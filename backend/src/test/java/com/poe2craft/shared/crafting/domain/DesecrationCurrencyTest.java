@@ -452,6 +452,34 @@ class DesecrationCurrencyTest {
     assertThat(before.desecrated()).isEmpty();
   }
 
+  /** 고대 뼈의 최소 레벨과 아이템 레벨 양 끝에서 전체·지정 후보 조회와 직접 공개가 일치한다. */
+  @Test
+  void ancientRevealIncludesBothLevelBoundsAndRejectsTiersOutsideThem() {
+    var state = apply(f.rare(41, ""), "Ancient_Collarbone", AffixType.SUFFIX, null);
+    var slot = state.slots().getFirst().id();
+    String below = "amulet:suffix:of-the-yeti"; // 레벨 38
+    String minimum = "amulet:suffix:of-archaeology"; // 레벨 40
+    String maximum = "amulet:suffix:of-the-fletcher"; // 레벨 41
+    String above = "amulet:suffix:of-bliss"; // 레벨 42
+    var targets = Set.of(below, minimum, maximum, above);
+
+    assertThat(state.eligibleRevealIds(slot, f.catalog))
+        .filteredOn(targets::contains)
+        .containsExactly(minimum, maximum);
+    assertThat(state.eligibleRevealIds(slot, f.catalog, targets)).containsExactly(minimum, maximum);
+    for (String id : List.of(minimum, maximum)) {
+      var candidate = minimum(f.catalog.find(id).orElseThrow());
+      assertThat(state.selectDirect(slot, candidate, f.catalog).storedItem().explicits())
+          .containsExactly(candidate);
+    }
+    for (String id : List.of(below, above)) {
+      var candidate = minimum(f.catalog.find(id).orElseThrow());
+      assertThatIllegalArgumentException()
+          .isThrownBy(() -> state.selectDirect(slot, candidate, f.catalog))
+          .withMessage("Candidate violates item or currency level limits");
+    }
+  }
+
   @Test
   void ancientConstraintSurvivesRestoreAndRejectsLowLevelOffer() {
     var next = apply(f.rare(82, ""), "Ancient_Collarbone", AffixType.PREFIX, null);

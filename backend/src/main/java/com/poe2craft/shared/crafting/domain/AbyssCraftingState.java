@@ -367,7 +367,7 @@ public record AbyssCraftingState(ItemState item, List<Slot> slots, Offer offer) 
             .findFirst()
             .orElseThrow(() -> new IllegalArgumentException("Unrevealed slot required"));
     return candidates
-        .filter(d -> revealEligible(target, d))
+        .filter(d -> permitsReservedTier(target, d))
         .filter(
             d -> {
               try {
