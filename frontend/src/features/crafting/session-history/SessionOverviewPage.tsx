@@ -133,7 +133,7 @@ export function SessionOverviewPage({
                 cursor={film.frames.length - 1}
                 sessionSummary
               />
-              {!source && <RevealCondition film={film} />}
+              <RevealCondition film={film} />
               <span className="history-state-count">
                 {film.frames.length} {text.count}
               </span>

@@ -6,6 +6,9 @@ import { initialFixture } from '../../../shared/test/craftingFixtures'
 import { twoSteps } from '../session-notation/fixtures.test-support'
 import { historyStorageKey, LocalFilmRepository } from '../workbenchHistory'
 import { SessionOverviewPage } from './SessionOverviewPage'
+import AcquisitionOverviewPage from '../support-test/AcquisitionOverviewPage'
+import { CommunityOverview } from '../../community/CommunityOverview'
+import { communityQueries } from '../../community/queries'
 import { historyMessages } from './messages'
 import { sessionTitle } from '../session-library/sessionTitle'
 
@@ -284,5 +287,60 @@ it.each([false, true])(
     expect(screen.queryAllByText('Calculation rules')).toHaveLength(
       conditional ? 1 : 0,
     )
+  },
+)
+
+it.each(['support', 'community'])(
+  'explains a conditional film once when opened from %s',
+  async (origin) => {
+    setLocale('en')
+    const { history } = await twoSteps()
+    const film = history.films[0]!
+    film.projectedRouteChance = {
+      probability: 0.4,
+      assumesEligibleReveal: true,
+    }
+    const client = new QueryClient()
+    const original = location.pathname + location.search + location.hash
+    const url =
+      origin === 'support'
+        ? '/support/overview?request=example&route=0'
+        : '/community/post/shared/overview'
+    window.history.replaceState(null, '', url)
+    try {
+      if (origin === 'support') client.setQueryData(['plan-film', url], film)
+      else
+        client.setQueryData(communityQueries.post('shared').queryKey, {
+          id: 'shared',
+          sourceId: film.id,
+          authorId: null,
+          author: null,
+          gameVersion: '0.5.5',
+          baseId: film.frames[0]!.state.baseItemId,
+          createdAt: film.createdAt,
+          updatedAt: film.createdAt,
+          revision: 1,
+          sharedStep: film.frames.length - 1,
+          title: 'Shared session',
+          body: '',
+          film,
+        })
+      render(
+        <QueryClientProvider client={client}>
+          {origin === 'support' ? (
+            <AcquisitionOverviewPage />
+          ) : (
+            <CommunityOverview id="shared" />
+          )}
+        </QueryClientProvider>,
+      )
+      expect(screen.getAllByText('Calculation rules')).toHaveLength(1)
+      expect(
+        screen.getByText('assumes an eligible desecration target is revealed'),
+      ).toBeInTheDocument()
+    } finally {
+      window.history.replaceState(null, '', original)
+      client.clear()
+    }
   },
 )
