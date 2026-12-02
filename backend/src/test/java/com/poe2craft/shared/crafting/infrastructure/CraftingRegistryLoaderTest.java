@@ -35,6 +35,8 @@ import org.junit.jupiter.api.Test;
  *   <li>{@code canonical(node)}: 정규형 처리에서 {@code node.isObject}, {@code M.createObjectNode}을(를)
  *       사용한다. 입력: {@code node}(노드). 반환: {@code JsonNode}.
  *   <li>{@code digest(node)}: 공개 JSON의 배열 순서와 모든 값을 포함한 SHA-256을 반환한다.
+ *   <li>{@code registryRow(rows, id)}: 공개 등록부에서 지정한 ID의 행을 찾는다.
+ *   <li>{@code beforeHiddenWhittling(entries, ledger)}: 절사 제거 대상 설명을 검증하고 이전 설명으로 되돌린다.
  *   <li>{@code beforeEssenceScopeExpansion(entries)}: v18에서 추가된 에센스 대상과 순서를 대조한 뒤 해당 베이스만 제외해 기존
  *       등록부의 전체 해시를 확인할 수 있게 한다.
  *   <li>{@code publicRegistryRetainsEveryValueAndArrayOrder()}: 이름에 명시한 시나리오의 실제 결과·보존 상태를 기대값과
@@ -126,6 +128,51 @@ class CraftingRegistryLoaderTest {
             MessageDigest.getInstance("SHA-256").digest(M.writeValueAsBytes(canonical(node))));
   }
 
+  private static ObjectNode registryRow(JsonNode rows, String id) {
+    return (ObjectNode)
+        rows.valueStream()
+            .filter(row -> id.equals(row.path("id").asText()))
+            .findFirst()
+            .orElseThrow();
+  }
+
+  private static void beforeHiddenWhittling(ArrayNode entries, JsonNode ledger) throws Exception {
+    String scope =
+        "Ordinary/Greater/Perfect Chaos: removal restrictions precede an unrestricted-side"
+            + " replacement pool with the currency minimum-added-level rule. Sinistral Erasure +"
+            + " Whittling uses the user-specified prefix -> minimum modifier level -> uniform ties"
+            + " order; Dextral uses the symmetric suffix composition model. Other same-trigger"
+            + " combinations remain unverified. ";
+    for (String id :
+        List.of("Omen_of_Whittling", "Omen_of_Sinistral_Erasure", "Omen_of_Dextral_Erasure")) {
+      var omen = registryRow(entries, id);
+      assertEquals(
+          scope
+              + "Fractured modifiers are excluded from removal. The project rule uses removal level"
+              + " 1 for each unrevealed desecrated slot and the actual required level of each"
+              + " revealed modifier. The minimum level reserved for a future reveal does not change"
+              + " its removal level.",
+          omen.path("interactionScope").asText(),
+          id);
+      omen.put(
+          "interactionScope",
+          scope + "Whittling with Fractured or missing-level modifiers remains unsupported.");
+    }
+    var removal = registryRow(ledger, "uniform-removal-v1");
+    var eligibility = removal.path("eligibility");
+    assertEquals(
+        "8db8a17f4a50a1e54583fc71a5da7e40541091e999becabdc425a9ff4d8e3083", digest(eligibility));
+    removal.put(
+        "eligibility",
+        eligibility
+            .asText()
+            .replace(
+                "Whittling applies side and fracture restrictions first. Each unrevealed desecrated"
+                    + " slot has removal level 1 under the project rule. Revealed modifiers use"
+                    + " their catalog level. The lowest-level eligible slots tie uniformly.",
+                "Whittling with fracture is blocked pending priority verification."));
+  }
+
   private void beforeEssenceScopeExpansion(ArrayNode entries) throws IOException {
     var byId = new HashMap<String, JsonNode>();
     entries.forEach(entry -> byId.put(entry.path("id").asText(), entry));
@@ -170,22 +217,17 @@ class CraftingRegistryLoaderTest {
         M.readTree(
             getClass().getResourceAsStream("/crafting-registry-v25-original-fragments.json"));
     var entries = (ArrayNode) registry.path("entries");
+    var ledger = registry.path("assumptionLedger");
+    beforeHiddenWhittling(entries, ledger);
     // 분열에서 변경한 두 설명을 검증하고 이전 문구로 복원해 기존 전체 해시도 비교한다.
-    var fracture =
-        (ObjectNode)
-            registry
-                .path("entries")
-                .valueStream()
-                .filter(row -> "Fracturing_Orb".equals(row.path("id").asText()))
-                .findFirst()
-                .orElseThrow();
+    var fracture = registryRow(entries, "Fracturing_Orb");
     assertEquals(
         "Supported Rare equipment with at least four occupied explicit slots and no existing"
             + " fracture. Before reveal, a concealed desecrated slot counts toward four and is"
             + " excluded from the uniform draw; a crafted winner retains its crafted status."
             + " Uniform 1/N selection assumption. Locked option preserved by addition, Chaos,"
-            + " Annulment and Divine; Whittling plus fracture is blocked pending priority"
-            + " evidence.",
+            + " Annulment and Divine; Whittling excludes the fractured modifier before comparing"
+            + " the removal levels of eligible slots.",
         fracture.path("interactionScope").asText());
     fracture.put(
         "interactionScope",
@@ -193,14 +235,7 @@ class CraftingRegistryLoaderTest {
             + " results, and no existing fracture. Uniform 1/N selection assumption. Locked option"
             + " preserved by addition, Chaos, Annulment and Divine; Whittling plus fracture is"
             + " blocked pending priority evidence.");
-    var assumption =
-        (ObjectNode)
-            registry
-                .path("assumptionLedger")
-                .valueStream()
-                .filter(row -> "uniform-fracture-v1".equals(row.path("id").asText()))
-                .findFirst()
-                .orElseThrow();
+    var assumption = registryRow(ledger, "uniform-fracture-v1");
     assertEquals(
         "Supported Rare equipment with at least four occupied explicit slots and no existing"
             + " fracture. A concealed slot counts toward four but cannot fracture. Visible crafted"
