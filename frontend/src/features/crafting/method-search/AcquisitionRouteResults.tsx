@@ -294,6 +294,7 @@ function RouteList({
   const [branchSelection, setBranchSelection] = useState<{
     root: number
     branch: SessionBranch
+    ancestors: SessionBranch[]
   } | null>(null)
   const [preferred, setSelection] = useState<number | null>(() => {
     const params = new URLSearchParams(location.search)
@@ -511,12 +512,36 @@ function RouteList({
       : undefined) ??
     visible[0]?.index ??
     -1
-  const branch =
-    branchSelection?.root === mainSelection &&
-    (branchSelection.branch.terminal ||
-      originalIndices.has(branchSelection.branch.route))
-      ? branchSelection.branch
-      : null
+  let branch: SessionBranch | null = null
+  if (
+    branchSelection &&
+    branchSelection.root === mainSelection &&
+    !updated.has(mainSelection)
+  ) {
+    let parent = mainSelection
+    let from = 0
+    for (const child of [
+      ...branchSelection.ancestors,
+      branchSelection.branch,
+    ]) {
+      const present = childrenOf(parent, from)
+        .find((g) => g.step === child.step)
+        ?.branches.some(
+          (b) =>
+            b.route === child.route &&
+            b.stateIndex === child.stateIndex &&
+            b.terminal === child.terminal,
+        )
+      if (!present) break
+      if (child === branchSelection.branch) branch = child
+      parent = child.route
+      from = child.step
+    }
+  }
+  if (branchSelection && !branch) {
+    setBranchSelection(null)
+    setPosition(null)
+  }
   const selection = branch?.route ?? mainSelection
   const cursor = position?.route === selection ? position.step : null
   function setCursor(step: number | null) {
@@ -853,10 +878,14 @@ function RouteList({
     }
     return [stepLabel(event), ...labels].join(' · ')
   }
-  function selectBranch(root: number, b: SessionBranch) {
+  function selectBranch(
+    root: number,
+    b: SessionBranch,
+    ancestors: SessionBranch[],
+  ) {
     setNeedsSelection(false)
     setSelection(root)
-    setBranchSelection({ root, branch: b })
+    setBranchSelection({ root, branch: b, ancestors })
     setPosition({ route: b.route, step: b.step })
     writeSelection(b.terminal ? root : b.route)
     if (window.innerWidth <= 760)
@@ -1218,7 +1247,7 @@ function RouteList({
                     }
                   />
                 )}
-                renderBranch={(b, toggle) => (
+                renderBranch={(b, toggle, ancestors) => (
                   <SessionListCard
                     title={
                       b.terminal
@@ -1237,7 +1266,7 @@ function RouteList({
                     }
                     selectLabel={branchLabel(b)}
                     metadata={<small>{branchLabel(b)}</small>}
-                    onSelect={() => selectBranch(index, b)}
+                    onSelect={() => selectBranch(index, b, ancestors)}
                     actions={
                       <>
                         {toggle}

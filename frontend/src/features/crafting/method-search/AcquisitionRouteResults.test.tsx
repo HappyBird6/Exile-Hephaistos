@@ -2788,3 +2788,71 @@ it('finds another eligible continuation for the same fracture without classifyin
   ])
   expect(branches([1])).toEqual([])
 })
+
+it.each([true, false])(
+  'returns from a hidden parent’s terminal result to the visible main session (blocked=%s)',
+  async (blocked) => {
+    const { input, result } = fractureExample()
+    const root = result.routes[3]!
+    result.routes[3] = result.routes[0]!
+    result.routes[0] = root
+    const parent = result.routes[3]!
+    parent.steps.push({
+      action: 'ANNULMENT',
+      omens: [],
+      lost: [],
+      acquired: [],
+    })
+    parent.stateIndices.push(parent.stateIndices.at(-1)!)
+    const after =
+      result.states.push({
+        ...result.states[parent.stateIndices[1]!]!,
+        explicits: [],
+      }) - 1
+    result.coverageComplete = false
+    result.branchPoints = [
+      {
+        routeIndex: 3,
+        stepIndex: 2,
+        outcomes: [
+          {
+            stateIndex: after,
+            acquired: [],
+            lost: [1],
+            blocked,
+            consumedDesecratedSlot: false,
+          },
+        ],
+      },
+    ]
+    serve(result)
+    show(input)
+    const list = await screen.findByRole('list', { name: 'Crafting methods' })
+    fireEvent.click(within(list).getByRole('button', { name: /Sub-sessions/ }))
+    const life = within(list).getByRole('button', {
+      name: /Fracturing Orb.*maximum Life/i,
+    })
+    fireEvent.click(
+      within(life.closest('li')!).getByRole('button', { name: /Sub-sessions/ }),
+    )
+    fireEvent.click(
+      within(list).getByRole('button', { name: /Annulment.*Removed/i }),
+    )
+    const terminal = blocked
+      ? screen.getByRole('img', { name: 'Unreachable' })
+      : screen.getByText(/Not fully calculated/)
+    expect(terminal).toBeVisible()
+    const min = screen.getByRole('spinbutton', {
+      name: 'Minimum success chance (%)',
+    })
+    fireEvent.change(min, { target: { value: '20' } })
+    expect(terminal).not.toBeInTheDocument()
+    expect(
+      screen.getByRole('heading', { name: '12 ex · 25% · Fracture' }),
+    ).toBeVisible()
+    fireEvent.change(min, { target: { value: '' } })
+    expect(
+      screen.getByRole('heading', { name: '12 ex · 25% · Fracture' }),
+    ).toBeVisible()
+  },
+)

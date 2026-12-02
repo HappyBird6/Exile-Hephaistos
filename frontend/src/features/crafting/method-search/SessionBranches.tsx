@@ -11,9 +11,15 @@ export function SessionBranches({
   childrenOf,
   renderCard,
   renderBranch,
+  ancestors = [],
 }: {
   renderCard: (toggle: ReactNode) => ReactNode
-  renderBranch: (branch: SessionBranch, toggle: ReactNode) => ReactNode
+  ancestors?: SessionBranch[]
+  renderBranch: (
+    branch: SessionBranch,
+    toggle: ReactNode,
+    ancestors: SessionBranch[],
+  ) => ReactNode
   route: number
   from?: number
   childrenOf: ReturnType<typeof routeBranches>
@@ -55,13 +61,16 @@ export function SessionBranches({
               {group.branches.map((branch) => (
                 <li key={branch.route + '/' + branch.stateIndex}>
                   {branch.terminal ? (
-                    renderBranch(branch, null)
+                    renderBranch(branch, null, ancestors)
                   ) : (
                     <SessionBranches
                       route={branch.route}
                       from={branch.step}
                       childrenOf={childrenOf}
-                      renderCard={(toggle) => renderBranch(branch, toggle)}
+                      renderCard={(toggle) =>
+                        renderBranch(branch, toggle, ancestors)
+                      }
+                      ancestors={[...ancestors, branch]}
                       renderBranch={renderBranch}
                     />
                   )}
