@@ -55,6 +55,50 @@ class RecipeWhittlingMovesTest {
     }
   }
 
+  /** 보유 목표와 마지막 슬롯밖에 지울 수 없으면 등급 재생에서도 실패가 확정된다. 더미 및 두 번째 슬롯은 구별한다. */
+  @Test
+  void provesEmptyHiddenWhittlingOnlyIfEveryRemovalOnThatSideFails() {
+    var fixture = new RecipeTransitionsTest();
+    String dummy = "amulet:prefix:azure";
+    var held = List.of(fixture.strength);
+    var suffix = new ItemState.DesecratedSlot("hidden", ModifierDefinition.AffixType.SUFFIX, null);
+    var prefix = new ItemState.DesecratedSlot("other", ModifierDefinition.AffixType.PREFIX, null);
+    var source = List.of(new RouteCards.Source("B", null, RouteCards.Frequency.M));
+    var card =
+        new RouteCards.Card(
+            List.of(
+                new RouteCards.Option(1, Map.of(fixture.strength, source)),
+                new RouteCards.Option(2, Map.of(fixture.life, source))),
+            0);
+    var start = fixture.item(ItemState.Rarity.RARE, dummy, fixture.strength);
+    var moves = new RecipeMoves(fixture.workbench);
+    for (boolean second : List.of(false, true)) {
+      var item = start.withDesecrated(second ? List.of(suffix, prefix) : List.of(suffix));
+      var choices =
+          new java.util.ArrayList<>(moves.choices(item, card, Map.of(1, fixture.strength)));
+      var right = Set.of(WorkbenchOmen.WHITTLING, WorkbenchOmen.DEXTRAL_ERASURE);
+      var left = Set.of(WorkbenchOmen.WHITTLING, WorkbenchOmen.SINISTRAL_ERASURE);
+      assertThat(choices).anyMatch(c -> c.move().omens().equals(right));
+      moves.discardFailedHiddenWhittling(item, held, choices);
+      assertThat(choices.stream().anyMatch(c -> c.move().omens().equals(right))).isEqualTo(second);
+      assertThat(choices).anyMatch(c -> c.move().omens().equals(left));
+      for (String grade : List.of("CHAOS", "GREATER_CHAOS", "PERFECT_CHAOS")) {
+        var selected =
+            new RecipeRoutePlanner.Step(
+                grade,
+                right.stream().map(WorkbenchOmen::id).sorted().toList(),
+                List.of(2),
+                List.of(),
+                null);
+        var replay =
+            RecipeRoutePlanner.evaluateFixed(
+                fixture.workbench, item, card, end -> false, 3000, true, null, List.of(selected));
+        assertThat(replay.routes()).isEmpty();
+        assertThat(replay.complete()).isEqualTo(!second);
+      }
+    }
+  }
+
   /** 무징조 카오스 후보는 반복을 시작할 수 있을 때만 제공하고, 더 많은 속성이 있는 아이템에서는 징조 교체를 유지한다. */
   @Test
   void plainChaosNeedsOneMutableOptionButOmenChaosRemainsAnAlternative() {

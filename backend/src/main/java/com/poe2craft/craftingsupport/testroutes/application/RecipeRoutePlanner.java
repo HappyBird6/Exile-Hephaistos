@@ -880,8 +880,11 @@ public final class RecipeRoutePlanner {
 
   private boolean complete = true;
 
-  /** 동등 상태로 압축한 더미의 실제 ID를 관측할 수 없어 분열 권고 검증을 유보했는지 기록한다. */
-  private boolean unexaminedFractures;
+  /** 분열 대상을 확정할 수 없던 결정점 중 가장 큰 도달 상한이다. 단일 더미의 예시 질량으로 축소하지 않는다. */
+  private Fraction omittedFractureUpper = Fraction.ZERO;
+
+  /** 같은 카드·탐색 모드에서 검증된 한 무분열 제작법의 완주 하한이다. 대체 경로들은 합산하지 않는다. */
+  private Fraction ordinaryLower = Fraction.ZERO;
 
   /** 아직 확률을 판정할 수 없는 절사 후보가 도달 가능한 상태에 남아 있었는지 기록한다. */
   private boolean unexaminedWhittling;
@@ -1126,7 +1129,11 @@ public final class RecipeRoutePlanner {
         routes.addAll(search.routes);
         withoutDivineLimit.putAll(search.withoutDivineLimit);
         complete &= search.complete;
-        omittedAlternatives |= search.unexaminedFractures || search.unexaminedWhittling;
+        // 분열의 모든 결과가 완주해도 그 결정을 내리는 이력에 먼저 도달해야 한다.
+        omittedAlternatives |=
+            search.unexaminedWhittling
+                || RecipeProbabilityRange.compare(search.omittedFractureUpper, search.ordinaryLower)
+                    > 0;
         ordinaryUpperBounds.addAll(search.ordinaryUpperBounds);
         int used = allocation - search.remaining;
         budget -= used;
@@ -1394,7 +1401,8 @@ public final class RecipeRoutePlanner {
       var initial = new Distribution(null);
       initial.add(start, RevealTierMass.known(Fraction.ONE), null, planner.stateGroups);
       planner.explore(List.of(), initial);
-      boolean fullyEvaluated = planner.complete && !planner.unexaminedFractures;
+      boolean fullyEvaluated =
+          planner.complete && planner.omittedFractureUpper.equals(Fraction.ZERO);
       verified &= fullyEvaluated;
       if (!planner.routes.isEmpty())
         return new Result(
@@ -1792,6 +1800,7 @@ public final class RecipeRoutePlanner {
       if (!onlyFinishing
           && !seeking
           && !fracturedDuringRoute
+          && (essenceSlot == null || !essenceSlot.disposable())
           && before.size() >= 3
           && (revealToRestore.isEmpty()
               || (!item.desecrated().isEmpty() && !needsQuality && !needsCleanup))
@@ -1821,7 +1830,11 @@ public final class RecipeRoutePlanner {
           for (var choice : extra) {
             if (choices.contains(choice)) continue;
             // 추첨할 실제 옵션을 식별할 수 없는 부모의 질량을 알려진 실패로 세지 않는다.
-            unexaminedFractures = true;
+            // 고정 재생은 요청한 움직임 자체를 검사한다. 추천 비교에는 모든 부모를 합한 결정 이력의 상한을 쓴다.
+            omittedFractureUpper =
+                fixedSteps == null
+                    ? RecipeProbabilityRange.max(omittedFractureUpper, current.displayedCap)
+                    : Fraction.ONE;
             if (required != null && choice.move().equals(selected))
               preparations.computeIfAbsent(new Trial(choice.move(), 0), k -> new PreparationMass())
                       .complete =
@@ -1878,6 +1891,8 @@ public final class RecipeRoutePlanner {
             c ->
                 c.move().omens().contains(WorkbenchOmen.SINISTRAL_CRYSTALLISATION)
                     || c.move().omens().contains(WorkbenchOmen.DEXTRAL_CRYSTALLISATION));
+      if (entry.getValue().exactItem)
+        moves.discardFailedHiddenWhittling(item, before.values(), choices);
       if (fixedSteps == null) {
         var unknown = moves.unknownWhittling(item, choices);
         if (!unknown.isEmpty()) {
@@ -1982,6 +1997,9 @@ public final class RecipeRoutePlanner {
                 current.divineUses,
                 DivineRepeatEstimate.MAX_USES);
       }
+      // 마지막 신성한 오브도 최초 한 번의 적중만 하한에 포함한다.
+      if (compareFracture && current.complete)
+        ordinaryLower = RecipeProbabilityRange.max(ordinaryLower, range.lower());
       var order = path.stream().flatMap(s -> s.acquired().stream()).toList();
       if (routeProbability == null) routeProbability = decimal(range.exact());
       var bounds = routeProbability == null ? range.wire() : null;

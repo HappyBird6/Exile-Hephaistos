@@ -355,6 +355,47 @@ final class RecipeMoves {
     return List.copyOf(result);
   }
 
+  /** 미공개 슬롯의 레벨과 무관하게 모든 제거가 실패하는 절사만 추천과 고정 재생 후보에서 뺀다. */
+  void discardFailedHiddenWhittling(ItemState item, Collection<String> held, List<Choice> choices) {
+    if (item.desecrated().isEmpty()
+        || choices.stream().noneMatch(c -> c.move().omens().contains(WorkbenchOmen.WHITTLING)))
+      return;
+    var hidden = item.desecrated().stream().filter(s -> s.modifierId() == null).toList();
+    if (hidden.isEmpty()) return;
+    if (hidden.size() == 1
+        && item.explicits().stream()
+            .allMatch(mod -> mod.fractured() || held.contains(mod.modifierId()))) {
+      choices.removeIf(choice -> choice.move().omens().contains(WorkbenchOmen.WHITTLING));
+      return;
+    }
+    // 미공개 슬롯이 추첨 순위를 바꿔도, 공개된 옵션 중 최저 레벨이 아닌 옵션은 제거할 수 없다.
+    var workbench = simulator.forItem(item);
+    var failed = new HashMap<Set<WorkbenchOmen>, Boolean>();
+    choices.removeIf(
+        choice ->
+            choice.move().omens().contains(WorkbenchOmen.WHITTLING)
+                && failed.computeIfAbsent(
+                    choice.move().omens(),
+                    omens -> {
+                      var side =
+                          omens.stream()
+                              .map(WorkbenchOmen::affix)
+                              .filter(Objects::nonNull)
+                              .findFirst()
+                              .orElse(null);
+                      boolean mayRemoveHidden =
+                          hidden.stream().anyMatch(slot -> side == null || slot.side() == side);
+                      if (mayRemoveHidden && allowsWhittlingRemoval(false, hidden.size() == 1))
+                        return false;
+                      return workbench
+                          .chaosRemovalCandidates(item, WorkbenchCurrency.CHAOS, omens)
+                          .stream()
+                          .noneMatch(
+                              mod ->
+                                  allowsWhittlingRemoval(held.contains(mod.modifierId()), false));
+                    }));
+  }
+
   /** 실제로 남은 절사 중 작업대가 판정하지 못하는 선택들을 돌려준다. 고정 재생은 원래 작업대 전이로 판정한다. */
   List<Choice> unknownWhittling(ItemState item, List<Choice> choices) {
     if (item.desecrated().stream().noneMatch(s -> s.modifierId() == null)

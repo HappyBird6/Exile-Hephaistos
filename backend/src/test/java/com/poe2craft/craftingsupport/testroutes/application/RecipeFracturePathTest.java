@@ -207,7 +207,7 @@ class RecipeFracturePathTest {
 
   /** 같은 에센스 단계에서 서로 다른 더미가 제거되면 각자의 분열 분모를 임의의 예시 한 개로 정하지 않는다. */
   @Test
-  void defersMixedFractureDecisionsAndKeepsTheVerifiedOrdinaryContinuation() {
+  void excludesMixedFractureOnlyWhenItsReachCannotBeatAnOrdinaryCompletion() {
     String spirit = "amulet:prefix:countess";
     String cold = "amulet:suffix:of-the-seal";
     var before =
@@ -261,7 +261,25 @@ class RecipeFracturePathTest {
             trace.allocationExhaustedStates
                 + trace.queueAllowanceSkippedStates
                 + trace.stageAllowanceSkippedStates);
-    assertThat(result.complete()).isFalse();
+    // 검증된 무분열 경로가 100%이면 어떤 미확인 분열 결정도 추천 기준을 넘을 수 없다.
+    assertThat(result.complete()).isTrue();
+    // 접미 두 개 중 힘을 보존한 실물만 완주한다. 부모 하나의 질량으로 분열 결정 전체를 상계할 수 없다.
+    var unresolved =
+        RecipeRoutePlanner.calculate(
+            fixture.workbench,
+            before,
+            List.of(card),
+            matches.and(
+                item ->
+                    item.explicits().stream()
+                        .anyMatch(m -> fixture.strength.equals(m.modifierId()))),
+            100_000,
+            true,
+            null);
+    assertThat(unresolved.trace().budgetSkippedStates).isZero();
+    assertThat(unresolved.routes()).isNotEmpty();
+    assertThat(unresolved.routes().getFirst().probability()).isEqualTo(0.5);
+    assertThat(unresolved.complete()).isFalse();
     assertThat(result.routes())
         .anySatisfy(
             route -> {

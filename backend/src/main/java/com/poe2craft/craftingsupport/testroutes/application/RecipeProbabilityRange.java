@@ -81,14 +81,22 @@ record RecipeProbabilityRange(Fraction lower, Fraction upper) {
         : Fraction.ZERO;
   }
 
+  /** 분모가 다른 두 정확한 경계의 대소를 반올림 없이 비교한다. */
+  static int compare(Fraction a, Fraction b) {
+    return a == b
+        ? 0
+        : a.numerator()
+            .multiply(b.denominator())
+            .compareTo(b.numerator().multiply(a.denominator()));
+  }
+
+  /** 분모가 다른 두 정확한 경계 중 큰 값을 택한다. */
+  static Fraction max(Fraction a, Fraction b) {
+    return compare(a, b) >= 0 ? a : b;
+  }
+
   /** 분모가 다른 두 정확한 경계 중 작은 값을 택한다. */
   static Fraction min(Fraction a, Fraction b) {
-    return a == b
-            || a.numerator()
-                    .multiply(b.denominator())
-                    .compareTo(b.numerator().multiply(a.denominator()))
-                <= 0
-        ? a
-        : b;
+    return compare(a, b) <= 0 ? a : b;
   }
 }
