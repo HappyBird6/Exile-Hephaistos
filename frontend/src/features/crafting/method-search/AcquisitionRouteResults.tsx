@@ -348,6 +348,15 @@ function RouteList({
   )
   const chance = (route: AcquisitionRoute) =>
     supportProbabilityText(route, locale)
+  function routeSummary(
+    route: AcquisitionRoute,
+    cost: (typeof baseCosts)[number],
+  ) {
+    const value = planTitle(cost, locale, chance(route))
+    return route.steps.some((s) => s.action === 'FRACTURING')
+      ? value + ' · ' + copy.fracture
+      : value
+  }
   const rows = result.routes.map((route, index) => {
     const entry = updated.get(index)
     const active = entry ? entry.data?.routes[0] : route
@@ -365,9 +374,7 @@ function RouteList({
     const price = active && !cost.incomplete ? cost.exalted : undefined
     let summary = messages.unknown
     if (active) {
-      summary = planTitle(cost, locale, chance(active))
-      if (active.steps.some((step) => step.action === 'FRACTURING'))
-        summary += ' · ' + copy.fracture
+      summary = routeSummary(active, cost)
     } else if (entry?.isPending) summary = messages.calculating
     else if (entry?.isError) summary = messages.error
     else if (entry?.data && coverageComplete(entry.data)) summary = copy.empty
@@ -657,7 +664,7 @@ function RouteList({
       ? entry.data && evaluatedRouteResult(result, index, entry.data)
       : result
     const example =
-      index === selection && !branch?.terminal && (!branch || original)
+      index === selection && !branch?.terminal && (original ? !replay : !branch)
         ? film
         : view &&
           acquisitionRouteFilm(request, view, entry ? 0 : index, locale, index)
@@ -668,10 +675,9 @@ function RouteList({
   }
   const selectedRow = rows[selection]!
   const { strategy } = selectedRow
-  const summary =
-    branch && updated.has(selection)
-      ? planTitle(baseCosts[selection]!, locale, chance(base))
-      : selectedRow.summary
+  const summary = branch
+    ? routeSummary(base, baseCosts[selection]!)
+    : selectedRow.summary
   const meta = selected?.fractureStrategy
   const fractureIndex =
     selected?.steps.findIndex((step) => step.action === 'FRACTURING') ?? -1
@@ -1162,7 +1168,14 @@ function RouteList({
                 )}
                 renderBranch={(b, toggle) => (
                   <SessionListCard
-                    title={b.terminal ? branchLabel(b) : rows[b.route]!.summary}
+                    title={
+                      b.terminal
+                        ? branchLabel(b)
+                        : routeSummary(
+                            result.routes[b.route]!,
+                            baseCosts[b.route]!,
+                          )
+                    }
                     baseId={request.start.item.baseItemId}
                     baseName={baseName}
                     selected={

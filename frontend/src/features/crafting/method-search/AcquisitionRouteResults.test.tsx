@@ -145,10 +145,11 @@ function serve(result: AcquisitionResult) {
   vi.stubGlobal('fetch', fetch)
   return fetch
 }
-function show(start = request, onRulesChanged = () => {}) {
-  const client = new QueryClient({
-    defaultOptions: { queries: { retry: false } },
-  })
+function show(
+  start = request,
+  onRulesChanged = () => {},
+  client = new QueryClient({ defaultOptions: { queries: { retry: false } } }),
+) {
   client.setQueryData(['crafting', 'initial', 'solar', 82, 'manual'], {
     ...initialFixture,
     state: { ...initialFixture.state, baseItemId: baseId },
@@ -1771,7 +1772,8 @@ it('shows a regraded fracture outcome independently and restores the aggregate w
       : response(result),
   )
   vi.stubGlobal('fetch', fetch)
-  show(input)
+  const client = new QueryClient()
+  show(input, undefined, client)
   const list = await screen.findByRole('list', { name: 'Crafting methods' })
   const history = () => within(screen.getByRole('region', { name: 'History' }))
   const choose = (current: string, target: string) => {
@@ -1791,6 +1793,27 @@ it('shows a regraded fracture outcome independently and restores the aggregate w
   expect(
     screen.queryByRole('combobox', { name: 'Fractured modifier' }),
   ).toBeNull()
+  const editedCard = within(list).getByRole('button', { pressed: true })
+  fireEvent.click(
+    within(list).getAllByRole('button', { name: /Sub-sessions/ })[0]!,
+  )
+  const originalButton = within(list).getByRole('button', {
+    name: /Fracturing Orb.*maximum Life/i,
+  })
+  const originalCard = originalButton.closest('article')!
+  expect(originalCard).toHaveAccessibleName('11 ex · 10% · Fracture')
+  const link = within(originalCard).getByRole('link')
+  fireEvent.click(link)
+  const cached = client.getQueryData<import('../workbenchHistory').Film>([
+    'plan-film',
+    link.getAttribute('href'),
+  ])
+  expect(cached?.projectedRouteChance?.probability).toBe(0.1)
+  fireEvent.click(originalButton)
+  expect(
+    screen.getByRole('heading', { name: '11 ex · 10% · Fracture' }),
+  ).toBeVisible()
+  fireEvent.click(editedCard)
   choose('Perfect Exalted Orb', 'Exalted Orb')
   expect(within(list).getAllByRole('listitem')).toHaveLength(1)
   expect(
