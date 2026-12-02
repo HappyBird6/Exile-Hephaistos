@@ -1,3 +1,8 @@
+import {
+  useRecoveryFilms,
+  retainRecovery,
+  releaseRecovery,
+} from './session-library/recoveryFilms'
 import { SiteFooter } from '../../shared/site/SiteFooter'
 import { workspacePath } from '../../shared/site/workspaceRoutes'
 import {
@@ -48,7 +53,8 @@ import { currentItemText, tryCurrentItemText } from './currentItemText'
 import { ItemTextEditorContent } from './item-editor/ItemTextEditorContent'
 import { validateItemText } from './item-editor/validateItemText'
 import type { ItemTextProblem } from './item-editor/validateItemText'
-import { appendDocument } from './session-history/transfer'
+import { historyMessages } from './session-history/messages'
+import { appendDocument, exportSession } from './session-history/transfer'
 import {
   augmentMaterials,
   augmentName,
@@ -216,7 +222,10 @@ function filmId() {
 }
 
 export function CraftingPage() {
-  const { t } = useI18n()
+  const { t, locale } = useI18n()
+  const owner = accountScope()
+  const recovery = useRecoveryFilms().filter((entry) => entry.owner === owner)
+  const [exportError, setExportError] = useState(false)
   const [repository] = useState(
     () =>
       new IndexedFilmRepository(
@@ -258,17 +267,49 @@ export function CraftingPage() {
       </main>
     )
   return (
-    <ReadyCraftingPage
-      key={loaded.data.active}
-      repository={repository}
-      savedHistory={loaded.data}
-    />
+    <>
+      {recovery.length > 0 && (
+        <section role="alert">
+          {t('notice.history_save')}
+          {recovery.map((entry, i) => (
+            <button
+              type="button"
+              key={i}
+              onClick={() => {
+                try {
+                  exportSession(entry.film)
+                  setExportError(false)
+                  releaseRecovery(entry)
+                } catch {
+                  setExportError(true)
+                }
+              }}
+            >
+              {historyMessages[locale].export} ·{' '}
+              {sessionTitle(entry.film, locale)}
+            </button>
+          ))}
+          {exportError && historyMessages[locale].error}
+        </section>
+      )}
+      <ReadyCraftingPage
+        hasRecovery={recovery.length > 0}
+        onRecovery={(film) => retainRecovery(owner, film)}
+        key={loaded.data.active}
+        repository={repository}
+        savedHistory={loaded.data}
+      />
+    </>
   )
 }
 function ReadyCraftingPage({
   repository,
   savedHistory,
+  onRecovery,
+  hasRecovery,
 }: {
+  hasRecovery: boolean
+  onRecovery: (film: Film) => void
   repository: FilmRepository
   savedHistory: Films
 }) {
@@ -411,7 +452,15 @@ function ReadyCraftingPage({
       )
       return true
     } catch {
-      // Retain a completed craft in memory for export, but never overwrite a newer tab checkpoint.
+      // Capture the attempted craft even if a reload has already replaced this checkpoint.
+      const attempted = currentFilm(history)
+      if (
+        !requirePersistence &&
+        attempted &&
+        attempted.frames !==
+          filmState.history.films.find((f) => f.id === attempted.id)?.frames
+      )
+        onRecovery(attempted)
       setFilmState((previous) =>
         previous.history !== filmState.history
           ? previous
@@ -647,13 +696,9 @@ function ReadyCraftingPage({
     },
     [],
   )
-  const workbenchBusy =
-    saving ||
-    filmState.blockedSaving ||
-    applying !== null ||
-    abyssBusy ||
-    imported.pending ||
-    editPending
+  const workbenchPending =
+    saving || applying !== null || abyssBusy || imported.pending || editPending
+  const workbenchBusy = workbenchPending || filmState.blockedSaving
   const focusImportedSession = useRef(false)
   useLayoutEffect(() => {
     if (!focusImportedSession.current || view !== 'workbench' || workbenchBusy)
@@ -2186,7 +2231,7 @@ function ReadyCraftingPage({
         navigation={
           <WorkspaceNavigation
             active={view}
-            disabled={workbenchBusy}
+            disabled={workbenchPending}
             onSelect={(tab) => {
               if (mutationLocked()) return
               if (tab === 'community') {
@@ -2846,7 +2891,7 @@ function ReadyCraftingPage({
                   {observedPreview && (
                     <p role="status">{t('notice.observed_item')}</p>
                   )}
-                  {filmState.error && (
+                  {!hasRecovery && filmState.error && (
                     <p role="alert">{uiText(filmState.error)}</p>
                   )}
                   {storedFrame &&
@@ -3141,7 +3186,9 @@ function ReadyCraftingPage({
                 return added.id
               }}
               disabled={workbenchBusy || filmState.blockedSaving}
-              error={filmState.error ? uiText(filmState.error) : ''}
+              error={
+                !hasRecovery && filmState.error ? uiText(filmState.error) : ''
+              }
               onNewCraft={(id) => {
                 const selected = filmState.history.films.find(
                     (f) => f.id === id,

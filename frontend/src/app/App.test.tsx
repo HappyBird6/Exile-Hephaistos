@@ -1,3 +1,4 @@
+import { navigate } from '../shared/navigation/navigation'
 import { IDBFactory } from 'fake-indexeddb'
 import { initialFixture } from '../shared/test/craftingFixtures'
 import { concreteInitial } from '../features/crafting/workbenchApi'
@@ -134,6 +135,113 @@ describe('Crafting workbench', async () => {
       ),
     ).toBe(true)
   })
+  it.each([false, true])(
+    'keeps the conflicting craft exportable when a transfer reloads the workspace (late failure %s)',
+    async (late) => {
+      vi.stubGlobal('indexedDB', new IDBFactory())
+      const other = new IndexedFilmRepository()
+      const a = startFilm(
+        await other.load(),
+        concreteInitial(initialFixture),
+        'A',
+        initialFixture.rulesetIdentity,
+      )
+      a.films[0]!.title = 'Original A'
+      await other.save(a)
+      await show()
+      await screen.findByRole('button', {
+        name: 'Use selected currency on the central item',
+      })
+      await other.save({
+        ...a,
+        films: [{ ...a.films[0]!, title: 'Other tab A' }],
+      })
+      const save = IndexedFilmRepository.prototype.save
+      let release!: () => void
+      const hold = new Promise<void>((r) => {
+        release = r
+      })
+      let conflict = false
+      const spy = vi
+        .spyOn(IndexedFilmRepository.prototype, 'save')
+        .mockImplementationOnce(async function (
+          this: IndexedFilmRepository,
+          ...args: Parameters<typeof save>
+        ) {
+          try {
+            await save.apply(this, args)
+          } catch (error) {
+            conflict = true
+            if (late) await hold
+            throw error
+          }
+        })
+      try {
+        fireEvent.contextMenu(currencyButton('Orb of Transmutation'))
+        fireEvent.click(
+          screen.getByRole('button', {
+            name: 'Use selected currency on the central item',
+          }),
+        )
+        await waitFor(() => expect(conflict).toBe(true))
+        const link = await transferAcquisitionRoute(
+          { ...a.films[0]!, id: 'B', title: 'Support B' },
+          0,
+          'library',
+          initialFixture,
+          null,
+          new AbortController().signal,
+        )
+        if (late) {
+          const checkpoint = await other.load()
+          await other.save({
+            ...checkpoint,
+            active: checkpoint.films.find((f) => f.title === 'Support B')!.id,
+          })
+        }
+        await act(async () => {
+          navigate(link)
+          await client.refetchQueries({
+            queryKey: ['workbench-history-bootstrap'],
+          })
+          release()
+        })
+        const button = await screen.findByRole('button', {
+          name: /Export session · Original A/,
+        })
+        let blob: Blob | undefined
+        const previous = URL.createObjectURL
+        URL.createObjectURL = (b) => {
+          blob = b as Blob
+          return 'blob:recovered'
+        }
+        try {
+          fireEvent.click(button)
+        } finally {
+          URL.createObjectURL = previous
+        }
+        const json = await new Promise<string>((resolve) => {
+          const reader = new FileReader()
+          reader.onload = () => resolve(String(reader.result))
+          reader.readAsText(blob!)
+        })
+        expect(JSON.parse(json).film.frames.at(-1)).toMatchObject({
+          action: 'TRANSMUTATION',
+          state: { rarity: 'MAGIC' },
+        })
+        const db = await other.load()
+        expect(db.films.find((f) => f.id === 'A')).toMatchObject({
+          title: 'Other tab A',
+          frames: [expect.anything()],
+        })
+        expect(db.films.some((f) => f.title === 'Support B')).toBe(true)
+      } finally {
+        release()
+        spy.mockRestore()
+        await other.close()
+      }
+    },
+  )
   it('shows the reduced Currency tab', async () => {
     await show()
     expect(document.querySelector('.craft-header .workspace-nav')).toBe(

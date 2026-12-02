@@ -9,13 +9,8 @@ import {
   historyStorageKey,
   LocalFilmRepository,
 } from '../workbenchHistory'
-import { saveBlob } from '../session-history/transfer'
 import { SessionLibrary } from './SessionLibrary'
 
-vi.mock('../session-history/transfer', async (original) => ({
-  ...(await original<typeof import('../session-history/transfer')>()),
-  saveBlob: vi.fn(),
-}))
 it('exports the selected row rather than the active session, including when storage writes are disabled', async () => {
   const state = concreteInitial(initialFixture)
   const history = updateFilmMetadata(
@@ -53,12 +48,18 @@ it('exports the selected row rather than the active session, including when stor
   render(<Example />)
   const button = screen.getByRole('button', { name: 'Export session: First' })
   expect(button).toBeEnabled()
+  const create = vi
+    .spyOn(URL, 'createObjectURL')
+    .mockReturnValue('blob:session')
+  const download = vi
+    .spyOn(HTMLAnchorElement.prototype, 'click')
+    .mockImplementation(() => {})
   fireEvent.click(button)
-  expect(saveBlob).toHaveBeenCalledExactlyOnceWith(
-    expect.any(Blob),
-    'session.json',
-  )
-  const blob = vi.mocked(saveBlob).mock.calls[0]![0]
+  expect(create).toHaveBeenCalledExactlyOnceWith(expect.any(Blob))
+  expect(download.mock.contexts[0]).toHaveProperty('download', 'session.json')
+  const blob = create.mock.calls[0]![0] as Blob
+  create.mockRestore()
+  download.mockRestore()
   const raw = await new Promise<string>((resolve, reject) => {
     const reader = new FileReader()
     reader.onload = () => resolve(String(reader.result))

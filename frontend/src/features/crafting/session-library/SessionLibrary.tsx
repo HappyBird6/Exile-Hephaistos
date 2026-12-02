@@ -3,12 +3,7 @@ import { useState } from 'react'
 import { useI18n, gameName } from '../../../shared/i18n/i18n'
 import { SessionListCard } from './SessionListCard'
 import { historyMessages } from '../session-history/messages'
-import {
-  decodeDocument,
-  documentFor,
-  saveBlob,
-  localHistoryUrl,
-} from '../session-history/transfer'
+import { exportSession, localHistoryUrl } from '../session-history/transfer'
 import type { Films } from '../workbenchHistory'
 import { sessionLibraryMessages } from './sessionLibraryMessages'
 import { sessionTitle } from './sessionTitle'
@@ -100,12 +95,7 @@ export function SessionLibrary({
                     onClick={() => {
                       setError(false)
                       try {
-                        const raw = JSON.stringify(documentFor(film), null, 2)
-                        decodeDocument(raw)
-                        saveBlob(
-                          new Blob([raw], { type: 'application/json' }),
-                          'session.json',
-                        )
+                        exportSession(film)
                       } catch {
                         setError(true)
                       }

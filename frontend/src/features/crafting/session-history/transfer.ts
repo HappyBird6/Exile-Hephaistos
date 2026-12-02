@@ -125,6 +125,12 @@ function validateAppend(next: Films, id: string) {
   new LocalFilmRepository({ getItem: () => raw, setItem: () => {} }).load()
   return { history: next, id }
 }
+export function exportSession(film: Film) {
+  const raw = JSON.stringify(documentFor(film), null, 2)
+  decodeDocument(raw)
+  saveBlob(new Blob([raw], { type: 'application/json' }), 'session.json')
+}
+
 export function saveBlob(blob: Blob, filename: string) {
   const url = URL.createObjectURL(blob)
   const link = document.createElement('a')
