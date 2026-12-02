@@ -8,7 +8,6 @@ import {
   type ProjectedChance,
 } from './workbenchHistory'
 import { revealAction } from './abyss-workbench/revealAction'
-import { priceMessages } from './currency-prices/messages'
 
 type Rounding = 'floor' | 'ceil' | 'halfExpand'
 const formats = new Map<string, Intl.NumberFormat>()
@@ -53,10 +52,7 @@ export function supportProbabilityText(
   chance: ProjectedChance,
   locale: Locale,
 ) {
-  const text = estimateText(chance, locale)
-  return chance.assumesEligibleReveal
-    ? `${text} (${priceMessages[locale].assumedReveal})`
-    : text
+  return estimateText(chance, locale)
 }
 
 export function projectedStepProbability(film: Film, frame: Frame) {

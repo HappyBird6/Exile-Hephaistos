@@ -1,14 +1,14 @@
 import './method-search.css'
 import { useI18n } from '../../../shared/i18n/i18n'
-import { supportProbabilityText } from '../supportProbability'
+import { useState } from 'react'
 import { acquisitionRouteMessages } from './acquisitionRouteMessages'
 
 type Props = {
   lower: number
   cap: number
   lucky: boolean
-  lowerStops: number[]
-  costStops: number[]
+  fracture: boolean
+  setFracture: (value: boolean) => void
   setLower: (value: number) => void
   setCap: (value: number) => void
   setLucky: (checked: boolean) => void
@@ -18,61 +18,67 @@ export function AcquisitionRouteFilters({
   lower,
   cap,
   lucky,
-  lowerStops,
-  costStops,
+  fracture,
+  setFracture,
   setLower,
   setCap,
   setLucky,
 }: Props) {
   const { locale } = useI18n()
   const text = acquisitionRouteMessages[locale]
-  const chance = supportProbabilityText({ probability: lower }, locale)
-  const price = Number.isFinite(cap)
-    ? new Intl.NumberFormat(locale, { maximumSignificantDigits: 6 }).format(
-        cap,
-      ) + ' ex'
-    : text.unlimited
+  const [chanceInput, setChanceInput] = useState<string | null>(null)
   return (
     <div className="acquisition-route-filters">
       <label>
-        <span>
-          {text.minimumChance} · {chance}
-        </span>
+        {text.minimumChance} (%)
         <input
-          type="range"
-          min={0}
-          max={lowerStops.length - 1}
-          step={1}
-          value={lowerStops.indexOf(lower)}
-          aria-label={text.minimumChance}
-          aria-valuetext={chance}
-          onChange={(event) =>
-            setLower(lowerStops[Number(event.target.value)]!)
+          type="number"
+          min="0"
+          max="100"
+          step="any"
+          placeholder={text.unlimited}
+          value={
+            chanceInput ?? (lower ? Number((lower * 100).toPrecision(7)) : '')
           }
+          onChange={(e) => {
+            if (e.target.validity.valid) {
+              setChanceInput(e.target.value)
+              setLower(Number(e.target.value) / 100)
+            }
+          }}
         />
       </label>
       <label>
-        <span>
-          {text.maximumPrice} · {price}
-        </span>
-        <input
-          type="range"
-          min={0}
-          max={costStops.length - 1}
-          step={1}
-          value={costStops.indexOf(cap)}
-          aria-label={text.maximumPrice}
-          aria-valuetext={price}
-          onChange={(event) => setCap(costStops[Number(event.target.value)]!)}
-        />
-      </label>
-      <label>
+        {text.fracture}
         <input
           type="checkbox"
-          checked={lucky}
-          onChange={(event) => setLucky(event.target.checked)}
+          role="switch"
+          checked={fracture}
+          onChange={(e) => setFracture(e.target.checked)}
         />
+      </label>
+      <label>
+        {text.maximumPrice}
+        <input
+          type="number"
+          min="0"
+          step="any"
+          placeholder={text.unlimited}
+          value={Number.isFinite(cap) ? cap : ''}
+          onChange={(e) => {
+            if (e.target.validity.valid)
+              setCap(e.target.value === '' ? Infinity : e.target.valueAsNumber)
+          }}
+        />
+      </label>
+      <label>
         {text.showLucky}
+        <input
+          type="checkbox"
+          role="switch"
+          checked={lucky}
+          onChange={(e) => setLucky(e.target.checked)}
+        />
       </label>
     </div>
   )

@@ -698,21 +698,44 @@
 }
 
 .acquisition-route-filters {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 0.65rem 1.25rem;
-  margin: 0.5rem 0 1rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.35rem 1rem;
 }
 .acquisition-route-filters label {
-  display: inline-flex;
+  display: flex;
   align-items: center;
-  gap: 0.45rem;
+  justify-content: space-between;
+  gap: 0.4rem;
 }
-.acquisition-route-filters label:has(input[type='range']) {
-  flex: 1 1 12rem;
-  flex-direction: column;
-  align-items: stretch;
+.acquisition-route-filters input[type='number'] {
+  width: 6em;
+  max-width: 100%;
+}
+.acquisition-route-filters [role='switch'] {
+  appearance: none;
+  width: 2.3rem;
+  height: 1.25rem;
+  border: 1px solid #757878;
+  border-radius: 1rem;
+  background: #444;
+  cursor: pointer;
+  padding: 2px;
+}
+.acquisition-route-filters [role='switch']::before {
+  content: '';
+  display: block;
+  width: 0.85rem;
+  height: 0.85rem;
+  background: #eee;
+  border-radius: 50%;
+}
+.acquisition-route-filters [role='switch']:checked {
+  background: #81642e;
+  border-color: #dbbb79;
+}
+.acquisition-route-filters [role='switch']:checked::before {
+  margin-left: auto;
 }
 
 .acquisition-route-variants {
@@ -725,4 +748,46 @@
 .acquisition-route-variants select {
   flex: 1;
   min-width: 0;
+}
+
+.acquisition-route-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+.acquisition-route-header .acquisition-route-filters {
+  margin-left: auto;
+}
+.route-rules {
+  position: relative;
+}
+.route-rules ol {
+  position: absolute;
+  background: #202631;
+  border: 1px solid #796540;
+  min-width: 16rem;
+  z-index: 2;
+  padding: 1rem 1rem 1rem 2rem;
+}
+@media (max-width: 760px) {
+  .acquisition-route-header .acquisition-route-filters {
+    width: 100%;
+  }
+  .route-rules ol {
+    min-width: min(16rem, 75vw);
+    max-width: 80vw;
+  }
+}
+
+.route-failure {
+  display: inline-grid;
+  place-items: center;
+  width: 1.1em;
+  height: 1.1em;
+  line-height: 1;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+  color: #ff6d68;
+  font-weight: 700;
 }
