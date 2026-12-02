@@ -84,7 +84,7 @@ it('lets the owner retry an unclassified upload rejection from the session row',
   const listener = vi.fn()
   window.addEventListener('account-library-changed', listener)
   try {
-    publishDeviceOnly('owner', [{ id: 'one' }])
+    publishDeviceOnly('owner', [{ id: 'one' }], undefined)
     const { unmount } = render(
       <SessionLibrary
         history={startFilm(emptyFilms(), state, 'one', 'fixture-ruleset')}

@@ -16,6 +16,7 @@ import type { Document } from './libraryPlan'
 import { canonical, documentKey, planSync, mergeFilms } from './libraryPlan'
 const owner = 'account-one'
 let requestLimit = Infinity
+let advertiseLimit = true
 let documentLimit = 200000
 let generation = 0
 let batchSize: number | null = null
@@ -25,6 +26,7 @@ let remote: Document[],
   loseResponse: boolean,
   failNetwork: boolean
 beforeEach(async () => {
+  advertiseLimit = true
   requestLimit = Infinity
   documentLimit = 200000
   generation = 0
@@ -62,7 +64,9 @@ beforeEach(async () => {
           {
             headers: {
               'X-Session-Generation': String(generation),
-              'X-Library-Max-Document-Bytes': String(documentLimit),
+              ...(advertiseLimit
+                ? { 'X-Library-Max-Document-Bytes': String(documentLimit) }
+                : {}),
               ...(batchSize === null
                 ? {}
                 : { 'X-Library-Read-Batch-Size': String(batchSize) }),
@@ -597,6 +601,35 @@ it('reconsiders the same local session when the server raises its size limit', a
   expect(writes).toBe(2)
   expect(remote[0]?.id).toBe('original')
   expect(useDeviceOnlySessions.getState().ids.size).toBe(0)
+})
+
+it('allows one manual retry when a previously advertised document limit disappears', async () => {
+  const base = await seed()
+  const repo = new IndexedFilmRepository(localStorage, indexedDB, owner)
+  try {
+    await repo.load()
+    const large = { ...base.films[0]!, title: 'x'.repeat(210000) }
+    await repo.save({ ...base, films: [large, { ...large, id: 'second' }] })
+    await syncLibrary(owner)
+    expect(writes).toBe(2)
+    expect(useDeviceOnlySessions.getState().retryable.size).toBe(0)
+    advertiseLimit = false
+    documentLimit = 250000
+    await syncLibrary(owner)
+    await syncLibrary(owner)
+    expect(writes).toBe(2)
+    expect(useDeviceOnlySessions.getState().retryable).toEqual(
+      new Set(['original', 'second']),
+    )
+    await syncLibrary(owner, 'second')
+    expect(writes).toBe(3)
+    expect(remote.map((d) => d.id)).toEqual(['second'])
+    expect(useDeviceOnlySessions.getState().retryable).toEqual(
+      new Set(['original']),
+    )
+  } finally {
+    await repo.close()
+  }
 })
 
 it('holds proxy rejections through ordinary syncs and retries just the selected session', async () => {

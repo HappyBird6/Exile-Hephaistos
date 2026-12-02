@@ -12,14 +12,14 @@ export function publishDeviceOnly(
   rejected: readonly {
     id: string
     documentTooLarge?: boolean
-    serverLimit?: number
   }[],
+  currentLimit: number | undefined,
 ) {
   if (owner !== accountScope()) return
   const current = useDeviceOnlySessions.getState()
   const retryable = new Set(
     rejected
-      .filter((s) => !s.documentTooLarge || s.serverLimit === undefined)
+      .filter((s) => !s.documentTooLarge || currentLimit === undefined)
       .map((s) => s.id),
   )
   if (

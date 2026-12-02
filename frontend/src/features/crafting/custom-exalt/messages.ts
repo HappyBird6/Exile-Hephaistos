@@ -8,6 +8,7 @@ export const customExaltMessages: Record<
     chance: string
     apply: string
     cancel: string
+    reselect: string
     empty: string
     error: string
   }
@@ -20,6 +21,8 @@ export const customExaltMessages: Record<
     chance: 'Natural chance',
     apply: 'Apply',
     cancel: 'Cancel',
+    reselect:
+      'Use the Exalted Orb again to choose a modifier for the current item.',
     empty: 'No eligible modifiers.',
     error: 'Could not apply the selected modifier.',
   },
@@ -31,6 +34,8 @@ export const customExaltMessages: Record<
     chance: '등장 확률',
     apply: '적용',
     cancel: '취소',
+    reselect:
+      '엑잘티드 오브를 다시 사용해 현재 아이템에 붙일 속성을 선택하세요.',
     empty: '추가할 수 있는 속성이 없습니다.',
     error: '선택한 속성을 적용하지 못했습니다.',
   },
@@ -42,6 +47,7 @@ export const customExaltMessages: Record<
     chance: '自然出现概率',
     apply: '应用',
     cancel: '取消',
+    reselect: '请再次使用崇高石，为当前物品选择词缀。',
     empty: '没有可添加的词缀。',
     error: '无法应用所选词缀。',
   },
@@ -53,6 +59,7 @@ export const customExaltMessages: Record<
     chance: '自然出現機率',
     apply: '套用',
     cancel: '取消',
+    reselect: '請再次使用崇高石，為目前的物品選擇詞綴。',
     empty: '沒有可新增的詞綴。',
     error: '無法套用所選詞綴。',
   },
@@ -64,6 +71,8 @@ export const customExaltMessages: Record<
     chance: '出現確率',
     apply: '適用',
     cancel: 'キャンセル',
+    reselect:
+      '高貴なオーブをもう一度使い、現在のアイテムに付けるモッドを選んでください。',
     empty: '追加できるモッドがありません。',
     error: '選択したモッドを適用できませんでした。',
   },
@@ -75,6 +84,8 @@ export const customExaltMessages: Record<
     chance: 'Probabilidad natural',
     apply: 'Aplicar',
     cancel: 'Cancelar',
+    reselect:
+      'Vuelve a usar el orbe exaltado para elegir un modificador para el objeto actual.',
     empty: 'No hay modificadores disponibles.',
     error: 'No se pudo aplicar el modificador.',
   },
@@ -86,6 +97,8 @@ export const customExaltMessages: Record<
     chance: 'Шанс появления',
     apply: 'Применить',
     cancel: 'Отмена',
+    reselect:
+      'Снова примените сферу возвышения, чтобы выбрать свойство для текущего предмета.',
     empty: 'Нет доступных свойств.',
     error: 'Не удалось применить свойство.',
   },
@@ -97,6 +110,7 @@ export const customExaltMessages: Record<
     chance: 'โอกาสปรากฏ',
     apply: 'ใช้',
     cancel: 'ยกเลิก',
+    reselect: 'ใช้ Exalted Orb อีกครั้งเพื่อเลือกม็อดสำหรับไอเทมปัจจุบัน',
     empty: 'ไม่มีม็อดที่เพิ่มได้',
     error: 'ไม่สามารถใช้ม็อดที่เลือกได้',
   },

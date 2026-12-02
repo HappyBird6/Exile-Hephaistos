@@ -534,11 +534,17 @@ function ReadyCraftingPage({
   const [selected, setSelected] = useState<Selection | null>(null)
   const [held, setHeld] = useState<WorkbenchResource | null>(null)
   const [customExaltEnabled, setCustomExaltEnabled] = useState(false)
-  const [customExaltRequest, setCustomExaltRequest] = useState<{
-    context: CustomExaltContext
-    key: typeof repeatContext
-    revision: number
-  } | null>(null)
+  const [customExaltState, setCustomExaltState] = useState<
+    | {
+        context: CustomExaltContext
+        key: typeof repeatContext
+        revision: number
+      }
+    | 'expired'
+    | null
+  >(null)
+  const customExaltRequest =
+    customExaltState === 'expired' ? null : customExaltState
   const [customExaltError, setCustomExaltError] = useState('')
   const [repeatEnabled, setRepeatEnabled] = useState(false)
   const [repeatPattern, setRepeatPattern] = useState('')
@@ -808,6 +814,8 @@ function ReadyCraftingPage({
     () => ({ inputs: repeatInputs, history: filmState.history }),
     [repeatInputs, filmState.history],
   )
+  if (customExaltRequest && customExaltRequest.key !== repeatContext)
+    setCustomExaltState('expired')
   const latestRepeatContext = useRef(repeatContext)
   const appliedRepeatRequests = useRef(new Set<string>())
   useLayoutEffect(() => {
@@ -1263,7 +1271,7 @@ function ReadyCraftingPage({
       concreteInitial(initial.data)
     setCustomExaltError('')
     setPointer(null)
-    setCustomExaltRequest({
+    setCustomExaltState({
       context: {
         state: structuredClone(state),
         abyss: storedFrame?.abyss
@@ -1279,13 +1287,11 @@ function ReadyCraftingPage({
   }
   async function confirmCustomExalt(modifierId: string) {
     const request = customExaltRequest
-    if (
-      !request ||
-      !initial.data ||
-      mutationLocked() ||
-      !isCurrentCraftContext(request.key)
-    )
+    if (!request || !initial.data || mutationLocked()) return
+    if (!isCurrentCraftContext(request.key)) {
+      setCustomExaltState('expired')
       return
+    }
     const controller = new AbortController()
     applyingRequest.current = controller
     setApplying({ controller, revision: request.revision, repeat: false })
@@ -1319,7 +1325,7 @@ function ReadyCraftingPage({
       draft.setActiveOmens(applied.result.remainingOmens)
       setSelected(null)
       setHeld(null)
-      setCustomExaltRequest(null)
+      setCustomExaltState(null)
       setAnnouncement(
         t('craft.applied', { name: customExaltMessages[locale].title }),
       )
@@ -2385,8 +2391,10 @@ function ReadyCraftingPage({
                       }
                       disabled={workbenchBusy}
                       onClick={() => {
-                        if (!mutationLocked())
+                        if (!mutationLocked()) {
+                          setCustomExaltState(null)
                           setCustomExaltEnabled((value) => !value)
+                        }
                       }}
                     >
                       <CurrencyImage
@@ -2841,6 +2849,9 @@ function ReadyCraftingPage({
                   )}
               </div>
               <div className="workbench-input-status">
+                {customExaltState === 'expired' && (
+                  <p role="status">{customExaltMessages[locale].reselect}</p>
+                )}
                 {mapping.data?.issues.map((issue, index) => (
                   <p key={index}>
                     {' '}
@@ -3313,7 +3324,7 @@ function ReadyCraftingPage({
           error={customExaltError}
           onApply={(id) => void confirmCustomExalt(id)}
           onClose={() => {
-            if (!mutationLocked()) setCustomExaltRequest(null)
+            if (!mutationLocked()) setCustomExaltState(null)
           }}
         />
       )}

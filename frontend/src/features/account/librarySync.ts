@@ -111,8 +111,12 @@ async function performSync(owner: string, retryId?: string): Promise<boolean> {
     let before = localDocuments(history, owner)
     const meta = await metadata(owner)
     guard(owner)
-    publishDeviceOnly(owner, meta.deviceOnly ?? [])
-    const response = await accountRequest('library', {}, owner)
+    const response = await accountRequest('library', {}, owner).catch(
+      (error) => {
+        publishDeviceOnly(owner, meta.deviceOnly ?? [], undefined)
+        throw error
+      },
+    )
     guard(owner)
     const limit = Number(response.headers.get('X-Library-Max-Document-Bytes'))
     const serverLimit =
@@ -125,13 +129,14 @@ async function performSync(owner: string, retryId?: string): Promise<boolean> {
     if (generation !== (meta.generation ?? 0)) {
       // A bulk clear wins over stale offline edits and unacknowledged uploads.
       meta.deviceOnly = []
-      publishDeviceOnly(owner, [])
+      publishDeviceOnly(owner, [], serverLimit)
       history = emptyFilms()
       await repo.save(history)
       before = localDocuments(history, owner)
       meta.baseline = meta.baseline.filter((d) => d.kind !== 'session')
       if (meta.pending?.kind === 'session') meta.pending = null
     }
+    publishDeviceOnly(owner, meta.deviceOnly ?? [], serverLimit)
     meta.generation = generation
     await saveMetadata(owner, meta)
     const references: unknown = await response.json()
@@ -210,7 +215,7 @@ async function performSync(owner: string, retryId?: string): Promise<boolean> {
     meta.deviceOnly = (meta.deviceOnly ?? []).filter((s) =>
       outstanding.has(s.id),
     )
-    publishDeviceOnly(owner, meta.deviceOnly)
+    publishDeviceOnly(owner, meta.deviceOnly, serverLimit)
     for (const write of plan.writes) {
       guard(owner)
       const rejected = write.kind === 'session' && rejections.has(write.id)
@@ -252,14 +257,14 @@ async function performSync(owner: string, retryId?: string): Promise<boolean> {
           })
         meta.pending = null
         await saveMetadata(owner, meta)
-        publishDeviceOnly(owner, meta.deviceOnly)
+        publishDeviceOnly(owner, meta.deviceOnly, serverLimit)
         continue
       }
       const saved = readDocuments([await result.json()])[0]!
       guard(owner)
       if (rejected) {
         meta.deviceOnly = meta.deviceOnly.filter((s) => s.id !== write.id)
-        publishDeviceOnly(owner, meta.deviceOnly)
+        publishDeviceOnly(owner, meta.deviceOnly, serverLimit)
       }
       meta.baseline = meta.baseline
         .filter((d) => documentKey(d) !== documentKey(saved))

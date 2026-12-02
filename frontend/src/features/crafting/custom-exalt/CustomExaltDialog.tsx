@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useLayoutEffect, useRef, useState } from 'react'
 import { useQuery } from '@tanstack/react-query'
 import type { Initial } from '../craftingApi'
 import { useI18n } from '../../../shared/i18n/i18n'
@@ -32,10 +32,19 @@ export function CustomExaltDialog({
     queryFn: ({ signal }) => customExaltChoices(context, initial, signal),
     retry: false,
   })
-  useEffect(() => {
+  useLayoutEffect(() => {
     const d = dialog.current!
+    const opener = document.activeElement
     d.showModal()
-    return () => d.close()
+    return () => {
+      d.close()
+      if (
+        opener instanceof HTMLElement &&
+        opener.isConnected &&
+        document.activeElement === document.body
+      )
+        opener.focus()
+    }
   }, [])
   const choice = choices.data?.find((c) => c.modifierId === selected)
   return (
