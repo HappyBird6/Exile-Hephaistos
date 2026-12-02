@@ -141,6 +141,7 @@ class AccountAccessIntegrationTest {
         .andExpect(status().isConflict());
     mvc.perform(get("/api/account/library").cookie(a.cookie()).header("X-Account-Id", a.id()))
         .andExpect(status().isOk())
+        .andExpect(header().string("X-Library-Max-Document-Bytes", "200000"))
         .andExpect(header().string("X-Library-Read-Batch-Size", "5"))
         .andExpect(content().json("[]"));
     mvc.perform(get("/api/admin/dashboard").cookie(a.cookie())).andExpect(status().isNotFound());

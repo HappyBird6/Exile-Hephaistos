@@ -42,6 +42,7 @@ import org.springframework.web.server.ResponseStatusException;
  *   <li>{@code saveSession(owner, id, version, generation, content)}: 세션을(를) 저장한다. 입력: {@code
  *       owner}(소유자), {@code id}(식별자), {@code version}(버전), {@code generation}(세대번호), {@code
  *       content}(내용). 반환: {@code Document}. 사용하는 예외: {@code ResponseStatusException}.
+ *   <li>{@code maxDocumentBytes()}: 계정 보관함의 문서당 UTF-8 바이트 한도를 반환한다.
  *   <li>{@code readBatchSize()}: {@code readBatchSize} 값을 조회한다. 반환: {@code int}.
  *   <li>{@code readBatch(owner, generation, references)}: 일괄실행을(를) 읽는다. 입력: {@code owner}(소유자),
  *       {@code generation}(세대번호), {@code references}(참조목록). 반환: {@code List<Document>}. 사용하는 예외:
@@ -117,6 +118,11 @@ public class PostgresAccountLibrary implements AccountLibrary {
     if (lockedGeneration(owner) != generation)
       throw new ResponseStatusException(HttpStatus.CONFLICT, "SESSIONS_CLEARED");
     return save(owner, "session", id, version, content);
+  }
+
+  @Override
+  public int maxDocumentBytes() {
+    return maxBytes;
   }
 
   @Override

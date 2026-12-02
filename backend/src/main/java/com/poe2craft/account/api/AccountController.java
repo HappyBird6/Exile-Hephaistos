@@ -76,6 +76,7 @@ public class AccountController {
     var snapshot = library.snapshot(sessions.owner(request));
     return org.springframework.http.ResponseEntity.ok()
         .header("X-Session-Generation", Long.toString(snapshot.generation()))
+        .header("X-Library-Max-Document-Bytes", Integer.toString(library.maxDocumentBytes()))
         .header("X-Library-Read-Batch-Size", Integer.toString(library.readBatchSize()))
         .body(snapshot.documents());
   }

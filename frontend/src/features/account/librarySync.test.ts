@@ -15,6 +15,7 @@ import { emptyFilms, startFilm } from '../crafting/workbenchHistory'
 import type { Document } from './libraryPlan'
 import { canonical, documentKey, planSync, mergeFilms } from './libraryPlan'
 const owner = 'account-one'
+let documentLimit = 200000
 let generation = 0
 let batchSize: number | null = null
 let remote: Document[],
@@ -23,6 +24,7 @@ let remote: Document[],
   loseResponse: boolean,
   failNetwork: boolean
 beforeEach(async () => {
+  documentLimit = 200000
   generation = 0
   batchSize = null
   localStorage.clear()
@@ -58,6 +60,7 @@ beforeEach(async () => {
           {
             headers: {
               'X-Session-Generation': String(generation),
+              'X-Library-Max-Document-Bytes': String(documentLimit),
               ...(batchSize === null
                 ? {}
                 : { 'X-Library-Read-Batch-Size': String(batchSize) }),
@@ -81,7 +84,8 @@ beforeEach(async () => {
         writes++
         const body = JSON.parse(String(init.body))
         if (
-          new TextEncoder().encode(JSON.stringify(body.content)).length > 200000
+          new TextEncoder().encode(JSON.stringify(body.content)).length >
+          documentLimit
         )
           return new Response(null, { status: 413 })
         if (body.version !== (existing?.version ?? 0))
@@ -540,17 +544,47 @@ it('keeps an oversized recovery local while syncing later sessions to another de
     expect((await films()).map((f) => f.id)).toEqual([base.id, 'small'])
     await syncLibrary(owner)
     expect(writes).toBe(2)
+    const saved = await repo.load()
+    const large = saved.films[0]!
+    await repo.save({
+      ...saved,
+      films: [
+        { ...large, frames: [...large.frames, large.frames[0]!] },
+        ...saved.films.slice(1),
+        { ...base, id: 'later' },
+      ],
+    })
+    await syncLibrary(owner)
+    expect(writes).toBe(3)
+    expect(remote.map((d) => d.id)).toEqual(['small', 'later'])
     const firstDevice = indexedDB
     vi.stubGlobal('indexedDB', new IDBFactory())
     await syncLibrary(owner)
-    expect((await films()).map((f) => f.id)).toEqual(['small'])
+    expect((await films()).map((f) => f.id)).toEqual(['small', 'later'])
     vi.stubGlobal('indexedDB', firstDevice)
     const current = await repo.load()
-    await repo.save({ ...current, films: [base, current.films[1]!] })
+    await repo.save({ ...current, films: [base, ...current.films.slice(1)] })
     await syncLibrary(owner)
-    expect(remote.map((d) => d.id).sort()).toEqual(['original', 'small'])
+    expect(remote.map((d) => d.id).sort()).toEqual([
+      'later',
+      'original',
+      'small',
+    ])
     expect(useDeviceOnlySessions.getState().ids.size).toBe(0)
   } finally {
     await repo.close()
   }
+})
+
+it('reconsiders the same local session when the server raises its size limit', async () => {
+  await seed()
+  await edit('x'.repeat(210000))
+  await syncLibrary(owner)
+  await syncLibrary(owner)
+  expect(writes).toBe(1)
+  documentLimit = 250000
+  await syncLibrary(owner)
+  expect(writes).toBe(2)
+  expect(remote[0]?.id).toBe('original')
+  expect(useDeviceOnlySessions.getState().ids.size).toBe(0)
 })

@@ -21,7 +21,7 @@ import { emptyFilms, historyStorageKey } from '../crafting/workbenchHistory'
 import type { Films } from '../crafting/workbenchHistory'
 
 type Metadata = {
-  deviceOnly?: { id: string; bytes: number }[]
+  deviceOnly?: { id: string; bytes: number; serverLimit?: number }[]
   baseline: Document[]
   pending: Document | null
   generation?: number
@@ -98,6 +98,9 @@ async function performSync(owner: string): Promise<boolean> {
     publishDeviceOnly(owner, meta.deviceOnly ?? [])
     const response = await accountRequest('library', {}, owner)
     guard(owner)
+    const limit = Number(response.headers.get('X-Library-Max-Document-Bytes'))
+    const serverLimit =
+      Number.isSafeInteger(limit) && limit > 0 ? limit : undefined
     const generation = Number(
       response.headers.get('X-Session-Generation') ?? '0',
     )
@@ -172,7 +175,12 @@ async function performSync(owner: string): Promise<boolean> {
         meta.deviceOnly.find((s) => s.id === write.id)
       const contentBytes = () =>
         new TextEncoder().encode(JSON.stringify(write.content)).byteLength
-      if (rejected && rejected.bytes === contentBytes()) continue
+      if (
+        rejected &&
+        (serverLimit === undefined || rejected.serverLimit === serverLimit) &&
+        contentBytes() >= rejected.bytes
+      )
+        continue
       meta.pending = write
       await saveMetadata(owner, meta)
       let result: Response
@@ -200,7 +208,11 @@ async function performSync(owner: string): Promise<boolean> {
         guard(owner)
         meta.deviceOnly = meta.deviceOnly
           .filter((s) => s.id !== write.id)
-          .concat({ id: write.id, bytes: contentBytes() })
+          .concat({
+            id: write.id,
+            bytes: contentBytes(),
+            ...(serverLimit === undefined ? {} : { serverLimit }),
+          })
         meta.pending = null
         await saveMetadata(owner, meta)
         publishDeviceOnly(owner, meta.deviceOnly)

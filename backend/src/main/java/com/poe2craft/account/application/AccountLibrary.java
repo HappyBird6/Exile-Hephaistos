@@ -12,6 +12,7 @@ import java.util.UUID;
  * <p>생성자·메서드:
  *
  * <ul>
+ *   <li>{@code maxDocumentBytes()}: 계정 보관함의 문서당 UTF-8 바이트 한도를 반환한다.
  *   <li>{@code readBatchSize()}: 일괄실행·크기을(를) 읽는다. 반환: {@code int}.
  *   <li>{@code readBatch(owner, generation, references)}: 일괄실행을(를) 읽는다. 입력: {@code owner}(소유자),
  *       {@code generation}(세대번호), {@code references}(참조목록). 반환: {@code List<Document>}.
@@ -108,6 +109,8 @@ public interface AccountLibrary {
    * </ul>
    */
   record ReadKey(String kind, String id, long version) {}
+
+  int maxDocumentBytes();
 
   int readBatchSize();
 
