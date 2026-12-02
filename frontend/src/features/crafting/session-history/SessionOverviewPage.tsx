@@ -21,6 +21,8 @@ import { sessionTitle } from '../session-library/sessionTitle'
 import './history.css'
 import '../compact-viewport/mobileWorkbench.css'
 
+import { RevealCondition } from '../currency-prices/SelectedStepChance'
+
 export function SessionOverviewPage({
   id,
   source,
@@ -130,6 +132,7 @@ export function SessionOverviewPage({
                 cursor={film.frames.length - 1}
                 sessionSummary
               />
+              {!source && <RevealCondition film={film} />}
               <span className="history-state-count">
                 {film.frames.length} {text.count}
               </span>

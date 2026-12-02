@@ -104,6 +104,18 @@ export function SupportChance({
   )
 }
 
+export function RevealCondition({ film }: { film: Film }) {
+  const { locale } = useI18n()
+  return film.rulesetIdentity &&
+    validStepChance(film.projectedRouteChance) &&
+    film.projectedRouteChance.assumesEligibleReveal ? (
+    <details key={film.id}>
+      <summary>{acquisitionRouteMessages[locale].rules}</summary>
+      {priceMessages[locale].assumedReveal}
+    </details>
+  ) : null
+}
+
 export function RouteChanceSummary({
   film,
 }: {

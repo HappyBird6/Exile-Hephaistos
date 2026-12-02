@@ -258,3 +258,28 @@ it('renders a public source without reading or importing any private session', a
   client.clear()
   load.mockRestore()
 })
+
+it.each([false, true])(
+  'explains eligible reveal once in the saved overview, conditional=%s',
+  async (conditional) => {
+    setLocale('en')
+    const { history } = await twoSteps()
+    const film = history.films[0]!
+    film.projectedRouteChance = {
+      probability: 0.4,
+      ...(conditional ? { assumesEligibleReveal: true as const } : {}),
+    }
+    const client = new QueryClient({
+      defaultOptions: { queries: { retry: false, staleTime: Infinity } },
+    })
+    client.setQueryData(['session-overview', film.id], film)
+    render(
+      <QueryClientProvider client={client}>
+        <SessionOverviewPage id={film.id} />
+      </QueryClientProvider>,
+    )
+    expect(screen.queryAllByText('Calculation rules')).toHaveLength(
+      conditional ? 1 : 0,
+    )
+  },
+)
