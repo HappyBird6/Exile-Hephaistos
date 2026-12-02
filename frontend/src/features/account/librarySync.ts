@@ -21,6 +21,8 @@ import { emptyFilms, historyStorageKey } from '../crafting/workbenchHistory'
 import type { Films } from '../crafting/workbenchHistory'
 
 type Metadata = {
+  // Null records a successful headerless index; older checkpoints have no field.
+  lastDocumentLimit?: number | null
   deviceOnly?: {
     id: string
     bytes: number
@@ -111,34 +113,16 @@ async function performSync(owner: string, retryId?: string): Promise<boolean> {
     let before = localDocuments(history, owner)
     const meta = await metadata(owner)
     guard(owner)
-    const response = await accountRequest('library', {}, owner).catch(
-      (error) => {
-        publishDeviceOnly(owner, meta.deviceOnly ?? [], undefined)
-        throw error
-      },
-    )
+    publishDeviceOnly(owner, meta.deviceOnly ?? [], meta.lastDocumentLimit)
+    const response = await accountRequest('library', {}, owner)
     guard(owner)
     const limit = Number(response.headers.get('X-Library-Max-Document-Bytes'))
-    const serverLimit =
-      Number.isSafeInteger(limit) && limit > 0 ? limit : undefined
+    const serverLimit = Number.isSafeInteger(limit) && limit > 0 ? limit : null
     const generation = Number(
       response.headers.get('X-Session-Generation') ?? '0',
     )
     if (!Number.isSafeInteger(generation) || generation < 0)
       throw Error('INVALID_GENERATION')
-    if (generation !== (meta.generation ?? 0)) {
-      // A bulk clear wins over stale offline edits and unacknowledged uploads.
-      meta.deviceOnly = []
-      publishDeviceOnly(owner, [], serverLimit)
-      history = emptyFilms()
-      await repo.save(history)
-      before = localDocuments(history, owner)
-      meta.baseline = meta.baseline.filter((d) => d.kind !== 'session')
-      if (meta.pending?.kind === 'session') meta.pending = null
-    }
-    publishDeviceOnly(owner, meta.deviceOnly ?? [], serverLimit)
-    meta.generation = generation
-    await saveMetadata(owner, meta)
     const references: unknown = await response.json()
     if (
       !Array.isArray(references) ||
@@ -154,6 +138,21 @@ async function performSync(owner: string, retryId?: string): Promise<boolean> {
       new Set(references.map(documentKey)).size !== references.length
     )
       throw Error('INVALID_LIBRARY_INDEX')
+    guard(owner)
+    meta.lastDocumentLimit = serverLimit
+    if (generation !== (meta.generation ?? 0)) {
+      // A bulk clear wins over stale offline edits and unacknowledged uploads.
+      meta.deviceOnly = []
+      publishDeviceOnly(owner, [], serverLimit)
+      history = emptyFilms()
+      await repo.save(history)
+      before = localDocuments(history, owner)
+      meta.baseline = meta.baseline.filter((d) => d.kind !== 'session')
+      if (meta.pending?.kind === 'session') meta.pending = null
+    }
+    publishDeviceOnly(owner, meta.deviceOnly ?? [], serverLimit)
+    meta.generation = generation
+    await saveMetadata(owner, meta)
     const remote = await readRemoteLibrary(
       owner,
       generation,
@@ -188,13 +187,17 @@ async function performSync(owner: string, retryId?: string): Promise<boolean> {
       resolved.local,
       remote,
       (write, json) => {
-        if (retryId !== undefined || write.kind !== 'session' || !write.content)
-          return
+        if (write.kind !== 'session' || !write.content) return
         const entry = rejections.get(write.id)
         if (!entry) return
         if (
+          retryId === write.id &&
+          (!entry.documentTooLarge || serverLimit === null)
+        )
+          return
+        if (
           entry.documentTooLarge &&
-          serverLimit !== undefined &&
+          serverLimit !== null &&
           entry.serverLimit !== serverLimit
         )
           return
@@ -253,7 +256,7 @@ async function performSync(owner: string, retryId?: string): Promise<boolean> {
             bytes: new TextEncoder().encode(JSON.stringify(write.content))
               .byteLength,
             documentTooLarge: error.documentTooLarge,
-            ...(serverLimit === undefined ? {} : { serverLimit }),
+            ...(serverLimit === null ? {} : { serverLimit }),
           })
         meta.pending = null
         await saveMetadata(owner, meta)

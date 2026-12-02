@@ -16,6 +16,7 @@ import type { Document } from './libraryPlan'
 import { canonical, documentKey, planSync, mergeFilms } from './libraryPlan'
 const owner = 'account-one'
 let requestLimit = Infinity
+let failIndex = false
 let advertiseLimit = true
 let documentLimit = 200000
 let generation = 0
@@ -26,6 +27,7 @@ let remote: Document[],
   loseResponse: boolean,
   failNetwork: boolean
 beforeEach(async () => {
+  failIndex = false
   advertiseLimit = true
   requestLimit = Infinity
   documentLimit = 200000
@@ -53,6 +55,8 @@ beforeEach(async () => {
       expect((init?.headers as Record<string, string>)['X-Account-Id']).toBe(
         owner,
       )
+      if (path.endsWith('/library') && failIndex)
+        return new Response(null, { status: 503 })
       if (path.endsWith('/library'))
         return Response.json(
           remote.map((d) => ({
@@ -671,4 +675,26 @@ it('holds proxy rejections through ordinary syncs and retries just the selected 
   } finally {
     await repo.close()
   }
+})
+
+it('keeps retry eligibility on a failed index and rechecks the fresh limit before a row PUT', async () => {
+  await seed()
+  await edit('x'.repeat(210000))
+  await syncLibrary(owner)
+  expect(writes).toBe(1)
+  for (const header of [true, false]) {
+    advertiseLimit = header
+    await syncLibrary(owner)
+    failIndex = true
+    await expect(syncLibrary(owner)).rejects.toMatchObject({ status: 503 })
+    expect(useDeviceOnlySessions.getState().ids.has('original')).toBe(true)
+    expect(useDeviceOnlySessions.getState().retryable.has('original')).toBe(
+      !header,
+    )
+    failIndex = false
+  }
+  advertiseLimit = true
+  await syncLibrary(owner, 'original')
+  expect(writes).toBe(1)
+  expect(useDeviceOnlySessions.getState().retryable.size).toBe(0)
 })
