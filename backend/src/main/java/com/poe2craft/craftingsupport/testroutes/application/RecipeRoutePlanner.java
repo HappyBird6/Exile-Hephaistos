@@ -3332,11 +3332,23 @@ public final class RecipeRoutePlanner {
       if (capacity.remainingPrefixes() == 0 && capacity.remainingSuffixes() == 0) return false;
     }
     if (choice.followup() == null) return true;
-    if (plans == null) plans = new FollowupPlans(simulator, outcome.state());
+    var next = outcome.state();
     var followup = choice.followup();
-    if (outcome.state().desecrated().stream().anyMatch(slot -> slot.modifierId() == null)) {
-      var abyss = plans.abyss();
-      var plan = plans.hiddenPlan(followup);
+    if (next.desecrated().stream().anyMatch(slot -> slot.modifierId() == null)) {
+      AbyssCraftingState abyss;
+      AbyssCraftingPlan plan;
+      if (plans == null) {
+        var workbench = simulator.forItem(next);
+        abyss = AbyssCraftingState.from(next, workbench.catalog());
+        plan =
+            workbench.abyssPlan(
+                abyss,
+                WorkbenchCurrency.valueOf(followup.action()),
+                Set.copyOf(followup.omenIds()));
+      } else {
+        abyss = plans.abyss();
+        plan = plans.hiddenPlan(followup);
+      }
       if (requireSafeFollowup
           && plan.branches().stream()
               .anyMatch(branch -> !keepsProtected(branch.remaining().knownItem(), protectedIds)))
@@ -3357,7 +3369,12 @@ public final class RecipeRoutePlanner {
                           && b.candidates().stream()
                               .anyMatch(m -> intendedTiers(choice).contains(m.id())));
     }
-    var plan = plans.regularPlan(followup);
+    var plan =
+        plans == null
+            ? simulator
+                .forItem(next)
+                .recipePlan(next, WorkbenchCurrency.valueOf(followup.action()), followup.omens())
+            : plans.regularPlan(followup);
     if (requireSafeFollowup
         && plan.branches().stream()
             .anyMatch(branch -> !keepsProtected(branch.remaining(), protectedIds))) return false;
