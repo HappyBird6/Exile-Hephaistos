@@ -548,6 +548,70 @@ class WorkbenchReferenceControllerTest {
           .andExpect(status().isUnprocessableEntity());
   }
 
+  /** 미확인 증강물과 미공개 슬롯이 있는 장비는 참조 정의를 볼 수 있지만 동적 부여 후보는 없다. */
+  @Test
+  void unresolvedAugmentAndHiddenSlotKeepDefinitionsButDisableAllAcquisitions() throws Exception {
+    var hidden =
+        rare()
+            .withDesecrated(
+                List.of(
+                    new ItemState.DesecratedSlot(
+                        "explicit-0", ModifierDefinition.AffixType.SUFFIX, null, 40, "ALTERED")));
+    var unresolved =
+        hidden.withObservations(
+            new ItemObservations(null, List.of("Unknown installed modifier effect"), List.of()));
+    var dynamic =
+        json.treeToValue(
+            request("modifier-pools", Map.of("state", unresolved, "dynamic", true)),
+            ModifierReferenceService.Reference.class);
+    var definitions = request("modifier-pools", Map.of("state", unresolved, "dynamic", false));
+    assertThat(definitions)
+        .isEqualTo(request("modifier-pools", Map.of("state", hidden, "dynamic", false)));
+    var all = json.treeToValue(definitions, ModifierReferenceService.Reference.class);
+    assertThat(all.entries())
+        .extracting(ModifierReferenceService.Entry::kind)
+        .contains("ordinary", "desecrated", "essence");
+    assertThat(all.entries())
+        .allSatisfy(
+            entry -> {
+              assertThat(entry.eligible()).isTrue();
+              assertThat(entry.reasons()).isEmpty();
+            });
+    assertThat(dynamic.staticRevision()).isEqualTo(all.revision());
+    assertThat(dynamic.entries())
+        .usingRecursiveComparison()
+        .ignoringFields("eligible", "reasons")
+        .isEqualTo(all.entries());
+    assertThat(dynamic.entries())
+        .allSatisfy(
+            entry -> {
+              assertThat(entry.eligible()).isFalse();
+              assertThat(entry.reasons()).containsExactly("STATE_RESTRICTION");
+            });
+    var resolved =
+        json.treeToValue(
+            request("modifier-pools", Map.of("state", hidden, "dynamic", true)),
+            ModifierReferenceService.Reference.class);
+    assertThat(resolved.entries()).anyMatch(ModifierReferenceService.Entry::eligible);
+    // 정적 정의가 캐시된 뒤에도 변환 전 원본의 공개 표식과 변환된 슬롯 구조를 모두 검사한다.
+    ObjectNode wrongRarity = json.valueToTree(unresolved);
+    wrongRarity.put("rarity", "MAGIC");
+    ObjectNode missingModifier = json.valueToTree(unresolved);
+    ((ObjectNode) missingModifier.requiredAt("/desecrated/0"))
+        .put("modifierId", "amulet:suffix:of-the-brute");
+    for (var invalid : List.of(wrongRarity, missingModifier)) {
+      for (boolean mode : List.of(false, true)) {
+        mvc.perform(
+                post("/api/v1/crafting/workbench/modifier-pools")
+                    .header(RulesetBoundary.HEADER, RulesetBoundary.identity())
+                    .contentType(MediaType.APPLICATION_JSON)
+                    .content(json.writeValueAsBytes(Map.of("state", invalid, "dynamic", mode))))
+            .andExpect(status().isUnprocessableEntity())
+            .andExpect(jsonPath("$.code").value("INVALID_CRAFTING_REQUEST"));
+      }
+    }
+  }
+
   @Test
   void candidateReferencePreservesCatalystQualityWithKnownAndHiddenSlots() throws Exception {
     var plain = rare();

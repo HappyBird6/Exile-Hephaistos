@@ -7,6 +7,7 @@ import com.poe2craft.craftingsupport.recommendation.api.SupportRecommendationCon
 import com.poe2craft.shared.crafting.api.CraftingCatalogController;
 import com.poe2craft.workbench.api.CustomExaltController;
 import com.poe2craft.workbench.api.WorkbenchController;
+import com.poe2craft.workbench.api.WorkbenchReferenceController;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ProblemDetail;
 import org.springframework.http.converter.HttpMessageNotReadableException;
@@ -34,6 +35,7 @@ import org.springframework.web.method.annotation.MethodArgumentTypeMismatchExcep
       CraftingCatalogController.class,
       BasicPathController.class,
       WorkbenchController.class,
+      WorkbenchReferenceController.class,
       CustomExaltController.class,
       SupportAssessmentController.class,
       SupportRecommendationController.class

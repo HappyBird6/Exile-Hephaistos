@@ -30,6 +30,8 @@ import java.util.*;
  *       {@code slots}(슬롯목록), {@code offer}(offer). 사용하는 예외: {@code IllegalArgumentException}.
  *   <li>{@code from(state, catalog)}: 다른 표현의 입력을 현재 표현으로 바꾼다. 입력: {@code state}(상태), {@code
  *       catalog}(카탈로그). 반환: {@code AbyssCraftingState}.
+ *   <li>{@code forModifierReference(state, catalog)}: 원본과 변환된 슬롯의 구조를 검사해 조회용 상태를 반환한다.
+ *   <li>{@code slotsFrom(state, catalog)}: 저장된 명시 옵션·훼손 표식을 슬롯 상태로 변환한다.
  *   <li>{@code knownItem()}: 알려진·아이템 값을 조회·구성한다. 반환: {@code ItemState}.
  *   <li>{@code storedItem()}: 저장된·아이템 값을 조회·구성한다. 반환: {@code ItemState}.
  *   <li>{@code validate(catalog)}: 입력의 구조·값·지원 조건을 검증한다. 입력: {@code catalog}(카탈로그). 사용하는 예외: {@code
@@ -193,6 +195,21 @@ public record AbyssCraftingState(ItemState item, List<Slot> slots, Offer offer) 
   }
 
   public static AbyssCraftingState from(ItemState state, ItemCatalog catalog) {
+    var result = slotsFrom(state, catalog);
+    result.validate(catalog);
+    return result;
+  }
+
+  /** 미확인 증강이 있는 아이템의 옵션 목록을 조회한다. 저장된 표식이 슬롯 변환 중 유실되지 않도록 원본도 검증한다. */
+  public static AbyssCraftingState forModifierReference(ItemState state, ItemCatalog catalog) {
+    if (!new ItemStateValidator(catalog).validate(state).isEmpty())
+      throw new IllegalArgumentException("Invalid item for modifier reference");
+    var result = slotsFrom(state, catalog);
+    result.validateStructure(catalog);
+    return result;
+  }
+
+  private static AbyssCraftingState slotsFrom(ItemState state, ItemCatalog catalog) {
     var slots = new ArrayList<Slot>();
     // 실제 훼손 슬롯 ID는 보존하고, 일반 옵션의 기본 ID가 겹칠 때만 남은 번호를 발급한다.
     int nextIndex = state.explicits().size();
@@ -237,9 +254,7 @@ public record AbyssCraftingState(ItemState item, List<Slot> slots, Offer offer) 
                 slots.add(
                     new Slot(
                         s.id(), s.side(), null, true, s.minimumModifierLevel(), s.revealPool())));
-    var result = new AbyssCraftingState(withExplicits(state, List.of()), slots, null);
-    result.validate(catalog);
-    return result;
+    return new AbyssCraftingState(withExplicits(state, List.of()), slots, null);
   }
 
   /** 일반 슬롯의 기본 번호가 점유된 경우에만 대체 번호가 실제 훼손 슬롯과 겹치는지 확인한다. */

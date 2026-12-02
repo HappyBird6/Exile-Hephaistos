@@ -46,9 +46,7 @@ import org.springframework.stereotype.Service;
  *       crafting}(제작).
  *   <li>{@code ModifierReferenceService(crafting, settings)}: 전달받은 값으로 구성원을 초기화한다. 입력: {@code
  *       crafting}(제작), {@code settings}(운영설정).
- *   <li>{@code describe(input, dynamic)}: describe 처리에서 {@code crafting.abyssCatalog}, {@code
- *       AbyssCraftingState.from}을(를) 사용한다. 입력: {@code input}(입력), {@code dynamic}(dynamic). 반환:
- *       {@code Reference}.
+ *   <li>{@code describe(input, dynamic)}: 아이템과 슬롯을 검증하고 정적 옵션 목록 또는 현재 상태의 후보와 제외 사유를 반환한다.
  *   <li>{@code exclusions(state, abyss, resolver, d, replacingHidden)}: exclusions 처리에서 {@code
  *       abyss.slots}, {@code slot.modifier}을(를) 사용한다. 입력: {@code state}(상태), {@code abyss}(훼손),
  *       {@code resolver}(resolver), {@code d}(d), {@code replacingHidden}(replacing·미공개). 반환:
@@ -285,8 +283,11 @@ public final class ModifierReferenceService {
 
   public Reference describe(ItemState input, boolean dynamic) {
     var catalog = crafting.abyssCatalog(input);
-    var abyss = AbyssCraftingState.from(input, catalog);
-    abyss.validate(catalog);
+    boolean unresolved = SocketAugmentText.hasUnresolvedCraftingEffects(input);
+    var abyss =
+        unresolved
+            ? AbyssCraftingState.forModifierReference(input, catalog)
+            : AbyssCraftingState.from(input, catalog);
     if (!dynamic) {
       var shared = staticReferences.get(catalog);
       if (shared != null) {
@@ -321,9 +322,13 @@ public final class ModifierReferenceService {
                 input.installedAugments(),
                 input.qualityInfused())
             : input;
-    boolean sanctified = input.conditions().contains(ItemState.Condition.SANCTIFIED);
+    boolean additionsBlocked =
+        unresolved || input.conditions().contains(ItemState.Condition.SANCTIFIED);
+    boolean evaluateCandidates = dynamic && !additionsBlocked;
+    var commonReasons =
+        dynamic && additionsBlocked ? List.of("STATE_RESTRICTION") : List.<String>of();
     var natural =
-        !dynamic || sanctified
+        !evaluateCandidates
             ? Set.<String>of()
             : (input.desecrated().stream().anyMatch(s -> s.modifierId() == null)
                     ? new AbyssProbabilityComparison(catalog)
@@ -333,7 +338,7 @@ public final class ModifierReferenceService {
     var hidden =
         abyss.slots().stream().filter(s -> s.desecrated() && s.modifier() == null).toList();
     var reveal = new HashSet<String>();
-    if (dynamic && !sanctified)
+    if (evaluateCandidates)
       for (var slot : hidden) reveal.addAll(abyss.eligibleRevealIds(slot.id(), catalog));
     var targets = new TreeMap<String, List<String>>();
     simulator
@@ -347,7 +352,8 @@ public final class ModifierReferenceService {
       if (d.layer() != ModifierDefinition.Layer.EXPLICIT) continue;
       if ((d.weight() > 0 || d.tags().contains("augment_pool"))
           && !d.tags().contains("reveal_only")) {
-        var reasons = dynamic ? exclusions(state, abyss, resolver, d, false) : List.<String>of();
+        var reasons =
+            evaluateCandidates ? exclusions(state, abyss, resolver, d, false) : commonReasons;
         if (dynamic && !natural.contains(d.id()) && reasons.isEmpty())
           reasons = List.of("STATE_RESTRICTION");
         entries.add(
@@ -356,13 +362,16 @@ public final class ModifierReferenceService {
       }
       if (d.tags().contains("reveal_only") || d.tags().contains("unveiled_mod")) {
         var reasons =
-            dynamic ? exclusions(state, abyss, resolver, d, !hidden.isEmpty()) : List.<String>of();
+            evaluateCandidates
+                ? exclusions(state, abyss, resolver, d, !hidden.isEmpty())
+                : commonReasons;
         if (dynamic && !hidden.isEmpty() && !reveal.contains(d.id()) && reasons.isEmpty())
           reasons = List.of("REVEAL_POOL");
         entries.add(new Entry(d.id(), "desecrated", reasons.isEmpty(), reasons, List.of()));
       }
       if (targets.containsKey(d.id())) {
-        var reasons = dynamic ? exclusions(state, abyss, resolver, d, false) : List.<String>of();
+        var reasons =
+            evaluateCandidates ? exclusions(state, abyss, resolver, d, false) : commonReasons;
         entries.add(
             new Entry(
                 d.id(),
@@ -400,8 +409,6 @@ public final class ModifierReferenceService {
       ModifierPoolResolver resolver,
       ModifierDefinition d,
       boolean replacingHidden) {
-    if (state.conditions().contains(ItemState.Condition.SANCTIFIED))
-      return List.of("STATE_RESTRICTION");
     int reservedPrefixes =
         (int)
             abyss.slots().stream()
