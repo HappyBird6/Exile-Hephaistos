@@ -26,6 +26,26 @@ function wireDefaults(value: unknown): unknown {
 }
 const byId = (a: Modifier, b: Modifier) =>
   a.modifierId < b.modifierId ? -1 : a.modifierId > b.modifierId ? 1 : 0
+/** Flat items use modifier ID order on the wire. Older observations can select slots in display order. */
+export function explicitSlotIds(
+  item: ConcreteItem,
+  orderedModifiers = [...item.explicits].sort(byId),
+) {
+  const marks = item.desecrated ?? []
+  const reserved = new Set(marks.map((mark) => mark.id))
+  const ids = new Map<string, string>()
+  let nextIndex = orderedModifiers.length
+  for (const [index, modifier] of orderedModifiers.entries()) {
+    const marked = marks.find((mark) => mark.modifierId === modifier.modifierId)
+    let id = marked?.id ?? `explicit-${index}`
+    if (!marked) {
+      while (reserved.has(id)) id = `explicit-${nextIndex++}`
+    }
+    ids.set(modifier.modifierId, id)
+  }
+  return ids
+}
+
 export const sameModifier = (a: Modifier, b: Modifier) =>
   equivalent(wireDefaults(a), wireDefaults(b))
 

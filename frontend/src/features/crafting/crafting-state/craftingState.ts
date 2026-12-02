@@ -2,17 +2,18 @@ import type { ConcreteItem } from '../workbenchApi'
 import type { Initial } from '../craftingApi'
 import type { AbyssState } from './types'
 import { validAbyssResponse } from '../abyssResponse'
-import { itemFromSlots, sameItemState } from './itemIdentity'
+import { explicitSlotIds, itemFromSlots, sameItemState } from './itemIdentity'
 
 /** Saved offers belong to the frame; this fallback is only for common states without an offer. */
 export function abyssFromConcrete(
   state: ConcreteItem,
   initial: Initial,
 ): AbyssState {
+  const ids = explicitSlotIds(state)
   const result: AbyssState = {
     item: { ...state, explicits: [], desecrated: [] },
     slots: [
-      ...state.explicits.map((modifier, index) => {
+      ...state.explicits.map((modifier) => {
         const marked = state.desecrated?.find(
           (slot) => slot.modifierId === modifier.modifierId,
         )
@@ -20,7 +21,7 @@ export function abyssFromConcrete(
         if (side !== 'PREFIX' && side !== 'SUFFIX')
           throw new Error('Invalid modifier side')
         return {
-          id: marked?.id ?? `explicit-${index}`,
+          id: ids.get(modifier.modifierId)!,
           side,
           modifier,
           desecrated: !!marked,

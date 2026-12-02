@@ -7,6 +7,7 @@ import com.poe2craft.shared.item.ItemStateValidator;
 import com.poe2craft.shared.item.ModifierDefinition;
 import com.poe2craft.shared.item.ModifierDefinition.AffixType;
 import com.poe2craft.shared.item.ModifierInstance;
+import com.poe2craft.shared.item.SocketAugmentText;
 import java.util.*;
 
 /**
@@ -192,24 +193,41 @@ public record AbyssCraftingState(ItemState item, List<Slot> slots, Offer offer) 
 
   public static AbyssCraftingState from(ItemState state, ItemCatalog catalog) {
     var slots = new ArrayList<Slot>();
+    // 실제 훼손 슬롯 ID는 보존하고, 일반 옵션의 기본 ID가 겹칠 때만 남은 번호를 발급한다.
+    int nextIndex = state.explicits().size();
     for (int i = 0; i < state.explicits().size(); i++) {
       var m = state.explicits().get(i);
       var d =
           catalog
               .find(m.modifierId())
               .orElseThrow(() -> new IllegalArgumentException("Unknown slot or modifier"));
-      var marked =
-          state.desecrated().stream()
-              .filter(s -> m.modifierId().equals(s.modifierId()))
-              .findFirst();
-      slots.add(
-          new Slot(
-              marked.map(ItemState.DesecratedSlot::id).orElse("explicit-" + i),
-              d.affixType(),
-              m,
-              marked.isPresent(),
-              marked.map(ItemState.DesecratedSlot::minimumModifierLevel).orElse(null),
-              marked.map(ItemState.DesecratedSlot::revealPool).orElse(null)));
+      String id = "explicit-" + i;
+      boolean reserved = false;
+      ItemState.DesecratedSlot marked = null;
+      for (var slot : state.desecrated()) {
+        if (m.modifierId().equals(slot.modifierId())) {
+          marked = slot;
+          break;
+        }
+        if (id.equals(slot.id())) reserved = true;
+      }
+      if (marked != null) {
+        slots.add(
+            new Slot(
+                marked.id(),
+                d.affixType(),
+                m,
+                true,
+                marked.minimumModifierLevel(),
+                marked.revealPool()));
+      } else {
+        if (reserved) {
+          do {
+            id = "explicit-" + nextIndex++;
+          } while (hasSavedSlotId(state, id));
+        }
+        slots.add(new Slot(id, d.affixType(), m, false));
+      }
     }
     state.desecrated().stream()
         .filter(s -> s.modifierId() == null)
@@ -221,6 +239,12 @@ public record AbyssCraftingState(ItemState item, List<Slot> slots, Offer offer) 
     var result = new AbyssCraftingState(withExplicits(state, List.of()), slots, null);
     result.validate(catalog);
     return result;
+  }
+
+  /** 일반 슬롯의 기본 번호가 점유된 경우에만 대체 번호가 실제 훼손 슬롯과 겹치는지 확인한다. */
+  private static boolean hasSavedSlotId(ItemState state, String id) {
+    for (var slot : state.desecrated()) if (id.equals(slot.id())) return true;
+    return false;
   }
 
   /** Evaluation projection only: unrevealed slots contribute no invented stat values. */
@@ -252,10 +276,7 @@ public record AbyssCraftingState(ItemState item, List<Slot> slots, Offer offer) 
   }
 
   public void validate(ItemCatalog catalog) {
-    if (item.observations() != null
-        && item.observations().needsAugmentResolution()
-        && com.poe2craft.shared.item.SocketAugmentText.affectsCrafting(
-            item.observations().augmentEffects()))
+    if (SocketAugmentText.hasUnresolvedCraftingEffects(item))
       throw new IllegalArgumentException(
           "Installed Augment names and counts must be resolved before crafting; observations are"
               + " preserved.");

@@ -4,6 +4,7 @@ import static org.assertj.core.api.Assertions.*;
 
 import com.poe2craft.shared.item.ItemCatalog;
 import com.poe2craft.shared.item.ItemObservations;
+import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ModifierDefinition.AffixType;
 import com.poe2craft.shared.item.ModifierInstance;
 import java.util.*;
@@ -73,6 +74,26 @@ class AbyssCraftingStateTest {
         .isInstanceOf(IllegalArgumentException.class);
     assertThat(unresolved.observations().augmentEffects())
         .containsExactly("Unknown installed effect (rune)");
+  }
+
+  /** 일반 슬롯과 겹치는 저장 ID, 연속된 예비 ID, 공개 후 예약된 ID까지 피해 손실 없이 왕복한다. */
+  @Test
+  void syntheticSlotIdsPreserveSavedIdentitiesAndUncontestedIndices() {
+    var state =
+        fixture
+            .rare(
+                82, "", "amulet:prefix:hale", "amulet:suffix:of-the-brute", "amulet:prefix:adept-s")
+            .withDesecrated(
+                List.of(
+                    new ItemState.DesecratedSlot(
+                        "explicit-3", AffixType.SUFFIX, "amulet:suffix:of-the-brute"),
+                    new ItemState.DesecratedSlot("explicit-0", AffixType.SUFFIX, null, 40)));
+    var restored = AbyssCraftingState.from(state, catalog);
+    assertThat(restored.slots())
+        .extracting(AbyssCraftingState.Slot::id)
+        .containsExactly("explicit-4", "explicit-1", "explicit-3", "explicit-0");
+    assertThat(restored.storedItem()).isEqualTo(state);
+    assertThat(AbyssCraftingState.from(restored.storedItem(), catalog)).isEqualTo(restored);
   }
 
   @Test

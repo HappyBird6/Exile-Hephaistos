@@ -343,6 +343,14 @@ public final class SocketAugmentText {
     return List.copyOf(result);
   }
 
+  /** 원문으로만 보존된 장착 효과 중 제작 판정에 영향을 주어 식별이 필요한 효과가 있는지 검사한다. */
+  public static boolean hasUnresolvedCraftingEffects(ItemState state) {
+    var observed = state.observations();
+    return observed != null
+        && observed.needsAugmentResolution()
+        && affectsCrafting(observed.augmentEffects());
+  }
+
   public static boolean affectsCrafting(List<String> effects) {
     for (var line : effects) {
       if (Pattern.compile(

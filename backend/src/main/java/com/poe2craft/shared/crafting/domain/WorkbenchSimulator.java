@@ -18,6 +18,7 @@ import com.poe2craft.shared.item.ReviewedGloves;
 import com.poe2craft.shared.item.ReviewedHelmets;
 import com.poe2craft.shared.item.ReviewedSceptres;
 import com.poe2craft.shared.item.ReviewedWands;
+import com.poe2craft.shared.item.SocketAugmentText;
 import java.util.*;
 import java.util.random.RandomGenerator;
 
@@ -461,6 +462,7 @@ public final class WorkbenchSimulator {
     var concealed =
         omens.contains(WorkbenchOmen.WHITTLING)
                 && state.desecrated().stream().anyMatch(slot -> slot.modifierId() == null)
+                && !SocketAugmentText.hasUnresolvedCraftingEffects(state)
             ? AbyssCraftingState.from(state, catalog)
             : null;
     var chaosOmens =
@@ -520,14 +522,12 @@ public final class WorkbenchSimulator {
       var refusal = QualityCurrencyRules.refusal(state, action);
       return refusal.isEmpty() ? new Availability(action, true, "") : blocked(action, refusal);
     }
-    if (state.observations() != null
-        && state.observations().needsAugmentResolution()
-        && com.poe2craft.shared.item.SocketAugmentText.affectsCrafting(
-            state.observations().augmentEffects())
+    if (SocketAugmentText.hasUnresolvedCraftingEffects(state)
         && !(action == WorkbenchCurrency.DIVINE && omens.contains(WorkbenchOmen.SANCTIFICATION)))
       return blocked(
           action,
-          "Installed Augment effects are preserved. Provide their names and counts before crafting; their crafting effects are not resolved.");
+          "Installed Augment effects are preserved. Provide their names and counts before crafting;"
+              + " their crafting effects are not resolved.");
     if (!materials.replacementTargets(action).isEmpty()
         && state.explicits().stream().filter(m -> AugmentCraftingRules.crafted(m, catalog)).count()
             >= AugmentCraftingRules.craftedLimit(state))
@@ -563,7 +563,8 @@ public final class WorkbenchSimulator {
             .anyMatch(m -> lowersCapBelowQuality(state, m)))
       return blocked(
           action,
-          "Removing the maximum-quality modifier while quality exceeds the remaining cap needs game verification.");
+          "Removing the maximum-quality modifier while quality exceeds the remaining cap needs game"
+              + " verification.");
     if (action == WorkbenchCurrency.DIVINE
         && BaseRegistry.policy(state.baseItemId()) != null
         && !BaseRegistry.policy(state.baseItemId()).divine())
@@ -619,12 +620,14 @@ public final class WorkbenchSimulator {
         && !WorkbenchOmen.sideDoubleRemoval(matches))
       return blocked(
           action,
-          "Multiple omens for the same operation need combination verification. Deactivate all but one.");
+          "Multiple omens for the same operation need combination verification. Deactivate all but"
+              + " one.");
     if (action.minimumModifierLevel() > 0
         && matches.stream().anyMatch(o -> !o.supportsTieredCurrency()))
       return blocked(
           action,
-          "Omen interaction with Greater/Perfect currency is not verified. Deactivate the omen or use ordinary currency.");
+          "Omen interaction with Greater/Perfect currency is not verified. Deactivate the omen or"
+              + " use ordinary currency.");
     if (state.itemLevel() < action.minimumModifierLevel())
       return blocked(action, "Item level is below the currency's minimum modifier level.");
     var omen = matches.isEmpty() ? null : matches.getFirst();
@@ -655,7 +658,8 @@ public final class WorkbenchSimulator {
             && targets.stream().anyMatch(target -> !canAddFixed(afterRemoval, target)))
           return blocked(
               action,
-              "An essence removal branch conflicts with a guaranteed modifier or available slots; this interaction is unsupported.");
+              "An essence removal branch conflicts with a guaranteed modifier or available slots;"
+                  + " this interaction is unsupported.");
       }
       return new Availability(action, true, "");
     }
@@ -670,13 +674,15 @@ public final class WorkbenchSimulator {
       if (targets.stream().anyMatch(target -> state.itemLevel() < target.requiredItemLevel()))
         return blocked(
             action,
-            "Essence results below the catalog modifier's item level need verification; this low-level scope is unsupported.");
+            "Essence results below the catalog modifier's item level need verification; this"
+                + " low-level scope is unsupported.");
       var rare =
           copy(state, action.materialPolicy().result(state), state.implicits(), state.explicits());
       if (targets.stream().anyMatch(target -> !canAddFixed(rare, target)))
         return blocked(
             action,
-            "An essence result conflicts with existing families or available affix slots; the overlap interaction is unsupported.");
+            "An essence result conflicts with existing families or available affix slots; the"
+                + " overlap interaction is unsupported.");
       return new Availability(action, true, "");
     }
     if (action == WorkbenchCurrency.FRACTURING) {
@@ -735,7 +741,8 @@ public final class WorkbenchSimulator {
       if (matches.contains(WorkbenchOmen.GREATER_ANNULMENT) && removals.size() < 2)
         return blocked(
             action,
-            "Greater Annulment needs two removable modifiers; one-removal behavior is not verified.");
+            "Greater Annulment needs two removable modifiers; one-removal behavior is not"
+                + " verified.");
       if (kind == CraftingAction.CHAOS)
         for (var removed : removals) {
           var rest = new ArrayList<>(state.explicits());
@@ -1177,7 +1184,8 @@ public final class WorkbenchSimulator {
         null,
         "https://poe2db.tw/us/"
             + (action.baseAction() == CraftingAction.CHAOS ? "Chaos_Orb" : "Orb_of_Annulment"),
-        "Uniform among eligible removal instances, after affix or lowest modifier-level restriction; no published removal weights.");
+        "Uniform among eligible removal instances, after affix or lowest modifier-level"
+            + " restriction; no published removal weights.");
   }
 
   public Result apply(
@@ -1373,7 +1381,8 @@ public final class WorkbenchSimulator {
                   (long) QualityInfuserRules.current(next, action),
                   (long) QualityInfuserRules.current(next, action),
                   "https://poe2db.tw/us/Stackable_Currency",
-                  "Simulator: once per item, +10 quality points up to maximum quality +10, without corruption.")),
+                  "Simulator: once per item, +10 quality points up to maximum quality +10, without"
+                      + " corruption.")),
           List.of(),
           allIds,
           QualityLimitRules.describe(next, catalog));
@@ -1389,7 +1398,11 @@ public final class WorkbenchSimulator {
               (long) next.equipmentQuality(),
               (long) next.equipmentQuality(),
               "https://poe2db.tw/us/Quality",
-              "User-selected simulator policy: one use sets Normal, Magic and Rare equipment quality to the ordinary cap of 20; items already at or above the cap refuse unchanged. The referenced source supports the quality type and ordinary cap, but does not establish this simulator's one-use amount as an actual-game rule.");
+              "User-selected simulator policy: one use sets Normal, Magic and Rare equipment"
+                  + " quality to the ordinary cap of 20; items already at or above the cap refuse"
+                  + " unchanged. The referenced source supports the quality type and ordinary cap,"
+                  + " but does not establish this simulator's one-use amount as an actual-game"
+                  + " rule.");
       return new Result(
           ruleVersion(),
           ledgerVersion(),
@@ -1416,7 +1429,10 @@ public final class WorkbenchSimulator {
               78L,
               122L,
               "https://poe2db.tw/us/Sanctified_Items",
-              "User-selected simulator policy: independent uniform integer percentages for eligible explicit stats only. Fractured modifiers, implicits and structural metadata remain unchanged. Round the sanctified value, then apply and round typed quality. Original rolls and factors remain stored.");
+              "User-selected simulator policy: independent uniform integer percentages for eligible"
+                  + " explicit stats only. Fractured modifiers, implicits and structural metadata"
+                  + " remain unchanged. Round the sanctified value, then apply and round typed"
+                  + " quality. Original rolls and factors remain stored.");
       return new Result(
           ruleVersion(),
           ledgerVersion(),
@@ -1462,7 +1478,8 @@ public final class WorkbenchSimulator {
           next,
           action,
           true,
-          "Simulator policy: one use sets at least maximum quality, preserves inherited higher quality and replaces its type; this is not the actual one-use game effect.",
+          "Simulator policy: one use sets at least maximum quality, preserves inherited higher"
+              + " quality and replaces its type; this is not the actual one-use game effect.",
           List.of(),
           List.of(),
           List.of(),
@@ -1551,8 +1568,13 @@ public final class WorkbenchSimulator {
               null,
               omen == null ? action.replacementSource() : "https://poe2db.tw/us/" + omen.id(),
               action.isLiquid()
-                  ? "USER-APPROVED SIMULATOR MODEL: uniform among removals that leave a legal Crafted side and family. Failed branches are excluded before sampling; actual game retry/failure and removal weights are unknown. Crafted capacity follows the equipped Augments."
-                  : "Uniform among non-Fractured eligible instances conditional on the selected outcome. A full target side requires removal from that side. No published removal weights."));
+                  ? "USER-APPROVED SIMULATOR MODEL: uniform among removals that leave a legal"
+                      + " Crafted side and family. Failed branches are excluded before sampling;"
+                      + " actual game retry/failure and removal weights are unknown. Crafted"
+                      + " capacity follows the equipped Augments."
+                  : "Uniform among non-Fractured eligible instances conditional on the selected"
+                      + " outcome. A full target side requires removal from that side. No"
+                      + " published removal weights."));
       var afterRemoval = copy(state, state.rarity(), state.implicits(), explicits);
       var targets =
           materials.replacementTargets(action).stream()
@@ -1578,8 +1600,12 @@ public final class WorkbenchSimulator {
                 null,
                 action.replacementSource(),
                 action.isLiquid()
-                    ? "USER-APPROVED SIMULATOR MODEL: 1/N among valid sourced Liquid outcomes after this removal and side/family eligibility. Actual outcome weights are unavailable."
-                    : "Uniform among the sourced modifier outcomes; no published essence choice weights. Zero ordinary spawn weight is not an essence selection weight."));
+                    ? "USER-APPROVED SIMULATOR MODEL: 1/N among valid sourced Liquid outcomes after"
+                        + " this removal and side/family eligibility. Actual outcome weights are"
+                        + " unavailable."
+                    : "Uniform among the sourced modifier outcomes; no published essence choice"
+                        + " weights. Zero ordinary spawn weight is not an essence selection"
+                        + " weight."));
       var rolled = rolls.roll(definition, random, assumptions).asCrafted();
       explicits.add(rolled);
       events.add(new Event("ADD", definition.id(), rolled.values(), 1.0 / targets.size()));
@@ -1601,7 +1627,9 @@ public final class WorkbenchSimulator {
                 action.essenceChoiceSource() == null
                     ? catalog.metadata().sourceUrl()
                     : action.essenceChoiceSource(),
-                "Uniform among the sourced modifier outcomes; no published essence choice weights. Ordinary affix pool weights are not asserted to be essence choice weights."));
+                "Uniform among the sourced modifier outcomes; no published essence choice weights."
+                    + " Ordinary affix pool weights are not asserted to be essence choice"
+                    + " weights."));
       var rolled = rolls.roll(definition, random, assumptions);
       explicits.add(rolled);
       events.add(new Event("ADD", definition.id(), rolled.values(), 1.0 / candidates.size()));
@@ -1618,7 +1646,8 @@ public final class WorkbenchSimulator {
               null,
               null,
               "https://poe2db.tw/us/Fractured_Modifiers",
-              "Uniform among supported explicit instances on this supported Rare base, including verified essence results; no published fracture selection weights."));
+              "Uniform among supported explicit instances on this supported Rare base, including"
+                  + " verified essence results; no published fracture selection weights."));
     } else if (action == WorkbenchCurrency.ALCHEMY) {
       if (omen != null)
         assumptions.add(
@@ -1630,7 +1659,9 @@ public final class WorkbenchSimulator {
                 null,
                 null,
                 "https://poe2db.tw/us/Omen",
-                "UNVERIFIED model order: fill the guaranteed maximum affix side first, then the other side, using published conditional weights. The card confirms maximum count, not game draw order or exact odds."));
+                "UNVERIFIED model order: fill the guaranteed maximum affix side first, then the"
+                    + " other side, using published conditional weights. The card confirms maximum"
+                    + " count, not game draw order or exact odds."));
       for (var old : explicits) events.add(new Event("REMOVE", old.modifierId(), Map.of(), 1));
       explicits.clear();
       for (int i = 0; i < 4; i++) {
@@ -1706,8 +1737,11 @@ public final class WorkbenchSimulator {
                                 : "Orb_of_Annulment")
                         : "https://poe2db.tw/us/" + omen.id(),
                     WorkbenchOmen.sideWhittling(matched)
-                        ? "User-specified side-first composition (with symmetric suffix model): affix candidates first, then lowest modifier level, then uniform ties; not independently established game odds."
-                        : "Uniform among eligible removal instances, after affix or lowest modifier-level restriction; no published removal weights."));
+                        ? "User-specified side-first composition (with symmetric suffix model):"
+                            + " affix candidates first, then lowest modifier level, then uniform"
+                            + " ties; not independently established game odds."
+                        : "Uniform among eligible removal instances, after affix or lowest"
+                            + " modifier-level restriction; no published removal weights."));
         }
       }
       if (action.baseAction() != CraftingAction.ANNULMENT) {
@@ -1775,7 +1809,9 @@ public final class WorkbenchSimulator {
                 null,
                 null,
                 "https://poe2db.tw/us/Potent_Liquid_Ferocity",
-                "PROVISIONAL: opposite-side effect and matching refined quality multiply from original rolls; central integer rounding once. Stored values never change. Meta and conditional modifiers are unscalable; no combat simulation."));
+                "PROVISIONAL: opposite-side effect and matching refined quality multiply from"
+                    + " original rolls; central integer rounding once. Stored values never change."
+                    + " Meta and conditional modifiers are unscalable; no combat simulation."));
       var slots = new ItemStateValidator(catalog).slots(result);
       if (slots.usedPrefixes() > slots.maxPrefixes() || slots.usedSuffixes() > slots.maxSuffixes())
         assumptions.add(
@@ -1787,7 +1823,10 @@ public final class WorkbenchSimulator {
                 null,
                 null,
                 "https://mobalytics.gg/poe-2/profile/paintmaster/guides/recoup-chronomancer-gear-crafting-guide",
-                "Secondary-evidence simulator policy: removing Contempt preserves existing excess affixes up to five total. Future insertion obeys current side capacity; removing the excess does not leave a permanent expansion. No primary proof of cap-loss behavior."));
+                "Secondary-evidence simulator policy: removing Contempt preserves existing excess"
+                    + " affixes up to five total. Future insertion obeys current side capacity;"
+                    + " removing the excess does not leave a permanent expansion. No primary proof"
+                    + " of cap-loss behavior."));
     }
     if (action.minimumModifierLevel() > 0 && !matched.isEmpty())
       assumptions.add(
@@ -1799,7 +1838,10 @@ public final class WorkbenchSimulator {
               null,
               null,
               "https://poe2db.tw/us/Omen",
-              "UNVERIFIED composition model: existing omen eligibility precedes the currency's minimum-added-level pool at each addition; multi-add tags remain frozen before the craft. This does not establish game combination odds or failure consumption."));
+              "UNVERIFIED composition model: existing omen eligibility precedes the currency's"
+                  + " minimum-added-level pool at each addition; multi-add tags remain frozen"
+                  + " before the craft. This does not establish game combination odds or failure"
+                  + " consumption."));
     var consumed =
         matched.stream()
             .filter(

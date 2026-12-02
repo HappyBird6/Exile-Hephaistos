@@ -13,13 +13,16 @@ import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
 import com.poe2craft.shared.crafting.domain.WorkbenchOmen;
 import com.poe2craft.shared.crafting.domain.WorkbenchSimulator;
 import com.poe2craft.shared.item.ItemCatalog;
+import com.poe2craft.shared.item.ItemObservations;
 import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ModifierDefinition;
 import com.poe2craft.shared.item.ModifierInstance;
 import com.poe2craft.shared.item.SolarAmulet;
 import com.poe2craft.shared.item.text.ItemTextService;
 import com.poe2craft.shared.ruleset.api.RulesetBoundary;
+import java.util.List;
 import java.util.Map;
+import java.util.Set;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.autoconfigure.web.servlet.WebMvcTest;
@@ -279,6 +282,68 @@ class WorkbenchControllerTest {
                             java.util.List.of("Omen_of_Whittling")))))
         .andExpect(status().isUnprocessableEntity())
         .andExpect(jsonPath("$.code").value("UNSUPPORTED_ITEM_PROPERTIES"));
+  }
+
+  /** 슬롯 ID 충돌과 미확인 증강물이 있는 아이템도 절사 활성 여부와 무관하게 화폐별 판정을 반환한다. */
+  @org.junit.jupiter.params.ParameterizedTest
+  @org.junit.jupiter.params.provider.ValueSource(booleans = {false, true})
+  void listsCurrenciesAfterImportWithReservedSlotName(boolean unresolvedCraftingEffect)
+      throws Exception {
+    var root = SolarAmulet.initial(catalog);
+    var known = new ModifierInstance("amulet:prefix:hale", Map.of("base_maximum_life", 10L));
+    var slotId = unresolvedCraftingEffect ? "hidden" : "explicit-0";
+    var rare =
+        new ItemState(
+                root.snapshotId(),
+                root.baseItemId(),
+                82,
+                ItemState.Rarity.RARE,
+                root.implicits(),
+                List.of(known),
+                Set.of())
+            .withDesecrated(
+                List.of(
+                    new ItemState.DesecratedSlot(
+                        slotId, ModifierDefinition.AffixType.SUFFIX, null, 40)));
+    if (unresolvedCraftingEffect)
+      rare =
+          rare.withObservations(
+              new ItemObservations(null, List.of("Unknown installed modifier effect"), List.of()));
+    com.fasterxml.jackson.databind.JsonNode previous = null;
+    for (boolean whittling : List.of(false, true)) {
+      var omens =
+          whittling
+              ? Set.of(WorkbenchOmen.SANCTIFICATION.id(), WorkbenchOmen.WHITTLING.id())
+              : Set.of(WorkbenchOmen.SANCTIFICATION.id());
+      var response =
+          mvc.perform(
+                  post("/api/v1/crafting/workbench/actions")
+                      .header("X-Crafting-Ruleset", RulesetBoundary.identity())
+                      .contentType(MediaType.APPLICATION_JSON)
+                      .content(
+                          mapper.writeValueAsBytes(Map.of("state", rare, "activeOmens", omens))))
+              .andExpect(status().isOk())
+              .andExpect(
+                  jsonPath(
+                      "$[?(@.action == 'DIVINE')].available",
+                      org.hamcrest.Matchers.contains(true)));
+      for (var chaos : List.of("CHAOS", "GREATER_CHAOS", "PERFECT_CHAOS")) {
+        var path = "$[?(@.action == '" + chaos + "')]";
+        response.andExpect(
+            jsonPath(
+                path + ".available", org.hamcrest.Matchers.contains(!unresolvedCraftingEffect)));
+        if (unresolvedCraftingEffect)
+          response.andExpect(
+              jsonPath(
+                  path + ".reason",
+                  org.hamcrest.Matchers.contains(
+                      org.hamcrest.Matchers.containsString("Installed Augment effects"))));
+      }
+      var current = mapper.readTree(response.andReturn().getResponse().getContentAsByteArray());
+      if (whittling && unresolvedCraftingEffect)
+        org.assertj.core.api.Assertions.assertThat(current).isEqualTo(previous);
+      previous = current;
+    }
   }
 
   @Test

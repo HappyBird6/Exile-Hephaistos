@@ -68,6 +68,49 @@ it('preserves slot order but produces canonical concrete values and rejects stal
     ),
   ).toThrow('Inconsistent')
 })
+it('restores colliding flat slot IDs in wire order and keeps saved slot checkpoints', () => {
+  const flat = {
+    ...item,
+    // Display order differs from the server's canonical prefix (p), suffix (s) order.
+    explicits: [suffix, prefix],
+    desecrated: [
+      { id: 'explicit-0', side: 'PREFIX' as const, modifierId: null },
+      { id: 'explicit-2', side: 'SUFFIX' as const, modifierId: null },
+    ],
+  }
+  const result = resolveCraftingState(flat, initialFixture).abyss!
+  expect(
+    result.slots.map((slot) => [slot.id, slot.modifier?.modifierId]),
+  ).toEqual([
+    ['explicit-1', 's'],
+    ['explicit-3', 'p'],
+    ['explicit-0', undefined],
+    ['explicit-2', undefined],
+  ])
+  const afterReveal = {
+    ...flat,
+    desecrated: [
+      flat.desecrated[0]!,
+      { ...flat.desecrated[1]!, modifierId: 's' },
+    ],
+  }
+  const revealed = abyssFromConcrete(afterReveal, initialFixture)
+  expect(revealed.slots.map((slot) => slot.id)).toEqual([
+    'explicit-2',
+    'explicit-3',
+    'explicit-0',
+  ])
+  const saved = {
+    ...revealed,
+    slots: revealed.slots.map((slot) =>
+      slot.desecrated ? slot : { ...slot, id: 'existing-prefix' },
+    ),
+  }
+  expect(resolveCraftingState(afterReveal, initialFixture, saved).abyss).toBe(
+    saved,
+  )
+})
+
 it('keeps hidden constraints and pending reveal candidates through metadata-only changes', () => {
   const hidden = {
     ...concreteInitial(initialFixture),
