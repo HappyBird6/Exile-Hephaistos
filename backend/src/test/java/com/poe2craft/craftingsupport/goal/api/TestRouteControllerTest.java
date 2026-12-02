@@ -916,6 +916,20 @@ class TestRouteControllerTest {
         .isPositive();
     assertThat(searched.required("routes")).anyMatch(route -> route.hasNonNull("fractureStrategy"));
 
+    // 정신력 분열 후 모든 후속 단계가 보장된 완주 이력은 1/3이며, 전략은 다른 분열 결과도 포함한다.
+    assertThat(searched.required("routes"))
+        .anyMatch(
+            route -> {
+              var strategy = route.path("fractureStrategy");
+              if (strategy.isMissingNode()) return false;
+              var fracture = route.required("steps").get(strategy.required("stepIndex").intValue());
+              return fracture.path("fracturedModifierId").asText().equals("amulet:prefix:countess")
+                  && Math.abs(fracture.at("/chance/probability").asDouble() - 1.0 / 3) < 1e-10
+                  && Math.abs(route.path("probability").asDouble() - 1.0 / 3) < 1e-10
+                  && strategy.at("/successChance/probability").asDouble()
+                      > route.path("probability").asDouble();
+            });
+
     input.put("cardIndex", 0);
     var steps = input.putArray("steps");
     var bone =
