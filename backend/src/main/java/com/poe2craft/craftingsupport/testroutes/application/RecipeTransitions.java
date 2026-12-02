@@ -146,6 +146,19 @@ public final class RecipeTransitions {
       Set<String> targetModifierIds,
       int remainingOutcomes,
       boolean includeMisses) {
+    return successors(
+        item, action, omens, targetModifierIds, remainingOutcomes, includeMisses, Map.of());
+  }
+
+  /** 제왕 다음에 차이가 소멸하는 비목표 후보만 같은 추첨 분모 안에서 합산한다. 그 밖의 호출은 빈 분류를 넘긴다. */
+  Law successors(
+      ItemState item,
+      String action,
+      Set<WorkbenchOmen> omens,
+      Set<String> targetModifierIds,
+      int remainingOutcomes,
+      boolean includeMisses,
+      Map<String, ModifierInstance> regalDummies) {
     if (remainingOutcomes < 1) return Law.empty(false);
     var workbench = simulator.forItem(item);
     var catalog = workbench.catalog();
@@ -277,7 +290,14 @@ public final class RecipeTransitions {
       }
     }
     return enumerate(
-        workbench, draws, crafted, targetModifierIds, remainingOutcomes, true, includeMisses);
+        workbench,
+        draws,
+        crafted,
+        targetModifierIds,
+        remainingOutcomes,
+        true,
+        includeMisses,
+        regalDummies);
   }
 
   /** 교체형 에센스의 결정화 방향에 제거할 옵션이 없거나, 그 제거로는 모든 적격 결과의 자리가 막혀 있으면 확정 실패다. */
@@ -595,7 +615,7 @@ public final class RecipeTransitions {
                             state.selectDirect(slotForTier.get(tier.id()), m, catalog).storedItem(),
                         group))
             .toList();
-    return enumerate(workbench, draws, false, targets, limit, true, false);
+    return enumerate(workbench, draws, false, targets, limit, true, false, Map.of());
   }
 
   /** 원래 분모로 모든 후보의 수치 질량을 계산한다. 예산은 목표 수치를 먼저 열거하는 순서에만 쓰인다. */
@@ -606,7 +626,8 @@ public final class RecipeTransitions {
       Set<String> targets,
       int limit,
       boolean complete,
-      boolean includeMisses) {
+      boolean includeMisses,
+      Map<String, ModifierInstance> regalDummies) {
     var outcomes = new ArrayList<Outcome>();
     var removable =
         draws.stream().flatMap(d -> d.removed().stream()).collect(Collectors.toUnmodifiableSet());
@@ -630,7 +651,9 @@ public final class RecipeTransitions {
         }
         var eligible =
             draw.options().stream().filter(d -> targets.contains(d.id()) == priority).toList();
-        for (var tier : boundaryWeights(eligible, draw.uniform()).entrySet()) {
+        var weights = boundaryWeights(eligible, draw.uniform());
+        if (!priority && !regalDummies.isEmpty()) weights = regalWeights(weights, regalDummies);
+        for (var tier : weights.entrySet()) {
           var candidate = tier.getKey();
           if (outcomes.size() >= limit) return new Law(List.copyOf(outcomes), false, removable);
           var baseMass =
@@ -660,6 +683,20 @@ public final class RecipeTransitions {
       }
     }
     return new Law(List.copyOf(outcomes), complete, removable);
+  }
+
+  /** 같은 분류의 제왕 미적중 질량을 해당 등급·징조 풀에서 실제로 처음 뽑을 수 있는 티어에 배정한다. */
+  private static Map<ModifierDefinition, Long> regalWeights(
+      Map<ModifierDefinition, Long> weights, Map<String, ModifierInstance> groups) {
+    var first = new HashMap<ModifierInstance, ModifierDefinition>();
+    var merged = new LinkedHashMap<ModifierDefinition, Long>();
+    weights.forEach(
+        (tier, weight) -> {
+          var group = groups.get(tier.id());
+          var witness = group == null ? tier : first.computeIfAbsent(group, ignored -> tier);
+          merged.merge(witness, weight, Long::sum);
+        });
+    return merged;
   }
 
   /** 이번 화폐·등급·제거 후의 실제 후보 안에서 경계 티어로 원래 가중치를 합산한다. */

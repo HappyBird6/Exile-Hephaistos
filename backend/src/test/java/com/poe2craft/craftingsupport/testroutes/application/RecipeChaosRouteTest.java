@@ -15,6 +15,8 @@ import java.util.List;
 import java.util.Map;
 import java.util.function.Predicate;
 import org.junit.jupiter.api.Test;
+import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.EnumSource;
 
 /** 시작 아이템의 한 옵션을 반복 교체하는 경로와 단회 경로를 원래 추첨 가중치로 독립 검증한다. */
 class RecipeChaosRouteTest {
@@ -704,20 +706,21 @@ class RecipeChaosRouteTest {
   }
 
   /** 일반 태양 목걸이에서 진화·제왕·소멸로 만든 희귀 한 칸의 완벽 카오스 비용은 해당 등급의 전체 풀을 쓴다. */
-  @Test
-  void estimatesPerfectChaosAfterNormalSolarUpgradesAndAnnulment() {
+  @ParameterizedTest
+  @EnumSource(
+      value = RouteCards.Frequency.class,
+      names = {"L", "M"})
+  void estimatesPerfectChaosAfterNormalSolarUpgradesAndAnnulment(RouteCards.Frequency frequency) {
     var actual = new RecipeTransitionsTest();
     var normal = SolarAmulet.initial(actual.catalog, 82, 15);
     String target = "amulet:suffix:of-battle";
+    var base = new RouteCards.Source("B", null, frequency);
+    var sources =
+        frequency == RouteCards.Frequency.L
+            ? List.of(base)
+            : List.of(base, new RouteCards.Source("D", "Preserved_Collarbone", null));
     var goalCard =
-        new RouteCards.Card(
-            List.of(
-                new RouteCards.Option(
-                    1,
-                    Map.of(
-                        target,
-                        List.of(new RouteCards.Source("B", null, RouteCards.Frequency.L))))),
-            0);
+        new RouteCards.Card(List.of(new RouteCards.Option(1, Map.of(target, sources))), 0);
     var steps =
         List.of(
             new RecipeRoutePlanner.Step("TRANSMUTATION", List.of(), List.of(), List.of(), null),
@@ -744,6 +747,7 @@ class RecipeChaosRouteTest {
         (double) actual.catalog.find(target).orElseThrow().weight()
             / pool.stream().mapToLong(ModifierDefinition::weight).sum();
     double estimate = -Math.expm1(1000 * Math.log1p(-p)) / p;
+    assertThat(result.complete()).isTrue();
     assertThat(result.routes())
         .singleElement()
         .satisfies(

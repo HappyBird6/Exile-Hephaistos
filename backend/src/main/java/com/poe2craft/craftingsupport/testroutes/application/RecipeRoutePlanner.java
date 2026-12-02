@@ -771,7 +771,8 @@ public final class RecipeRoutePlanner {
       String action,
       Set<WorkbenchOmen> omens,
       Set<String> interested,
-      boolean includeMisses) {}
+      boolean includeMisses,
+      boolean foldRegal) {}
 
   private final LinkedHashMap<RollRequest, Law> transitionCache =
       new LinkedHashMap<>(128, .75f, true);
@@ -788,8 +789,9 @@ public final class RecipeRoutePlanner {
       String action,
       Set<WorkbenchOmen> omens,
       Set<String> interested,
-      boolean includeMisses) {
-    var key = new RollRequest(item, action, omens, interested, includeMisses);
+      boolean includeMisses,
+      boolean foldRegal) {
+    var key = new RollRequest(item, action, omens, interested, includeMisses, foldRegal);
     boolean exalt = action.equals(WorkbenchCurrency.EXALTED.name());
     var cache = exalt ? exaltCache : transitionCache;
     var law = cache.get(key);
@@ -797,7 +799,15 @@ public final class RecipeRoutePlanner {
       remaining--;
       return law;
     }
-    law = transitions.successors(item, action, omens, interested, remaining, includeMisses);
+    law =
+        transitions.successors(
+            item,
+            action,
+            omens,
+            interested,
+            remaining,
+            includeMisses,
+            foldRegal ? stateGroups.finishingDummies() : Map.of());
     int work = Math.max(1, law.outcomes().size());
     remaining -= work;
     if (law.complete() && work > 1 && work <= 256) {
@@ -858,6 +868,9 @@ public final class RecipeRoutePlanner {
 
   /** 목표 외 일반 옵션의 계열에 관계없이 같은 L 목표들을 첫 카오스로 노리는 카드다. */
   private final boolean sameFirstChaosTargets;
+
+  /** 단일 기본 추첨 목표에만 의존하는 첫 카오스는 직전 희생물의 종류가 목표 선택을 바꾸지 않는다. */
+  private final boolean singleBaseChaos;
 
   /** 하나의 요청 안에서 모든 카드와 고정 재생 분기가 공유하는 1회 옵션 분류 예산이다. */
   private static final class OmenBudget {
@@ -945,6 +958,18 @@ public final class RecipeRoutePlanner {
       if (!augments.isEmpty()) augmentIds.put(opt.number(), augments);
       targets.addAll(opt.tiers().keySet());
     }
+    singleBaseChaos =
+        seekFirstChaos
+            && minimumQuality == null
+            && card.options().size() == 1
+            && card.options().getFirst().tiers().values().stream()
+                .flatMap(List::stream)
+                .allMatch(
+                    source ->
+                        source.label().equals("B") || source.label().equals("E") || source.reveal())
+            && card.options().getFirst().tiers().values().stream()
+                .flatMap(List::stream)
+                .anyMatch(source -> source.label().equals("B"));
     sameFirstChaosTargets =
         seekFirstChaos
             && augmentIds.isEmpty()
@@ -2632,7 +2657,16 @@ public final class RecipeRoutePlanner {
                   before.size() + 1 < allowed.size());
           remaining -= Math.max(1, law.outcomes().size());
         } else {
-          law = cachedSuccessors(item, action, move.omens(), interested, prepares && !replayHit);
+          boolean foldRegal =
+              RecipeMoves.baseMove(move).action().equals(WorkbenchCurrency.REGAL.name())
+                  && plainRegalItem(item)
+                  && ((singleBaseChaos
+                          && before.isEmpty()
+                          && intents.stream().allMatch(c -> c.purpose() == Purpose.LOW_PREPARATION))
+                      || (canFinishAtRegal() && before.size() == allowed.size()));
+          law =
+              cachedSuccessors(
+                  item, action, move.omens(), interested, prepares && !replayHit, foldRegal);
         }
       }
       var actionTrace = trace.actions.computeIfAbsent(move.action(), ignored -> new ActionTrace());
@@ -2721,7 +2755,7 @@ public final class RecipeRoutePlanner {
             .add(new OmenParent(prior, before, protectedIds, intents));
       boolean bounded = firstLaws.containsKey(trial);
       boolean preparingFirstChaos =
-          sameFirstChaosTargets
+          (sameFirstChaosTargets || singleBaseChaos)
               && !intents.isEmpty()
               && intents.stream().allMatch(c -> c.purpose() == Purpose.LOW_PREPARATION);
       Integer maxUses = bounded ? chaosLimit : null;
@@ -2752,6 +2786,10 @@ public final class RecipeRoutePlanner {
         }
       }
       boolean hasFollowup = intents.stream().anyMatch(c -> c.followup() != null);
+      boolean finishingRegal =
+          canFinishAtRegal()
+              && RecipeMoves.baseMove(move).action().equals(WorkbenchCurrency.REGAL.name())
+              && plainRegalItem(item);
       for (var outcome : law.outcomes()) {
         var weight = transitionMass(prior.weight, outcome);
         if (!law.complete()) preparation.covered = preparation.covered.plus(weight);
@@ -2835,6 +2873,10 @@ public final class RecipeRoutePlanner {
                                 && (!c.preparation() || c.purpose() == Purpose.DIRECT_UPGRADE)
                                 && reaches(c, before, outcome, protectedIds, false, plans));
         var key = childKey(outcome.state(), preparingFirstChaos);
+        if (finishingRegal && before.size() + step.acquired().size() == allowed.size()) {
+          var finish = stateGroups.terminalKey(outcome.state());
+          if (finish != null) key = new StateKey(finish, 0);
+        }
         if (slot != null || !reservation.isEmpty())
           key =
               new StateKey(
@@ -3098,6 +3140,27 @@ public final class RecipeRoutePlanner {
             added.get().modifierId(),
             Set.copyOf(replacements),
             acquiredGoal ? EssenceFiller.SACRIFICED_HIT : EssenceFiller.NON_GOAL);
+  }
+
+  /** 모든 목표를 뽑은 제왕 다음에 분열·품질 작업·첫 카오스가 없고, 완료 또는 신성만 남는 카드다. */
+  private boolean canFinishAtRegal() {
+    return !seekFirstChaos
+        && minimumQuality == null
+        && card.options().size() < 3
+        && card.rarities().contains(ItemState.Rarity.RARE);
+  }
+
+  /** 승급 뒤의 소모·수치 조정이 별도 제작 상태에 영향을 받는 베이스나 아이템은 실물별로 유지한다. */
+  private static boolean plainRegalItem(ItemState item) {
+    return !BasicJewel.supportedCrafting(item.baseItemId())
+        && item.catalystQuality() == null
+        && item.sanctification() == null
+        && item.observations() == null
+        && item.conditions().isEmpty()
+        && !item.qualityInfused()
+        && item.desecrated().isEmpty()
+        && item.installedAugments().isEmpty()
+        && item.explicits().stream().noneMatch(m -> m.fractured() || m.crafted());
   }
 
   /** 무징조 소멸로 한 칸을 남기고 카오스로 마지막 칸까지 교체하는 준비만, 모든 순수 더미의 질량을 합친다. */

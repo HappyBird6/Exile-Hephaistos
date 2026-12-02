@@ -20,6 +20,10 @@ final class RecipeStateGroups {
   /** 예약한 뼈가 이미 적용되고 공개 티어가 한 종류로 결정된 뒤, 목표 수치에 관여하지 않는 더미의 비교용 대표다. */
   private final Map<String, ModifierInstance> terminalDummies = new HashMap<>();
 
+  /** 제왕 추첨에 공유하는 읽기 전용 분류다. 카탈로그 초기화가 끝나면 모든 조회가 이 뷰를 재사용한다. */
+  private final Map<String, ModifierInstance> finishingDummies =
+      Collections.unmodifiableMap(terminalDummies);
+
   /** 수치·품질·제작 한도에 관여하는 옵션은 그대로 둔다. 임시 품질 상한을 절사할 때는 L 목표에도 제거 레벨 차이를 보존한다. */
   RecipeStateGroups(
       ItemCatalog catalog,
@@ -76,6 +80,11 @@ final class RecipeStateGroups {
               hasWhittling ? d.requiredItemLevel() : 0);
       representatives.put(d.id(), first.computeIfAbsent(key, k -> mod));
     }
+  }
+
+  /** 마지막 수치 조정 또는 첫 카오스 전 소모에만 쓰는 제왕의 비목표 후보 분류다. 실물 예시는 해당 추첨 풀에서 선택한다. */
+  Map<String, ModifierInstance> finishingDummies() {
+    return finishingDummies;
   }
 
   /** 마지막 공개·수치 변경의 비교 키에서만 더미를 바꾼다. 합칠 수 있는 더미가 없으면 null이다. */

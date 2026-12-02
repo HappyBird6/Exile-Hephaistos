@@ -8,6 +8,8 @@ import com.poe2craft.shared.crafting.domain.WorkbenchSimulator;
 import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ModifierInstance;
 import com.poe2craft.shared.item.infrastructure.ItemCatalogLoader;
+import com.poe2craft.shared.probability.Fraction;
+import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
@@ -101,6 +103,46 @@ class RecipeStateGroupsTest {
         .isTrue();
     assertThat(groups.key(fixed)).isNotEqualTo(groups.key(variable));
     assertThat(groups.terminalKey(fixed)).isNotEqualTo(groups.terminalKey(variable));
+  }
+
+  /** 실제 등급별 리갈 풀의 미적중 질량을 하나씩 합한 결과와 대표 상태의 값·도달 확률을 대조한다. */
+  @Test
+  void finishingRegalMassAndWitnessComeFromTheActualGradePool() {
+    var draw = new RouteCards.Source("B", null, RouteCards.Frequency.M);
+    var target = new RouteCards.Option(1, Map.of(fixture.strength, List.of(draw)));
+    var card = new RouteCards.Card(List.of(target), 0);
+    var ids = target.tiers().keySet();
+    var stat = Set.of("additional_strength");
+    var groups = new RecipeStateGroups(fixture.catalog, card, ids, false, stat, false);
+    var transitions = new RecipeTransitions(fixture.workbench, false, stat, List.of(target));
+    var magic = fixture.item(ItemState.Rarity.MAGIC, fixture.life);
+    for (String action : List.of("REGAL", "GREATER_REGAL", "PERFECT_REGAL")) {
+      var raw = transitions.successors(magic, action, Set.of(), ids, 100_000);
+      var folded =
+          transitions.successors(
+              magic, action, Set.of(), ids, 100_000, true, groups.finishingDummies());
+      assertThat(raw.complete()).isTrue();
+      assertThat(folded.complete()).isTrue();
+      assertThat(folded.outcomes().size()).isLessThan(raw.outcomes().size());
+      var expected = new HashMap<ItemState, Fraction>();
+      var witnesses = new HashMap<ItemState, ItemState>();
+      for (var outcome : raw.outcomes()) {
+        var key = groups.terminalKey(outcome.state());
+        if (key == null) key = outcome.state();
+        expected.merge(key, outcome.probability(), Fraction::add);
+        witnesses.putIfAbsent(key, outcome.state());
+      }
+      var actual = new HashMap<ItemState, Fraction>();
+      for (var outcome : folded.outcomes()) {
+        var key = groups.terminalKey(outcome.state());
+        if (key == null) key = outcome.state();
+        assertThat(outcome.state()).isEqualTo(witnesses.get(key));
+        actual.merge(key, outcome.probability(), Fraction::add);
+      }
+      assertThat(actual).isEqualTo(expected);
+      assertThat(actual.values().stream().reduce(Fraction.ZERO, Fraction::add))
+          .isEqualTo(Fraction.ONE);
+    }
   }
 
   /** 희귀 목표는 먼저 승급하고 현재 수치가 미달할 때만 마지막에 신성한 오브를 쓴다. */
