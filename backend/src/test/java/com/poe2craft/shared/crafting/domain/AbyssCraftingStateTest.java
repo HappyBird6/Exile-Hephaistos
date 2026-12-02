@@ -77,10 +77,18 @@ class AbyssCraftingStateTest {
 
   @Test
   void unrevealedCountsAsSlotAndRemovalTargetWithoutInventedStats() {
-    var before = start("amulet:prefix:hale", "amulet:prefix:adept-s");
+    var item =
+        fixture
+            .rare(82, "", "amulet:prefix:hale", "amulet:prefix:adept-s")
+            .withQualityInfused(true);
+    var before = AbyssCraftingState.from(item, catalog);
     var state = before.addUnrevealed("abyss", AffixType.PREFIX, catalog);
     assertThat(state.count(AffixType.PREFIX)).isEqualTo(3);
-    assertThat(state.knownItem()).isEqualTo(before.knownItem());
+    assertThat(state.knownItem()).isEqualTo(item);
+    assertThat(state.storedItem().withDesecrated(List.of())).isEqualTo(item);
+    assertThat(state.storedItem().desecrated())
+        .extracting(slot -> slot.id())
+        .containsExactly("abyss");
     assertThat(state.removalCandidates(AffixType.PREFIX)).hasSize(3);
     assertThat(state.removalCandidates(AffixType.SUFFIX)).isEmpty();
     assertThat(state.remove("abyss", null, catalog).slots()).isEqualTo(before.slots());

@@ -218,25 +218,30 @@ public record AbyssCraftingState(ItemState item, List<Slot> slots, Offer offer) 
 
   /** Evaluation projection only: unrevealed slots contribute no invented stat values. */
   public ItemState knownItem() {
-    return withExplicits(
-        item, slots.stream().map(Slot::modifier).filter(Objects::nonNull).toList());
+    return withExplicits(item, knownModifiers());
   }
 
   /** Lossless common state, unlike knownItem(), which is only a stat evaluation projection. */
   public ItemState storedItem() {
-    return knownItem()
-        .withDesecrated(
-            slots.stream()
-                .filter(Slot::desecrated)
-                .map(
-                    s ->
-                        new ItemState.DesecratedSlot(
-                            s.id(),
-                            s.side(),
-                            s.modifier() == null ? null : s.modifier().modifierId(),
-                            s.minimumModifierLevel(),
-                            s.revealPool()))
-                .toList());
+    return withSlots(
+        item,
+        knownModifiers(),
+        slots.stream()
+            .filter(Slot::desecrated)
+            .map(
+                s ->
+                    new ItemState.DesecratedSlot(
+                        s.id(),
+                        s.side(),
+                        s.modifier() == null ? null : s.modifier().modifierId(),
+                        s.minimumModifierLevel(),
+                        s.revealPool()))
+            .toList());
+  }
+
+  /** 공개된 옵션만 투영한다. 미공개 슬롯은 수치 계산에 참여하지 않는다. */
+  private List<ModifierInstance> knownModifiers() {
+    return slots.stream().map(Slot::modifier).filter(Objects::nonNull).toList();
   }
 
   public void validate(ItemCatalog catalog) {
@@ -247,30 +252,33 @@ public record AbyssCraftingState(ItemState item, List<Slot> slots, Offer offer) 
       throw new IllegalArgumentException(
           "Installed Augment names and counts must be resolved before crafting; observations are"
               + " preserved.");
-    var validationItem = knownItem();
+    var known = knownItem();
+    var validationItem = known;
+    var validator = new ItemStateValidator(catalog);
     if (item.conditions().equals(Set.of(ItemState.Condition.CORRUPTED))
         && slots.stream().anyMatch(Slot::desecrated))
       validationItem =
           new ItemState(
-                  validationItem.snapshotId(),
-                  validationItem.baseItemId(),
-                  validationItem.itemLevel(),
-                  validationItem.rarity(),
-                  validationItem.implicits(),
-                  validationItem.explicits(),
-                  Set.of(),
-                  validationItem.augmentSockets(),
-                  validationItem.catalystQuality(),
-                  validationItem.desecrated(),
-                  validationItem.equipmentQuality(),
-                  validationItem.observations())
-              .withAugments(validationItem.installedAugments())
-              .withQualityInfused(validationItem.qualityInfused());
-    if (!new ItemStateValidator(catalog).validate(validationItem).isEmpty())
+              known.snapshotId(),
+              known.baseItemId(),
+              known.itemLevel(),
+              known.rarity(),
+              known.implicits(),
+              known.explicits(),
+              Set.of(),
+              known.augmentSockets(),
+              known.catalystQuality(),
+              known.desecrated(),
+              known.equipmentQuality(),
+              known.observations(),
+              known.sanctification(),
+              known.installedAugments(),
+              known.qualityInfused());
+    if (!validator.validate(validationItem).isEmpty())
       throw new IllegalArgumentException("Invalid known item state");
     if (slots.stream().anyMatch(Slot::desecrated) && item.rarity() != ItemState.Rarity.RARE)
       throw new IllegalArgumentException("Desecration requires a supported Rare equipment base");
-    var capacity = new ItemStateValidator(catalog).slots(knownItem());
+    var capacity = validator.slots(known);
     if (BasicJewel.supportedCrafting(item.baseItemId())
         ? !BasicJewel.existingCapacity(
             (int) count(AffixType.PREFIX),
@@ -544,20 +552,27 @@ public record AbyssCraftingState(ItemState item, List<Slot> slots, Offer offer) 
   }
 
   static ItemState withExplicits(ItemState s, List<ModifierInstance> modifiers) {
+    return withSlots(s, modifiers, List.of());
+  }
+
+  /** 명시 옵션과 훼손 슬롯만 교체하고 나머지 아이템 상태를 한 번에 복사한다. */
+  private static ItemState withSlots(
+      ItemState s, List<ModifierInstance> modifiers, List<ItemState.DesecratedSlot> desecrated) {
     return new ItemState(
-            s.snapshotId(),
-            s.baseItemId(),
-            s.itemLevel(),
-            s.rarity(),
-            s.implicits(),
-            modifiers,
-            s.conditions(),
-            s.augmentSockets(),
-            s.catalystQuality())
-        .withAugments(s.installedAugments())
-        .withQualityInfused(s.qualityInfused())
-        .withEquipmentQuality(s.equipmentQuality())
-        .withObservations(s.observations())
-        .withSanctification(s.sanctification());
+        s.snapshotId(),
+        s.baseItemId(),
+        s.itemLevel(),
+        s.rarity(),
+        s.implicits(),
+        modifiers,
+        s.conditions(),
+        s.augmentSockets(),
+        s.catalystQuality(),
+        desecrated,
+        s.equipmentQuality(),
+        s.observations(),
+        s.sanctification(),
+        s.installedAugments(),
+        s.qualityInfused());
   }
 }
