@@ -21,7 +21,12 @@ import { emptyFilms, historyStorageKey } from '../crafting/workbenchHistory'
 import type { Films } from '../crafting/workbenchHistory'
 
 type Metadata = {
-  deviceOnly?: { id: string; bytes: number; serverLimit?: number }[]
+  deviceOnly?: {
+    id: string
+    bytes: number
+    serverLimit?: number
+    documentTooLarge?: boolean
+  }[]
   baseline: Document[]
   pending: Document | null
   generation?: number
@@ -177,7 +182,9 @@ async function performSync(owner: string): Promise<boolean> {
         new TextEncoder().encode(JSON.stringify(write.content)).byteLength
       if (
         rejected &&
-        (serverLimit === undefined || rejected.serverLimit === serverLimit) &&
+        rejected.documentTooLarge &&
+        serverLimit !== undefined &&
+        rejected.serverLimit === serverLimit &&
         contentBytes() >= rejected.bytes
       )
         continue
@@ -211,6 +218,7 @@ async function performSync(owner: string): Promise<boolean> {
           .concat({
             id: write.id,
             bytes: contentBytes(),
+            documentTooLarge: error.documentTooLarge,
             ...(serverLimit === undefined ? {} : { serverLimit }),
           })
         meta.pending = null

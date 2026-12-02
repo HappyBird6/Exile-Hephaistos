@@ -104,6 +104,19 @@ export function SessionLibrary({
                     </svg>
                     {transfer.title}
                   </a>
+                  {deviceOnly.owner === owner &&
+                    deviceOnly.retryable.has(film.id) && (
+                      <button
+                        type="button"
+                        onClick={() =>
+                          window.dispatchEvent(
+                            new Event('account-library-changed'),
+                          )
+                        }
+                      >
+                        {t('ui.retry')}
+                      </button>
+                    )}
                   <button
                     type="button"
                     aria-label={`${transfer.export}: ${title}`}

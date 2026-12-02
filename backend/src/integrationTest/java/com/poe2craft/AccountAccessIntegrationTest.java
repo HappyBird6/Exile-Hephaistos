@@ -6,6 +6,8 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 
 import com.fasterxml.jackson.databind.*;
 import jakarta.servlet.http.Cookie;
+import java.util.List;
+import java.util.Map;
 import java.util.UUID;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -155,6 +157,33 @@ class AccountAccessIntegrationTest {
                 .content("{\"version\":0,\"content\":{\"id\":\"a\",\"frames\":[{}]}}"))
         .andExpect(status().isOk())
         .andExpect(jsonPath("$.version").value(1));
+    for (int bytes : List.of(210000, 320000)) {
+      mvc.perform(
+              put("/api/account/library/session/long")
+                  .cookie(a.cookie())
+                  .header("X-Session-Generation", "0")
+                  .header("X-Account-Id", a.id())
+                  .header("X-CSRF-Token", a.csrf())
+                  .contentType("application/json")
+                  .content(
+                      json.writeValueAsString(
+                          Map.of(
+                              "version",
+                              0,
+                              "content",
+                              Map.of(
+                                  "id",
+                                  "long",
+                                  "frames",
+                                  List.of(Map.of()),
+                                  "title",
+                                  "a".repeat(bytes))))))
+          .andExpect(status().isPayloadTooLarge())
+          .andExpect(content().contentTypeCompatibleWith("application/problem+json"))
+          .andExpect(
+              jsonPath("$.code")
+                  .value(bytes == 210000 ? "LIBRARY_DOCUMENT_TOO_LARGE" : "PAYLOAD_TOO_LARGE"));
+    }
     String batch =
         "{\"generation\":0,\"references\":[{\"kind\":\"session\",\"id\":\"a\",\"version\":1}]}";
     mvc.perform(

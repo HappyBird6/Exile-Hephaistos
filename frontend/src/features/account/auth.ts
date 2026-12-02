@@ -64,11 +64,24 @@ export async function accountRequest(
       ...init.headers,
     },
   })
-  if (!response.ok) throw new AccountError(response.status)
+  if (!response.ok) {
+    let documentTooLarge = false
+    if (
+      response.status === 413 &&
+      response.headers.get('content-type')?.includes('application/problem+json')
+    ) {
+      const problem = await response.json().catch(() => null)
+      documentTooLarge = problem?.code === 'LIBRARY_DOCUMENT_TOO_LARGE'
+    }
+    throw new AccountError(response.status, documentTooLarge)
+  }
   return response
 }
 export class AccountError extends Error {
-  constructor(public status: number) {
+  constructor(
+    public status: number,
+    public documentTooLarge = false,
+  ) {
     super(`ACCOUNT_${status}`)
   }
 }

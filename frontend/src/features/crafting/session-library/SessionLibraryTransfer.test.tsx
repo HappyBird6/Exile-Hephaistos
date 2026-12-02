@@ -9,6 +9,11 @@ import {
   historyStorageKey,
   LocalFilmRepository,
 } from '../workbenchHistory'
+import * as auth from '../../account/auth'
+import {
+  publishDeviceOnly,
+  useDeviceOnlySessions,
+} from '../../account/deviceOnlySessions'
 import { SessionLibrary } from './SessionLibrary'
 
 it('exports the selected row rather than the active session, including when storage writes are disabled', async () => {
@@ -70,4 +75,30 @@ it('exports the selected row rather than the active session, including when stor
   expect(history.active).toBe('two')
   expect(select).not.toHaveBeenCalled()
   expect(localStorage.getItem(historyStorageKey)).toBe(saved)
+})
+
+it('lets the owner retry an unclassified upload rejection from the session row', () => {
+  const scope = vi.spyOn(auth, 'accountScope').mockReturnValue('owner')
+  const state = concreteInitial(initialFixture)
+  const saved = useDeviceOnlySessions.getState()
+  const listener = vi.fn()
+  window.addEventListener('account-library-changed', listener)
+  try {
+    publishDeviceOnly('owner', [{ id: 'one' }])
+    const { unmount } = render(
+      <SessionLibrary
+        history={startFilm(emptyFilms(), state, 'one', 'fixture-ruleset')}
+        onSelect={vi.fn()}
+        onFavoriteChange={vi.fn()}
+        onDelete={vi.fn()}
+      />,
+    )
+    fireEvent.click(screen.getByRole('button', { name: 'Retry' }))
+    expect(listener).toHaveBeenCalledOnce()
+    unmount()
+  } finally {
+    scope.mockRestore()
+    useDeviceOnlySessions.setState(saved)
+    window.removeEventListener('account-library-changed', listener)
+  }
 })

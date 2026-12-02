@@ -10,13 +10,14 @@ import jakarta.servlet.http.*;
 import java.util.*;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.http.HttpStatus;
+import org.springframework.http.ProblemDetail;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.server.ResponseStatusException;
 
 /**
  * 계정과 보관함의 HTTP 요청을 연결한다. enabled는 인증 기능 설정이며 passwords와 sessions는 로그인 검증과 세션 관리를 맡는다. me는 현재 계정,
  * login과 logout은 세션 시작과 종료를 처리한다. library에 list·read·readBatch·save·clear 요청을 전달해 문서 조회·저장·세션 문서
- * 정리를 처리한다.
+ * 정리를 처리한다. documentLimit은 보관함이 확인한 문서 크기 초과를 클라이언트에 알린다.
  */
 @RestController
 @RequestMapping("/api/account")
@@ -34,6 +35,16 @@ public class AccountController {
     this.passwords = passwords;
     this.enabled = enabled;
     this.sessions = new AccountSession(enabled);
+  }
+
+  /** 보관함 문서 한도에만 재시도 판정용 코드를 제공한다. 다른 거절은 기존 오류 처리기로 전달한다. */
+  @ExceptionHandler(ResponseStatusException.class)
+  public ProblemDetail documentLimit(ResponseStatusException error) {
+    if (error.getStatusCode() != HttpStatus.PAYLOAD_TOO_LARGE
+        || !"LIBRARY_DOCUMENT_TOO_LARGE".equals(error.getReason())) throw error;
+    var problem = ProblemDetail.forStatus(error.getStatusCode());
+    problem.setProperty("code", error.getReason());
+    return problem;
   }
 
   @PostMapping("/library/read-batch")

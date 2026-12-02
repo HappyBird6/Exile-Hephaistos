@@ -15,6 +15,7 @@ import { emptyFilms, startFilm } from '../crafting/workbenchHistory'
 import type { Document } from './libraryPlan'
 import { canonical, documentKey, planSync, mergeFilms } from './libraryPlan'
 const owner = 'account-one'
+let requestLimit = Infinity
 let documentLimit = 200000
 let generation = 0
 let batchSize: number | null = null
@@ -24,6 +25,7 @@ let remote: Document[],
   loseResponse: boolean,
   failNetwork: boolean
 beforeEach(async () => {
+  requestLimit = Infinity
   documentLimit = 200000
   generation = 0
   batchSize = null
@@ -82,12 +84,20 @@ beforeEach(async () => {
       const existing = remote.find((d) => documentKey(d) === key)
       if (init?.method === 'PUT') {
         writes++
+        if (new TextEncoder().encode(String(init.body)).length > requestLimit)
+          return new Response('proxy rejection', { status: 413 })
         const body = JSON.parse(String(init.body))
         if (
           new TextEncoder().encode(JSON.stringify(body.content)).length >
           documentLimit
         )
-          return new Response(null, { status: 413 })
+          return Response.json(
+            { code: 'LIBRARY_DOCUMENT_TOO_LARGE' },
+            {
+              status: 413,
+              headers: { 'Content-Type': 'application/problem+json' },
+            },
+          )
         if (body.version !== (existing?.version ?? 0))
           return new Response(null, { status: 409 })
         const [kind, id] = key.split('/') as [Document['kind'], string]
@@ -583,6 +593,21 @@ it('reconsiders the same local session when the server raises its size limit', a
   await syncLibrary(owner)
   expect(writes).toBe(1)
   documentLimit = 250000
+  await syncLibrary(owner)
+  expect(writes).toBe(2)
+  expect(remote[0]?.id).toBe('original')
+  expect(useDeviceOnlySessions.getState().ids.size).toBe(0)
+})
+
+it('uploads a device-only session after just the request body limit is raised', async () => {
+  documentLimit = 400000
+  requestLimit = 256 * 1024
+  await seed()
+  await edit('x'.repeat(320000))
+  await syncLibrary(owner)
+  expect(remote).toHaveLength(0)
+  expect(useDeviceOnlySessions.getState().retryable.has('original')).toBe(true)
+  requestLimit = 512 * 1024
   await syncLibrary(owner)
   expect(writes).toBe(2)
   expect(remote[0]?.id).toBe('original')
