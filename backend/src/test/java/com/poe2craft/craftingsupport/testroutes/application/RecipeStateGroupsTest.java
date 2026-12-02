@@ -10,6 +10,7 @@ import com.poe2craft.shared.item.ModifierInstance;
 import com.poe2craft.shared.item.infrastructure.ItemCatalogLoader;
 import com.poe2craft.shared.probability.Fraction;
 import java.util.HashMap;
+import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
@@ -124,7 +125,7 @@ class RecipeStateGroupsTest {
       assertThat(raw.complete()).isTrue();
       assertThat(folded.complete()).isTrue();
       assertThat(folded.outcomes().size()).isLessThan(raw.outcomes().size());
-      var expected = new HashMap<ItemState, Fraction>();
+      var expected = new LinkedHashMap<ItemState, Fraction>();
       var witnesses = new HashMap<ItemState, ItemState>();
       for (var outcome : raw.outcomes()) {
         var key = groups.terminalKey(outcome.state());
@@ -132,14 +133,21 @@ class RecipeStateGroupsTest {
         expected.merge(key, outcome.probability(), Fraction::add);
         witnesses.putIfAbsent(key, outcome.state());
       }
-      var actual = new HashMap<ItemState, Fraction>();
+      var actual = new LinkedHashMap<ItemState, Fraction>();
       for (var outcome : folded.outcomes()) {
         var key = groups.terminalKey(outcome.state());
         if (key == null) key = outcome.state();
         assertThat(outcome.state()).isEqualTo(witnesses.get(key));
         actual.merge(key, outcome.probability(), Fraction::add);
       }
-      assertThat(actual).isEqualTo(expected);
+      assertThat(actual.entrySet()).containsExactlyElementsOf(expected.entrySet());
+      for (int budget : List.of(1, folded.outcomes().size() - 1, folded.outcomes().size())) {
+        var limited =
+            transitions.successors(
+                magic, action, Set.of(), ids, budget, true, groups.finishingDummies());
+        assertThat(limited.outcomes()).isEqualTo(folded.outcomes().subList(0, budget));
+        assertThat(limited.complete()).isEqualTo(budget == folded.outcomes().size());
+      }
       assertThat(actual.values().stream().reduce(Fraction.ZERO, Fraction::add))
           .isEqualTo(Fraction.ONE);
     }

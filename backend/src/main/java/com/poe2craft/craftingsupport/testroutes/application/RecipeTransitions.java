@@ -577,7 +577,7 @@ public final class RecipeTransitions {
   /** 확정된 실제 공개 후보에 일반 획득과 같은 목표 경계 규칙을 적용한다. */
   private Map<ModifierDefinition, Long> revealWeights(ItemCatalog catalog, Set<String> eligible) {
     return boundaryWeights(
-        eligible.stream().map(id -> catalog.find(id).orElseThrow()).toList(), true);
+        eligible.stream().map(id -> catalog.find(id).orElseThrow()).toList(), true, Map.of());
   }
 
   /** 작업대의 실제 공개 분포가 조건부 티어 선택을 남기면 상태를 개별 검증한다. */
@@ -649,10 +649,15 @@ public final class RecipeTransitions {
           complete = false;
           continue;
         }
-        var eligible =
-            draw.options().stream().filter(d -> targets.contains(d.id()) == priority).toList();
-        var weights = boundaryWeights(eligible, draw.uniform());
-        if (!priority && !regalDummies.isEmpty()) weights = regalWeights(weights, regalDummies);
+        var eligible = draw.options().stream().filter(d -> targets.contains(d.id()) == priority);
+        if (outcomes.size() >= limit) {
+          // 실제로 열거할 티어가 남아 있을 때만 예산 초과다.
+          if (eligible.anyMatch(d -> draw.uniform() || d.weight() > 0))
+            return new Law(List.copyOf(outcomes), false, removable);
+          continue;
+        }
+        var weights =
+            boundaryWeights(eligible.toList(), draw.uniform(), priority ? Map.of() : regalDummies);
         for (var tier : weights.entrySet()) {
           var candidate = tier.getKey();
           if (outcomes.size() >= limit) return new Law(List.copyOf(outcomes), false, removable);
@@ -685,23 +690,11 @@ public final class RecipeTransitions {
     return new Law(List.copyOf(outcomes), complete, removable);
   }
 
-  /** 같은 분류의 제왕 미적중 질량을 해당 등급·징조 풀에서 실제로 처음 뽑을 수 있는 티어에 배정한다. */
-  private static Map<ModifierDefinition, Long> regalWeights(
-      Map<ModifierDefinition, Long> weights, Map<String, ModifierInstance> groups) {
-    var first = new HashMap<ModifierInstance, ModifierDefinition>();
-    var merged = new LinkedHashMap<ModifierDefinition, Long>();
-    weights.forEach(
-        (tier, weight) -> {
-          var group = groups.get(tier.id());
-          var witness = group == null ? tier : first.computeIfAbsent(group, ignored -> tier);
-          merged.merge(witness, weight, Long::sum);
-        });
-    return merged;
-  }
-
-  /** 이번 화폐·등급·제거 후의 실제 후보 안에서 경계 티어로 원래 가중치를 합산한다. */
+  /** 실제 후보 풀의 경계 티어를 정하고 제왕 미적중은 같은 그룹에서 처음 나온 경계 티어에 직접 합산한다. */
   private Map<ModifierDefinition, Long> boundaryWeights(
-      List<ModifierDefinition> eligible, boolean uniform) {
+      List<ModifierDefinition> eligible,
+      boolean uniform,
+      Map<String, ModifierInstance> regalDummies) {
     var choices = new HashMap<Acquisition, List<ModifierDefinition>>();
     for (var tier : eligible) {
       if (!uniform && tier.weight() <= 0) continue;
@@ -719,11 +712,16 @@ public final class RecipeTransitions {
           break;
         }
     }
+    Map<ModifierInstance, ModifierDefinition> firstByGroup =
+        regalDummies.isEmpty() ? Map.of() : new HashMap<>();
     var weights = new LinkedHashMap<ModifierDefinition, Long>();
     for (var tier : eligible) {
       long weight = uniform ? 1 : tier.weight();
-      if (weight > 0)
-        weights.merge(edges.getOrDefault(acquisitionTiers.get(tier.id()), tier), weight, Long::sum);
+      if (weight <= 0) continue;
+      var boundary = edges.getOrDefault(acquisitionTiers.get(tier.id()), tier);
+      var group = regalDummies.get(boundary.id());
+      var first = group == null ? null : firstByGroup.putIfAbsent(group, boundary);
+      weights.merge(first == null ? boundary : first, weight, Long::sum);
     }
     return weights;
   }

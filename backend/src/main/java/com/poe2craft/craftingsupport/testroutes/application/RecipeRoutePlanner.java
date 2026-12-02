@@ -2872,11 +2872,11 @@ public final class RecipeRoutePlanner {
                             step.acquired().contains(c.target())
                                 && (!c.preparation() || c.purpose() == Purpose.DIRECT_UPGRADE)
                                 && reaches(c, before, outcome, protectedIds, false, plans));
-        var key = childKey(outcome.state(), preparingFirstChaos);
-        if (finishingRegal && before.size() + step.acquired().size() == allowed.size()) {
-          var finish = stateGroups.terminalKey(outcome.state());
-          if (finish != null) key = new StateKey(finish, 0);
-        }
+        var key =
+            childKey(
+                outcome.state(),
+                preparingFirstChaos,
+                finishingRegal && before.size() + step.acquired().size() == allowed.size());
         if (slot != null || !reservation.isEmpty())
           key =
               new StateKey(
@@ -3163,8 +3163,12 @@ public final class RecipeRoutePlanner {
         && item.explicits().stream().noneMatch(m -> m.fractured() || m.crafted());
   }
 
-  /** 무징조 소멸로 한 칸을 남기고 카오스로 마지막 칸까지 교체하는 준비만, 모든 순수 더미의 질량을 합친다. */
-  private StateKey childKey(ItemState item, boolean preparingFirstChaos) {
+  /** 제왕으로 목표를 갖췄으면 종료 키를 우선하고, 첫 카오스로 전부 교체할 순수 더미는 개수로 묶는다. */
+  private StateKey childKey(ItemState item, boolean preparingFirstChaos, boolean finishedRegal) {
+    if (finishedRegal) {
+      var terminal = stateGroups.terminalKey(item);
+      if (terminal != null) return new StateKey(terminal, 0);
+    }
     if (preparingFirstChaos
         && item.rarity() == ItemState.Rarity.RARE
         && !BasicJewel.supportedCrafting(item.baseItemId())
