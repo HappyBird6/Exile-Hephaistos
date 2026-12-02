@@ -1,10 +1,10 @@
 import { describe, it, expect } from 'vitest'
 import { twoSteps } from '../session-notation/fixtures.test-support'
 import { appendDocument, decodeDocument, documentFor } from './transfer'
-import { emptyFilms } from '../workbenchHistory'
+import { LocalFilmRepository, emptyFilms } from '../workbenchHistory'
 
 describe('portable session documents', () => {
-  it('preserves legacy identities and refuses an append over the existing storage budget', async () => {
+  it('preserves legacy identities and leaves the total size limit to the localStorage repository', async () => {
     const { history } = await twoSteps()
     const legacy = structuredClone(history.films[0]!)
     delete legacy.rulesetIdentity
@@ -22,11 +22,13 @@ describe('portable session documents', () => {
     ).toEqual(legacy)
     Object.assign(history.films[0]!, { future: 'x'.repeat(990_000) })
     const before = JSON.stringify(history)
+    const added = appendDocument(
+      history,
+      documentFor({ ...legacy, id: 'additional', title: 'x'.repeat(20_000) }),
+    )
+    expect(added.history.films).toHaveLength(2)
     expect(() =>
-      appendDocument(
-        history,
-        documentFor({ ...legacy, id: 'additional', title: 'x'.repeat(20_000) }),
-      ),
+      new LocalFilmRepository(localStorage).save(added.history),
     ).toThrow()
     expect(JSON.stringify(history)).toBe(before)
   })

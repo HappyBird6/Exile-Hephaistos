@@ -1,6 +1,7 @@
 import { beforeEach, afterEach, expect, it, vi } from 'vitest'
 import { IDBFactory } from 'fake-indexeddb'
 import { webcrypto } from 'node:crypto'
+import { useDeviceOnlySessions } from './deviceOnlySessions'
 import { loadAccount } from './auth'
 import {
   syncLibrary,
@@ -79,6 +80,10 @@ beforeEach(async () => {
       if (init?.method === 'PUT') {
         writes++
         const body = JSON.parse(String(init.body))
+        if (
+          new TextEncoder().encode(JSON.stringify(body.content)).length > 200000
+        )
+          return new Response(null, { status: 413 })
         if (body.version !== (existing?.version ?? 0))
           return new Response(null, { status: 409 })
         const [kind, id] = key.split('/') as [Document['kind'], string]
@@ -514,4 +519,38 @@ it('does not publish a partially read library when a later batch fails', async (
   await syncLibrary(owner)
   expect(await films()).toHaveLength(8)
   expect(writes).toBe(0)
+})
+
+it('keeps an oversized recovery local while syncing later sessions to another device', async () => {
+  const original = await seed()
+  const repo = new IndexedFilmRepository(localStorage, indexedDB, owner)
+  try {
+    await repo.load()
+    const base = original.films[0]!
+    await repo.save({
+      ...original,
+      films: [
+        { ...base, title: '한'.repeat(70_000) },
+        { ...base, id: 'small' },
+      ],
+    })
+    await syncLibrary(owner)
+    expect(remote.map((d) => d.id)).toEqual(['small'])
+    expect(useDeviceOnlySessions.getState().ids.has(base.id)).toBe(true)
+    expect((await films()).map((f) => f.id)).toEqual([base.id, 'small'])
+    await syncLibrary(owner)
+    expect(writes).toBe(2)
+    const firstDevice = indexedDB
+    vi.stubGlobal('indexedDB', new IDBFactory())
+    await syncLibrary(owner)
+    expect((await films()).map((f) => f.id)).toEqual(['small'])
+    vi.stubGlobal('indexedDB', firstDevice)
+    const current = await repo.load()
+    await repo.save({ ...current, films: [base, current.films[1]!] })
+    await syncLibrary(owner)
+    expect(remote.map((d) => d.id).sort()).toEqual(['original', 'small'])
+    expect(useDeviceOnlySessions.getState().ids.size).toBe(0)
+  } finally {
+    await repo.close()
+  }
 })

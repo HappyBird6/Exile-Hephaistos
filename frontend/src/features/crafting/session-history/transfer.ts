@@ -1,6 +1,5 @@
 import {
-  LocalFilmRepository,
-  historyStorageLimit,
+  validateFilms,
   validPlannedSteps,
   validStepChance,
   projectedWhittlingOutcomes,
@@ -37,6 +36,8 @@ export function decodeDocument(raw: string): SessionDocument {
   }
   safe(value, 0)
   const d = value as SessionDocument
+  if (Array.isArray(d?.film?.frames) && d.film.frames.length > 2000)
+    throw Error('size')
   if (
     !d ||
     d.format !== 'exile-session' ||
@@ -55,7 +56,6 @@ export function decodeDocument(raw: string): SessionDocument {
     typeof d.film.createdAt !== 'string' ||
     !Array.isArray(d.film.frames) ||
     !d.film.frames.length ||
-    d.film.frames.length > 2000 ||
     (d.film.sourceDocument !== undefined &&
       typeof d.film.sourceDocument !== 'string') ||
     !d.film.frames.every(
@@ -85,12 +85,7 @@ export function appendDocument(
   id: () => string = () => crypto.randomUUID(),
 ): { history: Films; id: string } {
   const added = appendFilm(history, d.film, id)
-  if (added.history !== history) {
-    // File imports also have to fit the portable library's storage budget.
-    const raw = JSON.stringify(added.history)
-    if (raw.length * 2 > historyStorageLimit) throw Error('size')
-    new LocalFilmRepository({ getItem: () => raw, setItem: () => {} }).load()
-  }
+  if (added.history !== history) validateFilms(added.history)
   return added
 }
 
@@ -134,10 +129,16 @@ export function appendFilm(
   const next = { ...history, films: [...history.films, film] }
   return { history: next, id: film.id }
 }
-export function exportSession(film: Film) {
+export function exportPortableSession(film: Film): boolean {
   const raw = JSON.stringify(documentFor(film), null, 2)
-  decodeDocument(raw)
+  try {
+    decodeDocument(raw)
+  } catch (e) {
+    if (e instanceof Error && e.message === 'size') return false
+    throw e
+  }
   saveBlob(new Blob([raw], { type: 'application/json' }), 'session.json')
+  return true
 }
 
 export function saveBlob(blob: Blob, filename: string) {

@@ -430,6 +430,44 @@ describe('Crafting workbench', async () => {
       const stored = (await repo.load()).films[0]!
       expect(stored.frames).toHaveLength(2001)
       expect(stored.frames.at(-1)).toEqual(last)
+      fireEvent.click(
+        screen.getByRole('button', { name: 'Export session: Long recovery' }),
+      )
+      await waitFor(() => expect(click).toHaveBeenCalledTimes(2))
+      const backup = new File([create.mock.calls[1]![0] as Blob], 'again.json')
+      const upload = async (file: File) => {
+        fireEvent.change(screen.getByLabelText('Import session'), {
+          target: { files: [file] },
+        })
+        fireEvent.click(
+          await screen.findByRole('button', { name: 'Add this session' }),
+        )
+        await waitFor(() =>
+          expect(
+            screen.queryByRole('button', { name: 'Add this session' }),
+          ).toBeNull(),
+        )
+      }
+      await upload(backup)
+      await upload(
+        new File(
+          [
+            JSON.stringify({
+              format: 'exile-session',
+              version: 1,
+              exportedAt: snapshot.createdAt,
+              film: { ...snapshot, id: 'small' },
+            }),
+          ],
+          'small.json',
+        ),
+      )
+      expect(
+        (await repo.load()).films.map((f) => [f.id, f.frames.length]),
+      ).toEqual([
+        ['long', 2001],
+        ['small', 1],
+      ])
     } finally {
       create.mockRestore()
       click.mockRestore()

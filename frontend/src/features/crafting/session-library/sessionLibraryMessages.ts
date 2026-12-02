@@ -1,6 +1,7 @@
 import type { Locale } from '../../../shared/i18n/i18n'
 
 type Messages = {
+  deviceOnly: string
   saveError: string
   seconds: string
   simulation: string
@@ -30,6 +31,7 @@ type Messages = {
 }
 export const sessionLibraryMessages: Record<Locale, Messages> = {
   en: {
+    deviceOnly: 'Saved on this device only',
     saveError: 'Could not save the title. Your edit is still here.',
     seconds: 's',
     simulation: 'Simulation',
@@ -59,6 +61,7 @@ export const sessionLibraryMessages: Record<Locale, Messages> = {
     select: 'Select session',
   },
   ko: {
+    deviceOnly: '이 기기에만 저장됨',
     saveError: '제목을 저장하지 못했습니다. 수정 내용은 유지됩니다.',
     seconds: '초',
     simulation: '시뮬레이션',
@@ -87,6 +90,7 @@ export const sessionLibraryMessages: Record<Locale, Messages> = {
     select: '세션 선택',
   },
   'zh-CN': {
+    deviceOnly: '仅保存在此设备',
     saveError: '标题未能保存。修改内容已保留。',
     seconds: '秒',
     simulation: '模拟',
@@ -115,6 +119,7 @@ export const sessionLibraryMessages: Record<Locale, Messages> = {
     select: '选择会话',
   },
   'zh-TW': {
+    deviceOnly: '僅儲存在此裝置',
     saveError: '無法儲存標題。修改內容已保留。',
     seconds: '秒',
     simulation: '模擬',
@@ -143,6 +148,7 @@ export const sessionLibraryMessages: Record<Locale, Messages> = {
     select: '選擇工作階段',
   },
   ja: {
+    deviceOnly: 'この端末にのみ保存',
     saveError: 'タイトルを保存できませんでした。編集内容は保持されています。',
     seconds: '秒',
     simulation: 'シミュレーション',
@@ -171,6 +177,7 @@ export const sessionLibraryMessages: Record<Locale, Messages> = {
     select: 'セッションを選択',
   },
   es: {
+    deviceOnly: 'Guardado solo en este dispositivo',
     saveError: 'No se pudo guardar el título. Se conserva tu edición.',
     seconds: 's',
     simulation: 'Simulación',
@@ -201,6 +208,7 @@ export const sessionLibraryMessages: Record<Locale, Messages> = {
   },
 
   ru: {
+    deviceOnly: 'Сохранено только на этом устройстве',
     saveError:
       'Не удалось сохранить название. Изменения сохранены в поле редактирования.',
     seconds: 'с',
@@ -231,6 +239,7 @@ export const sessionLibraryMessages: Record<Locale, Messages> = {
     select: 'Выберите сессию',
   },
   th: {
+    deviceOnly: 'บันทึกไว้ในอุปกรณ์นี้เท่านั้น',
     saveError: 'ไม่สามารถบันทึกชื่อเรื่องได้ การแก้ไขของคุณยังอยู่ที่นี่',
     seconds: 'วิ',
     simulation: 'การจำลอง',

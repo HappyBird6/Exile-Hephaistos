@@ -3,7 +3,13 @@ import { useState } from 'react'
 import { useI18n, gameName } from '../../../shared/i18n/i18n'
 import { SessionListCard } from './SessionListCard'
 import { historyMessages } from '../session-history/messages'
-import { exportSession, localHistoryUrl } from '../session-history/transfer'
+import { accountScope } from '../../account/auth'
+import { useDeviceOnlySessions } from '../../account/deviceOnlySessions'
+import { exportRecoverySession } from '../session-history/recoveryTransfer'
+import {
+  exportPortableSession,
+  localHistoryUrl,
+} from '../session-history/transfer'
 import type { Films } from '../workbenchHistory'
 import { sessionLibraryMessages } from './sessionLibraryMessages'
 import { sessionTitle } from './sessionTitle'
@@ -35,6 +41,8 @@ export function SessionLibrary({
   const { locale, t } = useI18n()
   const text = sessionLibraryMessages[locale]
   const transfer = historyMessages[locale]
+  const deviceOnly = useDeviceOnlySessions()
+  const owner = accountScope()
   const [error, setError] = useState(false)
   return (
     <div className="wb-session-library">
@@ -56,6 +64,13 @@ export function SessionLibrary({
               baseId={baseId}
               baseName={baseName}
               image={imageForBase?.(baseId)}
+              metadata={
+                deviceOnly.owner === owner && deviceOnly.ids.has(film.id) ? (
+                  <small>
+                    {baseName} · {text.deviceOnly}
+                  </small>
+                ) : undefined
+              }
               selected={selectedId === film.id}
               selectLabel={`${text.select}: ${title}`}
               onSelect={() => onSelect(film.id)}
@@ -92,10 +107,14 @@ export function SessionLibrary({
                   <button
                     type="button"
                     aria-label={`${transfer.export}: ${title}`}
-                    onClick={() => {
+                    onClick={async () => {
                       setError(false)
                       try {
-                        exportSession(film)
+                        if (
+                          !exportPortableSession(film) &&
+                          !(await exportRecoverySession(film, owner))
+                        )
+                          setError(true)
                       } catch {
                         setError(true)
                       }

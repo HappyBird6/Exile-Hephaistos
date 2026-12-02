@@ -1,6 +1,7 @@
 import { syncStorage } from './syncStorage'
 import { readRemoteLibrary } from './libraryRead'
-import { accountRequest, accountScope } from './auth'
+import { publishDeviceOnly } from './deviceOnlySessions'
+import { AccountError, accountRequest, accountScope } from './auth'
 import {
   canonical,
   documentKey,
@@ -20,6 +21,7 @@ import { emptyFilms, historyStorageKey } from '../crafting/workbenchHistory'
 import type { Films } from '../crafting/workbenchHistory'
 
 type Metadata = {
+  deviceOnly?: { id: string; bytes: number }[]
   baseline: Document[]
   pending: Document | null
   generation?: number
@@ -92,7 +94,10 @@ async function performSync(owner: string): Promise<boolean> {
     let history = await repo.load()
     let before = localDocuments(history, owner)
     const meta = await metadata(owner)
+    guard(owner)
+    publishDeviceOnly(owner, meta.deviceOnly ?? [])
     const response = await accountRequest('library', {}, owner)
+    guard(owner)
     const generation = Number(
       response.headers.get('X-Session-Generation') ?? '0',
     )
@@ -100,6 +105,8 @@ async function performSync(owner: string): Promise<boolean> {
       throw Error('INVALID_GENERATION')
     if (generation !== (meta.generation ?? 0)) {
       // A bulk clear wins over stale offline edits and unacknowledged uploads.
+      meta.deviceOnly = []
+      publishDeviceOnly(owner, [])
       history = emptyFilms()
       await repo.save(history)
       before = localDocuments(history, owner)
@@ -147,25 +154,64 @@ async function performSync(owner: string): Promise<boolean> {
       }
     }
     const resolved = await preserveConflicts(meta.baseline, before, remote)
+    guard(owner)
     const plan = planSync(meta.baseline, resolved.local, remote)
+    const outstanding = new Set(
+      plan.writes
+        .filter((w) => w.kind === 'session' && w.content)
+        .map((w) => w.id),
+    )
+    meta.deviceOnly = (meta.deviceOnly ?? []).filter((s) =>
+      outstanding.has(s.id),
+    )
+    publishDeviceOnly(owner, meta.deviceOnly)
     for (const write of plan.writes) {
       guard(owner)
+      const rejected =
+        write.kind === 'session' &&
+        meta.deviceOnly.find((s) => s.id === write.id)
+      const contentBytes = () =>
+        new TextEncoder().encode(JSON.stringify(write.content)).byteLength
+      if (rejected && rejected.bytes === contentBytes()) continue
       meta.pending = write
       await saveMetadata(owner, meta)
-      const result = await accountRequest(
-        `library/${encodeURIComponent(write.kind)}/${encodeURIComponent(write.id)}`,
-        {
-          method: 'PUT',
-          headers: { 'X-Session-Generation': String(generation) },
-          body: JSON.stringify({
-            version: write.version,
-            content: write.content,
-          }),
-        },
-        owner,
-      )
+      let result: Response
+      try {
+        result = await accountRequest(
+          `library/${encodeURIComponent(write.kind)}/${encodeURIComponent(write.id)}`,
+          {
+            method: 'PUT',
+            headers: { 'X-Session-Generation': String(generation) },
+            body: JSON.stringify({
+              version: write.version,
+              content: write.content,
+            }),
+          },
+          owner,
+        )
+      } catch (error) {
+        if (!(
+          error instanceof AccountError &&
+          error.status === 413 &&
+          write.kind === 'session' &&
+          write.content
+        ))
+          throw error
+        guard(owner)
+        meta.deviceOnly = meta.deviceOnly
+          .filter((s) => s.id !== write.id)
+          .concat({ id: write.id, bytes: contentBytes() })
+        meta.pending = null
+        await saveMetadata(owner, meta)
+        publishDeviceOnly(owner, meta.deviceOnly)
+        continue
+      }
       const saved = readDocuments([await result.json()])[0]!
       guard(owner)
+      if (rejected) {
+        meta.deviceOnly = meta.deviceOnly.filter((s) => s.id !== write.id)
+        publishDeviceOnly(owner, meta.deviceOnly)
+      }
       meta.baseline = meta.baseline
         .filter((d) => documentKey(d) !== documentKey(saved))
         .concat(saved)
