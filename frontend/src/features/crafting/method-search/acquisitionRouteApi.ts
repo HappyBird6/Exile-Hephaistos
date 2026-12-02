@@ -119,6 +119,7 @@ export function acquisitionRouteQuery(request: CreateRequest | null) {
     queryFn: request
       ? ({ signal, client }) => {
           const key = ['support-progress', request.clientRequestId]
+          client.setQueryDefaults(['support-progress'], { gcTime: 0 })
           client.setQueryData(key, [] as AcquisitionRoute[])
           return loadAcquisitionRoutes(request, signal, (batch) =>
             client.setQueryData<AcquisitionRoute[]>(key, (previous) => [

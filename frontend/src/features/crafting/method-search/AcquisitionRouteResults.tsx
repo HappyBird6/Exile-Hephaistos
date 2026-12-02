@@ -114,6 +114,10 @@ function stepLabel(step: AcquisitionStep) {
     : `${materials} (${socketText().socket} ${step.socketIndex + 1})`
 }
 
+function previewIdentity(route: AcquisitionRoute) {
+  return JSON.stringify([route.cardIndex, route.probability, route.steps])
+}
+
 export function AcquisitionRouteResults({
   request,
   definitions,
@@ -123,14 +127,10 @@ export function AcquisitionRouteResults({
   const { locale } = useI18n()
   const messages = pathTreeMessages[locale]
   const query = useQuery(acquisitionRouteQuery(request))
-  const progress = useQuery<AcquisitionRoute[]>({
-    queryKey: ['support-progress', request.clientRequestId],
-    queryFn: skipToken,
-  })
-  const market = useCurrencyMarket()?.data?.snapshot
   const [preview, setPreview] = useState<{
     requestId: string
-    route: AcquisitionRoute
+    identity: string
+    index: number
   } | null>(null)
   const keys = useRouteKeys(query.data)
   if (query.isError) {
@@ -155,46 +155,20 @@ export function AcquisitionRouteResults({
   }
   if (!query.data || !keys)
     return (
-      <>
-        <p role="status">{messages.calculating}</p>
-        <div className="wb-history-list wb-scrollbar">
-          {progress.data?.map((route, i) => {
-            const selected =
-              preview?.requestId === request.clientRequestId &&
-              preview.route === route
-            const summary =
-              planTitle(
-                acquisitionRouteCost(route, market),
-                locale,
-                supportProbabilityText(route, locale),
-              ) +
-              (route.steps.some((s) => s.action === 'FRACTURING')
-                ? ' · ' + acquisitionRouteMessages[locale].fracture
-                : '')
-            return (
-              <div key={i}>
-                <SessionListCard
-                  title={summary}
-                  baseId={request.start.item.baseItemId}
-                  baseName={baseName}
-                  selected={selected}
-                  selectLabel={String(i + 1) + '. ' + summary}
-                  onSelect={() =>
-                    setPreview({ requestId: request.clientRequestId, route })
-                  }
-                />
-                {selected && (
-                  <ol>
-                    {route.steps.map((step, n) => (
-                      <li key={n}>{stepLabel(step)}</li>
-                    ))}
-                  </ol>
-                )}
-              </div>
-            )
-          })}
-        </div>
-      </>
+      <RoutePreview
+        request={request}
+        baseName={baseName}
+        selected={
+          preview?.requestId === request.clientRequestId ? preview.index : null
+        }
+        onSelect={(route, index) =>
+          setPreview({
+            requestId: request.clientRequestId,
+            index,
+            identity: previewIdentity(route),
+          })
+        }
+      />
     )
   if (keys.length !== query.data.routes.length)
     return <p role="status">{messages.unavailable}</p>
@@ -207,7 +181,9 @@ export function AcquisitionRouteResults({
       <RouteList
         onRulesChanged={onRulesChanged}
         preview={
-          preview?.requestId === request.clientRequestId ? preview.route : null
+          preview?.requestId === request.clientRequestId
+            ? preview.identity
+            : null
         }
         keys={keys}
         key={request.clientRequestId}
@@ -216,6 +192,63 @@ export function AcquisitionRouteResults({
         request={request}
         baseName={baseName}
       />
+    </>
+  )
+}
+
+function RoutePreview({
+  request,
+  baseName,
+  selected: selectedRoute,
+  onSelect,
+}: Pick<Props, 'request' | 'baseName'> & {
+  selected: number | null
+  onSelect: (route: AcquisitionRoute, index: number) => void
+}) {
+  const { locale } = useI18n()
+  const messages = pathTreeMessages[locale]
+  const market = useCurrencyMarket()?.data?.snapshot
+  const progress = useQuery<AcquisitionRoute[]>({
+    queryKey: ['support-progress', request.clientRequestId],
+    queryFn: skipToken,
+    gcTime: 0,
+  })
+  return (
+    <>
+      <p role="status">{messages.calculating}</p>
+      <div className="wb-history-list wb-scrollbar">
+        {progress.data?.map((route, i) => {
+          const selected = selectedRoute === i
+          const summary =
+            planTitle(
+              acquisitionRouteCost(route, market),
+              locale,
+              supportProbabilityText(route, locale),
+            ) +
+            (route.steps.some((s) => s.action === 'FRACTURING')
+              ? ' · ' + acquisitionRouteMessages[locale].fracture
+              : '')
+          return (
+            <div key={i}>
+              <SessionListCard
+                title={summary}
+                baseId={request.start.item.baseItemId}
+                baseName={baseName}
+                selected={selected}
+                selectLabel={String(i + 1) + '. ' + summary}
+                onSelect={() => onSelect(route, i)}
+              />
+              {selected && (
+                <ol>
+                  {route.steps.map((step, n) => (
+                    <li key={n}>{stepLabel(step)}</li>
+                  ))}
+                </ol>
+              )}
+            </div>
+          )
+        })}
+      </div>
     </>
   )
 }
@@ -230,7 +263,7 @@ function RouteList({
   baseName,
 }: {
   onRulesChanged?: (() => void) | undefined
-  preview: AcquisitionRoute | null
+  preview: string | null
   keys: string[]
   result: AcquisitionResult
   definitions: Initial['modifiers']
@@ -272,14 +305,9 @@ function RouteList({
     return params.get('request') === request.clientRequestId && index >= 0
       ? index
       : (() => {
-          if (!preview || preview.lucky || params.has('routeKey')) return null
-          const steps = JSON.stringify(preview.steps)
+          if (!preview || params.has('routeKey')) return null
           const matches = result.routes.flatMap((r, i) =>
-            r.cardIndex === preview.cardIndex &&
-            r.probability === preview.probability &&
-            JSON.stringify(r.steps) === steps
-              ? [i]
-              : [],
+            !r.lucky && previewIdentity(r) === preview ? [i] : [],
           )
           return matches.length === 1 ? matches[0]! : null
         })()

@@ -2719,3 +2719,38 @@ it('filters the removal selector within one fracture outcome', async () => {
     screen.getByRole('heading', { name: '20 ex · 6% · Fracture' }),
   ).toBeVisible()
 })
+
+it.each([true, false])(
+  'releases the observed preview cache after completion (success=%s)',
+  async (success) => {
+    const { input, result } = fractureExample()
+    const client = new QueryClient()
+    let finish!: (response: Response) => void
+    vi.stubGlobal(
+      'fetch',
+      vi.fn(
+        () =>
+          new Promise<Response>((resolve) => {
+            finish = resolve
+          }),
+      ),
+    )
+    show(input, undefined, client)
+    const key = ['support-progress', input.clientRequestId]
+    client.setQueryData(key, result.routes)
+    const preview = await screen.findByRole('button', { name: /4\. .*25%/ })
+    fireEvent.click(preview)
+    finish(
+      new Response(JSON.stringify(result), {
+        status: success ? 200 : 503,
+        headers: { [rulesetHeader]: input.start.provenance.rulesetIdentity },
+      }),
+    )
+    if (success)
+      expect(
+        await screen.findByRole('heading', { name: /25% · Fracture/ }),
+      ).toBeVisible()
+    else expect(await screen.findByRole('alert')).toBeVisible()
+    await waitFor(() => expect(client.getQueryData(key)).toBeUndefined())
+  },
+)
