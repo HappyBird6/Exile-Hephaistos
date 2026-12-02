@@ -8,6 +8,7 @@ import com.poe2craft.shared.item.infrastructure.ItemCatalogLoader;
 import com.poe2craft.shared.probability.Fraction;
 import java.util.*;
 import org.junit.jupiter.api.Test;
+import org.mockito.Mockito;
 
 /** 태양의 목걸이에서 후보 선별 전 확률, 보호 징조, 미관측 공개와 승급 전이를 대조한다. */
 class RecipeTransitionsTest {
@@ -382,6 +383,44 @@ class RecipeTransitionsTest {
                 eligible.stream().mapToLong(ModifierDefinition::weight).sum()));
     assertThat(result.outcomes())
         .allMatch(o -> o.state().explicits().getFirst().modifierId().equals(life));
+  }
+
+  /** 후보가 있어도 가중치 합이 0이면 미확정이다. 같은 후보를 균등 추첨하면 실제 굴림 질량을 갖는다. */
+  @Test
+  void zeroWeightCandidatesNeedAUniformDrawToProduceAnOutcome() {
+    var rare = item(ItemState.Rarity.RARE);
+    var zero = catalog.find(defences).orElseThrow();
+    assertThat(zero.weight()).isZero();
+    var branch = new AutomaticCraftingPlan.Branch(rare, List.of(zero));
+    var sampler = Mockito.spy(workbench);
+    var transitions = new RecipeTransitions(sampler, true);
+    Mockito.doReturn(
+            new AutomaticCraftingPlan(
+                AutomaticCraftingPlan.Status.READY, "", List.of(branch), false, ""))
+        .when(sampler)
+        .recipePlan(rare, WorkbenchCurrency.EXALTED, Set.of());
+    for (boolean includeMisses : List.of(false, true)) {
+      var weighted =
+          transitions.successors(rare, "EXALTED", Set.of(), Set.of(life), 100, includeMisses);
+      assertThat(weighted.complete()).isFalse();
+      assertThat(weighted.outcomes()).isEmpty();
+    }
+    Mockito.doReturn(
+            new AutomaticCraftingPlan(
+                AutomaticCraftingPlan.Status.READY, "", List.of(branch), true, ""))
+        .when(sampler)
+        .recipePlan(rare, WorkbenchCurrency.EXALTED, Set.of());
+    var uniform = transitions.successors(rare, "EXALTED", Set.of(), Set.of(life), 100, true);
+    assertThat(uniform.complete()).isTrue();
+    assertThat(uniform.outcomes())
+        .singleElement()
+        .satisfies(
+            outcome -> {
+              assertThat(outcome.probability()).isEqualTo(Fraction.ONE);
+              assertThat(outcome.state().explicits())
+                  .extracting(ModifierInstance::modifierId)
+                  .containsExactly(defences);
+            });
   }
 
   /** 수치 열거가 중단되어도 적법한 제거 후보 전체를 검사한다. */

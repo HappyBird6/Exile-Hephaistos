@@ -123,6 +123,13 @@ public final class RecipeTransitions {
         Function<ModifierInstance, ItemState> finish) {
       this(options, uniform, probability, removed, finish, null);
     }
+
+    /** 목표·미적중 후보가 공유하는 전체 추첨 풀의 분모다. */
+    long totalWeight() {
+      return uniform
+          ? options.size()
+          : options.stream().mapToLong(ModifierDefinition::weight).sum();
+    }
   }
 
   /**
@@ -631,8 +638,11 @@ public final class RecipeTransitions {
     var outcomes = new ArrayList<Outcome>();
     var removable =
         draws.stream().flatMap(d -> d.removed().stream()).collect(Collectors.toUnmodifiableSet());
+    // 목표를 먼저 열거하며 방문한 풀의 분모만 미적중 단계에서 재사용한다.
+    long[] totals = includeMisses ? new long[draws.size()] : null;
     for (boolean priority : includeMisses ? List.of(true, false) : List.of(true)) {
-      for (var draw : draws) {
+      for (int i = 0; i < draws.size(); i++) {
+        var draw = draws.get(i);
         if (draw.options().isEmpty()) {
           if (priority) {
             if (outcomes.size() >= limit) return new Law(List.copyOf(outcomes), false, removable);
@@ -641,10 +651,8 @@ public final class RecipeTransitions {
           }
           continue;
         }
-        long total =
-            draw.uniform()
-                ? draw.options().size()
-                : draw.options().stream().mapToLong(ModifierDefinition::weight).sum();
+        long total = priority ? draw.totalWeight() : totals[i];
+        if (priority && includeMisses) totals[i] = total;
         if (total == 0) {
           complete = false;
           continue;
