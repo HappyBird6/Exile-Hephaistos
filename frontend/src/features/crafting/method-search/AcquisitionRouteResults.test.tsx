@@ -418,7 +418,7 @@ it.each([
     expect(within(list).queryAllByRole('listitem')).toHaveLength(0)
     expect(screen.queryAllByText(notice)).toHaveLength(showNotice ? 1 : 0)
     expect(screen.queryAllByText(partial)).toHaveLength(complete ? 0 : 1)
-    fireEvent.click(screen.getByRole('checkbox', { name: 'Show lucky routes' }))
+    fireEvent.click(screen.getByRole('switch', { name: 'Chance routes' }))
     expect(within(list).getAllByRole('listitem')).toHaveLength(1)
     expect(screen.queryAllByText(notice)).toHaveLength(showNotice ? 1 : 0)
     expect(screen.queryAllByText(partial)).toHaveLength(complete ? 0 : 1)
@@ -595,17 +595,14 @@ it.each([
       complete: true,
     })
     show()
-    const assumption = '(assumes an eligible desecration target is revealed)'
+    const assumption = 'assumes an eligible desecration target is revealed'
     const list = await screen.findByRole('list', { name: 'Crafting methods' })
     expect(
       within(list).getByRole('button', { pressed: true }),
-    ).toHaveTextContent(`8 ex · 50% ${assumption}`)
-    expect(
-      screen.getByText(`Route success chance · 50% ${assumption}`),
-    ).toBeVisible()
-    expect(
-      screen.getByText(`Step chance ${percent} ${assumption}`),
-    ).toBeVisible()
+    ).toHaveTextContent('8 ex · 50%')
+    expect(screen.getByText(assumption)).toBeInTheDocument()
+    expect(screen.getByText(`Route success chance · 50%`)).toBeVisible()
+    expect(screen.getByText(`Step chance ${percent}`)).toBeVisible()
     const history = screen.getByRole('region', { name: 'History' })
     expect(
       within(history).getAllByRole('img', { name: /Preserved Collarbone/ }),
@@ -1218,12 +1215,14 @@ it('filters by certified minimum, includes ties at tenth, and requires a fully p
   })
   show()
   const list = await screen.findByRole('list', { name: 'Crafting methods' })
-  const min = screen.getByRole('slider', { name: 'Minimum success chance' })
-  const max = screen.getByRole('slider', { name: 'Maximum cost (ex)' })
-  const lucky = screen.getByRole('checkbox', { name: 'Show lucky routes' })
+  const min = screen.getByRole('spinbutton', {
+    name: 'Minimum success chance (%)',
+  })
+  const max = screen.getByRole('spinbutton', { name: 'Maximum cost (ex)' })
+  const lucky = screen.getByRole('switch', { name: 'Chance routes' })
   expect(lucky).not.toBeChecked()
-  expect(min).toHaveAttribute('aria-valuetext', '40%')
-  expect(max).toHaveAttribute('aria-valuetext', 'No limit')
+  expect(min).toHaveValue(40)
+  expect(max).toHaveValue(null)
   expect(within(list).getAllByRole('listitem')).toHaveLength(11)
   expect(within(list).queryByRole('button', { name: /100%$/ })).toBeNull()
   expect(
@@ -1234,7 +1233,7 @@ it('filters by certified minimum, includes ties at tenth, and requires a fully p
   fireEvent.click(lucky)
   expect(within(list).getAllByRole('listitem')).toHaveLength(13)
   fireEvent.change(max, { target: { value: '1' } })
-  expect(max).toHaveAttribute('aria-valuetext', '1 ex')
+  expect(max).toHaveValue(1)
   expect(within(list).getAllByRole('listitem')).toHaveLength(12)
   expect(within(list).queryByRole('button', { name: /89%$/ })).toBeNull()
   fireEvent.change(max, { target: { value: '0' } })
@@ -1242,8 +1241,10 @@ it('filters by certified minimum, includes ties at tenth, and requires a fully p
   expect(screen.getByRole('status')).toHaveTextContent(
     'No routes match these filters.',
   )
-  expect(screen.getByRole('slider', { name: 'Maximum cost (ex)' })).toBe(max)
-  fireEvent.change(max, { target: { value: '2' } })
+  expect(screen.getByRole('spinbutton', { name: 'Maximum cost (ex)' })).toBe(
+    max,
+  )
+  fireEvent.change(max, { target: { value: '' } })
   expect(within(list).getAllByRole('listitem')).toHaveLength(13)
 })
 
@@ -1277,7 +1278,7 @@ it('hides an opened lucky route without retaining its cutoff or reopening it on 
   try {
     const first = show()
     const list = await screen.findByRole('list', { name: 'Crafting methods' })
-    const toggle = screen.getByRole('checkbox', { name: 'Show lucky routes' })
+    const toggle = screen.getByRole('switch', { name: 'Chance routes' })
     expect(toggle).toBeChecked()
     expect(
       within(list).getByRole('button', { pressed: true }),
@@ -1285,8 +1286,8 @@ it('hides an opened lucky route without retaining its cutoff or reopening it on 
     fireEvent.click(toggle)
     expect(within(list).getAllByRole('listitem')).toHaveLength(10)
     expect(
-      screen.getByRole('slider', { name: 'Minimum success chance' }),
-    ).toHaveAttribute('aria-valuetext', '86%')
+      screen.getByRole('spinbutton', { name: 'Minimum success chance (%)' }),
+    ).toHaveValue(86)
     expect(
       within(list).getByRole('button', { pressed: true }),
     ).toHaveAccessibleName(/95%$/)
@@ -1299,7 +1300,7 @@ it('hides an opened lucky route without retaining its cutoff or reopening it on 
       name: 'Crafting methods',
     })
     expect(
-      screen.getByRole('checkbox', { name: 'Show lucky routes' }),
+      screen.getByRole('switch', { name: 'Chance routes' }),
     ).not.toBeChecked()
     expect(
       within(reopened).getByRole('button', { pressed: true }),
@@ -1385,9 +1386,9 @@ it('shows the rounded icon multiplier and full cost for unlimited Chaos, and loc
   expect(
     within(list).getByRole('button', { pressed: true }),
   ).toHaveAccessibleName(/767 ex · 100%$/)
-  const max = screen.getByRole('slider', { name: 'Maximum cost (ex)' })
-  fireEvent.change(max, { target: { value: '1' } })
-  expect(max).toHaveAttribute('aria-valuetext', '766.48 ex')
+  const max = screen.getByRole('spinbutton', { name: 'Maximum cost (ex)' })
+  fireEvent.change(max, { target: { value: '766.48' } })
+  expect(max).toHaveValue(766.48)
   const stepChance = screen.getByText('Step chance 100%')
   const costGroup = stepChance.closest('[role="group"]')!
   expect(costGroup).not.toHaveTextContent('Route success chance')
@@ -1424,8 +1425,8 @@ it('keeps the lucky hit grade editable on a route that also contains a locked du
     ],
   })
   show()
-  const showLucky = await screen.findByRole('checkbox', {
-    name: 'Show lucky routes',
+  const showLucky = await screen.findByRole('switch', {
+    name: 'Chance routes',
   })
   expect(showLucky).not.toBeChecked()
   expect(screen.getByRole('status')).toHaveTextContent(
@@ -1694,25 +1695,29 @@ it('shows one fracture strategy, filters by its weighted cost and overall chance
   expect(within(list).getAllByRole('listitem')).toHaveLength(1)
   expect(
     within(list).getByRole('button', { pressed: true }),
-  ).toHaveAccessibleName(/Fracture strategy.*70%/)
-  const cap = screen.getByRole('slider', { name: 'Maximum cost (ex)' })
-  fireEvent.change(cap, { target: { value: '1' } })
-  expect(cap).toHaveAttribute('aria-valuetext', '11.5 ex')
-  const minimum = screen.getByRole('slider', { name: 'Minimum success chance' })
-  fireEvent.change(minimum, { target: { value: '1' } })
-  expect(minimum).toHaveAttribute('aria-valuetext', '70%')
+  ).toHaveAccessibleName(/11 ex · 10% · Fracture/)
+  const cap = screen.getByRole('spinbutton', { name: 'Maximum cost (ex)' })
+  fireEvent.change(cap, { target: { value: '12' } })
+  expect(cap).toHaveValue(12)
+  const minimum = screen.getByRole('spinbutton', {
+    name: 'Minimum success chance (%)',
+  })
+  fireEvent.change(minimum, { target: { value: '10' } })
+  expect(minimum).toHaveValue(10)
   const select = screen.getByRole('combobox', { name: 'Fractured modifier' })
   expect(select).toHaveValue('0')
   expect(within(select).getAllByRole('option')).toHaveLength(4)
   expect(screen.getByText('Without fracturing · 40%')).toBeVisible()
   expect(screen.getByText('Chance of this fracture · 1/4 · 25%')).toBeVisible()
   expect(screen.getByText('Completion after this fracture · 40%')).toBeVisible()
-  expect(screen.getByText('Selected branch · 11 ex · 10%')).toBeVisible()
+  expect(screen.getByText('Fracture strategy · 12 ex · 70%')).toBeVisible()
   fireEvent.change(select, { target: { value: '3' } })
   expect(
     screen.getByText('Completion after this fracture · 100%'),
   ).toBeVisible()
-  expect(screen.getByText('Selected branch · 12 ex · 25%')).toBeVisible()
+  expect(
+    screen.getByRole('heading', { name: '12 ex · 25% · Fracture' }),
+  ).toBeVisible()
   expect(within(list).getByRole('link')).toHaveAttribute(
     'href',
     expect.stringMatching(
@@ -1779,7 +1784,7 @@ it('shows a regraded fracture outcome independently and restores the aggregate w
   await waitFor(() =>
     expect(
       within(list).getByRole('button', { pressed: true }),
-    ).toHaveAccessibleName(/Selected branch · 15 ex · 12%/),
+    ).toHaveAccessibleName(/15 ex · 12% · Fracture/),
   )
   expect(screen.queryByText(/Fracture strategy.*70%/)).toBeNull()
   expect(screen.queryByText('Completion after this fracture · 40%')).toBeNull()
@@ -1800,17 +1805,20 @@ it('filters the entire strategy when one possible continuation is unpriced or lu
   serve(result)
   show(input)
   const list = await screen.findByRole('list', { name: 'Crafting methods' })
-  expect(within(list).queryAllByRole('listitem')).toHaveLength(0)
-  fireEvent.click(screen.getByRole('checkbox', { name: 'Show lucky routes' }))
+  expect(within(list).queryAllByRole('listitem')).toHaveLength(1)
+  fireEvent.click(screen.getByRole('switch', { name: 'Chance routes' }))
   expect(within(list).getAllByRole('listitem')).toHaveLength(1)
   expect(
     within(
       screen.getByRole('combobox', { name: 'Fractured modifier' }),
     ).getAllByRole('option'),
   ).toHaveLength(4)
-  fireEvent.change(screen.getByRole('slider', { name: 'Maximum cost (ex)' }), {
-    target: { value: '0' },
-  })
+  fireEvent.change(
+    screen.getByRole('spinbutton', { name: 'Maximum cost (ex)' }),
+    {
+      target: { value: '0' },
+    },
+  )
   expect(within(list).queryAllByRole('listitem')).toHaveLength(0)
 })
 
@@ -1925,13 +1933,15 @@ it('uses each fracture once and prices each reached removal continuation, then s
   ).toHaveValue('4')
   expect(screen.getByText('Chance of this fracture · 1/4 · 25%')).toBeVisible()
   expect(screen.getByText('Completion after this fracture · 40%')).toBeVisible()
-  const cap = screen.getByRole('slider', { name: 'Maximum cost (ex)' })
-  fireEvent.change(cap, { target: { value: '1' } })
+  const cap = screen.getByRole('spinbutton', { name: 'Maximum cost (ex)' })
+  fireEvent.change(cap, { target: { value: '20' } })
   // 10 + (8 + 0.5 × 1 + 0.5 × 2)/4 + (1 + 2 + 2)/4.
-  expect(cap).toHaveAttribute('aria-valuetext', '13.625 ex')
+  expect(screen.getByText(/Fracture strategy · 14 ex/)).toBeVisible()
   fireEvent.change(removals, { target: { value: '4' } })
   expect(locks).toHaveValue('0')
-  expect(screen.getByText('Selected branch · 20 ex · 5%')).toBeVisible()
+  expect(
+    screen.getByRole('heading', { name: '20 ex · 5% · Fracture' }),
+  ).toBeVisible()
   expect(within(list).getByRole('link').getAttribute('href')).toMatch(
     /&route=4&routeKey=/,
   )
@@ -2143,9 +2153,9 @@ it.each([
     const notation = screen.getByRole('region', { name: 'History' })
     expect(within(notation).getAllByRole('listitem')).toHaveLength(6)
     expect(
-      within(notation).getByText(
-        complete || blocked ? '6. Unreachable' : '6. Not fully calculated',
-      ),
+      complete || blocked
+        ? within(notation).getByRole('img', { name: 'Unreachable' })
+        : within(notation).getByText('6. Not fully calculated'),
     ).toBeVisible()
     expect(within(notation).queryByRole('link')).toBeNull()
     fireEvent.click(expand)
@@ -2585,6 +2595,47 @@ it('opens distinct annulment outcomes for the full set of remaining unrevealed s
             ?.textContent,
       ),
     ).toEqual(expectedSides)
-    expect(within(detail).getByText(/Unreachable/)).toBeVisible()
+    expect(
+      within(detail).getByRole('img', { name: 'Unreachable' }),
+    ).toBeVisible()
+  }
+})
+
+it('collects only new completed routes at five-second intervals and finishes immediately', async () => {
+  vi.useFakeTimers()
+  try {
+    const { result, input } = fractureExample()
+    let finish!: (response: Response) => void
+    const final = new Promise<Response>((resolve) => {
+      finish = resolve
+    })
+    const response = (body: unknown) =>
+      new Response(JSON.stringify(body), {
+        headers: { [rulesetHeader]: input.start.provenance.rulesetIdentity },
+      })
+    const fetch = vi.fn(async (url: RequestInfo | URL) =>
+      String(url).includes('/progress?')
+        ? response(result.routes.slice(0, 2))
+        : final,
+    )
+    vi.stubGlobal('fetch', fetch)
+    const batch = vi.fn()
+    const pending = loadAcquisitionRoutes(
+      input,
+      new AbortController().signal,
+      batch,
+    )
+    await vi.advanceTimersByTimeAsync(4999)
+    expect(fetch).toHaveBeenCalledTimes(1)
+    await vi.advanceTimersByTimeAsync(1)
+    expect(batch).toHaveBeenCalledWith(result.routes.slice(0, 2))
+    await vi.advanceTimersByTimeAsync(5000)
+    expect(String(fetch.mock.calls.at(-1)?.[0])).toContain('offset=2')
+    finish(response(result))
+    expect(await pending).toEqual(result)
+    await vi.advanceTimersByTimeAsync(5000)
+    expect(fetch).toHaveBeenCalledTimes(3)
+  } finally {
+    vi.useRealTimers()
   }
 })

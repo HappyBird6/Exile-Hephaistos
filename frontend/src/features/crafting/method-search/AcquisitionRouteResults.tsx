@@ -1,6 +1,12 @@
+import { priceMessages } from '../currency-prices/messages'
 import { supportLayoutMessages } from '../supportLayoutMessages'
 import { resolveRoute, useRouteKeys } from './routeIdentity'
-import { useQueries, useQuery, useQueryClient } from '@tanstack/react-query'
+import {
+  skipToken,
+  useQueries,
+  useQuery,
+  useQueryClient,
+} from '@tanstack/react-query'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { gameName, getLocale, useI18n } from '../../../shared/i18n/i18n'
 import { manualRevealDefinitions, materialNames } from '../catalogData'
@@ -47,7 +53,6 @@ import {
   acquisitionRouteCost,
   acquisitionRouteFilm,
   acquisitionRouteTitle,
-  assumesEligibleReveal,
   qualityMaterialQuantity,
 } from './acquisitionRouteFilm'
 import { revealPoolMaterial } from '../desecrationCurrency'
@@ -89,10 +94,6 @@ type Props = {
   active: boolean
 }
 
-function filterStops(values: number[]) {
-  return [...new Set(values)].sort((a, b) => a - b)
-}
-
 function materialLabel(id: string) {
   if (id === 'QUALITY_40') return qualityWorkMessages[getLocale()].work
   if (id === 'REVEAL') {
@@ -117,15 +118,20 @@ export function AcquisitionRouteResults({
   request,
   definitions,
   baseName,
-  active,
   onRulesChanged,
 }: Props) {
   const { locale } = useI18n()
   const messages = pathTreeMessages[locale]
-  const query = useQuery({
-    ...acquisitionRouteQuery(request),
-    enabled: active,
+  const query = useQuery(acquisitionRouteQuery(request))
+  const progress = useQuery<AcquisitionRoute[]>({
+    queryKey: ['support-progress', request.clientRequestId],
+    queryFn: skipToken,
   })
+  const market = useCurrencyMarket()?.data?.snapshot
+  const [preview, setPreview] = useState<{
+    requestId: string
+    route: AcquisitionRoute
+  } | null>(null)
   const keys = useRouteKeys(query.data)
   if (query.isError) {
     const changed = isRulesetMismatch(query.error)
@@ -147,7 +153,49 @@ export function AcquisitionRouteResults({
       </p>
     )
   }
-  if (!query.data || !keys) return <p role="status">{messages.calculating}</p>
+  if (!query.data || !keys)
+    return (
+      <>
+        <p role="status">{messages.calculating}</p>
+        <div className="wb-history-list wb-scrollbar">
+          {progress.data?.map((route, i) => {
+            const selected =
+              preview?.requestId === request.clientRequestId &&
+              preview.route === route
+            const summary =
+              planTitle(
+                acquisitionRouteCost(route, market),
+                locale,
+                supportProbabilityText(route, locale),
+              ) +
+              (route.steps.some((s) => s.action === 'FRACTURING')
+                ? ' · ' + acquisitionRouteMessages[locale].fracture
+                : '')
+            return (
+              <div key={i}>
+                <SessionListCard
+                  title={summary}
+                  baseId={request.start.item.baseItemId}
+                  baseName={baseName}
+                  selected={selected}
+                  selectLabel={String(i + 1) + '. ' + summary}
+                  onSelect={() =>
+                    setPreview({ requestId: request.clientRequestId, route })
+                  }
+                />
+                {selected && (
+                  <ol>
+                    {route.steps.map((step, n) => (
+                      <li key={n}>{stepLabel(step)}</li>
+                    ))}
+                  </ol>
+                )}
+              </div>
+            )
+          })}
+        </div>
+      </>
+    )
   if (keys.length !== query.data.routes.length)
     return <p role="status">{messages.unavailable}</p>
   return (
@@ -158,8 +206,11 @@ export function AcquisitionRouteResults({
         )}
       <RouteList
         onRulesChanged={onRulesChanged}
+        preview={
+          preview?.requestId === request.clientRequestId ? preview.route : null
+        }
         keys={keys}
-        key={request.clientRequestId + query.dataUpdatedAt}
+        key={request.clientRequestId}
         result={query.data}
         definitions={definitions}
         request={request}
@@ -170,6 +221,7 @@ export function AcquisitionRouteResults({
 }
 
 function RouteList({
+  preview,
   onRulesChanged,
   keys,
   result,
@@ -178,6 +230,7 @@ function RouteList({
   baseName,
 }: {
   onRulesChanged?: (() => void) | undefined
+  preview: AcquisitionRoute | null
   keys: string[]
   result: AcquisitionResult
   definitions: Initial['modifiers']
@@ -218,7 +271,18 @@ function RouteList({
     const index = resolveRoute(keys, params.get('routeKey'))
     return params.get('request') === request.clientRequestId && index >= 0
       ? index
-      : null
+      : (() => {
+          if (!preview || preview.lucky || params.has('routeKey')) return null
+          const steps = JSON.stringify(preview.steps)
+          const matches = result.routes.flatMap((r, i) =>
+            r.cardIndex === preview.cardIndex &&
+            r.probability === preview.probability &&
+            JSON.stringify(r.steps) === steps
+              ? [i]
+              : [],
+          )
+          return matches.length === 1 ? matches[0]! : null
+        })()
   })
   const [needsSelection, setNeedsSelection] = useState(() => {
     const params = new URLSearchParams(location.search)
@@ -252,6 +316,7 @@ function RouteList({
         result.routes[preferred]?.lucky ??
         false),
   )
+  const [allowFracture, setAllowFracture] = useState(true)
   const [priceCap, setPriceCap] = useState(Infinity)
   const [minimum, setMinimum] = useState<number | null>(null)
   const [openingRoute, setOpeningRoute] = useState(preferred)
@@ -282,15 +347,7 @@ function RouteList({
     [result, request.start.item, definitions],
   )
   const chance = (route: AcquisitionRoute) =>
-    supportProbabilityText(
-      {
-        ...route,
-        ...(route.steps.some(assumesEligibleReveal)
-          ? { assumesEligibleReveal: true }
-          : {}),
-      },
-      locale,
-    )
+    supportProbabilityText(route, locale)
   const rows = result.routes.map((route, index) => {
     const entry = updated.get(index)
     const active = entry ? entry.data?.routes[0] : route
@@ -301,25 +358,16 @@ function RouteList({
         : undefined
     const branchCost =
       entry && active ? acquisitionRouteCost(active, market) : baseCosts[index]!
-    const cost = strategy?.cost ?? branchCost
-    const probability = strategy?.chance ?? active
+    const cost = branchCost
+    const probability = active
     const lower =
       probability?.probability ?? probability?.probabilityBounds?.lower ?? 0
     const price = active && !cost.incomplete ? cost.exalted : undefined
     let summary = messages.unknown
-    if (strategy) {
-      const odds = supportProbabilityText(
-        {
-          ...strategy.chance,
-          ...(strategy.assumesReveal ? { assumesEligibleReveal: true } : {}),
-        },
-        locale,
-      )
-      summary = fractureCopy.total + ' · ' + planTitle(cost, locale, odds)
-    } else if (active) {
+    if (active) {
       summary = planTitle(cost, locale, chance(active))
-      if (route.fractureStrategy)
-        summary = fractureCopy.branch + ' · ' + summary
+      if (active.steps.some((step) => step.action === 'FRACTURING'))
+        summary += ' · ' + copy.fracture
     } else if (entry?.isPending) summary = messages.calculating
     else if (entry?.isError) summary = messages.error
     else if (entry?.data && coverageComplete(entry.data)) summary = copy.empty
@@ -335,11 +383,16 @@ function RouteList({
         (entry || route.fractureStrategy ? index : (groupKeys[index] ?? index)),
       lower,
       price,
-      lucky: strategy?.lucky ?? active?.lucky ?? route.lucky ?? false,
+      lucky: active?.lucky ?? route.lucky ?? false,
     }
   })
-  const eligible = rows.filter((row) => showLucky || !row.lucky)
-  eligible.sort((a, b) => b.lower - a.lower || a.index - b.index)
+  const eligible = rows.filter(
+    (row) =>
+      (showLucky || !row.lucky) &&
+      (allowFracture ||
+        !row.route.steps.some((s) => s.action === 'FRACTURING')),
+  )
+
   const priced = eligible.filter(
     (row) =>
       !Number.isFinite(priceCap) ||
@@ -351,7 +404,9 @@ function RouteList({
     if (group) group.push(row)
     else groups.set(row.group, [row])
   }
-  const rankedGroups = [...groups.values()]
+  const rankedGroups = [...groups.values()].sort(
+    (a, b) => b[0]!.lower - a[0]!.lower || a[0]!.index - b[0]!.index,
+  )
   const cutoff = rankedGroups[9]?.[0]?.lower ?? 0
   // Returning from an overview should reopen the route the user explicitly chose.
   const opening = eligible.find((row) => row.index === openingRoute)
@@ -399,25 +454,44 @@ function RouteList({
   function setCursor(step: number | null) {
     setPosition(step === null ? null : { route: selection, step })
   }
+  const [rulesOpen, setRulesOpen] = useState(false)
+  const notice = (
+    <>
+      {!coverageComplete(result) && (
+        <span role="status">{messages.partial}</span>
+      )}
+      <div
+        className="route-rules"
+        onPointerEnter={() => setRulesOpen(true)}
+        onPointerLeave={() => setRulesOpen(false)}
+        onBlur={() => setRulesOpen(false)}
+        onKeyDown={(e) => {
+          if (e.key === 'Escape') setRulesOpen(false)
+        }}
+      >
+        <button
+          type="button"
+          aria-expanded={rulesOpen}
+          onFocus={() => setRulesOpen(true)}
+          onClick={() => setRulesOpen(true)}
+        >
+          {copy.rules}
+        </button>
+        <ol hidden={!rulesOpen}>
+          <li>{priceMessages[locale].assumedReveal}</li>
+          <li>{copy.repeatRule}</li>
+          <li>{copy.fractureRule}</li>
+        </ol>
+      </div>
+    </>
+  )
   const filters = (
     <AcquisitionRouteFilters
       lower={lower}
       cap={priceCap}
       lucky={showLucky}
-      lowerStops={filterStops([
-        0,
-        1,
-        lower,
-        ...eligible.map((row) => row.lower),
-      ])}
-      costStops={filterStops([
-        0,
-        Infinity,
-        priceCap,
-        ...eligible.flatMap((row) =>
-          row.price === undefined ? [] : [row.price],
-        ),
-      ])}
+      fracture={allowFracture}
+      setFracture={setAllowFracture}
       setLower={setMinimum}
       setCap={setPriceCap}
       setLucky={(checked) => {
@@ -445,9 +519,9 @@ function RouteList({
   if (!base && result.routes.length)
     return (
       <>
-        {!coverageComplete(result) && <p role="status">{messages.partial}</p>}
         <SessionPlansLayout
           sectionRef={section}
+          notice={notice}
           filters={filters}
           detail={<p role="status">{copy.noFilteredRoutes}</p>}
         >
@@ -749,9 +823,9 @@ function RouteList({
   )
   return (
     <>
-      {!coverageComplete(result) && <p role="status">{messages.partial}</p>}
       <SessionPlansLayout
         sectionRef={section}
+        notice={notice}
         filters={filters}
         detail={
           needsSelection ? (
@@ -769,9 +843,17 @@ function RouteList({
                   resources={historyResources}
                   showOverview={false}
                   terminalLabel={
-                    branch.blocked || coverageComplete(result)
-                      ? branchMessages[locale].unreachable
-                      : messages.unknown
+                    branch.blocked || coverageComplete(result) ? (
+                      <span
+                        className="route-failure"
+                        role="img"
+                        aria-label={branchMessages[locale].unreachable}
+                      >
+                        ×
+                      </span>
+                    ) : (
+                      messages.unknown
+                    )
                   }
                   itemClassName="wb-history-preview__item"
                 />
@@ -851,8 +933,12 @@ function RouteList({
               )}
               {strategy && selected && (
                 <p>
-                  {fractureCopy.branch} ·{' '}
-                  {planTitle(selectedRow.branchCost, locale, chance(selected))}
+                  {fractureCopy.total} ·{' '}
+                  {planTitle(
+                    strategy.cost,
+                    locale,
+                    supportProbabilityText(strategy.chance, locale),
+                  )}
                 </p>
               )}
               {film && <h4>{copy.example}</h4>}
@@ -936,6 +1022,64 @@ function RouteList({
                   </div>
                 </details>
               )}
+              {selected && (
+                <>
+                  <h4>{copy.chance}</h4>
+                  <ol>
+                    {selected.steps.map((step, i) => {
+                      const previous =
+                        i === 0
+                          ? 1
+                          : selected.steps[i - 1]?.reachChance?.probability
+                      const reached = step.reachChance
+                      return (
+                        <li key={i}>
+                          {previous != null
+                            ? supportProbabilityText(
+                                { probability: previous },
+                                locale,
+                              )
+                            : '—'}{' '}
+                          ×{' '}
+                          {previous != null &&
+                          previous > 0 &&
+                          reached?.probability != null
+                            ? supportProbabilityText(
+                                {
+                                  probability: Math.min(
+                                    1,
+                                    reached.probability / previous,
+                                  ),
+                                },
+                                locale,
+                              )
+                            : '—'}{' '}
+                          ={' '}
+                          {reached
+                            ? supportProbabilityText(reached, locale)
+                            : '—'}
+                        </li>
+                      )
+                    })}
+                  </ol>
+                  <h4>{copy.costs}</h4>
+                  <ol>
+                    {selected.steps.map((step, i) => {
+                      const amount = acquisitionRouteCost(
+                        { ...selected, steps: [step] },
+                        market,
+                      )
+                      return (
+                        <li key={i}>
+                          {amount.incomplete
+                            ? '—'
+                            : amount.exalted.toLocaleString(locale) + ' ex'}
+                        </li>
+                      )
+                    })}
+                  </ol>
+                </>
+              )}
             </section>
           )
         }
@@ -965,43 +1109,71 @@ function RouteList({
           ].join(' · ')
           return (
             <div role="listitem" key={group[0]!.index}>
-              <SessionListCard
-                title={summary}
-                baseId={request.start.item.baseItemId}
-                baseName={baseName}
-                selected={!needsSelection && !branch && index === mainSelection}
-                selectLabel={`${rank + 1}. ${options} · ${summary}`}
-                metadata={
-                  <small>
-                    {baseName} · {options}
-                  </small>
-                }
-                onSelect={() => {
-                  select(index)
-                  if (window.innerWidth <= 760)
-                    section.current
-                      ?.querySelector('.wb-history-preview')
-                      ?.scrollIntoView?.({ block: 'nearest' })
-                }}
-                actions={
-                  active && (
-                    <SessionPlanOverviewLink
-                      href={href(index)}
-                      onClick={() => openOverview(index)}
-                    />
-                  )
-                }
+              <SessionBranches
+                key={index}
+                route={index}
+                childrenOf={updated.has(index) ? () => [] : childrenOf}
+                renderCard={(toggle) => (
+                  <SessionListCard
+                    title={summary}
+                    baseId={request.start.item.baseItemId}
+                    baseName={baseName}
+                    selected={
+                      !needsSelection && !branch && index === mainSelection
+                    }
+                    selectLabel={`${rank + 1}. ${options} · ${summary}`}
+                    metadata={
+                      <small>
+                        {baseName} · {options}
+                      </small>
+                    }
+                    onSelect={() => {
+                      select(index)
+                      if (window.innerWidth <= 760)
+                        section.current
+                          ?.querySelector('.wb-history-preview')
+                          ?.scrollIntoView?.({ block: 'nearest' })
+                    }}
+                    actions={
+                      <>
+                        {toggle}
+                        {active && (
+                          <SessionPlanOverviewLink
+                            href={href(index)}
+                            onClick={() => openOverview(index)}
+                          />
+                        )}
+                      </>
+                    }
+                  />
+                )}
+                renderBranch={(b, toggle) => (
+                  <SessionListCard
+                    title={b.terminal ? branchLabel(b) : rows[b.route]!.summary}
+                    baseId={request.start.item.baseItemId}
+                    baseName={baseName}
+                    selected={
+                      mainSelection === index &&
+                      branch?.stateIndex === b.stateIndex &&
+                      branch?.route === b.route
+                    }
+                    selectLabel={branchLabel(b)}
+                    metadata={<small>{branchLabel(b)}</small>}
+                    onSelect={() => selectBranch(index, b)}
+                    actions={
+                      <>
+                        {toggle}
+                        {!b.terminal && (
+                          <SessionPlanOverviewLink
+                            href={href(b.route, true)}
+                            onClick={() => openOverview(b.route, true)}
+                          />
+                        )}
+                      </>
+                    }
+                  />
+                )}
               />
-              {!updated.has(index) && (
-                <SessionBranches
-                  key={index}
-                  route={index}
-                  childrenOf={childrenOf}
-                  selected={index === mainSelection ? branch : null}
-                  label={branchLabel}
-                  onSelect={(b) => selectBranch(index, b)}
-                />
-              )}
               {!strategy && group.length > 1 && (
                 <label className="acquisition-route-variants">
                   {copy.variants.replace('{n}', String(group.length))}

@@ -219,9 +219,7 @@ it('stores and renders a paid bone, an intervening craft and the free reveal as 
   expect(cards[1]?.parentElement).not.toHaveTextContent(
     'assumes an eligible desecration target is revealed',
   )
-  expect(cards[3]?.parentElement).toHaveTextContent(
-    'Step chance 100% (assumes an eligible desecration target is revealed)',
-  )
+  expect(cards[3]?.parentElement).toHaveTextContent('Step chance 100%')
   expect(
     page.container.querySelector(
       '.history-session-summary [aria-label="13 Exalted Orb"]',
