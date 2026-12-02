@@ -23,7 +23,7 @@ import org.junit.jupiter.api.Test;
  * <ul>
  *   <li>{@code whetstoneReachesReviewedOrdinaryCapForEverySupportedRarityAndRefusesRepeatedUse()}:
  *       이름에 명시한 시나리오의 실제 결과·보존 상태를 기대값과 비교한다.
- *   <li>{@code qualityPreservesUnrevealedFracturedObservedStateAndAllPendingOmens()}: 이름에 명시한 시나리오의
+ *   <li>{@code qualityWithUnresolvedAugmentsRequiresAnItemWithoutDesecratedSlots()}: 이름에 명시한 시나리오의
  *       실제 결과·보존 상태를 기대값과 비교한다.
  *   <li>{@code ordinaryPolicyNeverExtendsToExceptionalAmuletCatalystCaps()}: 이름에 명시한 시나리오의 실제 결과·보존
  *       상태를 기대값과 비교한다.
@@ -100,7 +100,7 @@ class QualityMaximumTest {
   }
 
   @Test
-  void qualityPreservesUnrevealedFracturedObservedStateAndAllPendingOmens() {
+  void qualityWithUnresolvedAugmentsRequiresAnItemWithoutDesecratedSlots() {
     var fixture = new StockyCraftingFixture();
     var definition =
         fixture.catalog.modifiers().values().stream()
@@ -128,8 +128,16 @@ class QualityMaximumTest {
     var omens = Set.of("Omen_of_Sanctification", "Omen_of_Whittling");
     var result =
         fixture.simulator.apply(state, WorkbenchCurrency.ARMOURERS_SCRAP, omens, new Random(1));
-    assertThat(result.applied()).isTrue();
-    assertThat(result.state()).isEqualTo(state.withEquipmentQuality(20));
+    assertThat(result.applied()).isFalse();
+    assertThat(result.reason()).contains("Installed Augment effects");
+    assertThat(result.state()).isEqualTo(state);
+    var ordinary = state.withDesecrated(List.of());
+    var plain =
+        fixture.simulator.apply(ordinary, WorkbenchCurrency.ARMOURERS_SCRAP, omens, new Random(1));
+    assertThat(plain.applied()).isTrue();
+    assertThat(plain.state()).isEqualTo(ordinary.withEquipmentQuality(20));
+    assertThat(plain.consumedOmens()).isEmpty();
+    assertThat(plain.remainingOmens()).containsExactlyInAnyOrderElementsOf(omens);
     assertThatThrownBy(() -> AbyssCraftingState.from(state, fixture.catalog))
         .isInstanceOf(IllegalArgumentException.class)
         .hasMessageContaining("Augment");

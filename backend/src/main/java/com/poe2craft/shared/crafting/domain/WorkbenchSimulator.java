@@ -514,20 +514,25 @@ public final class WorkbenchSimulator {
       ItemState state, WorkbenchCurrency action, List<WorkbenchOmen> omens) {
     if (state.conditions().contains(ItemState.Condition.SANCTIFIED))
       return blocked(action, "No supported modification is available for this Sanctified item.");
-    if (QualityInfuserRules.supports(action)) {
-      var reason = QualityInfuserRules.refusal(state, action, catalog);
-      return reason.isEmpty() ? new Availability(action, true, "") : blocked(action, reason);
-    }
-    if (QualityCurrencyRules.isQuality(action)) {
-      var refusal = QualityCurrencyRules.refusal(state, action);
-      return refusal.isEmpty() ? new Availability(action, true, "") : blocked(action, refusal);
-    }
-    if (SocketAugmentText.hasUnresolvedCraftingEffects(state)
-        && !(action == WorkbenchCurrency.DIVINE && omens.contains(WorkbenchOmen.SANCTIFICATION)))
+    boolean infuser = QualityInfuserRules.supports(action);
+    boolean equipmentQuality = QualityCurrencyRules.isQuality(action);
+    // 훼손 표식이 없는 아이템의 품질 작업과 신성화는 미확인 증강 효과를 보존한 채 진행할 수 있다.
+    boolean plainQuality = state.desecrated().isEmpty() && (infuser || equipmentQuality);
+    boolean sanctifying =
+        action == WorkbenchCurrency.DIVINE && omens.contains(WorkbenchOmen.SANCTIFICATION);
+    if (!plainQuality && !sanctifying && SocketAugmentText.hasUnresolvedCraftingEffects(state))
       return blocked(
           action,
           "Installed Augment effects are preserved. Provide their names and counts before crafting;"
               + " their crafting effects are not resolved.");
+    if (infuser) {
+      var reason = QualityInfuserRules.refusal(state, action, catalog);
+      return reason.isEmpty() ? new Availability(action, true, "") : blocked(action, reason);
+    }
+    if (equipmentQuality) {
+      var refusal = QualityCurrencyRules.refusal(state, action);
+      return refusal.isEmpty() ? new Availability(action, true, "") : blocked(action, refusal);
+    }
     if (!materials.replacementTargets(action).isEmpty()
         && state.explicits().stream().filter(m -> AugmentCraftingRules.crafted(m, catalog)).count()
             >= AugmentCraftingRules.craftedLimit(state))
