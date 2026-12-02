@@ -170,11 +170,11 @@ export function CraftStart({
     window.addEventListener('pagehide', flush)
     return () => {
       unsubscribe()
-      if (timer !== undefined && accountScope() !== draftOwner) flush()
+      if (timer !== undefined) flush()
       clearTimeout(timer)
       window.removeEventListener('pagehide', flush)
     }
-  }, [editor, persist, draftOwner])
+  }, [editor, persist])
   const update = (value: Partial<Draft>) =>
     editor.setState({
       searchRequest: null,

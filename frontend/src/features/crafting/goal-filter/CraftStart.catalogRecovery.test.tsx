@@ -4,8 +4,16 @@ import { expect, it, vi } from 'vitest'
 import { CraftStart } from './CraftStart'
 import { emptyGoal, addStat } from './editor'
 import { mockGoalFilterAdapter, fixtureContext } from './mock'
-import { saveSupport } from '../method-search/supportStorage'
+import { AccountBootstrap } from '../../account/AccountBootstrap'
+import { accountScope, loadAccount } from '../../account/auth'
+import { loadStart } from './savedStart'
 import {
+  readSupport,
+  validGoal,
+  saveSupport,
+} from '../method-search/supportStorage'
+import {
+  fixtureFetch,
   initialFixture,
   jsonResponse,
 } from '../../../shared/test/craftingFixtures'
@@ -14,6 +22,10 @@ import { concreteInitial } from '../workbenchApi'
 import { AcquisitionRouteResults } from '../method-search/AcquisitionRouteResults'
 import type { PathTreeProps } from '../path-tree'
 
+vi.mock('../../account/librarySync', () => ({
+  syncLibrary: async () => false,
+  browserMergeStatus: async () => ({ needed: false }),
+}))
 vi.mock('../method-search/AcquisitionRouteResults', () => ({
   AcquisitionRouteResults: vi.fn(({ request }: PathTreeProps) => (
     <output>{request.start.provenance.rulesetIdentity}</output>
@@ -200,3 +212,102 @@ it.each(['valid', 'missing-base', 'invalid-item'])(
     )
   },
 )
+
+it('flushes recent item text and a goal range to the editing account before cross-tab identity verification completes', async () => {
+  localStorage.clear()
+  let owner: string | null = 'editor-A'
+  let hold = false
+  let finish!: () => void
+  const context = {
+    ...fixtureContext,
+    baseItemId: 'Metadata/Items/Amulets/FourAmulet9',
+  }
+  const catalog = await mockGoalFilterAdapter.catalog(
+    fixtureContext,
+    new AbortController().signal,
+  )
+  const goal = emptyGoal(context, catalog.catalogVersion)
+  addStat(goal.groups[0]!, catalog.stats[0]!)
+  const identity = () =>
+    jsonResponse({
+      enabled: true,
+      csrf: '',
+      user: owner ? { id: owner, displayName: owner } : null,
+    })
+  vi.stubGlobal(
+    'fetch',
+    async (input: RequestInfo | URL, init?: RequestInit) => {
+      const url = String(input)
+      if (url.endsWith('/account/me')) {
+        if (hold)
+          await new Promise<void>((resolve) => {
+            finish = resolve
+          })
+        return identity()
+      }
+      if (url.includes('/registry'))
+        return jsonResponse({ workbenchBases: { solar: {} }, entries: [] })
+      if (url.includes('/initial?'))
+        return jsonResponse({
+          ...initialFixture,
+          state: { ...initialFixture.state, baseItemId: context.baseItemId },
+        })
+      if (url.includes('/catalog?'))
+        return jsonResponse({ ...catalog, context })
+      return fixtureFetch(input, init)
+    },
+  )
+  await loadAccount()
+  saveSupport('support-test-flat-goal', goal)
+  const view = render(
+    <QueryClientProvider
+      client={
+        new QueryClient({ defaultOptions: { queries: { retry: false } } })
+      }
+    >
+      <AccountBootstrap>
+        <CraftStart active />
+      </AccountBootstrap>
+    </QueryClientProvider>,
+  )
+  try {
+    const min = await screen.findByPlaceholderText('Min')
+    const open = screen.getByRole('button', { name: 'Import item text' })
+    fireEvent.change(min, { target: { value: '37' } })
+    fireEvent.click(open)
+    fireEvent.change(screen.getByLabelText('Starting item text'), {
+      target: { value: 'Unsaved A text' },
+    })
+    hold = true
+    fireEvent(
+      window,
+      new StorageEvent('storage', { key: 'hephaistos.account.changed' }),
+    )
+    expect(accountScope()).toBe('editor-A')
+    expect(screen.queryByLabelText('Starting item text')).toBeNull()
+    expect(loadStart('support-test-start')?.text).toBe('Unsaved A text')
+    expect(
+      readSupport('support-test-flat-goal', validGoal)?.groups[0]?.entries[0]
+        ?.range.min,
+    ).toBe(37)
+    view.unmount()
+    hold = false
+    finish()
+    for (owner of [null, 'editor-B', 'editor-A']) {
+      await loadAccount()
+      expect(loadStart('support-test-start')?.text).toBe(
+        owner === 'editor-A' ? 'Unsaved A text' : undefined,
+      )
+      expect(
+        readSupport('support-test-flat-goal', validGoal)?.groups[0]?.entries[0]
+          ?.range.min,
+      ).toBe(owner === 'editor-A' ? 37 : undefined)
+    }
+  } finally {
+    view.unmount()
+    hold = false
+    owner = null
+    finish?.()
+    await loadAccount()
+  }
+})

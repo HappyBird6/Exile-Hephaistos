@@ -11,7 +11,15 @@ beforeEach(() => {
   window.history.replaceState({}, '', '/')
   vi.stubGlobal('fetch', fixtureFetch)
   window.localStorage.removeItem('hephaistos.workbench.films.v1')
-  for (const key of ['start', 'goal', 'run', 'workspace']) {
+  for (const key of [
+    'start',
+    'goal',
+    'run',
+    'workspace',
+    'support-test-start',
+    'support-test-flat-goal',
+    'support-test-settings-expanded',
+  ]) {
     window.localStorage.removeItem(`hephaistos.support.v1:${key}`)
     window.localStorage.removeItem(
       'hephaistos.support.v2:' + JSON.stringify([null, key]),

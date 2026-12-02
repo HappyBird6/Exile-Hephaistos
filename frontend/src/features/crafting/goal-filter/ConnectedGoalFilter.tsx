@@ -308,21 +308,31 @@ function ConnectedEditor({
   const [storageFailed, setStorageFailed] = useState(false)
   useEffect(() => {
     if (!compact) return
-    let pending = true
+    let timer: ReturnType<typeof setTimeout> | undefined
     const persist = () => {
-      pending = false
+      clearTimeout(timer)
+      timer = undefined
       setStorageFailed(
         !saveSupport(storageKey, editor.getState().goal, draftOwner),
       )
     }
-    const timer = setTimeout(persist, 250)
+    // Keep the initial persistence of restored goals, then debounce changes to the goal only.
+    timer = setTimeout(persist, 250)
+    let edited = false
+    const unsubscribe = editor.subscribe((state, previous) => {
+      if (state.goal === previous.goal) return
+      edited = true
+      clearTimeout(timer)
+      timer = setTimeout(persist, 250)
+    })
     window.addEventListener('pagehide', persist)
     return () => {
-      if (pending && accountScope() !== draftOwner) persist()
+      unsubscribe()
+      if (edited && timer !== undefined) persist()
       clearTimeout(timer)
       window.removeEventListener('pagehide', persist)
     }
-  }, [compact, goal, editor, storageKey, draftOwner])
+  }, [compact, editor, storageKey, draftOwner])
   useEffect(() => {
     if (
       compact &&
