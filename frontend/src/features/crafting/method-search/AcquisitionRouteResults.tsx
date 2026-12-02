@@ -298,6 +298,16 @@ function RouteList({
   baseName: string
 }) {
   const { locale } = useI18n()
+  const uniqueKeys = useMemo(() => {
+    const seen = new Set<string>()
+    const unique = new Set<string>()
+    for (const key of keys) {
+      if (seen.has(key)) unique.delete(key)
+      else unique.add(key)
+      seen.add(key)
+    }
+    return unique
+  }, [keys])
   const definitions = useMemo(() => {
     const extra: Initial['modifiers'] = {}
     const reveal: Initial['modifiers'] =
@@ -773,7 +783,7 @@ function RouteList({
         ? film
         : view &&
           acquisitionRouteFilm(request, view, entry ? 0 : index, locale, index)
-    if (example && resolveRoute(keys, keys[index]!) === index)
+    if (example && uniqueKeys.has(keys[index]!))
       cache.setQueryData(['plan-film', href(index, original)], example)
     writeSelection(
       request.clientRequestId,
@@ -1103,6 +1113,7 @@ function RouteList({
                   )
                 }}
                 resources={historyResources}
+                showOverview={uniqueKeys.has(keys[selection]!)}
                 overviewHref={href(selection, !!branch)}
                 itemClassName="wb-history-preview__item"
               />
@@ -1269,7 +1280,7 @@ function RouteList({
                     actions={
                       <>
                         {toggle}
-                        {active && (
+                        {active && uniqueKeys.has(keys[index]!) && (
                           <SessionPlanOverviewLink
                             href={href(index)}
                             onClick={() => openOverview(index)}
@@ -1302,7 +1313,7 @@ function RouteList({
                     actions={
                       <>
                         {toggle}
-                        {!b.terminal && (
+                        {!b.terminal && uniqueKeys.has(keys[b.route]!) && (
                           <SessionPlanOverviewLink
                             href={href(b.route, true)}
                             onClick={() => openOverview(b.route, true)}

@@ -1386,6 +1386,9 @@ it('clears an ambiguous fallback link when cost filters hide a previously select
     )
     expect(screen.getByRole('heading', { name: '1 ex · 15%' })).toBeVisible()
     expect(new URLSearchParams(location.search).has('routeKey')).toBe(false)
+    expect(
+      screen.queryAllByRole('link', { name: /Session overview/ }),
+    ).toHaveLength(0)
     first.unmount()
     show(input)
     expect(
