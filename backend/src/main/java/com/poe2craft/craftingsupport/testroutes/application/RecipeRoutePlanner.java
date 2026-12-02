@@ -2393,6 +2393,7 @@ public final class RecipeRoutePlanner {
                   parent.intents,
                   outcome,
                   null,
+                  null,
                   false,
                   false);
           String added = WhittlingOutcomeLaw.addedId(item, outcome);
@@ -2725,6 +2726,7 @@ public final class RecipeRoutePlanner {
                   protectedIds,
                   intents,
                   outcome,
+                  null,
                   maxUses,
                   repeatUntilHit,
                   false);
@@ -2740,9 +2742,20 @@ public final class RecipeRoutePlanner {
                 || (prior.witness.chaosDummy
                     && !bounded
                     && outcome.state().explicits().equals(item.explicits()));
+        // 같은 실물 결과의 관측·더미·우연 적중 판정만 후속 에센스 계획을 공유한다.
+        var plans = hasFollowup ? new FollowupPlans(simulator, outcome.state()) : null;
         var step =
             observed(
-                move, item, before, protectedIds, intents, outcome, maxUses, repeatUntilHit, dummy);
+                move,
+                item,
+                before,
+                protectedIds,
+                intents,
+                outcome,
+                plans,
+                maxUses,
+                repeatUntilHit,
+                dummy);
         if (step == null) continue;
         // 예약 복구용 뼈가 이미 맞춘 목표를 지우면 해당 결과는 실패다. 성공 분모에는 실제 제거 위험을 남긴다.
         if (!revealToRestore.isEmpty() && boneIds.contains(move.action()) && !step.lost().isEmpty())
@@ -2770,8 +2783,6 @@ public final class RecipeRoutePlanner {
           }
         }
 
-        // 고정 재생도 후속 에센스를 검증하지만, 더미 결과를 합치는 자동 탐색만 계획을 다시 읽는다.
-        var plans = hasFollowup && fixedSteps == null ? new FollowupPlans() : null;
         var slot =
             hasFollowup
                 ? essenceSlot(
@@ -2804,7 +2815,7 @@ public final class RecipeRoutePlanner {
                         c ->
                             step.acquired().contains(c.target())
                                 && (!c.preparation() || c.purpose() == Purpose.DIRECT_UPGRADE)
-                                && reaches(c, before, outcome, protectedIds));
+                                && reaches(c, before, outcome, protectedIds, false, plans));
         var key = childKey(outcome.state(), preparingFirstChaos);
         if (slot != null || !reservation.isEmpty())
           key =
@@ -3002,13 +3013,49 @@ public final class RecipeRoutePlanner {
         : new Sacrifice(side, fixedTarget, donorDenominator, removableOldSlots);
   }
 
-  /** 한 엑잘 결과에서 확인한 후속 행동별 일반 및 미공개 작업대 계획을 교체 검사까지 보관한다. */
+  /** 실물 엑잘 결과 하나에 한정해 화폐·징조별 작업대 계획을 재사용한다. 목표 보호와 적격 티어는 호출마다 판정한다. */
   private static final class FollowupPlans {
+    /** 이 결과의 증강물과 카탈로그를 적용한 작업대. */
+    final WorkbenchSimulator workbench;
+
+    /** 다음 에센스를 적용할 실제 아이템. */
+    final ItemState item;
+
+    /** 미공개 슬롯이 있는 아이템에서 검사가 처음 필요할 때 만드는 작업대 상태. */
+    AbyssCraftingState abyss;
+
     /** 일반 작업대에서 확인한 계획. */
     final Map<Move, AutomaticCraftingPlan> regular = new HashMap<>();
 
     /** 미공개 슬롯 작업대에서 확인한 계획. */
     final Map<Move, AbyssCraftingPlan> hidden = new HashMap<>();
+
+    /** 다른 실물 결과와 계획이 섞이지 않도록 적용할 아이템을 고정한다. */
+    FollowupPlans(WorkbenchSimulator simulator, ItemState item) {
+      this.workbench = simulator.forItem(item);
+      this.item = item;
+    }
+
+    /** 같은 결과의 여러 후속 징조가 사용할 미공개 슬롯 상태를 얻는다. */
+    AbyssCraftingState abyss() {
+      if (abyss == null) abyss = AbyssCraftingState.from(item, workbench.catalog());
+      return abyss;
+    }
+
+    /** 해당 에센스와 징조의 미공개 슬롯 제거 분기를 처음 조회할 때만 계산한다. */
+    AbyssCraftingPlan hiddenPlan(Move move) {
+      return hidden.computeIfAbsent(
+          move,
+          m ->
+              workbench.abyssPlan(
+                  abyss(), WorkbenchCurrency.valueOf(m.action()), Set.copyOf(m.omenIds())));
+    }
+
+    /** 해당 에센스와 징조의 일반 제거 분기를 처음 조회할 때만 계산한다. */
+    AutomaticCraftingPlan regularPlan(Move move) {
+      return regular.computeIfAbsent(
+          move, m -> workbench.recipePlan(item, WorkbenchCurrency.valueOf(m.action()), m.omens()));
+    }
   }
 
   /** 현재 준비로 새로 붙인 한 칸과, 기존 L을 보호하면서 이어갈 에센스를 식별한다. */
@@ -3074,6 +3121,7 @@ public final class RecipeRoutePlanner {
       Set<String> protectedIds,
       List<Choice> intents,
       Outcome outcome,
+      FollowupPlans plans,
       Integer maxUses,
       boolean repeatUntilHit,
       boolean dummy) {
@@ -3092,7 +3140,8 @@ public final class RecipeRoutePlanner {
         whittling,
         whittling && !Collections.disjoint(before.values(), outcome.removedModifierIds()),
         consumedHidden)) return null;
-    if (intents.stream().noneMatch(c -> reaches(c, before, outcome, protectedIds))) return null;
+    if (intents.stream().noneMatch(c -> reaches(c, before, outcome, protectedIds, false, plans)))
+      return null;
     if (move.action().equals(WorkbenchCurrency.FRACTURING.name())) {
       var fixed =
           outcome.state().explicits().stream().filter(ModifierInstance::fractured).findFirst();
@@ -3235,12 +3284,6 @@ public final class RecipeRoutePlanner {
     }
   }
 
-  /** 준비 후 지정한 교체가 실제로 가능하고 L을 잃지 않는지 작업대의 완전한 제거 후보와 대조한다. */
-  private boolean reaches(
-      Choice choice, Map<Integer, String> before, Outcome outcome, Set<String> protectedIds) {
-    return reaches(choice, before, outcome, protectedIds, false, null);
-  }
-
   /** 안전한 대안 여부를 판정할 때는 더미 추가뿐 아니라 바로 이어질 에센스의 모든 제거 결과에서 L을 보존해야 한다. */
   private boolean reaches(
       Choice choice,
@@ -3289,18 +3332,11 @@ public final class RecipeRoutePlanner {
       if (capacity.remainingPrefixes() == 0 && capacity.remainingSuffixes() == 0) return false;
     }
     if (choice.followup() == null) return true;
-    var workbench = simulator.forItem(outcome.state());
+    if (plans == null) plans = new FollowupPlans(simulator, outcome.state());
     var followup = choice.followup();
-    var next = outcome.state();
-    var currency = WorkbenchCurrency.valueOf(followup.action());
-    if (next.desecrated().stream().anyMatch(slot -> slot.modifierId() == null)) {
-      var abyss = AbyssCraftingState.from(next, workbench.catalog());
-      var omens =
-          followup.omens().stream()
-              .map(WorkbenchOmen::id)
-              .collect(java.util.stream.Collectors.toSet());
-      var plan = workbench.abyssPlan(abyss, currency, omens);
-      if (plans != null) plans.hidden.put(followup, plan);
+    if (outcome.state().desecrated().stream().anyMatch(slot -> slot.modifierId() == null)) {
+      var abyss = plans.abyss();
+      var plan = plans.hiddenPlan(followup);
       if (requireSafeFollowup
           && plan.branches().stream()
               .anyMatch(branch -> !keepsProtected(branch.remaining().knownItem(), protectedIds)))
@@ -3321,8 +3357,7 @@ public final class RecipeRoutePlanner {
                           && b.candidates().stream()
                               .anyMatch(m -> intendedTiers(choice).contains(m.id())));
     }
-    var plan = workbench.recipePlan(next, currency, followup.omens());
-    if (plans != null) plans.regular.put(followup, plan);
+    var plan = plans.regularPlan(followup);
     if (requireSafeFollowup
         && plan.branches().stream()
             .anyMatch(branch -> !keepsProtected(branch.remaining(), protectedIds))) return false;
