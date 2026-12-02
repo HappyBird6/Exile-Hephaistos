@@ -118,10 +118,15 @@ async function performSync(owner: string, retryId?: string): Promise<boolean> {
     guard(owner)
     const limit = Number(response.headers.get('X-Library-Max-Document-Bytes'))
     const serverLimit = Number.isSafeInteger(limit) && limit > 0 ? limit : null
-    const generation = Number(
-      response.headers.get('X-Session-Generation') ?? '0',
+    const generationHeader = response.headers.get('X-Session-Generation')
+    const generation = Number(generationHeader)
+    const previousGeneration = meta.generation ?? 0
+    if (
+      !generationHeader ||
+      !/^\d+$/.test(generationHeader) ||
+      !Number.isSafeInteger(generation) ||
+      generation < previousGeneration
     )
-    if (!Number.isSafeInteger(generation) || generation < 0)
       throw Error('INVALID_GENERATION')
     const references: unknown = await response.json()
     if (
@@ -140,7 +145,7 @@ async function performSync(owner: string, retryId?: string): Promise<boolean> {
       throw Error('INVALID_LIBRARY_INDEX')
     guard(owner)
     meta.lastDocumentLimit = serverLimit
-    if (generation !== (meta.generation ?? 0)) {
+    if (generation > previousGeneration) {
       // A bulk clear wins over stale offline edits and unacknowledged uploads.
       meta.deviceOnly = []
       publishDeviceOnly(owner, [], serverLimit)
@@ -187,6 +192,7 @@ async function performSync(owner: string, retryId?: string): Promise<boolean> {
       resolved.local,
       remote,
       (write, json) => {
+        if (retryId !== undefined && write.id !== retryId) return
         if (write.kind !== 'session' || !write.content) return
         const entry = rejections.get(write.id)
         if (!entry) return

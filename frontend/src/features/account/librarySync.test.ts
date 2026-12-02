@@ -19,7 +19,7 @@ let requestLimit = Infinity
 let failIndex = false
 let advertiseLimit = true
 let documentLimit = 200000
-let generation = 0
+let generation: number | null = 0
 let batchSize: number | null = null
 let remote: Document[],
   writes: number,
@@ -67,7 +67,9 @@ beforeEach(async () => {
           })),
           {
             headers: {
-              'X-Session-Generation': String(generation),
+              ...(generation === null
+                ? {}
+                : { 'X-Session-Generation': String(generation) }),
               ...(advertiseLimit
                 ? { 'X-Library-Max-Document-Bytes': String(documentLimit) }
                 : {}),
@@ -488,6 +490,32 @@ it('honors a bulk-clear generation even when the server has reclaimed all sessio
   expect(writes).toBe(2)
 })
 
+it('preserves a device-only session until the index explicitly advances its generation', async () => {
+  generation = 1
+  await syncLibrary(owner)
+  await seed()
+  await edit('기기 전용'.repeat(25000))
+  await syncLibrary(owner)
+  const saved = await films()
+  expect(saved).toHaveLength(1)
+  expect(remote).toEqual([])
+  expect(writes).toBe(1)
+  for (const staleGeneration of [null, 0]) {
+    generation = staleGeneration
+    await expect(syncLibrary(owner)).rejects.toThrow('INVALID_GENERATION')
+    expect(await films()).toEqual(saved)
+    expect(useDeviceOnlySessions.getState().ids).toEqual(new Set(['original']))
+  }
+  generation = 1
+  await syncLibrary(owner)
+  expect(await films()).toEqual(saved)
+  generation = 2
+  await syncLibrary(owner)
+  expect(await films()).toEqual([])
+  expect(useDeviceOnlySessions.getState().ids.size).toBe(0)
+  expect(writes).toBe(1)
+})
+
 it('batches cold reads, reuses unchanged documents and reads only changed versions', async () => {
   batchSize = 5
   const base = (await seed(null)).films[0]!
@@ -612,8 +640,11 @@ it('allows one manual retry when a previously advertised document limit disappea
   const repo = new IndexedFilmRepository(localStorage, indexedDB, owner)
   try {
     await repo.load()
-    const large = { ...base.films[0]!, title: 'x'.repeat(210000) }
-    await repo.save({ ...base, films: [large, { ...large, id: 'second' }] })
+    const large = { ...base.films[0]!, title: '한'.repeat(70000) }
+    await repo.save({
+      ...base,
+      films: [large, { ...large, id: 'second', title: '글'.repeat(70000) }],
+    })
     await syncLibrary(owner)
     expect(writes).toBe(2)
     expect(useDeviceOnlySessions.getState().retryable.size).toBe(0)
@@ -625,7 +656,15 @@ it('allows one manual retry when a previously advertised document limit disappea
     expect(useDeviceOnlySessions.getState().retryable).toEqual(
       new Set(['original', 'second']),
     )
-    await syncLibrary(owner, 'second')
+    const encode = vi.spyOn(TextEncoder.prototype, 'encode')
+    try {
+      await syncLibrary(owner, 'second')
+      expect(
+        encode.mock.calls.some(([text]) => text?.includes(large.title)),
+      ).toBe(false)
+    } finally {
+      encode.mockRestore()
+    }
     expect(writes).toBe(3)
     expect(remote.map((d) => d.id)).toEqual(['second'])
     expect(useDeviceOnlySessions.getState().retryable).toEqual(
