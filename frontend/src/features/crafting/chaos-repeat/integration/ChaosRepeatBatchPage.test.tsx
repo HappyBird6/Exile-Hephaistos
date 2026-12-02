@@ -665,7 +665,7 @@ it('locks mutations synchronously, retains the selected tooltip and animates onl
   expect(document.querySelector('.chaos-repeat-controls__spinner')).toBeNull()
 })
 
-it.each(['unmount', 'base', 'locale', 'catalog', 'omens'] as const)(
+it.each(['unmount', 'base', 'locale', 'catalog', 'omens', 'history'] as const)(
   'discards a late result after %s changes',
   async (change) => {
     let complete!: (response: Response) => void
@@ -684,6 +684,16 @@ it.each(['unmount', 'base', 'locale', 'catalog', 'omens'] as const)(
     if (change === 'unmount') mounted.unmount()
     else
       act(() => {
+        if (change === 'history') {
+          const checkpoint = stored()
+          client.setQueryData(['workbench-history-bootstrap', null], {
+            ...checkpoint,
+            films: [
+              ...checkpoint.films,
+              { ...checkpoint.films[0]!, id: 'other' },
+            ],
+          })
+        }
         if (change === 'base') useItemDraft.getState().setBase()
         if (change === 'locale') setLocale('ja')
         if (change === 'omens') useItemDraft.getState().setActiveOmens([])
@@ -855,4 +865,21 @@ it('does not publish the same successful requestId twice', async () => {
   await waitFor(() => expect(slot()).toBeEnabled())
   expect(localStorage.getItem(historyStorageKey)).toBe(before)
   expect(currentFilm(stored())!.frames).toHaveLength(2)
+})
+
+it('keeps an unrelated film out of JSON serialization when selecting currencies', async () => {
+  const history = stored()
+  const serialize = vi.fn(() => null)
+  const other = { ...history.films[0]!, id: 'other' }
+  Object.defineProperty(other, 'toJSON', { value: serialize })
+  client.setQueryData(['workbench-history-bootstrap', null], {
+    ...history,
+    films: [...history.films, other],
+  })
+  show()
+  fireEvent.contextMenu(currencyButton('Chaos Orb'))
+  fireEvent.click(screen.getByRole('tab', { name: 'History' }))
+  fireEvent.click(screen.getByRole('tab', { name: 'Crafting Workbench' }))
+  await act(() => vi.dynamicImportSettled())
+  expect(serialize).not.toHaveBeenCalled()
 })

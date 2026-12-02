@@ -131,6 +131,7 @@ import {
   useEffect,
   useEffectEvent,
   useLayoutEffect,
+  useMemo,
   useRef,
   useState,
 } from 'react'
@@ -270,6 +271,7 @@ function AccountCraftingPage({ owner }: { owner: string | null }) {
           onRecovery={(film) => retainRecovery(owner, film)}
           key={loaded.data.active}
           repository={repository}
+          owner={owner}
           savedHistory={loaded.data}
         />
       ) : (
@@ -282,6 +284,7 @@ function AccountCraftingPage({ owner }: { owner: string | null }) {
   )
 }
 function ReadyCraftingPage({
+  owner,
   repository,
   savedHistory,
   onRecovery,
@@ -289,6 +292,7 @@ function ReadyCraftingPage({
 }: {
   hasRecovery: boolean
   onRecovery: (film: Film) => void
+  owner: string | null
   repository: FilmRepository
   savedHistory: Films
 }) {
@@ -532,7 +536,7 @@ function ReadyCraftingPage({
   const [customExaltEnabled, setCustomExaltEnabled] = useState(false)
   const [customExaltRequest, setCustomExaltRequest] = useState<{
     context: CustomExaltContext
-    key: string
+    key: typeof repeatContext
     revision: number
   } | null>(null)
   const [customExaltError, setCustomExaltError] = useState('')
@@ -790,21 +794,33 @@ function ReadyCraftingPage({
     !observedPreview && filmState.revision === draft.baseRevision
       ? currentFilm(filmState.history)
       : undefined
-  const repeatContext = JSON.stringify([
+  const repeatInputs = JSON.stringify([
     draft.baseRevision,
     draft.source,
     filmState.revision,
-    filmState.history,
     restoredState ?? workbench.data?.state ?? mapping.data?.state,
     draft.activeOmens,
     locale,
     initial.data?.rulesetIdentity,
   ])
+  // History updates replace this immutable checkpoint, including changes to other sessions.
+  const repeatContext = useMemo(
+    () => ({ inputs: repeatInputs, history: filmState.history }),
+    [repeatInputs, filmState.history],
+  )
   const latestRepeatContext = useRef(repeatContext)
   const appliedRepeatRequests = useRef(new Set<string>())
   useLayoutEffect(() => {
     latestRepeatContext.current = repeatContext
   }, [repeatContext])
+  function isCurrentCraftContext(key: typeof repeatContext) {
+    // A refetch can replace the checkpoint before React commits the new render.
+    return (
+      key === latestRepeatContext.current &&
+      client.getQueryData(['workbench-history-bootstrap', owner]) ===
+        savedHistory
+    )
+  }
   async function startBase(
     level: number,
     base: WorkbenchBaseKey = 'solar',
@@ -1267,7 +1283,7 @@ function ReadyCraftingPage({
       !request ||
       !initial.data ||
       mutationLocked() ||
-      request.key !== latestRepeatContext.current
+      !isCurrentCraftContext(request.key)
     )
       return
     const controller = new AbortController()
@@ -1283,7 +1299,7 @@ function ReadyCraftingPage({
       if (
         controller.signal.aborted ||
         applyingRequest.current !== controller ||
-        request.key !== latestRepeatContext.current ||
+        !isCurrentCraftContext(request.key) ||
         request.revision !== useItemDraft.getState().baseRevision
       )
         return
@@ -1391,7 +1407,7 @@ function ReadyCraftingPage({
         JSON.stringify(draft.activeOmens) &&
       getLocale() === locale &&
       client.getQueryData(initialKey) === initial.data &&
-      latestRepeatContext.current === repeatContext &&
+      isCurrentCraftContext(repeatContext) &&
       (restoredState !== undefined ||
         sameItemState(
           client.getQueryData<AppliedItem>(workbenchKey)?.state ??
