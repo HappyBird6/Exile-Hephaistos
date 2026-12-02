@@ -33,9 +33,10 @@ export type SessionBranch = {
 export function routeBranches(
   result: AcquisitionResult,
   request: CreateRequest,
+  eligible?: ReadonlySet<number>,
 ) {
   type Decision = {
-    continuations: Map<string, SessionBranch>
+    continuations: Map<string, SessionBranch | null>
     examples: BranchOutcome[]
   }
   const visits: { decision: Decision; current: string }[][] = []
@@ -132,7 +133,11 @@ export function routeBranches(
         }
         decisions.set(decisionKey, decision)
       }
-      if (!decision.continuations.has(key)) {
+      // Keep excluded observations known so an example never changes them into terminal failures.
+      if (eligible && !eligible.has(index)) {
+        if (!decision.continuations.has(key))
+          decision.continuations.set(key, null)
+      } else if (!decision.continuations.get(key)) {
         decision.continuations.set(key, {
           route: index,
           step: depth + 1,
@@ -196,8 +201,8 @@ export function routeBranches(
           })
       }
       options.delete(current)
-      if (options.size)
-        groups.push({ step: i + 1, branches: [...options.values()] })
+      const branches = [...options.values()].filter((b) => b !== null)
+      if (branches.length) groups.push({ step: i + 1, branches })
     }
     return groups
   }

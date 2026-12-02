@@ -2691,6 +2691,10 @@ it.each([false, true])(
           )
           .sort(),
       ).toEqual(chances)
+      if (limit === 25)
+        expect(
+          screen.queryByRole('button', { name: /Sub-sessions/ }),
+        ).toBeNull()
       expect(screen.getByText('Fracture strategy · 12 ex · 70%')).toBeVisible()
     }
   },
@@ -2754,3 +2758,33 @@ it.each([true, false])(
     await waitFor(() => expect(client.getQueryData(key)).toBeUndefined())
   },
 )
+
+it('finds another eligible continuation for the same fracture without classifying filtered completions as failures', () => {
+  const { result, input } = fractureRemovalExample()
+  const example = result.routes[0]!
+  result.branchPoints = [
+    {
+      routeIndex: 1,
+      stepIndex: 0,
+      outcomes: [
+        {
+          stateIndex: example.stateIndices[0]!,
+          acquired: [],
+          lost: [],
+          blocked: false,
+          consumedDesecratedSlot: false,
+        },
+      ],
+    },
+  ]
+  const branches = (allowed: number[]) =>
+    routeBranches(
+      result,
+      input,
+      new Set(allowed),
+    )(1, 0).flatMap((group) => group.branches)
+  expect(branches([1, 4])).toEqual([
+    expect.objectContaining({ route: 4, terminal: false }),
+  ])
+  expect(branches([1])).toEqual([])
+})

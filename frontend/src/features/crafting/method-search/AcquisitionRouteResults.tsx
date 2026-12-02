@@ -291,10 +291,6 @@ function RouteList({
     () => fractureSessions(result, market),
     [result, market],
   )
-  const childrenOf = useMemo(
-    () => routeBranches(result, request),
-    [result, request],
-  )
   const [branchSelection, setBranchSelection] = useState<{
     root: number
     branch: SessionBranch
@@ -463,6 +459,30 @@ function RouteList({
       }),
     )
     .filter((group) => group.length > 0)
+  // Sub-sessions replay the original grades, so apply the filters to their original record.
+  const originalIndices = useMemo(
+    () =>
+      new Set(
+        result.routes.flatMap((route, index) => {
+          const cost = baseCosts[index]!
+          const chance =
+            route.probability ?? route.probabilityBounds?.lower ?? 0
+          return chance >= lower &&
+            (showLucky || !route.lucky) &&
+            (allowFracture ||
+              !route.steps.some((step) => step.action === 'FRACTURING')) &&
+            (!Number.isFinite(priceCap) ||
+              (!cost.incomplete && cost.exalted <= priceCap))
+            ? [index]
+            : []
+        }),
+      ),
+    [result.routes, baseCosts, lower, showLucky, allowFracture, priceCap],
+  )
+  const childrenOf = useMemo(
+    () => routeBranches(result, request, originalIndices),
+    [result, request, originalIndices],
+  )
   const visible = visibleGroups.flat()
   const allowed = new Set(visible.map((row) => row.index))
   useEffect(() => {
@@ -492,7 +512,11 @@ function RouteList({
     visible[0]?.index ??
     -1
   const branch =
-    branchSelection?.root === mainSelection ? branchSelection.branch : null
+    branchSelection?.root === mainSelection &&
+    (branchSelection.branch.terminal ||
+      originalIndices.has(branchSelection.branch.route))
+      ? branchSelection.branch
+      : null
   const selection = branch?.route ?? mainSelection
   const cursor = position?.route === selection ? position.step : null
   function setCursor(step: number | null) {
