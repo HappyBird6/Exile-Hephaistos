@@ -3,7 +3,7 @@ import {
   SessionOverviewLayout,
   SessionFlowSurface,
 } from './SessionOverviewLayout'
-import { accountScope } from '../../account/auth'
+import { useAccount } from '../../account/auth'
 import { CraftingCostLine } from '../currency-prices/CurrencyPrices'
 import { CurrencyPriceContext } from '../currency-prices/context'
 import { useCurrencyPrices } from '../currency-prices/useCurrencyPrices'
@@ -36,6 +36,7 @@ export function SessionOverviewPage({
   }
 }) {
   const { locale } = useI18n()
+  const owner = useAccount()?.user?.id ?? null
   const market = useCurrencyPrices()
   const text = historyMessages[locale]
   const catalogsLoading = useIsFetching({ queryKey: ['crafting', 'initial'] })
@@ -44,14 +45,14 @@ export function SessionOverviewPage({
   const [snapshotOpen, setSnapshotOpen] = useState(false)
   const snapshotRoot = useRef<HTMLDivElement>(null)
   const data = useQuery({
-    queryKey: ['session-overview', id],
+    queryKey: ['session-overview', owner, id],
     enabled: !source,
     retry: false,
     queryFn: async () => {
       const repository = new IndexedFilmRepository(
         localStorage,
         globalThis.indexedDB,
-        accountScope(),
+        owner,
       )
       try {
         return (

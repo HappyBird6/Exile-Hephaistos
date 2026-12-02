@@ -58,7 +58,7 @@ async function example() {
     stale: false,
     nextRefreshAllowedAt: '2026-11-10T00:05:00Z',
   })
-  client.setQueryData(['session-overview', film.id], film)
+  client.setQueryData(['session-overview', null, film.id], film)
   client.setQueryData(
     ['crafting', 'initial', 'solar', 82, 'manual'],
     initialFixture,

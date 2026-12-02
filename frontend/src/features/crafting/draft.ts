@@ -1,3 +1,4 @@
+import { accountScope, subscribeAccount } from '../account/auth'
 import { baseTexts } from './baseRegistry'
 import type { WorkbenchBaseKey } from './baseRegistry'
 import { create } from 'zustand'
@@ -15,7 +16,7 @@ type Draft = {
   baseItemLevel: number
   baseRevision: number
   activeOmens: string[]
-  setActiveOmens: (ids: string[]) => void
+  setActiveOmens: (ids: string[], expectedRevision?: number) => void
   setBase: (itemLevel?: number, base?: WorkbenchBaseKey) => void
   setText: (text: string) => void
   acceptText: (text: string) => void
@@ -34,7 +35,13 @@ export const useItemDraft = create<Draft>((set) => ({
   baseItemLevel: 82,
   baseRevision: 0,
   activeOmens: [],
-  setActiveOmens: (activeOmens) => set({ activeOmens }),
+  setActiveOmens: (activeOmens, expectedRevision) =>
+    set((current) =>
+      expectedRevision === undefined ||
+      current.baseRevision === expectedRevision
+        ? { activeOmens }
+        : current,
+    ),
   setBase: (itemLevel = 82, base = 'solar') =>
     set((old) => ({
       source: 'base',
@@ -56,3 +63,15 @@ export const useItemDraft = create<Draft>((set) => ({
       baseRevision: old.baseRevision + 1,
     })),
 }))
+
+// Imported item text and outstanding edits belong to the principal who entered them.
+let draftOwner = accountScope()
+subscribeAccount(() => {
+  const owner = accountScope()
+  if (owner === draftOwner) return
+  draftOwner = owner
+  useItemDraft.setState({
+    ...useItemDraft.getInitialState(),
+    baseRevision: useItemDraft.getState().baseRevision + 1,
+  })
+})

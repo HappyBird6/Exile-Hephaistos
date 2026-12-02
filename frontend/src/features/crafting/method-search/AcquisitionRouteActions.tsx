@@ -50,7 +50,7 @@ export function AcquisitionRouteActions({
       )
       if (controller.signal.aborted || owner !== accountScope()) return
       client.removeQueries({
-        queryKey: ['workbench-history-bootstrap'],
+        queryKey: ['workbench-history-bootstrap', owner],
         type: 'inactive',
       })
       client.removeQueries({
@@ -60,7 +60,7 @@ export function AcquisitionRouteActions({
       navigate(href)
       // Reload the workspace repository's revision as well as the transferred checkpoint.
       await client.refetchQueries({
-        queryKey: ['workbench-history-bootstrap'],
+        queryKey: ['workbench-history-bootstrap', owner],
         type: 'active',
       })
     } catch {

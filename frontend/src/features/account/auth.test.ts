@@ -45,3 +45,31 @@ it('does not publish an authenticated user after a rejected login', async () => 
   ).rejects.toMatchObject({ status: 401 })
   expect(currentAuth()?.user).toBeNull()
 })
+
+it('ignores a previous account lookup that finishes after logout', async () => {
+  const owner = {
+    enabled: true,
+    user: { id: 'owner', displayName: 'player' },
+    csrf: 'signed-token',
+  }
+  let resolve!: (response: Response) => void
+  vi.stubGlobal(
+    'fetch',
+    vi
+      .fn()
+      .mockResolvedValueOnce(Response.json(owner))
+      .mockImplementationOnce(
+        () =>
+          new Promise<Response>((r) => {
+            resolve = r
+          }),
+      )
+      .mockResolvedValueOnce(new Response(null, { status: 204 })),
+  )
+  await loadAccount()
+  const previous = loadAccount()
+  await logout()
+  resolve(Response.json(owner))
+  expect((await previous).user).toBeNull()
+  expect(currentAuth()?.user).toBeNull()
+})

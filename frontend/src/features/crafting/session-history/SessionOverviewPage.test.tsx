@@ -20,7 +20,7 @@ it.each(locales)(
     const client = new QueryClient({
       defaultOptions: { queries: { retry: false, staleTime: Infinity } },
     })
-    client.setQueryData(['session-overview', film.id], film)
+    client.setQueryData(['session-overview', null, film.id], film)
     client.setQueryData(
       ['crafting', 'initial', 'solar', 82, 'manual'],
       initialFixture,
@@ -96,7 +96,7 @@ it('places the full-session spending to the left of the state count and keeps sn
   const client = new QueryClient({
     defaultOptions: { queries: { retry: false, staleTime: Infinity } },
   })
-  client.setQueryData(['session-overview', film.id], film)
+  client.setQueryData(['session-overview', null, film.id], film)
   client.setQueryData(
     ['crafting', 'initial', 'solar', 82, 'manual'],
     initialFixture,
@@ -188,7 +188,10 @@ it('restores the recipe probability in the overview and the action probability a
   const client = new QueryClient({
     defaultOptions: { queries: { retry: false, staleTime: Infinity } },
   })
-  client.setQueryData(['session-overview', film.id], repository.load().films[0])
+  client.setQueryData(
+    ['session-overview', null, film.id],
+    repository.load().films[0],
+  )
   const page = render(
     <QueryClientProvider client={client}>
       <SessionOverviewPage id={film.id} />
@@ -272,7 +275,7 @@ it.each([false, true])(
     const client = new QueryClient({
       defaultOptions: { queries: { retry: false, staleTime: Infinity } },
     })
-    client.setQueryData(['session-overview', film.id], film)
+    client.setQueryData(['session-overview', null, film.id], film)
     render(
       <QueryClientProvider client={client}>
         <SessionOverviewPage id={film.id} />

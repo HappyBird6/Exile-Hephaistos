@@ -20,6 +20,32 @@ async function decideBrowserMerge(owner: string, add: boolean) {
 
 /** Resolve identity before opening storage; never open another account's cache as guest data. */
 export function AccountBootstrap({ children }: PropsWithChildren) {
+  const owner = useAccount()?.user?.id ?? null
+  const [refresh, setRefresh] = useState(0)
+  useEffect(() => {
+    const changed = (event: StorageEvent) => {
+      if (event.key === 'hephaistos.account.changed')
+        setRefresh((previous) => previous + 1)
+    }
+    window.addEventListener('storage', changed)
+    return () => window.removeEventListener('storage', changed)
+  }, [])
+  return (
+    <AccountWorkspace
+      key={JSON.stringify([owner, refresh])}
+      verifyChange={refresh > 0}
+      retryIdentity={() => setRefresh((previous) => previous + 1)}
+    >
+      {children}
+    </AccountWorkspace>
+  )
+}
+
+function AccountWorkspace({
+  children,
+  verifyChange,
+  retryIdentity,
+}: PropsWithChildren<{ verifyChange: boolean; retryIdentity: () => void }>) {
   const auth = useAccount(),
     { locale } = useI18n(),
     text = accountMessages[locale]
@@ -31,9 +57,12 @@ export function AccountBootstrap({ children }: PropsWithChildren) {
     [refresh, setRefresh] = useState(false)
   useEffect(() => {
     let alive = true
+    let verified = false
     void (async () => {
       try {
         const next = await loadAccount()
+        if (!alive) return
+        verified = true
         if (next.user) {
           await syncLibrary(next.user.id)
           const status = await browserMergeStatus(next.user.id)
@@ -48,13 +77,13 @@ export function AccountBootstrap({ children }: PropsWithChildren) {
       } catch {
         if (alive) setError(true)
       } finally {
-        if (alive) setReady(true)
+        if (alive && (verified || !verifyChange)) setReady(true)
       }
     })()
     return () => {
       alive = false
     }
-  }, [])
+  }, [verifyChange])
   const owner = auth?.user?.id
   useEffect(() => {
     if (!ready || !owner) return
@@ -108,13 +137,13 @@ export function AccountBootstrap({ children }: PropsWithChildren) {
       window.removeEventListener('focus', focus)
     }
   }, [ready, owner])
-  useEffect(() => {
-    const changed = (e: StorageEvent) => {
-      if (e.key === 'hephaistos.account.changed') location.reload()
-    }
-    window.addEventListener('storage', changed)
-    return () => window.removeEventListener('storage', changed)
-  }, [])
+  if (!ready && error)
+    return (
+      <div role="alert">
+        {text.unavailable}
+        <button onClick={retryIdentity}>{text.retry}</button>
+      </div>
+    )
   if (!ready)
     return (
       <div role="status" aria-busy="true">

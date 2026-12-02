@@ -14,7 +14,7 @@ import {
   freshSession,
   plannedFrameForWorkbench,
 } from './session-library/freshSession'
-import { accountScope } from '../account/auth'
+import { useAccount } from '../account/auth'
 import { SiteHeader } from '../../shared/site/SiteHeader'
 import { SessionDetail } from './session-detail/SessionDetail'
 import { HistoryCard } from './session-history/HistoryCard'
@@ -222,17 +222,16 @@ function filmId() {
 }
 
 export function CraftingPage() {
+  const owner = useAccount()?.user?.id ?? null
+  return <AccountCraftingPage key={owner ?? ''} owner={owner} />
+}
+
+function AccountCraftingPage({ owner }: { owner: string | null }) {
   const { t, locale } = useI18n()
-  const owner = accountScope()
   const recovery = useRecoveryFilms().filter((entry) => entry.owner === owner)
   const [exportError, setExportError] = useState(false)
   const [repository] = useState(
-    () =>
-      new IndexedFilmRepository(
-        localStorage,
-        globalThis.indexedDB,
-        accountScope(),
-      ),
+    () => new IndexedFilmRepository(localStorage, globalThis.indexedDB, owner),
   )
   const [legacyHistory] = useState(() => {
     try {
@@ -242,7 +241,7 @@ export function CraftingPage() {
     }
   })
   const loaded = useQuery({
-    queryKey: ['workbench-history-bootstrap'],
+    queryKey: ['workbench-history-bootstrap', owner],
     ...(legacyHistory ? { initialData: legacyHistory } : {}),
     structuralSharing: false,
     refetchOnMount: false,
@@ -436,6 +435,7 @@ function ReadyCraftingPage({
     requirePersistence = false,
   ) {
     if (savingRef.current || filmState.blockedSaving) return false
+    const draftRevision = useItemDraft.getState().baseRevision
     savingRef.current = true
     setSaving(true)
     try {
@@ -450,7 +450,7 @@ function ReadyCraftingPage({
               error: '',
             },
       )
-      return true
+      return draftRevision === useItemDraft.getState().baseRevision
     } catch {
       // Capture the attempted craft even if a reload has already replaced this checkpoint.
       const attempted = currentFilm(history)
@@ -1477,7 +1477,7 @@ function ReadyCraftingPage({
           appliedRepeatRequests.current.add(request.requestId)
           client.setQueryData(['crafting', 'chaos-repeat', revision], result)
           await saveFilms(next, revision)
-          draft.setActiveOmens([...result.remainingOmens, ...dormant])
+          draft.setActiveOmens([...result.remainingOmens, ...dormant], revision)
           const message = chaosRepeatResultMessage(
             locale,
             result.kind === 'partial'
@@ -1561,7 +1561,7 @@ function ReadyCraftingPage({
           ),
           revision,
         )
-        draft.setActiveOmens(boneRemainingOmens(draft.activeOmens))
+        draft.setActiveOmens(boneRemainingOmens(draft.activeOmens), revision)
         setAnnouncement(
           [
             t('craft.applied', { name: name(selection.id, selection.name) }),
@@ -1668,7 +1668,7 @@ function ReadyCraftingPage({
           ),
           revision,
         )
-        draft.setActiveOmens(result.remainingOmens)
+        draft.setActiveOmens(result.remainingOmens, revision)
         setAnnouncement(
           [
             t('craft.applied', { name: localizedAction(action) }),
@@ -1720,7 +1720,7 @@ function ReadyCraftingPage({
           ),
           revision,
         )
-        draft.setActiveOmens(result.remainingOmens)
+        draft.setActiveOmens(result.remainingOmens, revision)
         setAnnouncement(
           [
             t('craft.applied', { name: localizedAction(action) }),

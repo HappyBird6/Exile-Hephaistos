@@ -2,6 +2,8 @@ import { useSyncExternalStore } from 'react'
 export type Account = { id: string; displayName: string }
 export type Auth = { enabled: boolean; user: Account | null; csrf: string }
 let state: Auth | null = null
+let nextRead = 0
+let lastPublished = 0
 const listeners = new Set<() => void>()
 function publish(next: Auth) {
   state = next
@@ -9,17 +11,21 @@ function publish(next: Auth) {
 }
 export const currentAuth = () => state
 export const accountScope = () => state?.user?.id ?? null
+export function subscribeAccount(fn: () => void) {
+  listeners.add(fn)
+  return () => {
+    listeners.delete(fn)
+  }
+}
 export function useAccount() {
   return useSyncExternalStore(
-    (fn) => {
-      listeners.add(fn)
-      return () => listeners.delete(fn)
-    },
+    subscribeAccount,
     () => state,
     () => null,
   )
 }
 export async function loadAccount() {
+  const read = ++nextRead
   const response = await fetch('/api/account/me', {
     cache: 'no-store',
     signal: AbortSignal.timeout(15000),
@@ -35,6 +41,8 @@ export async function loadAccount() {
         typeof next.user.displayName !== 'string'))
   )
     throw new Error('INVALID_ACCOUNT_RESPONSE')
+  if (read < lastPublished && state) return state
+  lastPublished = read
   publish(next)
   return next
 }
@@ -73,9 +81,12 @@ export async function authenticate(
     method: 'POST',
     body: JSON.stringify({ username, password }),
   })
-  publish((await response.json()) as Auth)
+  const auth = (await response.json()) as Auth
+  lastPublished = ++nextRead
+  publish(auth)
 }
 export async function logout() {
   await accountRequest('logout', { method: 'POST' })
+  lastPublished = ++nextRead
   publish({ enabled: true, user: null, csrf: '' })
 }
