@@ -480,9 +480,14 @@ function RouteList({
       ),
     [result.routes, baseCosts, lower, showLucky, allowFracture, priceCap],
   )
+  const branchIndex = useMemo(
+    () => routeBranches(result, request),
+    [result, request],
+  )
   const childrenOf = useMemo(
-    () => routeBranches(result, request, originalIndices),
-    [result, request, originalIndices],
+    () => (route: number, from: number) =>
+      branchIndex(route, from, originalIndices),
+    [branchIndex, originalIndices],
   )
   const visible = visibleGroups.flat()
   const allowed = new Set(visible.map((row) => row.index))

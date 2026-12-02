@@ -33,10 +33,9 @@ export type SessionBranch = {
 export function routeBranches(
   result: AcquisitionResult,
   request: CreateRequest,
-  eligible?: ReadonlySet<number>,
 ) {
   type Decision = {
-    continuations: Map<string, SessionBranch | null>
+    continuations: Map<string, SessionBranch[]>
     examples: BranchOutcome[]
   }
   const visits: { decision: Decision; current: string }[][] = []
@@ -133,27 +132,23 @@ export function routeBranches(
         }
         decisions.set(decisionKey, decision)
       }
-      // Keep excluded observations known so an example never changes them into terminal failures.
-      if (eligible && !eligible.has(index)) {
-        if (!decision.continuations.has(key))
-          decision.continuations.set(key, null)
-      } else if (!decision.continuations.get(key)) {
-        decision.continuations.set(key, {
-          route: index,
-          step: depth + 1,
-          event,
-          stateIndex,
-          ...observation,
-          terminal: false,
-        })
-      }
+      let candidates = decision.continuations.get(key)
+      if (!candidates) decision.continuations.set(key, (candidates = []))
+      candidates.push({
+        route: index,
+        step: depth + 1,
+        event,
+        stateIndex,
+        ...observation,
+        terminal: false,
+      })
       const next = JSON.stringify([decisionKey, key, stateIndex])
       if (!histories.has(next)) histories.set(next, histories.size)
       history = histories.get(next)!
       return { decision, current: key }
     })
   })
-  return (routeIndex: number, from: number) => {
+  return (routeIndex: number, from: number, eligible?: ReadonlySet<number>) => {
     const route = result.routes[routeIndex]!
     const groups: { step: number; branches: SessionBranch[] }[] = []
     for (let i = from; i < route.steps.length; i++) {
@@ -167,7 +162,14 @@ export function routeBranches(
         step.action === 'REVEAL'
       )
         continue
-      const options = new Map(decision.continuations)
+      const options = new Map<string, SessionBranch | null>()
+      for (const [key, candidates] of decision.continuations) {
+        if (key !== current)
+          options.set(
+            key,
+            candidates.find((b) => !eligible || eligible.has(b.route)) ?? null,
+          )
+      }
       for (const example of decision.examples) {
         const state = result.states[example.stateIndex]
         if (!state) continue

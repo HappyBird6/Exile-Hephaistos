@@ -2778,11 +2778,9 @@ it('finds another eligible continuation for the same fracture without classifyin
     },
   ]
   const branches = (allowed: number[]) =>
-    routeBranches(
-      result,
-      input,
-      new Set(allowed),
-    )(1, 0).flatMap((group) => group.branches)
+    routeBranches(result, input)(1, 0, new Set(allowed)).flatMap(
+      (group) => group.branches,
+    )
   expect(branches([1, 4])).toEqual([
     expect.objectContaining({ route: 4, terminal: false }),
   ])
