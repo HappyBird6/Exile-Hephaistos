@@ -9,6 +9,7 @@ import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ItemStateValidator;
 import java.util.List;
 import java.util.Optional;
+import java.util.Set;
 
 /**
  * 새 체크포인트의 호환성을 검증한다. 저장 이력과 원래 규칙 영수증은 클라이언트가 보존한다.
@@ -79,10 +80,16 @@ public final class SessionCompatibilityService {
 
   public Compatibility check(ItemState state, AbyssCraftingState abyss, String previousKey) {
     var catalog = crafting.abyssCatalog(state);
-    if (abyss != null && !abyss.storedItem().equals(state)) return rejected("INCONSISTENT_ABYSS");
-    if (abyss == null && !state.desecrated().isEmpty())
-      abyss = AbyssCraftingState.from(state, catalog);
-    if (abyss != null) abyss.validate(catalog);
+    // 이어하기는 상태 복원이다. 실제 화폐를 사용할 수 있는지는 작업대가 적용 시점에 판정한다.
+    if (abyss != null) {
+      abyss.validateStructure(catalog);
+      var projected = abyss.storedItem();
+      // 슬롯 ID가 표식의 정체성이며 평탄 아이템의 표식 나열 순서는 제작 이력이 아니다.
+      if (!Set.copyOf(projected.desecrated()).equals(Set.copyOf(state.desecrated()))
+          || !projected.withDesecrated(state.desecrated()).equals(state))
+        return rejected("INCONSISTENT_ABYSS");
+    } else if (!state.desecrated().isEmpty())
+      abyss = AbyssCraftingState.fromStoredItem(state, catalog);
     else {
       var violations = new ItemStateValidator(catalog).validate(state);
       if (!violations.isEmpty())
@@ -121,7 +128,7 @@ public final class SessionCompatibilityService {
         var savedAbyss = abyssInput.deepCopy();
         if (!(savedAbyss.path("item") instanceof ObjectNode item)) return rejected("INVALID_STATE");
         item.put("snapshotId", catalog.metadata().snapshotId());
-        abyss = reader.abyssState(savedAbyss);
+        abyss = reader.readAbyssState(savedAbyss);
       }
       return check(state, abyss, previousKey);
     } catch (IllegalArgumentException invalid) {

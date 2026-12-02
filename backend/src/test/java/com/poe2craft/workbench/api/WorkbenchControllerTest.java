@@ -91,7 +91,7 @@ import org.springframework.test.web.servlet.ResultActions;
  */
 @org.springframework.test.context.bean.override.mockito.MockitoBean(
     types = org.springframework.data.redis.core.StringRedisTemplate.class)
-@WebMvcTest(WorkbenchController.class)
+@WebMvcTest({WorkbenchController.class, WorkbenchReferenceController.class})
 @Import({
   CatalogConfiguration.class,
   CraftingErrors.class,
@@ -522,6 +522,132 @@ class WorkbenchControllerTest {
             "abyss/currency",
             Map.of("state", input, "action", "DIVINE", "activeOmens", List.of(sanctify)))
         .andExpect(status().isUnprocessableEntity());
+  }
+
+  /** 구버전 보관함 요청의 스냅샷과 규칙 키만 이전 값으로 바꿔 두 실제 API에 전달한다. */
+  private ObjectNode legacyCheckpoint(AbyssCraftingState saved, boolean withAbyss)
+      throws Exception {
+    // Solar Amulet의 이전 카탈로그 스냅샷과 905cb49a 운영 시뮬레이터의 호환성 키.
+    String snapshot = "poe2db-amulets-base-2026-09-29-a4f439852790";
+    var request = mapper.createObjectNode();
+    request.put(
+        "compatibilityId",
+        "item-rules-v2:df72a11f95979da3dcab53feae3a07715de3af57d2555d7cef3ac291e8e444aa");
+    var flat = (ObjectNode) mapper.readTree(mapper.writeValueAsBytes(saved.storedItem()));
+    flat.put("snapshotId", snapshot);
+    request.set("state", flat);
+    if (withAbyss) {
+      var abyss = (ObjectNode) mapper.readTree(mapper.writeValueAsBytes(saved));
+      ((ObjectNode) abyss.required("item")).put("snapshotId", snapshot);
+      request.set("abyss", abyss);
+    }
+    return request;
+  }
+
+  /** 보관함에서 넘겨준 JSON을 현재 규칙 헤더로 호환성 API에 제출한다. */
+  private JsonNode checkLegacyCheckpoint(ObjectNode request) throws Exception {
+    return successBody(
+        mvc.perform(
+            post("/api/v1/crafting/workbench/session-compatibility")
+                .header(RulesetBoundary.HEADER, RulesetBoundary.identity())
+                .contentType(MediaType.APPLICATION_JSON)
+                .content(mapper.writeValueAsBytes(request))));
+  }
+
+  /** 이전 체크포인트가 복원되면 일반 화폐 및 공개 대기의 제한을 지키며 신성화를 이어갈 수 있다. */
+  @org.junit.jupiter.params.ParameterizedTest
+  @org.junit.jupiter.params.provider.ValueSource(strings = {"flat", "slots", "offer"})
+  void resumesLegacyUnresolvedCheckpointAndUsesSanctification(String form) throws Exception {
+    var saved = unresolvedSanctificationInput(form.equals("offer"));
+    var request = legacyCheckpoint(saved, !form.equals("flat"));
+    if (form.equals("slots")) {
+      // 평탄 아이템에 기록되지 않는 일반 옵션 슬롯의 제작 당시 ID도 그대로 유지한다.
+      ((ObjectNode) request.requiredAt("/abyss/slots/0")).put("id", "exalt-history-slot");
+    }
+    var result = checkLegacyCheckpoint(request);
+    assertThat(result.required("compatible").booleanValue()).as(form).isTrue();
+    assertThat(result.required("sameRules").booleanValue()).isFalse();
+    assertThat(result.required("compatibilityId").asText())
+        .isEqualTo(service.simulator(saved.storedItem()).compatibilityId());
+    assertThat(result.required("state"))
+        .isEqualTo(mapper.readTree(mapper.writeValueAsBytes(saved.storedItem())));
+    var restored = result.required("abyss");
+    if (request.has("abyss")) {
+      var expected = (ObjectNode) request.required("abyss").deepCopy();
+      ((ObjectNode) expected.required("item")).put("snapshotId", saved.item().snapshotId());
+      assertThat(restored).isEqualTo(expected);
+    } else {
+      assertThat(restored).isEqualTo(mapper.readTree(mapper.writeValueAsBytes(saved)));
+    }
+    workbenchPost("abyss/currency", Map.of("state", restored, "action", "DIVINE"))
+        .andExpect(status().isUnprocessableEntity());
+    var sanctified =
+        successBody(
+            workbenchPost(
+                "abyss/currency",
+                Map.of(
+                    "state",
+                    restored,
+                    "action",
+                    "DIVINE",
+                    "activeOmens",
+                    List.of(WorkbenchOmen.SANCTIFICATION.id()))));
+    if (form.equals("offer")) {
+      assertThat(sanctified.required("applied").booleanValue()).isFalse();
+      assertThat(sanctified.required("reason").asText()).isEqualTo("RESOLVE_OFFER_BEFORE_CURRENCY");
+      assertThat(sanctified.required("state")).isEqualTo(restored);
+    } else {
+      assertThat(sanctified.required("applied").booleanValue()).isTrue();
+      assertThat(sanctified.requiredAt("/state/item/conditions"))
+          .isEqualTo(mapper.createArrayNode().add("SANCTIFIED"));
+      assertThat(sanctified.requiredAt("/state/slots")).isEqualTo(restored.required("slots"));
+    }
+  }
+
+  /** 공개된 표식과 미공개 표식의 저장 순서는 복원 가능 여부에 영향을 주지 않는다. */
+  @Test
+  void preservesLegacyMarkersInTheirSavedOrderWithOrWithoutAbyss() throws Exception {
+    var base = unresolvedSanctificationInput(false);
+    var slots = new java.util.ArrayList<>(base.slots());
+    var revealed = slots.getFirst();
+    slots.set(
+        0, new AbyssCraftingState.Slot(revealed.id(), revealed.side(), revealed.modifier(), true));
+    var marked = new AbyssCraftingState(base.item(), slots, null);
+    for (boolean withAbyss : List.of(false, true)) {
+      var request = legacyCheckpoint(marked, withAbyss);
+      var flat = (ObjectNode) request.required("state");
+      var original = flat.required("desecrated");
+      var swapped = flat.putArray("desecrated").add(original.required(1)).add(original.required(0));
+      var result = checkLegacyCheckpoint(request);
+      assertThat(result.required("compatible").booleanValue()).isTrue();
+      assertThat(result.requiredAt("/state/desecrated")).isEqualTo(swapped);
+      assertThat(result.requiredAt("/abyss/slots"))
+          .isEqualTo(mapper.readTree(mapper.writeValueAsBytes(slots)));
+    }
+  }
+
+  /** 스냅샷·슬롯 ID·접두접미·공개 표식·형식이 어긋난 저장본은 현재 규칙의 체크포인트가 되지 않는다. */
+  @Test
+  void rejectsMismatchedLegacyUnresolvedSlotsAndRevealMarkers() throws Exception {
+    var original = legacyCheckpoint(unresolvedSanctificationInput(false), true);
+    var differentSnapshot = original.deepCopy();
+    ((ObjectNode) differentSnapshot.requiredAt("/abyss/item")).put("snapshotId", "different");
+    var changedId = original.deepCopy();
+    ((ObjectNode) changedId.requiredAt("/state/desecrated/0")).put("id", "different-slot");
+    var wrongSide = original.deepCopy();
+    ((ObjectNode) wrongSide.requiredAt("/abyss/slots/0")).put("side", "SUFFIX");
+    var malformed = original.deepCopy();
+    ((ObjectNode) malformed.requiredAt("/abyss/slots/0")).put("unknownField", true);
+    var orphan = original.deepCopy();
+    orphan.remove("abyss");
+    ((ObjectNode) orphan.requiredAt("/state/desecrated/0")).put("modifierId", "absent-modifier");
+    for (var invalid : List.of(differentSnapshot, changedId, wrongSide, malformed, orphan)) {
+      var result = checkLegacyCheckpoint(invalid);
+      assertThat(result.required("compatible").booleanValue()).isFalse();
+      assertThat(result.path("state").isNull()).isTrue();
+      assertThat(result.path("abyss").isNull()).isTrue();
+      assertThat(result.required("reasons")).isNotEmpty();
+    }
   }
 
   /** 공개 제안을 확정하기 전에는 신성화가 실제 상태나 징조를 소비하지 않는다. */

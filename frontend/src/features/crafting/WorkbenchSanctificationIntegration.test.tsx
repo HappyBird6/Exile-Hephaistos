@@ -10,6 +10,7 @@ import {
 } from '../../shared/test/craftingFixtures'
 import {
   currencyButton,
+  openWorkbenchPanel,
   outerMaterialTab,
 } from '../../shared/test/workbenchQueries'
 import { concreteInitial } from './workbenchApi'
@@ -25,9 +26,11 @@ import {
   LocalFilmRepository,
   currentFrame,
 } from './workbenchHistory'
+import type { AbyssState } from './crafting-state/types'
 
 const initial = {
   ...initialFixture,
+  compatibilityId: 'current-item-key',
   state: {
     ...initialFixture.state,
     baseItemId: 'Metadata/Items/Amulets/FourAmulet9',
@@ -155,7 +158,16 @@ it.each([false, true])(
   },
 )
 
-it('sanctifies a restored hidden slot item with unresolved Augment text and preserves its checkpoint', async () => {
+it('sanctifies a restored hidden slot item with unresolved Augment text and preserves its checkpoint', () =>
+  sanctifyCheckpoint('current'))
+it.each(['legacy flat', 'legacy slots'] as const)(
+  'continues a %s checkpoint from the library and sanctifies it under current rules',
+  sanctifyCheckpoint,
+)
+
+async function sanctifyCheckpoint(
+  source: 'current' | 'legacy flat' | 'legacy slots',
+) {
   useItemDraft.getState().setBase()
   const sanctify = 'Omen_of_Sanctification'
   const whittling = 'Omen_of_Whittling'
@@ -178,7 +190,7 @@ it('sanctifies a restored hidden slot item with unresolved Augment text and pres
     explicits: [modifier],
     desecrated: [{ ...hidden, modifierId: null }],
   }
-  const slots = [
+  const slots: AbyssState['slots'] = [
     { id: 'explicit-1', side: 'PREFIX', desecrated: false, modifier },
     { ...hidden, modifier: null, desecrated: true },
   ]
@@ -199,10 +211,54 @@ it('sanctifies a restored hidden slot item with unresolved Augment text and pres
     offer: null,
   }
   const repo = new LocalFilmRepository(localStorage)
-  repo.save(startFilm(emptyFilms(), state, 'hidden', initial.rulesetIdentity))
+  const legacy = source !== 'current'
+  const originalState = legacy
+    ? { ...state, snapshotId: 'previous-snapshot' }
+    : state
+  const original = startFilm(
+    emptyFilms(),
+    originalState,
+    'hidden',
+    legacy ? 'previous-rules' : initial.rulesetIdentity,
+    undefined,
+    legacy ? 'previous-key' : undefined,
+  )
+  const originalFilm = original.films[0]!
+  originalFilm.title = 'Hidden slot'
+  const before = {
+    item: { ...state, explicits: [], desecrated: [] },
+    slots,
+    offer: null,
+  }
+  if (source === 'legacy slots')
+    originalFilm.frames[0]!.abyss = {
+      ...before,
+      item: { ...before.item, snapshotId: originalState.snapshotId },
+    }
+  repo.save(
+    legacy
+      ? startFilm(
+          original,
+          concreteInitial(initial),
+          'active',
+          initial.rulesetIdentity,
+        )
+      : original,
+  )
   const fetch = vi.fn((input: RequestInfo | URL, init?: RequestInit) => {
     const url = String(input)
     if (url.includes('/initial?')) return Promise.resolve(jsonResponse(initial))
+    if (url.endsWith('/session-compatibility'))
+      return Promise.resolve(
+        jsonResponse({
+          compatible: true,
+          sameRules: false,
+          compatibilityId: initial.compatibilityId,
+          state,
+          abyss: before,
+          reasons: [],
+        }),
+      )
     if (url.endsWith('/abyss/import'))
       return Promise.resolve(jsonResponse({}, 422))
     if (url.endsWith('/abyss/validate'))
@@ -222,6 +278,45 @@ it('sanctifies a restored hidden slot item with unresolved Augment text and pres
   })
   vi.stubGlobal('fetch', fetch)
   const mounted = show()
+  if (legacy) {
+    await openWorkbenchPanel(screen.getByRole('tab', { name: 'History' }))
+    fireEvent.click(
+      await screen.findByRole('button', {
+        name: 'Select session: Hidden slot',
+      }),
+    )
+    fireEvent.click(
+      await screen.findByRole('button', { name: 'Continue in simulation' }),
+    )
+    const continueButton = await screen.findByRole('button', {
+      name: 'Continue in a new session',
+    })
+    await waitFor(() => expect(continueButton).toBeEnabled())
+    fireEvent.click(continueButton)
+    await waitFor(() => expect(repo.load().films).toHaveLength(3))
+    const checked = fetch.mock.calls.filter(([url]) =>
+      String(url).endsWith('/session-compatibility'),
+    )
+    expect(checked).toHaveLength(1)
+    expect(JSON.parse(String(checked[0]![1]!.body))).toEqual({
+      state: originalState,
+      abyss: originalFilm.frames[0]!.abyss,
+      compatibilityId: 'previous-key',
+    })
+    const history = repo.load()
+    expect(
+      history.films.find((film) => film.id === history.active),
+    ).toMatchObject({
+      rulesetIdentity: initial.rulesetIdentity,
+      compatibilityId: initial.compatibilityId,
+      continuationOf: {
+        sessionId: originalFilm.id,
+        frameIndex: 0,
+        rulesetIdentity: 'previous-rules',
+      },
+      frames: [{ state, abyss: before }],
+    })
+  }
   await screen.findByText(/17.*maximum Life/)
   await waitFor(() => expect(outerMaterialTab('Omen')).toBeEnabled())
   fireEvent.click(outerMaterialTab('Omen'))
@@ -260,6 +355,10 @@ it('sanctifies a restored hidden slot item with unresolved Augment text and pres
     abyss: checkpoint,
     manual: { action: 'DIVINE', consumedOmens: [sanctify] },
   })
+  if (legacy)
+    expect(
+      repo.load().films.find((film) => film.id === originalFilm.id),
+    ).toEqual(originalFilm)
   mounted.unmount()
   client.clear()
   fetch.mockClear()
@@ -277,4 +376,4 @@ it('sanctifies a restored hidden slot item with unresolved Augment text and pres
   expect(
     screen.getByRole('button', { name: 'Desecrated Reveal' }),
   ).toBeDisabled()
-})
+}
