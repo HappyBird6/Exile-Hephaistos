@@ -1,3 +1,4 @@
+import { useAppLocation } from '../../../shared/navigation/navigation'
 import { HistoryWorkspaceLayout } from './HistoryWorkspaceLayout'
 import { ClearSessions } from '../../account/ClearSessions'
 import { SessionShareLink } from '../../community/SessionShareLink'
@@ -70,6 +71,35 @@ export function SessionHistoryWorkspace({
   const [favoriteStatus, setFavoriteStatus] = useState('')
   const preview = useRef<HTMLElement>(null)
   const importPreview = useRef<HTMLDivElement>(null)
+  const locationKey = useAppLocation()
+  const params = new URL(locationKey, location.origin).searchParams
+  const target =
+    active && params.get('workbench') === 'history'
+      ? params.get('session')
+      : null
+  const [handled, setHandled] = useState<string | null>(null)
+  const [lastLocation, setLastLocation] = useState(locationKey)
+  if (lastLocation !== locationKey) {
+    setLastLocation(locationKey)
+    setHandled(null)
+  }
+  const pending =
+    target && (lastLocation !== locationKey || handled !== locationKey)
+      ? target
+      : null
+  if (pending) {
+    const film = library.history.films.find((f) => f.id === pending)
+    if (film) {
+      const favorites = params.get('section') === 'favorites' && !!film.favorite
+      const list = orderedFilms(library.history.films, favorites).filter(
+        (f) => !favorites || f.favorite,
+      )
+      setFilter(favorites ? 'favorites' : 'library')
+      setPage(1 + Math.floor(list.findIndex((f) => f.id === pending) / 10))
+      setSelectedId(pending)
+      setHandled(locationKey)
+    }
+  }
   const visible = orderedFilms(
     library.history.films,
     filter === 'favorites',
@@ -77,10 +107,11 @@ export function SessionHistoryWorkspace({
   const pages = Math.max(1, Math.ceil(visible.length / 10))
   const currentPage = Math.min(page, pages)
   const pageFilms = visible.slice((currentPage - 1) * 10, currentPage * 10)
-  const selected =
-    pageFilms.find((film) => film.id === selectedId) ??
-    pageFilms.find((film) => film.id === library.history.active) ??
-    pageFilms[0]
+  const selected = pending
+    ? undefined
+    : (pageFilms.find((film) => film.id === selectedId) ??
+      pageFilms.find((film) => film.id === library.history.active) ??
+      pageFilms[0])
   const finalFrame = selected?.frames.at(-1)
   const title = selected ? sessionTitle(selected, locale) : text.empty
   return (
@@ -93,6 +124,7 @@ export function SessionHistoryWorkspace({
               type="button"
               aria-current={filter === view ? 'page' : undefined}
               onClick={() => {
+                setHandled(locationKey)
                 setFilter(view)
                 setPage(1)
                 setFavoriteStatus('')
@@ -199,6 +231,7 @@ export function SessionHistoryWorkspace({
               selectedId={selected?.id ?? null}
               favoritesOnly={filter === 'favorites'}
               onSelect={(id) => {
+                setHandled(locationKey)
                 setSelectedId(id)
                 if (window.innerWidth <= 760)
                   preview.current?.scrollIntoView({ block: 'nearest' })
@@ -278,6 +311,8 @@ export function SessionHistoryWorkspace({
               />
             )}
           </section>
+        ) : pending ? (
+          <p role="status">{historyMessages[locale].missing}</p>
         ) : null
       }
     />

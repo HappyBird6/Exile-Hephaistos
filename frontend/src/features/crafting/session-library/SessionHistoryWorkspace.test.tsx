@@ -1,3 +1,5 @@
+import { navigate } from '../../../shared/navigation/navigation'
+import { act } from '@testing-library/react'
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
 import type { ReactNode } from 'react'
 import { CurrencyPriceContext } from '../currency-prices/context'
@@ -339,4 +341,45 @@ it('explains the eligible reveal condition only in the saved conditional session
   expect(
     screen.getByText('assumes an eligible desecration target is revealed'),
   ).toBeVisible()
+})
+
+it('follows a pending session link to its sorted page after the transfer arrives', () => {
+  setLocale('en')
+  const h = fixtureHistory()
+  const films = Array.from({ length: 21 }, (_, i) => ({
+    ...h.films[0]!,
+    id: String(i),
+    sessionNumber: i + 1,
+    title: 'Session ' + i,
+    favorite: i === 20,
+  }))
+  const resume = vi.fn()
+  const props = {
+    history: { ...h, films: films.slice(1) },
+    onContinue: resume,
+    onImport: vi.fn(),
+    onRename: vi.fn(),
+    onDelete: vi.fn(),
+    onFavoriteChange: vi.fn(),
+  }
+  const { rerender } = render(<SessionHistoryWorkspace {...props} />)
+  fireEvent.click(screen.getByRole('button', { name: 'Favorites' }))
+  act(() => navigate('/?workbench=history&session=0'))
+  expect(
+    screen.queryByRole('button', { name: 'Continue in simulation' }),
+  ).toBeNull()
+  rerender(<SessionHistoryWorkspace {...props} history={{ ...h, films }} />)
+  expect(screen.getByRole('button', { name: '3' })).toHaveAttribute(
+    'aria-current',
+    'page',
+  )
+  fireEvent.click(
+    screen.getByRole('button', { name: 'Continue in simulation' }),
+  )
+  expect(resume).toHaveBeenCalledWith('0')
+  fireEvent.click(screen.getByRole('button', { name: '1' }))
+  expect(screen.getByRole('button', { name: '1' })).toHaveAttribute(
+    'aria-current',
+    'page',
+  )
 })
