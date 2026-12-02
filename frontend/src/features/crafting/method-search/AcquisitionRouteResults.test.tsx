@@ -1311,6 +1311,47 @@ it('hides an opened lucky route without retaining its cutoff or reopening it on 
   }
 })
 
+it('links the affordable fallback when chance routes are switched off', async () => {
+  const { result, input } = fractureExample()
+  for (const route of result.routes) {
+    delete route.fractureStrategy
+    route.steps = [route.steps[1]!]
+    route.stateIndices = [route.stateIndices[1]!]
+  }
+  const lucky = result.routes[0]!
+  lucky.lucky = true
+  lucky.probability = 0.9
+  // The best ordinary route costs more than the active cap.
+  result.routes = [lucky, result.routes[3]!, result.routes[1]!]
+  serve(result)
+  const keys = await routeKeys(result)
+  const params = new URLSearchParams({
+    workbench: 'support',
+    request: input.clientRequestId,
+    route: '0',
+    routeKey: keys[0]!,
+  })
+  window.history.replaceState(null, '', '/?' + params)
+  try {
+    const first = show(input)
+    const toggle = await screen.findByRole('switch', { name: 'Chance routes' })
+    fireEvent.change(
+      screen.getByRole('spinbutton', { name: 'Maximum cost (ex)' }),
+      { target: { value: '1' } },
+    )
+    fireEvent.click(toggle)
+    expect(screen.getByRole('heading', { name: '1 ex · 15%' })).toBeVisible()
+    expect(new URLSearchParams(location.search).get('routeKey')).toBe(keys[2])
+    first.unmount()
+    show(input)
+    expect(
+      await screen.findByRole('heading', { name: '1 ex · 15%' }),
+    ).toBeVisible()
+  } finally {
+    window.history.replaceState(null, '', '/')
+  }
+})
+
 it('shows only the expected Divine Orb count for the final adjustment', async () => {
   await setLocale('ko')
   serve({
@@ -2854,3 +2895,54 @@ it.each([true, false])(
     ).toBeVisible()
   },
 )
+
+it('restores the visible main session when a filter removes a completed sub-session', async () => {
+  const { result, input } = fractureExample()
+  const keys = await routeKeys(result)
+  const params = new URLSearchParams({
+    workbench: 'support',
+    request: input.clientRequestId,
+    route: '3',
+    routeKey: keys[3]!,
+  })
+  window.history.replaceState(null, '', '/?' + params)
+  try {
+    serve(result)
+    const first = show(input)
+    const list = await screen.findByRole('list', { name: 'Crafting methods' })
+    fireEvent.click(within(list).getByRole('button', { name: /Sub-sessions/ }))
+    fireEvent.click(
+      within(list).getByRole('button', {
+        name: /Fracturing Orb.*maximum Life/i,
+      }),
+    )
+    expect(new URLSearchParams(location.search).get('routeKey')).toBe(keys[0])
+    fireEvent.change(
+      screen.getByRole('spinbutton', { name: 'Minimum success chance (%)' }),
+      {
+        target: { value: '20' },
+      },
+    )
+    expect(
+      screen.getByRole('heading', { name: '12 ex · 25% · Fracture' }),
+    ).toBeVisible()
+    expect(new URLSearchParams(location.search).get('routeKey')).toBe(keys[3])
+    expect(new URLSearchParams(location.search).get('route')).toBe('3')
+
+    first.unmount()
+    show(input)
+    expect(
+      await screen.findByRole('heading', { name: '12 ex · 25% · Fracture' }),
+    ).toBeVisible()
+    fireEvent.change(
+      screen.getByRole('spinbutton', { name: 'Minimum success chance (%)' }),
+      {
+        target: { value: '90' },
+      },
+    )
+    expect(new URLSearchParams(location.search).has('routeKey')).toBe(false)
+    expect(new URLSearchParams(location.search).has('route')).toBe(false)
+  } finally {
+    window.history.replaceState(null, '', '/')
+  }
+})

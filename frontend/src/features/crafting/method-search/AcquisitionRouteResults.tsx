@@ -253,6 +253,32 @@ function RoutePreview({
   )
 }
 
+function writeSelection(
+  requestId: string,
+  keys: string[],
+  index: number | null,
+  grades?: number[],
+) {
+  if (
+    location.pathname !== '/' ||
+    new URLSearchParams(location.search).get('workbench') !== 'support'
+  )
+    return
+  const url = new URL(location.href)
+  url.searchParams.set('request', requestId)
+  if (index === null) {
+    url.searchParams.delete('route')
+    url.searchParams.delete('routeKey')
+  } else {
+    url.searchParams.set('route', String(index))
+    url.searchParams.set('routeKey', keys[index]!)
+  }
+  const encoded = index === null ? undefined : gradeSearch(grades)
+  if (encoded) url.searchParams.set('grades', encoded)
+  else url.searchParams.delete('grades')
+  if (url.href !== location.href) history.replaceState(history.state, '', url)
+}
+
 function RouteList({
   preview,
   onRulesChanged,
@@ -309,14 +335,19 @@ function RouteList({
           return matches.length === 1 ? matches[0]! : null
         })()
   })
-  const [needsSelection, setNeedsSelection] = useState(() => {
+  const [linkMode, setLinkMode] = useState<
+    'automatic' | 'selected' | 'missing'
+  >(() => {
     const params = new URLSearchParams(location.search)
-    return (
+    if (
       (params.has('route') || params.has('routeKey')) &&
       (preferred === null ||
         !readRouteGrades(location.search, result.routes[preferred]))
     )
+      return 'missing'
+    return preferred === null ? 'automatic' : 'selected'
   })
+  const needsSelection = linkMode === 'missing'
   const [choices, setChoices] = useState<Record<number, number[]>>(() => {
     const params = new URLSearchParams(location.search)
     if (
@@ -548,6 +579,26 @@ function RouteList({
     setPosition(null)
   }
   const selection = branch?.route ?? mainSelection
+  const linkedIndex = branch?.terminal ? mainSelection : selection
+  const linkedGrades = branch ? undefined : choices[selection]
+  useEffect(() => {
+    if (linkMode !== 'selected') return
+    // An automatic fallback can have an ambiguous identity; keep the default link in that case.
+    const index =
+      linkedIndex >= 0 &&
+      (preferred !== null ||
+        resolveRoute(keys, keys[linkedIndex]!) === linkedIndex)
+        ? linkedIndex
+        : null
+    writeSelection(request.clientRequestId, keys, index, linkedGrades)
+  }, [
+    preferred,
+    linkMode,
+    request.clientRequestId,
+    keys,
+    linkedIndex,
+    linkedGrades,
+  ])
   const cursor = position?.route === selection ? position.step : null
   function setCursor(step: number | null) {
     setPosition(step === null ? null : { route: selection, step })
@@ -595,10 +646,8 @@ function RouteList({
       setLucky={(checked) => {
         setShowLucky(checked)
         if (!checked && opening?.lucky) setOpeningRoute(null)
-        if (!checked && preferred !== null && rows[preferred]?.lucky) {
+        if (!checked && preferred !== null && rows[preferred]?.lucky)
           setSelection(null)
-          writeSelection(null)
-        }
       }}
     />
   )
@@ -702,31 +751,14 @@ function RouteList({
       original ? undefined : choices[index],
       keys[index],
     )
-  function writeSelection(index: number | null, grades?: number[]) {
-    if (
-      location.pathname !== '/' ||
-      new URLSearchParams(location.search).get('workbench') !== 'support'
-    )
-      return
-    const url = new URL(location.href)
-    url.searchParams.set('request', request.clientRequestId)
-    if (index === null) url.searchParams.delete('route')
-    else url.searchParams.set('route', String(index))
-    if (index === null) url.searchParams.delete('routeKey')
-    else url.searchParams.set('routeKey', keys[index]!)
-    const encoded = gradeSearch(grades)
-    if (encoded) url.searchParams.set('grades', encoded)
-    else url.searchParams.delete('grades')
-    history.replaceState(history.state, '', url)
-  }
   function select(index: number) {
     setBranchSelection(null)
-    setNeedsSelection(false)
+    setLinkMode('selected')
     if (branch || selection !== index) setCursor(null)
     setSelection(index)
-    writeSelection(index, choices[index])
   }
   function changeGrade(stepIndex: number, grade: number) {
+    setLinkMode('selected')
     setBranchSelection(null)
     setSelection(selection)
     const next = [...grades]
@@ -738,7 +770,6 @@ function RouteList({
       else delete edited[selection]
       return edited
     })
-    writeSelection(selection, override ? next : undefined)
   }
   function openOverview(index: number, original = false) {
     const entry = original ? undefined : updated.get(index)
@@ -752,8 +783,13 @@ function RouteList({
           acquisitionRouteFilm(request, view, entry ? 0 : index, locale, index)
     if (example && resolveRoute(keys, keys[index]!) === index)
       cache.setQueryData(['plan-film', href(index, original)], example)
-    if (original) writeSelection(index)
-    else select(index)
+    writeSelection(
+      request.clientRequestId,
+      keys,
+      index,
+      original ? undefined : choices[index],
+    )
+    if (!original) select(index)
   }
   const selectedRow = rows[selection]!
   const { strategy } = selectedRow
@@ -888,11 +924,10 @@ function RouteList({
     b: SessionBranch,
     ancestors: SessionBranch[],
   ) {
-    setNeedsSelection(false)
+    setLinkMode('selected')
     setSelection(root)
     setBranchSelection({ root, branch: b, ancestors })
     setPosition({ route: b.route, step: b.step })
-    writeSelection(b.terminal ? root : b.route)
     if (window.innerWidth <= 760)
       section.current
         ?.querySelector('.wb-history-preview')
