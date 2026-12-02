@@ -196,3 +196,65 @@ it('checks the backup structure even when the file carries a matching checksum',
     readSessionFile(fileFor(raw), auth.accountScope()),
   ).rejects.toThrow('invalid')
 })
+
+it.each(['bytes', 'nodes'] as const)(
+  'restores a backup beyond the old %s budget into empty storage',
+  async (limit) => {
+    const film = start().films[0]!
+    const last = {
+      ...film.frames[0]!,
+      action: 'TRANSMUTATION',
+      state: { ...film.frames[0]!.state, rarity: 'MAGIC' as const },
+    }
+    const source = {
+      ...film,
+      frames: [film.frames[0]!, last],
+      ...(limit === 'bytes'
+        ? { sourceDocument: '한'.repeat(23_000_000) }
+        : { opaque: Array.from({ length: 2_000_001 }, (_, i) => i % 17) }),
+    }
+    const create = vi
+      .spyOn(URL, 'createObjectURL')
+      .mockReturnValue('blob:large')
+    vi.spyOn(HTMLAnchorElement.prototype, 'click').mockImplementation(() => {})
+    exportRecoverySession(source, auth.accountScope())
+    const file = new File(
+      [create.mock.calls[0]![0] as Blob],
+      'session.ehbackup',
+    )
+    if (limit === 'bytes') expect(file.size).toBeGreaterThan(64 * 1024 * 1024)
+    else expect(file.size).toBeLessThan(64 * 1024 * 1024)
+    localStorage.clear()
+    vi.stubGlobal('indexedDB', new IDBFactory())
+    const whole = vi.spyOn(file, 'text')
+    const parsed = await readSessionFile(file, auth.accountScope())
+    expect(whole).not.toHaveBeenCalled()
+    expect(parsed.recovery).toBe(true)
+    await restoreRecoverySession(parsed.document.film, null)
+    const repo = new IndexedFilmRepository()
+    try {
+      const saved = (await repo.load()).films[0]! as typeof source
+      expect(saved.frames.at(-1)).toEqual(last)
+      if ('opaque' in saved) {
+        expect(saved.opaque).toHaveLength(2_000_001)
+        expect(saved.opaque.every((n, i) => n === i % 17)).toBe(true)
+      } else expect(saved.sourceDocument === source.sourceDocument).toBe(true)
+    } finally {
+      await repo.close()
+    }
+  },
+  30000,
+)
+
+it('rejects a missing final block and trailing bytes', async () => {
+  const base = start().films[0]!
+  const raw = await download({
+    ...base,
+    frames: Array(2001).fill(base.frames[0]),
+  })
+  for (const damaged of [raw.slice(0, -18), raw + 'x']) {
+    await expect(
+      readSessionFile(fileFor(damaged), auth.accountScope()),
+    ).rejects.toThrow('incomplete')
+  }
+})

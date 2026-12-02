@@ -140,7 +140,7 @@ export function SessionImport({
         <input
           ref={input}
           type="file"
-          accept=".json,application/json"
+          accept=".json,.ehbackup,application/json"
           disabled={disabled || reading}
           onChange={(event) => {
             const file = event.target.files?.[0]

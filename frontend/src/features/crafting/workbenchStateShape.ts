@@ -23,6 +23,21 @@ const itemFields = new Set([
   'sanctification',
 ])
 const modifierFields = new Set(['modifierId', 'values', 'fractured', 'crafted'])
+export function hasModifierValues(instance: unknown): boolean {
+  if (!instance || typeof instance !== 'object') return false
+  const { modifierId, values } = instance as Record<string, unknown>
+  return (
+    typeof modifierId === 'string' &&
+    !!modifierId &&
+    values !== null &&
+    typeof values === 'object' &&
+    !Array.isArray(values) &&
+    Object.values(values).every(
+      (value) => typeof value === 'number' && Number.isFinite(value),
+    )
+  )
+}
+
 export function supportsConcreteStateShape(value: unknown): boolean {
   if (
     !value ||
@@ -112,9 +127,7 @@ export function supportsConcreteStateShape(value: unknown): boolean {
       !Array.isArray(instances) ||
       !instances.every(
         (instance) =>
-          instance &&
-          typeof instance === 'object' &&
-          !Array.isArray(instance) &&
+          hasModifierValues(instance) &&
           Object.keys(instance).every((key) => modifierFields.has(key)),
       )
     )

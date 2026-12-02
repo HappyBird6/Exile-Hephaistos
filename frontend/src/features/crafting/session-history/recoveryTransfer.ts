@@ -1,7 +1,15 @@
+import { crc32 } from './backupChecksum'
+import {
+  chunkHeader,
+  readChunkedDocument,
+  chunkedBackup,
+} from './chunkedBackup'
 import { accountScope } from '../../account/auth'
 import { scopedStorage } from '../../account/storageScope'
 import { validStoredFilm, type Film } from '../workbenchHistory'
 import {
+  validateDocument,
+  fitsInlineExport,
   backupFormat,
   backupLimit,
   parseDocument,
@@ -28,24 +36,26 @@ function checkOwner(owner: string | null) {
   if (accountScope() !== owner) throw Error('ACCOUNT_CHANGED')
 }
 
-// CRC-32 detects damaged files even where Web Crypto is unavailable.
-// The file's own checksum grants no trust: the full import schema and bounds still apply.
-const crcTable = Uint32Array.from({ length: 256 }, (_, byte) => {
-  let crc = byte
-  for (let bit = 0; bit < 8; bit++)
-    crc = (crc >>> 1) ^ (crc & 1 ? 0xedb88320 : 0)
-  return crc
-})
 function backupChecksum(document: SessionDocument) {
-  let crc = 0xffffffff
-  for (const byte of new TextEncoder().encode(JSON.stringify(document))) {
-    crc = (crc >>> 8) ^ crcTable[(crc ^ byte) & 0xff]!
-  }
-  return ((crc ^ 0xffffffff) >>> 0).toString(16).padStart(8, '0')
+  return crc32(new TextEncoder().encode(JSON.stringify(document)))
+    .toString(16)
+    .padStart(8, '0')
 }
 
 export function exportRecoverySession(film: Film, owner: string | null) {
   checkOwner(owner)
+  if (!fitsInlineExport(film)) {
+    const document: SessionDocument = {
+      format: 'exile-session',
+      version: 1,
+      exportedAt: new Date().toISOString(),
+      film,
+    }
+    validateDocument(document, document.format)
+    if (!validStoredFilm(film)) throw Error('invalid')
+    saveBlob(chunkedBackup(document), 'session.ehbackup')
+    return
+  }
   const document = documentFor(film)
   const raw = JSON.stringify({
     ...document,
@@ -74,6 +84,10 @@ async function verifiedBytes(file: File, owner: string | null) {
 export async function readSessionFile(file: File, owner: string | null) {
   checkOwner(owner)
   // Our compact backup header lets us reject unrelated large files before loading the payload.
+  if ((await file.slice(0, chunkHeader.length).text()) === chunkHeader) {
+    const document = await readChunkedDocument(file, () => checkOwner(owner))
+    return { document, recovery: true }
+  }
   const prefix = '{"format":"' + backupFormat + '"'
   if (
     file.size <= backupLimit &&
@@ -92,6 +106,7 @@ export async function readSessionFile(file: File, owner: string | null) {
     const document: SessionDocument = JSON.parse(
       new TextDecoder().decode(bytes),
     )
+    validateDocument(document, 'exile-session')
     if (!validStoredFilm(document.film)) throw Error('invalid')
     return { document, recovery: true }
   }

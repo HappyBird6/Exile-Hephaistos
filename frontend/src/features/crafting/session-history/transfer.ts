@@ -1,3 +1,4 @@
+import { hasModifierValues } from '../workbenchStateShape'
 import {
   validateFilms,
   validPlannedSteps,
@@ -55,9 +56,27 @@ export function parseDocument(raw: string, backup: boolean) {
   }
   if (!backup && Array.isArray(d?.film?.frames) && d.film.frames.length > 2000)
     throw Error('size')
+  validateDocument(value, backup ? backupFormat : 'exile-session')
+  if (
+    backup &&
+    (!validStoredFilm(d.film) ||
+      typeof d.crc32 !== 'string' ||
+      !/^[0-9a-f]{8}$/.test(d.crc32))
+  )
+    throw Error('invalid')
+  if (!backup) return { document: value as SessionDocument, digest: undefined }
+  const { crc32, ...payload } = d
+  const document: SessionDocument = { ...payload, format: 'exile-session' }
+  return { document, digest: crc32 }
+}
+export function validateDocument<F extends string>(
+  value: unknown,
+  format: F,
+): asserts value is Omit<SessionDocument, 'format'> & { format: F } {
+  const d = value as SessionDocument
   if (
     !d ||
-    d.format !== (backup ? backupFormat : 'exile-session') ||
+    d.format !== format ||
     d.version !== 1 ||
     typeof d.exportedAt !== 'string' ||
     !d.film ||
@@ -88,24 +107,16 @@ export function parseDocument(raw: string, backup: boolean) {
         ['NORMAL', 'MAGIC', 'RARE', 'UNIQUE'].includes(f.state.rarity) &&
         Number.isInteger(f.state.itemLevel) &&
         Array.isArray(f.state.implicits) &&
+        f.state.implicits.every(hasModifierValues) &&
         Array.isArray(f.state.explicits) &&
+        f.state.explicits.every(hasModifierValues) &&
         Array.isArray(f.state.conditions) &&
         f.state.conditions.every((c) => typeof c === 'string'),
     )
   )
     throw Error('invalid')
-  if (
-    backup &&
-    (!validStoredFilm(d.film) ||
-      typeof d.crc32 !== 'string' ||
-      !/^[0-9a-f]{8}$/.test(d.crc32))
-  )
-    throw Error('invalid')
-  if (!backup) return { document: value as SessionDocument, digest: undefined }
-  const { crc32, ...payload } = d
-  const document: SessionDocument = { ...payload, format: 'exile-session' }
-  return { document, digest: crc32 }
 }
+
 export function appendDocument(
   history: Films,
   d: SessionDocument,
@@ -156,7 +167,31 @@ export function appendFilm(
   const next = { ...history, films: [...history.films, film] }
   return { history: next, id: film.id }
 }
+// Stop before creating a single JSON string or structured clone of a large history.
+export function fitsInlineExport(film: Film) {
+  let nodes = 0
+  let units = 0
+  function fits(value: unknown, depth: number): boolean {
+    if (++nodes > 100_000 || depth > 32) return false
+    if (typeof value === 'string') units += value.length
+    if (units > transferLimit) return false
+    if (Array.isArray(value))
+      return value.every((child) => fits(child, depth + 1))
+    if (value && typeof value === 'object') {
+      for (const key in value) {
+        if (!Object.hasOwn(value, key)) continue
+        units += key.length
+        if (!fits((value as Record<string, unknown>)[key], depth + 1))
+          return false
+      }
+    }
+    return true
+  }
+  return film.frames.length <= 2000 && fits(film, 1)
+}
+
 export function exportPortableSession(film: Film): boolean {
+  if (!fitsInlineExport(film)) return false
   const raw = JSON.stringify(documentFor(film), null, 2)
   try {
     decodeDocument(raw)
