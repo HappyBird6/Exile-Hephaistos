@@ -235,6 +235,7 @@ export function CraftingPage() {
   const loaded = useQuery({
     queryKey: ['workbench-history-bootstrap'],
     ...(legacyHistory ? { initialData: legacyHistory } : {}),
+    structuralSharing: false,
     refetchOnMount: false,
     queryFn: () => repository.load(),
     retry: false,
@@ -292,6 +293,16 @@ function ReadyCraftingPage({
     error: '',
     blockedSaving: false,
   }))
+  const [bootstrap, setBootstrap] = useState(savedHistory)
+  if (bootstrap !== savedHistory) {
+    setBootstrap(savedHistory)
+    setFilmState({
+      history: savedHistory,
+      revision: draft.baseRevision,
+      error: '',
+      blockedSaving: false,
+    })
+  }
   const savingRef = useRef(false)
   const [saving, setSaving] = useState(false)
   useEffect(() => {
@@ -387,22 +398,30 @@ function ReadyCraftingPage({
     savingRef.current = true
     setSaving(true)
     try {
-      await repository.save(history)
-      setFilmState((previous) => ({
-        ...previous,
-        history,
-        revision,
-        error: '',
-      }))
+      await repository.save(history, filmState.history)
+      setFilmState((previous) =>
+        previous.history !== filmState.history
+          ? previous
+          : {
+              ...previous,
+              history,
+              revision,
+              error: '',
+            },
+      )
       return true
     } catch {
       // Retain a completed craft in memory for export, but never overwrite a newer tab checkpoint.
-      setFilmState((previous) => ({
-        ...previous,
-        ...(requirePersistence ? {} : { history, revision }),
-        error: t('notice.history_save'),
-        blockedSaving: true,
-      }))
+      setFilmState((previous) =>
+        previous.history !== filmState.history
+          ? previous
+          : {
+              ...previous,
+              ...(requirePersistence ? {} : { history, revision }),
+              error: t('notice.history_save'),
+              blockedSaving: true,
+            },
+      )
       return false
     } finally {
       savingRef.current = false

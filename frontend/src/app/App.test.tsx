@@ -1,3 +1,9 @@
+import { IDBFactory } from 'fake-indexeddb'
+import { initialFixture } from '../shared/test/craftingFixtures'
+import { concreteInitial } from '../features/crafting/workbenchApi'
+import { IndexedFilmRepository } from '../features/crafting/session-library/IndexedFilmRepository'
+import { startFilm } from '../features/crafting/workbenchHistory'
+import { transferAcquisitionRoute } from '../features/crafting/method-search/transferAcquisitionRoute'
 import { StrictMode } from 'react'
 import { currencyButton } from '../shared/test/workbenchQueries'
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
@@ -86,6 +92,47 @@ describe('Crafting workbench', async () => {
           /\/(explore|transitions)$/.test(String(url)),
         ),
     ).toBe(false)
+  })
+  it('keeps the newly transferred session when favoriting the previous active session without remounting', async () => {
+    vi.stubGlobal('indexedDB', new IDBFactory())
+    const repo = new IndexedFilmRepository()
+    const active = startFilm(
+      await repo.load(),
+      concreteInitial(initialFixture),
+      'A',
+      initialFixture.rulesetIdentity,
+    )
+    active.films[0]!.title = 'Active craft'
+    await repo.save(active)
+    await show()
+    fireEvent.click(screen.getByRole('tab', { name: 'History' }))
+    await screen.findByRole('button', { name: 'Select session: Active craft' })
+    const link = await transferAcquisitionRoute(
+      { ...active.films[0]!, id: 'B', title: 'Support craft' },
+      0,
+      'library',
+      initialFixture,
+      null,
+      new AbortController().signal,
+    )
+    await act(async () => {
+      await client.refetchQueries({ queryKey: ['workbench-history-bootstrap'] })
+    })
+    await screen.findByRole('button', { name: 'Select session: Support craft' })
+    fireEvent.click(
+      screen.getByRole('button', { name: /favorite: Active craft/i }),
+    )
+    await screen.findByRole('button', { name: 'Remove favorite: Active craft' })
+    const reopened = await new IndexedFilmRepository().load()
+    expect(reopened.active).toBe('A')
+    expect(reopened.cursor).toBe(active.cursor)
+    expect(reopened.films.find((f) => f.id === 'A')?.favorite).toBe(true)
+    expect(
+      reopened.films.some(
+        (f) =>
+          f.id === new URL(link, location.origin).searchParams.get('session'),
+      ),
+    ).toBe(true)
   })
   it('shows the reduced Currency tab', async () => {
     await show()

@@ -601,7 +601,7 @@ export function validateFilms(value: Films) {
 // A future per-user DB repository can replace this boundary without changing film semantics.
 export interface FilmRepository {
   load(): Films | Promise<Films>
-  save(films: Films): void | Promise<void>
+  save(films: Films, expected?: Films): void | Promise<void>
 }
 export class LocalFilmRepository implements FilmRepository {
   constructor(private storage: Pick<Storage, 'getItem' | 'setItem'>) {}

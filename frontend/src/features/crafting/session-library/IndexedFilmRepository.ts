@@ -28,6 +28,7 @@ const completed = (tx: IDBTransaction) =>
  */
 export class IndexedFilmRepository implements FilmRepository {
   private database: Promise<IDBDatabase> | undefined
+  private checkpoint?: Films
   private revision = 0
   private previous = new Map<string, Film>()
   private fallback: LocalFilmRepository | undefined
@@ -41,7 +42,7 @@ export class IndexedFilmRepository implements FilmRepository {
     if (!factory) this.fallback = new LocalFilmRepository(this.storage)
   }
   loadSyncFallback() {
-    return this.fallback?.load()
+    if (this.fallback) return (this.checkpoint = this.fallback.load())
   }
   private open() {
     if (this.database) return this.database
@@ -81,7 +82,7 @@ export class IndexedFilmRepository implements FilmRepository {
     return pending
   }
   async load(): Promise<Films> {
-    if (this.fallback) return this.fallback.load()
+    if (this.fallback) return (this.checkpoint = this.fallback.load())
     const db = await this.open()
     // A readwrite transaction makes competing first migrations mutually exclusive.
     const tx = db.transaction(['films', 'metadata'], 'readwrite')
@@ -113,6 +114,7 @@ export class IndexedFilmRepository implements FilmRepository {
       }
       await done
       this.previous = new Map(history.films.map((f) => [f.id, f]))
+      this.checkpoint = history
       return history
     } catch (error) {
       reportBrowserEvent('history_save')
@@ -125,9 +127,18 @@ export class IndexedFilmRepository implements FilmRepository {
       throw error
     }
   }
-  async save(history: Films): Promise<void> {
+  async save(history: Films, expected?: Films): Promise<void> {
+    if (!this.fallback && expected && this.checkpoint !== expected)
+      throw new Error('History changed before saving')
+    const revisionBeforeSave = this.revision
     if (this.fallback) {
+      if (
+        expected &&
+        JSON.stringify(this.fallback.load()) !== JSON.stringify(expected)
+      )
+        throw new Error('History changed before saving')
       this.fallback.save(history)
+      this.checkpoint = history
       this.notify()
       return
     }
@@ -144,7 +155,7 @@ export class IndexedFilmRepository implements FilmRepository {
       const meta = (await request(
         tx.objectStore('metadata').get('current'),
       )) as Metadata | undefined
-      if (meta?.revision !== this.revision)
+      if (meta?.revision !== revisionBeforeSave)
         throw new Error('History changed in another tab; reload before saving')
       const ids = new Set(history.films.map((f) => f.id))
       for (const id of this.previous.keys())
@@ -158,6 +169,7 @@ export class IndexedFilmRepository implements FilmRepository {
       )
       await done
       this.revision = revision
+      this.checkpoint = history
       this.previous = new Map(films.map((f) => [f.id, f]))
       this.notify()
     } catch (error) {

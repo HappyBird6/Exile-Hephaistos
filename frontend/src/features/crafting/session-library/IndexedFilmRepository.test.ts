@@ -88,3 +88,37 @@ it('can retry after a temporary database open failure without losing the legacy 
   open.mockRestore()
   await repo.close()
 })
+
+it('keeps a transferred library session when favoriting the active session after reloading its checkpoint', async () => {
+  const factory = new IDBFactory()
+  const repository = () => new IndexedFilmRepository(localStorage, factory)
+  const workspace = repository()
+  const transfer = repository()
+  await workspace.load()
+  const original = history()
+  await workspace.save(original)
+  const stored = await transfer.load()
+  const next = startFilm(
+    stored,
+    concreteInitial(initialFixture),
+    'recipe-B',
+    initialFixture.rulesetIdentity,
+  )
+  await transfer.save({ ...next, active: stored.active, cursor: stored.cursor })
+  const refreshed = await workspace.load()
+  await expect(workspace.save(original, original)).rejects.toThrow()
+  await workspace.save(
+    {
+      ...refreshed,
+      films: refreshed.films.map((f) =>
+        f.id === stored.active ? { ...f, favorite: true } : f,
+      ),
+    },
+    refreshed,
+  )
+  const final = await repository().load()
+  expect(final.active).toBe(stored.active)
+  expect(final.cursor).toBe(stored.cursor)
+  expect(final.films.find((f) => f.id === stored.active)?.favorite).toBe(true)
+  expect(final.films.some((f) => f.id === 'recipe-B')).toBe(true)
+})
