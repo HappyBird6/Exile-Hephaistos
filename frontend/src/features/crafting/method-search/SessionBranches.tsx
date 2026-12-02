@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import { type ReactNode, useMemo, useState } from 'react'
 import { useI18n } from '../../../shared/i18n/i18n'
 import { sessionNotationMessages } from '../session-notation/messages'
 import type { SessionBranch, routeBranches } from './routeBranches'
@@ -9,16 +9,14 @@ export function SessionBranches({
   route,
   from = 0,
   childrenOf,
-  label,
-  onSelect,
-  selected,
+  renderCard,
+  renderBranch,
 }: {
+  renderCard: (toggle: ReactNode) => ReactNode
+  renderBranch: (branch: SessionBranch, toggle: ReactNode) => ReactNode
   route: number
   from?: number
   childrenOf: ReturnType<typeof routeBranches>
-  label: (branch: SessionBranch) => string
-  onSelect: (branch: SessionBranch) => void
-  selected: SessionBranch | null
 }) {
   const [open, setOpen] = useState(false)
   const { locale } = useI18n()
@@ -26,19 +24,22 @@ export function SessionBranches({
     () => childrenOf(route, from),
     [childrenOf, route, from],
   )
-  if (!groups.length) return null
   return (
     <div className="session-branches">
-      <button
-        className="session-branches__toggle"
-        type="button"
-        aria-expanded={open}
-        onClick={() => setOpen(!open)}
-      >
-        <span aria-hidden="true">{open ? '▾' : '▸'}</span>{' '}
-        {branchMessages[locale].sessions} (
-        {groups.reduce((n, g) => n + g.branches.length, 0)})
-      </button>
+      {renderCard(
+        groups.length ? (
+          <button
+            className="session-branches__toggle"
+            type="button"
+            aria-expanded={open}
+            onClick={() => setOpen(!open)}
+          >
+            <span aria-hidden="true">{open ? '▾' : '▸'}</span>{' '}
+            {branchMessages[locale].sessions} (
+            {groups.reduce((n, g) => n + g.branches.length, 0)})
+          </button>
+        ) : null,
+      )}
       {open &&
         groups.map((group) => (
           <div className="session-branches__group" key={group.step}>
@@ -53,26 +54,15 @@ export function SessionBranches({
             <ul>
               {group.branches.map((branch) => (
                 <li key={branch.route + '/' + branch.stateIndex}>
-                  <button
-                    type="button"
-                    className="session-branches__outcome"
-                    aria-pressed={
-                      selected?.route === branch.route &&
-                      selected.step === branch.step &&
-                      selected.stateIndex === branch.stateIndex
-                    }
-                    onClick={() => onSelect(branch)}
-                  >
-                    {label(branch)}
-                  </button>
-                  {!branch.terminal && (
+                  {branch.terminal ? (
+                    renderBranch(branch, null)
+                  ) : (
                     <SessionBranches
                       route={branch.route}
                       from={branch.step}
                       childrenOf={childrenOf}
-                      label={label}
-                      onSelect={onSelect}
-                      selected={selected}
+                      renderCard={(toggle) => renderBranch(branch, toggle)}
+                      renderBranch={renderBranch}
                     />
                   )}
                 </li>

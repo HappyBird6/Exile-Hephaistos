@@ -38,7 +38,7 @@ export type SessionNotationProps = {
   onNewCraft?: () => void
   disabled?: boolean
   showOverview?: boolean
-  terminalLabel?: string
+  terminalLabel?: import('react').ReactNode
   overviewHref?: string
 }
 

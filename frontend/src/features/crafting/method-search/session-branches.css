@@ -2,7 +2,7 @@
   margin: 0.3rem 0 0.45rem 0.4rem;
   min-width: 0;
 }
-.session-branches button {
+.session-branches__toggle {
   color: inherit;
   font: inherit;
   cursor: pointer;
@@ -32,18 +32,4 @@
   border-inline-start: 2px solid #77623e;
   background: #201f1d;
   font-variant-numeric: tabular-nums;
-}
-.session-branches__outcome {
-  width: 100%;
-  padding: 0.4rem 0.6rem;
-  margin-bottom: 0.18rem;
-  text-align: start;
-  overflow-wrap: anywhere;
-  background: #1c2026;
-  border: 1px solid #464b51;
-}
-.session-branches__outcome:hover,
-.session-branches__outcome[aria-pressed='true'] {
-  border-color: #ba9a57;
-  background: #29261e;
 }

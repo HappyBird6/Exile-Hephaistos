@@ -135,23 +135,29 @@ export function SessionPlansLayout({
   children,
   detail,
   sectionRef,
+  notice,
   filters,
 }: {
+  notice?: ReactNode
   filters?: ReactNode
   children: ReactNode
   detail?: ReactNode
   sectionRef?: Ref<HTMLElement>
 }) {
   const { locale } = useI18n()
-  const [heading, sort] = labels[locale]
+  const [heading] = labels[locale]
   return (
-    <section className="session-plans" ref={sectionRef}>
+    <div
+      className="support-session-results"
+      ref={sectionRef as Ref<HTMLDivElement>}
+    >
       <HistoryWorkspaceLayout
-        beforeColumns={filters}
+        headerClass="acquisition-route-header"
         heading={
           <>
             <h2>{heading}</h2>
-            <span>{sort}</span>
+            {notice}
+            {filters}
           </>
         }
         list={
@@ -167,7 +173,7 @@ export function SessionPlansLayout({
         }
         preview={detail}
       />
-    </section>
+    </div>
   )
 }
 

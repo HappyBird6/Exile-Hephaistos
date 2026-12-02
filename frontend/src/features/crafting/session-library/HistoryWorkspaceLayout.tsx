@@ -2,12 +2,14 @@ import type { ReactNode } from 'react'
 import './session-library.css'
 /** Personal sessions and public boards share the same rail, heading, list and preview grid. */
 export function HistoryWorkspaceLayout({
+  headerClass = 'wb-history-heading',
   navigation,
   heading,
   beforeColumns,
   list,
   preview,
 }: {
+  headerClass?: string
   navigation?: ReactNode
   heading: ReactNode
   beforeColumns?: ReactNode
@@ -21,7 +23,7 @@ export function HistoryWorkspaceLayout({
     >
       {navigation}
       <div className="wb-history-content">
-        <header className="wb-history-heading">{heading}</header>
+        <header className={headerClass}>{heading}</header>
         {beforeColumns}
         <div
           className={

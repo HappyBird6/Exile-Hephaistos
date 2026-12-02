@@ -46,7 +46,7 @@ export function SessionDetail({
   showOverview?: boolean
   layout?: 'stack' | 'columns'
   artwork?: ReactNode
-  terminalLabel?: string
+  terminalLabel?: import('react').ReactNode
   overviewHref?: string
 }) {
   const { t } = useI18n()
