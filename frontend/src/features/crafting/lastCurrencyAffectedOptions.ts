@@ -23,9 +23,12 @@ export function lastCurrencyAffectedOptions(
   film: Film | undefined,
   cursor: number,
   initial: Initial,
-): ReadonlySet<string> {
-  const none = new Set<string>()
-  if (!film || cursor < 1 || !film.frames[cursor]) return none
+): { modifiers: ReadonlySet<string>; hiddenSlots: ReadonlySet<string> } {
+  const visible = {
+    modifiers: new Set<string>(),
+    hiddenSlots: new Set<string>(),
+  }
+  if (!film || cursor < 1 || !film.frames[cursor]) return visible
   let index = cursor
   while (index > 0) {
     const action = film.frames[index]!.action
@@ -36,7 +39,7 @@ export function lastCurrencyAffectedOptions(
       break
     index--
   }
-  if (index === 0) return none
+  if (index === 0) return visible
   const step = film.frames[index]!
   const before = film.frames[index - 1]!.state
   const after = step.state
@@ -46,7 +49,7 @@ export function lastCurrencyAffectedOptions(
       verifiedHistoryState(state, initial),
     )
   )
-    return none
+    return visible
   const evidence = verifiedFrameEvidence(step, initial)
   const manualCurrency =
     step.manual?.action === step.action &&
@@ -55,8 +58,8 @@ export function lastCurrencyAffectedOptions(
     step.abyss &&
     validAbyssResponse('validate', step.abyss, step.abyss.item, initial) &&
     sameItemState(storedAbyssItem(step.abyss), after)
-  if (!evidence && !manualCurrency) return none
-  const affected = new Set(
+  if (!evidence && !manualCurrency) return visible
+  const affectedModifiers = new Set(
     evidence?.events
       .filter((event) => event.kind !== 'REMOVE')
       .map((event) => event.modifierId),
@@ -76,10 +79,11 @@ export function lastCurrencyAffectedOptions(
           displayedModifierValues(after, definition, modifier, layer),
         )
       ) {
-        affected.add(modifier.modifierId)
+        affectedModifiers.add(modifier.modifierId)
       }
     }
   }
+  const affectedSlots = new Set<string>()
   for (const slot of after.desecrated ?? []) {
     const previous = before.desecrated?.find((entry) => entry.id === slot.id)
     if (
@@ -90,18 +94,19 @@ export function lastCurrencyAffectedOptions(
       (previous.minimumModifierLevel ?? null) !==
         (slot.minimumModifierLevel ?? null)
     ) {
-      affected.add(slot.id)
-      if (slot.modifierId) affected.add(slot.modifierId)
+      affectedSlots.add(slot.id)
+      if (slot.modifierId !== null) affectedModifiers.add(slot.modifierId)
     }
-    if (slot.modifierId && affected.has(slot.modifierId)) affected.add(slot.id)
+    if (slot.modifierId !== null && affectedModifiers.has(slot.modifierId))
+      affectedSlots.add(slot.id)
   }
-  const visible = new Set(
-    [...current.implicits, ...current.explicits]
-      .filter((modifier) => affected.has(modifier.modifierId))
-      .map((modifier) => modifier.modifierId),
-  )
+  for (const modifier of [...current.implicits, ...current.explicits])
+    if (affectedModifiers.has(modifier.modifierId))
+      visible.modifiers.add(modifier.modifierId)
   for (const slot of current.desecrated ?? []) {
-    if (affected.has(slot.id)) visible.add(slot.modifierId ?? slot.id)
+    if (!affectedSlots.has(slot.id)) continue
+    if (slot.modifierId === null) visible.hiddenSlots.add(slot.id)
+    else visible.modifiers.add(slot.modifierId)
   }
   return visible
 }

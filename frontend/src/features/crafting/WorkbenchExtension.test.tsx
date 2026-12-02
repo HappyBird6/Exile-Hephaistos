@@ -4,7 +4,14 @@ import {
   outerMaterialTab,
 } from '../../shared/test/workbenchQueries'
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
-import { act, fireEvent, render, screen, waitFor } from '@testing-library/react'
+import {
+  act,
+  fireEvent,
+  render,
+  screen,
+  waitFor,
+  within,
+} from '@testing-library/react'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { CraftingPage } from './CraftingPage'
 import { useItemDraft } from './draft'
@@ -17,7 +24,13 @@ import {
 import { concreteInitial, mapSolarText } from './workbenchApi'
 import type { AppliedItem, ConcreteItem, WorkbenchAction } from './workbenchApi'
 import type { Item } from './itemModels'
-import { emptyFilms, startFilm, LocalFilmRepository } from './workbenchHistory'
+import {
+  emptyFilms,
+  startFilm,
+  recordAbyss,
+  LocalFilmRepository,
+} from './workbenchHistory'
+import { HistoryCard } from './session-history/HistoryCard'
 
 let client: QueryClient
 beforeEach(() => {
@@ -182,6 +195,91 @@ describe('Workbench extensions', () => {
     expect(
       card.querySelector('[data-removal-candidate="p"] [role="img"]'),
     ).toBeNull()
+  })
+  it('marks just the changed slot or modifier when their IDs match in the workbench and saved history', async () => {
+    const initial = {
+      ...initialFixture,
+      state: {
+        ...initialFixture.state,
+        baseItemId: 'Metadata/Items/Amulets/FourAmulet9',
+      },
+    }
+    const before: ConcreteItem = {
+      ...concreteInitial(initial),
+      rarity: 'RARE',
+      explicits: [{ modifierId: 'p', values: { life: 10 } }],
+    }
+    const hidden: ConcreteItem = {
+      ...before,
+      desecrated: [{ id: 'p', side: 'SUFFIX', modifierId: null }],
+    }
+    const rerolled = {
+      ...hidden,
+      explicits: [{ modifierId: 'p', values: { life: 19 } }],
+    }
+    const { rulesetIdentity } = initial
+    let history = startFilm(
+      emptyFilms(),
+      before,
+      'colliding-ids',
+      rulesetIdentity,
+    )
+    history = recordAbyss(
+      history,
+      before,
+      abyssFromConcrete(hidden, initial),
+      'Preserved_Collarbone',
+      'unused',
+      rulesetIdentity,
+    )
+    history = recordAbyss(
+      history,
+      hidden,
+      abyssFromConcrete(rerolled, initial),
+      'DIVINE',
+      'unused',
+      rulesetIdentity,
+    )
+    new LocalFilmRepository(window.localStorage).save(history)
+    const film = history.films[0]!
+    client.setQueryData(['crafting', 'initial', 'solar', 82, 'manual'], initial)
+    for (const { abyss } of film.frames.slice(1))
+      client.setQueryData(
+        ['abyss-v1', rulesetIdentity, JSON.stringify(abyss), false],
+        abyss,
+      )
+    vi.stubGlobal('fetch', fixtureFetch)
+    const bench = show()
+    const liveCard = await within(bench.container).findByRole('article')
+    const savedView = (position: number) => (
+      <QueryClientProvider client={client}>
+        <HistoryCard film={film} frame={film.frames[position]!} />
+      </QueryClientProvider>
+    )
+    const saved = render(savedView(2))
+    function markedRows() {
+      return [liveCard, within(saved.container).getByRole('article')].map(
+        (card) => {
+          const rows = card.querySelectorAll('[data-last-currency-affected]')
+          expect(rows).toHaveLength(1)
+          return rows[0]!
+        },
+      )
+    }
+    for (const row of markedRows())
+      expect(row).toHaveTextContent('+19 to maximum Life')
+    await act(async () => {
+      fireEvent.click(
+        within(bench.container).getByRole('button', {
+          name: 'Previous crafting step',
+        }),
+      )
+    })
+    saved.rerender(savedView(1))
+    await waitFor(() => {
+      for (const row of markedRows())
+        expect(row.querySelector('.abyss-unrevealed-rune')).not.toBeNull()
+    })
   })
   it('prevents unverified matching omen combinations and removes activation when the last favorite is replaced', async () => {
     vi.stubGlobal('fetch', fixtureFetch)

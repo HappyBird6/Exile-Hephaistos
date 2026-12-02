@@ -37,7 +37,7 @@ export function HistoryCard({ film, frame }: { film: Film; frame: Frame }) {
     verifiedHistoryState(state, initial.data)
   const affected = initial.data
     ? lastCurrencyAffectedOptions(film, frameIndex, initial.data)
-    : new Set<string>()
+    : undefined
   const definitions = initial.data?.modifiers
   const defences =
     valid && definitions
@@ -182,7 +182,8 @@ export function HistoryCard({ film, frame }: { film: Film; frame: Frame }) {
                       detail: localizedModifierText(definition, values, locale),
                     }
                   : {}),
-                lastCurrencyAffected: affected.has(m.modifierId),
+                lastCurrencyAffected:
+                  affected?.modifiers.has(m.modifierId) ?? false,
               }
             })
             .concat(
@@ -193,7 +194,8 @@ export function HistoryCard({ film, frame }: { film: Film; frame: Frame }) {
                   text: s.side,
                   affixType: s.side,
                   unrevealedDesecrated: true,
-                  lastCurrencyAffected: affected.has(s.id),
+                  lastCurrencyAffected:
+                    affected?.hiddenSlots.has(s.id) ?? false,
                   kind: 'desecrated' as const,
                 })),
             ),

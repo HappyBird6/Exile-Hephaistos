@@ -62,12 +62,14 @@ it('marks only the added option and resets at the root or without history', () =
   const before = concreteInitial(initialFixture)
   const after = { ...before, rarity: 'MAGIC' as const, explicits: [p] }
   const film = history(before, after, 'TRANSMUTATION')
-  expect([...lastCurrencyAffectedOptions(film, 1, initialFixture)]).toEqual([
-    'p',
-  ])
-  expect([...lastCurrencyAffectedOptions(film, 0, initialFixture)]).toEqual([])
   expect([
-    ...lastCurrencyAffectedOptions(undefined, 0, initialFixture),
+    ...lastCurrencyAffectedOptions(film, 1, initialFixture).modifiers,
+  ]).toEqual(['p'])
+  expect([
+    ...lastCurrencyAffectedOptions(film, 0, initialFixture).modifiers,
+  ]).toEqual([])
+  expect([
+    ...lastCurrencyAffectedOptions(undefined, 0, initialFixture).modifiers,
   ]).toEqual([])
 })
 it('marks an actual reroll even when it produces the same numeric value', () => {
@@ -79,9 +81,9 @@ it('marks an actual reroll even when it produces the same numeric value', () => 
       selectionProbability: 1,
     },
   ])
-  expect([...lastCurrencyAffectedOptions(film, 1, initialFixture)]).toEqual([
-    'p',
-  ])
+  expect([
+    ...lastCurrencyAffectedOptions(film, 1, initialFixture).modifiers,
+  ]).toEqual(['p'])
 })
 it('marks changed rolls and fracture state without marking untouched options', () => {
   const after = { ...rare, explicits: [{ ...p, fractured: true }, s] }
@@ -90,11 +92,12 @@ it('marks changed rolls and fracture state without marking untouched options', (
       history(rare, after, 'FRACTURING'),
       1,
       initialFixture,
-    ),
+    ).modifiers,
   ]).toEqual(['p'])
   const rolled = { ...rare, explicits: [p, { ...s, values: { strength: 8 } }] }
   expect([
-    ...lastCurrencyAffectedOptions(history(rare, rolled), 1, initialFixture),
+    ...lastCurrencyAffectedOptions(history(rare, rolled), 1, initialFixture)
+      .modifiers,
   ]).toEqual(['s'])
 })
 it('does not create a marker for a removed option or a failed/no-op currency', () => {
@@ -102,9 +105,12 @@ it('does not create a marker for a removed option or a failed/no-op currency', (
   const film = history(rare, after, 'ANNULMENT', [
     { kind: 'REMOVE', modifierId: 'p', values: {}, selectionProbability: 1 },
   ])
-  expect([...lastCurrencyAffectedOptions(film, 1, initialFixture)]).toEqual([])
   expect([
-    ...lastCurrencyAffectedOptions(history(rare, rare), 1, initialFixture),
+    ...lastCurrencyAffectedOptions(film, 1, initialFixture).modifiers,
+  ]).toEqual([])
+  expect([
+    ...lastCurrencyAffectedOptions(history(rare, rare), 1, initialFixture)
+      .modifiers,
   ]).toEqual([])
 })
 it('uses each selected step independently, preserving future frames', () => {
@@ -116,12 +122,12 @@ it('uses each selected step independently, preserving future frames', () => {
   const film = history(rare, first)
   film.frames.push(history(first, second).frames[1]!)
   const original = JSON.stringify(film)
-  expect([...lastCurrencyAffectedOptions(film, 1, initialFixture)]).toEqual([
-    'p',
-  ])
-  expect([...lastCurrencyAffectedOptions(film, 2, initialFixture)]).toEqual([
-    's',
-  ])
+  expect([
+    ...lastCurrencyAffectedOptions(film, 1, initialFixture).modifiers,
+  ]).toEqual(['p'])
+  expect([
+    ...lastCurrencyAffectedOptions(film, 2, initialFixture).modifiers,
+  ]).toEqual(['s'])
   expect(JSON.stringify(film)).toBe(original)
 })
 it('marks only options whose catalyst projection changed', () => {
@@ -155,13 +161,14 @@ it('marks only options whose catalyst projection changed', () => {
       history(before, after, 'CATALYST_FLESH'),
       1,
       initial,
-    ),
+    ).modifiers,
   ]).toEqual(['p'])
 })
 it('preserves the affected slot across a manual Abyss reveal without attributing unrelated options to it', () => {
   const request = requestFor('ABYSS')
   if (request.state.kind !== 'ABYSS') throw new Error('Abyss fixture required')
   const hidden = request.state.abyss
+  hidden.slots[1]!.id = p.modifierId
   const before = { ...repeatItem(request.state), desecrated: [] }
   let films = recordAbyss(
     startFilm(emptyFilms(), before, 'abyss', repeatInitial.rulesetIdentity),
@@ -172,13 +179,16 @@ it('preserves the affected slot across a manual Abyss reveal without attributing
     repeatInitial.rulesetIdentity,
   )
   const film = currentFilm(films)!
-  expect([...lastCurrencyAffectedOptions(film, 1, repeatInitial)]).toEqual([
-    'hidden',
-  ])
+  expect([
+    ...lastCurrencyAffectedOptions(film, 1, repeatInitial).hiddenSlots,
+  ]).toEqual(['p'])
+  expect([
+    ...lastCurrencyAffectedOptions(film, 1, repeatInitial).modifiers,
+  ]).toEqual([])
   const revealed = {
     ...hidden,
     slots: hidden.slots.map((slot) =>
-      slot.id === 'hidden' ? { ...slot, modifier: s } : slot,
+      slot.id === p.modifierId ? { ...slot, modifier: s } : slot,
     ),
   }
   films = recordAbyss(
@@ -190,8 +200,13 @@ it('preserves the affected slot across a manual Abyss reveal without attributing
     repeatInitial.rulesetIdentity,
   )
   expect([
-    ...lastCurrencyAffectedOptions(currentFilm(films), 2, repeatInitial),
+    ...lastCurrencyAffectedOptions(currentFilm(films), 2, repeatInitial)
+      .modifiers,
   ]).toEqual(['s'])
+  expect([
+    ...lastCurrencyAffectedOptions(currentFilm(films), 2, repeatInitial)
+      .hiddenSlots,
+  ]).toEqual([])
 })
 it('marks a repeated currency record from its before/final states and actual final witness', () => {
   const after = {
@@ -211,10 +226,9 @@ it('marks a repeated currency record from its before/final states and actual fin
     },
   ])
   film.frames[1]!.chaosRepeat = { version: 1, action: 'CHAOS', uses: 20 }
-  expect([...lastCurrencyAffectedOptions(film, 1, initialFixture)]).toEqual([
-    'p',
-    's',
-  ])
+  expect([
+    ...lastCurrencyAffectedOptions(film, 1, initialFixture).modifiers,
+  ]).toEqual(['p', 's'])
 })
 it('omits markers when stored source/evidence cannot be verified', () => {
   const film = history(rare, {
@@ -222,5 +236,7 @@ it('omits markers when stored source/evidence cannot be verified', () => {
     explicits: [{ ...p, values: { life: 18 } }, s],
   })
   film.frames[1]!.evidence!.rulesetIdentity = 'other'
-  expect([...lastCurrencyAffectedOptions(film, 1, initialFixture)]).toEqual([])
+  expect([
+    ...lastCurrencyAffectedOptions(film, 1, initialFixture).modifiers,
+  ]).toEqual([])
 })

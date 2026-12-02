@@ -2018,7 +2018,7 @@ function ReadyCraftingPage({
           filmState.history.cursor,
           initial.data,
         )
-      : new Set<string>()
+      : undefined
   const defences =
     concrete && initial.data
       ? defenceDisplay(concrete, initial.data.modifiers, locale, bonded)
@@ -2148,7 +2148,8 @@ function ReadyCraftingPage({
                 const displayText = localizedModifierText(d, displayedValues)
                 return {
                   id: m.modifierId,
-                  lastCurrencyAffected: lastAffected.has(m.modifierId),
+                  lastCurrencyAffected:
+                    lastAffected?.modifiers.has(m.modifierId) ?? false,
                   removalCandidate:
                     i >= concrete.implicits.length &&
                     (removalCandidates?.modifiers.includes(m.modifierId) ??
@@ -2936,7 +2937,8 @@ function ReadyCraftingPage({
                             .filter((slot) => slot.modifierId === null)
                             .map((slot) => ({
                               id: slot.id,
-                              lastCurrencyAffected: lastAffected.has(slot.id),
+                              lastCurrencyAffected:
+                                lastAffected?.hiddenSlots.has(slot.id) ?? false,
                               removalCandidate:
                                 removalCandidates?.hiddenSlots.includes(
                                   slot.id,
