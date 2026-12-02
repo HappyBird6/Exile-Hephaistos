@@ -1352,6 +1352,51 @@ it('links the affordable fallback when chance routes are switched off', async ()
   }
 })
 
+it('clears an ambiguous fallback link when cost filters hide a previously selected route', async () => {
+  const { result, input } = fractureExample()
+  for (const route of result.routes) {
+    delete route.fractureStrategy
+    route.steps = [route.steps[1]!]
+    route.stateIndices = [route.stateIndices[1]!]
+  }
+  result.routes = [
+    result.routes[3]!,
+    result.routes[1]!,
+    structuredClone(result.routes[1]!),
+  ]
+  serve(result)
+  const keys = await routeKeys(result)
+  expect(keys[1]).toBe(keys[2])
+  window.history.replaceState(
+    null,
+    '',
+    '/?' +
+      new URLSearchParams({
+        workbench: 'support',
+        request: input.clientRequestId,
+        route: '0',
+        routeKey: keys[0]!,
+      }),
+  )
+  try {
+    const first = show(input)
+    fireEvent.change(
+      await screen.findByRole('spinbutton', { name: 'Maximum cost (ex)' }),
+      { target: { value: '1' } },
+    )
+    expect(screen.getByRole('heading', { name: '1 ex · 15%' })).toBeVisible()
+    expect(new URLSearchParams(location.search).has('routeKey')).toBe(false)
+    first.unmount()
+    show(input)
+    expect(
+      await screen.findByRole('list', { name: 'Crafting methods' }),
+    ).toBeVisible()
+    expect(screen.queryByText('Not available')).toBeNull()
+  } finally {
+    window.history.replaceState(null, '', '/')
+  }
+})
+
 it('shows only the expected Divine Orb count for the final adjustment', async () => {
   await setLocale('ko')
   serve({

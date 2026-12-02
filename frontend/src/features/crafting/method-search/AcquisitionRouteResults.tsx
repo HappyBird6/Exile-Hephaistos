@@ -264,6 +264,7 @@ function writeSelection(
     new URLSearchParams(location.search).get('workbench') !== 'support'
   )
     return
+  if (index !== null && resolveRoute(keys, keys[index]!) !== index) index = null
   const url = new URL(location.href)
   url.searchParams.set('request', requestId)
   if (index === null) {
@@ -583,22 +584,13 @@ function RouteList({
   const linkedGrades = branch ? undefined : choices[selection]
   useEffect(() => {
     if (linkMode !== 'selected') return
-    // An automatic fallback can have an ambiguous identity; keep the default link in that case.
-    const index =
-      linkedIndex >= 0 &&
-      (preferred !== null ||
-        resolveRoute(keys, keys[linkedIndex]!) === linkedIndex)
-        ? linkedIndex
-        : null
-    writeSelection(request.clientRequestId, keys, index, linkedGrades)
-  }, [
-    preferred,
-    linkMode,
-    request.clientRequestId,
-    keys,
-    linkedIndex,
-    linkedGrades,
-  ])
+    writeSelection(
+      request.clientRequestId,
+      keys,
+      linkedIndex >= 0 ? linkedIndex : null,
+      linkedGrades,
+    )
+  }, [linkMode, request.clientRequestId, keys, linkedIndex, linkedGrades])
   const cursor = position?.route === selection ? position.step : null
   function setCursor(step: number | null) {
     setPosition(step === null ? null : { route: selection, step })
