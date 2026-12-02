@@ -1,13 +1,19 @@
+import { webcrypto } from 'node:crypto'
 import { navigate } from '../shared/navigation/navigation'
 import { IDBFactory } from 'fake-indexeddb'
 import { initialFixture } from '../shared/test/craftingFixtures'
 import { concreteInitial } from '../features/crafting/workbenchApi'
 import { IndexedFilmRepository } from '../features/crafting/session-library/IndexedFilmRepository'
-import { startFilm } from '../features/crafting/workbenchHistory'
+import { emptyFilms, startFilm } from '../features/crafting/workbenchHistory'
+import { retainRecovery } from '../features/crafting/session-library/recoveryFilms'
 import { transferAcquisitionRoute } from '../features/crafting/method-search/transferAcquisitionRoute'
 import { StrictMode } from 'react'
 import { currencyButton } from '../shared/test/workbenchQueries'
-import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
+import {
+  onlineManager,
+  QueryClient,
+  QueryClientProvider,
+} from '@tanstack/react-query'
 import { act, fireEvent, render, screen, waitFor } from '@testing-library/react'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { App } from './App'
@@ -138,6 +144,7 @@ describe('Crafting workbench', async () => {
   it.each([false, true])(
     'keeps the conflicting craft exportable when a transfer reloads the workspace (late failure %s)',
     async (late) => {
+      vi.stubGlobal('crypto', webcrypto)
       vi.stubGlobal('indexedDB', new IDBFactory())
       const other = new IndexedFilmRepository()
       const a = startFilm(
@@ -209,32 +216,84 @@ describe('Crafting workbench', async () => {
         const button = await screen.findByRole('button', {
           name: /Export session · Original A/,
         })
-        let blob: Blob | undefined
-        const previous = URL.createObjectURL
-        URL.createObjectURL = (b) => {
-          blob = b as Blob
-          return 'blob:recovered'
-        }
+        const blobs: Blob[] = []
+        const create = vi
+          .spyOn(URL, 'createObjectURL')
+          .mockImplementation((b) => {
+            blobs.push(b as Blob)
+            return 'blob:recovered'
+          })
+        const download = vi
+          .spyOn(HTMLAnchorElement.prototype, 'click')
+          .mockImplementation(() => {})
+        const confirm = vi
+          .spyOn(window, 'confirm')
+          .mockReturnValueOnce(false)
+          .mockReturnValueOnce(true)
         try {
           fireEvent.click(button)
+          await waitFor(() => {
+            expect(download).toHaveBeenCalledTimes(1)
+            expect(button).toBeEnabled()
+          })
+          expect(
+            window.dispatchEvent(
+              new Event('beforeunload', { cancelable: true }),
+            ),
+          ).toBe(false)
+          const discard = screen.getByRole('button', {
+            name: 'Discard recovery copy · Original A',
+          })
+          fireEvent.click(discard)
+          expect(confirm.mock.calls[0]?.[0]).toContain('Original A')
+          fireEvent.click(
+            screen.getByRole('button', { name: /Export session · Original A/ }),
+          )
+          await waitFor(() => expect(download).toHaveBeenCalledTimes(2))
+          const read = (blob: Blob) =>
+            new Promise<string>((resolve, reject) => {
+              const reader = new FileReader()
+              reader.onload = () => resolve(String(reader.result))
+              reader.onerror = reject
+              reader.readAsText(blob)
+            })
+          const [first, second] = await Promise.all(blobs.map(read))
+          expect(JSON.parse(second!).film).toEqual(JSON.parse(first!).film)
+          expect(JSON.parse(second!).film.frames.at(-1)).toMatchObject({
+            action: 'TRANSMUTATION',
+            state: { rarity: 'MAGIC' },
+          })
+          fireEvent.click(
+            screen.getByRole('button', {
+              name: 'Restore to library · Original A',
+            }),
+          )
+          await screen.findByRole('button', {
+            name: 'Select session: Original A',
+          })
+          expect(button).toBeEnabled()
+          await waitFor(() => expect(discard).toBeEnabled())
+          fireEvent.click(discard)
+          expect(button).not.toBeInTheDocument()
+          expect(
+            window.dispatchEvent(
+              new Event('beforeunload', { cancelable: true }),
+            ),
+          ).toBe(true)
         } finally {
-          URL.createObjectURL = previous
+          create.mockRestore()
+          download.mockRestore()
+          confirm.mockRestore()
         }
-        const json = await new Promise<string>((resolve) => {
-          const reader = new FileReader()
-          reader.onload = () => resolve(String(reader.result))
-          reader.readAsText(blob!)
-        })
-        expect(JSON.parse(json).film.frames.at(-1)).toMatchObject({
-          action: 'TRANSMUTATION',
-          state: { rarity: 'MAGIC' },
-        })
         const db = await other.load()
         expect(db.films.find((f) => f.id === 'A')).toMatchObject({
           title: 'Other tab A',
           frames: [expect.anything()],
         })
         expect(db.films.some((f) => f.title === 'Support B')).toBe(true)
+        expect(
+          db.films.find((f) => f.title === 'Original A')?.frames.at(-1)?.action,
+        ).toBe('TRANSMUTATION')
       } finally {
         release()
         spy.mockRestore()
@@ -242,6 +301,142 @@ describe('Crafting workbench', async () => {
       }
     },
   )
+  it('exports the recovery copy while the library loads and after the read fails', async () => {
+    vi.stubGlobal('indexedDB', new IDBFactory())
+    const history = startFilm(
+      emptyFilms(),
+      concreteInitial(initialFixture),
+      'recovery',
+      initialFixture.rulesetIdentity,
+    )
+    const film = { ...history.films[0]!, title: 'Unsaved ring' }
+    retainRecovery(null, film)
+    let fail!: () => void
+    const load = vi
+      .spyOn(IndexedFilmRepository.prototype, 'load')
+      .mockImplementation(
+        () =>
+          new Promise((_, reject) => {
+            fail = () => reject(new Error('storage unavailable'))
+          }),
+      )
+    const create = vi
+      .spyOn(URL, 'createObjectURL')
+      .mockReturnValue('blob:recovered')
+    const download = vi
+      .spyOn(HTMLAnchorElement.prototype, 'click')
+      .mockImplementation(() => {})
+    const confirm = vi.spyOn(window, 'confirm').mockReturnValue(true)
+    try {
+      render(
+        <QueryClientProvider client={client}>
+          <App />
+        </QueryClientProvider>,
+      )
+      const button = await screen.findByRole('button', {
+        name: 'Export session · Unsaved ring',
+      })
+      expect(screen.getByRole('status')).toHaveAttribute('aria-busy', 'true')
+      fireEvent.click(button)
+      await waitFor(() => {
+        expect(download).toHaveBeenCalledTimes(1)
+        expect(button).toBeEnabled()
+      })
+      await act(async () => fail())
+      await screen.findByRole('button', { name: '↻' })
+      act(() => onlineManager.setOnline(false))
+      fireEvent.click(
+        screen.getByRole('button', { name: 'Export session · Unsaved ring' }),
+      )
+      await waitFor(() => expect(download).toHaveBeenCalledTimes(2))
+      expect(create).toHaveBeenCalledWith(expect.any(Blob))
+      fireEvent.click(
+        screen.getByRole('button', {
+          name: 'Discard recovery copy · Unsaved ring',
+        }),
+      )
+      expect(button).not.toBeInTheDocument()
+    } finally {
+      act(() => onlineManager.setOnline(true))
+      load.mockRestore()
+      create.mockRestore()
+      download.mockRestore()
+      confirm.mockRestore()
+    }
+  })
+  it('reimports the confirmed last state of a 2001-frame recovery file after the memory copy is discarded', async () => {
+    vi.stubGlobal('crypto', webcrypto)
+    vi.stubGlobal('indexedDB', new IDBFactory())
+    const snapshot = startFilm(
+      emptyFilms(),
+      concreteInitial(initialFixture),
+      'long',
+      initialFixture.rulesetIdentity,
+    ).films[0]!
+    const first = snapshot.frames[0]!
+    const last = {
+      ...first,
+      action: 'TRANSMUTATION',
+      state: { ...first.state, rarity: 'MAGIC' as const },
+    }
+    const film = {
+      ...snapshot,
+      title: 'Long recovery',
+      frames: [...Array(2000).fill(first), last],
+    }
+    retainRecovery(null, film)
+    const create = vi.spyOn(URL, 'createObjectURL').mockReturnValue('blob:long')
+    const click = vi
+      .spyOn(HTMLAnchorElement.prototype, 'click')
+      .mockImplementation(() => {})
+    const confirm = vi.spyOn(window, 'confirm').mockReturnValue(true)
+    const repo = new IndexedFilmRepository()
+    try {
+      await show()
+      fireEvent.click(
+        screen.getByRole('button', { name: 'Export session · Long recovery' }),
+      )
+      await waitFor(() => expect(click).toHaveBeenCalledOnce())
+      fireEvent.click(
+        screen.getByRole('button', {
+          name: 'Discard recovery copy · Long recovery',
+        }),
+      )
+      expect(
+        screen.queryByRole('button', {
+          name: 'Export session · Long recovery',
+        }),
+      ).toBeNull()
+      const file = new File(
+        [create.mock.calls[0]![0] as Blob],
+        'session.json',
+        { type: 'application/json' },
+      )
+      fireEvent.click(screen.getByRole('tab', { name: 'History' }))
+      fireEvent.change(await screen.findByLabelText('Import session'), {
+        target: { files: [file] },
+      })
+      const add = await screen.findByRole('button', {
+        name: 'Add this session',
+      })
+      expect(
+        screen.getByRole('slider', { name: 'Step 2001 / 2001' }),
+      ).toHaveValue('2000')
+      expect((await repo.load()).films).toHaveLength(0)
+      fireEvent.click(add)
+      await screen.findByRole('button', {
+        name: 'Select session: Long recovery',
+      })
+      const stored = (await repo.load()).films[0]!
+      expect(stored.frames).toHaveLength(2001)
+      expect(stored.frames.at(-1)).toEqual(last)
+    } finally {
+      create.mockRestore()
+      click.mockRestore()
+      confirm.mockRestore()
+      await repo.close()
+    }
+  })
   it('shows the reduced Currency tab', async () => {
     await show()
     expect(document.querySelector('.craft-header .workspace-nav')).toBe(

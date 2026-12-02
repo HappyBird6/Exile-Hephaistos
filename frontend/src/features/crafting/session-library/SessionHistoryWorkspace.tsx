@@ -30,6 +30,7 @@ export type SessionHistoryWorkspaceProps = Omit<
   onNewCraft?: (id: string) => void
   onImport: (
     document: SessionDocument,
+    recoveryOwner?: string | null,
   ) => string | null | Promise<string | null>
   error?: string
   active?: boolean
@@ -155,8 +156,8 @@ export function SessionHistoryWorkspace({
             <SessionImport
               disabled={library.disabled ?? false}
               previewTarget={importPreview}
-              onImport={async (document) => {
-                const id = await onImport(document)
+              onImport={async (document, recoveryOwner) => {
+                const id = await onImport(document, recoveryOwner)
                 if (!id) return false
                 setFilter('library')
                 setPage(1)

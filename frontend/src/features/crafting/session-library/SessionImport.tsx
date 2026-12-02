@@ -3,7 +3,9 @@ import type { RefObject } from 'react'
 import { createPortal } from 'react-dom'
 import { useI18n } from '../../../shared/i18n/i18n'
 import { historyMessages } from '../session-history/messages'
-import { decodeDocument, transferLimit } from '../session-history/transfer'
+import { accountScope } from '../../account/auth'
+import { readSessionFile } from '../session-history/recoveryTransfer'
+import { HistoryCard } from '../session-history/HistoryCard'
 import type { SessionDocument } from '../session-history/transfer'
 import { SessionFlow } from '../session-history/SessionFlow'
 import { historyResources } from '../session-history/resources'
@@ -16,12 +18,20 @@ export function SessionImport({
 }: {
   disabled: boolean
   previewTarget?: RefObject<HTMLDivElement | null>
-  onImport: (document: SessionDocument) => boolean | Promise<boolean>
+  onImport: (
+    document: SessionDocument,
+    recoveryOwner?: string | null,
+  ) => boolean | Promise<boolean>
 }) {
   const { locale, t } = useI18n()
   const text = historyMessages[locale]
   const input = useRef<HTMLInputElement>(null)
-  const [preview, setPreview] = useState<SessionDocument | null>(null)
+  const [preview, setPreview] = useState<{
+    document: SessionDocument
+    owner: string | null
+    recovery: boolean
+  } | null>(null)
+  const [cursor, setCursor] = useState(0)
   const [reading, setReading] = useState(false)
   const [error, setError] = useState(false)
 
@@ -35,8 +45,11 @@ export function SessionImport({
     setError(false)
     setPreview(null)
     try {
-      if (file.size > transferLimit) throw Error('size')
-      setPreview(decodeDocument(await file.text()))
+      const owner = accountScope()
+      const result = await readSessionFile(file, owner)
+      if (accountScope() !== owner) return
+      setCursor(result.document.film.frames.length - 1)
+      setPreview({ ...result, owner })
     } catch {
       setError(true)
     } finally {
@@ -44,58 +57,81 @@ export function SessionImport({
     }
   }
 
-  const content = preview ? (
-    <section
-      className="wb-session-import__preview"
-      aria-label={text.preview}
-      onKeyDown={(event) => {
-        if (event.key === 'Escape' && !reading) {
-          event.stopPropagation()
-          cancel()
-        }
-      }}
-    >
-      <h4>{text.preview}</h4>
-      <p>
-        {preview.film.title ?? preview.film.id} · {preview.film.frames.length}{' '}
-        {text.count}
-      </p>
-      <div className="wb-session-import__actions">
-        <button
-          type="button"
-          disabled={disabled || reading}
-          onClick={async () => {
-            setReading(true)
-            setError(false)
-            try {
-              if (!(await onImport(preview))) throw Error('save')
-              setPreview(null)
-            } catch {
-              setError(true)
-            } finally {
-              setReading(false)
-            }
-          }}
-        >
-          {text.confirm}
-        </button>
-        <button type="button" disabled={reading} onClick={cancel}>
-          {t('ui.cancel_preview')}
-        </button>
-      </div>
-      <div
-        className="wb-session-import__flow"
-        tabIndex={0}
+  const film = preview?.document.film
+  const content =
+    preview && film && preview.owner === accountScope() ? (
+      <section
+        className="wb-session-import__preview"
         aria-label={text.preview}
+        onKeyDown={(event) => {
+          if (event.key === 'Escape' && !reading) {
+            event.stopPropagation()
+            cancel()
+          }
+        }}
       >
-        <SessionFlow
-          film={preview.film}
-          resources={historyResources}
-          columnCount={1}
-        />
-      </div>
-    </section>
-  ) : null
+        <h4>{text.preview}</h4>
+        <p>
+          {film.title ?? film.id} · {film.frames.length} {text.count}
+        </p>
+        <div className="wb-session-import__actions">
+          <button
+            type="button"
+            disabled={disabled || reading}
+            onClick={async () => {
+              setReading(true)
+              setError(false)
+              try {
+                if (accountScope() !== preview.owner) throw Error('account')
+                const saved = preview.recovery
+                  ? await onImport(preview.document, preview.owner)
+                  : await onImport(preview.document)
+                if (!saved) throw Error('save')
+                setPreview(null)
+              } catch {
+                setError(true)
+              } finally {
+                setReading(false)
+              }
+            }}
+          >
+            {text.confirm}
+          </button>
+          <button type="button" disabled={reading} onClick={cancel}>
+            {t('ui.cancel_preview')}
+          </button>
+        </div>
+        <div
+          className="wb-session-import__flow"
+          tabIndex={0}
+          aria-label={text.preview}
+        >
+          {preview.recovery ? (
+            <>
+              <label>
+                {t('ui.step')} {cursor + 1} / {film.frames.length}
+                <input
+                  type="range"
+                  min={0}
+                  max={film.frames.length - 1}
+                  value={cursor}
+                  onChange={(event) =>
+                    setCursor(event.currentTarget.valueAsNumber)
+                  }
+                />
+              </label>
+              <HistoryCard film={film} frame={film.frames[cursor]!} />
+            </>
+          ) : (
+            <SessionFlow
+              film={film}
+              resources={historyResources}
+              columnCount={1}
+            />
+          )}
+        </div>
+      </section>
+    ) : null
 
   return (
     <div className="wb-session-import">

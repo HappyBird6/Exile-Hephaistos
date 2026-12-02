@@ -1,7 +1,6 @@
 import {
   useRecoveryFilms,
   retainRecovery,
-  releaseRecovery,
 } from './session-library/recoveryFilms'
 import { SiteFooter } from '../../shared/site/SiteFooter'
 import { workspacePath } from '../../shared/site/workspaceRoutes'
@@ -14,7 +13,7 @@ import {
   freshSession,
   plannedFrameForWorkbench,
 } from './session-library/freshSession'
-import { useAccount } from '../account/auth'
+import { accountScope, useAccount } from '../account/auth'
 import { SiteHeader } from '../../shared/site/SiteHeader'
 import { SessionDetail } from './session-detail/SessionDetail'
 import { HistoryCard } from './session-history/HistoryCard'
@@ -53,8 +52,8 @@ import { currentItemText, tryCurrentItemText } from './currentItemText'
 import { ItemTextEditorContent } from './item-editor/ItemTextEditorContent'
 import { validateItemText } from './item-editor/validateItemText'
 import type { ItemTextProblem } from './item-editor/validateItemText'
-import { historyMessages } from './session-history/messages'
-import { appendDocument, exportSession } from './session-history/transfer'
+import { RecoveryActions } from './session-library/RecoveryActions'
+import { appendDocument, appendFilm } from './session-history/transfer'
 import {
   augmentMaterials,
   augmentName,
@@ -227,9 +226,8 @@ export function CraftingPage() {
 }
 
 function AccountCraftingPage({ owner }: { owner: string | null }) {
-  const { t, locale } = useI18n()
+  const { t } = useI18n()
   const recovery = useRecoveryFilms().filter((entry) => entry.owner === owner)
-  const [exportError, setExportError] = useState(false)
   const [repository] = useState(
     () => new IndexedFilmRepository(localStorage, globalThis.indexedDB, owner),
   )
@@ -252,52 +250,34 @@ function AccountCraftingPage({ owner }: { owner: string | null }) {
     refetchOnReconnect: false,
     gcTime: 0,
   })
-  if (loaded.isPending)
-    return (
-      <main role="status" aria-busy="true">
-        …
-      </main>
-    )
-  if (!loaded.data)
-    return (
-      <main role="alert">
-        {t('notice.history_load')}
-        <button onClick={() => void loaded.refetch()}>↻</button>
-      </main>
-    )
   return (
     <>
       {recovery.length > 0 && (
         <section role="alert">
           {t('notice.history_save')}
-          {recovery.map((entry, i) => (
-            <button
-              type="button"
-              key={i}
-              onClick={() => {
-                try {
-                  exportSession(entry.film)
-                  setExportError(false)
-                  releaseRecovery(entry)
-                } catch {
-                  setExportError(true)
-                }
-              }}
-            >
-              {historyMessages[locale].export} ·{' '}
-              {sessionTitle(entry.film, locale)}
-            </button>
+          {recovery.map((entry) => (
+            <RecoveryActions key={entry.id} entry={entry} />
           ))}
-          {exportError && historyMessages[locale].error}
         </section>
       )}
-      <ReadyCraftingPage
-        hasRecovery={recovery.length > 0}
-        onRecovery={(film) => retainRecovery(owner, film)}
-        key={loaded.data.active}
-        repository={repository}
-        savedHistory={loaded.data}
-      />
+      {loaded.isPending ? (
+        <main role="status" aria-busy="true">
+          …
+        </main>
+      ) : loaded.data ? (
+        <ReadyCraftingPage
+          hasRecovery={recovery.length > 0}
+          onRecovery={(film) => retainRecovery(owner, film)}
+          key={loaded.data.active}
+          repository={repository}
+          savedHistory={loaded.data}
+        />
+      ) : (
+        <main role="alert">
+          {t('notice.history_load')}
+          <button onClick={() => void loaded.refetch()}>↻</button>
+        </main>
+      )}
     </>
   )
 }
@@ -3179,9 +3159,17 @@ function ReadyCraftingPage({
             <SessionHistoryWorkspace
               active={view === 'history'}
               history={filmState.history}
-              onImport={async (document) => {
+              onImport={async (document, recoveryOwner) => {
                 if (mutationLocked() || filmState.blockedSaving) return null
-                const added = appendDocument(filmState.history, document)
+                if (
+                  recoveryOwner !== undefined &&
+                  recoveryOwner !== accountScope()
+                )
+                  return null
+                const added =
+                  recoveryOwner === undefined
+                    ? appendDocument(filmState.history, document)
+                    : appendFilm(filmState.history, document.film)
                 if (!(await commitLibraryHistory(added.history))) return null
                 return added.id
               }}

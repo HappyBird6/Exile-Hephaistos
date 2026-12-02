@@ -3,6 +3,12 @@ const en = {
   title: 'Session overview',
   home: 'Workbench',
   export: 'Export session',
+  restoreBeforeClose:
+    'The download has started. Restore this copy to the library before closing the page.',
+  restoreRecovery: 'Restore to library',
+  discardRecovery: 'Discard recovery copy',
+  confirmDiscard:
+    'Discard the unsaved recovery copy of “{title}”? This cannot be undone.',
   import: 'Import session',
   confirm: 'Add this session',
   snapshot: 'Save PNG snapshots',
@@ -27,6 +33,12 @@ export const historyMessages: Record<Locale, Copy> = {
     title: '세션 오버뷰',
     home: '제작 작업대',
     export: '세션 내보내기',
+    restoreBeforeClose:
+      '다운로드를 시작했습니다. 페이지를 닫기 전에 이 기록을 보관함에 복구하세요.',
+    restoreRecovery: '보관함에 복구',
+    discardRecovery: '복구본 삭제',
+    confirmDiscard:
+      '‘{title}’의 저장되지 않은 복구본을 삭제할까요? 삭제하면 되돌릴 수 없습니다.',
     import: '세션 가져오기',
     confirm: '이 세션 추가',
     snapshot: 'PNG 스냅샷 저장',
@@ -48,6 +60,10 @@ export const historyMessages: Record<Locale, Copy> = {
     title: '会话概览',
     home: '制作工作台',
     export: '导出会话',
+    restoreBeforeClose: '下载已开始。请在关闭页面前将此副本恢复到资料库。',
+    restoreRecovery: '恢复到资料库',
+    discardRecovery: '删除恢复副本',
+    confirmDiscard: '要删除“{title}”尚未保存的恢复副本吗？此操作无法撤销。',
     import: '导入会话',
     confirm: '添加此会话',
     snapshot: '保存 PNG 快照',
@@ -68,6 +84,10 @@ export const historyMessages: Record<Locale, Copy> = {
     title: '工作階段總覽',
     home: '製作工作臺',
     export: '匯出工作階段',
+    restoreBeforeClose: '下載已開始。請在關閉頁面前將此副本復原至收藏庫。',
+    restoreRecovery: '復原至收藏庫',
+    discardRecovery: '刪除復原副本',
+    confirmDiscard: '要刪除「{title}」尚未儲存的復原副本嗎？此操作無法復原。',
     import: '匯入工作階段',
     confirm: '加入此工作階段',
     snapshot: '儲存 PNG 快照',
@@ -88,6 +108,12 @@ export const historyMessages: Record<Locale, Copy> = {
     title: 'セッション概要',
     home: '制作作業台',
     export: 'セッションを書き出す',
+    restoreBeforeClose:
+      'ダウンロードを開始しました。ページを閉じる前にこのコピーを保管庫に復元してください。',
+    restoreRecovery: '保管庫に復元',
+    discardRecovery: '復旧用コピーを削除',
+    confirmDiscard:
+      '「{title}」の未保存の復旧用コピーを削除しますか？この操作は取り消せません。',
     import: 'セッションを読み込む',
     confirm: 'このセッションを追加',
     snapshot: 'PNG スナップショットを保存',
@@ -110,6 +136,12 @@ export const historyMessages: Record<Locale, Copy> = {
     title: 'Resumen de sesión',
     home: 'Banco de fabricación',
     export: 'Exportar sesión',
+    restoreBeforeClose:
+      'Se ha iniciado la descarga. Restaura esta copia en la biblioteca antes de cerrar la página.',
+    restoreRecovery: 'Restaurar en la biblioteca',
+    discardRecovery: 'Descartar copia de recuperación',
+    confirmDiscard:
+      '¿Descartar la copia de recuperación sin guardar de «{title}»? Esta acción es irreversible.',
     import: 'Importar sesión',
     confirm: 'Añadir esta sesión',
     snapshot: 'Guardar capturas PNG',
@@ -134,6 +166,12 @@ export const historyMessages: Record<Locale, Copy> = {
     title: 'Обзор сессии',
     home: 'Верстак',
     export: 'Экспорт сессии',
+    restoreBeforeClose:
+      'Загрузка началась. Восстановите эту копию в библиотеку перед закрытием страницы.',
+    restoreRecovery: 'Восстановить в библиотеку',
+    discardRecovery: 'Удалить резервную копию',
+    confirmDiscard:
+      'Удалить несохранённую резервную копию «{title}»? Это действие необратимо.',
     import: 'Импорт сессии',
     confirm: 'Добавить сессию',
     snapshot: 'Сохранить PNG',
@@ -157,6 +195,12 @@ export const historyMessages: Record<Locale, Copy> = {
     title: 'ภาพรวมเซสชัน',
     home: 'โต๊ะคราฟต์',
     export: 'ส่งออกเซสชัน',
+    restoreBeforeClose:
+      'เริ่มดาวน์โหลดแล้ว โปรดกู้คืนสำเนานี้ไปยังคลังก่อนปิดหน้า',
+    restoreRecovery: 'กู้คืนไปยังคลัง',
+    discardRecovery: 'ลบสำเนากู้คืน',
+    confirmDiscard:
+      'ต้องการลบสำเนากู้คืนของ “{title}” ที่ยังไม่ได้บันทึกหรือไม่ การลบนี้ไม่สามารถย้อนกลับได้',
     import: 'นำเข้าเซสชัน',
     confirm: 'เพิ่มเซสชันนี้',
     snapshot: 'บันทึกสแนปช็อต PNG',

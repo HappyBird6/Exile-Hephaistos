@@ -84,16 +84,32 @@ export function appendDocument(
   d: SessionDocument,
   id: () => string = () => crypto.randomUUID(),
 ): { history: Films; id: string } {
-  const same = history.films.find((f) => f.id === d.film.id)
-  if (same && JSON.stringify(same) === JSON.stringify(d.film))
+  const added = appendFilm(history, d.film, id)
+  if (added.history !== history) {
+    // File imports also have to fit the portable library's storage budget.
+    const raw = JSON.stringify(added.history)
+    if (raw.length * 2 > historyStorageLimit) throw Error('size')
+    new LocalFilmRepository({ getItem: () => raw, setItem: () => {} }).load()
+  }
+  return added
+}
+
+// Shared identity and collision rules for imported documents and in-memory recovery.
+export function appendFilm(
+  history: Films,
+  incoming: Film,
+  id: () => string = () => crypto.randomUUID(),
+): { history: Films; id: string } {
+  const same = history.films.find((f) => f.id === incoming.id)
+  if (same && JSON.stringify(same) === JSON.stringify(incoming))
     return { history, id: same.id }
   const previousImport = history.films.find(
     (f) =>
-      history.importSources?.[f.id] === d.film.id &&
-      JSON.stringify({ ...f, id: d.film.id }) === JSON.stringify(d.film),
+      history.importSources?.[f.id] === incoming.id &&
+      JSON.stringify({ ...f, id: incoming.id }) === JSON.stringify(incoming),
   )
   if (previousImport) return { history, id: previousImport.id }
-  const film = structuredClone(d.film)
+  const film = structuredClone(incoming)
   if (same) {
     const originalId = film.id
     do {
@@ -113,17 +129,10 @@ export function appendDocument(
       importSources: { ...history.importSources, [film.id]: originalId },
       films: [...history.films, film],
     }
-    return validateAppend(next, film.id)
+    return { history: next, id: film.id }
   }
   const next = { ...history, films: [...history.films, film] }
-  return validateAppend(next, film.id)
-}
-function validateAppend(next: Films, id: string) {
-  if (JSON.stringify(next).length * 2 > historyStorageLimit) throw Error('size')
-  // Apply the existing repository's receipt validation before touching real storage.
-  const raw = JSON.stringify(next)
-  new LocalFilmRepository({ getItem: () => raw, setItem: () => {} }).load()
-  return { history: next, id }
+  return { history: next, id: film.id }
 }
 export function exportSession(film: Film) {
   const raw = JSON.stringify(documentFor(film), null, 2)
