@@ -257,7 +257,11 @@ export function CraftingPage() {
       </main>
     )
   return (
-    <ReadyCraftingPage repository={repository} savedHistory={loaded.data} />
+    <ReadyCraftingPage
+      key={loaded.data.active}
+      repository={repository}
+      savedHistory={loaded.data}
+    />
   )
 }
 function ReadyCraftingPage({
@@ -899,6 +903,7 @@ function ReadyCraftingPage({
     id: string,
     sourceHistory = filmState.history,
     cursor?: number,
+    alreadySaved = false,
   ) {
     if (mutationLocked()) return
     const selectedFilm = sourceHistory.films.find((entry) => entry.id === id)
@@ -938,14 +943,18 @@ function ReadyCraftingPage({
                         : 'solar')
     // Reading a historical record must not depend on availability of its catalog or engine.
     draft.setBase(state.itemLevel, base)
-    await saveFilms(
-      {
-        ...sourceHistory,
-        active: selectedFilm.id,
-        cursor: nextCursor,
-      },
-      useItemDraft.getState().baseRevision,
-    )
+    if (alreadySaved) {
+      const revision = useItemDraft.getState().baseRevision
+      setFilmState((previous) => ({ ...previous, revision }))
+    } else
+      await saveFilms(
+        {
+          ...sourceHistory,
+          active: selectedFilm.id,
+          cursor: nextCursor,
+        },
+        useItemDraft.getState().baseRevision,
+      )
     setSelected(null)
     setHeld(null)
     setAnnouncement('')
@@ -957,7 +966,7 @@ function ReadyCraftingPage({
       next.active !== filmState.history.active ||
       next.cursor !== filmState.history.cursor
     if (activeChanged && next.active)
-      await restoreFilm(next.active, next, next.cursor)
+      await restoreFilm(next.active, next, next.cursor, true)
     else if (activeChanged) {
       setObservedPreview(null)
       draft.setBase(catalogLevel, catalogBase)

@@ -58,6 +58,11 @@ export function AcquisitionRouteActions({
         type: 'inactive',
       })
       navigate(href)
+      // Reload the workspace repository's revision as well as the transferred checkpoint.
+      await client.refetchQueries({
+        queryKey: ['workbench-history-bootstrap'],
+        type: 'active',
+      })
     } catch {
       if (!controller.signal.aborted) setFailed(true)
     } finally {
