@@ -9,8 +9,6 @@ import com.poe2craft.shared.crafting.domain.AbyssProbabilityComparison;
 import com.poe2craft.shared.crafting.domain.DesecrationCurrency;
 import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
 import com.poe2craft.shared.crafting.domain.WorkbenchOmen;
-import com.poe2craft.shared.item.ItemState;
-import com.poe2craft.shared.item.ItemStateValidator;
 import com.poe2craft.shared.item.ModifierDefinition;
 import java.security.SecureRandom;
 import java.util.List;
@@ -37,27 +35,6 @@ public final class AbyssWorkbenchService {
   public AbyssCraftingState importAbyss(JsonNode input) {
     var item = states.concreteState(input, true);
     var catalog = simulator.abyssCatalog(item);
-    var validationItem = item;
-    if (item.conditions().equals(Set.of(ItemState.Condition.CORRUPTED))
-        && !item.desecrated().isEmpty())
-      validationItem =
-          new ItemState(
-                  item.snapshotId(),
-                  item.baseItemId(),
-                  item.itemLevel(),
-                  item.rarity(),
-                  item.implicits(),
-                  item.explicits(),
-                  Set.of(),
-                  item.augmentSockets(),
-                  item.catalystQuality(),
-                  item.desecrated(),
-                  item.equipmentQuality(),
-                  item.observations())
-              .withAugments(item.installedAugments())
-              .withQualityInfused(item.qualityInfused());
-    if (!new ItemStateValidator(catalog).validate(validationItem).isEmpty())
-      throw new IllegalArgumentException("Invalid slot-aware item state");
     return AbyssCraftingState.from(item, catalog);
   }
 

@@ -12,6 +12,7 @@ import com.poe2craft.bootstrap.http.CraftingErrors;
 import com.poe2craft.shared.crafting.application.CatalogCraftingService;
 import com.poe2craft.shared.crafting.domain.*;
 import com.poe2craft.shared.item.*;
+import com.poe2craft.shared.item.text.ItemTextService;
 import com.poe2craft.shared.ruleset.api.RulesetBoundary;
 import com.poe2craft.workbench.application.ModifierReferenceService;
 import java.util.*;
@@ -609,6 +610,92 @@ class WorkbenchReferenceControllerTest {
             .andExpect(status().isUnprocessableEntity())
             .andExpect(jsonPath("$.code").value("INVALID_CRAFTING_REQUEST"));
       }
+    }
+  }
+
+  /** 타락·훼손 아이템은 읽을 수 있고, 증강물이 확인된 경우 기존 슬롯에서 실제 공개할 수 있는 후보를 표시한다. */
+  @Test
+  void corruptedDesecratedClipboardItemsKeepReferencesWithAndWithoutUnresolvedAugments()
+      throws Exception {
+    var text =
+        """
+        Item Class: Amulets
+        Rarity: Rare
+        Workbench Item
+        Solar Amulet
+        --------
+        Item Level: 82
+        --------
+        +15 to Spirit (implicit)
+        --------
+        Desecrated Prefix (Minimum Modifier Level: 40) (Reveal Pool: ALTERED)
+        --------
+        Corrupted
+        """;
+    var mapped = new SolarTextMapper(catalog).map(new ItemTextService().parseText(text));
+    assertThat(mapped.issues()).isEmpty();
+    var corrupted = mapped.state();
+    assertThat(corrupted.conditions()).containsExactly(ItemState.Condition.CORRUPTED);
+    assertThat(corrupted.desecrated().getFirst().revealPool()).isEqualTo("ALTERED");
+    var unresolved =
+        corrupted.withObservations(
+            new ItemObservations(null, List.of("Unknown installed modifier effect"), List.of()));
+    var definitions = request("modifier-pools", Map.of("state", rare(), "dynamic", false));
+    var current = crafting.abyssCatalog(corrupted);
+    var abyss = AbyssCraftingState.from(corrupted, current);
+    var hiddenId = corrupted.desecrated().getFirst().id();
+    var eligibleReveals = abyss.eligibleRevealIds(hiddenId, current);
+    assertThat(eligibleReveals).isNotEmpty();
+    for (var state : List.of(corrupted, unresolved)) {
+      assertThat(request("modifier-pools", Map.of("state", state, "dynamic", false)))
+          .isEqualTo(definitions);
+      var dynamic =
+          json.treeToValue(
+              request("modifier-pools", Map.of("state", state, "dynamic", true)),
+              ModifierReferenceService.Reference.class);
+      assertThat(dynamic.entries()).hasSize(definitions.required("entries").size());
+      if (state == unresolved) {
+        assertThat(dynamic.entries())
+            .allSatisfy(
+                entry -> {
+                  assertThat(entry.eligible()).isFalse();
+                  assertThat(entry.reasons()).containsExactly("STATE_RESTRICTION");
+                });
+      } else {
+        var revealEntries =
+            dynamic.entries().stream().filter(e -> e.kind().equals("desecrated")).toList();
+        assertThat(revealEntries)
+            .anyMatch(ModifierReferenceService.Entry::eligible)
+            .allSatisfy(
+                entry ->
+                    assertThat(entry.eligible())
+                        .isEqualTo(eligibleReveals.contains(entry.modifierId())));
+        assertThat(dynamic.entries())
+            .filteredOn(e -> !e.kind().equals("desecrated"))
+            .allSatisfy(
+                entry -> {
+                  assertThat(entry.eligible()).isFalse();
+                  assertThat(entry.reasons()).containsExactly("STATE_RESTRICTION");
+                });
+      }
+    }
+    var missingModifier =
+        new ItemState.DesecratedSlot(
+            "orphan", ModifierDefinition.AffixType.PREFIX, "amulet:prefix:hale");
+    for (var invalid :
+        List.of(
+            unresolved.withDesecrated(List.of(missingModifier)),
+            corrupted.withDesecrated(List.of()),
+            unresolved.withConditions(
+                Set.of(ItemState.Condition.CORRUPTED, ItemState.Condition.MIRRORED)))) {
+      for (boolean dynamic : List.of(false, true))
+        mvc.perform(
+                post("/api/v1/crafting/workbench/modifier-pools")
+                    .header(RulesetBoundary.HEADER, RulesetBoundary.identity())
+                    .contentType(MediaType.APPLICATION_JSON)
+                    .content(json.writeValueAsBytes(Map.of("state", invalid, "dynamic", dynamic))))
+            .andExpect(status().isUnprocessableEntity())
+            .andExpect(jsonPath("$.code").value("INVALID_CRAFTING_REQUEST"));
     }
   }
 

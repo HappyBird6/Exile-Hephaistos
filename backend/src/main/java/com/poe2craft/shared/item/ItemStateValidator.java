@@ -22,6 +22,7 @@ import java.util.Set;
  *
  * <ul>
  *   <li>{@code ItemStateValidator(catalog)}: 전달받은 값으로 구성원을 초기화한다. 입력: {@code catalog}(카탈로그).
+ *   <li>{@code validateStoredItem(state)}: 저장·텍스트 조회에 허용된 타락 훼손 표식을 보존해 구조를 검증한다.
  *   <li>{@code validate(state)}: 입력의 구조·값·지원 조건을 검증한다. 입력: {@code state}(상태). 반환: {@code
  *       List<Violation>}.
  *   <li>{@code validateModifiers(instances, layer, errors, finalValues)}: 옵션목록을(를) 검증한다. 입력: {@code
@@ -47,6 +48,16 @@ public final class ItemStateValidator {
 
   public ItemStateValidator(ItemCatalog catalog) {
     this.catalog = java.util.Objects.requireNonNull(catalog);
+  }
+
+  /** 읽기 전용 저장 검증에서 타락만 표시된 훼손 아이템은 원래 슬롯과 관측을 보존하며 검사한다. */
+  public List<Violation> validateStoredItem(ItemState state) {
+    var projection =
+        !state.desecrated().isEmpty()
+                && state.conditions().equals(Set.of(ItemState.Condition.CORRUPTED))
+            ? state.withConditions(Set.of())
+            : state;
+    return validate(projection);
   }
 
   public List<Violation> validate(ItemState state) {

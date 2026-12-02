@@ -284,10 +284,7 @@ public final class ModifierReferenceService {
   public Reference describe(ItemState input, boolean dynamic) {
     var catalog = crafting.abyssCatalog(input);
     boolean unresolved = SocketAugmentText.hasUnresolvedCraftingEffects(input);
-    var abyss =
-        unresolved
-            ? AbyssCraftingState.forModifierReference(input, catalog)
-            : AbyssCraftingState.from(input, catalog);
+    var abyss = AbyssCraftingState.fromStoredItem(input, catalog);
     if (!dynamic) {
       var shared = staticReferences.get(catalog);
       if (shared != null) {
@@ -322,13 +319,10 @@ public final class ModifierReferenceService {
                 input.installedAugments(),
                 input.qualityInfused())
             : input;
-    boolean additionsBlocked =
-        unresolved || input.conditions().contains(ItemState.Condition.SANCTIFIED);
-    boolean evaluateCandidates = dynamic && !additionsBlocked;
-    var commonReasons =
-        dynamic && additionsBlocked ? List.of("STATE_RESTRICTION") : List.<String>of();
+    boolean evaluateAdditions = dynamic && !unresolved && input.conditions().isEmpty();
+    var stateRestriction = dynamic ? List.of("STATE_RESTRICTION") : List.<String>of();
     var natural =
-        !evaluateCandidates
+        !evaluateAdditions
             ? Set.<String>of()
             : (input.desecrated().stream().anyMatch(s -> s.modifierId() == null)
                     ? new AbyssProbabilityComparison(catalog)
@@ -337,8 +331,15 @@ public final class ModifierReferenceService {
                 .stream().map(ModifierDefinition::id).collect(java.util.stream.Collectors.toSet());
     var hidden =
         abyss.slots().stream().filter(s -> s.desecrated() && s.modifier() == null).toList();
+    // 타락 후에도 기존 미공개 슬롯은 공개할 수 있다. 일반 화폐로 부여하는 후보와 구분한다.
+    boolean evaluateReveal =
+        evaluateAdditions
+            || (dynamic
+                && !unresolved
+                && input.conditions().contains(ItemState.Condition.CORRUPTED)
+                && !hidden.isEmpty());
     var reveal = new HashSet<String>();
-    if (evaluateCandidates)
+    if (evaluateReveal)
       for (var slot : hidden) reveal.addAll(abyss.eligibleRevealIds(slot.id(), catalog));
     var targets = new TreeMap<String, List<String>>();
     simulator
@@ -353,7 +354,7 @@ public final class ModifierReferenceService {
       if ((d.weight() > 0 || d.tags().contains("augment_pool"))
           && !d.tags().contains("reveal_only")) {
         var reasons =
-            evaluateCandidates ? exclusions(state, abyss, resolver, d, false) : commonReasons;
+            evaluateAdditions ? exclusions(state, abyss, resolver, d, false) : stateRestriction;
         if (dynamic && !natural.contains(d.id()) && reasons.isEmpty())
           reasons = List.of("STATE_RESTRICTION");
         entries.add(
@@ -362,16 +363,16 @@ public final class ModifierReferenceService {
       }
       if (d.tags().contains("reveal_only") || d.tags().contains("unveiled_mod")) {
         var reasons =
-            evaluateCandidates
+            evaluateReveal
                 ? exclusions(state, abyss, resolver, d, !hidden.isEmpty())
-                : commonReasons;
+                : stateRestriction;
         if (dynamic && !hidden.isEmpty() && !reveal.contains(d.id()) && reasons.isEmpty())
           reasons = List.of("REVEAL_POOL");
         entries.add(new Entry(d.id(), "desecrated", reasons.isEmpty(), reasons, List.of()));
       }
       if (targets.containsKey(d.id())) {
         var reasons =
-            evaluateCandidates ? exclusions(state, abyss, resolver, d, false) : commonReasons;
+            evaluateAdditions ? exclusions(state, abyss, resolver, d, false) : stateRestriction;
         entries.add(
             new Entry(
                 d.id(),

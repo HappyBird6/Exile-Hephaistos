@@ -30,13 +30,15 @@ import java.util.*;
  *       {@code slots}(슬롯목록), {@code offer}(offer). 사용하는 예외: {@code IllegalArgumentException}.
  *   <li>{@code from(state, catalog)}: 다른 표현의 입력을 현재 표현으로 바꾼다. 입력: {@code state}(상태), {@code
  *       catalog}(카탈로그). 반환: {@code AbyssCraftingState}.
- *   <li>{@code forModifierReference(state, catalog)}: 원본과 변환된 슬롯의 구조를 검사해 조회용 상태를 반환한다.
+ *   <li>{@code fromStoredItem(state, catalog)}: 원본과 변환된 슬롯의 구조를 검사해 조회용 상태를 반환한다.
  *   <li>{@code slotsFrom(state, catalog)}: 저장된 명시 옵션·훼손 표식을 슬롯 상태로 변환한다.
  *   <li>{@code knownItem()}: 알려진·아이템 값을 조회·구성한다. 반환: {@code ItemState}.
  *   <li>{@code storedItem()}: 저장된·아이템 값을 조회·구성한다. 반환: {@code ItemState}.
  *   <li>{@code validate(catalog)}: 입력의 구조·값·지원 조건을 검증한다. 입력: {@code catalog}(카탈로그). 사용하는 예외: {@code
  *       IllegalArgumentException}.
  *   <li>{@code validateStructure(catalog)}: 화폐 사용 자격과 별도로 아이템·슬롯·공개 제안을 카탈로그와 대조한다.
+ *   <li>{@code requireResolvedAugments(state)}: 미확인 증강 관측이 있는 아이템의 기존 제작 제한을 확인한다.
+ *   <li>{@code validateStoredStructure(state, catalog)}: 저장된 원본과 훼손 슬롯·공개 대기 후보를 검증한다.
  *   <li>{@code count(side)}: 개수 처리에서 {@code slots.stream}, {@code s.side}을(를) 사용한다. 입력: {@code
  *       side}(접두접미). 반환: {@code long}.
  *   <li>{@code addUnrevealed(id, side, catalog)}: Unrevealed을(를) 추가한다. 입력: {@code id}(식별자), {@code
@@ -195,17 +197,14 @@ public record AbyssCraftingState(ItemState item, List<Slot> slots, Offer offer) 
   }
 
   public static AbyssCraftingState from(ItemState state, ItemCatalog catalog) {
-    var result = slotsFrom(state, catalog);
-    result.validate(catalog);
-    return result;
+    requireResolvedAugments(state);
+    return fromStoredItem(state, catalog);
   }
 
-  /** 미확인 증강이 있는 아이템의 옵션 목록을 조회한다. 저장된 표식이 슬롯 변환 중 유실되지 않도록 원본도 검증한다. */
-  public static AbyssCraftingState forModifierReference(ItemState state, ItemCatalog catalog) {
-    if (!new ItemStateValidator(catalog).validate(state).isEmpty())
-      throw new IllegalArgumentException("Invalid item for modifier reference");
+  /** 저장된 슬롯을 복원한다. 원본 표식의 대상과 방향을 검증하며 미확인 증강물 관측도 유지한다. */
+  public static AbyssCraftingState fromStoredItem(ItemState state, ItemCatalog catalog) {
     var result = slotsFrom(state, catalog);
-    result.validateStructure(catalog);
+    result.validateStoredStructure(state, catalog);
     return result;
   }
 
@@ -292,53 +291,28 @@ public record AbyssCraftingState(ItemState item, List<Slot> slots, Offer offer) 
   }
 
   public void validate(ItemCatalog catalog) {
-    // 봉인된 아이템은 다시 제작할 수 없지만 미확인 증강 원문까지 보존해 복원할 수 있다.
-    if (!item.conditions().contains(ItemState.Condition.SANCTIFIED)
-        && SocketAugmentText.hasUnresolvedCraftingEffects(item))
-      throw new IllegalArgumentException(
-          "Installed Augment names and counts must be resolved before crafting; observations are"
-              + " preserved.");
+    requireResolvedAugments(item);
     validateStructure(catalog);
   }
 
-  /** 알려진 수치·관측값과 각 슬롯·공개 후보의 형식을 확인한다. 화폐 사용 자격은 따로 판정한다. */
-  void validateStructure(ItemCatalog catalog) {
-    var known = knownItem();
-    var validationItem = known;
-    var validator = new ItemStateValidator(catalog);
-    if (item.conditions().equals(Set.of(ItemState.Condition.CORRUPTED))
-        && slots.stream().anyMatch(Slot::desecrated))
-      validationItem =
-          new ItemState(
-              known.snapshotId(),
-              known.baseItemId(),
-              known.itemLevel(),
-              known.rarity(),
-              known.implicits(),
-              known.explicits(),
-              Set.of(),
-              known.augmentSockets(),
-              known.catalystQuality(),
-              known.desecrated(),
-              known.equipmentQuality(),
-              known.observations(),
-              known.sanctification(),
-              known.installedAugments(),
-              known.qualityInfused());
-    if (!validator.validate(validationItem).isEmpty())
-      throw new IllegalArgumentException("Invalid known item state");
-    if (slots.stream().anyMatch(Slot::desecrated) && item.rarity() != ItemState.Rarity.RARE)
-      throw new IllegalArgumentException("Desecration requires a supported Rare equipment base");
-    var capacity = validator.slots(known);
-    if (BasicJewel.supportedCrafting(item.baseItemId())
-        ? !BasicJewel.existingCapacity(
-            (int) count(AffixType.PREFIX),
-            (int) count(AffixType.SUFFIX),
-            capacity.maxPrefixes(),
-            capacity.maxSuffixes())
-        : count(AffixType.PREFIX) > capacity.maxPrefixes()
-            || count(AffixType.SUFFIX) > capacity.maxSuffixes())
-      throw new IllegalArgumentException("Explicit affix capacity exceeded");
+  /** 제작 중 미확인 증강물은 거절한다. 이미 봉인된 아이템은 원문을 포함해 다시 읽을 수 있다. */
+  private static void requireResolvedAugments(ItemState state) {
+    if (!state.conditions().contains(ItemState.Condition.SANCTIFIED)
+        && SocketAugmentText.hasUnresolvedCraftingEffects(state))
+      throw new IllegalArgumentException(
+          "Installed Augment names and counts must be resolved before crafting; observations are"
+              + " preserved.");
+  }
+
+  /** 화폐 사용 여부와 독립적으로 아이템 및 슬롯과 공개 대기 후보를 검증한다. */
+  public void validateStructure(ItemCatalog catalog) {
+    validateStoredStructure(storedItem(), catalog);
+  }
+
+  /** 평탄 원본의 수치·표식·슬롯 수는 한 번 검사하고, 훼손 슬롯의 공개 제약을 별도로 확인한다. */
+  private void validateStoredStructure(ItemState state, ItemCatalog catalog) {
+    if (!new ItemStateValidator(catalog).validateStoredItem(state).isEmpty())
+      throw new IllegalArgumentException("Invalid slot-aware item state");
     for (var slot : slots) {
       if (!DesecrationCurrency.supportsRevealPool(item.baseItemId(), slot.revealPool()))
         throw new IllegalArgumentException("Reveal pool does not match the item class");
