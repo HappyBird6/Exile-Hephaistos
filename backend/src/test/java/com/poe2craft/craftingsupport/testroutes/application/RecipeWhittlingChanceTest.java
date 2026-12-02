@@ -93,6 +93,55 @@ class RecipeWhittlingChanceTest {
     }
   }
 
+  /** 같은 절사의 추첨 결과를 공유하는 두 목표는 각각의 성공·복구·실패 질량을 유지한다. */
+  @Test
+  void measuresBothTargetsAgainstTheSameRemovalResults() {
+    var simulator = workbench();
+    var start =
+        fixture.item(ItemState.Rarity.RARE, List.of(fixture.mod("b", 1), fixture.mod("c", 1)));
+    var goals =
+        new RouteCards.Card(
+            List.of(
+                card.options().getFirst(),
+                new RouteCards.Option(
+                    2,
+                    Map.of(
+                        "higher-prefix",
+                        List.of(new RouteCards.Source("B", null, RouteCards.Frequency.M))))),
+            0);
+    var result =
+        RecipeRoutePlanner.calculate(
+            simulator,
+            start,
+            List.of(goals),
+            item ->
+                matches(item)
+                    && item.explicits().stream()
+                        .anyMatch(mod -> mod.modifierId().equals("higher-prefix")),
+            10000,
+            true,
+            null);
+    var firstSteps =
+        result.routes().stream()
+            .map(route -> route.steps().getFirst())
+            .filter(step -> step.omens().equals(List.of(WorkbenchOmen.WHITTLING.id())))
+            .distinct()
+            .toList();
+    assertThat(firstSteps)
+        .extracting(RecipeRoutePlanner.Step::acquired)
+        .contains(List.of(1), List.of(2));
+    for (var step : firstSteps) {
+      var odds = step.omenOutcomes();
+      boolean wantsSuffix = step.acquired().equals(List.of(1));
+      assertThat(odds.success().probability())
+          .isCloseTo((wantsSuffix ? 2d : 1d) / 7, offset(1e-14));
+      assertThat(odds.recoverable().probability())
+          .isCloseTo((wantsSuffix ? 4d : 6d) / 7, offset(1e-14));
+      assertThat(odds.failure().probability())
+          .isCloseTo((wantsSuffix ? 1d : 0d) / 7, offset(1e-14));
+    }
+  }
+
   /** 1레벨 동률에서 마지막 슬롯 소모와 보유 목표 재부착은 실패하고, 더미를 지운 분기만 완주와 복구에 기여한다. */
   @Test
   void countsLastSlotLossAsFailureEvenWhenTheReplacementMeetsTheGoal() {

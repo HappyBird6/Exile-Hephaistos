@@ -8,9 +8,11 @@ import com.poe2craft.shared.crafting.domain.WorkbenchOmen;
 import com.poe2craft.shared.crafting.domain.WorkbenchSimulator;
 import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ModifierDefinition;
+import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 import java.util.Set;
+import java.util.function.Function;
 
 /** 절사 카오스가 빗나간 실제 아이템에서 새 옵션을 제거하고 기존 목표를 다시 뽑을 수 있는지 검사한다. */
 final class WhittlingRecovery {
@@ -32,10 +34,10 @@ final class WhittlingRecovery {
   private WhittlingRecovery() {}
 
   /**
-   * 성공은 호출자가 실제 획득 단계에서 검사한다. 미적중 때에는 이번에 제거된 보호 옵션이 있으면 실패다. 그 외에는 새 옵션이 다음 제거 후보에 들고, 제거한 그 자리에서
-   * 목표를 추첨할 수 있는지를 같은 아이템의 작업대 계획으로 검사한다. 동률에서 새 옵션을 지울 수 있는 분기 하나면 충분하다.
+   * 한 미적중 결과에서 각 목표 티어 집합의 복구 여부를 판단한다. 성공 여부와 보호 옵션 손실을 먼저 구분한다. 여러 목표가 남으면 같은 화폐·제거 ID·징조의 풀을 최초
+   * 조회 순서대로 보관한다. 미검증 풀(null)도 한 번만 조회한다.
    */
-  static Kind classifyMiss(
+  static Function<Set<String>, Kind> afterMiss(
       WorkbenchSimulator simulator,
       WorkbenchCurrency currency,
       Set<WorkbenchOmen> omens,
@@ -43,47 +45,45 @@ final class WhittlingRecovery {
       String addedId,
       Set<String> removedIds,
       Set<String> protectedIds,
-      Set<String> targetIds) {
-    return classifyMiss(
-        simulator, currency, omens, after, addedId, removedIds, protectedIds, targetIds, null);
-  }
-
-  /** 제거할 옵션을 지정했는데 동률로 다른 옵션이 지워졌다면, 남은 지정 옵션을 실제로 교체할 수 있어야 복구 가능하다. */
-  static Kind classifyMiss(
-      WorkbenchSimulator simulator,
-      WorkbenchCurrency currency,
-      Set<WorkbenchOmen> omens,
-      ItemState after,
-      String addedId,
-      Set<String> removedIds,
-      Set<String> protectedIds,
-      Set<String> targetIds,
-      String requiredRemoval) {
+      String requiredRemoval,
+      boolean multipleTargets) {
     if (currency.baseAction() != CraftingAction.CHAOS || !OMEN_COMBINATIONS.contains(omens))
-      return Kind.UNKNOWN;
+      return targets -> Kind.UNKNOWN;
     if (!Collections.disjoint(removedIds, protectedIds) || protectedIds.contains(addedId))
-      return Kind.FAILURE;
-    if (targetIds.isEmpty()
-        || after.explicits().stream().noneMatch(m -> m.modifierId().equals(addedId)))
-      return Kind.UNKNOWN;
+      return targets -> Kind.FAILURE;
+    if (after.explicits().stream().noneMatch(m -> m.modifierId().equals(addedId)))
+      return targets -> Kind.UNKNOWN;
     var workbench = simulator.forItem(after);
     var abyss =
         after.desecrated().isEmpty() ? null : AbyssCraftingState.from(after, workbench.catalog());
     var known = abyss == null ? after : abyss.knownItem();
     var hidden =
         after.desecrated().stream().anyMatch(slot -> slot.modifierId() == null) ? abyss : null;
+    // 동률로 지정 옵션이 남았으면 그 옵션, 지정 옵션을 지웠으면 새로 붙은 옵션을 다음 회차에 교체한다.
     String retryRemoval =
         requiredRemoval != null && !removedIds.contains(requiredRemoval)
             ? requiredRemoval
             : addedId;
-    boolean uncertain = false;
-    for (var retryOmens : OMEN_COMBINATIONS) {
-      var pool = replacementPool(workbench, known, hidden, currency, retryOmens, retryRemoval);
-      if (pool == null) uncertain = true;
-      else if (pool.stream().anyMatch(d -> d.weight() > 0 && targetIds.contains(d.id())))
-        return Kind.RECOVERABLE;
-    }
-    return uncertain ? Kind.UNKNOWN : Kind.FAILURE;
+    var pools =
+        multipleTargets ? new ArrayList<List<ModifierDefinition>>(OMEN_COMBINATIONS.size()) : null;
+    return targets -> {
+      if (targets.isEmpty()) return Kind.UNKNOWN;
+      boolean uncertain = false;
+      for (int i = 0; i < OMEN_COMBINATIONS.size(); i++) {
+        List<ModifierDefinition> pool;
+        if (pools != null && i < pools.size()) pool = pools.get(i);
+        else {
+          pool =
+              replacementPool(
+                  workbench, known, hidden, currency, OMEN_COMBINATIONS.get(i), retryRemoval);
+          if (pools != null) pools.add(pool);
+        }
+        if (pool == null) uncertain = true;
+        else if (pool.stream().anyMatch(d -> d.weight() > 0 && targets.contains(d.id())))
+          return Kind.RECOVERABLE;
+      }
+      return uncertain ? Kind.UNKNOWN : Kind.FAILURE;
+    };
   }
 
   /** 지정 명시 옵션을 실제로 제거한 작업대 분기의 추가 후보만 조회한다. 미검증 계획은 null, 제거 불가는 빈 목록이다. */

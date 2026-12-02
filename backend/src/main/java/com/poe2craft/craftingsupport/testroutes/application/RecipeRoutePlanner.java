@@ -2355,6 +2355,8 @@ public final class RecipeRoutePlanner {
             retryInterests.put(interest.getKey(), tiers);
           }
         }
+        int retryCount = 0;
+        for (var tiers : retryInterests.values()) if (!tiers.isEmpty()) retryCount++;
         var raw = WhittlingOutcomeLaw.calculate(simulator, item, move, omenBudget.left);
         omenBudget.left -= Math.max(1, raw.outcomes().size());
         if (!raw.complete()) interests.keySet().forEach(s -> result.get(s).complete = false);
@@ -2389,26 +2391,34 @@ public final class RecipeRoutePlanner {
                   null,
                   false,
                   false);
-          String added = WhittlingOutcomeLaw.addedId(item, outcome);
+          Function<Set<String>, WhittlingRecovery.Kind> recovery = null;
           for (var interest : retryInterests.entrySet()) {
             var counts = result.get(interest.getKey());
             if (interest.getKey().equals(observed)) counts.success = counts.success.plus(mass);
             else if (interest.getValue().isEmpty()) counts.failure = counts.failure.plus(mass);
-            else
-              switch (WhittlingRecovery.classifyMiss(
-                  simulator,
-                  WorkbenchCurrency.valueOf(move.action()),
-                  move.omens(),
-                  outcome.state(),
-                  added,
-                  outcome.removedModifierIds(),
-                  heldGoals,
-                  interest.getValue(),
-                  requiredRemoval)) {
+            else {
+              if (recovery == null) {
+                var reachedTiers = retryInterests.get(observed);
+                int misses =
+                    reachedTiers == null || reachedTiers.isEmpty() ? retryCount : retryCount - 1;
+                recovery =
+                    WhittlingRecovery.afterMiss(
+                        simulator,
+                        WorkbenchCurrency.valueOf(move.action()),
+                        move.omens(),
+                        outcome.state(),
+                        WhittlingOutcomeLaw.addedId(item, outcome),
+                        outcome.removedModifierIds(),
+                        heldGoals,
+                        requiredRemoval,
+                        misses > 1);
+              }
+              switch (recovery.apply(interest.getValue())) {
                 case RECOVERABLE -> counts.recoverable = counts.recoverable.plus(mass);
                 case FAILURE -> counts.failure = counts.failure.plus(mass);
                 case UNKNOWN -> counts.complete = false;
               }
+            }
           }
         }
       }

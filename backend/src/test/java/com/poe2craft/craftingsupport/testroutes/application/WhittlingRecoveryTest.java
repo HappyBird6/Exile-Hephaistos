@@ -2,6 +2,7 @@ package com.poe2craft.craftingsupport.testroutes.application;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
+import com.poe2craft.shared.crafting.domain.AutomaticCraftingPlan;
 import com.poe2craft.shared.crafting.domain.BasicCurrencyFixture;
 import com.poe2craft.shared.crafting.domain.CraftingEngine;
 import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
@@ -15,6 +16,9 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 import org.junit.jupiter.api.Test;
+import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.ValueSource;
+import org.mockito.Mockito;
 
 /** 요구 레벨·방향·분열·보호 이력이 다른 실제 작업대 분기를 이용해 절사 카오스 미적중의 세부 판정을 검증한다. */
 class WhittlingRecoveryTest {
@@ -63,6 +67,26 @@ class WhittlingRecoveryTest {
         ItemState.Rarity.RARE, java.util.Arrays.stream(ids).map(id -> fixture.mod(id, 1)).toList());
   }
 
+  /** 일반 카오스로 미적중한 한 목표만 확인하는 고정 재생 조건을 사용한다. */
+  private WhittlingRecovery.Kind retryDesired(
+      Set<WorkbenchOmen> omens,
+      ItemState item,
+      String added,
+      Set<String> removed,
+      Set<String> protectedIds) {
+    return WhittlingRecovery.afterMiss(
+            workbench,
+            WorkbenchCurrency.CHAOS,
+            omens,
+            item,
+            added,
+            removed,
+            protectedIds,
+            null,
+            false)
+        .apply(Set.of("desired"));
+  }
+
   /** 원래 왼쪽 말소를 썼어도 반대쪽에서 새 옵션을 제거할 수 있으면 새 회차를 시작할 수 있다. */
   @Test
   void retriesTheMissOnTheOppositeSideOfTheSameItem() {
@@ -75,15 +99,12 @@ class WhittlingRecoveryTest {
             .getFirst();
     assertThat(miss.removedModifierIds()).containsExactly("old");
     assertThat(
-            WhittlingRecovery.classifyMiss(
-                workbench,
-                WorkbenchCurrency.CHAOS,
+            retryDesired(
                 original,
                 miss.state(),
                 "suffix30",
                 miss.removedModifierIds(),
-                Set.of("prefix10", "suffix50"),
-                Set.of("desired")))
+                Set.of("prefix10", "suffix50")))
         .isEqualTo(WhittlingRecovery.Kind.RECOVERABLE);
   }
 
@@ -94,29 +115,80 @@ class WhittlingRecoveryTest {
     var omens = Set.of(WorkbenchOmen.WHITTLING, WorkbenchOmen.SINISTRAL_ERASURE);
     var removals = workbench.recipePlan(item, WorkbenchCurrency.CHAOS, omens).branches();
     assertThat(removals).hasSize(2);
-    assertThat(
-            WhittlingRecovery.classifyMiss(
-                workbench,
-                WorkbenchCurrency.CHAOS,
-                omens,
-                item,
-                "prefix30-tie",
-                Set.of("old"),
-                Set.of("prefix30"),
-                Set.of("desired")))
+    assertThat(retryDesired(omens, item, "prefix30-tie", Set.of("old"), Set.of("prefix30")))
         .isEqualTo(WhittlingRecovery.Kind.RECOVERABLE);
     // 보호 옵션을 방금 지우고 같은 ID가 다시 붙었어도 제거 사건은 되돌릴 수 없다.
-    assertThat(
-            WhittlingRecovery.classifyMiss(
-                workbench,
-                WorkbenchCurrency.CHAOS,
-                omens,
-                item,
-                "prefix30",
-                Set.of("prefix30"),
-                Set.of("prefix30"),
-                Set.of("desired")))
+    assertThat(retryDesired(omens, item, "prefix30", Set.of("prefix30"), Set.of("prefix30")))
         .isEqualTo(WhittlingRecovery.Kind.FAILURE);
+  }
+
+  /** 같은 제거 결과를 공유해도 목표마다 복구 여부가 다르며 필요한 방향의 풀만 각각 한 번 계산한다. */
+  @ParameterizedTest
+  @ValueSource(booleans = {false, true})
+  void reusesOnlyThePlansNeededByTheMissedTargets(boolean hiddenSlot) {
+    var item = rare("prefix10", "suffix30", "desired");
+    if (hiddenSlot)
+      item =
+          item.withDesecrated(
+              List.of(new ItemState.DesecratedSlot("hidden", AffixType.SUFFIX, null, 40, null)));
+    var bench = Mockito.spy(workbench);
+    var retry =
+        WhittlingRecovery.afterMiss(
+            bench,
+            WorkbenchCurrency.CHAOS,
+            Set.of(WorkbenchOmen.WHITTLING),
+            item,
+            "prefix10",
+            Set.of("old"),
+            Set.of("desired"),
+            null,
+            true);
+    assertThat(retry.apply(Set.of("prefix30"))).isEqualTo(WhittlingRecovery.Kind.RECOVERABLE);
+    // 일반은 절사 단독, 미공개 접미가 있으면 좌측 말소에서 첫 목표를 얻어 즉시 멈춘다.
+    if (hiddenSlot)
+      Mockito.verify(bench)
+          .abyssPlan(
+              Mockito.any(),
+              Mockito.eq(WorkbenchCurrency.CHAOS),
+              Mockito.eq(
+                  Set.of(WorkbenchOmen.WHITTLING.id(), WorkbenchOmen.SINISTRAL_ERASURE.id())));
+    else
+      Mockito.verify(bench)
+          .recipePlan(item, WorkbenchCurrency.CHAOS, Set.of(WorkbenchOmen.WHITTLING));
+    // desired가 남아 있어 두 번째 목표는 막히지만 같은 풀에서 세 번째 목표는 여전히 복구 가능하다.
+    assertThat(retry.apply(Set.of("desired"))).isEqualTo(WhittlingRecovery.Kind.FAILURE);
+    assertThat(retry.apply(Set.of("prefix30-tie"))).isEqualTo(WhittlingRecovery.Kind.RECOVERABLE);
+    if (hiddenSlot) Mockito.verify(bench).abyssPlan(Mockito.any(), Mockito.any(), Mockito.anySet());
+    else
+      Mockito.verify(bench, Mockito.times(2))
+          .recipePlan(Mockito.any(), Mockito.any(), Mockito.anySet());
+  }
+
+  /** 미검증 방향이 있어도 다른 방향의 실제 적중은 복구 가능하며 나머지 목표는 미확정으로 남긴다. */
+  @Test
+  void retainsAnUnknownPoolAcrossTargetChecks() {
+    var item = rare("prefix10", "desired");
+    var bench = Mockito.spy(workbench);
+    var omens = Set.of(WorkbenchOmen.WHITTLING);
+    Mockito.doReturn(
+            new AutomaticCraftingPlan(
+                AutomaticCraftingPlan.Status.UNSUPPORTED, "unknown", List.of(), false, ""))
+        .when(bench)
+        .recipePlan(item, WorkbenchCurrency.CHAOS, omens);
+    var retry =
+        WhittlingRecovery.afterMiss(
+            bench,
+            WorkbenchCurrency.CHAOS,
+            omens,
+            item,
+            "prefix10",
+            Set.of("old"),
+            Set.of(),
+            null,
+            true);
+    assertThat(retry.apply(Set.of("desired"))).isEqualTo(WhittlingRecovery.Kind.UNKNOWN);
+    assertThat(retry.apply(Set.of("prefix30"))).isEqualTo(WhittlingRecovery.Kind.RECOVERABLE);
+    Mockito.verify(bench).recipePlan(item, WorkbenchCurrency.CHAOS, omens);
   }
 
   /** 같은 쪽에 더 낮은 기존 옵션이 남아 있으면 실패하고, 그 옵션이 분열이면 새 옵션은 제거할 수 있다. */
@@ -124,16 +196,7 @@ class WhittlingRecoveryTest {
   void followsTheActualUnfracturedRemovalCandidates() {
     var omens = Set.of(WorkbenchOmen.WHITTLING);
     var item = rare("prefix10", "suffix10", "prefix30");
-    assertThat(
-            WhittlingRecovery.classifyMiss(
-                workbench,
-                WorkbenchCurrency.CHAOS,
-                omens,
-                item,
-                "prefix30",
-                Set.of("old"),
-                Set.of(),
-                Set.of("desired")))
+    assertThat(retryDesired(omens, item, "prefix30", Set.of("old"), Set.of()))
         .isEqualTo(WhittlingRecovery.Kind.FAILURE);
     var fractured =
         fixture.item(
@@ -142,16 +205,7 @@ class WhittlingRecoveryTest {
                 new ModifierInstance("prefix10", Map.of("prefix10", 1L), true),
                 fixture.mod("suffix10", 1),
                 fixture.mod("prefix30", 1)));
-    assertThat(
-            WhittlingRecovery.classifyMiss(
-                workbench,
-                WorkbenchCurrency.CHAOS,
-                omens,
-                fractured,
-                "prefix30",
-                Set.of("old"),
-                Set.of("prefix10"),
-                Set.of("desired")))
+    assertThat(retryDesired(omens, fractured, "prefix30", Set.of("old"), Set.of("prefix10")))
         .isEqualTo(WhittlingRecovery.Kind.RECOVERABLE);
   }
 
@@ -160,15 +214,8 @@ class WhittlingRecoveryTest {
   void requiresTargetWeightInThePoolAfterRemovingTheNewModifier() {
     var item = rare("desired", "prefix10");
     assertThat(
-            WhittlingRecovery.classifyMiss(
-                workbench,
-                WorkbenchCurrency.CHAOS,
-                Set.of(WorkbenchOmen.WHITTLING),
-                item,
-                "prefix10",
-                Set.of("old"),
-                Set.of(),
-                Set.of("desired")))
+            retryDesired(
+                Set.of(WorkbenchOmen.WHITTLING), item, "prefix10", Set.of("old"), Set.of()))
         .isEqualTo(WhittlingRecovery.Kind.FAILURE);
   }
 
@@ -181,15 +228,8 @@ class WhittlingRecoveryTest {
               .withDesecrated(
                   List.of(new ItemState.DesecratedSlot("hidden", side, null, 40, null)));
       assertThat(
-              WhittlingRecovery.classifyMiss(
-                  workbench,
-                  WorkbenchCurrency.CHAOS,
-                  Set.of(WorkbenchOmen.WHITTLING),
-                  item,
-                  "prefix10",
-                  Set.of("old"),
-                  Set.of(),
-                  Set.of("desired")))
+              retryDesired(
+                  Set.of(WorkbenchOmen.WHITTLING), item, "prefix10", Set.of("old"), Set.of()))
           .isEqualTo(
               side == AffixType.PREFIX
                   ? WhittlingRecovery.Kind.FAILURE
