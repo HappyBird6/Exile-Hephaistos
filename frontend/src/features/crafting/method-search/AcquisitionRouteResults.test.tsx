@@ -2639,3 +2639,60 @@ it('collects only new completed routes at five-second intervals and finishes imm
     vi.useRealTimers()
   }
 })
+
+it.each([false, true])(
+  'applies the minimum to each selectable fracture outcome, reversed=%s',
+  async (reverse) => {
+    const { input, result } = fractureExample()
+    if (reverse) result.routes.reverse()
+    serve(result)
+    show(input)
+    const minimum = await screen.findByRole('spinbutton', {
+      name: 'Minimum success chance (%)',
+    })
+    for (const [limit, chances] of [
+      [20, [0.2, 0.25]],
+      [25, [0.25]],
+    ] as const) {
+      fireEvent.change(minimum, { target: { value: String(limit) } })
+      const select = screen.getByRole('combobox', {
+        name: 'Fractured modifier',
+      })
+      expect(
+        within(select)
+          .getAllByRole('option')
+          .map(
+            (o) =>
+              result.routes[Number((o as HTMLOptionElement).value)]!
+                .probability,
+          )
+          .sort(),
+      ).toEqual(chances)
+      expect(screen.getByText('Fracture strategy · 12 ex · 70%')).toBeVisible()
+    }
+  },
+)
+
+it('filters the removal selector within one fracture outcome', async () => {
+  const { input, result } = fractureRemovalExample()
+  result.routes[0]!.probability = 0.04
+  result.routes[4]!.probability = 0.06
+  serve(result)
+  show(input)
+  await screen.findByRole('combobox', { name: 'Observed removal' })
+  fireEvent.change(
+    screen.getByRole('spinbutton', { name: 'Minimum success chance (%)' }),
+    { target: { value: '5' } },
+  )
+  const locks = screen.getByRole('combobox', { name: 'Fractured modifier' })
+  expect(
+    within(locks).queryByRole('option', { name: /maximum Life/i }),
+  ).toHaveValue('4')
+  fireEvent.change(locks, { target: { value: '4' } })
+  expect(
+    screen.queryByRole('combobox', { name: 'Observed removal' }),
+  ).toBeNull()
+  expect(
+    screen.getByRole('heading', { name: '20 ex · 6% · Fracture' }),
+  ).toBeVisible()
+})

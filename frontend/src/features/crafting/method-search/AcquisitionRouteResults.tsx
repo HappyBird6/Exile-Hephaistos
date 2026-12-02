@@ -404,26 +404,32 @@ function RouteList({
     if (group) group.push(row)
     else groups.set(row.group, [row])
   }
+  const bestChance = (group: typeof rows) =>
+    group.reduce((best, row) => Math.max(best, row.lower), 0)
   const rankedGroups = [...groups.values()].sort(
-    (a, b) => b[0]!.lower - a[0]!.lower || a[0]!.index - b[0]!.index,
+    (a, b) => bestChance(b) - bestChance(a) || a[0]!.index - b[0]!.index,
   )
-  const cutoff = rankedGroups[9]?.[0]?.lower ?? 0
+  const cutoff = bestChance(rankedGroups[9] ?? [])
   // Returning from an overview should reopen the route the user explicitly chose.
   const opening = eligible.find((row) => row.index === openingRoute)
   const lower = minimum ?? Math.min(cutoff, opening?.lower ?? cutoff)
-  const visibleGroups = rankedGroups.filter(([row]) => {
-    if (!row) return false
-    if (row.lower >= lower) return true
-    // Keep the grade selector available while retrying a previously visible method.
-    return (
-      !row.active &&
-      row.index === preferred &&
-      updated.has(preferred) &&
-      (row.route.probability ?? row.route.probabilityBounds?.lower ?? 0) >=
-        lower
+  const visibleGroups = rankedGroups
+    .map((group) =>
+      group.filter((row) => {
+        if (row.lower >= lower) return true
+        // Keep the grade selector available while retrying a previously visible method.
+        return (
+          !row.active &&
+          row.index === preferred &&
+          updated.has(preferred) &&
+          (row.route.probability ?? row.route.probabilityBounds?.lower ?? 0) >=
+            lower
+        )
+      }),
     )
-  })
+    .filter((group) => group.length > 0)
   const visible = visibleGroups.flat()
+  const allowed = new Set(visible.map((row) => row.index))
   useEffect(() => {
     console.info('[API] 제작 경로 화면 필터', {
       request: request.clientRequestId,
@@ -445,6 +451,9 @@ function RouteList({
   ])
   const mainSelection =
     visible.find((row) => row.index === preferred)?.index ??
+    (preferred !== null
+      ? visible.find((row) => row.group === rows[preferred]?.group)?.index
+      : undefined) ??
     visible[0]?.index ??
     -1
   const branch =
@@ -687,8 +696,12 @@ function RouteList({
         )
       : gameName(id, definition?.name ?? id, locale)
   }
+  const eligibleOutcomes = Array.from(
+    strategy?.outcomes.values() ?? [],
+    (leaves) => leaves.filter((i) => allowed.has(i)),
+  ).filter((leaves) => leaves.length > 0)
   const selectedLeaves = fractureStep?.fracturedModifierId
-    ? strategy?.outcomes.get(fractureStep.fracturedModifierId)
+    ? eligibleOutcomes.find((leaves) => leaves.includes(selection))
     : undefined
 
   function observedRemovalLabels(index: number) {
@@ -885,7 +898,7 @@ function RouteList({
                     value={selectedLeaves[0]}
                     onChange={(e) => select(Number(e.target.value))}
                   >
-                    {[...strategy.outcomes.values()].map(([first]) => (
+                    {eligibleOutcomes.map(([first]) => (
                       <option key={first} value={first}>
                         {fractureLabel(result.routes[first!]!)}
                       </option>
