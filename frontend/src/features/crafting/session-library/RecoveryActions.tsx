@@ -14,7 +14,7 @@ export function RecoveryActions({ entry }: { entry: Recovery }) {
   const client = useQueryClient()
   const download = useMutation({
     networkMode: 'always',
-    mutationFn: () => exportRecoverySession(entry.film, entry.owner),
+    mutationFn: async () => exportRecoverySession(entry.film, entry.owner),
   })
   const restore = useMutation({
     networkMode: 'always',
@@ -69,9 +69,6 @@ export function RecoveryActions({ entry }: { entry: Recovery }) {
         {text.discardRecovery}
       </button>
       {restore.isSuccess && <span role="status">{text.ready}</span>}
-      {download.isSuccess && !download.data && !restore.isSuccess && (
-        <span role="status">{text.restoreBeforeClose}</span>
-      )}
       {(download.isError || restore.isError) && <span>{text.error}</span>}
     </div>
   )

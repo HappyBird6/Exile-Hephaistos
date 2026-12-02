@@ -390,9 +390,9 @@ describe('Crafting workbench', async () => {
       .spyOn(HTMLAnchorElement.prototype, 'click')
       .mockImplementation(() => {})
     const confirm = vi.spyOn(window, 'confirm').mockReturnValue(true)
-    const repo = new IndexedFilmRepository()
+    let repo = new IndexedFilmRepository()
     try {
-      await show()
+      const originalView = await show()
       fireEvent.click(
         screen.getByRole('button', { name: 'Export session · Long recovery' }),
       )
@@ -448,6 +448,16 @@ describe('Crafting workbench', async () => {
           ).toBeNull(),
         )
       }
+
+      originalView.unmount()
+      await repo.close()
+      client.clear()
+      localStorage.clear()
+      vi.stubGlobal('indexedDB', new IDBFactory())
+      repo = new IndexedFilmRepository()
+      expect((await repo.load()).films).toHaveLength(0)
+      window.history.replaceState({}, '', '/?workbench=history')
+      await show()
       await upload(backup)
       await upload(
         new File(

@@ -107,14 +107,11 @@ export function SessionLibrary({
                   <button
                     type="button"
                     aria-label={`${transfer.export}: ${title}`}
-                    onClick={async () => {
+                    onClick={() => {
                       setError(false)
                       try {
-                        if (
-                          !exportPortableSession(film) &&
-                          !(await exportRecoverySession(film, owner))
-                        )
-                          setError(true)
+                        if (!exportPortableSession(film))
+                          exportRecoverySession(film, owner)
                       } catch {
                         setError(true)
                       }

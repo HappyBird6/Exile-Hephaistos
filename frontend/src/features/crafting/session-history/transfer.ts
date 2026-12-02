@@ -2,6 +2,7 @@ import {
   validateFilms,
   validPlannedSteps,
   validStepChance,
+  validStoredFilm,
   projectedWhittlingOutcomes,
 } from '../workbenchHistory'
 import type { Film, Films } from '../workbenchHistory'
@@ -21,13 +22,26 @@ export function documentFor(film: Film): SessionDocument {
     film: structuredClone(film),
   }
 }
+export const backupLimit = 64 * 1024 * 1024
+export const backupFormat = 'exile-session-backup'
 export function decodeDocument(raw: string): SessionDocument {
-  if (new TextEncoder().encode(raw).length > transferLimit) throw Error('size')
+  return parseDocument(raw, false).document
+}
+
+export function parseDocument(raw: string, backup: boolean) {
+  if (
+    new TextEncoder().encode(raw).length >
+    (backup ? backupLimit : transferLimit)
+  )
+    throw Error('size')
   const value: unknown = JSON.parse(raw)
   let nodes = 0
   function safe(v: unknown, depth: number) {
-    if (++nodes > 100000 || depth > 32) throw Error('size')
-    if (v && typeof v === 'object')
+    if (++nodes > (backup ? 2_000_000 : 100_000) || depth > 32)
+      throw Error('size')
+    if (Array.isArray(v)) {
+      for (const child of v) safe(child, depth + 1)
+    } else if (v && typeof v === 'object')
       for (const [key, child] of Object.entries(v)) {
         if (['__proto__', 'prototype', 'constructor'].includes(key))
           throw Error('unsafe')
@@ -35,12 +49,15 @@ export function decodeDocument(raw: string): SessionDocument {
       }
   }
   safe(value, 0)
-  const d = value as SessionDocument
-  if (Array.isArray(d?.film?.frames) && d.film.frames.length > 2000)
+  const d = value as Omit<SessionDocument, 'format'> & {
+    format: string
+    crc32?: string
+  }
+  if (!backup && Array.isArray(d?.film?.frames) && d.film.frames.length > 2000)
     throw Error('size')
   if (
     !d ||
-    d.format !== 'exile-session' ||
+    d.format !== (backup ? backupFormat : 'exile-session') ||
     d.version !== 1 ||
     typeof d.exportedAt !== 'string' ||
     !d.film ||
@@ -77,7 +94,17 @@ export function decodeDocument(raw: string): SessionDocument {
     )
   )
     throw Error('invalid')
-  return d
+  if (
+    backup &&
+    (!validStoredFilm(d.film) ||
+      typeof d.crc32 !== 'string' ||
+      !/^[0-9a-f]{8}$/.test(d.crc32))
+  )
+    throw Error('invalid')
+  if (!backup) return { document: value as SessionDocument, digest: undefined }
+  const { crc32, ...payload } = d
+  const document: SessionDocument = { ...payload, format: 'exile-session' }
+  return { document, digest: crc32 }
 }
 export function appendDocument(
   history: Films,

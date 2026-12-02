@@ -2,6 +2,9 @@ import { accountScope } from '../../account/auth'
 import { scopedStorage } from '../../account/storageScope'
 import { validStoredFilm, type Film } from '../workbenchHistory'
 import {
+  backupFormat,
+  backupLimit,
+  parseDocument,
   decodeDocument,
   documentFor,
   saveBlob,
@@ -9,8 +12,7 @@ import {
   type SessionDocument,
 } from './transfer'
 
-// A receipt contains no item data. Size is checked before reading a large file,
-// and only the SHA-256 of its exact exported bytes can authorize local recovery.
+// Older versions wrote local receipts for their recovery downloads.
 function receiptKey(size: number) {
   return 'hephaistos.session-recovery.v1:' + size
 }
@@ -26,26 +28,33 @@ function checkOwner(owner: string | null) {
   if (accountScope() !== owner) throw Error('ACCOUNT_CHANGED')
 }
 
-export async function exportRecoverySession(film: Film, owner: string | null) {
-  checkOwner(owner)
-  if (!validStoredFilm(film)) throw Error('invalid')
-  const bytes = new TextEncoder().encode(JSON.stringify(documentFor(film)))
-  let receipt = false
-  try {
-    const digest = await fingerprint(bytes.buffer)
-    checkOwner(owner)
-    const storage = scopedStorage(localStorage, owner)
-    const key = receiptKey(bytes.byteLength)
-    // Independent digest keys preserve simultaneous exports of the same size in other tabs.
-    storage.setItem(key + ':' + digest, '1')
-    storage.setItem(key, '1')
-    receipt = true
-  } catch {
-    // Recovery must remain exportable during storage failures.
+// CRC-32 detects damaged files even where Web Crypto is unavailable.
+// The file's own checksum grants no trust: the full import schema and bounds still apply.
+const crcTable = Uint32Array.from({ length: 256 }, (_, byte) => {
+  let crc = byte
+  for (let bit = 0; bit < 8; bit++)
+    crc = (crc >>> 1) ^ (crc & 1 ? 0xedb88320 : 0)
+  return crc
+})
+function backupChecksum(document: SessionDocument) {
+  let crc = 0xffffffff
+  for (const byte of new TextEncoder().encode(JSON.stringify(document))) {
+    crc = (crc >>> 8) ^ crcTable[(crc ^ byte) & 0xff]!
   }
+  return ((crc ^ 0xffffffff) >>> 0).toString(16).padStart(8, '0')
+}
+
+export function exportRecoverySession(film: Film, owner: string | null) {
   checkOwner(owner)
-  saveBlob(new Blob([bytes], { type: 'application/json' }), 'session.json')
-  return receipt
+  const document = documentFor(film)
+  const raw = JSON.stringify({
+    ...document,
+    format: backupFormat,
+    crc32: backupChecksum(document),
+  })
+  parseDocument(raw, true)
+  checkOwner(owner)
+  saveBlob(new Blob([raw], { type: 'application/json' }), 'session.json')
 }
 
 async function verifiedBytes(file: File, owner: string | null) {
@@ -63,6 +72,19 @@ async function verifiedBytes(file: File, owner: string | null) {
 }
 
 export async function readSessionFile(file: File, owner: string | null) {
+  checkOwner(owner)
+  // Our compact backup header lets us reject unrelated large files before loading the payload.
+  const prefix = '{"format":"' + backupFormat + '"'
+  if (
+    file.size <= backupLimit &&
+    (await file.slice(0, prefix.length).text()) === prefix
+  ) {
+    const parsed = parseDocument(await file.text(), true)
+    checkOwner(owner)
+    if (backupChecksum(parsed.document) !== parsed.digest)
+      throw Error('invalid')
+    return { document: parsed.document, recovery: true }
+  }
   checkOwner(owner)
   const bytes = await verifiedBytes(file, owner)
   checkOwner(owner)

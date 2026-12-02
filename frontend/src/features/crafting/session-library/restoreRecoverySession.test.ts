@@ -1,8 +1,11 @@
+import { crc32 } from 'node:zlib'
+import { createHash } from 'node:crypto'
+import { scopedStorage } from '../../account/storageScope'
 import { IDBFactory } from 'fake-indexeddb'
 import { afterEach, expect, it, vi } from 'vitest'
 import { start } from '../session-notation/fixtures.test-support'
 import * as auth from '../../account/auth'
-import { decodeDocument } from '../session-history/transfer'
+import { decodeDocument, documentFor } from '../session-history/transfer'
 import {
   readSessionFile,
   exportRecoverySession,
@@ -29,7 +32,7 @@ async function download(film: Film) {
     .spyOn(URL, 'createObjectURL')
     .mockReturnValue('blob:recovery')
   vi.spyOn(HTMLAnchorElement.prototype, 'click').mockImplementation(() => {})
-  expect(await exportRecoverySession(film, auth.accountScope())).toBe(true)
+  exportRecoverySession(film, auth.accountScope())
   return new Promise<string>((resolve, reject) => {
     const reader = new FileReader()
     reader.onload = () => resolve(String(reader.result))
@@ -41,6 +44,7 @@ async function download(film: Film) {
 async function downloadedFilm(film: Film) {
   const raw = await download(film)
   expect(() => decodeDocument(raw)).toThrow()
+  localStorage.clear()
   const decoded = await readSessionFile(fileFor(raw), auth.accountScope())
   expect(decoded.recovery).toBe(true)
   const tampered = raw.replace('TRANSMUTATION', 'TRANSMUTATIOX')
@@ -116,7 +120,7 @@ it('rejects unknown oversized files before reading their bytes', async () => {
   expect(text).not.toHaveBeenCalled()
 })
 
-it('still offers the full JSON if receipts cannot be saved', async () => {
+it('exports a portable backup even when local storage is full', async () => {
   vi.spyOn(Storage.prototype, 'setItem').mockImplementation(() => {
     throw Error('quota')
   })
@@ -124,19 +128,30 @@ it('still offers the full JSON if receipts cannot be saved', async () => {
   const download = vi
     .spyOn(HTMLAnchorElement.prototype, 'click')
     .mockImplementation(() => {})
-  expect(
-    await exportRecoverySession(start().films[0]!, auth.accountScope()),
-  ).toBe(false)
+  exportRecoverySession(start().films[0]!, auth.accountScope())
   expect(download).toHaveBeenCalledOnce()
 })
 
-it('only recognizes the recovery receipt in its issuing account and browser storage', async () => {
+function legacyDownload(film: Film) {
+  const raw = JSON.stringify(documentFor(film))
+  const bytes = new TextEncoder().encode(raw)
+  const key = 'hephaistos.session-recovery.v1:' + bytes.length
+  const storage = scopedStorage(localStorage, auth.accountScope())
+  storage.setItem(key, '1')
+  storage.setItem(
+    key + ':' + createHash('sha256').update(bytes).digest('hex'),
+    '1',
+  )
+  return fileFor(raw)
+}
+
+it('only recognizes a legacy recovery receipt in its issuing account and browser storage', async () => {
   const owner = vi.spyOn(auth, 'accountScope').mockReturnValue('a')
   const recovery = {
     ...start().films[0]!,
     sourceDocument: 'x'.repeat(2_000_001),
   }
-  const file = fileFor(await download(recovery))
+  const file = legacyDownload(recovery)
   const read = vi.spyOn(file, 'arrayBuffer')
   owner.mockReturnValue('b')
   await expect(readSessionFile(file, 'b')).rejects.toThrow('size')
@@ -151,7 +166,7 @@ it('only recognizes the recovery receipt in its issuing account and browser stor
 it.each(['crypto', 'storage'])(
   'falls back to portable import on a %s receipt lookup failure',
   async (failure) => {
-    const file = fileFor(await download(start().films[0]!))
+    const file = legacyDownload(start().films[0]!)
     if (failure === 'crypto')
       vi.spyOn(crypto.subtle, 'digest').mockRejectedValue(Error('unavailable'))
     else
@@ -165,3 +180,19 @@ it.each(['crypto', 'storage'])(
     expect(parsed.document.film.id).toBe(start().films[0]!.id)
   },
 )
+
+it('checks the backup structure even when the file carries a matching checksum', async () => {
+  const document = documentFor(start().films[0]!)
+  const invalid = {
+    ...document,
+    film: { ...document.film, frames: [{ action: 'EXALTED', state: {} }] },
+  }
+  const raw = JSON.stringify({
+    ...invalid,
+    format: 'exile-session-backup',
+    crc32: crc32(JSON.stringify(invalid)).toString(16).padStart(8, '0'),
+  })
+  await expect(
+    readSessionFile(fileFor(raw), auth.accountScope()),
+  ).rejects.toThrow('invalid')
+})
