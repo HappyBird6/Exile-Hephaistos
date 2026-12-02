@@ -70,9 +70,11 @@ it.each(['valid', 'missing-base', 'invalid-item'])(
       route: [],
     })
     const startRecord = JSON.parse(
-      localStorage.getItem('hephaistos.support.v1:support-test-start')!,
+      localStorage.getItem(
+        'hephaistos.support.v2:[null,"support-test-start"]',
+      )!,
     ).data
-    const record = localStorage.getItem('hephaistos.support.v1:run')
+    const record = localStorage.getItem('hephaistos.support.v2:[null,"run"]')
     const postIdentities: (string | null)[] = []
     vi.stubGlobal(
       'fetch',
@@ -147,13 +149,17 @@ it.each(['valid', 'missing-base', 'invalid-item'])(
       ).toBeDisabled()
       expect(screen.getAllByRole('alert').length).toBeGreaterThan(0)
       const kept = JSON.parse(
-        localStorage.getItem('hephaistos.support.v1:support-test-start')!,
+        localStorage.getItem(
+          'hephaistos.support.v2:[null,"support-test-start"]',
+        )!,
       ).data
       expect(kept.base).toBe(startRecord.base)
       expect(kept.item).toEqual(startRecord.item)
       expect(kept.text).toBe(startRecord.text)
       expect(kept.rulesetIdentity).toBe('old-rules')
-      expect(localStorage.getItem('hephaistos.support.v1:run')).toBe(record)
+      expect(localStorage.getItem('hephaistos.support.v2:[null,"run"]')).toBe(
+        record,
+      )
       return
     }
     await waitFor(() =>
@@ -162,14 +168,18 @@ it.each(['valid', 'missing-base', 'invalid-item'])(
       ).toBeEnabled(),
     )
     const retained = JSON.parse(
-      localStorage.getItem('hephaistos.support.v1:support-test-start')!,
+      localStorage.getItem(
+        'hephaistos.support.v2:[null,"support-test-start"]',
+      )!,
     ).data
     expect(retained.item).toEqual(concreteInitial(initial))
     expect(retained.text).toBe('old starting text')
     expect(retained.rulesetIdentity).toBe('current-rules')
     mounted.unmount()
     mount()
-    expect(localStorage.getItem('hephaistos.support.v1:run')).toBe(record)
+    expect(localStorage.getItem('hephaistos.support.v2:[null,"run"]')).toBe(
+      record,
+    )
     await waitFor(() =>
       expect(
         screen.getByRole('button', { name: 'Start Crafting' }),
@@ -185,6 +195,8 @@ it.each(['valid', 'missing-base', 'invalid-item'])(
     expect(
       postIdentities.every((identity) => identity === 'current-rules'),
     ).toBe(true)
-    expect(localStorage.getItem('hephaistos.support.v1:run')).toBe(record)
+    expect(localStorage.getItem('hephaistos.support.v2:[null,"run"]')).toBe(
+      record,
+    )
   },
 )

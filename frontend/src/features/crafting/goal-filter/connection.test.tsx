@@ -193,7 +193,7 @@ describe('production goal connection', () => {
         range: { min: 25, max: 45 },
       })
       if (source === 'editor') saveSupport('goal', goal)
-      else localStorage.removeItem('hephaistos.support.v1:goal')
+      else localStorage.removeItem('hephaistos.support.v2:[null,"goal"]')
       const capture = vi.fn<(snapshot: SearchGoalSnapshot) => void>()
       setup(
         item,
@@ -375,7 +375,10 @@ it('resets goal defaults immediately without changing the start and restores the
   goal.general.itemLevel = { min: 70, max: 90 }
   addStat(goal.groups[0]!, (catalog as Catalog).stats[0]!)
   saveSupport('goal', goal)
-  localStorage.setItem('hephaistos.support.v1:start', 'untouched-start')
+  localStorage.setItem(
+    'hephaistos.support.v2:[null,"start"]',
+    'untouched-start',
+  )
   const capture = vi.fn<(snapshot: SearchGoalSnapshot) => void>()
   const rendered = setup(item, vi.fn(), true, capture)
   const reset = await screen.findByRole('button', { name: 'Reset goal' })
@@ -389,7 +392,7 @@ it('resets goal defaults immediately without changing the start and restores the
   })
   expect(saved.groups).toHaveLength(1)
   expect(saved.groups[0]!.entries).toEqual([])
-  expect(localStorage.getItem('hephaistos.support.v1:start')).toBe(
+  expect(localStorage.getItem('hephaistos.support.v2:[null,"start"]')).toBe(
     'untouched-start',
   )
   rendered.unmount()

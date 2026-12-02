@@ -1,14 +1,17 @@
+import { loadAccount } from '../../account/auth'
+import { loadStart } from '../goal-filter/savedStart'
 import { expect, it, vi } from 'vitest'
 import {
   readSupport,
   saveSupport,
   validRun,
+  validGoal,
   hasImplicitGoal,
 } from './supportStorage'
 import { requestFixture } from '../path-tree/fixtures.test-support'
 import { routeThrough } from './routeSelection'
 it('rejects corrupt, expired, oversized and wrong-version local state', () => {
-  const key = 'hephaistos.support.v1:run'
+  const key = 'hephaistos.support.v2:[null,"run"]'
   const data = {
     request: 'r',
     job: '11111111-1111-4111-8111-111111111111',
@@ -48,4 +51,53 @@ it('recognizes saved implicit objectives without changing original rows', () => 
   const before = JSON.stringify(goal)
   expect(hasImplicitGoal(goal)).toBe(true)
   expect(JSON.stringify(goal)).toBe(before)
+})
+
+it('restores private inputs and the search only for the account that entered them', async () => {
+  let owner: string | null = 'A'
+  vi.stubGlobal(
+    'fetch',
+    vi.fn(async () =>
+      Response.json({
+        enabled: true,
+        csrf: '',
+        user: owner ? { id: owner, displayName: owner } : null,
+      }),
+    ),
+  )
+  const request = requestFixture()
+  const draft = {
+    text: 'A private item',
+    base: 'solar',
+    item: request.start.item,
+    rulesetIdentity: null,
+    editing: true,
+    started: true,
+    levelEdited: true,
+    abstractQuality40: false,
+    searchRequest: request,
+  }
+  try {
+    await loadAccount()
+    saveSupport('support-test-start', draft)
+    saveSupport('support-test-flat-goal', request.goal)
+    const legacy = 'hephaistos.support.v1:support-test-start'
+    localStorage.setItem(
+      legacy,
+      JSON.stringify({ version: 1, savedAt: Date.now(), data: draft }),
+    )
+    for (owner of [null, 'B', 'A']) {
+      await loadAccount()
+      expect(loadStart('support-test-start')).toEqual(
+        owner === 'A' ? draft : null,
+      )
+      expect(readSupport('support-test-flat-goal', validGoal)).toEqual(
+        owner === 'A' ? request.goal : null,
+      )
+    }
+    expect(localStorage.getItem(legacy)).toBeTruthy()
+  } finally {
+    owner = null
+    await loadAccount()
+  }
 })

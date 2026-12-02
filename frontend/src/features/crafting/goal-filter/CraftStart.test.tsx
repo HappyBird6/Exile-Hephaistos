@@ -873,7 +873,7 @@ it('resets only the start immediately, preserves base and level, and reloads the
   expect(screen.getByLabelText('Target draft')).toHaveValue('untouched')
   expect(readSupport('support-test-flat-goal', validGoal)).toEqual(goal)
   const saved = JSON.parse(
-    localStorage.getItem('hephaistos.support.v1:support-test-start')!,
+    localStorage.getItem('hephaistos.support.v2:[null,"support-test-start"]')!,
   ).data
   expect(saved.item.explicits).toEqual([])
   expect(saved.searchRequest).toBeNull()
@@ -892,7 +892,7 @@ it('goal reset immediately invalidates the committed calculation while preservin
   fireEvent.click(screen.getByRole('button', { name: 'Start Crafting' }))
   fireEvent(window, new Event('pagehide'))
   const before = JSON.parse(
-    localStorage.getItem('hephaistos.support.v1:support-test-start')!,
+    localStorage.getItem('hephaistos.support.v2:[null,"support-test-start"]')!,
   ).data.item
   expect(screen.getByRole('button', { name: /Hide settings/ })).toHaveAttribute(
     'aria-expanded',
@@ -906,7 +906,7 @@ it('goal reset immediately invalidates the committed calculation while preservin
   fireEvent.click(screen.getByRole('button', { name: /Edit settings/ }))
   fireEvent.click(screen.getByRole('button', { name: 'Reset goal' }))
   const saved = JSON.parse(
-    localStorage.getItem('hephaistos.support.v1:support-test-start')!,
+    localStorage.getItem('hephaistos.support.v2:[null,"support-test-start"]')!,
   ).data
   expect(saved.searchRequest).toBeNull()
   expect(saved.started).toBe(false)
@@ -937,7 +937,7 @@ function restoredRulesDraft() {
     cycles: 100,
     route: [],
   })
-  return localStorage.getItem('hephaistos.support.v1:run')
+  return localStorage.getItem('hephaistos.support.v2:[null,"run"]')
 }
 function recoveryFetch(failCatalog: () => boolean = () => false) {
   const current = { ...solar, rulesetIdentity: 'current-rules' }
@@ -1038,7 +1038,9 @@ it.each(['restored draft', 'cached inventory'])(
       current.rulesetIdentity,
     )
     expect(created.start.item.explicits).toEqual([])
-    expect(localStorage.getItem('hephaistos.support.v1:run')).toBe(record)
+    expect(localStorage.getItem('hephaistos.support.v2:[null,"run"]')).toBe(
+      record,
+    )
   },
 )
 it('preserves the stale draft and saved result on catalog failure and recovers on retry', async () => {
@@ -1062,7 +1064,9 @@ it('preserves the stale draft and saved result on catalog failure and recovers o
   expect(screen.getByLabelText('Starting item text')).toHaveValue(
     'previous item text',
   )
-  expect(localStorage.getItem('hephaistos.support.v1:run')).toBe(record)
+  expect(localStorage.getItem('hephaistos.support.v2:[null,"run"]')).toBe(
+    record,
+  )
   failed = false
   fireEvent.click(reload)
   await waitFor(() => expect(reload).toBeEnabled())
@@ -1073,7 +1077,9 @@ it('preserves the stale draft and saved result on catalog failure and recovers o
       screen.getByRole('button', { name: 'Start Crafting' }),
     ).toBeEnabled(),
   )
-  expect(localStorage.getItem('hephaistos.support.v1:run')).toBe(record)
+  expect(localStorage.getItem('hephaistos.support.v2:[null,"run"]')).toBe(
+    record,
+  )
 })
 it('rejects a mixed ruleset bootstrap without relabeling the old item', async () => {
   const record = restoredRulesDraft()
@@ -1099,7 +1105,9 @@ it('rejects a mixed ruleset bootstrap without relabeling the old item', async ()
   expect(screen.getByLabelText('Starting item text')).toHaveValue(
     'previous item text',
   )
-  expect(localStorage.getItem('hephaistos.support.v1:run')).toBe(record)
+  expect(localStorage.getItem('hephaistos.support.v2:[null,"run"]')).toBe(
+    record,
+  )
 })
 
 it('allows exactly one explicit fracture and prevents rarity loss until it is switched off', async () => {

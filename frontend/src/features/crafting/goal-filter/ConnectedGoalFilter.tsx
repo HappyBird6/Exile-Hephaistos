@@ -1,3 +1,4 @@
+import { accountScope } from '../../account/auth'
 import { createPortal } from 'react-dom'
 import { craftingFetch as fetch } from '../../../shared/gameIdTransport'
 import { qualityWorkGoal } from './qualityWorkGoal'
@@ -302,19 +303,26 @@ function ConnectedEditor({
         : (saved ?? empty),
     )
   })
+  const [draftOwner] = useState(accountScope)
   const goal = useStore(editor, (state) => state.goal)
   const [storageFailed, setStorageFailed] = useState(false)
   useEffect(() => {
     if (!compact) return
-    const persist = () =>
-      setStorageFailed(!saveSupport(storageKey, editor.getState().goal))
+    let pending = true
+    const persist = () => {
+      pending = false
+      setStorageFailed(
+        !saveSupport(storageKey, editor.getState().goal, draftOwner),
+      )
+    }
     const timer = setTimeout(persist, 250)
     window.addEventListener('pagehide', persist)
     return () => {
+      if (pending && accountScope() !== draftOwner) persist()
       clearTimeout(timer)
       window.removeEventListener('pagehide', persist)
     }
-  }, [compact, goal, editor, storageKey])
+  }, [compact, goal, editor, storageKey, draftOwner])
   useEffect(() => {
     if (
       compact &&
@@ -413,7 +421,8 @@ function ConnectedEditor({
                 collapsedByGroupId: {},
                 presentedTypes: {},
               }))
-              if (compact) setStorageFailed(!saveSupport(storageKey, goal))
+              if (compact)
+                setStorageFailed(!saveSupport(storageKey, goal, draftOwner))
               setResetGeneration((n) => n + 1)
             }}
           >
@@ -459,7 +468,7 @@ function ConnectedEditor({
                   collapsedByGroupId: {},
                   presentedTypes: {},
                 }))
-                setStorageFailed(!saveSupport(storageKey, saved))
+                setStorageFailed(!saveSupport(storageKey, saved, draftOwner))
                 setResetGeneration((n) => n + 1)
               })
             }}

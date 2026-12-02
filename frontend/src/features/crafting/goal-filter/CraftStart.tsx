@@ -124,6 +124,7 @@ export function CraftStart({
       ...restoredStart(storagePrefix + 'start'),
     })),
   )
+  const [draftOwner] = useState(accountScope)
   const draft = useStore(editor)
   const [settingsExpanded, setSettingsExpanded] = useState(
     () =>
@@ -136,35 +137,44 @@ export function CraftStart({
   const persist = useCallback(() => {
     const d = editor.getState()
     setStorageFailed(
-      !saveSupport(storagePrefix + 'start', {
-        base: d.base,
-        testQualityChoice: d.testQualityChoice,
-        text: d.text,
-        item: d.item,
-        rulesetIdentity: d.rulesetIdentity,
-        abstractQuality40: d.abstractQuality40,
-        abstractQuality: d.abstractQuality,
-        editing: d.editing,
-        started: d.started,
-        levelEdited: d.levelEdited,
-        searchRequest: d.searchRequest,
-      }),
+      !saveSupport(
+        storagePrefix + 'start',
+        {
+          base: d.base,
+          testQualityChoice: d.testQualityChoice,
+          text: d.text,
+          item: d.item,
+          rulesetIdentity: d.rulesetIdentity,
+          abstractQuality40: d.abstractQuality40,
+          abstractQuality: d.abstractQuality,
+          editing: d.editing,
+          started: d.started,
+          levelEdited: d.levelEdited,
+          searchRequest: d.searchRequest,
+        },
+        draftOwner,
+      ),
     )
-  }, [editor, storagePrefix])
+  }, [editor, storagePrefix, draftOwner])
   useEffect(() => {
-    let timer: ReturnType<typeof setTimeout>
+    let timer: ReturnType<typeof setTimeout> | undefined
+    const flush = () => {
+      clearTimeout(timer)
+      timer = undefined
+      persist()
+    }
     const unsubscribe = editor.subscribe(() => {
       clearTimeout(timer)
-      timer = setTimeout(persist, 150)
+      timer = setTimeout(flush, 150)
     })
-    const flush = () => persist()
     window.addEventListener('pagehide', flush)
     return () => {
       unsubscribe()
+      if (timer !== undefined && accountScope() !== draftOwner) flush()
       clearTimeout(timer)
       window.removeEventListener('pagehide', flush)
     }
-  }, [editor, persist])
+  }, [editor, persist, draftOwner])
   const update = (value: Partial<Draft>) =>
     editor.setState({
       searchRequest: null,
@@ -740,6 +750,7 @@ export function CraftStart({
               saveSupport(
                 storagePrefix + 'settings-expanded',
                 !settingsExpanded,
+                draftOwner,
               )
             }}
           >

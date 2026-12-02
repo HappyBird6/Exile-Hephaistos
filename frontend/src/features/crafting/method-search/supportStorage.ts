@@ -1,5 +1,9 @@
 import type { GoalFilter } from '../goal-filter/types'
-const prefix = 'hephaistos.support.v1:'
+import { accountScope } from '../../account/auth'
+function storageKey(key: string, owner: string | null) {
+  if (key === 'workspace') return 'hephaistos.support.v1:workspace'
+  return 'hephaistos.support.v2:' + JSON.stringify([owner, key])
+}
 export function validGoal(value: unknown): value is GoalFilter {
   const g = value as GoalFilter
   return (
@@ -43,8 +47,9 @@ export function readSupport<T>(
   key: string,
   valid: (value: unknown) => value is T,
 ): T | null {
+  const address = storageKey(key, accountScope())
   try {
-    const raw = localStorage.getItem(prefix + key)
+    const raw = localStorage.getItem(address)
     if (!raw) return null
     if (raw.length > limit) throw new Error('Size')
     const value = JSON.parse(raw)
@@ -59,18 +64,22 @@ export function readSupport<T>(
     return value.data
   } catch {
     try {
-      localStorage.removeItem(prefix + key)
+      localStorage.removeItem(address)
     } catch {
       /* Storage can be unavailable. */
     }
     return null
   }
 }
-export function saveSupport(key: string, data: unknown): boolean {
+export function saveSupport(
+  key: string,
+  data: unknown,
+  owner = accountScope(),
+): boolean {
   try {
     const raw = JSON.stringify({ version: 1, savedAt: Date.now(), data })
     if (raw.length > limit) return false
-    localStorage.setItem(prefix + key, raw)
+    localStorage.setItem(storageKey(key, owner), raw)
     return true
   } catch {
     return false
