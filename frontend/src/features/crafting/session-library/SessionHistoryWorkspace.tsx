@@ -7,6 +7,8 @@ import { orderedFilms } from '../workbenchHistory'
 import { freshCraftMessages } from './freshCraftMessages'
 import { SessionDetail } from '../session-detail/SessionDetail'
 import { useEffect, useRef, useState } from 'react'
+import { priceMessages } from '../currency-prices/messages'
+import { acquisitionRouteMessages } from '../method-search/acquisitionRouteMessages'
 import { useI18n } from '../../../shared/i18n/i18n'
 import { historyMessages } from '../session-history/messages'
 import { localHistoryUrl } from '../session-history/transfer'
@@ -220,6 +222,12 @@ export function SessionHistoryWorkspace({
                 onSave={(value) => onRename(selected.id, value)}
               />
             </div>
+            {active && selected.projectedRouteChance?.assumesEligibleReveal && (
+              <details key={selected.id}>
+                <summary>{acquisitionRouteMessages[locale].rules}</summary>
+                {priceMessages[locale].assumedReveal}
+              </details>
+            )}
             {active && finalFrame && (
               <SessionDetail
                 film={selected}

@@ -79,8 +79,16 @@ function fixtureHistory() {
     }),
   }
 }
-function Example() {
-  const [history, setHistory] = useState(fixtureHistory)
+function Example({ conditional = false }: { conditional?: boolean } = {}) {
+  const [history, setHistory] = useState(() => {
+    const initial = fixtureHistory()
+    if (conditional)
+      initial.films[1]!.projectedRouteChance = {
+        probability: 0.4,
+        assumesEligibleReveal: true,
+      }
+    return initial
+  })
   const [expiresAt] = useState(() => Date.now() + 60000)
   const [deletion, setDeletion] = useState<FilmDeletion | null>(null)
   return (
@@ -320,4 +328,15 @@ it('paginates both lists in groups of ten and clamps the page after deletion', (
   expect(
     document.querySelector('.wb-session-card__actions')?.textContent,
   ).not.toContain('Save base favorite')
+})
+
+it('explains the eligible reveal condition only in the saved conditional session', () => {
+  setLocale('en')
+  render(<Example conditional />)
+  expect(screen.queryByText('Calculation rules')).toBeNull()
+  fireEvent.click(screen.getByRole('button', { name: 'Select session: Loved' }))
+  fireEvent.click(screen.getByText('Calculation rules'))
+  expect(
+    screen.getByText('assumes an eligible desecration target is revealed'),
+  ).toBeVisible()
 })
