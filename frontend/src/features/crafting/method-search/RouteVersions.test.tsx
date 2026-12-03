@@ -35,3 +35,20 @@ it('scrolls a long version list by dragging without selecting a version on relea
   fireEvent.click(button, { detail: 0 })
   expect(select).toHaveBeenCalledWith(13)
 })
+
+it('has one tab stop and selects a neighboring version with the arrow keys', () => {
+  const select = vi.fn()
+  render(
+    <RouteVersions
+      label="Version"
+      indices={[2, 7, 9]}
+      selected={7}
+      onSelect={select}
+    />,
+  )
+  const buttons = screen.getAllByRole('button')
+  expect(buttons.map((b) => b.tabIndex)).toEqual([-1, 0, -1])
+  fireEvent.keyDown(buttons[1], { key: 'ArrowRight' })
+  expect(buttons[2]).toHaveFocus()
+  expect(select).toHaveBeenCalledWith(9)
+})

@@ -76,6 +76,17 @@ export function RouteVersions({
             className="wb-session-card__overview"
             aria-label={label + ' ' + roman(i + 1)}
             aria-pressed={index === selected}
+            tabIndex={index === selected ? 0 : -1}
+            onKeyDown={(e) => {
+              if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return
+              e.preventDefault()
+              const next =
+                (i + (e.key === 'ArrowRight' ? 1 : -1) + indices.length) %
+                indices.length
+              const sibling = e.currentTarget.parentElement?.children[next]
+              if (sibling instanceof HTMLButtonElement) sibling.focus()
+              onSelect(indices[next])
+            }}
             onClick={() => onSelect(index)}
           >
             {roman(i + 1)}
