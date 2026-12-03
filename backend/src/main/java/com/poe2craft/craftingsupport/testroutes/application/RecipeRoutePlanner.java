@@ -3720,7 +3720,14 @@ public final class RecipeRoutePlanner {
     if (c.move().action().startsWith("ARTIFICER+") || c.move().socketIndex() != null) return false;
     if (rune.equals("Legacy_of_Serles_Grit"))
       return c.move().action().equals("BLACKSMITHS_WHETSTONE");
-    if (rune.equals("Astrids_Creativity")) return Step.replacementEssence(c.move().action());
+    if (rune.equals("Astrids_Creativity")) {
+      if (Step.replacementEssence(c.move().action())) return true;
+      return card.options().stream()
+          .filter(option -> option.number() == c.target())
+          .flatMap(option -> option.tiers().values().stream())
+          .flatMap(Collection::stream)
+          .anyMatch(source -> source.label().equals("C") && c.move().action().equals(source.id()));
+    }
     if (rune.equals("Serles_Triumph"))
       return c.target() > 0
           && allowed.get(c.target()).stream()
