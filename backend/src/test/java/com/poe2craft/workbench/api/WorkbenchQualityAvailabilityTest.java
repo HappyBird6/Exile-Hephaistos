@@ -17,6 +17,7 @@ import com.poe2craft.shared.item.CatalystQuality;
 import com.poe2craft.shared.item.ItemObservations;
 import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ModifierDefinition.AffixType;
+import com.poe2craft.shared.item.ModifierInstance;
 import com.poe2craft.shared.item.text.ItemTextService;
 import com.poe2craft.shared.ruleset.api.RulesetBoundary;
 import com.poe2craft.workbench.application.ModifierReferenceService;
@@ -106,6 +107,16 @@ class WorkbenchQualityAvailabilityTest {
                 .asInt())
         .isEqualTo(action.endsWith("_INFUSER") ? 17 : 20);
 
+    var unmarked = new AbyssCraftingState(plain, List.of(), null);
+    var unmarkedResult =
+        request("abyss/currency", Map.of("state", unmarked, "action", action, "activeOmens", omens))
+            .andExpect(status().isOk())
+            .andExpect(jsonPath("$.applied").value(true))
+            .andReturn()
+            .getResponse()
+            .getContentAsByteArray();
+    assertThat(mapper.readTree(unmarkedResult).requiredAt("/state/item")).isEqualTo(expected);
+
     var hidden =
         AbyssCraftingState.from(
             rare.withDesecrated(
@@ -144,6 +155,87 @@ class WorkbenchQualityAvailabilityTest {
       expectedItem.set("observations", mapper.valueToTree(displayOnly));
       assertThat(after.required("item")).isEqualTo(expectedItem);
     }
+  }
+
+  /** 마지막 훼손 표식이 사라진 체크포인트도 일반 장비와 같은 품질 판정을 받고 저장된 슬롯을 보존한다. */
+  @ParameterizedTest
+  @CsvSource({"ARMOURERS_SCRAP,20,false", "VAAL_ARMOURERS_INFUSER,10,true"})
+  void appliesQualityToUnmarkedCheckpointWithUnresolvedAugments(
+      String currency, int quality, boolean infused) throws Exception {
+    var base = crafting.initial("body", 82).state();
+    var item =
+        new ItemState(
+                base.snapshotId(),
+                base.baseItemId(),
+                82,
+                ItemState.Rarity.RARE,
+                base.implicits(),
+                List.of(),
+                Set.of())
+            .withEquipmentQuality(0)
+            .withObservations(
+                new ItemObservations(
+                    null, List.of("Unknown installed modifier effect"), List.of()));
+    var strength =
+        new ModifierInstance(
+            "rusted-cuirass:suffix:of-the-brute", Map.of("additional_strength", 6L));
+    var life =
+        new ModifierInstance("rusted-cuirass:prefix:hale", Map.of("base_maximum_life", 15L), true);
+    var slots =
+        List.of(
+            new AbyssCraftingState.Slot("currency-5", AffixType.SUFFIX, strength, false),
+            new AbyssCraftingState.Slot("explicit-3", AffixType.PREFIX, life, false));
+    var checkpoint = new AbyssCraftingState(item, slots, null);
+    var dormant = List.of(WorkbenchOmen.WHITTLING.id());
+    var listed = "$[?(@.action == '" + currency + "')].available";
+    assertThat(checkpoint.storedItem().desecrated()).isEmpty();
+    request("actions", Map.of("state", checkpoint.storedItem(), "activeOmens", dormant))
+        .andExpect(status().isOk())
+        .andExpect(jsonPath(listed, contains(true)));
+    var bytes =
+        request(
+                "abyss/currency",
+                Map.of("state", checkpoint, "action", currency, "activeOmens", dormant))
+            .andExpect(status().isOk())
+            .andExpect(jsonPath("$.applied").value(true))
+            .andExpect(jsonPath("$.remainingOmens", contains(WorkbenchOmen.WHITTLING.id())))
+            .andExpect(jsonPath("$.consumedOmens").isEmpty())
+            .andReturn()
+            .getResponse()
+            .getContentAsByteArray();
+    var expected =
+        new AbyssCraftingState(
+            item.withEquipmentQuality(quality).withQualityInfused(infused), slots, null);
+    assertThat(mapper.readTree(bytes).required("state"))
+        .isEqualTo(mapper.readTree(mapper.writeValueAsBytes(expected)));
+    request("actions", Map.of("state", expected.storedItem()))
+        .andExpect(status().isOk())
+        .andExpect(jsonPath(listed, contains(false)));
+    request("abyss/currency", Map.of("state", expected, "action", currency, "activeOmens", dormant))
+        .andExpect(status().isOk())
+        .andExpect(jsonPath("$.applied").value(false))
+        .andExpect(jsonPath("$.remainingOmens", contains(WorkbenchOmen.WHITTLING.id())));
+
+    // 훼손 표식이 없어도 다른 제작은 미확인 증강의 영향을 받고, 잘못된 슬롯은 품질 화폐로도 사용할 수 없다.
+    request("abyss/currency", Map.of("state", checkpoint, "action", "EXALTED"))
+        .andExpect(status().isUnprocessableEntity());
+    var revealed =
+        new AbyssCraftingState(
+            item,
+            List.of(new AbyssCraftingState.Slot("currency-5", AffixType.SUFFIX, strength, true)),
+            null);
+    request("actions", Map.of("state", revealed.storedItem()))
+        .andExpect(status().isOk())
+        .andExpect(jsonPath(listed, contains(false)));
+    request("abyss/currency", Map.of("state", revealed, "action", currency))
+        .andExpect(status().isUnprocessableEntity());
+    var wrongSide =
+        new AbyssCraftingState(
+            item,
+            List.of(new AbyssCraftingState.Slot("explicit-3", AffixType.SUFFIX, life, false)),
+            null);
+    request("abyss/currency", Map.of("state", wrongSide, "action", currency))
+        .andExpect(status().isUnprocessableEntity());
   }
 
   /** 실제 규칙 헤더로 작업대 요청을 보내 응답 상태·본문을 검사할 수 있게 한다. */

@@ -27,6 +27,7 @@ import com.poe2craft.shared.item.ItemState;
  *   <li>{@code caster(baseItemId)}: 등록 장비 종류가 마법봉·지팡이·셉터인지 반환한다.
  *   <li>{@code martial(baseItemId)}: 등록된 무술 무기인지 반환한다. 육척봉도 여기에 속한다.
  *   <li>{@code isQuality(action)}: 품질을(를) 여부를 판정한다. 입력: {@code action}(행동). 반환: {@code boolean}.
+ *   <li>{@code isQualityOrInfuser(action)}: 기존 옵션을 보존하는 장비 품질 화폐와 주입기를 판정한다.
  *   <li>{@code refusal(state, action)}: refusal 처리에서 {@code state.conditions}, {@code
  *       state.rarity}을(를) 사용한다. 입력: {@code state}(상태), {@code action}(행동). 반환: {@code String}.
  *   <li>{@code maximum(state)}: 최대값 처리에서 {@code AugmentCraftingRules.maximumQuality}을(를) 사용한다. 입력:
@@ -63,6 +64,11 @@ public final class QualityCurrencyRules {
     return action == WorkbenchCurrency.ARMOURERS_SCRAP
         || action == WorkbenchCurrency.BLACKSMITHS_WHETSTONE
         || action == WorkbenchCurrency.ARCANISTS_ETCHER;
+  }
+
+  /** 장비 품질 화폐와 바알 주입기는 기존 옵션과 훼손 슬롯을 변경하지 않는다. */
+  static boolean isQualityOrInfuser(WorkbenchCurrency action) {
+    return isQuality(action) || QualityInfuserRules.supports(action);
   }
 
   public static String refusal(ItemState state, WorkbenchCurrency action) {

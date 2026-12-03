@@ -119,7 +119,10 @@ public final class AbyssCurrencyExecutor {
     var omens = activeOmens == null ? Set.<String>of() : Set.copyOf(activeOmens);
     boolean sanctifying =
         action == WorkbenchCurrency.DIVINE && omens.contains(WorkbenchOmen.SANCTIFICATION.id());
-    if (sanctifying) state.validateStructure(catalog);
+    boolean quality = QualityCurrencyRules.isQualityOrInfuser(action);
+    boolean unmarkedQuality =
+        quality && state.slots().stream().noneMatch(AbyssCraftingState.Slot::desecrated);
+    if (sanctifying || unmarkedQuality) state.validateStructure(catalog);
     else state.validate(catalog);
     if (!state.item().conditions().isEmpty())
       return blocked(state, action, omens, "ITEM_CONDITION");
@@ -138,31 +141,23 @@ public final class AbyssCurrencyExecutor {
       return new Result(
           next, action, true, "", List.of(WorkbenchOmen.LIGHT.id()), List.copyOf(remaining));
     }
-    boolean hidden = state.slots().stream().anyMatch(s -> s.modifier() == null);
-    boolean valuesOnly =
-        action == WorkbenchCurrency.DIVINE
-            || QualityInfuserRules.supports(action)
-            || QualityCurrencyRules.isQuality(action)
-            || action == WorkbenchCurrency.ARTIFICER
-            || action.catalystType() != null;
     try {
-      if (sanctifying) {
+      if (sanctifying || unmarkedQuality) {
         if (state.offer() != null)
           return blocked(state, action, omens, "RESOLVE_OFFER_BEFORE_CURRENCY");
-        // 축성은 원래 수치와 슬롯을 보존하고 명시 옵션의 표시 배율만 추가한다.
+        // 축성과 표식이 없는 장비의 품질 작업은 화폐 결과의 아이템 필드만 반영하고 저장된 슬롯을 보존한다.
         var result = simulator.apply(state.storedItem(), action, omens, random);
         if (!result.applied()) return blocked(state, action, omens, result.reason());
         var next =
             new AbyssCraftingState(
-                state.item().withSanctification(result.state().sanctification()),
-                state.slots(),
-                state.offer());
-        next.validate(catalog);
+                AbyssCraftingState.withExplicits(result.state(), List.of()), state.slots(), null);
+        next.validateStructure(catalog);
         return new Result(
             next, action, true, result.reason(), result.consumedOmens(), result.remainingOmens());
       }
       if (action.baseAction() == CraftingAction.EXALTED)
         return exaltTransition(state, action, omens, random, null).outcome();
+      boolean hidden = hasHidden(state);
       // 미공개 슬롯은 분열의 사용 조건에 필요하므로 실제 슬롯을 보존한 상태로 작업대에 전달한다.
       if (hidden
           && action == WorkbenchCurrency.FRACTURING
@@ -171,6 +166,11 @@ public final class AbyssCurrencyExecutor {
         return concreteTransition(state, action, omens, random, null).outcome();
       // The concrete sampler knows existing item values, quality, socket and omen rules.
       // Hidden slots are opaque and can only bypass it for operations that cannot change slots.
+      boolean valuesOnly =
+          action == WorkbenchCurrency.DIVINE
+              || quality
+              || action == WorkbenchCurrency.ARTIFICER
+              || action.catalystType() != null;
       if (!hidden || valuesOnly)
         return concreteTransition(state, action, omens, random, null).outcome();
       // Known slot-changing rules already count hidden slots, protect fractures and enforce

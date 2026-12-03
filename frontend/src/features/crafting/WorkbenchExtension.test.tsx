@@ -29,7 +29,9 @@ import {
   startFilm,
   recordAbyss,
   LocalFilmRepository,
+  currentFrame,
 } from './workbenchHistory'
+import { topBase } from './topBases'
 import { HistoryCard } from './session-history/HistoryCard'
 
 let client: QueryClient
@@ -533,4 +535,84 @@ describe('Workbench extensions', () => {
       ),
     ).rejects.toThrow('verify')
   })
+})
+
+it('uses scrap on restored ordinary slots while keeping their IDs and unresolved Augment observations', async () => {
+  const catalog = {
+    ...initialFixture,
+    state: {
+      ...initialFixture.state,
+      baseItemId: topBase('soldier')!.id,
+      implicits: [],
+    },
+    equipmentQuality: 0,
+  }
+  const state: ConcreteItem = {
+    ...concreteInitial(catalog),
+    rarity: 'RARE',
+    desecrated: [],
+    explicits: [{ modifierId: 'p', values: { life: 17 } }],
+    observations: {
+      socketCount: null,
+      augmentEffects: ['Unknown installed modifier effect'],
+      grantedSkills: [],
+    },
+  }
+  const abyss = abyssFromConcrete(state, catalog)
+  abyss.slots[0]!.id = 'remaining-slot-7'
+  const improved = { ...abyss, item: { ...abyss.item, equipmentQuality: 20 } }
+  const history = startFilm(
+    emptyFilms(),
+    state,
+    'armour',
+    catalog.rulesetIdentity,
+  )
+  currentFrame(history)!.abyss = abyss
+  const repo = new LocalFilmRepository(localStorage)
+  repo.save(history)
+  client.setQueryData(['crafting', 'initial', 'soldier', 82, 'manual'], catalog)
+  const apply = vi.fn<(body: unknown) => Response>(() =>
+    jsonResponse({
+      state: improved,
+      action: 'ARMOURERS_SCRAP',
+      applied: true,
+      reason: '',
+      consumedOmens: [],
+      remainingOmens: [],
+    }),
+  )
+  vi.stubGlobal('fetch', (input: RequestInfo | URL, init?: RequestInit) => {
+    if (String(input).includes('/initial?'))
+      return Promise.resolve(jsonResponse(catalog))
+    if (String(input).endsWith('/abyss/currency'))
+      return Promise.resolve(apply(JSON.parse(String(init?.body))))
+    return fixtureFetch(input, init)
+  })
+  const mounted = show()
+  await screen.findByText(/17.*maximum Life/)
+  await waitFor(() => expect(currencyButton("Armourer's Scrap")).toBeEnabled())
+  fireEvent.contextMenu(currencyButton("Armourer's Scrap"))
+  fireEvent.click(
+    screen.getByRole('button', {
+      name: 'Use selected currency on the central item',
+    }),
+  )
+  await waitFor(() => expect(repo.load().cursor).toBe(1))
+  expect(apply.mock.calls).toEqual([
+    [{ state: abyss, action: 'ARMOURERS_SCRAP', activeOmens: [] }],
+  ])
+  const expected = {
+    state: { ...state, equipmentQuality: 20 },
+    abyss: improved,
+  }
+  expect(currentFrame(repo.load())).toMatchObject(expected)
+  mounted.unmount()
+  client.clear()
+  client = new QueryClient({ defaultOptions: { queries: { retry: false } } })
+  client.setQueryData(['crafting', 'initial', 'soldier', 82, 'manual'], catalog)
+  show()
+  await waitFor(() =>
+    expect(screen.getByRole('article')).toHaveTextContent('Quality: +20%'),
+  )
+  expect(currentFrame(repo.load())).toMatchObject(expected)
 })
