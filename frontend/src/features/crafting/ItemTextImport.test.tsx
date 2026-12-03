@@ -10,7 +10,11 @@ import {
 import { afterEach, beforeEach, expect, it, vi } from 'vitest'
 import { CraftingPage } from './CraftingPage'
 import { useItemDraft } from './draft'
-import { initialFixture } from '../../shared/test/craftingFixtures'
+import hammer from '../../../../backend/src/main/resources/catalog/fortified-hammer/catalog.json'
+import {
+  initialFixture,
+  jsonResponse,
+} from '../../shared/test/craftingFixtures'
 import { concreteInitial } from './workbenchApi'
 import { emptyFilms, historyStorageKey, startFilm } from './workbenchHistory'
 import {
@@ -87,6 +91,64 @@ it('uses one action to validate and apply while preserving the previous session'
   )
   expect(document.querySelector('.bench-item-card')).not.toHaveTextContent(
     'Original imported document',
+  )
+})
+it('stores the prepared item key when importing a socketed Fortified Hammer', async () => {
+  const input = await open()
+  const source =
+    'Item Class: One Hand Maces\nRarity: Rare\nImported Mace\nFortified Hammer\n--------\nItem Level: 82'
+  const state = {
+    ...root,
+    snapshotId: hammer.metadata.snapshotId,
+    baseItemId: hammer.base.id,
+    rarity: 'RARE',
+    implicits: [
+      {
+        modifierId: hammer.base.implicitModifierId,
+        values: { 'local_weapon_daze_chance_%': 40 },
+      },
+    ],
+    augmentSockets: 1,
+    installedAugments: [{ slotIndex: 0, augmentId: 'Serles_Triumph' }],
+  }
+  client.setQueryData(
+    ['crafting', 'initial', 'fortified-hammer', 82, 'manual'],
+    {
+      ...initialFixture,
+      metadata: hammer.metadata,
+      baseRules: hammer.base,
+      compatibilityId: 'base-key',
+      state: {
+        ...initialFixture.state,
+        snapshotId: state.snapshotId,
+        baseItemId: state.baseItemId,
+        implicits: state.implicits,
+      },
+      modifiers: Object.fromEntries(hammer.modifiers.map((m) => [m.id, m])),
+    },
+  )
+  vi.stubGlobal('fetch', (url: RequestInfo | URL, init?: RequestInit) =>
+    String(url).endsWith('/prepare-text')
+      ? Promise.resolve(
+          jsonResponse({
+            parsed: {
+              ...parsedTextFixture(source),
+              displayBase: 'Fortified Hammer',
+              itemClass: 'One Hand Maces',
+            },
+            mapping: { mapped: true, state, issues: [] },
+            compatibilityId: 'equipped-key',
+          }),
+        )
+      : editorFixtureFetch(url, init),
+  )
+  fireEvent.change(input, { target: { value: source } })
+  apply()
+  await waitFor(() =>
+    expect(history().films[1]?.frames[0]).toMatchObject({
+      compatibilityId: 'equipped-key',
+      state,
+    }),
   )
 })
 it.each(['button', 'escape', 'backdrop'])(

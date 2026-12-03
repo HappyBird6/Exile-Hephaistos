@@ -12,6 +12,7 @@ import { applyCurrency, concreteInitial } from './workbenchApi'
 import { freshSession } from './session-library/freshSession'
 import bases from './topBases.json'
 import {
+  frameCompatibilityId,
   recordCraft,
   forkFilm,
   viewFrame,
@@ -303,6 +304,61 @@ it('keeps per-item identity when rewinding into a separate craft film', async ()
   )
   expect(currentFilm(branched)?.compatibilityId).toBe('equipped-key')
   expect(branched.films[0]).toEqual(original)
+})
+
+it('restores the equipped rules at the install frame and inherits them only forward', async () => {
+  vi.stubGlobal('fetch', vi.fn(fixtureFetch))
+  const identity = initialFixture.rulesetIdentity
+  const result = await applyCurrency(
+    root,
+    'TRANSMUTATION',
+    initialFixture.modifiers,
+    signal(),
+    [],
+    identity,
+  )
+  const installed = {
+    ...result.state,
+    augmentSockets: 1,
+    installedAugments: [{ slotIndex: 0, augmentId: 'Serles_Triumph' }],
+  }
+  const history = recordCraft(
+    startFilm(emptyFilms(), root, 'mace', identity, undefined, 'base-key'),
+    root,
+    {
+      ...result,
+      action: 'INSTALL_AUGMENT',
+      state: installed,
+      compatibilityId: 'equipped-key',
+    },
+    'install',
+  )
+  const complete = recordCraft(
+    history,
+    installed,
+    { ...result, state: installed },
+    'next',
+  )
+  const { documentFor, decodeDocument } =
+    await import('./session-history/transfer')
+  const film = decodeDocument(
+    JSON.stringify(documentFor(currentFilm(complete)!)),
+  ).film
+  const keys = () => film.frames.map((f) => frameCompatibilityId(film, f))
+  expect(keys()).toEqual(['base-key', 'equipped-key', 'equipped-key'])
+  expect(film.frames[2]?.compatibilityId).toBeUndefined()
+  for (const [index, key] of keys().entries()) {
+    const fork = forkFilm(
+      viewFrame(complete, index),
+      film.frames[index]!.state,
+      'fork',
+      identity,
+      'base-key',
+    )
+    expect(currentFilm(fork)?.compatibilityId).toBe(key)
+  }
+  delete film.frames[1]!.compatibilityId
+  expect(keys()).toEqual(['base-key', undefined, undefined])
 })
 
 it('uses the new checkpoint key when the source item or ruleset differs', () => {
