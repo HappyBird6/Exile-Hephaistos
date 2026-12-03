@@ -12,6 +12,7 @@ import com.poe2craft.craftingsupport.goal.domain.GoalFilter.*;
 import com.poe2craft.craftingsupport.goal.infrastructure.BundledGoalCatalogs;
 import com.poe2craft.craftingsupport.goal.infrastructure.GoalDefinitionsLoader;
 import com.poe2craft.shared.item.ItemState;
+import com.poe2craft.shared.item.ManualRevealCatalog;
 import com.poe2craft.shared.item.ModifierDefinition;
 import com.poe2craft.shared.item.ModifierInstance;
 import java.math.BigDecimal;
@@ -35,7 +36,8 @@ class GoalCatalogParityTest {
     var solar = cfg.itemCatalog(cfg.workbenchDefinitions());
     var workbench =
         cfg.workbenchService(solar, cfg.workbenchSimulator(solar, cfg.craftingEngine(solar)));
-    var catalogs = BundledGoalCatalogs.load(workbench);
+    var catalogs =
+        BundledGoalCatalogs.load(workbench).stream().map(ManualRevealCatalog::enrich).toList();
     assertThat(catalogs).hasSize(179);
     var index = new GoalCatalogIndex(catalogs, GoalDefinitionsLoader.load());
     for (var source : catalogs) {
@@ -44,10 +46,22 @@ class GoalCatalogParityTest {
             index.catalog(new Context(source.metadata().snapshotId(), source.base().id(), level));
         assertThat(goalCatalog.issues()).isEmpty();
         assertThat(goalCatalog.sourceModifiers()).isEqualTo(source.modifiers());
-        var ids = goalCatalog.stats().stream().map(GoalCatalog.Stat::statId).toList();
+        var ids =
+            goalCatalog.stats().stream()
+                .map(GoalCatalog.Stat::statId)
+                .collect(java.util.stream.Collectors.toSet());
         for (var modifier : source.modifiers().values())
-          for (var stat : modifier.stats())
-            assertThat(ids).contains(GoalCatalogIndex.id(modifier.layer().name(), stat.id()));
+          for (var stat : modifier.stats()) {
+            // Each synthetic display field belongs to one concrete option. Ordinary source IDs
+            // retain their old aggregate meaning, including stats with separate side selectors.
+            String key = stat.id();
+            if (modifier.individualGoal())
+              key =
+                  stat.equals(modifier.stats().getFirst())
+                      ? modifier.id()
+                      : modifier.id() + "/" + key;
+            assertThat(ids).contains(GoalCatalogIndex.id(modifier.layer().name(), key));
+          }
       }
     }
     var service = new GoalFilterService(index);
