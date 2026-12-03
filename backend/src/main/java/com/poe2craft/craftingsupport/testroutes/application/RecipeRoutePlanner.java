@@ -532,14 +532,16 @@ public final class RecipeRoutePlanner {
 
     /** 반환된 경로만 참조하는 응답 상태 사전의 번호로 실제 단계들을 다시 연결한다. */
     private Route remapStates(Map<Integer, Integer> indices) {
+      return remapStates(i -> indices.computeIfAbsent(i, unused -> indices.size()));
+    }
+
+    Route remapStates(java.util.function.IntUnaryOperator remap) {
       return new Route(
           cardIndex,
           order,
           steps,
           probability,
-          stateIndices.stream()
-              .map(i -> indices.computeIfAbsent(i, unused -> indices.size()))
-              .toList(),
+          stateIndices.stream().map(remap::applyAsInt).toList(),
           probabilityBounds,
           lucky,
           fractureStrategy);
@@ -892,7 +894,6 @@ public final class RecipeRoutePlanner {
   private final Map<Route, Chance> withoutDivineLimit = new IdentityHashMap<>();
 
   private final List<Route> routes = new ArrayList<>();
-
 
   private final Map<ItemState, Integer> stateIndices;
   private final List<Step> fixedSteps;
@@ -1438,6 +1439,88 @@ public final class RecipeRoutePlanner {
     return new Result(List.of(), verified, List.of(), trace);
   }
 
+  /**
+   * Conditional search starts at the actual observation. Its history still carries quality work,
+   * previous bone reservations and the rule against repeating an unchanged preparation.
+   */
+  record RecoveryRequest(
+      Predicate<ItemState> matches,
+      boolean presenceOnly,
+      Integer quality,
+      Set<String> numeric,
+      WorkbenchCurrency catalyst,
+      Predicate<ItemState> heldValuesMatch) {}
+
+  record RecoveryResult(Route route, int used, boolean limited) {}
+
+  static RecoveryResult resumeExalt(
+      WorkbenchSimulator simulator,
+      RouteCards.Card card,
+      int cardIndex,
+      RecoveryRequest request,
+      List<Step> prefix,
+      List<ItemState> frames,
+      String addedId,
+      RecipeBranchExamples.Policy policy,
+      int budget,
+      Map<ItemState, Integer> stateIndices) {
+    boolean consume = policy == RecipeBranchExamples.Policy.CONSUME;
+    Predicate<ItemState> goal =
+        consume
+            ? request
+                .matches()
+                .and(
+                    item ->
+                        item.explicits().stream().noneMatch(m -> m.modifierId().equals(addedId)))
+            : request.matches();
+    var planner =
+        new RecipeRoutePlanner(
+            simulator,
+            cardIndex,
+            card,
+            goal,
+            budget,
+            request.presenceOnly(),
+            request.quality(),
+            request.catalyst(),
+            stateIndices,
+            null,
+            false,
+            request.numeric(),
+            new OmenBudget(budget),
+            new SearchTrace(),
+            request.heldValuesMatch());
+    planner.recovery = true;
+    if (policy == RecipeBranchExamples.Policy.KEEP) planner.keepForRecovery = addedId;
+    if (consume) planner.stateGroups.distinguish(addedId);
+    Witness parent = null;
+    for (int i = 0; i < frames.size() - 1; i++)
+      parent = new Witness(frames.get(i), parent, false, false, false);
+    var item = frames.getLast();
+    var initial = new Distribution(null);
+    initial.add(item, RevealTierMass.known(Fraction.ONE), parent, planner.stateGroups);
+    planner.explore(prefix, initial);
+    int used = Math.max(1, budget - planner.remaining);
+    if (planner.routes.isEmpty())
+      return new RecoveryResult(
+          null, used, planner.trace.budgetSkippedStates > 0 || planner.remaining == 0);
+    var full = planner.routes.getFirst();
+    var steps = List.copyOf(full.steps().subList(prefix.size(), full.steps().size()));
+    var suffix =
+        new Route(
+            cardIndex,
+            steps.stream().flatMap(s -> s.acquired().stream()).toList(),
+            steps,
+            full.probability(),
+            List.copyOf(full.stateIndices().subList(prefix.size(), full.stateIndices().size())),
+            full.probabilityBounds(),
+            full.lucky());
+    return new RecoveryResult(suffix, used, false);
+  }
+
+  private boolean recovery;
+  private String keepForRecovery;
+
   /** 확정 작업과 경쟁하는 목표 엑잘을 늦추고, 같은 우선순위에서는 진행도·단계 수·등록 순서를 따른다. */
   private record Pending(
       List<Step> path, Distribution current, int progress, long sequence, boolean deferredDraw) {
@@ -1511,6 +1594,7 @@ public final class RecipeRoutePlanner {
       if (takeLucky) luckyWork += used;
       else regularWork += used;
       remaining = budget - used;
+      if (recovery && !routes.isEmpty()) break;
     }
   }
 
@@ -1675,6 +1759,7 @@ public final class RecipeRoutePlanner {
       }
       var protectedIds = new HashSet<>(before.values());
       protectedIds.retainAll(lowIds);
+      if (keepForRecovery != null) protectedIds.add(keepForRecovery);
       if (preserveCap) protectedIds.add(QualityLimitRules.BREACH_ID);
       boolean seeking =
           seekFirstChaos
@@ -1835,7 +1920,8 @@ public final class RecipeRoutePlanner {
       if (onlyFinishing && before.size() + 1 == allowed.size() && !revealToRestore.isEmpty())
         choices.removeIf(c -> !c.move().action().equals("REVEAL"));
       // 새 권고는 단일 결정 상태에서 비교하고, 고정 재생은 지정 ID의 모든 실제 부모 질량을 합친다.
-      if (!onlyFinishing
+      if (!recovery
+          && !onlyFinishing
           && !seeking
           && !fracturedDuringRoute
           && (essenceSlot == null || !essenceSlot.disposable())
@@ -2357,7 +2443,8 @@ public final class RecipeRoutePlanner {
                   s -> result.get(s).failure = result.get(s).failure.plus(parent.prior.weight));
           continue;
         }
-        if (omenBudget.left == 0) {
+        int omenAllowance = recovery ? Math.min(omenBudget.left, remaining) : omenBudget.left;
+        if (omenAllowance == 0) {
           interests.keySet().forEach(s -> result.get(s).complete = false);
           continue;
         }
@@ -2382,8 +2469,10 @@ public final class RecipeRoutePlanner {
         }
         int retryCount = 0;
         for (var tiers : retryInterests.values()) if (!tiers.isEmpty()) retryCount++;
-        var raw = WhittlingOutcomeLaw.calculate(simulator, item, move, omenBudget.left);
-        omenBudget.left -= Math.max(1, raw.outcomes().size());
+        var raw = WhittlingOutcomeLaw.calculate(simulator, item, move, omenAllowance);
+        int work = Math.max(1, raw.outcomes().size());
+        omenBudget.left -= work;
+        if (recovery) remaining -= work;
         if (!raw.complete()) interests.keySet().forEach(s -> result.get(s).complete = false);
         if (raw.complete() && raw.outcomes().isEmpty()) {
           interests
@@ -3504,7 +3593,7 @@ public final class RecipeRoutePlanner {
   }
 
   /** 정렬·표시할 때만 분수를 실수로 변환한다. */
-  private static Double decimal(Fraction value) {
+  static Double decimal(Fraction value) {
     return value == null
         ? null
         : new BigDecimal(value.numerator())

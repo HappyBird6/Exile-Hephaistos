@@ -20,6 +20,16 @@ final class RecipeStateGroups {
   /** 예약한 뼈가 이미 적용되고 공개 티어가 한 종류로 결정된 뒤, 목표 수치에 관여하지 않는 더미의 비교용 대표다. */
   private final Map<String, ModifierInstance> terminalDummies = new HashMap<>();
 
+  /** A recovery policy observes whether this particular modifier survived a replacement. */
+  void distinguish(String id) {
+    representatives
+        .entrySet()
+        .removeIf(e -> e.getKey().equals(id) || e.getValue().modifierId().equals(id));
+    terminalDummies
+        .entrySet()
+        .removeIf(e -> e.getKey().equals(id) || e.getValue().modifierId().equals(id));
+  }
+
   /** 제왕 추첨에 공유하는 읽기 전용 분류다. 카탈로그 초기화가 끝나면 모든 조회가 이 뷰를 재사용한다. */
   private final Map<String, ModifierInstance> finishingDummies =
       Collections.unmodifiableMap(terminalDummies);

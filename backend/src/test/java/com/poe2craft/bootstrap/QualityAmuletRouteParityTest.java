@@ -8,6 +8,7 @@ import com.fasterxml.jackson.databind.node.ArrayNode;
 import com.fasterxml.jackson.databind.node.ObjectNode;
 import com.poe2craft.configuration.BackendSettings;
 import com.poe2craft.craftingsupport.goal.domain.GoalFilter;
+import com.poe2craft.craftingsupport.testroutes.application.RecipeBranchExamples.Policy;
 import com.poe2craft.craftingsupport.testroutes.application.TestRouteService;
 import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
 import com.poe2craft.shared.item.ItemState;
@@ -149,6 +150,52 @@ class QualityAmuletRouteParityTest {
     assertThat(view.diagnostics().outcomeBudget()).isEqualTo(100000);
     assertThat(view.diagnostics().search().budgetSkippedStates).isZero();
     assertThat(view.routes()).hasSize(750);
+    var verify =
+        goals.compileTestRouteEvaluation(
+            item, mapper.treeToValue(input.required("goal"), GoalFilter.class));
+    var roll =
+        view.branchPoints().stream()
+            .filter(
+                p -> {
+                  if (p.stepIndex() != 6) return false;
+                  var steps = view.routes().get(p.routeIndex()).steps();
+                  return steps.get(6).action().equals("PERFECT_EXALTED")
+                      && steps.get(6).acquired().equals(List.of(3))
+                      && steps.get(1).acquired().equals(List.of(4))
+                      && steps.get(4).action().equals("CATALYST_NECROTIC");
+                })
+            .findFirst()
+            .orElseThrow();
+
+    for (var policy : Policy.values()) {
+      var tracked = policy == Policy.ACQUIRE ? "amulet:prefix:countess" : "amulet:prefix:athlete-s";
+      var event =
+          roll.outcomes().stream()
+              .filter(
+                  o ->
+                      o.exaltRecovery()
+                          && view.states().get(o.stateIndex()).explicits().stream()
+                              .anyMatch(m -> tracked.equals(m.modifierId())))
+              .findFirst()
+              .orElseThrow();
+      assertThat(event.outcomeProbability()).isStrictlyBetween(0d, 1d);
+      var suffix =
+          event.continuations().stream()
+              .filter(c -> c.policy() == policy)
+              .findFirst()
+              .orElseThrow()
+              .route();
+      assertThat(suffix.steps()).hasSameSizeAs(suffix.stateIndices()).isNotEmpty();
+      var frames = suffix.stateIndices().stream().map(view.states()::get).toList();
+      var last = frames.getLast();
+      assertThat(verify.apply(last).status()).isEqualTo(GoalFilter.Status.MATCH);
+      assertThat(last.catalystQuality().amount()).isEqualTo(40);
+      assertThat(last.explicits().stream().anyMatch(m -> m.modifierId().equals(tracked)))
+          .isEqualTo(policy != Policy.CONSUME);
+      if (policy == Policy.KEEP)
+        assertThat(frames)
+            .allMatch(f -> f.explicits().stream().anyMatch(m -> m.modifierId().equals(tracked)));
+    }
     var actual = mapper.readTree(mapper.writeValueAsBytes(view));
     try (var file =
         new GZIPInputStream(

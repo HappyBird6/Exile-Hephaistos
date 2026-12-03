@@ -10,12 +10,27 @@ import com.poe2craft.shared.crafting.domain.WorkbenchSimulator;
 import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ModifierDefinition.AffixType;
 import com.poe2craft.shared.item.ModifierInstance;
+import com.poe2craft.shared.probability.Fraction;
 import java.util.*;
 
 /** 완주 경로의 실제 예시 상태에서 같은 화폐의 다른 관측을 찾는다. 추천 확률이나 탐색 예산에는 더하지 않는다. */
 public final class RecipeBranchExamples {
   /** routeIndex와 stepIndex는 이 입력·행동을 처음 사용한 기록의 0 기반 위치다. */
-  public record Point(int routeIndex, int stepIndex, List<Outcome> outcomes) {}
+  public record Point(int routeIndex, int stepIndex, List<Outcome> outcomes) {
+    Point remap(java.util.function.IntUnaryOperator indices) {
+      return new Point(
+          routeIndex, stepIndex, outcomes.stream().map(o -> o.remap(indices)).toList());
+    }
+  }
+
+  public enum Policy {
+    ACQUIRE,
+    KEEP,
+    CONSUME
+  }
+
+  /** A suffix whose probability is conditional on the actual post-exalt state. */
+  public record Continuation(Policy policy, Route route) {}
 
   /** stateIndex는 관측 직후의 예시이며 acquired와 lost는 같은 사용에서 얻거나 잃은 목표 번호다. */
   public record Outcome(
@@ -23,13 +38,41 @@ public final class RecipeBranchExamples {
       List<Integer> acquired,
       List<Integer> lost,
       boolean consumedDesecratedSlot,
-      @JsonInclude(JsonInclude.Include.NON_DEFAULT) boolean blocked) {}
+      @JsonInclude(JsonInclude.Include.NON_DEFAULT) boolean blocked,
+      @JsonInclude(JsonInclude.Include.NON_DEFAULT) boolean exaltRecovery,
+      @JsonInclude(JsonInclude.Include.NON_NULL) Double outcomeProbability,
+      @JsonInclude(JsonInclude.Include.NON_EMPTY) List<Continuation> continuations) {
+    Outcome remap(java.util.function.IntUnaryOperator indices) {
+      var mapped =
+          continuations.stream()
+              .map(c -> new Continuation(c.policy(), c.route().remapStates(indices)))
+              .toList();
+      return new Outcome(
+          indices.applyAsInt(stateIndex),
+          acquired,
+          lost,
+          consumedDesecratedSlot,
+          blocked,
+          exaltRecovery,
+          outcomeProbability,
+          mapped);
+    }
+
+    public Outcome(
+        int stateIndex,
+        List<Integer> acquired,
+        List<Integer> lost,
+        boolean consumed,
+        boolean blocked) {
+      this(stateIndex, acquired, lost, consumed, blocked, false, null, List.of());
+    }
+  }
 
   /**
    * @param budget 요청별 예시 수집 예산
-   * @param used 예산 사용량. 결과가 없는 조회도 한 단위를 쓴다.
+   * @param used 한 단계 관측 열거 및 엑잘 후속 경로 검증에 함께 사용한 예산. 빈 조회도 한 단위를 쓴다.
    * @param inputsEvaluated 평가한 고유 입력 수
-   * @param outcomesEnumerated 예산에 반영한 전이 결과 수. 뼈의 한도 초과 확인용 결과는 제외한다.
+   * @param outcomesEnumerated 한 단계 관측 열거에서 예산에 반영한 결과 수. 뼈의 한도 초과 확인용 결과는 제외한다.
    * @param budgetLimited 예산 한도로 예시 수집을 생략했는지 여부
    */
   public record Stats(
@@ -52,6 +95,7 @@ public final class RecipeBranchExamples {
       boolean consumed,
       boolean removedTemporaryQualityCap,
       boolean blocked,
+      ItemState exaltState,
       Map<RevealCondition, Integer> remainingRevealConditions) {}
 
   /** 인스턴스별 상태를 사용하지 않는다. */
@@ -92,6 +136,18 @@ public final class RecipeBranchExamples {
       List<ItemState> original,
       Integer minimumQuality,
       int budget) {
+    return collect(simulator, start, cards, routes, original, minimumQuality, budget, null);
+  }
+
+  static Examples collect(
+      WorkbenchSimulator simulator,
+      ItemState start,
+      List<RouteCards.Card> cards,
+      List<Route> routes,
+      List<ItemState> original,
+      Integer minimumQuality,
+      int budget,
+      RecipeRoutePlanner.RecoveryRequest request) {
     var states = new ArrayList<>(original);
     var indices = new HashMap<ItemState, Integer>();
     for (int i = 0; i < original.size(); i++) indices.put(original.get(i), i);
@@ -149,6 +205,11 @@ public final class RecipeBranchExamples {
           }
           continue;
         }
+        boolean exaltRecovery =
+            request != null
+                && !step.acquired().isEmpty()
+                && Set.of("EXALTED", "GREATER_EXALTED", "PERFECT_EXALTED").contains(step.action());
+        var weights = new HashMap<ItemState, Fraction>();
         var examples = new LinkedHashMap<Observation, ItemState>();
         boolean temporaryCap = temporaryCaps.get(route.cardIndex());
         boolean temporaryCapPresent = temporaryCap && QualityLimitRules.hasBreach(before);
@@ -157,6 +218,8 @@ public final class RecipeBranchExamples {
         boolean replacementEssence = Step.replacementEssence(step.action());
         for (var outcome : law.outcomes()) {
           var after = outcome.state();
+          if (exaltRecovery && outcome.probability() != null)
+            weights.merge(after, outcome.probability(), Fraction::add);
           var lost = new ArrayList<Integer>();
           var acquired = new ArrayList<Integer>();
           for (var target : card.options()) {
@@ -191,30 +254,205 @@ public final class RecipeBranchExamples {
                   hiddenLoss != RecipeMoves.HiddenSlotLoss.NONE,
                   removedCap,
                   blocked,
+                  exaltRecovery ? after : null,
                   remainingRevealConditions(after)),
               after);
         }
         if (examples.size() < 2) continue;
         var outcomes = new ArrayList<Outcome>();
-        examples.forEach(
-            (event, item) -> {
-              int index =
-                  indices.computeIfAbsent(
-                      item,
-                      value -> {
-                        states.add(value);
-                        return states.size() - 1;
-                      });
-              outcomes.add(
-                  new Outcome(
-                      index, event.acquired(), event.lost(), event.consumed(), event.blocked()));
-            });
+        for (var e : examples.entrySet()) {
+          var event = e.getKey();
+          var item = e.getValue();
+          int index = stateIndex(item, states, indices);
+          boolean recovery =
+              exaltRecovery && !event.blocked() && !event.acquired().equals(step.acquired());
+          outcomes.add(
+              new Outcome(
+                  index,
+                  event.acquired(),
+                  event.lost(),
+                  event.consumed(),
+                  event.blocked(),
+                  recovery,
+                  recovery ? RecipeRoutePlanner.decimal(weights.get(item)) : null,
+                  List.of()));
+        }
         points.add(new Point(i, j, List.copyOf(outcomes)));
       }
     }
-    return new Examples(
-        List.copyOf(states),
-        List.copyOf(points),
-        new Stats(budget, budget - remaining, evaluated, enumerated, limited));
+    var recovered =
+        recoverExalts(simulator, request, start, cards, routes, points, states, indices, remaining);
+    var stats =
+        new Stats(
+            budget,
+            budget - recovered.remaining(),
+            evaluated,
+            enumerated,
+            limited || recovered.limited());
+    if (request == null) return new Examples(List.copyOf(states), recovered.points(), stats);
+    // Drop tried-but-unpublished examples while keeping every original completion index stable.
+    var published = new ArrayList<>(original);
+    var publishedIndices = new HashMap<Integer, Integer>();
+    java.util.function.IntUnaryOperator publish =
+        id -> {
+          if (id < original.size()) return id;
+          return publishedIndices.computeIfAbsent(
+              id,
+              k -> {
+                published.add(states.get(k));
+                return published.size() - 1;
+              });
+        };
+    var publishedPoints = recovered.points().stream().map(point -> point.remap(publish)).toList();
+    return new Examples(List.copyOf(published), publishedPoints, stats);
+  }
+
+  private record Recovery(List<Point> points, int remaining, boolean limited) {}
+
+  private static Recovery recoverExalts(
+      WorkbenchSimulator simulator,
+      RecipeRoutePlanner.RecoveryRequest request,
+      ItemState start,
+      List<RouteCards.Card> cards,
+      List<Route> routes,
+      List<Point> points,
+      List<ItemState> states,
+      Map<ItemState, Integer> indices,
+      int remaining) {
+    if (request == null || points.isEmpty())
+      return new Recovery(List.copyOf(points), remaining, false);
+    boolean limited = false;
+    record Job(Point point, int outcome, Policy policy, int peersLeft) {}
+    var first = new ArrayList<Job>();
+    var rest = new ArrayList<Job>();
+    // Open boards admit both preserving and spending a donor. Give these decision points and
+    // alternate target hits a turn before testing every modifier in a large Exalted pool.
+    var actionable =
+        points.stream()
+            .filter(point -> point.outcomes().stream().anyMatch(Outcome::exaltRecovery))
+            .toList();
+    if (actionable.isEmpty()) return new Recovery(List.copyOf(points), remaining, false);
+    var decisions =
+        new ArrayList<>(
+            actionable.stream()
+                .sorted(
+                    Comparator.comparingInt(
+                        p -> {
+                          var route = routes.get(p.routeIndex());
+                          var before =
+                              p.stepIndex() == 0
+                                  ? start
+                                  : states.get(route.stateIndices().get(p.stepIndex() - 1));
+                          // An empty starting board has no invested affix to protect yet.
+                          if (before.explicits().isEmpty()) return Integer.MAX_VALUE;
+                          return before.explicits().size()
+                              + (int)
+                                  before.desecrated().stream()
+                                      .filter(slot -> slot.modifierId() == null)
+                                      .count();
+                        }))
+                .toList());
+    // Keep the first visible recipe in the first round even if it has a more crowded board.
+    var firstVisible = actionable.getFirst();
+    if (decisions.getFirst() != firstVisible) {
+      decisions.remove(firstVisible);
+      decisions.add(1, firstVisible);
+    }
+    for (var point : decisions) {
+      var seen = new HashSet<List<Integer>>();
+      var representatives = new ArrayList<Job>();
+      for (int i = 0; i < point.outcomes().size(); i++) {
+        var outcome = point.outcomes().get(i);
+        if (!outcome.exaltRecovery()) continue;
+        var jobs = seen.add(outcome.acquired()) ? representatives : rest;
+        var policies =
+            outcome.acquired().isEmpty()
+                ? List.of(Policy.KEEP, Policy.CONSUME)
+                : List.of(Policy.ACQUIRE);
+        for (var policy : policies) jobs.add(new Job(point, i, policy, 1));
+      }
+      for (int i = 0; i < representatives.size(); i++) {
+        var job = representatives.get(i);
+        first.add(new Job(point, job.outcome(), job.policy(), representatives.size() - i));
+      }
+    }
+    first.addAll(rest);
+    var proofs = new IdentityHashMap<Outcome, List<Continuation>>();
+    for (var job : first) {
+      if (remaining == 0) {
+        limited = true;
+        break;
+      }
+      var point = job.point();
+      var route = routes.get(point.routeIndex());
+      int j = point.stepIndex();
+      var before = j == 0 ? start : states.get(route.stateIndices().get(j - 1));
+      var event = point.outcomes().get(job.outcome());
+      var item = states.get(event.stateIndex());
+      var added = item.explicits().stream().filter(m -> !before.explicits().contains(m)).toList();
+      if (added.size() != 1) continue;
+      var step = route.steps().get(j);
+      var prefix = new ArrayList<>(route.steps().subList(0, j));
+      prefix.add(new Step(step.action(), step.omens(), event.acquired(), event.lost(), null));
+      var frames = new ArrayList<ItemState>();
+      frames.add(start);
+      for (int id : route.stateIndices().subList(0, j)) frames.add(states.get(id));
+      frames.add(item);
+      var localIndices = new LinkedHashMap<ItemState, Integer>();
+      var recovered =
+          RecipeRoutePlanner.resumeExalt(
+              simulator,
+              cards.get(route.cardIndex()),
+              route.cardIndex(),
+              request,
+              prefix,
+              frames,
+              added.getFirst().modifierId(),
+              job.policy(),
+              Math.max(1, remaining / job.peersLeft()),
+              localIndices);
+      remaining -= recovered.used();
+      if (recovered.route() == null) {
+        limited |= recovered.limited();
+        continue;
+      }
+      var local = new ArrayList<>(localIndices.keySet());
+      var suffix = recovered.route().remapStates(id -> stateIndex(local.get(id), states, indices));
+      proofs
+          .computeIfAbsent(event, ignored -> new ArrayList<>())
+          .add(new Continuation(job.policy(), suffix));
+    }
+    var completedPoints = new ArrayList<Point>();
+    for (var point : points) {
+      var outcomes = new ArrayList<Outcome>();
+      var unverified = new HashSet<List<Integer>>();
+      for (var event : point.outcomes()) {
+        var options = proofs.get(event);
+        if (options != null)
+          outcomes.add(
+              new Outcome(
+                  event.stateIndex(),
+                  event.acquired(),
+                  event.lost(),
+                  event.consumedDesecratedSlot(),
+                  false,
+                  true,
+                  event.outcomeProbability(),
+                  List.copyOf(options)));
+        else if (!event.exaltRecovery() || unverified.add(event.acquired())) outcomes.add(event);
+      }
+      completedPoints.add(new Point(point.routeIndex(), point.stepIndex(), List.copyOf(outcomes)));
+    }
+    return new Recovery(List.copyOf(completedPoints), remaining, limited);
+  }
+
+  private static int stateIndex(
+      ItemState item, List<ItemState> states, Map<ItemState, Integer> indices) {
+    return indices.computeIfAbsent(
+        item,
+        v -> {
+          states.add(v);
+          return states.size() - 1;
+        });
   }
 }

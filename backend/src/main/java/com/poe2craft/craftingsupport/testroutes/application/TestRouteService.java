@@ -226,7 +226,14 @@ public final class TestRouteService {
                 result.routes(),
                 result.states(),
                 minimumQuality,
-                settings.branchExampleBudget())
+                settings.branchExampleBudget(),
+                new RecipeRoutePlanner.RecoveryRequest(
+                    matchesGoal,
+                    numerical != null && numerical.isEmpty(),
+                    minimumQuality,
+                    numerical,
+                    qualityCatalyst,
+                    heldValuesMatch))
             : new RecipeBranchExamples.Examples(result.states(), List.of(), null);
     return new View(
         dictionary,
