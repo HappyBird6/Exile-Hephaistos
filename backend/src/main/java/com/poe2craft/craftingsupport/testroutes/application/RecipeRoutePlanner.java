@@ -813,6 +813,7 @@ public final class RecipeRoutePlanner {
     final Set<String> chaosTargetTiers = new HashSet<>();
     boolean firstKnown = true;
     boolean dummy;
+    final Set<String> fillMaterials = new HashSet<>();
     boolean complete = true;
   }
 
@@ -834,7 +835,8 @@ public final class RecipeRoutePlanner {
       Set<WorkbenchOmen> omens,
       Set<String> interested,
       boolean includeMisses,
-      boolean foldRegal) {}
+      boolean foldRegal,
+      boolean foldFill) {}
 
   private final LinkedHashMap<RollRequest, Law> transitionCache =
       new LinkedHashMap<>(128, .75f, true);
@@ -852,9 +854,13 @@ public final class RecipeRoutePlanner {
       Set<WorkbenchOmen> omens,
       Set<String> interested,
       boolean includeMisses,
-      boolean foldRegal) {
-    var key = new RollRequest(item, action, omens, interested, includeMisses, foldRegal);
-    boolean exalt = action.equals(WorkbenchCurrency.EXALTED.name());
+      boolean foldRegal,
+      boolean foldFill) {
+    var key = new RollRequest(item, action, omens, interested, includeMisses, foldRegal, foldFill);
+    boolean exalt =
+        RecipeMoves.baseMove(new Move(action, omens, null))
+            .action()
+            .equals(WorkbenchCurrency.EXALTED.name());
     var cache = exalt ? exaltCache : transitionCache;
     var law = cache.get(key);
     if (law != null) {
@@ -869,10 +875,12 @@ public final class RecipeRoutePlanner {
             interested,
             remaining,
             includeMisses,
-            foldRegal ? stateGroups.finishingDummies() : Map.of());
+            foldRegal
+                ? stateGroups.finishingDummies()
+                : foldFill ? stateGroups.fillDummies() : Map.of());
     int work = Math.max(1, law.outcomes().size());
     remaining -= work;
-    if (law.complete() && work > 1 && work <= 256) {
+    if (law.complete() && work > 1 && work <= (foldFill ? 2048 : 256)) {
       int retained = exalt ? cachedExaltOutcomes : cachedWork;
       int maximum = exalt ? 24000 : 4096;
       while (retained + work > maximum)
@@ -1599,10 +1607,18 @@ public final class RecipeRoutePlanner {
             .thenComparingLong(Pending::sequence);
     var regular = new PriorityQueue<>(order);
     var lucky = new PriorityQueue<>(order);
+    var doubleFills = new ArrayDeque<Pending>();
     regular.add(new Pending(initialPath, initial, 0, nextSequence++));
     int regularWork = 0;
     int luckyWork = 0;
-    while (!regular.isEmpty() || !lucky.isEmpty()) {
+    while (!regular.isEmpty() || !lucky.isEmpty() || !doubleFills.isEmpty()) {
+      boolean filling = regular.isEmpty() && lucky.isEmpty();
+      if (filling && remaining == 0) {
+        complete = false;
+        trace.budgetSkippedStates += doubleFills.size();
+        trace.allocationExhaustedStates += doubleFills.size();
+        break;
+      }
       boolean takeLucky = !lucky.isEmpty() && (regular.isEmpty() || luckyWork < regularWork);
       int budget = remaining;
       boolean sharing = !regular.isEmpty() && !lucky.isEmpty();
@@ -1612,7 +1628,7 @@ public final class RecipeRoutePlanner {
         int otherWork = takeLucky ? regularWork : luckyWork;
         remaining -= Math.min(remaining, Math.max(0, total / 2 - otherWork));
       }
-      var next = (takeLucky ? lucky : regular).remove();
+      var next = filling ? doubleFills.removeFirst() : (takeLucky ? lucky : regular).remove();
       int allowance = remaining;
       reservedForOtherQueue = budget - allowance;
       var children = new ArrayDeque<Pending>();
@@ -1620,9 +1636,11 @@ public final class RecipeRoutePlanner {
       long choicesBefore = trace.evaluatedChoices;
       int skippedBefore = trace.budgetSkippedStates;
       trace.expandedPaths++;
-      expand(next.path(), next.current(), children, regular.size() + lucky.size());
+      boolean postponed =
+          expand(next.path(), next.current(), children, regular.size() + lucky.size(), filling);
+      if (postponed) doubleFills.addLast(next);
       trace.queuedPaths += children.size();
-      if (children.isEmpty() && routesBefore == routes.size()) {
+      if (!postponed && children.isEmpty() && routesBefore == routes.size()) {
         trace.deadEnds++;
         int depth = next.path().size();
         if (trace.deepestDeadEnd == null || depth > trace.deepestDeadEnd.depth()) {
@@ -1647,7 +1665,10 @@ public final class RecipeRoutePlanner {
         boolean onlyLucky =
             fixedSteps == null
                 && child.current().masses.values().stream().allMatch(mass -> mass.witness.lucky);
-        if (hasGuaranteedWork && !onlyLucky && child.path().getLast().riskyTargetExalt())
+        if (hasGuaranteedWork
+            && !onlyLucky
+            && child.path().getLast().riskyTargetExalt()
+            && child.current().incoming.fillMaterials.isEmpty())
           child =
               new Pending(child.path(), child.current(), child.progress(), child.sequence(), true);
         (onlyLucky ? lucky : regular).add(child);
@@ -1661,7 +1682,13 @@ public final class RecipeRoutePlanner {
   }
 
   /** 동일 관측 경로의 실제 아이템을 함께 전개해, 먼저 달성한 상태에서 즉시 멈춘다. */
-  private void expand(List<Step> path, Distribution current, Queue<Pending> pending, int waiting) {
+  private boolean expand(
+      List<Step> path,
+      Distribution current,
+      Queue<Pending> pending,
+      int waiting,
+      boolean doubleFillOnly) {
+    boolean postponed = false;
     boolean skippedStates = false;
     Witness representative = null;
     Map<Integer, String> representativeTiers = Map.of();
@@ -2066,8 +2093,9 @@ public final class RecipeRoutePlanner {
               && (required == null || replayFracturePreparation)
               && extra.stream().anyMatch(c -> c.purpose() == Purpose.FRACTURE)
               && !heldValuesMatch.test(item)) {
-            prepareFracture(
-                item, entry.getValue(), current, path, pending, before.size(), revealToRestore);
+            if (!doubleFillOnly)
+              prepareFracture(
+                  item, entry.getValue(), current, path, pending, before.size(), revealToRestore);
           }
           for (var choice : extra) if (!choices.contains(choice)) choices.add(choice);
         } else {
@@ -2099,6 +2127,19 @@ public final class RecipeRoutePlanner {
             choices.removeIf(c -> c.purpose() == Purpose.BONE && c.move().equals(previous.move()));
         }
       }
+      if (current.incoming != null
+          && !current.incoming.fillMaterials.isEmpty()
+          && !path.isEmpty()
+          && path.getLast().acquired().isEmpty()
+          && !path.getLast().dummy()) {
+        // Preserve the meaning of this preparation: spend the material whose undirected
+        // removal we just made safe. The ordinary staged donor has its own replay record.
+        choices.removeIf(
+            c ->
+                !current.incoming.fillMaterials.contains(c.move().action())
+                    || !c.move().omens().isEmpty());
+      }
+      if (seeking) choices.removeIf(c -> c.purpose() == Purpose.FILL_REPLACEMENT_SIDE);
       if (current.awaitingFracture) choices.removeIf(c -> c.purpose() != Purpose.FRACTURE);
       if (!revealToRestore.isEmpty()) {
         if (needsQuality && capPresent) {
@@ -2165,6 +2206,16 @@ public final class RecipeRoutePlanner {
                         || installedRunes.contains(RecipeMoves.runeId(c.move().action()))
                     : installedRunes.stream().anyMatch(rune -> !usesInstalledRune(board, rune, c)));
       }
+      // A double Exalt can enumerate a large conditional pool. Keep its parent for a second
+      // pass after the current single-action routes, using the same request budget.
+      if (fixedSteps == null && !recovery) {
+        if (doubleFillOnly)
+          choices.removeIf(c -> !c.move().omens().contains(WorkbenchOmen.GREATER_EXALTATION));
+        else
+          postponed |=
+              choices.removeIf(c -> c.move().omens().contains(WorkbenchOmen.GREATER_EXALTATION));
+        if (doubleFillOnly && choices.isEmpty()) continue;
+      }
       evaluatedParents++;
       trace.evaluatedChoices += choices.size();
       extend(
@@ -2197,7 +2248,7 @@ public final class RecipeRoutePlanner {
         RecipeProbabilityRange.event(
             successfulMass, current.complete, current.rawCap, liveMass.minimum());
     var success = successfulMass.exact();
-    if (representative != null && (fixedSteps == null || atFixedEnd)) {
+    if (!doubleFillOnly && representative != null && (fixedSteps == null || atFixedEnd)) {
       Step lastStep = path.isEmpty() ? null : path.getLast();
       var range =
           successRange.displayed(current.factorLow, current.factorHigh, current.displayedCap);
@@ -2316,7 +2367,10 @@ public final class RecipeRoutePlanner {
       var eventBounds = measuredEvent(weight, preparation.covered, nextStates.complete, liveBounds);
       nextStates.rawCap = eventBounds.upper();
       if (step.dummy()
-          || (step.acquired().isEmpty() && step.lost().isEmpty() && preparation.dummy)) {
+          || (step.acquired().isEmpty()
+              && step.lost().isEmpty()
+              && preparation.dummy
+              && preparation.fillMaterials.isEmpty())) {
         // 더미는 해당 칸을 준비한 조건에서 다음 제작으로 간다. 보존한 실제 목표 적중은 별도로 측정한다.
         if (required != null && !RecipeMoves.baseMove(step.move()).equals(step.move())) continue;
         var denominator = step.dummy() ? preparation.essenceFillerMass : preparation.missedProof;
@@ -2424,6 +2478,7 @@ public final class RecipeRoutePlanner {
       }
       pending.add(new Pending(List.copyOf(next), child.getValue(), progress, nextSequence++));
     }
+    return postponed;
   }
 
   /** 마지막 미보유 목표의 예약 티어가 모두 기존 옵션 계열에 막히면, 분열해도 그 계열은 남는다. */
@@ -2916,13 +2971,25 @@ public final class RecipeRoutePlanner {
                       || (canFinishAtRegal() && before.size() == allowed.size()));
           law =
               cachedSuccessors(
-                  item, action, move.omens(), interested, prepares && !replayHit, foldRegal);
+                  item,
+                  action,
+                  move.omens(),
+                  interested,
+                  prepares && !replayHit,
+                  foldRegal,
+                  fixedSteps == null
+                      && intents.stream()
+                          .anyMatch(c -> c.purpose() == Purpose.FILL_REPLACEMENT_SIDE));
         }
       }
       var actionTrace = trace.actions.computeIfAbsent(move.action(), ignored -> new ActionTrace());
       actionTrace.trials++;
       actionTrace.outcomes += law.outcomes().size();
       preparation.complete &= law.complete();
+      for (var intent : intents) {
+        if (intent.purpose() == Purpose.FILL_REPLACEMENT_SIDE)
+          preparation.fillMaterials.addAll(intent.eligibleTiers());
+      }
       if (move.action().equals(WorkbenchCurrency.DIVINE.name()))
         divine.add(prior.weight.exact(), law, matchesGoal);
       if (prepares && !replayHit)
@@ -3040,6 +3107,8 @@ public final class RecipeRoutePlanner {
           if (step != null) preparation.firstWeights.merge(step, firstWeight, RevealTierMass::plus);
         }
       }
+      boolean filling =
+          intents.stream().anyMatch(c -> c.purpose() == Purpose.FILL_REPLACEMENT_SIDE);
       boolean hasFollowup = intents.stream().anyMatch(c -> c.followup() != null);
       boolean finishingRegal =
           canFinishAtRegal()
@@ -3138,7 +3207,8 @@ public final class RecipeRoutePlanner {
               false,
               false,
               prior.exactItem);
-          if (step.acquired().isEmpty()) continue;
+          if (!filling && step.acquired().isEmpty()) continue;
+          if (filling) slot = null; // the independent fill can keep either of its new affixes
         }
         if (repeatUntilHit) preparation.repeatHits = preparation.repeatHits.plus(weight);
         var child =
@@ -3146,7 +3216,8 @@ public final class RecipeRoutePlanner {
         child.complete &= parentComplete && law.complete();
 
         boolean luckyHit =
-            !step.acquired().isEmpty()
+            !filling
+                && !step.acquired().isEmpty()
                 && intents.stream()
                     .noneMatch(
                         c ->
@@ -3687,6 +3758,7 @@ public final class RecipeRoutePlanner {
         && choice.move().socketIndex() != null
         && RecipeMoves.runeId(choice.move().action()).equals("Serles_Triumph"))
       return matchesGoal.test(outcome.state());
+    if (choice.purpose() == Purpose.FILL_REPLACEMENT_SIDE) return true;
     if (choice.purpose() == Purpose.LAYOUT_CLEANUP) {
       return Collections.disjoint(outcome.removedModifierIds(), before.values())
           && card.layout().violations(outcome.state(), simulator.forItem(outcome.state()).catalog())
