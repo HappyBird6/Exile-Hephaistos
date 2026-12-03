@@ -2239,6 +2239,7 @@ public final class RecipeRoutePlanner {
           omenParents,
           equivalentDirections,
           divine,
+          !needsQuality && !needsCleanup,
           fixedSteps == null || path.size() + 1 == fixedSteps.size(),
           selected,
           selectedTargets,
@@ -2251,7 +2252,6 @@ public final class RecipeRoutePlanner {
     var liveBounds =
         RecipeProbabilityRange.event(
             liveMass, current.complete, current.rawCap, successfulMass.minimum());
-          !needsQuality && !needsCleanup,
     var successRange =
         RecipeProbabilityRange.event(
             successfulMass, current.complete, current.rawCap, liveMass.minimum());
@@ -2840,6 +2840,7 @@ public final class RecipeRoutePlanner {
       Map<Move, List<OmenParent>> omenParents,
       Map<Move, Integer> equivalentDirections,
       DivineRepeatEstimate divine,
+      boolean qualityFinished,
       boolean terminalDivine,
       Move selected,
       Set<String> selectedTargets,
@@ -2852,7 +2853,6 @@ public final class RecipeRoutePlanner {
     for (var c : choices) byMove.computeIfAbsent(c.move(), ignored -> new ArrayList<>()).add(c);
     if (selected != null)
       byMove = forReplay(byMove, selected, !protectedIds.isEmpty(), originalAction);
-      boolean qualityFinished,
     var trials = new LinkedHashMap<Trial, List<Choice>>();
     for (var entry : byMove.entrySet())
       for (var intent : entry.getValue()) {
@@ -3124,6 +3124,7 @@ public final class RecipeRoutePlanner {
       }
       boolean filling =
           intents.stream().anyMatch(c -> c.purpose() == Purpose.FILL_REPLACEMENT_SIDE);
+      boolean finalFill = filling && qualityFinished && canFinishWithFill(item, before, intents);
       boolean hasFollowup = intents.stream().anyMatch(c -> c.followup() != null);
       boolean finishingRegal =
           canFinishAtRegal()
@@ -3136,7 +3137,6 @@ public final class RecipeRoutePlanner {
               .state()
               .installedAugments()
               .equals(originalBoard.parent.state().installedAugments())) {
-      boolean finalFill = filling && qualityFinished && canFinishWithFill(item, before, intents);
         originalBoard = originalBoard.parent;
       }
       var older = originalBoard.state();
@@ -3245,6 +3245,10 @@ public final class RecipeRoutePlanner {
                 outcome.state(),
                 preparingFirstChaos,
                 finishingRegal && before.size() + step.acquired().size() == allowed.size());
+        if (finalFill && slot == null && step.acquired().isEmpty()) {
+          var terminal = stateGroups.terminalKey(outcome.state());
+          if (terminal != null) key = new StateKey(terminal, 0);
+        }
         if (slot != null || !reservation.isEmpty())
           key =
               new StateKey(
@@ -3257,10 +3261,6 @@ public final class RecipeRoutePlanner {
                   reservation);
         if (fixedSteps == null
             && slot == null
-        if (finalFill && slot == null && step.acquired().isEmpty()) {
-          var terminal = stateGroups.terminalKey(outcome.state());
-          if (terminal != null) key = new StateKey(terminal, 0);
-        }
             && !reservation.isEmpty()
             && boneIds.contains(move.action()))
           key = finalRevealKey(outcome.state(), key, reservation);
@@ -3275,18 +3275,6 @@ public final class RecipeRoutePlanner {
     }
   }
 
-  /** 뼈의 방향과 제거 결과를 실물로 평가한 뒤, 예약한 마지막 공개와 수치 조정이 동일한 상태만 묶는다. */
-  private StateKey finalRevealKey(ItemState next, StateKey original, Set<String> reserved) {
-    if (!card.rarities().contains(next.rarity())
-        || next.desecrated().size() != 1
-        || next.desecrated().getFirst().modifierId() != null
-        || next.observations() != null
-        || next.sanctification() != null
-        || !next.installedAugments().isEmpty()
-        || (minimumQuality != null
-            && (!Objects.equals(minimumQuality, 40)
-                || !qualityHeld(next, qualityCatalyst)
-                || QualityLimitRules.hasBreach(next)))) return original;
   /** 같은 부모의 완전한 무징조 제거 풀이 한쪽에만 있으면 방향 지정의 작업대 확률이 이미 결정돼 있다. */
   private Law knownEssenceDirection(
       ItemState item, Trial trial, Map<Trial, Law> laws, Map<Trial, List<Choice>> trials) {
@@ -3318,6 +3306,18 @@ public final class RecipeRoutePlanner {
     return sides.contains(omen.affix()) ? plain : new Law(List.of(), true, Set.of());
   }
 
+  /** 뼈의 방향과 제거 결과를 실물로 평가한 뒤, 예약한 마지막 공개와 수치 조정이 동일한 상태만 묶는다. */
+  private StateKey finalRevealKey(ItemState next, StateKey original, Set<String> reserved) {
+    if (!card.rarities().contains(next.rarity())
+        || next.desecrated().size() != 1
+        || next.desecrated().getFirst().modifierId() != null
+        || next.observations() != null
+        || next.sanctification() != null
+        || !next.installedAugments().isEmpty()
+        || (minimumQuality != null
+            && (!Objects.equals(minimumQuality, 40)
+                || !qualityHeld(next, qualityCatalyst)
+                || QualityLimitRules.hasBreach(next)))) return original;
     var comparison = stateGroups.terminalKey(next);
     if (comparison == null) return original;
     var acquired = held(next);
@@ -3546,18 +3546,6 @@ public final class RecipeRoutePlanner {
         && card.rarities().contains(ItemState.Rarity.RARE);
   }
 
-  /** 승급 뒤의 소모·수치 조정이 별도 제작 상태에 영향을 받는 베이스나 아이템은 실물별로 유지한다. */
-  private static boolean plainRegalItem(ItemState item) {
-    return !BasicJewel.supportedCrafting(item.baseItemId())
-        && item.catalystQuality() == null
-        && item.sanctification() == null
-        && item.observations() == null
-        && item.conditions().isEmpty()
-        && !item.qualityInfused()
-        && item.desecrated().isEmpty()
-        && item.installedAugments().isEmpty()
-        && item.explicits().stream().noneMatch(m -> m.fractured() || m.crafted());
-  }
   /** 마지막 확정 교체 후에는 원래 목표 수치와 최종 신성한 오브의 자격만 남는다. */
   private boolean canFinishWithFill(
       ItemState item, Map<Integer, String> held, List<Choice> choices) {
@@ -3590,6 +3578,18 @@ public final class RecipeRoutePlanner {
     return true;
   }
 
+  /** 승급 뒤의 소모·수치 조정이 별도 제작 상태에 영향을 받는 베이스나 아이템은 실물별로 유지한다. */
+  private static boolean plainRegalItem(ItemState item) {
+    return !BasicJewel.supportedCrafting(item.baseItemId())
+        && item.catalystQuality() == null
+        && item.sanctification() == null
+        && item.observations() == null
+        && item.conditions().isEmpty()
+        && !item.qualityInfused()
+        && item.desecrated().isEmpty()
+        && item.installedAugments().isEmpty()
+        && item.explicits().stream().noneMatch(m -> m.fractured() || m.crafted());
+  }
 
   /** 제왕으로 목표를 갖췄으면 종료 키를 우선하고, 첫 카오스로 전부 교체할 순수 더미는 개수로 묶는다. */
   private StateKey childKey(ItemState item, boolean preparingFirstChaos, boolean finishedRegal) {
