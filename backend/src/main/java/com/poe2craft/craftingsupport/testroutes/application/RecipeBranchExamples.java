@@ -164,7 +164,9 @@ public final class RecipeBranchExamples {
     var states = new ArrayList<>(original);
     var indices = new HashMap<ItemState, Integer>();
     for (int i = 0; i < original.size(); i++) indices.put(original.get(i), i);
-    var seen = new HashSet<Input>();
+    record RecoveryInput(Input input, List<Integer> target, Object history) {}
+    var seen = new HashSet<RecoveryInput>();
+    var laws = new HashMap<Input, RecipeTransitions.Law>();
     var points = new ArrayList<Point>();
     var currencies = new HashSet<String>();
     for (var currency : WorkbenchCurrency.values()) currencies.add(currency.name());
@@ -188,31 +190,40 @@ public final class RecipeBranchExamples {
         if (!currency
             && original.get(route.stateIndices().get(j)).desecrated().size()
                 <= before.desecrated().size()) continue;
-        if (!seen.add(new Input(route.cardIndex(), previous, step.action(), step.omens())))
+        var input = new Input(route.cardIndex(), previous, step.action(), step.omens());
+        boolean draw =
+            request != null && !step.acquired().isEmpty() && step.action().endsWith("EXALTED");
+        Object history = draw ? ordinaryPrefix(route, j, start, original) : null;
+        if (draw && history == null) history = new Visit(i, j);
+        if (!seen.add(new RecoveryInput(input, draw ? step.acquired() : List.of(), history)))
           continue;
-        if (remaining == 0) {
-          limited = true;
-          break routes;
+        var law = laws.get(input);
+        if (law == null) {
+          if (remaining == 0) {
+            limited = true;
+            continue;
+          }
+          var workbench =
+              transitions.computeIfAbsent(
+                  route.cardIndex(),
+                  unused -> new RecipeTransitions(simulator, true, Set.of(), card.options()));
+          if (currency) {
+            var omens = EnumSet.noneOf(WorkbenchOmen.class);
+            step.omens().forEach(id -> omens.add(WorkbenchOmen.fromId(id)));
+            law = workbench.successors(before, step.action(), omens, Set.of(), remaining);
+          } else {
+            law =
+                workbench.boneOutcomes(before, step.action(), Set.copyOf(step.omens()), remaining);
+          }
+          int count = law.outcomes().size();
+          evaluated++;
+          enumerated += count;
+          // 상태를 한 건도 만들지 못한 조회도 무제한 반복되지 않도록 한 단위를 쓴다.
+          remaining -= Math.max(1, count);
+          laws.put(input, law);
         }
-        var workbench =
-            transitions.computeIfAbsent(
-                route.cardIndex(),
-                unused -> new RecipeTransitions(simulator, true, Set.of(), card.options()));
-        RecipeTransitions.Law law;
-        if (currency) {
-          var omens = EnumSet.noneOf(WorkbenchOmen.class);
-          step.omens().forEach(id -> omens.add(WorkbenchOmen.fromId(id)));
-          law = workbench.successors(before, step.action(), omens, Set.of(), remaining);
-        } else {
-          law = workbench.boneOutcomes(before, step.action(), Set.copyOf(step.omens()), remaining);
-        }
-        int count = law.outcomes().size();
-        evaluated++;
-        enumerated += count;
-        // 상태를 한 건도 만들지 못한 조회도 무제한 반복되지 않도록 한 단위를 쓴다.
-        remaining -= Math.max(1, count);
         if (!law.complete()) {
-          if (count > 0 && remaining == 0) {
+          if (!law.outcomes().isEmpty() && remaining == 0) {
             limited = true;
             break routes;
           }
@@ -358,7 +369,8 @@ public final class RecipeBranchExamples {
   static List<Point> linkEquivalentExalts(
       List<Point> points, List<Route> routes, ItemState start, List<ItemState> states) {
     record Proof(Point point, List<Integer> target, OrdinaryPrefix prefix, List<Visit> visits) {}
-    var proofs = new HashMap<Input, Proof>();
+    record Key(Input input, List<Integer> target, OrdinaryPrefix prefix) {}
+    var proofs = new HashMap<Key, Proof>();
     var byPoint = new IdentityHashMap<Point, Proof>();
     for (var point : points) {
       if (point.outcomes().stream().noneMatch(o -> !o.continuations().isEmpty())) continue;
@@ -369,11 +381,14 @@ public final class RecipeBranchExamples {
       var step = route.steps().get(j);
       var proof = new Proof(point, step.acquired(), prefix, new ArrayList<>());
       proofs.put(
-          new Input(
-              route.cardIndex(),
-              j == 0 ? -1 : route.stateIndices().get(j - 1),
-              step.action(),
-              step.omens()),
+          new Key(
+              new Input(
+                  route.cardIndex(),
+                  j == 0 ? -1 : route.stateIndices().get(j - 1),
+                  step.action(),
+                  step.omens()),
+              step.acquired(),
+              prefix),
           proof);
       byPoint.put(point, proof);
     }
@@ -386,11 +401,14 @@ public final class RecipeBranchExamples {
           continue;
         var proof =
             proofs.get(
-                new Input(
-                    route.cardIndex(),
-                    j == 0 ? -1 : route.stateIndices().get(j - 1),
-                    step.action(),
-                    step.omens()));
+                new Key(
+                    new Input(
+                        route.cardIndex(),
+                        j == 0 ? -1 : route.stateIndices().get(j - 1),
+                        step.action(),
+                        step.omens()),
+                    step.acquired(),
+                    ordinaryPrefix(route, j, start, states)));
         if (proof != null
             && (proof.point().routeIndex() != i || proof.point().stepIndex() != j)
             && proof.target().equals(step.acquired())
