@@ -966,6 +966,14 @@ public final class RecipeRoutePlanner {
   private int reservedForOtherQueue;
 
   private boolean complete = true;
+  // A missing continuation after a fracture cannot increase the best no-fracture baseline.
+  private boolean ordinaryComplete = true;
+  private boolean afterFracture;
+
+  private void markIncomplete() {
+    complete = false;
+    if (!afterFracture) ordinaryComplete = false;
+  }
 
   /** 분열 대상을 확정할 수 없던 결정점 중 가장 큰 도달 상한이다. 단일 더미의 예시 질량으로 축소하지 않는다. */
   private Fraction omittedFractureUpper = Fraction.ZERO;
@@ -1157,6 +1165,7 @@ public final class RecipeRoutePlanner {
     var stateIndices = new LinkedHashMap<ItemState, Integer>();
     boolean complete = true;
     boolean omittedAlternatives = false;
+    boolean comparisonComplete = true;
     int budget = outcomeBudget;
     var omenBudget = new OmenBudget(outcomeBudget);
     for (int i = 0; i < cards.size(); i++) {
@@ -1191,6 +1200,7 @@ public final class RecipeRoutePlanner {
         routes.addAll(search.routes);
         withoutDivineLimit.putAll(search.withoutDivineLimit);
         complete &= search.complete;
+        comparisonComplete &= search.ordinaryComplete;
         // 분열의 모든 결과가 완주해도 그 결정을 내리는 이력에 먼저 도달해야 한다.
         omittedAlternatives |=
             RecipeProbabilityRange.compare(search.omittedFractureUpper, search.ordinaryLower) > 0;
@@ -1205,7 +1215,7 @@ public final class RecipeRoutePlanner {
             start,
             ExaltedDonors.prefer(simulator.catalog(), start, states, routes),
             states,
-            complete,
+            comparisonComplete,
             withoutDivineLimit);
     if (routes.size() != selectedRoutes.size()) {
       // 추천에서 제외된 분기의 예시 프레임은 전송하지 않는다.
@@ -1622,6 +1632,9 @@ public final class RecipeRoutePlanner {
       boolean filling = regular.isEmpty() && lucky.isEmpty();
       if (filling && remaining == 0) {
         complete = false;
+        if (doubleFills.stream()
+            .anyMatch(p -> p.path().stream().noneMatch(s -> s.fracturedModifierId() != null)))
+          ordinaryComplete = false;
         trace.budgetSkippedStates += doubleFills.size();
         trace.allocationExhaustedStates += doubleFills.size();
         break;
@@ -1742,6 +1755,7 @@ public final class RecipeRoutePlanner {
             && RecipeMoves.baseMove(selected).action().equals(WorkbenchCurrency.EXALTED.name());
     boolean hadChaos = path.stream().anyMatch(Step::repeatingChaos);
     boolean fracturedDuringRoute = path.stream().anyMatch(s -> s.fracturedModifierId() != null);
+    afterFracture = fracturedDuringRoute;
     boolean qualityWork = Objects.equals(minimumQuality, 40);
     boolean abstractQualityDone =
         qualityWork
@@ -1845,7 +1859,7 @@ public final class RecipeRoutePlanner {
       // 신성한 오브에서 빗나간 질량은 이 단계의 반복 계산에만 들어간다.
       if (atFixedEnd || finalDivine) continue;
       if (remaining == 0 || startingBudget - remaining >= stageAllowance) {
-        complete = false;
+        markIncomplete();
         trace.budgetSkippedStates++;
         if (remaining > 0) trace.stageAllowanceSkippedStates++;
         else if (reservedForOtherQueue > 0) trace.queueAllowanceSkippedStates++;
@@ -2306,7 +2320,7 @@ public final class RecipeRoutePlanner {
       if (routeProbability == null
           || completed.stream()
               .anyMatch(s -> s.omenOutcomes() != null && !s.omenOutcomes().complete()))
-        complete = false;
+        markIncomplete();
       routes.add(
           new Route(
               cardIndex,
@@ -2579,14 +2593,14 @@ public final class RecipeRoutePlanner {
     actionTrace.trials++;
     actionTrace.outcomes += rolls.outcomes().size();
     if (!rolls.complete()) {
-      complete = false;
+      markIncomplete();
       return;
     }
     var hits = new ArrayList<Outcome>();
     Fraction hit = Fraction.ZERO;
     for (var roll : rolls.outcomes()) {
       if (roll.probability() == null) {
-        complete = false;
+        markIncomplete();
         return;
       }
       if (heldValuesMatch.test(roll.state())) {
@@ -2892,7 +2906,7 @@ public final class RecipeRoutePlanner {
         break;
       var reusable = selected == null ? knownEssenceDirection(item, trial, laws, trials) : null;
       if (remaining == 0 && reusable == null) {
-        complete = false;
+        markIncomplete();
         allConsidered = false;
         var skipped = preparations.computeIfAbsent(trial, k -> new PreparationMass());
         skipped.complete = false;
@@ -3010,7 +3024,7 @@ public final class RecipeRoutePlanner {
       if (prepares && !replayHit)
         countDummyMisses(preparation, item, before, prior.weight, law, intents);
 
-      complete &= law.complete();
+      if (!law.complete()) markIncomplete();
       laws.put(trial, law);
       if (!protectedIds.isEmpty()
           && Collections.disjoint(law.removableModifierIds(), protectedIds)) {

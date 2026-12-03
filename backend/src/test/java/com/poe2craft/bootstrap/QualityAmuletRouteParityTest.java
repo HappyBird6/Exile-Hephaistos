@@ -1,8 +1,8 @@
 package com.poe2craft.bootstrap;
 
+import static com.poe2craft.craftingsupport.testroutes.RouteFilmComparison.films;
 import static org.assertj.core.api.Assertions.assertThat;
 
-import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.fasterxml.jackson.databind.node.ObjectNode;
 import com.poe2craft.configuration.BackendSettings;
@@ -12,32 +12,12 @@ import com.poe2craft.craftingsupport.testroutes.application.TestRouteService;
 import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
 import com.poe2craft.shared.item.ItemState;
 import java.nio.file.Path;
-import java.util.HashMap;
 import java.util.List;
-import java.util.Map;
 import java.util.zip.GZIPInputStream;
 import org.junit.jupiter.api.Test;
 
 /** 운영 카탈로그의 제작 결과를 고예산으로 검증한 전체 제작 기록과 비교한다. */
 class QualityAmuletRouteParityTest {
-  /** 경로와 상태 사전의 순서만 달라도 같은 제작 기록으로 비교한다. 중복 횟수는 유지한다. */
-  private static Map<JsonNode, Integer> films(JsonNode view) {
-    var films = new HashMap<JsonNode, Integer>();
-    for (var route : view.required("routes")) {
-      ObjectNode film = route.deepCopy();
-      var frames = film.putArray("frames");
-      for (var index : film.remove("stateIndices")) {
-        ObjectNode state = view.required("states").required(index.intValue()).deepCopy();
-        var conditions = state.withArray("conditions");
-        var sorted = conditions.valueStream().map(JsonNode::asText).sorted().toList();
-        conditions.removeAll();
-        sorted.forEach(conditions::add);
-        frames.add(state);
-      }
-      films.merge(film, 1, Integer::sum);
-    }
-    return films;
-  }
 
   /** 순번 재배치는 허용하되 경로 교체와 중간 상태·확률·소모량의 변화는 검출한다. */
   @Test

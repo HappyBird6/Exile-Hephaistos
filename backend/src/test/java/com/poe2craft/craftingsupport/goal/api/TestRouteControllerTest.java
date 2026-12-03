@@ -1,5 +1,6 @@
 package com.poe2craft.craftingsupport.goal.api;
 
+import static com.poe2craft.craftingsupport.testroutes.RouteFilmComparison.recommendations;
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.Mockito.mock;
@@ -997,7 +998,18 @@ class TestRouteControllerTest {
     var qualitySearch = input.deepCopy();
     ((ObjectNode) qualitySearch.at("/goal/general")).put("quality", 40);
     var searched = response(request(qualitySearch));
-    assertThat(searched.at("/diagnostics/search/budgetSkippedStates").intValue()).isZero();
+    var settings = BackendSettings.defaults().testRoutes();
+    var reference =
+        mvc(new BackendSettings.TestRoutes(settings.lowBelow(), settings.highFrom(), 1_000_000, 0));
+    var verified = response(request(reference, qualitySearch));
+    assertThat(verified.path("coverageComplete").asBoolean()).isTrue();
+    assertThat(verified.at("/diagnostics/search/budgetSkippedStates").intValue()).isZero();
+    assertThat(searched.required("cards")).isEqualTo(verified.required("cards"));
+    // Unexamined post-fracture suffixes can change the representative for a probability tie.
+    // The ordinary films and every recommended fracture outcome must agree with a full search.
+    assertThat(recommendations(searched)).isEqualTo(recommendations(verified));
+    if (searched.at("/diagnostics/search/budgetSkippedStates").intValue() > 0)
+      assertThat(searched.path("coverageComplete").asBoolean()).isFalse();
     assertThat(searched.at("/diagnostics/search/actions/FRACTURING/accepted").intValue())
         .isPositive();
     assertThat(searched.required("routes")).anyMatch(route -> route.hasNonNull("fractureStrategy"));
