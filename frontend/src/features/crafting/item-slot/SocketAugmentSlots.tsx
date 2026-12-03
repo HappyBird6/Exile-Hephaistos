@@ -9,6 +9,45 @@ import {
 import { stashDragType } from '../stash/stashDragType'
 import type { ConcreteItem } from '../workbenchApi'
 
+function InstalledRune({ id }: { id: string }) {
+  return (
+    <img
+      src={
+        augments.find((a) => a.id === id)?.image ?? '/assets/augments/rune.svg'
+      }
+      alt={augmentName(id)}
+    />
+  )
+}
+
+/** Slots on a saved or projected item are display-only. */
+export function RecordedSockets({ item }: { item: ConcreteItem }) {
+  return (
+    <div className="wb-sockets" role="group" aria-label={socketText().tab}>
+      {Array.from({ length: item.augmentSockets ?? 0 }, (_, slot) => {
+        const id = item.installedAugments?.find(
+          (a) => a.slotIndex === slot,
+        )?.augmentId
+        return (
+          <span
+            key={slot}
+            className={'wb-socket' + (id ? ' is-filled' : '')}
+            title={
+              socketText().socket +
+              ' ' +
+              (slot + 1) +
+              ': ' +
+              (id ? augmentName(id) : socketText().empty)
+            }
+          >
+            {id && <InstalledRune id={id} />}
+          </span>
+        )
+      })}
+    </div>
+  )
+}
+
 // Sibling buttons overlay the item art; they never nest inside the item button.
 export function SocketAugmentSlots({
   item,
@@ -77,15 +116,7 @@ export function SocketAugmentSlots({
                 onInstall(slot, augmentId)
             }}
           >
-            {installed && (
-              <img
-                src={
-                  augments.find((a) => a.id === installed.augmentId)?.image ??
-                  '/assets/augments/rune.svg'
-                }
-                alt={augmentName(installed.augmentId)}
-              />
-            )}
+            {installed && <InstalledRune id={installed.augmentId} />}
           </button>
         )
       })}

@@ -48,6 +48,7 @@ import {
   acquisitionRouteCost,
   acquisitionRouteFilm,
   acquisitionRouteTitle,
+  openedSocketRune,
   qualityMaterialQuantity,
 } from './acquisitionRouteFilm'
 import { revealPoolMaterial } from '../desecrationCurrency'
@@ -102,7 +103,13 @@ function materialLabel(id: string) {
 }
 
 function stepLabel(step: AcquisitionStep) {
-  const materials = [step.action, ...step.omens].map(materialLabel).join(' + ')
+  const rune = openedSocketRune(step.action)
+  const materials = [
+    ...(rune ? ['ARTIFICER', rune] : [step.action]),
+    ...step.omens,
+  ]
+    .map(materialLabel)
+    .join(' + ')
   const quantity = qualityMaterialQuantity(step)
   if (quantity !== undefined) return `${materials} ×${quantity}`
   return step.socketIndex == null
@@ -641,7 +648,10 @@ function RouteList({
         currencyId:
           step.action === 'REVEAL'
             ? revealAction
-            : (currencyId(step.action) ?? step.action),
+            : (openedSocketRune(step.action) ??
+              currencyId(step.action) ??
+              step.action),
+        socketOpening: !!openedSocketRune(step.action),
         consumedOmenIds: step.omens,
         omensKnown: true,
         uses: qualityMaterialQuantity(base.steps[index]!) ?? 1,

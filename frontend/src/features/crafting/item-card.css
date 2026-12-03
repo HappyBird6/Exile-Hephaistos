@@ -139,3 +139,28 @@
   overflow-wrap: anywhere;
   white-space: normal;
 }
+
+.item-card__socket-art {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  padding: 4px 26px;
+  min-height: 66px;
+}
+.item-card__socket-art .wb-base-image {
+  max-inline-size: 90px;
+  max-block-size: 90px;
+  object-fit: contain;
+}
+.item-card__socket-art .wb-sockets {
+  inset: 2px auto 2px 0;
+  flex-direction: column;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2px;
+}
+.item-card__socket-art .wb-socket {
+  width: 20px;
+  height: 20px;
+  padding: 4px;
+}

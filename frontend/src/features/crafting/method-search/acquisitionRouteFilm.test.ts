@@ -1,6 +1,7 @@
 import { expect, it } from 'vitest'
 import type { PriceSnapshot } from '../currency-prices/api'
 import { craftingCost } from '../currency-prices/cost'
+import { extractSessionNotation } from '../session-notation/extractSessionNotation'
 import { requestFixture } from '../path-tree/fixtures.test-support'
 import type { ConcreteItem } from '../workbenchApi'
 import {
@@ -465,5 +466,101 @@ it.each([
       })
       expect(craftingCost(restored, 1, null)).toEqual(cost)
     }
+  },
+)
+
+it.each([
+  {
+    action: 'ARTIFICER+Astrids_Creativity',
+    sockets: 0,
+    total: 10,
+    opening: true,
+  },
+  { action: 'Astrids_Creativity', sockets: 1, total: 7, opening: false },
+])(
+  'charges and records the actual socket materials for $action as one step',
+  ({ action, sockets, total, opening }) => {
+    const start = { ...state, augmentSockets: sockets, installedAugments: [] }
+    const installed = {
+      ...start,
+      augmentSockets: 1,
+      installedAugments: [{ slotIndex: 0, augmentId: 'Astrids_Creativity' }],
+    }
+    const requestWithSocket = {
+      ...request,
+      start: {
+        ...request.start,
+        item: {
+          ...request.start.item,
+          augmentSockets: sockets,
+          installedAugments: [],
+        },
+      },
+    }
+    const result: AcquisitionResult = {
+      cards: [{ options: [] }],
+      complete: true,
+      states: [installed],
+      routes: [
+        {
+          cardIndex: 0,
+          order: [],
+          stateIndices: [0],
+          probability: 1,
+          steps: [
+            {
+              action,
+              socketIndex: 0,
+              acquired: [],
+              lost: [],
+              omens: [],
+              chance: { probability: 1 },
+            },
+          ],
+        },
+      ],
+    }
+    const quotes = {
+      ...snapshot,
+      prices: {
+        "Artificer's Orb": {
+          name: "Artificer's Orb",
+          divine: 0.03,
+          exalted: 3,
+        },
+        "Astrid's Creativity": {
+          name: "Astrid's Creativity",
+          divine: 0.07,
+          exalted: 7,
+        },
+      },
+    }
+    const film = acquisitionRouteFilm(requestWithSocket, result, 0)!
+    expect(film.frames).toHaveLength(2)
+    expect(film.frames[1]!.state).toEqual(installed)
+    expect(
+      film.frames[1]!.projectedCurrencies?.map((c) => c.currencyId),
+    ).toEqual(
+      opening
+        ? ['Artificers_Orb', 'Astrids_Creativity']
+        : ['Astrids_Creativity'],
+    )
+    const restored = JSON.parse(JSON.stringify(film))
+    expect(extractSessionNotation(restored, 1).steps).toMatchObject([
+      {
+        number: 1,
+        frameIndex: 1,
+        currencyId: 'Astrids_Creativity',
+        ...(opening ? { socketOpening: true } : {}),
+        consumedOmenIds: [],
+      },
+    ])
+    expect(craftingCost(restored, 1, quotes)).toMatchObject({
+      exalted: total,
+      unknown: [],
+    })
+    expect(acquisitionRouteCost(result.routes[0]!, quotes)).toEqual(
+      craftingCost(restored, 1, quotes),
+    )
   },
 )

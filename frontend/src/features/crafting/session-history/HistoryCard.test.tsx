@@ -395,3 +395,39 @@ it('restores untyped quality after the checkpoint until a later manual catalyst 
   }
   await setLocale('en')
 })
+
+it('renders the installed rune in its socket on the recorded item art', async () => {
+  await setLocale('en')
+  const state = {
+    ...concreteInitial(initialFixture),
+    baseItemId:
+      'Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace8Endgame',
+    augmentSockets: 2,
+    installedAugments: [{ slotIndex: 1, augmentId: 'Astrids_Creativity' }],
+  }
+  const frame = { state, action: null }
+  const client = new QueryClient({
+    defaultOptions: { queries: { retry: false } },
+  })
+  render(
+    <QueryClientProvider client={client}>
+      <HistoryCard
+        film={{
+          id: 'sockets',
+          createdAt: '',
+          rulesetIdentity: 'previous',
+          frames: [frame],
+        }}
+        frame={frame}
+      />
+    </QueryClientProvider>,
+  )
+  const art = screen
+    .getByRole('article')
+    .querySelector('.item-card__socket-art')!
+  expect(art.querySelectorAll('.wb-socket')).toHaveLength(2)
+  const icon = screen.getByRole('img', { name: "Astrid's Creativity" })
+  expect(art.querySelectorAll('.wb-socket')[1]).toContainElement(icon)
+  expect(icon.getAttribute('src')).toContain('/assets/')
+  expect(art.querySelector('button')).toBeNull()
+})

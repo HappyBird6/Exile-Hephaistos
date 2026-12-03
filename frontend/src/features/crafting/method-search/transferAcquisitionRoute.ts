@@ -1,6 +1,8 @@
 import { accountScope } from '../../account/auth'
 import { canonical } from '../../account/libraryPlan'
 import type { Initial } from '../craftingApi'
+import { hasSamplingAugment } from '../augmentRules'
+import { checkSessionCompatibility } from '../workbenchReferenceApi'
 import { plannedFrameForWorkbench } from '../session-library/freshSession'
 import { IndexedFilmRepository } from '../session-library/IndexedFilmRepository'
 import {
@@ -36,7 +38,29 @@ function saveRecipe(history: Films, film: Film, id: string, catalog: Initial) {
   for (let suffix = 1; ; suffix++) {
     const existing = history.films.find((f) => f.id === savedId)
     if (!existing) break
-    if (recipeContent(existing) === content) return { history, id: savedId }
+    if (recipeContent(existing) === content) {
+      const hasNewKeys = film.frames.some(
+        (frame, index) =>
+          frame.compatibilityId &&
+          frame.compatibilityId !== existing.frames[index]?.compatibilityId,
+      )
+      if (!hasNewKeys) return { history, id: savedId }
+      // Older saved projections may already have the same frames without the installed rune key.
+      const updated = {
+        ...existing,
+        frames: existing.frames.map((frame, index) => {
+          const key = film.frames[index]?.compatibilityId
+          return key ? { ...frame, compatibilityId: key } : frame
+        }),
+      }
+      return {
+        id: savedId,
+        history: {
+          ...history,
+          films: history.films.map((f) => (f === existing ? updated : f)),
+        },
+      }
+    }
     // A user may have continued or reset the saved copy. Preserve those edits.
     savedId = id + '-' + suffix
   }
@@ -46,7 +70,7 @@ function saveRecipe(history: Films, film: Film, id: string, catalog: Initial) {
     savedId,
     catalog.rulesetIdentity,
     undefined,
-    catalog.compatibilityId,
+    film.frames[0]!.compatibilityId ?? catalog.compatibilityId,
   )
   const source = currentFilm(saved)!
   source.frames = structuredClone(film.frames)
@@ -92,6 +116,31 @@ export async function transferAcquisitionRoute(
     )
   )
     throw Error('INVALID_ROUTE_STATE')
+  // A rune can change affix limits or the roll pool. Reuse a verified configuration
+  // while carrying the key on its first frame so later manual forks keep the same rules.
+  let previousLoadout = ''
+  for (const [index, frame] of verified.frames.entries()) {
+    const loadout = hasSamplingAugment(frame.state)
+      ? canonical(frame.state.installedAugments)
+      : ''
+    if (loadout === previousLoadout) continue
+    let compatibilityId = catalog.compatibilityId
+    if (loadout) {
+      const checked = await checkSessionCompatibility(
+        catalog,
+        frame.state,
+        frame.abyss,
+        undefined,
+        signal,
+      )
+      guard()
+      if (!checked.compatible || !checked.compatibilityId)
+        throw Error('INVALID_ROUTE_STATE')
+      compatibilityId = checked.compatibilityId
+    }
+    if (compatibilityId) verified.frames[index] = { ...frame, compatibilityId }
+    previousLoadout = loadout
+  }
   const digest = await crypto.subtle.digest(
     'SHA-256',
     new TextEncoder().encode(canonical([film.id, recipeContent(verified)])),

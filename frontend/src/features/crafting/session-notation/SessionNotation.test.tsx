@@ -512,3 +512,32 @@ it.each(locales)('localizes the crafting record heading in %s', (locale) => {
   render(<SessionNotation film={undefined} cursor={0} resources={resources} />)
   expect(screen.getByRole('heading', { name: headings[locale] })).toBeVisible()
 })
+
+it('shows the opener and installed rune together with one numbered step', async () => {
+  await setLocale('en')
+  const film = currentFilm(start())!
+  film.frames.push({
+    ...film.frames[0]!,
+    action: 'SESSION_PLAN',
+    projectedCurrencies: [
+      { currencyId: 'Artificers_Orb', omenIds: [] },
+      { currencyId: 'Astrids_Creativity', omenIds: [] },
+    ],
+  })
+  const onNavigate = vi.fn()
+  render(
+    <SessionNotation
+      film={film}
+      cursor={1}
+      resources={resources}
+      onNavigate={onNavigate}
+    />,
+  )
+  const orb = screen.getByRole('img', { name: "Artificer's Orb" })
+  const rune = screen.getByRole('img', { name: "Astrid's Creativity" })
+  expect(orb.querySelector('img')).toHaveAttribute('src')
+  expect(rune.querySelector('img')).toHaveAttribute('src')
+  expect(orb.closest('button')).toBe(rune.closest('button'))
+  fireEvent.click(rune)
+  expect(onNavigate).toHaveBeenCalledWith(1)
+})

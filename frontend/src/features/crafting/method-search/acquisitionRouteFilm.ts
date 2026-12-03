@@ -3,6 +3,7 @@ import { revealAction } from '../abyss-workbench/revealAction'
 import type { PriceSnapshot } from '../currency-prices/api'
 import { craftingStepCost } from '../currency-prices/cost'
 import { isBone } from '../desecrationCurrency'
+import { augments } from '../socketAugments'
 import { sameItemState } from '../crafting-state/itemIdentity'
 import { pathTreeMessages } from '../path-tree/messages'
 import type { CreateRequest } from '../path-tree/types'
@@ -53,6 +54,12 @@ export function acquisitionOverviewHref(
   const selection = gradeSearch(grades)
   if (selection) params.set('grades', selection)
   return '/support/overview?' + params
+}
+
+export function openedSocketRune(action: string) {
+  if (!action.startsWith('ARTIFICER+')) return undefined
+  const rune = action.slice('ARTIFICER+'.length)
+  return augments.some((a) => a.id === rune) ? rune : undefined
 }
 
 function materialId(action: string) {
@@ -117,7 +124,8 @@ export function acquisitionRouteCost(
         ? { work: 'UNSPECIFIED_CATALYST_40' as const }
         : {}),
       ...(step.action === 'REVEAL' ? { kind: 'reveal' as const } : {}),
-      currencyId: materialId(step.action),
+      currencyId: openedSocketRune(step.action) ?? materialId(step.action),
+      socketOpening: !!openedSocketRune(step.action),
       omensPerUse: !!step.maxUses && step.omens.length > 0,
       consumedOmenIds: step.omens,
       uses: qualityMaterialQuantity(step) ?? 1,
@@ -161,6 +169,17 @@ export function acquisitionRouteFilm(
     )
       return null
     const previous = frames[index]!
+    const openedRune = openedSocketRune(step.action)
+    if (
+      openedRune &&
+      (step.socketIndex == null ||
+        previous.state.augmentSockets !== step.socketIndex ||
+        state.augmentSockets !== step.socketIndex + 1 ||
+        !state.installedAugments?.some(
+          (a) => a.slotIndex === step.socketIndex && a.augmentId === openedRune,
+        ))
+    )
+      return null
     if (
       step.consumedDesecratedSlot &&
       !previous.state.desecrated?.some(
@@ -265,8 +284,11 @@ export function acquisitionRouteFilm(
           ? { projectedOmenOutcomes: step.omenOutcomes }
           : {}),
         projectedCurrencies: [
+          ...(openedRune
+            ? [{ currencyId: 'Artificers_Orb', omenIds: [] }]
+            : []),
           {
-            currencyId: materialId(step.action),
+            currencyId: openedRune ?? materialId(step.action),
             omenIds: step.omens,
             ...(step.maxUses && step.omens.length ? { omensPerUse: true } : {}),
             ...materialUses(step),

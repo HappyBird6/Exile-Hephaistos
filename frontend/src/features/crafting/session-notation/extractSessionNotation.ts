@@ -10,6 +10,7 @@ import {
 import { validChaosRepeatFrame } from '../chaos-repeat/chaosRepeatReceipt'
 
 export type NotationStep = {
+  socketOpening?: boolean
   repeatUntilHit?: true
   omensPerUse?: boolean
   expectedUses?: number | null
@@ -43,6 +44,7 @@ export type SessionNotationData = {
   incompleteOmens: boolean
 }
 
+const augmentIds = new Set(augments.map((a) => a.id))
 const currencyIds = new Map<string, string>(
   Object.entries(workbenchCurrencyActions).map(([id, action]) => [action, id]),
 )
@@ -136,11 +138,27 @@ export function extractSessionNotation(
       frame.action === 'SESSION_PLAN' &&
       validProjectedCurrencies(frame.projectedCurrencies)
     ) {
-      for (const craft of frame.projectedCurrencies) {
+      const crafts = frame.projectedCurrencies
+      const [first, second] = crafts
+      const socketOpening =
+        crafts.length === 2 &&
+        first?.currencyId === 'Artificers_Orb' &&
+        !!second &&
+        augmentIds.has(second.currencyId) &&
+        crafts.every(
+          (c) =>
+            c.omenIds.length === 0 &&
+            (c.quantity ?? 1) === 1 &&
+            (c.expectedUses === undefined || c.expectedUses === 1) &&
+            c.maxUses === undefined &&
+            !c.repeatUntilHit,
+        )
+      for (const craft of socketOpening ? crafts.slice(1) : crafts) {
         result.steps.push({
           number: result.steps.length + 1,
           frameIndex,
           currencyId: craft.currencyId,
+          ...(socketOpening ? { socketOpening: true } : {}),
           consumedOmenIds: craft.omenIds,
           omensKnown: true,
           uses: craft.quantity ?? 1,

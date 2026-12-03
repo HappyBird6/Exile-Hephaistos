@@ -54,6 +54,7 @@ export function craftingStepCost(
   steps: Iterable<
     Pick<
       NotationStep,
+      | 'socketOpening'
       | 'currencyId'
       | 'consumedOmenIds'
       | 'uses'
@@ -110,6 +111,7 @@ export function craftingStepCost(
     const uses = step.expectedUses ?? step.uses
     const consumed = [
       [step.currencyId, uses] as const,
+      ...(step.socketOpening ? [['Artificers_Orb', 1] as const] : []),
       ...step.consumedOmenIds.map(
         (id) => [id, step.omensPerUse ? uses : 1] as const,
       ),

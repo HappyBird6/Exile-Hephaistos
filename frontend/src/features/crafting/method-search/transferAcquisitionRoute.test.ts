@@ -3,6 +3,7 @@ import { afterEach, beforeEach, expect, it, vi } from 'vitest'
 import { webcrypto } from 'node:crypto'
 import { initialFixture } from '../../../shared/test/craftingFixtures'
 import * as auth from '../../account/auth'
+import * as reference from '../workbenchReferenceApi'
 import { publicFilm } from '../../community/sharedSnapshot'
 import { revealAction } from '../abyss-workbench/revealAction'
 import { craftingCost } from '../currency-prices/cost'
@@ -568,3 +569,93 @@ it.each([true, false])(
     }
   },
 )
+
+it('continues from the installed rune frame and persists the verified loadout key', async () => {
+  const baseItemId =
+    'Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace8Endgame'
+  const catalog = {
+    ...initialFixture,
+    compatibilityId: 'bare-mace',
+    state: { ...initialFixture.state, baseItemId },
+  }
+  const film = recipe()
+  for (const [index, frame] of film.frames.entries()) {
+    frame.state = {
+      ...frame.state,
+      baseItemId,
+      augmentSockets: index ? 1 : 0,
+      installedAugments: index
+        ? [{ slotIndex: 0, augmentId: 'Serles_Triumph' }]
+        : [],
+    }
+  }
+  film.frames[1]!.projectedCurrencies = [
+    { currencyId: 'Artificers_Orb', omenIds: [] },
+    { currencyId: 'Serles_Triumph', omenIds: [] },
+  ]
+  const check = vi
+    .spyOn(reference, 'checkSessionCompatibility')
+    .mockResolvedValue({
+      compatible: true,
+      sameRules: false,
+      state: film.frames[1]!.state,
+      abyss: null,
+      reasons: [],
+      compatibilityId: 'augmented-mace',
+      baseCompatibilityId: 'bare-mace',
+    })
+  await transferAcquisitionRoute(
+    film,
+    1,
+    'simulation',
+    catalog,
+    null,
+    new AbortController().signal,
+  )
+  expect(check).toHaveBeenCalledTimes(1)
+  const repo = new IndexedFilmRepository()
+  try {
+    const saved = await repo.load()
+    const active = saved.films.find((f) => f.id === saved.active)!
+    expect(active.frames).toHaveLength(2)
+    expect(active.frames[1]).toMatchObject({
+      compatibilityId: 'augmented-mace',
+      state: {
+        augmentSockets: 1,
+        installedAugments: [{ slotIndex: 0, augmentId: 'Serles_Triumph' }],
+      },
+    })
+    expect(extractSessionNotation(active, 1).steps).toMatchObject([
+      { currencyId: 'Serles_Triumph', socketOpening: true },
+    ])
+    const legacy = structuredClone(
+      saved.films.find((f) => f.id !== saved.active)!,
+    )
+    delete legacy.frames[1]!.compatibilityId
+    legacy.favorite = true
+    await repo.save({
+      ...saved,
+      films: saved.films.map((f) => (f.id === legacy.id ? legacy : f)),
+    })
+    await transferAcquisitionRoute(
+      film,
+      1,
+      'library',
+      catalog,
+      null,
+      new AbortController().signal,
+    )
+    const refreshed = (await repo.load()).films
+    expect(refreshed).toHaveLength(2)
+    expect(refreshed.find((f) => f.id === legacy.id)).toMatchObject({
+      favorite: true,
+      frames: [
+        expect.anything(),
+        expect.objectContaining({ compatibilityId: 'augmented-mace' }),
+        expect.anything(),
+      ],
+    })
+  } finally {
+    await repo.close()
+  }
+})

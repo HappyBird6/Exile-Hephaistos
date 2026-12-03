@@ -13,6 +13,9 @@ import { topBase, basePropertyLines } from '../topBases'
 import { baseClass, baseSlugs } from '../baseRegistry'
 import { useI18n } from '../../../shared/i18n/i18n'
 import { ItemCard } from '../ItemCard'
+import { BaseImage } from '../base-picker/BaseImage'
+import { RecordedSockets } from '../item-slot/SocketAugmentSlots'
+import '../item-slot/item-slot-image.css'
 import { verifiedHistoryState, filmRulesetStatus } from '../workbenchHistory'
 import type { Film, Frame } from '../workbenchHistory'
 import { localizedModifierText } from '../localizedModifiers'
@@ -55,6 +58,25 @@ export function HistoryCard({ film, frame }: { film: Film; frame: Frame }) {
       {!valid && <p className="history-warning">{text.unknown}</p>}
       <ItemCard
         baseItemId={state.baseItemId}
+        artwork={
+          (state.augmentSockets ?? 0) > 0 && (
+            <div className="item-card__socket-art">
+              <BaseImage
+                baseItemId={state.baseItemId}
+                label={
+                  base
+                    ? name(
+                        baseSlugs[base],
+                        topBase(base)?.name ??
+                          baseSlugs[base].replaceAll('_', ' '),
+                      )
+                    : state.baseItemId
+                }
+              />
+              <RecordedSockets item={state} />
+            </div>
+          )
+        }
         item={{
           rarity: state.rarity,
           name: base

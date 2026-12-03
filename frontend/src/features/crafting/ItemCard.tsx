@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react'
 import { useFeedbackTitle } from './feedback-tooltip/feedbackContext'
 import { UnrevealedRune } from './abyss-workbench/UnrevealedRune'
 import { useI18n, formatNumber, uiText } from '../../shared/i18n/i18n'
@@ -137,10 +138,12 @@ function Lines({
 export function ItemCard({
   item,
   baseItemId,
+  artwork,
   showOriginalOrder = false,
   modifierChanges,
 }: {
   item: ItemCardData
+  artwork?: ReactNode
   baseItemId?: string
   showOriginalOrder?: boolean
   modifierChanges?: Record<string, 'added' | 'changed'> | undefined
@@ -174,6 +177,7 @@ export function ItemCard({
         )}
       </header>
       <div className="item-card__content">
+        {artwork}
         <div className="item-card__class">
           {(baseItemId ? uiText(item.itemClass ?? '') : item.itemClass) ||
             t('ui.unknown')}

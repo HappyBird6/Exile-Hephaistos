@@ -260,6 +260,16 @@ export function NotationResources({
         {step.number}.
       </span>
       <span className="wb-session-notation__resources">
+        {step.socketOpening && (
+          <>
+            <ResourceIcon
+              id="Artificers_Orb"
+              resource={registry.get('Artificers_Orb')}
+              focusable={focusable}
+            />
+            <span aria-hidden="true">+</span>
+          </>
+        )}
         {step.consumedOmenIds.map((id, index) => (
           <ResourceIcon
             key={`${id}-${index}`}
