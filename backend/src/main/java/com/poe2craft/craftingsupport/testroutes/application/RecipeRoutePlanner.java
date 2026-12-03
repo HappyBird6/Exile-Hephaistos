@@ -1127,7 +1127,12 @@ public final class RecipeRoutePlanner {
     }
     var states = List.copyOf(stateIndices.keySet());
     var selectedRoutes =
-        FractureStrategies.recommend(start, routes, states, complete, withoutDivineLimit);
+        FractureStrategies.recommend(
+            start,
+            ExaltedDonors.prefer(simulator.catalog(), start, states, routes),
+            states,
+            complete,
+            withoutDivineLimit);
     if (routes.size() != selectedRoutes.size()) {
       // 추천에서 제외된 분기의 예시 프레임은 전송하지 않는다.
       var indices = new LinkedHashMap<Integer, Integer>();

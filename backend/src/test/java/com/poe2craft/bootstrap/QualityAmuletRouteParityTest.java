@@ -4,6 +4,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
+import com.fasterxml.jackson.databind.node.ArrayNode;
 import com.fasterxml.jackson.databind.node.ObjectNode;
 import com.poe2craft.configuration.BackendSettings;
 import com.poe2craft.craftingsupport.goal.domain.GoalFilter;
@@ -12,7 +13,9 @@ import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
 import com.poe2craft.shared.item.ItemState;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.util.ArrayList;
 import java.util.HashMap;
+import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.zip.GZIPInputStream;
@@ -79,6 +82,44 @@ class QualityAmuletRouteParityTest {
     assertThat(films(changed)).isNotEqualTo(baseline);
   }
 
+  /** 원본 고예산 기록에서 확정 교체되는 뼈와, 같은 방향의 엑잘로만 바꾼 완전히 동일한 경로를 짝짓는다. */
+  private static void excludeGuaranteedBoneDuplicates(JsonNode expected) {
+    var exalted = new HashSet<JsonNode>();
+    var donors = new HashMap<JsonNode, List<JsonNode>>();
+    var routes = (ArrayNode) expected.required("routes");
+    for (var route : routes) {
+      var steps = route.required("steps");
+      for (int i = 0; i + 1 < steps.size(); i++) {
+        var prep = steps.get(i);
+        var use = steps.get(i + 1);
+        boolean bone =
+            prep.path("action").asText().equals("Preserved_Collarbone")
+                && use.path("consumedDesecratedSlot").asBoolean();
+        if (!bone
+            && !(prep.path("action").asText().equals("EXALTED")
+                && prep.path("dummy").asBoolean()
+                && !use.path("consumedDesecratedSlot").asBoolean())) continue;
+        if (!use.path("action").asText().contains("ESSENCE_")
+            || use.at("/chance/probability").asDouble() != 1
+            || prep.at("/chance/probability").asDouble() != 1) continue;
+        // 특정 단계의 확정 제물만 지운 사본이다. 전후 실물 프레임, 이후 공개, 확률·비용과 다른 모든 단계는 그대로 비교한다.
+        ObjectNode key = route.deepCopy();
+        key.put("donorStep", i);
+        var prepOmen = prep.at("/omens/0").asText();
+        key.put("donorDirection", prepOmen.replace("Exaltation", "").replace("Necromancy", ""));
+        var reduced = key.withArray("steps");
+        reduced.remove(i);
+        ((ObjectNode) reduced.get(i)).remove("consumedDesecratedSlot");
+        key.withArray("stateIndices").remove(i);
+        if (bone) donors.computeIfAbsent(route, unused -> new ArrayList<>()).add(key);
+        else exalted.add(key);
+      }
+    }
+    for (int i = routes.size() - 1; i >= 0; i--)
+      if (donors.getOrDefault(routes.get(i), List.of()).stream().anyMatch(exalted::contains))
+        routes.remove(i);
+  }
+
   /** 동일한 검색 입력과 운영 설정에서 경로 수, 단계, 수치 및 완전성을 검사한다. */
   @Test
   void matchesVerifiedHighBudgetRecipes() throws Exception {
@@ -107,7 +148,7 @@ class QualityAmuletRouteParityTest {
     assertThat(view.coverageComplete()).isTrue();
     assertThat(view.diagnostics().outcomeBudget()).isEqualTo(100000);
     assertThat(view.diagnostics().search().budgetSkippedStates).isZero();
-    assertThat(view.routes()).hasSize(882);
+    assertThat(view.routes()).hasSize(750);
     var actual = mapper.readTree(mapper.writeValueAsBytes(view));
     try (var file =
         new GZIPInputStream(
@@ -115,8 +156,10 @@ class QualityAmuletRouteParityTest {
       var expected = mapper.readTree(file);
       assertThat(actual.required("cards")).isEqualTo(expected.required("cards"));
       var recipes = films(actual);
+      assertThat(films(expected)).hasSize(882);
+      excludeGuaranteedBoneDuplicates(expected);
       var verified = films(expected);
-      assertThat(verified).hasSize(882);
+      assertThat(verified).hasSize(750);
       verified.forEach(
           (recipe, count) ->
               assertThat(recipes.remove(recipe)).as("기준 경로 %s", recipe).isEqualTo(count));
