@@ -15,12 +15,14 @@ import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
 import com.poe2craft.shared.crafting.domain.WorkbenchDefinitions;
 import com.poe2craft.shared.crafting.domain.WorkbenchOmen;
 import com.poe2craft.shared.crafting.domain.WorkbenchSimulator;
+import com.poe2craft.shared.item.AugmentCraftingRules;
 import com.poe2craft.shared.item.BasicJewel;
 import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ItemStateValidator;
 import com.poe2craft.shared.item.ModifierDefinition;
 import com.poe2craft.shared.item.ModifierDefinition.AffixType;
 import com.poe2craft.shared.item.ModifierInstance;
+import com.poe2craft.shared.item.SocketAugments;
 import com.poe2craft.shared.probability.Fraction;
 import java.math.BigDecimal;
 import java.math.MathContext;
@@ -1842,7 +1844,7 @@ public final class RecipeRoutePlanner {
                       var ids = augmentIds.getOrDefault(c.target(), Set.of());
                       return c.preparation()
                           && !ids.isEmpty()
-                          && (ids.contains(c.move().action())
+                          && (ids.contains(RecipeMoves.runeId(c.move().action()))
                               || c.move().action().equals(WorkbenchCurrency.ARTIFICER.name()));
                     })
                 .toList();
@@ -1984,6 +1986,11 @@ public final class RecipeRoutePlanner {
           && !needsCleanup
           && before.size() == allowed.size()
           && !matchesGoal.test(item)) {
+        if (card.layout() != null
+            && card.layout().minFreeSuffixes() != null
+            && card.layout().minFreeSuffixes() > slots.slots(item).remainingSuffixes()) {
+          choices.addAll(moves.finalSuffixCapacity(item));
+        }
         // 최종 희귀도에 도달한 아이템에서만 수치를 마무리한다.
         choices.addAll(RecipeMoves.rarityPreparation(0, item));
         if ((card.layout() == null
@@ -2131,6 +2138,33 @@ public final class RecipeRoutePlanner {
       if (entry.getValue().exactItem)
         moves.discardFailedHiddenWhittling(item, before.values(), choices);
       if (nextAnnulment != null) replayOpeningMiss(choices, item, before, selected, nextAnnulment);
+      if (selected != null
+          && selected.action().equals("ARTIFICER")
+          && choices.stream().anyMatch(c -> c.move().action().startsWith("ARTIFICER+"))) {
+        choices.add(new Choice(0, selected, true, null));
+      }
+      if (selected != null
+          && selected.socketIndex() == null
+          && SocketAugments.supports(item.baseItemId(), selected.action())
+          && choices.stream().anyMatch(c -> c.move().action().equals(selected.action()))) {
+        choices.add(new Choice(0, selected, true, null));
+      }
+      if (fixedSteps == null && !path.isEmpty() && path.getLast().socketIndex() != null) {
+        var installedRunes = new HashSet<String>();
+        var occupiedSockets = new HashSet<Integer>();
+        for (int i = path.size() - 1; i >= 0 && path.get(i).socketIndex() != null; i--) {
+          installedRunes.add(RecipeMoves.runeId(path.get(i).action()));
+          occupiedSockets.add(path.get(i).socketIndex());
+        }
+        // Two distinct runes may be prerequisites of the same draw (pool and suffix capacity).
+        var board = item;
+        choices.removeIf(
+            c ->
+                c.move().socketIndex() != null
+                    ? occupiedSockets.contains(c.move().socketIndex())
+                        || installedRunes.contains(RecipeMoves.runeId(c.move().action()))
+                    : installedRunes.stream().anyMatch(rune -> !usesInstalledRune(board, rune, c)));
+      }
       evaluatedParents++;
       trace.evaluatedChoices += choices.size();
       extend(
@@ -2341,7 +2375,9 @@ public final class RecipeRoutePlanner {
                 nextStates.complete ? ratio(weight.exact(), live) : null,
                 eventBounds.given(liveBounds));
         step = step.measured(chance, qualityCatalyst == null ? null : 40.0, null);
-      } else if (step.action().equals(WorkbenchCurrency.ESSENCE_BREACH.name())
+      } else if (step.socketIndex() != null
+          || !preparation.fillMaterials.isEmpty()
+          || step.action().equals(WorkbenchCurrency.ESSENCE_BREACH.name())
           || step.consumedDesecratedSlot()
           || step.fracturedModifierId() != null
           || !step.acquired().isEmpty()
@@ -3009,9 +3045,35 @@ public final class RecipeRoutePlanner {
           canFinishAtRegal()
               && RecipeMoves.baseMove(move).action().equals(WorkbenchCurrency.REGAL.name())
               && plainRegalItem(item);
+      var originalBoard = prior.witness;
+      while (fixedSteps == null
+          && originalBoard.parent != null
+          && !originalBoard
+              .state()
+              .installedAugments()
+              .equals(originalBoard.parent.state().installedAugments())) {
+        originalBoard = originalBoard.parent;
+      }
+      var older = originalBoard.state();
+      boolean addedSuffix =
+          originalBoard != prior.witness
+              && AugmentCraftingRules.suffixBonus(item) > AugmentCraftingRules.suffixBonus(older);
+      boolean addedCraft =
+          originalBoard != prior.witness
+              && AugmentCraftingRules.craftedLimit(item) > AugmentCraftingRules.craftedLimit(older);
       for (var outcome : law.outcomes()) {
         var weight = transitionMass(prior.weight, outcome);
         if (!law.complete()) preparation.covered = preparation.covered.plus(weight);
+        if (move.socketIndex() == null
+            && addedSuffix
+            && slots.slots(outcome.state()).usedSuffixes() <= slots.slots(older).maxSuffixes())
+          continue;
+        if (move.socketIndex() == null
+            && addedCraft
+            && outcome.state().explicits().stream()
+                    .filter(m -> AugmentCraftingRules.crafted(m, simulator.catalog()))
+                    .count()
+                <= AugmentCraftingRules.craftedLimit(older)) continue;
         boolean dummy =
             disposableChaosSlot(item, outcome.state(), intents)
                 || (prior.witness.chaosDummy
@@ -3582,7 +3644,29 @@ public final class RecipeRoutePlanner {
     }
   }
 
-  /** 안전한 대안 여부를 판정할 때는 더미 추가뿐 아니라 바로 이어질 에센스의 모든 제거 결과에서 L을 보존해야 한다. */
+  /** 룬 장착이 필요한 다음 제작 행위를 판정한다. */
+  private boolean usesInstalledRune(ItemState item, String rune, Choice c) {
+    if (c.move().action().startsWith("ARTIFICER+") || c.move().socketIndex() != null) return false;
+    if (rune.equals("Legacy_of_Serles_Grit"))
+      return c.move().action().equals("BLACKSMITHS_WHETSTONE");
+    if (rune.equals("Astrids_Creativity")) return Step.replacementEssence(c.move().action());
+    if (rune.equals("Serles_Triumph"))
+      return c.target() > 0
+          && allowed.get(c.target()).stream()
+              .anyMatch(
+                  id ->
+                      simulator
+                          .catalog()
+                          .find(id)
+                          .map(d -> d.affixType() == AffixType.SUFFIX)
+                          .orElse(false));
+    if (!augmentIds.getOrDefault(c.target(), Set.of()).contains(rune)) return false;
+    return switch (RecipeMoves.baseMove(c.move()).action()) {
+      case "REGAL", "EXALTED", "CHAOS", "TRANSMUTATION", "AUGMENTATION" -> true;
+      default -> false;
+    };
+  }
+
   private boolean reaches(
       Choice choice,
       ItemState parent,
@@ -3599,6 +3683,10 @@ public final class RecipeRoutePlanner {
     if (!RecipeMoves.permits(
         choice, before, held(outcome.state()), outcome.removedModifierIds(), lowIds)) return false;
 
+    if (choice.target() == 0
+        && choice.move().socketIndex() != null
+        && RecipeMoves.runeId(choice.move().action()).equals("Serles_Triumph"))
+      return matchesGoal.test(outcome.state());
     if (choice.purpose() == Purpose.LAYOUT_CLEANUP) {
       return Collections.disjoint(outcome.removedModifierIds(), before.values())
           && card.layout().violations(outcome.state(), simulator.forItem(outcome.state()).catalog())
@@ -3714,6 +3802,8 @@ public final class RecipeRoutePlanner {
 
   /** 실제 시작·후속 아이템이 요청한 종류로 품질 40을 이미 달성했는지 판정한다. */
   private static boolean qualityHeld(ItemState item, WorkbenchCurrency catalyst) {
+    if (SocketAugments.supports(item.baseItemId(), "Legacy_of_Serles_Grit"))
+      return catalyst == null && item.equipmentQuality() != null && item.equipmentQuality() >= 40;
     var quality = item.catalystQuality();
     return quality != null
         && quality.amount() >= 40

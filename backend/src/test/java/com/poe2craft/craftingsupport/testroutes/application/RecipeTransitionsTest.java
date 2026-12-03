@@ -881,11 +881,11 @@ class RecipeTransitionsTest {
           search.routes().stream()
               .filter(
                   r ->
-                      r.steps().size() == 3
+                      r.steps().size() == 2
                           && r.steps().stream()
                               .map(RecipeRoutePlanner.Step::action)
                               .toList()
-                              .equals(List.of("ARTIFICER", rune, "CHAOS"))
+                              .equals(List.of("ARTIFICER+" + rune, "CHAOS"))
                           && r.steps().getLast().repeatUntilHit()
                           && r.steps().getLast().omens().isEmpty())
               .findFirst()
@@ -904,6 +904,19 @@ class RecipeTransitionsTest {
                           null,
                           s.repeatUntilHit()))
               .toList();
+      var historical =
+          List.of(
+              new RecipeRoutePlanner.Step(
+                  "ARTIFICER", List.of(), List.of(), List.of(), null, null, null, null),
+              new RecipeRoutePlanner.Step(
+                  rune, List.of(), List.of(), List.of(), null, null, null, null),
+              picked.getLast());
+      assertThat(
+              RecipeRoutePlanner.evaluateFixed(
+                      sim, start, card, done, 20000, true, null, historical)
+                  .routes())
+          .singleElement()
+          .satisfies(r -> assertThat(r.probability()).isEqualTo(found.probability()));
       var replay =
           RecipeRoutePlanner.evaluateFixed(sim, start, card, done, 20000, true, null, picked);
       assertThat(replay.routes())
@@ -912,11 +925,9 @@ class RecipeTransitionsTest {
               r -> {
                 assertThat(r.steps()).isEqualTo(found.steps());
                 assertThat(r.probability()).isEqualTo(found.probability());
-                var opened = replay.states().get(r.stateIndices().getFirst());
-                var installed = replay.states().get(r.stateIndices().get(1));
+                var installed = replay.states().get(r.stateIndices().getFirst());
                 var acquired = replay.states().get(r.stateIndices().getLast());
-                assertThat(opened.augmentSockets()).isEqualTo(1);
-                assertThat(opened.installedAugments()).isEmpty();
+                assertThat(installed.augmentSockets()).isEqualTo(1);
                 assertThat(installed.installedAugments())
                     .singleElement()
                     .satisfies(a -> assertThat(a.augmentId()).isEqualTo(rune));

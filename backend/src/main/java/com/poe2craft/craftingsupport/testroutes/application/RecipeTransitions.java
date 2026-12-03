@@ -180,6 +180,18 @@ public final class RecipeTransitions {
     } catch (IllegalArgumentException material) {
       int separator = action.lastIndexOf('@');
       String augment = separator < 0 ? action : action.substring(0, separator);
+      if (augment.startsWith("ARTIFICER+")) {
+        String rune = RecipeMoves.runeId(augment);
+        if (!omens.isEmpty()
+            || item.augmentSockets() == null
+            || !SocketAugments.supports(item.baseItemId(), rune)
+            || !action.equals(augment + "@" + item.augmentSockets())
+            || item.augmentSockets() != item.installedAugments().size()) return Law.empty(true);
+        var opened = successors(item, "ARTIFICER", Set.of(), Set.of(), 1);
+        return opened.outcomes().size() == 1
+            ? installAt(opened.outcomes().getFirst().state(), rune, item.augmentSockets())
+            : Law.empty(opened.complete());
+      }
       if (SocketAugments.supports(item.baseItemId(), augment)) {
         if (!omens.isEmpty()) return Law.empty(true);
         if (separator < 0) return install(item, augment);

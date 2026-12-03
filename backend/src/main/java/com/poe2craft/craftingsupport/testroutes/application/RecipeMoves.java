@@ -14,10 +14,15 @@ import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ItemStateValidator;
 import com.poe2craft.shared.item.ModifierDefinition.AffixType;
 import com.poe2craft.shared.item.ModifierInstance;
+import com.poe2craft.shared.item.SocketAugments;
 import java.util.*;
 
 /** 카드의 허용 출처와 현재 작업대 상태에서 다음 화폐·징조 또는 준비 행동을 만든다. Choice의 target은 시도 목적이고 실제 획득 번호는 전이 뒤에 결정한다. */
 final class RecipeMoves {
+  static String runeId(String action) {
+    return action.startsWith("ARTIFICER+") ? action.substring("ARTIFICER+".length()) : action;
+  }
+
   /** action은 실제 화폐 또는 재료 식별자이며 omens는 같은 사용에 소비하는 징조다. */
   record Move(String action, Set<WorkbenchOmen> omens, Integer socketIndex, String boneOmen) {
     Move(String action, Set<WorkbenchOmen> omens, Integer socketIndex) {
@@ -267,6 +272,15 @@ final class RecipeMoves {
           addGuaranteedReplacement(result, item, opt, held);
         continue;
       }
+      if (slots.remainingSuffixes() == 0
+          && opt.tiers().keySet().stream()
+              .anyMatch(
+                  id ->
+                      simulator
+                          .catalog()
+                          .find(id)
+                          .map(d -> d.affixType() == AffixType.SUFFIX)
+                          .orElse(false))) install(result, target, item, "Serles_Triumph");
       var revealTiers = reserved.get(target);
       // 동률인 여러 목표에는 다른 목표를 먼저 얻는 분기가 필요하다. 하나만 남으면 그 목표의 추첨을 훼손으로 대체한다.
       boolean useReveal = revealTiers != null && reserved.size() == 1;
@@ -1108,6 +1122,15 @@ final class RecipeMoves {
       Map<Integer, String> held,
       Set<String> protectedIds,
       WorkbenchCurrency catalyst) {
+    if (SocketAugments.supports(item.baseItemId(), "Legacy_of_Serles_Grit")) {
+      if (item.equipmentQuality() == null || !item.conditions().isEmpty()) return List.of();
+      if (AugmentCraftingRules.maximumQuality(item) >= 40) {
+        return List.of(new Choice(0, new Move("BLACKSMITHS_WHETSTONE"), true, null));
+      }
+      var installs = new LinkedHashSet<Choice>();
+      install(installs, 0, item, "Legacy_of_Serles_Grit");
+      return List.copyOf(installs);
+    }
     if (!BaseRegistry.maximumQualityBreach(item.baseItemId()) || !item.conditions().isEmpty())
       return List.of();
     var workbench = simulator.forItem(item);
@@ -1309,14 +1332,28 @@ final class RecipeMoves {
     }
   }
 
+  List<Choice> finalSuffixCapacity(ItemState item) {
+    var candidates = new LinkedHashSet<Choice>();
+    install(candidates, 0, item, "Serles_Triumph");
+    return List.copyOf(candidates);
+  }
+
   /** 열 수 있는 홈이 필요하면 장인의 오브를 먼저 사용한다. 장착 가능 여부는 작업대가 판정한다. */
   private static void install(Set<Choice> choices, int target, ItemState item, String augment) {
-    if (item.augmentSockets() != null && item.augmentSockets() > item.installedAugments().size()) {
-      add(choices, target, new Move(augment), true);
+    if (!SocketAugments.supports(item.baseItemId(), augment) || item.augmentSockets() == null)
       return;
+    var occupied =
+        item.installedAugments().stream()
+            .map(ItemState.InstalledAugment::slotIndex)
+            .collect(java.util.stream.Collectors.toSet());
+    for (int i = 0; i < item.augmentSockets(); i++) {
+      if (!occupied.contains(i)) {
+        add(choices, target, new Move(augment, Set.of(), i), true);
+        return;
+      }
     }
     if (AugmentSocketRules.refusal(item).isEmpty())
-      add(choices, target, new Move(WorkbenchCurrency.ARTIFICER.name()), true);
+      add(choices, target, new Move("ARTIFICER+" + augment, Set.of(), item.augmentSockets()), true);
     for (var socket : item.installedAugments()) {
       if (!socket.augmentId().equals(augment)
           && !AugmentCraftingRules.socketBound(socket.augmentId()))
