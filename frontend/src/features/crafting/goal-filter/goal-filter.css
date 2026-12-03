@@ -434,3 +434,14 @@
     width: 100%;
   }
 }
+
+.goal-layout-row .goal-layout-unavailable {
+  text-align: center;
+  align-self: center;
+  opacity: 0.45;
+}
+.goal-layout-row button[aria-pressed='true'] {
+  color: #f3cd83;
+  border-color: #af8b46;
+  background: #352e20;
+}

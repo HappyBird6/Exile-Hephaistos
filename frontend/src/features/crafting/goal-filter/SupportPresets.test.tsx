@@ -346,7 +346,16 @@ it('loads the live starting item, disabled row values and catalyst into the test
     document.querySelector('.craft-start-stats > footer:last-child'),
   )
   expect(favorite.closest('.goal-filter-connected')).toBeNull()
-  const level = screen.getByRole('spinbutton')
+  fireEvent.change(screen.getByRole('spinbutton', { name: 'Empty prefixes' }), {
+    target: { value: '1' },
+  })
+  fireEvent.click(
+    within(screen.getByRole('group', { name: 'Crafted modifiers' })).getByRole(
+      'button',
+      { name: 'Exclude' },
+    ),
+  )
+  const level = screen.getByRole('spinbutton', { name: 'Item level' })
   fireEvent.change(level, { target: { value: '76' } })
   const source = await screen.findByRole('group', { name: 'Cold resistance' })
   fireEvent.change(within(source).getByPlaceholderText('Min'), {
@@ -371,6 +380,7 @@ it('loads the live starting item, disabled row values and catalyst into the test
       testQualityChoice: 'Eshs_Catalyst',
     },
     goal: {
+      general: { layout: { minFreePrefixes: 1, allowCrafted: false } },
       groups: [{ entries: [{ disabled: true, range: { min: 23, max: 32 } }] }],
     },
   })
@@ -410,7 +420,16 @@ it('loads the live starting item, disabled row values and catalyst into the test
   expect(screen.getByRole('combobox', { name: 'Catalyst' })).toHaveValue(
     'Eshs_Catalyst',
   )
-  expect(screen.getByRole('spinbutton')).toHaveValue(76)
+  expect(
+    screen.getByRole('spinbutton', { name: 'Empty prefixes' }),
+  ).toHaveValue(1)
+  expect(
+    within(screen.getByRole('group', { name: 'Crafted modifiers' })).getByRole(
+      'button',
+      { name: 'Exclude' },
+    ),
+  ).toHaveAttribute('aria-pressed', 'true')
+  expect(screen.getByRole('spinbutton', { name: 'Item level' })).toHaveValue(76)
   const row = within(screen.getByRole('group', { name: 'Cold resistance' }))
   expect(row.getByRole('checkbox')).not.toBeChecked()
   expect(row.getByPlaceholderText('Min')).toHaveValue('23')
@@ -442,7 +461,9 @@ it('loads the live starting item, disabled row values and catalyst into the test
   )
   expect(loadedRow.getByRole('checkbox')).not.toBeChecked()
   expect(loadedRow.getByPlaceholderText('Min')).toHaveValue('23')
-  fireEvent.change(screen.getByRole('spinbutton'), { target: { value: '72' } })
+  fireEvent.change(screen.getByRole('spinbutton', { name: 'Item level' }), {
+    target: { value: '72' },
+  })
   fireEvent.change(screen.getByRole('textbox', { name: 'Favorite name' }), {
     target: { value: 'Unusable at 72' },
   })
@@ -464,7 +485,7 @@ it('loads the live starting item, disabled row values and catalyst into the test
   expect(
     await screen.findByText(/These goal rows are unavailable.*1 · direct-cold/),
   ).toBeVisible()
-  expect(screen.getByRole('spinbutton')).toHaveValue(72)
+  expect(screen.getByRole('spinbutton', { name: 'Item level' })).toHaveValue(72)
   expect(localStorage.getItem(key)).toBe(raw)
 })
 

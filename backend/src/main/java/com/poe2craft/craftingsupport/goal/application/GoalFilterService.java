@@ -12,6 +12,7 @@ import com.poe2craft.craftingsupport.goal.domain.NumericAdditionKernel;
 import com.poe2craft.craftingsupport.goal.domain.NumericAdditionSearch;
 import com.poe2craft.craftingsupport.search.domain.RollPartition;
 import com.poe2craft.shared.crafting.domain.WorkbenchOmen;
+import com.poe2craft.shared.item.ItemCatalog;
 import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ItemStateValidator;
 import com.poe2craft.shared.item.ModifierInstance;
@@ -211,7 +212,7 @@ public final class GoalFilterService {
                   "The stat value cannot be established from this item."));
       }
     }
-    var generalStatus = generalStatus(item, goal.general(), testRoute);
+    var generalStatus = generalStatus(item, goal.general(), testRoute, itemCatalog);
     var result = evaluator.evaluate(goal, generalStatus, observations, issues);
     if (supported) return result;
     return new GoalEvaluator.Evaluation(
@@ -256,16 +257,22 @@ public final class GoalFilterService {
       return state -> evaluate(state, goal, testRoute);
     var context = new Context(item.snapshotId(), item.baseItemId(), item.itemLevel());
     var known = requiredStats(goal, index.knownStats(context));
+    var catalog = index.itemCatalog(context).orElse(null);
     return state ->
         evaluator.evaluate(
             goal,
-            generalStatus(state, goal.general(), testRoute),
+            generalStatus(state, goal.general(), testRoute, catalog),
             projection.project(state, known, true),
             List.of());
   }
 
   /** 기존 최소 품질은 상태에서 판정하며, 테스트 경로의 40 목표는 전이상의 체크포인트로 별도 판정한다. */
-  private static Status generalStatus(ItemState state, General general, boolean testRoute) {
+  private static Status generalStatus(
+      ItemState state, General general, boolean testRoute, ItemCatalog catalog) {
+    if (general.layout() != null && general.layout().active()) {
+      if (catalog == null || state.rarity() == ItemState.Rarity.UNIQUE) return Status.UNSUPPORTED;
+      if (general.layout().violations(state, catalog) > 0) return Status.NO_MATCH;
+    }
     var minimum = general.quality();
     return general.itemLevel().contains(BigDecimal.valueOf(state.itemLevel()))
             && general.rarities().contains(state.rarity())
@@ -438,10 +445,7 @@ public final class GoalFilterService {
                       evaluator
                           .evaluate(
                               goal,
-                              general.itemLevel().contains(BigDecimal.valueOf(state.itemLevel()))
-                                      && general.rarities().contains(state.rarity())
-                                  ? Status.MATCH
-                                  : Status.NO_MATCH,
+                              generalStatus(state, general, false, catalog),
                               projection.project(state, known, true),
                               List.of())
                           .status(),

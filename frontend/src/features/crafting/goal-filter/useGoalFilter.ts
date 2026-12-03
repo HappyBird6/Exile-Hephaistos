@@ -1,3 +1,4 @@
+import { hasLayoutGoal } from './types'
 import { useQuery } from '@tanstack/react-query'
 import type { Context, GoalFilter, GoalFilterAdapter } from './types'
 export function useGoalFilterCatalog(
@@ -28,7 +29,9 @@ export function useGoalFilterValidation(
 export function hasCompleteGoal(goal: GoalFilter) {
   const active = goal.groups.filter((group) => !group.disabled)
   return (
-    (active.length > 0 || (goal.general.quality ?? 0) > 0) &&
+    (active.length > 0 ||
+      (goal.general.quality ?? 0) > 0 ||
+      hasLayoutGoal(goal.general.layout)) &&
     active.every((group) => group.entries.some((entry) => !entry.disabled))
   )
 }

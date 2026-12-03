@@ -1,4 +1,5 @@
 import { catalystItemIds } from '../localizedCrafting'
+import { hasLayoutGoal } from './types'
 import type { GoalFilter } from './types'
 
 // null disables quality work; an empty choice leaves the catalyst unspecified.
@@ -53,7 +54,8 @@ export function testRouteGoal(goal: GoalFilter, quality: boolean): GoalFilter {
     general: { ...goal.general, quality: quality ? 40 : null },
     // An inactive AND keeps the saved-request group shape when quality is the only goal.
     groups: goal.groups.map((group) =>
-      quality && !group.entries.some((entry) => !entry.disabled)
+      (quality || hasLayoutGoal(goal.general.layout)) &&
+      !group.entries.some((entry) => !entry.disabled)
         ? { ...group, disabled: true }
         : group,
     ),

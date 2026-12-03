@@ -1129,9 +1129,7 @@ public final class RecipeRoutePlanner {
               .map(m -> m.modifierId())
               .collect(java.util.stream.Collectors.toSet());
       for (int i = 0; i < cards.size(); i++)
-        if ((!Objects.equals(minimumQuality, 40)
-                || !ids.contains(QualityLimitRules.BREACH_ID)
-                || cards.get(i).requiresQualityCap())
+        if ((!ids.contains(QualityLimitRules.BREACH_ID) || cards.get(i).requiresQualityCap())
             && cards.get(i).options().stream()
                 .allMatch(o -> !Collections.disjoint(ids, o.tiers().keySet())))
           return new Result(
@@ -1773,9 +1771,9 @@ public final class RecipeRoutePlanner {
         before.values().removeIf(essenceSlot.modifierId()::equals);
       boolean needsQuality =
           qualityWork && !abstractQualityDone && !qualityHeld(item, qualityCatalyst);
-      boolean capPresent = qualityWork && QualityLimitRules.hasBreach(item);
-      boolean needsCleanup = temporaryQualityCap && !needsQuality && capPresent;
-      boolean preserveCap = capPresent && !temporaryQualityCap;
+      boolean capPresent = QualityLimitRules.hasBreach(item);
+      boolean needsCleanup = !card.requiresQualityCap() && !needsQuality && capPresent;
+      boolean preserveCap = capPresent && card.requiresQualityCap();
       boolean mutableGoalCap =
           card.requiresQualityCap()
               && item.explicits().stream()
@@ -1988,8 +1986,34 @@ public final class RecipeRoutePlanner {
           && !matchesGoal.test(item)) {
         // 최종 희귀도에 도달한 아이템에서만 수치를 마무리한다.
         choices.addAll(RecipeMoves.rarityPreparation(0, item));
-        if (!presenceOnly && !item.explicits().isEmpty() && card.rarities().contains(item.rarity()))
+        if ((card.layout() == null
+                || !card.layout().active()
+                || card.layout().violations(item, simulator.forItem(item).catalog()) == 0)
+            && !presenceOnly
+            && !item.explicits().isEmpty()
+            && card.rarities().contains(item.rarity()))
           choices.add(new Choice(0, new Move(WorkbenchCurrency.DIVINE.name()), true, null));
+      }
+      if (!needsQuality
+          && !needsCleanup
+          && card.layout() != null
+          && card.layout().active()
+          && card.layout().violations(item, simulator.forItem(item).catalog()) > 0
+          && (before.size() == allowed.size()
+              || item.explicits().stream()
+                  .anyMatch(
+                      m ->
+                          targets.contains(m.modifierId())
+                              && !m.fractured()
+                              && !card.layout()
+                                  .allows(item, simulator.forItem(item).catalog(), m)))) {
+        for (var move :
+            List.of(
+                new Move(WorkbenchCurrency.ANNULMENT.name()),
+                new Move(WorkbenchCurrency.ANNULMENT, WorkbenchOmen.SINISTRAL_ANNULMENT),
+                new Move(WorkbenchCurrency.ANNULMENT, WorkbenchOmen.DEXTRAL_ANNULMENT))) {
+          choices.add(new Choice(0, move, true, null, Purpose.LAYOUT_CLEANUP, Set.of()));
+        }
       }
       // 마지막 공개와 수치 조정만 남으면 분열이 이후 제거 위험을 줄일 수 없다.
       boolean onlyFinishing =
@@ -2881,7 +2905,7 @@ public final class RecipeRoutePlanner {
                       (!c.move().omens().contains(WorkbenchOmen.WHITTLING)
                               || RecipeMoves.HiddenSlotLoss.between(item, o.state())
                                   != RecipeMoves.HiddenSlotLoss.LAST)
-                          && reaches(c, before, o, protectedIds, true, null)))
+                          && reaches(c, item, before, o, protectedIds, true, null)))
             safeTargets.add(c.target());
         }
       }
@@ -3066,7 +3090,7 @@ public final class RecipeRoutePlanner {
                         c ->
                             step.acquired().contains(c.target())
                                 && (!c.preparation() || c.purpose() == Purpose.DIRECT_UPGRADE)
-                                && reaches(c, before, outcome, protectedIds, false, plans));
+                                && reaches(c, item, before, outcome, protectedIds, false, plans));
         var key =
             childKey(
                 outcome.state(),
@@ -3318,7 +3342,8 @@ public final class RecipeRoutePlanner {
     if (added.isEmpty() || lowIds.contains(added.get().modifierId())) return null;
     var replacements = new HashSet<Move>();
     for (var intent : intents)
-      if (intent.followup() != null && reaches(intent, held, outcome, protectedIds, false, plans))
+      if (intent.followup() != null
+          && reaches(intent, item, held, outcome, protectedIds, false, plans))
         replacements.add(intent.followup());
     return replacements.isEmpty()
         ? null
@@ -3330,7 +3355,8 @@ public final class RecipeRoutePlanner {
 
   /** 모든 목표를 뽑은 제왕 다음에 분열·품질 작업·첫 카오스가 없고, 완료 또는 신성만 남는 카드다. */
   private boolean canFinishAtRegal() {
-    return !seekFirstChaos
+    return (card.layout() == null || !card.layout().active())
+        && !seekFirstChaos
         && minimumQuality == null
         && card.options().size() < 3
         && card.rarities().contains(ItemState.Rarity.RARE);
@@ -3407,12 +3433,13 @@ public final class RecipeRoutePlanner {
     boolean consumedHidden =
         hiddenLoss != RecipeMoves.HiddenSlotLoss.NONE && Step.replacementEssence(move.action());
     boolean whittling = move.omens().contains(WorkbenchOmen.WHITTLING);
-    if (hiddenLoss.blocks(
-        whittling,
-        whittling && !Collections.disjoint(before.values(), outcome.removedModifierIds()),
-        consumedHidden)) return null;
-    if (intents.stream().noneMatch(c -> reaches(c, before, outcome, protectedIds, false, plans)))
-      return null;
+    if (intents.stream().noneMatch(c -> c.purpose() == Purpose.LAYOUT_CLEANUP)
+        && hiddenLoss.blocks(
+            whittling,
+            whittling && !Collections.disjoint(before.values(), outcome.removedModifierIds()),
+            consumedHidden)) return null;
+    if (intents.stream()
+        .noneMatch(c -> reaches(c, item, before, outcome, protectedIds, false, plans))) return null;
     if (move.action().equals(WorkbenchCurrency.FRACTURING.name())) {
       var fixed =
           outcome.state().explicits().stream().filter(ModifierInstance::fractured).findFirst();
@@ -3558,6 +3585,7 @@ public final class RecipeRoutePlanner {
   /** 안전한 대안 여부를 판정할 때는 더미 추가뿐 아니라 바로 이어질 에센스의 모든 제거 결과에서 L을 보존해야 한다. */
   private boolean reaches(
       Choice choice,
+      ItemState parent,
       Map<Integer, String> before,
       Outcome outcome,
       Set<String> protectedIds,
@@ -3571,6 +3599,11 @@ public final class RecipeRoutePlanner {
     if (!RecipeMoves.permits(
         choice, before, held(outcome.state()), outcome.removedModifierIds(), lowIds)) return false;
 
+    if (choice.purpose() == Purpose.LAYOUT_CLEANUP) {
+      return Collections.disjoint(outcome.removedModifierIds(), before.values())
+          && card.layout().violations(outcome.state(), simulator.forItem(outcome.state()).catalog())
+              < card.layout().violations(parent, simulator.forItem(parent).catalog());
+    }
     boolean removedCap = outcome.removedModifierIds().contains(QualityLimitRules.BREACH_ID);
     if (choice.purpose() == Purpose.QUALITY_CAP_REMOVAL
         || choice.purpose() == Purpose.FINAL_WHITTLING) {
@@ -3692,7 +3725,9 @@ public final class RecipeRoutePlanner {
     var result = new TreeMap<Integer, String>();
     for (var opt : card.options())
       for (var instance : item.explicits())
-        if (opt.tiers().containsKey(instance.modifierId()))
+        if (opt.tiers().containsKey(instance.modifierId())
+            && (card.layout() == null
+                || card.layout().allows(item, simulator.forItem(item).catalog(), instance)))
           result.put(opt.number(), instance.modifierId());
     return result;
   }

@@ -1,4 +1,5 @@
 import { acquisitionTierRangeText } from '../method-search/acquisitionTierText'
+import { layoutMessages } from '../goal-filter/layoutMessages'
 import { itemCardMessages } from '../itemCardMessages'
 import { acquisitionPreview, hasUnspecifiedQuality } from '../workbenchHistory'
 import { useHistoryInitial } from './useHistoryInitial'
@@ -151,15 +152,20 @@ export function HistoryCard({ film, frame }: { film: Film; frame: Frame }) {
                 ids.includes(m.modifierId),
               )
               const isDummy = preview?.dummyId === m.modifierId
-              return {
-                id: `${i}`,
-                text: isDummy
+              const other = preview?.otherIds?.includes(m.modifierId)
+              const text =
+                isDummy && !other
                   ? itemCardMessages[locale].replaceable
                   : definition
                     ? localizedModifierText(definition, values, locale)
                     : `${m.modifierId}: ${Object.entries(m.values)
                         .map(([key, value]) => `${key} ${value}`)
-                        .join(', ')}`,
+                        .join(', ')}`
+              return {
+                id: `${i}`,
+                text: other
+                  ? `${layoutMessages[locale].other} · ${text}`
+                  : text,
                 ...(eligibleTiers && definitions
                   ? {
                       tierRange: acquisitionTierRangeText(

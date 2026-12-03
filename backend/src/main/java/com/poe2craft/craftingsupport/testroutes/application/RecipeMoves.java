@@ -71,6 +71,7 @@ final class RecipeMoves {
     LOW_PREPARATION,
     /** 균열 접두를 붙일 자리를 마련할 때 실제로 지정한 제작 옵션이 제거된 분기다. */
     QUALITY_CLEAR,
+    LAYOUT_CLEANUP,
     /** 품질 작업을 마친 뒤 임시 상한을 제거한다. 절사 카오스는 같은 사용으로 지정한 목표도 얻어야 한다. */
     QUALITY_CAP_REMOVAL,
     /** 이미 확보한 실제 목표를 지키기 위해 한 번 분열한다. 어느 옵션이 고정되는지는 전이에서 판정한다. */

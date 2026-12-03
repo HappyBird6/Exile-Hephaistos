@@ -264,12 +264,20 @@ public final class RecipeBranchExamples {
                   .findFirst()
                   .orElse(null);
           // 보호 목표 손실은 다른 탐색 분기가 미확정이어도 현재 제작의 확정 실패다.
+          boolean layoutCleanup =
+              card.layout() != null
+                  && card.layout().active()
+                  && step.action().equals("ANNULMENT")
+                  && lost.isEmpty()
+                  && card.layout().violations(after, simulator.forItem(after).catalog())
+                      < card.layout().violations(before, simulator.forItem(before).catalog());
           boolean blocked =
               !Collections.disjoint(
                       outcome.removedModifierIds(), protectedTiers.get(route.cardIndex()))
                   || (protectCap
                       && outcome.removedModifierIds().contains(QualityLimitRules.BREACH_ID))
-                  || hiddenLoss.blocks(whittling, !lost.isEmpty(), replacementEssence);
+                  || (!layoutCleanup
+                      && hiddenLoss.blocks(whittling, !lost.isEmpty(), replacementEssence));
           examples.putIfAbsent(
               new Observation(
                   acquired,

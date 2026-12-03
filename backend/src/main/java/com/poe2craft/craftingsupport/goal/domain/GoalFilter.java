@@ -1,6 +1,10 @@
 package com.poe2craft.craftingsupport.goal.domain;
 
+import com.poe2craft.shared.item.AugmentCraftingRules;
+import com.poe2craft.shared.item.ItemCatalog;
+import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ItemState.Rarity;
+import com.poe2craft.shared.item.ItemStateValidator;
 import java.math.BigDecimal;
 import java.util.List;
 
@@ -88,9 +92,55 @@ public record GoalFilter(
       List<Rarity> rarities,
       @com.fasterxml.jackson.annotation.JsonInclude(
               com.fasterxml.jackson.annotation.JsonInclude.Include.NON_NULL)
-          Integer quality) {
+          Integer quality,
+      @com.fasterxml.jackson.annotation.JsonInclude(
+              com.fasterxml.jackson.annotation.JsonInclude.Include.NON_NULL)
+          Layout layout) {
+    public General(String baseItemId, Range itemLevel, List<Rarity> rarities, Integer quality) {
+      this(baseItemId, itemLevel, rarities, quality, null);
+    }
+
     public General(String baseItemId, Range itemLevel, List<Rarity> rarities) {
       this(baseItemId, itemLevel, rarities, null);
+    }
+  }
+
+  /** 최종 상태의 명시 옵션 조건. 생략한 수치는 제한이 없고, 생략한 출처는 허용한다. */
+  public record Layout(
+      Integer minFreePrefixes,
+      Integer minFreeSuffixes,
+      Boolean allowCrafted,
+      Boolean allowDesecrated) {
+    public boolean active() {
+      return (minFreePrefixes != null && minFreePrefixes > 0)
+          || (minFreeSuffixes != null && minFreeSuffixes > 0)
+          || Boolean.FALSE.equals(allowCrafted)
+          || Boolean.FALSE.equals(allowDesecrated);
+    }
+
+    public boolean allows(
+        ItemState state, ItemCatalog catalog, com.poe2craft.shared.item.ModifierInstance modifier) {
+      return (!Boolean.FALSE.equals(allowCrafted)
+              || !AugmentCraftingRules.crafted(modifier, catalog))
+          && (!Boolean.FALSE.equals(allowDesecrated)
+              || state.desecrated().stream()
+                  .noneMatch(slot -> modifier.modifierId().equals(slot.modifierId())));
+    }
+
+    public int violations(ItemState state, ItemCatalog catalog) {
+      var slots = new ItemStateValidator(catalog).slots(state);
+      int violations =
+          Math.max(0, (minFreePrefixes == null ? 0 : minFreePrefixes) - slots.remainingPrefixes())
+              + Math.max(
+                  0, (minFreeSuffixes == null ? 0 : minFreeSuffixes) - slots.remainingSuffixes());
+      if (Boolean.FALSE.equals(allowCrafted))
+        violations +=
+            (int)
+                state.explicits().stream()
+                    .filter(m -> AugmentCraftingRules.crafted(m, catalog))
+                    .count();
+      if (Boolean.FALSE.equals(allowDesecrated)) violations += state.desecrated().size();
+      return violations;
     }
   }
 

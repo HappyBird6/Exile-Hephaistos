@@ -29,6 +29,21 @@ export type Group = {
   range: Range | null
   entries: Entry[]
 }
+export type FinalLayout = {
+  minFreePrefixes?: number | null
+  minFreeSuffixes?: number | null
+  allowCrafted?: boolean
+  allowDesecrated?: boolean
+}
+export function hasLayoutGoal(layout?: FinalLayout | null) {
+  return (
+    !!layout &&
+    ((layout.minFreePrefixes ?? 0) > 0 ||
+      (layout.minFreeSuffixes ?? 0) > 0 ||
+      layout.allowCrafted === false ||
+      layout.allowDesecrated === false)
+  )
+}
 export type GoalFilter = {
   version: 1
   catalogVersion: string
@@ -36,6 +51,7 @@ export type GoalFilter = {
     baseItemId: string
     itemLevel: Range
     rarities: string[]
+    layout?: FinalLayout | null
     quality?: number | null
   }
   groups: Group[]

@@ -58,6 +58,12 @@ export type Goal = {
     baseItemId: string
     itemLevel: Range
     rarities: Array<'NORMAL' | 'MAGIC' | 'RARE' | 'UNIQUE'>
+    layout?: {
+      minFreePrefixes?: number | null
+      minFreeSuffixes?: number | null
+      allowCrafted?: boolean
+      allowDesecrated?: boolean
+    } | null
   }
   groups: Array<Group>
 }

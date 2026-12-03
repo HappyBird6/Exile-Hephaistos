@@ -214,7 +214,7 @@ class RouteCardsTest {
 
   /** 보유 중인 분열 티어만 허용하고 다른 목표만으로 구성된 카드는 거른다. */
   @Test
-  void fracturePinsTheActualTierAndMustBelongToTheCard() {
+  void fracturePinsItsActualTierAndCanOccupyAnUnrelatedSlot() {
     var catalog = ItemCatalogLoader.loadDefault();
     var simulator = simulator(catalog);
     var root = SolarAmulet.initial(catalog, 82, 15);
@@ -236,7 +236,10 @@ class RouteCardsTest {
             c ->
                 c.options().stream()
                     .anyMatch(o -> o.tiers().keySet().equals(Set.of(fracture.modifierId()))));
-    assertThat(cards(simulator, start, "base_chaos_damage_resistance_%").cards()).isEmpty();
+    assertThat(cards(simulator, start, "base_chaos_damage_resistance_%").cards())
+        .isNotEmpty()
+        .allMatch(
+            c -> c.options().stream().noneMatch(o -> o.tiers().containsKey(fracture.modifierId())));
   }
 
   /** 생명력의 일반 티어에는 일반 풀, 일반 에센스, 공개의 획득처가 함께 남는다. */

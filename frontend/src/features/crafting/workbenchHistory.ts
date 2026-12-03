@@ -149,6 +149,7 @@ export type ProjectedOmenOutcomes = {
 export const acquisitionPreview = Symbol('acquisitionPreview')
 export type AcquisitionPreview = {
   tierRanges: readonly string[][]
+  otherIds?: readonly string[]
   dummyId?: string
 }
 export type Frame = {

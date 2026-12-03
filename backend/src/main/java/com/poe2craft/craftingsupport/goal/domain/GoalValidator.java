@@ -116,6 +116,17 @@ public final class GoalValidator {
                 "INVALID_QUALITY",
                 "/goal/general/quality",
                 "Minimum quality must be an integer from 0 to 40."));
+      var layout = general.layout();
+      if (layout != null
+          && ((layout.minFreePrefixes() != null
+                  && (layout.minFreePrefixes() < 0 || layout.minFreePrefixes() > 6))
+              || (layout.minFreeSuffixes() != null
+                  && (layout.minFreeSuffixes() < 0 || layout.minFreeSuffixes() > 6))))
+        issues.add(
+            Issue.error(
+                "INVALID_FREE_SLOTS",
+                "/goal/general/layout",
+                "Free slot counts must be integers from 0 to 6."));
       range(general.itemLevel(), "/goal/general/itemLevel", issues);
       if (general.itemLevel() != null
           && (invalidLevel(general.itemLevel().min()) || invalidLevel(general.itemLevel().max())))
@@ -261,6 +272,7 @@ public final class GoalValidator {
                   "Count bounds must be nonnegative integers within the active entry count."));
       }
       if (active == 0
+          && (general == null || general.layout() == null || !general.layout().active())
           && (goal.general() == null
               || goal.general().quality() == null
               || goal.general().quality() == 0))

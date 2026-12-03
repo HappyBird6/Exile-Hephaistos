@@ -14,6 +14,18 @@ export function validGoal(value: unknown): value is GoalFilter {
     typeof g.general.baseItemId === 'string' &&
     !!g.general.itemLevel &&
     Array.isArray(g.general.rarities) &&
+    (g.general.layout == null ||
+      (typeof g.general.layout === 'object' &&
+        !Array.isArray(g.general.layout) &&
+        [
+          g.general.layout.minFreePrefixes,
+          g.general.layout.minFreeSuffixes,
+        ].every(
+          (n) => n == null || (Number.isInteger(n) && n >= 0 && n <= 6),
+        ) &&
+        [g.general.layout.allowCrafted, g.general.layout.allowDesecrated].every(
+          (flag) => flag == null || typeof flag === 'boolean',
+        ))) &&
     Array.isArray(g.groups) &&
     g.groups.length <= 32 &&
     g.groups.every(

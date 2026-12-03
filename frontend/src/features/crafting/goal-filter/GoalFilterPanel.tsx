@@ -1,4 +1,5 @@
 import { qualityWorkGoal } from './qualityWorkGoal'
+import { FinalLayoutRows } from './FinalLayoutRows'
 import { TestQualityControl } from './TestQualityControl'
 import { testRouteGoal, type TestQualityEditor } from './testRouteGoal'
 import type { ReactNode } from 'react'
@@ -642,6 +643,17 @@ export function GoalFilterPanel({
                       />
                     ))}
                   </fieldset>
+                )}
+                {testQuality && index === 0 && (
+                  <FinalLayoutRows
+                    language={language}
+                    layout={goal.general.layout}
+                    onChange={(layout) =>
+                      edit((g) => {
+                        g.general.layout = layout
+                      })
+                    }
+                  />
                 )}
                 {group.entries.map((entry, row) => {
                   const stat = presentedStats.find(

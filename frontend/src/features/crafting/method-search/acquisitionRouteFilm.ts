@@ -275,6 +275,18 @@ export function acquisitionRouteFilm(
       })
     }
   }
+  const goals = result.cards[route.cardIndex]?.options
+  if (goals) {
+    const finalFrame = frames[frames.length - 1]!
+    const targets = new Set(goals.flatMap((o) => o.modifierIds))
+    finalFrame[acquisitionPreview] = {
+      tierRanges: [],
+      ...finalFrame[acquisitionPreview],
+      otherIds: finalFrame.state.explicits
+        .map((m) => m.modifierId)
+        .filter((id) => !targets.has(id)),
+    }
+  }
   return {
     id: `${request.clientRequestId}-${sourceIndex}`,
     title: acquisitionRouteTitle(route, locale),

@@ -103,6 +103,88 @@ class TestRouteControllerTest {
     body = json.valueToTree(Map.of("item", item, "goal", goal));
   }
 
+  @Test
+  void acceptsUnrelatedFracturedSuffixAndRemovesOnlyUnreservedExtras() throws Exception {
+    var input = body.deepCopy();
+    var item = (ObjectNode) input.required("item");
+    item.withArray("explicits")
+        .add(
+            json.<JsonNode>valueToTree(
+                new ModifierInstance(
+                    "amulet:suffix:of-the-seal",
+                    Map.of("base_cold_damage_resistance_%", 6L),
+                    true)));
+    item.withArray("explicits")
+        .add(
+            json.<JsonNode>valueToTree(
+                new ModifierInstance(
+                    "amulet:suffix:of-battle", Map.of("melee_skill_gem_level_+", 3L))));
+    var ordinary = response(request(input));
+    assertThat(ordinary.required("routes").valueStream())
+        .anyMatch(route -> route.required("steps").isEmpty());
+    var layout = ((ObjectNode) input.at("/goal/general")).putObject("layout");
+    layout.put("minFreeSuffixes", 2);
+    var limited = response(request(input));
+    assertThat(limited.required("routes").valueStream())
+        .anyMatch(
+            route ->
+                route.required("steps").size() == 1
+                    && route.at("/steps/0/action").asText().equals("ANNULMENT"));
+    for (var route : limited.required("routes")) {
+      var indices = route.required("stateIndices");
+      assertThat(indices.size()).isPositive();
+      var end = limited.required("states").get(indices.get(indices.size() - 1).intValue());
+      assertThat(
+              end.required("explicits").valueStream().map(m -> m.required("modifierId").asText()))
+          .containsExactlyInAnyOrder("amulet:prefix:rotund", "amulet:suffix:of-the-seal");
+    }
+    layout.put("minFreeSuffixes", 3);
+    assertThat(response(request(input)).required("routes").isEmpty()).isTrue();
+  }
+
+  @Test
+  void excludedHiddenSlotCanBeCleanedUpAndStillCountsWhileUnrevealed() throws Exception {
+    var input = body.deepCopy();
+    ((ObjectNode) input.required("item"))
+        .putArray("desecrated")
+        .add(
+            json.<JsonNode>valueToTree(
+                new ItemState.DesecratedSlot("s", ModifierDefinition.AffixType.SUFFIX, null)));
+    ((ObjectNode) input.at("/goal/general")).putObject("layout").put("allowDesecrated", false);
+    var view = response(request(input));
+    assertThat(view.required("routes").valueStream())
+        .anyMatch(r -> r.at("/steps/0/action").asText().equals("ANNULMENT"));
+  }
+
+  @Test
+  void excludesCraftedAffixesOnlyInTheFinishedState() throws Exception {
+    var input = body.deepCopy();
+    var item = (ObjectNode) input.required("item");
+    item.withArray("explicits")
+        .add(
+            json.<JsonNode>valueToTree(
+                new ModifierInstance(
+                    "amulet:suffix:of-the-seal",
+                    Map.of("base_cold_damage_resistance_%", 6L),
+                    false,
+                    true)));
+    ((ObjectNode) input.at("/goal/general")).putObject("layout").put("allowCrafted", false);
+    var view = response(request(input));
+    assertThat(view.required("routes").valueStream())
+        .anyMatch(r -> r.at("/steps/0/action").asText().equals("ANNULMENT"));
+    assertThat(view.required("routes").valueStream())
+        .allMatch(
+            r -> {
+              var indices = r.required("stateIndices");
+              return !indices.isEmpty()
+                  && view.required("states")
+                      .get(indices.get(indices.size() - 1).asInt())
+                      .required("explicits")
+                      .valueStream()
+                      .noneMatch(m -> m.path("crafted").asBoolean());
+            });
+  }
+
   private ResultActions request(ObjectNode data) throws Exception {
     return request(mvc, data);
   }

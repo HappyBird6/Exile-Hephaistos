@@ -47,7 +47,15 @@ public final class RouteCards {
   }
 
   /** 동시에 유지할 옵션과 추가로 필요한 제작 한도 증강물 수, 목표가 허용하는 최종 희귀도다. */
-  public record Card(List<Option> options, int requiredAstrids, Set<ItemState.Rarity> rarities) {
+  public record Card(
+      List<Option> options,
+      int requiredAstrids,
+      Set<ItemState.Rarity> rarities,
+      GoalFilter.Layout layout) {
+    public Card(List<Option> options, int requiredAstrids, Set<ItemState.Rarity> rarities) {
+      this(options, requiredAstrids, rarities, null);
+    }
+
     /** 최대 품질 접두를 직접 요구한 카드는 품질 작업 뒤에도 그 접두를 유지한다. */
     boolean requiresQualityCap() {
       return options.stream()
@@ -108,6 +116,8 @@ public final class RouteCards {
 
   /** 같은 요청의 카드가 공유하는 목표 희귀도다. */
   private final Set<ItemState.Rarity> rarities;
+
+  private final GoalFilter.Layout layout;
 
   private final List<GoalFilter.Group> groups;
   private final Map<String, ModifierInstance> held = new HashMap<>();
@@ -178,6 +188,7 @@ public final class RouteCards {
       double lowProbability,
       double highProbability) {
     this.start = start;
+    layout = goal.general().layout();
     rarities = Set.copyOf(goal.general().rarities());
     this.lowProbability = lowProbability;
     this.highProbability = highProbability;
@@ -396,13 +407,23 @@ public final class RouteCards {
 
   /** 필요한 행의 존재 가능성, 실물 분열 티어와 수치, 제작 옵션 최소 점유를 보수적으로 판정한다. */
   private void consider(List<TierGroup> selected) {
-    for (var fracture : held.values()) {
-      if (fracture.fractured()
-          && selected.stream()
-              .noneMatch(
-                  f -> f.tiers().stream().anyMatch(d -> d.id().equals(fracture.modifierId()))))
-        return;
+    // An unrelated permanent affix is a real occupied slot, but need not be one of the goals.
+    int prefixes = (int) selected.stream().filter(f -> f.key().side() == AffixType.PREFIX).count();
+    int suffixes = selected.size() - prefixes;
+    for (var mod : held.values()) {
+      if (!mod.fractured()) continue;
+      if (selected.stream()
+          .anyMatch(f -> f.tiers().stream().anyMatch(d -> d.id().equals(mod.modifierId()))))
+        continue;
+      var fixed = itemCatalog.find(mod.modifierId()).orElseThrow();
+      if (selected.stream()
+          .anyMatch(f -> !Collections.disjoint(f.key().families(), fixed.familyIds()))) return;
+      if (fixed.affixType() == AffixType.PREFIX) prefixes++;
+      else suffixes++;
     }
+    if (!(jewelOverflow
+        ? BasicJewel.existingCapacity(prefixes, suffixes, maxPrefixes, maxSuffixes)
+        : prefixes <= maxPrefixes && suffixes <= maxSuffixes)) return;
     var rows = new HashSet<String>();
     selected.forEach(f -> rows.addAll(f.key().stats()));
     for (var group : groups) {
@@ -429,7 +450,8 @@ public final class RouteCards {
               !Collections.disjoint(f.key().stats(), upperBoundStats)));
     }
     int extra = Math.max(0, requiredCrafted - craftedLimit);
-    if (extra <= additionalAstrids) cards.add(new Card(List.copyOf(options), extra, rarities));
+    if (extra <= additionalAstrids)
+      cards.add(new Card(List.copyOf(options), extra, rarities, layout));
   }
 
   /** 분열 티어와 수치 범위에 맞으며 시작 상태부터 도달할 수 있는 티어만 남긴다. */
