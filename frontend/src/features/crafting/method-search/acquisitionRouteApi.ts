@@ -87,6 +87,7 @@ export interface AcquisitionResult {
     routeIndex: number
     stepIndex: number
     outcomes: BranchOutcome[]
+    equivalentVisits?: { routeIndex: number; stepIndex: number }[]
   }[]
   cards: { options: RouteOption[] }[]
   states: ConcreteItem[]

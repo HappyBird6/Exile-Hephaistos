@@ -62,6 +62,65 @@ class RecipeBranchBudgetTest {
         workbench, before, List.of(card), routes, states, null, budget);
   }
 
+  @Test
+  void sharesARecoveryProofOnlyAfterOrdinaryEquivalentPreparation() {
+    var start = fixture.item(ItemState.Rarity.RARE, fixture.life, fixture.strength);
+    var before = fixture.item(ItemState.Rarity.RARE, fixture.life);
+    var withExtra =
+        fixture.item(ItemState.Rarity.RARE, fixture.life, fixture.strength, "amulet:prefix:azure");
+    var states = List.of(before, start, withExtra);
+    var draw =
+        new RecipeRoutePlanner.Step(
+            "PERFECT_EXALTED",
+            List.of(),
+            List.of(1),
+            List.of(),
+            null,
+            new RecipeRoutePlanner.Chance(.1, null),
+            null,
+            null);
+    var annul = route("ANNULMENT", 0).steps().getFirst();
+    var keep = new Route(0, List.of(1), List.of(annul, draw), .1, List.of(0, 1));
+    var ordinary =
+        new Route(
+            0,
+            List.of(1),
+            List.of(route("EXALTED", 2).steps().getFirst(), annul, annul, draw),
+            .1,
+            List.of(2, 1, 0, 1));
+    var abstractQuality =
+        new Route(
+            0,
+            List.of(1),
+            List.of(route("QUALITY_40", 1).steps().getFirst(), annul, draw),
+            .1,
+            List.of(1, 0, 1));
+    var revealed =
+        new Route(
+            0,
+            List.of(1),
+            List.of(route("REVEAL", 1).steps().getFirst(), annul, draw),
+            .1,
+            List.of(1, 0, 1));
+    var event =
+        new RecipeBranchExamples.Outcome(
+            2,
+            List.of(),
+            List.of(),
+            false,
+            false,
+            true,
+            .1,
+            List.of(new RecipeBranchExamples.Continuation(RecipeBranchExamples.Policy.KEEP, keep)));
+    var source = new RecipeBranchExamples.Point(0, 1, List.of(event));
+    var linked =
+        RecipeBranchExamples.linkEquivalentExalts(
+            List.of(source), List.of(keep, ordinary, abstractQuality, revealed), start, states);
+    assertThat(linked.getFirst().equivalentVisits())
+        .containsExactly(new RecipeBranchExamples.Visit(1, 3));
+    assertThat(linked.getFirst().outcomes()).isSameAs(source.outcomes());
+  }
+
   /** 예산 0은 검증 상태만 보존하고 정확히 모든 결과를 열거한 한도의 중복 이력은 추가 예산을 쓰지 않는다. */
   @Test
   void zeroAndExactBudgetsPreserveTheDictionaryAndDeduplicateInputs() {

@@ -15,11 +15,24 @@ import java.util.*;
 
 /** 완주 경로의 실제 예시 상태에서 같은 화폐의 다른 관측을 찾는다. 추천 확률이나 탐색 예산에는 더하지 않는다. */
 public final class RecipeBranchExamples {
+  public record Visit(int routeIndex, int stepIndex) {}
+
   /** routeIndex와 stepIndex는 이 입력·행동을 처음 사용한 기록의 0 기반 위치다. */
-  public record Point(int routeIndex, int stepIndex, List<Outcome> outcomes) {
+  public record Point(
+      int routeIndex,
+      int stepIndex,
+      List<Outcome> outcomes,
+      @JsonInclude(JsonInclude.Include.NON_EMPTY) List<Visit> equivalentVisits) {
+    public Point(int routeIndex, int stepIndex, List<Outcome> outcomes) {
+      this(routeIndex, stepIndex, outcomes, List.of());
+    }
+
     Point remap(java.util.function.IntUnaryOperator indices) {
       return new Point(
-          routeIndex, stepIndex, outcomes.stream().map(o -> o.remap(indices)).toList());
+          routeIndex,
+          stepIndex,
+          outcomes.stream().map(o -> o.remap(indices)).toList(),
+          equivalentVisits);
     }
   }
 
@@ -303,8 +316,101 @@ public final class RecipeBranchExamples {
                 return published.size() - 1;
               });
         };
-    var publishedPoints = recovered.points().stream().map(point -> point.remap(publish)).toList();
+    var publishedPoints =
+        linkEquivalentExalts(recovered.points(), routes, start, states).stream()
+            .map(point -> point.remap(publish))
+            .toList();
     return new Examples(List.copyOf(published), publishedPoints, stats);
+  }
+
+  /**
+   * Ordinary preparation never creates a reveal reservation or a bone-retry barrier. With the same
+   * starting board for the draw, resumeExalt then only consults the prior repeat flag and
+   * acquisition order (for tier witnesses). Only recognised prefixes can share a suffix proof.
+   */
+  private record OrdinaryPrefix(boolean repeatedChaos, List<Integer> acquisitionOrder) {}
+
+  private static OrdinaryPrefix ordinaryPrefix(
+      Route route, int depth, ItemState start, List<ItemState> states) {
+    if (!start.desecrated().isEmpty() || route.fractureStrategy() != null) return null;
+    boolean repeated = false;
+    var acquired = new ArrayList<Integer>();
+    for (int i = 0; i < depth; i++) {
+      var s = route.steps().get(i);
+      if (!states.get(route.stateIndices().get(i)).desecrated().isEmpty()
+          || s.consumedDesecratedSlot()
+          || !s.lost().isEmpty()
+          || s.fracturedModifierId() != null) return null;
+      switch (s.action()) {
+        case "CHAOS", "GREATER_CHAOS", "PERFECT_CHAOS" ->
+            repeated |= s.repeatUntilHit() || s.maxUses() != null;
+        case "EXALTED", "GREATER_EXALTED", "PERFECT_EXALTED", "ANNULMENT", "ESSENCE_BREACH" -> {}
+        default -> {
+          // Only a real catalyst retains all quality progress on the physical state.
+          if (!s.action().startsWith("CATALYST_")) return null;
+        }
+      }
+      acquired.addAll(s.acquired());
+    }
+    return new OrdinaryPrefix(repeated, acquired);
+  }
+
+  static List<Point> linkEquivalentExalts(
+      List<Point> points, List<Route> routes, ItemState start, List<ItemState> states) {
+    record Proof(Point point, List<Integer> target, OrdinaryPrefix prefix, List<Visit> visits) {}
+    var proofs = new HashMap<Input, Proof>();
+    var byPoint = new IdentityHashMap<Point, Proof>();
+    for (var point : points) {
+      if (point.outcomes().stream().noneMatch(o -> !o.continuations().isEmpty())) continue;
+      var route = routes.get(point.routeIndex());
+      int j = point.stepIndex();
+      var prefix = ordinaryPrefix(route, j, start, states);
+      if (prefix == null) continue;
+      var step = route.steps().get(j);
+      var proof = new Proof(point, step.acquired(), prefix, new ArrayList<>());
+      proofs.put(
+          new Input(
+              route.cardIndex(),
+              j == 0 ? -1 : route.stateIndices().get(j - 1),
+              step.action(),
+              step.omens()),
+          proof);
+      byPoint.put(point, proof);
+    }
+    if (proofs.isEmpty()) return points;
+    for (int i = 0; i < routes.size(); i++) {
+      var route = routes.get(i);
+      for (int j = 0; j < route.steps().size(); j++) {
+        var step = route.steps().get(j);
+        if (step.acquired().isEmpty() || !singleDraw(step) || !step.action().endsWith("EXALTED"))
+          continue;
+        var proof =
+            proofs.get(
+                new Input(
+                    route.cardIndex(),
+                    j == 0 ? -1 : route.stateIndices().get(j - 1),
+                    step.action(),
+                    step.omens()));
+        if (proof != null
+            && (proof.point().routeIndex() != i || proof.point().stepIndex() != j)
+            && proof.target().equals(step.acquired())
+            && proof.prefix().equals(ordinaryPrefix(route, j, start, states)))
+          proof.visits().add(new Visit(i, j));
+      }
+    }
+    return points.stream()
+        .map(
+            point -> {
+              var proof = byPoint.get(point);
+              return proof == null || proof.visits().isEmpty()
+                  ? point
+                  : new Point(
+                      point.routeIndex(),
+                      point.stepIndex(),
+                      point.outcomes(),
+                      List.copyOf(proof.visits()));
+            })
+        .toList();
   }
 
   private record Recovery(List<Point> points, int remaining, boolean limited) {}

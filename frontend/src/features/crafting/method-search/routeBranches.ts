@@ -128,6 +128,12 @@ export function routeBranches(
         `${point.routeIndex}/${point.stepIndex}`,
         verifiedFromHere,
       )
+      for (const visit of point.equivalentVisits ?? []) {
+        recoveryByVisit.set(
+          `${visit.routeIndex}/${visit.stepIndex}`,
+          verifiedFromHere,
+        )
+      }
       recoveryByInput.set(
         input(route, point.stepIndex),
         verifiedFromHere.map((outcome) => ({
@@ -161,7 +167,7 @@ export function routeBranches(
         decisions.set(decisionKey, decision)
       }
       // The same input and grade can produce the same actual roll on a different history.
-      // Only the originating history has a verified KEEP/CONSUME/ACQUIRE suffix.
+      // A verified suffix belongs to the originating history and its server-verified equivalents.
       if (event.acquired.length && !decision.recovery) {
         const rolls = recoveryByInput.get(inputKey)
         if (rolls)

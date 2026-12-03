@@ -274,3 +274,28 @@ it('shares the Exalted draw at the same item but keeps recovery proofs with the 
     expect(filmRoute.stateIndices).toEqual([0, b.stateIndex])
   }
 })
+
+it('attaches shared proofs only to declared visits and uses the selected history for their prefix', () => {
+  const { input, result, cold, fire } = setup()
+  const alternative = [step('EXALTED'), step('ANNULMENT', [1])]
+  const index =
+    result.routes.push(
+      route([...alternative, cold, fire], [5, 0, 1, 2], 0.03),
+    ) - 1
+  result.branchPoints![0]!.equivalentVisits = [
+    { routeIndex: index, stepIndex: 2 },
+  ]
+  const choices = routeBranches(result, input)(index, 2).flatMap(
+    (group) => group.branches,
+  )
+  expect(choices.map((b) => b.continuation?.policy).sort()).toEqual([
+    'ACQUIRE',
+    'CONSUME',
+    'KEEP',
+  ])
+  for (const b of choices) {
+    const example = branchExampleRoute(result, b)
+    expect(example.steps.slice(0, 2)).toEqual(alternative)
+    expect(example.stateIndices.slice(0, 3)).toEqual([5, 0, b.stateIndex])
+  }
+})
