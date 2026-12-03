@@ -262,6 +262,32 @@ public final class RecipeRoutePlanner {
               && base.equals(RecipeMoves.baseMove(new Move(originalAction))));
     }
 
+    private boolean riskyTargetExalt() {
+      return !acquired.isEmpty()
+          && !lucky
+          && !dummy
+          && (action.equals("EXALTED")
+              || action.equals("GREATER_EXALTED")
+              || action.equals("PERFECT_EXALTED"))
+          && chance != null
+          && chance.probability() != null
+          && chance.probability() < 1;
+    }
+
+    /** 마지막 공개·수치 보정, 반복, 목표 손실은 엑잘 앞으로 옮길 확정 준비에 포함하지 않는다. */
+    private boolean guaranteedWork() {
+      return chance != null
+          && Double.valueOf(1).equals(chance.probability())
+          && lost.isEmpty()
+          && !lucky
+          && !repeatUntilHit
+          && maxUses == null
+          && !consumedDesecratedSlot
+          && !action.equals("FRACTURING")
+          && !action.equals("REVEAL")
+          && !action.equals("DIVINE");
+    }
+
     /** 엑잘 적중으로 기록한 목표를 바로 다음 교체 에센스의 제물로 다시 세는 경로인지 판정한다. */
     private boolean sacrificesExaltedHit(Step previous) {
       if (Collections.disjoint(previous.acquired(), lost)
@@ -469,6 +495,16 @@ public final class RecipeRoutePlanner {
       boolean lucky,
       @JsonInclude(JsonInclude.Include.NON_NULL)
           FractureStrategies.Recommendation fractureStrategy) {
+    /** 같은 확률·단계 수이면 검증된 확정 작업이 목표 추첨보다 앞에 있는 경로를 우선한다. */
+    int earlyExaltWork() {
+      int draws = 0, work = 0;
+      for (var step : steps) {
+        if (step.riskyTargetExalt()) draws++;
+        else if (step.guaranteedWork()) work += draws;
+      }
+      return work;
+    }
+
     /** 일반 경로 또는 한 분열 결과의 개별 완주 질량을 기록한다. */
     public Route(
         int cardIndex,
@@ -1146,6 +1182,7 @@ public final class RecipeRoutePlanner {
                 Comparator.reverseOrder())
             .thenComparingInt(r -> r.steps().size())
             .thenComparingInt(Route::cardIndex)
+            .thenComparingInt(Route::earlyExaltWork)
             .thenComparing(r -> r.steps().toString()));
     return new Result(List.copyOf(routes), complete && !omittedAlternatives, states, trace);
   }
@@ -1401,13 +1438,18 @@ public final class RecipeRoutePlanner {
     return new Result(List.of(), verified, List.of(), trace);
   }
 
-  /** 보유 옵션·품질 작업의 진행도가 높은 경로부터 검사하고, 동점이면 짧은 경로·등록 순서를 따른다. */
-  private record Pending(List<Step> path, Distribution current, int progress, long sequence) {}
+  /** 확정 작업과 경쟁하는 목표 엑잘을 늦추고, 같은 우선순위에서는 진행도·단계 수·등록 순서를 따른다. */
+  private record Pending(
+      List<Step> path, Distribution current, int progress, long sequence, boolean deferredDraw) {
+    Pending(List<Step> path, Distribution current, int progress, long sequence) {
+      this(path, current, progress, sequence, false);
+    }
+  }
 
   private void explore(List<Step> initialPath, Distribution initial) {
     var order =
-        Comparator.comparingInt(Pending::progress)
-            .reversed()
+        Comparator.comparing(Pending::deferredDraw)
+            .thenComparing(Comparator.comparingInt(Pending::progress).reversed())
             .thenComparingInt(p -> p.path().size())
             .thenComparingLong(Pending::sequence);
     var regular = new PriorityQueue<>(order);
@@ -1450,10 +1492,19 @@ public final class RecipeRoutePlanner {
                   trace.budgetSkippedStates - skippedBefore);
         }
       }
+      // 같은 작업대 상태에서 확정 준비와 직접 추첨이 모두 검증되면 준비의 후속 상태를 먼저 탐색한다.
+      // 엑잘 후보도 큐에 남겨 슬롯이나 가중치가 달라질 때의 역순을 독립적으로 검증한다.
+      boolean hasGuaranteedWork =
+          fixedSteps == null
+              && children.size() > 1
+              && children.stream().anyMatch(c -> c.path().getLast().guaranteedWork());
       for (var child : children) {
         boolean onlyLucky =
             fixedSteps == null
                 && child.current().masses.values().stream().allMatch(mass -> mass.witness.lucky);
+        if (hasGuaranteedWork && !onlyLucky && child.path().getLast().riskyTargetExalt())
+          child =
+              new Pending(child.path(), child.current(), child.progress(), child.sequence(), true);
         (onlyLucky ? lucky : regular).add(child);
       }
       int used = allowance - remaining;

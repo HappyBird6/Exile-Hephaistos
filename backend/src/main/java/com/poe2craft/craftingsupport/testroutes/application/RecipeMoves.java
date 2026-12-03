@@ -259,12 +259,18 @@ final class RecipeMoves {
     for (var opt : card.options()) {
       int target = opt.number();
       if (held.containsKey(target)) continue;
-      if (lowFirst && !mandatory.contains(opt)) continue;
+      // 첫 L 추첨을 기다리는 동안에도 교체형 제작 목표와 그에 필요한 더미는 먼저 준비할 수 있다.
+      boolean onlyReplacement = lowFirst && !mandatory.contains(opt);
+      if (onlyReplacement
+          && (item.rarity() != ItemState.Rarity.RARE
+              || opt.tiers().values().stream()
+                  .flatMap(Collection::stream)
+                  .noneMatch(source -> source.label().equals("C")))) continue;
       var revealTiers = reserved.get(target);
       // 동률인 여러 목표에는 다른 목표를 먼저 얻는 분기가 필요하다. 하나만 남으면 그 목표의 추첨을 훼손으로 대체한다.
       boolean useReveal = revealTiers != null && reserved.size() == 1;
       boolean preferRevealDraw = useReveal && !replayExalt;
-      lowMoves(result, item, opt, slots, pendingReveal);
+      if (!onlyReplacement) lowMoves(result, item, opt, slots, pendingReveal);
       if (revealTiers == null && item.rarity() == ItemState.Rarity.RARE)
         result.removeIf(
             c ->
@@ -280,6 +286,7 @@ final class RecipeMoves {
         if (definition.isEmpty()) continue;
         var side = definition.get().affixType();
         for (var source : tier.getValue()) {
+          if (onlyReplacement && !source.label().equals("C")) continue;
           switch (source.label()) {
             case "B" ->
                 baseMoves(result, target, item, side, slots, !reserved.isEmpty(), preferRevealDraw);
@@ -344,6 +351,7 @@ final class RecipeMoves {
           }
         }
       }
+      if (onlyReplacement) continue;
       if (!reserved.isEmpty()) addWhittlingForBlockedDraw(result, opt, item, held);
       if (item.rarity() != ItemState.Rarity.RARE || revealTiers != null)
         desecrationChoices(result, item, target, bones, pendingReveal, false);

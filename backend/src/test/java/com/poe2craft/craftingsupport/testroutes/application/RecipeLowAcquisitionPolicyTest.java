@@ -71,6 +71,80 @@ class RecipeLowAcquisitionPolicyTest {
         .isEmpty();
   }
 
+  @Test
+  void canFinishGuaranteedEssenceBeforeGamblingOnThePerfectExalt() {
+    String owned = "amulet:suffix:of-battle";
+    String essence = "PERFECT_ESSENCE_ENHANCEMENT";
+    var start = fixture.item(ItemState.Rarity.RARE, owned, "amulet:prefix:adept-s");
+    var card =
+        new RouteCards.Card(
+            List.of(
+                new RouteCards.Option(1, Map.of(owned, List.of(rare))),
+                new RouteCards.Option(2, Map.of(low, List.of(rare))),
+                new RouteCards.Option(
+                    3,
+                    Map.of(fixture.defences, List.of(new RouteCards.Source("C", essence, null))))),
+            0);
+    var ids = Set.of(owned, low, fixture.defences);
+    var result =
+        RecipeRoutePlanner.calculate(
+            fixture.workbench,
+            start,
+            List.of(card),
+            item ->
+                item.explicits().stream()
+                    .map(ModifierInstance::modifierId)
+                    .toList()
+                    .containsAll(ids),
+            100000,
+            true,
+            null);
+    assertThat(result.routes())
+        .anySatisfy(
+            route -> {
+              assertThat(route.steps())
+                  .extracting(RecipeRoutePlanner.Step::action)
+                  .containsExactly(essence, "PERFECT_EXALTED");
+              assertThat(route.steps().getFirst().chance().probability()).isOne();
+              assertThat(route.steps().getLast().chance().probability()).isBetween(0d, 0.99999d);
+              assertThat(route.probability())
+                  .isEqualTo(route.steps().getLast().chance().probability());
+            });
+  }
+
+  @Test
+  void onlyDirectExaltDrawsArePreferredAfterCertainWork() {
+    var certain = orderStep("PERFECT_ESSENCE_ENHANCEMENT", List.of(2), 1);
+    for (String action : List.of("EXALTED", "GREATER_EXALTED", "PERFECT_EXALTED")) {
+      var hit = orderStep(action, List.of(1), 0.25);
+      assertThat(earlyWork(hit, certain)).isOne();
+      assertThat(earlyWork(certain, hit)).isZero();
+      assertThat(earlyWork(orderStep(action, List.of(), 1), certain)).isZero();
+      assertThat(earlyWork(hit, orderStep("REVEAL", List.of(2), 1))).isZero();
+      assertThat(earlyWork(hit, orderStep("DIVINE", List.of(), 1))).isZero();
+      assertThat(earlyWork(hit, orderStep("FRACTURING", List.of(), 1))).isZero();
+      assertThat(earlyWork(hit, orderStep("ANNULMENT", List.of(), 0.5))).isZero();
+    }
+  }
+
+  private static RecipeRoutePlanner.Step orderStep(
+      String action, List<Integer> gained, double chance) {
+    return new RecipeRoutePlanner.Step(
+        action,
+        List.of(),
+        gained,
+        List.of(),
+        null,
+        new RecipeRoutePlanner.Chance(chance, null),
+        null,
+        null);
+  }
+
+  private static int earlyWork(RecipeRoutePlanner.Step first, RecipeRoutePlanner.Step second) {
+    return new RecipeRoutePlanner.Route(0, List.of(), List.of(first, second), 0.25, List.of(0, 1))
+        .earlyExaltWork();
+  }
+
   /** 허용 범위가 L과 H 양쪽에 걸쳐도 기본 엑잘로 우연히 L을 얻은 경우만 별도 예외로 제한한다. */
   @Test
   void mixedTierGoalsAllowTheOrdinaryTierAndSeparateThePerfectGamble() {
