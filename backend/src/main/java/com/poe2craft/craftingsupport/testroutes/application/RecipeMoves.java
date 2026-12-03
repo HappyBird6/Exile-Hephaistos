@@ -259,18 +259,17 @@ final class RecipeMoves {
     for (var opt : card.options()) {
       int target = opt.number();
       if (held.containsKey(target)) continue;
-      // 첫 L 추첨을 기다리는 동안에도 교체형 제작 목표와 그에 필요한 더미는 먼저 준비할 수 있다.
-      boolean onlyReplacement = lowFirst && !mandatory.contains(opt);
-      if (onlyReplacement
-          && (item.rarity() != ItemState.Rarity.RARE
-              || opt.tiers().values().stream()
-                  .flatMap(Collection::stream)
-                  .noneMatch(source -> source.label().equals("C")))) continue;
+      // L을 기다리는 예외에서는 지금 확정할 수 있는 교체만 허용한다. 또 다른 준비 순열은 열지 않는다.
+      if (lowFirst && !mandatory.contains(opt)) {
+        if (item.rarity() == ItemState.Rarity.RARE && !reserveQualitySlot)
+          addGuaranteedReplacement(result, item, opt, held);
+        continue;
+      }
       var revealTiers = reserved.get(target);
       // 동률인 여러 목표에는 다른 목표를 먼저 얻는 분기가 필요하다. 하나만 남으면 그 목표의 추첨을 훼손으로 대체한다.
       boolean useReveal = revealTiers != null && reserved.size() == 1;
       boolean preferRevealDraw = useReveal && !replayExalt;
-      if (!onlyReplacement) lowMoves(result, item, opt, slots, pendingReveal);
+      lowMoves(result, item, opt, slots, pendingReveal);
       if (revealTiers == null && item.rarity() == ItemState.Rarity.RARE)
         result.removeIf(
             c ->
@@ -286,7 +285,6 @@ final class RecipeMoves {
         if (definition.isEmpty()) continue;
         var side = definition.get().affixType();
         for (var source : tier.getValue()) {
-          if (onlyReplacement && !source.label().equals("C")) continue;
           switch (source.label()) {
             case "B" ->
                 baseMoves(result, target, item, side, slots, !reserved.isEmpty(), preferRevealDraw);
@@ -351,7 +349,6 @@ final class RecipeMoves {
           }
         }
       }
-      if (onlyReplacement) continue;
       if (!reserved.isEmpty()) addWhittlingForBlockedDraw(result, opt, item, held);
       if (item.rarity() != ItemState.Rarity.RARE || revealTiers != null)
         desecrationChoices(result, item, target, bones, pendingReveal, false);
@@ -1094,6 +1091,65 @@ final class RecipeMoves {
                   .anyMatch(n -> n != capTarget));
     }
     return List.copyOf(result);
+  }
+
+  private void addGuaranteedReplacement(
+      Set<Choice> result, ItemState item, RouteCards.Option option, Map<Integer, String> held) {
+    for (var entry : option.tiers().entrySet()) {
+      for (var source : entry.getValue()) {
+        if (!source.label().equals("C")) continue;
+        var currency = WorkbenchCurrency.valueOf(source.id());
+        var workbench = simulator.forItem(item);
+        var abyss = AbyssCraftingState.from(item, workbench.catalog());
+        // 기존 목표만 남았다면 비어 있는 쪽에 교체용 한 칸을 준비한다. 이 경로는 그 칸을 바로 쓰는 에센스와 묶인다.
+        if (item.desecrated().isEmpty()
+            && !QualityLimitRules.hasBreach(item)
+            && item.explicits().stream()
+                .allMatch(m -> m.fractured() || held.containsValue(m.modifierId()))) {
+          var choices = new LinkedHashSet<Choice>();
+          var side = workbench.catalog().find(entry.getKey()).orElseThrow().affixType();
+          replacement(
+              choices,
+              item,
+              option.number(),
+              currency,
+              side,
+              validator.slots(item),
+              held.values(),
+              Set.copyOf(held.values()),
+              false);
+          for (var choice : choices) if (choice.followup() != null) result.add(choice);
+        }
+        for (var omens :
+            List.of(
+                Set.<WorkbenchOmen>of(),
+                Set.of(WorkbenchOmen.SINISTRAL_CRYSTALLISATION),
+                Set.of(WorkbenchOmen.DEXTRAL_CRYSTALLISATION))) {
+          var side = omens.isEmpty() ? null : omens.iterator().next().affix();
+          var donors = abyss.removalCandidates(side);
+          if (donors.size() != 1
+              || donors.getFirst().modifier() == null
+              || held.containsValue(donors.getFirst().modifier().modifierId())) continue;
+          var candidates =
+              item.desecrated().isEmpty()
+                  ? workbench.recipePlan(item, currency, omens).branches().stream()
+                      .flatMap(branch -> branch.candidates().stream())
+                      .toList()
+                  : workbench
+                      .abyssPlan(
+                          abyss,
+                          currency,
+                          Set.copyOf(new Move(currency.name(), omens, null).omenIds()))
+                      .branches()
+                      .stream()
+                      .flatMap(branch -> branch.candidates().stream())
+                      .toList();
+          if (!candidates.isEmpty()
+              && candidates.stream().allMatch(d -> option.tiers().containsKey(d.id())))
+            add(result, option.number(), new Move(currency.name(), omens, null), false);
+        }
+      }
+    }
   }
 
   /** 기존 옵션을 보호하는 제거 징조와, 같은 쪽에 제거할 더미를 먼저 추가하는 방법을 살핀다. */

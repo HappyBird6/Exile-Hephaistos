@@ -1498,7 +1498,15 @@ public final class RecipeRoutePlanner {
       parent = new Witness(frames.get(i), parent, false, false, false);
     var item = frames.getLast();
     var initial = new Distribution(null);
-    initial.add(item, RevealTierMass.known(Fraction.ONE), parent, planner.stateGroups);
+    var reservation = planner.recoveryReservation(prefix, frames);
+    initial.add(
+        item,
+        RevealTierMass.known(Fraction.ONE),
+        parent,
+        new StateKey(planner.stateGroups.key(item), 0, null, reservation),
+        false,
+        false,
+        true);
     planner.explore(prefix, initial);
     int used = Math.max(1, budget - planner.remaining);
     if (planner.routes.isEmpty())
@@ -1516,6 +1524,35 @@ public final class RecipeRoutePlanner {
             full.probabilityBounds(),
             full.lucky());
     return new RecoveryResult(suffix, used, false);
+  }
+
+  /** A replayed Exalt miss still owes the same reveal if an earlier essence consumed its slot. */
+  private Set<String> recoveryReservation(List<Step> prefix, List<ItemState> frames) {
+    Set<String> reserved = Set.of();
+    for (int i = 1; i < prefix.size(); i++) {
+      var step = prefix.get(i);
+      if (step.action().equals("REVEAL")) {
+        reserved = Set.of();
+        continue;
+      }
+      if (!reserved.isEmpty()
+          || !prefix.get(i - 1).dummy()
+          || !RecipeMoves.baseMove(prefix.get(i - 1).move()).action().equals("EXALTED")
+          || !Step.replacementEssence(step.action())
+          || !step.consumedDesecratedSlot() && step.lost().isEmpty()) continue;
+      var beforeExalt = frames.get(i - 1);
+      var afterExalt = frames.get(i);
+      var afterEssence = frames.get(i + 1);
+      boolean survivingDummy =
+          afterExalt.explicits().stream()
+              .anyMatch(
+                  mod ->
+                      !beforeExalt.explicits().contains(mod)
+                          && afterEssence.explicits().contains(mod));
+      if (survivingDummy)
+        reserved = moves.reservedHiddenTiers(beforeExalt, card, held(beforeExalt));
+    }
+    return reserved;
   }
 
   private boolean recovery;

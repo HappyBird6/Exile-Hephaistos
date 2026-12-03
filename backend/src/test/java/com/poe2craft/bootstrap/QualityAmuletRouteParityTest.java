@@ -149,7 +149,7 @@ class QualityAmuletRouteParityTest {
     assertThat(view.coverageComplete()).isTrue();
     assertThat(view.diagnostics().outcomeBudget()).isEqualTo(100000);
     assertThat(view.diagnostics().search().budgetSkippedStates).isZero();
-    assertThat(view.routes()).hasSize(750);
+    assertThat(view.routes()).hasSize(774);
     var verify =
         goals.compileTestRouteEvaluation(
             item, mapper.treeToValue(input.required("goal"), GoalFilter.class));
@@ -210,7 +210,27 @@ class QualityAmuletRouteParityTest {
       verified.forEach(
           (recipe, count) ->
               assertThat(recipes.remove(recipe)).as("기준 경로 %s", recipe).isEqualTo(count));
-      assertThat(recipes).isEmpty();
+      // 기존 750개 기록은 위에서 프레임과 확률까지 대조했다. 추가 기록은 확정 교체를 앞당긴 경로다.
+      assertThat(recipes).hasSize(24);
+      for (var recipe : recipes.keySet()) {
+        var steps = recipe.required("steps");
+        int essence = -1, exalt = -1;
+        for (int i = 0; i < steps.size(); i++) {
+          var step = steps.get(i);
+          if (step.required("action").asText().equals("PERFECT_ESSENCE_ENHANCEMENT")) {
+            essence = i;
+            assertThat(step.at("/chance/probability").doubleValue()).isEqualTo(1);
+          }
+          if (step.required("action").asText().equals("PERFECT_EXALTED")) exalt = i;
+        }
+        assertThat(essence).isNotNegative().isLessThan(exalt);
+        var frames = recipe.required("frames");
+        assertThat(
+                verify
+                    .apply(mapper.treeToValue(frames.get(frames.size() - 1), ItemState.class))
+                    .status())
+            .isEqualTo(GoalFilter.Status.MATCH);
+      }
     }
   }
 }
