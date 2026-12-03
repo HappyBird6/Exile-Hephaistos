@@ -3,6 +3,7 @@ import type {
   AcquisitionRoute,
   AcquisitionStep,
   BranchOutcome,
+  BranchContinuation,
 } from './acquisitionRouteApi'
 import type { DesecratedSlot } from '../workbenchApi'
 import { choiceKey } from './fractureStrategy'
@@ -24,6 +25,9 @@ export type SessionBranch = {
   removedQualityCap: boolean
   consumedSlot: boolean
   remainingSlots: HiddenSlotConditions[]
+  continuation?: BranchContinuation
+  outcomeProbability?: number
+  exaltRecovery?: boolean
   blocked?: boolean
   terminal: boolean
 }
@@ -37,11 +41,17 @@ export function routeBranches(
   type Decision = {
     continuations: Map<string, SessionBranch[]>
     examples: BranchOutcome[]
+    recovery?: {
+      outcomes: Map<number, BranchOutcome>
+      completed: Map<number, SessionBranch[]>
+    }
   }
   const visits: { decision: Decision; current: string }[][] = []
   const histories = new Map<string, number>()
   const decisions = new Map<string, Decision>()
   const examples = new Map<string, BranchOutcome[]>()
+  const recoveryByVisit = new Map<string, BranchOutcome[]>()
+  const recoveryByInput = new Map<string, BranchOutcome[]>()
   function input(route: AcquisitionRoute, depth: number) {
     return JSON.stringify([
       route.cardIndex,
@@ -107,8 +117,26 @@ export function routeBranches(
   }
   for (const point of result.branchPoints ?? []) {
     const route = result.routes[point.routeIndex]
-    if (route?.steps[point.stepIndex])
-      examples.set(input(route, point.stepIndex), point.outcomes)
+    if (!route?.steps[point.stepIndex]) continue
+    const outcomes = point.outcomes.filter((outcome) => !outcome.exaltRecovery)
+    if (outcomes.length) examples.set(input(route, point.stepIndex), outcomes)
+    const verifiedFromHere = point.outcomes.filter(
+      (outcome) => outcome.exaltRecovery,
+    )
+    if (verifiedFromHere.length) {
+      recoveryByVisit.set(
+        `${point.routeIndex}/${point.stepIndex}`,
+        verifiedFromHere,
+      )
+      recoveryByInput.set(
+        input(route, point.stepIndex),
+        verifiedFromHere.map((outcome) => ({
+          ...outcome,
+          continuations: [],
+          blocked: false,
+        })),
+      )
+    }
   }
   result.routes.forEach((route, index) => {
     let history = -1
@@ -132,6 +160,25 @@ export function routeBranches(
         }
         decisions.set(decisionKey, decision)
       }
+      // The same input and grade can produce the same actual roll on a different history.
+      // Only the originating history has a verified KEEP/CONSUME/ACQUIRE suffix.
+      if (event.acquired.length && !decision.recovery) {
+        const rolls = recoveryByInput.get(inputKey)
+        if (rolls)
+          decision.recovery = {
+            outcomes: new Map(
+              rolls.map((outcome) => [outcome.stateIndex, outcome]),
+            ),
+            completed: new Map(),
+          }
+      }
+      for (const example of recoveryByVisit.get(`${index}/${depth}`) ?? []) {
+        const recovery = (decision.recovery ??= {
+          outcomes: new Map(),
+          completed: new Map(),
+        })
+        recovery.outcomes.set(example.stateIndex, example)
+      }
       let candidates = decision.continuations.get(key)
       if (!candidates) decision.continuations.set(key, (candidates = []))
       candidates.push({
@@ -148,6 +195,23 @@ export function routeBranches(
       return { decision, current: key }
     })
   })
+  // A recovery can begin at one particular item even when another draw acquired the same set of goals.
+  for (const { continuations, recovery } of decisions.values()) {
+    if (!recovery) continue
+    for (const [key, candidates] of continuations) {
+      const ordinary: SessionBranch[] = []
+      for (const candidate of candidates) {
+        if (recovery.outcomes.has(candidate.stateIndex)) {
+          let sameState = recovery.completed.get(candidate.stateIndex)
+          if (!sameState)
+            recovery.completed.set(candidate.stateIndex, (sameState = []))
+          sameState.push(candidate)
+        } else ordinary.push(candidate)
+      }
+      if (ordinary.length) continuations.set(key, ordinary)
+      else continuations.delete(key)
+    }
+  }
   return (routeIndex: number, from: number, eligible?: ReadonlySet<number>) => {
     const route = result.routes[routeIndex]!
     const groups: { step: number; branches: SessionBranch[] }[] = []
@@ -170,7 +234,10 @@ export function routeBranches(
             candidates.find((b) => !eligible || eligible.has(b.route)) ?? null,
           )
       }
-      for (const example of decision.examples) {
+      const examples = decision.recovery
+        ? [...decision.examples, ...decision.recovery.outcomes.values()]
+        : decision.examples
+      for (const example of examples) {
         const state = result.states[example.stateIndex]
         if (!state) continue
         const fracturedModifierId =
@@ -191,16 +258,69 @@ export function routeBranches(
           event,
           example.stateIndex,
         )
-        if (!options.has(key))
-          options.set(key, {
-            route: routeIndex,
-            step: i + 1,
-            stateIndex: example.stateIndex,
-            event,
-            ...observation,
-            terminal: true,
-            blocked: !!example.blocked,
+        const branch: SessionBranch = {
+          route: routeIndex,
+          step: i + 1,
+          stateIndex: example.stateIndex,
+          event,
+          ...observation,
+          terminal: true,
+          blocked: !!example.blocked,
+          ...(example.exaltRecovery ? { exaltRecovery: true } : {}),
+          ...(example.outcomeProbability != null
+            ? { outcomeProbability: example.outcomeProbability }
+            : {}),
+        }
+        if (!example.exaltRecovery) {
+          if (!options.has(key)) options.set(key, branch)
+          continue
+        }
+        const currentState = example.stateIndex === route.stateIndices[i]
+        const stateKey = `recovery/${example.stateIndex}`
+        const candidates =
+          decision.recovery?.completed.get(example.stateIndex) ?? []
+        const covered = new Set<number>()
+        for (const continuation of example.continuations ?? []) {
+          const matches = candidates.filter((b) =>
+            sameContinuation(
+              result.routes[b.route]!,
+              b.step,
+              continuation.route,
+            ),
+          )
+          for (const match of matches) covered.add(match.route)
+          if (currentState && matches.some((b) => b.route === routeIndex))
+            continue
+          if (
+            matches.length &&
+            !matches.some((b) => !eligible || eligible.has(b.route))
+          )
+            continue
+          options.set(`${stateKey}/${continuation.policy}`, {
+            ...branch,
+            continuation,
           })
+        }
+        const alternative = candidates.find(
+          (b) =>
+            b.route !== routeIndex &&
+            !covered.has(b.route) &&
+            (!eligible || eligible.has(b.route)),
+        )
+        if (alternative)
+          options.set(stateKey, {
+            ...alternative,
+            exaltRecovery: true,
+            ...(branch.outcomeProbability != null
+              ? { outcomeProbability: branch.outcomeProbability }
+              : {}),
+          })
+        else if (
+          !currentState &&
+          !candidates.length &&
+          !example.continuations?.length
+        )
+          options.set(stateKey, branch)
       }
       options.delete(current)
       const branches = [...options.values()].filter((b) => b !== null)
@@ -210,13 +330,48 @@ export function routeBranches(
   }
 }
 
-/** Keep only the verified prefix and the actual example produced by the alternative draw. */
+/** Same actions, observations and actual states denote the same continuation in the original results. */
+function sameContinuation(
+  original: AcquisitionRoute,
+  from: number,
+  suffix: AcquisitionRoute,
+) {
+  return (
+    original.steps.length === from + suffix.steps.length &&
+    suffix.steps.every((step, i) => {
+      const other = original.steps[from + i]!
+      return (
+        original.stateIndices[from + i] === suffix.stateIndices[i] &&
+        choiceKey(other) === choiceKey(step) &&
+        other.fracturedModifierId === step.fracturedModifierId &&
+        !!other.consumedDesecratedSlot === !!step.consumedDesecratedSlot &&
+        JSON.stringify([other.acquired, other.lost]) ===
+          JSON.stringify([step.acquired, step.lost])
+      )
+    })
+  )
+}
+
+/** Combine the witnessed original prefix and the verified continuation of this particular item. */
 export function branchExampleRoute(
   result: AcquisitionResult,
   branch: SessionBranch,
 ): AcquisitionRoute {
   const parent = result.routes[branch.route]!
-  const steps = [...parent.steps.slice(0, branch.step - 1), branch.event]
+  const suffix = branch.continuation?.route
+  const event = {
+    ...branch.event,
+    ...(branch.outcomeProbability != null
+      ? { chance: { probability: branch.outcomeProbability } }
+      : {}),
+    ...(branch.continuation?.policy === 'CONSUME' ? { dummy: true } : {}),
+  }
+  // A suffix's reachChance starts at the observed item. It cannot describe a prefix from the original start.
+  const steps = [
+    ...parent.steps.slice(0, branch.step - 1),
+    event,
+    ...(suffix?.steps.map((step) => ({ ...step, reachChance: null })) ?? []),
+  ]
   return {
     cardIndex: parent.cardIndex,
     order: steps.flatMap((s) => s.acquired),
@@ -225,6 +380,7 @@ export function branchExampleRoute(
     stateIndices: [
       ...parent.stateIndices.slice(0, branch.step - 1),
       branch.stateIndex,
+      ...(suffix?.stateIndices ?? []),
     ],
   }
 }

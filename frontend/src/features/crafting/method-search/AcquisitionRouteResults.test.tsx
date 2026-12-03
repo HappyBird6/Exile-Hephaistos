@@ -67,6 +67,15 @@ const definitions: Initial['modifiers'] = {
     affixType: 'PREFIX',
     familyIds: [],
   },
+  mana: {
+    id: 'mana',
+    name: 'Mana',
+    text: '+(45—55) to maximum Mana',
+    stats: [{ id: 'mana', min: 45, max: 55 }],
+    tier: 1,
+    affixType: 'PREFIX',
+    familyIds: [],
+  },
   cold: {
     id: 'cold',
     name: 'Cold',
@@ -2946,4 +2955,146 @@ it('restores the visible main session when a filter removes a completed sub-sess
   } finally {
     window.history.replaceState(null, '', '/')
   }
+})
+
+it('shows the actual acquired Exalt modifier and both playable miss policies with separate conditional odds', async () => {
+  await setLocale('en')
+  const exalt = { action: 'EXALTED', omens: [], acquired: [2], lost: [] }
+  const life = { ...exalt, acquired: [1] }
+  const donor = {
+    ...observed(null, null),
+    explicits: [{ modifierId: 'mana', values: { mana: 50 } }],
+  }
+  const withDonor = (state: ConcreteItem) => ({
+    ...state,
+    explicits: [...state.explicits, ...donor.explicits],
+  })
+  const states = [
+    observed(null, 8),
+    observed(17, null),
+    donor,
+    observed(17, 8),
+    {
+      ...observed(null, null),
+      explicits: [{ modifierId: 'accuracy', values: { accuracy: 27 } }],
+    },
+    withDonor(observed(17, null)),
+    withDonor(observed(17, 8)),
+    observed(null, null),
+  ]
+  const suffix = (
+    steps: AcquisitionRoute['steps'],
+    stateIndices: number[],
+    probability: number,
+  ) => ({
+    cardIndex: 0,
+    order: steps.flatMap((step) => step.acquired),
+    steps,
+    stateIndices,
+    probability,
+  })
+  serve({
+    complete: true,
+    coverageComplete: true,
+    states,
+    cards: [
+      {
+        options: [
+          { number: 1, modifierIds: ['life'] },
+          { number: 2, modifierIds: ['cold'] },
+        ],
+      },
+    ],
+    routes: [
+      {
+        cardIndex: 0,
+        order: [2, 1],
+        steps: [exalt, life],
+        stateIndices: [0, 3],
+        probability: 0.04,
+      },
+    ],
+    branchPoints: [
+      {
+        routeIndex: 0,
+        stepIndex: 0,
+        outcomes: [
+          {
+            exaltRecovery: true,
+            stateIndex: 1,
+            acquired: [1],
+            lost: [],
+            consumedDesecratedSlot: false,
+            outcomeProbability: 0.03,
+            continuations: [
+              { policy: 'ACQUIRE', route: suffix([exalt], [3], 0.2) },
+            ],
+          },
+          {
+            exaltRecovery: true,
+            stateIndex: 2,
+            acquired: [],
+            lost: [],
+            consumedDesecratedSlot: false,
+            outcomeProbability: 0.1,
+            continuations: [
+              { policy: 'KEEP', route: suffix([life, exalt], [5, 6], 0.4) },
+              {
+                policy: 'CONSUME',
+                route: suffix(
+                  [{ ...life, action: 'ANNULMENT', acquired: [] }, life, exalt],
+                  [7, 1, 3],
+                  0.6,
+                ),
+              },
+            ],
+          },
+          {
+            exaltRecovery: true,
+            stateIndex: 4,
+            acquired: [],
+            lost: [],
+            consumedDesecratedSlot: false,
+          },
+        ],
+      },
+    ],
+  })
+  show()
+  const list = await screen.findByRole('list', { name: 'Crafting methods' })
+  fireEvent.click(within(list).getByRole('button', { name: /Sub-sessions/ }))
+  const acquire = within(list).getByRole('button', {
+    name: /Gained .*17.*maximum Life/i,
+  })
+  fireEvent.click(acquire)
+  expect(screen.getByText(/Chance of this outcome · 3%/)).toBeVisible()
+  expect(
+    screen.getByText(/Completion chance after this outcome · 20%/),
+  ).toBeVisible()
+  expect(screen.getByText('Step 1 / 2')).toBeVisible()
+  fireEvent.click(screen.getByRole('button', { name: /next crafting step/i }))
+  expect(screen.getByText('Step 2 / 2')).toBeVisible()
+  fireEvent.click(
+    within(list).getByRole('button', {
+      name: /No target modifier gained.*Keep the modifier.*50.*maximum Mana/i,
+    }),
+  )
+  expect(
+    screen.getByText(/Completion chance after this outcome · 40%/),
+  ).toBeVisible()
+  fireEvent.click(
+    within(list).getByRole('button', {
+      name: /No target modifier gained.*Use as a dummy modifier.*50.*maximum Mana/i,
+    }),
+  )
+  expect(
+    screen.getByText(/Completion chance after this outcome · 60%/),
+  ).toBeVisible()
+  const unverified = within(list).getByRole('button', {
+    name: /No target modifier gained.*accuracy.*27/i,
+  })
+  fireEvent.click(unverified)
+  expect(
+    screen.queryByRole('img', { name: 'Unreachable' }),
+  ).not.toBeInTheDocument()
 })

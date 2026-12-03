@@ -65,7 +65,16 @@ export interface AcquisitionRoute {
   probabilityBounds?: ProbabilityBounds
 }
 
+export interface BranchContinuation {
+  policy: 'ACQUIRE' | 'KEEP' | 'CONSUME'
+  /** Verified steps from the exact observed item. Odds are conditional on that item. */
+  route: AcquisitionRoute
+}
+
 export interface BranchOutcome {
+  exaltRecovery?: boolean
+  outcomeProbability?: number | null
+  continuations?: BranchContinuation[]
   blocked?: boolean
   stateIndex: number
   acquired: number[]

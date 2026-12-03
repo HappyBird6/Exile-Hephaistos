@@ -59,7 +59,13 @@ export function SessionBranches({
             </span>
             <ul>
               {group.branches.map((branch) => (
-                <li key={branch.route + '/' + branch.stateIndex}>
+                <li
+                  key={[
+                    branch.route,
+                    branch.stateIndex,
+                    branch.continuation?.policy,
+                  ].join('/')}
+                >
                   {branch.terminal ? (
                     renderBranch(branch, null, ancestors)
                   ) : (

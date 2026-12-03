@@ -503,7 +503,8 @@ function RouteList({
           (b) =>
             b.route === child.route &&
             b.stateIndex === child.stateIndex &&
-            b.terminal === child.terminal,
+            b.terminal === child.terminal &&
+            b.continuation?.policy === child.continuation?.policy,
         )
       if (!present) break
       if (child === branchSelection.branch) branch = child
@@ -773,6 +774,31 @@ function RouteList({
       })
       .join(' → ')
   }
+  function missedExaltModifier(b: SessionBranch) {
+    if (!b.exaltRecovery || b.event.acquired.length) return
+    const parent = result.routes[b.route]!
+    const before =
+      b.step === 1
+        ? request.start.item
+        : result.states[parent.stateIndices[b.step - 2]!]
+    const after = result.states[b.stateIndex]
+    const mod = after?.explicits.find(
+      (m) => !before?.explicits.some((old) => old.modifierId === m.modifierId),
+    )
+    if (!mod || !after) return
+    const definition = definitions[mod.modifierId]
+    if (definition)
+      return localizedModifierText(
+        definition,
+        displayedModifierValues(after, definition, mod, 'explicits'),
+        locale,
+      )
+    const name = gameName(mod.modifierId, mod.modifierId, locale)
+    const values = Object.values(mod.values).map((value) =>
+      value.toLocaleString(locale),
+    )
+    return [name, ...values].join(' · ')
+  }
   function branchLabel(b: SessionBranch) {
     const event = b.event
     const labels: string[] = []
@@ -821,8 +847,28 @@ function RouteList({
       labels.push(branchMessages[locale].removedQualityCap)
     if (event.lost.length)
       labels.push(changes.removed + ' ' + event.lost.map(name).join(', '))
-    if (event.acquired.length)
+    if (event.acquired.length && b.exaltRecovery) {
+      for (const n of event.acquired) {
+        const target = targets.find((option) => option.number === n)
+        const mod = state?.explicits.find((m) =>
+          target?.modifierIds.includes(m.modifierId),
+        )
+        const definition = mod && definitions[mod.modifierId]
+        const option =
+          state && definition && mod
+            ? localizedModifierText(
+                definition,
+                displayedModifierValues(state, definition, mod, 'explicits'),
+                locale,
+              )
+            : name(n)
+        labels.push(
+          branchMessages[locale].acquiredOption.replace('{option}', option),
+        )
+      }
+    } else if (event.acquired.length) {
       labels.push(changes.added + ' ' + event.acquired.map(name).join(', '))
+    }
     if (!labels.length) {
       const parent = result.routes[b.route]!
       const old =
@@ -845,6 +891,10 @@ function RouteList({
         labels.push(fractureCopy.removedNonTarget)
       else labels.push(branchMessages[locale].missed)
     }
+    if (b.continuation?.policy === 'KEEP')
+      labels.push(branchMessages[locale].keepOption)
+    if (b.continuation?.policy === 'CONSUME')
+      labels.push(branchMessages[locale].useAsDummy)
     return [stepLabel(event), ...labels].join(' · ')
   }
   function selectBranch(
@@ -861,6 +911,11 @@ function RouteList({
         ?.querySelector('.wb-history-preview')
         ?.scrollIntoView?.({ block: 'nearest' })
   }
+  const rolledModifier = branch && missedExaltModifier(branch)
+  const branchBlocked =
+    branch &&
+    (branch.blocked ||
+      (!branch.event.action.endsWith('EXALTED') && coverageComplete(result)))
   const terminalFilm = branch?.terminal
     ? acquisitionRouteFilm(
         request,
@@ -904,14 +959,33 @@ function RouteList({
               aria-label={sessionLibraryMessages[locale].finalState}
             >
               <h3>{branchLabel(branch)}</h3>
+              {rolledModifier && <p>{rolledModifier}</p>}
+              {branch.outcomeProbability != null && (
+                <p>
+                  {branchMessages[locale].outcomeChance} ·{' '}
+                  {supportProbabilityText(
+                    { probability: branch.outcomeProbability },
+                    locale,
+                  )}
+                </p>
+              )}
+              {branch.continuation && (
+                <p>
+                  {branchMessages[locale].continuationChance} ·{' '}
+                  {supportProbabilityText(branch.continuation.route, locale)}
+                </p>
+              )}
               {terminalFilm ? (
                 <SessionDetail
                   film={terminalFilm}
-                  cursor={branch.step}
+                  cursor={
+                    branch.continuation ? (cursor ?? branch.step) : branch.step
+                  }
+                  {...(branch.continuation ? { onNavigate: setCursor } : {})}
                   resources={historyResources}
                   showOverview={false}
                   terminalLabel={
-                    branch.blocked || coverageComplete(result) ? (
+                    branch.continuation ? undefined : branchBlocked ? (
                       <span
                         className="route-failure"
                         role="img"
@@ -1216,39 +1290,48 @@ function RouteList({
                     }
                   />
                 )}
-                renderBranch={(b, toggle, ancestors) => (
-                  <SessionListCard
-                    title={
-                      b.terminal
-                        ? branchLabel(b)
-                        : routeSummary(
-                            result.routes[b.route]!,
-                            baseCosts[b.route]!,
-                          )
-                    }
-                    baseId={request.start.item.baseItemId}
-                    baseName={baseName}
-                    selected={
-                      mainSelection === index &&
-                      branch?.stateIndex === b.stateIndex &&
-                      branch?.route === b.route
-                    }
-                    selectLabel={branchLabel(b)}
-                    metadata={<small>{branchLabel(b)}</small>}
-                    onSelect={() => selectBranch(index, b, ancestors)}
-                    actions={
-                      <>
-                        {toggle}
-                        {!b.terminal && uniqueKeys.has(keys[b.route]!) && (
-                          <SessionPlanOverviewLink
-                            href={href(b.route, true)}
-                            onClick={() => openOverview(b.route, true)}
-                          />
-                        )}
-                      </>
-                    }
-                  />
-                )}
+                renderBranch={(b, toggle, ancestors) => {
+                  const label = branchLabel(b)
+                  const rolled = missedExaltModifier(b)
+                  return (
+                    <SessionListCard
+                      title={
+                        b.terminal
+                          ? label
+                          : routeSummary(
+                              result.routes[b.route]!,
+                              baseCosts[b.route]!,
+                            )
+                      }
+                      baseId={request.start.item.baseItemId}
+                      baseName={baseName}
+                      selected={
+                        mainSelection === index &&
+                        branch?.stateIndex === b.stateIndex &&
+                        branch?.route === b.route &&
+                        branch?.continuation?.policy === b.continuation?.policy
+                      }
+                      selectLabel={rolled ? `${label} · ${rolled}` : label}
+                      metadata={
+                        (rolled || !b.terminal) && (
+                          <small>{rolled ?? label}</small>
+                        )
+                      }
+                      onSelect={() => selectBranch(index, b, ancestors)}
+                      actions={
+                        <>
+                          {toggle}
+                          {!b.terminal && uniqueKeys.has(keys[b.route]!) && (
+                            <SessionPlanOverviewLink
+                              href={href(b.route, true)}
+                              onClick={() => openOverview(b.route, true)}
+                            />
+                          )}
+                        </>
+                      }
+                    />
+                  )
+                }}
               />
               {!strategy && group.length > 1 && (
                 <label className="acquisition-route-variants">
