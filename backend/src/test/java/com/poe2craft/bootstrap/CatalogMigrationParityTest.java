@@ -60,6 +60,7 @@ class CatalogMigrationParityTest {
       document.set("modifiers", mapper.valueToTree(new ArrayList<>(reviewed.modifiers().values())));
       var base = reviewed.base().id();
       boolean ironRing = base.equals("Metadata/Items/Rings/FourRing1");
+      beforePlaceholderWeightEstimate(document);
       var current = hash(document);
       if (!current.equals(ironRing ? IRON_RING_V17 : baseline.path(base).asText())) {
         changedV18.put(base, current);
@@ -74,6 +75,45 @@ class CatalogMigrationParityTest {
         "47135948be398298d2019bec9e1171dac618394c2823c1fb62ce6896bc3337e5", hash(changedV18));
     // Captured from 278b3789 before reorganizing source data; array order is significant.
     assertEquals(baseline, mapper.valueToTree(hashes));
+  }
+
+  // Only these historical tiers changed from a published placeholder to the estimated weight.
+  // Some of the same modifier IDs also occur with real weights on other equipment.
+  private static final Set<String> PLACEHOLDER_SUFFIXES =
+      Set.of(
+          "amulet:suffix:of-expertise",
+          "amulet:suffix:of-legerdemain",
+          "amulet:suffix:of-nimbleness",
+          "amulet:suffix:of-prestidigitation",
+          "amulet:suffix:of-sortilege",
+          "amulet:suffix:of-talent",
+          "iron-ring:suffix:of-expertise",
+          "iron-ring:suffix:of-legerdemain",
+          "iron-ring:suffix:of-nimbleness",
+          "iron-ring:suffix:of-sortilege",
+          "iron-ring:suffix:of-talent",
+          "crude-bow:suffix:of-the-desperate",
+          "crude-bow:suffix:of-the-vampire",
+          "quiver:suffix:of-splintering:AdditionalArrowChanceQuiver2",
+          "quiver:suffix:of-surplus:AdditionalArrowChanceQuiver1",
+          "sirenscale-gloves:suffix:of-buffering",
+          "sleek-jacket:suffix:of-ardour",
+          "sleek-jacket:suffix:of-suffusion");
+
+  private void beforePlaceholderWeightEstimate(ObjectNode document) {
+    var metadata = (ObjectNode) document.get("metadata");
+    if (!metadata.path("weightPolicy").asText().equals("POE2DB_WITH_MODELED_PLACEHOLDERS")) return;
+    int changed = 0;
+    for (var modifier : document.withArray("modifiers")) {
+      if (!PLACEHOLDER_SUFFIXES.contains(modifier.path("id").asText())) continue;
+      assertEquals(250, modifier.path("weight").intValue(), modifier.path("id").asText());
+      assertEquals("SUFFIX", modifier.path("affixType").asText());
+      ((ObjectNode) modifier).put("weight", 1);
+      changed++;
+    }
+    org.junit.jupiter.api.Assertions.assertTrue(changed > 0);
+    metadata.put("suffixWeight", metadata.path("suffixWeight").intValue() - changed * (250 - 1));
+    metadata.put("weightPolicy", "POE2DB_AS_PUBLISHED");
   }
 
   private ObjectNode beforeV18Essences(ObjectNode document) {
