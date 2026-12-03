@@ -220,7 +220,7 @@ public final class RecipeBranchExamples {
           enumerated += count;
           // 상태를 한 건도 만들지 못한 조회도 무제한 반복되지 않도록 한 단위를 쓴다.
           remaining -= Math.max(1, count);
-          laws.put(input, law);
+          if (request != null && step.action().endsWith("EXALTED")) laws.put(input, law);
         }
         if (!law.complete()) {
           if (!law.outcomes().isEmpty() && remaining == 0) {

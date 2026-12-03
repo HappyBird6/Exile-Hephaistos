@@ -119,6 +119,37 @@ class RecipeBranchBudgetTest {
     assertThat(linked.getFirst().equivalentVisits())
         .containsExactly(new RecipeBranchExamples.Visit(1, 3));
     assertThat(linked.getFirst().outcomes()).isSameAs(source.outcomes());
+    // The first appearance of the draw has an abstract preparation. The ordinary
+    // histories later in the list must still receive their own recovery witness.
+    var card =
+        new RouteCards.Card(
+            List.of(
+                new RouteCards.Option(
+                    1,
+                    Map.of(
+                        fixture.strength,
+                        List.of(new RouteCards.Source("B", null, RouteCards.Frequency.M))))),
+            0);
+    var request =
+        new RecipeRoutePlanner.RecoveryRequest(
+            state ->
+                state.explicits().stream().anyMatch(m -> m.modifierId().equals(fixture.strength)),
+            true,
+            null,
+            Set.of(),
+            null,
+            ignored -> true);
+    var collected =
+        RecipeBranchExamples.collect(
+            fixture.workbench,
+            start,
+            List.of(card),
+            List.of(abstractQuality, ordinary, keep),
+            states,
+            null,
+            10000,
+            request);
+    assertThat(collected.points()).anyMatch(p -> p.routeIndex() == 1 && p.stepIndex() == 3);
   }
 
   /** 예산 0은 검증 상태만 보존하고 정확히 모든 결과를 열거한 한도의 중복 이력은 추가 예산을 쓰지 않는다. */

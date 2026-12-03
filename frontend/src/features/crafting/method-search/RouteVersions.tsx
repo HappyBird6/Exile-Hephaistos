@@ -85,7 +85,8 @@ export function RouteVersions({
                 indices.length
               const sibling = e.currentTarget.parentElement?.children[next]
               if (sibling instanceof HTMLButtonElement) sibling.focus()
-              onSelect(indices[next])
+              const nextIndex = indices[next]
+              if (nextIndex !== undefined) onSelect(nextIndex)
             }}
             onClick={() => onSelect(index)}
           >

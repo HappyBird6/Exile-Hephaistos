@@ -48,7 +48,9 @@ it('has one tab stop and selects a neighboring version with the arrow keys', () 
   )
   const buttons = screen.getAllByRole('button')
   expect(buttons.map((b) => b.tabIndex)).toEqual([-1, 0, -1])
-  fireEvent.keyDown(buttons[1], { key: 'ArrowRight' })
+  fireEvent.keyDown(screen.getByRole('button', { name: 'Version II' }), {
+    key: 'ArrowRight',
+  })
   expect(buttons[2]).toHaveFocus()
   expect(select).toHaveBeenCalledWith(9)
 })
