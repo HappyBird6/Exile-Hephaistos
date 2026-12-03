@@ -857,8 +857,6 @@ public final class RecipeRoutePlanner {
 
   private final List<Route> routes = new ArrayList<>();
 
-  /** 현재 탐색의 완주 경로 수신자. 고정 재생에서는 비어 있다. */
-  private java.util.function.Consumer<Route> progress;
 
   private final Map<ItemState, Integer> stateIndices;
   private final List<Step> fixedSteps;
@@ -1062,33 +1060,6 @@ public final class RecipeRoutePlanner {
       Set<String> numericSourceStatIds,
       WorkbenchCurrency qualityCatalyst,
       Predicate<ItemState> heldValuesMatch) {
-    return calculate(
-        simulator,
-        start,
-        cards,
-        matchesGoal,
-        outcomeBudget,
-        presenceOnly,
-        minimumQuality,
-        numericSourceStatIds,
-        qualityCatalyst,
-        heldValuesMatch,
-        null);
-  }
-
-  /** 완주 경로를 발견하면 요청에 연결된 수집기에 전달한다. */
-  static Result calculate(
-      WorkbenchSimulator simulator,
-      ItemState start,
-      List<RouteCards.Card> cards,
-      Predicate<ItemState> matchesGoal,
-      int outcomeBudget,
-      boolean presenceOnly,
-      Integer minimumQuality,
-      Set<String> numericSourceStatIds,
-      WorkbenchCurrency qualityCatalyst,
-      Predicate<ItemState> heldValuesMatch,
-      java.util.function.Consumer<Route> progress) {
     var trace = new SearchTrace();
     if (outcomeBudget < 1)
       throw new IllegalArgumentException("Positive route outcome budget required");
@@ -1140,7 +1111,6 @@ public final class RecipeRoutePlanner {
                 omenBudget,
                 trace,
                 heldValuesMatch);
-        search.progress = progress;
         var root = new Distribution(null);
         root.add(start, RevealTierMass.known(Fraction.ONE), null, search.stateGroups);
         search.explore(List.of(), root);
@@ -1998,7 +1968,6 @@ public final class RecipeRoutePlanner {
               representative.indices(stateIndices),
               bounds,
               representative.lucky));
-      if (progress != null) progress.accept(routes.getLast());
       if (fixedSteps == null
           && (finalDivine || !current.preparationDivineSuccess.equals(Fraction.ONE))) {
         var possible =

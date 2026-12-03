@@ -91,17 +91,6 @@ public final class TestRouteService {
       Integer cardIndex,
       List<RecipeRoutePlanner.Step> steps,
       WorkbenchCurrency qualityCatalyst) {
-    return calculate(item, goal, cardIndex, steps, qualityCatalyst, null);
-  }
-
-  /** 요청별 진행 목록에 새 완주 결과를 전달하며 최종 응답은 동일하게 계산한다. */
-  public View calculate(
-      ItemState item,
-      GoalFilter goal,
-      Integer cardIndex,
-      List<RecipeRoutePlanner.Step> steps,
-      WorkbenchCurrency qualityCatalyst,
-      java.util.function.Consumer<RecipeRoutePlanner.Route> progress) {
     // compile은 시작 아이템·목표·catalogVersion을 검증한 후 같은 필터 평가기를 재사용한다.
     var evaluate = goals.compileTestRouteEvaluation(item, goal);
     var minimumQuality = goal.general().quality();
@@ -192,8 +181,7 @@ public final class TestRouteService {
               minimumQuality,
               numerical,
               qualityCatalyst,
-              heldValuesMatch,
-              progress);
+              heldValuesMatch);
     } else {
       var card = cards.get(cardIndex);
       cards = List.of(card);
