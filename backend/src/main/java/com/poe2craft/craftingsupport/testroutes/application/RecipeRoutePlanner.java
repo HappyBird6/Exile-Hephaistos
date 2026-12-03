@@ -262,6 +262,28 @@ public final class RecipeRoutePlanner {
               && base.equals(RecipeMoves.baseMove(new Move(originalAction))));
     }
 
+    /** 제물 대안 비교 시 조건부 확률·누적 확률만 별도로 비교한다. */
+    Step donorComparisonAction() {
+      return new Step(
+          action,
+          omens,
+          acquired,
+          lost,
+          socketIndex,
+          null,
+          expectedUses,
+          maxUses,
+          originalAction,
+          omenOutcomes,
+          repeatUntilHit,
+          dummy,
+          repeatTarget,
+          null,
+          lucky,
+          fracturedModifierId,
+          consumedDesecratedSlot);
+    }
+
     private boolean riskyTargetExalt() {
       return !acquired.isEmpty()
           && !lucky
@@ -1488,6 +1510,7 @@ public final class RecipeRoutePlanner {
             new SearchTrace(),
             request.heldValuesMatch());
     planner.recovery = true;
+    planner.recoveryDonors = new ExaltedDonors.Recovery(simulator.catalog(), prefix.size());
     if (policy == RecipeBranchExamples.Policy.KEEP) planner.keepForRecovery = addedId;
     if (consume) {
       planner.consumeForRecovery = addedId;
@@ -1556,6 +1579,7 @@ public final class RecipeRoutePlanner {
   }
 
   private boolean recovery;
+  private ExaltedDonors.Recovery recoveryDonors;
   private String keepForRecovery;
   private String consumeForRecovery;
 
@@ -1632,7 +1656,7 @@ public final class RecipeRoutePlanner {
       if (takeLucky) luckyWork += used;
       else regularWork += used;
       remaining = budget - used;
-      if (recovery && !routes.isEmpty()) break;
+      if (recovery && !routes.isEmpty() && !recoveryDonors.needsAlternative()) break;
     }
   }
 
@@ -2175,7 +2199,16 @@ public final class RecipeRoutePlanner {
               representative.indices(stateIndices),
               bounds,
               representative.lucky));
-      if (fixedSteps == null
+      if (recovery) {
+        var frames = new ArrayList<ItemState>(completed.size() + 1);
+        for (var frame = representative; frame != null; frame = frame.parent)
+          frames.add(frame.state);
+        var chosen = recoveryDonors.consider(routes.getLast(), frames.reversed());
+        routes.clear();
+        routes.add(chosen);
+      }
+      if (!recovery
+          && fixedSteps == null
           && (finalDivine || !current.preparationDivineSuccess.equals(Fraction.ONE))) {
         var possible =
             product(finalDivine ? current.possibleDivineMass : success, current.preparationFactor);
