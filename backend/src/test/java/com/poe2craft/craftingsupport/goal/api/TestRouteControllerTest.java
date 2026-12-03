@@ -759,9 +759,9 @@ class TestRouteControllerTest {
         .andExpect(jsonPath("$.routes[0].steps").isEmpty());
   }
 
-  /** 제거할 수 없는 분열이 카드에 없으면 다른 목표 수치가 이미 충족되어도 1차에서 제외한다. */
+  /** 목표 외 분열 옵션은 자리를 쓰며, 자유 자리 조건이 허용하면 완성 상태에 유지한다. */
   @Test
-  void anUnrelatedFractureRejectsEvenAnAlreadySatisfiedGoal() throws Exception {
+  void anUnrelatedFractureFitsUnlessItsSlotMustBeFree() throws Exception {
     var input = body.deepCopy();
     var item = (ObjectNode) input.path("item");
     item.withArray("explicits")
@@ -774,7 +774,12 @@ class TestRouteControllerTest {
     request(input)
         .andExpect(status().isOk())
         .andExpect(jsonPath("$.complete").value(true))
-        .andExpect(jsonPath("$.cards").isEmpty())
+        .andExpect(jsonPath("$.routes[0].probability").value(1d))
+        .andExpect(jsonPath("$.routes[0].steps").isEmpty());
+
+    ((ObjectNode) input.at("/goal/general")).putObject("layout").put("minFreeSuffixes", 3);
+    request(input)
+        .andExpect(status().isOk())
         .andExpect(jsonPath("$.routes").isEmpty());
   }
 
