@@ -1,3 +1,4 @@
+import { augmentEffect } from '../socketAugments'
 import { supportLayoutMessages } from '../supportLayoutMessages'
 import { resetMessages } from './resetMessages'
 import { currentPresetGoal, type PresetEditor } from './supportPresetStorage'
@@ -43,6 +44,7 @@ import {
   mappedStartCard,
   startCard,
   startText,
+  appendStartModifier,
   eligibleStartModifiers,
   startClassMatches,
   startItemIssues,
@@ -654,18 +656,7 @@ export function CraftStart({
       draft.item,
     ).find((m) => m.id === id)
     if (!definition?.stats) return
-    const item: ConcreteItem = {
-      ...draft.item,
-      explicits: [
-        ...draft.item.explicits,
-        {
-          modifierId: id,
-          values: Object.fromEntries(
-            definition.stats.map((s) => [s.id, s.min]),
-          ),
-        },
-      ],
-    }
+    const item = appendStartModifier(draft.item, definition)
     update({
       item,
       card: startCard(selected.base, item, selected.initial.modifiers),
@@ -1043,6 +1034,13 @@ export function CraftStart({
                           explicits: draft.item!.explicits.filter(
                             (_, i) => i !== index,
                           ),
+                          ...(draft.item!.desecrated
+                            ? {
+                                desecrated: draft.item!.desecrated.filter(
+                                  (s) => s.modifierId !== m.modifierId,
+                                ),
+                              }
+                            : {}),
                         }
                         const group = groupStartModifiers(
                           Object.values(selected.initial.modifiers),
@@ -1188,7 +1186,13 @@ export function CraftStart({
                 {context && (
                   <ConnectedGoalFilter
                     storageKey="support-test-flat-goal"
-                    testQuality={testQuality}
+                    testQuality={{
+                      ...testQuality,
+                      equipment: !!augmentEffect(
+                        'Legacy_of_Serles_Grit',
+                        context.baseItemId,
+                      ),
+                    }}
                     presets={{
                       start:
                         currentRules &&
@@ -1213,7 +1217,11 @@ export function CraftStart({
                     savedRequestGoal={draft.searchRequest?.goal}
                     allowQualityWork={
                       basePolicy(context.baseItemId)?.maximumQualityBreach ===
-                      true
+                        true ||
+                      !!augmentEffect(
+                        'Legacy_of_Serles_Grit',
+                        context.baseItemId,
+                      )
                     }
                     onResetGoal={invalidateCalculation}
                     onSearchGoalChange={onSearchGoalChange}

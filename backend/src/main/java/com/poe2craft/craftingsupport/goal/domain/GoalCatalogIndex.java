@@ -2,7 +2,6 @@ package com.poe2craft.craftingsupport.goal.domain;
 
 import com.poe2craft.craftingsupport.goal.domain.GoalCatalog.*;
 import com.poe2craft.craftingsupport.goal.domain.GoalFilter.*;
-import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
 import com.poe2craft.shared.item.ItemCatalog;
 import com.poe2craft.shared.item.ModifierDefinition;
 import java.math.BigDecimal;
@@ -229,19 +228,6 @@ public final class GoalCatalogIndex {
             stat.sourceDivisor() == null ? 1 : stat.sourceDivisor()));
   }
 
-  /**
-   * Fixed essence targets are selectable without entering the ordinary weighted roll pool. IDs must
-   * also occur in the selected base catalog; item-level eligibility remains enforced.
-   */
-  private static boolean reviewedAmuletEssenceTarget(ModifierDefinition modifier) {
-    return WorkbenchCurrency.PERFECT_ESSENCE_ENHANCEMENT
-            .replacementEssenceModifiers()
-            .contains(modifier.id())
-        || WorkbenchCurrency.PERFECT_ESSENCE_INFINITE
-            .replacementEssenceModifiers()
-            .contains(modifier.id());
-  }
-
   private List<Stat> stats(ItemCatalog catalog, int level) {
     var definitions = new TreeMap<String, List<ModifierDefinition>>();
     for (var modifier : catalog.modifiers().values())
@@ -265,7 +251,7 @@ public final class GoalCatalogIndex {
                   .filter(s -> id(first.layer().name(), s).equals(key))
                   .findFirst()
                   .orElseThrow();
-          if (first.tags().contains("otherworldly")) {
+          if (first.tags().contains("reveal_only")) {
             boolean eligible = first.requiredItemLevel() <= level;
             boolean presence = first.stats().getFirst().id().equals("display_reveal_present");
             result.put(
@@ -293,8 +279,7 @@ public final class GoalCatalogIndex {
                   .anyMatch(
                       d ->
                           d.layer() == ModifierDefinition.Layer.IMPLICIT
-                              || (d.requiredItemLevel() <= level
-                                  && (d.weight() > 0 || reviewedAmuletEssenceTarget(d))));
+                              || (d.requiredItemLevel() <= level));
           result.put(
               key,
               new Stat(

@@ -38,7 +38,7 @@ export const startInventoryQuery = queryOptions({
 export const startInitialQuery = (base: WorkbenchBaseKey, generation: string) =>
   queryOptions({
     queryKey: ['craftStart', 'initial', generation, base],
-    queryFn: ({ signal }) => loadInitial(82, signal, base),
+    queryFn: ({ signal }) => loadInitial(82, signal, base, true),
     staleTime: Infinity,
     retry: false,
     retryOnMount: false,

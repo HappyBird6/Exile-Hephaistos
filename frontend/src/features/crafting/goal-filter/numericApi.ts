@@ -92,7 +92,13 @@ export function presentNumericStats(
       sources.some((modifier) =>
         stat.sourceStatIds.some(
           (id) =>
-            modifier.modifierId === id || Object.hasOwn(modifier.values, id),
+            modifier.modifierId === id ||
+            (id.startsWith(modifier.modifierId + '/') &&
+              Object.hasOwn(
+                modifier.values,
+                id.slice(modifier.modifierId.length + 1),
+              )) ||
+            Object.hasOwn(modifier.values, id),
         ),
       )
     )

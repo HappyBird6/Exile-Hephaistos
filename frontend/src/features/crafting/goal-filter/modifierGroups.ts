@@ -36,7 +36,9 @@ export function groupStartModifiers(
       definition.layer ?? 'EXPLICIT',
       [...definition.familyIds].sort(),
       definition.stats?.map((stat) => stat.id).sort() ?? [],
-      definition.familyIds.length && definition.stats?.length
+      !definition.tags?.includes('reveal_only') &&
+      definition.familyIds.length &&
+      definition.stats?.length
         ? null
         : definition.id,
     ])

@@ -98,6 +98,21 @@ export function startItemIssues(
     issues.push(
       'Only one fractured explicit on a supported Rare equipment item is allowed.',
     )
+  if (
+    item.desecrated?.length &&
+    (item.rarity !== 'RARE' ||
+      item.desecrated.some(
+        (slot) =>
+          slot.modifierId !== null &&
+          !item.explicits.some(
+            (m) =>
+              m.modifierId === slot.modifierId &&
+              !m.fractured &&
+              initial.modifiers[m.modifierId]?.affixType === slot.side,
+          ),
+      ))
+  )
+    issues.push('Desecrated slots must match the Rare item.')
   const families = new Set<string>(),
     ids = new Set<string>()
   for (const [layer, rows] of [
@@ -289,6 +304,44 @@ export function startText(
       .map((m) => m.text + (m.fractured ? ' (fractured)' : '')),
   ].join('\n')
 }
+/** Store a manually selected revealed effect in the same slot form as an imported item. */
+export function appendStartModifier(
+  item: ConcreteItem,
+  definition: Definition,
+): ConcreteItem {
+  const explicits = [
+    ...item.explicits,
+    {
+      modifierId: definition.id,
+      values: Object.fromEntries(
+        (definition.stats ?? []).map((stat) => [stat.id, stat.min]),
+      ),
+    },
+  ]
+  if (
+    !definition.tags?.includes('reveal_only') ||
+    (definition.affixType !== 'PREFIX' && definition.affixType !== 'SUFFIX')
+  )
+    return { ...item, explicits }
+  const slots = item.desecrated ?? []
+  let index = 0
+  while (slots.some((s) => s.id === 'selected-' + index)) index++
+  return {
+    ...item,
+    explicits,
+    desecrated: [
+      ...slots,
+      {
+        id: 'selected-' + index,
+        side: definition.affixType,
+        modifierId: definition.id,
+        ...(definition.tags.includes('otherworldly')
+          ? { revealPool: 'ALTERED' }
+          : {}),
+      },
+    ],
+  }
+}
 export function eligibleStartModifiers(
   initial: Initial,
   item: ConcreteItem,
@@ -305,17 +358,12 @@ export function eligibleStartModifiers(
       (m.requiredItemLevel ?? 1) <= item.itemLevel &&
       item.explicits.filter(
         (e) => initial.modifiers[e.modifierId]?.affixType === m.affixType,
-      ).length < startCapacity(initial, item, m.affixType) &&
+      ).length +
+        (item.desecrated ?? []).filter(
+          (slot) => !slot.modifierId && slot.side === m.affixType,
+        ).length <
+        startCapacity(initial, item, m.affixType) &&
       !m.familyIds.some((f) => used.includes(f)) &&
-      !startItemIssues(initial, {
-        ...item,
-        explicits: [
-          ...item.explicits,
-          {
-            modifierId: m.id,
-            values: Object.fromEntries(m.stats.map((s) => [s.id, s.min])),
-          },
-        ],
-      }).length,
+      !startItemIssues(initial, appendStartModifier(item, m)).length,
   )
 }

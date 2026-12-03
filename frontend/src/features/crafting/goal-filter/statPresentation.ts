@@ -13,9 +13,18 @@ export function presentGoalStat(
   locale: Locale,
 ): Stat & { searchText: string } {
   if (stat.kind === 'PSEUDO') return { ...stat, searchText: stat.label }
-  const effect = catalog.sourceModifiers?.[stat.sourceStatIds[0]!]
-  if (effect?.tags?.includes('otherworldly')) {
-    const label = localizedModifierText(effect, undefined, locale)
+  const [effectId, fieldId] = stat.sourceStatIds[0]?.split('/') ?? []
+  const effect = catalog.sourceModifiers?.[effectId!]
+  if (effect?.tags?.includes('reveal_only')) {
+    const label =
+      effect.stats && effect.stats.length > 1
+        ? localizedModifierValueLabel(
+            effect,
+            fieldId ?? effect.stats[0]!.id,
+            startInputMessages[locale].value,
+            locale,
+          )
+        : localizedModifierText(effect, undefined, locale)
     return {
       ...stat,
       label,

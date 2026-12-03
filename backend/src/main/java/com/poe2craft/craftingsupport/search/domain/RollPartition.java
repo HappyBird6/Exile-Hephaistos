@@ -202,8 +202,8 @@ public final class RollPartition {
           .anyMatch(
               idSource ->
                   catalog
-                      .find(idSource)
-                      .filter(d -> d.tags().contains("otherworldly"))
+                      .find(idSource.split("/", 2)[0])
+                      .filter(d -> d.tags().contains("reveal_only"))
                       .isPresent())) return exact().withInitial(root);
       relevant.addAll(stat.sourceStatIds());
       stat.contributions().forEach(c -> pending.add(c.statId()));

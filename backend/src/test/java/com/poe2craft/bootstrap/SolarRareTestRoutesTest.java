@@ -87,7 +87,7 @@ class SolarRareTestRoutesTest {
 
   /** 목걸이의 별세계 각 목표를 독립적으로 선택하고, 일반 뼈와 공유 표시 키로 오인하지 않는지 검증한다. */
   @Test
-  void eachOtherworldlyGoalUsesOnlyAlteredCollarboneAndItsOwnReveal() {
+  void eachOtherworldlyGoalIsAvailableOnlyOnAnExistingItem() {
     var effects =
         com.poe2craft.shared.item.ManualRevealCatalog.enrichOtherworldly(catalog)
             .modifiers()
@@ -112,43 +112,34 @@ class SolarRareTestRoutesTest {
               List.of(
                   new GoalFilter.Group(
                       "otherworldly", GoalFilter.Type.AND, false, null, List.of(row))));
-      var view = service.calculate(start(), request);
-      assertThat(view.routes())
-          .as(effect.id())
-          .isNotEmpty()
-          .allSatisfy(
-              route -> {
-                assertThat(route.steps())
-                    .extracting(RecipeRoutePlanner.Step::action)
-                    .containsExactly("Altered_Collarbone", "REVEAL");
-                assertThat(
-                        view.states()
-                            .get(route.stateIndices().getLast())
-                            .desecrated()
-                            .getFirst()
-                            .modifierId())
-                    .isEqualTo(effect.id());
-                assertThat(route.steps().getLast().chance().probability()).isEqualTo(1.0);
-              });
-      if (!presence && range.max() > range.min()) {
-        var high = entry(effect.id(), "roll", Math.toIntExact(range.max()));
-        var bounded =
-            new GoalFilter(
-                1,
-                goal.catalogVersion(),
-                goal.general(),
-                List.of(
-                    new GoalFilter.Group(
-                        "bounded", GoalFilter.Type.AND, false, null, List.of(high))));
-        assertThat(service.calculate(start(), bounded).routes())
-            .isNotEmpty()
-            .allSatisfy(
-                route ->
-                    assertThat(route.steps())
-                        .extracting(RecipeRoutePlanner.Step::action)
-                        .containsExactly("Altered_Collarbone", "REVEAL", "DIVINE"));
-      }
+      assertThat(service.calculate(start(), request).routes()).as(effect.id()).isEmpty();
+      var mod =
+          new ModifierInstance(
+              effect.id(),
+              effect.stats().stream()
+                  .collect(java.util.stream.Collectors.toMap(s -> s.id(), s -> s.min())));
+      var held =
+          start(mod)
+              .withDesecrated(
+                  List.of(
+                      new ItemState.DesecratedSlot(
+                          "held", effect.affixType(), effect.id(), null, "ALTERED")));
+      assertThat(service.calculate(held, request).cards()).as(effect.id()).isNotEmpty();
     }
+  }
+
+  @Test
+  void desecrationOnlyEffectHasItsOwnGoalAndPreservedBoneSource() {
+    var effect = com.poe2craft.shared.item.ManualRevealCatalog.enrich(catalog).modifiers().values().stream()
+        .filter(d -> d.tags().contains("reveal_only") && !d.tags().contains("otherworldly")).findFirst().orElseThrow();
+    var row = entry(effect.id(), effect.stats().getFirst().id().equals("display_reveal_present") ? "presence" : "roll", null);
+    var requested = new GoalFilter(1, goal.catalogVersion(), goal.general(), List.of(
+        new GoalFilter.Group("reveal", GoalFilter.Type.AND, false, null, List.of(row))));
+    var view = service.calculate(start(), requested);
+    assertThat(view.routes()).isNotEmpty().anySatisfy(route -> {
+      assertThat(route.steps()).extracting(RecipeRoutePlanner.Step::action).containsExactly("Preserved_Collarbone", "REVEAL");
+      assertThat(view.states().get(route.stateIndices().getLast()).desecrated().getFirst().modifierId()).isEqualTo(effect.id());
+    });
   }
 
   /** 에센스가 더미·미공개 슬롯·기존 목표 중 지운 칸을 확인하고, 목표 손실은 같은 목표를 되찾아야 완주한다. */

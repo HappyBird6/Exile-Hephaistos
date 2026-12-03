@@ -7,6 +7,7 @@ import jewelDefinitions from '../basicJewelDefinitions.json'
 import { baseClass, baseSlugs, newBaseSelectionAllowed } from '../baseRegistry'
 import { topBase } from '../topBases'
 import {
+  appendStartModifier,
   eligibleStartModifiers,
   startClassMatches,
   startItemIssues,
@@ -266,4 +267,38 @@ it('accepts one Rare explicit lock, preserves its slot/family, card and copy mar
   expect(
     eligibleStartModifiers(full, item).every((m) => m.affixType !== 'PREFIX'),
   ).toBe(true)
+})
+
+it('keeps the slot and source when selecting an already revealed starting modifier', () => {
+  const definition: Definition = {
+    ...Object.values(initialFixture.modifiers).find(
+      (m) => m.affixType === 'PREFIX',
+    )!,
+    id: 'reveal:example',
+    tags: ['reveal_only', 'otherworldly'],
+  }
+  const initial = {
+    ...initialFixture,
+    modifiers: { ...initialFixture.modifiers, [definition.id]: definition },
+  }
+  const rare: ConcreteItem = {
+    ...concreteInitial(initial),
+    rarity: 'RARE',
+    explicits: [],
+  }
+  expect(eligibleStartModifiers(initial, rare)).toContain(definition)
+  expect(
+    eligibleStartModifiers(initial, { ...rare, rarity: 'MAGIC' }),
+  ).not.toContain(definition)
+  const held = appendStartModifier(rare, definition)
+  expect(held.desecrated).toEqual([
+    {
+      id: 'selected-0',
+      side: 'PREFIX',
+      modifierId: definition.id,
+      revealPool: 'ALTERED',
+    },
+  ])
+  expect(startItemIssues(initial, held)).toEqual([])
+  expect(startItemIssues(initial, { ...held, explicits: [] })).not.toEqual([])
 })

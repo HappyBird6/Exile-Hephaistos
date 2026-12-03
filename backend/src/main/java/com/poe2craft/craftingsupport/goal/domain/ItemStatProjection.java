@@ -40,7 +40,8 @@ public final class ItemStatProjection {
         if (modifier.modifierId().equals(source)) {
           source =
               stat.unit().equals("presence") ? "display_reveal_present" : "display_reveal_value_0";
-        }
+        } else if (source.startsWith(modifier.modifierId() + "/"))
+          source = source.substring(modifier.modifierId().length() + 1);
         var value = modifier.values().get(source);
         if (value != null && seen.add(modifier.modifierId())) {
           present = true;
