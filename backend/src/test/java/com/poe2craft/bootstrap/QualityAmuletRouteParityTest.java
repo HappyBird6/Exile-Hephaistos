@@ -4,7 +4,6 @@ import static org.assertj.core.api.Assertions.assertThat;
 
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
-import com.fasterxml.jackson.databind.node.ArrayNode;
 import com.fasterxml.jackson.databind.node.ObjectNode;
 import com.poe2craft.configuration.BackendSettings;
 import com.poe2craft.craftingsupport.goal.domain.GoalFilter;
@@ -12,17 +11,14 @@ import com.poe2craft.craftingsupport.testroutes.application.RecipeBranchExamples
 import com.poe2craft.craftingsupport.testroutes.application.TestRouteService;
 import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
 import com.poe2craft.shared.item.ItemState;
-import java.nio.file.Files;
 import java.nio.file.Path;
-import java.util.ArrayList;
 import java.util.HashMap;
-import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.zip.GZIPInputStream;
 import org.junit.jupiter.api.Test;
 
-/** 운영 카탈로그의 제작 결과를 구버전 고예산으로 검증한 882개 제작 기록과 비교한다. */
+/** 운영 카탈로그의 제작 결과를 고예산으로 검증한 전체 제작 기록과 비교한다. */
 class QualityAmuletRouteParityTest {
   /** 경로와 상태 사전의 순서만 달라도 같은 제작 기록으로 비교한다. 중복 횟수는 유지한다. */
   private static Map<JsonNode, Integer> films(JsonNode view) {
@@ -83,44 +79,6 @@ class QualityAmuletRouteParityTest {
     assertThat(films(changed)).isNotEqualTo(baseline);
   }
 
-  /** 원본 고예산 기록에서 확정 교체되는 뼈와, 같은 방향의 엑잘로만 바꾼 완전히 동일한 경로를 짝짓는다. */
-  private static void excludeGuaranteedBoneDuplicates(JsonNode expected) {
-    var exalted = new HashSet<JsonNode>();
-    var donors = new HashMap<JsonNode, List<JsonNode>>();
-    var routes = (ArrayNode) expected.required("routes");
-    for (var route : routes) {
-      var steps = route.required("steps");
-      for (int i = 0; i + 1 < steps.size(); i++) {
-        var prep = steps.get(i);
-        var use = steps.get(i + 1);
-        boolean bone =
-            prep.path("action").asText().equals("Preserved_Collarbone")
-                && use.path("consumedDesecratedSlot").asBoolean();
-        if (!bone
-            && !(prep.path("action").asText().equals("EXALTED")
-                && prep.path("dummy").asBoolean()
-                && !use.path("consumedDesecratedSlot").asBoolean())) continue;
-        if (!use.path("action").asText().contains("ESSENCE_")
-            || use.at("/chance/probability").asDouble() != 1
-            || prep.at("/chance/probability").asDouble() != 1) continue;
-        // 특정 단계의 확정 제물만 지운 사본이다. 전후 실물 프레임, 이후 공개, 확률·비용과 다른 모든 단계는 그대로 비교한다.
-        ObjectNode key = route.deepCopy();
-        key.put("donorStep", i);
-        var prepOmen = prep.at("/omens/0").asText();
-        key.put("donorDirection", prepOmen.replace("Exaltation", "").replace("Necromancy", ""));
-        var reduced = key.withArray("steps");
-        reduced.remove(i);
-        ((ObjectNode) reduced.get(i)).remove("consumedDesecratedSlot");
-        key.withArray("stateIndices").remove(i);
-        if (bone) donors.computeIfAbsent(route, unused -> new ArrayList<>()).add(key);
-        else exalted.add(key);
-      }
-    }
-    for (int i = routes.size() - 1; i >= 0; i--)
-      if (donors.getOrDefault(routes.get(i), List.of()).stream().anyMatch(exalted::contains))
-        routes.remove(i);
-  }
-
   /** 동일한 검색 입력과 운영 설정에서 경로 수, 단계, 수치 및 완전성을 검사한다. */
   @Test
   void matchesVerifiedHighBudgetRecipes() throws Exception {
@@ -149,21 +107,38 @@ class QualityAmuletRouteParityTest {
     assertThat(view.coverageComplete()).isTrue();
     assertThat(view.diagnostics().outcomeBudget()).isEqualTo(100000);
     assertThat(view.diagnostics().search().budgetSkippedStates).isZero();
-    assertThat(view.routes()).hasSize(774);
     var verify =
         goals.compileTestRouteEvaluation(
             item, mapper.treeToValue(input.required("goal"), GoalFilter.class));
+    var session =
+        view.routes().stream()
+            .filter(
+                route -> {
+                  var steps = route.steps();
+                  if (steps.size() < 7) return false;
+                  var before = view.states().get(route.stateIndices().get(5));
+                  return steps.get(6).action().equals("PERFECT_EXALTED")
+                      && steps.get(6).omens().isEmpty()
+                      && steps.get(6).acquired().equals(List.of(3))
+                      && steps.get(1).acquired().equals(List.of(4))
+                      && steps.get(4).action().equals("CATALYST_NECROTIC")
+                      && before.desecrated().isEmpty()
+                      && before.explicits().size() == 1;
+                })
+            .findFirst()
+            .orElseThrow();
+    // 더 짧은 직접 카오스 경로가 동일한 아이템에 먼저 도달할 수 있다.
+    // 이 7단계 이력에서도 사용할 수 있다고 서버가 검증한 복구 기록만 인정한다.
+    int sessionIndex = view.routes().indexOf(session);
     var roll =
         view.branchPoints().stream()
             .filter(
-                p -> {
-                  if (p.stepIndex() != 6) return false;
-                  var steps = view.routes().get(p.routeIndex()).steps();
-                  return steps.get(6).action().equals("PERFECT_EXALTED")
-                      && steps.get(6).acquired().equals(List.of(3))
-                      && steps.get(1).acquired().equals(List.of(4))
-                      && steps.get(4).action().equals("CATALYST_NECROTIC");
-                })
+                point ->
+                    (point.routeIndex() == sessionIndex && point.stepIndex() == 6)
+                        || point.equivalentVisits().stream()
+                            .anyMatch(
+                                visit ->
+                                    visit.routeIndex() == sessionIndex && visit.stepIndex() == 6))
             .findFirst()
             .orElseThrow();
 
@@ -197,40 +172,18 @@ class QualityAmuletRouteParityTest {
             .allMatch(f -> f.explicits().stream().anyMatch(m -> m.modifierId().equals(tracked)));
     }
     var actual = mapper.readTree(mapper.writeValueAsBytes(view));
+    // 같은 운영 입력을 예산 100만으로 열거한 기준과 비교한다. 예산 10만에서도
+    // 최종 상태뿐 아니라 모든 중간 상태, 단계별 확률, 소모량과 중복 횟수가 일치해야 한다.
     try (var file =
         new GZIPInputStream(
-            Files.newInputStream(fixtures.resolve("quality-amulet-de66dfb2.json.gz")))) {
+            getClass().getResourceAsStream("/testroutes/quality-amulet-cleanup.json.gz"))) {
       var expected = mapper.readTree(file);
       assertThat(actual.required("cards")).isEqualTo(expected.required("cards"));
-      var recipes = films(actual);
-      assertThat(films(expected)).hasSize(882);
-      excludeGuaranteedBoneDuplicates(expected);
-      var verified = films(expected);
-      assertThat(verified).hasSize(750);
-      verified.forEach(
-          (recipe, count) ->
-              assertThat(recipes.remove(recipe)).as("기준 경로 %s", recipe).isEqualTo(count));
-      // 기존 750개 기록은 위에서 프레임과 확률까지 대조했다. 추가 기록은 확정 교체를 앞당긴 경로다.
-      assertThat(recipes).hasSize(24);
-      for (var recipe : recipes.keySet()) {
-        var steps = recipe.required("steps");
-        int essence = -1, exalt = -1;
-        for (int i = 0; i < steps.size(); i++) {
-          var step = steps.get(i);
-          if (step.required("action").asText().equals("PERFECT_ESSENCE_ENHANCEMENT")) {
-            essence = i;
-            assertThat(step.at("/chance/probability").doubleValue()).isEqualTo(1);
-          }
-          if (step.required("action").asText().equals("PERFECT_EXALTED")) exalt = i;
-        }
-        assertThat(essence).isNotNegative().isLessThan(exalt);
-        var frames = recipe.required("frames");
-        assertThat(
-                verify
-                    .apply(mapper.treeToValue(frames.get(frames.size() - 1), ItemState.class))
-                    .status())
-            .isEqualTo(GoalFilter.Status.MATCH);
-      }
+      assertThat(films(actual)).isEqualTo(films(expected));
+    }
+    for (var route : view.routes()) {
+      var last = view.states().get(route.stateIndices().getLast());
+      assertThat(verify.apply(last).status()).isEqualTo(GoalFilter.Status.MATCH);
     }
   }
 }
