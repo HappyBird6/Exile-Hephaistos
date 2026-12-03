@@ -218,7 +218,8 @@ public final class RecipeTransitions {
           targetModifierIds,
           remainingOutcomes,
           includeMisses,
-          regalDummies);
+          regalDummies,
+          null);
     if (currency == WorkbenchCurrency.FRACTURING) {
       if (!omens.isEmpty()) return Law.empty(true);
       var outcomes = workbench.fractureOutcomes(item, targetModifierIds, remainingOutcomes);
@@ -331,6 +332,32 @@ public final class RecipeTransitions {
         regalDummies);
   }
 
+  /** 마지막 확정 교체의 두 추첨은 첫 실물의 풀을 그대로 사용하고, 최종 더미만 종료 키로 합한다. */
+  Law finishingFill(
+      ItemState item,
+      WorkbenchCurrency currency,
+      Set<WorkbenchOmen> omens,
+      Set<String> targets,
+      int limit,
+      RecipeStateGroups groups) {
+    var workbench = simulator.forItem(item);
+    var direction = workbench.exaltDrawDirection(item, omens);
+    if (direction == null)
+      return successors(
+          item, currency.name(), omens, targets, limit, true, groups.finishingDummies());
+    return directionalExalt(
+        workbench,
+        item,
+        currency,
+        omens,
+        direction,
+        targets,
+        limit,
+        true,
+        groups.fillDummies(),
+        groups);
+  }
+
   /** 두 번의 추첨은 한 화폐 사용이다. 첫 옵션이 바꾼 계열과 가중치 분모에서 두 번째를 추첨한다. */
   private Law directionalExalt(
       WorkbenchSimulator workbench,
@@ -341,17 +368,20 @@ public final class RecipeTransitions {
       Set<String> targets,
       int limit,
       boolean includeMisses,
-      Map<String, ModifierInstance> fillDummies) {
+      Map<String, ModifierInstance> fillDummies,
+      RecipeStateGroups terminal) {
     if (!item.conditions().isEmpty() || !workbench.availability(item, currency, omens).available())
       return Law.empty(true);
     var first = exaltDraw(workbench, item, currency, direction, Fraction.ONE);
+    var lastDummies = terminal == null ? fillDummies : terminal.finishingDummies();
     if (workbench.exaltAdditionCount(item, List.copyOf(omens)) == 1)
       return enumerate(
-          workbench, List.of(first), false, targets, limit, true, includeMisses, fillDummies);
+          workbench, List.of(first), false, targets, limit, true, includeMisses, lastDummies);
 
     var outcomes = new ArrayList<Outcome>();
     // 같은 두 옵션을 반대 순서로 얻은 두 추첨의 정확한 질량을 합한다.
-    Map<ItemState, Integer> indices = fillDummies.isEmpty() ? null : new HashMap<>();
+    Map<ItemState, Integer> indices =
+        fillDummies.isEmpty() && terminal == null ? null : new HashMap<>();
 
     long total = first.totalWeight();
     if (total <= 0) return Law.empty(false);
@@ -384,14 +414,17 @@ public final class RecipeTransitions {
                           indices == null ? limit - outcomes.size() : limit,
                           true,
                           hitFirst || includeMisses,
-                          fillDummies);
+                          lastDummies);
                   if (indices == null) outcomes.addAll(law.outcomes());
                   else
                     for (var result : law.outcomes()) {
-                      var index = indices.get(result.state());
+                      var normalized =
+                          terminal == null ? null : terminal.terminalKey(result.state());
+                      var key = normalized == null ? result.state() : normalized;
+                      var index = indices.get(key);
                       if (index == null) {
                         if (outcomes.size() == limit) return false;
-                        indices.put(result.state(), outcomes.size());
+                        indices.put(key, outcomes.size());
                         outcomes.add(result);
                       } else {
                         var old = outcomes.get(index);

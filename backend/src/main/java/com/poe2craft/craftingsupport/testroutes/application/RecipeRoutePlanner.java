@@ -836,7 +836,8 @@ public final class RecipeRoutePlanner {
       Set<String> interested,
       boolean includeMisses,
       boolean foldRegal,
-      boolean foldFill) {}
+      boolean foldFill,
+      boolean terminalFill) {}
 
   private final LinkedHashMap<RollRequest, Law> transitionCache =
       new LinkedHashMap<>(128, .75f, true);
@@ -855,8 +856,11 @@ public final class RecipeRoutePlanner {
       Set<String> interested,
       boolean includeMisses,
       boolean foldRegal,
-      boolean foldFill) {
-    var key = new RollRequest(item, action, omens, interested, includeMisses, foldRegal, foldFill);
+      boolean foldFill,
+      boolean terminalFill) {
+    var key =
+        new RollRequest(
+            item, action, omens, interested, includeMisses, foldRegal, foldFill, terminalFill);
     boolean exalt =
         RecipeMoves.baseMove(new Move(action, omens, null))
             .action()
@@ -868,19 +872,22 @@ public final class RecipeRoutePlanner {
       return law;
     }
     law =
-        transitions.successors(
-            item,
-            action,
-            omens,
-            interested,
-            remaining,
-            includeMisses,
-            foldRegal
-                ? stateGroups.finishingDummies()
-                : foldFill ? stateGroups.fillDummies() : Map.of());
+        terminalFill
+            ? transitions.finishingFill(
+                item, WorkbenchCurrency.valueOf(action), omens, interested, remaining, stateGroups)
+            : transitions.successors(
+                item,
+                action,
+                omens,
+                interested,
+                remaining,
+                includeMisses,
+                foldRegal
+                    ? stateGroups.finishingDummies()
+                    : foldFill ? stateGroups.fillDummies() : Map.of());
     int work = Math.max(1, law.outcomes().size());
     remaining -= work;
-    if (law.complete() && work > 1 && work <= (foldFill ? 2048 : 256)) {
+    if (law.complete() && work > 1 && work <= (foldFill ? 24000 : 256)) {
       int retained = exalt ? cachedExaltOutcomes : cachedWork;
       int maximum = exalt ? 24000 : 4096;
       while (retained + work > maximum)
@@ -2244,6 +2251,7 @@ public final class RecipeRoutePlanner {
     var liveBounds =
         RecipeProbabilityRange.event(
             liveMass, current.complete, current.rawCap, successfulMass.minimum());
+          !needsQuality && !needsCleanup,
     var successRange =
         RecipeProbabilityRange.event(
             successfulMass, current.complete, current.rawCap, liveMass.minimum());
@@ -2844,6 +2852,7 @@ public final class RecipeRoutePlanner {
     for (var c : choices) byMove.computeIfAbsent(c.move(), ignored -> new ArrayList<>()).add(c);
     if (selected != null)
       byMove = forReplay(byMove, selected, !protectedIds.isEmpty(), originalAction);
+      boolean qualityFinished,
     var trials = new LinkedHashMap<Trial, List<Choice>>();
     for (var entry : byMove.entrySet())
       for (var intent : entry.getValue()) {
@@ -2881,7 +2890,8 @@ public final class RecipeRoutePlanner {
               .noneMatch(
                   l -> !Collections.disjoint(l.getValue().removableModifierIds(), protectedIds)))
         break;
-      if (remaining == 0) {
+      var reusable = selected == null ? knownEssenceDirection(item, trial, laws, trials) : null;
+      if (remaining == 0 && reusable == null) {
         complete = false;
         allConsidered = false;
         var skipped = preparations.computeIfAbsent(trial, k -> new PreparationMass());
@@ -2897,7 +2907,8 @@ public final class RecipeRoutePlanner {
       boolean replayHit = move.equals(selected) && !selectedTargets.isEmpty();
       var preparation = preparations.computeIfAbsent(trial, k -> new PreparationMass());
       Law law;
-      if (repeat
+      if (reusable != null) law = reusable;
+      else if (repeat
           && move.omens().isEmpty()
           && RecipeMoves.baseMove(move).action().equals(WorkbenchCurrency.CHAOS.name())) {
         // 무제한은 지정 번호가 나올 때만 멈추고, 구형 유한 반복은 원래의 동순위 적중 규칙을 보존한다.
@@ -2979,7 +2990,11 @@ public final class RecipeRoutePlanner {
                   foldRegal,
                   fixedSteps == null
                       && intents.stream()
-                          .anyMatch(c -> c.purpose() == Purpose.FILL_REPLACEMENT_SIDE));
+                          .anyMatch(c -> c.purpose() == Purpose.FILL_REPLACEMENT_SIDE),
+                  qualityFinished
+                      && intents.stream()
+                          .allMatch(c -> c.purpose() == Purpose.FILL_REPLACEMENT_SIDE)
+                      && canFinishWithFill(item, before, intents));
         }
       }
       var actionTrace = trace.actions.computeIfAbsent(move.action(), ignored -> new ActionTrace());
@@ -3121,6 +3136,7 @@ public final class RecipeRoutePlanner {
               .state()
               .installedAugments()
               .equals(originalBoard.parent.state().installedAugments())) {
+      boolean finalFill = filling && qualityFinished && canFinishWithFill(item, before, intents);
         originalBoard = originalBoard.parent;
       }
       var older = originalBoard.state();
@@ -3241,6 +3257,10 @@ public final class RecipeRoutePlanner {
                   reservation);
         if (fixedSteps == null
             && slot == null
+        if (finalFill && slot == null && step.acquired().isEmpty()) {
+          var terminal = stateGroups.terminalKey(outcome.state());
+          if (terminal != null) key = new StateKey(terminal, 0);
+        }
             && !reservation.isEmpty()
             && boneIds.contains(move.action()))
           key = finalRevealKey(outcome.state(), key, reservation);
@@ -3267,6 +3287,37 @@ public final class RecipeRoutePlanner {
             && (!Objects.equals(minimumQuality, 40)
                 || !qualityHeld(next, qualityCatalyst)
                 || QualityLimitRules.hasBreach(next)))) return original;
+  /** 같은 부모의 완전한 무징조 제거 풀이 한쪽에만 있으면 방향 지정의 작업대 확률이 이미 결정돼 있다. */
+  private Law knownEssenceDirection(
+      ItemState item, Trial trial, Map<Trial, Law> laws, Map<Trial, List<Choice>> trials) {
+    var move = trial.move();
+    if (move.omens().size() != 1 || !Step.replacementEssence(move.action())) return null;
+    var omen = move.omens().iterator().next();
+    if (omen != WorkbenchOmen.SINISTRAL_CRYSTALLISATION
+        && omen != WorkbenchOmen.DEXTRAL_CRYSTALLISATION) return null;
+    var currency = WorkbenchCurrency.valueOf(move.action());
+    if (currency.replacementEssenceModifiers().isEmpty()
+        || (currency.minimumModifierLevel() > 0 && !omen.supportsTieredCurrency())) return null;
+    var simpler = new Trial(move.withoutDirection(), trial.target());
+    var plain = laws.get(simpler);
+    if (plain == null
+        || !plain.complete()
+        || plain.outcomes().isEmpty()
+        || plain.removableModifierIds().isEmpty()
+        || !item.desecrated().isEmpty()) return null;
+    var choices = trials.get(trial);
+    var plainChoices = trials.get(simpler);
+    if (choices.size() != plainChoices.size()
+        || choices.stream().anyMatch(c -> !plainChoices.contains(c.withMove(simpler.move()))))
+      return null;
+    var sides = EnumSet.noneOf(AffixType.class);
+    var catalog = simulator.forItem(item).catalog();
+    for (var id : plain.removableModifierIds())
+      sides.add(catalog.find(id).orElseThrow().affixType());
+    if (sides.size() != 1) return null;
+    return sides.contains(omen.affix()) ? plain : new Law(List.of(), true, Set.of());
+  }
+
     var comparison = stateGroups.terminalKey(next);
     if (comparison == null) return original;
     var acquired = held(next);
@@ -3507,6 +3558,38 @@ public final class RecipeRoutePlanner {
         && item.installedAugments().isEmpty()
         && item.explicits().stream().noneMatch(m -> m.fractured() || m.crafted());
   }
+  /** 마지막 확정 교체 후에는 원래 목표 수치와 최종 신성한 오브의 자격만 남는다. */
+  private boolean canFinishWithFill(
+      ItemState item, Map<Integer, String> held, List<Choice> choices) {
+    if (fixedSteps != null
+        || keepForRecovery != null
+        || !item.desecrated().isEmpty()
+        || held.size() + 1 != allowed.size()
+        || (card.layout() != null && card.layout().active())) return false;
+    var last =
+        card.options().stream()
+            .filter(option -> !held.containsKey(option.number()))
+            .findFirst()
+            .orElseThrow();
+    if (!last.tiers().values().stream()
+        .flatMap(List::stream)
+        .allMatch(source -> source.label().equals("C"))) return false;
+    var fills = choices.stream().filter(c -> c.purpose() == Purpose.FILL_REPLACEMENT_SIDE).toList();
+    if (fills.isEmpty()) return false;
+    var workbench = simulator.forItem(item);
+    for (var fill : fills) {
+      if (fill.target() != last.number()) return false;
+      for (String material : fill.eligibleTiers()) {
+        var plan = workbench.recipePlan(item, WorkbenchCurrency.valueOf(material), Set.of());
+        if (plan.branches().isEmpty()
+            || plan.branches().stream()
+                .flatMap(branch -> branch.candidates().stream())
+                .anyMatch(candidate -> !last.tiers().containsKey(candidate.id()))) return false;
+      }
+    }
+    return true;
+  }
+
 
   /** 제왕으로 목표를 갖췄으면 종료 키를 우선하고, 첫 카오스로 전부 교체할 순수 더미는 개수로 묶는다. */
   private StateKey childKey(ItemState item, boolean preparingFirstChaos, boolean finishedRegal) {

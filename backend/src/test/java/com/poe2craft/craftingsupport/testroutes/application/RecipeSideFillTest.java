@@ -8,8 +8,11 @@ import com.poe2craft.shared.crafting.domain.WorkbenchOmen;
 import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ModifierDefinition;
 import com.poe2craft.shared.item.ModifierInstance;
+import com.poe2craft.shared.probability.Fraction;
+import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 import org.junit.jupiter.api.Test;
 
 class RecipeSideFillTest {
@@ -113,6 +116,69 @@ class RecipeSideFillTest {
         new RecipeMoves(fixture.workbench)
             .choices(board, card, Map.of(1, fixture.strength), false, false);
     assertThat(fill).noneMatch(c -> c.purpose() == RecipeMoves.Purpose.FILL_REPLACEMENT_SIDE);
+  }
+
+  @Test
+  void fullResultSideHasIdenticalDirectedRemovalWeightsAndReplaysEitherChoice() {
+    var start =
+        fixture.item(
+            ItemState.Rarity.RARE,
+            fixture.life,
+            "amulet:prefix:azure",
+            "amulet:prefix:countess",
+            fixture.strength);
+    var goals = Set.of(QualityLimitRules.BREACH_ID);
+    var direction = WorkbenchOmen.SINISTRAL_CRYSTALLISATION;
+    var material = "ESSENCE_BREACH";
+    var draw = new RecipeTransitions(fixture.workbench, true);
+    var plain = draw.successors(start, material, Set.of(), goals, 100);
+    assertThat(plain.complete()).isTrue();
+    assertThat(plain.outcomes()).hasSize(3);
+    assertThat(draw.successors(start, material, Set.of(direction), goals, 100)).isEqualTo(plain);
+    assertThat(
+            draw.successors(
+                    start, material, Set.of(WorkbenchOmen.DEXTRAL_CRYSTALLISATION), goals, 100)
+                .outcomes())
+        .isEmpty();
+    var card = new RouteCards.Card(List.of(ordinary(1, fixture.strength), cap), 0);
+    for (var omens : List.of(List.<String>of(), List.of(direction.id()))) {
+      var step = new RecipeRoutePlanner.Step(material, omens, List.of(2), List.of(), null);
+      var replay =
+          RecipeRoutePlanner.evaluateFixed(
+              fixture.workbench, start, card, s0 -> true, 100000, true, null, List.of(step));
+      assertThat(replay.routes())
+          .singleElement()
+          .satisfies(r -> assertThat(r.probability()).isOne());
+    }
+  }
+
+  @Test
+  void finishingFillPreservesTheExactMassForEachObservableBoard() {
+    var start = fixture.item(ItemState.Rarity.RARE, fixture.life, fixture.strength);
+    var goals = Set.of(fixture.life, fixture.strength, QualityLimitRules.BREACH_ID);
+    var card =
+        new RouteCards.Card(
+            List.of(ordinary(1, fixture.strength), cap, ordinary(3, fixture.life)), 0);
+    var groups = new RecipeStateGroups(fixture.catalog, card, goals, true, Set.of(), false);
+    var omens = Set.of(WorkbenchOmen.GREATER_EXALTATION, WorkbenchOmen.SINISTRAL_EXALTATION);
+    var draws = new RecipeTransitions(fixture.workbench, true);
+    var raw = draws.successors(start, "EXALTED", omens, goals, 100000);
+    var folded =
+        draws.finishingFill(start, WorkbenchCurrency.EXALTED, omens, goals, 100000, groups);
+    assertThat(raw.complete()).isTrue();
+    assertThat(folded.complete()).isTrue();
+    assertThat(folded.outcomes()).hasSizeLessThan(raw.outcomes().size());
+    var expected = new HashMap<ItemState, Fraction>();
+    for (var o : raw.outcomes()) {
+      var key = groups.terminalKey(o.state());
+      expected.merge(key == null ? o.state() : key, o.probability(), Fraction::add);
+    }
+    var actual = new HashMap<ItemState, Fraction>();
+    for (var o : folded.outcomes()) {
+      var key = groups.terminalKey(o.state());
+      actual.put(key == null ? o.state() : key, o.probability());
+    }
+    assertThat(actual).isEqualTo(expected);
   }
 
   @Test
