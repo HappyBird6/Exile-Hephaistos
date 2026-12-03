@@ -1673,11 +1673,17 @@ it('groups equal goal orders at their original chance and opens each original se
   )
   const list = await screen.findByRole('list', { name: 'Crafting methods' })
   expect(within(list).getAllByRole('listitem')).toHaveLength(1)
-  const variants = within(list).getByRole('combobox', { name: 'Orders (2)' })
-  fireEvent.change(variants, { target: { value: '1' } })
+  const versions = within(list).getByRole('group', { name: 'Version' })
+  fireEvent.click(within(versions).getByRole('button', { name: 'Version II' }))
+  expect(
+    within(versions).getByRole('button', { name: 'Version II', pressed: true }),
+  ).toBeVisible()
   expect(new URLSearchParams(location.search).get('route')).toBe('1')
   expect(
-    within(list).getByRole('button', { pressed: true }),
+    within(list).getByRole('button', {
+      pressed: true,
+      name: /Cold Resistance/,
+    }),
   ).toHaveAccessibleName(/Cold Resistance → .*maximum Life.*25%$/)
   expect(within(list).getByRole('link').getAttribute('href')).toContain(
     'route=1',

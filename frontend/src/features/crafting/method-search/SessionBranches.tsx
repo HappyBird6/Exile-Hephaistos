@@ -24,7 +24,8 @@ export function SessionBranches({
   from?: number
   childrenOf: ReturnType<typeof routeBranches>
 }) {
-  const [open, setOpen] = useState(false)
+  const [expandedRoute, setExpandedRoute] = useState<number | null>(null)
+  const open = expandedRoute === route
   const { locale } = useI18n()
   const groups = useMemo(
     () => childrenOf(route, from),
@@ -38,7 +39,7 @@ export function SessionBranches({
             className="session-branches__toggle"
             type="button"
             aria-expanded={open}
-            onClick={() => setOpen(!open)}
+            onClick={() => setExpandedRoute(open ? null : route)}
           >
             <span aria-hidden="true">{open ? '▾' : '▸'}</span>{' '}
             {branchMessages[locale].sessions} (

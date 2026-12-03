@@ -802,3 +802,36 @@
   width: 100%;
   accent-color: #b79955;
 }
+
+.wb-session-card__actions:has(.route-versions) {
+  display: flex;
+  flex-wrap: nowrap;
+}
+.wb-session-card__actions:has(.route-versions) .wb-session-card__overview {
+  margin: 0;
+}
+.route-versions {
+  display: flex;
+  align-items: center;
+  gap: 0.4em;
+  min-width: 0;
+  white-space: nowrap;
+}
+.route-versions__rail {
+  display: flex;
+  gap: 0.25em;
+  min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+  overscroll-behavior-x: contain;
+  user-select: none;
+}
+.route-versions__rail::-webkit-scrollbar {
+  display: none;
+}
+.route-versions__rail button {
+  flex-shrink: 0;
+}
+.route-versions__rail [aria-pressed='true'] {
+  border-color: currentColor;
+}

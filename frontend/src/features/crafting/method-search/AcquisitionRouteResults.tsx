@@ -76,7 +76,8 @@ import {
   type SessionBranch,
 } from './routeBranches'
 import { fractureMessages } from './fractureMessages'
-import { acquisitionGroupKey } from './acquisitionRouteGroups'
+import { RouteVersions } from './RouteVersions'
+import { acquisitionGroupKeys } from './acquisitionRouteGroups'
 import { AcquisitionRouteFilters } from './AcquisitionRouteFilters'
 import { graphStateMessages } from './graphStateMessages'
 import { planTitle } from './probabilityPresentation'
@@ -331,12 +332,7 @@ function RouteList({
   )
   const fractureCopy = fractureMessages[locale]
   const groupKeys = useMemo(
-    () =>
-      result.routes.map((route) =>
-        route.fractureStrategy
-          ? null
-          : acquisitionGroupKey(result, route, request.start.item, definitions),
-      ),
+    () => acquisitionGroupKeys(result, request.start.item, definitions),
     [result, request.start.item, definitions],
   )
   const chance = (route: AcquisitionRoute) =>
@@ -1261,17 +1257,6 @@ function RouteList({
         {visibleGroups.map((group, rank) => {
           const { index, route, active, summary, strategy } =
             group.find((row) => row.index === mainSelection) ?? group[0]!
-          // Show just the material positions that distinguish variants with the same goal order.
-          const differingSteps = strategy
-            ? []
-            : route.steps.map((_, i) =>
-                group.some(
-                  (row) =>
-                    stepLabel(row.route.steps[i]!) !==
-                    stepLabel(route.steps[i]!),
-                ),
-              )
-
           const options = [
             title(route),
             ...(!strategy && route.fractureStrategy
@@ -1284,7 +1269,6 @@ function RouteList({
           return (
             <div role="listitem" key={group[0]!.index}>
               <SessionBranches
-                key={index}
                 route={index}
                 childrenOf={updated.has(index) ? () => [] : childrenOf}
                 renderCard={(toggle) => (
@@ -1315,6 +1299,14 @@ function RouteList({
                           <SessionPlanOverviewLink
                             href={href(index)}
                             onClick={() => openOverview(index)}
+                          />
+                        )}
+                        {!strategy && group.length > 1 && (
+                          <RouteVersions
+                            label={copy.variants}
+                            indices={group.map((row) => row.index)}
+                            selected={index}
+                            onSelect={select}
                           />
                         )}
                       </>
@@ -1366,29 +1358,6 @@ function RouteList({
                   )
                 }}
               />
-              {!strategy && group.length > 1 && (
-                <label className="acquisition-route-variants">
-                  {copy.variants.replace('{n}', String(group.length))}
-                  <select
-                    value={index}
-                    onChange={(e) => select(Number(e.target.value))}
-                  >
-                    {group.map((row) => (
-                      <option key={row.index} value={row.index}>
-                        {[
-                          row.route.order.join(' → '),
-                          row.route.steps
-                            .filter((_, i) => differingSteps[i])
-                            .map(stepLabel)
-                            .join(' → '),
-                        ]
-                          .filter(Boolean)
-                          .join(' · ')}
-                      </option>
-                    ))}
-                  </select>
-                </label>
-              )}
             </div>
           )
         })}
