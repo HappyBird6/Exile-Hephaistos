@@ -116,8 +116,11 @@ describe('remaining display coverage', () => {
     const allSingle = Object.entries(bindings).filter(
       ([, b]) => b.valueStats && b.stats.length === 1,
     )
+    expect(allSingle.filter(([id]) => id.startsWith('genesis:'))).toHaveLength(
+      151,
+    )
     const single = allSingle.filter(
-      ([id]) => !/^(staves|maji-talisman):/.test(id),
+      ([id]) => !/^(staves|maji-talisman|genesis):/.test(id),
     )
     expect(
       allSingle.filter(([id]) => /^(staves|maji-talisman):/.test(id)),
