@@ -4,6 +4,7 @@ import type { GoalFilter } from './types'
 
 // null disables quality work; an empty choice leaves the catalyst unspecified.
 export type TestQualityEditor = {
+  equipment?: boolean
   choice: string | null
   change: (choice: string | null) => void
 }

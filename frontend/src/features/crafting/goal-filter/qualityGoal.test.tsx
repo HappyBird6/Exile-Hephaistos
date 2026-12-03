@@ -6,6 +6,7 @@ import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
 import { addStat, createGoalFilterEditor, emptyGoal } from './editor'
 import { fixtureContext, mockGoalFilterAdapter } from './mock'
 import { GoalFilterPanel } from './GoalFilterPanel'
+import { TestQualityControl } from './TestQualityControl'
 import { qualityWorkGoal } from './qualityWorkGoal'
 
 it('connects the jewellery checkbox to cap work and retains preference across equipment changes', async () => {
@@ -129,6 +130,26 @@ it('uses a flat target list and only exposes ordinary catalyst choices when Qual
   expect(toggle).toBeDisabled()
   expect(toggle).toHaveAttribute('aria-pressed', 'false')
   expect(screen.queryByRole('combobox', { name: 'Catalyst' })).toBeNull()
+})
+
+it('offers equipment quality without a catalyst picker on a mace', () => {
+  function MaceControl() {
+    const [choice, change] = useState<string | null>(null)
+    return (
+      <TestQualityControl
+        quality={{ equipment: true, choice, change }}
+        allowed
+        locale="en"
+      />
+    )
+  }
+  render(<MaceControl />)
+  const button = screen.getByRole('button', { name: 'Quality 40' })
+  fireEvent.click(button)
+  expect(button).toHaveAttribute('aria-pressed', 'true')
+  expect(screen.queryByRole('combobox')).toBeNull()
+  fireEvent.click(button)
+  expect(button).toHaveAttribute('aria-pressed', 'false')
 })
 
 it('submits quality alone with an inactive AND group and restores unchecked draft rows before adding a stat', async () => {

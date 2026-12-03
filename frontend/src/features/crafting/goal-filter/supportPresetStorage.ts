@@ -1,3 +1,4 @@
+import { augmentEffect } from '../socketAugments'
 import type { ConcreteItem } from '../workbenchApi'
 import { supportsConcreteStateShape } from '../workbenchStateShape'
 import { baseIdForKey, basePolicy } from '../baseRegistry'
@@ -156,7 +157,11 @@ function validatePreset({ start, goal }: SupportPreset) {
     baseIdForKey(start.base) !== start.item.baseItemId ||
     start.item.baseItemId !== goal.general.baseItemId ||
     (start.testQualityChoice !== null &&
-      (!basePolicy(start.item.baseItemId)?.maximumQualityBreach ||
+      ((!basePolicy(start.item.baseItemId)?.maximumQualityBreach &&
+        !(
+          start.testQualityChoice === '' &&
+          augmentEffect('Legacy_of_Serles_Grit', start.item.baseItemId)
+        )) ||
         (start.testQualityChoice !== '' &&
           !isOrdinaryCatalyst(start.testQualityChoice))))
   )

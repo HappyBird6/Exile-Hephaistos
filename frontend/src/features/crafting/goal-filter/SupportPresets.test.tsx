@@ -124,6 +124,32 @@ it.each([null, '', 'Eshs_Catalyst'])(
   },
 )
 
+it('restores a one-hand mace quality setup without carrying a jewellery catalyst into it', async () => {
+  const base = 'fortified-hammer'
+  const baseItemId = baseIdForKey(base)!
+  const mace = {
+    ...item,
+    baseItemId,
+    equipmentQuality: 20,
+    explicits: [],
+    implicits: [],
+  }
+  const input = {
+    start: { ...preset('').start, base, item: mace },
+    goal: emptyGoal(mace, catalog.catalogVersion),
+  }
+  const activeCatalog = {
+    ...catalog,
+    context: { ...catalog.context, baseItemId },
+  }
+  const key = await savePreset(null, 'Mace quality', input, activeCatalog, 'en')
+  expect(await loadPreset(null, key!)).toEqual(input)
+  input.start.testQualityChoice = 'Eshs_Catalyst'
+  await expect(
+    savePreset(null, 'Invalid catalyst', input, activeCatalog, 'en'),
+  ).rejects.toThrow()
+})
+
 it('lets a logged-in user load guest setups on this browser and isolates other accounts', async () => {
   const guest = (await savePreset(null, 'Guest', preset(), catalog, 'en'))!
   const alice = (await savePreset(

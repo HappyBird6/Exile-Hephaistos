@@ -274,12 +274,15 @@ public final class GoalFilterService {
       if (general.layout().violations(state, catalog) > 0) return Status.NO_MATCH;
     }
     var minimum = general.quality();
+    int currentQuality =
+        state.equipmentQuality() != null
+            ? state.equipmentQuality()
+            : state.catalystQuality() == null ? 0 : state.catalystQuality().amount();
     return general.itemLevel().contains(BigDecimal.valueOf(state.itemLevel()))
             && general.rarities().contains(state.rarity())
             && (minimum == null
-                || (testRoute && minimum == 40)
-                || minimum
-                    <= (state.catalystQuality() == null ? 0 : state.catalystQuality().amount()))
+                || (testRoute && minimum == 40 && state.equipmentQuality() == null)
+                || minimum <= currentQuality)
         ? Status.MATCH
         : Status.NO_MATCH;
   }

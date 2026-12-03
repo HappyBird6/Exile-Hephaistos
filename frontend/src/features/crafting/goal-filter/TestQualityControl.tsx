@@ -17,7 +17,7 @@ export function TestQualityControl({
   const enabled = allowed && quality.choice !== null
   return (
     <div className="test-quality-control" data-enabled={enabled}>
-      {enabled && (
+      {enabled && !quality.equipment && (
         <select
           aria-label={copy.catalyst}
           value={quality.choice ?? ''}

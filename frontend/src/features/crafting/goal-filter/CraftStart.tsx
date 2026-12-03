@@ -206,6 +206,9 @@ export function CraftStart({
   )
   const testQuality = useMemo(
     () => ({
+      equipment:
+        !!draft.item &&
+        !!augmentEffect('Legacy_of_Serles_Grit', draft.item.baseItemId),
       choice: draft.testQualityChoice,
       change: (choice: string | null) =>
         editor.setState({
@@ -215,7 +218,7 @@ export function CraftStart({
           searchIssue: false,
         }),
     }),
-    [draft.testQualityChoice, editor],
+    [draft.testQualityChoice, draft.item, editor],
   )
   const request = useRef<AbortController | null>(null)
   const revision = useRef(0)
@@ -1186,13 +1189,7 @@ export function CraftStart({
                 {context && (
                   <ConnectedGoalFilter
                     storageKey="support-test-flat-goal"
-                    testQuality={{
-                      ...testQuality,
-                      equipment: !!augmentEffect(
-                        'Legacy_of_Serles_Grit',
-                        context.baseItemId,
-                      ),
-                    }}
+                    testQuality={testQuality}
                     presets={{
                       start:
                         currentRules &&

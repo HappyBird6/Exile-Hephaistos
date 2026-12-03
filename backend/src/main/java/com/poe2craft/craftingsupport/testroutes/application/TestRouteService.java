@@ -107,13 +107,16 @@ public final class TestRouteService {
       }
     }
     if (Integer.valueOf(40).equals(minimumQuality)) {
-      if (!BaseRegistry.maximumQualityBreach(item.baseItemId()))
+      if (!BaseRegistry.maximumQualityBreach(item.baseItemId())
+          && (qualityCatalyst != null
+              || !com.poe2craft.shared.item.SocketAugments.supports(
+                  item.baseItemId(), "Legacy_of_Serles_Grit")))
         throw new GoalFilterService.InvalidGoal(
             List.of(
                 GoalFilter.Issue.error(
                     "UNSUPPORTED_QUALITY_BASE",
                     "/goal/general/quality",
-                    "Quality 40 requires an amulet or ring.")));
+                    "Select a supported quality method for this base.")));
     } else if (qualityCatalyst != null) {
       throw new GoalFilterService.InvalidGoal(
           List.of(
