@@ -93,8 +93,31 @@ public record ModifierDefinition(
 
   /** 별세계의 수동 공개 수치 키는 여러 옵션이 공유하므로 목표에는 개별 옵션 ID를 쓴다. */
   public String goalSource(StatRange range) {
-    if (!tags.contains("reveal_only")) return range.id();
+    if (!individualGoal()) return range.id();
     return range.id().equals(stats.getFirst().id()) ? id : id + "/" + range.id();
+  }
+
+  public boolean individualGoal() {
+    return tags.contains("reveal_only")
+        || stats.stream()
+            .anyMatch(
+                s ->
+                    s.id().equals("display_source_value")
+                        || s.id().equals("display_condition_present"));
+  }
+
+  /** Direction-qualified selectors coexist with legacy aggregate stat goals. */
+  public String sidedGoalSource(StatRange range) {
+    return affixType.name() + "/" + goalSource(range);
+  }
+
+  public boolean supplies(StatRange range, String source) {
+    return goalSource(range).equals(source)
+        || (layer == Layer.EXPLICIT && sidedGoalSource(range).equals(source));
+  }
+
+  public static boolean isSidedSource(String source) {
+    return source.startsWith("PREFIX/") || source.startsWith("SUFFIX/");
   }
 
   /**

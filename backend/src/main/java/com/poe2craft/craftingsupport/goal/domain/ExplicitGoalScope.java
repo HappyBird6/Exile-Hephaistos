@@ -41,9 +41,12 @@ public final class ExplicitGoalScope {
     for (var definition : catalog.sourceModifiers().values()) {
       if (definition.layer() != ModifierDefinition.Layer.EXPLICIT) continue;
       var covered = new HashSet<String>();
-      for (var stat : definition.stats())
+      for (var stat : definition.stats()) {
         if (required.contains(definition.goalSource(stat)))
           covered.add(definition.goalSource(stat));
+        var sided = definition.sidedGoalSource(stat);
+        if (required.contains(sided)) covered.add(sided);
+      }
       available.addAll(covered);
       coverage = Math.max(coverage, covered.size());
     }

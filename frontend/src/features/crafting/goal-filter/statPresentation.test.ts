@@ -63,3 +63,25 @@ describe('starting and goal catalog presentation parity', () => {
     expect(presentGoalStat(stat, catalog, 'en').searchText).toBe('Life Life')
   })
 })
+
+it('uses only matching-side modifiers for a sided goal label and its search terms', () => {
+  const defs = solar.modifiers.filter((d) =>
+    d.stats.some((s) => s.id === 'base_item_found_rarity_+%'),
+  )
+  const catalog = {
+    context: { itemLevel: 82 },
+    sourceModifiers: Object.fromEntries(defs.map((d) => [d.id, d])),
+  } as unknown as Catalog
+  const source = defs.find((m) => m.affixType === 'PREFIX')!
+  const suffix = defs.find((m) => m.affixType === 'SUFFIX')!
+  const stat = {
+    kind: 'EXPLICIT',
+    sourceStatIds: ['PREFIX/base_item_found_rarity_+%'],
+    label: 'Rarity',
+  } as Stat
+  expect(presentGoalStat(stat, catalog, 'ko').label).toContain('(접두어)')
+  expect(presentGoalStat(stat, catalog, 'en').searchText).toContain(source.name)
+  expect(presentGoalStat(stat, catalog, 'en').searchText).not.toContain(
+    suffix.name,
+  )
+})

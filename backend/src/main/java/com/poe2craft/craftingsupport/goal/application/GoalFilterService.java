@@ -194,7 +194,8 @@ public final class GoalFilterService {
     if (issues.stream().anyMatch(i -> i.severity() == Severity.ERROR))
       throw new InvalidGoal(issues);
     var observations =
-        projection.project(item, requiredStats(goal, index.knownStats(context)), supported);
+        projection.project(
+            item, requiredStats(goal, index.knownStats(context)), supported, itemCatalog);
     for (int i = 0; i < goal.groups().size(); i++) {
       var group = goal.groups().get(i);
       if (group.disabled()) continue;
@@ -262,7 +263,7 @@ public final class GoalFilterService {
         evaluator.evaluate(
             goal,
             generalStatus(state, goal.general(), testRoute, catalog),
-            projection.project(state, known, true),
+            projection.project(state, known, true, catalog),
             List.of());
   }
 
@@ -449,7 +450,7 @@ public final class GoalFilterService {
                           .evaluate(
                               goal,
                               generalStatus(state, general, false, catalog),
-                              projection.project(state, known, true),
+                              projection.project(state, known, true, catalog),
                               List.of())
                           .status(),
                   new NumericAdditionSearch.Budget(

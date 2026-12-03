@@ -251,9 +251,9 @@ public final class GoalCatalogIndex {
                   .filter(s -> id(first.layer().name(), s).equals(key))
                   .findFirst()
                   .orElseThrow();
-          if (first.tags().contains("reveal_only")) {
+          if (first.individualGoal()) {
             boolean eligible = first.requiredItemLevel() <= level;
-            boolean presence = first.stats().getFirst().id().equals("display_reveal_present");
+            boolean presence = first.stats().getFirst().id().endsWith("_present");
             result.put(
                 key,
                 new Stat(
@@ -304,6 +304,37 @@ public final class GoalCatalogIndex {
                       .toList(),
                   supported ? direct.sourceDivisor() : null));
         });
+    // Keep the original aggregate as the historical meaning for saved goals and pseudos.
+    for (var entry : definitions.entrySet()) {
+      var stat = result.get(entry.getKey());
+      if (stat.kind() != Kind.EXPLICIT
+          || stat.support().evaluation() != Capability.SUPPORTED
+          || entry.getValue().stream().map(ModifierDefinition::affixType).distinct().count() < 2)
+        continue;
+      for (var side :
+          List.of(ModifierDefinition.AffixType.PREFIX, ModifierDefinition.AffixType.SUFFIX)) {
+        var matching = entry.getValue().stream().filter(d -> d.affixType() == side).toList();
+        var source = side.name() + "/" + stat.sourceStatIds().getFirst();
+        boolean eligible = matching.stream().anyMatch(d -> d.requiredItemLevel() <= level);
+        result.put(
+            id("explicit", source),
+            new Stat(
+                id("explicit", source),
+                stat.label(),
+                stat.unit(),
+                stat.kind(),
+                new Support(
+                    Capability.SUPPORTED,
+                    Capability.UNSUPPORTED,
+                    "NUMERIC_DISTRIBUTION_NOT_IMPLEMENTED"),
+                eligible,
+                eligible ? null : "NO_ELIGIBLE_GENERATION_MODIFIER",
+                List.of(source),
+                List.of(),
+                matching.stream().map(ModifierDefinition::sourceUrl).distinct().sorted().toList(),
+                stat.sourceDivisor()));
+      }
+    }
     for (var pseudo : this.definitions.pseudos())
       addPseudo(result, pseudo.id(), pseudo.label(), pseudo.unit(), pseudo.sourceStatIds());
     if (NumericAdditionKernel.supports(catalog)) {
@@ -312,6 +343,7 @@ public final class GoalCatalogIndex {
               stat.support().evaluation() == Capability.SUPPORTED
                       && !stat.unit().equals("presence")
                       && !stat.unit().equals("roll")
+                      && stat.sourceStatIds().stream().noneMatch(ModifierDefinition::isSidedSource)
                       && stat.sourceStatIds().stream()
                           .noneMatch(
                               raw ->

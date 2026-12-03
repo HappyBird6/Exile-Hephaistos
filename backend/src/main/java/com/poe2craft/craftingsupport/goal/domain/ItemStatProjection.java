@@ -2,7 +2,9 @@ package com.poe2craft.craftingsupport.goal.domain;
 
 import com.poe2craft.craftingsupport.goal.domain.GoalEvaluator.Observation;
 import com.poe2craft.craftingsupport.goal.domain.GoalFilter.Capability;
+import com.poe2craft.shared.item.ItemCatalog;
 import com.poe2craft.shared.item.ItemState;
+import com.poe2craft.shared.item.ModifierDefinition;
 import java.math.BigDecimal;
 import java.util.*;
 
@@ -22,7 +24,10 @@ import java.util.*;
  */
 public final class ItemStatProjection {
   public Map<String, Observation> project(
-      ItemState item, Map<String, GoalCatalog.Stat> stats, boolean fullySupported) {
+      ItemState item,
+      Map<String, GoalCatalog.Stat> stats,
+      boolean fullySupported,
+      ItemCatalog catalog) {
     var result = new TreeMap<String, Observation>();
     for (var stat : stats.values()) {
       if (stat.kind() == GoalCatalog.Kind.PSEUDO) continue;
@@ -37,9 +42,16 @@ public final class ItemStatProjection {
       boolean present = false;
       for (var modifier : modifiers) {
         var source = mapping.sourceStatId();
+        if (ModifierDefinition.isSidedSource(source)) {
+          var definition = catalog.find(modifier.modifierId()).orElse(null);
+          if (definition == null || !source.startsWith(definition.affixType().name() + "/"))
+            continue;
+          source = source.substring(source.indexOf('/') + 1);
+        }
         if (modifier.modifierId().equals(source)) {
-          source =
-              stat.unit().equals("presence") ? "display_reveal_present" : "display_reveal_value_0";
+          var definition = catalog.find(modifier.modifierId()).orElse(null);
+          if (definition == null || definition.stats().isEmpty()) continue;
+          source = definition.stats().getFirst().id();
         } else if (source.startsWith(modifier.modifierId() + "/"))
           source = source.substring(modifier.modifierId().length() + 1);
         var value = modifier.values().get(source);

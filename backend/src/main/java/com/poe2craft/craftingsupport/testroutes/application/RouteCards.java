@@ -221,7 +221,13 @@ public final class RouteCards {
     itemCatalog.modifiers().values().stream()
         .filter(d -> d.layer() == ModifierDefinition.Layer.EXPLICIT)
         .filter(d -> sources.containsKey(d.id()) || held.containsKey(d.id()))
-        .filter(d -> d.stats().stream().anyMatch(s -> relevant.contains(d.goalSource(s))))
+        .filter(
+            d ->
+                d.stats().stream()
+                    .anyMatch(
+                        s ->
+                            relevant.contains(d.goalSource(s))
+                                || relevant.contains(d.sidedGoalSource(s))))
         .sorted(
             Comparator.comparing(ModifierDefinition::affixType)
                 .thenComparing(ModifierDefinition::id))
@@ -231,7 +237,15 @@ public final class RouteCards {
                   new Family(
                       d.affixType(),
                       d.familyIds(),
-                      d.stats().stream().map(d::goalSource).sorted().toList());
+                      d.stats().stream()
+                          .flatMap(
+                              s ->
+                                  relevant.contains(d.sidedGoalSource(s))
+                                      ? java.util.stream.Stream.of(
+                                          d.goalSource(s), d.sidedGoalSource(s))
+                                      : java.util.stream.Stream.of(d.goalSource(s)))
+                          .sorted()
+                          .toList());
               byFamily.computeIfAbsent(key, ignored -> new ArrayList<>()).add(d);
             });
     families =
@@ -245,7 +259,13 @@ public final class RouteCards {
     var base = itemCatalog.base();
     maxPrefixes = rare ? base.rarePrefixes() : magic ? base.magicPrefixes() : 0;
     int suffixLimit = rare ? base.rareSuffixes() : magic ? base.magicSuffixes() : 0;
-    maxSuffixes = rare || magic ? suffixLimit + AugmentCraftingRules.suffixBonus(start) : 0;
+    maxSuffixes =
+        rare || magic
+            ? suffixLimit
+                + AugmentCraftingRules.suffixBonus(start)
+                + additionalInstallations(start, simulator, "Serles_Triumph")
+                    * AugmentCraftingRules.effect("Serles_Triumph").suffixBonus()
+            : 0;
     jewelOverflow = rare && BasicJewel.supportedCrafting(start.baseItemId());
   }
 
@@ -337,7 +357,10 @@ public final class RouteCards {
         });
     var result = new HashMap<String, List<Source>>();
     for (var d : pool) {
-      if (d.stats().stream().noneMatch(s -> relevant.contains(d.goalSource(s)))) continue;
+      if (d.stats().stream()
+          .noneMatch(
+              s -> relevant.contains(d.goalSource(s)) || relevant.contains(d.sidedGoalSource(s))))
+        continue;
       var list = new ArrayList<Source>();
       if (d.weight() > 0 && !d.tags().contains("augment_pool")) list.add(baseSource);
       list.addAll(materialOptions.getOrDefault(d.id(), List.of()));
@@ -559,8 +582,7 @@ public final class RouteCards {
           continue;
         var raw = s.sourceStatIds().getFirst();
         if (selected.stream().filter(f -> f.key().stats().contains(raw)).count() != 1) continue;
-        var range =
-            d.stats().stream().filter(r -> d.goalSource(r).equals(raw)).findFirst().orElse(null);
+        var range = d.stats().stream().filter(r -> d.supplies(r, raw)).findFirst().orElse(null);
         if (range == null) continue;
         var fracture = held.get(d.id());
         long min = range.min(), max = range.max();

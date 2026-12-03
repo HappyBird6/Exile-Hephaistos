@@ -37,6 +37,11 @@ export function groupStartModifiers(
       [...definition.familyIds].sort(),
       definition.stats?.map((stat) => stat.id).sort() ?? [],
       !definition.tags?.includes('reveal_only') &&
+      !definition.stats?.some(
+        (s) =>
+          s.id === 'display_source_value' ||
+          s.id === 'display_condition_present',
+      ) &&
       definition.familyIds.length &&
       definition.stats?.length
         ? null

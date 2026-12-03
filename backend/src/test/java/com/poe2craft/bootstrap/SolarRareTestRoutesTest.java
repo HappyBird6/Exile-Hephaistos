@@ -31,6 +31,8 @@ class SolarRareTestRoutesTest {
   /** 서비스, 고정 정신력 +15 시작 상태, 제작 세션에 입력하는 세 행의 목표다. */
   private final TestRouteService service;
 
+  private final com.poe2craft.craftingsupport.goal.application.GoalFilterService goals;
+
   private final ItemCatalog catalog;
   private final ItemState solar;
   private final GoalFilter goal;
@@ -42,7 +44,7 @@ class SolarRareTestRoutesTest {
     var operations =
         init.workbenchService(
             catalog, init.workbenchSimulator(catalog, init.craftingEngine(catalog)));
-    var goals = new CraftingSupportConfiguration().goalFilterService(operations);
+    goals = new CraftingSupportConfiguration().goalFilterService(operations);
     service = new TestRouteService(operations, goals, BackendSettings.defaults().testRoutes());
     solar = SolarAmulet.initial(catalog, 82, 15);
     var context = new GoalFilter.Context(solar.snapshotId(), solar.baseItemId(), solar.itemLevel());
@@ -130,16 +132,92 @@ class SolarRareTestRoutesTest {
 
   @Test
   void desecrationOnlyEffectHasItsOwnGoalAndPreservedBoneSource() {
-    var effect = com.poe2craft.shared.item.ManualRevealCatalog.enrich(catalog).modifiers().values().stream()
-        .filter(d -> d.tags().contains("reveal_only") && !d.tags().contains("otherworldly")).findFirst().orElseThrow();
-    var row = entry(effect.id(), effect.stats().getFirst().id().equals("display_reveal_present") ? "presence" : "roll", null);
-    var requested = new GoalFilter(1, goal.catalogVersion(), goal.general(), List.of(
-        new GoalFilter.Group("reveal", GoalFilter.Type.AND, false, null, List.of(row))));
+    var effect =
+        com.poe2craft.shared.item.ManualRevealCatalog.enrich(catalog).modifiers().values().stream()
+            .filter(d -> d.tags().contains("reveal_only") && !d.tags().contains("otherworldly"))
+            .findFirst()
+            .orElseThrow();
+    var row =
+        entry(
+            effect.id(),
+            effect.stats().getFirst().id().equals("display_reveal_present") ? "presence" : "roll",
+            null);
+    var requested =
+        new GoalFilter(
+            1,
+            goal.catalogVersion(),
+            goal.general(),
+            List.of(
+                new GoalFilter.Group("reveal", GoalFilter.Type.AND, false, null, List.of(row))));
     var view = service.calculate(start(), requested);
-    assertThat(view.routes()).isNotEmpty().anySatisfy(route -> {
-      assertThat(route.steps()).extracting(RecipeRoutePlanner.Step::action).containsExactly("Preserved_Collarbone", "REVEAL");
-      assertThat(view.states().get(route.stateIndices().getLast()).desecrated().getFirst().modifierId()).isEqualTo(effect.id());
-    });
+    assertThat(view.routes())
+        .isNotEmpty()
+        .anySatisfy(
+            route -> {
+              assertThat(route.steps())
+                  .extracting(RecipeRoutePlanner.Step::action)
+                  .containsExactly("Preserved_Collarbone", "REVEAL");
+              assertThat(
+                      view.states()
+                          .get(route.stateIndices().getLast())
+                          .desecrated()
+                          .getFirst()
+                          .modifierId())
+                  .isEqualTo(effect.id());
+            });
+  }
+
+  @Test
+  void sideQualifiedGoalsOnlyCountTheirOwnRarityAndLegacyGoalsRetainTheirSum() {
+    String raw = "base_item_found_rarity_+%";
+    var prefix = new ModifierInstance("amulet:prefix:hoarder-s", Map.of(raw, 19L));
+    var suffix = new ModifierInstance("amulet:suffix:of-archaeology", Map.of(raw, 18L));
+    var both = start(prefix, suffix);
+    var entries =
+        List.of(
+            entry("PREFIX/" + raw, "percent", 19),
+            entry("SUFFIX/" + raw, "percent", 18),
+            entry(raw, "percent", 37));
+    var all =
+        new GoalFilter(
+            1,
+            goal.catalogVersion(),
+            goal.general(),
+            List.of(new GoalFilter.Group("sided", GoalFilter.Type.AND, false, null, entries)));
+    var verify = goals.compileTestRouteEvaluation(both, all);
+    assertThat(verify.apply(both).status()).isEqualTo(GoalFilter.Status.MATCH);
+    assertThat(verify.apply(start(prefix)).status()).isEqualTo(GoalFilter.Status.NO_MATCH);
+    assertThat(verify.apply(start(suffix)).status()).isEqualTo(GoalFilter.Status.NO_MATCH);
+    var onlySuffix =
+        new GoalFilter(
+            1,
+            goal.catalogVersion(),
+            goal.general(),
+            List.of(
+                new GoalFilter.Group(
+                    "suffix", GoalFilter.Type.AND, false, null, List.of(entries.get(1)))));
+    assertThat(
+            goals
+                .compileTestRouteEvaluation(start(prefix), onlySuffix)
+                .apply(start(prefix))
+                .status())
+        .isEqualTo(GoalFilter.Status.NO_MATCH);
+    assertThat(service.calculate(start(prefix), onlySuffix).cards())
+        .isNotEmpty()
+        .allSatisfy(
+            card ->
+                assertThat(card.options())
+                    .allSatisfy(
+                        option ->
+                            assertThat(option.modifierIds())
+                                .allMatch(
+                                    id ->
+                                        catalog
+                                            .find(id)
+                                            .orElseThrow()
+                                            .affixType()
+                                            .name()
+                                            .equals("SUFFIX"))));
   }
 
   /** 에센스가 더미·미공개 슬롯·기존 목표 중 지운 칸을 확인하고, 목표 손실은 같은 목표를 되찾아야 완주한다. */

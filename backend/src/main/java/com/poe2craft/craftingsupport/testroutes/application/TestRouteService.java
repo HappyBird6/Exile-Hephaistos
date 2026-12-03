@@ -273,7 +273,11 @@ public final class TestRouteService {
           || (stat.get().kind() != GoalCatalog.Kind.EXPLICIT
               && stat.get().kind() != GoalCatalog.Kind.IMPLICIT)
           || stat.get().sourceStatIds().isEmpty()) return null;
-      result.addAll(stat.get().sourceStatIds());
+      for (String source : stat.get().sourceStatIds())
+        result.add(
+            com.poe2craft.shared.item.ModifierDefinition.isSidedSource(source)
+                ? source.substring(source.indexOf('/') + 1)
+                : source);
     }
     return Set.copyOf(result);
   }

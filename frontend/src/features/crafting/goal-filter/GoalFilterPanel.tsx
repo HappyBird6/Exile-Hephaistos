@@ -240,10 +240,18 @@ export function GoalFilterPanel({
     catalog.data?.stats.map((s) =>
       presentGoalStat(s, catalog.data!, language),
     ) ?? []
+  const splitSources = new Set(
+    presentedStats.flatMap((s) =>
+      s.sourceStatIds
+        .filter((id) => id.startsWith('PREFIX/'))
+        .map((id) => id.slice(7)),
+    ),
+  )
   const stats =
     presentedStats.filter(
       (s) =>
         s.kind === 'EXPLICIT' &&
+        !splitSources.has(s.sourceStatIds[0] ?? '') &&
         s.searchText
           .normalize('NFC')
           .toLocaleLowerCase(language)

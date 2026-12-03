@@ -92,6 +92,11 @@ export function presentNumericStats(
       sources.some((modifier) =>
         stat.sourceStatIds.some(
           (id) =>
+            (id.startsWith(
+              (catalog.sourceModifiers?.[modifier.modifierId]?.affixType ??
+                '') + '/',
+            ) &&
+              Object.hasOwn(modifier.values, id.slice(id.indexOf('/') + 1))) ||
             modifier.modifierId === id ||
             (id.startsWith(modifier.modifierId + '/') &&
               Object.hasOwn(
