@@ -989,7 +989,7 @@ function RouteList({
               {branch.outcomeProbability != null && (
                 <p>
                   {branch.event.acquired.length
-                    ? branchMessages[locale].targetTierChance
+                    ? branchMessages[locale].branchChance
                     : branchMessages[locale].outcomeChance}{' '}
                   ·{' '}
                   {supportProbabilityText(

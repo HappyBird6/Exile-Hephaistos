@@ -67,6 +67,15 @@ const definitions: Initial['modifiers'] = {
     affixType: 'PREFIX',
     familyIds: [],
   },
+  'life-t2': {
+    id: 'life-t2',
+    name: 'Life',
+    text: '+(5—9) to maximum Life',
+    stats: [{ id: 'life', min: 5, max: 9 }],
+    tier: 2,
+    affixType: 'PREFIX',
+    familyIds: [],
+  },
   mana: {
     id: 'mana',
     name: 'Mana',
@@ -2981,6 +2990,10 @@ it('shows the actual acquired Exalt modifier and both playable miss policies wit
     withDonor(observed(17, null)),
     withDonor(observed(17, 8)),
     observed(null, null),
+    {
+      ...observed(null, null),
+      explicits: [{ modifierId: 'life-t2', values: { life: 9 } }],
+    },
   ]
   const suffix = (
     steps: AcquisitionRoute['steps'],
@@ -3032,6 +3045,14 @@ it('shows the actual acquired Exalt modifier and both playable miss policies wit
           },
           {
             exaltRecovery: true,
+            stateIndex: 8,
+            acquired: [1],
+            lost: [],
+            consumedDesecratedSlot: false,
+            outcomeProbability: 0.05,
+          },
+          {
+            exaltRecovery: true,
             stateIndex: 2,
             acquired: [],
             lost: [],
@@ -3066,14 +3087,16 @@ it('shows the actual acquired Exalt modifier and both playable miss policies wit
   show()
   const list = await screen.findByRole('list', { name: 'Crafting methods' })
   fireEvent.click(within(list).getByRole('button', { name: /Sub-sessions/ }))
+  fireEvent.click(
+    within(list).getByRole('button', { name: /Gained .*9.*maximum Life/i }),
+  )
+  expect(screen.getByText(/Chance of this branch · 5%/)).toBeVisible()
   const acquire = within(list).getByRole('button', {
     name: /Gained .*17.*maximum Life/i,
   })
   fireEvent.click(acquire)
   expect(screen.getByText(/Example roll · .*17.*maximum Life/i)).toBeVisible()
-  expect(
-    screen.getByText(/Chance to roll any eligible tier for this target · 3%/),
-  ).toBeVisible()
+  expect(screen.getByText(/Chance of this branch · 3%/)).toBeVisible()
   expect(
     screen.getByText(/Completion chance after this outcome · 20%/),
   ).toBeVisible()
