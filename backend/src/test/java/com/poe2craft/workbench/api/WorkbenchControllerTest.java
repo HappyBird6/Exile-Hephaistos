@@ -136,6 +136,8 @@ class WorkbenchControllerTest {
                 .andReturn()
                 .getResponse()
                 .getContentAsString());
+    assertThat(prepared.required("compatibilityId").textValue())
+        .isEqualTo(service.initial("solar", 82).compatibilityId());
     org.assertj.core.api.Assertions.assertThat(prepared.path("mapping")).isEqualTo(legacy);
     org.assertj.core.api.Assertions.assertThat(
             prepared.path("parsed").path("text").path("originalText").asText())
@@ -402,6 +404,36 @@ class WorkbenchControllerTest {
         new ItemObservations(null, List.of("Unknown installed modifier effect"), List.of());
     return new AbyssCraftingState(
         state.item().withObservations(observations), state.slots(), state.offer());
+  }
+
+  @org.junit.jupiter.params.ParameterizedTest
+  @org.junit.jupiter.params.provider.CsvSource({
+    "fortified-hammer,Serles_Triumph",
+    "massive,Kolrs_Hunt"
+  })
+  void installReturnsTheKeyUsedToContinueEachFrame(String base, String augment) throws Exception {
+    var initial = service.initial(base, 82);
+    var before = (ObjectNode) mapper.valueToTree(initial.state());
+    before.remove("modifierIds");
+    before.putArray("explicits");
+    before.put("rarity", "RARE");
+    before.put("augmentSockets", 1);
+    var installed =
+        successBody(
+            workbenchPost(
+                "augments/install", Map.of("state", before, "slotIndex", 0, "augmentId", augment)));
+    var key = installed.required("compatibilityId").textValue();
+    assertThat(key).isNotBlank().isNotEqualTo(initial.compatibilityId());
+    for (var frame :
+        List.of(
+            Map.of("state", before, "compatibilityId", initial.compatibilityId()),
+            Map.of("state", installed.required("state"), "compatibilityId", key))) {
+      assertThat(
+              successBody(workbenchPost("session-compatibility", frame))
+                  .required("sameRules")
+                  .booleanValue())
+          .isTrue();
+    }
   }
 
   /** 실제 규칙 헤더와 운영 JSON 직렬화를 사용하는 작업대 POST 요청이다. */

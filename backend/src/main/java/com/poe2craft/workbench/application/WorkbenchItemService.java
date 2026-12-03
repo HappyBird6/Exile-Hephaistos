@@ -38,6 +38,7 @@ public final class WorkbenchItemService {
         "socket-augments-v1",
         "ordinary-socket-effects-v1",
         next.snapshotId(),
+        simulator.simulator(next).compatibilityId(),
         next,
         "INSTALL_AUGMENT",
         true,

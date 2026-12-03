@@ -29,6 +29,7 @@ public record AugmentResult(
     String ruleVersion,
     String ledgerVersion,
     String snapshotId,
+    String compatibilityId,
     ItemState state,
     String action,
     boolean applied,

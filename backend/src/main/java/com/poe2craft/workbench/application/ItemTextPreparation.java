@@ -57,7 +57,8 @@ public final class ItemTextPreparation {
    *   <li>{@code mapping}: 매핑 ({@code SolarTextMapper.Result}).
    * </ul>
    */
-  public record Prepared(ItemModels.Item parsed, SolarTextMapper.Result mapping) {}
+  public record Prepared(
+      ItemModels.Item parsed, SolarTextMapper.Result mapping, String compatibilityId) {}
 
   public Prepared prepare(String text, ItemState before) {
     var parsed = parser.parseText(text);
@@ -85,7 +86,10 @@ public final class ItemTextPreparation {
         if (!replacement) mapped = merged;
       }
     }
-    return new Prepared(parsed, mapped);
+    return new Prepared(
+        parsed,
+        mapped,
+        mapped.mapped() ? crafting.simulator(mapped.state()).compatibilityId() : null);
   }
 
   public SolarTextMapper.Result map(String text) {
