@@ -24,6 +24,7 @@ export function SessionDetail({
   onNewCraft,
   actions,
   costControls,
+  materialTooltips = true,
   showOverview = true,
   layout = 'stack',
   artwork,
@@ -43,6 +44,7 @@ export function SessionDetail({
   onNewCraft?: () => void
   actions?: ReactNode
   costControls?: ReactNode
+  materialTooltips?: boolean
   showOverview?: boolean
   layout?: 'stack' | 'columns'
   artwork?: ReactNode
@@ -154,6 +156,7 @@ export function SessionDetail({
           film={film}
           cursor={index}
           resources={resources}
+          materialTooltips={materialTooltips}
           showOverview={showOverview}
           {...(terminalLabel ? { terminalLabel } : {})}
           {...(overviewHref ? { overviewHref } : {})}

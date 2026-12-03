@@ -3134,6 +3134,9 @@ it('shows the actual acquired Exalt modifier and both playable miss policies wit
   })
   fireEvent.click(unverified)
   expect(
+    document.querySelector('.wb-session-notation [data-material-tooltip]'),
+  ).toBeNull()
+  expect(
     screen.queryByRole('img', { name: 'Unreachable' }),
   ).not.toBeInTheDocument()
   fireEvent.change(

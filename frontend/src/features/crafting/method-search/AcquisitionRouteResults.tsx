@@ -1006,6 +1006,7 @@ function RouteList({
               )}
               {terminalFilm ? (
                 <SessionDetail
+                  materialTooltips={false}
                   film={terminalFilm}
                   cursor={
                     branch.continuation ? (cursor ?? branch.step) : branch.step
@@ -1114,6 +1115,7 @@ function RouteList({
               )}
               {film && <h4>{copy.example}</h4>}
               <SessionDetail
+                materialTooltips={false}
                 film={film}
                 cursor={cursor ?? steps.length}
                 onNavigate={setCursor}

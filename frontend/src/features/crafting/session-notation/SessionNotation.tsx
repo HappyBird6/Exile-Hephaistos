@@ -37,6 +37,7 @@ export type SessionNotationProps = {
   pendingSteps?: NotationStep[]
   onNewCraft?: () => void
   disabled?: boolean
+  materialTooltips?: boolean
   showOverview?: boolean
   terminalLabel?: import('react').ReactNode
   overviewHref?: string
@@ -109,6 +110,7 @@ export function SessionNotation({
   pendingSteps,
   onNewCraft,
   disabled = false,
+  materialTooltips = true,
   showOverview = true,
   terminalLabel,
   overviewHref,
@@ -170,7 +172,7 @@ export function SessionNotation({
               <NotationResources
                 step={step}
                 resources={resources}
-                focusable={!onNavigate}
+                focusable={materialTooltips && !onNavigate}
                 showRank={!controls}
               />
             )
