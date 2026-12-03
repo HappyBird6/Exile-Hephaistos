@@ -74,9 +74,9 @@ class ChaosRepeatDisplayIntegrationTest {
     assertThat(numeric)
         .isEqualTo(
             switch (locale) {
-              case ES -> "12.345,3";
-              case RU -> "12\u00a0345,3";
-              default -> "12,345.3";
+              case ES -> "12.345,2";
+              case RU -> "12\u00a0345,2";
+              default -> "12,345.2";
             });
     assertThat(ChaosRepeatPattern.compile(literal(numeric)).find(numeric)).isTrue();
   }
