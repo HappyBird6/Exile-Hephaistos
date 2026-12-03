@@ -2208,7 +2208,7 @@ public final class RecipeRoutePlanner {
       }
       // A double Exalt can enumerate a large conditional pool. Keep its parent for a second
       // pass after the current single-action routes, using the same request budget.
-      if (fixedSteps == null && !recovery) {
+      if (fixedSteps == null) {
         if (doubleFillOnly)
           choices.removeIf(c -> !c.move().omens().contains(WorkbenchOmen.GREATER_EXALTATION));
         else
