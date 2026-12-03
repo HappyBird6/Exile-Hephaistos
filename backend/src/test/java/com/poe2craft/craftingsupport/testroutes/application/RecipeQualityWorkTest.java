@@ -144,6 +144,32 @@ class RecipeQualityWorkTest {
             });
   }
 
+  @Test
+  void neverUsesAHeldTargetCapToSeedTheFirstChaosRepeat() {
+    var start = fixture.item(ItemState.Rarity.RARE, QualityLimitRules.BREACH_ID);
+    var cap =
+        new RouteCards.Option(
+            1,
+            Map.of(
+                QualityLimitRules.BREACH_ID,
+                List.of(new RouteCards.Source("C", "ESSENCE_BREACH", null))));
+    var card = new RouteCards.Card(List.of(cap, baseOption(2, fixture.life)), 0);
+    for (var quality : java.util.Arrays.asList(null, 40)) {
+      var result =
+          RecipeRoutePlanner.calculate(
+              fixture.workbench, start, List.of(card), item -> true, 12000, true, quality);
+      assertThat(result.routes()).isNotEmpty();
+      assertThat(result.routes())
+          .allSatisfy(
+              r -> {
+                assertThat(r.steps()).noneMatch(RecipeRoutePlanner.Step::repeatUntilHit);
+                assertThat(result.states().get(r.stateIndices().getLast()).explicits())
+                    .extracting(ModifierInstance::modifierId)
+                    .contains(QualityLimitRules.BREACH_ID, fixture.life);
+              });
+    }
+  }
+
   /** 단독 소멸은 전체 제거 후보를 세고, 접미가 있어서 제거 확률이 실제로 달라지는 경우에만 좌측 징조를 추가한다. */
   @Test
   void annulmentUsesTheActualCapRemovalPoolAndOnlyMeaningfulDirection() {

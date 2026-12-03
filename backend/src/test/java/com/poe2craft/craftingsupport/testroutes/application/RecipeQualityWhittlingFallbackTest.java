@@ -2,6 +2,7 @@ package com.poe2craft.craftingsupport.testroutes.application;
 
 import static com.poe2craft.shared.crafting.domain.QualityLimitRules.BREACH_ID;
 import static org.assertj.core.api.Assertions.assertThat;
+import static org.assertj.core.api.Assertions.offset;
 
 import com.poe2craft.shared.crafting.domain.AbyssCraftingState;
 import com.poe2craft.shared.crafting.domain.DesecrationCurrency;
@@ -10,8 +11,10 @@ import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ItemStateValidator;
 import com.poe2craft.shared.item.ModifierDefinition.AffixType;
 import com.poe2craft.shared.item.ModifierInstance;
+import com.poe2craft.shared.probability.Fraction;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 import org.junit.jupiter.api.Test;
 
 /** 태양 목걸이의 정신력 +47 L을 임시 품질 접두 대신 추첨하는 최후 수단을 검증한다. */
@@ -173,6 +176,60 @@ class RecipeQualityWhittlingFallbackTest {
     assertThat(none.routes()).isEmpty();
   }
 
+  @Test
+  void replaysFinalCapAndFamilyReplacementsUsingTheSelectedGreaterChaosPool() {
+    for (String blocker : List.of(BREACH_ID, "amulet:prefix:lady-s")) {
+      var start = revealedMelee(blocker, fixture.life, MELEE);
+      var card = new RouteCards.Card(List.of(low(1, MELEE, start), low(2, SPIRIT, start)), 0);
+      var whittle =
+          new RecipeRoutePlanner.Step(
+              "GREATER_CHAOS",
+              List.of(WorkbenchOmen.WHITTLING.id()),
+              List.of(2),
+              List.of(),
+              null,
+              null,
+              "PERFECT_CHAOS");
+      boolean quality = blocker.equals(BREACH_ID);
+      var steps = quality ? List.of(fixedSteps(2).getFirst(), whittle) : List.of(whittle);
+      var result =
+          RecipeRoutePlanner.evaluateFixed(
+              fixture.workbench,
+              start,
+              card,
+              s -> ids(s).contains(SPIRIT),
+              12000,
+              true,
+              quality ? 40 : null,
+              steps);
+      var route = result.routes().getFirst();
+      var actual = route.steps().getLast();
+      assertThat(actual.action()).isEqualTo("GREATER_CHAOS");
+      assertThat(ids(result.states().get(route.stateIndices().getLast())))
+          .contains(MELEE, SPIRIT)
+          .doesNotContain(blocker);
+      var law =
+          new RecipeTransitions(fixture.workbench, true)
+              .successors(
+                  start,
+                  "GREATER_CHAOS",
+                  Set.of(WorkbenchOmen.WHITTLING),
+                  Set.of(SPIRIT),
+                  12000,
+                  false);
+      assertThat(law.complete()).isTrue();
+      var hit =
+          law.outcomes().stream()
+              .filter(
+                  outcome ->
+                      outcome.removedModifierIds().contains(blocker)
+                          && ids(outcome.state()).contains(SPIRIT))
+              .map(RecipeTransitions.Outcome::probability)
+              .reduce(Fraction.ZERO, Fraction::add);
+      assertThat(route.probability()).isCloseTo(RecipeRoutePlanner.decimal(hit), offset(1e-14));
+    }
+  }
+
   /** 미공개 접미와 동률인 임시 품질 접두를 제거할 수 있는 절사 조합만 후보로 남는다. */
   @Test
   void whittlingCanReplaceTheTemporaryCapAlongsideAHiddenSuffix() {
@@ -196,8 +253,8 @@ class RecipeQualityWhittlingFallbackTest {
         .allMatch(c -> c.purpose() == RecipeMoves.Purpose.QUALITY_CAP_REMOVAL && c.target() == 1)
         .extracting(c -> c.move().omens())
         .containsExactlyInAnyOrder(
-            java.util.Set.of(WorkbenchOmen.WHITTLING),
-            java.util.Set.of(WorkbenchOmen.WHITTLING, WorkbenchOmen.SINISTRAL_ERASURE));
+            Set.of(WorkbenchOmen.WHITTLING),
+            Set.of(WorkbenchOmen.WHITTLING, WorkbenchOmen.SINISTRAL_ERASURE));
   }
 
   /** 채워진 접두와 이미 사용한 훼손 슬롯에서 희소 옵션을 보존하며 상한만 정신력으로 바꾸고 같은 실행을 재생한다. */

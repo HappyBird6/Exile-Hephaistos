@@ -1125,7 +1125,7 @@ public final class RecipeRoutePlanner {
     for (int i = 0; i < cards.size(); i++) {
       int share = budget / (cards.size() - i);
       var card = cards.get(i);
-      boolean canRepeat = canSeekChaos(card, start, minimumQuality);
+      boolean canRepeat = canSeekChaos(card, start);
       boolean chaosFirst = canRepeat && prefersFirstChaos(simulator, card, start);
       var modes = chaosFirst ? List.of(true) : canRepeat ? List.of(false, true) : List.of(false);
       int reserve = modes.size() == 2 ? share / 3 : 0;
@@ -1257,8 +1257,7 @@ public final class RecipeRoutePlanner {
   }
 
   /** 시작부터 지켜야 하는 비분열 L이 없고 새로 뽑을 일반·증강 목표가 있을 때에만 한 옵션 카오스를 준비한다. */
-  private static boolean canSeekChaos(
-      RouteCards.Card card, ItemState start, Integer minimumQuality) {
+  private static boolean canSeekChaos(RouteCards.Card card, ItemState start) {
     var held =
         start.explicits().stream()
             .map(m -> m.modifierId())
@@ -1269,9 +1268,7 @@ public final class RecipeRoutePlanner {
             .map(m -> m.modifierId())
             .collect(java.util.stream.Collectors.toSet());
     // 직접 선택한 최대 품질 접두는 교체할 한 옵션으로 소비할 수 없다. 분열된 접두는 반복 중에도 유지된다.
-    if (Objects.equals(minimumQuality, 40)
-        && mutable.contains(QualityLimitRules.BREACH_ID)
-        && card.requiresQualityCap()) return false;
+    if (mutable.contains(QualityLimitRules.BREACH_ID) && card.requiresQualityCap()) return false;
     boolean missing = false;
     for (var option : card.options()) {
       if (option.tiers().entrySet().stream()
@@ -1385,13 +1382,13 @@ public final class RecipeRoutePlanner {
     }
     var states = new LinkedHashMap<ItemState, Integer>();
     boolean explicitRepeat = selectedSteps.stream().anyMatch(Step::repeatingChaos);
-    if (explicitRepeat && !canSeekChaos(card, start, minimumQuality))
+    if (explicitRepeat && !canSeekChaos(card, start))
       return new Result(List.of(), true, List.of(), trace);
     var firstMove =
         selectedSteps.isEmpty() ? null : RecipeMoves.baseMove(selectedSteps.getFirst().move());
     boolean mayHitDuringSetup =
         !explicitRepeat
-            && canSeekChaos(card, start, minimumQuality)
+            && canSeekChaos(card, start)
             && firstMove != null
             && OneOptionPreparation.choices(start, 0, simulator, Set.of()).stream()
                 .anyMatch(c -> firstMove.equals(c.move()));
@@ -1756,7 +1753,7 @@ public final class RecipeRoutePlanner {
       boolean needsCleanup = temporaryQualityCap && !needsQuality && capPresent;
       boolean preserveCap = capPresent && !temporaryQualityCap;
       boolean mutableGoalCap =
-          preserveCap
+          card.requiresQualityCap()
               && item.explicits().stream()
                   .anyMatch(
                       m -> !m.fractured() && m.modifierId().equals(QualityLimitRules.BREACH_ID));
@@ -1897,7 +1894,7 @@ public final class RecipeRoutePlanner {
         boolean firstChaosAvailable =
             !hadChaos
                 && !lowIds.isEmpty()
-                && canSeekChaos(card, item, minimumQuality)
+                && canSeekChaos(card, item)
                 && (OneOptionPreparation.ready(item) || prefersFirstChaos(simulator, card, item));
         if (directCapRemoval == null) {
           var side =
@@ -1935,7 +1932,7 @@ public final class RecipeRoutePlanner {
           && !(needsCleanup
               && !hadChaos
               && OneOptionPreparation.ready(item)
-              && canSeekChaos(card, item, minimumQuality))) {
+              && canSeekChaos(card, item))) {
         var finalGoal =
             card.options().stream()
                 .filter(option -> !before.containsKey(option.number()))
