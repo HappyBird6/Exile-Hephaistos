@@ -103,7 +103,8 @@ describe('verified modifier display templates', () => {
       (id) => !id.startsWith('reveal:'),
     )
     const added = (id: string) => /^(staves|maji-talisman):/.test(id)
-    const ids = allIds.filter((id) => !added(id))
+    expect(allIds.filter((id) => id.startsWith('genesis:'))).toHaveLength(151)
+    const ids = allIds.filter((id) => !added(id) && !id.startsWith('genesis:'))
     // 131 source-new Staff ordinary definitions, two special targets, and Maji implicit.
     expect(allIds.filter(added)).toHaveLength(134)
     expect(
