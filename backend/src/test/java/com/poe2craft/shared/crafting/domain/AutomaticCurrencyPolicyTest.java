@@ -62,12 +62,12 @@ class AutomaticCurrencyPolicyTest {
                 Decision.USE,
                 33L,
                 Decision.CONDITIONAL,
-                20L,
+                21L,
                 Decision.EXCLUDED,
-                105L,
+                104L,
                 Decision.DEFERRED,
                 29L));
-    assertThat(policy.candidates()).hasSize(53);
+    assertThat(policy.candidates()).hasSize(54);
     assertThat(policy.candidates())
         .extracting(Entry::id)
         .contains(
@@ -178,6 +178,9 @@ class AutomaticCurrencyPolicyTest {
         .isEqualTo(Verdict.CONDITION_NOT_MET);
     assertThat(policy.evaluate("OMEN:DEXTRAL_EXALTATION", exalt)).isEqualTo(Verdict.PERMITTED);
     assertThat(policy.evaluate("ANNULMENT", exalt)).isEqualTo(Verdict.CONDITION_NOT_MET);
+    assertThat(policy.evaluate("OMEN:GREATER_EXALTATION", exalt)).isEqualTo(Verdict.PERMITTED);
+    assertThat(policy.evaluate("OMEN:GREATER_EXALTATION", ordinary))
+        .isEqualTo(Verdict.CONDITION_NOT_MET);
     assertThat(policy.evaluate("OMEN:HOMOGENISING_EXALTATION", exalt)).isEqualTo(Verdict.EXCLUDED);
   }
 

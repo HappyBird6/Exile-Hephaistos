@@ -11,8 +11,7 @@ import java.util.*;
  * <p>필드·상수:
  *
  * <ul>
- *   <li>{@code VERSION}: 버전; 초기값 {@code "approved-187-2026-11-19-lossless-chaos-v12"} ({@code
- *       String}).
+ *   <li>{@code VERSION}: 버전; 초기값 {@code "approved-187-side-fill-v13"} ({@code String}).
  *   <li>{@code MAXIMUM_EXPLORED_EXPLICITS}: 명시옵션목록; 초기값 {@code 6} ({@code int}).
  *   <li>{@code MANUAL_CURRENCY_POLICY_IDS}: 식별자목록 ({@code Map<String, String>}).
  *   <li>{@code MANUAL_ONLY_CURRENCIES}: 화폐목록 ({@code Set<String>}).
@@ -47,7 +46,7 @@ import java.util.*;
  * </ul>
  */
 public final class AutomaticCurrencyPolicy {
-  public static final String VERSION = "approved-187-2026-11-19-lossless-chaos-v12";
+  public static final String VERSION = "approved-187-side-fill-v13";
   public static final int MAXIMUM_EXPLORED_EXPLICITS = 6;
   // The frozen 187-entry policy already excludes these as supplementary resources.
   // Their new manual enum names must not expand the approved automatic search inventory.
@@ -131,6 +130,7 @@ public final class AutomaticCurrencyPolicy {
     MYSTIC_PARTS,
     TEMPORARY_REGAL_PREFIX,
     TEMPORARY_REGAL_SUFFIX,
+    DOUBLE_EXALTED_FILL,
     TEMPORARY_EXALTED_PREFIX,
     TEMPORARY_EXALTED_SUFFIX
   }
@@ -360,6 +360,10 @@ public final class AutomaticCurrencyPolicy {
           case TEMPORARY_REGAL_PREFIX, TEMPORARY_REGAL_SUFFIX ->
               (temporary || context.purpose() == Purpose.GOAL_ACQUISITION)
                   && context.currency() == WorkbenchCurrency.REGAL;
+          case DOUBLE_EXALTED_FILL ->
+              temporary
+                  && context.currency() != null
+                  && context.currency().baseAction() == CraftingAction.EXALTED;
           case TEMPORARY_EXALTED_PREFIX, TEMPORARY_EXALTED_SUFFIX ->
               (temporary || context.purpose() == Purpose.GOAL_ACQUISITION)
                   && context.currency() == WorkbenchCurrency.EXALTED;

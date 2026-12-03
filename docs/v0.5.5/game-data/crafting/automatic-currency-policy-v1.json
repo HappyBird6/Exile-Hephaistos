@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "policyVersion": "approved-187-2026-11-19-lossless-chaos-v12",
+  "policyVersion": "approved-187-side-fill-v13",
   "sourceRef": "src2795",
   "sourceModifiedAt": "2026-10-15T08:05:34.858Z",
   "maximumExploredExplicits": 6,
@@ -1681,9 +1681,9 @@
       "nameKo": "상위 찬미의 징조",
       "sourceRef": "src2963",
       "effectKo": "엑잘티드 1회가 무작위 속성 2개를 추가.",
-      "decision": "EXCLUDED",
-      "restrictionKo": "자동 탐색 제외. 수동 시뮬레이터 사용은 유지하되 미구현 여부는 별도 표시.",
-      "condition": "NONE"
+      "decision": "CONDITIONAL",
+      "restrictionKo": "후속 교체의 제거 방향을 확보하도록 같은 쪽에 두 줄을 추가할 때만 사용.",
+      "condition": "DOUBLE_EXALTED_FILL"
     },
     {
       "number": 169,
@@ -1712,7 +1712,7 @@
       "sourceRef": "src2966",
       "effectKo": "엑잘티드의 추가 대상을 접두어로 제한.",
       "decision": "CONDITIONAL",
-      "restrictionKo": "10 엑잘티드로 제거용 임시 속성을 접두/접미 중 어디에 추가할지 선택할 때만 사용.",
+      "restrictionKo": "엑잘로 교체용 임시 속성을 준비하거나 후속 교체의 제거 방향을 확보하도록 해당 쪽을 채울 때 사용.",
       "condition": "TEMPORARY_EXALTED_PREFIX"
     },
     {
@@ -1722,7 +1722,7 @@
       "sourceRef": "src2967",
       "effectKo": "엑잘티드의 추가 대상을 접미어로 제한.",
       "decision": "CONDITIONAL",
-      "restrictionKo": "10 엑잘티드로 제거용 임시 속성을 접두/접미 중 어디에 추가할지 선택할 때만 사용.",
+      "restrictionKo": "엑잘로 교체용 임시 속성을 준비하거나 후속 교체의 제거 방향을 확보하도록 해당 쪽을 채울 때 사용.",
       "condition": "TEMPORARY_EXALTED_SUFFIX"
     },
     {
