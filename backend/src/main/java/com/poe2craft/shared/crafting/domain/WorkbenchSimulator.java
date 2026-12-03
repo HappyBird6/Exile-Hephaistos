@@ -836,6 +836,11 @@ public final class WorkbenchSimulator {
   private List<ModifierInstance> replacementRemovalCandidates(
       ItemState state, WorkbenchCurrency action, WorkbenchOmen omen) {
     var candidates = removalCandidates(state, omen);
+    var fullSide = materials.fullAlloySide(state, action);
+    if (fullSide != null)
+      return candidates.stream()
+          .filter(mod -> catalog.find(mod.modifierId()).orElseThrow().affixType() == fullSide)
+          .toList();
     if (!action.isLiquid()) return candidates;
     var targets =
         materials.replacementTargets(action).stream()

@@ -128,6 +128,27 @@ final class WorkbenchMaterials {
     return replacementTargetOverrides.getOrDefault(action, action.replacementModifiers());
   }
 
+  /**
+   * Only a material with a fixed output side can force an undirected alloy removal to that side.
+   */
+  ModifierDefinition.AffixType fullAlloySide(ItemState item, WorkbenchCurrency action) {
+    if (!action.isAlloy()) return null;
+    var sides =
+        replacementTargets(action).stream()
+            .map(id -> catalog.find(id).orElseThrow().affixType())
+            .distinct()
+            .toList();
+    if (sides.size() != 1) return null;
+    var side = sides.getFirst();
+    var slots = new ItemStateValidator(catalog).slots(item);
+    return (side == ModifierDefinition.AffixType.PREFIX
+                ? slots.remainingPrefixes()
+                : slots.remainingSuffixes())
+            <= 0
+        ? side
+        : null;
+  }
+
   boolean targetFirstEssence(WorkbenchCurrency action) {
     return !action.isAlloy() && !action.isLiquid() && !replacementTargets(action).isEmpty();
   }

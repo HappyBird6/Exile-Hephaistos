@@ -204,8 +204,7 @@ class StockyReviewedAlloyTest {
             f.root,
             f.rare(s.level() - 1, "", "stocky-mitts:prefix:sanguine"),
             f.rare(82, s.target(), s.target()),
-            f.rare(82, "", s.target(), "stocky-mitts:prefix:sanguine"),
-            full)) {
+            f.rare(82, "", s.target(), "stocky-mitts:prefix:sanguine"))) {
       var r = f.simulator.apply(before, s.action(), Set.of(), new Random());
       assertThat(r.applied()).isFalse();
       assertThat(r.state()).isEqualTo(before);
@@ -217,6 +216,9 @@ class StockyReviewedAlloyTest {
                 .apply(f.rare(s.level(), "", s.target()), s.action(), Set.of(), new Random())
                 .applied())
         .isFalse();
+    var filled = f.simulator.apply(full, s.action(), Set.of(), new Random(0));
+    assertThat(filled.applied()).isTrue();
+    assertThat(filled.events().getFirst().selectionProbability()).isEqualTo(1d / 3);
     var solar = ItemCatalogLoader.loadDefault();
     assertThat(
             new WorkbenchSimulator(solar, new CraftingEngine(solar))

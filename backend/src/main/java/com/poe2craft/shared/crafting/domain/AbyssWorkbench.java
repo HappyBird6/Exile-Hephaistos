@@ -116,6 +116,11 @@ final class AbyssWorkbench {
       branches.add(new AbyssCraftingPlan.Branch(null, 1, state, candidates, false));
     } else {
       var removals = state.removalCandidates(omen == null ? null : omen.affix());
+      if (action.isAlloy()) {
+        var fullSide = materials.fullAlloySide(state.storedItem(), action);
+        if (fullSide != null)
+          removals = removals.stream().filter(slot -> slot.side() == fullSide).toList();
+      }
       if (removals.isEmpty()) return AbyssCraftingPlan.blocked("NO_ELIGIBLE_REMOVAL");
       for (var removed : removals) {
         var remaining = state.remove(removed.id(), omen == null ? null : omen.affix(), catalog);

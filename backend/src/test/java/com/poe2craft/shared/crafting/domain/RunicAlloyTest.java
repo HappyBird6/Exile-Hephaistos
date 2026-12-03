@@ -114,7 +114,7 @@ class RunicAlloyTest {
   }
 
   @Test
-  void blocksWrongRarityLevelLockedOverlapAndIncompletePrefixBranchesWithoutDrawing() {
+  void blocksWrongRarityLevelLockedOverlapAndPreservesSuffixesOnFullPrefixes() {
     var full =
         fixture.rare(
             82,
@@ -139,8 +139,7 @@ class RunicAlloyTest {
             fixture.rare(82, ""),
             fixture.rare(12, "", "amulet:suffix:of-the-brute"),
             fixture.rare(82, target, target),
-            fixture.rare(82, "", target, "amulet:suffix:of-the-brute"),
-            full)) {
+            fixture.rare(82, "", target, "amulet:suffix:of-the-brute"))) {
       var result =
           simulator.apply(
               before,
@@ -158,32 +157,29 @@ class RunicAlloyTest {
       assertThat(result.assumptions()).isEmpty();
       assertThat(result.consumedOmens()).isEmpty();
     }
-    assertThat(
-            simulator
-                .apply(
-                    full,
-                    action,
-                    Set.of(WorkbenchOmen.SINISTRAL_CRYSTALLISATION.id()),
-                    new Random(1))
-                .applied())
-        .isFalse();
-    assertThat(
-            simulator
-                .apply(
-                    full, action, Set.of(WorkbenchOmen.DEXTRAL_CRYSTALLISATION.id()), new Random(1))
-                .applied())
-        .isFalse();
-    assertThat(
-            simulator
-                .apply(
-                    full,
-                    action,
-                    Set.of(
-                        WorkbenchOmen.DEXTRAL_CRYSTALLISATION.id(),
-                        WorkbenchOmen.SINISTRAL_CRYSTALLISATION.id()),
-                    new Random(1))
-                .applied())
-        .isFalse();
+    for (var omens :
+        List.of(
+            Set.<String>of(),
+            Set.of(WorkbenchOmen.SINISTRAL_CRYSTALLISATION.id()),
+            Set.of(WorkbenchOmen.DEXTRAL_CRYSTALLISATION.id()))) {
+      var result = simulator.apply(full, action, omens, new Random(1));
+      assertThat(result.applied()).isTrue();
+      assertThat(result.consumedOmens()).isEmpty();
+      assertThat(result.events().getFirst().selectionProbability()).isEqualTo(1d / 3);
+      assertThat(result.events().getFirst().modifierId()).startsWith("amulet:prefix:");
+    }
+    var abyss =
+        simulator.abyssPlan(AbyssCraftingState.from(full, fixture.catalog), action, Set.of());
+    assertThat(abyss.available()).isTrue();
+    assertThat(abyss.branches())
+        .hasSize(3)
+        .allSatisfy(
+            branch -> {
+              assertThat(branch.removalProbability()).isEqualTo(1d / 3);
+              assertThat(branch.remaining().knownItem().explicits())
+                  .extracting(ModifierInstance::modifierId)
+                  .contains("amulet:suffix:of-the-brute");
+            });
     assertThat(
             simulator
                 .apply(
