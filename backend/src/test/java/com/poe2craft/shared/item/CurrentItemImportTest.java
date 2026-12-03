@@ -74,6 +74,17 @@ class CurrentItemImportTest {
   }
 
   @Test
+  void truncatedCatalystValueRestoresAnEligibleSourceRoll() {
+    var state =
+        map(
+            item("{ Prefix Modifier \"Healthy\" (Tier: 8) }\n+34 to maximum Life")
+                .replace("Item Level: 100", "Item Level: 100\nQuality (Life Modifiers): +20%"));
+    assertThat(state.issues()).isEmpty();
+    assertThat(state.state().explicits().getFirst().values())
+        .containsEntry("base_maximum_life", 29L);
+  }
+
+  @Test
   void roundedRegenerationAndCatalystScalingNeedNoExactOriginalRoll() {
     for (boolean quality : List.of(false, true)) {
       String source =

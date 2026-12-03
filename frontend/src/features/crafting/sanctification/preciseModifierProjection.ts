@@ -6,7 +6,7 @@ import type { ConcreteItem } from '../workbenchApi'
 import { catalystProjection, catalystTypes } from '../catalystQuality'
 import { jewelEffect } from '../basicJewel'
 
-/** Sanctification rounds first, then typed quality rounds; later effects keep their existing ratios. */
+/** Sanctification truncates first, then typed quality truncates; later effects keep their existing ratios. */
 export function preciseModifierProjection(
   state: ConcreteItem,
   definition: Definition,

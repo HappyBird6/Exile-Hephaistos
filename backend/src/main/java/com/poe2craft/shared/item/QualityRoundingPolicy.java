@@ -3,7 +3,7 @@ package com.poe2craft.shared.item;
 import java.math.BigInteger;
 
 /**
- * 검증 전까지 사용하는 명시적인 앱 수치 반올림 가정이다.
+ * 검증 전까지 사용하는 명시적인 앱 수치 절삭 규칙이다.
  *
  * <p>기존 계약: User-selected simulator assumption; replace after game precision is verified.
  *
@@ -22,11 +22,6 @@ public final class QualityRoundingPolicy {
   public static long roundRatio(BigInteger numerator, BigInteger denominator) {
     if (denominator.signum() <= 0)
       throw new IllegalArgumentException("Positive denominator required");
-    return numerator
-        .abs()
-        .add(denominator.divide(BigInteger.TWO))
-        .divide(denominator)
-        .multiply(BigInteger.valueOf(numerator.signum()))
-        .longValueExact();
+    return numerator.divide(denominator).longValueExact();
   }
 }

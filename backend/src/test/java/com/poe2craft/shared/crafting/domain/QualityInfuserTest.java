@@ -151,7 +151,7 @@ class QualityInfuserTest {
             .filter(p -> p.modifierId().equals("amulet:suffix:of-the-overseer"))
             .findFirst()
             .orElseThrow();
-    assertThat(projection.displayedValues()).containsEntry("minion_skill_gem_level_+", 6L);
+    assertThat(projection.displayedValues()).containsEntry("minion_skill_gem_level_+", 4L);
     assertThat(projection.originalValues()).containsEntry("minion_skill_gem_level_+", 3L);
   }
 }

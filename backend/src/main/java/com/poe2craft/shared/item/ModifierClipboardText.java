@@ -195,11 +195,12 @@ final class ModifierClipboardText {
       if (!rounded
           || (divisor.abs().compareTo(BigDecimal.ONE) == 0 && scale.compareTo(BigDecimal.ONE) == 0))
         return null;
-      var display =
-          BigDecimal.valueOf(candidate).multiply(scale).divide(divisor, 20, RoundingMode.HALF_UP);
-      // Game copy may round or truncate. One unit of its displayed precision bounds the error.
-      var quantum = BigDecimal.ONE.scaleByPowerOfTen(-Math.max(0, amount.scale()));
-      return display.subtract(amount).abs().compareTo(quantum) <= 0 ? candidate : null;
+      // A truncated display lies toward zero from its original magnitude. Use the first
+      // source integer on that side and confirm it reproduces the visible amount.
+      candidate = Math.clamp(raw.setScale(0, RoundingMode.UP).longValueExact(), minimum, maximum);
+      var scaled = BigDecimal.valueOf(candidate).multiply(scale).setScale(0, RoundingMode.DOWN);
+      var display = scaled.divide(divisor, Math.max(0, amount.scale()), RoundingMode.DOWN);
+      return display.compareTo(amount) == 0 ? candidate : null;
     } catch (ArithmeticException invalid) {
       return null;
     }

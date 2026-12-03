@@ -81,6 +81,11 @@ class SocketAugmentsTest {
       ItemState.Sanctification sanctification) {}
 
   @Test
+  void projectedRunesTruncateAtTheirSourcePrecision() {
+    assertThat(SocketAugmentEffects.observed("100 / 3.5 / -3.5", 1.15)).isEqualTo("115 / 4 / -4");
+  }
+
+  @Test
   void emptyAugmentsRetainLegacyRecordHashForBoundedSearch() {
     var s = empty(0);
     var legacy =

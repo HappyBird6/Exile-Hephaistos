@@ -140,7 +140,7 @@ describe('ItemCard', () => {
       expect(screen.queryByText(messages.sanctified)).not.toBeInTheDocument()
     },
   )
-  it('rounds visible attribute spans while retaining details and unknown source lines', () => {
+  it('truncates visible attribute spans while retaining details and unknown source lines', () => {
     const data: ItemCardData = {
       ...base,
       properties: [{ id: 'speed', text: 'Attacks per Second: 1.234567' }],
@@ -157,7 +157,7 @@ describe('ItemCard', () => {
     const source = JSON.stringify(data)
     render(card(data))
     expect(screen.getByText('Attacks per Second: 1.2')).toBeVisible()
-    expect(screen.getByText('(-1.3—2.4)%')).toBeVisible()
+    expect(screen.getByText('(-1.2—2.3)%')).toBeVisible()
     expect(screen.getByText('Unresolved 1.234567')).toBeVisible()
     expect(screen.getByText('Source: -1.25—2.35%')).toBeInTheDocument()
     expect(JSON.stringify(data)).toBe(source)

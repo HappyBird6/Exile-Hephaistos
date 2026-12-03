@@ -143,7 +143,11 @@ class FrontendOptionGoldenTest {
     var inputs = read("inputs.json");
     var display = display();
     List<DynamicTest> tests = new ArrayList<>();
-    for (var expected : read("expected.json").path("cases")) {
+    var expectedCases =
+        JSON.readTree(
+            Path.of("../frontend/src/features/crafting/chaos-repeat/display/goldens/expected.json")
+                .toFile());
+    for (var expected : expectedCases.path("cases")) {
       String id = expected.path("inputId").textValue();
       var source = new ArrayList<JsonNode>();
       inputs

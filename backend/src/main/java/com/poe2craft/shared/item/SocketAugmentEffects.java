@@ -94,8 +94,8 @@ public final class SocketAugmentEffects {
         + installed.stream()
                 .mapToLong(
                     a ->
-                        Math.round(
-                            AugmentCraftingRules.effect(a.augmentId()).runeEffectPercent()
+                        (long)
+                            (AugmentCraftingRules.effect(a.augmentId()).runeEffectPercent()
                                 * multiplier))
                 .sum()
             / 100.0;
@@ -123,8 +123,8 @@ public final class SocketAugmentEffects {
                   .filter(a -> !a.augmentId().equals(id))
                   .mapToLong(
                       a ->
-                          Math.round(
-                              AugmentCraftingRules.effect(a.augmentId()).runeEffectPercent()
+                          (long)
+                              (AugmentCraftingRules.effect(a.augmentId()).runeEffectPercent()
                                   * multiplier))
                   .sum()
               / 100.0;
@@ -143,11 +143,7 @@ public final class SocketAugmentEffects {
             String value = line.path("values").get(i).asText();
             if (effectAmount != 1) {
               final double scale = effectAmount;
-              value =
-                  NUMBER
-                      .matcher(value)
-                      .replaceAll(
-                          m -> Long.toString(Math.round(Double.parseDouble(m.group()) * scale)));
+              value = NUMBER.matcher(value).replaceAll(m -> scaledNumber(m.group(), scale));
             }
             text = text.replace("{v" + i + "}", value);
           }
@@ -157,10 +153,16 @@ public final class SocketAugmentEffects {
     return List.copyOf(result);
   }
 
+  private static String scaledNumber(String value, double multiplier) {
+    return new java.math.BigDecimal(value)
+        .multiply(java.math.BigDecimal.valueOf(multiplier))
+        .setScale(value.contains(".") ? 1 : 0, java.math.RoundingMode.DOWN)
+        .stripTrailingZeros()
+        .toPlainString();
+  }
+
   public static String observed(String text, double ratio) {
     if (Math.abs(ratio - 1) < 1e-12) return text;
-    return NUMBER
-        .matcher(text)
-        .replaceAll(m -> Long.toString(Math.round(Double.parseDouble(m.group()) * ratio)));
+    return NUMBER.matcher(text).replaceAll(m -> scaledNumber(m.group(), ratio));
   }
 }

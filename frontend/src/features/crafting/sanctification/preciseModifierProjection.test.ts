@@ -32,11 +32,11 @@ const state: ConcreteItem = {
   },
 }
 describe('staged Sanctification then catalyst display composition', () => {
-  it('rounds raw11 by0.79 to9, then quality1.20 to11', () => {
+  it('truncates raw 11 at 79% to 8, then applies quality 20% for 9', () => {
     const output = preciseModifierProjection(state, d, modifier)
-    expect(output.values.base_maximum_life).toBe(11)
+    expect(output.values.base_maximum_life).toBe(9)
     expect(output.ratios.base_maximum_life).toEqual({
-      numerator: 11n,
+      numerator: 9n,
       denominator: 1n,
     })
     expect(modifier.values.base_maximum_life).toBe(11)
@@ -66,9 +66,9 @@ describe('staged Sanctification then catalyst display composition', () => {
       },
     }
     const output = preciseModifierProjection(item, jewel, item.explicits[0]!)
-    expect(output.values.base_maximum_life).toBe(15)
+    expect(output.values.base_maximum_life).toBe(12)
     expect(output.ratios.base_maximum_life).toEqual({
-      numerator: 15n,
+      numerator: 12n,
       denominator: 1n,
     })
     expect(output.qualityStatus).toBe('JEWEL_EFFECT_AND_QUALITY_PROVISIONAL')
@@ -77,7 +77,7 @@ describe('staged Sanctification then catalyst display composition', () => {
     expect(
       preciseModifierProjection(state, { ...d, tags: ['mana'] }, modifier)
         .values.base_maximum_life,
-    ).toBe(9)
+    ).toBe(8)
     expect(
       preciseModifierProjection(
         { ...state, sanctification: null },
@@ -88,7 +88,7 @@ describe('staged Sanctification then catalyst display composition', () => {
   })
 })
 
-it('rounds sanctification before quality: minion3 with122% and50% quality is6', () => {
+it('truncates sanctification before quality: minion 3 at 122% with 50% quality is 4', () => {
   const skill: Definition = {
     ...d,
     id: 'amulet:suffix:of-the-overseer',
@@ -116,7 +116,7 @@ it('rounds sanctification before quality: minion3 with122% and50% quality is6', 
     preciseModifierProjection(item, skill, mod).values[
       'minion_skill_gem_level_+'
     ],
-  ).toBe(6)
+  ).toBe(4)
   expect(mod.values['minion_skill_gem_level_+']).toBe(3)
 })
 

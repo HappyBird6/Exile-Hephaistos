@@ -47,7 +47,7 @@ export function modifierMagnitudeValues(
   return Object.fromEntries(
     Object.entries(values).map(([id, value]) => [
       id,
-      (value * Number(ratio.numerator)) / Number(ratio.denominator),
+      roundQualityRatio(BigInt(value) * ratio.numerator, ratio.denominator),
     ]),
   )
 }

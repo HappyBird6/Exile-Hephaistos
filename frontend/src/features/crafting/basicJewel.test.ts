@@ -131,7 +131,7 @@ it('projects opposite-side Ferocity and matching quality from original values wi
       item,
     )
     expect(result.values[d.stats[0]!.id]).toBe(
-      Math.round(values[d.stats[0]!.id]! * 1.2 * 1.5),
+      Math.trunc(values[d.stats[0]!.id]! * 1.2 * 1.5),
     )
     expect(values).toEqual(original)
     expect(

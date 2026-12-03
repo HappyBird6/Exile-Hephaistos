@@ -85,7 +85,7 @@ describe('final equipment properties', () => {
     )
     expect(
       currentItemText({ ...item, explicits: [] }, {}, 'Warmonger Bow', 'Bows'),
-    ).toContain('Physical Damage: 80.6-121')
+    ).toContain('Physical Damage: 80.6-120.9')
   })
   it('rounds the generic 60% Augment amplification and applies percentage bonuses to the completed defence value', () => {
     const item = {
@@ -119,6 +119,14 @@ describe('final equipment properties', () => {
       installedAugments: [{ slotIndex: 0, augmentId: 'Perfect_Desert_Rune' }],
     }
     expect(derivedWeapons(elemental)!.damage.fire).toEqual([27, 32])
+  })
+  it('truncates each projected Rune value at its source precision', () => {
+    expect(
+      renderAugmentEffect(
+        { template: '{v0} / {v1} / {v2}', values: ['100', '3.5', '-3.5'] },
+        1.15,
+      ),
+    ).toBe('115 / 4 / -4')
   })
   it('never creates Runic Ward from a percentage alone, and computes flat Ward with its increases', () => {
     const item = {

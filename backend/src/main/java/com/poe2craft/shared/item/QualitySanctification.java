@@ -142,6 +142,6 @@ public final class QualitySanctification {
                 .getOrDefault(stat, 100);
     return BigDecimal.valueOf(modifier.values().get(stat))
         .multiply(BigDecimal.valueOf(factor, 2))
-        .setScale(0, java.math.RoundingMode.HALF_UP);
+        .setScale(0, java.math.RoundingMode.DOWN);
   }
 }

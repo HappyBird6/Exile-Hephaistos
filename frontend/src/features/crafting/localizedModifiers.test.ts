@@ -56,7 +56,7 @@ describe('verified modifier display templates', () => {
     },
   )
 
-  it('keeps canonical text exports precise while rounding their display projection', () => {
+  it('keeps canonical text exports precise while truncating their display projection', () => {
     const d: Definition = {
       id: 'synthetic:decimal',
       name: 'Synthetic',
@@ -71,15 +71,15 @@ describe('verified modifier display templates', () => {
     expect(localizedModifierText(d, values, 'en')).toBe('1.2% increased')
     expect(values.value).toBe(1.234567)
   })
-  it('rounds converted attribute values to one decimal and keeps stored rolls exact', () => {
+  it('truncates converted attribute values to one decimal and keeps stored rolls exact', () => {
     const d = definition('amulet:suffix:of-convalescence')
     const values = { base_life_regeneration_rate_per_minute: 791 }
     const source = JSON.stringify({ d, values })
     expect(localizedModifierText(d, values, 'en')).toBe(
-      '13.2 Life Regeneration per second',
+      '13.1 Life Regeneration per second',
     )
-    expect(localizedModifierText(d, values, 'ko')).toContain('13.2')
-    expect(localizedModifierText(d, values, 'es')).toContain('13,2')
+    expect(localizedModifierText(d, values, 'ko')).toContain('13.1')
+    expect(localizedModifierText(d, values, 'es')).toContain('13,1')
     expect(
       localizedModifierValueLabel(
         d,
@@ -87,7 +87,7 @@ describe('verified modifier display templates', () => {
         '13.1833333',
         'en',
       ),
-    ).toContain('[13.2]')
+    ).toContain('[13.1]')
     expect(
       localizedModifierValueLabel(
         d,
@@ -95,7 +95,7 @@ describe('verified modifier display templates', () => {
         '13,1833333',
         'es',
       ),
-    ).toContain('[13,2]')
+    ).toContain('[13,1]')
     expect(JSON.stringify({ d, values })).toBe(source)
   })
   it('covers every ordinary catalog definition in all eight locales', () => {

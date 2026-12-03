@@ -120,7 +120,7 @@ const d: Definition = {
 it('derives once with provisional rounding and retains the source roll and bounds', () => {
   const values = { base_maximum_life: 29 }
   expect(catalystProjection(d, values, { type: 'FLESH', amount: 20 })).toEqual({
-    values: { base_maximum_life: 35 },
+    values: { base_maximum_life: 34 },
     status: 'SCALED_INTEGER',
   })
   expect(values).toEqual({ base_maximum_life: 29 })
@@ -140,7 +140,7 @@ it('derives once with provisional rounding and retains the source roll and bound
       { base_maximum_energy_shield: 29 },
       { type: 'CARAPACE', amount: 20 },
     ).values,
-  ).toEqual({ base_maximum_energy_shield: 35 })
+  ).toEqual({ base_maximum_energy_shield: 34 })
 })
 it.each([
   { ...d, tags: ['life', 'unscalable'] },

@@ -40,8 +40,7 @@ public final class DisplayNumbers {
   public static String number(double value, DisplayLocale locale) {
     if (!Double.isFinite(value))
       throw new IllegalArgumentException("Finite display value required");
-    if (Math.abs(value) < 0.05) value = 0;
-    return decimal(BigDecimal.valueOf(value).setScale(1, RoundingMode.HALF_UP), locale);
+    return decimal(BigDecimal.valueOf(value).setScale(1, RoundingMode.DOWN), locale);
   }
 
   private static String decimal(BigDecimal value, DisplayLocale locale) {
@@ -80,8 +79,7 @@ public final class DisplayNumbers {
       BigInteger tenths =
           new BigInteger(matcher.group(2).replace(group, ""))
               .multiply(BigInteger.TEN)
-              .add(BigInteger.valueOf(fraction.charAt(0) - '0'))
-              .add(BigInteger.valueOf(fraction.length() > 1 && fraction.charAt(1) >= '5' ? 1 : 0));
+              .add(BigInteger.valueOf(fraction.charAt(0) - '0'));
       BigInteger[] parts = tenths.divideAndRemainder(BigInteger.TEN);
       String sign = matcher.group(1);
       if (sign.equals("-") && tenths.signum() == 0) sign = "";

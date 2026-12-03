@@ -119,7 +119,7 @@ it('uses the existing apply endpoint, projects quality once and restores the res
   )
   expect(projected.status).toBe('SCALED_INTEGER')
   expect(projected.values.base_maximum_life).toBe(
-    Math.round(definition.stats![0]!.max * 1.2),
+    Math.trunc(definition.stats![0]!.max * 1.2),
   )
   const films = recordCraft(
     startFilm(emptyFilms(), before, 'catalyst', initial.rulesetIdentity),

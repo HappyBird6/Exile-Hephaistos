@@ -111,7 +111,7 @@ class ModifierMagnitudesTest {
     assertThat(
             ModifierMagnitudes.value(
                 item, definition(physical, Set.of("physical")), provider, physical, false))
-        .isEqualByComparingTo("17.25");
+        .isEqualByComparingTo("17");
     assertThat(ModifierMagnitudes.factor(item, definition("target", Set.of("physical")), false))
         .isEqualByComparingTo("1.15");
   }

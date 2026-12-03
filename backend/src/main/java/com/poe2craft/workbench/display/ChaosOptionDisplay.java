@@ -282,9 +282,14 @@ public final class ChaosOptionDisplay {
       ModifierInstance modifier,
       List<Issue> issues) {
     var values = baseProject(state, definition, modifier, issues);
-    double factor =
-        com.poe2craft.shared.item.ModifierMagnitudes.factor(state, definition, false).doubleValue();
-    if (factor != 1) values.replaceAll((id, value) -> value * factor);
+    var factor = com.poe2craft.shared.item.ModifierMagnitudes.factor(state, definition, false);
+    if (factor.compareTo(java.math.BigDecimal.ONE) != 0)
+      values.replaceAll(
+          (id, value) ->
+              java.math.BigDecimal.valueOf(value)
+                  .multiply(factor)
+                  .setScale(0, java.math.RoundingMode.DOWN)
+                  .doubleValue());
     return values;
   }
 

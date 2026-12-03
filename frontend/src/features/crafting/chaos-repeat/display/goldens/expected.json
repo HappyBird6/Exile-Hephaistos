@@ -12,8 +12,8 @@
             "modifierId": "amulet:suffix:of-convalescence",
             "affixType": "SUFFIX",
             "fractured": true,
-            "text": "13.2 Life Regeneration per second",
-            "lines": ["13.2 Life Regeneration per second"],
+            "text": "13.1 Life Regeneration per second",
+            "lines": ["13.1 Life Regeneration per second"],
             "textKind": "option-sentence"
           },
           {
@@ -49,8 +49,8 @@
             "modifierId": "amulet:suffix:of-convalescence",
             "affixType": "SUFFIX",
             "fractured": true,
-            "text": "1초마다 생명력 13.2 재생",
-            "lines": ["1초마다 생명력 13.2 재생"],
+            "text": "1초마다 생명력 13.1 재생",
+            "lines": ["1초마다 생명력 13.1 재생"],
             "textKind": "option-sentence"
           },
           {
@@ -86,8 +86,8 @@
             "modifierId": "amulet:suffix:of-convalescence",
             "affixType": "SUFFIX",
             "fractured": true,
-            "text": "生命每秒再生 13.2",
-            "lines": ["生命每秒再生 13.2"],
+            "text": "生命每秒再生 13.1",
+            "lines": ["生命每秒再生 13.1"],
             "textKind": "option-sentence"
           },
           {
@@ -123,8 +123,8 @@
             "modifierId": "amulet:suffix:of-convalescence",
             "affixType": "SUFFIX",
             "fractured": true,
-            "text": "13.2每秒生命回復",
-            "lines": ["13.2每秒生命回復"],
+            "text": "13.1每秒生命回復",
+            "lines": ["13.1每秒生命回復"],
             "textKind": "option-sentence"
           },
           {
@@ -160,8 +160,8 @@
             "modifierId": "amulet:suffix:of-convalescence",
             "affixType": "SUFFIX",
             "fractured": true,
-            "text": "毎秒13.2のライフを自動回復する",
-            "lines": ["毎秒13.2のライフを自動回復する"],
+            "text": "毎秒13.1のライフを自動回復する",
+            "lines": ["毎秒13.1のライフを自動回復する"],
             "textKind": "option-sentence"
           },
           {
@@ -197,8 +197,8 @@
             "modifierId": "amulet:suffix:of-convalescence",
             "affixType": "SUFFIX",
             "fractured": true,
-            "text": "Regeneras 13,2 de vida por segundo",
-            "lines": ["Regeneras 13,2 de vida por segundo"],
+            "text": "Regeneras 13,1 de vida por segundo",
+            "lines": ["Regeneras 13,1 de vida por segundo"],
             "textKind": "option-sentence"
           },
           {
@@ -234,8 +234,8 @@
             "modifierId": "amulet:suffix:of-convalescence",
             "affixType": "SUFFIX",
             "fractured": true,
-            "text": "Регенерация 13,2 здоровья в секунду",
-            "lines": ["Регенерация 13,2 здоровья в секунду"],
+            "text": "Регенерация 13,1 здоровья в секунду",
+            "lines": ["Регенерация 13,1 здоровья в секунду"],
             "textKind": "option-sentence"
           },
           {
@@ -271,8 +271,8 @@
             "modifierId": "amulet:suffix:of-convalescence",
             "affixType": "SUFFIX",
             "fractured": true,
-            "text": "ฟื้นฟูพลังชีวิต 13.2 ต่อวินาที",
-            "lines": ["ฟื้นฟูพลังชีวิต 13.2 ต่อวินาที"],
+            "text": "ฟื้นฟูพลังชีวิต 13.1 ต่อวินาที",
+            "lines": ["ฟื้นฟูพลังชีวิต 13.1 ต่อวินาที"],
             "textKind": "option-sentence"
           },
           {
@@ -1031,8 +1031,8 @@
             "modifierId": "amulet:prefix:athlete-s",
             "affixType": "PREFIX",
             "fractured": false,
-            "text": "+115 to maximum Life",
-            "lines": ["+115 to maximum Life"],
+            "text": "+114 to maximum Life",
+            "lines": ["+114 to maximum Life"],
             "textKind": "option-sentence"
           }
         ],
@@ -1050,8 +1050,8 @@
             "modifierId": "amulet:prefix:athlete-s",
             "affixType": "PREFIX",
             "fractured": false,
-            "text": "생명력 최대치 +115",
-            "lines": ["생명력 최대치 +115"],
+            "text": "생명력 최대치 +114",
+            "lines": ["생명력 최대치 +114"],
             "textKind": "option-sentence"
           }
         ],
@@ -1069,8 +1069,8 @@
             "modifierId": "amulet:prefix:athlete-s",
             "affixType": "PREFIX",
             "fractured": false,
-            "text": "+115 生命上限",
-            "lines": ["+115 生命上限"],
+            "text": "+114 生命上限",
+            "lines": ["+114 生命上限"],
             "textKind": "option-sentence"
           }
         ],
@@ -1088,8 +1088,8 @@
             "modifierId": "amulet:prefix:athlete-s",
             "affixType": "PREFIX",
             "fractured": false,
-            "text": "+115最大生命",
-            "lines": ["+115最大生命"],
+            "text": "+114最大生命",
+            "lines": ["+114最大生命"],
             "textKind": "option-sentence"
           }
         ],
@@ -1107,8 +1107,8 @@
             "modifierId": "amulet:prefix:athlete-s",
             "affixType": "PREFIX",
             "fractured": false,
-            "text": "最大ライフ +115",
-            "lines": ["最大ライフ +115"],
+            "text": "最大ライフ +114",
+            "lines": ["最大ライフ +114"],
             "textKind": "option-sentence"
           }
         ],
@@ -1126,8 +1126,8 @@
             "modifierId": "amulet:prefix:athlete-s",
             "affixType": "PREFIX",
             "fractured": false,
-            "text": "+115 a la vida máxima",
-            "lines": ["+115 a la vida máxima"],
+            "text": "+114 a la vida máxima",
+            "lines": ["+114 a la vida máxima"],
             "textKind": "option-sentence"
           }
         ],
@@ -1145,8 +1145,8 @@
             "modifierId": "amulet:prefix:athlete-s",
             "affixType": "PREFIX",
             "fractured": false,
-            "text": "+115 к максимуму здоровья",
-            "lines": ["+115 к максимуму здоровья"],
+            "text": "+114 к максимуму здоровья",
+            "lines": ["+114 к максимуму здоровья"],
             "textKind": "option-sentence"
           }
         ],
@@ -1164,8 +1164,8 @@
             "modifierId": "amulet:prefix:athlete-s",
             "affixType": "PREFIX",
             "fractured": false,
-            "text": "พลังชีวิตสูงสุด +115",
-            "lines": ["พลังชีวิตสูงสุด +115"],
+            "text": "พลังชีวิตสูงสุด +114",
+            "lines": ["พลังชีวิตสูงสุด +114"],
             "textKind": "option-sentence"
           }
         ],
@@ -1192,8 +1192,8 @@
             "modifierId": "sapphire:suffix:of-enchanting",
             "affixType": "SUFFIX",
             "fractured": false,
-            "text": "4% increased Cast Speed",
-            "lines": ["4% increased Cast Speed"],
+            "text": "3% increased Cast Speed",
+            "lines": ["3% increased Cast Speed"],
             "textKind": "option-sentence"
           },
           {
@@ -1235,8 +1235,8 @@
             "modifierId": "sapphire:suffix:of-enchanting",
             "affixType": "SUFFIX",
             "fractured": false,
-            "text": "시전 속도 4% 증가",
-            "lines": ["시전 속도 4% 증가"],
+            "text": "시전 속도 3% 증가",
+            "lines": ["시전 속도 3% 증가"],
             "textKind": "option-sentence"
           },
           {
@@ -1278,8 +1278,8 @@
             "modifierId": "sapphire:suffix:of-enchanting",
             "affixType": "SUFFIX",
             "fractured": false,
-            "text": "施法速度提高 4%",
-            "lines": ["施法速度提高 4%"],
+            "text": "施法速度提高 3%",
+            "lines": ["施法速度提高 3%"],
             "textKind": "option-sentence"
           },
           {
@@ -1321,8 +1321,8 @@
             "modifierId": "sapphire:suffix:of-enchanting",
             "affixType": "SUFFIX",
             "fractured": false,
-            "text": "增加4%施法速度",
-            "lines": ["增加4%施法速度"],
+            "text": "增加3%施法速度",
+            "lines": ["增加3%施法速度"],
             "textKind": "option-sentence"
           },
           {
@@ -1364,8 +1364,8 @@
             "modifierId": "sapphire:suffix:of-enchanting",
             "affixType": "SUFFIX",
             "fractured": false,
-            "text": "キャストスピードが4%増加する",
-            "lines": ["キャストスピードが4%増加する"],
+            "text": "キャストスピードが3%増加する",
+            "lines": ["キャストスピードが3%増加する"],
             "textKind": "option-sentence"
           },
           {
@@ -1407,8 +1407,8 @@
             "modifierId": "sapphire:suffix:of-enchanting",
             "affixType": "SUFFIX",
             "fractured": false,
-            "text": "Velocidad de lanzamiento de hechizos aumentada un 4%",
-            "lines": ["Velocidad de lanzamiento de hechizos aumentada un 4%"],
+            "text": "Velocidad de lanzamiento de hechizos aumentada un 3%",
+            "lines": ["Velocidad de lanzamiento de hechizos aumentada un 3%"],
             "textKind": "option-sentence"
           },
           {
@@ -1450,8 +1450,8 @@
             "modifierId": "sapphire:suffix:of-enchanting",
             "affixType": "SUFFIX",
             "fractured": false,
-            "text": "4% повышение скорости сотворения чар",
-            "lines": ["4% повышение скорости сотворения чар"],
+            "text": "3% повышение скорости сотворения чар",
+            "lines": ["3% повышение скорости сотворения чар"],
             "textKind": "option-sentence"
           },
           {
@@ -1493,8 +1493,8 @@
             "modifierId": "sapphire:suffix:of-enchanting",
             "affixType": "SUFFIX",
             "fractured": false,
-            "text": "เพิ่มความเร็วในการร่าย 4%",
-            "lines": ["เพิ่มความเร็วในการร่าย 4%"],
+            "text": "เพิ่มความเร็วในการร่าย 3%",
+            "lines": ["เพิ่มความเร็วในการร่าย 3%"],
             "textKind": "option-sentence"
           },
           {
@@ -1527,8 +1527,8 @@
             "modifierId": "sapphire:crafted:JewelSpellDamage",
             "affixType": "PREFIX",
             "fractured": false,
-            "text": "15% increased Spell Damage",
-            "lines": ["15% increased Spell Damage"],
+            "text": "12% increased Spell Damage",
+            "lines": ["12% increased Spell Damage"],
             "textKind": "option-sentence"
           },
           {
@@ -1536,8 +1536,8 @@
             "modifierId": "sapphire:suffix:of-enchanting",
             "affixType": "SUFFIX",
             "fractured": false,
-            "text": "4% increased Cast Speed",
-            "lines": ["4% increased Cast Speed"],
+            "text": "3% increased Cast Speed",
+            "lines": ["3% increased Cast Speed"],
             "textKind": "option-sentence"
           },
           {
@@ -1570,8 +1570,8 @@
             "modifierId": "sapphire:crafted:JewelSpellDamage",
             "affixType": "PREFIX",
             "fractured": false,
-            "text": "주문 피해 15% 증가",
-            "lines": ["주문 피해 15% 증가"],
+            "text": "주문 피해 12% 증가",
+            "lines": ["주문 피해 12% 증가"],
             "textKind": "option-sentence"
           },
           {
@@ -1579,8 +1579,8 @@
             "modifierId": "sapphire:suffix:of-enchanting",
             "affixType": "SUFFIX",
             "fractured": false,
-            "text": "시전 속도 4% 증가",
-            "lines": ["시전 속도 4% 증가"],
+            "text": "시전 속도 3% 증가",
+            "lines": ["시전 속도 3% 증가"],
             "textKind": "option-sentence"
           },
           {
@@ -1613,8 +1613,8 @@
             "modifierId": "sapphire:crafted:JewelSpellDamage",
             "affixType": "PREFIX",
             "fractured": false,
-            "text": "法术伤害提高 15%",
-            "lines": ["法术伤害提高 15%"],
+            "text": "法术伤害提高 12%",
+            "lines": ["法术伤害提高 12%"],
             "textKind": "option-sentence"
           },
           {
@@ -1622,8 +1622,8 @@
             "modifierId": "sapphire:suffix:of-enchanting",
             "affixType": "SUFFIX",
             "fractured": false,
-            "text": "施法速度提高 4%",
-            "lines": ["施法速度提高 4%"],
+            "text": "施法速度提高 3%",
+            "lines": ["施法速度提高 3%"],
             "textKind": "option-sentence"
           },
           {
@@ -1656,8 +1656,8 @@
             "modifierId": "sapphire:crafted:JewelSpellDamage",
             "affixType": "PREFIX",
             "fractured": false,
-            "text": "增加15%法術傷害",
-            "lines": ["增加15%法術傷害"],
+            "text": "增加12%法術傷害",
+            "lines": ["增加12%法術傷害"],
             "textKind": "option-sentence"
           },
           {
@@ -1665,8 +1665,8 @@
             "modifierId": "sapphire:suffix:of-enchanting",
             "affixType": "SUFFIX",
             "fractured": false,
-            "text": "增加4%施法速度",
-            "lines": ["增加4%施法速度"],
+            "text": "增加3%施法速度",
+            "lines": ["增加3%施法速度"],
             "textKind": "option-sentence"
           },
           {
@@ -1699,8 +1699,8 @@
             "modifierId": "sapphire:crafted:JewelSpellDamage",
             "affixType": "PREFIX",
             "fractured": false,
-            "text": "スペルダメージが15%増加する",
-            "lines": ["スペルダメージが15%増加する"],
+            "text": "スペルダメージが12%増加する",
+            "lines": ["スペルダメージが12%増加する"],
             "textKind": "option-sentence"
           },
           {
@@ -1708,8 +1708,8 @@
             "modifierId": "sapphire:suffix:of-enchanting",
             "affixType": "SUFFIX",
             "fractured": false,
-            "text": "キャストスピードが4%増加する",
-            "lines": ["キャストスピードが4%増加する"],
+            "text": "キャストスピードが3%増加する",
+            "lines": ["キャストスピードが3%増加する"],
             "textKind": "option-sentence"
           },
           {
@@ -1742,8 +1742,8 @@
             "modifierId": "sapphire:crafted:JewelSpellDamage",
             "affixType": "PREFIX",
             "fractured": false,
-            "text": "Daño de hechizos aumentado un 15%",
-            "lines": ["Daño de hechizos aumentado un 15%"],
+            "text": "Daño de hechizos aumentado un 12%",
+            "lines": ["Daño de hechizos aumentado un 12%"],
             "textKind": "option-sentence"
           },
           {
@@ -1751,8 +1751,8 @@
             "modifierId": "sapphire:suffix:of-enchanting",
             "affixType": "SUFFIX",
             "fractured": false,
-            "text": "Velocidad de lanzamiento de hechizos aumentada un 4%",
-            "lines": ["Velocidad de lanzamiento de hechizos aumentada un 4%"],
+            "text": "Velocidad de lanzamiento de hechizos aumentada un 3%",
+            "lines": ["Velocidad de lanzamiento de hechizos aumentada un 3%"],
             "textKind": "option-sentence"
           },
           {
@@ -1785,8 +1785,8 @@
             "modifierId": "sapphire:crafted:JewelSpellDamage",
             "affixType": "PREFIX",
             "fractured": false,
-            "text": "15% увеличение урона от чар",
-            "lines": ["15% увеличение урона от чар"],
+            "text": "12% увеличение урона от чар",
+            "lines": ["12% увеличение урона от чар"],
             "textKind": "option-sentence"
           },
           {
@@ -1794,8 +1794,8 @@
             "modifierId": "sapphire:suffix:of-enchanting",
             "affixType": "SUFFIX",
             "fractured": false,
-            "text": "4% повышение скорости сотворения чар",
-            "lines": ["4% повышение скорости сотворения чар"],
+            "text": "3% повышение скорости сотворения чар",
+            "lines": ["3% повышение скорости сотворения чар"],
             "textKind": "option-sentence"
           },
           {
@@ -1828,8 +1828,8 @@
             "modifierId": "sapphire:crafted:JewelSpellDamage",
             "affixType": "PREFIX",
             "fractured": false,
-            "text": "เพิ่มความเสียหาย เวท 15%",
-            "lines": ["เพิ่มความเสียหาย เวท 15%"],
+            "text": "เพิ่มความเสียหาย เวท 12%",
+            "lines": ["เพิ่มความเสียหาย เวท 12%"],
             "textKind": "option-sentence"
           },
           {
@@ -1837,8 +1837,8 @@
             "modifierId": "sapphire:suffix:of-enchanting",
             "affixType": "SUFFIX",
             "fractured": false,
-            "text": "เพิ่มความเร็วในการร่าย 4%",
-            "lines": ["เพิ่มความเร็วในการร่าย 4%"],
+            "text": "เพิ่มความเร็วในการร่าย 3%",
+            "lines": ["เพิ่มความเร็วในการร่าย 3%"],
             "textKind": "option-sentence"
           },
           {
@@ -2167,8 +2167,8 @@
             "modifierId": "amulet:prefix:adept-s",
             "affixType": "PREFIX",
             "fractured": false,
-            "text": "-1.3% increased Spell Damage",
-            "lines": ["-1.3% increased Spell Damage"],
+            "text": "-1.2% increased Spell Damage",
+            "lines": ["-1.2% increased Spell Damage"],
             "textKind": "option-sentence"
           }
         ],
@@ -2192,8 +2192,8 @@
             "modifierId": "amulet:prefix:adept-s",
             "affixType": "PREFIX",
             "fractured": false,
-            "text": "주문 피해 -1.3% 증가",
-            "lines": ["주문 피해 -1.3% 증가"],
+            "text": "주문 피해 -1.2% 증가",
+            "lines": ["주문 피해 -1.2% 증가"],
             "textKind": "option-sentence"
           }
         ],
@@ -2217,8 +2217,8 @@
             "modifierId": "amulet:prefix:adept-s",
             "affixType": "PREFIX",
             "fractured": false,
-            "text": "法术伤害提高 -1.3%",
-            "lines": ["法术伤害提高 -1.3%"],
+            "text": "法术伤害提高 -1.2%",
+            "lines": ["法术伤害提高 -1.2%"],
             "textKind": "option-sentence"
           }
         ],
@@ -2242,8 +2242,8 @@
             "modifierId": "amulet:prefix:adept-s",
             "affixType": "PREFIX",
             "fractured": false,
-            "text": "增加-1.3%法術傷害",
-            "lines": ["增加-1.3%法術傷害"],
+            "text": "增加-1.2%法術傷害",
+            "lines": ["增加-1.2%法術傷害"],
             "textKind": "option-sentence"
           }
         ],
@@ -2267,8 +2267,8 @@
             "modifierId": "amulet:prefix:adept-s",
             "affixType": "PREFIX",
             "fractured": false,
-            "text": "スペルダメージが-1.3%増加する",
-            "lines": ["スペルダメージが-1.3%増加する"],
+            "text": "スペルダメージが-1.2%増加する",
+            "lines": ["スペルダメージが-1.2%増加する"],
             "textKind": "option-sentence"
           }
         ],
@@ -2292,8 +2292,8 @@
             "modifierId": "amulet:prefix:adept-s",
             "affixType": "PREFIX",
             "fractured": false,
-            "text": "Daño de hechizos aumentado un -1,3%",
-            "lines": ["Daño de hechizos aumentado un -1,3%"],
+            "text": "Daño de hechizos aumentado un -1,2%",
+            "lines": ["Daño de hechizos aumentado un -1,2%"],
             "textKind": "option-sentence"
           }
         ],
@@ -2317,8 +2317,8 @@
             "modifierId": "amulet:prefix:adept-s",
             "affixType": "PREFIX",
             "fractured": false,
-            "text": "-1,3% увеличение урона от чар",
-            "lines": ["-1,3% увеличение урона от чар"],
+            "text": "-1,2% увеличение урона от чар",
+            "lines": ["-1,2% увеличение урона от чар"],
             "textKind": "option-sentence"
           }
         ],
@@ -2342,8 +2342,8 @@
             "modifierId": "amulet:prefix:adept-s",
             "affixType": "PREFIX",
             "fractured": false,
-            "text": "เพิ่มความเสียหาย เวท -1.3%",
-            "lines": ["เพิ่มความเสียหาย เวท -1.3%"],
+            "text": "เพิ่มความเสียหาย เวท -1.2%",
+            "lines": ["เพิ่มความเสียหาย เวท -1.2%"],
             "textKind": "option-sentence"
           }
         ],
@@ -2919,8 +2919,8 @@
             "modifierId": "amulet:prefix:adept-s",
             "affixType": "PREFIX",
             "fractured": false,
-            "text": "1.3% increased Spell Damage",
-            "lines": ["1.3% increased Spell Damage"],
+            "text": "1.2% increased Spell Damage",
+            "lines": ["1.2% increased Spell Damage"],
             "textKind": "option-sentence"
           }
         ],
@@ -2944,8 +2944,8 @@
             "modifierId": "amulet:prefix:adept-s",
             "affixType": "PREFIX",
             "fractured": false,
-            "text": "주문 피해 1.3% 증가",
-            "lines": ["주문 피해 1.3% 증가"],
+            "text": "주문 피해 1.2% 증가",
+            "lines": ["주문 피해 1.2% 증가"],
             "textKind": "option-sentence"
           }
         ],
@@ -2969,8 +2969,8 @@
             "modifierId": "amulet:prefix:adept-s",
             "affixType": "PREFIX",
             "fractured": false,
-            "text": "法术伤害提高 1.3%",
-            "lines": ["法术伤害提高 1.3%"],
+            "text": "法术伤害提高 1.2%",
+            "lines": ["法术伤害提高 1.2%"],
             "textKind": "option-sentence"
           }
         ],
@@ -2994,8 +2994,8 @@
             "modifierId": "amulet:prefix:adept-s",
             "affixType": "PREFIX",
             "fractured": false,
-            "text": "增加1.3%法術傷害",
-            "lines": ["增加1.3%法術傷害"],
+            "text": "增加1.2%法術傷害",
+            "lines": ["增加1.2%法術傷害"],
             "textKind": "option-sentence"
           }
         ],
@@ -3019,8 +3019,8 @@
             "modifierId": "amulet:prefix:adept-s",
             "affixType": "PREFIX",
             "fractured": false,
-            "text": "スペルダメージが1.3%増加する",
-            "lines": ["スペルダメージが1.3%増加する"],
+            "text": "スペルダメージが1.2%増加する",
+            "lines": ["スペルダメージが1.2%増加する"],
             "textKind": "option-sentence"
           }
         ],
@@ -3044,8 +3044,8 @@
             "modifierId": "amulet:prefix:adept-s",
             "affixType": "PREFIX",
             "fractured": false,
-            "text": "Daño de hechizos aumentado un 1,3%",
-            "lines": ["Daño de hechizos aumentado un 1,3%"],
+            "text": "Daño de hechizos aumentado un 1,2%",
+            "lines": ["Daño de hechizos aumentado un 1,2%"],
             "textKind": "option-sentence"
           }
         ],
@@ -3069,8 +3069,8 @@
             "modifierId": "amulet:prefix:adept-s",
             "affixType": "PREFIX",
             "fractured": false,
-            "text": "1,3% увеличение урона от чар",
-            "lines": ["1,3% увеличение урона от чар"],
+            "text": "1,2% увеличение урона от чар",
+            "lines": ["1,2% увеличение урона от чар"],
             "textKind": "option-sentence"
           }
         ],
@@ -3094,8 +3094,8 @@
             "modifierId": "amulet:prefix:adept-s",
             "affixType": "PREFIX",
             "fractured": false,
-            "text": "เพิ่มความเสียหาย เวท 1.3%",
-            "lines": ["เพิ่มความเสียหาย เวท 1.3%"],
+            "text": "เพิ่มความเสียหาย เวท 1.2%",
+            "lines": ["เพิ่มความเสียหาย เวท 1.2%"],
             "textKind": "option-sentence"
           }
         ],
@@ -3119,8 +3119,8 @@
             "modifierId": "amulet:suffix:of-convalescence",
             "affixType": "SUFFIX",
             "fractured": false,
-            "text": "1,234.6 Life Regeneration per second",
-            "lines": ["1,234.6 Life Regeneration per second"],
+            "text": "1,234.5 Life Regeneration per second",
+            "lines": ["1,234.5 Life Regeneration per second"],
             "textKind": "option-sentence"
           }
         ],
@@ -3138,8 +3138,8 @@
             "modifierId": "amulet:suffix:of-convalescence",
             "affixType": "SUFFIX",
             "fractured": false,
-            "text": "1초마다 생명력 1,234.6 재생",
-            "lines": ["1초마다 생명력 1,234.6 재생"],
+            "text": "1초마다 생명력 1,234.5 재생",
+            "lines": ["1초마다 생명력 1,234.5 재생"],
             "textKind": "option-sentence"
           }
         ],
@@ -3157,8 +3157,8 @@
             "modifierId": "amulet:suffix:of-convalescence",
             "affixType": "SUFFIX",
             "fractured": false,
-            "text": "生命每秒再生 1,234.6",
-            "lines": ["生命每秒再生 1,234.6"],
+            "text": "生命每秒再生 1,234.5",
+            "lines": ["生命每秒再生 1,234.5"],
             "textKind": "option-sentence"
           }
         ],
@@ -3176,8 +3176,8 @@
             "modifierId": "amulet:suffix:of-convalescence",
             "affixType": "SUFFIX",
             "fractured": false,
-            "text": "1,234.6每秒生命回復",
-            "lines": ["1,234.6每秒生命回復"],
+            "text": "1,234.5每秒生命回復",
+            "lines": ["1,234.5每秒生命回復"],
             "textKind": "option-sentence"
           }
         ],
@@ -3195,8 +3195,8 @@
             "modifierId": "amulet:suffix:of-convalescence",
             "affixType": "SUFFIX",
             "fractured": false,
-            "text": "毎秒1,234.6のライフを自動回復する",
-            "lines": ["毎秒1,234.6のライフを自動回復する"],
+            "text": "毎秒1,234.5のライフを自動回復する",
+            "lines": ["毎秒1,234.5のライフを自動回復する"],
             "textKind": "option-sentence"
           }
         ],
@@ -3214,8 +3214,8 @@
             "modifierId": "amulet:suffix:of-convalescence",
             "affixType": "SUFFIX",
             "fractured": false,
-            "text": "Regeneras 1234,6 de vida por segundo",
-            "lines": ["Regeneras 1234,6 de vida por segundo"],
+            "text": "Regeneras 1234,5 de vida por segundo",
+            "lines": ["Regeneras 1234,5 de vida por segundo"],
             "textKind": "option-sentence"
           }
         ],
@@ -3233,8 +3233,8 @@
             "modifierId": "amulet:suffix:of-convalescence",
             "affixType": "SUFFIX",
             "fractured": false,
-            "text": "Регенерация 1 234,6 здоровья в секунду",
-            "lines": ["Регенерация 1 234,6 здоровья в секунду"],
+            "text": "Регенерация 1 234,5 здоровья в секунду",
+            "lines": ["Регенерация 1 234,5 здоровья в секунду"],
             "textKind": "option-sentence"
           }
         ],
@@ -3252,8 +3252,8 @@
             "modifierId": "amulet:suffix:of-convalescence",
             "affixType": "SUFFIX",
             "fractured": false,
-            "text": "ฟื้นฟูพลังชีวิต 1,234.6 ต่อวินาที",
-            "lines": ["ฟื้นฟูพลังชีวิต 1,234.6 ต่อวินาที"],
+            "text": "ฟื้นฟูพลังชีวิต 1,234.5 ต่อวินาที",
+            "lines": ["ฟื้นฟูพลังชีวิต 1,234.5 ต่อวินาที"],
             "textKind": "option-sentence"
           }
         ],
@@ -3271,8 +3271,8 @@
             "modifierId": "amulet:suffix:of-convalescence",
             "affixType": "SUFFIX",
             "fractured": false,
-            "text": "12,345.7 Life Regeneration per second",
-            "lines": ["12,345.7 Life Regeneration per second"],
+            "text": "12,345.6 Life Regeneration per second",
+            "lines": ["12,345.6 Life Regeneration per second"],
             "textKind": "option-sentence"
           }
         ],
@@ -3290,8 +3290,8 @@
             "modifierId": "amulet:suffix:of-convalescence",
             "affixType": "SUFFIX",
             "fractured": false,
-            "text": "1초마다 생명력 12,345.7 재생",
-            "lines": ["1초마다 생명력 12,345.7 재생"],
+            "text": "1초마다 생명력 12,345.6 재생",
+            "lines": ["1초마다 생명력 12,345.6 재생"],
             "textKind": "option-sentence"
           }
         ],
@@ -3309,8 +3309,8 @@
             "modifierId": "amulet:suffix:of-convalescence",
             "affixType": "SUFFIX",
             "fractured": false,
-            "text": "生命每秒再生 12,345.7",
-            "lines": ["生命每秒再生 12,345.7"],
+            "text": "生命每秒再生 12,345.6",
+            "lines": ["生命每秒再生 12,345.6"],
             "textKind": "option-sentence"
           }
         ],
@@ -3328,8 +3328,8 @@
             "modifierId": "amulet:suffix:of-convalescence",
             "affixType": "SUFFIX",
             "fractured": false,
-            "text": "12,345.7每秒生命回復",
-            "lines": ["12,345.7每秒生命回復"],
+            "text": "12,345.6每秒生命回復",
+            "lines": ["12,345.6每秒生命回復"],
             "textKind": "option-sentence"
           }
         ],
@@ -3347,8 +3347,8 @@
             "modifierId": "amulet:suffix:of-convalescence",
             "affixType": "SUFFIX",
             "fractured": false,
-            "text": "毎秒12,345.7のライフを自動回復する",
-            "lines": ["毎秒12,345.7のライフを自動回復する"],
+            "text": "毎秒12,345.6のライフを自動回復する",
+            "lines": ["毎秒12,345.6のライフを自動回復する"],
             "textKind": "option-sentence"
           }
         ],
@@ -3366,8 +3366,8 @@
             "modifierId": "amulet:suffix:of-convalescence",
             "affixType": "SUFFIX",
             "fractured": false,
-            "text": "Regeneras 12.345,7 de vida por segundo",
-            "lines": ["Regeneras 12.345,7 de vida por segundo"],
+            "text": "Regeneras 12.345,6 de vida por segundo",
+            "lines": ["Regeneras 12.345,6 de vida por segundo"],
             "textKind": "option-sentence"
           }
         ],
@@ -3385,8 +3385,8 @@
             "modifierId": "amulet:suffix:of-convalescence",
             "affixType": "SUFFIX",
             "fractured": false,
-            "text": "Регенерация 12 345,7 здоровья в секунду",
-            "lines": ["Регенерация 12 345,7 здоровья в секунду"],
+            "text": "Регенерация 12 345,6 здоровья в секунду",
+            "lines": ["Регенерация 12 345,6 здоровья в секунду"],
             "textKind": "option-sentence"
           }
         ],
@@ -3404,8 +3404,8 @@
             "modifierId": "amulet:suffix:of-convalescence",
             "affixType": "SUFFIX",
             "fractured": false,
-            "text": "ฟื้นฟูพลังชีวิต 12,345.7 ต่อวินาที",
-            "lines": ["ฟื้นฟูพลังชีวิต 12,345.7 ต่อวินาที"],
+            "text": "ฟื้นฟูพลังชีวิต 12,345.6 ต่อวินาที",
+            "lines": ["ฟื้นฟูพลังชีวิต 12,345.6 ต่อวินาที"],
             "textKind": "option-sentence"
           }
         ],

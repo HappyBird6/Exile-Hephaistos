@@ -55,7 +55,7 @@ it('applies all declared tag rules without changing original rolls or feeding am
       definition(['physical'], stat),
       item.explicits[0]!.values,
     )[stat],
-  ).toBe(17.25)
+  ).toBe(17)
   expect(
     modifierMagnitudeValues(item, definition(['physical']), { value: 100 })
       .value,

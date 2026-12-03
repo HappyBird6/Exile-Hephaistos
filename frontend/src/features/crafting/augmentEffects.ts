@@ -22,6 +22,23 @@ const source = templates as Record<
   { ordinary: Effects; bonded: Effects }
 >
 
+/** Keep decimal arithmetic for source-marked values so 100 × 1.15 cannot truncate to 114. */
+function scaledAugmentNumber(value: string, multiplier: number): string {
+  const [mantissa, exponent = '0'] = String(multiplier).split('e')
+  const places = (number: string) => number.split('.')[1]?.length ?? 0
+  const digits = value.includes('.') ? 1 : 0
+  const power = Number(exponent) - places(mantissa!) - places(value) + digits
+  const product =
+    BigInt(mantissa!.replace('.', '')) * BigInt(value.replace('.', ''))
+  const kept =
+    power >= 0
+      ? product * 10n ** BigInt(power)
+      : product / 10n ** BigInt(-power)
+  if (!digits || kept % 10n === 0n) return String(kept / (digits ? 10n : 1n))
+  const abs = kept < 0n ? -kept : kept
+  return `${kept < 0n ? '-' : ''}${abs / 10n}.${abs % 10n}`
+}
+
 /** Only source-marked effect values scale; durations/conditions outside mod-value spans stay intact. */
 export function renderAugmentEffect(
   effect: Effect,
@@ -29,7 +46,7 @@ export function renderAugmentEffect(
 ): string {
   return effect.template.replace(/\{v(\d+)\}/g, (_, index: string) =>
     effect.values[Number(index)]!.replace(/-?\d+(?:\.\d+)?/g, (value) =>
-      multiplier === 1 ? value : String(Math.round(Number(value) * multiplier)),
+      multiplier === 1 ? value : scaledAugmentNumber(value, multiplier),
     ),
   )
 }
@@ -93,7 +110,7 @@ export function installedAugmentEffects(
             .reduce(
               (sum, a) =>
                 sum +
-                Math.round(
+                Math.trunc(
                   (augmentRule(a.augmentId).runeEffectPercent ?? 0) *
                     genericMultiplier,
                 ),
@@ -139,7 +156,7 @@ export function installedAugmentEffects(
       const text = raw?.[locale]
       const scale = (value: string) =>
         value.replace(/-?\d+(?:\.\d+)?/g, (n) =>
-          multiplier === 1 ? n : String(Math.round(Number(n) * multiplier)),
+          multiplier === 1 ? n : scaledAugmentNumber(n, multiplier),
         )
       return raw?.en
         ? [
@@ -168,7 +185,7 @@ export function observedAugmentEffects(
     (state.installedAugments ?? []).reduce(
       (sum, a) =>
         sum +
-        Math.round((augmentRule(a.augmentId).runeEffectPercent ?? 0) * generic),
+        Math.trunc((augmentRule(a.augmentId).runeEffectPercent ?? 0) * generic),
       0,
     ) /
       100
@@ -176,9 +193,7 @@ export function observedAugmentEffects(
   const effects = (state.observations?.augmentEffects ?? []).map((text) =>
     ratio === 1
       ? text
-      : text.replace(/-?\d+(?:\.\d+)?/g, (n) =>
-          String(Math.round(Number(n) * ratio)),
-        ),
+      : text.replace(/-?\d+(?:\.\d+)?/g, (n) => scaledAugmentNumber(n, ratio)),
   )
   const renderedBonded = installedAugmentEffects(
     state,

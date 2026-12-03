@@ -119,7 +119,7 @@ it('accepts reviewed Sapphire removal and source-range reroll while preserving t
           next.explicits[0]!.values,
           next.catalystQuality,
         ).values.display_cast_speed_percent,
-      ).toBe(5)
+      ).toBe(4)
       expect(next.explicits[0]!.values.display_cast_speed_percent).toBe(4)
     }
   }
@@ -211,7 +211,7 @@ it('scales the actual matching suffix once and honestly leaves other types witho
     )
     const matching = ['SIBILANT', 'SKITTERING'].includes(type)
     expect(result.status).toBe(matching ? 'SCALED_INTEGER' : 'NO_MATCH')
-    expect(result.values.display_cast_speed_percent).toBe(matching ? 4 : 3)
+    expect(result.values.display_cast_speed_percent).toBe(3)
     expect(root.explicits[0]!.values.display_cast_speed_percent).toBe(3)
   }
 })

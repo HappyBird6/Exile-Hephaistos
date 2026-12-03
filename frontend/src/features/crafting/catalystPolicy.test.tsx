@@ -11,10 +11,10 @@ import { initialFixture } from '../../shared/test/craftingFixtures'
 import { catalystProjection } from './catalystQuality'
 import { ItemCard } from './ItemCard'
 
-it('uses one replaceable signed half-up quality ratio policy', () => {
-  expect(roundQualityRatio(3480n, 100n)).toBe(35)
-  expect(roundQualityRatio(3450n, 100n)).toBe(35)
-  expect(roundQualityRatio(-3450n, 100n)).toBe(-35)
+it('uses one replaceable signed truncating quality ratio policy', () => {
+  expect(roundQualityRatio(3480n, 100n)).toBe(34)
+  expect(roundQualityRatio(3450n, 100n)).toBe(34)
+  expect(roundQualityRatio(-3450n, 100n)).toBe(-34)
   expect(roundQualityRatio(3449n, 100n)).toBe(34)
 })
 it('connects all 26 stable catalyst identities to distinct actions', () => {
@@ -38,7 +38,7 @@ it('derives from canonical rolls once when quality types change repeatedly', () 
     expect(
       catalystProjection(definition, values, { type: 'FLESH', amount: 20 })
         .values,
-    ).toEqual({ base_maximum_life: 35 })
+    ).toEqual({ base_maximum_life: 34 })
     expect(
       catalystProjection(definition, values, { type: 'NEURAL', amount: 20 })
         .values,

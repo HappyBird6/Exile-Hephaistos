@@ -6,7 +6,7 @@ export function formatAttributeNumber(
   locale = getLocale(),
 ): string {
   return attributeFormat(locale).number.format(
-    Math.abs(value) < 0.05 ? 0 : value,
+    Math.abs(value) < 0.1 ? 0 : value,
   )
 }
 
@@ -14,7 +14,10 @@ const escapePattern = (value: string) =>
   value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
 
 function createAttributeFormat(locale: Locale) {
-  const number = new Intl.NumberFormat(locale, { maximumFractionDigits: 1 })
+  const number = new Intl.NumberFormat(locale, {
+    maximumFractionDigits: 1,
+    roundingMode: 'trunc',
+  } as Intl.NumberFormatOptions)
   const parts = number.formatToParts(12345.6)
   const decimal = parts.find((part) => part.type === 'decimal')!.value
   const group = parts.find((part) => part.type === 'group')?.value
@@ -35,7 +38,7 @@ function attributeFormat(locale: Locale) {
   return format
 }
 
-/** Round decimal spans, keeping integers, units, ranges and surrounding text intact. */
+/** Truncate decimal spans, keeping integers, units, ranges and surrounding text intact. */
 export function formatAttributeText(
   text: string,
   locale = getLocale(),
@@ -47,10 +50,7 @@ export function formatAttributeText(
     pattern,
     (_match, sign: string, whole: string, fraction: string) => {
       const digits = group ? whole.replaceAll(group, '') : whole
-      const tenths =
-        BigInt(digits) * 10n +
-        BigInt(fraction[0]!) +
-        (Number(fraction[1] ?? 0) >= 5 ? 1n : 0n)
+      const tenths = BigInt(digits) * 10n + BigInt(fraction[0]!)
       const integer = output.number.format(tenths / 10n)
       const remainder = tenths % 10n
       return (

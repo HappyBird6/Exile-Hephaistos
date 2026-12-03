@@ -99,7 +99,8 @@ public final class ModifierMagnitudes {
       String stat,
       boolean implicit) {
     return QualitySanctification.value(state, modifier, stat, implicit)
-        .multiply(factor(state, definition, implicit));
+        .multiply(factor(state, definition, implicit))
+        .setScale(0, java.math.RoundingMode.DOWN);
   }
 
   public static boolean rawMetadata(com.poe2craft.shared.item.text.ItemModels.TextLine metadata) {

@@ -34,8 +34,7 @@ import org.junit.jupiter.api.Test;
  *       결과·보존 상태를 기대값과 비교한다.
  *   <li>{@code catalystSetsMaximumReplacesTypeAndPreservesOriginalsAndOmensWithoutDrawing()}: 이름에
  *       명시한 시나리오의 실제 결과·보존 상태를 기대값과 비교한다. 사용하는 예외: {@code AssertionError}.
- *   <li>{@code provisionalRoundingUsesHalfUpForSignedRatios()}: 이름에 명시한 시나리오의 실제 결과·보존 상태를 기대값과
- *       비교한다.
+ *   <li>{@code qualityTruncatesSignedRatios()}: 이름에 명시한 시나리오의 실제 결과·보존 상태를 기대값과 비교한다.
  *   <li>{@code maximumCapRemovalClampsUnderDeclaredSimulatorPolicy()}: 이름에 명시한 시나리오의 실제 결과·보존 상태를
  *       기대값과 비교한다.
  *   <li>{@code ringIntegerImplicitCanBeDisplayedWhileBeltCapStaysUnknown()}: 이름에 명시한 시나리오의 실제 결과·보존
@@ -76,7 +75,7 @@ class CatalystQualityTest {
             .findFirst()
             .orElseThrow();
     assertThat(result.originalValues()).containsEntry("base_maximum_life", 29L);
-    assertThat(result.displayedValues()).containsEntry("base_maximum_life", 35L);
+    assertThat(result.displayedValues()).containsEntry("base_maximum_life", 34L);
     assertThat(result.status()).isEqualTo("SCALED_INTEGER");
     assertThat(item.explicits()).isEqualTo(copy);
     assertThat(new ItemStateValidator(catalog).validate(item)).isEmpty();
@@ -175,16 +174,16 @@ class CatalystQualityTest {
   }
 
   @Test
-  void provisionalRoundingUsesHalfUpForSignedRatios() {
+  void qualityTruncatesSignedRatios() {
     var denominator = java.math.BigInteger.valueOf(100);
     assertThat(QualityRoundingPolicy.roundRatio(java.math.BigInteger.valueOf(3480), denominator))
-        .isEqualTo(35);
+        .isEqualTo(34);
     assertThat(QualityRoundingPolicy.roundRatio(java.math.BigInteger.valueOf(150), denominator))
-        .isEqualTo(2);
+        .isEqualTo(1);
     assertThat(QualityRoundingPolicy.roundRatio(java.math.BigInteger.valueOf(-150), denominator))
-        .isEqualTo(-2);
+        .isEqualTo(-1);
     assertThat(QualityRoundingPolicy.roundRatio(java.math.BigInteger.valueOf(4060), denominator))
-        .isEqualTo(41);
+        .isEqualTo(40);
   }
 
   @Test
