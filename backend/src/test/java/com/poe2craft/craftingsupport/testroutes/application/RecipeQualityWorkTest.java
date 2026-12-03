@@ -103,6 +103,47 @@ class RecipeQualityWorkTest {
             });
   }
 
+  @Test
+  void repeatsChaosDirectlyOnTheSpentQualityCap() {
+    var base = fixture.item(ItemState.Rarity.RARE, QualityLimitRules.BREACH_ID);
+    var start =
+        new ItemState(
+            base.snapshotId(),
+            base.baseItemId(),
+            base.itemLevel(),
+            base.rarity(),
+            base.implicits(),
+            base.explicits(),
+            Set.of(),
+            null,
+            new CatalystQuality(CatalystQuality.Type.FLESH, 40));
+    var card = new RouteCards.Card(List.of(baseOption(1, fixture.life)), 0);
+    var found =
+        RecipeRoutePlanner.calculate(
+            fixture.workbench, start, List.of(card), s -> true, 12000, true, 40);
+    var repeats =
+        found.routes().stream().filter(route -> route.steps().getLast().repeatUntilHit()).toList();
+    assertThat(repeats)
+        .isNotEmpty()
+        .allSatisfy(
+            route -> {
+              assertThat(route.steps())
+                  .extracting(RecipeRoutePlanner.Step::action)
+                  .containsExactly("CHAOS");
+              assertThat(route.steps().getFirst().omens()).isEmpty();
+              assertThat(route.probability()).isOne();
+              var last = found.states().get(route.stateIndices().getLast());
+              assertThat(last.catalystQuality()).isEqualTo(start.catalystQuality());
+              assertThat(last.explicits())
+                  .extracting(ModifierInstance::modifierId)
+                  .containsExactly(fixture.life);
+              var replay =
+                  RecipeRoutePlanner.evaluateFixed(
+                      fixture.workbench, start, card, s -> true, 12000, true, 40, route.steps());
+              assertThat(replay.routes().getFirst().steps()).isEqualTo(route.steps());
+            });
+  }
+
   /** 단독 소멸은 전체 제거 후보를 세고, 접미가 있어서 제거 확률이 실제로 달라지는 경우에만 좌측 징조를 추가한다. */
   @Test
   void annulmentUsesTheActualCapRemovalPoolAndOnlyMeaningfulDirection() {

@@ -1805,8 +1805,7 @@ public final class RecipeRoutePlanner {
               && !fracturedDuringRoute
               && item.explicits().stream()
                   .noneMatch(m -> !m.fractured() && lowIds.contains(m.modifierId()));
-      boolean repeat =
-          seeking && !(capPresent && temporaryQualityCap) && OneOptionPreparation.ready(item);
+      boolean repeat = seeking && !(needsQuality && capPresent) && OneOptionPreparation.ready(item);
       var choices =
           new ArrayList<>(
               moves.choices(
@@ -1882,7 +1881,15 @@ public final class RecipeRoutePlanner {
                                     && c.move().equals(q.move())));
         choices.addAll(0, qualityAdditions);
       }
-      if (needsCleanup) {
+      // 품질 작업이 끝나고 상한이 유일한 교체 슬롯이면 첫 카오스가 그 상한을 제거한다.
+      // 예전 고정 기록에서 소멸을 지정했다면 원래 정리 순서도 계속 재생한다.
+      boolean repeatCleansCap =
+          needsCleanup
+              && repeat
+              && choices.stream()
+                  .anyMatch(c -> c.move().action().equals("CHAOS") && c.move().omens().isEmpty())
+              && (required == null || required.repeatingChaos());
+      if (needsCleanup && !repeatCleansCap) {
         boolean firstChaosAvailable =
             !hadChaos
                 && !lowIds.isEmpty()
@@ -2027,7 +2034,7 @@ public final class RecipeRoutePlanner {
                           qualityCatalyst == null
                               ? RecipeMoves.QUALITY_WORK
                               : qualityCatalyst.name()));
-        } else if (needsCleanup) {
+        } else if (needsCleanup && !repeatCleansCap) {
           choices.removeIf(c -> c.purpose() != Purpose.QUALITY_CAP_REMOVAL);
         } else if (item.desecrated().isEmpty()) {
           choices.removeIf(
@@ -3511,7 +3518,10 @@ public final class RecipeRoutePlanner {
                   choice.eligibleTiers().contains(m.modifierId())
                       && !before.containsValue(m.modifierId()));
     }
-    if (Objects.equals(minimumQuality, 40) && removedCap) return false;
+    if (Objects.equals(minimumQuality, 40)
+        && removedCap
+        && !(choice.move().omens().isEmpty()
+            && RecipeMoves.baseMove(choice.move()).action().equals("CHAOS"))) return false;
     if (choice.purpose() == Purpose.QUALITY_CLEAR || choice.purpose() == Purpose.OPEN_SLOT) {
       return !Collections.disjoint(choice.eligibleTiers(), outcome.removedModifierIds());
     }
