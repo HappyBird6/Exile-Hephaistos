@@ -778,9 +778,7 @@ class TestRouteControllerTest {
         .andExpect(jsonPath("$.routes[0].steps").isEmpty());
 
     ((ObjectNode) input.at("/goal/general")).putObject("layout").put("minFreeSuffixes", 3);
-    request(input)
-        .andExpect(status().isOk())
-        .andExpect(jsonPath("$.routes").isEmpty());
+    request(input).andExpect(status().isOk()).andExpect(jsonPath("$.routes").isEmpty());
   }
 
   /** 기존 최소 품질 요청도 활성 옵션의 원래 수치와 함께 판정한다. */
