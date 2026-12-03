@@ -4,6 +4,7 @@ import terms from '../../shared/i18n/gameTerms.json'
 import catalog from '../../shared/i18n/modifierTemplates.json'
 import {
   locales,
+  type Locale,
   formatNumber,
   gameName,
   matchesGameName,
@@ -26,6 +27,11 @@ const bindings: Record<string, DisplayBinding> = Object.fromEntries(
     ([id]) => !id.startsWith('reveal:'),
   ),
 )
+function expectedProjection(raw: number, divisor: number, locale: Locale) {
+  const tenths = Math.trunc((raw * 10) / divisor)
+  return formatNumber(tenths === 0 ? 0 : tenths / 10, {}, locale)
+}
+
 describe('remaining display coverage', () => {
   it('preserves historical compounds and renders new Staff bindings at min/middle/max in all locales', () => {
     const allCompound = Object.entries(bindings).filter(
@@ -99,11 +105,7 @@ describe('remaining display coverage', () => {
           )
           for (const s of b.valueStats!)
             expect(text).toContain(
-              formatNumber(
-                values[s.id]! / s.divisor,
-                { maximumFractionDigits: 1 },
-                locale,
-              ),
+              expectedProjection(values[s.id]!, s.divisor, locale),
             )
         }
         expect(JSON.stringify({ d, values })).toBe(before)
@@ -221,9 +223,9 @@ describe('remaining display coverage', () => {
           expect(text).not.toMatch(/source units|\{v\d+\}| = /)
           if (b.valueStats?.length || b.template.includes('{v0}'))
             expect(text).toContain(
-              formatNumber(
-                value / (b.valueStats?.[0]?.divisor ?? 1),
-                { maximumFractionDigits: 1 },
+              expectedProjection(
+                value,
+                b.valueStats?.[0]?.divisor ?? 1,
                 locale,
               ),
             )
