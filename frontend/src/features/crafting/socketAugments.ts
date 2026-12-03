@@ -152,6 +152,9 @@ export async function installAugment(
   ].sort((a, b) => a.slotIndex - b.slotIndex)
   const expected = { ...state, installedAugments: installed }
   if (
+    (result.compatibilityId !== undefined &&
+      (typeof result.compatibilityId !== 'string' ||
+        !result.compatibilityId)) ||
     result.rulesetIdentity !== identity ||
     !result.applied ||
     result.action !== 'INSTALL_AUGMENT' ||

@@ -3,7 +3,11 @@ import './session-continuation.css'
 import { useQuery } from '@tanstack/react-query'
 import { useI18n } from '../../../shared/i18n/i18n'
 import type { Initial } from '../craftingApi'
-import type { Film, Frame } from '../workbenchHistory'
+import {
+  frameCompatibilityId,
+  type Film,
+  type Frame,
+} from '../workbenchHistory'
 import {
   checkSessionCompatibility,
   type SessionCompatibility,
@@ -28,6 +32,7 @@ export function SessionContinuation({
   const descriptionId = useId()
   const { locale } = useI18n()
   const text = referenceMessages[locale]
+  const previousKey = frameCompatibilityId(film, frame)
   const check = useQuery({
     queryKey: [
       'crafting',
@@ -35,14 +40,14 @@ export function SessionContinuation({
       initial.rulesetIdentity,
       film.id,
       frame,
-      film.compatibilityId,
+      previousKey,
     ],
     queryFn: ({ signal }) =>
       checkSessionCompatibility(
         initial,
         frame.state,
         frame.abyss,
-        film.compatibilityId,
+        previousKey,
         signal,
       ),
     retry: false,

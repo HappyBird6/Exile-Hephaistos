@@ -954,6 +954,9 @@ function ReadyCraftingPage({
         session.frames[session.frames.length - 1] = {
           ...session.frames.at(-1)!,
           state: final.state,
+          ...(final.compatibilityId
+            ? { compatibilityId: final.compatibilityId }
+            : {}),
           ...(final.abyss ? { abyss: final.abyss } : {}),
         }
         session.title = Array.from(plannedFilm.title ?? '')
@@ -1854,7 +1857,7 @@ function ReadyCraftingPage({
             filmId(),
             result.catalog.rulesetIdentity,
             text,
-            result.catalog.compatibilityId,
+            result.compatibilityId,
           ),
           nextRevision,
           true,

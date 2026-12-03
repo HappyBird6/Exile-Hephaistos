@@ -20,7 +20,12 @@ export type RouteDestination = 'library' | 'simulation' | 'community'
 function recipeContent(film: Film) {
   return canonical([
     film.rulesetIdentity,
-    film.frames,
+    film.frames.map((frame) => {
+      if (!frame.compatibilityId) return frame
+      const content = { ...frame }
+      delete content.compatibilityId
+      return content
+    }),
     ...(film.projectedRouteChance ? [film.projectedRouteChance] : []),
   ])
 }

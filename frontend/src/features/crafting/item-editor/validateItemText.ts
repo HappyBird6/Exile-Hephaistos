@@ -9,6 +9,7 @@ import type { Initial } from '../craftingApi'
 import { ItemTextApiError, maxItemTextBytes, parsedItem } from '../itemTextApi'
 import { verifyTextMapping } from '../workbenchApi'
 import type { ConcreteItem } from '../workbenchApi'
+import { hasSamplingAugment } from '../augmentRules'
 import { verifiedHistoryState } from '../workbenchHistory'
 
 export type ItemTextProblem = {
@@ -19,7 +20,13 @@ export type ItemTextProblem = {
 }
 
 export type ValidatedItemText =
-  | { ok: true; state: ConcreteItem; catalog: Initial; base: WorkbenchBaseKey }
+  | {
+      ok: true
+      compatibilityId?: string
+      state: ConcreteItem
+      catalog: Initial
+      base: WorkbenchBaseKey
+    }
   | { ok: true; observed: Item; catalog: Initial; base: WorkbenchBaseKey }
   | { ok: false; problems: ItemTextProblem[] }
 
@@ -131,7 +138,23 @@ export async function validateItemText({
       }
     if (!verifiedHistoryState(mapped.state, catalog))
       return { ok: false, problems: [{ code: 'error.mapping_verify' }] }
-    return { ok: true, state: mapped.state, catalog, base }
+    const compatibilityId =
+      prepared.compatibilityId === undefined &&
+      !hasSamplingAugment(mapped.state)
+        ? catalog.compatibilityId
+        : prepared.compatibilityId
+    if (
+      compatibilityId !== undefined &&
+      (typeof compatibilityId !== 'string' || !compatibilityId)
+    )
+      throw new ItemTextApiError('INVALID_API_RESPONSE')
+    return {
+      ok: true,
+      state: mapped.state,
+      catalog,
+      base,
+      ...(compatibilityId ? { compatibilityId } : {}),
+    }
   } catch (error) {
     if (signal.aborted) throw error
     const code: MessageKey =

@@ -2,7 +2,7 @@ import { accountScope } from '../../account/auth'
 import { scopedStorage } from '../../account/storageScope'
 import { sameItemState } from '../crafting-state/itemIdentity'
 import type { Film } from '../workbenchHistory'
-import { validStoredFilm } from '../workbenchHistory'
+import { frameCompatibilityId, validStoredFilm } from '../workbenchHistory'
 import { useSyncExternalStore } from 'react'
 export const baseFavoritesKey = 'hephaistos.workbench.base-favorites.v1'
 const listeners = new Set<() => void>()
@@ -34,13 +34,18 @@ export function readBaseFavorites(raw: string | null): Film[] {
 export function favoriteCheckpoint(film: Film): Film {
   const last = film.frames.at(-1)
   if (!last) throw Error('Empty session')
+  const key = frameCompatibilityId(film, last)
+  const metadata = { ...film }
+  delete metadata.compatibilityId
   return structuredClone({
-    ...film,
+    ...metadata,
+    ...(key ? { compatibilityId: key } : {}),
     id: crypto.randomUUID(),
     createdAt: new Date().toISOString(),
     frames: [
       {
         state: last.state,
+        ...(key ? { compatibilityId: key } : {}),
         action: null,
         ...(last.rulesetIdentity
           ? { rulesetIdentity: last.rulesetIdentity }

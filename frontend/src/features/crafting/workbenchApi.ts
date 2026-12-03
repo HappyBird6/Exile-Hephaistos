@@ -151,6 +151,7 @@ export interface RollAssumption {
   ratioTick?: number | null
 }
 export interface AppliedItem {
+  compatibilityId?: string
   rulesetIdentity: string
   qualityLimit?: QualityLimit | null
   ruleVersion: string

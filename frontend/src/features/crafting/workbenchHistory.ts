@@ -2,6 +2,7 @@ import {
   observedSanctified,
   validSanctification,
 } from './sanctification/sanctification'
+import { hasSamplingAugment } from './augmentRules'
 import { repeatContract } from '../../shared/contracts/public'
 import { revealAction } from './abyss-workbench/revealAction'
 import type { AbyssState } from './crafting-state/types'
@@ -151,6 +152,7 @@ export type AcquisitionPreview = {
   dummyId?: string
 }
 export type Frame = {
+  compatibilityId?: string
   [acquisitionPreview]?: AcquisitionPreview
   /** 공개 확률이 미확정인 빛·소멸·뼈 반복의 전체 공개 한도다. */
   projectedRevealLimit?: number
@@ -540,6 +542,9 @@ export function validStoredFilm(film: Film): boolean {
     film.frames.every(
       (frame, index) =>
         frame &&
+        (frame.compatibilityId === undefined ||
+          (typeof frame.compatibilityId === 'string' &&
+            frame.compatibilityId.length > 0)) &&
         typeof frame.state === 'object' &&
         frame.state !== null &&
         (frame.action === null || typeof frame.action === 'string') &&
@@ -646,6 +651,35 @@ export class LocalFilmRepository implements FilmRepository {
   }
 }
 
+/** A saved key belongs to its frame and the uninterrupted crafting steps following it. */
+export function frameCompatibilityId(
+  film: Pick<Film, 'compatibilityId'> & Partial<Pick<Film, 'frames'>>,
+  frame: Frame,
+): string | undefined {
+  if (frame.compatibilityId) return frame.compatibilityId
+  const frames = film.frames
+  if (!frames) return undefined
+  for (let i = frames.indexOf(frame); i >= 0; i--) {
+    const step = frames[i]!
+    if (step.rulesetIdentity !== frame.rulesetIdentity) return undefined
+    if (step.compatibilityId) return step.compatibilityId
+    if (step.action === 'INSTALL_AUGMENT') return undefined
+    if (i === 0)
+      return hasSamplingAugment(step.state) ? undefined : film.compatibilityId
+    const current = step.state.installedAugments ?? []
+    const prior = frames[i - 1]!.state.installedAugments ?? []
+    if (
+      current.length !== prior.length ||
+      current.some(
+        (a, j) =>
+          a.augmentId !== prior[j]?.augmentId ||
+          a.slotIndex !== prior[j]?.slotIndex,
+      )
+    )
+      return undefined
+  }
+  return undefined
+}
 export function startFilm(
   films: Films,
   root: ConcreteItem,
@@ -674,7 +708,12 @@ export function startFilm(
         updatedAt: new Date().toISOString(),
         ...(sourceDocument !== undefined ? { sourceDocument } : {}),
         frames: [
-          { state: structuredClone(root), action: null, rulesetIdentity },
+          {
+            state: structuredClone(root),
+            action: null,
+            rulesetIdentity,
+            ...(compatibilityId ? { compatibilityId } : {}),
+          },
         ],
       },
     ],
@@ -701,11 +740,18 @@ export function forkFilm(
     id,
     rulesetIdentity,
     matches ? source?.sourceDocument : undefined,
-    matches ? (source.compatibilityId ?? compatibilityId) : compatibilityId,
+    matches
+      ? frameCompatibilityId(source, source.frames[films.cursor]!)
+      : hasSamplingAugment(before)
+        ? undefined
+        : compatibilityId,
   )
   if (source && matches) {
     const created = currentFilm(next)!
     created.frames = structuredClone(source.frames.slice(0, films.cursor + 1))
+    const rootKey = frameCompatibilityId(source, source.frames[0]!)
+    if (rootKey) created.frames[0]!.compatibilityId = rootKey
+    else delete created.compatibilityId
     if (
       source.projectedRouteChance &&
       created.frames.length === source.frames.length
@@ -795,6 +841,9 @@ export function recordCraft(
     ...active.frames,
     {
       state: structuredClone(result.state),
+      ...(result.action === 'INSTALL_AUGMENT' && result.compatibilityId
+        ? { compatibilityId: result.compatibilityId }
+        : {}),
       ...(abyss ? { abyss: structuredClone(abyss) } : {}),
       rulesetIdentity: result.rulesetIdentity,
       action: result.action,

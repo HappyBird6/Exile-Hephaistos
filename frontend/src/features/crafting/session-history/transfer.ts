@@ -97,6 +97,9 @@ export function validateDocument<F extends string>(
     !d.film.frames.every(
       (f) =>
         f &&
+        (f.compatibilityId === undefined ||
+          (typeof f.compatibilityId === 'string' &&
+            f.compatibilityId.length > 0)) &&
         (f.projectedChance === undefined ||
           validStepChance(f.projectedChance)) &&
         (f.projectedOmenOutcomes === undefined ||

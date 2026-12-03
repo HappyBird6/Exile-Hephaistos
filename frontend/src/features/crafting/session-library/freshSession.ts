@@ -1,7 +1,11 @@
 import type { Initial } from '../craftingApi'
 import type { Film, Films, Frame } from '../workbenchHistory'
-import { startFilm, currentFilm } from '../workbenchHistory'
-import { verifiedHistoryState } from '../workbenchHistory'
+import {
+  startFilm,
+  currentFilm,
+  frameCompatibilityId,
+  verifiedHistoryState,
+} from '../workbenchHistory'
 import { hasSamplingAugment } from '../augmentRules'
 import { checkSessionCompatibility } from '../workbenchReferenceApi'
 /** The search wire may omit untouched equipment quality. The manual checkpoint records the catalog's initial zero. */
@@ -36,7 +40,7 @@ export async function freshSession(
       catalog,
       state,
       abyss,
-      source.compatibilityId,
+      frameCompatibilityId(source, frame),
       signal,
     )
     if (!checked.compatible || !checked.state || !checked.compatibilityId)
