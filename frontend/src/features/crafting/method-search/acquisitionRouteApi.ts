@@ -117,17 +117,7 @@ export function acquisitionRouteQuery(request: CreateRequest | null) {
       ...(request?.qualityCatalyst ? [request.qualityCatalyst] : []),
     ],
     queryFn: request
-      ? ({ signal, client }) => {
-          const key = ['support-progress', request.clientRequestId]
-          client.setQueryDefaults(['support-progress'], { gcTime: 0 })
-          client.setQueryData(key, [] as AcquisitionRoute[])
-          return loadAcquisitionRoutes(request, signal, (batch) =>
-            client.setQueryData<AcquisitionRoute[]>(key, (previous) => [
-              ...(previous ?? []),
-              ...batch,
-            ]),
-          )
-        }
+      ? ({ signal }) => loadAcquisitionRoutes(request, signal)
       : skipToken,
     staleTime: Infinity,
     retry: false,
@@ -137,68 +127,24 @@ export function acquisitionRouteQuery(request: CreateRequest | null) {
 export async function loadAcquisitionRoutes(
   request: CreateRequest,
   signal: AbortSignal,
-  onProgress?: (routes: AcquisitionRoute[]) => void,
 ): Promise<AcquisitionResult> {
   const { item, provenance } = request.start
-  const token = crypto.randomUUID()
-  let offset = 0
-  const polls = new AbortController()
-  let timer: ReturnType<typeof setTimeout>
-  async function poll() {
-    try {
-      const response = await craftingFetch(
-        '/api/v1/crafting/support/goal-filters/test-routes/progress?offset=' +
-          offset,
-        {
-          signal: polls.signal,
-          headers: {
-            ...rulesetHeaders(provenance.rulesetIdentity),
-            'X-Route-Progress': token,
-          },
-          cache: 'no-store',
-        },
-      )
-      if (response.ok) {
-        verifyRulesetResponse(response, provenance.rulesetIdentity)
-        const batch: AcquisitionRoute[] = await response.json()
-        if (
-          !polls.signal.aborted &&
-          !signal.aborted &&
-          Array.isArray(batch) &&
-          batch.length
-        ) {
-          onProgress?.(batch)
-          offset += batch.length
-        }
-      }
-    } catch {
-      /* The original request still delivers its complete result. */
-    }
-    if (!polls.signal.aborted && !signal.aborted) timer = setTimeout(poll, 5000)
-  }
-  if (onProgress) timer = setTimeout(poll, 5000)
-  try {
-    const response = await craftingFetch(
-      '/api/v1/crafting/support/goal-filters/test-routes',
-      {
-        method: 'POST',
-        signal,
-        headers: {
-          ...rulesetHeaders(provenance.rulesetIdentity),
-          ...(onProgress ? { 'X-Route-Progress': token } : {}),
-        },
-        body: JSON.stringify({
-          item,
-          goal: request.goal,
-          qualityCatalyst: request.qualityCatalyst,
-        }),
+  const response = await craftingFetch(
+    '/api/v1/crafting/support/goal-filters/test-routes',
+    {
+      method: 'POST',
+      signal,
+      headers: {
+        ...rulesetHeaders(provenance.rulesetIdentity),
       },
-    )
-    return await readAcquisitionResponse(response, request)
-  } finally {
-    clearTimeout(timer!)
-    polls.abort()
-  }
+      body: JSON.stringify({
+        item,
+        goal: request.goal,
+        qualityCatalyst: request.qualityCatalyst,
+      }),
+    },
+  )
+  return await readAcquisitionResponse(response, request)
 }
 
 export async function readAcquisitionResponse(

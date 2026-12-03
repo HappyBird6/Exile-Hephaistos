@@ -1,12 +1,7 @@
 import { priceMessages } from '../currency-prices/messages'
 import { supportLayoutMessages } from '../supportLayoutMessages'
 import { resolveRoute, useRouteKeys } from './routeIdentity'
-import {
-  skipToken,
-  useQueries,
-  useQuery,
-  useQueryClient,
-} from '@tanstack/react-query'
+import { useQueries, useQuery, useQueryClient } from '@tanstack/react-query'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { gameName, getLocale, useI18n } from '../../../shared/i18n/i18n'
 import { manualRevealDefinitions, materialNames } from '../catalogData'
@@ -114,10 +109,6 @@ function stepLabel(step: AcquisitionStep) {
     : `${materials} (${socketText().socket} ${step.socketIndex + 1})`
 }
 
-function previewIdentity(route: AcquisitionRoute) {
-  return JSON.stringify([route.cardIndex, route.probability, route.steps])
-}
-
 export function AcquisitionRouteResults({
   request,
   definitions,
@@ -127,11 +118,6 @@ export function AcquisitionRouteResults({
   const { locale } = useI18n()
   const messages = pathTreeMessages[locale]
   const query = useQuery(acquisitionRouteQuery(request))
-  const [preview, setPreview] = useState<{
-    requestId: string
-    identity: string
-    index: number
-  } | null>(null)
   const keys = useRouteKeys(query.data)
   if (query.isError) {
     const changed = isRulesetMismatch(query.error)
@@ -155,19 +141,9 @@ export function AcquisitionRouteResults({
   }
   if (!query.data || !keys)
     return (
-      <RoutePreview
-        request={request}
-        baseName={baseName}
-        selected={
-          preview?.requestId === request.clientRequestId ? preview.index : null
-        }
-        onSelect={(route, index) =>
-          setPreview({
-            requestId: request.clientRequestId,
-            index,
-            identity: previewIdentity(route),
-          })
-        }
+      <CalculationProgress
+        key={request.clientRequestId}
+        complete={!!query.data}
       />
     )
   if (keys.length !== query.data.routes.length)
@@ -180,11 +156,6 @@ export function AcquisitionRouteResults({
         )}
       <RouteList
         onRulesChanged={onRulesChanged}
-        preview={
-          preview?.requestId === request.clientRequestId
-            ? preview.identity
-            : null
-        }
         keys={keys}
         key={request.clientRequestId}
         result={query.data}
@@ -196,60 +167,23 @@ export function AcquisitionRouteResults({
   )
 }
 
-function RoutePreview({
-  request,
-  baseName,
-  selected: selectedRoute,
-  onSelect,
-}: Pick<Props, 'request' | 'baseName'> & {
-  selected: number | null
-  onSelect: (route: AcquisitionRoute, index: number) => void
-}) {
+function CalculationProgress({ complete }: { complete: boolean }) {
   const { locale } = useI18n()
-  const messages = pathTreeMessages[locale]
-  const market = useCurrencyMarket()?.data?.snapshot
-  const progress = useQuery<AcquisitionRoute[]>({
-    queryKey: ['support-progress', request.clientRequestId],
-    queryFn: skipToken,
-    gcTime: 0,
-  })
+  const [percent, setPercent] = useState(0)
+  useEffect(() => {
+    const start = Date.now()
+    const timer = window.setInterval(() => {
+      const elapsed = Date.now() - start
+      setPercent(Math.floor((98 * elapsed) / (elapsed + 12000)))
+    }, 250)
+    return () => window.clearInterval(timer)
+  }, [])
+  const value = complete ? 100 : percent
   return (
-    <>
-      <p role="status">{messages.calculating}</p>
-      <div className="wb-history-list wb-scrollbar">
-        {progress.data?.map((route, i) => {
-          const selected = selectedRoute === i
-          const summary =
-            planTitle(
-              acquisitionRouteCost(route, market),
-              locale,
-              supportProbabilityText(route, locale),
-            ) +
-            (route.steps.some((s) => s.action === 'FRACTURING')
-              ? ' · ' + acquisitionRouteMessages[locale].fracture
-              : '')
-          return (
-            <div key={i}>
-              <SessionListCard
-                title={summary}
-                baseId={request.start.item.baseItemId}
-                baseName={baseName}
-                selected={selected}
-                selectLabel={String(i + 1) + '. ' + summary}
-                onSelect={() => onSelect(route, i)}
-              />
-              {selected && (
-                <ol>
-                  {route.steps.map((step, n) => (
-                    <li key={n}>{stepLabel(step)}</li>
-                  ))}
-                </ol>
-              )}
-            </div>
-          )
-        })}
-      </div>
-    </>
+    <label className="route-calculation-progress">
+      {pathTreeMessages[locale].calculating} {value}%
+      <progress value={value} max={100} />
+    </label>
   )
 }
 
@@ -281,7 +215,6 @@ function writeSelection(
 }
 
 function RouteList({
-  preview,
   onRulesChanged,
   keys,
   result,
@@ -290,7 +223,6 @@ function RouteList({
   baseName,
 }: {
   onRulesChanged?: (() => void) | undefined
-  preview: string | null
   keys: string[]
   result: AcquisitionResult
   definitions: Initial['modifiers']
@@ -338,13 +270,7 @@ function RouteList({
     const index = resolveRoute(keys, params.get('routeKey'))
     return params.get('request') === request.clientRequestId && index >= 0
       ? index
-      : (() => {
-          if (!preview || params.has('routeKey')) return null
-          const matches = result.routes.flatMap((r, i) =>
-            !r.lucky && previewIdentity(r) === preview ? [i] : [],
-          )
-          return matches.length === 1 ? matches[0]! : null
-        })()
+      : null
   })
   const [linkMode, setLinkMode] = useState<
     'automatic' | 'selected' | 'missing'

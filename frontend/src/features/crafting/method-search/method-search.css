@@ -791,3 +791,14 @@
   color: #ff6d68;
   font-weight: 700;
 }
+
+.route-calculation-progress {
+  display: grid;
+  gap: 0.5rem;
+  padding: 1rem;
+  font-variant-numeric: tabular-nums;
+}
+.route-calculation-progress progress {
+  width: 100%;
+  accent-color: #b79955;
+}

@@ -2713,45 +2713,6 @@ it('opens distinct annulment outcomes for the full set of remaining unrevealed s
   }
 })
 
-it('collects only new completed routes at five-second intervals and finishes immediately', async () => {
-  vi.useFakeTimers()
-  try {
-    const { result, input } = fractureExample()
-    let finish!: (response: Response) => void
-    const final = new Promise<Response>((resolve) => {
-      finish = resolve
-    })
-    const response = (body: unknown) =>
-      new Response(JSON.stringify(body), {
-        headers: { [rulesetHeader]: input.start.provenance.rulesetIdentity },
-      })
-    const fetch = vi.fn(async (url: RequestInfo | URL) =>
-      String(url).includes('/progress?')
-        ? response(result.routes.slice(0, 2))
-        : final,
-    )
-    vi.stubGlobal('fetch', fetch)
-    const batch = vi.fn()
-    const pending = loadAcquisitionRoutes(
-      input,
-      new AbortController().signal,
-      batch,
-    )
-    await vi.advanceTimersByTimeAsync(4999)
-    expect(fetch).toHaveBeenCalledTimes(1)
-    await vi.advanceTimersByTimeAsync(1)
-    expect(batch).toHaveBeenCalledWith(result.routes.slice(0, 2))
-    await vi.advanceTimersByTimeAsync(5000)
-    expect(String(fetch.mock.calls.at(-1)?.[0])).toContain('offset=2')
-    finish(response(result))
-    expect(await pending).toEqual(result)
-    await vi.advanceTimersByTimeAsync(5000)
-    expect(fetch).toHaveBeenCalledTimes(3)
-  } finally {
-    vi.useRealTimers()
-  }
-})
-
 it.each([false, true])(
   'applies the minimum to each selectable fracture outcome, reversed=%s',
   async (reverse) => {
@@ -2814,37 +2775,29 @@ it('filters the removal selector within one fracture outcome', async () => {
 })
 
 it.each([true, false])(
-  'releases the observed preview cache after completion (success=%s)',
+  'shows calculation progress until the final response (success=%s)',
   async (success) => {
     const { input, result } = fractureExample()
-    const client = new QueryClient()
     let finish!: (response: Response) => void
-    vi.stubGlobal(
-      'fetch',
-      vi.fn(
-        () =>
-          new Promise<Response>((resolve) => {
-            finish = resolve
-          }),
-      ),
+    const fetch = vi.fn(
+      () =>
+        new Promise<Response>((resolve) => {
+          finish = resolve
+        }),
     )
-    show(input, undefined, client)
-    const key = ['support-progress', input.clientRequestId]
-    client.setQueryData(key, result.routes)
-    const preview = await screen.findByRole('button', { name: /4\. .*25%/ })
-    fireEvent.click(preview)
+    vi.stubGlobal('fetch', fetch)
+    show(input)
+    expect(await screen.findByRole('progressbar')).toBeVisible()
+    expect(fetch).toHaveBeenCalledTimes(1)
     finish(
       new Response(JSON.stringify(result), {
         status: success ? 200 : 503,
         headers: { [rulesetHeader]: input.start.provenance.rulesetIdentity },
       }),
     )
-    if (success)
-      expect(
-        await screen.findByRole('heading', { name: /25% · Fracture/ }),
-      ).toBeVisible()
-    else expect(await screen.findByRole('alert')).toBeVisible()
-    await waitFor(() => expect(client.getQueryData(key)).toBeUndefined())
+    await waitFor(() => expect(screen.queryByRole('progressbar')).toBeNull())
+    if (!success) expect(screen.getByRole('alert')).toBeVisible()
+    expect(fetch).toHaveBeenCalledTimes(1)
   },
 )
 
