@@ -3067,7 +3067,8 @@ it('shows the actual acquired Exalt modifier and both playable miss policies wit
     name: /Gained .*17.*maximum Life/i,
   })
   fireEvent.click(acquire)
-  expect(screen.getByText(/Chance of this outcome · 3%/)).toBeVisible()
+  expect(screen.getByText(/Example roll · .*17.*maximum Life/i)).toBeVisible()
+  expect(screen.getByText(/Chance to roll this tier · 3%/)).toBeVisible()
   expect(
     screen.getByText(/Completion chance after this outcome · 20%/),
   ).toBeVisible()
@@ -3097,4 +3098,21 @@ it('shows the actual acquired Exalt modifier and both playable miss policies wit
   expect(
     screen.queryByRole('img', { name: 'Unreachable' }),
   ).not.toBeInTheDocument()
+  fireEvent.change(
+    screen.getByRole('spinbutton', { name: 'Maximum cost (ex)' }),
+    { target: { value: '2' } },
+  )
+  expect(
+    within(list).queryByRole('button', { name: /Keep the modifier/ }),
+  ).toBeNull()
+  expect(
+    within(list).getByRole('button', { name: /Gained .*17.*maximum Life/i }),
+  ).toBeVisible()
+  fireEvent.change(
+    screen.getByRole('spinbutton', { name: 'Maximum cost (ex)' }),
+    { target: { value: '3' } },
+  )
+  expect(
+    within(list).getByRole('button', { name: /Keep the modifier/ }),
+  ).toBeVisible()
 })

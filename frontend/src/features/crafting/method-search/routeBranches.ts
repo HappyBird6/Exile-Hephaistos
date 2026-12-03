@@ -212,7 +212,12 @@ export function routeBranches(
       else continuations.delete(key)
     }
   }
-  return (routeIndex: number, from: number, eligible?: ReadonlySet<number>) => {
+  return (
+    routeIndex: number,
+    from: number,
+    eligible?: ReadonlySet<number>,
+    recoveryMatches = eligible,
+  ) => {
     const route = result.routes[routeIndex]!
     const groups: { step: number; branches: SessionBranch[] }[] = []
     for (let i = from; i < route.steps.length; i++) {
@@ -293,7 +298,9 @@ export function routeBranches(
             continue
           if (
             matches.length &&
-            !matches.some((b) => !eligible || eligible.has(b.route))
+            !matches.some(
+              (b) => !recoveryMatches || recoveryMatches.has(b.route),
+            )
           )
             continue
           options.set(`${stateKey}/${continuation.policy}`, {

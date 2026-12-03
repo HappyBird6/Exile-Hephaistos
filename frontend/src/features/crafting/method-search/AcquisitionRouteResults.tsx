@@ -429,33 +429,53 @@ function RouteList({
     )
     .filter((group) => group.length > 0)
   // Sub-sessions replay the original grades, so apply the filters to their original record.
-  const originalIndices = useMemo(
-    () =>
-      new Set(
-        result.routes.flatMap((route, index) => {
-          const cost = baseCosts[index]!
-          const chance =
-            route.probability ?? route.probabilityBounds?.lower ?? 0
-          return chance >= lower &&
-            (showLucky || !route.lucky) &&
-            (allowFracture ||
-              !route.steps.some((step) => step.action === 'FRACTURING')) &&
-            (!Number.isFinite(priceCap) ||
-              (!cost.incomplete && cost.exalted <= priceCap))
-            ? [index]
-            : []
-        }),
-      ),
-    [result.routes, baseCosts, lower, showLucky, allowFracture, priceCap],
-  )
+  const eligibleOriginals = useMemo(() => {
+    const matching = new Set<number>()
+    const priced = new Set<number>()
+    result.routes.forEach((route, index) => {
+      const chance = route.probability ?? route.probabilityBounds?.lower ?? 0
+      if (
+        chance < lower ||
+        (!showLucky && route.lucky) ||
+        (!allowFracture &&
+          route.steps.some((step) => step.action === 'FRACTURING'))
+      )
+        return
+      matching.add(index)
+      const cost = baseCosts[index]!
+      if (
+        !Number.isFinite(priceCap) ||
+        (!cost.incomplete && cost.exalted <= priceCap)
+      )
+        priced.add(index)
+    })
+    return { matching, priced }
+  }, [result.routes, baseCosts, lower, showLucky, allowFracture, priceCap])
   const branchIndex = useMemo(
     () => routeBranches(result, request),
     [result, request],
   )
   const childrenOf = useMemo(
     () => (route: number, from: number) =>
-      branchIndex(route, from, originalIndices),
-    [branchIndex, originalIndices],
+      branchIndex(
+        route,
+        from,
+        eligibleOriginals.priced,
+        eligibleOriginals.matching,
+      )
+        .map((group) => ({
+          ...group,
+          branches: group.branches.filter((branch) => {
+            if (!branch.continuation || !Number.isFinite(priceCap)) return true
+            const cost = acquisitionRouteCost(
+              branchExampleRoute(result, branch),
+              market,
+            )
+            return !cost.incomplete && cost.exalted <= priceCap
+          }),
+        }))
+        .filter((group) => group.branches.length),
+    [branchIndex, eligibleOriginals, result, market, priceCap],
   )
   const visible = visibleGroups.flat()
   const allowed = new Set(visible.map((row) => row.index))
@@ -774,8 +794,8 @@ function RouteList({
       })
       .join(' → ')
   }
-  function missedExaltModifier(b: SessionBranch) {
-    if (!b.exaltRecovery || b.event.acquired.length) return
+  function exampleExaltModifier(b: SessionBranch) {
+    if (!b.exaltRecovery) return
     const parent = result.routes[b.route]!
     const before =
       b.step === 1
@@ -911,7 +931,7 @@ function RouteList({
         ?.querySelector('.wb-history-preview')
         ?.scrollIntoView?.({ block: 'nearest' })
   }
-  const rolledModifier = branch && missedExaltModifier(branch)
+  const rolledModifier = branch && exampleExaltModifier(branch)
   const branchBlocked =
     branch &&
     (branch.blocked ||
@@ -959,7 +979,11 @@ function RouteList({
               aria-label={sessionLibraryMessages[locale].finalState}
             >
               <h3>{branchLabel(branch)}</h3>
-              {rolledModifier && <p>{rolledModifier}</p>}
+              {rolledModifier && (
+                <p>
+                  {branchMessages[locale].exampleRoll} · {rolledModifier}
+                </p>
+              )}
               {branch.outcomeProbability != null && (
                 <p>
                   {branchMessages[locale].outcomeChance} ·{' '}
@@ -1292,7 +1316,9 @@ function RouteList({
                 )}
                 renderBranch={(b, toggle, ancestors) => {
                   const label = branchLabel(b)
-                  const rolled = missedExaltModifier(b)
+                  const rolled = b.event.acquired.length
+                    ? undefined
+                    : exampleExaltModifier(b)
                   return (
                     <SessionListCard
                       title={

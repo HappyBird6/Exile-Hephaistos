@@ -2447,6 +2447,13 @@ public final class RecipeRoutePlanner {
     pending.add(new Pending(List.copyOf(next), prepared, progress, nextSequence++));
   }
 
+  static Set<String> whittlingProtected(Collection<String> held, String keep) {
+    if (keep == null) return Set.copyOf(held);
+    var protectedIds = new HashSet<>(held);
+    protectedIds.add(keep);
+    return protectedIds;
+  }
+
   /** 실제 반환 후보가 생긴 절사 조합만 한 번 더 확인한다. 서로 다른 목표 후보는 같은 1회 분포를 공유한다. */
   private Map<Step, WhittlingChances> measureWhittling(
       Map<Step, Distribution> children,
@@ -2486,7 +2493,7 @@ public final class RecipeRoutePlanner {
           continue;
         }
         var item = parent.prior.witness.state;
-        var heldGoals = Set.copyOf(parent.held.values());
+        var protectedForRetry = whittlingProtected(parent.held.values(), keepForRecovery);
         String requiredRemoval =
             parent.intents.stream().anyMatch(c -> c.purpose() == Purpose.QUALITY_CAP_REMOVAL)
                 ? QualityLimitRules.BREACH_ID
@@ -2523,7 +2530,9 @@ public final class RecipeRoutePlanner {
           // 실제로 보유 목표나 마지막 미공개 슬롯을 제거하면 새 옵션에 관계없이 제작이 종료된다.
           if (RecipeMoves.HiddenSlotLoss.between(item, outcome.state())
               .blocks(
-                  true, !Collections.disjoint(heldGoals, outcome.removedModifierIds()), false)) {
+                  true,
+                  !Collections.disjoint(protectedForRetry, outcome.removedModifierIds()),
+                  false)) {
             for (var step : interests.keySet()) {
               var counts = result.get(step);
               counts.failure = counts.failure.plus(mass);
@@ -2560,7 +2569,7 @@ public final class RecipeRoutePlanner {
                         outcome.state(),
                         WhittlingOutcomeLaw.addedId(item, outcome),
                         outcome.removedModifierIds(),
-                        heldGoals,
+                        protectedForRetry,
                         requiredRemoval,
                         misses > 1);
               }

@@ -373,6 +373,35 @@ class RecipeWhittlingChanceTest {
     assertThat(routes).anyMatch(r -> r.steps().getFirst().omenOutcomes() != null);
   }
 
+  @Test
+  void losingTheKeptModifierInALowestLevelTieIsAlwaysFailure() {
+    var simulator = workbench();
+    var start =
+        fixture.item(ItemState.Rarity.RARE, List.of(fixture.mod("b", 1), fixture.mod("c", 1)));
+    var move = new RecipeMoves.Move(WorkbenchCurrency.CHAOS, WorkbenchOmen.WHITTLING);
+    var law = WhittlingOutcomeLaw.calculate(simulator, start, move, 1000);
+    var protectedIds = RecipeRoutePlanner.whittlingProtected(List.of(), "b");
+    double failed = 0;
+    assertThat(law.complete()).isTrue();
+    for (var outcome : law.outcomes()) {
+      if (!outcome.removedModifierIds().contains("b")) continue;
+      var retry =
+          WhittlingRecovery.afterMiss(
+              simulator,
+              WorkbenchCurrency.CHAOS,
+              move.omens(),
+              outcome.state(),
+              WhittlingOutcomeLaw.addedId(start, outcome),
+              outcome.removedModifierIds(),
+              protectedIds,
+              null,
+              false);
+      assertThat(retry.apply(Set.of("target"))).isEqualTo(WhittlingRecovery.Kind.FAILURE);
+      failed += RecipeRoutePlanner.decimal(outcome.probability());
+    }
+    assertThat(failed).isCloseTo(0.5, offset(1e-14));
+  }
+
   /** 획득된 실제 옵션 ID로 완료 상태를 검증한다. */
   private static boolean matches(ItemState item) {
     return item.explicits().stream().anyMatch(m -> m.modifierId().equals("target"));

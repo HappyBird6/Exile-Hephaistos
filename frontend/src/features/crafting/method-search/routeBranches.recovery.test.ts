@@ -213,6 +213,13 @@ it('links an identical completed route once and respects the eligible-route filt
   const visible = options([0, 1]).filter((b) => b.stateIndex === 3)
   expect(visible).toHaveLength(1)
   expect(visible[0]?.continuation?.policy).toBe('ACQUIRE')
+  // Only the original record exceeded its price cap. Price the witnessed continuation separately.
+  expect(
+    branches(0, 0, new Set([0]), new Set([0, 1]))
+      .flatMap((group) => group.branches)
+      .filter((b) => b.stateIndex === 3)
+      .map((b) => b.continuation?.policy),
+  ).toEqual(['ACQUIRE'])
   expect(options([0]).some((b) => b.stateIndex === 3)).toBe(false)
   expect(
     options([0])
