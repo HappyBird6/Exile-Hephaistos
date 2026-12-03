@@ -390,7 +390,7 @@ public final class WorkbenchSimulator {
   }
 
   public String ledgerVersion() {
-    if (catalog.metadata().weightPolicy().equals("POE2DB_AS_PUBLISHED")
+    if (catalog.metadata().usesIndividualWeights()
         && (ReviewedBoots.supports(catalog.base().id())
             || ReviewedBodies.supports(catalog.base().id())
             || ReviewedHelmets.supports(catalog.base().id())

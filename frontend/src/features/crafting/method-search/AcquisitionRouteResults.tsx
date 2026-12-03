@@ -575,6 +575,7 @@ function RouteList({
         </button>
         <ol hidden={!rulesOpen}>
           <li>{priceMessages[locale].assumedReveal}</li>
+          <li>{copy.ordinaryWeightRule}</li>
           <li>{copy.repeatRule}</li>
           <li>{copy.fractureRule}</li>
         </ol>

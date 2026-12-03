@@ -3,13 +3,13 @@
     "snapshotId": "poe2db-sacramental-robe-published-20261109-27caecdef270e29c",
     "retrievedAt": "2026-11-02T07:57:02.792Z",
     "sourceUrl": "https://poe2db.tw/us/Body_Armours_int",
-    "weightPolicy": "POE2DB_AS_PUBLISHED",
+    "weightPolicy": "POE2DB_WITH_MODELED_PLACEHOLDERS",
     "rawSha256": "5205a7532a37ff1276f5555961aaca129d7739cd8923388632d2205bec37f8da",
     "detailsSha256": "252068670c827acbdc1158b2df97946ec1fc35429132695a0da6244e5dbb1887",
     "prefixCount": 62,
     "suffixCount": 84,
     "prefixWeight": 54000,
-    "suffixWeight": 64503
+    "suffixWeight": 65250
   },
   "base": {
     "id": "Metadata/Items/Armours/BodyArmours/FourBodyInt8Endgame",
@@ -3647,7 +3647,7 @@
         "EnergyShieldRegeneration"
       ],
       "requiredItemLevel": 48,
-      "weight": 1,
+      "weight": 250,
       "tier": 1,
       "text": "(16—19)% increased Energy Shield Recharge Rate",
       "stats": [
@@ -3672,7 +3672,7 @@
         "EnergyShieldRegeneration"
       ],
       "requiredItemLevel": 66,
-      "weight": 1,
+      "weight": 250,
       "tier": 2,
       "text": "(20—23)% increased Energy Shield Recharge Rate",
       "stats": [
@@ -3697,7 +3697,7 @@
         "EnergyShieldRegeneration"
       ],
       "requiredItemLevel": 81,
-      "weight": 1,
+      "weight": 250,
       "tier": 1,
       "text": "(24—27)% increased Energy Shield Recharge Rate",
       "stats": [

@@ -3,13 +3,13 @@
     "snapshotId": "poe2db-gemini-bow-20261004-6935d798fc4bac47",
     "retrievedAt": "2026-10-04T20:08:28.252Z",
     "sourceUrl": "https://poe2db.tw/us/Bows",
-    "weightPolicy": "POE2DB_AS_PUBLISHED",
+    "weightPolicy": "POE2DB_WITH_MODELED_PLACEHOLDERS",
     "rawSha256": "417390c5ebe40011abfefa66869c68d15b0d1f1564d811d2ad55fb9d2430800f",
     "detailsSha256": "ad35c04fbfad0e79ecb863fcdc4972853c59fac9a24908258c5bc08bdf5134c3",
     "prefixCount": 76,
     "suffixCount": 72,
     "prefixWeight": 44755,
-    "suffixWeight": 52277
+    "suffixWeight": 52775
   },
   "base": {
     "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow6Endgame",
@@ -2252,7 +2252,7 @@
         "LifeLeech"
       ],
       "requiredItemLevel": 65,
-      "weight": 1,
+      "weight": 250,
       "tier": 1,
       "text": "Leeches (9—9.9)% of Physical Damage as Life",
       "stats": [
@@ -2360,7 +2360,7 @@
         "ManaLeech"
       ],
       "requiredItemLevel": 65,
-      "weight": 1,
+      "weight": 250,
       "tier": 1,
       "text": "Leeches (8—8.9)% of Physical Damage as Mana",
       "stats": [

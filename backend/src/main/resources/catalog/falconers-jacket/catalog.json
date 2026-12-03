@@ -3,13 +3,13 @@
     "snapshotId": "poe2db-falconers-jacket-published-20261109-f543f53f52b9045a",
     "retrievedAt": "2026-11-02T07:57:05.783Z",
     "sourceUrl": "https://poe2db.tw/us/Body_Armours_dex_int",
-    "weightPolicy": "POE2DB_AS_PUBLISHED",
+    "weightPolicy": "POE2DB_WITH_MODELED_PLACEHOLDERS",
     "rawSha256": "93570d397a4175eb09ec53497294bad4ff25bbf38238de09e4b8d766e153b4b9",
     "detailsSha256": "d2b885effb660197a09897acc0ac4d27a841a307483943d87ad3639457d4de01",
     "prefixCount": 59,
     "suffixCount": 98,
     "prefixWeight": 51000,
-    "suffixWeight": 67503
+    "suffixWeight": 68250
   },
   "base": {
     "id": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt6Endgame",
@@ -3861,7 +3861,7 @@
         "EnergyShieldRegeneration"
       ],
       "requiredItemLevel": 48,
-      "weight": 1,
+      "weight": 250,
       "tier": 1,
       "text": "(16—19)% increased Energy Shield Recharge Rate",
       "stats": [
@@ -3886,7 +3886,7 @@
         "EnergyShieldRegeneration"
       ],
       "requiredItemLevel": 66,
-      "weight": 1,
+      "weight": 250,
       "tier": 2,
       "text": "(20—23)% increased Energy Shield Recharge Rate",
       "stats": [
@@ -3911,7 +3911,7 @@
         "EnergyShieldRegeneration"
       ],
       "requiredItemLevel": 81,
-      "weight": 1,
+      "weight": 250,
       "tier": 1,
       "text": "(24—27)% increased Energy Shield Recharge Rate",
       "stats": [

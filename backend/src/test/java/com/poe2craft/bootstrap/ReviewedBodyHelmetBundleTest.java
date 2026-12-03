@@ -89,7 +89,13 @@ class ReviewedBodyHelmetBundleTest {
               result.assumptions().stream()
                   .filter(
                       a ->
-                          a.id().equals("poe2db-published-candidates-v1")
+                          a.id()
+                                  .equals(
+                                      c.metadata()
+                                              .weightPolicy()
+                                              .equals("POE2DB_WITH_MODELED_PLACEHOLDERS")
+                                          ? "ordinary-weight-fallback-v1"
+                                          : "poe2db-published-candidates-v1")
                               && a.candidates().contains(event.modifierId()))
                   .findFirst()
                   .orElseThrow();

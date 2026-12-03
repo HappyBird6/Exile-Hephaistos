@@ -3,13 +3,13 @@
     "snapshotId": "poe2db-vile-robe-published-20261109-918b8a0602bda7a2",
     "retrievedAt": "2026-10-04T17:54:19.736Z",
     "sourceUrl": "https://poe2db.tw/us/Body_Armours_int",
-    "weightPolicy": "POE2DB_AS_PUBLISHED",
+    "weightPolicy": "POE2DB_WITH_MODELED_PLACEHOLDERS",
     "rawSha256": "5205a7532a37ff1276f5555961aaca129d7739cd8923388632d2205bec37f8da",
     "detailsSha256": "107b5fd987dec2a9dcd42bb7ed1d2d1ac7c5b0e226a32aede4f0a98e3ee98769",
     "prefixCount": 62,
     "suffixCount": 84,
     "prefixWeight": 54000,
-    "suffixWeight": 64503
+    "suffixWeight": 65250
   },
   "base": {
     "id": "Metadata/Items/Armours/BodyArmours/FourBodyInt3Endgame",
@@ -3622,7 +3622,7 @@
         "EnergyShieldRegeneration"
       ],
       "requiredItemLevel": 48,
-      "weight": 1,
+      "weight": 250,
       "tier": 1,
       "text": "(16—19)% increased Energy Shield Recharge Rate",
       "stats": [
@@ -3647,7 +3647,7 @@
         "EnergyShieldRegeneration"
       ],
       "requiredItemLevel": 66,
-      "weight": 1,
+      "weight": 250,
       "tier": 2,
       "text": "(20—23)% increased Energy Shield Recharge Rate",
       "stats": [
@@ -3672,7 +3672,7 @@
         "EnergyShieldRegeneration"
       ],
       "requiredItemLevel": 81,
-      "weight": 1,
+      "weight": 250,
       "tier": 1,
       "text": "(24—27)% increased Energy Shield Recharge Rate",
       "stats": [

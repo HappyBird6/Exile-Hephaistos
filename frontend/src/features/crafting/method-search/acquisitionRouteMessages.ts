@@ -13,6 +13,7 @@ export const acquisitionRouteMessages: Record<
     minimumChance: string
     maximumPrice: string
     unlimited: string
+    ordinaryWeightRule: string
     repeatRule: string
     fractureRule: string
     rules: string
@@ -28,6 +29,8 @@ export const acquisitionRouteMessages: Record<
     minimumChance: 'Minimum success chance',
     maximumPrice: 'Maximum cost (ex)',
     unlimited: 'No limit',
+    ordinaryWeightRule:
+      'Natural modifiers with a published weight of 1 use an estimated weight of 250 per tier.',
     repeatRule: 'Repeat costs use the expected number of attempts.',
     fractureRule: 'The strategy combines mutually exclusive fracture outcomes.',
     rules: 'Calculation rules',
@@ -48,6 +51,8 @@ export const acquisitionRouteMessages: Record<
     minimumChance: '최소 성공 확률',
     maximumPrice: '최대 비용 (ex)',
     unlimited: '제한 없음',
+    ordinaryWeightRule:
+      '일반 옵션의 공개 가중치가 1인 경우 각 티어의 가중치를 250으로 가정합니다.',
     repeatRule: '반복 화폐 비용은 기대 사용 횟수로 계산합니다.',
     fractureRule:
       '분열 전략 전체 확률은 서로 배타적인 결과의 완주 확률을 합산합니다.',
@@ -69,6 +74,8 @@ export const acquisitionRouteMessages: Record<
     minimumChance: '最低成功率',
     maximumPrice: '最高费用（ex）',
     unlimited: '不限',
+    ordinaryWeightRule:
+      '普通词缀的公开权重为 1 时，每个阶级按估算权重 250 计算。',
     repeatRule: '重复制作费用按预期次数计算。',
     fractureRule: '分裂策略合计互斥结果的完成概率。',
     rules: '计算规则',
@@ -89,6 +96,8 @@ export const acquisitionRouteMessages: Record<
     minimumChance: '最低成功率',
     maximumPrice: '最高費用（ex）',
     unlimited: '不限',
+    ordinaryWeightRule:
+      '一般詞綴的公開權重為 1 時，每個階級按估計權重 250 計算。',
     repeatRule: '重複製作費用按預期次數計算。',
     fractureRule: '分裂策略合計互斥結果的完成機率。',
     rules: '計算規則',
@@ -109,6 +118,8 @@ export const acquisitionRouteMessages: Record<
     minimumChance: '最低成功率',
     maximumPrice: '費用の上限（ex）',
     unlimited: '制限なし',
+    ordinaryWeightRule:
+      '通常モッドの公開ウェイトが 1 の場合、各ティアのウェイトを 250 と仮定します。',
     repeatRule: '反復の費用には期待使用回数を使います。',
     fractureRule: '戦略全体では排他的な分岐の完成確率を合計します。',
     rules: '計算ルール',
@@ -129,6 +140,8 @@ export const acquisitionRouteMessages: Record<
     minimumChance: 'Probabilidad mínima de éxito',
     maximumPrice: 'Coste máximo (ex)',
     unlimited: 'Sin límite',
+    ordinaryWeightRule:
+      'Para los modificadores normales con peso publicado de 1, se estima un peso de 250 por nivel.',
     repeatRule:
       'El coste de las repeticiones usa el número esperado de intentos.',
     fractureRule:
@@ -152,6 +165,8 @@ export const acquisitionRouteMessages: Record<
     minimumChance: 'Минимальный шанс успеха',
     maximumPrice: 'Максимальная стоимость (ex)',
     unlimited: 'Без ограничения',
+    ordinaryWeightRule:
+      'Для обычных свойств с опубликованным весом 1 используется оценочный вес 250 на каждом тире.',
     repeatRule: 'Расход повторных попыток рассчитан по их ожидаемому числу.',
     fractureRule:
       'Стратегия суммирует шансы завершения взаимоисключающих ветвей.',
@@ -173,6 +188,8 @@ export const acquisitionRouteMessages: Record<
     minimumChance: 'โอกาสสำเร็จขั้นต่ำ',
     maximumPrice: 'ค่าใช้จ่ายสูงสุด (ex)',
     unlimited: 'ไม่จำกัด',
+    ordinaryWeightRule:
+      'ม็อดปกติที่มีค่าน้ำหนักเผยแพร่เป็น 1 จะใช้ค่าน้ำหนักประมาณ 250 ต่อเทียร์',
     repeatRule: 'ค่าใช้จ่ายในการทำซ้ำคำนวณจากจำนวนครั้งที่คาดไว้',
     fractureRule: 'กลยุทธ์รวมโอกาสสำเร็จของผลลัพธ์ที่เกิดพร้อมกันไม่ได้',
     rules: 'กฎการคำนวณ',

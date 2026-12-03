@@ -104,7 +104,7 @@ class RecipeChaosRouteTest {
               .stream()
               .mapToLong(ModifierDefinition::weight)
               .sum();
-      assertThat(total).isEqualTo(168856);
+      assertThat(total).isEqualTo(170350);
       assertThat(corrected.routes())
           .singleElement()
           .satisfies(

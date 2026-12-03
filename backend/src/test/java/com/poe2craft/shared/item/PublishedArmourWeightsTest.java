@@ -73,7 +73,7 @@ class PublishedArmourWeightsTest {
     for (var base : BaseRegistry.topBases().values()) {
       if (!RESTORED_POOLS.contains(base.pool())) continue;
       var catalog = ItemCatalogLoader.loadTopBase(base.key());
-      assertThat(catalog.metadata().weightPolicy()).isEqualTo("POE2DB_AS_PUBLISHED");
+      assertThat(catalog.metadata().usesIndividualWeights()).isTrue();
       try (var input =
           getClass().getResourceAsStream("/catalog/" + base.pool() + "/base.raw.json")) {
         assertThat(input).as("보존된 원본 %s", base.pool()).isNotNull();
@@ -85,8 +85,10 @@ class PublishedArmourWeightsTest {
             if (row.path("Name").asText().equals(d.name())
                 && row.path("Level").asInt() == d.requiredItemLevel()
                 && row.path("ModGenerationTypeID").asInt()
-                    == (d.affixType() == ModifierDefinition.AffixType.PREFIX ? 1 : 2))
-              weights.add(row.path("DropChance").asLong());
+                    == (d.affixType() == ModifierDefinition.AffixType.PREFIX ? 1 : 2)) {
+              long published = row.path("DropChance").asLong();
+              weights.add(published == 1 ? 250 : published);
+            }
           }
           assertThat(weights).as(base.key() + ":" + d.id()).containsExactly((long) d.weight());
         }

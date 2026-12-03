@@ -3,13 +3,13 @@
     "snapshotId": "poe2db-seastorm-mantle-published-20261109-0d902ef474a9a593",
     "retrievedAt": "2026-11-02T07:57:05.055Z",
     "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int",
-    "weightPolicy": "POE2DB_AS_PUBLISHED",
+    "weightPolicy": "POE2DB_WITH_MODELED_PLACEHOLDERS",
     "rawSha256": "66b5fb02e6e03881a91fde56e596e0d81d39267825cb486c3a8f1e9a96b6a7c1",
     "detailsSha256": "167c1bfaa99ee4c6f163a170d6909d67d9f31431d0cce8ec718a09031629a8b3",
     "prefixCount": 59,
     "suffixCount": 98,
     "prefixWeight": 51000,
-    "suffixWeight": 67503
+    "suffixWeight": 68250
   },
   "base": {
     "id": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt8Endgame",
@@ -3862,7 +3862,7 @@
         "EnergyShieldRegeneration"
       ],
       "requiredItemLevel": 48,
-      "weight": 1,
+      "weight": 250,
       "tier": 1,
       "text": "(16—19)% increased Energy Shield Recharge Rate",
       "stats": [
@@ -3887,7 +3887,7 @@
         "EnergyShieldRegeneration"
       ],
       "requiredItemLevel": 66,
-      "weight": 1,
+      "weight": 250,
       "tier": 2,
       "text": "(20—23)% increased Energy Shield Recharge Rate",
       "stats": [
@@ -3912,7 +3912,7 @@
         "EnergyShieldRegeneration"
       ],
       "requiredItemLevel": 81,
-      "weight": 1,
+      "weight": 250,
       "tier": 1,
       "text": "(24—27)% increased Energy Shield Recharge Rate",
       "stats": [

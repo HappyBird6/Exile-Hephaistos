@@ -987,7 +987,7 @@ public final class AutomaticCraftingKernel {
                     "UNVERIFIED_GAME_WEIGHTS_EXPLICIT_UNIFORM_ELIGIBLE_CANDIDATES",
                     "USER_APPROVED_UNIFORM_CANDIDATES_NOT_GAME_WEIGHTS")
                 .contains(catalog.metadata().weightPolicy());
-    if (!uniform && !catalog.metadata().weightPolicy().equals("POE2DB_AS_PUBLISHED"))
+    if (!uniform && !catalog.metadata().usesIndividualWeights())
       return new PrimitiveCursor(
           blocked(Status.UNSUPPORTED, "SELECTION_WEIGHT_MODEL_NOT_IMPLEMENTED"));
     // Unsupported rolls retain their selection mass in the same eligible denominator.

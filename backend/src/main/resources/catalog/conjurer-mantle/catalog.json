@@ -3,13 +3,13 @@
     "snapshotId": "poe2db-conjurer-mantle-published-20261109-b5e8d13257755e8e",
     "retrievedAt": "2026-11-02T07:57:04.737Z",
     "sourceUrl": "https://poe2db.tw/us/Body_Armours_str_int",
-    "weightPolicy": "POE2DB_AS_PUBLISHED",
+    "weightPolicy": "POE2DB_WITH_MODELED_PLACEHOLDERS",
     "rawSha256": "66b5fb02e6e03881a91fde56e596e0d81d39267825cb486c3a8f1e9a96b6a7c1",
     "detailsSha256": "d858dae7351c18847793a74ea236090270dd4b17814e8613f28416c36426192a",
     "prefixCount": 59,
     "suffixCount": 98,
     "prefixWeight": 51000,
-    "suffixWeight": 67503
+    "suffixWeight": 68250
   },
   "base": {
     "id": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt4Endgame",
@@ -3859,7 +3859,7 @@
         "EnergyShieldRegeneration"
       ],
       "requiredItemLevel": 48,
-      "weight": 1,
+      "weight": 250,
       "tier": 1,
       "text": "(16—19)% increased Energy Shield Recharge Rate",
       "stats": [
@@ -3884,7 +3884,7 @@
         "EnergyShieldRegeneration"
       ],
       "requiredItemLevel": 66,
-      "weight": 1,
+      "weight": 250,
       "tier": 2,
       "text": "(20—23)% increased Energy Shield Recharge Rate",
       "stats": [
@@ -3909,7 +3909,7 @@
         "EnergyShieldRegeneration"
       ],
       "requiredItemLevel": 81,
-      "weight": 1,
+      "weight": 250,
       "tier": 1,
       "text": "(24—27)% increased Energy Shield Recharge Rate",
       "stats": [

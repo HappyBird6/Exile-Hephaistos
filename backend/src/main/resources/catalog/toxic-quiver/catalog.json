@@ -3,13 +3,13 @@
     "snapshotId": "poe2db-toxic-quiver-20261005-8584bb369c4385db",
     "retrievedAt": "2026-10-05T05:29:13.159Z",
     "sourceUrl": "https://poe2db.tw/us/Quivers",
-    "weightPolicy": "POE2DB_AS_PUBLISHED",
+    "weightPolicy": "POE2DB_WITH_MODELED_PLACEHOLDERS",
     "rawSha256": "c1cceb8e6e15bf113fd13fe215d3b42f95386c0c700aec305d9758cb16551729",
     "detailsSha256": "f43776382101f91538f01842bdb290c2a4d114e6577c8672837ada28c2277f55",
     "prefixCount": 57,
     "suffixCount": 45,
     "prefixWeight": 33700,
-    "suffixWeight": 29752
+    "suffixWeight": 30250
   },
   "base": {
     "id": "Metadata/Items/Quivers/FourQuiver6",
@@ -2408,7 +2408,7 @@
         "AdditionalArrows"
       ],
       "requiredItemLevel": 46,
-      "weight": 1,
+      "weight": 250,
       "tier": 2,
       "text": "+(25—40)% Surpassing chance to fire an additional Arrow",
       "stats": [
@@ -2432,7 +2432,7 @@
         "AdditionalArrows"
       ],
       "requiredItemLevel": 80,
-      "weight": 1,
+      "weight": 250,
       "tier": 1,
       "text": "+(41—60)% Surpassing chance to fire an additional Arrow",
       "stats": [

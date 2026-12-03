@@ -3,13 +3,13 @@
     "snapshotId": "poe2db-gemini-crossbow-20261005-35d103c96e87d196",
     "retrievedAt": "2026-10-05T02:34:21.470Z",
     "sourceUrl": "https://poe2db.tw/us/Crossbows",
-    "weightPolicy": "POE2DB_AS_PUBLISHED",
+    "weightPolicy": "POE2DB_WITH_MODELED_PLACEHOLDERS",
     "rawSha256": "0fdfd3720354ea286672c365df1b78432aca2170c3c81712b4d8e4d82e8425bf",
     "detailsSha256": "a0ed1b852059eae69d83b3477d276875392be28375ce86e1aa2c057df7121f54",
     "prefixCount": 76,
     "suffixCount": 78,
     "prefixWeight": 44755,
-    "suffixWeight": 51627
+    "suffixWeight": 52125
   },
   "base": {
     "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow5Endgame",
@@ -2386,7 +2386,7 @@
         "LifeLeech"
       ],
       "requiredItemLevel": 65,
-      "weight": 1,
+      "weight": 250,
       "tier": 1,
       "text": "Leeches (9—9.9)% of Physical Damage as Life",
       "stats": [
@@ -2490,7 +2490,7 @@
         "ManaLeech"
       ],
       "requiredItemLevel": 65,
-      "weight": 1,
+      "weight": 250,
       "tier": 1,
       "text": "Leeches (8—8.9)% of Physical Damage as Mana",
       "stats": [

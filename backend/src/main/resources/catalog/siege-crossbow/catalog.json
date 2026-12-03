@@ -3,13 +3,13 @@
     "snapshotId": "poe2db-siege-crossbow-20261005-0ad4309d898899ec",
     "retrievedAt": "2026-10-05T02:34:21.180Z",
     "sourceUrl": "https://poe2db.tw/us/Crossbows",
-    "weightPolicy": "POE2DB_AS_PUBLISHED",
+    "weightPolicy": "POE2DB_WITH_MODELED_PLACEHOLDERS",
     "rawSha256": "0fdfd3720354ea286672c365df1b78432aca2170c3c81712b4d8e4d82e8425bf",
     "detailsSha256": "705cce74924edf3fbb38772df8f1984cf77f8ca1ba2fa90f149e7bee382c1a0a",
     "prefixCount": 76,
     "suffixCount": 78,
     "prefixWeight": 44755,
-    "suffixWeight": 51627
+    "suffixWeight": 52125
   },
   "base": {
     "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow7Endgame",
@@ -2386,7 +2386,7 @@
         "LifeLeech"
       ],
       "requiredItemLevel": 65,
-      "weight": 1,
+      "weight": 250,
       "tier": 1,
       "text": "Leeches (9—9.9)% of Physical Damage as Life",
       "stats": [
@@ -2490,7 +2490,7 @@
         "ManaLeech"
       ],
       "requiredItemLevel": 65,
-      "weight": 1,
+      "weight": 250,
       "tier": 1,
       "text": "Leeches (8—8.9)% of Physical Damage as Mana",
       "stats": [

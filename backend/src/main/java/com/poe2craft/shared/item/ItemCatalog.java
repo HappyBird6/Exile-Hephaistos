@@ -186,6 +186,12 @@ public final class ItemCatalog {
       int suffixCount,
       long prefixWeight,
       long suffixWeight) {
+    /** 일반 후보의 개별 가중치를 사용하는 카탈로그. */
+    public boolean usesIndividualWeights() {
+      return weightPolicy.equals("POE2DB_AS_PUBLISHED")
+          || weightPolicy.equals("POE2DB_WITH_MODELED_PLACEHOLDERS");
+    }
+
     public Metadata {
       for (String value :
           List.of(snapshotId, retrievedAt, sourceUrl, weightPolicy, rawSha256, detailsSha256)) {

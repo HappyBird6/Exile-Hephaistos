@@ -78,7 +78,20 @@ final class WorkbenchRolls {
               policy.description()));
       return;
     }
-    if (catalog.metadata().weightPolicy().equals("POE2DB_AS_PUBLISHED")) {
+    if (catalog.metadata().weightPolicy().equals("POE2DB_WITH_MODELED_PLACEHOLDERS")) {
+      assumptions.add(
+          new Assumption(
+              "ordinary-weight-fallback-v1",
+              "eligible ordinary modifier",
+              candidates.size(),
+              candidates.stream().map(ModifierDefinition::id).sorted().toList(),
+              null,
+              null,
+              catalog.metadata().sourceUrl(),
+              "Published ordinary weights of 1 are modeled as 250 per tier."));
+      return;
+    }
+    if (catalog.metadata().usesIndividualWeights()) {
       if (ReviewedBoots.supports(catalog.base().id())
           || ReviewedBodies.supports(catalog.base().id())
           || ReviewedHelmets.supports(catalog.base().id())

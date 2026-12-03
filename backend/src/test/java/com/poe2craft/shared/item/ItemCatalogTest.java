@@ -26,8 +26,8 @@ import org.junit.jupiter.api.Test;
  * <p>생성자·메서드:
  *
  * <ul>
- *   <li>{@code allBaseRowsMatchTheReviewedSourceWithoutInventingWeights()}: 이름에 명시한 시나리오의 실제 결과·보존
- *       상태를 기대값과 비교한다. 사용하는 예외: {@code Exception}.
+ *   <li>{@code everyOrdinaryRowUsesItsPublishedWeightOrTheEstimatedPlaceholderWeight()}: 이름에 명시한
+ *       시나리오의 실제 결과·보존 상태를 기대값과 비교한다. 사용하는 예외: {@code Exception}.
  *   <li>{@code everyStatRangeMatchesItsSavedDetailAndKnownTierExamples()}: 이름에 명시한 시나리오의 실제 결과·보존
  *       상태를 기대값과 비교한다. 사용하는 예외: {@code Exception}.
  *   <li>{@code changedSourcesAndMalformedCatalogsAreRejected()}: 이름에 명시한 시나리오의 실제 결과·보존 상태를 기대값과
@@ -44,7 +44,7 @@ class ItemCatalogTest {
   private final ItemCatalog catalog = ItemCatalogLoader.loadDefault();
 
   @Test
-  void allBaseRowsMatchTheReviewedSourceWithoutInventingWeights() throws Exception {
+  void everyOrdinaryRowUsesItsPublishedWeightOrTheEstimatedPlaceholderWeight() throws Exception {
     JsonNode raw;
     try (var input = resource("base.raw.json")) {
       raw = new ObjectMapper().readTree(input);
@@ -54,7 +54,7 @@ class ItemCatalogTest {
     assertThat(catalog.metadata().prefixCount()).isEqualTo(85);
     assertThat(catalog.metadata().suffixCount()).isEqualTo(132);
     assertThat(catalog.metadata().prefixWeight()).isEqualTo(72200);
-    assertThat(catalog.metadata().suffixWeight()).isEqualTo(96656);
+    assertThat(catalog.metadata().suffixWeight()).isEqualTo(98150);
     var matched = new HashSet<String>();
     for (var row : raw) {
       var definition =
@@ -66,7 +66,8 @@ class ItemCatalogTest {
       assertThat(definition.layer()).isEqualTo(ModifierDefinition.Layer.EXPLICIT);
       assertThat(definition.name()).isEqualTo(row.get("Name").asText());
       assertThat(definition.requiredItemLevel()).isEqualTo(row.get("Level").asInt());
-      assertThat(definition.weight()).isEqualTo(row.get("DropChance").asInt());
+      int sourceWeight = row.get("DropChance").asInt();
+      assertThat(definition.weight()).isEqualTo(sourceWeight == 1 ? 250 : sourceWeight);
       assertThat(definition.affixType())
           .isEqualTo(
               row.get("ModGenerationTypeID").asInt() == 1
@@ -88,9 +89,13 @@ class ItemCatalogTest {
               .toList();
       assertThat(definition.tier()).isEqualTo(levels.indexOf(definition.requiredItemLevel()) + 1);
     }
-    // PoE2DB currently publishes 1 for these rows. Never replace it with a guessed conventional
-    // weight.
-    assertThat(catalog.modifiers().get("amulet:suffix:of-prestidigitation").weight()).isEqualTo(1);
+    assertThat(catalog.metadata().weightPolicy()).isEqualTo("POE2DB_WITH_MODELED_PLACEHOLDERS");
+    assertThat(
+            catalog.modifiers().values().stream()
+                .filter(d -> d.familyIds().contains("IncreasedCastSpeed"))
+                .toList())
+        .hasSize(6)
+        .allSatisfy(d -> assertThat(d.weight()).isEqualTo(250));
   }
 
   @Test

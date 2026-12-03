@@ -208,7 +208,10 @@ export function ModifierPoolPanel({
             {sides.map((side) => {
               const published =
                 side.kind === 'ordinary' &&
-                catalog.metadata.weightPolicy === 'POE2DB_AS_PUBLISHED'
+                [
+                  'POE2DB_AS_PUBLISHED',
+                  'POE2DB_WITH_MODELED_PLACEHOLDERS',
+                ].includes(catalog.metadata.weightPolicy)
               const unavailable =
                 side.kind === 'essence' ? '—' : text.unpublished
               const category = side.kind === 'ordinary' ? '' : text[side.kind]

@@ -3,13 +3,13 @@
     "snapshotId": "poe2db-jade-amulet-20261102-891fdad0c48fc30b",
     "retrievedAt": "2026-11-02T07:56:56.209Z",
     "sourceUrl": "https://poe2db.tw/us/Amulets#ModifiersCalc",
-    "weightPolicy": "POE2DB_AS_PUBLISHED",
+    "weightPolicy": "POE2DB_WITH_MODELED_PLACEHOLDERS",
     "rawSha256": "945483629d385e81018be9d807b5262da8ac180b4d8d02db2e44a1bbc6133816",
     "detailsSha256": "2494bf84491290a0b9799172762e03aa6e8a05b5dba97cc1d7218370b79f1501",
     "prefixCount": 84,
     "suffixCount": 133,
     "prefixWeight": 72200,
-    "suffixWeight": 96656
+    "suffixWeight": 98150
   },
   "base": {
     "id": "Metadata/Items/Amulets/FourAmulet4",
@@ -2537,7 +2537,7 @@
         "IncreasedCastSpeed"
       ],
       "requiredItemLevel": 35,
-      "weight": 1,
+      "weight": 250,
       "tier": 4,
       "text": "(16—18)% increased Cast Speed",
       "stats": [
@@ -2792,7 +2792,7 @@
         "IncreasedCastSpeed"
       ],
       "requiredItemLevel": 60,
-      "weight": 1,
+      "weight": 250,
       "tier": 2,
       "text": "(22—24)% increased Cast Speed",
       "stats": [
@@ -2895,7 +2895,7 @@
         "IncreasedCastSpeed"
       ],
       "requiredItemLevel": 18,
-      "weight": 1,
+      "weight": 250,
       "tier": 5,
       "text": "(13—15)% increased Cast Speed",
       "stats": [
@@ -2970,7 +2970,7 @@
         "IncreasedCastSpeed"
       ],
       "requiredItemLevel": 66,
-      "weight": 1,
+      "weight": 250,
       "tier": 1,
       "text": "(25—28)% increased Cast Speed",
       "stats": [
@@ -3199,7 +3199,7 @@
         "IncreasedCastSpeed"
       ],
       "requiredItemLevel": 51,
-      "weight": 1,
+      "weight": 250,
       "tier": 3,
       "text": "(19—21)% increased Cast Speed",
       "stats": [
@@ -3275,7 +3275,7 @@
         "IncreasedCastSpeed"
       ],
       "requiredItemLevel": 1,
-      "weight": 1,
+      "weight": 250,
       "tier": 6,
       "text": "(9—12)% increased Cast Speed",
       "stats": [

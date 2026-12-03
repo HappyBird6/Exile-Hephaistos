@@ -3,13 +3,13 @@
     "snapshotId": "poe2db-unset-ring-20261102-8d92f27b596ef08b",
     "retrievedAt": "2026-11-02T07:57:00.433Z",
     "sourceUrl": "https://poe2db.tw/us/Rings",
-    "weightPolicy": "POE2DB_AS_PUBLISHED",
+    "weightPolicy": "POE2DB_WITH_MODELED_PLACEHOLDERS",
     "rawSha256": "504b72aa3d45ba8bc8793c17b1c4059a215a9ea50e63fdc5b1ffee08e65079f0",
     "detailsSha256": "a7151288811bf2527f1282647e16d5c4c1e5dd818df02d6f853a7f4fb8f71145",
     "prefixCount": 103,
     "suffixCount": 105,
     "prefixWeight": 69500,
-    "suffixWeight": 87105
+    "suffixWeight": 88350
   },
   "base": {
     "id": "Metadata/Items/Rings/FourRing11",
@@ -5425,7 +5425,7 @@
         "IncreasedCastSpeed"
       ],
       "requiredItemLevel": 1,
-      "weight": 1,
+      "weight": 250,
       "tier": 5,
       "text": "(9—12)% increased Cast Speed",
       "stats": [
@@ -5451,7 +5451,7 @@
         "IncreasedCastSpeed"
       ],
       "requiredItemLevel": 18,
-      "weight": 1,
+      "weight": 250,
       "tier": 4,
       "text": "(13—15)% increased Cast Speed",
       "stats": [
@@ -5477,7 +5477,7 @@
         "IncreasedCastSpeed"
       ],
       "requiredItemLevel": 35,
-      "weight": 1,
+      "weight": 250,
       "tier": 3,
       "text": "(16—18)% increased Cast Speed",
       "stats": [
@@ -5503,7 +5503,7 @@
         "IncreasedCastSpeed"
       ],
       "requiredItemLevel": 51,
-      "weight": 1,
+      "weight": 250,
       "tier": 2,
       "text": "(19—21)% increased Cast Speed",
       "stats": [
@@ -5529,7 +5529,7 @@
         "IncreasedCastSpeed"
       ],
       "requiredItemLevel": 60,
-      "weight": 1,
+      "weight": 250,
       "tier": 1,
       "text": "(22—24)% increased Cast Speed",
       "stats": [

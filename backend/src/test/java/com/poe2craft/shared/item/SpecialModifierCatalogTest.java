@@ -144,7 +144,7 @@ class SpecialModifierCatalogTest {
             root.conditions());
     var pool = new ModifierPoolResolver(catalog).resolve(rare);
     assertThat(pool.candidates()).hasSize(209).allMatch(d -> d.weight() > 0);
-    assertThat(pool.totalWeight()).isEqualTo(168856);
+    assertThat(pool.totalWeight()).isEqualTo(170350);
     assertThat(catalog.compatibleSnapshotIds())
         .containsExactly(
             "poe2db-amulets-base-2026-09-29-a4f439852790",

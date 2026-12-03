@@ -3,13 +3,13 @@
     "snapshotId": "poe2db-guardian-bow-20261004-e44ec06a14df1fc9",
     "retrievedAt": "2026-10-04T20:08:26.511Z",
     "sourceUrl": "https://poe2db.tw/us/Bows",
-    "weightPolicy": "POE2DB_AS_PUBLISHED",
+    "weightPolicy": "POE2DB_WITH_MODELED_PLACEHOLDERS",
     "rawSha256": "417390c5ebe40011abfefa66869c68d15b0d1f1564d811d2ad55fb9d2430800f",
     "detailsSha256": "4e378f5f4a7b210d998c932ba342078d5f36c97a6d12564e203783c0aa8bc554",
     "prefixCount": 76,
     "suffixCount": 72,
     "prefixWeight": 44755,
-    "suffixWeight": 52277
+    "suffixWeight": 52775
   },
   "base": {
     "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow3Endgame",
@@ -2252,7 +2252,7 @@
         "LifeLeech"
       ],
       "requiredItemLevel": 65,
-      "weight": 1,
+      "weight": 250,
       "tier": 1,
       "text": "Leeches (9—9.9)% of Physical Damage as Life",
       "stats": [
@@ -2360,7 +2360,7 @@
         "ManaLeech"
       ],
       "requiredItemLevel": 65,
-      "weight": 1,
+      "weight": 250,
       "tier": 1,
       "text": "Leeches (8—8.9)% of Physical Damage as Mana",
       "stats": [

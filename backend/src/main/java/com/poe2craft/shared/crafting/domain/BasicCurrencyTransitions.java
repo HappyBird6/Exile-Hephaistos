@@ -896,8 +896,7 @@ public final class BasicCurrencyTransitions {
       return blocked(source, action, Status.UNSUPPORTED, "OMEN_MODEL_NOT_IMPLEMENTED");
     if (!reviewedCatalog && !SolarAmulet.BASE_ID.equals(catalog.base().id()))
       return blocked(source, action, Status.UNSUPPORTED, "NUMERIC_BASE_NOT_IMPLEMENTED");
-    if (!"POE2DB_AS_PUBLISHED".equals(catalog.metadata().weightPolicy())
-        && !(reviewedCatalog && uniformSelection()))
+    if (!catalog.metadata().usesIndividualWeights() && !(reviewedCatalog && uniformSelection()))
       return blocked(source, action, Status.UNSUPPORTED, "SELECTION_WEIGHT_MODEL_NOT_IMPLEMENTED");
     if (!source.item().conditions().isEmpty() || source.item().rarity() == ItemState.Rarity.UNIQUE)
       return blocked(source, action, Status.UNSUPPORTED, "SPECIAL_ITEM_STATE_NOT_IMPLEMENTED");

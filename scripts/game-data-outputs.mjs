@@ -249,6 +249,8 @@ export function gameDataOutputs(directory) {
   backend('catalog/top-bases.json', top)
   backend('catalog/base-policies.json', policies)
 
+  const craftingRegistry = raw('game-data/crafting/registry-v2.json')
+  const fallback = craftingRegistry.ordinaryWeightFallback
   const poolModifiers = new Map()
   const jewelDefinitions = {}
   for (const file of dataFiles(catalogRoot)) {
@@ -280,6 +282,19 @@ export function gameDataOutputs(directory) {
       }
     }
     value = expand(relative, value)
+    // Estimate only natural roll weights in the published pool. Leave source modifiers,
+    // uniform jewel pools and separately projected special results intact.
+    if (value.base && value.metadata.weightPolicy === fallback.sourcePolicy) {
+      const missing = value.modifiers.filter(d => d.layer === 'EXPLICIT' && d.weight === fallback.placeholder)
+      if (missing.length) {
+        const affected = new Set(missing)
+        value.modifiers = value.modifiers.map(d => affected.has(d) ? { ...d, weight: fallback.effectiveWeight } : d)
+        const delta = fallback.effectiveWeight - fallback.placeholder
+        value.metadata.weightPolicy = craftingRegistry.modifierWeightPolicy
+        value.metadata.prefixWeight += delta * missing.filter(d => d.affixType === 'PREFIX').length
+        value.metadata.suffixWeight += delta * missing.filter(d => d.affixType === 'SUFFIX').length
+      }
+    }
     const pool = path.basename(path.dirname(file))
     if (!poolModifiers.has(pool)) poolModifiers.set(pool, new Map())
     for (const definition of value.modifiers)

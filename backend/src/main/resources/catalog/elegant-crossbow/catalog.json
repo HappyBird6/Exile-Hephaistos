@@ -3,13 +3,13 @@
     "snapshotId": "poe2db-elegant-crossbow-20261005-68fb4cc06e8c3f8f",
     "retrievedAt": "2026-10-05T02:34:22.109Z",
     "sourceUrl": "https://poe2db.tw/us/Crossbows",
-    "weightPolicy": "POE2DB_AS_PUBLISHED",
+    "weightPolicy": "POE2DB_WITH_MODELED_PLACEHOLDERS",
     "rawSha256": "0fdfd3720354ea286672c365df1b78432aca2170c3c81712b4d8e4d82e8425bf",
     "detailsSha256": "4c034cc805dd8d77ba75d1602c524262510335b8972dead08d39e9775302f313",
     "prefixCount": 76,
     "suffixCount": 78,
     "prefixWeight": 44755,
-    "suffixWeight": 51627
+    "suffixWeight": 52125
   },
   "base": {
     "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow10Endgame",
@@ -2386,7 +2386,7 @@
         "LifeLeech"
       ],
       "requiredItemLevel": 65,
-      "weight": 1,
+      "weight": 250,
       "tier": 1,
       "text": "Leeches (9—9.9)% of Physical Damage as Life",
       "stats": [
@@ -2490,7 +2490,7 @@
         "ManaLeech"
       ],
       "requiredItemLevel": 65,
-      "weight": 1,
+      "weight": 250,
       "tier": 1,
       "text": "Leeches (8—8.9)% of Physical Damage as Mana",
       "stats": [
