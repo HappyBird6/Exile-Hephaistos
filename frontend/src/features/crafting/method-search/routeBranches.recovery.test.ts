@@ -236,3 +236,34 @@ it('offers the other policy for the currently observed item and omits the select
     0, 5, 1, 2,
   ])
 })
+
+it('shares the Exalted draw at the same item but keeps recovery proofs with the verified history', () => {
+  const { input, result, cold, fire } = setup()
+  const otherPrefix = step('GREATER_REGAL', [1])
+  const otherRoute = route([otherPrefix, cold, fire], [0, 1, 2], 0.04)
+  const otherIndex = result.routes.push(otherRoute) - 1
+  const branches = routeBranches(result, input)
+  const verified = branches(0, 1).flatMap((group) => group.branches)
+  expect(verified.map((b) => b.continuation?.policy).sort()).toEqual([
+    'ACQUIRE',
+    'CONSUME',
+    'KEEP',
+  ])
+  const observed = branches(otherIndex, 1).flatMap((group) => group.branches)
+  expect(
+    observed.map((b) => [b.stateIndex, b.event.acquired, b.outcomeProbability]),
+  ).toEqual(
+    expect.arrayContaining([
+      [3, [3], 0.2],
+      [5, [], 0.7],
+    ]),
+  )
+  expect(observed).toHaveLength(2)
+  for (const b of observed) {
+    expect(b.continuation).toBeUndefined()
+    expect(b.terminal).toBe(true)
+    const filmRoute = branchExampleRoute(result, b)
+    expect(filmRoute.steps[0]).toEqual(otherPrefix)
+    expect(filmRoute.stateIndices).toEqual([0, b.stateIndex])
+  }
+})
