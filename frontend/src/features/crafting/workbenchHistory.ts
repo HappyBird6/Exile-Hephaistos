@@ -664,8 +664,7 @@ export function frameCompatibilityId(
     if (step.rulesetIdentity !== frame.rulesetIdentity) return undefined
     if (step.compatibilityId) return step.compatibilityId
     if (step.action === 'INSTALL_AUGMENT') return undefined
-    if (i === 0)
-      return hasSamplingAugment(step.state) ? undefined : film.compatibilityId
+    if (i === 0) return film.compatibilityId
     const current = step.state.installedAugments ?? []
     const prior = frames[i - 1]!.state.installedAugments ?? []
     if (

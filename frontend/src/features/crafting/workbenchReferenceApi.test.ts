@@ -359,6 +359,13 @@ it('restores the equipped rules at the install frame and inherits them only forw
   }
   delete film.frames[1]!.compatibilityId
   expect(keys()).toEqual(['base-key', undefined, undefined])
+  const legacy = {
+    ...film,
+    compatibilityId: 'equipped-key',
+    frames: film.frames.slice(1),
+  }
+  legacy.frames[0]!.action = null
+  expect(frameCompatibilityId(legacy, legacy.frames[1]!)).toBe('equipped-key')
 })
 
 it('uses the new checkpoint key when the source item or ruleset differs', () => {
