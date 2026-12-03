@@ -258,6 +258,8 @@ public final class AbyssCurrencyExecutor {
     state.validate(catalog);
     if (!state.item().conditions().isEmpty()) return List.of();
     if (!hasHidden(state)) return simulator.exaltChoices(state.knownItem(), action, activeOmens);
+    if (storedDoubleExalt(state, action, activeOmens))
+      return simulator.exaltChoices(state.storedItem(), action, activeOmens);
     var plan = simulator.abyssPlan(state, action, simulator.triggeredOmens(action, activeOmens));
     if (!plan.available()) return List.of();
     var candidates = plan.branches().getFirst().candidates();
@@ -288,9 +290,22 @@ public final class AbyssCurrencyExecutor {
       Set<String> omens,
       RandomGenerator random,
       String selected) {
-    return hasHidden(state)
+    return hasHidden(state) && !storedDoubleExalt(state, action, omens)
         ? hiddenTransition(state, action, omens, random, selected)
         : concreteTransition(state, action, omens, random, selected);
+  }
+
+  /** 방향이 고정되면 숨은 슬롯도 점유 수에 포함한 원래 아이템으로 두 추첨을 모두 실행할 수 있다. */
+  private boolean storedDoubleExalt(
+      AbyssCraftingState state, WorkbenchCurrency action, Set<String> activeOmens) {
+    return state.offer() == null
+        && action.baseAction() == CraftingAction.EXALTED
+        && simulator.exaltDrawDirection(
+                state.storedItem(),
+                simulator.triggeredOmens(action, activeOmens).stream()
+                    .map(WorkbenchOmen::fromId)
+                    .collect(java.util.stream.Collectors.toSet()))
+            != null;
   }
 
   private Transition concreteTransition(
@@ -300,7 +315,9 @@ public final class AbyssCurrencyExecutor {
       RandomGenerator random,
       String selected) {
     var input =
-        action == WorkbenchCurrency.FRACTURING && hasHidden(state)
+        hasHidden(state)
+                && (action == WorkbenchCurrency.FRACTURING
+                    || storedDoubleExalt(state, action, omens))
             ? state.storedItem()
             : state.knownItem();
     var result =

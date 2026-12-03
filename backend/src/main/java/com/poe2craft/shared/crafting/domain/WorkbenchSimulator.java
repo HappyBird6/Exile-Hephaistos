@@ -1293,24 +1293,31 @@ public final class WorkbenchSimulator {
         .toList();
   }
 
+  /** 찬미 방향이 명시됐거나 반대편이 가득 차 하나의 방향으로만 두 번 추가할 수 있다. */
+  public WorkbenchOmen exaltDrawDirection(ItemState state, Set<WorkbenchOmen> effects) {
+    var explicit = WorkbenchOmen.doubleAdditionDirection(effects);
+    if (explicit != null || !effects.equals(Set.of(WorkbenchOmen.GREATER_EXALTATION)))
+      return explicit;
+    var slots = validator.slots(state);
+    if (slots.remainingPrefixes() == 0) return WorkbenchOmen.DEXTRAL_EXALTATION;
+    if (slots.remainingSuffixes() == 0) return WorkbenchOmen.SINISTRAL_EXALTATION;
+    return null;
+  }
+
   /** Shared count for availability, custom odds, execution and omen consumption. */
-  private int exaltAdditionCount(ItemState state, List<WorkbenchOmen> matched) {
+  public int exaltAdditionCount(ItemState state, List<WorkbenchOmen> matched) {
     if (!WorkbenchOmen.verifiedDoubleAddition(matched)) return 1;
-    var slots = new ItemStateValidator(catalog).slots(state);
+    var slots = validator.slots(state);
     var side = matched.stream().map(WorkbenchOmen::affix).filter(Objects::nonNull).findFirst();
     int free =
         side.isEmpty()
-            ? slots.maxPrefixes() + slots.maxSuffixes() - state.explicits().size()
-            : (side.get() == ModifierDefinition.AffixType.PREFIX
-                    ? slots.maxPrefixes()
-                    : slots.maxSuffixes())
-                - (int)
-                    state.explicits().stream()
-                        .filter(
-                            m ->
-                                catalog.find(m.modifierId()).orElseThrow().affixType()
-                                    == side.get())
-                        .count();
+            ? slots.maxPrefixes()
+                + slots.maxSuffixes()
+                - slots.usedPrefixes()
+                - slots.usedSuffixes()
+            : side.get() == ModifierDefinition.AffixType.PREFIX
+                ? slots.remainingPrefixes()
+                : slots.remainingSuffixes();
     // The reviewed directional composition falls back to one addition and retains Greater.
     // Keep the existing two-slot requirement for the other Greater compositions.
     return side.isPresent() ? Math.min(2, Math.max(0, free)) : free >= 2 ? 2 : 0;
@@ -1329,9 +1336,15 @@ public final class WorkbenchSimulator {
               ? additionRules.existingTags(StateBucket.forModifierEligibility(original))
               : Set.<String>of();
       var side = matched.stream().map(WorkbenchOmen::affix).filter(Objects::nonNull).findFirst();
+      var slots = validator.slots(state);
       return additionRules
           .poolWithTags(StateBucket.forModifierEligibility(state), action, tags)
           .stream()
+          .filter(
+              d ->
+                  d.affixType() == ModifierDefinition.AffixType.PREFIX
+                      ? slots.remainingPrefixes() > 0
+                      : slots.remainingSuffixes() > 0)
           .filter(d -> side.isEmpty() || d.affixType() == side.get())
           .toList();
     }

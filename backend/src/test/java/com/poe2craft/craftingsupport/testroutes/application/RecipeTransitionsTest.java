@@ -8,6 +8,8 @@ import com.poe2craft.shared.item.infrastructure.ItemCatalogLoader;
 import com.poe2craft.shared.probability.Fraction;
 import java.util.*;
 import org.junit.jupiter.api.Test;
+import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.EnumSource;
 import org.mockito.Mockito;
 
 /** 태양의 목걸이에서 후보 선별 전 확률, 보호 징조, 미관측 공개와 승급 전이를 대조한다. */
@@ -18,6 +20,102 @@ class RecipeTransitionsTest {
   final String life = "amulet:prefix:rotund";
   final String strength = "amulet:suffix:of-the-brute";
   final String defences = "amulet:prefix:essence-global-defences";
+
+  @ParameterizedTest
+  @EnumSource(
+      value = WorkbenchOmen.class,
+      names = {"SINISTRAL_EXALTATION", "DEXTRAL_EXALTATION"})
+  void doubleDirectionalExaltUsesTheConditionalPoolAndPreservesHiddenSlots(
+      WorkbenchOmen direction) {
+    var start =
+        item(
+                ItemState.Rarity.RARE,
+                direction == WorkbenchOmen.SINISTRAL_EXALTATION ? strength : life)
+            .withDesecrated(List.of(new ItemState.DesecratedSlot("bone", direction.affix(), null)));
+    var currency = WorkbenchCurrency.PERFECT_EXALTED;
+    var omens = Set.of(direction, WorkbenchOmen.GREATER_EXALTATION);
+    var ids = Set.of(direction.id(), WorkbenchOmen.GREATER_EXALTATION.id());
+    var draws = new RecipeTransitions(workbench, true);
+    var executor = new AbyssCurrencyExecutor(catalog, workbench);
+    var checkpoint = AbyssCraftingState.from(start, catalog);
+    var chosen = executor.exaltChoices(checkpoint, currency, ids).getFirst();
+    var target = chosen.modifierId();
+    var all = draws.successors(start, currency.name(), omens, Set.of(target), 50000);
+    assertThat(all.complete()).isTrue();
+    assertThat(all.outcomes())
+        .isNotEmpty()
+        .allSatisfy(
+            o -> {
+              assertThat(o.state().explicits()).hasSize(3);
+              assertThat(o.state().desecrated()).isEqualTo(start.desecrated());
+            });
+    assertThat(
+            all.outcomes().stream()
+                .map(RecipeTransitions.Outcome::probability)
+                .reduce(Fraction.ZERO, Fraction::add))
+        .isEqualTo(Fraction.ONE);
+    var hits = draws.successors(start, currency.name(), omens, Set.of(target), 50000, false);
+    var hitMass =
+        hits.outcomes().stream()
+            .map(RecipeTransitions.Outcome::probability)
+            .reduce(Fraction.ZERO, Fraction::add);
+    assertThat(hits.outcomes())
+        .allMatch(o -> o.state().explicits().stream().anyMatch(m -> m.modifierId().equals(target)));
+    assertThat(hitMass.numerator().doubleValue() / hitMass.denominator().doubleValue())
+        .isCloseTo(chosen.probability(), org.assertj.core.data.Offset.offset(1e-12));
+    var limited = draws.successors(start, currency.name(), omens, Set.of(target), 1);
+    assertThat(limited.complete()).isFalse();
+    assertThat(limited.outcomes()).containsExactly(all.outcomes().getFirst());
+    var used = executor.apply(checkpoint, currency, ids, new Random(39));
+    assertThat(used.applied()).isTrue();
+    assertThat(used.consumedOmens()).containsExactlyInAnyOrderElementsOf(ids);
+    assertThat(used.state().slots()).hasSize(4);
+    var full = used.state().storedItem();
+    assertThat(draws.successors(full, currency.name(), omens, Set.of(target), 30).outcomes())
+        .isEmpty();
+
+    var once = item(ItemState.Rarity.RARE, strength, life).withDesecrated(start.desecrated());
+    var single =
+        executor.apply(AbyssCraftingState.from(once, catalog), currency, ids, new Random(1));
+    assertThat(single.applied()).isTrue();
+    assertThat(single.state().slots()).hasSize(4);
+    assertThat(single.remainingOmens()).containsExactly(WorkbenchOmen.GREATER_EXALTATION.id());
+  }
+
+  @Test
+  void doubleDirectionalExaltNeedsNoDirectionOmenWhenTheOtherSideIsFull() {
+    var start =
+        item(ItemState.Rarity.RARE, life, strength, "amulet:suffix:of-the-penguin")
+            .withDesecrated(
+                List.of(
+                    new ItemState.DesecratedSlot(
+                        "bone", ModifierDefinition.AffixType.SUFFIX, null)));
+    var draws = new RecipeTransitions(workbench, true);
+    var currency = WorkbenchCurrency.PERFECT_EXALTED;
+    var greater = WorkbenchOmen.GREATER_EXALTATION;
+    var explicit =
+        draws.successors(
+            start,
+            currency.name(),
+            Set.of(WorkbenchOmen.SINISTRAL_EXALTATION, greater),
+            Set.of(),
+            50000);
+    var forced = draws.successors(start, currency.name(), Set.of(greater), Set.of(), 50000);
+    assertThat(forced).isEqualTo(explicit);
+    assertThat(forced.complete()).isTrue();
+    assertThat(forced.outcomes()).isNotEmpty();
+    var executor = new AbyssCurrencyExecutor(catalog, workbench);
+    var used =
+        executor.apply(
+            AbyssCraftingState.from(start, catalog),
+            currency,
+            Set.of(greater.id()),
+            new Random(56));
+    assertThat(used.applied()).isTrue();
+    assertThat(used.consumedOmens()).containsExactly(greater.id());
+    assertThat(used.state().slots()).hasSize(6);
+    assertThat(used.state().storedItem().desecrated()).isEqualTo(start.desecrated());
+  }
 
   /** 빈 희귀 아이템에서 교체형 에센스를 곧바로 사용하는 후보는 확정적으로 불가능하다. */
   @Test

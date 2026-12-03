@@ -123,6 +123,14 @@ public enum WorkbenchOmen {
                     || matching.contains(DEXTRAL_EXALTATION))));
   }
 
+  /** 두 줄을 같은 방향에 추가하는 검증된 찬미 조합의 방향 징조를 반환한다. */
+  public static WorkbenchOmen doubleAdditionDirection(java.util.Collection<WorkbenchOmen> effects) {
+    if (effects.size() != 2 || !effects.contains(GREATER_EXALTATION)) return null;
+    if (effects.contains(SINISTRAL_EXALTATION)) return SINISTRAL_EXALTATION;
+    if (effects.contains(DEXTRAL_EXALTATION)) return DEXTRAL_EXALTATION;
+    return null;
+  }
+
   public static WorkbenchOmen fromId(String id) {
     return Arrays.stream(values())
         .filter(o -> o.id().equals(id))

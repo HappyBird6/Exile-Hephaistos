@@ -195,6 +195,17 @@ public final class RecipeTransitions {
             : Law.empty(true);
       return prepareDesecration(item, action, omens, targetModifierIds, remainingOutcomes);
     }
+    var direction = workbench.exaltDrawDirection(item, omens);
+    if (direction != null && currency.baseAction() == CraftingAction.EXALTED)
+      return directionalExalt(
+          workbench,
+          item,
+          currency,
+          omens,
+          direction,
+          targetModifierIds,
+          remainingOutcomes,
+          includeMisses);
     if (currency == WorkbenchCurrency.FRACTURING) {
       if (!omens.isEmpty()) return Law.empty(true);
       var outcomes = workbench.fractureOutcomes(item, targetModifierIds, remainingOutcomes);
@@ -305,6 +316,81 @@ public final class RecipeTransitions {
         true,
         includeMisses,
         regalDummies);
+  }
+
+  /** 두 번의 추첨은 한 화폐 사용이다. 첫 옵션이 바꾼 계열과 가중치 분모에서 두 번째를 추첨한다. */
+  private Law directionalExalt(
+      WorkbenchSimulator workbench,
+      ItemState item,
+      WorkbenchCurrency currency,
+      Set<WorkbenchOmen> omens,
+      WorkbenchOmen direction,
+      Set<String> targets,
+      int limit,
+      boolean includeMisses) {
+    if (!item.conditions().isEmpty() || !workbench.availability(item, currency, omens).available())
+      return Law.empty(true);
+    var first = exaltDraw(workbench, item, currency, direction, Fraction.ONE);
+    if (workbench.exaltAdditionCount(item, List.copyOf(omens)) == 1)
+      return enumerate(
+          workbench, List.of(first), false, targets, limit, true, includeMisses, Map.of());
+
+    var outcomes = new ArrayList<Outcome>();
+    long total = first.totalWeight();
+    if (total <= 0) return Law.empty(false);
+    // 첫 번째 티어의 family가 두 번째 추첨을 바꾸므로 실제 티어를 유지한다.
+    for (boolean hitFirst : List.of(true, false)) {
+      for (var tier : first.options()) {
+        if (tier.weight() <= 0 || hitFirst != targets.contains(tier.id())) continue;
+        var tierChance = Fraction.of(tier.weight(), total);
+        boolean complete =
+            acquisitionRolls(
+                workbench,
+                tier,
+                (roll, probability) -> {
+                  var intermediate = first.finish().apply(roll);
+                  var second =
+                      exaltDraw(
+                          workbench,
+                          intermediate,
+                          currency,
+                          direction,
+                          tierChance.multiply(probability));
+                  var law =
+                      enumerate(
+                          workbench,
+                          List.of(second),
+                          false,
+                          targets,
+                          limit - outcomes.size(),
+                          true,
+                          hitFirst || includeMisses,
+                          Map.of());
+                  outcomes.addAll(law.outcomes());
+                  return law.complete();
+                });
+        if (!complete) return new Law(List.copyOf(outcomes), false, Set.of());
+      }
+    }
+    return new Law(List.copyOf(outcomes), true, Set.of());
+  }
+
+  private static Draw exaltDraw(
+      WorkbenchSimulator workbench,
+      ItemState item,
+      WorkbenchCurrency currency,
+      WorkbenchOmen direction,
+      Fraction mass) {
+    return new Draw(
+        workbench.pool(item, currency, direction),
+        false,
+        mass,
+        Set.of(),
+        modifier -> {
+          var affixes = new ArrayList<>(item.explicits());
+          affixes.add(modifier);
+          return workbench.finishBasicCurrency(item, affixes);
+        });
   }
 
   /** 교체형 에센스의 결정화 방향에 제거할 옵션이 없거나, 그 제거로는 모든 적격 결과의 자리가 막혀 있으면 확정 실패다. */
