@@ -83,6 +83,7 @@ class SocketAugmentsTest {
   @Test
   void projectedRunesTruncateAtTheirSourcePrecision() {
     assertThat(SocketAugmentEffects.observed("100 / 3.5 / -3.5", 1.15)).isEqualTo("115 / 4 / -4");
+    assertThat(SocketAugmentEffects.observed("21 / 20 / -20", 1, 1.75)).isEqualTo("12 / 11 / -11");
   }
 
   @Test

@@ -335,10 +335,9 @@ public final class SocketAugmentText {
           state.observations().augmentEffectScale() == null
               ? 1
               : state.observations().augmentEffectScale();
-      double ratio =
-          SocketAugmentEffects.runeMultiplier(state.installedAugments(), multiplier) / anchor;
+      double current = SocketAugmentEffects.runeMultiplier(state.installedAugments(), multiplier);
       for (var line : state.observations().augmentEffects())
-        result.add(SocketAugmentEffects.observed(line, ratio));
+        result.add(SocketAugmentEffects.observed(line, current, anchor));
     }
     return List.copyOf(result);
   }

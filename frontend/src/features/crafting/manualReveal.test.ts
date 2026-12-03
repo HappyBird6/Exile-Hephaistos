@@ -51,7 +51,7 @@ it('renders every manual roll at min/middle/max including fractional source unit
           expect(modifierRollDivisor(definition, stat.id)).toBe(stat.divisor)
           expect(text).toContain(
             formatNumber(
-              values[stat.id]! / stat.divisor,
+              Math.trunc((values[stat.id]! * 10) / stat.divisor) / 10,
               { maximumFractionDigits: 1 },
               locale,
             ),

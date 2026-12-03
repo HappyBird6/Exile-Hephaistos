@@ -1,6 +1,6 @@
 // API quotes and expected counts are decimal numbers. Accumulate their decimal
 // digits exactly so a floating-point carry cannot overcharge a ceiling boundary.
-function parts(value: number) {
+function parts(value: number | string) {
   const [mantissa, exponent = '0'] = String(value).split('e')
   const [whole, decimal = ''] = mantissa!.split('.')
   return {
@@ -8,7 +8,7 @@ function parts(value: number) {
     places: decimal.length - Number(exponent),
   }
 }
-export function decimalFraction(value: number) {
+export function decimalFraction(value: number | string) {
   const { units, places } = parts(value)
   return places < 0
     ? { numerator: units * 10n ** BigInt(-places), denominator: 1n }

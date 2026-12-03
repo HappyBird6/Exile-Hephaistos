@@ -1,3 +1,4 @@
+import { decimalFraction } from './currency-prices/decimalAmount'
 import { modifierMagnitudeValues } from './modifierMagnitudes'
 import type { Definition } from './craftingApi'
 import {
@@ -23,17 +24,21 @@ const source = templates as Record<
 >
 
 /** Keep decimal arithmetic for source-marked values so 100 × 1.15 cannot truncate to 114. */
-function scaledAugmentNumber(value: string, multiplier: number): string {
-  const [mantissa, exponent = '0'] = String(multiplier).split('e')
-  const places = (number: string) => number.split('.')[1]?.length ?? 0
+function scaledAugmentNumber(
+  value: string,
+  multiplier: number,
+  anchor = 1,
+): string {
+  const source = decimalFraction(value)
+  const scale = decimalFraction(multiplier)
+  const original = decimalFraction(anchor)
   const digits = value.includes('.') ? 1 : 0
-  const power = Number(exponent) - places(mantissa!) - places(value) + digits
-  const product =
-    BigInt(mantissa!.replace('.', '')) * BigInt(value.replace('.', ''))
   const kept =
-    power >= 0
-      ? product * 10n ** BigInt(power)
-      : product / 10n ** BigInt(-power)
+    (source.numerator *
+      scale.numerator *
+      original.denominator *
+      (digits ? 10n : 1n)) /
+    (source.denominator * scale.denominator * original.numerator)
   if (!digits || kept % 10n === 0n) return String(kept / (digits ? 10n : 1n))
   const abs = kept < 0n ? -kept : kept
   return `${kept < 0n ? '-' : ''}${abs / 10n}.${abs % 10n}`
@@ -73,16 +78,21 @@ export function itemStatValues(
   return values
 }
 
-export function socketEffectMultiplier(
+function socketEffectPercent(
   state: ConcreteItem,
   definitions: Record<string, Definition> = {},
 ): number {
   return Math.max(
     0,
-    1 +
+    100 +
       (itemStatValues(state, definitions)['local_socketed_items_effect_+%'] ??
-        0) /
-        100,
+        0),
+  )
+}
+
+function runeEffectPercent(augmentId: string, genericPercent: number): number {
+  return Math.trunc(
+    ((augmentRule(augmentId).runeEffectPercent ?? 0) * genericPercent) / 100,
   )
 }
 
@@ -99,7 +109,7 @@ export function installedAugmentEffects(
   bonded: boolean
 }[] {
   const itemClass = basePolicy(state.baseItemId)?.itemClass ?? ''
-  const genericMultiplier = socketEffectMultiplier(state, definitions)
+  const genericPercent = socketEffectPercent(state, definitions)
   return (state.installedAugments ?? []).flatMap((installed) => {
     const entry = data.find((a) => a.id === installed.augmentId)
     if (!entry || !(itemClass in entry.effects)) return []
@@ -108,16 +118,11 @@ export function installedAugmentEffects(
         ? (state.installedAugments ?? [])
             .filter((a) => a.slotIndex !== installed.slotIndex)
             .reduce(
-              (sum, a) =>
-                sum +
-                Math.trunc(
-                  (augmentRule(a.augmentId).runeEffectPercent ?? 0) *
-                    genericMultiplier,
-                ),
+              (sum, a) => sum + runeEffectPercent(a.augmentId, genericPercent),
               0,
             )
         : 0
-    const multiplier = genericMultiplier + peerRuneEffect / 100
+    const multiplier = (genericPercent + peerRuneEffect) / 100
     const activeBonded =
       bonded || (entry.kind === 'Idol' && hasIdolBonded(state))
     return (
@@ -179,21 +184,21 @@ export function observedAugmentEffects(
   bonded = false,
   definitions: Record<string, Definition> = {},
 ): string[] {
-  const generic = socketEffectMultiplier(state, definitions)
+  const genericPercent = socketEffectPercent(state, definitions)
   const amount =
-    generic +
-    (state.installedAugments ?? []).reduce(
-      (sum, a) =>
-        sum +
-        Math.trunc((augmentRule(a.augmentId).runeEffectPercent ?? 0) * generic),
-      0,
-    ) /
-      100
-  const ratio = amount / (state.observations?.augmentEffectScale ?? 1)
+    (genericPercent +
+      (state.installedAugments ?? []).reduce(
+        (sum, a) => sum + runeEffectPercent(a.augmentId, genericPercent),
+        0,
+      )) /
+    100
+  const anchor = state.observations?.augmentEffectScale ?? 1
   const effects = (state.observations?.augmentEffects ?? []).map((text) =>
-    ratio === 1
+    amount === anchor
       ? text
-      : text.replace(/-?\d+(?:\.\d+)?/g, (n) => scaledAugmentNumber(n, ratio)),
+      : text.replace(/-?\d+(?:\.\d+)?/g, (n) =>
+          scaledAugmentNumber(n, amount, anchor),
+        ),
   )
   const renderedBonded = installedAugmentEffects(
     state,

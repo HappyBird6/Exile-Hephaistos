@@ -54,6 +54,15 @@ it('boosts other socketed Runes, preserves provider strength, and anchors uniden
   expect(
     observedAugmentEffects({ ...observed, installedAugments: [] }),
   ).toEqual(['Gain 12% of Damage as Extra Fire Damage'])
+  const precise = {
+    ...observed,
+    installedAugments: [],
+    observations: {
+      ...observed.observations,
+      augmentEffects: ['21 / 20 / -20'],
+    },
+  }
+  expect(observedAugmentEffects(precise)).toEqual(['12 / 11 / -11'])
 })
 it('activates Idol Bonded effects through Fox without the global toggle', () => {
   const state = item('Body Armours', ['Fox_Idol'])
