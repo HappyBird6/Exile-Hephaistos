@@ -116,8 +116,9 @@ public record GoalDefinitions(
       require(stat.sourceStatId());
       require(stat.label());
       unit(stat.unit());
-      if (stat.sourceDivisor() != null && stat.sourceDivisor() <= 0)
-        throw new IllegalArgumentException("Positive source divisor required");
+      if (stat.sourceDivisor() != null
+          && (stat.sourceDivisor() == 0 || stat.sourceDivisor() == Long.MIN_VALUE))
+        throw new IllegalArgumentException("Invalid source divisor");
       if (ids.putIfAbsent(stat.sourceStatId(), stat) != null)
         throw new IllegalArgumentException("Duplicate goal source stat: " + stat.sourceStatId());
     }

@@ -51,8 +51,28 @@ public final class ManualRevealCatalog {
                 entry
                     .getValue()
                     .forEach(id -> list.add(Objects.requireNonNull(definitions.get(id.asText()))));
-                result.put(entry.getKey(), List.copyOf(list));
+                result.put(entry.getKey(), list);
               });
+      // Genesis tree modifiers can arrive on an item, but neither the workbench nor a reveal
+      // produces them. Keep the additive inventory separate from the selectable reveal pool.
+      var held = data.required("held");
+      var imported = new HashMap<String, ModifierDefinition>();
+      for (var row : held.required("definitions")) {
+        var definition = mapper.treeToValue(row, ModifierDefinition.class);
+        if (definition.weight() != 0
+            || !definition.tags().contains("held_only")
+            || definition.tags().contains("reveal_only")
+            || imported.putIfAbsent(definition.id(), definition) != null)
+          throw new IllegalArgumentException("Invalid held modifier definition");
+      }
+      for (var group : held.required("groups")) {
+        var rows = new ArrayList<ModifierDefinition>();
+        for (var id : group.required("modifierIds"))
+          rows.add(Objects.requireNonNull(imported.get(id.asText())));
+        for (var base : group.required("baseIds"))
+          result.computeIfAbsent(base.asText(), ignored -> new ArrayList<>()).addAll(rows);
+      }
+      result.replaceAll((base, rows) -> List.copyOf(rows));
       return Map.copyOf(result);
     } catch (java.io.IOException e) {
       throw new IllegalStateException("Cannot read manual reveal definitions", e);

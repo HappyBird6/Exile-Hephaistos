@@ -482,7 +482,14 @@ export function gameDataOutputs(directory) {
     ),
     'Invalid manual reveal definition',
   )
-  backend('catalog/manual-reveal.json', reveal)
+  const held = read('game-data/crafting/reveal/held-options.json')
+  assert(
+    held.definitions.every(
+      (row) => row.weight === 0 && row.tags.includes('held_only'),
+    ),
+    'Held modifiers cannot enter the ordinary or reveal draw pools',
+  )
+  backend('catalog/manual-reveal.json', { ...reveal, held })
   browser('manualRevealDefinitions.json', {
     definitions: Object.fromEntries(reveal.definitions.map((d) => [d.id, d])),
     bases: reveal.bases,

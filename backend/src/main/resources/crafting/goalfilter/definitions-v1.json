@@ -318,6 +318,664 @@
       "label": "Mark of the Abyssal Lord (1 = present)",
       "unit": "flat",
       "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "physical_damage_taken_%_as_chaos",
+      "label": "Of Physical Damage from Hits taken as Chaos Damage",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "base_self_critical_strike_multiplier_-%",
+      "label": "Hits against you have reduced Critical Damage Bonus",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "base_mana_cost_efficiency_+%",
+      "label": "Increased Mana Cost Efficiency",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "lightning_damage_taken_goes_to_life_over_4_seconds_%",
+      "label": "Of Lightning Damage taken Recouped as Life",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "gold_+%_from_enemies",
+      "label": "Increased Quantity of Gold Dropped by Slain Enemies",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "non_skill_base_all_damage_%_to_gain_as_physical",
+      "label": "Gain of Damage as Extra Physical Damage",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "non_skill_base_all_damage_%_to_gain_as_fire",
+      "label": "Gain of Damage as Extra Fire Damage",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "non_skill_base_all_damage_%_to_gain_as_cold",
+      "label": "Gain of Damage as Extra Cold Damage",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "non_skill_base_all_damage_%_to_gain_as_lightning",
+      "label": "Gain of Damage as Extra Lightning Damage",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "attack_skill_gem_level_+",
+      "label": "To Level of all Attack Skills",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_chance_to_gain_onslaught_on_killing_blow_%",
+      "label": "Chance to gain Onslaught on Killing Hits with this Weapon",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "cold_damage_taken_goes_to_life_over_4_seconds_%",
+      "label": "Of Cold Damage taken Recouped as Life",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "aura_effect_+%",
+      "label": "Aura Skills have increased Magnitudes",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "fire_damage_taken_goes_to_life_over_4_seconds_%",
+      "label": "Of Fire Damage taken Recouped as Life",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_jewel_effect_base_radius",
+      "label": "Jewel Effect Radius",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "minion_damage_+%",
+      "label": "Minions deal increased Damage",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "minion_elemental_resistance_%",
+      "label": "Minions have to all Elemental Resistances",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "minion_attack_and_cast_speed_+%",
+      "label": "Minions have increased Attack and Cast Speed",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "minion_critical_strike_chance_+%",
+      "label": "Minions have increased Critical Hit Chance",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "minion_critical_strike_multiplier_+",
+      "label": "Minions have increased Critical Damage Bonus",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "minion_maximum_life_+%",
+      "label": "Minions have increased maximum Life",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "base_spell_mana_cost_efficiency_+%",
+      "label": "Increased Mana Cost Efficiency of Spells",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "arcane_surge_effect_on_self_+%",
+      "label": "Increased effect of Arcane Surge on you",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "spell_critical_strike_chance_+%",
+      "label": "Increased Critical Hit Chance for Spells",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "base_spell_critical_strike_multiplier_+",
+      "label": "Increased Critical Spell Damage Bonus",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "curse_effect_+%",
+      "label": "Increased Curse Magnitudes",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "spell_area_of_effect_+%",
+      "label": "Spell Skills have increased Area of Effect",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "remnant_pickup_range_+%",
+      "label": "Remnants can be collected from further away",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "minion_movement_speed_+%",
+      "label": "Minions have increased Movement Speed",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "minion_resummon_speed_+%",
+      "label": "Minions Revive faster",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "minion_commanded_skill_damage_+%",
+      "label": "Minions deal increased Damage with Command Skills",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "minion_hit_damage_immobilisation_multiplier_+%",
+      "label": "Minions have increased Immobilisation buildup",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "offering_duration_+%",
+      "label": "Offering Skills have increased Duration",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "minion_skill_area_of_effect_+%",
+      "label": "Minions have increased Area of Effect",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "spell_damage_+%_during_mana_flask_effect",
+      "label": "Increased Spell Damage during any Flask Effect",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "base_damage_removed_from_mana_before_life_%",
+      "label": "Of Damage is taken from Mana before Life",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "created_remnants_have_%_chance_to_duplicate_pick_up_results",
+      "label": "Chance for Remnants you pick up to count as picking up an additional Remnant",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "cast_speed_+%_during_mana_flask_effect",
+      "label": "Increased Cast Speed during any Flask Effect",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "base_spell_cooldown_speed_+%",
+      "label": "Spells have increased Cooldown Recovery Rate",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "spirit_+%",
+      "label": "Increased Spirit",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "base_all_ailment_duration_on_self_+%",
+      "label": "Reduced Duration of Ailments on You",
+      "unit": "percent",
+      "sourceDivisor": -1,
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "fire_and_chaos_damage_resistance_%",
+      "label": "To Fire and Chaos Resistances",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "cold_and_chaos_damage_resistance_%",
+      "label": "To Cold and Chaos Resistances",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "lightning_and_chaos_damage_resistance_%",
+      "label": "To Lightning and Chaos Resistances",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_armour_and_evasion_+%",
+      "label": "Increased Armour and Evasion",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_armour_and_energy_shield_+%",
+      "label": "Increased Armour and Energy Shield",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_evasion_and_energy_shield_+%",
+      "label": "Increased Evasion and Energy Shield",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_physical_damage_reduction_rating_+%",
+      "label": "Increased Armour",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_evasion_rating_+%",
+      "label": "Increased Evasion Rating",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_energy_shield_+%",
+      "label": "Increased Energy Shield",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "maximum_rage",
+      "label": "To Maximum Rage",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "warcry_damage_+%",
+      "label": "Increased Damage with Warcries",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "warcry_monster_power_+%",
+      "label": "Increased total Power counted by Warcries",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "broken_armour_and_sundered_armour_debuff_effect_+%",
+      "label": "Increased effect of Fully Broken Armour",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "glory_generation_+%",
+      "label": "Increased Glory generation",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "base_rage_cost_efficiency_+%",
+      "label": "Increased Rage Cost Efficiency",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "rage_loss_delay_ms_+",
+      "label": "Inherent Rage loss starts seconds later",
+      "unit": "flat",
+      "sourceDivisor": 1000,
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "gain_x_rage_when_hit",
+      "label": "Gain Rage when Hit by an Enemy",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "warcry_speed_+%",
+      "label": "Increased Warcry Speed",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "warcry_cooldown_speed_+%",
+      "label": "Increased Warcry Cooldown Recovery Rate",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "warcry_skill_area_of_effect_+%",
+      "label": "Warcry Skills have increased Area of Effect",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "restore_life_on_warcry_%",
+      "label": "Recover of maximum Life when you use a Warcry",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "armour_break_and_sundered_armour_duration_+%",
+      "label": "Increased Armour Break Duration",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "additional_combo_gain_chance_%",
+      "label": "Chance to build an additional Combo on Hit",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "projectile_damage_+%",
+      "label": "Increased Projectile Damage",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "mark_effect_+%",
+      "label": "Increased Effect of your Mark Skills",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "base_projectile_speed_+%",
+      "label": "Increased Projectile Speed",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "base_chance_to_pierce_%",
+      "label": "Chance to Pierce an Enemy",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "chance_to_fire_1_additional_projectile_%_with_rollover",
+      "label": "Surpassing chance to fire an additional Projectile",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "projectile_chance_to_chain_1_extra_time_from_terrain_%",
+      "label": "Projectiles have chance to Chain an additional time from terrain",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "chance_to_fork_extra_projectile_%",
+      "label": "Projectiles have chance for an additional Projectile when Forking",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "mark_skill_duration_+%",
+      "label": "Mark Skills have increased Skill Effect Duration",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "mark_use_speed_+%",
+      "label": "Mark Skills have increased Use Speed",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "mark_skill_gem_level_+",
+      "label": "To Level of all Mark Skills",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "base_ignite_effect_+%",
+      "label": "Increased Ignite Magnitude",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "base_bleeding_effect_+%",
+      "label": "Increased Magnitude of Bleeding you inflict",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "base_poison_effect_+%",
+      "label": "Increased Magnitude of Poison you inflict",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "ailment_effect_+%",
+      "label": "Increased Magnitude of Ailments you inflict",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "damaging_ailments_deal_damage_+%_faster",
+      "label": "Damaging Ailments deal damage faster",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "damaging_ailment_duration_+%",
+      "label": "Increased Duration of Damaging Ailments on Enemies",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "base_life_leech_rate_+%",
+      "label": "Leech Life faster",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "base_life_leech_amount_+%",
+      "label": "Increased amount of Life Leeched",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "withered_magnitude_+%",
+      "label": "Increased Withered Magnitude",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "exposure_effect_+%",
+      "label": "Increased Exposure Effect",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "base_curse_duration_+%",
+      "label": "Increased Curse Duration",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "curse_delay_+%",
+      "label": "Faster Curse Activation",
+      "unit": "percent",
+      "sourceDivisor": -1,
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "skill_effect_duration_+%",
+      "label": "Increased Skill Effect Duration",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "base_cooldown_speed_+%",
+      "label": "Increased Cooldown Recovery Rate",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "base_slow_potency_+%",
+      "label": "Reduced Slowing Potency of Debuffs on You",
+      "unit": "percent",
+      "sourceDivisor": -1,
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "base_movement_velocity_+%",
+      "label": "Increased Movement Speed",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "sprint_movement_speed_+%",
+      "label": "Increased Movement Speed while Sprinting",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "dodge_roll_base_travel_distance",
+      "label": "Metres to Dodge Roll distance",
+      "unit": "flat",
+      "sourceDivisor": 10,
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "charge_skip_consume_chance_%",
+      "label": "Skills have chance to not remove Charges but still count as consuming them",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "debuff_time_passed_+%",
+      "label": "Debuffs on you expire faster",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "heist_enchantment_physical_mod_effect_+%",
+      "label": "Increased Explicit Physical Modifier magnitudes",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "heist_enchantment_fire_mod_effect_+%",
+      "label": "Increased Explicit Fire Modifier magnitudes",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "heist_enchantment_lightning_mod_effect_+%",
+      "label": "Increased Explicit Lightning Modifier magnitudes",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "heist_enchantment_cold_mod_effect_+%",
+      "label": "Increased Explicit Cold Modifier magnitudes",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_explicit_elemental_damage_mod_effect_+%",
+      "label": "Increased Explicit Elemental Damage Modifier magnitudes",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "heist_enchantment_chaos_mod_effect_+%",
+      "label": "Increased Explicit Chaos Modifier magnitudes",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "heist_enchantment_mana_mod_effect_+%",
+      "label": "Increased Explicit Mana Modifier magnitudes",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "heist_enchantment_speed_mod_effect_+%",
+      "label": "Increased Explicit Speed Modifier magnitudes",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "heist_enchantment_critical_mod_effect_+%",
+      "label": "Increased Explicit Critical Modifier magnitudes",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "reveal:AbyssModRadiusJewelPrefixRegeneratePercentLifePerSecond",
+      "label": "Notable Passive Skills in Radius also grant Regenerate (0.03-0.07)% of maximum Life per second",
+      "unit": "percent",
+      "sourceDivisor": 100,
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "reveal:AbyssModBootsAmanamuSuffixDodgeRollDistance",
+      "label": "+(0.1-0.2) metres to Dodge Roll distance",
+      "unit": "flat",
+      "sourceDivisor": 10,
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "reveal:AbyssModBeltUlamanPrefixLifeFlasksGainChargesPerSecond",
+      "label": "Life Flasks gain (0.1-0.2) charges per Second",
+      "unit": "flat",
+      "sourceDivisor": 10,
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "reveal:AbyssModBeltAmanamuPrefixCharmsGainChargesPerSecond",
+      "label": "Charms gain (0.1-0.2) charges per Second",
+      "unit": "flat",
+      "sourceDivisor": 10,
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "reveal:AbyssModBeltKurgalPrefixManaFlasksGainChargesPerSecond",
+      "label": "Mana Flasks gain (0.1-0.2) charges per Second",
+      "unit": "flat",
+      "sourceDivisor": 10,
+      "evaluationOnly": true
     }
   ],
   "pseudos": [

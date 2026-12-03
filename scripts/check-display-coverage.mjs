@@ -262,6 +262,8 @@ const reveal = JSON.parse(
 );
 for (const definition of reveal.definitions) defs[definition.id] = definition;
 results.manualRevealDefinitions = reveal.definitions.length;
+for (const definition of reveal.held.definitions) defs[definition.id] = definition;
+results.heldDefinitions = reveal.held.definitions.length;
 for (const [id, d] of Object.entries(defs)) {
   const b = mods.definitions[id];
   assert(b, `Missing active catalog binding: ${id}`);

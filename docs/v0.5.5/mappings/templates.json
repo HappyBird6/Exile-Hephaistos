@@ -13882,6 +13882,761 @@
       "id": "x0254",
       "sourceKey": "time-lost-jewel-ffc942e648b5f087",
       "retired": false
+    },
+    {
+      "id": "x0255",
+      "sourceKey": "modifier.008177d8bdf84d32",
+      "retired": false
+    },
+    {
+      "id": "x0256",
+      "sourceKey": "modifier.01cb3f68ddec05a7",
+      "retired": false
+    },
+    {
+      "id": "x0257",
+      "sourceKey": "modifier.02116260d6c2c395",
+      "retired": false
+    },
+    {
+      "id": "x0258",
+      "sourceKey": "modifier.021c31757e245f99",
+      "retired": false
+    },
+    {
+      "id": "x0259",
+      "sourceKey": "modifier.04662ce56cbe03bb",
+      "retired": false
+    },
+    {
+      "id": "x025a",
+      "sourceKey": "modifier.075f0cf6919be1bb",
+      "retired": false
+    },
+    {
+      "id": "x025b",
+      "sourceKey": "modifier.0a14b076f3b014b1",
+      "retired": false
+    },
+    {
+      "id": "x025c",
+      "sourceKey": "modifier.0a706c68bd5fbfef",
+      "retired": false
+    },
+    {
+      "id": "x025d",
+      "sourceKey": "modifier.0b1bef1b58a4999e",
+      "retired": false
+    },
+    {
+      "id": "x025e",
+      "sourceKey": "modifier.0e69734bc2f4284d",
+      "retired": false
+    },
+    {
+      "id": "x025f",
+      "sourceKey": "modifier.118268b5a88c0475",
+      "retired": false
+    },
+    {
+      "id": "x025g",
+      "sourceKey": "modifier.122ea3731ddcba48",
+      "retired": false
+    },
+    {
+      "id": "x025h",
+      "sourceKey": "modifier.140e982f6ffd4ace",
+      "retired": false
+    },
+    {
+      "id": "x025i",
+      "sourceKey": "modifier.157eeeb3a50428b8",
+      "retired": false
+    },
+    {
+      "id": "x025j",
+      "sourceKey": "modifier.179964866f63cf2d",
+      "retired": false
+    },
+    {
+      "id": "x025k",
+      "sourceKey": "modifier.1a2e6d1cc70fbce4",
+      "retired": false
+    },
+    {
+      "id": "x025l",
+      "sourceKey": "modifier.1a6c74bb95ada1d8",
+      "retired": false
+    },
+    {
+      "id": "x025m",
+      "sourceKey": "modifier.1b7ac1b12a78328c",
+      "retired": false
+    },
+    {
+      "id": "x025n",
+      "sourceKey": "modifier.1bcf4320a094221d",
+      "retired": false
+    },
+    {
+      "id": "x025o",
+      "sourceKey": "modifier.1c7670fc4e21f05c",
+      "retired": false
+    },
+    {
+      "id": "x025p",
+      "sourceKey": "modifier.1e433a4f3858569c",
+      "retired": false
+    },
+    {
+      "id": "x025q",
+      "sourceKey": "modifier.2250c3fac8f5e629",
+      "retired": false
+    },
+    {
+      "id": "x025r",
+      "sourceKey": "modifier.27b2f34117d43674",
+      "retired": false
+    },
+    {
+      "id": "x025s",
+      "sourceKey": "modifier.28023aed3be4052e",
+      "retired": false
+    },
+    {
+      "id": "x025t",
+      "sourceKey": "modifier.295e821a166b0904",
+      "retired": false
+    },
+    {
+      "id": "x025u",
+      "sourceKey": "modifier.2aed6411578f19b4",
+      "retired": false
+    },
+    {
+      "id": "x025v",
+      "sourceKey": "modifier.2ffdc152c1212777",
+      "retired": false
+    },
+    {
+      "id": "x025w",
+      "sourceKey": "modifier.3be16fe948a6f137",
+      "retired": false
+    },
+    {
+      "id": "x025x",
+      "sourceKey": "modifier.3ef1ae4dffd7e9f6",
+      "retired": false
+    },
+    {
+      "id": "x025y",
+      "sourceKey": "modifier.40a2de9f6dbe87cc",
+      "retired": false
+    },
+    {
+      "id": "x025z",
+      "sourceKey": "modifier.46aac69c94f2e442",
+      "retired": false
+    },
+    {
+      "id": "x0260",
+      "sourceKey": "modifier.48aaa03e41920a77",
+      "retired": false
+    },
+    {
+      "id": "x0261",
+      "sourceKey": "modifier.4a56957f0f34522b",
+      "retired": false
+    },
+    {
+      "id": "x0262",
+      "sourceKey": "modifier.4af52145aa368618",
+      "retired": false
+    },
+    {
+      "id": "x0263",
+      "sourceKey": "modifier.4c239f3dd2ccac32",
+      "retired": false
+    },
+    {
+      "id": "x0264",
+      "sourceKey": "modifier.4cecf21dced09ab5",
+      "retired": false
+    },
+    {
+      "id": "x0265",
+      "sourceKey": "modifier.4d03e81eec7519b3",
+      "retired": false
+    },
+    {
+      "id": "x0266",
+      "sourceKey": "modifier.500fc677c5e1da45",
+      "retired": false
+    },
+    {
+      "id": "x0267",
+      "sourceKey": "modifier.505acd5854bba16d",
+      "retired": false
+    },
+    {
+      "id": "x0268",
+      "sourceKey": "modifier.5150128c7929ce8f",
+      "retired": false
+    },
+    {
+      "id": "x0269",
+      "sourceKey": "modifier.51faec06257fc9c7",
+      "retired": false
+    },
+    {
+      "id": "x026a",
+      "sourceKey": "modifier.5213ebde0c4fef0a",
+      "retired": false
+    },
+    {
+      "id": "x026b",
+      "sourceKey": "modifier.534f22fe8ebe069d",
+      "retired": false
+    },
+    {
+      "id": "x026c",
+      "sourceKey": "modifier.53adbbeccacfa29e",
+      "retired": false
+    },
+    {
+      "id": "x026d",
+      "sourceKey": "modifier.53cba3cbcee5047a",
+      "retired": false
+    },
+    {
+      "id": "x026e",
+      "sourceKey": "modifier.557adc3a23fbc86a",
+      "retired": false
+    },
+    {
+      "id": "x026f",
+      "sourceKey": "modifier.5632f632918388e8",
+      "retired": false
+    },
+    {
+      "id": "x026g",
+      "sourceKey": "modifier.56dbd8f083313702",
+      "retired": false
+    },
+    {
+      "id": "x026h",
+      "sourceKey": "modifier.57a5b6b09fbb2541",
+      "retired": false
+    },
+    {
+      "id": "x026i",
+      "sourceKey": "modifier.58ef93af804a7a70",
+      "retired": false
+    },
+    {
+      "id": "x026j",
+      "sourceKey": "modifier.5a169b1e0d0f822a",
+      "retired": false
+    },
+    {
+      "id": "x026k",
+      "sourceKey": "modifier.5af35e8ac2452c2f",
+      "retired": false
+    },
+    {
+      "id": "x026l",
+      "sourceKey": "modifier.5b62fe1ba4a7bc25",
+      "retired": false
+    },
+    {
+      "id": "x026m",
+      "sourceKey": "modifier.5bff108765311cf0",
+      "retired": false
+    },
+    {
+      "id": "x026n",
+      "sourceKey": "modifier.5daa0a20d0528183",
+      "retired": false
+    },
+    {
+      "id": "x026o",
+      "sourceKey": "modifier.5e228ab2ac153763",
+      "retired": false
+    },
+    {
+      "id": "x026p",
+      "sourceKey": "modifier.5fccf24e68981689",
+      "retired": false
+    },
+    {
+      "id": "x026q",
+      "sourceKey": "modifier.61387a90cefcbac4",
+      "retired": false
+    },
+    {
+      "id": "x026r",
+      "sourceKey": "modifier.61a12f4674e351ca",
+      "retired": false
+    },
+    {
+      "id": "x026s",
+      "sourceKey": "modifier.62c1337b726be27d",
+      "retired": false
+    },
+    {
+      "id": "x026t",
+      "sourceKey": "modifier.6348f35ed44422a4",
+      "retired": false
+    },
+    {
+      "id": "x026u",
+      "sourceKey": "modifier.64793ce164da18f1",
+      "retired": false
+    },
+    {
+      "id": "x026v",
+      "sourceKey": "modifier.66474ce7421d65c9",
+      "retired": false
+    },
+    {
+      "id": "x026w",
+      "sourceKey": "modifier.69191bb9a626335e",
+      "retired": false
+    },
+    {
+      "id": "x026x",
+      "sourceKey": "modifier.6a1650de1282fb1e",
+      "retired": false
+    },
+    {
+      "id": "x026y",
+      "sourceKey": "modifier.6a175a3ef4193b77",
+      "retired": false
+    },
+    {
+      "id": "x026z",
+      "sourceKey": "modifier.6af26d7df1662b77",
+      "retired": false
+    },
+    {
+      "id": "x0270",
+      "sourceKey": "modifier.6b0a769fbe1c010e",
+      "retired": false
+    },
+    {
+      "id": "x0271",
+      "sourceKey": "modifier.6cd68b8d89b52e5d",
+      "retired": false
+    },
+    {
+      "id": "x0272",
+      "sourceKey": "modifier.6fb5f0d74688915c",
+      "retired": false
+    },
+    {
+      "id": "x0273",
+      "sourceKey": "modifier.7002cca46099a24e",
+      "retired": false
+    },
+    {
+      "id": "x0274",
+      "sourceKey": "modifier.7203377193ab89c6",
+      "retired": false
+    },
+    {
+      "id": "x0275",
+      "sourceKey": "modifier.746f0f0a17f8ec12",
+      "retired": false
+    },
+    {
+      "id": "x0276",
+      "sourceKey": "modifier.74e2cd0da2b0b385",
+      "retired": false
+    },
+    {
+      "id": "x0277",
+      "sourceKey": "modifier.77d15b2dc560821a",
+      "retired": false
+    },
+    {
+      "id": "x0278",
+      "sourceKey": "modifier.7be90feb5a73b213",
+      "retired": false
+    },
+    {
+      "id": "x0279",
+      "sourceKey": "modifier.7c885b14cff855a3",
+      "retired": false
+    },
+    {
+      "id": "x027a",
+      "sourceKey": "modifier.7c8a3af60baa187e",
+      "retired": false
+    },
+    {
+      "id": "x027b",
+      "sourceKey": "modifier.7e023eb6b3ce6948",
+      "retired": false
+    },
+    {
+      "id": "x027c",
+      "sourceKey": "modifier.826c812055f15f56",
+      "retired": false
+    },
+    {
+      "id": "x027d",
+      "sourceKey": "modifier.834a5e694b51ae44",
+      "retired": false
+    },
+    {
+      "id": "x027e",
+      "sourceKey": "modifier.836464ede6f8e48e",
+      "retired": false
+    },
+    {
+      "id": "x027f",
+      "sourceKey": "modifier.852ece9f168cbbdb",
+      "retired": false
+    },
+    {
+      "id": "x027g",
+      "sourceKey": "modifier.85cfcc61542b3fb4",
+      "retired": false
+    },
+    {
+      "id": "x027h",
+      "sourceKey": "modifier.86a350ce858aba57",
+      "retired": false
+    },
+    {
+      "id": "x027i",
+      "sourceKey": "modifier.8bc1e47909722a95",
+      "retired": false
+    },
+    {
+      "id": "x027j",
+      "sourceKey": "modifier.8c5be5af721ccec4",
+      "retired": false
+    },
+    {
+      "id": "x027k",
+      "sourceKey": "modifier.94489cf6b51272be",
+      "retired": false
+    },
+    {
+      "id": "x027l",
+      "sourceKey": "modifier.9630b6bd7c47a155",
+      "retired": false
+    },
+    {
+      "id": "x027m",
+      "sourceKey": "modifier.97be667a76f165e6",
+      "retired": false
+    },
+    {
+      "id": "x027n",
+      "sourceKey": "modifier.99f62ff1eaa72c83",
+      "retired": false
+    },
+    {
+      "id": "x027o",
+      "sourceKey": "modifier.9a1443a61bfe3ab2",
+      "retired": false
+    },
+    {
+      "id": "x027p",
+      "sourceKey": "modifier.9a43803f6058e8e0",
+      "retired": false
+    },
+    {
+      "id": "x027q",
+      "sourceKey": "modifier.9dbdf1ec3c099262",
+      "retired": false
+    },
+    {
+      "id": "x027r",
+      "sourceKey": "modifier.9e3fd34ab0699c02",
+      "retired": false
+    },
+    {
+      "id": "x027s",
+      "sourceKey": "modifier.9eff1ad76c457ae1",
+      "retired": false
+    },
+    {
+      "id": "x027t",
+      "sourceKey": "modifier.9fa34333e42d1b69",
+      "retired": false
+    },
+    {
+      "id": "x027u",
+      "sourceKey": "modifier.a2f9cf7a932a2c02",
+      "retired": false
+    },
+    {
+      "id": "x027v",
+      "sourceKey": "modifier.a398ea2336a44a11",
+      "retired": false
+    },
+    {
+      "id": "x027w",
+      "sourceKey": "modifier.a3eccf30504f78c5",
+      "retired": false
+    },
+    {
+      "id": "x027x",
+      "sourceKey": "modifier.a8d2e7bef76eb4f6",
+      "retired": false
+    },
+    {
+      "id": "x027y",
+      "sourceKey": "modifier.abfc13f2c7bab659",
+      "retired": false
+    },
+    {
+      "id": "x027z",
+      "sourceKey": "modifier.ac4519c0bcc068a1",
+      "retired": false
+    },
+    {
+      "id": "x0280",
+      "sourceKey": "modifier.ace22476f0485330",
+      "retired": false
+    },
+    {
+      "id": "x0281",
+      "sourceKey": "modifier.ae77df4c690c40cd",
+      "retired": false
+    },
+    {
+      "id": "x0282",
+      "sourceKey": "modifier.af56d54d8c1fd229",
+      "retired": false
+    },
+    {
+      "id": "x0283",
+      "sourceKey": "modifier.b58c8da6ca6c2f32",
+      "retired": false
+    },
+    {
+      "id": "x0284",
+      "sourceKey": "modifier.b5970283d1bec3e2",
+      "retired": false
+    },
+    {
+      "id": "x0285",
+      "sourceKey": "modifier.b6e01e4dffe4182e",
+      "retired": false
+    },
+    {
+      "id": "x0286",
+      "sourceKey": "modifier.b70afaed1e93f5f2",
+      "retired": false
+    },
+    {
+      "id": "x0287",
+      "sourceKey": "modifier.b7975e0ace8551e4",
+      "retired": false
+    },
+    {
+      "id": "x0288",
+      "sourceKey": "modifier.b9f4f0c1044537bc",
+      "retired": false
+    },
+    {
+      "id": "x0289",
+      "sourceKey": "modifier.be9e0db89280de50",
+      "retired": false
+    },
+    {
+      "id": "x028a",
+      "sourceKey": "modifier.bf3bdfde0556c0da",
+      "retired": false
+    },
+    {
+      "id": "x028b",
+      "sourceKey": "modifier.c0316ca22d7cbb72",
+      "retired": false
+    },
+    {
+      "id": "x028c",
+      "sourceKey": "modifier.c3e9a63512452229",
+      "retired": false
+    },
+    {
+      "id": "x028d",
+      "sourceKey": "modifier.c6ff65cecd5fb6d8",
+      "retired": false
+    },
+    {
+      "id": "x028e",
+      "sourceKey": "modifier.cb44942c805efbf2",
+      "retired": false
+    },
+    {
+      "id": "x028f",
+      "sourceKey": "modifier.cbafff9646133fd3",
+      "retired": false
+    },
+    {
+      "id": "x028g",
+      "sourceKey": "modifier.cc1190f5e1df70c3",
+      "retired": false
+    },
+    {
+      "id": "x028h",
+      "sourceKey": "modifier.cc750deb373ab1a9",
+      "retired": false
+    },
+    {
+      "id": "x028i",
+      "sourceKey": "modifier.d258b6524fea464e",
+      "retired": false
+    },
+    {
+      "id": "x028j",
+      "sourceKey": "modifier.d47c0cc700e343e3",
+      "retired": false
+    },
+    {
+      "id": "x028k",
+      "sourceKey": "modifier.d682963bc9945325",
+      "retired": false
+    },
+    {
+      "id": "x028l",
+      "sourceKey": "modifier.da8d73ce4424de08",
+      "retired": false
+    },
+    {
+      "id": "x028m",
+      "sourceKey": "modifier.dbd42ead49f35f85",
+      "retired": false
+    },
+    {
+      "id": "x028n",
+      "sourceKey": "modifier.dbdad4cbc2017bdf",
+      "retired": false
+    },
+    {
+      "id": "x028o",
+      "sourceKey": "modifier.dd5faaf4edd2d5f6",
+      "retired": false
+    },
+    {
+      "id": "x028p",
+      "sourceKey": "modifier.de360af30ec10f5f",
+      "retired": false
+    },
+    {
+      "id": "x028q",
+      "sourceKey": "modifier.deda0e2d8f369d6b",
+      "retired": false
+    },
+    {
+      "id": "x028r",
+      "sourceKey": "modifier.dfae5a228af3ed2f",
+      "retired": false
+    },
+    {
+      "id": "x028s",
+      "sourceKey": "modifier.e114517ad7d4fb46",
+      "retired": false
+    },
+    {
+      "id": "x028t",
+      "sourceKey": "modifier.e207f13d9384cab9",
+      "retired": false
+    },
+    {
+      "id": "x028u",
+      "sourceKey": "modifier.e23ed7ab81d3dd7b",
+      "retired": false
+    },
+    {
+      "id": "x028v",
+      "sourceKey": "modifier.e4a241306dc90bdd",
+      "retired": false
+    },
+    {
+      "id": "x028w",
+      "sourceKey": "modifier.e6d6e1aec3d51d2a",
+      "retired": false
+    },
+    {
+      "id": "x028x",
+      "sourceKey": "modifier.e8bc150e901afcc9",
+      "retired": false
+    },
+    {
+      "id": "x028y",
+      "sourceKey": "modifier.e989cbb617b941c8",
+      "retired": false
+    },
+    {
+      "id": "x028z",
+      "sourceKey": "modifier.eaed182308b2eb79",
+      "retired": false
+    },
+    {
+      "id": "x0290",
+      "sourceKey": "modifier.eb01f9f4b685bce6",
+      "retired": false
+    },
+    {
+      "id": "x0291",
+      "sourceKey": "modifier.eb7d7fc8fe825113",
+      "retired": false
+    },
+    {
+      "id": "x0292",
+      "sourceKey": "modifier.eb9ea76cec59030b",
+      "retired": false
+    },
+    {
+      "id": "x0293",
+      "sourceKey": "modifier.ee68092d15a828aa",
+      "retired": false
+    },
+    {
+      "id": "x0294",
+      "sourceKey": "modifier.f0e31370ddcafde9",
+      "retired": false
+    },
+    {
+      "id": "x0295",
+      "sourceKey": "modifier.f4cc3b39ca0fff7b",
+      "retired": false
+    },
+    {
+      "id": "x0296",
+      "sourceKey": "modifier.f666bbabb3c614f3",
+      "retired": false
+    },
+    {
+      "id": "x0297",
+      "sourceKey": "modifier.f6b47b9fdc7dec16",
+      "retired": false
+    },
+    {
+      "id": "x0298",
+      "sourceKey": "modifier.f8b63c32c7d4f3b2",
+      "retired": false
+    },
+    {
+      "id": "x0299",
+      "sourceKey": "modifier.fad1952f31fa0529",
+      "retired": false
+    },
+    {
+      "id": "x029a",
+      "sourceKey": "modifier.fcb547f479c59999",
+      "retired": false
+    },
+    {
+      "id": "x029b",
+      "sourceKey": "modifier.ffad762ad025800a",
+      "retired": false
     }
   ]
 }

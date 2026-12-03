@@ -1522,6 +1522,116 @@
       "id": "s008g",
       "sourceKey": "withered_magnitude_+%",
       "retired": false
+    },
+    {
+      "id": "s008h",
+      "sourceKey": "arcane_surge_effect_on_self_+%",
+      "retired": false
+    },
+    {
+      "id": "s008i",
+      "sourceKey": "base_spell_cooldown_speed_+%",
+      "retired": false
+    },
+    {
+      "id": "s008j",
+      "sourceKey": "base_spell_mana_cost_efficiency_+%",
+      "retired": false
+    },
+    {
+      "id": "s008k",
+      "sourceKey": "cast_speed_+%_during_mana_flask_effect",
+      "retired": false
+    },
+    {
+      "id": "s008l",
+      "sourceKey": "created_remnants_have_%_chance_to_duplicate_pick_up_results",
+      "retired": false
+    },
+    {
+      "id": "s008m",
+      "sourceKey": "minion_attack_and_cast_speed_+%",
+      "retired": false
+    },
+    {
+      "id": "s008n",
+      "sourceKey": "minion_commanded_skill_damage_+%",
+      "retired": false
+    },
+    {
+      "id": "s008o",
+      "sourceKey": "minion_critical_strike_chance_+%",
+      "retired": false
+    },
+    {
+      "id": "s008p",
+      "sourceKey": "minion_critical_strike_multiplier_+",
+      "retired": false
+    },
+    {
+      "id": "s008q",
+      "sourceKey": "minion_damage_+%",
+      "retired": false
+    },
+    {
+      "id": "s008r",
+      "sourceKey": "minion_elemental_resistance_%",
+      "retired": false
+    },
+    {
+      "id": "s008s",
+      "sourceKey": "minion_hit_damage_immobilisation_multiplier_+%",
+      "retired": false
+    },
+    {
+      "id": "s008t",
+      "sourceKey": "minion_movement_speed_+%",
+      "retired": false
+    },
+    {
+      "id": "s008u",
+      "sourceKey": "minion_resummon_speed_+%",
+      "retired": false
+    },
+    {
+      "id": "s008v",
+      "sourceKey": "minion_skill_area_of_effect_+%",
+      "retired": false
+    },
+    {
+      "id": "s008w",
+      "sourceKey": "offering_duration_+%",
+      "retired": false
+    },
+    {
+      "id": "s008x",
+      "sourceKey": "reveal:AbyssModBeltAmanamuPrefixCharmsGainChargesPerSecond",
+      "retired": false
+    },
+    {
+      "id": "s008y",
+      "sourceKey": "reveal:AbyssModBeltKurgalPrefixManaFlasksGainChargesPerSecond",
+      "retired": false
+    },
+    {
+      "id": "s008z",
+      "sourceKey": "reveal:AbyssModBeltUlamanPrefixLifeFlasksGainChargesPerSecond",
+      "retired": false
+    },
+    {
+      "id": "s0090",
+      "sourceKey": "reveal:AbyssModBootsAmanamuSuffixDodgeRollDistance",
+      "retired": false
+    },
+    {
+      "id": "s0091",
+      "sourceKey": "reveal:AbyssModRadiusJewelPrefixRegeneratePercentLifePerSecond",
+      "retired": false
+    },
+    {
+      "id": "s0092",
+      "sourceKey": "spell_damage_+%_during_mana_flask_effect",
+      "retired": false
     }
   ]
 }

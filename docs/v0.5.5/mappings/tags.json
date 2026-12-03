@@ -357,6 +357,11 @@
       "id": "t001z",
       "sourceKey": "unveiled_mod",
       "retired": false
+    },
+    {
+      "id": "t0020",
+      "sourceKey": "held_only",
+      "retired": false
     }
   ]
 }

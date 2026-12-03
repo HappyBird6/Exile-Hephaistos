@@ -220,12 +220,13 @@ public final class GoalCatalogIndex {
   public static Optional<Mapping> mapping(Stat stat) {
     if (stat.kind() == Kind.PSEUDO || stat.support().evaluation() != Capability.SUPPORTED)
       return Optional.empty();
+    long divisor = stat.sourceDivisor() == null ? 1 : stat.sourceDivisor();
     return Optional.of(
         new Mapping(
             stat.sourceStatIds().getFirst(),
             stat.kind().name(),
-            1,
-            stat.sourceDivisor() == null ? 1 : stat.sourceDivisor()));
+            Long.signum(divisor),
+            Math.abs(divisor)));
   }
 
   private List<Stat> stats(ItemCatalog catalog, int level) {
@@ -251,6 +252,7 @@ public final class GoalCatalogIndex {
                   .filter(s -> id(first.layer().name(), s).equals(key))
                   .findFirst()
                   .orElseThrow();
+          var direct = directStats.get(raw);
           if (first.individualGoal()) {
             boolean eligible = first.requiredItemLevel() <= level;
             boolean presence = first.stats().getFirst().id().endsWith("_present");
@@ -269,10 +271,10 @@ public final class GoalCatalogIndex {
                     eligible ? null : "NO_ELIGIBLE_GENERATION_MODIFIER",
                     List.of(raw),
                     List.of(),
-                    List.of(first.sourceUrl())));
+                    List.of(first.sourceUrl()),
+                    direct == null ? null : direct.sourceDivisor()));
             return;
           }
-          var direct = directStats.get(raw);
           boolean supported = direct != null;
           boolean eligible =
               modifiers.stream()

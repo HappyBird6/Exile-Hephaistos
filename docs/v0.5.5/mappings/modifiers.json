@@ -17032,6 +17032,761 @@
       "id": "m02mm",
       "sourceKey": "wyrmscale-coat:implicit:base",
       "retired": false
+    },
+    {
+      "id": "m02mn",
+      "sourceKey": "genesis:ArcaneSurgeEffect:prefix:24",
+      "retired": false
+    },
+    {
+      "id": "m02mo",
+      "sourceKey": "genesis:ArcaneSurgeEffect:prefix:47",
+      "retired": false
+    },
+    {
+      "id": "m02mp",
+      "sourceKey": "genesis:ArcaneSurgeEffect:prefix:61",
+      "retired": false
+    },
+    {
+      "id": "m02mq",
+      "sourceKey": "genesis:ArcaneSurgeEffect:prefix:79",
+      "retired": false
+    },
+    {
+      "id": "m02mr",
+      "sourceKey": "genesis:CastSpeedDuringManaFlaskEffect:suffix:22",
+      "retired": false
+    },
+    {
+      "id": "m02ms",
+      "sourceKey": "genesis:CastSpeedDuringManaFlaskEffect:suffix:41",
+      "retired": false
+    },
+    {
+      "id": "m02mt",
+      "sourceKey": "genesis:CastSpeedDuringManaFlaskEffect:suffix:59",
+      "retired": false
+    },
+    {
+      "id": "m02mu",
+      "sourceKey": "genesis:CastSpeedDuringManaFlaskEffect:suffix:76",
+      "retired": false
+    },
+    {
+      "id": "m02mv",
+      "sourceKey": "genesis:CooldownRecovery:prefix:12",
+      "retired": false
+    },
+    {
+      "id": "m02mw",
+      "sourceKey": "genesis:CooldownRecovery:prefix:28",
+      "retired": false
+    },
+    {
+      "id": "m02mx",
+      "sourceKey": "genesis:CooldownRecovery:prefix:41",
+      "retired": false
+    },
+    {
+      "id": "m02my",
+      "sourceKey": "genesis:CooldownRecovery:prefix:59",
+      "retired": false
+    },
+    {
+      "id": "m02mz",
+      "sourceKey": "genesis:CooldownRecovery:prefix:74",
+      "retired": false
+    },
+    {
+      "id": "m02n0",
+      "sourceKey": "genesis:CriticalStrikeMultiplier:suffix:17",
+      "retired": false
+    },
+    {
+      "id": "m02n1",
+      "sourceKey": "genesis:CriticalStrikeMultiplier:suffix:30",
+      "retired": false
+    },
+    {
+      "id": "m02n2",
+      "sourceKey": "genesis:CriticalStrikeMultiplier:suffix:44",
+      "retired": false
+    },
+    {
+      "id": "m02n3",
+      "sourceKey": "genesis:CriticalStrikeMultiplier:suffix:57",
+      "retired": false
+    },
+    {
+      "id": "m02n4",
+      "sourceKey": "genesis:CriticalStrikeMultiplier:suffix:69",
+      "retired": false
+    },
+    {
+      "id": "m02n5",
+      "sourceKey": "genesis:CriticalStrikeMultiplier:suffix:80",
+      "retired": false
+    },
+    {
+      "id": "m02n6",
+      "sourceKey": "genesis:CurseEffectiveness:prefix:31",
+      "retired": false
+    },
+    {
+      "id": "m02n7",
+      "sourceKey": "genesis:CurseEffectiveness:prefix:47",
+      "retired": false
+    },
+    {
+      "id": "m02n8",
+      "sourceKey": "genesis:CurseEffectiveness:prefix:61",
+      "retired": false
+    },
+    {
+      "id": "m02n9",
+      "sourceKey": "genesis:CurseEffectiveness:prefix:77",
+      "retired": false
+    },
+    {
+      "id": "m02na",
+      "sourceKey": "genesis:DamageRemovedFromManaBeforeLife:prefix:23",
+      "retired": false
+    },
+    {
+      "id": "m02nb",
+      "sourceKey": "genesis:DamageRemovedFromManaBeforeLife:prefix:39",
+      "retired": false
+    },
+    {
+      "id": "m02nc",
+      "sourceKey": "genesis:DamageRemovedFromManaBeforeLife:prefix:52",
+      "retired": false
+    },
+    {
+      "id": "m02nd",
+      "sourceKey": "genesis:DamageRemovedFromManaBeforeLife:prefix:77",
+      "retired": false
+    },
+    {
+      "id": "m02ne",
+      "sourceKey": "genesis:IncreaseSocketedGemLevel:suffix:36",
+      "retired": false
+    },
+    {
+      "id": "m02nf",
+      "sourceKey": "genesis:IncreaseSocketedGemLevel:suffix:45",
+      "retired": false
+    },
+    {
+      "id": "m02ng",
+      "sourceKey": "genesis:IncreaseSocketedGemLevel:suffix:64",
+      "retired": false
+    },
+    {
+      "id": "m02nh",
+      "sourceKey": "genesis:IncreasedEnergyShield:prefix:1",
+      "retired": false
+    },
+    {
+      "id": "m02ni",
+      "sourceKey": "genesis:IncreasedEnergyShield:prefix:11",
+      "retired": false
+    },
+    {
+      "id": "m02nj",
+      "sourceKey": "genesis:IncreasedEnergyShield:prefix:16",
+      "retired": false
+    },
+    {
+      "id": "m02nk",
+      "sourceKey": "genesis:IncreasedEnergyShield:prefix:25",
+      "retired": false
+    },
+    {
+      "id": "m02nl",
+      "sourceKey": "genesis:IncreasedEnergyShield:prefix:33",
+      "retired": false
+    },
+    {
+      "id": "m02nm",
+      "sourceKey": "genesis:IncreasedEnergyShield:prefix:46",
+      "retired": false
+    },
+    {
+      "id": "m02nn",
+      "sourceKey": "genesis:IncreasedEnergyShield:prefix:54",
+      "retired": false
+    },
+    {
+      "id": "m02no",
+      "sourceKey": "genesis:IncreasedEnergyShield:prefix:65",
+      "retired": false
+    },
+    {
+      "id": "m02np",
+      "sourceKey": "genesis:IncreasedEnergyShield:prefix:70",
+      "retired": false
+    },
+    {
+      "id": "m02nq",
+      "sourceKey": "genesis:IncreasedEnergyShield:prefix:80",
+      "retired": false
+    },
+    {
+      "id": "m02nr",
+      "sourceKey": "genesis:ManaRegeneration:suffix:1",
+      "retired": false
+    },
+    {
+      "id": "m02ns",
+      "sourceKey": "genesis:ManaRegeneration:suffix:18",
+      "retired": false
+    },
+    {
+      "id": "m02nt",
+      "sourceKey": "genesis:ManaRegeneration:suffix:29",
+      "retired": false
+    },
+    {
+      "id": "m02nu",
+      "sourceKey": "genesis:ManaRegeneration:suffix:42",
+      "retired": false
+    },
+    {
+      "id": "m02nv",
+      "sourceKey": "genesis:ManaRegeneration:suffix:55",
+      "retired": false
+    },
+    {
+      "id": "m02nw",
+      "sourceKey": "genesis:ManaRegeneration:suffix:79",
+      "retired": false
+    },
+    {
+      "id": "m02nx",
+      "sourceKey": "genesis:MinionAreaOfEffect:suffix:23",
+      "retired": false
+    },
+    {
+      "id": "m02ny",
+      "sourceKey": "genesis:MinionAreaOfEffect:suffix:36",
+      "retired": false
+    },
+    {
+      "id": "m02nz",
+      "sourceKey": "genesis:MinionAreaOfEffect:suffix:49",
+      "retired": false
+    },
+    {
+      "id": "m02o0",
+      "sourceKey": "genesis:MinionAreaOfEffect:suffix:61",
+      "retired": false
+    },
+    {
+      "id": "m02o1",
+      "sourceKey": "genesis:MinionAreaOfEffect:suffix:73",
+      "retired": false
+    },
+    {
+      "id": "m02o2",
+      "sourceKey": "genesis:MinionAttackSpeedAndCastSpeed:suffix:31",
+      "retired": false
+    },
+    {
+      "id": "m02o3",
+      "sourceKey": "genesis:MinionAttackSpeedAndCastSpeed:suffix:53",
+      "retired": false
+    },
+    {
+      "id": "m02o4",
+      "sourceKey": "genesis:MinionAttackSpeedAndCastSpeed:suffix:69",
+      "retired": false
+    },
+    {
+      "id": "m02o5",
+      "sourceKey": "genesis:MinionAttackSpeedAndCastSpeed:suffix:80",
+      "retired": false
+    },
+    {
+      "id": "m02o6",
+      "sourceKey": "genesis:MinionCommandSkillDamage:prefix:18",
+      "retired": false
+    },
+    {
+      "id": "m02o7",
+      "sourceKey": "genesis:MinionCommandSkillDamage:prefix:35",
+      "retired": false
+    },
+    {
+      "id": "m02o8",
+      "sourceKey": "genesis:MinionCommandSkillDamage:prefix:44",
+      "retired": false
+    },
+    {
+      "id": "m02o9",
+      "sourceKey": "genesis:MinionCommandSkillDamage:prefix:52",
+      "retired": false
+    },
+    {
+      "id": "m02oa",
+      "sourceKey": "genesis:MinionCommandSkillDamage:prefix:63",
+      "retired": false
+    },
+    {
+      "id": "m02ob",
+      "sourceKey": "genesis:MinionCommandSkillDamage:prefix:81",
+      "retired": false
+    },
+    {
+      "id": "m02oc",
+      "sourceKey": "genesis:MinionCriticalStrikeChance:suffix:18",
+      "retired": false
+    },
+    {
+      "id": "m02od",
+      "sourceKey": "genesis:MinionCriticalStrikeChance:suffix:32",
+      "retired": false
+    },
+    {
+      "id": "m02oe",
+      "sourceKey": "genesis:MinionCriticalStrikeChance:suffix:45",
+      "retired": false
+    },
+    {
+      "id": "m02of",
+      "sourceKey": "genesis:MinionCriticalStrikeChance:suffix:58",
+      "retired": false
+    },
+    {
+      "id": "m02og",
+      "sourceKey": "genesis:MinionCriticalStrikeChance:suffix:70",
+      "retired": false
+    },
+    {
+      "id": "m02oh",
+      "sourceKey": "genesis:MinionCriticalStrikeChance:suffix:81",
+      "retired": false
+    },
+    {
+      "id": "m02oi",
+      "sourceKey": "genesis:MinionCriticalStrikeMultiplier:suffix:17",
+      "retired": false
+    },
+    {
+      "id": "m02oj",
+      "sourceKey": "genesis:MinionCriticalStrikeMultiplier:suffix:30",
+      "retired": false
+    },
+    {
+      "id": "m02ok",
+      "sourceKey": "genesis:MinionCriticalStrikeMultiplier:suffix:44",
+      "retired": false
+    },
+    {
+      "id": "m02ol",
+      "sourceKey": "genesis:MinionCriticalStrikeMultiplier:suffix:57",
+      "retired": false
+    },
+    {
+      "id": "m02om",
+      "sourceKey": "genesis:MinionCriticalStrikeMultiplier:suffix:69",
+      "retired": false
+    },
+    {
+      "id": "m02on",
+      "sourceKey": "genesis:MinionCriticalStrikeMultiplier:suffix:80",
+      "retired": false
+    },
+    {
+      "id": "m02oo",
+      "sourceKey": "genesis:MinionDamage:prefix:13",
+      "retired": false
+    },
+    {
+      "id": "m02op",
+      "sourceKey": "genesis:MinionDamage:prefix:26",
+      "retired": false
+    },
+    {
+      "id": "m02oq",
+      "sourceKey": "genesis:MinionDamage:prefix:33",
+      "retired": false
+    },
+    {
+      "id": "m02or",
+      "sourceKey": "genesis:MinionDamage:prefix:46",
+      "retired": false
+    },
+    {
+      "id": "m02os",
+      "sourceKey": "genesis:MinionDamage:prefix:54",
+      "retired": false
+    },
+    {
+      "id": "m02ot",
+      "sourceKey": "genesis:MinionDamage:prefix:65",
+      "retired": false
+    },
+    {
+      "id": "m02ou",
+      "sourceKey": "genesis:MinionDamage:prefix:70",
+      "retired": false
+    },
+    {
+      "id": "m02ov",
+      "sourceKey": "genesis:MinionDamage:prefix:82",
+      "retired": false
+    },
+    {
+      "id": "m02ow",
+      "sourceKey": "genesis:MinionElementalResistances:suffix:22",
+      "retired": false
+    },
+    {
+      "id": "m02ox",
+      "sourceKey": "genesis:MinionElementalResistances:suffix:38",
+      "retired": false
+    },
+    {
+      "id": "m02oy",
+      "sourceKey": "genesis:MinionElementalResistances:suffix:49",
+      "retired": false
+    },
+    {
+      "id": "m02oz",
+      "sourceKey": "genesis:MinionElementalResistances:suffix:57",
+      "retired": false
+    },
+    {
+      "id": "m02p0",
+      "sourceKey": "genesis:MinionElementalResistances:suffix:66",
+      "retired": false
+    },
+    {
+      "id": "m02p1",
+      "sourceKey": "genesis:MinionElementalResistances:suffix:73",
+      "retired": false
+    },
+    {
+      "id": "m02p2",
+      "sourceKey": "genesis:MinionImmobilisationBuildup:suffix:16",
+      "retired": false
+    },
+    {
+      "id": "m02p3",
+      "sourceKey": "genesis:MinionImmobilisationBuildup:suffix:34",
+      "retired": false
+    },
+    {
+      "id": "m02p4",
+      "sourceKey": "genesis:MinionImmobilisationBuildup:suffix:48",
+      "retired": false
+    },
+    {
+      "id": "m02p5",
+      "sourceKey": "genesis:MinionImmobilisationBuildup:suffix:56",
+      "retired": false
+    },
+    {
+      "id": "m02p6",
+      "sourceKey": "genesis:MinionImmobilisationBuildup:suffix:65",
+      "retired": false
+    },
+    {
+      "id": "m02p7",
+      "sourceKey": "genesis:MinionImmobilisationBuildup:suffix:74",
+      "retired": false
+    },
+    {
+      "id": "m02p8",
+      "sourceKey": "genesis:MinionLife:prefix:18",
+      "retired": false
+    },
+    {
+      "id": "m02p9",
+      "sourceKey": "genesis:MinionLife:prefix:29",
+      "retired": false
+    },
+    {
+      "id": "m02pa",
+      "sourceKey": "genesis:MinionLife:prefix:41",
+      "retired": false
+    },
+    {
+      "id": "m02pb",
+      "sourceKey": "genesis:MinionLife:prefix:52",
+      "retired": false
+    },
+    {
+      "id": "m02pc",
+      "sourceKey": "genesis:MinionLife:prefix:67",
+      "retired": false
+    },
+    {
+      "id": "m02pd",
+      "sourceKey": "genesis:MinionLife:prefix:75",
+      "retired": false
+    },
+    {
+      "id": "m02pe",
+      "sourceKey": "genesis:MinionMovementSpeed:suffix:27",
+      "retired": false
+    },
+    {
+      "id": "m02pf",
+      "sourceKey": "genesis:MinionMovementSpeed:suffix:48",
+      "retired": false
+    },
+    {
+      "id": "m02pg",
+      "sourceKey": "genesis:MinionMovementSpeed:suffix:68",
+      "retired": false
+    },
+    {
+      "id": "m02ph",
+      "sourceKey": "genesis:MinionMovementSpeed:suffix:77",
+      "retired": false
+    },
+    {
+      "id": "m02pi",
+      "sourceKey": "genesis:MinionReviveSpeed:prefix:24",
+      "retired": false
+    },
+    {
+      "id": "m02pj",
+      "sourceKey": "genesis:MinionReviveSpeed:prefix:45",
+      "retired": false
+    },
+    {
+      "id": "m02pk",
+      "sourceKey": "genesis:MinionReviveSpeed:prefix:63",
+      "retired": false
+    },
+    {
+      "id": "m02pl",
+      "sourceKey": "genesis:MinionReviveSpeed:prefix:76",
+      "retired": false
+    },
+    {
+      "id": "m02pm",
+      "sourceKey": "genesis:OfferingDuration:suffix:15",
+      "retired": false
+    },
+    {
+      "id": "m02pn",
+      "sourceKey": "genesis:OfferingDuration:suffix:29",
+      "retired": false
+    },
+    {
+      "id": "m02po",
+      "sourceKey": "genesis:OfferingDuration:suffix:47",
+      "retired": false
+    },
+    {
+      "id": "m02pp",
+      "sourceKey": "genesis:OfferingDuration:suffix:68",
+      "retired": false
+    },
+    {
+      "id": "m02pq",
+      "sourceKey": "genesis:OfferingDuration:suffix:79",
+      "retired": false
+    },
+    {
+      "id": "m02pr",
+      "sourceKey": "genesis:RemnantGrantEffectTwiceChance:suffix:24",
+      "retired": false
+    },
+    {
+      "id": "m02ps",
+      "sourceKey": "genesis:RemnantGrantEffectTwiceChance:suffix:37",
+      "retired": false
+    },
+    {
+      "id": "m02pt",
+      "sourceKey": "genesis:RemnantGrantEffectTwiceChance:suffix:49",
+      "retired": false
+    },
+    {
+      "id": "m02pu",
+      "sourceKey": "genesis:RemnantGrantEffectTwiceChance:suffix:61",
+      "retired": false
+    },
+    {
+      "id": "m02pv",
+      "sourceKey": "genesis:RemnantGrantEffectTwiceChance:suffix:73",
+      "retired": false
+    },
+    {
+      "id": "m02pw",
+      "sourceKey": "genesis:RemnantPickupRadius:suffix:26",
+      "retired": false
+    },
+    {
+      "id": "m02px",
+      "sourceKey": "genesis:RemnantPickupRadius:suffix:38",
+      "retired": false
+    },
+    {
+      "id": "m02py",
+      "sourceKey": "genesis:RemnantPickupRadius:suffix:51",
+      "retired": false
+    },
+    {
+      "id": "m02pz",
+      "sourceKey": "genesis:RemnantPickupRadius:suffix:64",
+      "retired": false
+    },
+    {
+      "id": "m02q0",
+      "sourceKey": "genesis:RemnantPickupRadius:suffix:76",
+      "retired": false
+    },
+    {
+      "id": "m02q1",
+      "sourceKey": "genesis:SpellAreaOfEffect:suffix:23",
+      "retired": false
+    },
+    {
+      "id": "m02q2",
+      "sourceKey": "genesis:SpellAreaOfEffect:suffix:48",
+      "retired": false
+    },
+    {
+      "id": "m02q3",
+      "sourceKey": "genesis:SpellAreaOfEffect:suffix:69",
+      "retired": false
+    },
+    {
+      "id": "m02q4",
+      "sourceKey": "genesis:SpellCriticalStrikeChanceIncrease:suffix:18",
+      "retired": false
+    },
+    {
+      "id": "m02q5",
+      "sourceKey": "genesis:SpellCriticalStrikeChanceIncrease:suffix:32",
+      "retired": false
+    },
+    {
+      "id": "m02q6",
+      "sourceKey": "genesis:SpellCriticalStrikeChanceIncrease:suffix:45",
+      "retired": false
+    },
+    {
+      "id": "m02q7",
+      "sourceKey": "genesis:SpellCriticalStrikeChanceIncrease:suffix:58",
+      "retired": false
+    },
+    {
+      "id": "m02q8",
+      "sourceKey": "genesis:SpellCriticalStrikeChanceIncrease:suffix:70",
+      "retired": false
+    },
+    {
+      "id": "m02q9",
+      "sourceKey": "genesis:SpellCriticalStrikeChanceIncrease:suffix:81",
+      "retired": false
+    },
+    {
+      "id": "m02qa",
+      "sourceKey": "genesis:SpellDamage:prefix:20",
+      "retired": false
+    },
+    {
+      "id": "m02qb",
+      "sourceKey": "genesis:SpellDamage:prefix:31",
+      "retired": false
+    },
+    {
+      "id": "m02qc",
+      "sourceKey": "genesis:SpellDamage:prefix:46",
+      "retired": false
+    },
+    {
+      "id": "m02qd",
+      "sourceKey": "genesis:SpellDamage:prefix:55",
+      "retired": false
+    },
+    {
+      "id": "m02qe",
+      "sourceKey": "genesis:SpellDamage:prefix:63",
+      "retired": false
+    },
+    {
+      "id": "m02qf",
+      "sourceKey": "genesis:SpellDamage:prefix:71",
+      "retired": false
+    },
+    {
+      "id": "m02qg",
+      "sourceKey": "genesis:SpellDamage:prefix:82",
+      "retired": false
+    },
+    {
+      "id": "m02qh",
+      "sourceKey": "genesis:SpellDamage:prefix:9",
+      "retired": false
+    },
+    {
+      "id": "m02qi",
+      "sourceKey": "genesis:SpellDamageDuringManaFlaskEffect:prefix:12",
+      "retired": false
+    },
+    {
+      "id": "m02qj",
+      "sourceKey": "genesis:SpellDamageDuringManaFlaskEffect:prefix:26",
+      "retired": false
+    },
+    {
+      "id": "m02qk",
+      "sourceKey": "genesis:SpellDamageDuringManaFlaskEffect:prefix:39",
+      "retired": false
+    },
+    {
+      "id": "m02ql",
+      "sourceKey": "genesis:SpellDamageDuringManaFlaskEffect:prefix:53",
+      "retired": false
+    },
+    {
+      "id": "m02qm",
+      "sourceKey": "genesis:SpellDamageDuringManaFlaskEffect:prefix:67",
+      "retired": false
+    },
+    {
+      "id": "m02qn",
+      "sourceKey": "genesis:SpellDamageDuringManaFlaskEffect:prefix:80",
+      "retired": false
+    },
+    {
+      "id": "m02qo",
+      "sourceKey": "genesis:SpellManaCostEfficiency:prefix:12",
+      "retired": false
+    },
+    {
+      "id": "m02qp",
+      "sourceKey": "genesis:SpellManaCostEfficiency:prefix:29",
+      "retired": false
+    },
+    {
+      "id": "m02qq",
+      "sourceKey": "genesis:SpellManaCostEfficiency:prefix:42",
+      "retired": false
+    },
+    {
+      "id": "m02qr",
+      "sourceKey": "genesis:SpellManaCostEfficiency:prefix:53",
+      "retired": false
+    },
+    {
+      "id": "m02qs",
+      "sourceKey": "genesis:SpellManaCostEfficiency:prefix:64",
+      "retired": false
+    },
+    {
+      "id": "m02qt",
+      "sourceKey": "genesis:SpellManaCostEfficiency:prefix:77",
+      "retired": false
     }
   ]
 }

@@ -13,14 +13,14 @@
     {
       "path": "mappings/modifiers.json",
       "domain": "modifiers",
-      "count": 3406,
-      "sha256": "8a5ba4148019a08b7952cdeae590e249dd2420192f2f90587006b348465f83bc"
+      "count": 3557,
+      "sha256": "6eb80ac8ce934e5a451955971e7000647cf061c0f7abe048b01613ac170d0b92"
     },
     {
       "path": "mappings/stats.json",
       "domain": "stats",
-      "count": 304,
-      "sha256": "8cd702e7c804addb8da90f8eed43c966d24ad7b573b6905484a28e843d3eeb71"
+      "count": 326,
+      "sha256": "c00d7ae18c4790aeda6f87669569361c8e436b17f4aa5b1fdfaaed37c2c3652f"
     },
     {
       "path": "mappings/materials.json",
@@ -49,14 +49,14 @@
     {
       "path": "mappings/tags.json",
       "domain": "tags",
-      "count": 71,
-      "sha256": "19df049e8e812fb62dbd5ad1c432edcd74feaa7d1881564d525a9c4ab018aaf1"
+      "count": 72,
+      "sha256": "155e665defcdf873152c60dae5b69a12fab04f8ebec435fc4ed05ecce617c0db"
     },
     {
       "path": "mappings/families.json",
       "domain": "families",
-      "count": 513,
-      "sha256": "e92c91e56d40203bc3ad25818cddee685cc1f1bec80a2e75d124515e466f3972"
+      "count": 521,
+      "sha256": "5afd3d3b02b1464ce2937f6891f771e840e934749d05735b19079583de3b60df"
     },
     {
       "path": "mappings/pseudos.json",
@@ -79,8 +79,8 @@
     {
       "path": "mappings/templates.json",
       "domain": "templates",
-      "count": 2776,
-      "sha256": "f0c2e36f0ced84f20133627157d53a7bbbb530b277cba0eb9785c13a434d165a"
+      "count": 2927,
+      "sha256": "d27afed3dffb754b5b596ddcf33913bf2a6c4d18e3dfe9e402f0dae06a669a78"
     },
     {
       "path": "mappings/messages.json",
@@ -1700,7 +1700,7 @@
     },
     {
       "path": "game-data/crafting/automatic-currency-policy-v1.json",
-      "sha256": "91ad1efdeb550dc975590b104b848a3d5dbe733958c61ad3abab283d4718c3c8"
+      "sha256": "9b1de4e7a78d87567477799520d583023d8016049c955b4b69edc4410d52a83e"
     },
     {
       "path": "game-data/crafting/essences/targets.json",
@@ -1716,7 +1716,7 @@
     },
     {
       "path": "game-data/crafting/goalfilter/definitions-v1.json",
-      "sha256": "2f82aede35201999e31b84304b008f54c113b9f1909d148c483795f0a7ee4189"
+      "sha256": "d9277feec66cb96bf69ad920a93c568e97df91fe623a41198c9dc8d3d08c5bd8"
     },
     {
       "path": "game-data/crafting/goalfilter/definitions-v3-readonly.json",
@@ -1771,12 +1771,16 @@
       "sha256": "20a988fc12c87628dde015b1c359d99af713e326fd7288b956b52674719d71b3"
     },
     {
+      "path": "game-data/crafting/reveal/held-options.json",
+      "sha256": "84fa7443aef6b59d958563ec253d8b7a95510fa53721fe36d93e4f7167bd1319"
+    },
+    {
       "path": "game-data/crafting/reveal/options.json",
       "sha256": "0ea5f8d8d2616a56cb5b86dee197993728451b32a38b288513321706d4e4fcef"
     },
     {
       "path": "game-data/crafting/ruleset-v1.json",
-      "sha256": "c4b7e63fe4f3fd2d0c75d7a8a1e5e2ae1a5d1697497cb913aca72474e3f2c220"
+      "sha256": "6883b26682686d9dc4425f158bf81659b124d6df9ca6165ac70ac2939b259f0d"
     },
     {
       "path": "game-data/crafting/supported-base-sets-v1.json",
@@ -1932,7 +1936,7 @@
     },
     {
       "path": "i18n/modifierTemplates.json",
-      "sha256": "99b10ffb548f337b0693339ac5523d3c23aa6d1036e4ad47d7b1f6cd9dcb6593"
+      "sha256": "dfa1561878a18cb86629885b585ddfb0bced61d0b096d0107d8d89627e915891"
     }
   ],
   "generated": [
@@ -2334,7 +2338,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/manual-reveal.json",
-      "sha256": "54894dd216b6883b3978e14f95f48b43d933ceffb35860ce5aac5e9ac2963960"
+      "sha256": "750adde3625752b8db2c2c1d4f6744b60c3ae1839d63758ff087c294df5f9640"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/massive-mitts/catalog.json",
@@ -2750,7 +2754,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/automatic-currency-policy-v1.json",
-      "sha256": "ebdacee97fd0d5649b884ff1f941f25bc310520bd4ac187dd3090fb3558be3a4"
+      "sha256": "6d6914ff0da66f9a5f1c0c58412664522478b276289d8c9735814ac3e8d7ddf1"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/goalfilter/base-inventory-v5-readonly.json",
@@ -2762,7 +2766,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/goalfilter/definitions-v1.json",
-      "sha256": "2f82aede35201999e31b84304b008f54c113b9f1909d148c483795f0a7ee4189"
+      "sha256": "d9277feec66cb96bf69ad920a93c568e97df91fe623a41198c9dc8d3d08c5bd8"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/goalfilter/definitions-v3-readonly.json",
@@ -2794,7 +2798,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/ruleset-v1.json",
-      "sha256": "c4b7e63fe4f3fd2d0c75d7a8a1e5e2ae1a5d1697497cb913aca72474e3f2c220"
+      "sha256": "6883b26682686d9dc4425f158bf81659b124d6df9ca6165ac70ac2939b259f0d"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/supported-base-sets-v1.json",
@@ -2854,7 +2858,7 @@
     },
     {
       "runtimePath": "frontend/src/shared/i18n/modifierTemplates.json",
-      "sha256": "99b10ffb548f337b0693339ac5523d3c23aa6d1036e4ad47d7b1f6cd9dcb6593"
+      "sha256": "dfa1561878a18cb86629885b585ddfb0bced61d0b096d0107d8d89627e915891"
     }
   ]
 }

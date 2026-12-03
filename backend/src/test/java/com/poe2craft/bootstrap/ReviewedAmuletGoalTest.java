@@ -83,7 +83,11 @@ class ReviewedAmuletGoalTest {
                           assertThat(stat.support().evaluation()).isEqualTo(Capability.SUPPORTED);
                           continue;
                         }
-                        var raw = stat.sourceStatIds().getFirst();
+                        var source = stat.sourceStatIds().getFirst();
+                        var raw =
+                            com.poe2craft.shared.item.ModifierDefinition.isSidedSource(source)
+                                ? source.substring(source.indexOf('/') + 1)
+                                : source;
                         var definitionEntry = directStats.get(raw);
                         // 검토되지 않은 단위는 명시·고정 옵션 모두 원문을 유지하며 수치를 유추하지 않는다.
                         if (definitionEntry == null) {
@@ -106,7 +110,8 @@ class ReviewedAmuletGoalTest {
                                 .filter(
                                     d ->
                                         d.layer().name().equals(stat.kind().name())
-                                            && d.stats().stream().anyMatch(s -> s.id().equals(raw)))
+                                            && d.stats().stream()
+                                                .anyMatch(s -> d.supplies(s, source)))
                                 .findFirst()
                                 .orElseThrow();
                         for (boolean maximum : List.of(false, true)) {

@@ -1,0 +1,3336 @@
+{
+  "definitions": [
+    {
+      "id": "genesis:MinionDamage:prefix:13",
+      "name": "Hustler's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["MinionDamage"],
+      "requiredItemLevel": 13,
+      "weight": 0,
+      "tier": 8,
+      "text": "Minions deal (7—9)% increased Damage",
+      "stats": [
+        {
+          "id": "minion_damage_+%",
+          "min": 7,
+          "max": 9
+        }
+      ],
+      "tags": ["damage", "held_only", "minion", "minion_damage"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQG1i%2BOjDaE%3D"
+    },
+    {
+      "id": "genesis:MinionDamage:prefix:26",
+      "name": "Conniver's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["MinionDamage"],
+      "requiredItemLevel": 26,
+      "weight": 0,
+      "tier": 7,
+      "text": "Minions deal (10—12)% increased Damage",
+      "stats": [
+        {
+          "id": "minion_damage_+%",
+          "min": 10,
+          "max": 12
+        }
+      ],
+      "tags": ["damage", "held_only", "minion", "minion_damage"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQG1i%2BOjDaI%3D"
+    },
+    {
+      "id": "genesis:MinionDamage:prefix:33",
+      "name": "Schemer's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["MinionDamage"],
+      "requiredItemLevel": 33,
+      "weight": 0,
+      "tier": 6,
+      "text": "Minions deal (13—15)% increased Damage",
+      "stats": [
+        {
+          "id": "minion_damage_+%",
+          "min": 13,
+          "max": 15
+        }
+      ],
+      "tags": ["damage", "held_only", "minion", "minion_damage"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQG1i%2BOjDaM%3D"
+    },
+    {
+      "id": "genesis:MinionDamage:prefix:46",
+      "name": "Plotter's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["MinionDamage"],
+      "requiredItemLevel": 46,
+      "weight": 0,
+      "tier": 5,
+      "text": "Minions deal (16—18)% increased Damage",
+      "stats": [
+        {
+          "id": "minion_damage_+%",
+          "min": 16,
+          "max": 18
+        }
+      ],
+      "tags": ["damage", "held_only", "minion", "minion_damage"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQG1i%2BOjDaQ%3D"
+    },
+    {
+      "id": "genesis:MinionDamage:prefix:54",
+      "name": "Conspirator's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["MinionDamage"],
+      "requiredItemLevel": 54,
+      "weight": 0,
+      "tier": 4,
+      "text": "Minions deal (19—21)% increased Damage",
+      "stats": [
+        {
+          "id": "minion_damage_+%",
+          "min": 19,
+          "max": 21
+        }
+      ],
+      "tags": ["damage", "held_only", "minion", "minion_damage"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQG1i%2BOjDaU%3D"
+    },
+    {
+      "id": "genesis:MinionDamage:prefix:65",
+      "name": "Exploiter's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["MinionDamage"],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 3,
+      "text": "Minions deal (22—24)% increased Damage",
+      "stats": [
+        {
+          "id": "minion_damage_+%",
+          "min": 22,
+          "max": 24
+        }
+      ],
+      "tags": ["damage", "held_only", "minion", "minion_damage"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQG1i%2BOjDaY%3D"
+    },
+    {
+      "id": "genesis:MinionDamage:prefix:70",
+      "name": "Manipulator's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["MinionDamage"],
+      "requiredItemLevel": 70,
+      "weight": 0,
+      "tier": 2,
+      "text": "Minions deal (25—27)% increased Damage",
+      "stats": [
+        {
+          "id": "minion_damage_+%",
+          "min": 25,
+          "max": 27
+        }
+      ],
+      "tags": ["damage", "held_only", "minion", "minion_damage"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQG1i%2BOjDac%3D"
+    },
+    {
+      "id": "genesis:MinionDamage:prefix:82",
+      "name": "Puppeteer's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["MinionDamage"],
+      "requiredItemLevel": 82,
+      "weight": 0,
+      "tier": 1,
+      "text": "Minions deal (28—31)% increased Damage",
+      "stats": [
+        {
+          "id": "minion_damage_+%",
+          "min": 28,
+          "max": 31
+        }
+      ],
+      "tags": ["damage", "held_only", "minion", "minion_damage"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQG1i%2BOjDag%3D"
+    },
+    {
+      "id": "genesis:MinionElementalResistances:suffix:22",
+      "name": "of Numbness",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["MinionElementalResistances"],
+      "requiredItemLevel": 22,
+      "weight": 0,
+      "tier": 6,
+      "text": "Minions have +(7—9)% to all Elemental Resistances",
+      "stats": [
+        {
+          "id": "minion_elemental_resistance_%",
+          "min": 7,
+          "max": 9
+        }
+      ],
+      "tags": [
+        "cold",
+        "cold_resistance",
+        "elemental",
+        "elemental_resistance",
+        "fire",
+        "fire_resistance",
+        "held_only",
+        "lightning",
+        "lightning_resistance",
+        "minion",
+        "minion_resistance",
+        "resistance"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQC4g%2B%2BhBuQZGqoQKK6bGJ2SuJvG"
+    },
+    {
+      "id": "genesis:MinionElementalResistances:suffix:38",
+      "name": "of Dullness",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["MinionElementalResistances"],
+      "requiredItemLevel": 38,
+      "weight": 0,
+      "tier": 5,
+      "text": "Minions have +(10—12)% to all Elemental Resistances",
+      "stats": [
+        {
+          "id": "minion_elemental_resistance_%",
+          "min": 10,
+          "max": 12
+        }
+      ],
+      "tags": [
+        "cold",
+        "cold_resistance",
+        "elemental",
+        "elemental_resistance",
+        "fire",
+        "fire_resistance",
+        "held_only",
+        "lightning",
+        "lightning_resistance",
+        "minion",
+        "minion_resistance",
+        "resistance"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQC4g%2B%2BhBuQZGqoQKK6bGJ2SuJvF"
+    },
+    {
+      "id": "genesis:MinionElementalResistances:suffix:49",
+      "name": "of Desensitisation",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["MinionElementalResistances"],
+      "requiredItemLevel": 49,
+      "weight": 0,
+      "tier": 4,
+      "text": "Minions have +(14—16)% to all Elemental Resistances",
+      "stats": [
+        {
+          "id": "minion_elemental_resistance_%",
+          "min": 14,
+          "max": 16
+        }
+      ],
+      "tags": [
+        "cold",
+        "cold_resistance",
+        "elemental",
+        "elemental_resistance",
+        "fire",
+        "fire_resistance",
+        "held_only",
+        "lightning",
+        "lightning_resistance",
+        "minion",
+        "minion_resistance",
+        "resistance"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQC4g%2B%2BhBuQZGqoQKK6bGJ2SuJvE"
+    },
+    {
+      "id": "genesis:MinionElementalResistances:suffix:57",
+      "name": "of Conditioning",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["MinionElementalResistances"],
+      "requiredItemLevel": 57,
+      "weight": 0,
+      "tier": 3,
+      "text": "Minions have +(17—19)% to all Elemental Resistances",
+      "stats": [
+        {
+          "id": "minion_elemental_resistance_%",
+          "min": 17,
+          "max": 19
+        }
+      ],
+      "tags": [
+        "cold",
+        "cold_resistance",
+        "elemental",
+        "elemental_resistance",
+        "fire",
+        "fire_resistance",
+        "held_only",
+        "lightning",
+        "lightning_resistance",
+        "minion",
+        "minion_resistance",
+        "resistance"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQC4g%2B%2BhBuQZGqoQKK6bGJ2SuJvD"
+    },
+    {
+      "id": "genesis:MinionElementalResistances:suffix:66",
+      "name": "of Acclimatisation",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["MinionElementalResistances"],
+      "requiredItemLevel": 66,
+      "weight": 0,
+      "tier": 2,
+      "text": "Minions have +(20—22)% to all Elemental Resistances",
+      "stats": [
+        {
+          "id": "minion_elemental_resistance_%",
+          "min": 20,
+          "max": 22
+        }
+      ],
+      "tags": [
+        "cold",
+        "cold_resistance",
+        "elemental",
+        "elemental_resistance",
+        "fire",
+        "fire_resistance",
+        "held_only",
+        "lightning",
+        "lightning_resistance",
+        "minion",
+        "minion_resistance",
+        "resistance"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQC4g%2B%2BhBuQZGqoQKK6bGJ2SuJvC"
+    },
+    {
+      "id": "genesis:MinionElementalResistances:suffix:73",
+      "name": "of Adaptation",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["MinionElementalResistances"],
+      "requiredItemLevel": 73,
+      "weight": 0,
+      "tier": 1,
+      "text": "Minions have +(23—25)% to all Elemental Resistances",
+      "stats": [
+        {
+          "id": "minion_elemental_resistance_%",
+          "min": 23,
+          "max": 25
+        }
+      ],
+      "tags": [
+        "cold",
+        "cold_resistance",
+        "elemental",
+        "elemental_resistance",
+        "fire",
+        "fire_resistance",
+        "held_only",
+        "lightning",
+        "lightning_resistance",
+        "minion",
+        "minion_resistance",
+        "resistance"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQC4g%2B%2BhBuQZGqoQKK6bGJ2SuJvB"
+    },
+    {
+      "id": "genesis:MinionAttackSpeedAndCastSpeed:suffix:31",
+      "name": "of Guidance",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["MinionAttackSpeedAndCastSpeed"],
+      "requiredItemLevel": 31,
+      "weight": 0,
+      "tier": 4,
+      "text": "Minions have (3—4)% increased Attack and Cast Speed",
+      "stats": [
+        {
+          "id": "minion_attack_and_cast_speed_+%",
+          "min": 3,
+          "max": 4
+        }
+      ],
+      "tags": [
+        "attack",
+        "caster",
+        "caster_speed",
+        "held_only",
+        "minion",
+        "minion_speed",
+        "speed"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQSgkuOnA8MIE50RGqmML52Pr62HtOGqcg%3D%3D"
+    },
+    {
+      "id": "genesis:MinionAttackSpeedAndCastSpeed:suffix:53",
+      "name": "of Direction",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["MinionAttackSpeedAndCastSpeed"],
+      "requiredItemLevel": 53,
+      "weight": 0,
+      "tier": 3,
+      "text": "Minions have (5—6)% increased Attack and Cast Speed",
+      "stats": [
+        {
+          "id": "minion_attack_and_cast_speed_+%",
+          "min": 5,
+          "max": 6
+        }
+      ],
+      "tags": [
+        "attack",
+        "caster",
+        "caster_speed",
+        "held_only",
+        "minion",
+        "minion_speed",
+        "speed"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQSgkuOnA8MIE50RGqmML52Pr62HtOGqcQ%3D%3D"
+    },
+    {
+      "id": "genesis:MinionAttackSpeedAndCastSpeed:suffix:69",
+      "name": "of Management",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["MinionAttackSpeedAndCastSpeed"],
+      "requiredItemLevel": 69,
+      "weight": 0,
+      "tier": 2,
+      "text": "Minions have (7—8)% increased Attack and Cast Speed",
+      "stats": [
+        {
+          "id": "minion_attack_and_cast_speed_+%",
+          "min": 7,
+          "max": 8
+        }
+      ],
+      "tags": [
+        "attack",
+        "caster",
+        "caster_speed",
+        "held_only",
+        "minion",
+        "minion_speed",
+        "speed"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQSgkuOnA8MIE50RGqmML52Pr62HtOGqcA%3D%3D"
+    },
+    {
+      "id": "genesis:MinionAttackSpeedAndCastSpeed:suffix:80",
+      "name": "of Control",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["MinionAttackSpeedAndCastSpeed"],
+      "requiredItemLevel": 80,
+      "weight": 0,
+      "tier": 1,
+      "text": "Minions have (9—10)% increased Attack and Cast Speed",
+      "stats": [
+        {
+          "id": "minion_attack_and_cast_speed_+%",
+          "min": 9,
+          "max": 10
+        }
+      ],
+      "tags": [
+        "attack",
+        "caster",
+        "caster_speed",
+        "held_only",
+        "minion",
+        "minion_speed",
+        "speed"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQSgkuOnA8MIE50RGqmML52Pr62HtOGqdw%3D%3D"
+    },
+    {
+      "id": "genesis:MinionCriticalStrikeChance:suffix:18",
+      "name": "of Pricking",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["MinionCriticalStrikeChance"],
+      "requiredItemLevel": 18,
+      "weight": 0,
+      "tier": 6,
+      "text": "Minions have (5—12)% increased Critical Hit Chance",
+      "stats": [
+        {
+          "id": "minion_critical_strike_chance_+%",
+          "min": 5,
+          "max": 12
+        }
+      ],
+      "tags": ["critical", "held_only", "minion"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQamj%2FatC%2FEUJYwHMqyNL5SdtZ2Sg%2B2gJOE%3D"
+    },
+    {
+      "id": "genesis:MinionCriticalStrikeChance:suffix:32",
+      "name": "of Stinging",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["MinionCriticalStrikeChance"],
+      "requiredItemLevel": 32,
+      "weight": 0,
+      "tier": 5,
+      "text": "Minions have (13—20)% increased Critical Hit Chance",
+      "stats": [
+        {
+          "id": "minion_critical_strike_chance_+%",
+          "min": 13,
+          "max": 20
+        }
+      ],
+      "tags": ["critical", "held_only", "minion"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQamj%2FatC%2FEUJYwHMqyNL5SdtZ2Sg%2B2gJOI%3D"
+    },
+    {
+      "id": "genesis:MinionCriticalStrikeChance:suffix:45",
+      "name": "of Gouging",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["MinionCriticalStrikeChance"],
+      "requiredItemLevel": 45,
+      "weight": 0,
+      "tier": 4,
+      "text": "Minions have (21—28)% increased Critical Hit Chance",
+      "stats": [
+        {
+          "id": "minion_critical_strike_chance_+%",
+          "min": 21,
+          "max": 28
+        }
+      ],
+      "tags": ["critical", "held_only", "minion"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQamj%2FatC%2FEUJYwHMqyNL5SdtZ2Sg%2B2gJOM%3D"
+    },
+    {
+      "id": "genesis:MinionCriticalStrikeChance:suffix:58",
+      "name": "of Puncturing",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["MinionCriticalStrikeChance"],
+      "requiredItemLevel": 58,
+      "weight": 0,
+      "tier": 3,
+      "text": "Minions have (29—36)% increased Critical Hit Chance",
+      "stats": [
+        {
+          "id": "minion_critical_strike_chance_+%",
+          "min": 29,
+          "max": 36
+        }
+      ],
+      "tags": ["critical", "held_only", "minion"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQamj%2FatC%2FEUJYwHMqyNL5SdtZ2Sg%2B2gJOQ%3D"
+    },
+    {
+      "id": "genesis:MinionCriticalStrikeChance:suffix:70",
+      "name": "of Lacinating",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["MinionCriticalStrikeChance"],
+      "requiredItemLevel": 70,
+      "weight": 0,
+      "tier": 2,
+      "text": "Minions have (37—44)% increased Critical Hit Chance",
+      "stats": [
+        {
+          "id": "minion_critical_strike_chance_+%",
+          "min": 37,
+          "max": 44
+        }
+      ],
+      "tags": ["critical", "held_only", "minion"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQamj%2FatC%2FEUJYwHMqyNL5SdtZ2Sg%2B2gJOU%3D"
+    },
+    {
+      "id": "genesis:MinionCriticalStrikeChance:suffix:81",
+      "name": "of Piercing",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["MinionCriticalStrikeChance"],
+      "requiredItemLevel": 81,
+      "weight": 0,
+      "tier": 1,
+      "text": "Minions have (45—52)% increased Critical Hit Chance",
+      "stats": [
+        {
+          "id": "minion_critical_strike_chance_+%",
+          "min": 45,
+          "max": 52
+        }
+      ],
+      "tags": ["critical", "held_only", "minion"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQamj%2FatC%2FEUJYwHMqyNL5SdtZ2Sg%2B2gJOY%3D"
+    },
+    {
+      "id": "genesis:MinionCriticalStrikeMultiplier:suffix:17",
+      "name": "of Quashing",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["MinionCriticalStrikeMultiplier"],
+      "requiredItemLevel": 17,
+      "weight": 0,
+      "tier": 6,
+      "text": "Minions have (6—10)% increased Critical Damage Bonus",
+      "stats": [
+        {
+          "id": "minion_critical_strike_multiplier_+",
+          "min": 6,
+          "max": 10
+        }
+      ],
+      "tags": ["critical", "damage", "held_only", "minion", "minion_damage"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQamj%2FatC%2FEUJYwHMqyNIYmQr5eHve2rMYIaRYG5"
+    },
+    {
+      "id": "genesis:MinionCriticalStrikeMultiplier:suffix:30",
+      "name": "of Purging",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["MinionCriticalStrikeMultiplier"],
+      "requiredItemLevel": 30,
+      "weight": 0,
+      "tier": 5,
+      "text": "Minions have (11—15)% increased Critical Damage Bonus",
+      "stats": [
+        {
+          "id": "minion_critical_strike_multiplier_+",
+          "min": 11,
+          "max": 15
+        }
+      ],
+      "tags": ["critical", "damage", "held_only", "minion", "minion_damage"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQamj%2FatC%2FEUJYwHMqyNIYmQr5eHve2rMYIaRYG6"
+    },
+    {
+      "id": "genesis:MinionCriticalStrikeMultiplier:suffix:44",
+      "name": "of Elimination",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["MinionCriticalStrikeMultiplier"],
+      "requiredItemLevel": 44,
+      "weight": 0,
+      "tier": 4,
+      "text": "Minions have (16—20)% increased Critical Damage Bonus",
+      "stats": [
+        {
+          "id": "minion_critical_strike_multiplier_+",
+          "min": 16,
+          "max": 20
+        }
+      ],
+      "tags": ["critical", "damage", "held_only", "minion", "minion_damage"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQamj%2FatC%2FEUJYwHMqyNIYmQr5eHve2rMYIaRYG7"
+    },
+    {
+      "id": "genesis:MinionCriticalStrikeMultiplier:suffix:57",
+      "name": "of Devastation",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["MinionCriticalStrikeMultiplier"],
+      "requiredItemLevel": 57,
+      "weight": 0,
+      "tier": 3,
+      "text": "Minions have (21—25)% increased Critical Damage Bonus",
+      "stats": [
+        {
+          "id": "minion_critical_strike_multiplier_+",
+          "min": 21,
+          "max": 25
+        }
+      ],
+      "tags": ["critical", "damage", "held_only", "minion", "minion_damage"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQamj%2FatC%2FEUJYwHMqyNIYmQr5eHve2rMYIaRYG8"
+    },
+    {
+      "id": "genesis:MinionCriticalStrikeMultiplier:suffix:69",
+      "name": "of Eradication",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["MinionCriticalStrikeMultiplier"],
+      "requiredItemLevel": 69,
+      "weight": 0,
+      "tier": 2,
+      "text": "Minions have (26—30)% increased Critical Damage Bonus",
+      "stats": [
+        {
+          "id": "minion_critical_strike_multiplier_+",
+          "min": 26,
+          "max": 30
+        }
+      ],
+      "tags": ["critical", "damage", "held_only", "minion", "minion_damage"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQamj%2FatC%2FEUJYwHMqyNIYmQr5eHve2rMYIaRYG9"
+    },
+    {
+      "id": "genesis:MinionCriticalStrikeMultiplier:suffix:80",
+      "name": "of Extinction",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["MinionCriticalStrikeMultiplier"],
+      "requiredItemLevel": 80,
+      "weight": 0,
+      "tier": 1,
+      "text": "Minions have (31—35)% increased Critical Damage Bonus",
+      "stats": [
+        {
+          "id": "minion_critical_strike_multiplier_+",
+          "min": 31,
+          "max": 35
+        }
+      ],
+      "tags": ["critical", "damage", "held_only", "minion", "minion_damage"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQamj%2FatC%2FEUJYwHMqyNIYmQr5eHve2rMYIaRYG%2B"
+    },
+    {
+      "id": "genesis:MinionLife:prefix:18",
+      "name": "Bearing",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["MinionLife"],
+      "requiredItemLevel": 18,
+      "weight": 0,
+      "tier": 6,
+      "text": "Minions have (7—10)% increased maximum Life",
+      "stats": [
+        {
+          "id": "minion_maximum_life_+%",
+          "min": 7,
+          "max": 10
+        }
+      ],
+      "tags": ["held_only", "life", "minion", "resource"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQm9gOeWAf4fRw%3D%3D"
+    },
+    {
+      "id": "genesis:MinionLife:prefix:29",
+      "name": "Bracing",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["MinionLife"],
+      "requiredItemLevel": 29,
+      "weight": 0,
+      "tier": 5,
+      "text": "Minions have (11—14)% increased maximum Life",
+      "stats": [
+        {
+          "id": "minion_maximum_life_+%",
+          "min": 11,
+          "max": 14
+        }
+      ],
+      "tags": ["held_only", "life", "minion", "resource"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQm9gOeWAf4fRA%3D%3D"
+    },
+    {
+      "id": "genesis:MinionLife:prefix:41",
+      "name": "Toughening",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["MinionLife"],
+      "requiredItemLevel": 41,
+      "weight": 0,
+      "tier": 4,
+      "text": "Minions have (15—18)% increased maximum Life",
+      "stats": [
+        {
+          "id": "minion_maximum_life_+%",
+          "min": 15,
+          "max": 18
+        }
+      ],
+      "tags": ["held_only", "life", "minion", "resource"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQm9gOeWAf4fRQ%3D%3D"
+    },
+    {
+      "id": "genesis:MinionLife:prefix:52",
+      "name": "Reinforcing",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["MinionLife"],
+      "requiredItemLevel": 52,
+      "weight": 0,
+      "tier": 3,
+      "text": "Minions have (19—22)% increased maximum Life",
+      "stats": [
+        {
+          "id": "minion_maximum_life_+%",
+          "min": 19,
+          "max": 22
+        }
+      ],
+      "tags": ["held_only", "life", "minion", "resource"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQm9gOeWAf4fQg%3D%3D"
+    },
+    {
+      "id": "genesis:MinionLife:prefix:67",
+      "name": "Bolstering",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["MinionLife"],
+      "requiredItemLevel": 67,
+      "weight": 0,
+      "tier": 2,
+      "text": "Minions have (23—26)% increased maximum Life",
+      "stats": [
+        {
+          "id": "minion_maximum_life_+%",
+          "min": 23,
+          "max": 26
+        }
+      ],
+      "tags": ["held_only", "life", "minion", "resource"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQm9gOeWAf4fQw%3D%3D"
+    },
+    {
+      "id": "genesis:MinionLife:prefix:75",
+      "name": "Fortifying",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["MinionLife"],
+      "requiredItemLevel": 75,
+      "weight": 0,
+      "tier": 1,
+      "text": "Minions have (27—30)% increased maximum Life",
+      "stats": [
+        {
+          "id": "minion_maximum_life_+%",
+          "min": 27,
+          "max": 30
+        }
+      ],
+      "tags": ["held_only", "life", "minion", "resource"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQm9gOeWAf4fQA%3D%3D"
+    },
+    {
+      "id": "genesis:SpellDamage:prefix:9",
+      "name": "Apprentice's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["SpellDamage"],
+      "requiredItemLevel": 9,
+      "weight": 0,
+      "tier": 8,
+      "text": "(6—9)% increased Spell Damage",
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "min": 6,
+          "max": 9
+        }
+      ],
+      "tags": ["caster", "caster_damage", "damage", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5f7uOuNqyS5h%2BWhOvkWEck%3D"
+    },
+    {
+      "id": "genesis:SpellDamage:prefix:20",
+      "name": "Adept's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["SpellDamage"],
+      "requiredItemLevel": 20,
+      "weight": 0,
+      "tier": 7,
+      "text": "(10—13)% increased Spell Damage",
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "min": 10,
+          "max": 13
+        }
+      ],
+      "tags": ["caster", "caster_damage", "damage", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5f7uOuNqyS5h%2BWhOvkWEco%3D"
+    },
+    {
+      "id": "genesis:SpellDamage:prefix:31",
+      "name": "Scholar's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["SpellDamage"],
+      "requiredItemLevel": 31,
+      "weight": 0,
+      "tier": 6,
+      "text": "(14—17)% increased Spell Damage",
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "min": 14,
+          "max": 17
+        }
+      ],
+      "tags": ["caster", "caster_damage", "damage", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5f7uOuNqyS5h%2BWhOvkWEcs%3D"
+    },
+    {
+      "id": "genesis:SpellDamage:prefix:46",
+      "name": "Professor's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["SpellDamage"],
+      "requiredItemLevel": 46,
+      "weight": 0,
+      "tier": 5,
+      "text": "(18—21)% increased Spell Damage",
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "min": 18,
+          "max": 21
+        }
+      ],
+      "tags": ["caster", "caster_damage", "damage", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5f7uOuNqyS5h%2BWhOvkWEcw%3D"
+    },
+    {
+      "id": "genesis:SpellDamage:prefix:55",
+      "name": "Occultist's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["SpellDamage"],
+      "requiredItemLevel": 55,
+      "weight": 0,
+      "tier": 4,
+      "text": "(22—25)% increased Spell Damage",
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "min": 22,
+          "max": 25
+        }
+      ],
+      "tags": ["caster", "caster_damage", "damage", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5f7uOuNqyS5h%2BWhOvkWEc0%3D"
+    },
+    {
+      "id": "genesis:SpellDamage:prefix:63",
+      "name": "Incanter's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["SpellDamage"],
+      "requiredItemLevel": 63,
+      "weight": 0,
+      "tier": 3,
+      "text": "(26—29)% increased Spell Damage",
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "min": 26,
+          "max": 29
+        }
+      ],
+      "tags": ["caster", "caster_damage", "damage", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5f7uOuNqyS5h%2BWhOvkWEc4%3D"
+    },
+    {
+      "id": "genesis:SpellDamage:prefix:71",
+      "name": "Glyphic",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["SpellDamage"],
+      "requiredItemLevel": 71,
+      "weight": 0,
+      "tier": 2,
+      "text": "(30—34)% increased Spell Damage",
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "min": 30,
+          "max": 34
+        }
+      ],
+      "tags": ["caster", "caster_damage", "damage", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5f7uOuNqyS5h%2BWhOvkWEc8%3D"
+    },
+    {
+      "id": "genesis:SpellDamage:prefix:82",
+      "name": "Runic",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["SpellDamage"],
+      "requiredItemLevel": 82,
+      "weight": 0,
+      "tier": 1,
+      "text": "(35—39)% increased Spell Damage",
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "min": 35,
+          "max": 39
+        }
+      ],
+      "tags": ["caster", "caster_damage", "damage", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5f7uOuNqyS5h%2BWhOvkWEcA%3D"
+    },
+    {
+      "id": "genesis:SpellManaCostEfficiency:prefix:12",
+      "name": "Thoughtful",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["SpellManaCostEfficiency"],
+      "requiredItemLevel": 12,
+      "weight": 0,
+      "tier": 6,
+      "text": "(7—9)% increased Mana Cost Efficiency of Spells",
+      "stats": [
+        {
+          "id": "base_spell_mana_cost_efficiency_+%",
+          "min": 7,
+          "max": 9
+        }
+      ],
+      "tags": ["caster", "held_only", "mana", "resource"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5f7uOuNrCqnkseiDvkbH50bOL7Z"
+    },
+    {
+      "id": "genesis:SpellManaCostEfficiency:prefix:29",
+      "name": "Considerate",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["SpellManaCostEfficiency"],
+      "requiredItemLevel": 29,
+      "weight": 0,
+      "tier": 5,
+      "text": "(10—12)% increased Mana Cost Efficiency of Spells",
+      "stats": [
+        {
+          "id": "base_spell_mana_cost_efficiency_+%",
+          "min": 10,
+          "max": 12
+        }
+      ],
+      "tags": ["caster", "held_only", "mana", "resource"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5f7uOuNrCqnkseiDvkbH50bOL7a"
+    },
+    {
+      "id": "genesis:SpellManaCostEfficiency:prefix:42",
+      "name": "Prudent",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["SpellManaCostEfficiency"],
+      "requiredItemLevel": 42,
+      "weight": 0,
+      "tier": 4,
+      "text": "(13—15)% increased Mana Cost Efficiency of Spells",
+      "stats": [
+        {
+          "id": "base_spell_mana_cost_efficiency_+%",
+          "min": 13,
+          "max": 15
+        }
+      ],
+      "tags": ["caster", "held_only", "mana", "resource"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5f7uOuNrCqnkseiDvkbH50bOL7b"
+    },
+    {
+      "id": "genesis:SpellManaCostEfficiency:prefix:53",
+      "name": "Astute",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["SpellManaCostEfficiency"],
+      "requiredItemLevel": 53,
+      "weight": 0,
+      "tier": 3,
+      "text": "(16—18)% increased Mana Cost Efficiency of Spells",
+      "stats": [
+        {
+          "id": "base_spell_mana_cost_efficiency_+%",
+          "min": 16,
+          "max": 18
+        }
+      ],
+      "tags": ["caster", "held_only", "mana", "resource"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5f7uOuNrCqnkseiDvkbH50bOL7c"
+    },
+    {
+      "id": "genesis:SpellManaCostEfficiency:prefix:64",
+      "name": "Sagacious",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["SpellManaCostEfficiency"],
+      "requiredItemLevel": 64,
+      "weight": 0,
+      "tier": 2,
+      "text": "(19—22)% increased Mana Cost Efficiency of Spells",
+      "stats": [
+        {
+          "id": "base_spell_mana_cost_efficiency_+%",
+          "min": 19,
+          "max": 22
+        }
+      ],
+      "tags": ["caster", "held_only", "mana", "resource"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5f7uOuNrCqnkseiDvkbH50bOL7d"
+    },
+    {
+      "id": "genesis:SpellManaCostEfficiency:prefix:77",
+      "name": "Calculating",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["SpellManaCostEfficiency"],
+      "requiredItemLevel": 77,
+      "weight": 0,
+      "tier": 1,
+      "text": "(23—26)% increased Mana Cost Efficiency of Spells",
+      "stats": [
+        {
+          "id": "base_spell_mana_cost_efficiency_+%",
+          "min": 23,
+          "max": 26
+        }
+      ],
+      "tags": ["caster", "held_only", "mana", "resource"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5f7uOuNrCqnkseiDvkbH50bOL7e"
+    },
+    {
+      "id": "genesis:ArcaneSurgeEffect:prefix:24",
+      "name": "Eager",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["ArcaneSurgeEffect"],
+      "requiredItemLevel": 24,
+      "weight": 0,
+      "tier": 4,
+      "text": "(12—18)% increased effect of Arcane Surge on you",
+      "stats": [
+        {
+          "id": "arcane_surge_effect_on_self_+%",
+          "min": 12,
+          "max": 18
+        }
+      ],
+      "tags": ["caster", "held_only", "mana", "resource"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4X5vuaPihahlOWhLfYeE5sBag%3D%3D"
+    },
+    {
+      "id": "genesis:ArcaneSurgeEffect:prefix:47",
+      "name": "Enthusiastic",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["ArcaneSurgeEffect"],
+      "requiredItemLevel": 47,
+      "weight": 0,
+      "tier": 3,
+      "text": "(19—25)% increased effect of Arcane Surge on you",
+      "stats": [
+        {
+          "id": "arcane_surge_effect_on_self_+%",
+          "min": 19,
+          "max": 25
+        }
+      ],
+      "tags": ["caster", "held_only", "mana", "resource"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4X5vuaPihahlOWhLfYeE5sBaQ%3D%3D"
+    },
+    {
+      "id": "genesis:ArcaneSurgeEffect:prefix:61",
+      "name": "Spirited",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["ArcaneSurgeEffect"],
+      "requiredItemLevel": 61,
+      "weight": 0,
+      "tier": 2,
+      "text": "(26—32)% increased effect of Arcane Surge on you",
+      "stats": [
+        {
+          "id": "arcane_surge_effect_on_self_+%",
+          "min": 26,
+          "max": 32
+        }
+      ],
+      "tags": ["caster", "held_only", "mana", "resource"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4X5vuaPihahlOWhLfYeE5sBaA%3D%3D"
+    },
+    {
+      "id": "genesis:ArcaneSurgeEffect:prefix:79",
+      "name": "Passionate",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["ArcaneSurgeEffect"],
+      "requiredItemLevel": 79,
+      "weight": 0,
+      "tier": 1,
+      "text": "(33—39)% increased effect of Arcane Surge on you",
+      "stats": [
+        {
+          "id": "arcane_surge_effect_on_self_+%",
+          "min": 33,
+          "max": 39
+        }
+      ],
+      "tags": ["caster", "held_only", "mana", "resource"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4X5vuaPihahlOWhLfYeE5sBbw%3D%3D"
+    },
+    {
+      "id": "genesis:SpellCriticalStrikeChanceIncrease:suffix:18",
+      "name": "of Menace",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["SpellCriticalStrikeChanceIncrease"],
+      "requiredItemLevel": 18,
+      "weight": 0,
+      "tier": 6,
+      "text": "(7—9)% increased Critical Hit Chance for Spells",
+      "stats": [
+        {
+          "id": "spell_critical_strike_chance_+%",
+          "min": 7,
+          "max": 9
+        }
+      ],
+      "tags": ["caster", "caster_critical", "critical", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5f7uOuNrDe9kuunCfwrAoocMKKrBJ2SuJuluOqpcg%3D%3D"
+    },
+    {
+      "id": "genesis:SpellCriticalStrikeChanceIncrease:suffix:32",
+      "name": "of Havoc",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["SpellCriticalStrikeChanceIncrease"],
+      "requiredItemLevel": 32,
+      "weight": 0,
+      "tier": 5,
+      "text": "(10—12)% increased Critical Hit Chance for Spells",
+      "stats": [
+        {
+          "id": "spell_critical_strike_chance_+%",
+          "min": 10,
+          "max": 12
+        }
+      ],
+      "tags": ["caster", "caster_critical", "critical", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5f7uOuNrDe9kuunCfwrAoocMKKrBJ2SuJuluOqpcQ%3D%3D"
+    },
+    {
+      "id": "genesis:SpellCriticalStrikeChanceIncrease:suffix:45",
+      "name": "of Disaster",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["SpellCriticalStrikeChanceIncrease"],
+      "requiredItemLevel": 45,
+      "weight": 0,
+      "tier": 4,
+      "text": "(13—15)% increased Critical Hit Chance for Spells",
+      "stats": [
+        {
+          "id": "spell_critical_strike_chance_+%",
+          "min": 13,
+          "max": 15
+        }
+      ],
+      "tags": ["caster", "caster_critical", "critical", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5f7uOuNrDe9kuunCfwrAoocMKKrBJ2SuJuluOqpcA%3D%3D"
+    },
+    {
+      "id": "genesis:SpellCriticalStrikeChanceIncrease:suffix:58",
+      "name": "of Calamity",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["SpellCriticalStrikeChanceIncrease"],
+      "requiredItemLevel": 58,
+      "weight": 0,
+      "tier": 3,
+      "text": "(16—18)% increased Critical Hit Chance for Spells",
+      "stats": [
+        {
+          "id": "spell_critical_strike_chance_+%",
+          "min": 16,
+          "max": 18
+        }
+      ],
+      "tags": ["caster", "caster_critical", "critical", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5f7uOuNrDe9kuunCfwrAoocMKKrBJ2SuJuluOqpdw%3D%3D"
+    },
+    {
+      "id": "genesis:SpellCriticalStrikeChanceIncrease:suffix:70",
+      "name": "of Ruin",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["SpellCriticalStrikeChanceIncrease"],
+      "requiredItemLevel": 70,
+      "weight": 0,
+      "tier": 2,
+      "text": "(19—21)% increased Critical Hit Chance for Spells",
+      "stats": [
+        {
+          "id": "spell_critical_strike_chance_+%",
+          "min": 19,
+          "max": 21
+        }
+      ],
+      "tags": ["caster", "caster_critical", "critical", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5f7uOuNrDe9kuunCfwrAoocMKKrBJ2SuJuluOqpdg%3D%3D"
+    },
+    {
+      "id": "genesis:SpellCriticalStrikeChanceIncrease:suffix:81",
+      "name": "of Unmaking",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["SpellCriticalStrikeChanceIncrease"],
+      "requiredItemLevel": 81,
+      "weight": 0,
+      "tier": 1,
+      "text": "(22—25)% increased Critical Hit Chance for Spells",
+      "stats": [
+        {
+          "id": "spell_critical_strike_chance_+%",
+          "min": 22,
+          "max": 25
+        }
+      ],
+      "tags": ["caster", "caster_critical", "critical", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5f7uOuNrDe9kuunCfwrAoocMKKrBJ2SuJuluOqpdQ%3D%3D"
+    },
+    {
+      "id": "genesis:CriticalStrikeMultiplier:suffix:17",
+      "name": "of Ire",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["CriticalStrikeMultiplier"],
+      "requiredItemLevel": 17,
+      "weight": 0,
+      "tier": 6,
+      "text": "(8—10)% increased Critical Spell Damage Bonus",
+      "stats": [
+        {
+          "id": "base_spell_critical_strike_multiplier_+",
+          "min": 8,
+          "max": 10
+        }
+      ],
+      "tags": ["caster", "caster_critical", "critical", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5f7uOuNrDe9kuunCfwrAoocMKKlGZCIso6buOG8EbkdTNc%3D"
+    },
+    {
+      "id": "genesis:CriticalStrikeMultiplier:suffix:30",
+      "name": "of Anger",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["CriticalStrikeMultiplier"],
+      "requiredItemLevel": 30,
+      "weight": 0,
+      "tier": 5,
+      "text": "(11—13)% increased Critical Spell Damage Bonus",
+      "stats": [
+        {
+          "id": "base_spell_critical_strike_multiplier_+",
+          "min": 11,
+          "max": 13
+        }
+      ],
+      "tags": ["caster", "caster_critical", "critical", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5f7uOuNrDe9kuunCfwrAoocMKKlGZCIso6buOG8EbkdTNQ%3D"
+    },
+    {
+      "id": "genesis:CriticalStrikeMultiplier:suffix:44",
+      "name": "of Rage",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["CriticalStrikeMultiplier"],
+      "requiredItemLevel": 44,
+      "weight": 0,
+      "tier": 4,
+      "text": "(14—17)% increased Critical Spell Damage Bonus",
+      "stats": [
+        {
+          "id": "base_spell_critical_strike_multiplier_+",
+          "min": 14,
+          "max": 17
+        }
+      ],
+      "tags": ["caster", "caster_critical", "critical", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5f7uOuNrDe9kuunCfwrAoocMKKlGZCIso6buOG8EbkdTNU%3D"
+    },
+    {
+      "id": "genesis:CriticalStrikeMultiplier:suffix:57",
+      "name": "of Fury",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["CriticalStrikeMultiplier"],
+      "requiredItemLevel": 57,
+      "weight": 0,
+      "tier": 3,
+      "text": "(18—21)% increased Critical Spell Damage Bonus",
+      "stats": [
+        {
+          "id": "base_spell_critical_strike_multiplier_+",
+          "min": 18,
+          "max": 21
+        }
+      ],
+      "tags": ["caster", "caster_critical", "critical", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5f7uOuNrDe9kuunCfwrAoocMKKlGZCIso6buOG8EbkdTNI%3D"
+    },
+    {
+      "id": "genesis:CriticalStrikeMultiplier:suffix:69",
+      "name": "of Ferocity",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["CriticalStrikeMultiplier"],
+      "requiredItemLevel": 69,
+      "weight": 0,
+      "tier": 2,
+      "text": "(22—25)% increased Critical Spell Damage Bonus",
+      "stats": [
+        {
+          "id": "base_spell_critical_strike_multiplier_+",
+          "min": 22,
+          "max": 25
+        }
+      ],
+      "tags": ["caster", "caster_critical", "critical", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5f7uOuNrDe9kuunCfwrAoocMKKlGZCIso6buOG8EbkdTNM%3D"
+    },
+    {
+      "id": "genesis:CriticalStrikeMultiplier:suffix:80",
+      "name": "of Destruction",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["CriticalStrikeMultiplier"],
+      "requiredItemLevel": 80,
+      "weight": 0,
+      "tier": 1,
+      "text": "(26—29)% increased Critical Spell Damage Bonus",
+      "stats": [
+        {
+          "id": "base_spell_critical_strike_multiplier_+",
+          "min": 26,
+          "max": 29
+        }
+      ],
+      "tags": ["caster", "caster_critical", "critical", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5f7uOuNrDe9kuunCfwrAoocMKKlGZCIso6buOG8EbkdTNA%3D"
+    },
+    {
+      "id": "genesis:CurseEffectiveness:prefix:31",
+      "name": "Hexing",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["CurseEffectiveness"],
+      "requiredItemLevel": 31,
+      "weight": 0,
+      "tier": 4,
+      "text": "(2—3)% increased Curse Magnitudes",
+      "stats": [
+        {
+          "id": "curse_effect_+%",
+          "min": 2,
+          "max": 3
+        }
+      ],
+      "tags": ["caster", "curse", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4f%2Br%2FSEqiOyg%2BGwAeYdGJ0GKPY%3D"
+    },
+    {
+      "id": "genesis:CurseEffectiveness:prefix:47",
+      "name": "Condemning",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["CurseEffectiveness"],
+      "requiredItemLevel": 47,
+      "weight": 0,
+      "tier": 3,
+      "text": "(4—6)% increased Curse Magnitudes",
+      "stats": [
+        {
+          "id": "curse_effect_+%",
+          "min": 4,
+          "max": 6
+        }
+      ],
+      "tags": ["caster", "curse", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4f%2Br%2FSEqiOyg%2BGwAeYdGJ0GKPU%3D"
+    },
+    {
+      "id": "genesis:CurseEffectiveness:prefix:61",
+      "name": "Maledicting",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["CurseEffectiveness"],
+      "requiredItemLevel": 61,
+      "weight": 0,
+      "tier": 2,
+      "text": "(7—9)% increased Curse Magnitudes",
+      "stats": [
+        {
+          "id": "curse_effect_+%",
+          "min": 7,
+          "max": 9
+        }
+      ],
+      "tags": ["caster", "curse", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4f%2Br%2FSEqiOyg%2BGwAeYdGJ0GKPQ%3D"
+    },
+    {
+      "id": "genesis:CurseEffectiveness:prefix:77",
+      "name": "Dooming",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["CurseEffectiveness"],
+      "requiredItemLevel": 77,
+      "weight": 0,
+      "tier": 1,
+      "text": "(10—12)% increased Curse Magnitudes",
+      "stats": [
+        {
+          "id": "curse_effect_+%",
+          "min": 10,
+          "max": 12
+        }
+      ],
+      "tags": ["caster", "curse", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4f%2Br%2FSEqiOyg%2BGwAeYdGJ0GKPM%3D"
+    },
+    {
+      "id": "genesis:IncreaseSocketedGemLevel:suffix:45",
+      "name": "of Jordan",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["IncreaseSocketedGemLevel"],
+      "requiredItemLevel": 45,
+      "weight": 0,
+      "tier": 1,
+      "text": "+1 to Level of all Spell Skills",
+      "stats": [
+        {
+          "id": "spell_skill_gem_level_+",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "tags": ["caster", "gem", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4PnsuWAgwy6hfChCeMdJYgQN6u7B5WQt7mSvMirNbUfGg%3D%3D"
+    },
+    {
+      "id": "genesis:SpellAreaOfEffect:suffix:23",
+      "name": "of Analysis",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["SpellAreaOfEffect"],
+      "requiredItemLevel": 23,
+      "weight": 0,
+      "tier": 3,
+      "text": "Spell Skills have (6—8)% increased Area of Effect",
+      "stats": [
+        {
+          "id": "spell_area_of_effect_+%",
+          "min": 6,
+          "max": 8
+        }
+      ],
+      "tags": ["caster", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5f7uOuNrjexh82iLfYeE5sBC6KaD5mSr88%3D"
+    },
+    {
+      "id": "genesis:SpellAreaOfEffect:suffix:48",
+      "name": "of Experimentation",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["SpellAreaOfEffect"],
+      "requiredItemLevel": 48,
+      "weight": 0,
+      "tier": 2,
+      "text": "Spell Skills have (9—11)% increased Area of Effect",
+      "stats": [
+        {
+          "id": "spell_area_of_effect_+%",
+          "min": 9,
+          "max": 11
+        }
+      ],
+      "tags": ["caster", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5f7uOuNrjexh82iLfYeE5sBC6KaD5mSr8w%3D"
+    },
+    {
+      "id": "genesis:SpellAreaOfEffect:suffix:69",
+      "name": "of Understanding",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["SpellAreaOfEffect"],
+      "requiredItemLevel": 69,
+      "weight": 0,
+      "tier": 1,
+      "text": "Spell Skills have (12—14)% increased Area of Effect",
+      "stats": [
+        {
+          "id": "spell_area_of_effect_+%",
+          "min": 12,
+          "max": 14
+        }
+      ],
+      "tags": ["caster", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5f7uOuNrjexh82iLfYeE5sBC6KaD5mSr80%3D"
+    },
+    {
+      "id": "genesis:RemnantPickupRadius:suffix:26",
+      "name": "of Receiving",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["RemnantPickupRadius"],
+      "requiredItemLevel": 26,
+      "weight": 0,
+      "tier": 5,
+      "text": "Remnants can be collected from (12—19)% further away",
+      "stats": [
+        {
+          "id": "remnant_pickup_range_+%",
+          "min": 12,
+          "max": 19
+        }
+      ],
+      "tags": ["held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5busOmAgTGEj%2BGvHeAqF5wcLrShAp%2BOvp%2BEtLU%3D"
+    },
+    {
+      "id": "genesis:RemnantPickupRadius:suffix:38",
+      "name": "of Collecting",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["RemnantPickupRadius"],
+      "requiredItemLevel": 38,
+      "weight": 0,
+      "tier": 4,
+      "text": "Remnants can be collected from (20—27)% further away",
+      "stats": [
+        {
+          "id": "remnant_pickup_range_+%",
+          "min": 20,
+          "max": 27
+        }
+      ],
+      "tags": ["held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5busOmAgTGEj%2BGvHeAqF5wcLrShAp%2BOvp%2BEtLY%3D"
+    },
+    {
+      "id": "genesis:RemnantPickupRadius:suffix:51",
+      "name": "of Amassing",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["RemnantPickupRadius"],
+      "requiredItemLevel": 51,
+      "weight": 0,
+      "tier": 3,
+      "text": "Remnants can be collected from (28—35)% further away",
+      "stats": [
+        {
+          "id": "remnant_pickup_range_+%",
+          "min": 28,
+          "max": 35
+        }
+      ],
+      "tags": ["held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5busOmAgTGEj%2BGvHeAqF5wcLrShAp%2BOvp%2BEtLc%3D"
+    },
+    {
+      "id": "genesis:RemnantPickupRadius:suffix:64",
+      "name": "of Absorbing",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["RemnantPickupRadius"],
+      "requiredItemLevel": 64,
+      "weight": 0,
+      "tier": 2,
+      "text": "Remnants can be collected from (36—43)% further away",
+      "stats": [
+        {
+          "id": "remnant_pickup_range_+%",
+          "min": 36,
+          "max": 43
+        }
+      ],
+      "tags": ["held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5busOmAgTGEj%2BGvHeAqF5wcLrShAp%2BOvp%2BEtLA%3D"
+    },
+    {
+      "id": "genesis:RemnantPickupRadius:suffix:76",
+      "name": "of Engulfing",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["RemnantPickupRadius"],
+      "requiredItemLevel": 76,
+      "weight": 0,
+      "tier": 1,
+      "text": "Remnants can be collected from (44—51)% further away",
+      "stats": [
+        {
+          "id": "remnant_pickup_range_+%",
+          "min": 44,
+          "max": 51
+        }
+      ],
+      "tags": ["held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5busOmAgTGEj%2BGvHeAqF5wcLrShAp%2BOvp%2BEtLE%3D"
+    },
+    {
+      "id": "genesis:MinionMovementSpeed:suffix:27",
+      "name": "of Persuasion",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["MinionMovementSpeed"],
+      "requiredItemLevel": 27,
+      "weight": 0,
+      "tier": 4,
+      "text": "Minions have (5—7)% increased Movement Speed",
+      "stats": [
+        {
+          "id": "minion_movement_speed_+%",
+          "min": 5,
+          "max": 7
+        }
+      ],
+      "tags": ["held_only", "minion", "minion_speed", "speed"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQi7kOepDf4MJYgQPqPZ"
+    },
+    {
+      "id": "genesis:MinionMovementSpeed:suffix:48",
+      "name": "of Pressure",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["MinionMovementSpeed"],
+      "requiredItemLevel": 48,
+      "weight": 0,
+      "tier": 3,
+      "text": "Minions have (8—10)% increased Movement Speed",
+      "stats": [
+        {
+          "id": "minion_movement_speed_+%",
+          "min": 8,
+          "max": 10
+        }
+      ],
+      "tags": ["held_only", "minion", "minion_speed", "speed"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQi7kOepDf4MJYgQPqPa"
+    },
+    {
+      "id": "genesis:MinionMovementSpeed:suffix:68",
+      "name": "of Coercion",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["MinionMovementSpeed"],
+      "requiredItemLevel": 68,
+      "weight": 0,
+      "tier": 2,
+      "text": "Minions have (11—13)% increased Movement Speed",
+      "stats": [
+        {
+          "id": "minion_movement_speed_+%",
+          "min": 11,
+          "max": 13
+        }
+      ],
+      "tags": ["held_only", "minion", "minion_speed", "speed"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQi7kOepDf4MJYgQPqPb"
+    },
+    {
+      "id": "genesis:MinionMovementSpeed:suffix:77",
+      "name": "of Compulsion",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["MinionMovementSpeed"],
+      "requiredItemLevel": 77,
+      "weight": 0,
+      "tier": 1,
+      "text": "Minions have (14—16)% increased Movement Speed",
+      "stats": [
+        {
+          "id": "minion_movement_speed_+%",
+          "min": 14,
+          "max": 16
+        }
+      ],
+      "tags": ["held_only", "minion", "minion_speed", "speed"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQi7kOepDf4MJYgQPqPc"
+    },
+    {
+      "id": "genesis:MinionReviveSpeed:prefix:24",
+      "name": "Stirring",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["MinionReviveSpeed"],
+      "requiredItemLevel": 24,
+      "weight": 0,
+      "tier": 4,
+      "text": "Minions Revive (1—2)% faster",
+      "stats": [
+        {
+          "id": "minion_resummon_speed_+%",
+          "min": 1,
+          "max": 2
+        }
+      ],
+      "tags": ["held_only", "minion"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgRexkOuyDcMIE50Rag%3D%3D"
+    },
+    {
+      "id": "genesis:MinionReviveSpeed:prefix:45",
+      "name": "Rousing",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["MinionReviveSpeed"],
+      "requiredItemLevel": 45,
+      "weight": 0,
+      "tier": 3,
+      "text": "Minions Revive (3—5)% faster",
+      "stats": [
+        {
+          "id": "minion_resummon_speed_+%",
+          "min": 3,
+          "max": 5
+        }
+      ],
+      "tags": ["held_only", "minion"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgRexkOuyDcMIE50RaQ%3D%3D"
+    },
+    {
+      "id": "genesis:MinionReviveSpeed:prefix:63",
+      "name": "Waking",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["MinionReviveSpeed"],
+      "requiredItemLevel": 63,
+      "weight": 0,
+      "tier": 2,
+      "text": "Minions Revive (7—9)% faster",
+      "stats": [
+        {
+          "id": "minion_resummon_speed_+%",
+          "min": 7,
+          "max": 9
+        }
+      ],
+      "tags": ["held_only", "minion"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgRexkOuyDcMIE50RaA%3D%3D"
+    },
+    {
+      "id": "genesis:MinionReviveSpeed:prefix:76",
+      "name": "Restless",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["MinionReviveSpeed"],
+      "requiredItemLevel": 76,
+      "weight": 0,
+      "tier": 1,
+      "text": "Minions Revive (10—12)% faster",
+      "stats": [
+        {
+          "id": "minion_resummon_speed_+%",
+          "min": 10,
+          "max": 12
+        }
+      ],
+      "tags": ["held_only", "minion"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgRexkOuyDcMIE50Rbw%3D%3D"
+    },
+    {
+      "id": "genesis:MinionCommandSkillDamage:prefix:18",
+      "name": "Guide's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["MinionCommandSkillDamage"],
+      "requiredItemLevel": 18,
+      "weight": 0,
+      "tier": 6,
+      "text": "Minions deal (13—20)% increased Damage with Command Skills",
+      "stats": [
+        {
+          "id": "minion_commanded_skill_damage_+%",
+          "min": 13,
+          "max": 20
+        }
+      ],
+      "tags": ["damage", "held_only", "minion", "minion_damage"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQa7i%2B%2BlBvQrHZEZN4OJAZ2bvs8%3D"
+    },
+    {
+      "id": "genesis:MinionCommandSkillDamage:prefix:35",
+      "name": "Lookout's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["MinionCommandSkillDamage"],
+      "requiredItemLevel": 35,
+      "weight": 0,
+      "tier": 5,
+      "text": "Minions deal (21—28)% increased Damage with Command Skills",
+      "stats": [
+        {
+          "id": "minion_commanded_skill_damage_+%",
+          "min": 21,
+          "max": 28
+        }
+      ],
+      "tags": ["damage", "held_only", "minion", "minion_damage"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQa7i%2B%2BlBvQrHZEZN4OJAZ2bvsw%3D"
+    },
+    {
+      "id": "genesis:MinionCommandSkillDamage:prefix:44",
+      "name": "Watcher's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["MinionCommandSkillDamage"],
+      "requiredItemLevel": 44,
+      "weight": 0,
+      "tier": 4,
+      "text": "Minions deal (29—36)% increased Damage with Command Skills",
+      "stats": [
+        {
+          "id": "minion_commanded_skill_damage_+%",
+          "min": 29,
+          "max": 36
+        }
+      ],
+      "tags": ["damage", "held_only", "minion", "minion_damage"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQa7i%2B%2BlBvQrHZEZN4OJAZ2bvs0%3D"
+    },
+    {
+      "id": "genesis:MinionCommandSkillDamage:prefix:52",
+      "name": "Sentry's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["MinionCommandSkillDamage"],
+      "requiredItemLevel": 52,
+      "weight": 0,
+      "tier": 3,
+      "text": "Minions deal (37—44)% increased Damage with Command Skills",
+      "stats": [
+        {
+          "id": "minion_commanded_skill_damage_+%",
+          "min": 37,
+          "max": 44
+        }
+      ],
+      "tags": ["damage", "held_only", "minion", "minion_damage"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQa7i%2B%2BlBvQrHZEZN4OJAZ2bvso%3D"
+    },
+    {
+      "id": "genesis:MinionCommandSkillDamage:prefix:63",
+      "name": "Shepherd's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["MinionCommandSkillDamage"],
+      "requiredItemLevel": 63,
+      "weight": 0,
+      "tier": 2,
+      "text": "Minions deal (45—52)% increased Damage with Command Skills",
+      "stats": [
+        {
+          "id": "minion_commanded_skill_damage_+%",
+          "min": 45,
+          "max": 52
+        }
+      ],
+      "tags": ["damage", "held_only", "minion", "minion_damage"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQa7i%2B%2BlBvQrHZEZN4OJAZ2bvss%3D"
+    },
+    {
+      "id": "genesis:MinionCommandSkillDamage:prefix:81",
+      "name": "Custodian's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["MinionCommandSkillDamage"],
+      "requiredItemLevel": 81,
+      "weight": 0,
+      "tier": 1,
+      "text": "Minions deal (53—61)% increased Damage with Command Skills",
+      "stats": [
+        {
+          "id": "minion_commanded_skill_damage_+%",
+          "min": 53,
+          "max": 61
+        }
+      ],
+      "tags": ["damage", "held_only", "minion", "minion_damage"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQa7i%2B%2BlBvQrHZEZN4OJAZ2bvsg%3D"
+    },
+    {
+      "id": "genesis:IncreaseSocketedGemLevel:suffix:36",
+      "name": "of the Taskmaster",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["IncreaseSocketedGemLevel"],
+      "requiredItemLevel": 36,
+      "weight": 0,
+      "tier": 2,
+      "text": "+1 to Level of all Minion Skills",
+      "stats": [
+        {
+          "id": "minion_skill_gem_level_+",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "tags": ["gem", "held_only", "minion"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQKxi86hHvUUNJ0ZL%2FY%3D"
+    },
+    {
+      "id": "genesis:IncreaseSocketedGemLevel:suffix:64",
+      "name": "of the Despot",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["IncreaseSocketedGemLevel"],
+      "requiredItemLevel": 64,
+      "weight": 0,
+      "tier": 1,
+      "text": "+2 to Level of all Minion Skills",
+      "stats": [
+        {
+          "id": "minion_skill_gem_level_+",
+          "min": 2,
+          "max": 2
+        }
+      ],
+      "tags": ["gem", "held_only", "minion"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQKxi86hHvUUNJ0ZL%2FU%3D"
+    },
+    {
+      "id": "genesis:MinionImmobilisationBuildup:suffix:16",
+      "name": "of Clutching",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["MinionImmobilisationBuildup"],
+      "requiredItemLevel": 16,
+      "weight": 0,
+      "tier": 6,
+      "text": "Minions have (20—25)% increased Immobilisation buildup",
+      "stats": [
+        {
+          "id": "minion_hit_damage_immobilisation_multiplier_+%",
+          "min": 20,
+          "max": 25
+        }
+      ],
+      "tags": ["held_only", "minion"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQy5i%2B2mAfwRBZkBMqiGLomVt5qCobU%3D"
+    },
+    {
+      "id": "genesis:MinionImmobilisationBuildup:suffix:34",
+      "name": "of Grasping",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["MinionImmobilisationBuildup"],
+      "requiredItemLevel": 34,
+      "weight": 0,
+      "tier": 5,
+      "text": "Minions have (26—31)% increased Immobilisation buildup",
+      "stats": [
+        {
+          "id": "minion_hit_damage_immobilisation_multiplier_+%",
+          "min": 26,
+          "max": 31
+        }
+      ],
+      "tags": ["held_only", "minion"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQy5i%2B2mAfwRBZkBMqiGLomVt5qCobY%3D"
+    },
+    {
+      "id": "genesis:MinionImmobilisationBuildup:suffix:48",
+      "name": "of Gripping",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["MinionImmobilisationBuildup"],
+      "requiredItemLevel": 48,
+      "weight": 0,
+      "tier": 4,
+      "text": "Minions have (32—37)% increased Immobilisation buildup",
+      "stats": [
+        {
+          "id": "minion_hit_damage_immobilisation_multiplier_+%",
+          "min": 32,
+          "max": 37
+        }
+      ],
+      "tags": ["held_only", "minion"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQy5i%2B2mAfwRBZkBMqiGLomVt5qCobc%3D"
+    },
+    {
+      "id": "genesis:MinionImmobilisationBuildup:suffix:56",
+      "name": "of Snaring",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["MinionImmobilisationBuildup"],
+      "requiredItemLevel": 56,
+      "weight": 0,
+      "tier": 3,
+      "text": "Minions have (38—43)% increased Immobilisation buildup",
+      "stats": [
+        {
+          "id": "minion_hit_damage_immobilisation_multiplier_+%",
+          "min": 38,
+          "max": 43
+        }
+      ],
+      "tags": ["held_only", "minion"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQy5i%2B2mAfwRBZkBMqiGLomVt5qCobA%3D"
+    },
+    {
+      "id": "genesis:MinionImmobilisationBuildup:suffix:65",
+      "name": "of Grappling",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["MinionImmobilisationBuildup"],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 2,
+      "text": "Minions have (44—49)% increased Immobilisation buildup",
+      "stats": [
+        {
+          "id": "minion_hit_damage_immobilisation_multiplier_+%",
+          "min": 44,
+          "max": 49
+        }
+      ],
+      "tags": ["held_only", "minion"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQy5i%2B2mAfwRBZkBMqiGLomVt5qCobE%3D"
+    },
+    {
+      "id": "genesis:MinionImmobilisationBuildup:suffix:74",
+      "name": "of Seizing",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["MinionImmobilisationBuildup"],
+      "requiredItemLevel": 74,
+      "weight": 0,
+      "tier": 1,
+      "text": "Minions have (50—55)% increased Immobilisation buildup",
+      "stats": [
+        {
+          "id": "minion_hit_damage_immobilisation_multiplier_+%",
+          "min": 50,
+          "max": 55
+        }
+      ],
+      "tags": ["held_only", "minion"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQy5i%2B2mAfwRBZkBMqiGLomVt5qCobI%3D"
+    },
+    {
+      "id": "genesis:OfferingDuration:suffix:15",
+      "name": "of Tradition",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["OfferingDuration"],
+      "requiredItemLevel": 15,
+      "weight": 0,
+      "tier": 5,
+      "text": "Offering Skills have (6—15)% increased Duration",
+      "stats": [
+        {
+          "id": "offering_duration_+%",
+          "min": 6,
+          "max": 15
+        }
+      ],
+      "tags": ["held_only", "minion"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4vtu%2BKThiuzove2CeQRGZZE"
+    },
+    {
+      "id": "genesis:OfferingDuration:suffix:29",
+      "name": "of Observance",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["OfferingDuration"],
+      "requiredItemLevel": 29,
+      "weight": 0,
+      "tier": 4,
+      "text": "Offering Skills have (16—25)% increased Duration",
+      "stats": [
+        {
+          "id": "offering_duration_+%",
+          "min": 16,
+          "max": 25
+        }
+      ],
+      "tags": ["held_only", "minion"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4vtu%2BKThiuzove2CeQRGZZH"
+    },
+    {
+      "id": "genesis:OfferingDuration:suffix:47",
+      "name": "of the Rite",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["OfferingDuration"],
+      "requiredItemLevel": 47,
+      "weight": 0,
+      "tier": 3,
+      "text": "Offering Skills have (26—35)% increased Duration",
+      "stats": [
+        {
+          "id": "offering_duration_+%",
+          "min": 26,
+          "max": 35
+        }
+      ],
+      "tags": ["held_only", "minion"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4vtu%2BKThiuzove2CeQRGZZG"
+    },
+    {
+      "id": "genesis:OfferingDuration:suffix:68",
+      "name": "of Ceremony",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["OfferingDuration"],
+      "requiredItemLevel": 68,
+      "weight": 0,
+      "tier": 2,
+      "text": "Offering Skills have (36—45)% increased Duration",
+      "stats": [
+        {
+          "id": "offering_duration_+%",
+          "min": 36,
+          "max": 45
+        }
+      ],
+      "tags": ["held_only", "minion"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4vtu%2BKThiuzove2CeQRGZZB"
+    },
+    {
+      "id": "genesis:OfferingDuration:suffix:79",
+      "name": "of Liturgy",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["OfferingDuration"],
+      "requiredItemLevel": 79,
+      "weight": 0,
+      "tier": 1,
+      "text": "Offering Skills have (46—55)% increased Duration",
+      "stats": [
+        {
+          "id": "offering_duration_+%",
+          "min": 46,
+          "max": 55
+        }
+      ],
+      "tags": ["held_only", "minion"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4vtu%2BKThiuzove2CeQRGZZA"
+    },
+    {
+      "id": "genesis:MinionAreaOfEffect:suffix:23",
+      "name": "of Scurrying",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["MinionAreaOfEffect"],
+      "requiredItemLevel": 23,
+      "weight": 0,
+      "tier": 5,
+      "text": "Minions have (5—8)% increased Area of Effect",
+      "stats": [
+        {
+          "id": "minion_skill_area_of_effect_+%",
+          "min": 5,
+          "max": 8
+        }
+      ],
+      "tags": ["held_only", "minion"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQSmg%2BOLDtUeEJ0WL%2FY%3D"
+    },
+    {
+      "id": "genesis:MinionAreaOfEffect:suffix:36",
+      "name": "of Bustling",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["MinionAreaOfEffect"],
+      "requiredItemLevel": 36,
+      "weight": 0,
+      "tier": 4,
+      "text": "Minions have (9—12)% increased Area of Effect",
+      "stats": [
+        {
+          "id": "minion_skill_area_of_effect_+%",
+          "min": 9,
+          "max": 12
+        }
+      ],
+      "tags": ["held_only", "minion"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQSmg%2BOLDtUeEJ0WL%2FU%3D"
+    },
+    {
+      "id": "genesis:MinionAreaOfEffect:suffix:49",
+      "name": "of Trampling",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["MinionAreaOfEffect"],
+      "requiredItemLevel": 49,
+      "weight": 0,
+      "tier": 3,
+      "text": "Minions have (13—16)% increased Area of Effect",
+      "stats": [
+        {
+          "id": "minion_skill_area_of_effect_+%",
+          "min": 13,
+          "max": 16
+        }
+      ],
+      "tags": ["held_only", "minion"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQSmg%2BOLDtUeEJ0WL%2FQ%3D"
+    },
+    {
+      "id": "genesis:MinionAreaOfEffect:suffix:61",
+      "name": "of Storming",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["MinionAreaOfEffect"],
+      "requiredItemLevel": 61,
+      "weight": 0,
+      "tier": 2,
+      "text": "Minions have (17—20)% increased Area of Effect",
+      "stats": [
+        {
+          "id": "minion_skill_area_of_effect_+%",
+          "min": 17,
+          "max": 20
+        }
+      ],
+      "tags": ["held_only", "minion"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQSmg%2BOLDtUeEJ0WL%2FM%3D"
+    },
+    {
+      "id": "genesis:MinionAreaOfEffect:suffix:73",
+      "name": "of Stampeding",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["MinionAreaOfEffect"],
+      "requiredItemLevel": 73,
+      "weight": 0,
+      "tier": 1,
+      "text": "Minions have (21—24)% increased Area of Effect",
+      "stats": [
+        {
+          "id": "minion_skill_area_of_effect_+%",
+          "min": 21,
+          "max": 24
+        }
+      ],
+      "tags": ["held_only", "minion"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nis%2B6OgQSmg%2BOLDtUeEJ0WL%2FI%3D"
+    },
+    {
+      "id": "genesis:IncreasedEnergyShield:prefix:1",
+      "name": "Shining",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["IncreasedEnergyShield"],
+      "requiredItemLevel": 1,
+      "weight": 0,
+      "tier": 10,
+      "text": "+(8—14) to maximum Energy Shield",
+      "stats": [
+        {
+          "id": "base_maximum_energy_shield",
+          "min": 8,
+          "max": 14
+        }
+      ],
+      "tags": ["defences", "energy_shield", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ43lvvWEjjaxgseqDeIfD6sdMqKECM0%3D"
+    },
+    {
+      "id": "genesis:IncreasedEnergyShield:prefix:11",
+      "name": "Glimmering",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["IncreasedEnergyShield"],
+      "requiredItemLevel": 11,
+      "weight": 0,
+      "tier": 9,
+      "text": "+(15—20) to maximum Energy Shield",
+      "stats": [
+        {
+          "id": "base_maximum_energy_shield",
+          "min": 15,
+          "max": 20
+        }
+      ],
+      "tags": ["defences", "energy_shield", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ43lvvWEjjaxgseqDeIfD6sdMqKECM4%3D"
+    },
+    {
+      "id": "genesis:IncreasedEnergyShield:prefix:16",
+      "name": "Glittering",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["IncreasedEnergyShield"],
+      "requiredItemLevel": 16,
+      "weight": 0,
+      "tier": 8,
+      "text": "+(21—24) to maximum Energy Shield",
+      "stats": [
+        {
+          "id": "base_maximum_energy_shield",
+          "min": 21,
+          "max": 24
+        }
+      ],
+      "tags": ["defences", "energy_shield", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ43lvvWEjjaxgseqDeIfD6sdMqKECM8%3D"
+    },
+    {
+      "id": "genesis:IncreasedEnergyShield:prefix:25",
+      "name": "Glowing",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["IncreasedEnergyShield"],
+      "requiredItemLevel": 25,
+      "weight": 0,
+      "tier": 7,
+      "text": "+(25—33) to maximum Energy Shield",
+      "stats": [
+        {
+          "id": "base_maximum_energy_shield",
+          "min": 25,
+          "max": 33
+        }
+      ],
+      "tags": ["defences", "energy_shield", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ43lvvWEjjaxgseqDeIfD6sdMqKECMg%3D"
+    },
+    {
+      "id": "genesis:IncreasedEnergyShield:prefix:33",
+      "name": "Radiating",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["IncreasedEnergyShield"],
+      "requiredItemLevel": 33,
+      "weight": 0,
+      "tier": 6,
+      "text": "+(34—41) to maximum Energy Shield",
+      "stats": [
+        {
+          "id": "base_maximum_energy_shield",
+          "min": 34,
+          "max": 41
+        }
+      ],
+      "tags": ["defences", "energy_shield", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ43lvvWEjjaxgseqDeIfD6sdMqKECMk%3D"
+    },
+    {
+      "id": "genesis:IncreasedEnergyShield:prefix:46",
+      "name": "Pulsing",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["IncreasedEnergyShield"],
+      "requiredItemLevel": 46,
+      "weight": 0,
+      "tier": 5,
+      "text": "+(42—51) to maximum Energy Shield",
+      "stats": [
+        {
+          "id": "base_maximum_energy_shield",
+          "min": 42,
+          "max": 51
+        }
+      ],
+      "tags": ["defences", "energy_shield", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ43lvvWEjjaxgseqDeIfD6sdMqKECMo%3D"
+    },
+    {
+      "id": "genesis:IncreasedEnergyShield:prefix:54",
+      "name": "Blazing",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["IncreasedEnergyShield"],
+      "requiredItemLevel": 54,
+      "weight": 0,
+      "tier": 4,
+      "text": "+(52—61) to maximum Energy Shield",
+      "stats": [
+        {
+          "id": "base_maximum_energy_shield",
+          "min": 52,
+          "max": 61
+        }
+      ],
+      "tags": ["defences", "energy_shield", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ43lvvWEjjaxgseqDeIfD6sdMqKECMs%3D"
+    },
+    {
+      "id": "genesis:IncreasedEnergyShield:prefix:65",
+      "name": "Dazzling",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["IncreasedEnergyShield"],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 3,
+      "text": "+(62—70) to maximum Energy Shield",
+      "stats": [
+        {
+          "id": "base_maximum_energy_shield",
+          "min": 62,
+          "max": 70
+        }
+      ],
+      "tags": ["defences", "energy_shield", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ43lvvWEjjaxgseqDeIfD6sdMqKECMQ%3D"
+    },
+    {
+      "id": "genesis:IncreasedEnergyShield:prefix:70",
+      "name": "Scintillating",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["IncreasedEnergyShield"],
+      "requiredItemLevel": 70,
+      "weight": 0,
+      "tier": 2,
+      "text": "+(71—79) to maximum Energy Shield",
+      "stats": [
+        {
+          "id": "base_maximum_energy_shield",
+          "min": 71,
+          "max": 79
+        }
+      ],
+      "tags": ["defences", "energy_shield", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ43lvvWEjjaxgseqDeIfD6sdMqKECMU%3D"
+    },
+    {
+      "id": "genesis:IncreasedEnergyShield:prefix:80",
+      "name": "Incandescent",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["IncreasedEnergyShield"],
+      "requiredItemLevel": 80,
+      "weight": 0,
+      "tier": 1,
+      "text": "+(80—89) to maximum Energy Shield",
+      "stats": [
+        {
+          "id": "base_maximum_energy_shield",
+          "min": 80,
+          "max": 89
+        }
+      ],
+      "tags": ["defences", "energy_shield", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ43lvvWEjjaxgseqDeIfD6sdMqKECM3M"
+    },
+    {
+      "id": "genesis:ManaRegeneration:suffix:1",
+      "name": "of Excitement",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["ManaRegeneration"],
+      "requiredItemLevel": 1,
+      "weight": 0,
+      "tier": 6,
+      "text": "(10—19)% increased Mana Regeneration Rate",
+      "stats": [
+        {
+          "id": "mana_regeneration_rate_+%",
+          "min": 10,
+          "max": 19
+        }
+      ],
+      "tags": ["held_only", "mana", "resource"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nqs%2BaziiKxiOe2CeQRGZZE"
+    },
+    {
+      "id": "genesis:ManaRegeneration:suffix:18",
+      "name": "of Joy",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["ManaRegeneration"],
+      "requiredItemLevel": 18,
+      "weight": 0,
+      "tier": 5,
+      "text": "(20—29)% increased Mana Regeneration Rate",
+      "stats": [
+        {
+          "id": "mana_regeneration_rate_+%",
+          "min": 20,
+          "max": 29
+        }
+      ],
+      "tags": ["held_only", "mana", "resource"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nqs%2BaziiKxiOe2CeQRGZZH"
+    },
+    {
+      "id": "genesis:ManaRegeneration:suffix:29",
+      "name": "of Elation",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["ManaRegeneration"],
+      "requiredItemLevel": 29,
+      "weight": 0,
+      "tier": 4,
+      "text": "(30—39)% increased Mana Regeneration Rate",
+      "stats": [
+        {
+          "id": "mana_regeneration_rate_+%",
+          "min": 30,
+          "max": 39
+        }
+      ],
+      "tags": ["held_only", "mana", "resource"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nqs%2BaziiKxiOe2CeQRGZZG"
+    },
+    {
+      "id": "genesis:ManaRegeneration:suffix:42",
+      "name": "of Bliss",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["ManaRegeneration"],
+      "requiredItemLevel": 42,
+      "weight": 0,
+      "tier": 3,
+      "text": "(40—49)% increased Mana Regeneration Rate",
+      "stats": [
+        {
+          "id": "mana_regeneration_rate_+%",
+          "min": 40,
+          "max": 49
+        }
+      ],
+      "tags": ["held_only", "mana", "resource"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nqs%2BaziiKxiOe2CeQRGZZB"
+    },
+    {
+      "id": "genesis:ManaRegeneration:suffix:55",
+      "name": "of Euphoria",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["ManaRegeneration"],
+      "requiredItemLevel": 55,
+      "weight": 0,
+      "tier": 2,
+      "text": "(50—59)% increased Mana Regeneration Rate",
+      "stats": [
+        {
+          "id": "mana_regeneration_rate_+%",
+          "min": 50,
+          "max": 59
+        }
+      ],
+      "tags": ["held_only", "mana", "resource"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nqs%2BaziiKxiOe2CeQRGZZA"
+    },
+    {
+      "id": "genesis:ManaRegeneration:suffix:79",
+      "name": "of Nirvana",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["ManaRegeneration"],
+      "requiredItemLevel": 79,
+      "weight": 0,
+      "tier": 1,
+      "text": "(60—69)% increased Mana Regeneration Rate",
+      "stats": [
+        {
+          "id": "mana_regeneration_rate_+%",
+          "min": 60,
+          "max": 69
+        }
+      ],
+      "tags": ["held_only", "mana", "resource"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4nqs%2BaziiKxiOe2CeQRGZZD"
+    },
+    {
+      "id": "genesis:SpellDamageDuringManaFlaskEffect:prefix:12",
+      "name": "Activating",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["SpellDamageDuringManaFlaskEffect"],
+      "requiredItemLevel": 12,
+      "weight": 0,
+      "tier": 6,
+      "text": "(20—25)% increased Spell Damage during any Flask Effect",
+      "stats": [
+        {
+          "id": "spell_damage_+%_during_mana_flask_effect",
+          "min": 20,
+          "max": 25
+        }
+      ],
+      "tags": ["caster", "caster_damage", "damage", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5f7uOuNqyS5h%2BWhLOUKH5YSFqaGDbqQuo2clOKoJrMHGg%3D%3D"
+    },
+    {
+      "id": "genesis:SpellDamageDuringManaFlaskEffect:prefix:26",
+      "name": "Stimulating",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["SpellDamageDuringManaFlaskEffect"],
+      "requiredItemLevel": 26,
+      "weight": 0,
+      "tier": 5,
+      "text": "(26—31)% increased Spell Damage during any Flask Effect",
+      "stats": [
+        {
+          "id": "spell_damage_+%_during_mana_flask_effect",
+          "min": 26,
+          "max": 31
+        }
+      ],
+      "tags": ["caster", "caster_damage", "damage", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5f7uOuNqyS5h%2BWhLOUKH5YSFqaGDbqQuo2clOKoJrMHGQ%3D%3D"
+    },
+    {
+      "id": "genesis:SpellDamageDuringManaFlaskEffect:prefix:39",
+      "name": "Awakening",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["SpellDamageDuringManaFlaskEffect"],
+      "requiredItemLevel": 39,
+      "weight": 0,
+      "tier": 4,
+      "text": "(32—37)% increased Spell Damage during any Flask Effect",
+      "stats": [
+        {
+          "id": "spell_damage_+%_during_mana_flask_effect",
+          "min": 32,
+          "max": 37
+        }
+      ],
+      "tags": ["caster", "caster_damage", "damage", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5f7uOuNqyS5h%2BWhLOUKH5YSFqaGDbqQuo2clOKoJrMHGA%3D%3D"
+    },
+    {
+      "id": "genesis:SpellDamageDuringManaFlaskEffect:prefix:53",
+      "name": "Elevating",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["SpellDamageDuringManaFlaskEffect"],
+      "requiredItemLevel": 53,
+      "weight": 0,
+      "tier": 3,
+      "text": "(38—43)% increased Spell Damage during any Flask Effect",
+      "stats": [
+        {
+          "id": "spell_damage_+%_during_mana_flask_effect",
+          "min": 38,
+          "max": 43
+        }
+      ],
+      "tags": ["caster", "caster_damage", "damage", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5f7uOuNqyS5h%2BWhLOUKH5YSFqaGDbqQuo2clOKoJrMHHw%3D%3D"
+    },
+    {
+      "id": "genesis:SpellDamageDuringManaFlaskEffect:prefix:67",
+      "name": "Energising",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["SpellDamageDuringManaFlaskEffect"],
+      "requiredItemLevel": 67,
+      "weight": 0,
+      "tier": 2,
+      "text": "(44—49)% increased Spell Damage during any Flask Effect",
+      "stats": [
+        {
+          "id": "spell_damage_+%_during_mana_flask_effect",
+          "min": 44,
+          "max": 49
+        }
+      ],
+      "tags": ["caster", "caster_damage", "damage", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5f7uOuNqyS5h%2BWhLOUKH5YSFqaGDbqQuo2clOKoJrMHHg%3D%3D"
+    },
+    {
+      "id": "genesis:SpellDamageDuringManaFlaskEffect:prefix:80",
+      "name": "Exhilarating",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["SpellDamageDuringManaFlaskEffect"],
+      "requiredItemLevel": 80,
+      "weight": 0,
+      "tier": 1,
+      "text": "(50—55)% increased Spell Damage during any Flask Effect",
+      "stats": [
+        {
+          "id": "spell_damage_+%_during_mana_flask_effect",
+          "min": 50,
+          "max": 55
+        }
+      ],
+      "tags": ["caster", "caster_damage", "damage", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5f7uOuNqyS5h%2BWhLOUKH5YSFqaGDbqQuo2clOKoJrMHHQ%3D%3D"
+    },
+    {
+      "id": "genesis:DamageRemovedFromManaBeforeLife:prefix:23",
+      "name": "Taxing",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["DamageRemovedFromManaBeforeLife"],
+      "requiredItemLevel": 23,
+      "weight": 0,
+      "tier": 4,
+      "text": "(4—6)% of Damage is taken from Mana before Life",
+      "stats": [
+        {
+          "id": "base_damage_removed_from_mana_before_life_%",
+          "min": 4,
+          "max": 6
+        }
+      ],
+      "tags": ["held_only", "life", "mana", "resource"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4DqsOaGihexi%2B2yDfQ%2BBJcYFqaGDb6ZvZGFtMinJbVC"
+    },
+    {
+      "id": "genesis:DamageRemovedFromManaBeforeLife:prefix:39",
+      "name": "Draining",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["DamageRemovedFromManaBeforeLife"],
+      "requiredItemLevel": 39,
+      "weight": 0,
+      "tier": 3,
+      "text": "(7—9)% of Damage is taken from Mana before Life",
+      "stats": [
+        {
+          "id": "base_damage_removed_from_mana_before_life_%",
+          "min": 7,
+          "max": 9
+        }
+      ],
+      "tags": ["held_only", "life", "mana", "resource"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4DqsOaGihexi%2B2yDfQ%2BBJcYFqaGDb6ZvZGFtMinJbVB"
+    },
+    {
+      "id": "genesis:DamageRemovedFromManaBeforeLife:prefix:52",
+      "name": "Exhausting",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["DamageRemovedFromManaBeforeLife"],
+      "requiredItemLevel": 52,
+      "weight": 0,
+      "tier": 2,
+      "text": "(10—12)% of Damage is taken from Mana before Life",
+      "stats": [
+        {
+          "id": "base_damage_removed_from_mana_before_life_%",
+          "min": 10,
+          "max": 12
+        }
+      ],
+      "tags": ["held_only", "life", "mana", "resource"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4DqsOaGihexi%2B2yDfQ%2BBJcYFqaGDb6ZvZGFtMinJbVA"
+    },
+    {
+      "id": "genesis:DamageRemovedFromManaBeforeLife:prefix:77",
+      "name": "Enervating",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["DamageRemovedFromManaBeforeLife"],
+      "requiredItemLevel": 77,
+      "weight": 0,
+      "tier": 1,
+      "text": "(13—15)% of Damage is taken from Mana before Life",
+      "stats": [
+        {
+          "id": "base_damage_removed_from_mana_before_life_%",
+          "min": 13,
+          "max": 15
+        }
+      ],
+      "tags": ["held_only", "life", "mana", "resource"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4DqsOaGihexi%2B2yDfQ%2BBJcYFqaGDb6ZvZGFtMinJbVH"
+    },
+    {
+      "id": "genesis:RemnantGrantEffectTwiceChance:suffix:24",
+      "name": "of Accumulation",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["RemnantGrantEffectTwiceChance"],
+      "requiredItemLevel": 24,
+      "weight": 0,
+      "tier": 5,
+      "text": "(4—6)% chance for Remnants you pick up to count as picking up an additional Remnant",
+      "stats": [
+        {
+          "id": "created_remnants_have_%_chance_to_duplicate_pick_up_results",
+          "min": 4,
+          "max": 6
+        }
+      ],
+      "tags": ["held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5busOmAgTGTlOOqHNUeEJ0WL5OfBZ%2BZmJaWv%2Bercg%3D%3D"
+    },
+    {
+      "id": "genesis:RemnantGrantEffectTwiceChance:suffix:37",
+      "name": "of Proliferation",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["RemnantGrantEffectTwiceChance"],
+      "requiredItemLevel": 37,
+      "weight": 0,
+      "tier": 4,
+      "text": "(7—9)% chance for Remnants you pick up to count as picking up an additional Remnant",
+      "stats": [
+        {
+          "id": "created_remnants_have_%_chance_to_duplicate_pick_up_results",
+          "min": 7,
+          "max": 9
+        }
+      ],
+      "tags": ["held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5busOmAgTGTlOOqHNUeEJ0WL5OfBZ%2BZmJaWv%2BercQ%3D%3D"
+    },
+    {
+      "id": "genesis:RemnantGrantEffectTwiceChance:suffix:49",
+      "name": "of Expansion",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["RemnantGrantEffectTwiceChance"],
+      "requiredItemLevel": 49,
+      "weight": 0,
+      "tier": 3,
+      "text": "(10—12)% chance for Remnants you pick up to count as picking up an additional Remnant",
+      "stats": [
+        {
+          "id": "created_remnants_have_%_chance_to_duplicate_pick_up_results",
+          "min": 10,
+          "max": 12
+        }
+      ],
+      "tags": ["held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5busOmAgTGTlOOqHNUeEJ0WL5OfBZ%2BZmJaWv%2BercA%3D%3D"
+    },
+    {
+      "id": "genesis:RemnantGrantEffectTwiceChance:suffix:61",
+      "name": "of Magnification",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["RemnantGrantEffectTwiceChance"],
+      "requiredItemLevel": 61,
+      "weight": 0,
+      "tier": 2,
+      "text": "(13—14)% chance for Remnants you pick up to count as picking up an additional Remnant",
+      "stats": [
+        {
+          "id": "created_remnants_have_%_chance_to_duplicate_pick_up_results",
+          "min": 13,
+          "max": 14
+        }
+      ],
+      "tags": ["held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5busOmAgTGTlOOqHNUeEJ0WL5OfBZ%2BZmJaWv%2Berdw%3D%3D"
+    },
+    {
+      "id": "genesis:RemnantGrantEffectTwiceChance:suffix:73",
+      "name": "of Multiplication",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["RemnantGrantEffectTwiceChance"],
+      "requiredItemLevel": 73,
+      "weight": 0,
+      "tier": 1,
+      "text": "(15—16)% chance for Remnants you pick up to count as picking up an additional Remnant",
+      "stats": [
+        {
+          "id": "created_remnants_have_%_chance_to_duplicate_pick_up_results",
+          "min": 15,
+          "max": 16
+        }
+      ],
+      "tags": ["held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5busOmAgTGTlOOqHNUeEJ0WL5OfBZ%2BZmJaWv%2Berdg%3D%3D"
+    },
+    {
+      "id": "genesis:CastSpeedDuringManaFlaskEffect:suffix:22",
+      "name": "of Hurrying",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["CastSpeedDuringManaFlaskEffect"],
+      "requiredItemLevel": 22,
+      "weight": 0,
+      "tier": 4,
+      "text": "(8—10)% increased Cast Speed during any Flask Effect",
+      "stats": [
+        {
+          "id": "cast_speed_+%_during_mana_flask_effect",
+          "min": 8,
+          "max": 10
+        }
+      ],
+      "tags": ["caster", "caster_speed", "held_only", "speed"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4fqrvOynyCxgsaxGvkWEbUUNaauAJ2PsLuRt%2BGtN%2BE%3D"
+    },
+    {
+      "id": "genesis:CastSpeedDuringManaFlaskEffect:suffix:41",
+      "name": "of Quickening",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["CastSpeedDuringManaFlaskEffect"],
+      "requiredItemLevel": 41,
+      "weight": 0,
+      "tier": 3,
+      "text": "(11—13)% increased Cast Speed during any Flask Effect",
+      "stats": [
+        {
+          "id": "cast_speed_+%_during_mana_flask_effect",
+          "min": 11,
+          "max": 13
+        }
+      ],
+      "tags": ["caster", "caster_speed", "held_only", "speed"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4fqrvOynyCxgsaxGvkWEbUUNaauAJ2PsLuRt%2BGtN%2BI%3D"
+    },
+    {
+      "id": "genesis:CastSpeedDuringManaFlaskEffect:suffix:59",
+      "name": "of Hastening",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["CastSpeedDuringManaFlaskEffect"],
+      "requiredItemLevel": 59,
+      "weight": 0,
+      "tier": 2,
+      "text": "(14—16)% increased Cast Speed during any Flask Effect",
+      "stats": [
+        {
+          "id": "cast_speed_+%_during_mana_flask_effect",
+          "min": 14,
+          "max": 16
+        }
+      ],
+      "tags": ["caster", "caster_speed", "held_only", "speed"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4fqrvOynyCxgsaxGvkWEbUUNaauAJ2PsLuRt%2BGtN%2BM%3D"
+    },
+    {
+      "id": "genesis:CastSpeedDuringManaFlaskEffect:suffix:76",
+      "name": "of Accelerating",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": ["CastSpeedDuringManaFlaskEffect"],
+      "requiredItemLevel": 76,
+      "weight": 0,
+      "tier": 1,
+      "text": "(17—19)% increased Cast Speed during any Flask Effect",
+      "stats": [
+        {
+          "id": "cast_speed_+%_during_mana_flask_effect",
+          "min": 17,
+          "max": 19
+        }
+      ],
+      "tags": ["caster", "caster_speed", "held_only", "speed"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ4fqrvOynyCxgsaxGvkWEbUUNaauAJ2PsLuRt%2BGtN%2BQ%3D"
+    },
+    {
+      "id": "genesis:CooldownRecovery:prefix:12",
+      "name": "Imagninative",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["CooldownRecovery"],
+      "requiredItemLevel": 12,
+      "weight": 0,
+      "tier": 5,
+      "text": "Spells have (2—4)% increased Cooldown Recovery Rate",
+      "stats": [
+        {
+          "id": "base_spell_cooldown_speed_+%",
+          "min": 2,
+          "max": 4
+        }
+      ],
+      "tags": ["caster", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5f7uOuNrCq7iuarH%2F4qE5saLaKaFc0%3D"
+    },
+    {
+      "id": "genesis:CooldownRecovery:prefix:28",
+      "name": "Inventive",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["CooldownRecovery"],
+      "requiredItemLevel": 28,
+      "weight": 0,
+      "tier": 4,
+      "text": "Spells have (6—10)% increased Cooldown Recovery Rate",
+      "stats": [
+        {
+          "id": "base_spell_cooldown_speed_+%",
+          "min": 6,
+          "max": 10
+        }
+      ],
+      "tags": ["caster", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5f7uOuNrCq7iuarH%2F4qE5saLaKaFc4%3D"
+    },
+    {
+      "id": "genesis:CooldownRecovery:prefix:41",
+      "name": "Pioneering",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["CooldownRecovery"],
+      "requiredItemLevel": 41,
+      "weight": 0,
+      "tier": 3,
+      "text": "Spells have (11—15)% increased Cooldown Recovery Rate",
+      "stats": [
+        {
+          "id": "base_spell_cooldown_speed_+%",
+          "min": 11,
+          "max": 15
+        }
+      ],
+      "tags": ["caster", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5f7uOuNrCq7iuarH%2F4qE5saLaKaFc8%3D"
+    },
+    {
+      "id": "genesis:CooldownRecovery:prefix:59",
+      "name": "Trailblazing",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["CooldownRecovery"],
+      "requiredItemLevel": 59,
+      "weight": 0,
+      "tier": 2,
+      "text": "Spells have (16—20)% increased Cooldown Recovery Rate",
+      "stats": [
+        {
+          "id": "base_spell_cooldown_speed_+%",
+          "min": 16,
+          "max": 20
+        }
+      ],
+      "tags": ["caster", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5f7uOuNrCq7iuarH%2F4qE5saLaKaFcg%3D"
+    },
+    {
+      "id": "genesis:CooldownRecovery:prefix:74",
+      "name": "Ingenious",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["CooldownRecovery"],
+      "requiredItemLevel": 74,
+      "weight": 0,
+      "tier": 1,
+      "text": "Spells have (21—25)% increased Cooldown Recovery Rate",
+      "stats": [
+        {
+          "id": "base_spell_cooldown_speed_+%",
+          "min": 21,
+          "max": 25
+        }
+      ],
+      "tags": ["caster", "held_only"],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=LZ4ujEwczH6dppHQ5f7uOuNrCq7iuarH%2F4qE5saLaKaFck%3D"
+    }
+  ],
+  "groups": [
+    {
+      "baseIds": [
+        "Metadata/Items/Rings/FourRing1",
+        "Metadata/Items/Rings/FourRing10",
+        "Metadata/Items/Rings/FourRing11",
+        "Metadata/Items/Rings/FourRing13a",
+        "Metadata/Items/Rings/FourRing2",
+        "Metadata/Items/Rings/FourRing3",
+        "Metadata/Items/Rings/FourRing4",
+        "Metadata/Items/Rings/FourRing5",
+        "Metadata/Items/Rings/FourRing6",
+        "Metadata/Items/Rings/FourRing7",
+        "Metadata/Items/Rings/FourRing8",
+        "Metadata/Items/Rings/FourRing9",
+        "Metadata/Items/Rings/FourRingB1",
+        "Metadata/Items/Rings/FourRingB2",
+        "Metadata/Items/Rings/FourRingB3",
+        "Metadata/Items/Rings/FourRingB4",
+        "Metadata/Items/Rings/FourRingB5"
+      ],
+      "modifierIds": [
+        "genesis:MinionDamage:prefix:13",
+        "genesis:MinionDamage:prefix:26",
+        "genesis:MinionDamage:prefix:33",
+        "genesis:MinionDamage:prefix:46",
+        "genesis:MinionDamage:prefix:54",
+        "genesis:MinionDamage:prefix:65",
+        "genesis:MinionDamage:prefix:70",
+        "genesis:MinionDamage:prefix:82",
+        "genesis:MinionElementalResistances:suffix:22",
+        "genesis:MinionElementalResistances:suffix:38",
+        "genesis:MinionElementalResistances:suffix:49",
+        "genesis:MinionElementalResistances:suffix:57",
+        "genesis:MinionElementalResistances:suffix:66",
+        "genesis:MinionElementalResistances:suffix:73",
+        "genesis:MinionAttackSpeedAndCastSpeed:suffix:31",
+        "genesis:MinionAttackSpeedAndCastSpeed:suffix:53",
+        "genesis:MinionAttackSpeedAndCastSpeed:suffix:69",
+        "genesis:MinionAttackSpeedAndCastSpeed:suffix:80",
+        "genesis:MinionCriticalStrikeChance:suffix:18",
+        "genesis:MinionCriticalStrikeChance:suffix:32",
+        "genesis:MinionCriticalStrikeChance:suffix:45",
+        "genesis:MinionCriticalStrikeChance:suffix:58",
+        "genesis:MinionCriticalStrikeChance:suffix:70",
+        "genesis:MinionCriticalStrikeChance:suffix:81",
+        "genesis:MinionCriticalStrikeMultiplier:suffix:17",
+        "genesis:MinionCriticalStrikeMultiplier:suffix:30",
+        "genesis:MinionCriticalStrikeMultiplier:suffix:44",
+        "genesis:MinionCriticalStrikeMultiplier:suffix:57",
+        "genesis:MinionCriticalStrikeMultiplier:suffix:69",
+        "genesis:MinionCriticalStrikeMultiplier:suffix:80",
+        "genesis:MinionLife:prefix:18",
+        "genesis:MinionLife:prefix:29",
+        "genesis:MinionLife:prefix:41",
+        "genesis:MinionLife:prefix:52",
+        "genesis:MinionLife:prefix:67",
+        "genesis:MinionLife:prefix:75",
+        "genesis:SpellDamage:prefix:9",
+        "genesis:SpellDamage:prefix:20",
+        "genesis:SpellDamage:prefix:31",
+        "genesis:SpellDamage:prefix:46",
+        "genesis:SpellDamage:prefix:55",
+        "genesis:SpellDamage:prefix:63",
+        "genesis:SpellDamage:prefix:71",
+        "genesis:SpellDamage:prefix:82",
+        "genesis:SpellManaCostEfficiency:prefix:12",
+        "genesis:SpellManaCostEfficiency:prefix:29",
+        "genesis:SpellManaCostEfficiency:prefix:42",
+        "genesis:SpellManaCostEfficiency:prefix:53",
+        "genesis:SpellManaCostEfficiency:prefix:64",
+        "genesis:SpellManaCostEfficiency:prefix:77",
+        "genesis:ArcaneSurgeEffect:prefix:24",
+        "genesis:ArcaneSurgeEffect:prefix:47",
+        "genesis:ArcaneSurgeEffect:prefix:61",
+        "genesis:ArcaneSurgeEffect:prefix:79",
+        "genesis:SpellCriticalStrikeChanceIncrease:suffix:18",
+        "genesis:SpellCriticalStrikeChanceIncrease:suffix:32",
+        "genesis:SpellCriticalStrikeChanceIncrease:suffix:45",
+        "genesis:SpellCriticalStrikeChanceIncrease:suffix:58",
+        "genesis:SpellCriticalStrikeChanceIncrease:suffix:70",
+        "genesis:SpellCriticalStrikeChanceIncrease:suffix:81",
+        "genesis:CriticalStrikeMultiplier:suffix:17",
+        "genesis:CriticalStrikeMultiplier:suffix:30",
+        "genesis:CriticalStrikeMultiplier:suffix:44",
+        "genesis:CriticalStrikeMultiplier:suffix:57",
+        "genesis:CriticalStrikeMultiplier:suffix:69",
+        "genesis:CriticalStrikeMultiplier:suffix:80",
+        "genesis:CurseEffectiveness:prefix:31",
+        "genesis:CurseEffectiveness:prefix:47",
+        "genesis:CurseEffectiveness:prefix:61",
+        "genesis:CurseEffectiveness:prefix:77",
+        "genesis:IncreaseSocketedGemLevel:suffix:45",
+        "genesis:SpellAreaOfEffect:suffix:23",
+        "genesis:SpellAreaOfEffect:suffix:48",
+        "genesis:SpellAreaOfEffect:suffix:69",
+        "genesis:RemnantPickupRadius:suffix:26",
+        "genesis:RemnantPickupRadius:suffix:38",
+        "genesis:RemnantPickupRadius:suffix:51",
+        "genesis:RemnantPickupRadius:suffix:64",
+        "genesis:RemnantPickupRadius:suffix:76"
+      ]
+    },
+    {
+      "baseIds": [
+        "Metadata/Items/Belts/FourBelt1",
+        "Metadata/Items/Belts/FourBelt10",
+        "Metadata/Items/Belts/FourBelt11",
+        "Metadata/Items/Belts/FourBelt2",
+        "Metadata/Items/Belts/FourBelt3",
+        "Metadata/Items/Belts/FourBelt4",
+        "Metadata/Items/Belts/FourBelt5",
+        "Metadata/Items/Belts/FourBelt6",
+        "Metadata/Items/Belts/FourBelt7",
+        "Metadata/Items/Belts/FourBelt8",
+        "Metadata/Items/Belts/FourBelt9",
+        "Metadata/Items/Belts/FourBeltB2",
+        "Metadata/Items/Belts/FourBeltB3",
+        "Metadata/Items/Belts/FourBeltB4"
+      ],
+      "modifierIds": [
+        "genesis:MinionMovementSpeed:suffix:27",
+        "genesis:MinionMovementSpeed:suffix:48",
+        "genesis:MinionMovementSpeed:suffix:68",
+        "genesis:MinionMovementSpeed:suffix:77",
+        "genesis:MinionLife:prefix:18",
+        "genesis:MinionLife:prefix:29",
+        "genesis:MinionLife:prefix:41",
+        "genesis:MinionLife:prefix:52",
+        "genesis:MinionLife:prefix:67",
+        "genesis:MinionLife:prefix:75",
+        "genesis:MinionReviveSpeed:prefix:24",
+        "genesis:MinionReviveSpeed:prefix:45",
+        "genesis:MinionReviveSpeed:prefix:63",
+        "genesis:MinionReviveSpeed:prefix:76",
+        "genesis:MinionCommandSkillDamage:prefix:18",
+        "genesis:MinionCommandSkillDamage:prefix:35",
+        "genesis:MinionCommandSkillDamage:prefix:44",
+        "genesis:MinionCommandSkillDamage:prefix:52",
+        "genesis:MinionCommandSkillDamage:prefix:63",
+        "genesis:MinionCommandSkillDamage:prefix:81",
+        "genesis:IncreaseSocketedGemLevel:suffix:36",
+        "genesis:IncreaseSocketedGemLevel:suffix:64",
+        "genesis:MinionImmobilisationBuildup:suffix:16",
+        "genesis:MinionImmobilisationBuildup:suffix:34",
+        "genesis:MinionImmobilisationBuildup:suffix:48",
+        "genesis:MinionImmobilisationBuildup:suffix:56",
+        "genesis:MinionImmobilisationBuildup:suffix:65",
+        "genesis:MinionImmobilisationBuildup:suffix:74",
+        "genesis:OfferingDuration:suffix:15",
+        "genesis:OfferingDuration:suffix:29",
+        "genesis:OfferingDuration:suffix:47",
+        "genesis:OfferingDuration:suffix:68",
+        "genesis:OfferingDuration:suffix:79",
+        "genesis:MinionAreaOfEffect:suffix:23",
+        "genesis:MinionAreaOfEffect:suffix:36",
+        "genesis:MinionAreaOfEffect:suffix:49",
+        "genesis:MinionAreaOfEffect:suffix:61",
+        "genesis:MinionAreaOfEffect:suffix:73",
+        "genesis:IncreasedEnergyShield:prefix:1",
+        "genesis:IncreasedEnergyShield:prefix:11",
+        "genesis:IncreasedEnergyShield:prefix:16",
+        "genesis:IncreasedEnergyShield:prefix:25",
+        "genesis:IncreasedEnergyShield:prefix:33",
+        "genesis:IncreasedEnergyShield:prefix:46",
+        "genesis:IncreasedEnergyShield:prefix:54",
+        "genesis:IncreasedEnergyShield:prefix:65",
+        "genesis:IncreasedEnergyShield:prefix:70",
+        "genesis:IncreasedEnergyShield:prefix:80",
+        "genesis:ManaRegeneration:suffix:1",
+        "genesis:ManaRegeneration:suffix:18",
+        "genesis:ManaRegeneration:suffix:29",
+        "genesis:ManaRegeneration:suffix:42",
+        "genesis:ManaRegeneration:suffix:55",
+        "genesis:ManaRegeneration:suffix:79",
+        "genesis:SpellDamageDuringManaFlaskEffect:prefix:12",
+        "genesis:SpellDamageDuringManaFlaskEffect:prefix:26",
+        "genesis:SpellDamageDuringManaFlaskEffect:prefix:39",
+        "genesis:SpellDamageDuringManaFlaskEffect:prefix:53",
+        "genesis:SpellDamageDuringManaFlaskEffect:prefix:67",
+        "genesis:SpellDamageDuringManaFlaskEffect:prefix:80",
+        "genesis:DamageRemovedFromManaBeforeLife:prefix:23",
+        "genesis:DamageRemovedFromManaBeforeLife:prefix:39",
+        "genesis:DamageRemovedFromManaBeforeLife:prefix:52",
+        "genesis:DamageRemovedFromManaBeforeLife:prefix:77",
+        "genesis:RemnantGrantEffectTwiceChance:suffix:24",
+        "genesis:RemnantGrantEffectTwiceChance:suffix:37",
+        "genesis:RemnantGrantEffectTwiceChance:suffix:49",
+        "genesis:RemnantGrantEffectTwiceChance:suffix:61",
+        "genesis:RemnantGrantEffectTwiceChance:suffix:73",
+        "genesis:CastSpeedDuringManaFlaskEffect:suffix:22",
+        "genesis:CastSpeedDuringManaFlaskEffect:suffix:41",
+        "genesis:CastSpeedDuringManaFlaskEffect:suffix:59",
+        "genesis:CastSpeedDuringManaFlaskEffect:suffix:76",
+        "genesis:CooldownRecovery:prefix:12",
+        "genesis:CooldownRecovery:prefix:28",
+        "genesis:CooldownRecovery:prefix:41",
+        "genesis:CooldownRecovery:prefix:59",
+        "genesis:CooldownRecovery:prefix:74"
+      ]
+    }
+  ]
+}

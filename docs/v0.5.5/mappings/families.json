@@ -2567,6 +2567,46 @@
       "id": "f00e9",
       "sourceKey": "WitheredEffect",
       "retired": false
+    },
+    {
+      "id": "f00ea",
+      "sourceKey": "CastSpeedDuringManaFlaskEffect",
+      "retired": false
+    },
+    {
+      "id": "f00eb",
+      "sourceKey": "MinionCommandSkillDamage",
+      "retired": false
+    },
+    {
+      "id": "f00ec",
+      "sourceKey": "MinionImmobilisationBuildup",
+      "retired": false
+    },
+    {
+      "id": "f00ed",
+      "sourceKey": "MinionMovementSpeed",
+      "retired": false
+    },
+    {
+      "id": "f00ee",
+      "sourceKey": "MinionReviveSpeed",
+      "retired": false
+    },
+    {
+      "id": "f00ef",
+      "sourceKey": "RemnantGrantEffectTwiceChance",
+      "retired": false
+    },
+    {
+      "id": "f00eg",
+      "sourceKey": "SpellDamageDuringManaFlaskEffect",
+      "retired": false
+    },
+    {
+      "id": "f00eh",
+      "sourceKey": "SpellManaCostEfficiency",
+      "retired": false
     }
   ]
 }

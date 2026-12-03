@@ -594,6 +594,12 @@ public final class RouteCards {
         var lowValue = minRaw.multiply(lo).min(minRaw.multiply(hi));
         var highValue = maxRaw.multiply(hi).max(maxRaw.multiply(lo));
         var divisor = BigDecimal.valueOf(s.sourceDivisor() == null ? 1 : s.sourceDivisor());
+        if (divisor.signum() < 0) {
+          var previousLow = lowValue;
+          lowValue = highValue.negate();
+          highValue = previousLow.negate();
+          divisor = divisor.abs();
+        }
         if (e.range().min() != null && e.range().min().multiply(divisor).compareTo(highValue) > 0
             || e.range().max() != null && e.range().max().multiply(divisor).compareTo(lowValue) < 0)
           return false;

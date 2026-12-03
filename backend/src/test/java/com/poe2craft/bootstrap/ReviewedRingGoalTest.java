@@ -175,13 +175,17 @@ class ReviewedRingGoalTest {
     for (var stat : catalog.stats()) {
       if (stat.kind() != GoalCatalog.Kind.EXPLICIT
           || stat.support().evaluation() != Capability.SUPPORTED) continue;
-      String raw = stat.sourceStatIds().getFirst();
+      String source = stat.sourceStatIds().getFirst();
+      String raw =
+          ModifierDefinition.isSidedSource(source)
+              ? source.substring(source.indexOf('/') + 1)
+              : source;
       var definition =
           initial.modifiers().values().stream()
               .filter(
                   d ->
                       d.layer() == ModifierDefinition.Layer.EXPLICIT
-                          && d.stats().stream().anyMatch(s -> s.id().equals(raw)))
+                          && d.stats().stream().anyMatch(s -> d.supplies(s, source)))
               .findFirst()
               .orElseThrow();
       var values = new TreeMap<String, Long>();
