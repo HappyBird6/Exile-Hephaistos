@@ -4,8 +4,11 @@ import static org.assertj.core.api.Assertions.assertThat;
 
 import com.poe2craft.shared.crafting.domain.CraftingEngine;
 import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
+import com.poe2craft.shared.crafting.domain.WorkbenchOmen;
 import com.poe2craft.shared.crafting.domain.WorkbenchSimulator;
+import com.poe2craft.shared.item.ItemCatalog;
 import com.poe2craft.shared.item.ItemState;
+import com.poe2craft.shared.item.ModifierDefinition;
 import com.poe2craft.shared.item.ModifierInstance;
 import com.poe2craft.shared.item.infrastructure.ItemCatalogLoader;
 import com.poe2craft.shared.probability.Fraction;
@@ -104,6 +107,73 @@ class RecipeStateGroupsTest {
         .isTrue();
     assertThat(groups.key(fixed)).isNotEqualTo(groups.key(variable));
     assertThat(groups.terminalKey(fixed)).isNotEqualTo(groups.terminalKey(variable));
+  }
+
+  @Test
+  void directionalFillCountsEachUnorderedStateOnceWithBothOrderedProbabilities() {
+    var source = new RouteCards.Source("B", null, RouteCards.Frequency.M);
+    var goal = new RouteCards.Option(1, Map.of(fixture.strength, List.of(source)));
+    var card = new RouteCards.Card(List.of(goal), 0);
+    var targets = goal.tiers().keySet();
+    // 같은 제거 레벨의 두 티어를 가진 풀에서 티어 압축과 AB/BA 질량 합산을 함께 검증한다.
+    var alias = "amulet:prefix:robust";
+    var level = fixture.catalog.find(fixture.life).orElseThrow().requiredItemLevel();
+    var definitions =
+        fixture.catalog.modifiers().values().stream()
+            .map(
+                d ->
+                    d.id().equals(alias)
+                        ? new ModifierDefinition(
+                            d.id(),
+                            d.name(),
+                            d.layer(),
+                            d.affixType(),
+                            d.familyIds(),
+                            level,
+                            d.weight(),
+                            d.tier(),
+                            d.text(),
+                            d.stats(),
+                            d.tags(),
+                            d.sourceUrl())
+                        : d)
+            .toList();
+    var catalog = new ItemCatalog(fixture.catalog.metadata(), fixture.catalog.base(), definitions);
+    var groups = new RecipeStateGroups(catalog, card, targets, true, Set.of(), true);
+    assertThat(groups.fillDummies()).doesNotContainKey(fixture.strength);
+    assertThat(groups.fillDummies().get(fixture.life))
+        .isNotNull()
+        .isNotEqualTo(groups.fillDummies().get(upperLife));
+    assertThat(groups.fillDummies().get(alias)).isEqualTo(groups.fillDummies().get(fixture.life));
+    groups.distinguish(upperLife);
+    assertThat(groups.fillDummies()).doesNotContainKey(upperLife);
+    var omens = Set.of(WorkbenchOmen.SINISTRAL_EXALTATION, WorkbenchOmen.GREATER_EXALTATION);
+    var item = fixture.item(ItemState.Rarity.RARE, fixture.strength);
+    var draws =
+        new RecipeTransitions(new WorkbenchSimulator(catalog, new CraftingEngine(catalog)), true);
+    var exact = draws.successors(item, "EXALTED", omens, targets, 60000, true);
+    var grouped =
+        draws.successors(item, "EXALTED", omens, targets, 60000, true, groups.fillDummies());
+    assertThat(exact.complete()).isTrue();
+    assertThat(grouped.complete()).isTrue();
+    assertThat(grouped.outcomes()).hasSizeLessThan(exact.outcomes().size());
+    var expected = new HashMap<ItemState, Fraction>();
+    exact
+        .outcomes()
+        .forEach(o -> expected.merge(groups.key(o.state()), o.probability(), Fraction::add));
+    var actual = new HashMap<ItemState, Fraction>();
+    grouped
+        .outcomes()
+        .forEach(o -> actual.merge(groups.key(o.state()), o.probability(), Fraction::add));
+    assertThat(actual).isEqualTo(expected);
+    var size = grouped.outcomes().size();
+    assertThat(draws.successors(item, "EXALTED", omens, targets, size, true, groups.fillDummies()))
+        .isEqualTo(grouped);
+    assertThat(
+            draws
+                .successors(item, "EXALTED", omens, targets, size - 1, true, groups.fillDummies())
+                .complete())
+        .isFalse();
   }
 
   /** 실제 등급별 리갈 풀의 미적중 질량을 하나씩 합한 결과와 대표 상태의 값·도달 확률을 대조한다. */

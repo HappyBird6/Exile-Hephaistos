@@ -205,7 +205,8 @@ public final class RecipeTransitions {
           direction,
           targetModifierIds,
           remainingOutcomes,
-          includeMisses);
+          includeMisses,
+          regalDummies);
     if (currency == WorkbenchCurrency.FRACTURING) {
       if (!omens.isEmpty()) return Law.empty(true);
       var outcomes = workbench.fractureOutcomes(item, targetModifierIds, remainingOutcomes);
@@ -327,22 +328,28 @@ public final class RecipeTransitions {
       WorkbenchOmen direction,
       Set<String> targets,
       int limit,
-      boolean includeMisses) {
+      boolean includeMisses,
+      Map<String, ModifierInstance> fillDummies) {
     if (!item.conditions().isEmpty() || !workbench.availability(item, currency, omens).available())
       return Law.empty(true);
     var first = exaltDraw(workbench, item, currency, direction, Fraction.ONE);
     if (workbench.exaltAdditionCount(item, List.copyOf(omens)) == 1)
       return enumerate(
-          workbench, List.of(first), false, targets, limit, true, includeMisses, Map.of());
+          workbench, List.of(first), false, targets, limit, true, includeMisses, fillDummies);
 
     var outcomes = new ArrayList<Outcome>();
+    // 같은 두 옵션을 반대 순서로 얻은 두 추첨의 정확한 질량을 합한다.
+    Map<ItemState, Integer> indices = fillDummies.isEmpty() ? null : new HashMap<>();
+
     long total = first.totalWeight();
     if (total <= 0) return Law.empty(false);
-    // 첫 번째 티어의 family가 두 번째 추첨을 바꾸므로 실제 티어를 유지한다.
+    // 첫 추첨에 실제로 들어온 티어만 대표로 쓴다. 변경이 없는 풀에서는 원본 가중치를 읽는다.
+    var groupedWeights = firstFillWeights(first.options(), targets, fillDummies);
     for (boolean hitFirst : List.of(true, false)) {
       for (var tier : first.options()) {
-        if (tier.weight() <= 0 || hitFirst != targets.contains(tier.id())) continue;
-        var tierChance = Fraction.of(tier.weight(), total);
+        long weight = groupedWeights.getOrDefault(tier.id(), (long) tier.weight());
+        if (weight <= 0 || hitFirst != targets.contains(tier.id())) continue;
+        var tierChance = Fraction.of(weight, total);
         boolean complete =
             acquisitionRolls(
                 workbench,
@@ -362,17 +369,55 @@ public final class RecipeTransitions {
                           List.of(second),
                           false,
                           targets,
-                          limit - outcomes.size(),
+                          indices == null ? limit - outcomes.size() : limit,
                           true,
                           hitFirst || includeMisses,
-                          Map.of());
-                  outcomes.addAll(law.outcomes());
+                          fillDummies);
+                  if (indices == null) outcomes.addAll(law.outcomes());
+                  else
+                    for (var result : law.outcomes()) {
+                      var index = indices.get(result.state());
+                      if (index == null) {
+                        if (outcomes.size() == limit) return false;
+                        indices.put(result.state(), outcomes.size());
+                        outcomes.add(result);
+                      } else {
+                        var old = outcomes.get(index);
+                        outcomes.set(
+                            index,
+                            new Outcome(
+                                old.state(),
+                                old.probability().add(result.probability()),
+                                Set.of()));
+                      }
+                    }
                   return law.complete();
                 });
         if (!complete) return new Law(List.copyOf(outcomes), false, Set.of());
       }
     }
     return new Law(List.copyOf(outcomes), true, Set.of());
+  }
+
+  private static Map<String, Long> firstFillWeights(
+      List<ModifierDefinition> pool,
+      Set<String> targets,
+      Map<String, ModifierInstance> fillDummies) {
+    if (fillDummies.isEmpty()) return Map.of();
+    var first = new HashMap<ModifierInstance, ModifierDefinition>();
+    var weights = new HashMap<String, Long>();
+    for (var tier : pool) {
+      var group = fillDummies.get(tier.id());
+      if (group == null || tier.weight() <= 0 || targets.contains(tier.id())) continue;
+      var carrier = first.putIfAbsent(group, tier);
+      if (carrier != null) {
+        weights.put(
+            carrier.id(),
+            weights.getOrDefault(carrier.id(), (long) carrier.weight()) + tier.weight());
+        weights.put(tier.id(), 0L);
+      }
+    }
+    return weights;
   }
 
   private static Draw exaltDraw(

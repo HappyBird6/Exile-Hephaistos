@@ -17,12 +17,21 @@ final class RecipeStateGroups {
   /** 각 동등 클래스의 실제 대표 옵션을 상태 비교에만 사용한다. */
   private final Map<String, ModifierInstance> representatives = new HashMap<>();
 
+  /** 중간 엑잘 이후에는 아직 절사가 열릴 수 있어 실제 제거 레벨까지 동일해야 한다. */
+  private final Map<String, ModifierInstance> fillRepresentatives = new HashMap<>();
+
+  private final Map<String, ModifierInstance> fillDummies =
+      Collections.unmodifiableMap(fillRepresentatives);
+
   /** 예약한 뼈가 이미 적용되고 공개 티어가 한 종류로 결정된 뒤, 목표 수치에 관여하지 않는 더미의 비교용 대표다. */
   private final Map<String, ModifierInstance> terminalDummies = new HashMap<>();
 
   /** A recovery policy observes whether this particular modifier survived a replacement. */
   void distinguish(String id) {
     representatives
+        .entrySet()
+        .removeIf(e -> e.getKey().equals(id) || e.getValue().modifierId().equals(id));
+    fillRepresentatives
         .entrySet()
         .removeIf(e -> e.getKey().equals(id) || e.getValue().modifierId().equals(id));
     terminalDummies
@@ -62,6 +71,7 @@ final class RecipeStateGroups {
     record Terminal(ModifierDefinition.AffixType side, boolean rerollable) {}
     var terminal = new HashMap<Terminal, ModifierInstance>();
     var first = new HashMap<Equivalent, ModifierInstance>();
+    var fillClasses = new HashMap<Equivalent, ModifierInstance>();
     for (var d : catalog.modifiers().values()) {
       if (d.layer() != ModifierDefinition.Layer.EXPLICIT
           || d.weight() <= 0
@@ -80,6 +90,18 @@ final class RecipeStateGroups {
         var finish = new Terminal(d.affixType(), stat.max() > stat.min());
         terminalDummies.put(d.id(), terminal.computeIfAbsent(finish, ignored -> mod));
       }
+      if (!goalStats.contains(d.goalSource(stat))
+          && (presenceOnly || !numericStats.contains(d.goalSource(stat)))) {
+        var fillKey =
+            new Equivalent(
+                d.affixType(),
+                d.familyIds(),
+                d.tags(),
+                stat.id(),
+                stat.max() > stat.min(),
+                d.requiredItemLevel());
+        fillRepresentatives.put(d.id(), fillClasses.computeIfAbsent(fillKey, ignored -> mod));
+      }
       var key =
           new Equivalent(
               d.affixType(),
@@ -90,6 +112,10 @@ final class RecipeStateGroups {
               hasWhittling ? d.requiredItemLevel() : 0);
       representatives.put(d.id(), first.computeIfAbsent(key, k -> mod));
     }
+  }
+
+  Map<String, ModifierInstance> fillDummies() {
+    return fillDummies;
   }
 
   /** 마지막 수치 조정 또는 첫 카오스 전 소모에만 쓰는 제왕의 비목표 후보 분류다. 실물 예시는 해당 추첨 풀에서 선택한다. */
