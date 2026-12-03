@@ -2,6 +2,7 @@ import type { Initial } from '../craftingApi'
 import type { Film, Films, Frame } from '../workbenchHistory'
 import { startFilm, currentFilm } from '../workbenchHistory'
 import { verifiedHistoryState } from '../workbenchHistory'
+import { hasSamplingAugment } from '../augmentRules'
 import { checkSessionCompatibility } from '../workbenchReferenceApi'
 /** The search wire may omit untouched equipment quality. The manual checkpoint records the catalog's initial zero. */
 export function plannedFrameForWorkbench(
@@ -24,10 +25,12 @@ export async function freshSession(
 ) {
   let state = frame.state,
     abyss = frame.abyss
+  let compatibilityId = catalog.compatibilityId
   if (
     verify ||
     frame.rulesetIdentity !== catalog.rulesetIdentity ||
-    !verifiedHistoryState(state, catalog)
+    !verifiedHistoryState(state, catalog) ||
+    hasSamplingAugment(state)
   ) {
     const checked = await checkSessionCompatibility(
       catalog,
@@ -36,8 +39,9 @@ export async function freshSession(
       source.compatibilityId,
       signal,
     )
-    if (!checked.compatible || !checked.state)
+    if (!checked.compatible || !checked.state || !checked.compatibilityId)
       throw Error('INCOMPATIBLE_SESSION')
+    compatibilityId = checked.compatibilityId
     state = checked.state
     abyss = checked.abyss ?? undefined
   }
@@ -48,7 +52,7 @@ export async function freshSession(
     id,
     catalog.rulesetIdentity,
     undefined,
-    catalog.compatibilityId,
+    compatibilityId,
   )
   if (abyss) currentFilm(next)!.frames[0]!.abyss = structuredClone(abyss)
   return next

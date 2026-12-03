@@ -58,7 +58,8 @@ public final class SessionCompatibilityService {
    * <ul>
    *   <li>{@code compatible}: 호환되는 ({@code boolean}).
    *   <li>{@code sameRules}: 동일·규칙목록 ({@code boolean}).
-   *   <li>{@code compatibilityId}: 호환성·식별자 ({@code String}).
+   *   <li>{@code compatibilityId}: 장착된 증강물까지 반영한 현재 제작 규칙의 식별자.
+   *   <li>{@code baseCompatibilityId}: 초기 베이스 카탈로그와 대조하는 증강 전 제작 규칙의 식별자.
    *   <li>{@code state}: 현재 아이템 또는 계산 상태 ({@code ItemState}).
    *   <li>{@code abyss}: 훼손 슬롯을 보존하는 제작 실행기 ({@code AbyssCraftingState}).
    *   <li>{@code reasons}: 이유목록 ({@code List<String>}).
@@ -68,6 +69,7 @@ public final class SessionCompatibilityService {
       boolean compatible,
       boolean sameRules,
       String compatibilityId,
+      String baseCompatibilityId,
       ItemState state,
       AbyssCraftingState abyss,
       List<String> reasons) {}
@@ -99,14 +101,17 @@ public final class SessionCompatibilityService {
             null,
             null,
             null,
+            null,
             violations.stream().map(v -> v.code().toString()).distinct().toList());
     }
-    var key = crafting.simulator(state).compatibilityId();
-    return new Compatibility(true, key.equals(previousKey), key, state, abyss, List.of());
+    var base = crafting.baseSimulator(state);
+    var key = base.forItem(state).compatibilityId();
+    return new Compatibility(
+        true, key.equals(previousKey), key, base.compatibilityId(), state, abyss, List.of());
   }
 
   public static Compatibility rejected(String reason) {
-    return new Compatibility(false, false, null, null, null, List.of(reason));
+    return new Compatibility(false, false, null, null, null, null, List.of(reason));
   }
 
   /** 저장 상태의 스냅샷을 현재 카탈로그에 맞춰 재검증하고 이어하기 가능 여부를 반환한다. */

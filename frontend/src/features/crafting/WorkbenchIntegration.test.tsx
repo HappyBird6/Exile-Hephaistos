@@ -16,12 +16,17 @@ import {
   initialFixture,
   jsonResponse,
 } from '../../shared/test/craftingFixtures'
-import { concreteInitial } from './workbenchApi'
+import { concreteInitial, type ConcreteItem } from './workbenchApi'
+import type { Definition } from './craftingApi'
+import { abyssFromConcrete } from './crafting-state/craftingState'
+import hammer from '../../../../backend/src/main/resources/catalog/fortified-hammer/catalog.json'
 import {
   startFilm,
   emptyFilms,
   historyStorageKey,
   updateFilmMetadata,
+  currentFilm,
+  LocalFilmRepository,
 } from './workbenchHistory'
 let client: QueryClient
 beforeEach(() => {
@@ -359,4 +364,126 @@ it('starts a new craft from the relocated control and preserves the existing fil
     ...concreteInitial(initialFixture),
     desecrated: [],
   })
+})
+
+it('continues a saved Serle hammer with four suffix slots and keeps its item compatibility key', async () => {
+  const definitions = Object.fromEntries(
+    hammer.modifiers.map((m) => [m.id, m as Definition]),
+  )
+  const roll = (id: string) => ({
+    modifierId: id,
+    values: Object.fromEntries(
+      definitions[id]!.stats!.map((stat) => [stat.id, stat.min]),
+    ),
+  })
+  const catalog = {
+    ...initialFixture,
+    compatibilityId: 'plain-hammer-key',
+    baseRules: hammer.base,
+    metadata: hammer.metadata,
+    modifiers: definitions,
+    state: {
+      ...initialFixture.state,
+      snapshotId: hammer.metadata.snapshotId,
+      baseItemId: hammer.base.id,
+      implicits: [roll(hammer.base.implicitModifierId)],
+    },
+  }
+  const state: ConcreteItem = {
+    ...concreteInitial(catalog),
+    rarity: 'RARE',
+    augmentSockets: 1,
+    installedAugments: [{ slotIndex: 0, augmentId: 'Serles_Triumph' }],
+    explicits: [
+      roll('stocky-mitts:suffix:of-the-brute'),
+      roll('attuned-wand:suffix:of-the-worthy'),
+      roll('crude-bow:suffix:of-the-locust'),
+    ],
+    desecrated: [{ id: 'fourth-suffix', side: 'SUFFIX', modifierId: null }],
+  }
+  const abyss = abyssFromConcrete(state, catalog)
+  const previous = { ...state, snapshotId: 'previous-snapshot' }
+  const savedSlots = {
+    ...abyss,
+    item: { ...abyss.item, snapshotId: previous.snapshotId },
+  }
+  const history = startFilm(
+    emptyFilms(),
+    previous,
+    'hammer',
+    'previous-rules',
+    undefined,
+    'previous-hammer-key',
+  )
+  const original = currentFilm(history)!
+  original.title = 'Serle hammer'
+  original.frames[0]!.abyss = savedSlots
+  const repo = new LocalFilmRepository(localStorage)
+  repo.save(
+    startFilm(
+      history,
+      concreteInitial(catalog),
+      'active',
+      catalog.rulesetIdentity,
+    ),
+  )
+  client.setQueryData(
+    ['crafting', 'initial', 'fortified-hammer', 82, 'manual'],
+    catalog,
+  )
+  const check = vi.fn<(body: unknown) => Response>(() =>
+    jsonResponse({
+      compatible: true,
+      sameRules: false,
+      reasons: [],
+      baseCompatibilityId: catalog.compatibilityId,
+      compatibilityId: 'hammer-with-serle-key',
+      state,
+      abyss,
+    }),
+  )
+  vi.stubGlobal('fetch', (input: RequestInfo | URL, init?: RequestInit) => {
+    const url = String(input)
+    if (url.endsWith('/session-compatibility'))
+      return Promise.resolve(check(JSON.parse(String(init?.body))))
+    if (url.endsWith('/abyss/validate'))
+      return Promise.resolve(jsonResponse(abyss))
+    if (url.includes('/initial?')) return Promise.resolve(jsonResponse(catalog))
+    return fixtureFetch(input, init)
+  })
+  await show()
+  await openWorkbenchPanel(screen.getByRole('tab', { name: 'History' }))
+  fireEvent.click(
+    await screen.findByRole('button', { name: 'Select session: Serle hammer' }),
+  )
+  fireEvent.click(
+    await screen.findByRole('button', { name: 'Continue in simulation' }),
+  )
+  const resume = await screen.findByRole('button', {
+    name: 'Continue in a new session',
+  })
+  await waitFor(() => expect(resume).toBeEnabled())
+  fireEvent.click(resume)
+  await waitFor(() => expect(repo.load().films).toHaveLength(3))
+  expect(check).toHaveBeenCalledExactlyOnceWith({
+    state: previous,
+    abyss: savedSlots,
+    compatibilityId: 'previous-hammer-key',
+  })
+  expect(currentFilm(repo.load())).toMatchObject({
+    rulesetIdentity: catalog.rulesetIdentity,
+    compatibilityId: 'hammer-with-serle-key',
+    continuationOf: { sessionId: original.id, frameIndex: 0 },
+    frames: [{ state, abyss }],
+  })
+  expect(repo.load().films.find((film) => film.id === original.id)).toEqual(
+    original,
+  )
+  await waitFor(() =>
+    expect(
+      screen.getByRole('button', {
+        name: 'Use selected currency on the central item',
+      }),
+    ).toBeEnabled(),
+  )
 })

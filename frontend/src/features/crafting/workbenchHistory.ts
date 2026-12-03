@@ -691,14 +691,17 @@ export function forkFilm(
   compatibilityId?: string,
 ): Films {
   const source = currentFilm(films)
-  const matches = sameItemState(currentFrame(films)?.state, before)
+  const matches =
+    source?.rulesetIdentity === rulesetIdentity &&
+    source.frames[0]?.rulesetIdentity === rulesetIdentity &&
+    sameItemState(currentFrame(films)?.state, before)
   const next = startFilm(
     films,
     before,
     id,
     rulesetIdentity,
     matches ? source?.sourceDocument : undefined,
-    compatibilityId ?? source?.compatibilityId,
+    matches ? (source.compatibilityId ?? compatibilityId) : compatibilityId,
   )
   if (source && matches) {
     const created = currentFilm(next)!

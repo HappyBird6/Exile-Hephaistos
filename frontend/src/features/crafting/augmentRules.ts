@@ -25,6 +25,12 @@ export const socketSuffixBonus = (installed: Installed = []) =>
     (sum, a) => sum + (augmentRule(a.augmentId).suffixBonus ?? 0),
     0,
   )
+/** Changes to affix capacity or the roll pool select an item-specific simulator. */
+export const hasSamplingAugment = (item: ConcreteItem) =>
+  (item.installedAugments ?? []).some(({ augmentId }) => {
+    const rule = augmentRule(augmentId)
+    return !!(rule.suffixBonus || rule.pool)
+  })
 export const craftedLimit = (item: ConcreteItem) =>
   1 +
   (item.installedAugments ?? []).reduce(

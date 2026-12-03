@@ -6,6 +6,7 @@ import { rulesetHeaders, verifyRulesetResponse } from './rulesetIdentity'
 import { sameItemState, sameRevealOffer } from './crafting-state/itemIdentity'
 import { storedAbyssItem, verifiedHistoryState } from './workbenchHistory'
 import { validAbyssResponse } from './abyssResponse'
+import { hasSamplingAugment } from './augmentRules'
 
 import { cachedPool, rememberPool } from './modifier-pool/poolSnapshots'
 import { validPoolEntries } from './modifier-pool/poolReference'
@@ -56,6 +57,7 @@ export type SessionCompatibility = {
   compatible: boolean
   sameRules: boolean
   compatibilityId: string | null
+  baseCompatibilityId?: string | null
   state: ConcreteItem | null
   abyss: AbyssState | null
   reasons: string[]
@@ -83,16 +85,24 @@ export async function checkSessionCompatibility(
     throw new Error('Invalid compatibility response')
   if (data.compatible) {
     const rebased = { ...state, snapshotId: initial.metadata.snapshotId }
+    // Earlier responses only supplied the item key. It verifies the base only if the two agree.
+    const baseKey =
+      data.baseCompatibilityId === undefined
+        ? data.compatibilityId
+        : data.baseCompatibilityId
     if (
       !data.state ||
       typeof data.compatibilityId !== 'string' ||
       !data.compatibilityId ||
       data.reasons.length > 0 ||
+      typeof baseKey !== 'string' ||
+      !baseKey ||
       (initial.compatibilityId !== undefined &&
-        initial.compatibilityId !== data.compatibilityId) ||
+        initial.compatibilityId !== baseKey) ||
       !verifiedHistoryState(data.state, initial) ||
       !sameItemState(rebased, data.state) ||
-      (data.sameRules && data.compatibilityId !== compatibilityId) ||
+      (!hasSamplingAugment(data.state) && data.compatibilityId !== baseKey) ||
+      data.sameRules !== (data.compatibilityId === compatibilityId) ||
       (!!abyss && !data.abyss) ||
       (data.abyss &&
         (!validAbyssResponse('validate', data.abyss, data.state, initial) ||

@@ -9,8 +9,11 @@ import {
   loadModifierPools,
 } from './workbenchReferenceApi'
 import { applyCurrency, concreteInitial } from './workbenchApi'
+import { freshSession } from './session-library/freshSession'
+import bases from './topBases.json'
 import {
   recordCraft,
+  forkFilm,
   viewFrame,
   continueFilm,
   currentFilm,
@@ -179,6 +182,80 @@ it('rejects a response which changes item values or claims a different compatibi
     ).rejects.toThrow('Invalid continued checkpoint')
   }
 })
+it.each(['past-rules', initialFixture.rulesetIdentity])(
+  'starts a new craft with the equipped mace key when restoring %s',
+  async (rulesetIdentity) => {
+    const catalog = {
+      ...initialFixture,
+      compatibilityId: 'base-mace',
+      state: {
+        ...initialFixture.state,
+        baseItemId: bases['fortified-hammer'].id,
+        implicits: [],
+      },
+    }
+    const equipped = {
+      ...concreteInitial(catalog),
+      rarity: 'RARE' as const,
+      augmentSockets: 1,
+      installedAugments: [{ slotIndex: 0, augmentId: 'Serles_Triumph' }],
+    }
+    const fetch = vi.fn().mockResolvedValue(
+      jsonResponse({
+        compatible: true,
+        sameRules: false,
+        baseCompatibilityId: catalog.compatibilityId,
+        compatibilityId: 'equipped-mace',
+        state: equipped,
+        abyss: null,
+        reasons: [],
+      }),
+    )
+    vi.stubGlobal('fetch', fetch)
+    const next = await freshSession(
+      emptyFilms(),
+      { compatibilityId: 'previous' },
+      { rulesetIdentity, state: equipped, action: null },
+      catalog,
+      'continued',
+      signal(),
+    )
+    expect(currentFilm(next)?.compatibilityId).toBe('equipped-mace')
+    expect(currentFilm(next)?.frames[0]?.state).toEqual(equipped)
+    expect(fetch).toHaveBeenCalledTimes(1)
+  },
+)
+
+it.each([
+  { baseCompatibilityId: 'wrong-base', compatibilityId: 'base' },
+  { baseCompatibilityId: null, compatibilityId: 'base' },
+  { baseCompatibilityId: 'base', compatibilityId: 'wrong-item' },
+  { baseCompatibilityId: 'base', compatibilityId: 'base', sameRules: false },
+])('rejects inconsistent identity receipts %#', async (receipt) => {
+  vi.stubGlobal(
+    'fetch',
+    vi.fn().mockResolvedValue(
+      jsonResponse({
+        compatible: true,
+        sameRules: true,
+        state: root,
+        abyss: null,
+        reasons: [],
+        ...receipt,
+      }),
+    ),
+  )
+  await expect(
+    checkSessionCompatibility(
+      { ...initialFixture, compatibilityId: 'base' },
+      root,
+      undefined,
+      'base',
+      signal(),
+    ),
+  ).rejects.toThrow('Invalid continued checkpoint')
+})
+
 it('rejects reference responses from a different ruleset', async () => {
   vi.stubGlobal(
     'fetch',
@@ -210,16 +287,41 @@ it('keeps per-item identity when rewinding into a separate craft film', async ()
       'root',
       initialFixture.rulesetIdentity,
       undefined,
-      'per-base-key',
+      'equipped-key',
     ),
     root,
     result,
     'unused',
   )
   const original = structuredClone(history.films[0])
-  const branched = recordCraft(viewFrame(history, 0), root, result, 'branch')
-  expect(currentFilm(branched)?.compatibilityId).toBe('per-base-key')
+  const branched = recordCraft(
+    viewFrame(history, 0),
+    root,
+    result,
+    'branch',
+    'base-key',
+  )
+  expect(currentFilm(branched)?.compatibilityId).toBe('equipped-key')
   expect(branched.films[0]).toEqual(original)
+})
+
+it('uses the new checkpoint key when the source item or ruleset differs', () => {
+  const identity = initialFixture.rulesetIdentity
+  const history = startFilm(
+    emptyFilms(),
+    root,
+    'source',
+    identity,
+    undefined,
+    'source-key',
+  )
+  for (const next of [
+    forkFilm(history, root, 'next', 'new-rules', 'new-key'),
+    forkFilm(history, { ...root, itemLevel: 1 }, 'next', identity, 'new-key'),
+  ]) {
+    expect(currentFilm(next)?.compatibilityId).toBe('new-key')
+    expect(currentFilm(next)?.continuationOf).toBeUndefined()
+  }
 })
 
 it('receives a pool delta with a verified craft, reuses it without a second request and strips it from history', async () => {

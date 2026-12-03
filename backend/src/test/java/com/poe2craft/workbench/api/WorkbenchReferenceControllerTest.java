@@ -17,6 +17,8 @@ import com.poe2craft.shared.ruleset.api.RulesetBoundary;
 import com.poe2craft.workbench.application.ModifierReferenceService;
 import java.util.*;
 import org.junit.jupiter.api.Test;
+import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.CsvSource;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.autoconfigure.web.servlet.WebMvcTest;
 import org.springframework.context.annotation.Import;
@@ -274,6 +276,47 @@ class WorkbenchReferenceControllerTest {
     var expected = input.deepCopy();
     expected.put("snapshotId", response.path("state").path("snapshotId").asText());
     assertThat(response.path("state")).isEqualTo(json.readTree(expected.toString()));
+  }
+
+  /** 복원한 장비의 접미 한도·추첨 풀이 바뀌면 초기 베이스와 장비 각각의 규칙 키를 돌려준다. */
+  @ParameterizedTest
+  @CsvSource({"fortified-hammer,Serles_Triumph", "massive,Kolrs_Hunt"})
+  void legacyCheckpointUsesEquippedRulesAndIdentifiesTheInitialBase(String base, String augment)
+      throws Exception {
+    var initial = crafting.initial(base, 82);
+    var rare =
+        new ItemState(
+            initial.metadata().snapshotId(),
+            initial.state().baseItemId(),
+            82,
+            ItemState.Rarity.RARE,
+            initial.state().implicits(),
+            List.of(),
+            Set.of(),
+            1);
+    var equipped =
+        SocketAugments.install(rare, 0, augment)
+            .withDesecrated(
+                List.of(
+                    new ItemState.DesecratedSlot(
+                        "legacy-suffix", ModifierDefinition.AffixType.SUFFIX, null)));
+    var equippedKey = crafting.simulator(equipped).compatibilityId();
+    assertThat(equippedKey).isNotEqualTo(initial.compatibilityId());
+    var input = (ObjectNode) json.valueToTree(equipped);
+    input.put("snapshotId", "previous-season");
+    for (var previous : List.of(initial.compatibilityId(), equippedKey)) {
+      var response =
+          request("session-compatibility", Map.of("state", input, "compatibilityId", previous));
+      assertThat(response.required("compatible").booleanValue()).isTrue();
+      assertThat(response.required("baseCompatibilityId").textValue())
+          .isEqualTo(initial.compatibilityId());
+      assertThat(response.required("compatibilityId").textValue()).isEqualTo(equippedKey);
+      assertThat(response.required("sameRules").booleanValue())
+          .isEqualTo(previous.equals(equippedKey));
+      assertThat(response.requiredAt("/state/installedAugments"))
+          .isEqualTo(input.required("installedAugments"));
+      assertThat(response.requiredAt("/abyss/slots/0/id").textValue()).isEqualTo("legacy-suffix");
+    }
   }
 
   @Test
