@@ -1492,7 +1492,10 @@ public final class RecipeRoutePlanner {
             request.heldValuesMatch());
     planner.recovery = true;
     if (policy == RecipeBranchExamples.Policy.KEEP) planner.keepForRecovery = addedId;
-    if (consume) planner.stateGroups.distinguish(addedId);
+    if (consume) {
+      planner.consumeForRecovery = addedId;
+      planner.stateGroups.distinguish(addedId);
+    }
     Witness parent = null;
     for (int i = 0; i < frames.size() - 1; i++)
       parent = new Witness(frames.get(i), parent, false, false, false);
@@ -1557,6 +1560,7 @@ public final class RecipeRoutePlanner {
 
   private boolean recovery;
   private String keepForRecovery;
+  private String consumeForRecovery;
 
   /** 확정 작업과 경쟁하는 목표 엑잘을 늦추고, 같은 우선순위에서는 진행도·단계 수·등록 순서를 따른다. */
   private record Pending(
@@ -1924,6 +1928,26 @@ public final class RecipeRoutePlanner {
                   .filter(c -> !c.move().equals(new Move(WorkbenchCurrency.ANNULMENT.name())))
                   .toList();
         choices.addAll(0, cleanup);
+      }
+      if (!seeking
+          && !needsQuality
+          && before.size() + 1 == card.options().size()
+          && !(needsCleanup
+              && !hadChaos
+              && OneOptionPreparation.ready(item)
+              && canSeekChaos(card, item, minimumQuality))) {
+        var finalGoal =
+            card.options().stream()
+                .filter(option -> !before.containsKey(option.number()))
+                .findFirst()
+                .orElseThrow();
+        var requiredRemoval = needsCleanup ? QualityLimitRules.BREACH_ID : remainingDonor(item);
+        var protectedFinal = whittlingProtected(before.values(), keepForRecovery);
+        var finalChoices = moves.finalWhittling(item, finalGoal, protectedFinal, requiredRemoval);
+        for (var candidate : finalChoices) {
+          if (requiredRemoval != null) choices.removeIf(c -> c.move().equals(candidate.move()));
+          if (!choices.contains(candidate)) choices.add(candidate);
+        }
       }
       if (needsQuality || needsCleanup) choices.removeIf(c -> c.move().action().equals("REVEAL"));
       if (!seeking
@@ -2454,6 +2478,13 @@ public final class RecipeRoutePlanner {
     pending.add(new Pending(List.copyOf(next), prepared, progress, nextSequence++));
   }
 
+  private String remainingDonor(ItemState item) {
+    if (consumeForRecovery == null) return null;
+    return item.explicits().stream().anyMatch(m -> m.modifierId().equals(consumeForRecovery))
+        ? consumeForRecovery
+        : null;
+  }
+
   static Set<String> whittlingProtected(Collection<String> held, String keep) {
     if (keep == null) return Set.copyOf(held);
     var protectedIds = new HashSet<>(held);
@@ -2501,13 +2532,15 @@ public final class RecipeRoutePlanner {
         }
         var item = parent.prior.witness.state;
         var protectedForRetry = whittlingProtected(parent.held.values(), keepForRecovery);
-        String requiredRemoval =
-            parent.intents.stream().anyMatch(c -> c.purpose() == Purpose.QUALITY_CAP_REMOVAL)
-                ? QualityLimitRules.BREACH_ID
-                : null;
+        boolean finalReplacement =
+            parent.intents.stream().allMatch(c -> c.purpose() == Purpose.FINAL_WHITTLING);
+        String requiredRemoval = finalReplacement ? remainingDonor(item) : null;
+        if (parent.intents.stream().anyMatch(c -> c.purpose() == Purpose.QUALITY_CAP_REMOVAL)) {
+          requiredRemoval = QualityLimitRules.BREACH_ID;
+        }
         // 품질 정리 절사의 재시도에도 이 부모에서 노리기로 한 B/A 티어와 희소 목표 제한을 적용한다.
         var retryInterests = interests;
-        if (requiredRemoval != null) {
+        if (requiredRemoval != null || finalReplacement) {
           retryInterests = new LinkedHashMap<>();
           for (var interest : interests.entrySet()) {
             var tiers = new HashSet<String>();
@@ -3509,8 +3542,11 @@ public final class RecipeRoutePlanner {
         choice, before, held(outcome.state()), outcome.removedModifierIds(), lowIds)) return false;
 
     boolean removedCap = outcome.removedModifierIds().contains(QualityLimitRules.BREACH_ID);
-    if (choice.purpose() == Purpose.QUALITY_CAP_REMOVAL) {
-      if (!removedCap) return false;
+    if (choice.purpose() == Purpose.QUALITY_CAP_REMOVAL
+        || choice.purpose() == Purpose.FINAL_WHITTLING) {
+      if (choice.purpose() == Purpose.QUALITY_CAP_REMOVAL && !removedCap) return false;
+      if (choice.purpose() == Purpose.FINAL_WHITTLING && remainingDonor(outcome.state()) != null)
+        return false;
       if (choice.target() == 0) return true;
       return outcome.state().explicits().stream()
           .anyMatch(

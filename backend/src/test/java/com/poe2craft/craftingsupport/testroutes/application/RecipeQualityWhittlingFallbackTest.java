@@ -65,16 +65,16 @@ class RecipeQualityWhittlingFallbackTest {
             "CHAOS", List.of(WorkbenchOmen.WHITTLING.id()), List.of(target), List.of(), null));
   }
 
-  /** 기존 일반 카오스·완벽 엑잘·뼈가 각각 가능한 시작에서는 절사로 L을 얻는 고정 실행을 거절한다. */
+  /** 단일 옵션이면 직접 반복하고, 상한 제거와 마지막 추첨이 필요하면 완벽 카오스로도 끝낼 수 있다. */
   @Test
-  void excludesCapWhittlingWhenOrdinaryLowAcquisitionIsAvailable() {
-    excludeWhenAvailable(
+  void offersFinalCapReplacementAlongsideOtherDrawsButPreservesTheFirstChaosRepeat() {
+    verifyCapAlternative(
         fixture.item(ItemState.Rarity.RARE, BREACH_ID), Map.of(), RecipeMoves.Purpose.LOW_CHAOS);
-    excludeWhenAvailable(
+    verifyCapAlternative(
         revealedMelee(BREACH_ID, fixture.life, MELEE),
         Map.of(1, MELEE),
         RecipeMoves.Purpose.LOW_EXALT);
-    excludeWhenAvailable(
+    verifyCapAlternative(
         fixture.item(
             ItemState.Rarity.RARE,
             BREACH_ID,
@@ -87,8 +87,8 @@ class RecipeQualityWhittlingFallbackTest {
         RecipeMoves.Purpose.BONE);
   }
 
-  /** 지정한 기존 대안이 실제로 존재하는 카드에서 상한 절사를 강제한 경로만 거절하는지 검사한다. */
-  private void excludeWhenAvailable(
+  /** 기존 대안의 존재와 실제 제거 후 완벽 카오스의 완주 상태를 함께 확인한다. */
+  private void verifyCapAlternative(
       ItemState start, Map<Integer, String> held, RecipeMoves.Purpose alternative) {
     int target = held.size() + 1;
     var spirit = low(target, SPIRIT, start);
@@ -97,18 +97,80 @@ class RecipeQualityWhittlingFallbackTest {
             held.isEmpty() ? List.of(spirit) : List.of(low(1, MELEE, start), spirit), 0);
     var choices = new RecipeMoves(fixture.workbench).choices(start, card, held);
     assertThat(choices).anyMatch(c -> c.target() == target && c.purpose() == alternative);
-    assertThat(
-            RecipeRoutePlanner.evaluateFixed(
-                    fixture.workbench,
-                    start,
-                    card,
-                    s -> ids(s).contains(SPIRIT),
-                    12000,
-                    true,
-                    40,
-                    fixedSteps(target))
-                .routes())
-        .isEmpty();
+    var whittle =
+        new RecipeRoutePlanner.Step(
+            "PERFECT_CHAOS",
+            List.of(WorkbenchOmen.WHITTLING.id()),
+            List.of(target),
+            List.of(),
+            null);
+    var result =
+        RecipeRoutePlanner.evaluateFixed(
+            fixture.workbench,
+            start,
+            card,
+            s -> ids(s).contains(SPIRIT),
+            12000,
+            true,
+            40,
+            List.of(fixedSteps(target).getFirst(), whittle));
+    if (alternative == RecipeMoves.Purpose.LOW_CHAOS) {
+      assertThat(result.routes()).isEmpty();
+    } else {
+      var route = result.routes().getFirst();
+      assertThat(ids(result.states().get(route.stateIndices().getLast())))
+          .contains(SPIRIT, MELEE)
+          .doesNotContain(BREACH_ID);
+      assertThat(route.steps().getLast().omenOutcomes().success().probability())
+          .isEqualTo(route.probability());
+    }
+  }
+
+  @Test
+  void replacesAnOrdinaryFamilyBlockerWithTheFinalPerfectChaosDraw() {
+    String blocker = "amulet:prefix:lady-s";
+    var start = revealedMelee(blocker, MELEE);
+    var card = new RouteCards.Card(List.of(low(1, MELEE, start), low(2, SPIRIT, start)), 0);
+    var found =
+        RecipeRoutePlanner.calculate(
+            fixture.workbench,
+            start,
+            List.of(card),
+            s -> ids(s).containsAll(List.of(MELEE, SPIRIT)),
+            12000,
+            true,
+            null);
+    var route =
+        found.routes().stream()
+            .filter(
+                r -> r.steps().size() == 1 && r.steps().getFirst().action().equals("PERFECT_CHAOS"))
+            .findFirst()
+            .orElseThrow();
+    assertThat(ids(found.states().get(route.stateIndices().getLast())))
+        .containsExactlyInAnyOrder(MELEE, SPIRIT);
+    var proof =
+        RecipeRoutePlanner.evaluateFixed(
+            fixture.workbench,
+            start,
+            card,
+            s -> ids(s).contains(SPIRIT),
+            12000,
+            true,
+            null,
+            route.steps());
+    assertThat(proof.routes().getFirst().steps()).isEqualTo(route.steps());
+    var blocked = revealedMelee(blocker, "amulet:prefix:hale", MELEE);
+    var none =
+        RecipeRoutePlanner.evaluateFixed(
+            fixture.workbench,
+            blocked,
+            card,
+            s -> ids(s).contains(SPIRIT),
+            12000,
+            true,
+            null,
+            route.steps());
+    assertThat(none.routes()).isEmpty();
   }
 
   /** 미공개 접미와 동률인 임시 품질 접두를 제거할 수 있는 절사 조합만 후보로 남는다. */

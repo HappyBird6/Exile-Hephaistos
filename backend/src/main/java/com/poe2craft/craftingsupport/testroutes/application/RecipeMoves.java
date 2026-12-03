@@ -77,6 +77,7 @@ final class RecipeMoves {
     FRACTURE,
     LOW_CHAOS,
     LOW_EXALT,
+    FINAL_WHITTLING,
     BONE,
     LOW_REVEAL,
     DESECRATION
@@ -458,6 +459,74 @@ final class RecipeMoves {
       if (removable.anyMatch(m -> blockers.contains(m.modifierId())))
         add(result, option.number(), new Move(WorkbenchCurrency.CHAOS.name(), omens, null), false);
     }
+  }
+
+  /** 마지막 추첨을 막는 명시 옵션 또는 반드시 없애야 할 옵션을 같은 등급의 카오스로 교체한다. */
+  List<Choice> finalWhittling(
+      ItemState item, RouteCards.Option goal, Collection<String> held, String requiredRemoval) {
+    if (item.rarity() != ItemState.Rarity.RARE) return List.of();
+    var workbench = simulator.forItem(item);
+    var catalog = workbench.catalog();
+    var spaces = validator.slots(item);
+    var removable =
+        item.explicits().stream()
+            .filter(m -> !m.fractured() && !held.contains(m.modifierId()))
+            .filter(m -> requiredRemoval == null || m.modifierId().equals(requiredRemoval))
+            .map(m -> catalog.find(m.modifierId()).orElseThrow())
+            .toList();
+    if (removable.isEmpty()) return List.of();
+    var tiers = new EnumMap<WorkbenchCurrency, Map<String, Set<String>>>(WorkbenchCurrency.class);
+    for (var tier : goal.tiers().entrySet()) {
+      if (!whittlingTier(tier.getValue(), item, true)) continue;
+      var target = catalog.find(tier.getKey()).orElseThrow();
+      var grade = low(tier.getValue()) ? WorkbenchCurrency.PERFECT_CHAOS : WorkbenchCurrency.CHAOS;
+      // 기본 등급의 일반 추첨에는 baseMoves가 슬롯 확보용 절사를 이미 제공한다.
+      if (grade == WorkbenchCurrency.CHAOS
+          && (requiredRemoval == null || requiredRemoval.equals(QualityLimitRules.BREACH_ID)))
+        continue;
+      for (var mod : removable) {
+        if (requiredRemoval != null
+            || mod.affixType() == target.affixType() && free(spaces, target.affixType()) == 0
+            || !Collections.disjoint(mod.familyIds(), target.familyIds())) {
+          tiers
+              .computeIfAbsent(grade, k -> new HashMap<>())
+              .computeIfAbsent(mod.id(), k -> new HashSet<>())
+              .add(tier.getKey());
+        }
+      }
+    }
+    if (tiers.isEmpty()) return List.of();
+    var hidden =
+        item.desecrated().stream().anyMatch(slot -> slot.modifierId() == null)
+            ? AbyssCraftingState.from(item, catalog)
+            : null;
+    var result = new ArrayList<Choice>();
+    for (var entry : tiers.entrySet()) {
+      for (var omens : WhittlingRecovery.OMEN_COMBINATIONS) {
+        // 실제 제거 이후의 추가 풀과 적중 확률은 탐색 전이에서 한 번만 계산한다.
+        var removals =
+            hidden == null
+                ? workbench.chaosRemovalCandidates(item, entry.getKey(), omens).stream()
+                : hidden.chaosRemovalCandidates(omens, catalog).stream()
+                    .map(AbyssCraftingState.Slot::modifier)
+                    .filter(Objects::nonNull);
+        var eligible = new HashSet<String>();
+        removals.forEach(
+            mod -> eligible.addAll(entry.getValue().getOrDefault(mod.modifierId(), Set.of())));
+        if (!eligible.isEmpty())
+          result.add(
+              new Choice(
+                  goal.number(),
+                  new Move(entry.getKey().name(), omens, null),
+                  false,
+                  null,
+                  QualityLimitRules.BREACH_ID.equals(requiredRemoval)
+                      ? Purpose.QUALITY_CAP_REMOVAL
+                      : Purpose.FINAL_WHITTLING,
+                  Set.copyOf(eligible)));
+      }
+    }
+    return result;
   }
 
   /** 절사로 노릴 수 있는 일반·이미 장착한 증강물의 목표 티어인지, 목표 수치의 합산 빈도로 판정한다. */
