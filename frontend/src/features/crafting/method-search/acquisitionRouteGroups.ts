@@ -94,6 +94,8 @@ export function acquisitionGroupKey(
   const card = result.cards[route.cardIndex]
   if (
     !card ||
+    route.fractureStrategy ||
+    route.probabilityBounds ||
     route.probability == null ||
     !route.steps.length ||
     route.steps.some(
@@ -160,6 +162,7 @@ export function acquisitionGroupKey(
       expectedUses: s.expectedUses,
       maxUses: s.maxUses,
       dummy: s.dummy,
+      lucky: s.lucky ?? false,
       repeatUntilHit: s.repeatUntilHit,
       acquired: s.acquired.map((n) => positions.get(n)),
       repeatTarget: positions.get(s.repeatTarget ?? -1),
@@ -194,4 +197,147 @@ export function acquisitionGroupKey(
     final.explicits.map(canonical).sort(),
     sequence,
   ])
+}
+
+// Treat each explicit as a separate part of the item. Two verified actions can
+// move together or apart without changing the other action's modifier.
+function itemParts(item: StartingState) {
+  const { explicits, ...fields } = item
+  const parts = new Map<string, string>()
+  for (const [field, value] of Object.entries(fields)) {
+    if (value != null) parts.set(field, canonical(value))
+  }
+  for (const mod of explicits)
+    parts.set('explicit/' + mod.modifierId, canonical(mod))
+  return parts
+}
+
+function availableSides(item: StartingState, defs: Definitions) {
+  const limits = baseAffixCapacity(
+    item.baseItemId,
+    item.rarity,
+    'installedAugments' in item ? item.installedAugments : undefined,
+  )
+  const sides = item.explicits.map((m) => defs[m.modifierId]?.affixType)
+  if (sides.includes(undefined)) return null
+  for (const slot of item.desecrated ?? [])
+    if (slot.modifierId === null) sides.push(slot.side)
+  return [
+    sides.filter((s) => s === 'PREFIX').length < limits.prefixes,
+    sides.filter((s) => s === 'SUFFIX').length < limits.suffixes,
+  ]
+}
+
+function reorderedKey(
+  route: AcquisitionRoute,
+  start: Map<string, string>,
+  state: (index: number) => Map<string, string>,
+  sides: (index: number) => boolean[] | null,
+) {
+  let before = start
+  const writes = new Map<string, number>()
+  const actions = []
+  const reservesSlot = route.steps.some((s) => isBone(s.action))
+  for (const [i, step] of route.steps.entries()) {
+    const after = state(route.stateIndices[i]!)
+    const changes = []
+    let removesOption = false
+    for (const field of new Set([...before.keys(), ...after.keys()])) {
+      const previous = before.get(field)
+      const next = after.get(field)
+      if (previous === next) continue
+      const order = writes.get(field) ?? 0
+      changes.push(canonical([field, order, previous ?? null, next ?? null]))
+      writes.set(field, order + 1)
+      if (field.startsWith('explicit/') && next === undefined)
+        removesOption = true
+    }
+    // Compare the actual inputs to risky removals too. Equal net changes can
+    // otherwise conceal different modifiers that a failed attempt could lose.
+    const uncertain = step.chance?.probability == null
+    const riskyRemoval =
+      (removesOption || step.consumedDesecratedSlot) &&
+      step.chance?.probability !== 1
+    const dependsOnSpace =
+      reservesSlot && (isBone(step.action) || step.action.endsWith('EXALTED'))
+    const open = dependsOnSpace
+      ? sides(route.stateIndices[i - 1] ?? -1)
+      : undefined
+    const input =
+      uncertain || riskyRemoval || open === null ? [...before].sort() : open
+    // Cumulative reach describes this particular order and is still displayed
+    // from the original route. Compare the conditional odds of the action.
+    actions.push(
+      canonical([
+        { ...step, reachChance: undefined },
+        changes.sort(),
+        input,
+        uncertain ? i : null,
+      ]),
+    )
+    before = after
+  }
+  return canonical([
+    route.cardIndex,
+    !!route.lucky,
+    route.probability,
+    [...before].sort(),
+    actions.sort(),
+  ])
+}
+
+/** Display groups only. Every selectable version retains its exact server route. */
+export function acquisitionGroupKeys(
+  result: AcquisitionResult,
+  start: StartingState,
+  defs: Definitions,
+): (string | null)[] {
+  const parents = result.routes.map((_, i) => i)
+  function root(i: number) {
+    while (parents[i] !== i) {
+      parents[i] = parents[parents[i]!]!
+      i = parents[i]!
+    }
+    return i
+  }
+
+  const legacy = new Map<string, number>()
+  const reordered = new Map<string, number>()
+  const initial = itemParts(start)
+  const parts = new Map<number, Map<string, string>>()
+  function state(index: number) {
+    let value = parts.get(index)
+    if (!value) {
+      value = itemParts(result.states[index]!)
+      parts.set(index, value)
+    }
+    return value
+  }
+  const sideCache = new Map<number, boolean[] | null>()
+  function sides(index: number) {
+    if (!sideCache.has(index))
+      sideCache.set(
+        index,
+        availableSides(index === -1 ? start : result.states[index]!, defs),
+      )
+    return sideCache.get(index) ?? null
+  }
+  // A route can link a previously supported target-order variant with a
+  // reordered version of its actions. Keep both in a single version picker.
+  const eligible = result.routes.map((route, index) => {
+    const key = acquisitionGroupKey(result, route, start, defs)
+    if (key == null) return false
+    const same = legacy.get(key)
+    if (same === undefined) legacy.set(key, index)
+    else parents[index] = root(same)
+
+    const permutation = reorderedKey(route, initial, state, sides)
+    const equivalent = reordered.get(permutation)
+    if (equivalent === undefined) reordered.set(permutation, index)
+    else parents[root(index)] = root(equivalent)
+    return true
+  })
+  return eligible.map((included, i) =>
+    included ? 'route-group/' + root(i) : null,
+  )
 }
