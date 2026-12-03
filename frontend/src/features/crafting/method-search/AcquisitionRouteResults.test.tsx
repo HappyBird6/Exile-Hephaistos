@@ -3000,7 +3000,7 @@ it('shows the actual acquired Exalt modifier and both playable miss policies wit
     cards: [
       {
         options: [
-          { number: 1, modifierIds: ['life'] },
+          { number: 1, modifierIds: ['life', 'life-t2'] },
           { number: 2, modifierIds: ['cold'] },
         ],
       },
@@ -3038,7 +3038,10 @@ it('shows the actual acquired Exalt modifier and both playable miss policies wit
             consumedDesecratedSlot: false,
             outcomeProbability: 0.1,
             continuations: [
-              { policy: 'KEEP', route: suffix([life, exalt], [5, 6], 0.4) },
+              {
+                policy: 'KEEP',
+                route: { ...suffix([life, exalt], [5, 6], 0.4), lucky: true },
+              },
               {
                 policy: 'CONSUME',
                 route: suffix(
@@ -3068,18 +3071,30 @@ it('shows the actual acquired Exalt modifier and both playable miss policies wit
   })
   fireEvent.click(acquire)
   expect(screen.getByText(/Example roll · .*17.*maximum Life/i)).toBeVisible()
-  expect(screen.getByText(/Chance to roll this tier · 3%/)).toBeVisible()
+  expect(
+    screen.getByText(/Chance to roll any eligible tier for this target · 3%/),
+  ).toBeVisible()
   expect(
     screen.getByText(/Completion chance after this outcome · 20%/),
   ).toBeVisible()
   expect(screen.getByText('Step 1 / 2')).toBeVisible()
   fireEvent.click(screen.getByRole('button', { name: /next crafting step/i }))
   expect(screen.getByText('Step 2 / 2')).toBeVisible()
+  const lucky = screen.getByRole('switch', { name: 'Chance routes' })
+  const keep = () =>
+    within(list).queryByRole('button', { name: /Keep the modifier/ })
+  expect(keep()).toBeNull()
+  fireEvent.click(lucky)
+  expect(keep()).toBeVisible()
+  fireEvent.click(lucky)
+  expect(keep()).toBeNull()
+  fireEvent.click(lucky)
   fireEvent.click(
     within(list).getByRole('button', {
       name: /No target modifier gained.*Keep the modifier.*50.*maximum Mana/i,
     }),
   )
+  expect(screen.getByText(/Chance to roll this tier · 10%/)).toBeVisible()
   expect(
     screen.getByText(/Completion chance after this outcome · 40%/),
   ).toBeVisible()

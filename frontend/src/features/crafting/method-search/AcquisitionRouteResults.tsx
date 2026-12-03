@@ -466,7 +466,9 @@ function RouteList({
         .map((group) => ({
           ...group,
           branches: group.branches.filter((branch) => {
-            if (!branch.continuation || !Number.isFinite(priceCap)) return true
+            if (!branch.continuation) return true
+            if (!showLucky && branch.continuation.route.lucky) return false
+            if (!Number.isFinite(priceCap)) return true
             const cost = acquisitionRouteCost(
               branchExampleRoute(result, branch),
               market,
@@ -475,7 +477,7 @@ function RouteList({
           }),
         }))
         .filter((group) => group.branches.length),
-    [branchIndex, eligibleOriginals, result, market, priceCap],
+    [branchIndex, eligibleOriginals, result, market, priceCap, showLucky],
   )
   const visible = visibleGroups.flat()
   const allowed = new Set(visible.map((row) => row.index))
@@ -986,7 +988,10 @@ function RouteList({
               )}
               {branch.outcomeProbability != null && (
                 <p>
-                  {branchMessages[locale].outcomeChance} ·{' '}
+                  {branch.event.acquired.length
+                    ? branchMessages[locale].targetTierChance
+                    : branchMessages[locale].outcomeChance}{' '}
+                  ·{' '}
                   {supportProbabilityText(
                     { probability: branch.outcomeProbability },
                     locale,
