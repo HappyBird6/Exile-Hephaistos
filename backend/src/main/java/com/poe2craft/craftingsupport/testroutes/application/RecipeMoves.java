@@ -285,7 +285,8 @@ final class RecipeMoves {
             case "E" -> {
               if (item.rarity() == ItemState.Rarity.NORMAL)
                 result.addAll(rarityPreparation(target, item));
-              else add(result, target, new Move(source.id()), false);
+              else if (WorkbenchCurrency.valueOf(source.id()).materialPolicy().allows(item))
+                add(result, target, new Move(source.id()), false);
             }
             case "D", "O" ->
                 bones.computeIfAbsent(source.id(), k -> new TreeSet<>()).add(tier.getKey());

@@ -91,7 +91,19 @@ public final class RecipeTransitions {
   }
 
   /** outcomes는 열거된 분기, complete는 질량을 모두 확인했는지, removableModifierIds는 제한 전의 모든 제거 가능 대상이다. */
-  public record Law(List<Outcome> outcomes, boolean complete, Set<String> removableModifierIds) {
+  public record Law(
+      List<Outcome> outcomes,
+      boolean complete,
+      Set<String> removableModifierIds,
+      String unverifiedReason) {
+    public Law(List<Outcome> outcomes, boolean complete, Set<String> removableModifierIds) {
+      this(outcomes, complete, removableModifierIds, null);
+    }
+
+    private static Law unverified(String reason) {
+      return new Law(List.of(), false, Set.of(), reason);
+    }
+
     private static Law empty(boolean complete) {
       return new Law(List.of(), complete, Set.of());
     }
@@ -235,6 +247,8 @@ public final class RecipeTransitions {
       return exaltSequence(item, currency, omens, targetModifierIds, remainingOutcomes, workbench);
     }
 
+    if (currency.materialPolicy().kind() == WorkbenchDefinitions.MaterialKind.ESSENCE
+        && !currency.materialPolicy().allows(item)) return Law.empty(true);
     boolean crafted = currency.materialPolicy().mode() == WorkbenchDefinitions.MaterialMode.REPLACE;
     var draws = new ArrayList<Draw>();
     if (hidden) {
@@ -243,7 +257,7 @@ public final class RecipeTransitions {
         boolean unknown =
             plan.reason().contains("UNSUPPORTED")
                 || plan.reason().equals("UNREVEALED_MODIFIER_LEVEL_UNKNOWN");
-        return Law.empty(!unknown);
+        return unknown ? Law.unverified(plan.reason()) : Law.empty(true);
       }
       for (var branch : plan.branches()) {
         var remaining = branch.remaining();
@@ -263,9 +277,10 @@ public final class RecipeTransitions {
     } else {
       var plan = workbench.recipePlan(known, currency, omens);
       if (plan.status() != AutomaticCraftingPlan.Status.READY)
-        return Law.empty(
-            plan.status() == AutomaticCraftingPlan.Status.UNAVAILABLE
-                || (crafted && noEligibleEssenceRemoval(known, currency, omens, workbench)));
+        return plan.status() == AutomaticCraftingPlan.Status.UNAVAILABLE
+                || (crafted && noEligibleEssenceRemoval(known, currency, omens, workbench))
+            ? Law.empty(true)
+            : Law.unverified(plan.reason());
       for (var branch : plan.branches()) {
         var remaining = branch.remaining();
         var removed = removed(known, remaining);

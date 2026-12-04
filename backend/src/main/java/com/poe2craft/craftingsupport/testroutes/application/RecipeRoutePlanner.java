@@ -517,6 +517,12 @@ public final class RecipeRoutePlanner {
     /** 예산 때문에 전이를 평가하지 않은 상태 수. */
     public int budgetSkippedStates;
 
+    /** 예산 소진으로 시작하지 않은 화폐 전이 수다. */
+    public int budgetSkippedTrials;
+
+    /** 작업대 지원 범위 때문에 확인할 수 없었던 전이를 화폐별로 센다. */
+    public final Map<String, Integer> unverifiedTransitions = new TreeMap<>();
+
     /** 후속 경로와 완성 결과가 모두 없는 경로 수. */
     public int deadEnds;
 
@@ -2008,6 +2014,7 @@ public final class RecipeRoutePlanner {
                   l -> !Collections.disjoint(l.getValue().removableModifierIds(), protectedIds)))
         break;
       if (remaining == 0) {
+        trace.budgetSkippedTrials++;
         complete = false;
         allConsidered = false;
         var skipped = preparations.computeIfAbsent(trial, k -> new PreparationMass());
@@ -2089,6 +2096,8 @@ public final class RecipeRoutePlanner {
       }
       var actionTrace = trace.actions.computeIfAbsent(move.action(), ignored -> new ActionTrace());
       actionTrace.trials++;
+      if (law.unverifiedReason() != null)
+        trace.unverifiedTransitions.merge(move.action(), 1, Integer::sum);
       actionTrace.outcomes += law.outcomes().size();
       preparation.complete &= law.complete();
       if (move.action().equals(WorkbenchCurrency.DIVINE.name()))
