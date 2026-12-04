@@ -3,6 +3,7 @@ package com.poe2craft.craftingsupport.goal.domain;
 import com.poe2craft.craftingsupport.goal.domain.GoalCatalog.*;
 import com.poe2craft.craftingsupport.goal.domain.GoalFilter.*;
 import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
+import com.poe2craft.shared.item.EquipmentCurrencyCatalog;
 import com.poe2craft.shared.item.ItemCatalog;
 import com.poe2craft.shared.item.ModifierDefinition;
 import java.math.BigDecimal;
@@ -243,6 +244,12 @@ public final class GoalCatalogIndex {
   }
 
   private List<Stat> stats(ItemCatalog catalog, int level) {
+    var materialTargets = new HashSet<String>();
+    EquipmentCurrencyCatalog.targets(catalog.base().id())
+        .forEach(
+            (action, ids) -> {
+              if (!action.startsWith("LESSER_ESSENCE_")) materialTargets.addAll(ids);
+            });
     var definitions = new TreeMap<String, List<ModifierDefinition>>();
     for (var modifier : catalog.modifiers().values())
       for (var stat : modifier.stats())
@@ -294,7 +301,9 @@ public final class GoalCatalogIndex {
                       d ->
                           d.layer() == ModifierDefinition.Layer.IMPLICIT
                               || (d.requiredItemLevel() <= level
-                                  && (d.weight() > 0 || reviewedAmuletEssenceTarget(d))));
+                                  && (d.weight() > 0
+                                      || reviewedAmuletEssenceTarget(d)
+                                      || materialTargets.contains(d.id()))));
           result.put(
               key,
               new Stat(

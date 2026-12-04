@@ -10,7 +10,7 @@ const resources = path.join(root, 'docs/v0.5.5/game-data')
 const target = path.join(resources, 'crafting/ruleset-v1.json')
 const manifest = JSON.parse(fs.readFileSync(target, 'utf8'))
 const generated = gameDataOutputs(path.join(root, 'docs/v0.5.5'))
-const sealedCrafting = new Set(['goalfilter/base-inventory-v5-readonly.json', 'registry-v2.json', 'workbench-definitions-v1.json', 'automatic-currency-policy-v1.json', 'supported-base-sets-v1.json', 'goalfilter/definitions-v1.json', 'goalfilter/definitions-v3-readonly.json', 'goalfilter/definitions-v4-readonly.json', 'goalfilter/definitions-v5-readonly.json', 'goalfilter/bases-v1.json'])
+const sealedCrafting = new Set(['goalfilter/base-inventory-v5-readonly.json', 'registry-v2.json', 'workbench-definitions-v1.json', 'automatic-currency-policy-v1.json', 'supported-base-sets-v1.json', 'goalfilter/definitions-v1.json', 'goalfilter/definitions-v3-readonly.json', 'goalfilter/definitions-v4-readonly.json', 'goalfilter/definitions-v5-readonly.json', 'goalfilter/definitions-v6-readonly.json', 'goalfilter/bases-v1.json'])
 const hash = bytes => crypto.createHash('sha256').update(bytes).digest('hex')
 const prefix = 'backend/src/main/resources/'
 const entries = [...generated].filter(([file]) => file.startsWith(prefix + 'catalog/') || file.startsWith(prefix + 'crafting/') && sealedCrafting.has(file.slice((prefix + 'crafting/').length))).map(([file, { bytes }]) => [file.slice(prefix.length), hash(bytes)])

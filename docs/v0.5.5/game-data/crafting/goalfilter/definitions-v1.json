@@ -1,7 +1,73 @@
 {
   "schemaVersion": 1,
-  "ruleVersion": "goal-catalog-source-units-v6-reviewed-amulet-evaluation/solar-numeric-addition-v1/uniform-integer-roll-v1",
+  "ruleVersion": "goal-catalog-source-units-v7-reviewed-equipment-evaluation/solar-numeric-addition-v1/uniform-integer-roll-v1",
   "stats": [
+    {
+      "sourceStatId": "local_energy_shield",
+      "label": "Local maximum Energy Shield",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_energy_shield_+%",
+      "label": "Local increased Energy Shield",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_base_physical_damage_reduction_rating",
+      "label": "Local Armour",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_physical_damage_reduction_rating_+%",
+      "label": "Local increased Armour",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_physical_damage_+%",
+      "label": "Local increased Physical Damage",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_minimum_added_physical_damage",
+      "label": "Local minimum added Physical Damage",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_maximum_added_physical_damage",
+      "label": "Local maximum added Physical Damage",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "allies_in_presence_damage_+%",
+      "label": "Increased Damage for Allies in your Presence",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "non_skill_base_elemental_damage_%_to_gain_as_cold",
+      "label": "Elemental Damage gained as Extra Cold Damage",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "lightning_spell_skill_gem_level_+",
+      "label": "Level of all Lightning Spell Skills",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "spell_critical_strike_chance_+%",
+      "label": "Increased Critical Hit Chance for Spells",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
     {
       "sourceStatId": "base_life_regeneration_rate_per_minute",
       "label": "Life Regeneration per second",

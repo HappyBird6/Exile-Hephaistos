@@ -3,6 +3,7 @@ package com.poe2craft.bootstrap;
 import static org.assertj.core.api.Assertions.assertThat;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
+import com.poe2craft.configuration.BackendSettings;
 import com.poe2craft.craftingsupport.goal.application.GoalFilterService;
 import com.poe2craft.craftingsupport.goal.domain.GoalCatalog;
 import com.poe2craft.craftingsupport.goal.domain.GoalCatalogIndex;
@@ -11,6 +12,7 @@ import com.poe2craft.craftingsupport.goal.domain.GoalFilter;
 import com.poe2craft.craftingsupport.goal.domain.GoalFilter.*;
 import com.poe2craft.craftingsupport.goal.infrastructure.BundledGoalCatalogs;
 import com.poe2craft.craftingsupport.goal.infrastructure.GoalDefinitionsLoader;
+import com.poe2craft.craftingsupport.testroutes.application.TestRouteService;
 import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ModifierDefinition;
 import com.poe2craft.shared.item.ModifierInstance;
@@ -29,6 +31,87 @@ import org.junit.jupiter.api.Test;
  * </ul>
  */
 class GoalCatalogParityTest {
+  @Test
+  void equipmentGoalsExposeFixedMaterialsAndReplayCommandOnRattlingSceptre() {
+    var cfg = new CatalogConfiguration();
+    var solar = cfg.itemCatalog(cfg.workbenchDefinitions());
+    var workbench =
+        cfg.workbenchService(solar, cfg.workbenchSimulator(solar, cfg.craftingEngine(solar)));
+    var goals = new CraftingSupportConfiguration().goalFilterService(workbench);
+    var wand = workbench.initial("dueling", 81).state();
+    assertThat(goals.catalog(new Context(wand.snapshotId(), wand.baseItemId(), 81)).stats())
+        .anySatisfy(
+            stat -> {
+              assertThat(stat.statId())
+                  .isEqualTo(
+                      GoalCatalogIndex.id(
+                          "explicit", "non_skill_base_elemental_damage_%_to_gain_as_cold"));
+              assertThat(stat.eligible()).isTrue();
+              assertThat(stat.support().evaluation()).isEqualTo(Capability.SUPPORTED);
+            });
+
+    var initial = workbench.initial("sceptre", 82);
+    var root = initial.state();
+    var minions =
+        new ModifierInstance(
+            "rattling-sceptre:suffix:of-the-slavedriver", Map.of("minion_skill_gem_level_+", 4L));
+    var start =
+        new ItemState(
+                root.snapshotId(),
+                root.baseItemId(),
+                82,
+                ItemState.Rarity.MAGIC,
+                root.implicits(),
+                List.of(minions),
+                Set.of(),
+                initial.augmentSockets())
+            .withEquipmentQuality(initial.equipmentQuality());
+    var catalog = goals.catalog(new Context(start.snapshotId(), start.baseItemId(), 82));
+    var entries =
+        List.of(
+            new Entry(
+                "minions",
+                GoalCatalogIndex.id("explicit", "minion_skill_gem_level_+"),
+                "flat",
+                new Range(BigDecimal.valueOf(4), null),
+                null,
+                false),
+            new Entry(
+                "allies",
+                GoalCatalogIndex.id("explicit", "allies_in_presence_damage_+%"),
+                "percent",
+                new Range(BigDecimal.ONE, null),
+                null,
+                false));
+    var goal =
+        new GoalFilter(
+            1,
+            catalog.catalogVersion(),
+            new General(start.baseItemId(), new Range(null, null), List.of(ItemState.Rarity.RARE)),
+            List.of(new Group("g", Type.AND, false, null, entries)));
+    var support = new TestRouteService(workbench, goals, BackendSettings.defaults().testRoutes());
+    var search = support.calculate(start, goal);
+    var command =
+        search.routes().stream()
+            .filter(
+                route ->
+                    route.steps().size() == 1
+                        && route.steps().getFirst().action().equals("GREATER_ESSENCE_COMMAND"))
+            .findFirst()
+            .orElseThrow();
+    var grade = support.calculate(start, goal, command.cardIndex(), command.steps());
+    assertThat(grade.routes())
+        .singleElement()
+        .satisfies(
+            route -> {
+              assertThat(route.probability()).isEqualTo(command.probability());
+              var result = grade.states().get(route.stateIndices().getLast());
+              assertThat(result).isEqualTo(search.states().get(command.stateIndices().getLast()));
+              assertThat(result.explicits()).contains(minions);
+              assertThat(goals.compileTestRoute(start, goal).apply(result)).isEqualTo(Status.MATCH);
+            });
+  }
+
   @Test
   void everyStartingCatalogSourceIsDiscoverableWithoutRarityOrFamilyPruning() throws Exception {
     var cfg = new CatalogConfiguration();
