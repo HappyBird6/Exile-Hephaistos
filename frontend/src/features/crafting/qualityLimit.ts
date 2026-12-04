@@ -15,8 +15,10 @@ export function maximumQuality(
   state: ConcreteItem,
   definitions: Record<string, Definition>,
 ): number | null {
-  if (basePolicy(state.baseItemId)?.qualityLimit !== true) return null
-  let maximum = augmentQualityMaximum(state)
+  const policy = basePolicy(state.baseItemId)
+  if (!policy?.qualityLimit) return null
+  const baseMaximum = policy.baseCatalystQualityMaximum ?? 20
+  let maximum = Math.max(baseMaximum, augmentQualityMaximum(state))
   for (const instance of state.explicits) {
     if (!Object.hasOwn(instance.values, stat)) continue
     const d = definitions[instance.modifierId]
@@ -31,11 +33,10 @@ export function maximumQuality(
       d.stats[0].min !== 20 ||
       d.stats[0].max !== 20 ||
       Object.keys(instance.values).length !== 1 ||
-      instance.values[stat] !== 20 ||
-      maximum !== 20
+      instance.values[stat] !== 20
     )
       return null
-    maximum = 40
+    maximum = Math.max(maximum, baseMaximum + 20)
   }
   return maximum
 }

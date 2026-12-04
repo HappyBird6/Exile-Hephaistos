@@ -11,7 +11,7 @@ import {
   augmentData as data,
   augmentEffectTemplates as templates,
 } from '../../shared/i18n/localeData'
-import { basePolicy } from './baseRegistry'
+import { augmentItemClass } from './baseRegistry'
 import { sanctifiedValues } from './sanctification/sanctification'
 import type { Locale } from '../../shared/i18n/i18n'
 import type { ConcreteItem } from './workbenchApi'
@@ -108,7 +108,7 @@ export function installedAugmentEffects(
   english: string
   bonded: boolean
 }[] {
-  const itemClass = basePolicy(state.baseItemId)?.itemClass ?? ''
+  const itemClass = augmentItemClass(state.baseItemId)
   const genericPercent = socketEffectPercent(state, definitions)
   return (state.installedAugments ?? []).flatMap((installed) => {
     const entry = data.find((a) => a.id === installed.augmentId)

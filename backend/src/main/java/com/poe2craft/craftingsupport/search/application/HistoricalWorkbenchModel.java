@@ -59,6 +59,26 @@ final class HistoricalWorkbenchModel {
             .noneMatch(o -> o.key() == WorkbenchOmen.SANCTIFICATION);
   }
 
+  /** 단일 아이템의 보관 그래프에는 그 아이템의 재료 대상만 적용된다. */
+  static WorkbenchSimulator.AutomaticIdentity forBase(
+      WorkbenchSimulator.AutomaticIdentity model, String baseId) {
+    if (model == null || model.definitions() == null) return model;
+    var definitions = model.definitions();
+    var targets = definitions.baseTargets().get(baseId);
+    return new WorkbenchSimulator.AutomaticIdentity(
+        model.ruleVersion(),
+        model.ledgerVersion(),
+        new WorkbenchDefinitions.Document(
+            definitions.schemaVersion(),
+            definitions.ruleVersion(),
+            definitions.currencies(),
+            definitions.omens(),
+            targets == null ? java.util.Map.of() : java.util.Map.of(baseId, targets)),
+        model.fixedTargets(),
+        model.replacementTargets(),
+        model.qualityPolicy());
+  }
+
   static boolean matchesReadOnly(
       WorkbenchSimulator.AutomaticIdentity saved, WorkbenchSimulator.AutomaticIdentity current) {
     return matchesReadOnly(saved, current, "");

@@ -1,0 +1,207 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "url": "https://poe2db.tw/us/Breach_Ring",
+      "sha256": "6a6a0138744ae001584395a11c53ed70ba87fd389d57fe912c98b523a77817a7",
+      "fields": {
+        "Type": "Metadata/Items/Rings/FourRingBreach",
+        "Tags": "ring",
+        "Icon": "Art/2DItems/Rings/Basetypes/BreachRing",
+        "Base.base_level": "1",
+        "Base.tag": "default, ring",
+        "Base.x_size": "1",
+        "Base.y_size": "1",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Ring",
+        "Sockets.socket_info": "0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5"
+      },
+      "name": "Breach Ring",
+      "requirements": "Requires:  Level 40",
+      "properties": [],
+      "fixedTraits": [
+        "+20% to Maximum Quality"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Basetypes/BreachRing.webp"
+    },
+    "ko": {
+      "url": "https://poe2db.tw/kr/Breach_Ring",
+      "sha256": "fe1581daba90f8fa05e2737c1629d04f5da6bbcfcb1bbd789b7712e2f5d76fc7",
+      "fields": {
+        "Type": "Metadata/Items/Rings/FourRingBreach",
+        "Tags": "ring",
+        "Icon": "Art/2DItems/Rings/Basetypes/BreachRing",
+        "Base.base_level": "1",
+        "Base.tag": "default, ring",
+        "Base.x_size": "1",
+        "Base.y_size": "1",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Ring",
+        "Sockets.socket_info": "0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5"
+      },
+      "name": "균열 반지",
+      "requirements": "요구 사항:  레벨 40",
+      "properties": [],
+      "fixedTraits": [
+        "최대 퀄리티 +20%"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Basetypes/BreachRing.webp"
+    },
+    "zh-CN": {
+      "url": "https://poe2db.tw/cn/Breach_Ring",
+      "sha256": "0270f4d65bbc0ed57126bc06d15c2501811ecbe3801e9ee8a93af514627ea723",
+      "fields": {
+        "Type": "Metadata/Items/Rings/FourRingBreach",
+        "Tags": "ring",
+        "Icon": "Art/2DItems/Rings/Basetypes/BreachRing",
+        "Base.base_level": "1",
+        "Base.tag": "default, ring",
+        "Base.x_size": "1",
+        "Base.y_size": "1",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Ring",
+        "Sockets.socket_info": "0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5"
+      },
+      "name": "裂隙戒指",
+      "requirements": "需求：  等级 40",
+      "properties": [],
+      "fixedTraits": [
+        "品质上限 +20%"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Basetypes/BreachRing.webp"
+    },
+    "zh-TW": {
+      "url": "https://poe2db.tw/tw/Breach_Ring",
+      "sha256": "9da90ecc0fb54b3a6b4391fff4df42e4d843b889d1322f1238ad893db3bfa2f1",
+      "fields": {
+        "Type": "Metadata/Items/Rings/FourRingBreach",
+        "Tags": "ring",
+        "Icon": "Art/2DItems/Rings/Basetypes/BreachRing",
+        "Base.base_level": "1",
+        "Base.tag": "default, ring",
+        "Base.x_size": "1",
+        "Base.y_size": "1",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Ring",
+        "Sockets.socket_info": "0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5"
+      },
+      "name": "裂痕戒指",
+      "requirements": "需求:  等級 40",
+      "properties": [],
+      "fixedTraits": [
+        "+20%最大品質"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Basetypes/BreachRing.webp"
+    },
+    "ja": {
+      "url": "https://poe2db.tw/jp/Breach_Ring",
+      "sha256": "d441d8e038c8f909fc9f47cc397695660542fe7c3c293c4bc4881b5f6eeaf4d0",
+      "fields": {
+        "Type": "Metadata/Items/Rings/FourRingBreach",
+        "Tags": "ring",
+        "Icon": "Art/2DItems/Rings/Basetypes/BreachRing",
+        "Base.base_level": "1",
+        "Base.tag": "default, ring",
+        "Base.x_size": "1",
+        "Base.y_size": "1",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Ring",
+        "Sockets.socket_info": "0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5"
+      },
+      "name": "ブリーチの指輪",
+      "requirements": "装備条件： レベル 40",
+      "properties": [],
+      "fixedTraits": [
+        "品質の最大値 +20%"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Basetypes/BreachRing.webp"
+    },
+    "es": {
+      "url": "https://poe2db.tw/sp/Breach_Ring",
+      "sha256": "0a7c6b982cc175137b0880ce711fcd31c415610051bddaf5923f3c37a681d85e",
+      "fields": {
+        "Type": "Metadata/Items/Rings/FourRingBreach",
+        "Tags": "ring",
+        "Icon": "Art/2DItems/Rings/Basetypes/BreachRing",
+        "Base.base_level": "1",
+        "Base.tag": "default, ring",
+        "Base.x_size": "1",
+        "Base.y_size": "1",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Ring",
+        "Sockets.socket_info": "0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5"
+      },
+      "name": "Anillo de fisura",
+      "requirements": "Requiere:  Nivel 40",
+      "properties": [],
+      "fixedTraits": [
+        "+20% a la calidad máxima"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Basetypes/BreachRing.webp"
+    },
+    "ru": {
+      "url": "https://poe2db.tw/ru/Breach_Ring",
+      "sha256": "188ed0b29d55ae2ed38478b09afed3c60ba243c83a8efaf063c781af959a999f",
+      "fields": {
+        "Type": "Metadata/Items/Rings/FourRingBreach",
+        "Tags": "ring",
+        "Icon": "Art/2DItems/Rings/Basetypes/BreachRing",
+        "Base.base_level": "1",
+        "Base.tag": "default, ring",
+        "Base.x_size": "1",
+        "Base.y_size": "1",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Ring",
+        "Sockets.socket_info": "0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5"
+      },
+      "name": "Кольцо Разлома",
+      "requirements": "Требуется:  Уровень 40",
+      "properties": [],
+      "fixedTraits": [
+        "+20% к максимальному качеству"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Basetypes/BreachRing.webp"
+    },
+    "th": {
+      "url": "https://poe2db.tw/th/Breach_Ring",
+      "sha256": "1d6309947ac6de6a4817d5b0012dee19d05426d16be3e14262c3c1a6dc9361cf",
+      "fields": {
+        "Type": "Metadata/Items/Rings/FourRingBreach",
+        "Tags": "ring",
+        "Icon": "Art/2DItems/Rings/Basetypes/BreachRing",
+        "Base.base_level": "1",
+        "Base.tag": "default, ring",
+        "Base.x_size": "1",
+        "Base.y_size": "1",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Ring",
+        "Sockets.socket_info": "0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5"
+      },
+      "name": "Breach Ring",
+      "requirements": "ต้องการ:  เลเวล 40",
+      "properties": [],
+      "fixedTraits": [
+        "ค่าคุณภาพสูงสุด +20%"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Basetypes/BreachRing.webp"
+    }
+  },
+  "reviewedPool": "topaz-ring",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/rings/topaz-ring/catalog.json"
+}

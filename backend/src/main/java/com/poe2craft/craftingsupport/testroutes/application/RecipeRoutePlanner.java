@@ -9,6 +9,7 @@ import com.poe2craft.craftingsupport.testroutes.application.RecipeTransitions.Ou
 import com.poe2craft.shared.crafting.domain.AbyssCraftingPlan;
 import com.poe2craft.shared.crafting.domain.AbyssCraftingState;
 import com.poe2craft.shared.crafting.domain.AutomaticCraftingPlan;
+import com.poe2craft.shared.crafting.domain.QualityCurrencyRules;
 import com.poe2craft.shared.crafting.domain.QualityLimitRules;
 import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
 import com.poe2craft.shared.crafting.domain.WorkbenchDefinitions;
@@ -1539,7 +1540,55 @@ public final class RecipeRoutePlanner {
       Set<String> numeric,
       WorkbenchCurrency catalyst,
       Predicate<ItemState> heldValuesMatch,
-      String requestedFracture) {}
+      String requestedFracture) {
+    /** 우연한 적중은 품질 작업, 분열, 카드와 공개 조건이 모두 끝났을 때만 완주다. */
+    boolean completes(
+        ItemState item, RouteCards.Card card, WorkbenchSimulator simulator, List<Step> path) {
+      if (!matches.test(item)
+          || requestedFracture != null && !hasFracture(item, requestedFracture)
+          || !qualityComplete(
+              item, card, quality, catalyst, abstractQualityDone(quality, catalyst, path)))
+        return false;
+      var catalog = simulator.forItem(item).catalog();
+      if (!card.options().stream()
+          .allMatch(
+              option ->
+                  item.explicits().stream()
+                      .anyMatch(
+                          mod ->
+                              option.tiers().containsKey(mod.modifierId())
+                                  && (card.layout() == null
+                                      || card.layout().allows(item, catalog, mod))))) return false;
+      if (item.desecrated().stream().noneMatch(slot -> slot.modifierId() == null)) return true;
+      var boneActions =
+          card.options().stream()
+              .flatMap(option -> option.tiers().values().stream().flatMap(List::stream))
+              .filter(RouteCards.Source::reveal)
+              .map(RouteCards.Source::id)
+              .collect(java.util.stream.Collectors.toSet());
+      return path.stream().noneMatch(step -> boneActions.contains(step.action()));
+    }
+  }
+
+  /** 기폭제 종류를 지정하지 않은 품질 작업은 경로의 확정 단계로 표시할 수 있다. */
+  private static boolean abstractQualityDone(
+      Integer quality, WorkbenchCurrency catalyst, List<Step> path) {
+    return Objects.equals(quality, 40)
+        && catalyst == null
+        && path.stream().anyMatch(step -> step.action().equals(RecipeMoves.QUALITY_WORK));
+  }
+
+  /** 실제 품질과 임시 상한 정리가 모두 끝나야 카드가 완주된다. */
+  private static boolean qualityComplete(
+      ItemState item,
+      RouteCards.Card card,
+      Integer quality,
+      WorkbenchCurrency catalyst,
+      boolean abstractQualityDone) {
+    return !Objects.equals(quality, 40)
+        || (abstractQualityDone || qualityHeld(item, catalyst))
+            && (!card.temporaryQualityCap(quality) || !QualityLimitRules.hasBreach(item));
+  }
 
   record RecoveryResult(Route route, int used, boolean limited) {}
 
@@ -1818,10 +1867,7 @@ public final class RecipeRoutePlanner {
     boolean fracturedDuringRoute = path.stream().anyMatch(s -> s.fracturedModifierId() != null);
     afterFracture = fracturedDuringRoute;
     boolean qualityWork = Objects.equals(minimumQuality, 40);
-    boolean abstractQualityDone =
-        qualityWork
-            && qualityCatalyst == null
-            && path.stream().anyMatch(s -> s.action().equals(RecipeMoves.QUALITY_WORK));
+    boolean abstractQualityDone = abstractQualityDone(minimumQuality, qualityCatalyst, path);
     var selectedTargets = new HashSet<String>();
     if (required != null) {
       if (required.fracturedModifierId() != null)
@@ -1896,8 +1942,7 @@ public final class RecipeRoutePlanner {
                   .anyMatch(
                       m -> !m.fractured() && m.modifierId().equals(QualityLimitRules.BREACH_ID));
       if (!current.awaitingFracture
-          && !needsQuality
-          && !needsCleanup
+          && qualityComplete(item, card, minimumQuality, qualityCatalyst, abstractQualityDone)
           && before.size() == allowed.size()
           && matchesGoal.test(item)) {
         // 계획이 새로 연 슬롯을 끝까지 사용하지 않은 가지는 완주한 훼손 제작이 아니다.
@@ -4183,7 +4228,8 @@ public final class RecipeRoutePlanner {
 
   /** 실제 시작·후속 아이템이 요청한 종류로 품질 40을 이미 달성했는지 판정한다. */
   private static boolean qualityHeld(ItemState item, WorkbenchCurrency catalyst) {
-    if (SocketAugments.supports(item.baseItemId(), "Legacy_of_Serles_Grit"))
+    if (QualityCurrencyRules.equipment(item.baseItemId())
+        && SocketAugments.supports(item.baseItemId(), "Legacy_of_Serles_Grit"))
       return catalyst == null && item.equipmentQuality() != null && item.equipmentQuality() >= 40;
     var quality = item.catalystQuality();
     return quality != null

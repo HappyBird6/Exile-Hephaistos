@@ -13649,5 +13649,21 @@
   },
   "stocky-mitts:suffix:essence-abyssal-mark@1": {
     "name": "Essence of the Abyss"
+  },
+  "stalking-belt:implicit:base": {
+    "name": "Stalking Belt",
+    "text": "Has 1 Charm Slots\nThis item gains bonuses from Socketed Items as though it was Boots"
+  },
+  "grasping-ring:implicit:base": {
+    "name": "Grasping Ring",
+    "text": "This item gains bonuses from Socketed Items as though it was Gloves"
+  },
+  "breach-ring:implicit:base": {
+    "name": "Breach Ring",
+    "text": "+20% to Maximum Quality"
+  },
+  "refined-breach-ring:implicit:base": {
+    "name": "Refined Breach Ring",
+    "text": "+25% to Maximum Quality"
   }
 }

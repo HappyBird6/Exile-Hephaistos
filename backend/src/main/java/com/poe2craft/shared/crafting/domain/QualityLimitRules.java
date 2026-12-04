@@ -52,8 +52,9 @@ public final class QualityLimitRules {
     if (state == null || !new ItemStateValidator(catalog).validate(state).isEmpty())
       throw new IllegalArgumentException("Unsupported state for quality limit");
     if (!BaseRegistry.qualityLimit(state.baseItemId())) return null;
+    int baseMaximum = BaseRegistry.baseCatalystQualityMaximum(state.baseItemId());
     int maximum =
-        Math.max(20, com.poe2craft.shared.item.AugmentCraftingRules.maximumQuality(state));
+        Math.max(baseMaximum, com.poe2craft.shared.item.AugmentCraftingRules.maximumQuality(state));
     for (var instance : state.explicits()) {
       if (!instance.values().containsKey(STAT_ID)) continue;
       var definition = catalog.find(instance.modifierId()).orElseThrow();
@@ -66,7 +67,7 @@ public final class QualityLimitRules {
           || definition.stats().getFirst().max() != 20
           || instance.values().get(STAT_ID) != 20L)
         throw new IllegalArgumentException("Unreviewed maximum-quality modifier");
-      maximum = 40;
+      maximum = Math.max(maximum, baseMaximum + 20);
     }
     return new Limit(VERSION, maximum);
   }

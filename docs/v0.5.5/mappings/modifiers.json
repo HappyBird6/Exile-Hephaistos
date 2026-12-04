@@ -17787,6 +17787,26 @@
       "id": "m02qt",
       "sourceKey": "genesis:SpellManaCostEfficiency:prefix:77",
       "retired": false
+    },
+    {
+      "id": "m02qu",
+      "sourceKey": "breach-ring:implicit:base",
+      "retired": false
+    },
+    {
+      "id": "m02qv",
+      "sourceKey": "grasping-ring:implicit:base",
+      "retired": false
+    },
+    {
+      "id": "m02qw",
+      "sourceKey": "refined-breach-ring:implicit:base",
+      "retired": false
+    },
+    {
+      "id": "m02qx",
+      "sourceKey": "stalking-belt:implicit:base",
+      "retired": false
     }
   ]
 }

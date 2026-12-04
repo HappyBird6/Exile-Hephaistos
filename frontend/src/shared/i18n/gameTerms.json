@@ -9847,6 +9847,30 @@
       "lines": [],
       "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace7Endgame",
       "sourceUrl": "https://poe2db.tw/us/Massive_Greathammer"
+    },
+    "Stalking_Belt": {
+      "name": "Stalking Belt",
+      "lines": [],
+      "itemKey": "Metadata/Items/Belts/FourBeltB1",
+      "sourceUrl": "https://poe2db.tw/us/Stalking_Belt"
+    },
+    "Grasping_Ring": {
+      "name": "Grasping Ring",
+      "lines": [],
+      "itemKey": "Metadata/Items/Rings/FourRingB6",
+      "sourceUrl": "https://poe2db.tw/us/Grasping_Ring"
+    },
+    "Breach_Ring": {
+      "name": "Breach Ring",
+      "lines": [],
+      "itemKey": "Metadata/Items/Rings/FourRingBreach",
+      "sourceUrl": "https://poe2db.tw/us/Breach_Ring"
+    },
+    "Refined_Breach_Ring": {
+      "name": "Refined Breach Ring",
+      "lines": [],
+      "itemKey": "Metadata/Items/Rings/FourRingBreach2",
+      "sourceUrl": "https://poe2db.tw/us/Refined_Breach_Ring"
     }
   },
   "ko": {
@@ -19591,6 +19615,30 @@
       "lines": [],
       "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace7Endgame",
       "sourceUrl": "https://poe2db.tw/kr/Massive_Greathammer"
+    },
+    "Stalking_Belt": {
+      "name": "뒤를 쫓는 허리띠",
+      "lines": [],
+      "itemKey": "Metadata/Items/Belts/FourBeltB1",
+      "sourceUrl": "https://poe2db.tw/kr/Stalking_Belt"
+    },
+    "Grasping_Ring": {
+      "name": "거머쥐는 반지",
+      "lines": [],
+      "itemKey": "Metadata/Items/Rings/FourRingB6",
+      "sourceUrl": "https://poe2db.tw/kr/Grasping_Ring"
+    },
+    "Breach_Ring": {
+      "name": "균열 반지",
+      "lines": [],
+      "itemKey": "Metadata/Items/Rings/FourRingBreach",
+      "sourceUrl": "https://poe2db.tw/kr/Breach_Ring"
+    },
+    "Refined_Breach_Ring": {
+      "name": "제련된 균열 반지",
+      "lines": [],
+      "itemKey": "Metadata/Items/Rings/FourRingBreach2",
+      "sourceUrl": "https://poe2db.tw/kr/Refined_Breach_Ring"
     }
   },
   "zh-CN": {
@@ -29172,6 +29220,30 @@
       "lines": [],
       "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace7Endgame",
       "sourceUrl": "https://poe2db.tw/cn/Massive_Greathammer"
+    },
+    "Stalking_Belt": {
+      "name": "追踪腰带",
+      "lines": [],
+      "itemKey": "Metadata/Items/Belts/FourBeltB1",
+      "sourceUrl": "https://poe2db.tw/cn/Stalking_Belt"
+    },
+    "Grasping_Ring": {
+      "name": "贪婪戒指",
+      "lines": [],
+      "itemKey": "Metadata/Items/Rings/FourRingB6",
+      "sourceUrl": "https://poe2db.tw/cn/Grasping_Ring"
+    },
+    "Breach_Ring": {
+      "name": "裂隙戒指",
+      "lines": [],
+      "itemKey": "Metadata/Items/Rings/FourRingBreach",
+      "sourceUrl": "https://poe2db.tw/cn/Breach_Ring"
+    },
+    "Refined_Breach_Ring": {
+      "name": "精炼裂隙戒指",
+      "lines": [],
+      "itemKey": "Metadata/Items/Rings/FourRingBreach2",
+      "sourceUrl": "https://poe2db.tw/cn/Refined_Breach_Ring"
     }
   },
   "zh-TW": {
@@ -38733,6 +38805,30 @@
       "lines": [],
       "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace7Endgame",
       "sourceUrl": "https://poe2db.tw/tw/Massive_Greathammer"
+    },
+    "Stalking_Belt": {
+      "name": "獵跡腰帶",
+      "lines": [],
+      "itemKey": "Metadata/Items/Belts/FourBeltB1",
+      "sourceUrl": "https://poe2db.tw/tw/Stalking_Belt"
+    },
+    "Grasping_Ring": {
+      "name": "抓取之戒",
+      "lines": [],
+      "itemKey": "Metadata/Items/Rings/FourRingB6",
+      "sourceUrl": "https://poe2db.tw/tw/Grasping_Ring"
+    },
+    "Breach_Ring": {
+      "name": "裂痕戒指",
+      "lines": [],
+      "itemKey": "Metadata/Items/Rings/FourRingBreach",
+      "sourceUrl": "https://poe2db.tw/tw/Breach_Ring"
+    },
+    "Refined_Breach_Ring": {
+      "name": "精製裂痕戒指",
+      "lines": [],
+      "itemKey": "Metadata/Items/Rings/FourRingBreach2",
+      "sourceUrl": "https://poe2db.tw/tw/Refined_Breach_Ring"
     }
   },
   "ja": {
@@ -48527,6 +48623,30 @@
       "lines": [],
       "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace7Endgame",
       "sourceUrl": "https://poe2db.tw/jp/Massive_Greathammer"
+    },
+    "Stalking_Belt": {
+      "name": "忍び寄るベルト",
+      "lines": [],
+      "itemKey": "Metadata/Items/Belts/FourBeltB1",
+      "sourceUrl": "https://poe2db.tw/jp/Stalking_Belt"
+    },
+    "Grasping_Ring": {
+      "name": "グラスピングリング",
+      "lines": [],
+      "itemKey": "Metadata/Items/Rings/FourRingB6",
+      "sourceUrl": "https://poe2db.tw/jp/Grasping_Ring"
+    },
+    "Breach_Ring": {
+      "name": "ブリーチの指輪",
+      "lines": [],
+      "itemKey": "Metadata/Items/Rings/FourRingBreach",
+      "sourceUrl": "https://poe2db.tw/jp/Breach_Ring"
+    },
+    "Refined_Breach_Ring": {
+      "name": "洗練されたブリーチリング",
+      "lines": [],
+      "itemKey": "Metadata/Items/Rings/FourRingBreach2",
+      "sourceUrl": "https://poe2db.tw/jp/Refined_Breach_Ring"
     }
   },
   "es": {
@@ -58335,6 +58455,30 @@
       "lines": [],
       "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace7Endgame",
       "sourceUrl": "https://poe2db.tw/sp/Massive_Greathammer"
+    },
+    "Stalking_Belt": {
+      "name": "Cinturón acechador",
+      "lines": [],
+      "itemKey": "Metadata/Items/Belts/FourBeltB1",
+      "sourceUrl": "https://poe2db.tw/sp/Stalking_Belt"
+    },
+    "Grasping_Ring": {
+      "name": "Anillo atrapante",
+      "lines": [],
+      "itemKey": "Metadata/Items/Rings/FourRingB6",
+      "sourceUrl": "https://poe2db.tw/sp/Grasping_Ring"
+    },
+    "Breach_Ring": {
+      "name": "Anillo de fisura",
+      "lines": [],
+      "itemKey": "Metadata/Items/Rings/FourRingBreach",
+      "sourceUrl": "https://poe2db.tw/sp/Breach_Ring"
+    },
+    "Refined_Breach_Ring": {
+      "name": "Anillo de fisura refinado",
+      "lines": [],
+      "itemKey": "Metadata/Items/Rings/FourRingBreach2",
+      "sourceUrl": "https://poe2db.tw/sp/Refined_Breach_Ring"
     }
   },
   "ru": {
@@ -67316,6 +67460,30 @@
       "lines": [],
       "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace7Endgame",
       "sourceUrl": "https://poe2db.tw/ru/Massive_Greathammer"
+    },
+    "Stalking_Belt": {
+      "name": "Охотничий ремень",
+      "lines": [],
+      "itemKey": "Metadata/Items/Belts/FourBeltB1",
+      "sourceUrl": "https://poe2db.tw/ru/Stalking_Belt"
+    },
+    "Grasping_Ring": {
+      "name": "Цепкое кольцо",
+      "lines": [],
+      "itemKey": "Metadata/Items/Rings/FourRingB6",
+      "sourceUrl": "https://poe2db.tw/ru/Grasping_Ring"
+    },
+    "Breach_Ring": {
+      "name": "Кольцо Разлома",
+      "lines": [],
+      "itemKey": "Metadata/Items/Rings/FourRingBreach",
+      "sourceUrl": "https://poe2db.tw/ru/Breach_Ring"
+    },
+    "Refined_Breach_Ring": {
+      "name": "Очищенное кольцо Разлома",
+      "lines": [],
+      "itemKey": "Metadata/Items/Rings/FourRingBreach2",
+      "sourceUrl": "https://poe2db.tw/ru/Refined_Breach_Ring"
     }
   },
   "th": {
@@ -76231,6 +76399,30 @@
       "lines": [],
       "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace7Endgame",
       "sourceUrl": "https://poe2db.tw/th/Massive_Greathammer"
+    },
+    "Stalking_Belt": {
+      "name": "Stalking Belt",
+      "lines": [],
+      "itemKey": "Metadata/Items/Belts/FourBeltB1",
+      "sourceUrl": "https://poe2db.tw/th/Stalking_Belt"
+    },
+    "Grasping_Ring": {
+      "name": "Grasping Ring",
+      "lines": [],
+      "itemKey": "Metadata/Items/Rings/FourRingB6",
+      "sourceUrl": "https://poe2db.tw/th/Grasping_Ring"
+    },
+    "Breach_Ring": {
+      "name": "Breach Ring",
+      "lines": [],
+      "itemKey": "Metadata/Items/Rings/FourRingBreach",
+      "sourceUrl": "https://poe2db.tw/th/Breach_Ring"
+    },
+    "Refined_Breach_Ring": {
+      "name": "Refined Breach Ring",
+      "lines": [],
+      "itemKey": "Metadata/Items/Rings/FourRingBreach2",
+      "sourceUrl": "https://poe2db.tw/th/Refined_Breach_Ring"
     }
   }
 }

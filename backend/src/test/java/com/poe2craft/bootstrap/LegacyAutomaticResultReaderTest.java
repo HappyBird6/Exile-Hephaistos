@@ -139,12 +139,13 @@ class LegacyAutomaticResultReaderTest {
     return Files.readAllBytes(directory.resolve("automatic-v1").resolve(id + ".json"));
   }
 
-  @Test
-  void readsCompletedPreMergeCatalogWithoutChangingTheSavedJob() throws Exception {
+  @org.junit.jupiter.params.ParameterizedTest
+  @org.junit.jupiter.params.provider.ValueSource(strings = {"386b07b5", "68478951"})
+  void readsCompletedCatalogWithoutChangingTheSavedJob(String revision) throws Exception {
     ObjectNode saved;
     try (var input =
         new java.util.zip.GZIPInputStream(
-            getClass().getResourceAsStream("/legacy-v8/complete-386b07b5.json.gz"))) {
+            getClass().getResourceAsStream("/legacy-v8/complete-" + revision + ".json.gz"))) {
       saved = (ObjectNode) json.readTree(input);
     }
     saved.put("expires", Long.MAX_VALUE);
@@ -158,7 +159,10 @@ class LegacyAutomaticResultReaderTest {
       assertThat(view.nodes()).hasSize(2);
       assertThat(view.methods()).isNotEmpty();
       assertThat(service.original("legacy-owner", id).goal().catalogVersion())
-          .isEqualTo(AutomaticSearchService.PRE_MERGE_GOAL_CATALOG);
+          .isEqualTo(
+              revision.equals("68478951")
+                  ? AutomaticSearchService.PRE_EXPANSION_GOAL_CATALOG
+                  : AutomaticSearchService.PRE_MERGE_GOAL_CATALOG);
       assertThatThrownBy(
               () ->
                   service.control(

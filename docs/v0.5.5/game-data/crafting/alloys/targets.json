@@ -1077,6 +1077,10 @@
     "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace6Cruel": "alloys-015",
     "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace7Cruel": "alloys-015",
     "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace6Endgame": "alloys-015",
-    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace7Endgame": "alloys-015"
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace7Endgame": "alloys-015",
+    "Metadata/Items/Belts/FourBeltB1": "alloys-010",
+    "Metadata/Items/Rings/FourRingB6": "alloys-006",
+    "Metadata/Items/Rings/FourRingBreach": "alloys-006",
+    "Metadata/Items/Rings/FourRingBreach2": "alloys-006"
   }
 }

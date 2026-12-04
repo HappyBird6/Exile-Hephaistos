@@ -1,0 +1,48 @@
+{
+  "id": "Metadata/Items/Rings/FourRingBreach2",
+  "sourceRef": "src3538",
+  "implicitModifierId": "refined-breach-ring:implicit:base",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "refined-breach-ring",
+    "slug": "Refined_Breach_Ring",
+    "family": "rings",
+    "sourceSha256": "d9d46a8851f8d427734ab1f0f982a4a1f17f068636966bad4eff82391d1d7050",
+    "sourceTags": [
+      "ring"
+    ],
+    "armour": 0,
+    "evasion": 0,
+    "energyShield": 0,
+    "strength": 0,
+    "dexterity": 0,
+    "intelligence": 0,
+    "requiredLevel": 40,
+    "maximumQuality": 45,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [
+      {
+        "id": "local_maximum_quality_+",
+        "min": 25,
+        "max": 25
+      }
+    ],
+    "implicitLocalities": [
+      {
+        "id": "local_maximum_quality_+",
+        "min": 25,
+        "max": 25,
+        "locality": "Local"
+      }
+    ],
+    "affixLimits": {
+      "fromBase": true
+    },
+    "order": 715
+  }
+}

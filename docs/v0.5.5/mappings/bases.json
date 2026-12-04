@@ -7292,6 +7292,46 @@
       "id": "b014i",
       "sourceKey": "wrapped-greathelm",
       "retired": false
+    },
+    {
+      "id": "b014j",
+      "sourceKey": "Metadata/Items/Belts/FourBeltB1",
+      "retired": false
+    },
+    {
+      "id": "b014k",
+      "sourceKey": "Metadata/Items/Rings/FourRingB6",
+      "retired": false
+    },
+    {
+      "id": "b014l",
+      "sourceKey": "Metadata/Items/Rings/FourRingBreach",
+      "retired": false
+    },
+    {
+      "id": "b014m",
+      "sourceKey": "Metadata/Items/Rings/FourRingBreach2",
+      "retired": false
+    },
+    {
+      "id": "b014n",
+      "sourceKey": "breach-ring",
+      "retired": false
+    },
+    {
+      "id": "b014o",
+      "sourceKey": "grasping-ring",
+      "retired": false
+    },
+    {
+      "id": "b014p",
+      "sourceKey": "refined-breach-ring",
+      "retired": false
+    },
+    {
+      "id": "b014q",
+      "sourceKey": "stalking-belt",
+      "retired": false
     }
   ]
 }

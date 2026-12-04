@@ -1,0 +1,207 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "url": "https://poe2db.tw/us/Grasping_Ring",
+      "sha256": "4bc76b13d35478f099345c6f755bc2858db1038396b6b11970b98de65715d643",
+      "fields": {
+        "Type": "Metadata/Items/Rings/FourRingB6",
+        "Tags": "ring",
+        "Icon": "Art/2DItems/Rings/BreachlordRing_Formless",
+        "Base.base_level": "1",
+        "Base.tag": "default, ring",
+        "Base.x_size": "1",
+        "Base.y_size": "1",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Ring",
+        "Sockets.socket_info": "0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5"
+      },
+      "name": "Grasping Ring",
+      "requirements": "Requires:  Level 40",
+      "properties": [],
+      "fixedTraits": [
+        "This item gains bonuses from Socketed Items as though it was Gloves"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/BreachlordRing_Formless.webp"
+    },
+    "ko": {
+      "url": "https://poe2db.tw/kr/Grasping_Ring",
+      "sha256": "2eff744b2c9ecfc9fdc208709efaedf5928bf28738a2b564696dac9bac7277fd",
+      "fields": {
+        "Type": "Metadata/Items/Rings/FourRingB6",
+        "Tags": "ring",
+        "Icon": "Art/2DItems/Rings/BreachlordRing_Formless",
+        "Base.base_level": "1",
+        "Base.tag": "default, ring",
+        "Base.x_size": "1",
+        "Base.y_size": "1",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Ring",
+        "Sockets.socket_info": "0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5"
+      },
+      "name": "거머쥐는 반지",
+      "requirements": "요구 사항:  레벨 40",
+      "properties": [],
+      "fixedTraits": [
+        "이 아이템은 장갑인 것처럼 장착된 아이템의 보너스를 받음"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/BreachlordRing_Formless.webp"
+    },
+    "zh-CN": {
+      "url": "https://poe2db.tw/cn/Grasping_Ring",
+      "sha256": "5b9adcb1352dd0a167e1aabee7f72167fb214ffa7a3a4e7a7a31cbeb39602e1f",
+      "fields": {
+        "Type": "Metadata/Items/Rings/FourRingB6",
+        "Tags": "ring",
+        "Icon": "Art/2DItems/Rings/BreachlordRing_Formless",
+        "Base.base_level": "1",
+        "Base.tag": "default, ring",
+        "Base.x_size": "1",
+        "Base.y_size": "1",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Ring",
+        "Sockets.socket_info": "0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5"
+      },
+      "name": "贪婪戒指",
+      "requirements": "需求：  等级 40",
+      "properties": [],
+      "fixedTraits": [
+        "此物品可作为手套获得镶嵌物的加成"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/BreachlordRing_Formless.webp"
+    },
+    "zh-TW": {
+      "url": "https://poe2db.tw/tw/Grasping_Ring",
+      "sha256": "b125d4e8449d38a2b6462eae0393424fbd8221853c8af59c883d2596d6078dd2",
+      "fields": {
+        "Type": "Metadata/Items/Rings/FourRingB6",
+        "Tags": "ring",
+        "Icon": "Art/2DItems/Rings/BreachlordRing_Formless",
+        "Base.base_level": "1",
+        "Base.tag": "default, ring",
+        "Base.x_size": "1",
+        "Base.y_size": "1",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Ring",
+        "Sockets.socket_info": "0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5"
+      },
+      "name": "抓取之戒",
+      "requirements": "需求:  等級 40",
+      "properties": [],
+      "fixedTraits": [
+        "此物品會被視為手套，自插槽中的物品獲得加成"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/BreachlordRing_Formless.webp"
+    },
+    "ja": {
+      "url": "https://poe2db.tw/jp/Grasping_Ring",
+      "sha256": "c06342c1019f0b37fa54d265d60754be977a6b854998e2690cf93ac5792067ae",
+      "fields": {
+        "Type": "Metadata/Items/Rings/FourRingB6",
+        "Tags": "ring",
+        "Icon": "Art/2DItems/Rings/BreachlordRing_Formless",
+        "Base.base_level": "1",
+        "Base.tag": "default, ring",
+        "Base.x_size": "1",
+        "Base.y_size": "1",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Ring",
+        "Sockets.socket_info": "0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5"
+      },
+      "name": "グラスピングリング",
+      "requirements": "装備条件： レベル 40",
+      "properties": [],
+      "fixedTraits": [
+        "このアイテムはソケットされたアイテムからそれが手袋にソケットされているかのように仮定してボーナスを獲得する"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/BreachlordRing_Formless.webp"
+    },
+    "es": {
+      "url": "https://poe2db.tw/sp/Grasping_Ring",
+      "sha256": "ab7e0c2b2ca0d317a2c5450a75408e7681ae0eab8a7243473b70f9a7c81b754b",
+      "fields": {
+        "Type": "Metadata/Items/Rings/FourRingB6",
+        "Tags": "ring",
+        "Icon": "Art/2DItems/Rings/BreachlordRing_Formless",
+        "Base.base_level": "1",
+        "Base.tag": "default, ring",
+        "Base.x_size": "1",
+        "Base.y_size": "1",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Ring",
+        "Sockets.socket_info": "0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5"
+      },
+      "name": "Anillo atrapante",
+      "requirements": "Requiere:  Nivel 40",
+      "properties": [],
+      "fixedTraits": [
+        "Este objeto gana bonificaciones de los objetos engarzados como si fuera un par de guantes"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/BreachlordRing_Formless.webp"
+    },
+    "ru": {
+      "url": "https://poe2db.tw/ru/Grasping_Ring",
+      "sha256": "be8aab52422f977d6775b6bc365aeab2440b9bae388b9d88d0d43bcf9307d279",
+      "fields": {
+        "Type": "Metadata/Items/Rings/FourRingB6",
+        "Tags": "ring",
+        "Icon": "Art/2DItems/Rings/BreachlordRing_Formless",
+        "Base.base_level": "1",
+        "Base.tag": "default, ring",
+        "Base.x_size": "1",
+        "Base.y_size": "1",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Ring",
+        "Sockets.socket_info": "0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5"
+      },
+      "name": "Цепкое кольцо",
+      "requirements": "Требуется:  Уровень 40",
+      "properties": [],
+      "fixedTraits": [
+        "Этот предмет получает бонусы от размещаемых предметов как если бы был перчатками"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/BreachlordRing_Formless.webp"
+    },
+    "th": {
+      "url": "https://poe2db.tw/th/Grasping_Ring",
+      "sha256": "cdbb503d3275be8af19d2db98dc3a8b8de555b21d00628773fe3a52a20934477",
+      "fields": {
+        "Type": "Metadata/Items/Rings/FourRingB6",
+        "Tags": "ring",
+        "Icon": "Art/2DItems/Rings/BreachlordRing_Formless",
+        "Base.base_level": "1",
+        "Base.tag": "default, ring",
+        "Base.x_size": "1",
+        "Base.y_size": "1",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Ring",
+        "Sockets.socket_info": "0:1:1 1:9999:100 2:9999:90 3:9999:80 4:9999:30 5:9999:20 6:9999:5"
+      },
+      "name": "Grasping Ring",
+      "requirements": "ต้องการ:  เลเวล 40",
+      "properties": [],
+      "fixedTraits": [
+        "รูของไอเทมนี้ ให้โบนัสจากไอเทมที่ใส่รูราวกับเป็นรูของ ถุงมือ"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/BreachlordRing_Formless.webp"
+    }
+  },
+  "reviewedPool": "topaz-ring",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/rings/topaz-ring/catalog.json"
+}

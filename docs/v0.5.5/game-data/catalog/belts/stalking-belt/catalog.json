@@ -1,0 +1,17 @@
+{
+  "metadata": {
+    "snapshotId": "poe2db-stalking-belt-20261204-7c6e2eb66a4a59e1",
+    "retrievedAt": "2026-10-05T01:23:15.092Z",
+    "sourceRef": "src2204",
+    "weightPolicy": "POE2DB_AS_PUBLISHED",
+    "rawSha256": "2ee4229e650b26a3bf08c3c22ba33a847a5359b647c24c6694bf25679fa4f990",
+    "detailsSha256": "85ad3b8d2edf97ee87b8029d562fcdb565988c25fd8b4c706ad74de03ba6176e"
+  },
+  "modifierPool": "default",
+  "implicitModifiers": [
+    {
+      "index": 0,
+      "ref": "stalking-belt:implicit:base"
+    }
+  ]
+}

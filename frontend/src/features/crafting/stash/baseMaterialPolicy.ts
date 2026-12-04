@@ -63,13 +63,14 @@ export function supportsBaseMaterial(
   actions?: readonly string[],
 ): boolean {
   if (!baseItemId) return true
+  if (resource.category === 'Augments') {
+    return (
+      (basePolicy(baseItemId)?.socketExecutionMaximum ?? 0) > 0 &&
+      Boolean(augmentEffect(resource.id, baseItemId))
+    )
+  }
   const targets = baseMaterialTargets(baseItemId)
-  if (
-    !targets.size &&
-    !basePolicy(baseItemId)?.itemClass &&
-    resource.category !== 'Augments'
-  )
-    return true
+  if (!targets.size && !basePolicy(baseItemId)?.itemClass) return true
   if (resource.category === 'Currency') {
     if (resource.id.startsWith('Vaal_') && resource.id.endsWith('_Infuser'))
       return infuserSupportsBase(resource.id, baseItemId)
@@ -86,12 +87,6 @@ export function supportsBaseMaterial(
       return targets.has('Jewellery')
     }
     return true
-  }
-  if (resource.category === 'Augments') {
-    return (
-      (basePolicy(baseItemId)?.socketExecutionMaximum ?? 0) > 0 &&
-      Boolean(augmentEffect(resource.id, baseItemId))
-    )
   }
   if (
     !['Essence', 'Alloy', 'Catalysts', 'Liquid_Emotions'].includes(

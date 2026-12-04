@@ -60344,6 +60344,63 @@
           "divisor": 1
         }
       ]
+    },
+    "stalking-belt:implicit:base": {
+      "stats": [
+        {
+          "id": "local_charm_slots",
+          "min": 1,
+          "max": 1
+        },
+        {
+          "id": "local_item_benefit_socketable_as_if_boots",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "englishText": "Has 1 Charm Slots\nThis item gains bonuses from Socketed Items as though it was Boots",
+      "values": [],
+      "template": "base-audit.stalking-belt.implicit",
+      "sourceCode": "https://poe2db.tw/us/Stalking_Belt"
+    },
+    "grasping-ring:implicit:base": {
+      "stats": [
+        {
+          "id": "local_item_benefit_socketable_as_if_gloves",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "englishText": "This item gains bonuses from Socketed Items as though it was Gloves",
+      "values": [],
+      "template": "base-audit.grasping-ring.implicit",
+      "sourceCode": "https://poe2db.tw/us/Grasping_Ring"
+    },
+    "breach-ring:implicit:base": {
+      "stats": [
+        {
+          "id": "local_maximum_quality_+",
+          "min": 20,
+          "max": 20
+        }
+      ],
+      "englishText": "+20% to Maximum Quality",
+      "values": [],
+      "template": "base-audit.breach-ring.implicit",
+      "sourceCode": "https://poe2db.tw/us/Breach_Ring"
+    },
+    "refined-breach-ring:implicit:base": {
+      "stats": [
+        {
+          "id": "local_maximum_quality_+",
+          "min": 25,
+          "max": 25
+        }
+      ],
+      "englishText": "+25% to Maximum Quality",
+      "values": [],
+      "template": "base-audit.refined-breach-ring.implicit",
+      "sourceCode": "https://poe2db.tw/us/Refined_Breach_Ring"
     }
   },
   "templates": {
@@ -72055,6 +72112,22 @@
       "modifier.dfae5a228af3ed2f": {
         "template": "Spells have {v0}% increased Cooldown Recovery Rate",
         "name": "Ingenious"
+      },
+      "base-audit.stalking-belt.implicit": {
+        "name": "Stalking Belt",
+        "template": "Has 1 Charm Slots\nThis item gains bonuses from Socketed Items as though it was Boots"
+      },
+      "base-audit.grasping-ring.implicit": {
+        "name": "Grasping Ring",
+        "template": "This item gains bonuses from Socketed Items as though it was Gloves"
+      },
+      "base-audit.breach-ring.implicit": {
+        "name": "Breach Ring",
+        "template": "+20% to Maximum Quality"
+      },
+      "base-audit.refined-breach-ring.implicit": {
+        "name": "Refined Breach Ring",
+        "template": "+25% to Maximum Quality"
       }
     },
     "ko": {
@@ -83765,6 +83838,22 @@
       "modifier.dfae5a228af3ed2f": {
         "template": "주문의 재사용 대기시간 회복 속도 {v0}% 증가",
         "name": "영리한"
+      },
+      "base-audit.stalking-belt.implicit": {
+        "name": "뒤를 쫓는 허리띠",
+        "template": "호신부 슬롯 1개 보유\n이 아이템은 장화인 것처럼 장착된 아이템의 보너스를 받음"
+      },
+      "base-audit.grasping-ring.implicit": {
+        "name": "거머쥐는 반지",
+        "template": "이 아이템은 장갑인 것처럼 장착된 아이템의 보너스를 받음"
+      },
+      "base-audit.breach-ring.implicit": {
+        "name": "균열 반지",
+        "template": "최대 퀄리티 +20%"
+      },
+      "base-audit.refined-breach-ring.implicit": {
+        "name": "제련된 균열 반지",
+        "template": "최대 퀄리티 +25%"
       }
     },
     "zh-CN": {
@@ -95475,6 +95564,22 @@
       "modifier.dfae5a228af3ed2f": {
         "template": "法术的冷却恢复率提高 {v0}%",
         "name": "精巧的"
+      },
+      "base-audit.stalking-belt.implicit": {
+        "name": "追踪腰带",
+        "template": "具有 1 个咒符位\n此物品可作为鞋子获得镶嵌物的加成"
+      },
+      "base-audit.grasping-ring.implicit": {
+        "name": "贪婪戒指",
+        "template": "此物品可作为手套获得镶嵌物的加成"
+      },
+      "base-audit.breach-ring.implicit": {
+        "name": "裂隙戒指",
+        "template": "品质上限 +20%"
+      },
+      "base-audit.refined-breach-ring.implicit": {
+        "name": "精炼裂隙戒指",
+        "template": "品质上限 +25%"
       }
     },
     "zh-TW": {
@@ -107185,6 +107290,22 @@
       "modifier.dfae5a228af3ed2f": {
         "template": "法術增加{v0}%冷卻時間恢復率",
         "name": "巧妙的"
+      },
+      "base-audit.stalking-belt.implicit": {
+        "name": "獵跡腰帶",
+        "template": "有1個護符欄位\n此物品會被視為長靴，自插槽中的物品獲得加成"
+      },
+      "base-audit.grasping-ring.implicit": {
+        "name": "抓取之戒",
+        "template": "此物品會被視為手套，自插槽中的物品獲得加成"
+      },
+      "base-audit.breach-ring.implicit": {
+        "name": "裂痕戒指",
+        "template": "+20%最大品質"
+      },
+      "base-audit.refined-breach-ring.implicit": {
+        "name": "精製裂痕戒指",
+        "template": "+25%最大品質"
       }
     },
     "ja": {
@@ -118895,6 +119016,22 @@
       "modifier.dfae5a228af3ed2f": {
         "template": "スペルのクールダウン解消レートが{v0}%増加する",
         "name": "天才的な"
+      },
+      "base-audit.stalking-belt.implicit": {
+        "name": "忍び寄るベルト",
+        "template": "1個のチャームスロットを持つ\nこのアイテムはソケットされたアイテムからそれが靴にソケットされているかのように仮定してボーナスを獲得する"
+      },
+      "base-audit.grasping-ring.implicit": {
+        "name": "グラスピングリング",
+        "template": "このアイテムはソケットされたアイテムからそれが手袋にソケットされているかのように仮定してボーナスを獲得する"
+      },
+      "base-audit.breach-ring.implicit": {
+        "name": "ブリーチの指輪",
+        "template": "品質の最大値 +20%"
+      },
+      "base-audit.refined-breach-ring.implicit": {
+        "name": "洗練されたブリーチリング",
+        "template": "品質の最大値 +25%"
       }
     },
     "es": {
@@ -130605,6 +130742,22 @@
       "modifier.dfae5a228af3ed2f": {
         "template": "Los hechizos tienen la velocidad de recuperación del enfriamiento aumentada un {v0}%",
         "name": "ingenioso"
+      },
+      "base-audit.stalking-belt.implicit": {
+        "name": "Cinturón acechador",
+        "template": "Tiene 1 espacios para viales\nEste objeto gana bonificaciones de los objetos engarzados como si fuera un par de botas"
+      },
+      "base-audit.grasping-ring.implicit": {
+        "name": "Anillo atrapante",
+        "template": "Este objeto gana bonificaciones de los objetos engarzados como si fuera un par de guantes"
+      },
+      "base-audit.breach-ring.implicit": {
+        "name": "Anillo de fisura",
+        "template": "+20% a la calidad máxima"
+      },
+      "base-audit.refined-breach-ring.implicit": {
+        "name": "Anillo de fisura refinado",
+        "template": "+25% a la calidad máxima"
       }
     },
     "ru": {
@@ -142315,6 +142468,22 @@
       "modifier.dfae5a228af3ed2f": {
         "template": "{v0}% повышение скорости перезарядки чар",
         "name": "Хитроумный"
+      },
+      "base-audit.stalking-belt.implicit": {
+        "name": "Охотничий ремень",
+        "template": "Имеет 1 ячейки для оберегов\nЭтот предмет получает бонусы от размещаемых предметов как если бы был обувью"
+      },
+      "base-audit.grasping-ring.implicit": {
+        "name": "Цепкое кольцо",
+        "template": "Этот предмет получает бонусы от размещаемых предметов как если бы был перчатками"
+      },
+      "base-audit.breach-ring.implicit": {
+        "name": "Кольцо Разлома",
+        "template": "+20% к максимальному качеству"
+      },
+      "base-audit.refined-breach-ring.implicit": {
+        "name": "Очищенное кольцо Разлома",
+        "template": "+25% к максимальному качеству"
       }
     },
     "th": {
@@ -154025,6 +154194,22 @@
       "modifier.dfae5a228af3ed2f": {
         "template": "เวท มีความเร็วในการฟื้นฟูคูลดาวน์ เพิ่มขึ้น {v0}%",
         "name": "Ingenious"
+      },
+      "base-audit.stalking-belt.implicit": {
+        "name": "Stalking Belt",
+        "template": "มีช่องของขลัง 1 ช่อง\nรูของไอเทมนี้ ให้โบนัสจากไอเทมที่ใส่รูราวกับเป็นรูของ รองเท้า"
+      },
+      "base-audit.grasping-ring.implicit": {
+        "name": "Grasping Ring",
+        "template": "รูของไอเทมนี้ ให้โบนัสจากไอเทมที่ใส่รูราวกับเป็นรูของ ถุงมือ"
+      },
+      "base-audit.breach-ring.implicit": {
+        "name": "Breach Ring",
+        "template": "ค่าคุณภาพสูงสุด +20%"
+      },
+      "base-audit.refined-breach-ring.implicit": {
+        "name": "Refined Breach Ring",
+        "template": "ค่าคุณภาพสูงสุด +25%"
       }
     }
   }

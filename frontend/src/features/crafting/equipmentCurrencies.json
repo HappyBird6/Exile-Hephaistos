@@ -7639,6 +7639,29 @@
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
       ],
       "THE_RUNEFATHERS_ALLOY": ["equipment:suffix:alloy-retain-glory1"]
+    },
+    "Metadata/Items/Belts/FourBeltB1": {
+      "RUNIC_ALLOY": ["equipment:prefix:alloy-runic-ward-recharge-rate1"],
+      "PROTECTIVE_ALLOY": [
+        "equipment:prefix:alloy-recover-runic-ward-on-charm-use1"
+      ],
+      "SWIFT_ALLOY": ["equipment:suffix:alloy-flask-charges-per-second1"],
+      "SOVEREIGN_ALLOY": ["equipment:prefix:alloy-effect-of-resistance-mods1"]
+    },
+    "Metadata/Items/Rings/FourRingB6": {
+      "RUNIC_ALLOY": ["equipment:prefix:alloy-maximum-runic-ward1"],
+      "SWIFT_ALLOY": ["equipment:suffix:alloy-attack-speed-ring1"],
+      "SOVEREIGN_ALLOY": ["equipment:prefix:alloy-effect-of-resistance-mods1"]
+    },
+    "Metadata/Items/Rings/FourRingBreach": {
+      "RUNIC_ALLOY": ["equipment:prefix:alloy-maximum-runic-ward1"],
+      "SWIFT_ALLOY": ["equipment:suffix:alloy-attack-speed-ring1"],
+      "SOVEREIGN_ALLOY": ["equipment:prefix:alloy-effect-of-resistance-mods1"]
+    },
+    "Metadata/Items/Rings/FourRingBreach2": {
+      "RUNIC_ALLOY": ["equipment:prefix:alloy-maximum-runic-ward1"],
+      "SWIFT_ALLOY": ["equipment:suffix:alloy-attack-speed-ring1"],
+      "SOVEREIGN_ALLOY": ["equipment:prefix:alloy-effect-of-resistance-mods1"]
     }
   },
   "previousSnapshots": {

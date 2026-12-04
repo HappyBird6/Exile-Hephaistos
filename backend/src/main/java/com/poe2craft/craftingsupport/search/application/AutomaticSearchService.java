@@ -117,6 +117,10 @@ public final class AutomaticSearchService implements AutoCloseable {
   public static final String PRE_MERGE_GOAL_CATALOG =
       "hephaistos-goal-v1-80418b153a62c4d1d6d9d3abf4339444d153593a6c790f8cd9d3e85a919aae61";
 
+  /** 카탈로그 확장 직전 master에서 생성한 저장 결과의 목표 판본이다. */
+  public static final String PRE_EXPANSION_GOAL_CATALOG =
+      "hephaistos-goal-v1-aed8c24c6d07b2988db57821d5310ee8e71eef2d44f69b64870dd927e52e895e";
+
   /**
    * {@code AutomaticSearchService}에서 사용하는 입력의 불변 값이다.
    *
@@ -886,6 +890,7 @@ public final class AutomaticSearchService implements AutoCloseable {
                 || "goal-directed-milestone-graph-v17-strict-exalted"
                     .equals(saved.graph().version()))
             && (PRE_MERGE_GOAL_CATALOG.equals(saved.request().goal().catalogVersion())
+                || PRE_EXPANSION_GOAL_CATALOG.equals(saved.request().goal().catalogVersion())
                 || "approved-187-2026-11-18-first-chaos-v11"
                     .equals(saved.graph().identity().policyVersion())
                 || "approved-187-2026-11-18-exalted-fallback-v10"

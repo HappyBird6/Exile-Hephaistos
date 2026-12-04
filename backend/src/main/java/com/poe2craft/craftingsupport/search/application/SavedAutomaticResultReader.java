@@ -66,11 +66,20 @@ final class SavedAutomaticResultReader {
         jointVersion
             || "goal-directed-milestone-graph-v11-tier-laws".equals(graph.version())
             || "goal-directed-milestone-graph-v10-quality-goal".equals(graph.version());
+    var goalVersion = disk.request().goal().catalogVersion();
+    var baseId = disk.request().start().item().baseItemId();
+    boolean archivedInventory =
+        AutomaticSearchService.PRE_MERGE_GOAL_CATALOG.equals(goalVersion)
+            || AutomaticSearchService.PRE_EXPANSION_GOAL_CATALOG.equals(goalVersion);
+    var savedModel = graph.identity().model();
+    var currentModel = runtime.kernel().identity().model();
+    if (archivedInventory) {
+      savedModel = HistoricalWorkbenchModel.forBase(savedModel, baseId);
+      currentModel = HistoricalWorkbenchModel.forBase(currentModel, baseId);
+    }
     if (!graph.identity().catalogDigest().equals(runtime.kernel().identity().catalogDigest())
         || !HistoricalWorkbenchModel.matchesReadOnly(
-            graph.identity().model(),
-            runtime.kernel().identity().model(),
-            graph.identity().catalogDigest())
+            savedModel, currentModel, graph.identity().catalogDigest())
         || !LegacyAutomaticResultReader.sameGoal(graph.objective(), runtime.objective()))
       throw new PathSearchProtocol.Rejected(409, "RECALCULATION_REQUIRED");
     if (!AutomaticSearchService.VERSION.equals(disk.version())

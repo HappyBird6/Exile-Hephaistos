@@ -20696,6 +20696,111 @@
       "requiredDexterity": 0,
       "augmentSockets": null,
       "ordinarySocketMaximum": 2
+    },
+    "stalking-belt": {
+      "ruleVersion": "belt-workbench-perfect-essence-v1",
+      "ledgerVersion": "belt-unverified-numeric-assumptions-v1",
+      "numericModelStatus": "UNVERIFIED",
+      "source": "https://poe2db.tw/us/Stalking_Belt",
+      "projection": "EXPLICIT_AFFIX_WITH_SOURCE_VARIABLE_IMPLICIT",
+      "variableImplicit": "utility-belt:implicit:base",
+      "charmSlots": "SOURCE_PROPERTY_RANGE_WITH_FIXED_BREACH_STAT_PRESERVED",
+      "qualityMaximum": null,
+      "unsupported": [
+        "DIVINE",
+        "BLESSED",
+        "ARTIFICER",
+        "QUALITY_APPLICATION",
+        "PASTED_MAPPING",
+        "COMBAT"
+      ],
+      "baseItemId": "Metadata/Items/Belts/FourBeltB1",
+      "sourceSha256": "7c6e2eb66a4a59e10bb556439db2e664986089f4cba291c84e0a0208b56c8bd8",
+      "requiredCharacterLevel": 50,
+      "implicit": "stalking-belt:implicit:base",
+      "ordinarySocketMaximum": 2
+    },
+    "grasping-ring": {
+      "ruleVersion": "ring-workbench-perfect-essence-v1",
+      "ledgerVersion": "ring-unverified-numeric-assumptions-v1",
+      "numericModelStatus": "UNVERIFIED",
+      "source": "https://poe2db.tw/us/Grasping_Ring",
+      "projection": "EXPLICIT_AFFIX_WITH_SOURCE_VARIABLE_IMPLICIT",
+      "implicit": "grasping-ring:implicit:base",
+      "augmentSockets": null,
+      "qualityMaximum": 20,
+      "unsupported": [
+        "ARTIFICER",
+        "PASTED_MAPPING",
+        "COMBAT",
+        "DEFERRED_ALLOYS"
+      ],
+      "baseItemId": "Metadata/Items/Rings/FourRingB6",
+      "sourceSha256": "4bc76b13d35478f099345c6f755bc2858db1038396b6b11970b98de65715d643",
+      "requiredCharacterLevel": 40,
+      "implicitLocalities": [
+        {
+          "id": "base_lightning_damage_resistance_%",
+          "min": 20,
+          "max": 30,
+          "locality": "Global"
+        }
+      ],
+      "ordinarySocketMaximum": 1
+    },
+    "breach-ring": {
+      "ruleVersion": "ring-workbench-perfect-essence-v1",
+      "ledgerVersion": "ring-unverified-numeric-assumptions-v1",
+      "numericModelStatus": "UNVERIFIED",
+      "source": "https://poe2db.tw/us/Breach_Ring",
+      "projection": "EXPLICIT_AFFIX_WITH_SOURCE_VARIABLE_IMPLICIT",
+      "implicit": "breach-ring:implicit:base",
+      "augmentSockets": null,
+      "qualityMaximum": 20,
+      "unsupported": [
+        "ARTIFICER",
+        "PASTED_MAPPING",
+        "COMBAT",
+        "DEFERRED_ALLOYS"
+      ],
+      "baseItemId": "Metadata/Items/Rings/FourRingBreach",
+      "sourceSha256": "6a6a0138744ae001584395a11c53ed70ba87fd389d57fe912c98b523a77817a7",
+      "requiredCharacterLevel": 40,
+      "implicitLocalities": [
+        {
+          "id": "base_lightning_damage_resistance_%",
+          "min": 20,
+          "max": 30,
+          "locality": "Global"
+        }
+      ]
+    },
+    "refined-breach-ring": {
+      "ruleVersion": "ring-workbench-perfect-essence-v1",
+      "ledgerVersion": "ring-unverified-numeric-assumptions-v1",
+      "numericModelStatus": "UNVERIFIED",
+      "source": "https://poe2db.tw/us/Refined_Breach_Ring",
+      "projection": "EXPLICIT_AFFIX_WITH_SOURCE_VARIABLE_IMPLICIT",
+      "implicit": "refined-breach-ring:implicit:base",
+      "augmentSockets": null,
+      "qualityMaximum": 20,
+      "unsupported": [
+        "ARTIFICER",
+        "PASTED_MAPPING",
+        "COMBAT",
+        "DEFERRED_ALLOYS"
+      ],
+      "baseItemId": "Metadata/Items/Rings/FourRingBreach2",
+      "sourceSha256": "d9d46a8851f8d427734ab1f0f982a4a1f17f068636966bad4eff82391d1d7050",
+      "requiredCharacterLevel": 40,
+      "implicitLocalities": [
+        {
+          "id": "base_lightning_damage_resistance_%",
+          "min": 20,
+          "max": 30,
+          "locality": "Global"
+        }
+      ]
     }
   },
   "serviceScope": {

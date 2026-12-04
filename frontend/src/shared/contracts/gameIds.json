@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "identity": "game-ids-v1-2df2a3ae25ab2d817ae87ec25b5269f1bc50b7e9c4e5fa10ad404ba015cf835c",
+  "identity": "game-ids-v1-326cce7d3eeb62a7ba8339ed7450c520f12c4531b900a4277883103db5d05d72",
   "domains": {
     "actions": {
       "c0001": "ADAPTIVE_ALLOY",
@@ -1925,7 +1925,15 @@
       "b014f": "warmonger-greathelm",
       "b014g": "warrior-greathelm",
       "b014h": "wooden-club",
-      "b014i": "wrapped-greathelm"
+      "b014i": "wrapped-greathelm",
+      "b014j": "Metadata/Items/Belts/FourBeltB1",
+      "b014k": "Metadata/Items/Rings/FourRingB6",
+      "b014l": "Metadata/Items/Rings/FourRingBreach",
+      "b014m": "Metadata/Items/Rings/FourRingBreach2",
+      "b014n": "breach-ring",
+      "b014o": "grasping-ring",
+      "b014p": "refined-breach-ring",
+      "b014q": "stalking-belt"
     },
     "families": {
       "f0001": "AdditionalAmmo",
@@ -6041,7 +6049,11 @@
       "m02qq": "genesis:SpellManaCostEfficiency:prefix:42",
       "m02qr": "genesis:SpellManaCostEfficiency:prefix:53",
       "m02qs": "genesis:SpellManaCostEfficiency:prefix:64",
-      "m02qt": "genesis:SpellManaCostEfficiency:prefix:77"
+      "m02qt": "genesis:SpellManaCostEfficiency:prefix:77",
+      "m02qu": "breach-ring:implicit:base",
+      "m02qv": "grasping-ring:implicit:base",
+      "m02qw": "refined-breach-ring:implicit:base",
+      "m02qx": "stalking-belt:implicit:base"
     },
     "pseudos": {
       "p0001": "total_cold_resistance",
@@ -6377,7 +6389,9 @@
       "s008z": "reveal:AbyssModBeltUlamanPrefixLifeFlasksGainChargesPerSecond",
       "s0090": "reveal:AbyssModBootsAmanamuSuffixDodgeRollDistance",
       "s0091": "reveal:AbyssModRadiusJewelPrefixRegeneratePercentLifePerSecond",
-      "s0092": "spell_damage_+%_during_mana_flask_effect"
+      "s0092": "spell_damage_+%_during_mana_flask_effect",
+      "s0093": "local_item_benefit_socketable_as_if_boots",
+      "s0094": "local_item_benefit_socketable_as_if_gloves"
     },
     "tags": {
       "t0001": "ailment",

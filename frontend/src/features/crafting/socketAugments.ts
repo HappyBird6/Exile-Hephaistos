@@ -5,7 +5,7 @@ import type { Definition } from './craftingApi'
 import { observedAugmentEffects } from './augmentEffects'
 import { socketIsBound, visibleAugmentText } from './augmentRules'
 import { augmentData as data } from '../../shared/i18n/localeData'
-import { basePolicy } from './baseRegistry'
+import { augmentItemClass } from './baseRegistry'
 import { getLocale, translate } from '../../shared/i18n/i18n'
 import type { ItemCardLine } from './itemCardData'
 import { rulesetHeaders, verifyRulesetResponse } from './rulesetIdentity'
@@ -38,7 +38,7 @@ export const augmentName = (id: string) => {
 }
 export function augmentEffect(id: string, base: string): string | undefined {
   const a = augments.find((a) => a.id === id)
-  const effects = a?.effects[basePolicy(base)?.itemClass ?? '']
+  const effects = a?.effects[augmentItemClass(base)]
   const text = effects?.[getLocale()] ?? effects?.en
   return text ? visibleAugmentText(text) : text
 }
@@ -214,7 +214,7 @@ export function unidentifiedRuneEffects(
   state: ConcreteItem,
   definitions: Record<string, Definition> = {},
 ): ItemCardLine[] {
-  const itemClass = basePolicy(state.baseItemId)?.itemClass ?? ''
+  const itemClass = augmentItemClass(state.baseItemId)
   return observedAugmentEffects(state, false, definitions).map(
     (source, index) => {
       const text = source

@@ -63,12 +63,17 @@ export function verifiedCatalystQuality(
 ): boolean {
   if (!qualityShape(state.catalystQuality)) return false
   if (state.catalystQuality == null) return true
+  const policy = basePolicy(state.baseItemId)
   const cap = maximumQuality(state, definitions)
   return (
     catalystBase(state.baseItemId) &&
     cap !== null &&
     state.catalystQuality.amount <=
-      (basePolicy(state.baseItemId)?.maximumQualityBreach ? 40 : cap) +
+      Math.max(
+        cap,
+        (policy?.baseCatalystQualityMaximum ?? 20) +
+          (policy?.maximumQualityBreach ? 20 : 0),
+      ) +
         (state.qualityInfused ? 10 : 0)
   )
 }

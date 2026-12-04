@@ -730,7 +730,11 @@
       "solemn-maul",
       "heavy-greathammer",
       "sacred-maul",
-      "massive-greathammer"
+      "massive-greathammer",
+      "stalking-belt",
+      "grasping-ring",
+      "breach-ring",
+      "refined-breach-ring"
     ],
     "fracturing-orb": [
       "solar",
@@ -1453,7 +1457,11 @@
       "solemn-maul",
       "heavy-greathammer",
       "sacred-maul",
-      "massive-greathammer"
+      "massive-greathammer",
+      "stalking-belt",
+      "grasping-ring",
+      "breach-ring",
+      "refined-breach-ring"
     ],
     "divine-orb": [
       "solar",
@@ -2183,7 +2191,11 @@
       "solemn-maul",
       "heavy-greathammer",
       "sacred-maul",
-      "massive-greathammer"
+      "massive-greathammer",
+      "stalking-belt",
+      "grasping-ring",
+      "breach-ring",
+      "refined-breach-ring"
     ],
     "lesser-essence-of-the-body": [
       "solar",
@@ -2767,7 +2779,11 @@
       "noble-greathelm",
       "warmonger-greathelm",
       "masked-greathelm",
-      "paragon-greathelm"
+      "paragon-greathelm",
+      "stalking-belt",
+      "grasping-ring",
+      "breach-ring",
+      "refined-breach-ring"
     ],
     "lesser-essence-of-the-mind": [
       "solar",
@@ -3110,7 +3126,11 @@
       "noble-greathelm",
       "warmonger-greathelm",
       "masked-greathelm",
-      "paragon-greathelm"
+      "paragon-greathelm",
+      "stalking-belt",
+      "grasping-ring",
+      "breach-ring",
+      "refined-breach-ring"
     ],
     "lesser-essence-of-enhancement": [
       "stocky",
@@ -4327,7 +4347,11 @@
       "noble-greathelm",
       "warmonger-greathelm",
       "masked-greathelm",
-      "paragon-greathelm"
+      "paragon-greathelm",
+      "stalking-belt",
+      "grasping-ring",
+      "breach-ring",
+      "refined-breach-ring"
     ],
     "lesser-essence-of-sorcery": [
       "wand",
@@ -5091,7 +5115,11 @@
       "solemn-maul",
       "heavy-greathammer",
       "sacred-maul",
-      "massive-greathammer"
+      "massive-greathammer",
+      "stalking-belt",
+      "grasping-ring",
+      "breach-ring",
+      "refined-breach-ring"
     ],
     "greater-essence-of-the-body": [
       "solar",
@@ -5631,7 +5659,8 @@
       "noble-greathelm",
       "warmonger-greathelm",
       "masked-greathelm",
-      "paragon-greathelm"
+      "paragon-greathelm",
+      "stalking-belt"
     ],
     "greater-essence-of-battle": [
       "stocky",
@@ -5991,7 +6020,10 @@
       "dusk-ring",
       "gloam-ring",
       "penumbra-ring",
-      "tenebrous-ring"
+      "tenebrous-ring",
+      "grasping-ring",
+      "breach-ring",
+      "refined-breach-ring"
     ],
     "perfect-essence-of-enhancement": [
       "solar",
@@ -6771,7 +6803,11 @@
       "noble-greathelm",
       "warmonger-greathelm",
       "masked-greathelm",
-      "paragon-greathelm"
+      "paragon-greathelm",
+      "stalking-belt",
+      "grasping-ring",
+      "breach-ring",
+      "refined-breach-ring"
     ],
     "essence-of-horror": [
       "stocky"
@@ -7497,7 +7533,11 @@
       "solemn-maul",
       "heavy-greathammer",
       "sacred-maul",
-      "massive-greathammer"
+      "massive-greathammer",
+      "stalking-belt",
+      "grasping-ring",
+      "breach-ring",
+      "refined-breach-ring"
     ],
     "essence-of-the-breach": [
       "solar",
@@ -7541,7 +7581,10 @@
       "dusk-ring",
       "gloam-ring",
       "penumbra-ring",
-      "tenebrous-ring"
+      "tenebrous-ring",
+      "grasping-ring",
+      "breach-ring",
+      "refined-breach-ring"
     ],
     "perfect-essence-of-insulation": [
       "belt",
@@ -7557,7 +7600,8 @@
       "fine-belt",
       "invoking-belt",
       "sinew-belt",
-      "forking-belt"
+      "forking-belt",
+      "stalking-belt"
     ],
     "perfect-essence-of-thawing": [
       "helmet",
@@ -8088,7 +8132,10 @@
       "noble-greathelm",
       "warmonger-greathelm",
       "masked-greathelm",
-      "paragon-greathelm"
+      "paragon-greathelm",
+      "grasping-ring",
+      "breach-ring",
+      "refined-breach-ring"
     ],
     "lesser-essence-of-command": [
       "sceptre",
@@ -8434,7 +8481,11 @@
       "bandit-mace",
       "flanged-mace",
       "crown-mace",
-      "marauding-mace"
+      "marauding-mace",
+      "stalking-belt",
+      "grasping-ring",
+      "breach-ring",
+      "refined-breach-ring"
     ],
     "flesh-catalyst": [
       "solar",
@@ -8478,7 +8529,10 @@
       "dusk-ring",
       "gloam-ring",
       "penumbra-ring",
-      "tenebrous-ring"
+      "tenebrous-ring",
+      "grasping-ring",
+      "breach-ring",
+      "refined-breach-ring"
     ],
     "refined-flesh-catalyst": [
       "ruby",
@@ -9067,7 +9121,11 @@
       "noble-greathelm",
       "warmonger-greathelm",
       "masked-greathelm",
-      "paragon-greathelm"
+      "paragon-greathelm",
+      "stalking-belt",
+      "grasping-ring",
+      "breach-ring",
+      "refined-breach-ring"
     ],
     "essence-of-horror-gloves-and-boots": [
       "stocky",

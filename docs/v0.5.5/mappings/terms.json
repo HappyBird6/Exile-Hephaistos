@@ -6267,6 +6267,26 @@
       "id": "n00yt",
       "sourceKey": "Wrapped_Greathelm",
       "retired": false
+    },
+    {
+      "id": "n00yu",
+      "sourceKey": "Breach_Ring",
+      "retired": false
+    },
+    {
+      "id": "n00yv",
+      "sourceKey": "Grasping_Ring",
+      "retired": false
+    },
+    {
+      "id": "n00yw",
+      "sourceKey": "Refined_Breach_Ring",
+      "retired": false
+    },
+    {
+      "id": "n00yx",
+      "sourceKey": "Stalking_Belt",
+      "retired": false
     }
   ]
 }

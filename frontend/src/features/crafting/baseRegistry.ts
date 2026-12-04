@@ -14,6 +14,9 @@ export type BasePolicy = {
   socketExecutionMaximum: number | null
   divine: boolean
   itemClass?: string
+  augmentItemClass?: string
+  initialAugmentSockets?: number
+  baseCatalystQualityMaximum?: number
   sourcePropertyUnscaled?: boolean
   ruleVersion?: string
   ledgerVersion?: string
@@ -44,6 +47,21 @@ const legacyEntries = policies.legacy as Record<
   string,
   BasePolicy & { id: string; slug: string; initialText: string }
 >
+const policiesById = new Map<string, BasePolicy>()
+for (const legacy of Object.values(legacyEntries)) {
+  const itemClass =
+    legacy.itemClass ?? legacy.initialText.match(/^Item Class: (.+)/)?.[1]
+  policiesById.set(legacy.id, {
+    ...legacy,
+    ...(itemClass ? { itemClass } : {}),
+  })
+}
+for (const [key, base] of Object.entries(topEntries)) {
+  policiesById.set(base.id, {
+    ...familyPolicies[base.family]!,
+    ...topOverrides[key],
+  })
+}
 export const legacyBaseKeys = Object.keys(legacyEntries) as WorkbenchBaseKey[]
 export const baseSlugs = Object.fromEntries([
   ...Object.entries(topEntries).map(([key, base]) => [key, base.slug]),
@@ -60,17 +78,7 @@ export const baseTexts = Object.fromEntries([
   ]),
 ]) as Record<WorkbenchBaseKey, string>
 export function basePolicy(id: string): BasePolicy | undefined {
-  const top = Object.entries(topEntries).find(([, base]) => base.id === id)
-  if (top) return { ...familyPolicies[top[1].family]!, ...topOverrides[top[0]] }
-  const legacy = Object.values(legacyEntries).find((base) => base.id === id)
-  const itemClass =
-    legacy?.itemClass ?? legacy?.initialText.match(/^Item Class: (.+)/)?.[1]
-  return legacy
-    ? {
-        ...legacy,
-        ...(itemClass ? { itemClass } : {}),
-      }
-    : undefined
+  return policiesById.get(id)
 }
 export function baseClass(key: string): string {
   const top = topEntries[key]
@@ -80,6 +88,11 @@ export function baseClass(key: string): string {
     legacyEntries[key]?.initialText.match(/^Item Class: (.+)/)?.[1] ?? 'Amulet'
   )
 }
+export function augmentItemClass(baseId: string): string {
+  const policy = basePolicy(baseId)
+  return policy?.augmentItemClass ?? policy?.itemClass ?? ''
+}
+
 export function equipmentQualityTarget(
   baseId: string,
   itemClass = basePolicy(baseId)?.itemClass,

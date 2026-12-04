@@ -61,7 +61,8 @@ public final class SocketAugmentEffects {
 
   public static String visible(String text) {
     return text.replaceAll(
-            ",?\\s*(?:local maximum mods allowed \\+|display additional socketable mods for idols) \\[[^\\]]+\\]",
+            ",?\\s*(?:local maximum mods allowed \\+|display additional socketable mods for idols)"
+                + " \\[[^\\]]+\\]",
             "")
         .trim();
   }
@@ -127,7 +128,7 @@ public final class SocketAugmentEffects {
       for (var row : TEMPLATES.path(id).path(group)) {
         boolean matches = false;
         for (var itemClass : row.path("classes"))
-          if (itemClass.asText().equals(BaseRegistry.itemClass(base))) matches = true;
+          if (itemClass.asText().equals(BaseRegistry.augmentItemClass(base))) matches = true;
         if (!matches) continue;
         final double effectAmount = group.equals("ordinary") && structural(id) ? 1 : amount;
         for (var line : row.path("locales").path("en")) {

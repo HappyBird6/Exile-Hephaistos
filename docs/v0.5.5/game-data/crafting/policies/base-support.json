@@ -407,6 +407,22 @@
     },
     "tenebrous-ring": {
       "initializeImplicit": true
+    },
+    "stalking-belt": {
+      "augmentItemClass": "Boots",
+      "socketExecutionMaximum": 2,
+      "initialAugmentSockets": 2
+    },
+    "grasping-ring": {
+      "augmentItemClass": "Gloves",
+      "socketExecutionMaximum": 1,
+      "initialAugmentSockets": 1
+    },
+    "breach-ring": {
+      "baseCatalystQualityMaximum": 40
+    },
+    "refined-breach-ring": {
+      "baseCatalystQualityMaximum": 45
     }
   },
   "legacy": {

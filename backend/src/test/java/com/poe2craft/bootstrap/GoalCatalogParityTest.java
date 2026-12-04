@@ -95,6 +95,69 @@ class GoalCatalogParityTest {
     }
   }
 
+  /** 승인한 장신구의 홈·증강물 분류와 기폭제 상한을 실제 작업대에서 검증한다. */
+  @Test
+  void specialAccessoryBasesUseTheirOwnSocketsAndQuality() throws Exception {
+    var cfg = new CatalogConfiguration();
+    var catalog = cfg.itemCatalog(cfg.workbenchDefinitions());
+    var workbench =
+        cfg.workbenchService(catalog, cfg.workbenchSimulator(catalog, cfg.craftingEngine(catalog)));
+    var mapper = new ObjectMapper();
+    for (var key :
+        List.of("stalking-belt", "grasping-ring", "breach-ring", "refined-breach-ring")) {
+      var initial = workbench.initial(key, 82);
+      var bucket = initial.state();
+      var item =
+          new ItemState(
+              bucket.snapshotId(),
+              bucket.baseItemId(),
+              82,
+              bucket.rarity(),
+              bucket.implicits(),
+              List.of(),
+              bucket.conditions(),
+              initial.augmentSockets());
+      assertThat(item.implicits()).as(key).hasSize(1);
+      if (key.equals("stalking-belt") || key.equals("grasping-ring")) {
+        boolean belt = key.equals("stalking-belt");
+        int sockets = belt ? 2 : 1;
+        String compatible = belt ? "Soul_Core_of_Xopec" : "Soul_Core_of_Puhuarte";
+        String incompatible = belt ? "Soul_Core_of_Puhuarte" : "Soul_Core_of_Xopec";
+        assertThat(item.augmentSockets()).isEqualTo(sockets);
+        assertThat(com.poe2craft.shared.item.SocketAugments.supports(item.baseItemId(), compatible))
+            .isTrue();
+        assertThat(
+                com.poe2craft.shared.item.SocketAugments.supports(item.baseItemId(), incompatible))
+            .isFalse();
+        String poolRune = belt ? "Uhtreds_Sidereus" : "Katlas_Gloom";
+        assertThat(com.poe2craft.shared.item.AugmentCraftingRules.poolSources(item.baseItemId()))
+            .containsKey(poolRune);
+        var equipped =
+            com.poe2craft.shared.item.SocketAugments.install(item, sockets - 1, compatible);
+        assertThat(equipped.installedAugments()).hasSize(1);
+        assertThat(mapper.readValue(mapper.writeValueAsBytes(equipped), ItemState.class))
+            .isEqualTo(equipped);
+        assertThat(
+                workbench
+                    .baseSimulator(item)
+                    .availability(item, WorkbenchCurrency.ARTIFICER, Set.of())
+                    .available())
+            .isFalse();
+      } else {
+        int cap = key.equals("breach-ring") ? 40 : 45;
+        assertThat(initial.qualityLimit().maximumQuality()).isEqualTo(cap);
+        var applied =
+            workbench.apply(item, WorkbenchCurrency.CATALYST_REAVER, Set.of(), new Random(3));
+        assertThat(applied.applied()).isTrue();
+        assertThat(applied.state().catalystQuality().amount()).isEqualTo(cap);
+        assertThat(workbench.qualityDisplay(applied.state()).qualityLimit().maximumQuality())
+            .isEqualTo(cap);
+        assertThat(mapper.readValue(mapper.writeValueAsBytes(applied.state()), ItemState.class))
+            .isEqualTo(applied.state());
+      }
+    }
+  }
+
   @Test
   void bowReplayKeepsBothBoneOmensAndCompletesAfterDoubleExalt() {
     var cfg = new CatalogConfiguration();

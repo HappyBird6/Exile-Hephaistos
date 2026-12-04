@@ -1632,6 +1632,16 @@
       "id": "s0092",
       "sourceKey": "spell_damage_+%_during_mana_flask_effect",
       "retired": false
+    },
+    {
+      "id": "s0093",
+      "sourceKey": "local_item_benefit_socketable_as_if_boots",
+      "retired": false
+    },
+    {
+      "id": "s0094",
+      "sourceKey": "local_item_benefit_socketable_as_if_gloves",
+      "retired": false
     }
   ]
 }

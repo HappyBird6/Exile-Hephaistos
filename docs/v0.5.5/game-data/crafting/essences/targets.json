@@ -5362,6 +5362,10 @@
     "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace6Cruel": "essences-037",
     "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace7Cruel": "essences-037",
     "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace6Endgame": "essences-037",
-    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace7Endgame": "essences-037"
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace7Endgame": "essences-037",
+    "Metadata/Items/Belts/FourBeltB1": "essences-028",
+    "Metadata/Items/Rings/FourRingB6": "essences-024",
+    "Metadata/Items/Rings/FourRingBreach": "essences-024",
+    "Metadata/Items/Rings/FourRingBreach2": "essences-024"
   }
 }

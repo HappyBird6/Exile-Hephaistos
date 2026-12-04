@@ -49732,5 +49732,260 @@
         "ระยะของอาวุธ: 1.5"
       ]
     }
+  },
+  "stalking-belt": {
+    "key": "stalking-belt",
+    "family": "belts",
+    "pool": "stalking-belt",
+    "slug": "Stalking_Belt",
+    "id": "Metadata/Items/Belts/FourBeltB1",
+    "name": "Stalking Belt",
+    "sourceUrl": "https://poe2db.tw/us/Stalking_Belt",
+    "sourceSha256": "7c6e2eb66a4a59e10bb556439db2e664986089f4cba291c84e0a0208b56c8bd8",
+    "sourceTags": [
+      "belt"
+    ],
+    "armour": 0,
+    "strength": 0,
+    "requiredLevel": 50,
+    "maximumQuality": 0,
+    "implicitModifierId": "stalking-belt:implicit:base",
+    "implicitStats": [
+      {
+        "id": "local_charm_slots",
+        "min": 1,
+        "max": 1
+      },
+      {
+        "id": "local_item_benefit_socketable_as_if_boots",
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "implicitLocalities": [
+      {
+        "id": "local_charm_slots",
+        "min": 1,
+        "max": 1,
+        "locality": "Local"
+      },
+      {
+        "id": "local_item_benefit_socketable_as_if_boots",
+        "min": 1,
+        "max": 1,
+        "locality": "Local"
+      }
+    ],
+    "ordinarySocketMaximum": 2,
+    "requirements": {
+      "en": "Requires:  Level 50",
+      "ko": "요구 사항:  레벨 50",
+      "zh-CN": "需求：  等级 50",
+      "zh-TW": "需求:  等級 50",
+      "ja": "装備条件： レベル 50",
+      "es": "Requiere:  Nivel 50",
+      "ru": "Требуется:  Уровень 50",
+      "th": "ต้องการ:  เลเวล 50"
+    },
+    "sourceProperties": {
+      "en": [],
+      "ko": [],
+      "zh-CN": [],
+      "zh-TW": [],
+      "ja": [],
+      "es": [],
+      "ru": [],
+      "th": []
+    }
+  },
+  "grasping-ring": {
+    "key": "grasping-ring",
+    "family": "rings",
+    "pool": "grasping-ring",
+    "slug": "Grasping_Ring",
+    "id": "Metadata/Items/Rings/FourRingB6",
+    "name": "Grasping Ring",
+    "sourceUrl": "https://poe2db.tw/us/Grasping_Ring",
+    "sourceSha256": "4bc76b13d35478f099345c6f755bc2858db1038396b6b11970b98de65715d643",
+    "sourceTags": [
+      "ring"
+    ],
+    "armour": 0,
+    "evasion": 0,
+    "energyShield": 0,
+    "strength": 0,
+    "dexterity": 0,
+    "intelligence": 0,
+    "requiredLevel": 40,
+    "maximumQuality": 20,
+    "implicitModifierId": "grasping-ring:implicit:base",
+    "implicitStats": [
+      {
+        "id": "local_item_benefit_socketable_as_if_gloves",
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "implicitLocalities": [
+      {
+        "id": "local_item_benefit_socketable_as_if_gloves",
+        "min": 1,
+        "max": 1,
+        "locality": "Local"
+      }
+    ],
+    "affixLimits": {
+      "magicPrefixes": 1,
+      "magicSuffixes": 1,
+      "rarePrefixes": 3,
+      "rareSuffixes": 3
+    },
+    "ordinarySocketMaximum": 1,
+    "requirements": {
+      "en": "Requires:  Level 40",
+      "ko": "요구 사항:  레벨 40",
+      "zh-CN": "需求：  等级 40",
+      "zh-TW": "需求:  等級 40",
+      "ja": "装備条件： レベル 40",
+      "es": "Requiere:  Nivel 40",
+      "ru": "Требуется:  Уровень 40",
+      "th": "ต้องการ:  เลเวล 40"
+    },
+    "sourceProperties": {
+      "en": [],
+      "ko": [],
+      "zh-CN": [],
+      "zh-TW": [],
+      "ja": [],
+      "es": [],
+      "ru": [],
+      "th": []
+    }
+  },
+  "breach-ring": {
+    "key": "breach-ring",
+    "family": "rings",
+    "pool": "breach-ring",
+    "slug": "Breach_Ring",
+    "id": "Metadata/Items/Rings/FourRingBreach",
+    "name": "Breach Ring",
+    "sourceUrl": "https://poe2db.tw/us/Breach_Ring",
+    "sourceSha256": "6a6a0138744ae001584395a11c53ed70ba87fd389d57fe912c98b523a77817a7",
+    "sourceTags": [
+      "ring"
+    ],
+    "armour": 0,
+    "evasion": 0,
+    "energyShield": 0,
+    "strength": 0,
+    "dexterity": 0,
+    "intelligence": 0,
+    "requiredLevel": 40,
+    "maximumQuality": 40,
+    "implicitModifierId": "breach-ring:implicit:base",
+    "implicitStats": [
+      {
+        "id": "local_maximum_quality_+",
+        "min": 20,
+        "max": 20
+      }
+    ],
+    "implicitLocalities": [
+      {
+        "id": "local_maximum_quality_+",
+        "min": 20,
+        "max": 20,
+        "locality": "Local"
+      }
+    ],
+    "affixLimits": {
+      "magicPrefixes": 1,
+      "magicSuffixes": 1,
+      "rarePrefixes": 3,
+      "rareSuffixes": 3
+    },
+    "requirements": {
+      "en": "Requires:  Level 40",
+      "ko": "요구 사항:  레벨 40",
+      "zh-CN": "需求：  等级 40",
+      "zh-TW": "需求:  等級 40",
+      "ja": "装備条件： レベル 40",
+      "es": "Requiere:  Nivel 40",
+      "ru": "Требуется:  Уровень 40",
+      "th": "ต้องการ:  เลเวล 40"
+    },
+    "sourceProperties": {
+      "en": [],
+      "ko": [],
+      "zh-CN": [],
+      "zh-TW": [],
+      "ja": [],
+      "es": [],
+      "ru": [],
+      "th": []
+    }
+  },
+  "refined-breach-ring": {
+    "key": "refined-breach-ring",
+    "family": "rings",
+    "pool": "refined-breach-ring",
+    "slug": "Refined_Breach_Ring",
+    "id": "Metadata/Items/Rings/FourRingBreach2",
+    "name": "Refined Breach Ring",
+    "sourceUrl": "https://poe2db.tw/us/Refined_Breach_Ring",
+    "sourceSha256": "d9d46a8851f8d427734ab1f0f982a4a1f17f068636966bad4eff82391d1d7050",
+    "sourceTags": [
+      "ring"
+    ],
+    "armour": 0,
+    "evasion": 0,
+    "energyShield": 0,
+    "strength": 0,
+    "dexterity": 0,
+    "intelligence": 0,
+    "requiredLevel": 40,
+    "maximumQuality": 45,
+    "implicitModifierId": "refined-breach-ring:implicit:base",
+    "implicitStats": [
+      {
+        "id": "local_maximum_quality_+",
+        "min": 25,
+        "max": 25
+      }
+    ],
+    "implicitLocalities": [
+      {
+        "id": "local_maximum_quality_+",
+        "min": 25,
+        "max": 25,
+        "locality": "Local"
+      }
+    ],
+    "affixLimits": {
+      "magicPrefixes": 1,
+      "magicSuffixes": 1,
+      "rarePrefixes": 3,
+      "rareSuffixes": 3
+    },
+    "requirements": {
+      "en": "Requires:  Level 40",
+      "ko": "요구 사항:  레벨 40",
+      "zh-CN": "需求：  等级 40",
+      "zh-TW": "需求:  等級 40",
+      "ja": "装備条件： レベル 40",
+      "es": "Requiere:  Nivel 40",
+      "ru": "Требуется:  Уровень 40",
+      "th": "ต้องการ:  เลเวล 40"
+    },
+    "sourceProperties": {
+      "en": [],
+      "ko": [],
+      "zh-CN": [],
+      "zh-TW": [],
+      "ja": [],
+      "es": [],
+      "ru": [],
+      "th": []
+    }
   }
 }

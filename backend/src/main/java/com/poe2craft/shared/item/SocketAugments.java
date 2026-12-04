@@ -135,7 +135,8 @@ public final class SocketAugments {
     var policy = BaseRegistry.policy(base);
     if (id == null || policy == null || policy.socketExecutionMaximum() == null) return false;
     var entry = BY_ID.get(id);
-    return entry != null && entry.path("effects").path(policy.itemClass()).has("en");
+    return entry != null
+        && entry.path("effects").path(BaseRegistry.augmentItemClass(base)).has("en");
   }
 
   public static ItemState install(ItemState state, int slot, String id) {

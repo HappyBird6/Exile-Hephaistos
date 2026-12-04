@@ -13,46 +13,61 @@ import java.util.Arrays;
 import java.util.List;
 import java.util.zip.GZIPInputStream;
 
-/** The complete goal catalog used at 386b07b5, including the public reveal membership. */
+/** 저장 결과 전용 목표 카탈로그다. 각 보관본을 최초 조회 시 검증하고 읽는다. */
 final class PreMergeGoalCatalog {
   private PreMergeGoalCatalog() {}
 
-  static GoalFilterService service() {
-    return Snapshot.SERVICE;
+  /** 카탈로그 확장 이전에 사용한 정확한 목표 판본을 조회한다. */
+  static GoalFilterService service(String version) {
+    if (AutomaticSearchService.PRE_MERGE_GOAL_CATALOG.equals(version)) return PreMerge.SERVICE;
+    if (AutomaticSearchService.PRE_EXPANSION_GOAL_CATALOG.equals(version))
+      return PreExpansion.SERVICE;
+    return null;
   }
 
-  private static final class Snapshot {
-    private static final GoalFilterService SERVICE = load();
+  private static final class PreMerge {
+    static final GoalFilterService SERVICE =
+        load(
+            "386b07b5",
+            "98fecb957b9d6f729c96665a317e27c130fc13027a1588892c9c934b938ead67",
+            "reviewed-equipment-0.5.5-v21-c45485c057bb6529e34a19630d6b2749b735b994f5b9e18d7a663940a224c148",
+            AutomaticSearchService.PRE_MERGE_GOAL_CATALOG);
+  }
 
-    private static GoalFilterService load() {
-      try (var input =
-          new GZIPInputStream(
-              SealedResources.openArchive(
-                  "search-history/goal-catalog-386b07b5.json.gz",
-                  "98fecb957b9d6f729c96665a317e27c130fc13027a1588892c9c934b938ead67"))) {
-        var document = BundledJson.mapper().readValue(input, Document.class);
-        var catalogs =
-            document.bases().stream()
-                .map(
-                    base ->
-                        new ItemCatalog(
-                            base.metadata(),
-                            base.base(),
-                            Arrays.stream(base.modifierIndices())
-                                .mapToObj(document.modifiers()::get)
-                                .toList()))
-                .toList();
-        var index =
-            new GoalCatalogIndex(
-                catalogs,
-                document.definitions(),
-                "reviewed-equipment-0.5.5-v21-c45485c057bb6529e34a19630d6b2749b735b994f5b9e18d7a663940a224c148");
-        if (!index.version().equals(AutomaticSearchService.PRE_MERGE_GOAL_CATALOG))
-          throw new IllegalArgumentException("Pre-merge goal catalog signature differs");
-        return new GoalFilterService(index);
-      } catch (IOException invalid) {
-        throw new IllegalArgumentException("Cannot load pre-merge goal catalog", invalid);
-      }
+  private static final class PreExpansion {
+    static final GoalFilterService SERVICE =
+        load(
+            "68478951",
+            "fba6103cee67577bf51b9944f83b03b7cbf44e5acbfabd3f9ae791618152930b",
+            "reviewed-equipment-0.5.5-v21-0aff3f0137e01b12e12f13ef02ad8d14510790ebd28e3e93f674db293e614b71",
+            AutomaticSearchService.PRE_EXPANSION_GOAL_CATALOG);
+  }
+
+  /** 동일한 옵션은 한 번 저장하고 베이스별 순서대로 펼쳐 원래 색인 해시를 재현한다. */
+  private static GoalFilterService load(
+      String revision, String digest, String ruleset, String expectedVersion) {
+    try (var input =
+        new GZIPInputStream(
+            SealedResources.openArchive(
+                "search-history/goal-catalog-" + revision + ".json.gz", digest))) {
+      var document = BundledJson.mapper().readValue(input, Document.class);
+      var catalogs =
+          document.bases().stream()
+              .map(
+                  base ->
+                      new ItemCatalog(
+                          base.metadata(),
+                          base.base(),
+                          Arrays.stream(base.modifierIndices())
+                              .mapToObj(document.modifiers()::get)
+                              .toList()))
+              .toList();
+      var index = new GoalCatalogIndex(catalogs, document.definitions(), ruleset);
+      if (!index.version().equals(expectedVersion))
+        throw new IllegalArgumentException("Historical goal catalog signature differs");
+      return new GoalFilterService(index);
+    } catch (IOException invalid) {
+      throw new IllegalArgumentException("Cannot load historical goal catalog", invalid);
     }
   }
 

@@ -255,7 +255,7 @@ python docs/contracts/support-goal-filter-v1/verify_fixtures.py
 <!-- generated:public-contracts:start -->
 | 항목 | 현행 값 |
 |---|---|
-| 등록 베이스 | 729 |
+| 등록 베이스 | 733 |
 | UI 언어 | en, ko, zh-CN, zh-TW, ja, es, ru, th (기본 ko) |
 | 증강물 | 등록 289 / 선택 244 |
 | 화폐·징조 실행 정의 | 172 / 20 (보관함 표시 정책과 별개) |

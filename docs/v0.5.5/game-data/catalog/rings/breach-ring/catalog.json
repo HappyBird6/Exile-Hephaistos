@@ -1,0 +1,17 @@
+{
+  "metadata": {
+    "snapshotId": "poe2db-breach-ring-20261204-6a6a0138744ae001",
+    "retrievedAt": "2026-11-02T07:56:31.229Z",
+    "sourceRef": "src2240",
+    "weightPolicy": "POE2DB_AS_PUBLISHED",
+    "rawSha256": "504b72aa3d45ba8bc8793c17b1c4059a215a9ea50e63fdc5b1ffee08e65079f0",
+    "detailsSha256": "63e4b5cc5cca3967ed48042e89b73caace099d19ee348deb36324094bb23f357"
+  },
+  "modifierPool": "default",
+  "implicitModifiers": [
+    {
+      "index": 0,
+      "ref": "breach-ring:implicit:base"
+    }
+  ]
+}

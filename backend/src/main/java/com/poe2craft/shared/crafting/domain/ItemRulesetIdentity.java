@@ -60,6 +60,12 @@ public final class ItemRulesetIdentity {
           "" + policy.divine(),
           "" + policy.sourcePropertyUnscaled(),
           "" + policy.rareOnly());
+      if (policy.augmentItemClass() != null)
+        parts.add("augment-class:" + policy.augmentItemClass());
+      if (policy.initialAugmentSockets() != null)
+        parts.add("initial-sockets:" + policy.initialAugmentSockets());
+      if (policy.baseCatalystQualityMaximum() != null)
+        parts.add("base-catalyst-quality:" + policy.baseCatalystQualityMaximum());
     }
     catalog.modifiers().values().stream()
         .sorted(Comparator.comparing(d -> d.id()))

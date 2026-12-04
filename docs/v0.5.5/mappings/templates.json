@@ -14637,6 +14637,26 @@
       "id": "x029b",
       "sourceKey": "modifier.ffad762ad025800a",
       "retired": false
+    },
+    {
+      "id": "x029c",
+      "sourceKey": "base-audit.breach-ring.implicit",
+      "retired": false
+    },
+    {
+      "id": "x029d",
+      "sourceKey": "base-audit.grasping-ring.implicit",
+      "retired": false
+    },
+    {
+      "id": "x029e",
+      "sourceKey": "base-audit.refined-breach-ring.implicit",
+      "retired": false
+    },
+    {
+      "id": "x029f",
+      "sourceKey": "base-audit.stalking-belt.implicit",
+      "retired": false
     }
   ]
 }

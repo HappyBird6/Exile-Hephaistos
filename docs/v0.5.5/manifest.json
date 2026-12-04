@@ -7,20 +7,20 @@
     {
       "path": "mappings/bases.json",
       "domain": "bases",
-      "count": 1458,
-      "sha256": "0393303c76e07e571f9f0be06a7fe59cb410cc338d22dfd96244527f4aef4fb7"
+      "count": 1466,
+      "sha256": "5d75625acf908f73caa1edf8d2910fbedd97fb47bb2c04c242bd57a8a1815ac7"
     },
     {
       "path": "mappings/modifiers.json",
       "domain": "modifiers",
-      "count": 3557,
-      "sha256": "6eb80ac8ce934e5a451955971e7000647cf061c0f7abe048b01613ac170d0b92"
+      "count": 3561,
+      "sha256": "d234ed8a2fcd5771c16fcf51794a49aeade01af7c7348d3ca262655a8718f0b7"
     },
     {
       "path": "mappings/stats.json",
       "domain": "stats",
-      "count": 326,
-      "sha256": "c00d7ae18c4790aeda6f87669569361c8e436b17f4aa5b1fdfaaed37c2c3652f"
+      "count": 328,
+      "sha256": "0866145c0f6af70794f4fe8ddaa3fbf2ee38915e4f58af1c87379892bb8ebb22"
     },
     {
       "path": "mappings/materials.json",
@@ -73,14 +73,14 @@
     {
       "path": "mappings/terms.json",
       "domain": "terms",
-      "count": 1253,
-      "sha256": "e970014bfd8ee25fadd52f1a7c50e9aea08d85d14d2fd230e7266967be3ea802"
+      "count": 1257,
+      "sha256": "a137621fa2685627b23102dfbf6e198ce9615d6cd5541ce586f32cde589a8edd"
     },
     {
       "path": "mappings/templates.json",
       "domain": "templates",
-      "count": 2927,
-      "sha256": "d27afed3dffb754b5b596ddcf33913bf2a6c4d18e3dfe9e402f0dae06a669a78"
+      "count": 2931,
+      "sha256": "88d3ad2484cc31d48a6104093a591455e37a8a76abdc84a1286f35abc91335ff"
     },
     {
       "path": "mappings/messages.json",
@@ -92,7 +92,7 @@
   "resources": [
     {
       "path": "game-data/assets/base-images.json",
-      "sha256": "00abfd9c73ae116c407b9a0a4eedba7b53c6f95ea75d1dbd32cc49e3c34ad6ad"
+      "sha256": "88b6b8c29878c3d3098cffb137acdd18d3b1794adabf76f0fbdb896a34eff798"
     },
     {
       "path": "game-data/catalog/amulets/absent-amulet/base.json",
@@ -389,6 +389,14 @@
     {
       "path": "game-data/catalog/belts/sinew-belt/catalog.json",
       "sha256": "728b656efdb67fdf8f329652a7ada1b78570d35033e626785c2d13e371afcfe2"
+    },
+    {
+      "path": "game-data/catalog/belts/stalking-belt/base.json",
+      "sha256": "ccdf1216dc34633748ea9d84b0c6637f9b84204fa03afbbd5f4a37af6e29e056"
+    },
+    {
+      "path": "game-data/catalog/belts/stalking-belt/catalog.json",
+      "sha256": "b23f8d491ee36501b75788374deb2d856c54ca8c8780a30b840aff516d41ce86"
     },
     {
       "path": "game-data/catalog/belts/utility-belt/base.json",
@@ -4927,6 +4935,14 @@
       "sha256": "7eb5835c2459c7a8b6fa5f5f14223974db15643a244acd3d0ad236ba0cb901cf"
     },
     {
+      "path": "game-data/catalog/rings/breach-ring/base.json",
+      "sha256": "17ca59075a275b150d7de7d06486c1a446f74a746b7631e290ee7133d46297ef"
+    },
+    {
+      "path": "game-data/catalog/rings/breach-ring/catalog.json",
+      "sha256": "4606db9fd84560184e22441163cc9fd18a4d1e3f900d99a96e615912d5ae70df"
+    },
+    {
       "path": "game-data/catalog/rings/dusk-ring/base.json",
       "sha256": "815d4f841cf160ffe2d54769dbefd19288ff0bcd968e25e0e484c66913e544b7"
     },
@@ -4957,6 +4973,14 @@
     {
       "path": "game-data/catalog/rings/gold-ring/catalog.json",
       "sha256": "1c58207cbe1a174db04dfd3ef69752cccb9b9efaec017e032235707047348f86"
+    },
+    {
+      "path": "game-data/catalog/rings/grasping-ring/base.json",
+      "sha256": "ee31a9a0c817d5010183d3828e07e993042a8eece9f28c1b6c11b127087068dc"
+    },
+    {
+      "path": "game-data/catalog/rings/grasping-ring/catalog.json",
+      "sha256": "3b11ccd4dfad53da039277b798bc23f97c98a1b1d9dd3d51e04aae65eb5a39f8"
     },
     {
       "path": "game-data/catalog/rings/iron-ring/base.json",
@@ -5029,6 +5053,14 @@
     {
       "path": "game-data/catalog/rings/prismatic-ring/catalog.json",
       "sha256": "b22460240c1926a3f94efe951bc926714f7f216137319e83d9e7c83571f707fa"
+    },
+    {
+      "path": "game-data/catalog/rings/refined-breach-ring/base.json",
+      "sha256": "8298cd048765ff67301eb4839e327f2300ad9c135f3c9787e8bdc47217f022dd"
+    },
+    {
+      "path": "game-data/catalog/rings/refined-breach-ring/catalog.json",
+      "sha256": "2b78d3b1e0ff69a122d9cf61a278e0df8d548485dfe18bcbfd4045dd21ae4edf"
     },
     {
       "path": "game-data/catalog/rings/ruby-ring-ring/base.json",
@@ -6088,7 +6120,7 @@
     },
     {
       "path": "game-data/crafting/alloys/targets.json",
-      "sha256": "88d6a68f759b08a038c1ba3308c0e7741e2b693b27e0e228ec1eb3de426fa8bc"
+      "sha256": "7f2329de616c51f5f6c2bb61830234a7b422154ba34c8ba0800967de38f70bda"
     },
     {
       "path": "game-data/crafting/augments/items.json",
@@ -6096,7 +6128,7 @@
     },
     {
       "path": "game-data/crafting/augments/rules.json",
-      "sha256": "30be46082702f11376c354ec6d1f40cde3d9ad57b0157c2a0e5f4a31e15bf579"
+      "sha256": "80d828573b91eaaf6990de7e180a7a666ef7eef0146fc4f95c17e3e3261406c7"
     },
     {
       "path": "game-data/crafting/automatic-currency-policy-v1.json",
@@ -6104,7 +6136,7 @@
     },
     {
       "path": "game-data/crafting/essences/targets.json",
-      "sha256": "616dbfcd6bac5cb21810f2194424f1b1b0138a1fa54bac822da7afbaa16a275d"
+      "sha256": "b1ee341cd46d52b979c311e3d87dc31b33e0f23a83998b1a1098bc924c6b7037"
     },
     {
       "path": "game-data/crafting/goalfilter/base-inventory-v5-readonly.json",
@@ -6164,7 +6196,7 @@
     },
     {
       "path": "game-data/crafting/policies/base-support.json",
-      "sha256": "b0b65525f61495cff55b2badb8b39e7491489fcd9c899ed60bf331de827cef15"
+      "sha256": "40f4af78daf836c29f873a889e8238b6115c4cccfd919480dc52cd18abaa4ce0"
     },
     {
       "path": "game-data/crafting/policies/catalog-compatibility.json",
@@ -6176,7 +6208,7 @@
     },
     {
       "path": "game-data/crafting/registry-v2.json",
-      "sha256": "96e34159cc7a1bb3e5a3c65f101e0f51127109f0254d47a2c02dd499566d3ddb"
+      "sha256": "87775f1d0a65c79abba4ffec322888b0444765c3fca4dd4a147750c37e90c832"
     },
     {
       "path": "game-data/crafting/reveal/held-options.json",
@@ -6184,15 +6216,15 @@
     },
     {
       "path": "game-data/crafting/reveal/options.json",
-      "sha256": "037f7edc8ed711d11111f9988b09def82de37336af46c7ab5f4c3fa81cd1072f"
+      "sha256": "b1e9d95024f743364233df54a9be84c3995ebe8a703a0ae9a3fdbb7d81225dc4"
     },
     {
       "path": "game-data/crafting/ruleset-v1.json",
-      "sha256": "31cd05ff20820bd93dbfe376ccd616eb9b9e17f3111549018ea6a73493d37546"
+      "sha256": "555c619d706c6babca0c2941e910fe6804a6103a7e9f793cb1c45a43f38cd66e"
     },
     {
       "path": "game-data/crafting/supported-base-sets-v1.json",
-      "sha256": "094bd95721d252bf5804e8edd79a0594a0c8ee6cbed1589de28b9f096fa2d87f"
+      "sha256": "0cbe0358f5ece214231ef6cdb5bff4de650cfcd4cf40e87fa9eb93d46d1aa69f"
     },
     {
       "path": "game-data/crafting/workbench-definitions-v1.json",
@@ -6208,7 +6240,7 @@
     },
     {
       "path": "game-data/modifiers/belts.json",
-      "sha256": "dce15974bdb835f14b0997c74b7bf1e91d73d28c2c34a853b869b27bfcba5a4f"
+      "sha256": "aee02942c150817dcfb6b8eda20cdd5437915d7c552161004cf92465b28c5775"
     },
     {
       "path": "game-data/modifiers/body-armours.json",
@@ -6256,7 +6288,7 @@
     },
     {
       "path": "game-data/modifiers/rings.json",
-      "sha256": "b896a3507b16e6f4e02aea838e33d46370aba5bcdf34598055d68c0d0387aca6"
+      "sha256": "fcc3517eb75d7d50c21b6fd8e963c7506e6f71c60dbcee3e8c6a4a50f92403d1"
     },
     {
       "path": "game-data/modifiers/sceptres.json",
@@ -6292,7 +6324,7 @@
     },
     {
       "path": "game-data/sources.json",
-      "sha256": "39e3e708cf1ac900349a400199a1d4e8b8754ad78f3ae9a521b7e4795a49c54b"
+      "sha256": "014b3de69f4e2eb6dc00d23b572626ec3780f3495d94eff488e53055ab47d84d"
     },
     {
       "path": "i18n/augmentDisplay.json",
@@ -6316,7 +6348,7 @@
     },
     {
       "path": "i18n/catalog/bases.json",
-      "sha256": "38c18c4c31d96e19c0476025f80129983eb87324ccf10deb73fa433f2aebdd25"
+      "sha256": "12269f5f2f36845ba6eb956d62c12de9d1db11bc7993c95e64f30379ed243057"
     },
     {
       "path": "i18n/catalog/legacy-initial-text.json",
@@ -6324,11 +6356,11 @@
     },
     {
       "path": "i18n/catalog/modifiers.en.json",
-      "sha256": "a6a882668116c0c7b76ce4063b1402f8658cc144b749e57ce5c1aa10b069d17d"
+      "sha256": "90bf57f34d0dca331741054f8d0ca0d4eefcab1b60272dd53fd630d96aaf7cad"
     },
     {
       "path": "i18n/gameTerms.json",
-      "sha256": "97f3c4c032c7c0c096aa0000c3b54370a290de5ef0c64884c5e8ee480518c198"
+      "sha256": "9db580334fff80e768e3a04da305a8a49a9f2ed039e57f70767a8ba29a2b52db"
     },
     {
       "path": "i18n/itemClassNames.json",
@@ -6344,7 +6376,7 @@
     },
     {
       "path": "i18n/modifierTemplates.json",
-      "sha256": "efa3890bc6b06a6639a6373e05a10830ef83e4eae0912991d8ff78871d8fdb63"
+      "sha256": "a8dbe2390701e737cb75d607c4d64895178d5d8b67ce0375e6032705d7a448c4"
     }
   ],
   "generated": [
@@ -6490,7 +6522,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/augment-crafting.json",
-      "sha256": "e396184bfa61c226a489d44f0bd843060ad5ed7a840d105761f980e38c8ae425"
+      "sha256": "edbcf9c4f8742aa64225ea0b26099d90541919985e1600d1416e4501e2dabfde"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/augment-effect-templates.json",
@@ -6570,7 +6602,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/base-policies.json",
-      "sha256": "f6ea033983590aae1a12b2befec271a179c8734e8e9a0abdbf99e985834e145d"
+      "sha256": "57ca6d01a5932eb5b62f1fc3aab6bfa0ca4c2a6425b168e55f9ea1174e502930"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/bastion-sabatons/catalog.json",
@@ -6687,6 +6719,10 @@
     {
       "runtimePath": "backend/src/main/resources/catalog/braided-cuffs/catalog.json",
       "sha256": "24c54702255232bc07fd4bd30663a3ea0cf550d44efff582d1deb530de92ebd2"
+    },
+    {
+      "runtimePath": "backend/src/main/resources/catalog/breach-ring/catalog.json",
+      "sha256": "a83b10124341dd3d9e3fc55cf898a4aef37b7016c2c8a9c170ddf3a6137c4b17"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/brigand-mace/catalog.json",
@@ -7198,7 +7234,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/equipment-currencies.json",
-      "sha256": "ebca3b021afe7cb67fdb2385fbd3fd786795a537247260022866ea7bc6ef7892"
+      "sha256": "5d74b0077a3b69f96e9839829940b82535045735e96387c6c356e2eae3d1e54d"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/esoteric-crossbow/catalog.json",
@@ -7503,6 +7539,10 @@
     {
       "runtimePath": "backend/src/main/resources/catalog/grand-targe/catalog.json",
       "sha256": "67cf67aaebde9e34962e6f79a5765b943cbffd91d6894071865659a79f1521dd"
+    },
+    {
+      "runtimePath": "backend/src/main/resources/catalog/grasping-ring/catalog.json",
+      "sha256": "c2627edf464015c24da582eaf621f35629a594cdd4cc3e04967a83c53c4adf3e"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/greatbow/catalog.json",
@@ -7934,7 +7974,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/manual-reveal.json",
-      "sha256": "9d386b747e38c1d7ca4a759ad127808fcc044cd4ddd9998014988bb4109dafc9"
+      "sha256": "94fb16bfc54ca56dd94f40efbe4d747175e8eaa43ea3cf33bf4de3b4096bf80c"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/marabout-garb/catalog.json",
@@ -8327,6 +8367,10 @@
     {
       "runtimePath": "backend/src/main/resources/catalog/refined-bracers/catalog.json",
       "sha256": "c2180babd58ad445e76fd7037ee8161465c551e2a9eff1a009d806f00ab994b2"
+    },
+    {
+      "runtimePath": "backend/src/main/resources/catalog/refined-breach-ring/catalog.json",
+      "sha256": "f961be418ddcaf7ac9dfc2be197607c99b7774baff22dac63d4e8dcc43a881f5"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/reflecting-staff/catalog.json",
@@ -8797,6 +8841,10 @@
       "sha256": "3a355d2249cb918075265edcfb236817334e1abc6b1737fddffea1508006138b"
     },
     {
+      "runtimePath": "backend/src/main/resources/catalog/stalking-belt/catalog.json",
+      "sha256": "7513a57b12f1b1e06cd388cdf3368fbe8e46c1094ea893a9299bda48c7c78fda"
+    },
+    {
       "runtimePath": "backend/src/main/resources/catalog/stalking-bracers/catalog.json",
       "sha256": "54e72852da2c962733dc0c4eb20a3731246616be14fb4878661cb6dcc71504c4"
     },
@@ -9014,11 +9062,11 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/top-base-essences.json",
-      "sha256": "f9027953f00c3ae771d95338799bcf9e2af4fa0ec1623919fc487af771094118"
+      "sha256": "a553dfc072db764c52cdcc40fba6b76b050fdbe24e2d706024e6e8d43f1cf6d4"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/top-bases.json",
-      "sha256": "b31d39f035e8bed22a36009d2601c14df7940358f63c0d407af8ae5bd17c937b"
+      "sha256": "594e747d553be7634e08ef1b60eb392c99f2006a3a76cd8be7c66353de29eea6"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/topaz-ring/catalog.json",
@@ -9410,23 +9458,23 @@
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/registry-v2.json",
-      "sha256": "81a80ff4149984e70439739c45f0d10140cc7195a183547b29913ff408e9f027"
+      "sha256": "3f996476ca72b8963f07b4fd77c28b5f0c73ecc399846e8f18381b40a77c3855"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/ruleset-v1.json",
-      "sha256": "31cd05ff20820bd93dbfe376ccd616eb9b9e17f3111549018ea6a73493d37546"
+      "sha256": "555c619d706c6babca0c2941e910fe6804a6103a7e9f793cb1c45a43f38cd66e"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/supported-base-sets-v1.json",
-      "sha256": "094bd95721d252bf5804e8edd79a0594a0c8ee6cbed1589de28b9f096fa2d87f"
+      "sha256": "0cbe0358f5ece214231ef6cdb5bff4de650cfcd4cf40e87fa9eb93d46d1aa69f"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/workbench-definitions-v1.json",
-      "sha256": "1d498464887c93491fd081638353aa248df27eba2f0dd44fa28ca0ec2ea2198b"
+      "sha256": "e1b124a02b7bc1f6b2e6fc919cdd47e2d705946c8c2eca22bfbef0afe74d2590"
     },
     {
       "runtimePath": "frontend/src/features/crafting/base-picker/baseImageSources.json",
-      "sha256": "00abfd9c73ae116c407b9a0a4eedba7b53c6f95ea75d1dbd32cc49e3c34ad6ad"
+      "sha256": "88b6b8c29878c3d3098cffb137acdd18d3b1794adabf76f0fbdb896a34eff798"
     },
     {
       "runtimePath": "frontend/src/features/crafting/basicJewelDefinitions.json",
@@ -9438,7 +9486,7 @@
     },
     {
       "runtimePath": "frontend/src/features/crafting/manualRevealDefinitions.json",
-      "sha256": "384ea51571eddd5bdf420ff510aa4fe07892f53e8711d6835264c918c041c3b3"
+      "sha256": "4b9514de659d1909d46fbe6f40af088d13b5ac8c6ba3c1199858aadb76bf6f4d"
     },
     {
       "runtimePath": "frontend/src/features/crafting/materialTargetClasses.json",
@@ -9450,7 +9498,7 @@
     },
     {
       "runtimePath": "frontend/src/features/crafting/materialVerification.json",
-      "sha256": "765a0aad0ab3f51e59bd579d142e6a7872081f79200b769440bf8dc8ea8db585"
+      "sha256": "082f90c984f22661e913628d29657d46cc71c4db8e10dd466aafba6fbd4f6175"
     },
     {
       "runtimePath": "frontend/src/features/crafting/routeMaterialKinds.json",
@@ -9466,7 +9514,7 @@
     },
     {
       "runtimePath": "frontend/src/shared/i18n/gameTerms.json",
-      "sha256": "97f3c4c032c7c0c096aa0000c3b54370a290de5ef0c64884c5e8ee480518c198"
+      "sha256": "9db580334fff80e768e3a04da305a8a49a9f2ed039e57f70767a8ba29a2b52db"
     },
     {
       "runtimePath": "frontend/src/shared/i18n/itemClassNames.json",
@@ -9478,7 +9526,7 @@
     },
     {
       "runtimePath": "frontend/src/shared/i18n/modifierTemplates.json",
-      "sha256": "efa3890bc6b06a6639a6373e05a10830ef83e4eae0912991d8ff78871d8fdb63"
+      "sha256": "a8dbe2390701e737cb75d607c4d64895178d5d8b67ce0375e6032705d7a448c4"
     }
   ]
 }

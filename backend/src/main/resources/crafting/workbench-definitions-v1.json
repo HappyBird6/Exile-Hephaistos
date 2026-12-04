@@ -68465,6 +68465,367 @@
           "stocky-mitts:suffix:essence-abyssal-mark"
         ]
       }
+    },
+    "Metadata/Items/Belts/FourBeltB1": {
+      "fixed": {
+        "LESSER_ESSENCE_BODY": [
+          "rawhide-belt:prefix:sanguine"
+        ],
+        "LESSER_ESSENCE_MIND": [
+          "rawhide-belt:prefix:azure"
+        ],
+        "LESSER_ESSENCE_RUIN": [
+          "rawhide-belt:suffix:of-the-lost"
+        ],
+        "LESSER_ESSENCE_INFINITE": [
+          "rawhide-belt:suffix:of-the-wrestler"
+        ],
+        "ESSENCE_BODY": [
+          "rawhide-belt:prefix:rotund"
+        ],
+        "ESSENCE_MIND": [
+          "rawhide-belt:prefix:aqua"
+        ],
+        "ESSENCE_RUIN": [
+          "rawhide-belt:suffix:of-banishment"
+        ],
+        "ESSENCE_INFINITE": [
+          "rawhide-belt:suffix:of-the-lion"
+        ],
+        "GREATER_ESSENCE_BODY": [
+          "rawhide-belt:prefix:virile"
+        ],
+        "GREATER_ESSENCE_MIND": [
+          "rawhide-belt:prefix:opalescent"
+        ],
+        "GREATER_ESSENCE_RUIN": [
+          "rawhide-belt:suffix:of-expulsion"
+        ],
+        "GREATER_ESSENCE_INFINITE": [
+          "rawhide-belt:suffix:of-the-goliath"
+        ],
+        "LESSER_ESSENCE_INSULATION": [
+          "rawhide-belt:suffix:of-the-salamander"
+        ],
+        "ESSENCE_INSULATION": [
+          "rawhide-belt:suffix:of-the-kiln"
+        ],
+        "GREATER_ESSENCE_INSULATION": [
+          "rawhide-belt:suffix:of-the-volcano"
+        ],
+        "LESSER_ESSENCE_THAWING": [
+          "rawhide-belt:suffix:of-the-penguin"
+        ],
+        "ESSENCE_THAWING": [
+          "rawhide-belt:suffix:of-the-yeti"
+        ],
+        "GREATER_ESSENCE_THAWING": [
+          "rawhide-belt:suffix:of-the-polar-bear"
+        ],
+        "LESSER_ESSENCE_GROUNDING": [
+          "rawhide-belt:suffix:of-the-squall"
+        ],
+        "ESSENCE_GROUNDING": [
+          "rawhide-belt:suffix:of-the-thunderhead"
+        ],
+        "GREATER_ESSENCE_GROUNDING": [
+          "rawhide-belt:suffix:of-the-maelstrom"
+        ]
+      },
+      "replacements": {
+        "PERFECT_ESSENCE_INSULATION": [
+          "rawhide-belt:suffix:essence-fire-damage-recouped-as-life"
+        ],
+        "ESSENCE_ABYSS": [
+          "stocky-mitts:prefix:essence-abyssal-mark",
+          "stocky-mitts:suffix:essence-abyssal-mark"
+        ],
+        "ESSENCE_HYSTERIA": [
+          "belt:suffix:essence-hysteria-stun-threshold"
+        ]
+      }
+    },
+    "Metadata/Items/Rings/FourRingB6": {
+      "fixed": {
+        "LESSER_ESSENCE_BODY": [
+          "iron-ring:prefix:healthy"
+        ],
+        "LESSER_ESSENCE_MIND": [
+          "iron-ring:prefix:azure"
+        ],
+        "LESSER_ESSENCE_RUIN": [
+          "iron-ring:suffix:of-the-lost"
+        ],
+        "LESSER_ESSENCE_INFINITE": [
+          "iron-ring:suffix:of-the-wrestler",
+          "iron-ring:suffix:of-the-lynx",
+          "iron-ring:suffix:of-the-student"
+        ],
+        "ESSENCE_BODY": [
+          "iron-ring:prefix:robust"
+        ],
+        "ESSENCE_MIND": [
+          "iron-ring:prefix:opalescent"
+        ],
+        "ESSENCE_RUIN": [
+          "iron-ring:suffix:of-banishment"
+        ],
+        "ESSENCE_INFINITE": [
+          "iron-ring:suffix:of-the-lion",
+          "iron-ring:suffix:of-the-falcon",
+          "iron-ring:suffix:of-the-augur"
+        ],
+        "GREATER_ESSENCE_MIND": [
+          "iron-ring:prefix:gentian"
+        ],
+        "GREATER_ESSENCE_RUIN": [
+          "iron-ring:suffix:of-expulsion"
+        ],
+        "GREATER_ESSENCE_INFINITE": [
+          "iron-ring:suffix:of-the-goliath",
+          "iron-ring:suffix:of-the-leopard",
+          "iron-ring:suffix:of-the-sage"
+        ],
+        "LESSER_ESSENCE_INSULATION": [
+          "iron-ring:suffix:of-the-salamander"
+        ],
+        "ESSENCE_INSULATION": [
+          "iron-ring:suffix:of-the-kiln"
+        ],
+        "GREATER_ESSENCE_INSULATION": [
+          "iron-ring:suffix:of-the-volcano"
+        ],
+        "LESSER_ESSENCE_THAWING": [
+          "iron-ring:suffix:of-the-penguin"
+        ],
+        "ESSENCE_THAWING": [
+          "iron-ring:suffix:of-the-yeti"
+        ],
+        "GREATER_ESSENCE_THAWING": [
+          "iron-ring:suffix:of-the-polar-bear"
+        ],
+        "LESSER_ESSENCE_GROUNDING": [
+          "iron-ring:suffix:of-the-squall"
+        ],
+        "ESSENCE_GROUNDING": [
+          "iron-ring:suffix:of-the-thunderhead"
+        ],
+        "GREATER_ESSENCE_GROUNDING": [
+          "iron-ring:suffix:of-the-maelstrom"
+        ],
+        "LESSER_ESSENCE_OPULENCE": [
+          "iron-ring:suffix:of-plunder"
+        ],
+        "ESSENCE_OPULENCE": [
+          "iron-ring:suffix:of-raiding"
+        ],
+        "GREATER_ESSENCE_OPULENCE": [
+          "iron-ring:suffix:of-archaeology"
+        ]
+      },
+      "replacements": {
+        "PERFECT_ESSENCE_MIND": [
+          "iron-ring:prefix:essence-increased-maximum-mana"
+        ],
+        "ESSENCE_ABYSS": [
+          "stocky-mitts:prefix:essence-abyssal-mark",
+          "stocky-mitts:suffix:essence-abyssal-mark"
+        ],
+        "ESSENCE_BREACH": [
+          "amulet:prefix:essence-maximum-quality"
+        ],
+        "ESSENCE_HYSTERIA": [
+          "ring:suffix:essence-hysteria-mana-regeneration"
+        ]
+      }
+    },
+    "Metadata/Items/Rings/FourRingBreach": {
+      "fixed": {
+        "LESSER_ESSENCE_BODY": [
+          "iron-ring:prefix:healthy"
+        ],
+        "LESSER_ESSENCE_MIND": [
+          "iron-ring:prefix:azure"
+        ],
+        "LESSER_ESSENCE_RUIN": [
+          "iron-ring:suffix:of-the-lost"
+        ],
+        "LESSER_ESSENCE_INFINITE": [
+          "iron-ring:suffix:of-the-wrestler",
+          "iron-ring:suffix:of-the-lynx",
+          "iron-ring:suffix:of-the-student"
+        ],
+        "ESSENCE_BODY": [
+          "iron-ring:prefix:robust"
+        ],
+        "ESSENCE_MIND": [
+          "iron-ring:prefix:opalescent"
+        ],
+        "ESSENCE_RUIN": [
+          "iron-ring:suffix:of-banishment"
+        ],
+        "ESSENCE_INFINITE": [
+          "iron-ring:suffix:of-the-lion",
+          "iron-ring:suffix:of-the-falcon",
+          "iron-ring:suffix:of-the-augur"
+        ],
+        "GREATER_ESSENCE_MIND": [
+          "iron-ring:prefix:gentian"
+        ],
+        "GREATER_ESSENCE_RUIN": [
+          "iron-ring:suffix:of-expulsion"
+        ],
+        "GREATER_ESSENCE_INFINITE": [
+          "iron-ring:suffix:of-the-goliath",
+          "iron-ring:suffix:of-the-leopard",
+          "iron-ring:suffix:of-the-sage"
+        ],
+        "LESSER_ESSENCE_INSULATION": [
+          "iron-ring:suffix:of-the-salamander"
+        ],
+        "ESSENCE_INSULATION": [
+          "iron-ring:suffix:of-the-kiln"
+        ],
+        "GREATER_ESSENCE_INSULATION": [
+          "iron-ring:suffix:of-the-volcano"
+        ],
+        "LESSER_ESSENCE_THAWING": [
+          "iron-ring:suffix:of-the-penguin"
+        ],
+        "ESSENCE_THAWING": [
+          "iron-ring:suffix:of-the-yeti"
+        ],
+        "GREATER_ESSENCE_THAWING": [
+          "iron-ring:suffix:of-the-polar-bear"
+        ],
+        "LESSER_ESSENCE_GROUNDING": [
+          "iron-ring:suffix:of-the-squall"
+        ],
+        "ESSENCE_GROUNDING": [
+          "iron-ring:suffix:of-the-thunderhead"
+        ],
+        "GREATER_ESSENCE_GROUNDING": [
+          "iron-ring:suffix:of-the-maelstrom"
+        ],
+        "LESSER_ESSENCE_OPULENCE": [
+          "iron-ring:suffix:of-plunder"
+        ],
+        "ESSENCE_OPULENCE": [
+          "iron-ring:suffix:of-raiding"
+        ],
+        "GREATER_ESSENCE_OPULENCE": [
+          "iron-ring:suffix:of-archaeology"
+        ]
+      },
+      "replacements": {
+        "PERFECT_ESSENCE_MIND": [
+          "iron-ring:prefix:essence-increased-maximum-mana"
+        ],
+        "ESSENCE_ABYSS": [
+          "stocky-mitts:prefix:essence-abyssal-mark",
+          "stocky-mitts:suffix:essence-abyssal-mark"
+        ],
+        "ESSENCE_BREACH": [
+          "amulet:prefix:essence-maximum-quality"
+        ],
+        "ESSENCE_HYSTERIA": [
+          "ring:suffix:essence-hysteria-mana-regeneration"
+        ]
+      }
+    },
+    "Metadata/Items/Rings/FourRingBreach2": {
+      "fixed": {
+        "LESSER_ESSENCE_BODY": [
+          "iron-ring:prefix:healthy"
+        ],
+        "LESSER_ESSENCE_MIND": [
+          "iron-ring:prefix:azure"
+        ],
+        "LESSER_ESSENCE_RUIN": [
+          "iron-ring:suffix:of-the-lost"
+        ],
+        "LESSER_ESSENCE_INFINITE": [
+          "iron-ring:suffix:of-the-wrestler",
+          "iron-ring:suffix:of-the-lynx",
+          "iron-ring:suffix:of-the-student"
+        ],
+        "ESSENCE_BODY": [
+          "iron-ring:prefix:robust"
+        ],
+        "ESSENCE_MIND": [
+          "iron-ring:prefix:opalescent"
+        ],
+        "ESSENCE_RUIN": [
+          "iron-ring:suffix:of-banishment"
+        ],
+        "ESSENCE_INFINITE": [
+          "iron-ring:suffix:of-the-lion",
+          "iron-ring:suffix:of-the-falcon",
+          "iron-ring:suffix:of-the-augur"
+        ],
+        "GREATER_ESSENCE_MIND": [
+          "iron-ring:prefix:gentian"
+        ],
+        "GREATER_ESSENCE_RUIN": [
+          "iron-ring:suffix:of-expulsion"
+        ],
+        "GREATER_ESSENCE_INFINITE": [
+          "iron-ring:suffix:of-the-goliath",
+          "iron-ring:suffix:of-the-leopard",
+          "iron-ring:suffix:of-the-sage"
+        ],
+        "LESSER_ESSENCE_INSULATION": [
+          "iron-ring:suffix:of-the-salamander"
+        ],
+        "ESSENCE_INSULATION": [
+          "iron-ring:suffix:of-the-kiln"
+        ],
+        "GREATER_ESSENCE_INSULATION": [
+          "iron-ring:suffix:of-the-volcano"
+        ],
+        "LESSER_ESSENCE_THAWING": [
+          "iron-ring:suffix:of-the-penguin"
+        ],
+        "ESSENCE_THAWING": [
+          "iron-ring:suffix:of-the-yeti"
+        ],
+        "GREATER_ESSENCE_THAWING": [
+          "iron-ring:suffix:of-the-polar-bear"
+        ],
+        "LESSER_ESSENCE_GROUNDING": [
+          "iron-ring:suffix:of-the-squall"
+        ],
+        "ESSENCE_GROUNDING": [
+          "iron-ring:suffix:of-the-thunderhead"
+        ],
+        "GREATER_ESSENCE_GROUNDING": [
+          "iron-ring:suffix:of-the-maelstrom"
+        ],
+        "LESSER_ESSENCE_OPULENCE": [
+          "iron-ring:suffix:of-plunder"
+        ],
+        "ESSENCE_OPULENCE": [
+          "iron-ring:suffix:of-raiding"
+        ],
+        "GREATER_ESSENCE_OPULENCE": [
+          "iron-ring:suffix:of-archaeology"
+        ]
+      },
+      "replacements": {
+        "PERFECT_ESSENCE_MIND": [
+          "iron-ring:prefix:essence-increased-maximum-mana"
+        ],
+        "ESSENCE_ABYSS": [
+          "stocky-mitts:prefix:essence-abyssal-mark",
+          "stocky-mitts:suffix:essence-abyssal-mark"
+        ],
+        "ESSENCE_BREACH": [
+          "amulet:prefix:essence-maximum-quality"
+        ],
+        "ESSENCE_HYSTERIA": [
+          "ring:suffix:essence-hysteria-mana-regeneration"
+        ]
+      }
     }
   }
 }

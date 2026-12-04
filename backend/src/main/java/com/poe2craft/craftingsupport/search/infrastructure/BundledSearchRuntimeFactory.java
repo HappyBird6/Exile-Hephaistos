@@ -133,10 +133,11 @@ public final class BundledSearchRuntimeFactory implements AutomaticRuntimeFactor
       return archivedRuntime(request);
     var context = new GoalFilter.Context(item.snapshotId(), item.baseItemId(), item.itemLevel());
     var goal = request.goal();
-    var goalService = goals;
-    if (AutomaticSearchService.PRE_MERGE_GOAL_CATALOG.equals(goal.catalogVersion())) {
-      goalService = PreMergeGoalCatalog.service();
-    } else if (!goals.catalog(context).catalogVersion().equals(goal.catalogVersion())) {
+    var goalService = PreMergeGoalCatalog.service(goal.catalogVersion());
+    if (goalService == null
+        && goals.catalog(context).catalogVersion().equals(goal.catalogVersion())) {
+      goalService = goals;
+    } else if (goalService == null) {
       goalService = historicalGoals.get(goal.catalogVersion());
       if (goalService == null) {
         // Frozen definitions reproduce the exact historical catalog, never relabel its AST.

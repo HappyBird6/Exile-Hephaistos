@@ -273,7 +273,7 @@ public final class CatalogCraftingService implements CraftingOperations {
         engine.actions(bucket),
         catalog.compatibleSnapshotIds(),
         QualityLimitRules.describe(state, catalog),
-        BaseRegistry.socketExecutionMaximum(catalog.base().id()) != null ? 0 : null,
+        BaseRegistry.initialAugmentSockets(catalog.base().id()),
         catalog.base(),
         QualityCurrencyRules.equipment(state.baseItemId()) ? 0 : null,
         simulator(state).baseMaterialActions(),

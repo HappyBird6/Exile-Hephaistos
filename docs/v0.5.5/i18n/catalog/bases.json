@@ -31484,5 +31484,97 @@
         "ระยะของอาวุธ: 1.5"
       ]
     }
+  },
+  "Metadata/Items/Belts/FourBeltB1": {
+    "name": "Stalking Belt",
+    "requirements": {
+      "en": "Requires:  Level 50",
+      "ko": "요구 사항:  레벨 50",
+      "zh-CN": "需求：  等级 50",
+      "zh-TW": "需求:  等級 50",
+      "ja": "装備条件： レベル 50",
+      "es": "Requiere:  Nivel 50",
+      "ru": "Требуется:  Уровень 50",
+      "th": "ต้องการ:  เลเวล 50"
+    },
+    "sourceProperties": {
+      "en": [],
+      "ko": [],
+      "zh-CN": [],
+      "zh-TW": [],
+      "ja": [],
+      "es": [],
+      "ru": [],
+      "th": []
+    }
+  },
+  "Metadata/Items/Rings/FourRingB6": {
+    "name": "Grasping Ring",
+    "requirements": {
+      "en": "Requires:  Level 40",
+      "ko": "요구 사항:  레벨 40",
+      "zh-CN": "需求：  等级 40",
+      "zh-TW": "需求:  等級 40",
+      "ja": "装備条件： レベル 40",
+      "es": "Requiere:  Nivel 40",
+      "ru": "Требуется:  Уровень 40",
+      "th": "ต้องการ:  เลเวล 40"
+    },
+    "sourceProperties": {
+      "en": [],
+      "ko": [],
+      "zh-CN": [],
+      "zh-TW": [],
+      "ja": [],
+      "es": [],
+      "ru": [],
+      "th": []
+    }
+  },
+  "Metadata/Items/Rings/FourRingBreach": {
+    "name": "Breach Ring",
+    "requirements": {
+      "en": "Requires:  Level 40",
+      "ko": "요구 사항:  레벨 40",
+      "zh-CN": "需求：  等级 40",
+      "zh-TW": "需求:  等級 40",
+      "ja": "装備条件： レベル 40",
+      "es": "Requiere:  Nivel 40",
+      "ru": "Требуется:  Уровень 40",
+      "th": "ต้องการ:  เลเวล 40"
+    },
+    "sourceProperties": {
+      "en": [],
+      "ko": [],
+      "zh-CN": [],
+      "zh-TW": [],
+      "ja": [],
+      "es": [],
+      "ru": [],
+      "th": []
+    }
+  },
+  "Metadata/Items/Rings/FourRingBreach2": {
+    "name": "Refined Breach Ring",
+    "requirements": {
+      "en": "Requires:  Level 40",
+      "ko": "요구 사항:  레벨 40",
+      "zh-CN": "需求：  等级 40",
+      "zh-TW": "需求:  等級 40",
+      "ja": "装備条件： レベル 40",
+      "es": "Requiere:  Nivel 40",
+      "ru": "Требуется:  Уровень 40",
+      "th": "ต้องการ:  เลเวล 40"
+    },
+    "sourceProperties": {
+      "en": [],
+      "ko": [],
+      "zh-CN": [],
+      "zh-TW": [],
+      "ja": [],
+      "es": [],
+      "ru": [],
+      "th": []
+    }
   }
 }

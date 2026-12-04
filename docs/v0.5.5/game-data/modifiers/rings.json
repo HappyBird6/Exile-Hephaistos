@@ -503,6 +503,63 @@
           "life"
         ],
         "sourceRef": "src1916"
+      },
+      "grasping-ring:implicit:base": {
+        "layer": "IMPLICIT",
+        "affixType": "NONE",
+        "familyIds": [
+          "LocalItemBenefitSocketableAsIf"
+        ],
+        "requiredItemLevel": 1,
+        "weight": 0,
+        "tier": 0,
+        "stats": [
+          {
+            "id": "local_item_benefit_socketable_as_if_gloves",
+            "min": 1,
+            "max": 1
+          }
+        ],
+        "tags": [],
+        "sourceRef": "src3536"
+      },
+      "breach-ring:implicit:base": {
+        "layer": "IMPLICIT",
+        "affixType": "NONE",
+        "familyIds": [
+          "LocalMaximumQuality"
+        ],
+        "requiredItemLevel": 1,
+        "weight": 0,
+        "tier": 0,
+        "stats": [
+          {
+            "id": "local_maximum_quality_+",
+            "min": 20,
+            "max": 20
+          }
+        ],
+        "tags": [],
+        "sourceRef": "src3537"
+      },
+      "refined-breach-ring:implicit:base": {
+        "layer": "IMPLICIT",
+        "affixType": "NONE",
+        "familyIds": [
+          "LocalMaximumQuality"
+        ],
+        "requiredItemLevel": 1,
+        "weight": 0,
+        "tier": 0,
+        "stats": [
+          {
+            "id": "local_maximum_quality_+",
+            "min": 25,
+            "max": 25
+          }
+        ],
+        "tags": [],
+        "sourceRef": "src3538"
       }
     }
   },

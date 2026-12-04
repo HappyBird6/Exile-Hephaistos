@@ -182,7 +182,7 @@ public final class RecipeBranchExamples {
     for (int i = 0; i < original.size(); i++) indices.put(original.get(i), i);
     record RecoveryInput(Input input, List<Integer> target, Object history) {}
     var seen = new HashSet<RecoveryInput>();
-    record LawInput(Input input, boolean numericDummy) {}
+    record LawInput(Input input, boolean dummyExalt) {}
     var laws = new HashMap<LawInput, RecipeTransitions.Law>();
     record Draw(Input input, List<Integer> target) {}
     var drawOutcomes = new HashMap<Draw, List<Outcome>>();
@@ -225,8 +225,7 @@ public final class RecipeBranchExamples {
           if (!outcomes.isEmpty()) points.add(new Point(i, j, outcomes));
           continue;
         }
-        boolean numericDummy = dummyExalt && !request.presenceOnly();
-        var lawInput = new LawInput(input, numericDummy);
+        var lawInput = new LawInput(input, dummyExalt);
         var law = laws.get(lawInput);
         if (law == null) {
           if (remaining == 0) {
@@ -234,19 +233,21 @@ public final class RecipeBranchExamples {
             continue;
           }
           var workbench =
-              numericDummy
+              dummyExalt
                   ? dummyTransitions.computeIfAbsent(
-                      route.cardIndex(),
-                      unused ->
-                          new RecipeTransitions(
-                              simulator, false, request.numeric(), card.options()))
+                      route.cardIndex(), unused -> new RecipeTransitions(simulator))
                   : transitions.computeIfAbsent(
                       route.cardIndex(),
                       unused -> new RecipeTransitions(simulator, true, Set.of(), card.options()));
           if (currency) {
             var omens = EnumSet.noneOf(WorkbenchOmen.class);
             step.omens().forEach(id -> omens.add(WorkbenchOmen.fromId(id)));
-            law = workbench.successors(before, step.action(), omens, Set.of(), remaining);
+            var targetIds = new HashSet<String>();
+            if (dummyExalt)
+              card.options().forEach(option -> targetIds.addAll(option.tiers().keySet()));
+            law =
+                workbench.successors(
+                    before, step.action(), omens, targetIds, remaining, !dummyExalt);
           } else {
             law =
                 workbench.boneOutcomes(before, step.action(), Set.copyOf(step.omens()), remaining);
@@ -320,7 +321,9 @@ public final class RecipeBranchExamples {
                   hiddenLoss != RecipeMoves.HiddenSlotLoss.NONE,
                   removedCap,
                   blocked,
-                  exalt && !acquired.isEmpty() && request.matches().test(after),
+                  exalt
+                      && !acquired.isEmpty()
+                      && request.completes(after, card, simulator, route.steps().subList(0, j + 1)),
                   draw ? after : null,
                   remainingRevealConditions(after)),
               after);

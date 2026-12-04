@@ -100,6 +100,9 @@ public final class BaseRegistry {
    *   <li>{@code snapshotRetrievedAt}: 스냅샷·수집된·기준 ({@code String}).
    *   <li>{@code legacyCatalog}: 구버전·카탈로그 ({@code String}).
    *   <li>{@code rareOnly}: 희귀·제한 ({@code Boolean}).
+   *   <li>{@code augmentItemClass}: 해당 베이스의 증강물 장착과 효과에만 적용하는 장비군.
+   *   <li>{@code initialAugmentSockets}: 새 아이템에 이미 열린 홈의 개수.
+   *   <li>{@code baseCatalystQualityMaximum}: 베이스에 내장된 기폭제 품질 상한.
    *   <li>{@code newSelection}: new·선택 ({@code Boolean}).
    * </ul>
    */
@@ -120,7 +123,10 @@ public final class BaseRegistry {
       String snapshotRetrievedAt,
       String legacyCatalog,
       Boolean rareOnly,
-      Boolean newSelection) {}
+      Boolean newSelection,
+      String augmentItemClass,
+      Integer initialAugmentSockets,
+      Integer baseCatalystQualityMaximum) {}
 
   /**
    * {@code BaseRegistry}에서 사용하는 베이스의 불변 값이다.
@@ -349,6 +355,24 @@ public final class BaseRegistry {
                 || source.get("socketExecutionMaximum").asInt() > 3)))
       throw new IllegalArgumentException(
           "Only reviewed socket execution maxima 1 through 3 are supported");
+    var initialSockets = source.get("initialAugmentSockets");
+    if (initialSockets != null
+        && (!initialSockets.isInt()
+            || initialSockets.asInt() < 0
+            || initialSockets.asInt() > source.path("socketExecutionMaximum").asInt()))
+      throw new IllegalArgumentException("Invalid starting socket count");
+    var augmentClass = source.get("augmentItemClass");
+    if (augmentClass != null
+        && (!augmentClass.isTextual()
+            || augmentClass.asText().isBlank()
+            || !source.path("socketExecutionMaximum").isInt()))
+      throw new IllegalArgumentException("Invalid socket augment class");
+    var catalystMaximum = source.get("baseCatalystQualityMaximum");
+    if (catalystMaximum != null
+        && (!catalystMaximum.isInt()
+            || catalystMaximum.asInt() < 20
+            || !source.path("catalystQuality").asBoolean()))
+      throw new IllegalArgumentException("Invalid base catalyst quality maximum");
     try {
       return mapper
           .readerFor(Policy.class)
@@ -453,6 +477,29 @@ public final class BaseRegistry {
     } catch (IllegalArgumentException e) {
       return null;
     }
+  }
+
+  /** 장착 가능 증강물과 효과를 조회할 때만 베이스의 대체 장비군을 적용한다. */
+  public static String augmentItemClass(String id) {
+    var policy = policy(id);
+    return policy == null || policy.augmentItemClass() == null
+        ? itemClass(id)
+        : policy.augmentItemClass();
+  }
+
+  /** 장착홈을 지원하는 베이스의 시작 홈 개수다. */
+  public static Integer initialAugmentSockets(String id) {
+    var policy = policy(id);
+    if (policy == null || policy.socketExecutionMaximum() == null) return null;
+    return policy.initialAugmentSockets() == null ? 0 : policy.initialAugmentSockets();
+  }
+
+  /** 접두나 품질 주입 전에 적용되는 이 베이스의 기폭제 상한이다. */
+  public static int baseCatalystQualityMaximum(String id) {
+    var policy = policy(id);
+    return policy == null || policy.baseCatalystQualityMaximum() == null
+        ? 20
+        : policy.baseCatalystQualityMaximum();
   }
 
   public static Integer socketExecutionMaximum(String id) {

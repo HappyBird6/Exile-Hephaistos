@@ -3,7 +3,11 @@ import { baseMaterialTargets, supportsBaseMaterial } from './baseMaterialPolicy'
 import { visibilityPolicy } from './visibilityPolicy'
 import { materials } from '../materials'
 import { basePolicy } from '../baseRegistry'
-import { augments } from '../socketAugments'
+import { augments, augmentEffect } from '../socketAugments'
+import { maximumQuality } from '../qualityLimit'
+import { verifiedCatalystQuality } from '../catalystQuality'
+import { concreteInitial } from '../workbenchApi'
+import { initialFixture } from '../../../shared/test/craftingFixtures'
 import bases from '../topBases.json'
 
 const solar = 'Metadata/Items/Amulets/FourAmulet9'
@@ -11,6 +15,49 @@ const gloves = 'Metadata/Items/Armours/Gloves/FourGlovesStr1'
 const resource = (id: string) => materials.find((m) => m.id === id)!
 
 describe('base material policy', () => {
+  it.each([
+    [
+      bases['stalking-belt'].id,
+      2,
+      'Soul_Core_of_Xopec',
+      'Soul_Core_of_Puhuarte',
+    ],
+    [
+      bases['grasping-ring'].id,
+      1,
+      'Soul_Core_of_Puhuarte',
+      'Soul_Core_of_Xopec',
+    ],
+  ] as const)(
+    'uses the socket effect and starting count for %s',
+    (base, count, allowed, denied) => {
+      expect(basePolicy(base)?.initialAugmentSockets).toBe(count)
+      expect(augmentEffect(allowed, base)).toBeTruthy()
+      expect(
+        supportsBaseMaterial({ id: allowed, category: 'Augments' }, base),
+      ).toBe(true)
+      expect(
+        supportsBaseMaterial({ id: denied, category: 'Augments' }, base),
+      ).toBe(false)
+    },
+  )
+
+  it.each([
+    [bases['breach-ring'].id, 40],
+    [bases['refined-breach-ring'].id, 45],
+  ] as const)(
+    'accepts an applied catalyst at the higher cap for %s',
+    (base, cap) => {
+      const state = {
+        ...concreteInitial(initialFixture),
+        baseItemId: base,
+        catalystQuality: { type: 'REAVER' as const, amount: cap },
+      }
+      expect(maximumQuality(state, {})).toBe(cap)
+      expect(verifiedCatalystQuality(state, {})).toBe(true)
+    },
+  )
+
   it('keeps all globally selectable materials until a base is actually selected', () => {
     for (const entry of materials)
       expect(supportsBaseMaterial(entry)).toBe(true)
@@ -88,7 +135,7 @@ describe('base material policy', () => {
         const policy = basePolicy(base.id)
         const expected =
           (policy?.socketExecutionMaximum ?? 0) > 0 &&
-          !!augment.effects[policy?.itemClass ?? '']
+          !!augment.effects[policy?.augmentItemClass ?? policy?.itemClass ?? '']
         expect(
           supportsBaseMaterial(
             { id: augment.id, category: 'Augments' },

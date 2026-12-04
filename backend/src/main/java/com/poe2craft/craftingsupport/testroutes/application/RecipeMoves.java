@@ -1037,10 +1037,8 @@ final class RecipeMoves {
 
   /** 균열을 쓸 수 있는 베이스에 실제 최대 품질 접두가 있고 작업대가 그 상한을 검증한 경우다. */
   static boolean qualityCapReady(ItemState item, ItemCatalog catalog) {
-    if (!BaseRegistry.maximumQualityBreach(item.baseItemId())
-        || !item.conditions().isEmpty()
-        || item.explicits().stream()
-            .noneMatch(m -> m.modifierId().equals(QualityLimitRules.BREACH_ID))) return false;
+    if (!BaseRegistry.maximumQualityBreach(item.baseItemId()) || !item.conditions().isEmpty())
+      return false;
     var limit = QualityLimitRules.describe(item, catalog);
     return limit != null && limit.maximumQuality() >= 40;
   }
@@ -1221,7 +1219,8 @@ final class RecipeMoves {
       Set<String> protectedIds,
       WorkbenchCurrency catalyst) {
     if (item.equipmentQuality() != null
-        || SocketAugments.supports(item.baseItemId(), "Legacy_of_Serles_Grit"))
+        || (QualityCurrencyRules.equipment(item.baseItemId())
+            && SocketAugments.supports(item.baseItemId(), "Legacy_of_Serles_Grit")))
       return equipmentQualityPreparation(item, 40);
     if (!BaseRegistry.maximumQualityBreach(item.baseItemId()) || !item.conditions().isEmpty())
       return List.of();

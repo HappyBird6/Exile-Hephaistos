@@ -62,79 +62,88 @@ class RecipeBranchBudgetTest {
         workbench, before, List.of(card), routes, states, null, budget);
   }
 
-  /** 실제 태양 목걸이에서 교체용 엑잘이 정신력 47을 굴린 상태와 후속 완주를 구분한다. */
-  @Test
-  void certainDonorExaltEnumeratesTheRealSpirit47Roll() {
+  /** 실제 태양 목걸이에서 개별 수치 확률과 남은 완주 조건을 검증한다. */
+  @org.junit.jupiter.params.ParameterizedTest
+  @org.junit.jupiter.params.provider.ValueSource(strings = {"threshold", "quality", "fracture"})
+  void certainDonorExaltUsesExactSpiritRollsAndCompletionConditions(String condition) {
     String spirit = com.poe2craft.shared.item.SolarAmulet.SPIRIT_STAT;
     String tier = "amulet:prefix:countess";
-    String breach = com.poe2craft.shared.crafting.domain.QualityLimitRules.BREACH_ID;
     var start = fixture.item(ItemState.Rarity.RARE, fixture.life);
     var donor = fixture.item(ItemState.Rarity.RARE, fixture.life, fixture.strength);
-    var finished = fixture.item(ItemState.Rarity.RARE, fixture.life, breach);
     var certain = new RecipeRoutePlanner.Chance(1.0, null);
     var roll =
         new RecipeRoutePlanner.Step(
             "EXALTED", List.of(), List.of(), List.of(), null, certain, null, null, null, null,
             false, true, null, certain, false, null, false);
-    var essence =
-        new RecipeRoutePlanner.Step(
-            "ESSENCE_BREACH", List.of(), List.of(2), List.of(), null, certain, null, null);
-    var route = new Route(0, List.of(2), List.of(roll, essence), 1.0, List.of(0, 1));
-    var spiritOnly =
+    var route = new Route(0, List.of(), List.of(roll), 1.0, List.of(0));
+    var target =
         new RouteCards.Option(
             1, Map.of(tier, List.of(new RouteCards.Source("B", null, RouteCards.Frequency.L))));
-    var cap =
-        new RouteCards.Option(
-            2,
-            Map.of(
-                breach,
-                List.of(new RouteCards.Source("C", "ESSENCE_BREACH", RouteCards.Frequency.H))));
-    var card = new RouteCards.Card(List.of(spiritOnly, cap), 0);
+    var card = new RouteCards.Card(List.of(target), 0);
+    Integer requiredQuality = condition.equals("quality") ? 40 : null;
     var request =
         new RecipeRoutePlanner.RecoveryRequest(
             item ->
-                item.explicits().stream().anyMatch(m -> m.modifierId().equals(breach))
-                    && item.explicits().stream()
-                        .anyMatch(m -> m.values().getOrDefault(spirit, 0L) >= 47),
+                item.explicits().stream().anyMatch(m -> m.values().getOrDefault(spirit, 0L) >= 48),
             false,
-            null,
+            requiredQuality,
             Set.of(spirit),
             null,
             ignored -> true,
-            null);
-    var draws =
-        new RecipeTransitions(fixture.workbench, false, Set.of(spirit), card.options())
-            .successors(start, "EXALTED", Set.of(), Set.of(), 10_000);
-    assertThat(draws.complete()).isTrue();
+            condition.equals("fracture") ? tier : null);
+    var plan =
+        fixture.workbench.recipePlan(
+            start, com.poe2craft.shared.crafting.domain.WorkbenchCurrency.EXALTED, Set.of());
+    var candidates = plan.branches().getFirst().candidates();
+    long denominator =
+        candidates.stream().mapToLong(m -> plan.uniformCandidates() ? 1 : m.weight()).sum();
+    long weight =
+        plan.uniformCandidates()
+            ? 1
+            : candidates.stream()
+                .filter(m -> m.id().equals(tier))
+                .findFirst()
+                .orElseThrow()
+                .weight();
+    double massPerRoll = (double) weight / denominator / 4;
     var result =
         RecipeBranchExamples.collect(
             fixture.workbench,
             start,
             List.of(card),
             List.of(route),
-            List.of(donor, finished),
-            null,
-            draws.outcomes().size(),
+            List.of(donor),
+            requiredQuality,
+            4,
             request);
-    assertThat(result.states().subList(0, 2)).containsExactly(donor, finished);
+    assertThat(result.states().getFirst()).isEqualTo(donor);
     assertThat(result.points())
         .singleElement()
         .satisfies(
             point -> {
               assertThat(point.stepIndex()).isZero();
-              assertThat(point.outcomes())
-                  .anySatisfy(
-                      outcome -> {
-                        assertThat(result.states().get(outcome.stateIndex()).explicits())
-                            .anyMatch(
-                                m ->
-                                    m.modifierId().equals(tier)
-                                        && m.values().getOrDefault(spirit, 0L) == 47);
-                        assertThat(outcome.acquired()).containsExactly(1);
-                        assertThat(outcome.outcomeProbability()).isPositive();
-                        assertThat(outcome.goalMatched()).isFalse();
-                        assertThat(outcome.continuations()).isEmpty();
-                      });
+              var found = new java.util.TreeMap<Long, Boolean>();
+              for (var outcome : point.outcomes()) {
+                var item = result.states().get(outcome.stateIndex());
+                var spiritRoll =
+                    item.explicits().stream()
+                        .filter(m -> m.modifierId().equals(tier))
+                        .findFirst()
+                        .orElseThrow()
+                        .values()
+                        .get(spirit);
+                found.put(spiritRoll, outcome.goalMatched());
+                assertThat(outcome.acquired()).containsExactly(1);
+                assertThat(outcome.outcomeProbability())
+                    .isCloseTo(massPerRoll, org.assertj.core.data.Offset.offset(1e-14));
+                assertThat(outcome.continuations()).isEmpty();
+              }
+              assertThat(found).containsEntry(47L, false);
+              if (condition.equals("threshold")) {
+                assertThat(found).containsAllEntriesOf(Map.of(48L, true, 49L, true, 50L, true));
+              } else {
+                assertThat(found.values()).containsOnly(false);
+              }
             });
   }
 

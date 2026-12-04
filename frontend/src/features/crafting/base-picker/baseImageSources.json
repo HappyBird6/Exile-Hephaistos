@@ -5829,5 +5829,37 @@
     "file": "e2d015cc56f59a23505a.webp",
     "sha256": "e2d015cc56f59a23505a2c6f3f223fe3d7af2a57758310d8e070d8fa4d427cd6",
     "size": 9484
+  },
+  "Metadata/Items/Belts/FourBeltB1": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Basetypes/StalkingBelt.webp",
+    "source": "docs/legacy/raw-data/catalog/stalking-belt/base-source.json",
+    "sourceSha256": "7c6e2eb66a4a59e10bb556439db2e664986089f4cba291c84e0a0208b56c8bd8",
+    "file": "dcc01f8fc3a3d709a415.webp",
+    "sha256": "dcc01f8fc3a3d709a415e07af2dc33534699c8a551d02b01a626bdb2706310e7",
+    "size": 12256
+  },
+  "Metadata/Items/Rings/FourRingB6": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/BreachlordRing_Formless.webp",
+    "source": "docs/legacy/raw-data/catalog/grasping-ring/base-source.json",
+    "sourceSha256": "4bc76b13d35478f099345c6f755bc2858db1038396b6b11970b98de65715d643",
+    "file": "e86f45785d06db748658.webp",
+    "sha256": "e86f45785d06db7486588e235f7aa677fc612493eeeb179583e646a3465d7aba",
+    "size": 2638
+  },
+  "Metadata/Items/Rings/FourRingBreach": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Basetypes/BreachRing.webp",
+    "source": "docs/legacy/raw-data/catalog/breach-ring/base-source.json",
+    "sourceSha256": "6a6a0138744ae001584395a11c53ed70ba87fd389d57fe912c98b523a77817a7",
+    "file": "c3f72d78532be627165d.webp",
+    "sha256": "c3f72d78532be627165da9d471b65927aa72aa91c08fe1ce96eec05d74aef7eb",
+    "size": 6270
+  },
+  "Metadata/Items/Rings/FourRingBreach2": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Basetypes/BreachRing.webp",
+    "source": "docs/legacy/raw-data/catalog/refined-breach-ring/base-source.json",
+    "sourceSha256": "d9d46a8851f8d427734ab1f0f982a4a1f17f068636966bad4eff82391d1d7050",
+    "file": "c3f72d78532be627165d.webp",
+    "sha256": "c3f72d78532be627165da9d471b65927aa72aa91c08fe1ce96eec05d74aef7eb",
+    "size": 6270
   }
 }
