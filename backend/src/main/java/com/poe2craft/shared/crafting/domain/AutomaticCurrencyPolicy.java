@@ -146,6 +146,7 @@ public final class AutomaticCurrencyPolicy {
    *   <li>{@code TARGET_PREPARATION}: 준비 구분값.
    *   <li>{@code TEMPORARY_AFFIX_FOR_REMOVAL}: 제거 구분값.
    *   <li>{@code QUALITY_CHECKPOINT}: 체크포인트 구분값.
+   *   <li>{@code QUALITY_CAP_FINISH}: 품질 작업을 마친 상한 옵션의 마지막 교체다.
    *   <li>{@code LAST_RESORT_EXALTED}: 다른 획득 경로가 없을 때 목표 옵션 추가를 시도한다.
    *   <li>{@code REFILL_AFTER_ANNULMENT}: 소멸로 확보한 자리에 목표 옵션을 추가한다.
    *   <li>{@code QUALITY_BASE_CHECKPOINT}: 체크포인트 구분값.
@@ -160,7 +161,8 @@ public final class AutomaticCurrencyPolicy {
     QUALITY_CHECKPOINT,
     QUALITY_BASE_CHECKPOINT,
     REFILL_AFTER_ANNULMENT,
-    LAST_RESORT_EXALTED
+    LAST_RESORT_EXALTED,
+    QUALITY_CAP_FINISH
   }
 
   /**
@@ -337,6 +339,9 @@ public final class AutomaticCurrencyPolicy {
     var entry = entries.get(MANUAL_CURRENCY_POLICY_IDS.getOrDefault(id, id));
     if (entry == null) return Verdict.UNREVIEWED;
     if (entry.decision() == Decision.EXCLUDED) return Verdict.EXCLUDED;
+    if (context.purpose() == Purpose.QUALITY_CAP_FINISH
+        && context.currency() == WorkbenchCurrency.CHAOS
+        && id.equals("OMEN:WHITTLING")) return Verdict.PERMITTED;
     if (entry.decision() == Decision.DEFERRED) return Verdict.DEFERRED;
     boolean temporary = context.purpose() == Purpose.TEMPORARY_AFFIX_FOR_REMOVAL;
     boolean permitted =
@@ -346,7 +351,9 @@ public final class AutomaticCurrencyPolicy {
           case RARITY_UPGRADE ->
               context.purpose() == Purpose.RARITY_UPGRADE
                   && context.currency() == WorkbenchCurrency.TRANSMUTATION;
-          case FIRST_AFFIX_ACQUISITION -> context.purpose() == Purpose.GOAL_ACQUISITION;
+          case FIRST_AFFIX_ACQUISITION ->
+              context.purpose() == Purpose.GOAL_ACQUISITION
+                  || context.purpose() == Purpose.QUALITY_CAP_FINISH;
           case GOAL_ACQUISITION ->
               context.purpose() == Purpose.GOAL_ACQUISITION
                   || context.purpose() == Purpose.TARGET_PREPARATION;

@@ -304,6 +304,35 @@ public final class GoalDirectedPlanner {
         .map(rare -> new Choice(List.of(transmute, regal, annul), List.of(chaos)));
   }
 
+  /** 퀄리티 작업을 마친 상한 옵션이 확실히 제거되고 마지막 목표를 얻을 수 있을 때만 제안한다. */
+  private Optional<Choice> qualityCapFinish(
+      ItemState source, AutomaticMethodGraph.Progress progress) {
+    if (kernel.qualityGoal() != 40
+        || progress.goal() == Status.MATCH
+        || progress.entries().getLast() != Status.MATCH
+        || progress.entries().stream().filter(s -> s != Status.MATCH).count() != 1
+        || inventory.stream()
+            .noneMatch(a -> a.currency() == WorkbenchCurrency.CHAOS && a.omens().isEmpty())
+        || source.explicitSlotCount() != 6
+        || !AutomaticCraftingKernel.hasQualityCap(source)) return Optional.empty();
+    var action =
+        new AutomaticCraftingAction(
+            WorkbenchCurrency.CHAOS,
+            Set.of(WorkbenchOmen.WHITTLING),
+            AutomaticCurrencyPolicy.Purpose.QUALITY_CAP_FINISH);
+    var plan = kernel.plan(source, action);
+    if (plan.status() != AutomaticCraftingPlan.Status.READY
+        || plan.branches().isEmpty()
+        || plan.branches().stream()
+            .anyMatch(
+                b ->
+                    AutomaticCraftingKernel.hasQualityCap(b.remaining())
+                        || !preserves(progress, b.remaining()))
+        || kernel.representatives(plan).stream()
+            .noneMatch(i -> evaluate.apply(i).goal() == Status.MATCH)) return Optional.empty();
+    return Optional.of(new Choice(List.of(), List.of(action)));
+  }
+
   public List<Choice> choices(ItemState source) {
     return choices(source, true);
   }
@@ -349,6 +378,7 @@ public final class GoalDirectedPlanner {
           .map(a -> new Choice(List.of(), List.of(a)))
           .toList();
     var result = new LinkedHashSet<Choice>();
+    qualityCapFinish(source, progress).ifPresent(result::add);
     if (kernel.qualityGoal() > 0 && progress.entries().getLast() != Status.MATCH) {
       if (kernel.qualityGoal() <= 20 && kernel.baseQualitySupported(source))
         result.add(
@@ -483,8 +513,11 @@ public final class GoalDirectedPlanner {
       prerequisites.stream()
           .filter(a -> a.purpose() == AutomaticCurrencyPolicy.Purpose.RARITY_UPGRADE)
           .forEach(a -> result.add(new Choice(List.of(), List.of(a))));
+    // 상한 옵션을 유지하는 경로에서도 빈자리에 목표를 추가하는 엑잘을 함께 검토한다.
     // 수동 드러내기만 남은 상태도 자동 획득 대안이 없는 상태에 포함한다.
-    if (result.isEmpty()) lastResortExalted(source).ifPresent(result::add);
+    if (result.isEmpty()
+        || (kernel.qualityGoal() == 40 && AutomaticCraftingKernel.hasQualityCap(source)))
+      lastResortExalted(source).ifPresent(result::add);
     kernel.desecrationActions(source).forEach(a -> result.add(new Choice(List.of(), List.of(a))));
     preferAddition(source, result, WorkbenchCurrency.EXALTED);
     preferAddition(source, result, WorkbenchCurrency.REGAL);

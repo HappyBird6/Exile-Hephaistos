@@ -32,7 +32,7 @@ import java.util.*;
  * <p>필드·상수:
  *
  * <ul>
- *   <li>{@code VERSION}: 버전; 초기값 {@code "automatic-finite-kernel-v10-strict-exalted"} ({@code
+ *   <li>{@code VERSION}: 버전; 초기값 {@code "automatic-finite-kernel-v11-quality-cap-finish"} ({@code
  *       String}).
  *   <li>{@code policy}: 정책 ({@code AutomaticCurrencyPolicy}).
  *   <li>{@code catalog}: 이 인스턴스가 사용하는 검증된 카탈로그 ({@code ItemCatalog}).
@@ -87,7 +87,7 @@ import java.util.*;
  *       m.fractured}을(를) 사용한다. 입력: {@code item}(아이템). 반환: {@code long}.
  *   <li>{@code sameFractures(first, second)}: 동일·Fractures 처리에서 {@code first.explicits}, {@code
  *       m.fractured}을(를) 사용한다. 입력: {@code first}(최초), {@code second}(두번째). 반환: {@code boolean}.
- *   <li>{@code invalidInitialChaos(item, currency)}: 유효하지않은·초기값·카오스 처리에서 {@code item.rarity}을(를)
+ *   <li>{@code invalidInitialChaos(item, action)}: 유효하지않은·초기값·카오스 처리에서 {@code item.rarity}을(를)
  *       사용한다. 입력: {@code item}(아이템), {@code currency}(화폐). 반환: {@code boolean}.
  *   <li>{@code desecrationActions(item)}: 훼손·행동목록 처리에서 {@code item.desecrated}, {@code
  *       item.rarity}을(를) 사용한다. 입력: {@code item}(아이템). 반환: {@code List<AutomaticCraftingAction>}.
@@ -162,7 +162,7 @@ import java.util.*;
  * </ul>
  */
 public final class AutomaticCraftingKernel {
-  public static final String VERSION = "automatic-finite-kernel-v10-strict-exalted";
+  public static final String VERSION = "automatic-finite-kernel-v11-quality-cap-finish";
 
   /**
    * {@code AutomaticCraftingKernel}에서 사용하는 정체성의 불변 값이다.
@@ -373,9 +373,10 @@ public final class AutomaticCraftingKernel {
    *   <li>{@code attribute}: 속성 ({@code Object}).
    *   <li>{@code tags}: 태그목록 ({@code Set<String>}).
    *   <li>{@code region}: 영역 ({@code Object}).
+   *   <li>{@code capRemovalPriority}: 품질 상한 옵션과 제거 우선순위를 비교한 값이다.
    * </ul>
    */
-  private record Role(Object attribute, Set<String> tags, Object region) {}
+  private record Role(Object attribute, Set<String> tags, Object region, int capRemovalPriority) {}
 
   /**
    * {@code AutomaticCraftingKernel}에서 사용하는 Behavior의 불변 값이다.
@@ -456,7 +457,8 @@ public final class AutomaticCraftingKernel {
                       .forEach(
                           (stat, value) ->
                               regions.put(stat, partition.automaticRegion(stat, value)));
-                  return new Role(attributeKey(m), definition.tags(), regions);
+                  return new Role(
+                      attributeKey(m), definition.tags(), regions, capRemovalPriority(definition));
                 })
             .sorted(Comparator.comparing(Object::toString))
             .toList();
@@ -605,9 +607,24 @@ public final class AutomaticCraftingKernel {
         .equals(new HashSet<>(second.explicits().stream().filter(m -> m.fractured()).toList()));
   }
 
-  private boolean invalidInitialChaos(ItemState item, WorkbenchCurrency currency) {
+  /** 상한 옵션보다 낮거나 같은 요구 레벨의 옵션은 높은 레벨의 옵션과 병합하지 않는다. */
+  private int capRemovalPriority(ModifierDefinition definition) {
+    if (qualityGoal != 40) return 0;
+    var cap = catalog.modifiers().get(QualityLimitRules.BREACH_ID);
+    return cap == null
+        ? 0
+        : Integer.compare(definition.requiredItemLevel(), cap.requiredItemLevel());
+  }
+
+  private boolean invalidInitialChaos(ItemState item, AutomaticCraftingAction action) {
+    if (action.purpose() == AutomaticCurrencyPolicy.Purpose.QUALITY_CAP_FINISH)
+      return qualityGoal != 40
+          || action.currency() != WorkbenchCurrency.CHAOS
+          || !action.omens().equals(Set.of(WorkbenchOmen.WHITTLING))
+          || item.explicitSlotCount() != 6
+          || !hasQualityCap(item);
     return initialChaosOnly()
-        && currency == WorkbenchCurrency.CHAOS
+        && action.currency() == WorkbenchCurrency.CHAOS
         && (item.rarity() != ItemState.Rarity.RARE || mutableAffixCount(item) != 1);
   }
 
@@ -716,7 +733,7 @@ public final class AutomaticCraftingKernel {
       return new AutomaticCraftingPlan(
           AutomaticCraftingPlan.Status.UNAVAILABLE, "ABSTRACT_QUALITY_WORK", List.of(), false, "");
     var context = new AutomaticCurrencyPolicy.Context(family, action.purpose(), action.currency());
-    if (invalidInitialChaos(item, action.currency())
+    if (invalidInitialChaos(item, action)
         || policy.evaluate(action.currency().name(), context)
             != AutomaticCurrencyPolicy.Verdict.PERMITTED
         || action.omens().stream()
@@ -907,7 +924,7 @@ public final class AutomaticCraftingKernel {
     }
     var context =
         new AutomaticCurrencyPolicy.Context(family, execution.purpose(), execution.currency());
-    if (invalidInitialChaos(state, execution.currency())
+    if (invalidInitialChaos(state, execution)
         || policy.evaluate(execution.currency().name(), context)
             != AutomaticCurrencyPolicy.Verdict.PERMITTED
         || execution.omens().stream()
@@ -1169,7 +1186,8 @@ public final class AutomaticCraftingKernel {
                 var emittedCells = new HashSet<TierCell>();
                 var posterior =
                     deferred
-                        ? new AutomaticTierPartition(partition)
+                        ? new AutomaticTierPartition(
+                                partition, AutomaticCraftingKernel.this::capRemovalPriority)
                             .members(branch.candidates(), uniform, budget)
                         : Map.<TierPartition.BandKey, TierPartition.Member>of();
                 var candidateIds =

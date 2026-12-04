@@ -4,6 +4,7 @@ import com.poe2craft.shared.item.ModifierDefinition;
 import com.poe2craft.shared.probability.Fraction;
 import java.math.BigInteger;
 import java.util.*;
+import java.util.function.ToIntFunction;
 
 /**
  * 현재 생성 가능한 옵션 풀에 맞는 조건부 티어 분포를 만든다.
@@ -15,12 +16,14 @@ import java.util.*;
  * <ul>
  *   <li>{@code rolls}: 수치 굴림과 유한 결합 분포 계산기 ({@code RollPartition}).
  *   <li>{@code fixed}: 고정 ({@code Set<TierPartition.BandKey>}).
+ *   <li>{@code removalPriority}: 같은 제거 우선순위를 가진 옵션만 묶는 분류 함수다.
  * </ul>
  *
  * <p>생성자·메서드:
  *
  * <ul>
- *   <li>{@code AutomaticTierPartition(rolls)}: 전달받은 값으로 구성원을 초기화한다. 입력: {@code rolls}(수치굴림목록).
+ *   <li>{@code AutomaticTierPartition(rolls, removalPriority)}: 전달받은 값으로 구성원을 초기화한다. 입력: {@code
+ *       rolls}(수치굴림목록).
  *   <li>{@code members(candidates, uniform, budget)}: 구성원목록 처리에서 {@code definition.stats}, {@code
  *       definition.weight}을(를) 사용한다. 입력: {@code candidates}(후보목록), {@code uniform}(균등), {@code
  *       budget}(계산예산). 반환: {@code Map<TierPartition.BandKey, TierPartition.Member>}.
@@ -46,6 +49,7 @@ public final class AutomaticTierPartition {
    *   <li>{@code families}: 옵션계열목록 ({@code Set<String>}).
    *   <li>{@code tags}: 태그목록 ({@code Set<String>}).
    *   <li>{@code fixed}: 고정 ({@code String}).
+   *   <li>{@code removalPriority}: 상한 옵션에 대한 제거 우선순위다.
    * </ul>
    */
   private record Key(
@@ -54,7 +58,8 @@ public final class AutomaticTierPartition {
       ModifierDefinition.AffixType side,
       Set<String> families,
       Set<String> tags,
-      String fixed) {}
+      String fixed,
+      int removalPriority) {}
 
   /**
    * {@code AutomaticTierPartition}에서 사용하는 분할작업의 불변 값이다.
@@ -73,8 +78,12 @@ public final class AutomaticTierPartition {
   private final RollPartition rolls;
   private final Set<TierPartition.BandKey> fixed;
 
-  public AutomaticTierPartition(RollPartition rolls) {
+  private final ToIntFunction<ModifierDefinition> removalPriority;
+
+  public AutomaticTierPartition(
+      RollPartition rolls, ToIntFunction<ModifierDefinition> removalPriority) {
     this.rolls = rolls;
+    this.removalPriority = removalPriority;
     var initial = new HashSet<TierPartition.BandKey>();
     if (rolls.initial() != null)
       rolls
@@ -110,7 +119,8 @@ public final class AutomaticTierPartition {
                 definition.affixType(),
                 definition.familyIds(),
                 definition.tags(),
-                fixed.contains(band) ? definition.id() + ":" + first : "");
+                fixed.contains(band) ? definition.id() + ":" + first : "",
+                removalPriority.applyAsInt(definition));
         var weight =
             new Fraction(
                 BigInteger.valueOf(uniform ? 1 : definition.weight())

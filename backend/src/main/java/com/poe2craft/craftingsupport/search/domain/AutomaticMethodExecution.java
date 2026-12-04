@@ -912,6 +912,11 @@ public final class AutomaticMethodExecution implements AutoCloseable {
 
   private Optional<Exit> classifyState(State state) {
     var exit = classify.apply(state.item(), state.abstractQuality());
+    if (!initializingRoot
+        && template.cycle().getFirst().purpose()
+            == AutomaticCurrencyPolicy.Purpose.QUALITY_CAP_FINISH
+        && exit.orElse(null) != Exit.GOAL
+        && exit.orElse(null) != Exit.UNRESOLVED) return Optional.of(Exit.LOSS);
     if (state.temporaryPreparation()
         && (preparationSuccess == PreparationSuccess.REPEAT_UNTIL_FIRST_AFFIX
             || preparationSuccess == PreparationSuccess.REQUIRE_REPLACEMENT)

@@ -21,6 +21,7 @@ import com.poe2craft.shared.crafting.domain.AutomaticCraftingAction;
 import com.poe2craft.shared.crafting.domain.AutomaticCraftingPlan;
 import com.poe2craft.shared.crafting.domain.AutomaticCurrencyPolicy;
 import com.poe2craft.shared.crafting.domain.HistoricalAutomaticPolicy;
+import com.poe2craft.shared.crafting.domain.QualityLimitRules;
 import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
 import com.poe2craft.shared.crafting.domain.WorkbenchOmen;
 import com.poe2craft.shared.item.ItemCatalog;
@@ -468,6 +469,198 @@ class GoalDirectedPlannerScenariosTest {
             new ModifierInstance("amulet:prefix:hale", Map.of(LIFE, 10L)),
             new ModifierInstance(
                 "amulet:suffix:of-the-despot", Map.of("minion_skill_gem_level_+", 2L))));
+  }
+
+  /** 태양의 목걸이에서 퀄리티 상한을 마지막 생명력 옵션과 한 번에 교체한다. */
+  @Test
+  void qualityCapFinisherReplacesTheBreachAffixOnce() {
+    var cap =
+        new ModifierInstance(QualityLimitRules.BREACH_ID, Map.of(QualityLimitRules.STAT_ID, 20L));
+    var shield =
+        new ModifierInstance(
+            "amulet:prefix:incandescent", Map.of("base_maximum_energy_shield", 80L));
+    var root =
+        item(
+            ItemState.Rarity.RARE,
+            82,
+            List.of(
+                cap,
+                new ModifierInstance(
+                    "amulet:prefix:countess", Map.of("base_spirit_from_equipment", 47L)),
+                shield,
+                new ModifierInstance("amulet:suffix:of-exile", Map.of(CHAOS, 20L)),
+                new ModifierInstance("amulet:suffix:of-the-polar-bear", Map.of(COLD, 31L)),
+                new ModifierInstance(
+                    "amulet:suffix:of-the-overseer", Map.of("minion_skill_gem_level_+", 3L))));
+    var goal =
+        goal(
+            root,
+            Map.of(
+                LIFE,
+                100L,
+                "base_spirit_from_equipment",
+                47L,
+                "base_maximum_energy_shield",
+                80L,
+                CHAOS,
+                20L,
+                COLD,
+                30L,
+                "minion_skill_gem_level_+",
+                3L));
+    var k = kernel(root, goal).withQualityGoal(40);
+    var evaluate = evaluation(root, goal);
+    var inventory = AutomaticCraftingAction.candidates(policy);
+    var beforeWork =
+        new GoalDirectedPlanner(
+            k, i -> AutomaticMethodGraph.qualityProgress(k, i, 0, evaluate.apply(i)), inventory);
+    assertThat(beforeWork.choices(root, false))
+        .allMatch(
+            c ->
+                c.cycle().getFirst().purpose()
+                    == AutomaticCurrencyPolicy.Purpose.QUALITY_CHECKPOINT);
+    var afterWork =
+        new GoalDirectedPlanner(
+            k, i -> AutomaticMethodGraph.qualityProgress(k, i, 40, evaluate.apply(i)), inventory);
+    var start =
+        item(
+            ItemState.Rarity.RARE,
+            82,
+            List.of(
+                shield,
+                new ModifierInstance(
+                    "amulet:prefix:hoarder-s", Map.of("base_item_found_rarity_+%", 16L)),
+                new ModifierInstance(
+                    "amulet:prefix:impregnable",
+                    Map.of("physical_damage_reduction_rating_+%", 45L))));
+    var breach =
+        beforeWork.choices(start).stream()
+            .filter(
+                c ->
+                    c.initial().isEmpty()
+                        && c.cycle().getFirst().currency() == WorkbenchCurrency.ESSENCE_BREACH)
+            .findFirst()
+            .orElseThrow()
+            .cycle()
+            .getFirst();
+    var early =
+        k.representatives(k.plan(start, breach)).stream()
+            .filter(i -> i.explicits().contains(shield))
+            .findFirst()
+            .orElseThrow();
+    assertThat(
+            k.plan(
+                    early,
+                    new AutomaticCraftingAction(
+                        WorkbenchCurrency.PERFECT_ESSENCE_ENHANCEMENT,
+                        Set.of(),
+                        AutomaticCurrencyPolicy.Purpose.ORDINARY))
+                .reason())
+        .contains("Crafted modifier limit");
+    assertThat(early.explicits()).hasSize(3).contains(cap);
+    assertThat(afterWork.choices(early, false))
+        .noneMatch(c -> c.cycle().getFirst().omens().contains(WorkbenchOmen.WHITTLING));
+    var prepared = early;
+    for (var target :
+        root.explicits().stream()
+            .filter(
+                m ->
+                    !m.equals(cap)
+                        && !m.equals(shield)
+                        && !m.values().containsKey("base_spirit_from_equipment"))
+            .toList()) {
+      var source = prepared;
+      prepared =
+          afterWork.choices(source, false).stream()
+              .filter(
+                  c ->
+                      c.initial().isEmpty()
+                          && c.cycle().getFirst().currency() == WorkbenchCurrency.EXALTED)
+              .flatMap(c -> k.representatives(k.plan(source, c.cycle().getFirst())).stream())
+              .filter(i -> i.explicits().contains(target) && i.explicits().contains(cap))
+              .findFirst()
+              .orElseThrow(() -> new AssertionError("Cannot acquire " + target));
+    }
+    var full = prepared;
+    assertThat(full.explicits()).hasSize(6).contains(cap);
+    assertThat(
+            afterWork.choices(full, false).stream()
+                .filter(
+                    c ->
+                        c.initial().size() == 1
+                            && c.initial().getFirst().currency() == WorkbenchCurrency.ANNULMENT
+                            && c.cycle().getFirst().currency() == WorkbenchCurrency.EXALTED)
+                .flatMap(
+                    c ->
+                        k.plan(full, c.initial().getFirst()).branches().stream()
+                            .flatMap(
+                                b ->
+                                    k
+                                        .representatives(
+                                            k.plan(b.remaining(), c.cycle().getFirst()))
+                                        .stream())))
+        .contains(root);
+    var tied =
+        item(
+            ItemState.Rarity.RARE,
+            82,
+            root.explicits().stream()
+                .map(
+                    m ->
+                        m.values().containsKey(COLD)
+                            ? new ModifierInstance("amulet:suffix:of-the-seal", Map.of(COLD, 10L))
+                            : m)
+                .toList());
+    assertThat(
+            k.plan(
+                    tied,
+                    new AutomaticCraftingAction(
+                        WorkbenchCurrency.CHAOS,
+                        Set.of(WorkbenchOmen.WHITTLING),
+                        AutomaticCurrencyPolicy.Purpose.QUALITY_CAP_FINISH))
+                .branches())
+        .anyMatch(b -> AutomaticCraftingKernel.hasQualityCap(b.remaining()));
+    var choice =
+        afterWork.choices(root, false).stream()
+            .filter(c -> c.cycle().getFirst().omens().contains(WorkbenchOmen.WHITTLING))
+            .findFirst()
+            .orElseThrow();
+    assertThat(choice.initial()).isEmpty();
+    var finish = choice.cycle().getFirst();
+    var retained = root.explicits().stream().filter(m -> !m.equals(cap)).toList();
+    assertThat(k.plan(root, finish).branches())
+        .singleElement()
+        .satisfies(b -> assertThat(b.remaining().explicits()).containsExactlyElementsOf(retained));
+    try (var execution =
+        new AutomaticMethodExecution(
+            root,
+            new AutomaticMethodExecution.Template(
+                "quality-cap-finish", choice.initial(), choice.cycle()),
+            k,
+            i ->
+                evaluate.apply(i).goal() == GoalFilter.Status.MATCH
+                    ? Optional.of(ExactMethodRunner.Exit.GOAL)
+                    : Optional.empty(),
+            CertifiedInterval.Precision.standard(),
+            5000,
+            AutomaticMethodExecution.PreparationSuccess.STOP_ON_FIRST_HIT,
+            true)) {
+      execution.beginCycle();
+      while (!execution.atBoundary()) execution.step(64);
+      var point = execution.observation();
+      assertThat(execution.absorbed()).isTrue();
+      assertThat(point.mass().contains(Fraction.ONE)).isTrue();
+      assertThat(point.exits().get(ExactMethodRunner.Exit.GOAL).keySet())
+          .isNotEmpty()
+          .allMatch(
+              state ->
+                  state.abstractQuality() == 40
+                      && !AutomaticCraftingKernel.hasQualityCap(state.item())
+                      && state.item().explicits().containsAll(retained));
+      assertThat(point.exits().get(ExactMethodRunner.Exit.LOSS)).isNotEmpty();
+      assertThat(point.cycleUses()).containsOnlyKeys(finish);
+      assertThat(point.cycleUses().get(finish).contains(Fraction.ONE)).isTrue();
+    }
   }
 
   @Test
