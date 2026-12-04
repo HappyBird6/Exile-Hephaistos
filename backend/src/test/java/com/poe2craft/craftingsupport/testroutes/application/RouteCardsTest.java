@@ -212,7 +212,7 @@ class RouteCardsTest {
     }
   }
 
-  /** 보유 중인 분열 티어만 허용하고 다른 목표만으로 구성된 카드는 거른다. */
+  /** 보유 중인 분열 티어는 목표에 포함되지 않아도 카드의 고정 슬롯으로 남는다. */
   @Test
   void fracturePinsItsActualTierAndCanOccupyAnUnrelatedSlot() {
     var catalog = ItemCatalogLoader.loadDefault();

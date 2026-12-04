@@ -10,6 +10,7 @@ import java.util.*;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.EnumSource;
+import org.junit.jupiter.params.provider.ValueSource;
 import org.mockito.Mockito;
 
 /** 태양의 목걸이에서 후보 선별 전 확률, 보호 징조, 미관측 공개와 승급 전이를 대조한다. */
@@ -1002,5 +1003,154 @@ class RecipeTransitionsTest {
     var values = new TreeMap<String, Long>();
     definition.stats().forEach(s -> values.put(s.id(), s.min()));
     return new ModifierInstance(definition.id(), values);
+  }
+
+  @Test
+  void recognizesKnownEssenceRarityRefusalWithAHiddenSlot() {
+    var hidden =
+        item(ItemState.Rarity.RARE, strength)
+            .withDesecrated(
+                List.of(
+                    new ItemState.DesecratedSlot(
+                        "bone", ModifierDefinition.AffixType.PREFIX, null)));
+    var essence = law.successors(hidden, "GREATER_ESSENCE_BODY", Set.of(), Set.of(life), 20);
+    assertThat(essence.outcomes()).isEmpty();
+    assertThat(essence.complete()).isTrue();
+    assertThat(essence.unverifiedReason()).isNull();
+  }
+
+  @Test
+  void doubleExaltKeepsTheJointWeightsAndPriorityAtTheOutcomeLimit() {
+    var start = item(ItemState.Rarity.RARE, life, strength, "amulet:suffix:of-the-penguin");
+    var transitions = new RecipeTransitions(workbench, true);
+    for (var additionalOmen :
+        List.of(WorkbenchOmen.SINISTRAL_EXALTATION, WorkbenchOmen.HOMOGENISING_EXALTATION)) {
+      var omens = Set.of(WorkbenchOmen.GREATER_EXALTATION, additionalOmen);
+      var currency = WorkbenchCurrency.PERFECT_EXALTED;
+      var expected = new HashMap<List<String>, Fraction>();
+      var first = workbench.exaltSequencePool(start, start, currency, omens);
+      var target = first.getFirst().id();
+      long firstTotal = first.stream().mapToLong(ModifierDefinition::weight).sum();
+      for (var a : first) {
+        var mods = new ArrayList<>(start.explicits());
+        mods.add(minimum(a));
+        var intermediate = workbench.finishBasicCurrency(start, mods);
+        var second = workbench.exaltSequencePool(start, intermediate, currency, omens);
+        long secondTotal = second.stream().mapToLong(ModifierDefinition::weight).sum();
+        for (var b : second) {
+          var pair = java.util.stream.Stream.of(a.id(), b.id()).sorted().toList();
+          var weight =
+              Fraction.of(a.weight(), firstTotal).multiply(Fraction.of(b.weight(), secondTotal));
+          expected.merge(pair, weight, Fraction::add);
+        }
+      }
+      var full = transitions.successors(start, currency.name(), omens, Set.of(target), 10000);
+      assertThat(full.complete()).isTrue();
+      assertThat(full.outcomes()).isNotEmpty();
+      var actual = new HashMap<List<String>, Fraction>();
+      for (var outcome : full.outcomes()) {
+        var pair =
+            outcome.state().explicits().stream()
+                .filter(m -> !start.explicits().contains(m))
+                .map(ModifierInstance::modifierId)
+                .sorted()
+                .toList();
+        actual.merge(pair, outcome.probability(), Fraction::add);
+      }
+      assertThat(actual).isEqualTo(expected);
+      var limited = transitions.successors(start, currency.name(), omens, Set.of(target), 1);
+      assertThat(limited.complete()).isFalse();
+      assertThat(limited.outcomes())
+          .singleElement()
+          .satisfies(
+              outcome -> {
+                assertThat(full.outcomes()).contains(outcome);
+                assertThat(outcome.state().explicits())
+                    .anyMatch(m -> m.modifierId().equals(target));
+              });
+      var prefix =
+          transitions.successors(start, currency.name(), omens, Set.of(target), first.size());
+      assertThat(prefix.complete()).isFalse();
+      assertThat(prefix.outcomes())
+          .containsExactlyElementsOf(full.outcomes().subList(0, first.size()));
+      var exact =
+          transitions.successors(
+              start, currency.name(), omens, Set.of(target), full.outcomes().size());
+      assertThat(exact).isEqualTo(full);
+    }
+  }
+
+  @ParameterizedTest
+  @ValueSource(strings = {"none", "held-family", "wrong-side"})
+  void smallDoubleExaltBudgetDoesNotBuildEveryIntermediatePool(String targetType) {
+    var start = item(ItemState.Rarity.RARE, life, strength);
+    var omens =
+        targetType.equals("wrong-side")
+            ? Set.of(WorkbenchOmen.GREATER_EXALTATION, WorkbenchOmen.DEXTRAL_EXALTATION)
+            : Set.of(WorkbenchOmen.GREATER_EXALTATION);
+    Set<String> targets =
+        switch (targetType) {
+          case "held-family" -> Set.of(life, "amulet:prefix:virile");
+          case "wrong-side" -> Set.of("amulet:prefix:countess");
+          default -> Set.of();
+        };
+    var currency = WorkbenchCurrency.EXALTED;
+    int budget = 8;
+    var expected =
+        new RecipeTransitions(workbench, true)
+            .successors(start, currency.name(), omens, Set.of(), budget);
+    var observed = org.mockito.Mockito.spy(workbench);
+    org.mockito.Mockito.doReturn(observed).when(observed).forItem(start);
+    var result =
+        new RecipeTransitions(observed, true)
+            .successors(start, currency.name(), omens, targets, budget);
+    assertThat(result).isEqualTo(expected);
+    assertThat(result.complete()).isFalse();
+    assertThat(result.outcomes()).hasSize(budget);
+    org.mockito.Mockito.verify(observed, org.mockito.Mockito.times(1))
+        .exaltSequencePool(
+            org.mockito.ArgumentMatchers.eq(start),
+            org.mockito.ArgumentMatchers.argThat(item -> item.explicits().size() == 3),
+            org.mockito.ArgumentMatchers.eq(currency),
+            org.mockito.ArgumentMatchers.eq(omens));
+  }
+
+  @Test
+  void revealOnlyBowTargetDoesNotRequireAnExaltPriorityPass() {
+    var bow = ItemCatalogLoader.loadTopBase("obliterator");
+    var simulator = new WorkbenchSimulator(bow, new CraftingEngine(bow));
+    var target = "reveal:AbyssModBowSpearAmanamuSuffixChancePierceAdditionalTime";
+    assertThat(simulator.catalog().find(target).orElseThrow().weight()).isZero();
+    var start =
+        new ItemState(
+            bow.metadata().snapshotId(),
+            bow.base().id(),
+            82,
+            ItemState.Rarity.RARE,
+            bow.base().hasImplicit()
+                ? List.of(minimum(bow.find(bow.base().implicitModifierId()).orElseThrow()))
+                : List.of(),
+            List.of(),
+            Set.of(),
+            0);
+    var omens = Set.of(WorkbenchOmen.GREATER_EXALTATION);
+    var action = WorkbenchCurrency.EXALTED;
+    int budget = 32;
+    var expected =
+        new RecipeTransitions(simulator, true)
+            .successors(start, action.name(), omens, Set.of(), budget);
+    var observed = org.mockito.Mockito.spy(simulator);
+    org.mockito.Mockito.doReturn(observed).when(observed).forItem(start);
+    var actual =
+        new RecipeTransitions(observed, true)
+            .successors(start, action.name(), omens, Set.of(target), budget);
+    assertThat(actual).isEqualTo(expected);
+    assertThat(actual.outcomes()).hasSize(budget);
+    org.mockito.Mockito.verify(observed, org.mockito.Mockito.times(1))
+        .exaltSequencePool(
+            org.mockito.ArgumentMatchers.eq(start),
+            org.mockito.ArgumentMatchers.argThat(item -> item.explicits().size() == 1),
+            org.mockito.ArgumentMatchers.eq(action),
+            org.mockito.ArgumentMatchers.eq(omens));
   }
 }

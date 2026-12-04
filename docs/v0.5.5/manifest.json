@@ -1716,7 +1716,7 @@
     },
     {
       "path": "game-data/crafting/goalfilter/definitions-v1.json",
-      "sha256": "d9277feec66cb96bf69ad920a93c568e97df91fe623a41198c9dc8d3d08c5bd8"
+      "sha256": "b7e4f0723bba1c47f05adc1b160b9b62112c713ff3e84fc6a7bcaf7171a127ca"
     },
     {
       "path": "game-data/crafting/goalfilter/definitions-v3-readonly.json",
@@ -1729,6 +1729,14 @@
     {
       "path": "game-data/crafting/goalfilter/definitions-v5-readonly.json",
       "sha256": "01f0dcb28e930f5c6c1e511dd177f54f4ee46a430c764929d632312e9599be07"
+    },
+    {
+      "path": "game-data/crafting/goalfilter/definitions-v6-readonly.json",
+      "sha256": "2f82aede35201999e31b84304b008f54c113b9f1909d148c483795f0a7ee4189"
+    },
+    {
+      "path": "game-data/crafting/goalfilter/definitions-v7-readonly.json",
+      "sha256": "681a63a173be73b43b850ab860d12de47863c10c293c6385fbe54999a71732e3"
     },
     {
       "path": "game-data/crafting/goalfilter/numeric-addition-ledger-v1.json",
@@ -1780,7 +1788,7 @@
     },
     {
       "path": "game-data/crafting/ruleset-v1.json",
-      "sha256": "6883b26682686d9dc4425f158bf81659b124d6df9ca6165ac70ac2939b259f0d"
+      "sha256": "abbf9378bad28d28f5381b9e36ee22c297b334de1652bc3aa9c327079efc0ada"
     },
     {
       "path": "game-data/crafting/supported-base-sets-v1.json",
@@ -2766,7 +2774,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/goalfilter/definitions-v1.json",
-      "sha256": "d9277feec66cb96bf69ad920a93c568e97df91fe623a41198c9dc8d3d08c5bd8"
+      "sha256": "b7e4f0723bba1c47f05adc1b160b9b62112c713ff3e84fc6a7bcaf7171a127ca"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/goalfilter/definitions-v3-readonly.json",
@@ -2779,6 +2787,14 @@
     {
       "runtimePath": "backend/src/main/resources/crafting/goalfilter/definitions-v5-readonly.json",
       "sha256": "01f0dcb28e930f5c6c1e511dd177f54f4ee46a430c764929d632312e9599be07"
+    },
+    {
+      "runtimePath": "backend/src/main/resources/crafting/goalfilter/definitions-v6-readonly.json",
+      "sha256": "2f82aede35201999e31b84304b008f54c113b9f1909d148c483795f0a7ee4189"
+    },
+    {
+      "runtimePath": "backend/src/main/resources/crafting/goalfilter/definitions-v7-readonly.json",
+      "sha256": "681a63a173be73b43b850ab860d12de47863c10c293c6385fbe54999a71732e3"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/goalfilter/numeric-addition-ledger-v1.json",
@@ -2798,7 +2814,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/ruleset-v1.json",
-      "sha256": "6883b26682686d9dc4425f158bf81659b124d6df9ca6165ac70ac2939b259f0d"
+      "sha256": "abbf9378bad28d28f5381b9e36ee22c297b334de1652bc3aa9c327079efc0ada"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/supported-base-sets-v1.json",

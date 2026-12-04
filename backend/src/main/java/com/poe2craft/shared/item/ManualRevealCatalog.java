@@ -80,19 +80,31 @@ public final class ManualRevealCatalog {
   }
 
   public static ItemCatalog enrich(ItemCatalog catalog) {
-    return enrich(catalog, false);
+    return enrich(catalog, d -> true);
   }
 
   /** 제작 목표에는 해당 베이스의 별세계 정의만 추가한다. */
   public static ItemCatalog enrichOtherworldly(ItemCatalog catalog) {
-    return enrich(catalog, true);
+    return enrich(catalog, d -> d.tags().contains("otherworldly"));
+  }
+
+  private static final Set<String> REVIEWED_REVEAL_GOALS =
+      Set.of(
+          "reveal:AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit",
+          "reveal:AbyssModCrossbowUlamanPrefixMaximumRangedAttackTotems",
+          "reveal:AbyssModBowSpearAmanamuSuffixChancePierceAdditionalTime");
+
+  public static ItemCatalog enrichGoals(ItemCatalog catalog) {
+    return enrich(
+        catalog, d -> d.tags().contains("otherworldly") || REVIEWED_REVEAL_GOALS.contains(d.id()));
   }
 
   /** 수동 공개 및 목표 선택에 필요한 정의를 동일한 베이스별 원본에서 가져온다. */
-  private static ItemCatalog enrich(ItemCatalog catalog, boolean otherworldlyOnly) {
+  private static ItemCatalog enrich(
+      ItemCatalog catalog, java.util.function.Predicate<ModifierDefinition> include) {
     var extra =
         BASES.getOrDefault(catalog.base().id(), List.of()).stream()
-            .filter(d -> !otherworldlyOnly || d.tags().contains("otherworldly"))
+            .filter(include)
             .filter(d -> catalog.find(d.id()).isEmpty())
             .toList();
     if (extra.isEmpty()) return catalog;

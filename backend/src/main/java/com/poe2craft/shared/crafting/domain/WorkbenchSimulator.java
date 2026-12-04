@@ -598,14 +598,21 @@ public final class WorkbenchSimulator {
       var first = exaltPool(state, state, action, omens, matches);
       if (first.isEmpty()) return blocked(action, "No verified first addition pool.");
       if (additions == 1) return new Availability(action, true, "");
+      var tags = exaltSequenceTags(state, matches);
+      var side = exaltSequenceSide(matches);
+      var checked = new HashSet<ExaltPoolKey>();
       for (var candidate : first) {
+        if (!checked.add(exaltSecondPoolKey(candidate))) continue;
         var next = new ArrayList<>(state.explicits());
         var values = new HashMap<String, Long>();
         for (var stat : candidate.stats()) values.put(stat.id(), stat.min());
         next.add(new ModifierInstance(candidate.id(), values));
-        if (exaltPool(
-                state, copy(state, state.rarity(), state.implicits(), next), action, omens, matches)
-            .isEmpty())
+        var intermediate = copy(state, state.rarity(), state.implicits(), next);
+        var slots = validator.slots(intermediate);
+        if (!additionRules.hasCandidateWithTags(
+            StateBucket.forModifierEligibility(intermediate),
+            tags,
+            d -> allowsExaltSide(d, side, slots)))
           return blocked(action, "A first addition branch has no verified second addition pool.");
       }
       return new Availability(action, true, "");
@@ -1253,6 +1260,13 @@ public final class WorkbenchSimulator {
     return List.copyOf(outcomes);
   }
 
+  /** 지정한 옵션이 실제로 있을 때만 그 분열 결과를 만든다. */
+  public List<ItemState> fractureOutcomes(ItemState state, String modifierId) {
+    if (state.explicits().stream().noneMatch(m -> m.modifierId().equals(modifierId)))
+      return List.of();
+    return fractureOutcomes(state, Set.of(modifierId), 1);
+  }
+
   /** 선택된 명시 옵션에서 분열만 켜고 실제 수치와 제작 출처를 그대로 둔다. */
   private static ModifierInstance fractureAt(List<ModifierInstance> explicits, int index) {
     var chosen = explicits.get(index);
@@ -1309,6 +1323,20 @@ public final class WorkbenchSimulator {
     return null;
   }
 
+  /** 공유하는 작업대의 다중 엑잘 자격과 순차 후보 풀이다. */
+  public int exaltSequenceLength(
+      ItemState state, WorkbenchCurrency currency, Set<WorkbenchOmen> omens) {
+    return availability(state, currency, omens).available()
+        ? exaltAdditionCount(state, List.copyOf(omens))
+        : 0;
+  }
+
+  public List<ModifierDefinition> exaltSequencePool(
+      ItemState original, ItemState current, WorkbenchCurrency currency, Set<WorkbenchOmen> omens) {
+    var matched = List.copyOf(new TreeSet<>(omens));
+    return exaltPool(original, current, currency, matched, matched);
+  }
+
   /** Shared count for availability, custom odds, execution and omen consumption. */
   public int exaltAdditionCount(ItemState state, List<WorkbenchOmen> matched) {
     if (!WorkbenchOmen.verifiedDoubleAddition(matched)) return 1;
@@ -1328,6 +1356,41 @@ public final class WorkbenchSimulator {
     return side.isPresent() ? Math.min(2, Math.max(0, free)) : free >= 2 ? 2 : 0;
   }
 
+  /** The original item, currency and omens stay fixed during one double Exalt. */
+  public record ExaltPoolKey(
+      ModifierDefinition.AffixType side, Set<String> families, String jewelModifierId) {}
+
+  public ExaltPoolKey exaltSecondPoolKey(ModifierDefinition added) {
+    return new ExaltPoolKey(
+        added.affixType(),
+        added.familyIds(),
+        BasicJewel.supportedCrafting(catalog.base().id()) ? added.id() : null);
+  }
+
+  private Set<String> exaltSequenceTags(ItemState original, List<WorkbenchOmen> matched) {
+    return matched.stream().anyMatch(WorkbenchOmen::homogenising)
+        ? additionRules.existingTags(StateBucket.forModifierEligibility(original))
+        : Set.of();
+  }
+
+  private static ModifierDefinition.AffixType exaltSequenceSide(List<WorkbenchOmen> matched) {
+    return matched.stream()
+        .map(WorkbenchOmen::affix)
+        .filter(Objects::nonNull)
+        .findFirst()
+        .orElse(null);
+  }
+
+  private static boolean allowsExaltSide(
+      ModifierDefinition definition,
+      ModifierDefinition.AffixType side,
+      ItemStateValidator.AffixSlots slots) {
+    if (side != null && definition.affixType() != side) return false;
+    return definition.affixType() == ModifierDefinition.AffixType.PREFIX
+        ? slots.remainingPrefixes() > 0
+        : slots.remainingSuffixes() > 0;
+  }
+
   private List<ModifierDefinition> exaltPool(
       ItemState original,
       ItemState state,
@@ -1336,21 +1399,13 @@ public final class WorkbenchSimulator {
       List<WorkbenchOmen> matched) {
     if (omens.isEmpty()) return basicCurrencyPlan(original, action).candidatesFor(state);
     if (WorkbenchOmen.verifiedDoubleAddition(matched)) {
-      var tags =
-          matched.stream().anyMatch(WorkbenchOmen::homogenising)
-              ? additionRules.existingTags(StateBucket.forModifierEligibility(original))
-              : Set.<String>of();
-      var side = matched.stream().map(WorkbenchOmen::affix).filter(Objects::nonNull).findFirst();
+      var tags = exaltSequenceTags(original, matched);
+      var side = exaltSequenceSide(matched);
       var slots = validator.slots(state);
       return additionRules
           .poolWithTags(StateBucket.forModifierEligibility(state), action, tags)
           .stream()
-          .filter(
-              d ->
-                  d.affixType() == ModifierDefinition.AffixType.PREFIX
-                      ? slots.remainingPrefixes() > 0
-                      : slots.remainingSuffixes() > 0)
-          .filter(d -> side.isEmpty() || d.affixType() == side.get())
+          .filter(d -> allowsExaltSide(d, side, slots))
           .toList();
     }
     return pool(state, action, matched.isEmpty() ? null : matched.getFirst());

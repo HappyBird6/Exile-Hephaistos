@@ -701,6 +701,84 @@ class WorkbenchControllerTest {
   }
 
   @Test
+  void directionalGreaterExaltUsesFreeSuffixesAndPreservesHiddenSlots() throws Exception {
+    var root = service.initial("vile", 82).state();
+    var rare =
+        new ItemState(
+            root.snapshotId(),
+            root.baseItemId(),
+            root.itemLevel(),
+            ItemState.Rarity.RARE,
+            root.implicits(),
+            List.of(),
+            Set.of());
+    var itemCatalog = service.abyssCatalog(rare);
+    var greater = WorkbenchOmen.GREATER_EXALTATION.id();
+    var direction = WorkbenchOmen.DEXTRAL_EXALTATION.id();
+    var omens = List.of(greater, direction);
+    for (int hiddenSuffixes = 0; hiddenSuffixes <= 3; hiddenSuffixes++) {
+      var abyss =
+          AbyssCraftingState.from(rare, itemCatalog)
+              .addUnrevealed("prefix", ModifierDefinition.AffixType.PREFIX, itemCatalog);
+      for (int index = 0; index < hiddenSuffixes; index++) {
+        abyss =
+            abyss.addUnrevealed(
+                "suffix-" + index, ModifierDefinition.AffixType.SUFFIX, itemCatalog);
+      }
+      int added = Math.min(2, 3 - hiddenSuffixes);
+      var listed =
+          mapper.readTree(
+              mvc.perform(
+                      post("/api/v1/crafting/workbench/actions")
+                          .header("X-Crafting-Ruleset", RulesetBoundary.identity())
+                          .contentType(MediaType.APPLICATION_JSON)
+                          .content(
+                              mapper.writeValueAsBytes(
+                                  Map.of("state", abyss.storedItem(), "activeOmens", omens))))
+                  .andExpect(status().isOk())
+                  .andReturn()
+                  .getResponse()
+                  .getContentAsString());
+      org.assertj.core.api.Assertions.assertThat(
+              listed
+                  .valueStream()
+                  .filter(row -> row.path("action").asText().equals("EXALTED"))
+                  .findFirst()
+                  .orElseThrow()
+                  .path("available")
+                  .asBoolean())
+          .isEqualTo(added > 0);
+      var response =
+          mapper.readTree(
+              mvc.perform(
+                      post("/api/v1/crafting/workbench/abyss/currency")
+                          .header("X-Crafting-Ruleset", RulesetBoundary.identity())
+                          .contentType(MediaType.APPLICATION_JSON)
+                          .content(
+                              mapper.writeValueAsBytes(
+                                  Map.of(
+                                      "state", abyss, "action", "EXALTED", "activeOmens", omens))))
+                  .andExpect(status().isOk())
+                  .andExpect(jsonPath("$.applied").value(added > 0))
+                  .andExpect(jsonPath("$.consumedOmens.length()").value(added))
+                  .andReturn()
+                  .getResponse()
+                  .getContentAsString());
+      var result = mapper.treeToValue(response.required("state"), AbyssCraftingState.class);
+      org.assertj.core.api.Assertions.assertThat(result.storedItem().desecrated())
+          .isEqualTo(abyss.storedItem().desecrated());
+      org.assertj.core.api.Assertions.assertThat(
+              result.slots().stream().filter(slot -> slot.modifier() != null).toList())
+          .hasSize(added)
+          .allMatch(slot -> slot.side() == ModifierDefinition.AffixType.SUFFIX);
+      org.assertj.core.api.Assertions.assertThat(
+              response.required("remainingOmens").valueStream().map(node -> node.asText()).toList())
+          .containsExactlyInAnyOrderElementsOf(
+              added == 0 ? omens : added == 1 ? List.of(greater) : List.of());
+    }
+  }
+
+  @Test
   void optedInApplyIncludesPoolAndLegacyClientsKeepOriginalEnvelope() throws Exception {
     var initial = SolarAmulet.initial(catalog);
     var result =

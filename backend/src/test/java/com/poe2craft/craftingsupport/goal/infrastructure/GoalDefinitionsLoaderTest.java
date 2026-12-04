@@ -53,7 +53,8 @@ class GoalDefinitionsLoaderTest {
   @Test
   void reviewedDataHasExactCountsAndRejectsInvalidDefinitions() throws Exception {
     var bundled = GoalDefinitionsLoader.load();
-    assertEquals(57, bundled.stats().size());
+    assertEquals(73, bundled.stats().size());
+    assertEquals(57, GoalDefinitionsLoader.loadHistoricalV6().stats().size());
     assertEquals(6, bundled.pseudos().size());
     var data = data();
     ((ArrayNode) data.get("stats")).add(data.get("stats").get(0).deepCopy());
@@ -98,7 +99,8 @@ class GoalDefinitionsLoaderTest {
     pseudo.putArray("sourceStatIds").add("test_reviewed_flat").add("base_maximum_life");
     ((ArrayNode) data.get("pseudos")).add(pseudo);
     var definitions = read(data);
-    assertEquals(58, definitions.directStats().size());
+    assertEquals(
+        GoalDefinitionsLoader.load().directStats().size() + 1, definitions.directStats().size());
     assertEquals(7, definitions.pseudos().size());
     var original = ItemCatalogLoader.loadBow();
     var modifiers = new ArrayList<>(original.modifiers().values());

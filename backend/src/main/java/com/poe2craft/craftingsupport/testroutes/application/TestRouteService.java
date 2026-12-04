@@ -91,6 +91,16 @@ public final class TestRouteService {
       Integer cardIndex,
       List<RecipeRoutePlanner.Step> steps,
       WorkbenchCurrency qualityCatalyst) {
+    return calculate(item, goal, cardIndex, steps, qualityCatalyst, null);
+  }
+
+  public View calculate(
+      ItemState item,
+      GoalFilter goal,
+      Integer cardIndex,
+      List<RecipeRoutePlanner.Step> steps,
+      WorkbenchCurrency qualityCatalyst,
+      String fractureModifierId) {
     // compile은 시작 아이템·목표·catalogVersion을 검증한 후 같은 필터 평가기를 재사용한다.
     var evaluate = goals.compileTestRouteEvaluation(item, goal);
     var minimumQuality = goal.general().quality();
@@ -148,7 +158,21 @@ public final class TestRouteService {
         RouteCards.build(
             simulator, item, goal, goalCatalog, settings.lowBelow(), settings.highFrom());
     boolean complete = generated.complete() && coveredByAcquisition(goal);
-    if (generated.cards().isEmpty()) {
+    var cards = generated.cards();
+    if (fractureModifierId != null
+        && (cardIndex != null
+            || simulator
+                .catalog()
+                .find(fractureModifierId)
+                .filter(generated::hasActiveTarget)
+                .isEmpty()))
+      throw new GoalFilterService.InvalidGoal(
+          List.of(
+              GoalFilter.Issue.error(
+                  "INVALID_FRACTURE_TARGET",
+                  "/fractureModifierId",
+                  "Choose a modifier of an active target.")));
+    if (cards.isEmpty()) {
       return new View(
           List.of(),
           List.of(),
@@ -156,7 +180,6 @@ public final class TestRouteService {
           List.of(),
           new Diagnostics("NO_ELIGIBLE_CARDS", settings.outcomeBudget(), null, null));
     }
-    var cards = generated.cards();
     if (cardIndex != null && (cardIndex < 0 || cardIndex >= cards.size()))
       throw new GoalFilterService.InvalidGoal(
           List.of(
@@ -184,7 +207,8 @@ public final class TestRouteService {
               minimumQuality,
               numerical,
               qualityCatalyst,
-              heldValuesMatch);
+              heldValuesMatch,
+              fractureModifierId);
     } else {
       var card = cards.get(cardIndex);
       cards = List.of(card);
@@ -236,7 +260,8 @@ public final class TestRouteService {
                     minimumQuality,
                     numerical,
                     qualityCatalyst,
-                    heldValuesMatch))
+                    heldValuesMatch,
+                    fractureModifierId))
             : new RecipeBranchExamples.Examples(result.states(), List.of(), null);
     return new View(
         dictionary,

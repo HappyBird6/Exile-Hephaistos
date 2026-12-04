@@ -106,7 +106,8 @@ class RecipeBranchBudgetTest {
             null,
             Set.of(),
             null,
-            ignored -> true);
+            ignored -> true,
+            null);
     int drawBudget =
         collect(
                 fixture.workbench,
@@ -207,7 +208,8 @@ class RecipeBranchBudgetTest {
             null,
             Set.of(),
             null,
-            ignored -> true);
+            ignored -> true,
+            null);
     var collected =
         RecipeBranchExamples.collect(
             fixture.workbench,

@@ -1,7 +1,79 @@
 {
   "schemaVersion": 1,
-  "ruleVersion": "goal-catalog-source-units-v6-reviewed-amulet-evaluation/solar-numeric-addition-v1/uniform-integer-roll-v1",
+  "ruleVersion": "goal-catalog-source-units-v8-reviewed-equipment-evaluation/solar-numeric-addition-v1/uniform-integer-roll-v1",
   "stats": [
+    {
+      "sourceStatId": "surpassing_chance_%_to_gain_1_puppeteer_stack_on_using_command_skill",
+      "label": "Puppet Master stack gain chance on using a Command Skill",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "max_puppet_master_stacks_+",
+      "label": "Additional maximum Puppet Master stacks",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_spirit_+%",
+      "label": "Local increased Spirit",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "additional_ballista_totems_allowed",
+      "label": "Additional maximum Summoned Ballista Totems",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_energy_shield",
+      "label": "Local maximum Energy Shield",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_base_physical_damage_reduction_rating",
+      "label": "Local Armour",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_physical_damage_+%",
+      "label": "Local increased Physical Damage",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_minimum_added_physical_damage",
+      "label": "Local minimum added Physical Damage",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_maximum_added_physical_damage",
+      "label": "Local maximum added Physical Damage",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "allies_in_presence_damage_+%",
+      "label": "Increased Damage for Allies in your Presence",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "non_skill_base_elemental_damage_%_to_gain_as_cold",
+      "label": "Elemental Damage gained as Extra Cold Damage",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "lightning_spell_skill_gem_level_+",
+      "label": "Level of all Lightning Spell Skills",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
     {
       "sourceStatId": "local_accuracy_rating",
       "label": "Local Accuracy Rating",

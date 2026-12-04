@@ -16,7 +16,7 @@ import java.util.stream.Collectors;
 public final class RecipeTransitions {
   /** 작업대가 지원하지 않는 조합은 확정 실패와 구별한다. */
   static boolean unknownAbyssRejection(String reason) {
-    return reason.contains("UNSUPPORTED");
+    return reason.contains("UNSUPPORTED") || reason.equals("UNREVEALED_MODIFIER_LEVEL_UNKNOWN");
   }
 
   private final WorkbenchSimulator simulator;
@@ -97,7 +97,19 @@ public final class RecipeTransitions {
   }
 
   /** outcomes는 열거된 분기, complete는 질량을 모두 확인했는지, removableModifierIds는 제한 전의 모든 제거 가능 대상이다. */
-  public record Law(List<Outcome> outcomes, boolean complete, Set<String> removableModifierIds) {
+  public record Law(
+      List<Outcome> outcomes,
+      boolean complete,
+      Set<String> removableModifierIds,
+      String unverifiedReason) {
+    public Law(List<Outcome> outcomes, boolean complete, Set<String> removableModifierIds) {
+      this(outcomes, complete, removableModifierIds, null);
+    }
+
+    private static Law unverified(String reason) {
+      return new Law(List.of(), false, Set.of(), reason);
+    }
+
     private static Law empty(boolean complete) {
       return new Law(List.of(), complete, Set.of());
     }
@@ -208,7 +220,12 @@ public final class RecipeTransitions {
       return prepareDesecration(item, action, omens, targetModifierIds, remainingOutcomes);
     }
     var direction = workbench.exaltDrawDirection(item, omens);
-    if (direction != null && currency.baseAction() == CraftingAction.EXALTED)
+    if (direction != null
+        && currency.baseAction() == CraftingAction.EXALTED
+        && (!includeMisses
+            || !regalDummies.isEmpty()
+            || (!targetModifierIds.isEmpty()
+                && !exaltPriorityTargets(item, omens, targetModifierIds, catalog).isEmpty())))
       return directionalExalt(
           workbench,
           item,
@@ -271,12 +288,21 @@ public final class RecipeTransitions {
       return new Law(List.copyOf(results), complete, Set.of());
     }
 
+    if (currency.baseAction() == CraftingAction.EXALTED
+        && WorkbenchOmen.verifiedDoubleAddition(List.copyOf(omens))) {
+      return exaltSequence(item, currency, omens, targetModifierIds, remainingOutcomes, workbench);
+    }
+
+    if (currency.materialPolicy().kind() == WorkbenchDefinitions.MaterialKind.ESSENCE
+        && !currency.materialPolicy().allows(item)) return Law.empty(true);
     boolean crafted = currency.materialPolicy().mode() == WorkbenchDefinitions.MaterialMode.REPLACE;
     var draws = new ArrayList<Draw>();
     if (hidden) {
       var plan = workbench.abyssPlan(abyss, currency, omenIds(omens));
       if (!plan.available()) {
-        return Law.empty(!unknownAbyssRejection(plan.reason()));
+        return unknownAbyssRejection(plan.reason())
+            ? Law.unverified(plan.reason())
+            : Law.empty(true);
       }
       for (var branch : plan.branches()) {
         var remaining = branch.remaining();
@@ -296,9 +322,10 @@ public final class RecipeTransitions {
     } else {
       var plan = workbench.recipePlan(known, currency, omens);
       if (plan.status() != AutomaticCraftingPlan.Status.READY)
-        return Law.empty(
-            plan.status() == AutomaticCraftingPlan.Status.UNAVAILABLE
-                || (crafted && noEligibleEssenceRemoval(known, currency, omens, workbench)));
+        return plan.status() == AutomaticCraftingPlan.Status.UNAVAILABLE
+                || (crafted && noEligibleEssenceRemoval(known, currency, omens, workbench))
+            ? Law.empty(true)
+            : Law.unverified(plan.reason());
       for (var branch : plan.branches()) {
         var remaining = branch.remaining();
         var removed = removed(known, remaining);
@@ -480,6 +507,120 @@ public final class RecipeTransitions {
           var affixes = new ArrayList<>(item.explicits());
           affixes.add(modifier);
           return workbench.finishBasicCurrency(item, affixes);
+        });
+  }
+
+  /** 지정 분열은 적중 상태만 생성하고, 미적중까지 포함한 원래 분모를 유지한다. */
+  Law requestedFracture(ItemState item, String modifierId) {
+    var results = simulator.forItem(item).fractureOutcomes(item, modifierId);
+    if (results.isEmpty()) return Law.empty(true);
+    var probability = Fraction.of(1, item.explicits().size());
+    return new Law(
+        results.stream().map(state -> new Outcome(state, probability, Set.of())).toList(),
+        true,
+        Set.of());
+  }
+
+  /** 첫 추첨 순서와 목표 우선순위를 유지하며, 두 번째 풀은 방문할 때만 만든다. */
+  private Law exaltSequence(
+      ItemState start,
+      WorkbenchCurrency currency,
+      Set<WorkbenchOmen> omens,
+      Set<String> targets,
+      int limit,
+      WorkbenchSimulator workbench) {
+    int count = workbench.exaltSequenceLength(start, currency, omens);
+    if (count == 0) return Law.empty(true);
+    var firstPool = workbench.exaltSequencePool(start, start, currency, omens);
+    var first =
+        enumerate(
+            workbench,
+            List.of(exaltDraw(workbench, start, firstPool, Fraction.ONE)),
+            false,
+            targets,
+            limit,
+            true,
+            true,
+            Map.of());
+    if (count == 1) return first;
+
+    var originalIds =
+        start.explicits().stream().map(ModifierInstance::modifierId).collect(Collectors.toSet());
+    var pools =
+        new LinkedHashMap<WorkbenchSimulator.ExaltPoolKey, List<ModifierDefinition>>(
+            8, 0.75f, true);
+    Iterable<Draw> second =
+        () ->
+            first.outcomes().stream()
+                .map(
+                    previous -> {
+                      var current = previous.state();
+                      var added =
+                          current.explicits().stream()
+                              .filter(m -> !originalIds.contains(m.modifierId()))
+                              .findFirst()
+                              .orElseThrow();
+                      var definition = workbench.catalog().find(added.modifierId()).orElseThrow();
+                      var key = workbench.exaltSecondPoolKey(definition);
+                      var pool = pools.get(key);
+                      if (pool == null) {
+                        pool = workbench.exaltSequencePool(start, current, currency, omens);
+                        if (pools.size() == 8) pools.pollFirstEntry();
+                        pools.put(key, pool);
+                      }
+                      return exaltDraw(workbench, current, pool, previous.probability());
+                    })
+                .iterator();
+    var priorityTargets =
+        targets.isEmpty()
+            ? targets
+            : exaltPriorityTargets(start, omens, targets, workbench.catalog());
+    var priorities = priorityTargets.isEmpty() ? List.of(false) : List.of(true, false);
+    return enumerate(
+        workbench,
+        second,
+        false,
+        priorityTargets,
+        limit,
+        first.complete(),
+        priorities,
+        Set.of(),
+        Map.of(),
+        Draw::totalWeight);
+  }
+
+  private static Set<String> exaltPriorityTargets(
+      ItemState start, Set<WorkbenchOmen> omens, Set<String> targets, ItemCatalog catalog) {
+    // 두 번째 추가도 원래 계열과 징조 방향을 유지한다. 추가 슬롯을 여는 주얼은 있어도 이미 붙은 계열이 열리지는 않는다.
+    var occupiedFamilies =
+        start.explicits().stream()
+            .map(m -> catalog.find(m.modifierId()).orElseThrow())
+            .flatMap(d -> d.familyIds().stream())
+            .collect(Collectors.toSet());
+    var side = omens.stream().map(WorkbenchOmen::affix).filter(Objects::nonNull).findFirst();
+    return targets.stream()
+        .flatMap(id -> catalog.find(id).stream())
+        .filter(d -> d.weight() > 0 && d.requiredItemLevel() <= start.itemLevel())
+        .filter(d -> side.isEmpty() || d.affixType() == side.get())
+        .filter(d -> Collections.disjoint(d.familyIds(), occupiedFamilies))
+        .map(ModifierDefinition::id)
+        .collect(Collectors.toUnmodifiableSet());
+  }
+
+  private static Draw exaltDraw(
+      WorkbenchSimulator workbench,
+      ItemState item,
+      List<ModifierDefinition> pool,
+      Fraction probability) {
+    return new Draw(
+        pool,
+        false,
+        probability,
+        Set.of(),
+        modifier -> {
+          var mods = new ArrayList<>(item.explicits());
+          mods.add(modifier);
+          return workbench.finishBasicCurrency(item, mods);
         });
   }
 
@@ -811,14 +952,37 @@ public final class RecipeTransitions {
       boolean complete,
       boolean includeMisses,
       Map<String, ModifierInstance> regalDummies) {
-    var outcomes = new ArrayList<Outcome>();
     var removable =
         draws.stream().flatMap(d -> d.removed().stream()).collect(Collectors.toUnmodifiableSet());
-    // 목표를 먼저 열거하며 방문한 풀의 분모만 미적중 단계에서 재사용한다.
-    long[] totals = includeMisses ? new long[draws.size()] : null;
-    for (boolean priority : includeMisses ? List.of(true, false) : List.of(true)) {
-      for (int i = 0; i < draws.size(); i++) {
-        var draw = draws.get(i);
+    var priorities = includeMisses ? List.of(true, false) : List.of(true);
+    var totals = new IdentityHashMap<Draw, Long>();
+    return enumerate(
+        workbench,
+        draws,
+        crafted,
+        targets,
+        limit,
+        complete,
+        priorities,
+        removable,
+        regalDummies,
+        draw -> totals.computeIfAbsent(draw, Draw::totalWeight));
+  }
+
+  private Law enumerate(
+      WorkbenchSimulator workbench,
+      Iterable<Draw> draws,
+      boolean crafted,
+      Set<String> targets,
+      int limit,
+      boolean complete,
+      List<Boolean> priorities,
+      Set<String> removable,
+      Map<String, ModifierInstance> regalDummies,
+      java.util.function.ToLongFunction<Draw> totalWeight) {
+    var outcomes = new ArrayList<Outcome>();
+    for (boolean priority : priorities) {
+      for (var draw : draws) {
         if (draw.options().isEmpty()) {
           if (priority) {
             if (outcomes.size() >= limit) return new Law(List.copyOf(outcomes), false, removable);
@@ -827,8 +991,7 @@ public final class RecipeTransitions {
           }
           continue;
         }
-        long total = priority ? draw.totalWeight() : totals[i];
-        if (priority && includeMisses) totals[i] = total;
+        long total = totalWeight.applyAsLong(draw);
         if (total == 0) {
           complete = false;
           continue;

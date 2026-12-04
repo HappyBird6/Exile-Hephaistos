@@ -21,6 +21,7 @@ import com.poe2craft.shared.crafting.domain.CraftingEngine;
 import com.poe2craft.shared.crafting.domain.WorkbenchSimulator;
 import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ItemStateValidator;
+import com.poe2craft.shared.item.ManualRevealCatalog;
 
 /**
  * 공유 카탈로그와 현재·과거 목표 정의로 탐색 실행 환경을 만든다.
@@ -140,10 +141,15 @@ public final class BundledSearchRuntimeFactory implements AutomaticRuntimeFactor
         var catalogs = BundledGoalCatalogs.load(workbench);
         goalService = null;
         for (var membership :
-            java.util.List.of(catalogs, BundledGoalCatalogs.loadHistoricalV5(workbench))) {
+            java.util.List.of(
+                catalogs.stream().map(ManualRevealCatalog::enrichOtherworldly).toList(),
+                catalogs,
+                BundledGoalCatalogs.loadHistoricalV5(workbench))) {
           for (var definitions :
               java.util.List.of(
                   GoalDefinitionsLoader.load(),
+                  GoalDefinitionsLoader.loadHistoricalV7(),
+                  GoalDefinitionsLoader.loadHistoricalV6(),
                   GoalDefinitionsLoader.loadHistoricalV3(),
                   GoalDefinitionsLoader.loadHistoricalV4(),
                   GoalDefinitionsLoader.loadHistoricalV5())) {

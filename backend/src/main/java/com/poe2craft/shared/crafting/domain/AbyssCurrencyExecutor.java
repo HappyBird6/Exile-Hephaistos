@@ -258,6 +258,7 @@ public final class AbyssCurrencyExecutor {
     state.validate(catalog);
     if (!state.item().conditions().isEmpty()) return List.of();
     if (!hasHidden(state)) return simulator.exaltChoices(state.knownItem(), action, activeOmens);
+    if (state.offer() != null) return List.of();
     if (storedDoubleExalt(state, action, activeOmens))
       return simulator.exaltChoices(state.storedItem(), action, activeOmens);
     var plan = simulator.abyssPlan(state, action, simulator.triggeredOmens(action, activeOmens));
@@ -290,9 +291,12 @@ public final class AbyssCurrencyExecutor {
       Set<String> omens,
       RandomGenerator random,
       String selected) {
-    return hasHidden(state) && !storedDoubleExalt(state, action, omens)
-        ? hiddenTransition(state, action, omens, random, selected)
-        : concreteTransition(state, action, omens, random, selected);
+    if (!hasHidden(state)) return concreteTransition(state, action, omens, random, selected);
+    if (state.offer() != null)
+      return new Transition(blocked(state, action, omens, "RESOLVE_OFFER_BEFORE_CURRENCY"), null);
+    return storedDoubleExalt(state, action, omens)
+        ? concreteTransition(state, action, omens, random, selected)
+        : hiddenTransition(state, action, omens, random, selected);
   }
 
   /** 방향이 고정되면 숨은 슬롯도 점유 수에 포함한 원래 아이템으로 두 추첨을 모두 실행할 수 있다. */
@@ -300,12 +304,7 @@ public final class AbyssCurrencyExecutor {
       AbyssCraftingState state, WorkbenchCurrency action, Set<String> activeOmens) {
     return state.offer() == null
         && action.baseAction() == CraftingAction.EXALTED
-        && simulator.exaltDrawDirection(
-                state.storedItem(),
-                simulator.triggeredOmens(action, activeOmens).stream()
-                    .map(WorkbenchOmen::fromId)
-                    .collect(java.util.stream.Collectors.toSet()))
-            != null;
+        && doubleExalt(action, activeOmens);
   }
 
   private Transition concreteTransition(
@@ -402,6 +401,11 @@ public final class AbyssCurrencyExecutor {
             remaining,
             QualityLimitRules.describe(next.storedItem(), catalog));
     return new Transition(outcome, receipt);
+  }
+
+  private boolean doubleExalt(WorkbenchCurrency action, Set<String> omens) {
+    return WorkbenchOmen.verifiedDoubleAddition(
+        simulator.triggeredOmens(action, omens).stream().map(WorkbenchOmen::fromId).toList());
   }
 
   private static boolean hasHidden(AbyssCraftingState state) {

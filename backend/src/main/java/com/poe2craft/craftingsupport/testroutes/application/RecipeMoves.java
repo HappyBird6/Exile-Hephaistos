@@ -25,9 +25,9 @@ final class RecipeMoves {
   }
 
   /** action은 실제 화폐 또는 재료 식별자이며 omens는 같은 사용에 소비하는 징조다. */
-  record Move(String action, Set<WorkbenchOmen> omens, Integer socketIndex, String boneOmen) {
+  record Move(String action, Set<WorkbenchOmen> omens, Integer socketIndex, Set<String> boneOmens) {
     Move(String action, Set<WorkbenchOmen> omens, Integer socketIndex) {
-      this(action, omens, socketIndex, null);
+      this(action, omens, socketIndex, Set.of());
     }
 
     /** 방향 징조만 제거하여 비교할 화폐 조합을 만든다. 절사 등 다른 징조는 유지한다. */
@@ -35,14 +35,14 @@ final class RecipeMoves {
       if (omens.stream().noneMatch(o -> o.affix() != null)) return this;
       var simpler = EnumSet.copyOf(omens);
       simpler.removeIf(o -> o.affix() != null);
-      return new Move(action, Set.copyOf(simpler), socketIndex, boneOmen);
+      return new Move(action, Set.copyOf(simpler), socketIndex, boneOmens);
     }
 
     /** 작업대의 뼈 전용 징조와 일반 화폐 징조를 동일한 기록 형식으로 반환한다. */
     List<String> omenIds() {
-      return boneOmen == null
+      return boneOmens.isEmpty()
           ? omens.stream().map(WorkbenchOmen::id).sorted().toList()
-          : List.of(boneOmen);
+          : boneOmens.stream().sorted().toList();
     }
 
     Move(String action) {
@@ -83,6 +83,7 @@ final class RecipeMoves {
     QUALITY_CAP_REMOVAL,
     /** 이미 확보한 실제 목표를 지키기 위해 한 번 분열한다. 어느 옵션이 고정되는지는 전이에서 판정한다. */
     FRACTURE,
+    FRACTURE_PREPARATION,
     LOW_CHAOS,
     LOW_EXALT,
     FINAL_WHITTLING,
@@ -172,13 +173,22 @@ final class RecipeMoves {
 
   /** 서로 다른 실제 목표 셋과 L이 있으면 분열을 고려한다. 세 칸이면 최종 공개에 쓸 자리만 미리 연다. */
   List<Choice> fractureChoices(ItemState item, RouteCards.Card card, Map<Integer, String> held) {
+    return fractureChoices(item, card, held, null);
+  }
+
+  List<Choice> fractureChoices(
+      ItemState item, RouteCards.Card card, Map<Integer, String> held, String requestedFracture) {
     if (item.rarity() != ItemState.Rarity.RARE
-        || held.size() < 3
         || !item.conditions().isEmpty()
         || item.explicits().stream().anyMatch(ModifierInstance::fractured)
         || item.desecrated().stream().anyMatch(slot -> slot.modifierId() != null)
-        || Set.copyOf(held.values()).size() < 3) return List.of();
-    var protectedIds = heldLowTiers(card, held);
+        || (requestedFracture == null
+            ? Set.copyOf(held.values()).size() < 3
+            : replay
+                ? item.explicits().stream().noneMatch(m -> m.modifierId().equals(requestedFracture))
+                : !held.containsValue(requestedFracture))) return List.of();
+    var protectedIds =
+        requestedFracture == null ? heldLowTiers(card, held) : Set.of(requestedFracture);
     if (protectedIds.isEmpty()) return List.of();
     var workbench = simulator.forItem(item);
     if (workbench.availability(item, WorkbenchCurrency.FRACTURING, Set.of()).available())
@@ -190,9 +200,13 @@ final class RecipeMoves {
               null,
               Purpose.FRACTURE,
               Set.of()));
-    if (item.explicits().size() != 3 || !item.desecrated().isEmpty()) return List.of();
+    // 공개된 훼손은 위에서 제외했다. 미공개 슬롯은 사용 자격을 위한 점유에 포함한다.
+    if (item.explicits().size() + item.desecrated().size() != 3) return List.of();
 
-    var reserved = preferredReveals(item, card, held, Set.of(), protectedIds, Set.of());
+    var reserved =
+        item.desecrated().isEmpty()
+            ? preferredReveals(item, card, held, Set.of(), protectedIds, Set.of())
+            : Map.<Integer, Set<String>>of();
     var result = new LinkedHashSet<Choice>();
     for (var option : card.options()) {
       var tiers = reserved.get(option.number());
@@ -223,6 +237,17 @@ final class RecipeMoves {
                         workbench
                             .availability(outcome.state(), WorkbenchCurrency.FRACTURING, Set.of())
                             .available()));
+    if (requestedFracture != null
+        && held.containsValue(requestedFracture)
+        && workbench.availability(item, WorkbenchCurrency.EXALTED, Set.of()).available())
+      result.add(
+          new Choice(
+              0,
+              new Move(WorkbenchCurrency.EXALTED.name()),
+              true,
+              null,
+              Purpose.FRACTURE_PREPARATION,
+              Set.of()));
     return List.copyOf(result);
   }
 
@@ -377,6 +402,52 @@ final class RecipeMoves {
     // 공개는 마지막 옵션을 얻는 행동이다. 뼈가 먼저 부여한 미공개 슬롯은 그때까지 실제 작업대 상태에 남는다.
     if (held.size() + 1 < card.options().size())
       result.removeIf(c -> c.move().action().equals("REVEAL"));
+    for (var choice : List.copyOf(result)) {
+      var move = choice.move();
+      if (choice.purpose() == Purpose.BONE && !move.action().equals("Altered_Collarbone")) {
+        for (var pool :
+            Map.of(
+                    "AMANAMU",
+                    "Omen_of_the_Liege",
+                    "KURGAL",
+                    "Omen_of_the_Blackblooded",
+                    "ULAMAN",
+                    "Omen_of_the_Sovereign")
+                .entrySet()
+                .stream()
+                .sorted(Map.Entry.comparingByKey())
+                .toList()) {
+          if (!DesecrationCurrency.supportsRevealPool(item.baseItemId(), pool.getKey())) continue;
+          var tiers =
+              choice.eligibleTiers().stream()
+                  .filter(
+                      id ->
+                          simulator
+                              .catalog()
+                              .find(id)
+                              .orElseThrow()
+                              .tags()
+                              .contains(pool.getKey().toLowerCase(Locale.ROOT) + "_mod"))
+                  .collect(java.util.stream.Collectors.toUnmodifiableSet());
+          if (tiers.isEmpty()) continue;
+          var omens = new HashSet<>(move.boneOmens());
+          omens.add(pool.getValue());
+          addBone(
+              result,
+              choice.target(),
+              new Move(move.action(), Set.of(), null, Set.copyOf(omens)),
+              tiers);
+        }
+      }
+      if (!choice.preparation()
+          && item.desecrated().stream().anyMatch(slot -> slot.modifierId() == null)
+          && RecipeMoves.baseMove(move).action().equals("EXALTED")
+          && move.omens().isEmpty()
+          && slots.remainingPrefixes() + slots.remainingSuffixes() >= 2)
+        result.add(
+            choice.withMove(
+                new Move(move.action(), Set.of(WorkbenchOmen.GREATER_EXALTATION), null)));
+    }
     return List.copyOf(result);
   }
 
@@ -760,7 +831,8 @@ final class RecipeMoves {
                 .noneMatch(a -> source.id().equals(a.augmentId()))) {
           install(result, target, item, source.id());
         } else if (item.rarity() == ItemState.Rarity.RARE) {
-          if (OneOptionPreparation.ready(item)) chaosTiers.add(tier.getKey());
+          if (OneOptionPreparation.ready(item) || OneOptionPreparation.canTrySingleChaos(item))
+            chaosTiers.add(tier.getKey());
           if (free(slots, definition.get().affixType()) > 0) exaltTiers.add(tier.getKey());
         } else result.addAll(rarityPreparation(target, item));
       }
@@ -873,7 +945,7 @@ final class RecipeMoves {
               addBone(
                   result,
                   target,
-                  new Move(id, Set.of(), null, DesecrationCurrency.directionOmen(side)),
+                  new Move(id, Set.of(), null, Set.of(DesecrationCurrency.directionOmen(side))),
                   Set.copyOf(matching)));
     }
   }

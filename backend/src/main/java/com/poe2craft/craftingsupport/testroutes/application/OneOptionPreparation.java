@@ -23,6 +23,13 @@ final class OneOptionPreparation {
         && item.desecrated().stream().noneMatch(slot -> slot.modifierId() == null);
   }
 
+  static boolean canTrySingleChaos(ItemState item) {
+    return item.rarity() == ItemState.Rarity.RARE
+        && item.desecrated().isEmpty()
+        && item.explicits().stream().anyMatch(ModifierInstance::fractured)
+        && mutableSlots(item) > 1;
+  }
+
   /** 희귀까지 승급하고 두 칸 이상이면 소멸로 한 칸씩 줄인다. 각 징조의 실제 자격과 L 보존은 작업대 전이를 따른다. */
   static List<RecipeMoves.Choice> choices(
       ItemState item, int target, WorkbenchSimulator simulator, Set<String> protectedIds) {

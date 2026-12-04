@@ -38,6 +38,8 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 import org.junit.jupiter.api.Test;
+import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.ValueSource;
 import org.springframework.http.MediaType;
 import org.springframework.test.web.servlet.MockMvc;
 import org.springframework.test.web.servlet.ResultActions;
@@ -1387,5 +1389,100 @@ class TestRouteControllerTest {
                 .contentType(MediaType.APPLICATION_JSON)
                 .content(json.writeValueAsBytes(body)))
         .andExpect(status().isUnprocessableEntity());
+  }
+
+  @ParameterizedTest
+  @ValueSource(strings = {"rare", "magic", "concealed"})
+  void fillsTheFourthAffixBeforeFracturingAnAlreadyHeldTarget(String startType) throws Exception {
+    boolean startsMagic = startType.equals("magic");
+    boolean hasConcealedSlot = startType.equals("concealed");
+    var input = body.deepCopy();
+    var item = (ObjectNode) input.path("item");
+    var explicits = item.withArray("explicits");
+    var otherAffixes =
+        startsMagic || hasConcealedSlot
+            ? List.of("amulet:suffix:of-the-seal")
+            : List.of("amulet:suffix:of-the-seal", "amulet:suffix:of-the-brute");
+    if (startsMagic) item.put("rarity", "MAGIC");
+    var concealedSlot =
+        new ItemState.DesecratedSlot(
+            "hidden-prefix", ModifierDefinition.AffixType.PREFIX, null, 40);
+    if (hasConcealedSlot) item.putArray("desecrated").add(json.valueToTree(concealedSlot));
+    for (var id : otherAffixes) {
+      var values = new java.util.HashMap<String, Long>();
+      catalog.find(id).orElseThrow().stats().forEach(stat -> values.put(stat.id(), stat.min()));
+      explicits.add(json.valueToTree(new ModifierInstance(id, values)));
+    }
+    var target = explicits.get(0).required("modifierId").asText();
+    input.put("fractureModifierId", target);
+    var search = response(request(input));
+    var expected =
+        startsMagic ? List.of("REGAL", "EXALTED", "FRACTURING") : List.of("EXALTED", "FRACTURING");
+    var route =
+        java.util.stream.StreamSupport.stream(search.required("routes").spliterator(), false)
+            .filter(r -> r.required("steps").findValuesAsText("action").equals(expected))
+            .findFirst()
+            .orElseThrow(() -> new AssertionError("Missing route " + expected));
+    var steps = route.required("steps");
+    var fracture = steps.get(steps.size() - 1);
+    double chance = hasConcealedSlot ? 1.0 / 3 : 0.25;
+    assertThat(fracture.required("fracturedModifierId").asText()).isEqualTo(target);
+    assertThat(fracture.at("/chance/probability").asDouble())
+        .as("route %s, diagnostics %s", route, search.path("diagnostics"))
+        .isEqualTo(chance);
+    assertThat(route.required("probability").asDouble()).isEqualTo(chance);
+    var fixed = input.deepCopy();
+    fixed.remove("fractureModifierId");
+    fixed.set("cardIndex", route.required("cardIndex"));
+    var selected = fixed.putArray("steps");
+    for (var step : steps)
+      selected.add(
+          ((ObjectNode) step)
+              .deepCopy()
+              .retain("action", "omens", "acquired", "lost", "fracturedModifierId"));
+    var replay = response(grade(fixed));
+    var replayRoute = replay.required("routes").required(0);
+    assertThat(replayRoute.required("steps")).isEqualTo(steps);
+    assertThat(replayRoute.required("probability")).isEqualTo(route.required("probability"));
+    var finalState =
+        search
+            .required("states")
+            .required(route.required("stateIndices").get(steps.size() - 1).asInt());
+    assertThat(
+            replay
+                .required("states")
+                .required(replayRoute.required("stateIndices").get(steps.size() - 1).asInt()))
+        .isEqualTo(finalState);
+    assertThat(finalState.required("explicits")).hasSize(hasConcealedSlot ? 3 : 4);
+    if (hasConcealedSlot) {
+      assertThat(json.treeToValue(finalState, ItemState.class).desecrated())
+          .containsExactly(concealedSlot);
+      assertThat(finalState.required("explicits"))
+          .anyMatch(
+              mod ->
+                  mod.path("modifierId").asText().equals(target)
+                      && mod.path("fractured").asBoolean());
+    }
+  }
+
+  @Test
+  void existingUnrelatedFractureIsPreservedButCannotBeRequestedAsAnActiveTarget() throws Exception {
+    var input = body.deepCopy();
+    var item = (ObjectNode) input.path("item");
+    var cold = "amulet:suffix:of-the-seal";
+    item.withArray("explicits")
+        .add(
+            json.valueToTree(
+                new ModifierInstance(cold, Map.of("base_cold_damage_resistance_%", 6L), true)));
+    request(input).andExpect(status().isOk()).andExpect(jsonPath("$.routes[0].steps").isEmpty());
+    input.put("fractureModifierId", cold);
+    request(input)
+        .andExpect(status().isUnprocessableEntity())
+        .andExpect(jsonPath("$.issues[0].code").value("INVALID_FRACTURE_TARGET"));
+    var entry = (ObjectNode) input.at("/goal/groups/0/entries/0");
+    entry.put("statId", GoalCatalogIndex.id("explicit", "base_cold_damage_resistance_%"));
+    entry.put("unit", "percent");
+    entry.putObject("range").put("min", 6);
+    request(input).andExpect(status().isOk()).andExpect(jsonPath("$.routes[0].steps").isEmpty());
   }
 }
