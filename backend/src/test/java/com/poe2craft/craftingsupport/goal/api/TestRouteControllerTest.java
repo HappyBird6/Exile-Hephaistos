@@ -1004,7 +1004,9 @@ class TestRouteControllerTest {
     var reference =
         mvc(new BackendSettings.TestRoutes(settings.lowBelow(), settings.highFrom(), 1_000_000, 0));
     var verified = response(request(reference, qualitySearch));
-    assertThat(verified.path("coverageComplete").asBoolean()).isTrue();
+    assertThat(verified.path("coverageComplete").asBoolean())
+        .as("Reference search diagnostics: %s", verified.path("diagnostics"))
+        .isTrue();
     assertThat(verified.at("/diagnostics/search/budgetSkippedStates").intValue()).isZero();
     assertThat(searched.required("cards")).isEqualTo(verified.required("cards"));
     // Unexamined post-fracture suffixes can change the representative for a probability tie.

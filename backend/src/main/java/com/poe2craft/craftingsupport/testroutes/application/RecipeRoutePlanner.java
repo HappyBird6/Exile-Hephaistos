@@ -1954,7 +1954,8 @@ public final class RecipeRoutePlanner {
               moves.choices(
                   item, card, before, replayExalt, needsQuality && !capPresent, revealToRestore));
       boolean singleChaos =
-          OneOptionPreparation.canTrySingleChaos(item)
+          (OneOptionPreparation.canTrySingleChaos(item)
+                  && (!fracturedDuringRoute || replaySingleChaos))
               || (replaySingleChaos && OneOptionPreparation.ready(item));
       if (seeking) {
         // 증강물 풀에서만 얻는 목표도 같은 시작 아이템에 홈을 열고 장착한 뒤 반복할 수 있다.

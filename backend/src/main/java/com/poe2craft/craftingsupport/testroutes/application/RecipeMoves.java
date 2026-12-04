@@ -439,7 +439,9 @@ final class RecipeMoves {
               tiers);
         }
       }
-      if (!choice.preparation()
+      // 기록된 무방향 2회 추가는 그대로 재생한다. 새 추천은 마지막 채우기의 검증된 조합을 사용한다.
+      if (replay
+          && !choice.preparation()
           && item.desecrated().stream().anyMatch(slot -> slot.modifierId() == null)
           && RecipeMoves.baseMove(move).action().equals("EXALTED")
           && move.omens().isEmpty()
