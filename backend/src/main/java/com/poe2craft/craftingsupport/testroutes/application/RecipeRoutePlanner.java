@@ -1073,7 +1073,8 @@ public final class RecipeRoutePlanner {
         .anyMatch(
             s ->
                 RecipeMoves.baseMove(s.move()).action().equals(WorkbenchCurrency.CHAOS.name())
-                    && s.omens().isEmpty() != s.repeatingChaos())) {
+                    && !s.omens().isEmpty()
+                    && s.repeatingChaos())) {
       return new Result(List.of(), true, List.of(), trace);
     }
     var states = new LinkedHashMap<ItemState, Integer>();
@@ -1324,6 +1325,7 @@ public final class RecipeRoutePlanner {
       var choices =
           new ArrayList<>(
               moves.choices(item, card, before, replayExalt, needsQuality && !capPresent));
+      boolean singleChaos = OneOptionPreparation.canTrySingleChaos(item);
       if (seeking) {
         // 증강물 풀에서만 얻는 목표도 같은 시작 아이템에 홈을 열고 장착한 뒤 반복할 수 있다.
         var installations =
@@ -1338,7 +1340,7 @@ public final class RecipeRoutePlanner {
                     })
                 .toList();
         if (!repeat) {
-          choices.clear();
+          choices.removeIf(c -> !singleChaos || c.purpose() != Purpose.LOW_CHAOS);
           for (var opt : card.options()) {
             if (!before.containsKey(opt.number()))
               OneOptionPreparation.choices(item, opt.number(), simulator, protectedIds).stream()
@@ -1366,8 +1368,9 @@ public final class RecipeRoutePlanner {
       } else
         choices.removeIf(
             c ->
-                c.purpose() == Purpose.LOW_CHAOS
-                    || (c.move().omens().isEmpty()
+                (c.purpose() == Purpose.LOW_CHAOS && !singleChaos)
+                    || (c.purpose() != Purpose.LOW_CHAOS
+                        && c.move().omens().isEmpty()
                         && RecipeMoves.baseMove(c.move())
                             .action()
                             .equals(WorkbenchCurrency.CHAOS.name())));

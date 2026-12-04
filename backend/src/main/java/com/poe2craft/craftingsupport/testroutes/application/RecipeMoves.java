@@ -561,7 +561,8 @@ final class RecipeMoves {
                 .noneMatch(a -> source.id().equals(a.augmentId()))) {
           install(result, target, item, source.id());
         } else if (item.rarity() == ItemState.Rarity.RARE) {
-          if (OneOptionPreparation.ready(item)) chaosTiers.add(tier.getKey());
+          if (OneOptionPreparation.ready(item) || OneOptionPreparation.canTrySingleChaos(item))
+            chaosTiers.add(tier.getKey());
           if (free(slots, definition.get().affixType()) > 0) exaltTiers.add(tier.getKey());
         } else result.addAll(rarityPreparation(target, item));
       }
