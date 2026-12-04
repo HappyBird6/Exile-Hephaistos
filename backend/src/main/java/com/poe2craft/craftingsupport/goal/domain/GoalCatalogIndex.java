@@ -272,7 +272,7 @@ public final class GoalCatalogIndex {
                   .filter(s -> id(first.layer().name(), s).equals(key))
                   .findFirst()
                   .orElseThrow();
-          if (first.tags().contains("otherworldly")) {
+          if (raw.equals(first.id()) && first.tags().contains("reveal_only")) {
             boolean eligible = first.requiredItemLevel() <= level;
             boolean presence = first.stats().getFirst().id().equals("display_reveal_present");
             result.put(

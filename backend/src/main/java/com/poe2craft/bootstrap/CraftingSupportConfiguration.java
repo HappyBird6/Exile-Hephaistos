@@ -147,7 +147,7 @@ public class CraftingSupportConfiguration {
     return new GoalFilterService(
         new GoalCatalogIndex(
             BundledGoalCatalogs.load(workbenchService).stream()
-                .map(ManualRevealCatalog::enrichOtherworldly)
+                .map(ManualRevealCatalog::enrichGoals)
                 .toList(),
             GoalDefinitionsLoader.load(),
             RulesetManifestLoader.load().identity()));
