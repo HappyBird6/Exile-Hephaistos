@@ -123,7 +123,6 @@ public final class RecipeBranchExamples {
       boolean consumed,
       boolean removedTemporaryQualityCap,
       boolean blocked,
-      boolean goalMatched,
       ItemState exaltState,
       Map<RevealCondition, Integer> remainingRevealConditions) {}
 
@@ -184,8 +183,10 @@ public final class RecipeBranchExamples {
     var seen = new HashSet<RecoveryInput>();
     record LawInput(Input input, boolean dummyExalt) {}
     var laws = new HashMap<LawInput, RecipeTransitions.Law>();
-    record Draw(Input input, List<Integer> target) {}
+    record Draw(LawInput input, List<Integer> target) {}
     var drawOutcomes = new HashMap<Draw, List<Outcome>>();
+    // Histories that independently reached the same completion status may reuse that view.
+    var completedViews = new HashMap<List<Outcome>, List<Outcome>>();
     var points = new ArrayList<Point>();
     var currencies = new HashSet<String>();
     for (var currency : WorkbenchCurrency.values()) currencies.add(currency.name());
@@ -194,6 +195,8 @@ public final class RecipeBranchExamples {
         cards.stream().map(card -> card.temporaryQualityCap(minimumQuality)).toList();
     var protectedTiers = cards.stream().map(RouteCards.Card::protectedTiers).toList();
     var transitions = new HashMap<Integer, RecipeTransitions>();
+    var numericTransitions =
+        new RecipeTransitions(simulator, false, request == null ? null : request.numeric());
     var dummyTransitions = new HashMap<Integer, RecipeTransitions>();
     int remaining = budget, evaluated = 0, enumerated = 0;
     boolean limited = false;
@@ -219,14 +222,22 @@ public final class RecipeBranchExamples {
         if (draw && history == null) history = new Visit(i, j);
         if (!seen.add(new RecoveryInput(input, draw ? step.acquired() : List.of(), history)))
           continue;
-        var drawKey = draw ? new Draw(input, step.acquired()) : null;
+        var lawInput = new LawInput(input, dummyExalt);
+        var drawKey = draw ? new Draw(lawInput, step.acquired()) : null;
+        var path = route.steps().subList(0, j + 1);
         if (drawKey != null && drawOutcomes.containsKey(drawKey)) {
           var outcomes = drawOutcomes.get(drawKey);
-          if (!outcomes.isEmpty()) points.add(new Point(i, j, outcomes));
+          if (!outcomes.isEmpty())
+            points.add(
+                new Point(
+                    i,
+                    j,
+                    completedOutcomes(
+                        outcomes, states, request, card, simulator, path, completedViews)));
           continue;
         }
-        var lawInput = new LawInput(input, dummyExalt);
         var law = laws.get(lawInput);
+        boolean numericExalt = exalt && !dummyExalt && !request.presenceOnly();
         if (law == null) {
           if (remaining == 0) {
             limited = true;
@@ -236,14 +247,17 @@ public final class RecipeBranchExamples {
               dummyExalt
                   ? dummyTransitions.computeIfAbsent(
                       route.cardIndex(), unused -> new RecipeTransitions(simulator))
-                  : transitions.computeIfAbsent(
-                      route.cardIndex(),
-                      unused -> new RecipeTransitions(simulator, true, Set.of(), card.options()));
+                  : numericExalt
+                      ? numericTransitions
+                      : transitions.computeIfAbsent(
+                          route.cardIndex(),
+                          unused ->
+                              new RecipeTransitions(simulator, true, Set.of(), card.options()));
           if (currency) {
             var omens = EnumSet.noneOf(WorkbenchOmen.class);
             step.omens().forEach(id -> omens.add(WorkbenchOmen.fromId(id)));
             var targetIds = new HashSet<String>();
-            if (dummyExalt)
+            if (dummyExalt || numericExalt)
               card.options().forEach(option -> targetIds.addAll(option.tiers().keySet()));
             law =
                 workbench.successors(
@@ -321,9 +335,6 @@ public final class RecipeBranchExamples {
                   hiddenLoss != RecipeMoves.HiddenSlotLoss.NONE,
                   removedCap,
                   blocked,
-                  exalt
-                      && !acquired.isEmpty()
-                      && request.completes(after, card, simulator, route.steps().subList(0, j + 1)),
                   draw ? after : null,
                   remainingRevealConditions(after)),
               after);
@@ -332,12 +343,28 @@ public final class RecipeBranchExamples {
           if (drawKey != null) drawOutcomes.put(drawKey, List.of());
           continue;
         }
+        // Numerical alternatives can change the goal even when they acquire the same option.
+        boolean splitTarget = false;
+        if (draw && numericExalt) {
+          var matches =
+              examples.entrySet().stream()
+                  .filter(
+                      e -> e.getKey().acquired().equals(step.acquired()) && !e.getKey().blocked())
+                  .map(e -> request.matches().test(e.getValue()))
+                  .distinct()
+                  .limit(2)
+                  .count();
+          splitTarget = matches == 2;
+        }
         var outcomes = new ArrayList<Outcome>();
         for (var e : examples.entrySet()) {
           var event = e.getKey();
           var item = e.getValue();
           int index = stateIndex(item, states, indices);
-          boolean recovery = draw && !event.blocked() && !event.acquired().equals(step.acquired());
+          boolean recovery =
+              draw
+                  && !event.blocked()
+                  && (splitTarget || !event.acquired().equals(step.acquired()));
           outcomes.add(
               new Outcome(
                   index,
@@ -346,13 +373,19 @@ public final class RecipeBranchExamples {
                   event.consumed(),
                   event.blocked(),
                   recovery,
-                  event.goalMatched(),
                   recovery ? RecipeRoutePlanner.decimal(weights.get(item)) : null,
                   List.of()));
         }
         var shared = List.copyOf(outcomes);
         if (drawKey != null) drawOutcomes.put(drawKey, shared);
-        points.add(new Point(i, j, shared));
+        points.add(
+            new Point(
+                i,
+                j,
+                exalt
+                    ? completedOutcomes(
+                        shared, states, request, card, simulator, path, completedViews)
+                    : shared));
       }
     }
     var recovered =
@@ -427,14 +460,48 @@ public final class RecipeBranchExamples {
     return new OrdinaryPrefix(repeated, acquired);
   }
 
+  /** A shared draw has no completion status until it is evaluated with the visiting path. */
+  private static List<Outcome> completedOutcomes(
+      List<Outcome> shared,
+      List<ItemState> states,
+      RecipeRoutePlanner.RecoveryRequest request,
+      RouteCards.Card card,
+      WorkbenchSimulator simulator,
+      List<Step> path,
+      Map<List<Outcome>, List<Outcome>> completedViews) {
+    ArrayList<Outcome> completed = null;
+    for (int i = 0; i < shared.size(); i++) {
+      var outcome = shared.get(i);
+      if (outcome.acquired().isEmpty()
+          || !request.completes(states.get(outcome.stateIndex()), card, simulator, path)) continue;
+      if (completed == null) completed = new ArrayList<>(shared);
+      completed.set(
+          i,
+          new Outcome(
+              outcome.stateIndex(),
+              outcome.acquired(),
+              outcome.lost(),
+              outcome.consumedDesecratedSlot(),
+              outcome.blocked(),
+              outcome.exaltRecovery(),
+              true,
+              outcome.outcomeProbability(),
+              outcome.continuations()));
+    }
+    if (completed == null) return shared;
+    var view = List.copyOf(completed);
+    return completedViews.computeIfAbsent(view, ignored -> view);
+  }
+
   static List<Point> linkEquivalentExalts(
       List<Point> points, List<Route> routes, ItemState start, List<ItemState> states) {
     record Proof(Point point, List<Integer> target, OrdinaryPrefix prefix, List<Visit> visits) {}
-    record Key(Input input, List<Integer> target, OrdinaryPrefix prefix) {}
+    record Key(Input input, List<Integer> target, OrdinaryPrefix prefix, boolean dummy) {}
     var proofs = new HashMap<Key, Proof>();
     var byPoint = new IdentityHashMap<Point, Proof>();
     for (var point : points) {
-      if (point.outcomes().stream().noneMatch(o -> !o.continuations().isEmpty())) continue;
+      if (point.outcomes().stream().noneMatch(o -> o.goalMatched() || !o.continuations().isEmpty()))
+        continue;
       var route = routes.get(point.routeIndex());
       int j = point.stepIndex();
       var prefix = ordinaryPrefix(route, j, start, states);
@@ -449,7 +516,8 @@ public final class RecipeBranchExamples {
                   step.action(),
                   step.omens()),
               step.acquired(),
-              prefix),
+              prefix,
+              step.dummy()),
           proof);
       byPoint.put(point, proof);
     }
@@ -458,8 +526,8 @@ public final class RecipeBranchExamples {
       var route = routes.get(i);
       for (int j = 0; j < route.steps().size(); j++) {
         var step = route.steps().get(j);
-        if (step.acquired().isEmpty() || !singleDraw(step) || !step.action().endsWith("EXALTED"))
-          continue;
+        if (!step.action().endsWith("EXALTED")
+            || (!step.dummy() && (step.acquired().isEmpty() || !singleDraw(step)))) continue;
         var proof =
             proofs.get(
                 new Key(
@@ -469,7 +537,8 @@ public final class RecipeBranchExamples {
                         step.action(),
                         step.omens()),
                     step.acquired(),
-                    ordinaryPrefix(route, j, start, states)));
+                    ordinaryPrefix(route, j, start, states),
+                    step.dummy()));
         if (proof != null
             && (proof.point().routeIndex() != i || proof.point().stepIndex() != j)
             && proof.target().equals(step.acquired())

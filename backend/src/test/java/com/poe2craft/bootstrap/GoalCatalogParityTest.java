@@ -1,6 +1,7 @@
 package com.poe2craft.bootstrap;
 
 import static org.assertj.core.api.Assertions.assertThat;
+import static org.assertj.core.api.Assertions.assertThatThrownBy;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.poe2craft.configuration.BackendSettings;
@@ -124,6 +125,25 @@ class GoalCatalogParityTest {
         String compatible = belt ? "Soul_Core_of_Xopec" : "Soul_Core_of_Puhuarte";
         String incompatible = belt ? "Soul_Core_of_Puhuarte" : "Soul_Core_of_Xopec";
         assertThat(item.augmentSockets()).isEqualTo(sockets);
+        for (int count = 0; count < sockets; count++) {
+          var belowDefault =
+              new ItemState(
+                  item.snapshotId(),
+                  item.baseItemId(),
+                  item.itemLevel(),
+                  item.rarity(),
+                  item.implicits(),
+                  item.explicits(),
+                  item.conditions(),
+                  count);
+          assertThatThrownBy(
+                  () ->
+                      workbench.apply(
+                          belowDefault, WorkbenchCurrency.ARTIFICER, Set.of(), new Random(3)))
+              .isInstanceOf(IllegalArgumentException.class)
+              .hasMessage("Unsupported concrete item state");
+        }
+
         assertThat(com.poe2craft.shared.item.SocketAugments.supports(item.baseItemId(), compatible))
             .isTrue();
         assertThat(

@@ -121,6 +121,16 @@ public final class AutomaticSearchService implements AutoCloseable {
   public static final String PRE_EXPANSION_GOAL_CATALOG =
       "hephaistos-goal-v1-aed8c24c6d07b2988db57821d5310ee8e71eef2d44f69b64870dd927e52e895e";
 
+  /** 장신구 제작 정책 수정 직전 브랜치에서 저장한 자동 제작 목표 판본이다. */
+  public static final String PRE_ACCESSORY_RULES_GOAL_CATALOG =
+      "hephaistos-goal-v1-c8dcc0b8e800350108ca7dab17c3efad1cec0e5cf4e4cf96d48de0f3afae1704";
+
+  static boolean isArchivedGoalCatalog(String version) {
+    return PRE_MERGE_GOAL_CATALOG.equals(version)
+        || PRE_EXPANSION_GOAL_CATALOG.equals(version)
+        || PRE_ACCESSORY_RULES_GOAL_CATALOG.equals(version);
+  }
+
   /**
    * {@code AutomaticSearchService}에서 사용하는 입력의 불변 값이다.
    *
@@ -889,8 +899,7 @@ public final class AutomaticSearchService implements AutoCloseable {
         || ((AutomaticMethodGraph.VERSION.equals(saved.graph().version())
                 || "goal-directed-milestone-graph-v17-strict-exalted"
                     .equals(saved.graph().version()))
-            && (PRE_MERGE_GOAL_CATALOG.equals(saved.request().goal().catalogVersion())
-                || PRE_EXPANSION_GOAL_CATALOG.equals(saved.request().goal().catalogVersion())
+            && (isArchivedGoalCatalog(saved.request().goal().catalogVersion())
                 || "approved-187-2026-11-18-first-chaos-v11"
                     .equals(saved.graph().identity().policyVersion())
                 || "approved-187-2026-11-18-exalted-fallback-v10"

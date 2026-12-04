@@ -51,6 +51,7 @@ export function routeBranches(
   const histories = new Map<string, number>()
   const decisions = new Map<string, Decision>()
   const examples = new Map<string, BranchOutcome[]>()
+  const examplesByVisit = new Map<string, BranchOutcome[]>()
   const recoveryByVisit = new Map<string, BranchOutcome[]>()
   const recoveryByInput = new Map<string, BranchOutcome[]>()
   function input(route: AcquisitionRoute, depth: number) {
@@ -120,7 +121,17 @@ export function routeBranches(
     const route = result.routes[point.routeIndex]
     if (!route?.steps[point.stepIndex]) continue
     const outcomes = point.outcomes.filter((outcome) => !outcome.exaltRecovery)
-    if (outcomes.length) examples.set(input(route, point.stepIndex), outcomes)
+    if (outcomes.length) {
+      const inputKey = input(route, point.stepIndex)
+      examples.set(
+        inputKey,
+        outcomes.map((outcome) => ({ ...outcome, goalMatched: false })),
+      )
+      examplesByVisit.set(`${point.routeIndex}/${point.stepIndex}`, outcomes)
+      for (const visit of point.equivalentVisits ?? []) {
+        examplesByVisit.set(`${visit.routeIndex}/${visit.stepIndex}`, outcomes)
+      }
+    }
     const verifiedFromHere = point.outcomes.filter(
       (outcome) => outcome.exaltRecovery,
     )
@@ -141,6 +152,7 @@ export function routeBranches(
           ...outcome,
           continuations: [],
           blocked: false,
+          goalMatched: false,
         })),
       )
     }
@@ -167,8 +179,10 @@ export function routeBranches(
         }
         decisions.set(decisionKey, decision)
       }
+      const observedHere = examplesByVisit.get(`${index}/${depth}`)
+      if (observedHere) decision.examples = observedHere
       // The same input and grade can produce the same actual roll on a different history.
-      // A verified suffix belongs to the originating history and its server-verified equivalents.
+      // Completion and verified suffixes belong to the originating history and its proven equivalents.
       if ((event.acquired.length || event.dummy) && !decision.recovery) {
         const rolls = recoveryByInput.get(inputKey)
         if (rolls)

@@ -17,11 +17,13 @@ import java.util.zip.GZIPInputStream;
 final class PreMergeGoalCatalog {
   private PreMergeGoalCatalog() {}
 
-  /** 카탈로그 확장 이전에 사용한 정확한 목표 판본을 조회한다. */
+  /** 저장 작업이 생성될 때 사용한 정확한 목표 판본을 조회한다. */
   static GoalFilterService service(String version) {
     if (AutomaticSearchService.PRE_MERGE_GOAL_CATALOG.equals(version)) return PreMerge.SERVICE;
     if (AutomaticSearchService.PRE_EXPANSION_GOAL_CATALOG.equals(version))
       return PreExpansion.SERVICE;
+    if (AutomaticSearchService.PRE_ACCESSORY_RULES_GOAL_CATALOG.equals(version))
+      return PreAccessoryRules.SERVICE;
     return null;
   }
 
@@ -41,6 +43,15 @@ final class PreMergeGoalCatalog {
             "fba6103cee67577bf51b9944f83b03b7cbf44e5acbfabd3f9ae791618152930b",
             "reviewed-equipment-0.5.5-v21-0aff3f0137e01b12e12f13ef02ad8d14510790ebd28e3e93f674db293e614b71",
             AutomaticSearchService.PRE_EXPANSION_GOAL_CATALOG);
+  }
+
+  private static final class PreAccessoryRules {
+    static final GoalFilterService SERVICE =
+        load(
+            "28cc7345",
+            "8a115a0f7c9add02a2955eee5c92f7b56c6210c41a0945e4fee5bbf89f277eef",
+            "reviewed-equipment-0.5.5-v21-c464a8d1f021e70f42aa8b7eab15368488633a5e7d93fd7595b1ac66a6fac813",
+            AutomaticSearchService.PRE_ACCESSORY_RULES_GOAL_CATALOG);
   }
 
   /** 동일한 옵션은 한 번 저장하고 베이스별 순서대로 펼쳐 원래 색인 해시를 재현한다. */

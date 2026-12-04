@@ -288,3 +288,44 @@ it('attaches shared proofs only to declared visits and uses the selected history
     expect(example.stateIndices.slice(0, 3)).toEqual([5, 0, b.stateIndex])
   }
 })
+
+it.each([true, false])(
+  'keeps a terminal roll local to the history that completed quality (recovery: %s)',
+  (exaltRecovery) => {
+    const { input, result, prefix, cold, fire, outcomes } = setup()
+    result.routes.push(
+      route([prefix, step('QUALITY_40'), cold, fire], [0, 0, 1, 2], 0.1),
+    )
+    result.branchPoints = [
+      {
+        routeIndex: 1,
+        stepIndex: 2,
+        outcomes: [
+          {
+            ...outcomes[0]!,
+            exaltRecovery,
+            goalMatched: true,
+            continuations: [],
+          },
+        ],
+      },
+    ]
+    const branches = routeBranches(result, input)
+    expect(branches(0, 1).flatMap((group) => group.branches)).toEqual([])
+    expect(branches(1, 2).flatMap((group) => group.branches)).toEqual([
+      expect.objectContaining({ terminal: true, goalMatched: true }),
+    ])
+    const equivalent = route(
+      [prefix, step('CATALYST_REAVER'), step('QUALITY_40'), cold, fire],
+      [0, 0, 0, 1, 2],
+      0.1,
+    )
+    const index = result.routes.push(equivalent) - 1
+    result.branchPoints[0]!.equivalentVisits = [
+      { routeIndex: index, stepIndex: 3 },
+    ]
+    expect(
+      routeBranches(result, input)(index, 3).flatMap((group) => group.branches),
+    ).toEqual([expect.objectContaining({ terminal: true, goalMatched: true })])
+  },
+)

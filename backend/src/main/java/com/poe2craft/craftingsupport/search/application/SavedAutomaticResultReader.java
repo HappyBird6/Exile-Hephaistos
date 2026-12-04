@@ -68,9 +68,7 @@ final class SavedAutomaticResultReader {
             || "goal-directed-milestone-graph-v10-quality-goal".equals(graph.version());
     var goalVersion = disk.request().goal().catalogVersion();
     var baseId = disk.request().start().item().baseItemId();
-    boolean archivedInventory =
-        AutomaticSearchService.PRE_MERGE_GOAL_CATALOG.equals(goalVersion)
-            || AutomaticSearchService.PRE_EXPANSION_GOAL_CATALOG.equals(goalVersion);
+    boolean archivedInventory = AutomaticSearchService.isArchivedGoalCatalog(goalVersion);
     var savedModel = graph.identity().model();
     var currentModel = runtime.kernel().identity().model();
     if (archivedInventory) {

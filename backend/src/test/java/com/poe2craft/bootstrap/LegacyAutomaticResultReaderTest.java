@@ -140,7 +140,7 @@ class LegacyAutomaticResultReaderTest {
   }
 
   @org.junit.jupiter.params.ParameterizedTest
-  @org.junit.jupiter.params.provider.ValueSource(strings = {"386b07b5", "68478951"})
+  @org.junit.jupiter.params.provider.ValueSource(strings = {"386b07b5", "68478951", "28cc7345"})
   void readsCompletedCatalogWithoutChangingTheSavedJob(String revision) throws Exception {
     ObjectNode saved;
     try (var input =
@@ -160,9 +160,11 @@ class LegacyAutomaticResultReaderTest {
       assertThat(view.methods()).isNotEmpty();
       assertThat(service.original("legacy-owner", id).goal().catalogVersion())
           .isEqualTo(
-              revision.equals("68478951")
-                  ? AutomaticSearchService.PRE_EXPANSION_GOAL_CATALOG
-                  : AutomaticSearchService.PRE_MERGE_GOAL_CATALOG);
+              switch (revision) {
+                case "68478951" -> AutomaticSearchService.PRE_EXPANSION_GOAL_CATALOG;
+                case "28cc7345" -> AutomaticSearchService.PRE_ACCESSORY_RULES_GOAL_CATALOG;
+                default -> AutomaticSearchService.PRE_MERGE_GOAL_CATALOG;
+              });
       assertThatThrownBy(
               () ->
                   service.control(

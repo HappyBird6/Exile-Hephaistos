@@ -31,19 +31,23 @@ public final class AugmentSocketRules {
   private AugmentSocketRules() {}
 
   public static boolean supportedState(ItemState state) {
-    return state.augmentSockets() == null
-        || (BaseRegistry.socketExecutionMaximum(state.baseItemId()) != null
-            && state.augmentSockets() >= 0
-            && state.augmentSockets() <= BaseRegistry.socketExecutionMaximum(state.baseItemId()));
+    if (state.augmentSockets() == null) return true;
+    var maximum = BaseRegistry.socketExecutionMaximum(state.baseItemId());
+    return maximum != null
+        && state.augmentSockets() >= BaseRegistry.initialAugmentSockets(state.baseItemId())
+        && state.augmentSockets() <= maximum;
   }
 
   public static String refusal(ItemState state) {
     if (state.observations() != null && state.observations().socketCount() != null)
-      return "The imported socket count is preserved, but its Artificer capacity has not been established.";
+      return "The imported socket count is preserved, but its Artificer capacity has not been"
+          + " established.";
     if (BaseRegistry.socketExecutionMaximum(state.baseItemId()) == null)
       return "Artificer's Orb socket rules are not supported for this equipment base.";
     if (state.augmentSockets() == null)
       return "This saved item's socket count is unknown. Place a new supported equipment base.";
+    if (state.augmentSockets() < BaseRegistry.initialAugmentSockets(state.baseItemId()))
+      return "This item has fewer sockets than its base starts with.";
     if (state.augmentSockets() >= BaseRegistry.socketExecutionMaximum(state.baseItemId()))
       return "This base has reached the workbench socket maximum (ordinary capacity plus one).";
     return "";

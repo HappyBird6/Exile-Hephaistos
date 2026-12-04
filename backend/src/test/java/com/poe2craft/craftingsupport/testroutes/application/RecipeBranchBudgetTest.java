@@ -64,17 +64,35 @@ class RecipeBranchBudgetTest {
 
   /** 실제 태양 목걸이에서 개별 수치 확률과 남은 완주 조건을 검증한다. */
   @org.junit.jupiter.params.ParameterizedTest
-  @org.junit.jupiter.params.provider.ValueSource(strings = {"threshold", "quality", "fracture"})
-  void certainDonorExaltUsesExactSpiritRollsAndCompletionConditions(String condition) {
+  @org.junit.jupiter.params.provider.ValueSource(
+      strings = {"threshold", "quality", "fracture", "ordinary"})
+  void exaltUsesExactSpiritRollsAndCompletionConditions(String condition) {
     String spirit = com.poe2craft.shared.item.SolarAmulet.SPIRIT_STAT;
     String tier = "amulet:prefix:countess";
     var start = fixture.item(ItemState.Rarity.RARE, fixture.life);
-    var donor = fixture.item(ItemState.Rarity.RARE, fixture.life, fixture.strength);
+    boolean ordinary = condition.equals("ordinary");
+    var donor =
+        fixture.item(ItemState.Rarity.RARE, fixture.life, ordinary ? tier : fixture.strength);
     var certain = new RecipeRoutePlanner.Chance(1.0, null);
     var roll =
         new RecipeRoutePlanner.Step(
-            "EXALTED", List.of(), List.of(), List.of(), null, certain, null, null, null, null,
-            false, true, null, certain, false, null, false);
+            "EXALTED",
+            List.of(),
+            ordinary ? List.of(1) : List.of(),
+            List.of(),
+            null,
+            ordinary ? new RecipeRoutePlanner.Chance(.1, null) : certain,
+            null,
+            null,
+            null,
+            null,
+            false,
+            !ordinary,
+            null,
+            certain,
+            false,
+            null,
+            false);
     var route = new Route(0, List.of(), List.of(roll), 1.0, List.of(0));
     var target =
         new RouteCards.Option(
@@ -114,7 +132,7 @@ class RecipeBranchBudgetTest {
             List.of(route),
             List.of(donor),
             requiredQuality,
-            4,
+            ordinary ? 1000 : 4,
             request);
     assertThat(result.states().getFirst()).isEqualTo(donor);
     assertThat(result.points())
@@ -125,26 +143,91 @@ class RecipeBranchBudgetTest {
               var found = new java.util.TreeMap<Long, Boolean>();
               for (var outcome : point.outcomes()) {
                 var item = result.states().get(outcome.stateIndex());
-                var spiritRoll =
-                    item.explicits().stream()
-                        .filter(m -> m.modifierId().equals(tier))
-                        .findFirst()
-                        .orElseThrow()
-                        .values()
-                        .get(spirit);
+                var mod =
+                    item.explicits().stream().filter(m -> m.modifierId().equals(tier)).findFirst();
+                if (ordinary && mod.isEmpty()) continue;
+                var spiritRoll = mod.orElseThrow().values().get(spirit);
                 found.put(spiritRoll, outcome.goalMatched());
                 assertThat(outcome.acquired()).containsExactly(1);
                 assertThat(outcome.outcomeProbability())
                     .isCloseTo(massPerRoll, org.assertj.core.data.Offset.offset(1e-14));
-                assertThat(outcome.continuations()).isEmpty();
+                if (!ordinary) assertThat(outcome.continuations()).isEmpty();
               }
               assertThat(found).containsEntry(47L, false);
-              if (condition.equals("threshold")) {
+              if (ordinary || condition.equals("threshold")) {
                 assertThat(found).containsAllEntriesOf(Map.of(48L, true, 49L, true, 50L, true));
               } else {
                 assertThat(found.values()).containsOnly(false);
               }
             });
+  }
+
+  @org.junit.jupiter.params.ParameterizedTest
+  @org.junit.jupiter.params.provider.ValueSource(booleans = {true, false})
+  void sharedExaltDrawUsesTheQualityHistoryOfEachVisit(boolean completedFirst) {
+    var start = fixture.item(ItemState.Rarity.RARE, fixture.life);
+    var hit = fixture.item(ItemState.Rarity.RARE, fixture.life, fixture.strength);
+    var prefix =
+        new RecipeRoutePlanner.Step(
+            "CATALYST_REAVER",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            new RecipeRoutePlanner.Chance(1., null),
+            null,
+            null);
+    var quality = route("QUALITY_40", 0).steps().getFirst();
+    var draw =
+        new RecipeRoutePlanner.Step(
+            "EXALTED",
+            List.of(),
+            List.of(1),
+            List.of(),
+            null,
+            new RecipeRoutePlanner.Chance(.1, null),
+            null,
+            null);
+    var pending = new Route(0, List.of(1), List.of(prefix, draw), .1, List.of(0, 1));
+    var completed = new Route(0, List.of(1), List.of(prefix, quality, draw), .1, List.of(0, 0, 1));
+    var card =
+        new RouteCards.Card(
+            List.of(
+                new RouteCards.Option(
+                    1,
+                    Map.of(
+                        fixture.strength,
+                        List.of(new RouteCards.Source("B", null, RouteCards.Frequency.M))))),
+            0);
+    var request =
+        new RecipeRoutePlanner.RecoveryRequest(
+            state ->
+                state.explicits().stream().anyMatch(m -> m.modifierId().equals(fixture.strength)),
+            true,
+            40,
+            Set.of(),
+            null,
+            ignored -> true,
+            null);
+    var result =
+        RecipeBranchExamples.collect(
+            fixture.workbench,
+            start,
+            List.of(card),
+            completedFirst ? List.of(completed, pending) : List.of(pending, completed),
+            List.of(start, hit),
+            40,
+            1000,
+            request);
+    assertThat(result.stats().inputsEvaluated()).isOne();
+    assertThat(result.points())
+        .hasSize(2)
+        .allSatisfy(
+            point ->
+                assertThat(point.outcomes().stream().filter(o -> o.acquired().equals(List.of(1))))
+                    .isNotEmpty()
+                    .allSatisfy(
+                        o -> assertThat(o.goalMatched()).isEqualTo(point.stepIndex() == 2)));
   }
 
   @Test
@@ -217,8 +300,9 @@ class RecipeBranchBudgetTest {
         .anyMatch(RecipeBranchExamples.Outcome::exaltRecovery);
   }
 
-  @Test
-  void sharesARecoveryProofOnlyAfterOrdinaryEquivalentPreparation() {
+  @org.junit.jupiter.params.ParameterizedTest
+  @org.junit.jupiter.params.provider.ValueSource(booleans = {true, false})
+  void sharesARecoveryProofOnlyAfterOrdinaryEquivalentPreparation(boolean goalMatched) {
     var start = fixture.item(ItemState.Rarity.RARE, fixture.life, fixture.strength);
     var before = fixture.item(ItemState.Rarity.RARE, fixture.life);
     var withExtra =
@@ -265,8 +349,12 @@ class RecipeBranchBudgetTest {
             false,
             false,
             true,
+            goalMatched,
             .1,
-            List.of(new RecipeBranchExamples.Continuation(RecipeBranchExamples.Policy.KEEP, keep)));
+            goalMatched
+                ? List.of()
+                : List.of(
+                    new RecipeBranchExamples.Continuation(RecipeBranchExamples.Policy.KEEP, keep)));
     var source = new RecipeBranchExamples.Point(0, 1, List.of(event));
     var linked =
         RecipeBranchExamples.linkEquivalentExalts(
