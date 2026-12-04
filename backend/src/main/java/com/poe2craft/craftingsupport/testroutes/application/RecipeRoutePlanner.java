@@ -1954,8 +1954,7 @@ public final class RecipeRoutePlanner {
               moves.choices(
                   item, card, before, replayExalt, needsQuality && !capPresent, revealToRestore));
       boolean singleChaos =
-          (OneOptionPreparation.canTrySingleChaos(item)
-                  && (!fracturedDuringRoute || replaySingleChaos))
+          OneOptionPreparation.canTrySingleChaos(item)
               || (replaySingleChaos && OneOptionPreparation.ready(item));
       if (seeking) {
         // 증강물 풀에서만 얻는 목표도 같은 시작 아이템에 홈을 열고 장착한 뒤 반복할 수 있다.
@@ -3090,7 +3089,9 @@ public final class RecipeRoutePlanner {
           interested = new HashSet<>(interested);
           interested.add(QualityLimitRules.BREACH_ID);
         }
-        if (intents.stream().allMatch(c -> c.purpose() == Purpose.LOW_EXALT)
+        // Single Chaos retains only hits on the L tiers this action is trying to acquire.
+        if (intents.stream()
+                .allMatch(c -> c.purpose() == Purpose.LOW_EXALT || c.purpose() == Purpose.LOW_CHAOS)
             || intents.stream()
                 .allMatch(c -> c.purpose() == Purpose.QUALITY_CAP_REMOVAL && c.target() > 0)
             || intents.stream()

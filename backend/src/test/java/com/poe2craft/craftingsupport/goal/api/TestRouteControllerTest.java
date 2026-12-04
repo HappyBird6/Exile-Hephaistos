@@ -1393,6 +1393,66 @@ class TestRouteControllerTest {
         .andExpect(status().isUnprocessableEntity());
   }
 
+  @Test
+  void findsAndReplaysSingleChaosAfterRequestedFracture() throws Exception {
+    var input = body.deepCopy();
+    var explicits = ((ObjectNode) input.required("item")).withArray("explicits");
+    for (var id :
+        List.of(
+            "amulet:prefix:countess", "amulet:suffix:of-the-seal", "amulet:suffix:of-the-brute")) {
+      var values = new java.util.HashMap<String, Long>();
+      catalog.find(id).orElseThrow().stats().forEach(stat -> values.put(stat.id(), stat.min()));
+      explicits.add(json.valueToTree(new ModifierInstance(id, values)));
+    }
+    input.put("fractureModifierId", "amulet:prefix:rotund");
+    var rows = ((ObjectNode) input.at("/goal/groups/0")).withArray("entries");
+    var chaos = ((ObjectNode) rows.get(0)).deepCopy();
+    chaos
+        .put("id", "chaos")
+        .put("statId", GoalCatalogIndex.id("explicit", "base_chaos_damage_resistance_%"))
+        .put("unit", "percent");
+    ((ObjectNode) chaos.required("range")).put("min", 24);
+    rows.add(chaos);
+
+    var search = response(request(input));
+    var selected =
+        java.util.stream.StreamSupport.stream(search.required("routes").spliterator(), false)
+            .filter(
+                r ->
+                    r.required("steps")
+                        .findValuesAsText("action")
+                        .equals(List.of("FRACTURING", "CHAOS")))
+            .findFirst()
+            .orElseThrow(
+                () ->
+                    new AssertionError(
+                        "Missing single Chaos route: " + search.path("diagnostics")));
+    var steps = selected.required("steps");
+    assertThat(steps.get(1).required("omens")).isEmpty();
+    assertThat(steps.get(1).has("maxUses")).isFalse();
+    assertThat(steps.get(1).path("repeatUntilHit").asBoolean()).isFalse();
+    assertThat(steps.get(0).at("/chance/probability").asDouble()).isEqualTo(0.25);
+    assertThat(selected.required("probability").asDouble()).isBetween(0.0, 0.25);
+
+    var fixed = input.deepCopy();
+    fixed.remove("fractureModifierId");
+    fixed.set("cardIndex", selected.required("cardIndex"));
+    var fixedSteps = fixed.putArray("steps");
+    for (var step : steps)
+      fixedSteps.add(
+          ((ObjectNode) step)
+              .deepCopy()
+              .retain("action", "omens", "acquired", "lost", "fracturedModifierId"));
+    var replay = response(grade(fixed));
+    var replayRoute = replay.required("routes").required(0);
+    assertThat(replayRoute.required("steps")).isEqualTo(steps);
+    assertThat(replayRoute.required("probability")).isEqualTo(selected.required("probability"));
+    assertThat(
+            replay.required("states").required(replayRoute.required("stateIndices").get(1).asInt()))
+        .isEqualTo(
+            search.required("states").required(selected.required("stateIndices").get(1).asInt()));
+  }
+
   @ParameterizedTest
   @ValueSource(strings = {"rare", "magic", "concealed"})
   void fillsTheFourthAffixBeforeFracturingAnAlreadyHeldTarget(String startType) throws Exception {
