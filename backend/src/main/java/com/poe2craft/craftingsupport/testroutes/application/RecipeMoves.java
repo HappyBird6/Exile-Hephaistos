@@ -18,9 +18,9 @@ import java.util.*;
 /** 카드의 허용 출처와 현재 작업대 상태에서 다음 화폐·징조 또는 준비 행동을 만든다. Choice의 target은 시도 목적이고 실제 획득 번호는 전이 뒤에 결정한다. */
 final class RecipeMoves {
   /** action은 실제 화폐 또는 재료 식별자이며 omens는 같은 사용에 소비하는 징조다. */
-  record Move(String action, Set<WorkbenchOmen> omens, Integer socketIndex, String boneOmen) {
+  record Move(String action, Set<WorkbenchOmen> omens, Integer socketIndex, Set<String> boneOmens) {
     Move(String action, Set<WorkbenchOmen> omens, Integer socketIndex) {
-      this(action, omens, socketIndex, null);
+      this(action, omens, socketIndex, Set.of());
     }
 
     /** 방향 징조만 제거하여 비교할 화폐 조합을 만든다. 절사 등 다른 징조는 유지한다. */
@@ -28,14 +28,14 @@ final class RecipeMoves {
       if (omens.stream().noneMatch(o -> o.affix() != null)) return this;
       var simpler = EnumSet.copyOf(omens);
       simpler.removeIf(o -> o.affix() != null);
-      return new Move(action, Set.copyOf(simpler), socketIndex, boneOmen);
+      return new Move(action, Set.copyOf(simpler), socketIndex, boneOmens);
     }
 
     /** 작업대의 뼈 전용 징조와 일반 화폐 징조를 동일한 기록 형식으로 반환한다. */
     List<String> omenIds() {
-      return boneOmen == null
+      return boneOmens.isEmpty()
           ? omens.stream().map(WorkbenchOmen::id).sorted().toList()
-          : List.of(boneOmen);
+          : boneOmens.stream().sorted().toList();
     }
 
     Move(String action) {
@@ -335,6 +335,48 @@ final class RecipeMoves {
     // 공개는 마지막 옵션을 얻는 행동이다. 뼈가 먼저 부여한 미공개 슬롯은 그때까지 실제 작업대 상태에 남는다.
     if (held.size() + 1 < card.options().size())
       result.removeIf(c -> c.move().action().equals("REVEAL"));
+    for (var choice : List.copyOf(result)) {
+      var move = choice.move();
+      if (choice.purpose() == Purpose.BONE && !move.action().equals("Altered_Collarbone")) {
+        for (var pool :
+            Map.of(
+                    "AMANAMU",
+                    "Omen_of_the_Liege",
+                    "KURGAL",
+                    "Omen_of_the_Blackblooded",
+                    "ULAMAN",
+                    "Omen_of_the_Sovereign")
+                .entrySet()) {
+          if (!DesecrationCurrency.supportsRevealPool(item.baseItemId(), pool.getKey())) continue;
+          var tiers =
+              choice.eligibleTiers().stream()
+                  .filter(
+                      id ->
+                          simulator
+                              .catalog()
+                              .find(id)
+                              .orElseThrow()
+                              .tags()
+                              .contains(pool.getKey().toLowerCase(Locale.ROOT) + "_mod"))
+                  .collect(java.util.stream.Collectors.toUnmodifiableSet());
+          if (tiers.isEmpty()) continue;
+          var omens = new HashSet<>(move.boneOmens());
+          omens.add(pool.getValue());
+          addBone(
+              result,
+              choice.target(),
+              new Move(move.action(), Set.of(), null, Set.copyOf(omens)),
+              tiers);
+        }
+      }
+      if (item.desecrated().stream().anyMatch(slot -> slot.modifierId() == null)
+          && RecipeMoves.baseMove(move).action().equals("EXALTED")
+          && move.omens().isEmpty()
+          && slots.remainingPrefixes() + slots.remainingSuffixes() >= 2)
+        result.add(
+            choice.withMove(
+                new Move(move.action(), Set.of(WorkbenchOmen.GREATER_EXALTATION), null)));
+    }
     return List.copyOf(result);
   }
 
@@ -675,7 +717,7 @@ final class RecipeMoves {
               addBone(
                   result,
                   target,
-                  new Move(id, Set.of(), null, DesecrationCurrency.directionOmen(side)),
+                  new Move(id, Set.of(), null, Set.of(DesecrationCurrency.directionOmen(side))),
                   Set.copyOf(matching)));
     }
   }

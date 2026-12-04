@@ -489,7 +489,7 @@ class RecipeLowAcquisitionPolicyTest {
     var choices = moves.choices(start, card, Map.of());
     assertThat(choices)
         .hasSize(2)
-        .allMatch(c -> c.move().boneOmen() != null)
+        .allMatch(c -> !c.move().boneOmens().isEmpty())
         .allMatch(
             c -> c.purpose() == RecipeMoves.Purpose.BONE && c.move().action().equals(bone.id()));
     assertThat(choices)

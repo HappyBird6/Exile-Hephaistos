@@ -7,7 +7,6 @@ import com.poe2craft.craftingsupport.testroutes.application.RecipeMoves.Purpose;
 import com.poe2craft.craftingsupport.testroutes.application.RecipeTransitions.Law;
 import com.poe2craft.craftingsupport.testroutes.application.RecipeTransitions.Outcome;
 import com.poe2craft.shared.crafting.domain.AbyssCraftingState;
-import com.poe2craft.shared.crafting.domain.DesecrationCurrency;
 import com.poe2craft.shared.crafting.domain.QualityLimitRules;
 import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
 import com.poe2craft.shared.crafting.domain.WorkbenchDefinitions;
@@ -400,10 +399,10 @@ public final class RecipeRoutePlanner {
 
     /** 클라이언트에서 돌아온 행동·징조와 실제 홈 위치만 재생 키에 포함한다. */
     private Move move() {
-      if (omens.size() == 1
-          && (omens.contains(DesecrationCurrency.directionOmen(AffixType.PREFIX))
-              || omens.contains(DesecrationCurrency.directionOmen(AffixType.SUFFIX))))
-        return new Move(action, Set.of(), socketIndex, omens.getFirst());
+      if (action.matches("(Gnawed|Preserved|Ancient)_(Rib|Jawbone|Collarbone)")
+          || action.equals("Preserved_Cranium")
+          || action.equals("Altered_Collarbone"))
+        return new Move(action, Set.of(), socketIndex, Set.copyOf(omens));
       return new Move(
           action,
           omens.stream().map(WorkbenchOmen::fromId).collect(java.util.stream.Collectors.toSet()),
@@ -1374,6 +1373,10 @@ public final class RecipeRoutePlanner {
                         && RecipeMoves.baseMove(c.move())
                             .action()
                             .equals(WorkbenchCurrency.CHAOS.name())));
+      if (replayExalt
+          && selected.omens().contains(WorkbenchOmen.GREATER_EXALTATION)
+          && item.desecrated().stream().anyMatch(slot -> slot.modifierId() == null)
+          && required.acquired().isEmpty()) choices.add(new Choice(0, selected, true, null));
       if (required != null
           && required.repeatingChaos()
               != (repeat
@@ -1615,8 +1618,14 @@ public final class RecipeRoutePlanner {
       var weight = nextStates.totalWeight();
       var eventBounds = measuredEvent(weight, preparation.covered, nextStates.complete, liveBounds);
       nextStates.rawCap = eventBounds.upper();
-      if (step.dummy()
-          || (step.acquired().isEmpty() && step.lost().isEmpty() && preparation.dummy)) {
+      boolean explicitPreparation =
+          required != null
+              && !required.dummy()
+              && (
+                  step.move().omens().contains(WorkbenchOmen.GREATER_EXALTATION));
+      if (!explicitPreparation
+          && (step.dummy()
+              || (step.acquired().isEmpty() && step.lost().isEmpty() && preparation.dummy))) {
         // 더미는 해당 칸을 준비한 조건에서 다음 제작으로 간다. 보존한 실제 목표 적중은 별도로 측정한다.
         if (required != null && !RecipeMoves.baseMove(step.move()).equals(step.move())) continue;
         var denominator = step.dummy() ? preparation.essenceFillerMass : preparation.missedProof;
@@ -2309,7 +2318,7 @@ public final class RecipeRoutePlanner {
         originalAction == null
             ? null
             : new Move(
-                originalAction, selected.omens(), selected.socketIndex(), selected.boneOmen());
+                originalAction, selected.omens(), selected.socketIndex(), selected.boneOmens());
     if (original == null) {
       if (choices.containsKey(selected)) original = selected;
       else if (choices.containsKey(selectedBase)) original = selectedBase;
@@ -2320,7 +2329,26 @@ public final class RecipeRoutePlanner {
                 .findFirst()
                 .orElse(null);
     }
-    var intents = choices.getOrDefault(original, List.of());
+    var candidateIntents = choices.getOrDefault(original, List.of());
+    var intents =
+        candidateIntents.isEmpty()
+                && selected.action().contains("_")
+                && (!selected.boneOmens().isEmpty() || selected.action().startsWith("Ancient_"))
+            ? choices.values().stream()
+                .flatMap(List::stream)
+                .filter(
+                    c ->
+                        c.purpose() == Purpose.BONE
+                            && c.move()
+                                .action()
+                                .substring(c.move().action().indexOf('_') + 1)
+                                .equals(
+                                    selected
+                                        .action()
+                                        .substring(selected.action().indexOf('_') + 1)))
+                .distinct()
+                .toList()
+            : candidateIntents;
     var replay = new LinkedHashMap<Move, List<Choice>>();
     if (intents.isEmpty()) return replay;
     replay.put(selected, intents);
@@ -2334,7 +2362,7 @@ public final class RecipeRoutePlanner {
               .toList();
       if (alternatives.isEmpty()) continue;
       if (RecipeMoves.baseMove(move).action().equals(selectedBase.action()))
-        move = new Move(selected.action(), move.omens(), move.socketIndex(), move.boneOmen());
+        move = new Move(selected.action(), move.omens(), move.socketIndex(), move.boneOmens());
       replay.computeIfAbsent(move, k -> new ArrayList<>()).addAll(alternatives);
     }
     return replay;
@@ -2401,6 +2429,10 @@ public final class RecipeRoutePlanner {
                       && (!before.containsKey(choice.target())
                           || outcome.removedModifierIds().contains(before.get(choice.target()))));
     }
+    if (fixedSteps != null
+        && choice.move().omens().contains(WorkbenchOmen.GREATER_EXALTATION)
+        && outcome.state().desecrated().stream().anyMatch(slot -> slot.modifierId() == null))
+      return true;
     // 엑잘이 마지막 명시 칸에 목표 대신 더미를 붙이면 이 분기는 실패다. 미공개 훼손 칸도 점유에 포함한다.
     if (choice.followup() == null
         && RecipeMoves.baseMove(choice.move()).action().equals(WorkbenchCurrency.EXALTED.name())

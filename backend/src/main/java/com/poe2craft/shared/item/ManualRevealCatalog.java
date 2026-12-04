@@ -71,7 +71,8 @@ public final class ManualRevealCatalog {
   private static final Set<String> REVIEWED_REVEAL_GOALS =
       Set.of(
           "reveal:AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit",
-          "reveal:AbyssModCrossbowUlamanPrefixMaximumRangedAttackTotems");
+          "reveal:AbyssModCrossbowUlamanPrefixMaximumRangedAttackTotems",
+          "reveal:AbyssModBowSpearAmanamuSuffixChancePierceAdditionalTime");
 
   public static ItemCatalog enrichGoals(ItemCatalog catalog) {
     return enrich(

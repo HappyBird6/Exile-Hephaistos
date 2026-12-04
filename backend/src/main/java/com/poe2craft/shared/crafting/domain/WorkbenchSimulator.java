@@ -1258,6 +1258,20 @@ public final class WorkbenchSimulator {
         .toList();
   }
 
+  /** 공유하는 작업대의 다중 엑잘 자격과 순차 후보 풀이다. */
+  public int exaltSequenceLength(
+      ItemState state, WorkbenchCurrency currency, Set<WorkbenchOmen> omens) {
+    return availability(state, currency, omens).available()
+        ? exaltAdditionCount(state, List.copyOf(omens))
+        : 0;
+  }
+
+  public List<ModifierDefinition> exaltSequencePool(
+      ItemState original, ItemState current, WorkbenchCurrency currency, Set<WorkbenchOmen> omens) {
+    var matched = List.copyOf(new TreeSet<>(omens));
+    return exaltPool(original, current, currency, matched, matched);
+  }
+
   /** Shared count for availability, custom odds, execution and omen consumption. */
   private int exaltAdditionCount(ItemState state, List<WorkbenchOmen> matched) {
     if (!WorkbenchOmen.verifiedDoubleAddition(matched)) return 1;

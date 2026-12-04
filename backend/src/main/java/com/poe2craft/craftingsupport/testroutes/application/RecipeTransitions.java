@@ -230,6 +230,11 @@ public final class RecipeTransitions {
       return new Law(List.copyOf(results), complete, Set.of());
     }
 
+    if (currency.baseAction() == CraftingAction.EXALTED
+        && WorkbenchOmen.verifiedDoubleAddition(List.copyOf(omens))) {
+      return exaltSequence(item, currency, omens, targetModifierIds, remainingOutcomes, workbench);
+    }
+
     boolean crafted = currency.materialPolicy().mode() == WorkbenchDefinitions.MaterialMode.REPLACE;
     var draws = new ArrayList<Draw>();
     if (hidden) {
@@ -288,6 +293,38 @@ public final class RecipeTransitions {
   }
 
   /** 교체형 에센스의 결정화 방향에 제거할 옵션이 없거나, 그 제거로는 모든 적격 결과의 자리가 막혀 있으면 확정 실패다. */
+  private Law exaltSequence(
+      ItemState start,
+      WorkbenchCurrency currency,
+      Set<WorkbenchOmen> omens,
+      Set<String> targets,
+      int limit,
+      WorkbenchSimulator workbench) {
+    int count = workbench.exaltSequenceLength(start, currency, omens);
+    if (count == 0) return Law.empty(true);
+    var law = Law.deterministic(start);
+    for (int index = 0; index < count; index++) {
+      var draws = new ArrayList<Draw>();
+      for (var previous : law.outcomes()) {
+        var current = previous.state();
+        var pool = workbench.exaltSequencePool(start, current, currency, omens);
+        draws.add(
+            new Draw(
+                pool,
+                false,
+                previous.probability(),
+                Set.of(),
+                modifier -> {
+                  var mods = new ArrayList<>(current.explicits());
+                  mods.add(modifier);
+                  return workbench.finishBasicCurrency(current, mods);
+                }));
+      }
+      law = enumerate(workbench, draws, false, targets, limit, law.complete(), true);
+    }
+    return law;
+  }
+
   private static boolean noEligibleEssenceRemoval(
       ItemState item,
       WorkbenchCurrency currency,
