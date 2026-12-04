@@ -54,7 +54,14 @@ public final class RouteCards {
   }
 
   /** complete가 거짓이면 시간·개수 제한으로 확인하지 못한 카드가 남는다. */
-  public record Result(List<Card> cards, boolean complete) {}
+  public record Result(List<Card> cards, boolean complete, Set<String> activeGoalSources) {
+    boolean hasActiveTarget(ModifierDefinition modifier) {
+      return suppliesActiveGoal(modifier, activeGoalSources)
+          && cards.stream()
+              .flatMap(card -> card.options().stream())
+              .anyMatch(option -> option.tiers().containsKey(modifier.id()));
+    }
+  }
 
   /** 선택 시 같은 접두·접미 칸, 같은 계열 충돌, 같은 능력치 조합을 갖는 티어들을 묶는다. */
   private record Family(
@@ -137,10 +144,10 @@ public final class RouteCards {
         || goal.general().rarities().stream()
             .noneMatch(
                 r -> r != ItemState.Rarity.UNIQUE && r.ordinal() >= start.rarity().ordinal()))
-      return new Result(List.of(), true);
+      return new Result(List.of(), true, Set.of());
     var builder = new RouteCards(simulator, start, goal, catalog, lowProbability, highProbability);
     builder.choose(0, new ArrayList<>(), new HashSet<>(), 0);
-    return new Result(List.copyOf(builder.cards), builder.complete);
+    return new Result(List.copyOf(builder.cards), builder.complete, Set.copyOf(builder.relevant));
   }
 
   /** 활성 수치의 명시 계열을 수집하고 베이스 출처, 제작 한도, 범위 보정 조건을 초기화한다. */
@@ -187,7 +194,7 @@ public final class RouteCards {
         .filter(
             d ->
                 (held.containsKey(d.id()) && held.get(d.id()).fractured())
-                    || d.stats().stream().anyMatch(s -> relevant.contains(d.goalSource(s))))
+                    || suppliesActiveGoal(d, relevant))
         .sorted(
             Comparator.comparing(ModifierDefinition::affixType)
                 .thenComparing(ModifierDefinition::id))
@@ -259,6 +266,11 @@ public final class RouteCards {
       stat.contributions().forEach(c -> addStats(c.statId(), lowerBound, upperBound));
   }
 
+  private static boolean suppliesActiveGoal(ModifierDefinition definition, Set<String> relevant) {
+    return definition.stats().stream()
+        .anyMatch(stat -> relevant.contains(definition.goalSource(stat)));
+  }
+
   /** 같은 쪽의 전체 추첨 풀을 보관하고 목표 범위를 적용하기 전 각 티어의 획득처를 구한다. */
   private Map<String, List<Source>> sourceMap(WorkbenchSimulator simulator) {
     var catalog = simulator.catalog();
@@ -303,7 +315,7 @@ public final class RouteCards {
         });
     var result = new HashMap<String, List<Source>>();
     for (var d : pool) {
-      if (d.stats().stream().noneMatch(s -> relevant.contains(d.goalSource(s)))) continue;
+      if (!suppliesActiveGoal(d, relevant)) continue;
       var list = new ArrayList<Source>();
       if (d.weight() > 0 && !d.tags().contains("augment_pool")) list.add(baseSource);
       list.addAll(materialOptions.getOrDefault(d.id(), List.of()));

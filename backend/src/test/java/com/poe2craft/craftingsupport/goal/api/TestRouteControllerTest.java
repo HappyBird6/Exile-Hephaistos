@@ -438,6 +438,67 @@ class TestRouteControllerTest {
     grade(input).andExpect(status().isBadRequest());
   }
 
+  @Test
+  void fillsTheFourthAffixBeforeFracturingAnAlreadyHeldTarget() throws Exception {
+    var input = body.deepCopy();
+    var item = (ObjectNode) input.path("item");
+    var explicits = item.withArray("explicits");
+    for (var id : List.of("amulet:suffix:of-the-seal", "amulet:suffix:of-the-brute")) {
+      var values = new java.util.HashMap<String, Long>();
+      catalog.find(id).orElseThrow().stats().forEach(stat -> values.put(stat.id(), stat.min()));
+      explicits.add(json.valueToTree(new ModifierInstance(id, values)));
+    }
+    var target = explicits.get(0).required("modifierId").asText();
+    input.put("fractureModifierId", target);
+    var search = response(request(input));
+    var route = search.required("routes").required(0);
+    var steps = route.required("steps");
+    assertThat(steps).hasSize(2);
+    assertThat(steps.get(0).required("action").asText()).isEqualTo("EXALTED");
+    assertThat(steps.get(1).required("action").asText()).isEqualTo("FRACTURING");
+    assertThat(steps.get(1).required("fracturedModifierId").asText()).isEqualTo(target);
+    assertThat(steps.get(1).at("/chance/probability").asDouble()).isEqualTo(0.25);
+    assertThat(route.required("probability").asDouble()).isEqualTo(0.25);
+    var fixed = input.deepCopy();
+    fixed.remove("fractureModifierId");
+    fixed.set("cardIndex", route.required("cardIndex"));
+    var selected = fixed.putArray("steps");
+    for (var step : steps)
+      selected.add(
+          ((ObjectNode) step)
+              .deepCopy()
+              .retain("action", "omens", "acquired", "lost", "fracturedModifierId"));
+    var replay = response(grade(fixed));
+    var replayRoute = replay.required("routes").required(0);
+    assertThat(replayRoute.required("steps")).isEqualTo(steps);
+    assertThat(replayRoute.required("probability")).isEqualTo(route.required("probability"));
+    var finalState = search.required("states").required(route.at("/stateIndices/1").asInt());
+    assertThat(replay.required("states").required(replayRoute.at("/stateIndices/1").asInt()))
+        .isEqualTo(finalState);
+    assertThat(finalState.required("explicits")).hasSize(4);
+  }
+
+  @Test
+  void existingUnrelatedFractureIsPreservedButCannotBeRequestedAsAnActiveTarget() throws Exception {
+    var input = body.deepCopy();
+    var item = (ObjectNode) input.path("item");
+    var cold = "amulet:suffix:of-the-seal";
+    item.withArray("explicits")
+        .add(
+            json.valueToTree(
+                new ModifierInstance(cold, Map.of("base_cold_damage_resistance_%", 6L), true)));
+    request(input).andExpect(status().isOk()).andExpect(jsonPath("$.routes[0].steps").isEmpty());
+    input.put("fractureModifierId", cold);
+    request(input)
+        .andExpect(status().isUnprocessableEntity())
+        .andExpect(jsonPath("$.issues[0].code").value("INVALID_FRACTURE_TARGET"));
+    var entry = (ObjectNode) input.at("/goal/groups/0/entries/0");
+    entry.put("statId", GoalCatalogIndex.id("explicit", "base_cold_damage_resistance_%"));
+    entry.put("unit", "percent");
+    entry.putObject("range").put("min", 6);
+    request(input).andExpect(status().isOk()).andExpect(jsonPath("$.routes[0].steps").isEmpty());
+  }
+
   /** 사용자가 선택한 화폐 등급의 고정 경로만 재검증하는 API에 JSON을 보낸다. */
   private ResultActions grade(ObjectNode data) throws Exception {
     return mvc.perform(
@@ -476,25 +537,6 @@ class TestRouteControllerTest {
         .andExpect(jsonPath("$.routes[0].probability").value(1d))
         .andExpect(jsonPath("$.routes[0].order").isEmpty())
         .andExpect(jsonPath("$.routes[0].steps").isEmpty());
-  }
-
-  /** 제거할 수 없는 분열이 카드에 없으면 다른 목표 수치가 이미 충족되어도 1차에서 제외한다. */
-  @Test
-  void anUnrelatedFractureRejectsEvenAnAlreadySatisfiedGoal() throws Exception {
-    var input = body.deepCopy();
-    var item = (ObjectNode) input.path("item");
-    item.withArray("explicits")
-        .add(
-            json.valueToTree(
-                new ModifierInstance(
-                    "amulet:suffix:of-the-seal",
-                    Map.of("base_cold_damage_resistance_%", 6L),
-                    true)));
-    request(input)
-        .andExpect(status().isOk())
-        .andExpect(jsonPath("$.complete").value(true))
-        .andExpect(jsonPath("$.cards").isEmpty())
-        .andExpect(jsonPath("$.routes").isEmpty());
   }
 
   /** 기존 최소 품질 요청도 활성 옵션의 원래 수치와 함께 판정한다. */

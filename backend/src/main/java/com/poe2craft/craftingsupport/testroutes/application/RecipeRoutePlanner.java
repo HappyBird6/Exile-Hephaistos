@@ -1141,6 +1141,16 @@ public final class RecipeRoutePlanner {
           firstMove.action().equals(origin) && prefersFirstChaos(simulator, card, start);
       modes = List.of(seekFirst, !seekFirst);
     }
+    var requestedFracture =
+        selectedSteps.stream()
+            .map(Step::fracturedModifierId)
+            .filter(Objects::nonNull)
+            .findFirst()
+            .orElse(null);
+    Predicate<ItemState> replayGoal =
+        requestedFracture == null
+            ? matchesGoal
+            : item -> matchesGoal.test(item) && hasFracture(item, requestedFracture);
     int available = outcomeBudget;
     var omenBudget = new OmenBudget(outcomeBudget);
     boolean verified = true;
@@ -1150,7 +1160,7 @@ public final class RecipeRoutePlanner {
               simulator,
               0,
               card,
-              matchesGoal,
+              replayGoal,
               available,
               presenceOnly,
               minimumQuality,
@@ -1161,11 +1171,7 @@ public final class RecipeRoutePlanner {
               numericSourceStatIds,
               omenBudget,
               trace,
-              selectedSteps.stream()
-                  .map(Step::fracturedModifierId)
-                  .filter(Objects::nonNull)
-                  .findFirst()
-                  .orElse(null));
+              requestedFracture);
       var initial = new Distribution(null);
       initial.add(start, RevealTierMass.known(Fraction.ONE), null, planner.stateGroups);
       planner.explore(List.of(), initial);
@@ -1556,16 +1562,19 @@ public final class RecipeRoutePlanner {
           && (before.size() >= 3 || requestedFracture != null)
           && (required == null
               || required.fracturedModifierId() != null
-              || boneIds.contains(required.action()))) {
+              || boneIds.contains(required.action())
+              || (requestedFracture != null && replayExalt))) {
         var extra = moves.fractureChoices(item, card, before, requestedFracture);
         boolean identifiable =
             entry.getValue().exactItem
                 || item.explicits().stream().allMatch(m -> targets.contains(m.modifierId()));
-        if (identifiable && (fixedSteps != null || current.masses.size() == 1)) {
-          for (var choice : extra) if (!choices.contains(choice)) choices.add(choice);
-        } else {
-          for (var choice : extra) {
-            if (choices.contains(choice)) continue;
+        for (var choice : extra) {
+          if (choices.contains(choice)) continue;
+          // 지정 분열은 목표 ID와 명시 개수로 확정한다. 다른 옵션의 실제 티어는 적중률에 영향이 없다.
+          if ((requestedFracture != null && choice.purpose() == Purpose.FRACTURE)
+              || (identifiable && (fixedSteps != null || current.masses.size() == 1))) {
+            choices.add(choice);
+          } else {
             // 추첨할 실제 옵션을 식별할 수 없는 부모의 질량을 알려진 실패로 세지 않는다.
             unexaminedFractures = true;
             if (required != null && choice.move().equals(selected))
@@ -2085,6 +2094,8 @@ public final class RecipeRoutePlanner {
         remaining -= Math.max(1, bounded.work());
       } else {
         var interested = replayHit ? selectedTargets : targets;
+        if (requestedFracture != null && move.action().equals(WorkbenchCurrency.FRACTURING.name()))
+          interested = Set.of(requestedFracture);
         if (move.action().equals(WorkbenchCurrency.ESSENCE_BREACH.name())
             && intents.stream().anyMatch(c -> c.target() == 0)) {
           interested = new HashSet<>(interested);
@@ -2126,7 +2137,9 @@ public final class RecipeRoutePlanner {
       preparation.complete &= law.complete();
       if (move.action().equals(WorkbenchCurrency.DIVINE.name()))
         divine.add(prior.weight.exact(), law, matchesGoal);
-      if (prepares && !replayHit)
+      if (prepares
+          && !replayHit
+          && intents.stream().noneMatch(c -> c.purpose() == Purpose.FRACTURE_PREPARATION))
         countDummyMisses(preparation, item, before, prior.weight, law, intents);
 
       complete &= law.complete();
@@ -2527,6 +2540,11 @@ public final class RecipeRoutePlanner {
                       && (!before.containsKey(choice.target())
                           || outcome.removedModifierIds().contains(before.get(choice.target()))));
     }
+    if (choice.purpose() == Purpose.FRACTURE_PREPARATION)
+      return simulator
+          .forItem(outcome.state())
+          .availability(outcome.state(), WorkbenchCurrency.FRACTURING, Set.of())
+          .available();
     if (fixedSteps != null
         && choice.move().omens().contains(WorkbenchOmen.GREATER_EXALTATION)
         && outcome.state().desecrated().stream().anyMatch(slot -> slot.modifierId() == null))

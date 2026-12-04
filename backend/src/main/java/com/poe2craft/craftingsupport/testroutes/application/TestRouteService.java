@@ -137,9 +137,11 @@ public final class TestRouteService {
     var cards = generated.cards();
     if (fractureModifierId != null
         && (cardIndex != null
-            || cards.stream()
-                .flatMap(card -> card.options().stream())
-                .noneMatch(option -> option.tiers().containsKey(fractureModifierId))))
+            || simulator
+                .catalog()
+                .find(fractureModifierId)
+                .filter(generated::hasActiveTarget)
+                .isEmpty()))
       throw new GoalFilterService.InvalidGoal(
           List.of(
               GoalFilter.Issue.error(

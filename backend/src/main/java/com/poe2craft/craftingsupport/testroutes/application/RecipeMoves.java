@@ -72,6 +72,7 @@ final class RecipeMoves {
     QUALITY_CAP_REMOVAL,
     /** 이미 확보한 실제 목표를 지키기 위해 한 번 분열한다. 어느 옵션이 고정되는지는 전이에서 판정한다. */
     FRACTURE,
+    FRACTURE_PREPARATION,
     LOW_CHAOS,
     LOW_EXALT,
     BONE,
@@ -170,7 +171,9 @@ final class RecipeMoves {
         || item.desecrated().stream().anyMatch(slot -> slot.modifierId() != null)
         || (requestedFracture == null
             ? Set.copyOf(held.values()).size() < 3
-            : !held.containsValue(requestedFracture))) return List.of();
+            : replay
+                ? item.explicits().stream().noneMatch(m -> m.modifierId().equals(requestedFracture))
+                : !held.containsValue(requestedFracture))) return List.of();
     var protectedIds =
         requestedFracture == null ? heldLowTiers(card, held) : Set.of(requestedFracture);
     if (protectedIds.isEmpty()) return List.of();
@@ -217,6 +220,17 @@ final class RecipeMoves {
                         workbench
                             .availability(outcome.state(), WorkbenchCurrency.FRACTURING, Set.of())
                             .available()));
+    if (requestedFracture != null
+        && held.containsValue(requestedFracture)
+        && workbench.availability(item, WorkbenchCurrency.EXALTED, Set.of()).available())
+      result.add(
+          new Choice(
+              0,
+              new Move(WorkbenchCurrency.EXALTED.name()),
+              true,
+              null,
+              Purpose.FRACTURE_PREPARATION,
+              Set.of()));
     return List.copyOf(result);
   }
 
