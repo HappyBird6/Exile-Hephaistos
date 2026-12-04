@@ -580,14 +580,21 @@ public final class WorkbenchSimulator {
       var first = exaltPool(state, state, action, omens, matches);
       if (first.isEmpty()) return blocked(action, "No verified first addition pool.");
       if (additions == 1) return new Availability(action, true, "");
+      var tags = exaltSequenceTags(state, matches);
+      var side = exaltSequenceSide(matches);
+      var checked = new HashSet<ExaltPoolKey>();
       for (var candidate : first) {
+        if (!checked.add(exaltSecondPoolKey(candidate))) continue;
         var next = new ArrayList<>(state.explicits());
         var values = new HashMap<String, Long>();
         for (var stat : candidate.stats()) values.put(stat.id(), stat.min());
         next.add(new ModifierInstance(candidate.id(), values));
-        if (exaltPool(
-                state, copy(state, state.rarity(), state.implicits(), next), action, omens, matches)
-            .isEmpty())
+        var intermediate = copy(state, state.rarity(), state.implicits(), next);
+        var slots = validator.slots(intermediate);
+        if (!additionRules.hasCandidateWithTags(
+            StateBucket.forModifierEligibility(intermediate),
+            tags,
+            d -> allowsExaltSide(d, side, slots)))
           return blocked(action, "A first addition branch has no verified second addition pool.");
       }
       return new Availability(action, true, "");
@@ -1294,6 +1301,41 @@ public final class WorkbenchSimulator {
     return side.isPresent() ? Math.min(2, Math.max(0, free)) : free >= 2 ? 2 : 0;
   }
 
+  /** The original item, currency and omens stay fixed during one double Exalt. */
+  public record ExaltPoolKey(
+      ModifierDefinition.AffixType side, Set<String> families, String jewelModifierId) {}
+
+  public ExaltPoolKey exaltSecondPoolKey(ModifierDefinition added) {
+    return new ExaltPoolKey(
+        added.affixType(),
+        added.familyIds(),
+        BasicJewel.supportedCrafting(catalog.base().id()) ? added.id() : null);
+  }
+
+  private Set<String> exaltSequenceTags(ItemState original, List<WorkbenchOmen> matched) {
+    return matched.stream().anyMatch(WorkbenchOmen::homogenising)
+        ? additionRules.existingTags(StateBucket.forModifierEligibility(original))
+        : Set.of();
+  }
+
+  private static ModifierDefinition.AffixType exaltSequenceSide(List<WorkbenchOmen> matched) {
+    return matched.stream()
+        .map(WorkbenchOmen::affix)
+        .filter(Objects::nonNull)
+        .findFirst()
+        .orElse(null);
+  }
+
+  private static boolean allowsExaltSide(
+      ModifierDefinition definition,
+      ModifierDefinition.AffixType side,
+      ItemStateValidator.AffixSlots slots) {
+    if (side != null && definition.affixType() != side) return false;
+    return definition.affixType() == ModifierDefinition.AffixType.PREFIX
+        ? slots.remainingPrefixes() > 0
+        : slots.remainingSuffixes() > 0;
+  }
+
   private List<ModifierDefinition> exaltPool(
       ItemState original,
       ItemState state,
@@ -1302,21 +1344,13 @@ public final class WorkbenchSimulator {
       List<WorkbenchOmen> matched) {
     if (omens.isEmpty()) return basicCurrencyPlan(original, action).candidatesFor(state);
     if (WorkbenchOmen.verifiedDoubleAddition(matched)) {
-      var tags =
-          matched.stream().anyMatch(WorkbenchOmen::homogenising)
-              ? additionRules.existingTags(StateBucket.forModifierEligibility(original))
-              : Set.<String>of();
-      var side = matched.stream().map(WorkbenchOmen::affix).filter(Objects::nonNull).findFirst();
+      var tags = exaltSequenceTags(original, matched);
+      var side = exaltSequenceSide(matched);
       var slots = validator.slots(state);
       return additionRules
           .poolWithTags(StateBucket.forModifierEligibility(state), action, tags)
           .stream()
-          .filter(d -> side.isEmpty() || d.affixType() == side.get())
-          .filter(
-              d ->
-                  d.affixType() == ModifierDefinition.AffixType.PREFIX
-                      ? slots.usedPrefixes() < slots.maxPrefixes()
-                      : slots.usedSuffixes() < slots.maxSuffixes())
+          .filter(d -> allowsExaltSide(d, side, slots))
           .toList();
     }
     return pool(state, action, matched.isEmpty() ? null : matched.getFirst());

@@ -8,6 +8,7 @@ import java.util.BitSet;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.function.Predicate;
 
 /**
  * 불변 스냅샷의 생성 가능성과 계열 충돌을 미리 색인한다.
@@ -79,6 +80,18 @@ public final class ModifierPoolResolver {
     if (state.rarity() != ItemState.Rarity.MAGIC && state.rarity() != ItemState.Rarity.RARE) {
       return new Pool(List.of(), 0);
     }
+    var result = eligible(state).stream().mapToObj(definitions::get).toList();
+    return new Pool(result, result.stream().mapToLong(ModifierDefinition::weight).sum());
+  }
+
+  boolean hasCandidate(StateBucket state, Predicate<ModifierDefinition> accepts) {
+    var candidates = eligible(state);
+    for (int index = candidates.nextSetBit(0); index >= 0; index = candidates.nextSetBit(index + 1))
+      if (accepts.test(definitions.get(index))) return true;
+    return false;
+  }
+
+  private BitSet eligible(StateBucket state) {
     var candidates = (BitSet) levels[state.itemLevel()].clone();
     int prefixCount = 0, suffixCount = 0;
     for (String id : state.modifierIds()) {
@@ -101,8 +114,7 @@ public final class ModifierPoolResolver {
               : p + s;
       if (prefixCount + suffixCount >= totalCapacity) candidates.clear();
     }
-    var result = candidates.stream().mapToObj(definitions::get).toList();
-    return new Pool(result, result.stream().mapToLong(ModifierDefinition::weight).sum());
+    return candidates;
   }
 
   /** Common level/family/capacity diagnostics, also used for fixed reference outcomes. */

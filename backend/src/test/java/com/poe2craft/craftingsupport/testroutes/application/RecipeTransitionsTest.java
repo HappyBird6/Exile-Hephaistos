@@ -80,6 +80,87 @@ class RecipeTransitionsTest {
         .isEmpty();
   }
 
+  @Test
+  void doubleExaltKeepsTheJointWeightsAndPriorityAtTheOutcomeLimit() {
+    var start = item(ItemState.Rarity.RARE, life, strength, "amulet:suffix:of-the-penguin");
+    var transitions = new RecipeTransitions(workbench, true);
+    for (var additionalOmen :
+        List.of(WorkbenchOmen.SINISTRAL_EXALTATION, WorkbenchOmen.HOMOGENISING_EXALTATION)) {
+      var omens = Set.of(WorkbenchOmen.GREATER_EXALTATION, additionalOmen);
+      var currency = WorkbenchCurrency.PERFECT_EXALTED;
+      var expected = new HashMap<List<String>, Fraction>();
+      var first = workbench.exaltSequencePool(start, start, currency, omens);
+      var target = first.getFirst().id();
+      long firstTotal = first.stream().mapToLong(ModifierDefinition::weight).sum();
+      for (var a : first) {
+        var mods = new ArrayList<>(start.explicits());
+        mods.add(minimum(a));
+        var intermediate = workbench.finishBasicCurrency(start, mods);
+        var second = workbench.exaltSequencePool(start, intermediate, currency, omens);
+        long secondTotal = second.stream().mapToLong(ModifierDefinition::weight).sum();
+        for (var b : second) {
+          var pair = java.util.stream.Stream.of(a.id(), b.id()).sorted().toList();
+          var weight =
+              Fraction.of(a.weight(), firstTotal).multiply(Fraction.of(b.weight(), secondTotal));
+          expected.merge(pair, weight, Fraction::add);
+        }
+      }
+      var full = transitions.successors(start, currency.name(), omens, Set.of(target), 10000);
+      assertThat(full.complete()).isTrue();
+      assertThat(full.outcomes()).isNotEmpty();
+      var actual = new HashMap<List<String>, Fraction>();
+      for (var outcome : full.outcomes()) {
+        var pair =
+            outcome.state().explicits().stream()
+                .filter(m -> !start.explicits().contains(m))
+                .map(ModifierInstance::modifierId)
+                .sorted()
+                .toList();
+        actual.merge(pair, outcome.probability(), Fraction::add);
+      }
+      assertThat(actual).isEqualTo(expected);
+      var limited = transitions.successors(start, currency.name(), omens, Set.of(target), 1);
+      assertThat(limited.complete()).isFalse();
+      assertThat(limited.outcomes())
+          .singleElement()
+          .satisfies(
+              outcome -> {
+                assertThat(full.outcomes()).contains(outcome);
+                assertThat(outcome.state().explicits())
+                    .anyMatch(m -> m.modifierId().equals(target));
+              });
+      var prefix =
+          transitions.successors(start, currency.name(), omens, Set.of(target), first.size());
+      assertThat(prefix.complete()).isFalse();
+      assertThat(prefix.outcomes())
+          .containsExactlyElementsOf(full.outcomes().subList(0, first.size()));
+      var exact =
+          transitions.successors(
+              start, currency.name(), omens, Set.of(target), full.outcomes().size());
+      assertThat(exact).isEqualTo(full);
+    }
+  }
+
+  @Test
+  void smallDoubleExaltBudgetDoesNotBuildEveryIntermediatePool() {
+    var start = item(ItemState.Rarity.RARE, life, strength);
+    var omens = Set.of(WorkbenchOmen.GREATER_EXALTATION);
+    var currency = WorkbenchCurrency.EXALTED;
+    var observed = org.mockito.Mockito.spy(workbench);
+    org.mockito.Mockito.doReturn(observed).when(observed).forItem(start);
+    var result =
+        new RecipeTransitions(observed, true)
+            .successors(start, currency.name(), omens, Set.of(), 8);
+    assertThat(result.complete()).isFalse();
+    assertThat(result.outcomes()).hasSize(8);
+    org.mockito.Mockito.verify(observed, org.mockito.Mockito.times(1))
+        .exaltSequencePool(
+            org.mockito.ArgumentMatchers.eq(start),
+            org.mockito.ArgumentMatchers.argThat(item -> item.explicits().size() == 3),
+            org.mockito.ArgumentMatchers.eq(currency),
+            org.mockito.ArgumentMatchers.eq(omens));
+  }
+
   /** 목표 티어의 가중치를 더하되 새 수치는 입력 방향과 그 화폐의 실제 후보에서 고른다. 시작 보유 수치는 보존한다. */
   @Test
   void eachAcquisitionUsesTheAvailableTierBoundaryAndKeepsOtherValues() {

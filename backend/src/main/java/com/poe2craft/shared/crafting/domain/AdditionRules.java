@@ -166,6 +166,15 @@ public final class AdditionRules {
     return minimumLevelPool(matchingTags(resolver.resolve(state).candidates(), tags), currency);
   }
 
+  boolean hasCandidateWithTags(
+      StateBucket state,
+      Set<String> tags,
+      java.util.function.Predicate<ModifierDefinition> accepts) {
+    // Grade selection retains at least the highest member of each eligible side and family.
+    return resolver.hasCandidate(
+        state, d -> (tags.isEmpty() || !Collections.disjoint(d.tags(), tags)) && accepts.test(d));
+  }
+
   private List<ModifierDefinition> minimumLevelPool(
       List<ModifierDefinition> eligible, WorkbenchCurrency currency) {
     if (currency.minimumModifierLevel() == 0) return eligible;

@@ -307,7 +307,7 @@ public final class RecipeTransitions {
         workbench, draws, crafted, targetModifierIds, remainingOutcomes, true, includeMisses);
   }
 
-  /** 교체형 에센스의 결정화 방향에 제거할 옵션이 없거나, 그 제거로는 모든 적격 결과의 자리가 막혀 있으면 확정 실패다. */
+  /** 첫 추첨 순서와 목표 우선순위를 유지하며, 두 번째 풀은 방문할 때만 만든다. */
   private Law exaltSequence(
       ItemState start,
       WorkbenchCurrency currency,
@@ -317,29 +317,68 @@ public final class RecipeTransitions {
       WorkbenchSimulator workbench) {
     int count = workbench.exaltSequenceLength(start, currency, omens);
     if (count == 0) return Law.empty(true);
-    var law = Law.deterministic(start);
-    for (int index = 0; index < count; index++) {
-      var draws = new ArrayList<Draw>();
-      for (var previous : law.outcomes()) {
-        var current = previous.state();
-        var pool = workbench.exaltSequencePool(start, current, currency, omens);
-        draws.add(
-            new Draw(
-                pool,
-                false,
-                previous.probability(),
-                Set.of(),
-                modifier -> {
-                  var mods = new ArrayList<>(current.explicits());
-                  mods.add(modifier);
-                  return workbench.finishBasicCurrency(current, mods);
-                }));
-      }
-      law = enumerate(workbench, draws, false, targets, limit, law.complete(), true);
-    }
-    return law;
+    var firstPool = workbench.exaltSequencePool(start, start, currency, omens);
+    var first =
+        enumerate(
+            workbench,
+            List.of(exaltDraw(workbench, start, firstPool, Fraction.ONE)),
+            false,
+            targets,
+            limit,
+            true,
+            true);
+    if (count == 1) return first;
+
+    var originalIds =
+        start.explicits().stream().map(ModifierInstance::modifierId).collect(Collectors.toSet());
+    var pools =
+        new LinkedHashMap<WorkbenchSimulator.ExaltPoolKey, List<ModifierDefinition>>(
+            8, 0.75f, true);
+    Iterable<Draw> second =
+        () ->
+            first.outcomes().stream()
+                .map(
+                    previous -> {
+                      var current = previous.state();
+                      var added =
+                          current.explicits().stream()
+                              .filter(m -> !originalIds.contains(m.modifierId()))
+                              .findFirst()
+                              .orElseThrow();
+                      var definition = workbench.catalog().find(added.modifierId()).orElseThrow();
+                      var key = workbench.exaltSecondPoolKey(definition);
+                      var pool = pools.get(key);
+                      if (pool == null) {
+                        pool = workbench.exaltSequencePool(start, current, currency, omens);
+                        if (pools.size() == 8) pools.pollFirstEntry();
+                        pools.put(key, pool);
+                      }
+                      return exaltDraw(workbench, current, pool, previous.probability());
+                    })
+                .iterator();
+    var priorities = targets.isEmpty() ? List.of(false) : List.of(true, false);
+    return enumerate(
+        workbench, second, false, targets, limit, first.complete(), priorities, Set.of());
   }
 
+  private static Draw exaltDraw(
+      WorkbenchSimulator workbench,
+      ItemState item,
+      List<ModifierDefinition> pool,
+      Fraction probability) {
+    return new Draw(
+        pool,
+        false,
+        probability,
+        Set.of(),
+        modifier -> {
+          var mods = new ArrayList<>(item.explicits());
+          mods.add(modifier);
+          return workbench.finishBasicCurrency(item, mods);
+        });
+  }
+
+  /** 교체형 에센스의 결정화 방향에 제거할 옵션이 없거나, 그 제거로는 모든 적격 결과의 자리가 막혀 있으면 확정 실패다. */
   private static boolean noEligibleEssenceRemoval(
       ItemState item,
       WorkbenchCurrency currency,
@@ -599,10 +638,23 @@ public final class RecipeTransitions {
       int limit,
       boolean complete,
       boolean includeMisses) {
-    var outcomes = new ArrayList<Outcome>();
     var removable =
         draws.stream().flatMap(d -> d.removed().stream()).collect(Collectors.toUnmodifiableSet());
-    for (boolean priority : includeMisses ? List.of(true, false) : List.of(true)) {
+    var priorities = includeMisses ? List.of(true, false) : List.of(true);
+    return enumerate(workbench, draws, crafted, targets, limit, complete, priorities, removable);
+  }
+
+  private Law enumerate(
+      WorkbenchSimulator workbench,
+      Iterable<Draw> draws,
+      boolean crafted,
+      Set<String> targets,
+      int limit,
+      boolean complete,
+      List<Boolean> priorities,
+      Set<String> removable) {
+    var outcomes = new ArrayList<Outcome>();
+    for (boolean priority : priorities) {
       for (var draw : draws) {
         if (draw.options().isEmpty()) {
           if (priority) {
@@ -610,6 +662,15 @@ public final class RecipeTransitions {
             outcomes.add(
                 new Outcome(draw.finish().apply(null), draw.probability(), draw.removed()));
           }
+          continue;
+        }
+        if (outcomes.size() >= limit) {
+          if (draw.options().stream()
+              .anyMatch(
+                  d -> targets.contains(d.id()) == priority && (draw.uniform() || d.weight() > 0)))
+            return new Law(List.copyOf(outcomes), false, removable);
+          if (!draw.uniform() && draw.options().stream().noneMatch(d -> d.weight() > 0))
+            complete = false;
           continue;
         }
         long total =
