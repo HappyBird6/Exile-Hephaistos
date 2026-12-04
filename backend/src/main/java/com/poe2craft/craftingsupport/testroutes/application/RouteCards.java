@@ -184,7 +184,10 @@ public final class RouteCards {
     itemCatalog.modifiers().values().stream()
         .filter(d -> d.layer() == ModifierDefinition.Layer.EXPLICIT)
         .filter(d -> sources.containsKey(d.id()) || held.containsKey(d.id()))
-        .filter(d -> d.stats().stream().anyMatch(s -> relevant.contains(d.goalSource(s))))
+        .filter(
+            d ->
+                (held.containsKey(d.id()) && held.get(d.id()).fractured())
+                    || d.stats().stream().anyMatch(s -> relevant.contains(d.goalSource(s))))
         .sorted(
             Comparator.comparing(ModifierDefinition::affixType)
                 .thenComparing(ModifierDefinition::id))
