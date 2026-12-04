@@ -26,14 +26,6 @@ public final class RecipeBranchExamples {
     public Point(int routeIndex, int stepIndex, List<Outcome> outcomes) {
       this(routeIndex, stepIndex, outcomes, List.of());
     }
-
-    Point remap(java.util.function.IntUnaryOperator indices) {
-      return new Point(
-          routeIndex,
-          stepIndex,
-          outcomes.stream().map(o -> o.remap(indices)).toList(),
-          equivalentVisits);
-    }
   }
 
   public enum Policy {
@@ -343,9 +335,19 @@ public final class RecipeBranchExamples {
                 return published.size() - 1;
               });
         };
+    var publishedOutcomes = new IdentityHashMap<List<Outcome>, List<Outcome>>();
     var publishedPoints =
         linkEquivalentExalts(recovered.points(), routes, start, states).stream()
-            .map(point -> point.remap(publish))
+            .map(
+                point ->
+                    new Point(
+                        point.routeIndex(),
+                        point.stepIndex(),
+                        publishedOutcomes.computeIfAbsent(
+                            point.outcomes(),
+                            outcomes ->
+                                outcomes.stream().map(outcome -> outcome.remap(publish)).toList()),
+                        point.equivalentVisits()))
             .toList();
     return new Examples(List.copyOf(published), publishedPoints, stats);
   }

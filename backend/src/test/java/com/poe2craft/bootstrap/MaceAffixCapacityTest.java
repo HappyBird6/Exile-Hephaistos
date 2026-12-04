@@ -2,7 +2,10 @@ package com.poe2craft.bootstrap;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
+import com.fasterxml.jackson.databind.ObjectMapper;
 import com.poe2craft.configuration.BackendSettings;
+import com.poe2craft.craftingsupport.goal.api.TestRouteController;
+import com.poe2craft.craftingsupport.goal.api.dto.GradeRouteRequest;
 import com.poe2craft.craftingsupport.goal.application.GoalFilterService;
 import com.poe2craft.craftingsupport.goal.domain.GoalCatalogIndex;
 import com.poe2craft.craftingsupport.goal.domain.GoalFilter;
@@ -112,6 +115,91 @@ class MaceAffixCapacityTest {
         new GoalFilter.General(
             initial.baseItemId(), new GoalFilter.Range(null, null), List.of(ItemState.Rarity.RARE)),
         List.of(new GoalFilter.Group("items", GoalFilter.Type.AND, false, null, rows)));
+  }
+
+  @Test
+  void gradesARegalSetupHitAfterTheWhetstone() {
+    var item =
+        new ItemState(
+                initial.snapshotId(),
+                initial.baseItemId(),
+                initial.itemLevel(),
+                ItemState.Rarity.MAGIC,
+                initial.implicits(),
+                List.of(DONOR),
+                Set.of(),
+                1)
+            .withEquipmentQuality(0);
+    var original = goal("melee_skill_gem_level_+");
+    var row = original.groups().getFirst().entries().getFirst();
+    var goal =
+        new GoalFilter(
+            original.version(),
+            original.catalogVersion(),
+            new GoalFilter.General(
+                initial.baseItemId(),
+                original.general().itemLevel(),
+                original.general().rarities(),
+                20),
+            List.of(
+                new GoalFilter.Group(
+                    "items",
+                    GoalFilter.Type.AND,
+                    false,
+                    null,
+                    List.of(
+                        new GoalFilter.Entry(
+                            "melee",
+                            row.statId(),
+                            row.unit(),
+                            new GoalFilter.Range(BigDecimal.valueOf(4), null),
+                            null,
+                            false)))));
+    var found = service.calculate(item, goal);
+    var route =
+        found.routes().stream()
+            .filter(
+                r ->
+                    r.steps().stream()
+                        .map(Step::action)
+                        .toList()
+                        .equals(List.of("BLACKSMITHS_WHETSTONE", "REGAL")))
+            .findFirst()
+            .orElseThrow();
+    assertThat(route.steps().getLast().acquired()).containsExactly(1);
+    assertThat(route.probability()).isBetween(0.0, 1.0);
+    var steps =
+        route.steps().stream()
+            .map(
+                s ->
+                    new GradeRouteRequest.GradeStep(
+                        s.action(),
+                        s.omens(),
+                        s.acquired(),
+                        s.lost(),
+                        s.socketIndex(),
+                        s.maxUses(),
+                        s.originalAction(),
+                        s.repeatUntilHit(),
+                        s.repeatTarget(),
+                        s.fracturedModifierId(),
+                        s.consumedDesecratedSlot()))
+            .toList();
+    var json = new ObjectMapper();
+    var replay =
+        new TestRouteController(service, json)
+            .grade(
+                json.valueToTree(
+                    new GradeRouteRequest(item, goal, route.cardIndex(), steps, null)));
+    assertThat(replay.routes())
+        .singleElement()
+        .satisfies(
+            graded -> {
+              assertThat(graded.steps()).isEqualTo(route.steps());
+              assertThat(graded.probability()).isEqualTo(route.probability());
+              assertThat(replay.states().get(graded.stateIndices().getLast()))
+                  .isEqualTo(found.states().get(route.stateIndices().getLast()));
+            });
   }
 
   @Test

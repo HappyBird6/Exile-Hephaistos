@@ -1432,8 +1432,18 @@ public final class RecipeRoutePlanner {
     boolean explicitRepeat = selectedSteps.stream().anyMatch(Step::repeatingChaos);
     if (explicitRepeat && !canSeekChaos(card, start))
       return new Result(List.of(), true, List.of(), trace);
-    var firstMove =
-        selectedSteps.isEmpty() ? null : RecipeMoves.baseMove(selectedSteps.getFirst().move());
+    // Equipment quality can precede the first setup draw without changing its affix pool.
+    var firstSetupStep =
+        selectedSteps.stream()
+            .dropWhile(
+                step ->
+                    switch (step.action()) {
+                      case "ARMOURERS_SCRAP", "BLACKSMITHS_WHETSTONE", "ARCANISTS_ETCHER" -> true;
+                      default -> false;
+                    })
+            .findFirst()
+            .orElse(null);
+    var firstMove = firstSetupStep == null ? null : RecipeMoves.baseMove(firstSetupStep.move());
     boolean mayHitDuringSetup =
         !explicitRepeat
             && canSeekChaos(card, start)
@@ -1443,8 +1453,10 @@ public final class RecipeRoutePlanner {
     // 일반 엑잘 준비와 완벽 엑잘 목표 적중이 같은 등급으로 재생될 수 있다. 실제 첫 화폐의 제작 의도를 먼저 검사한다.
     var modes = List.of(explicitRepeat);
     if (mayHitDuringSetup) {
-      var first = selectedSteps.getFirst();
-      var origin = first.originalAction() == null ? first.action() : first.originalAction();
+      var origin =
+          firstSetupStep.originalAction() == null
+              ? firstSetupStep.action()
+              : firstSetupStep.originalAction();
       boolean seekFirst =
           firstMove.action().equals(origin) && prefersFirstChaos(simulator, card, start);
       modes = List.of(seekFirst, !seekFirst);

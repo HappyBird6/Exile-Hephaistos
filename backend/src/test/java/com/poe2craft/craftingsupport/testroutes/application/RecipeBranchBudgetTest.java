@@ -126,7 +126,7 @@ class RecipeBranchBudgetTest {
     assertThat(result.points())
         .hasSize(20)
         .allSatisfy(
-            point -> assertThat(point.outcomes()).isEqualTo(result.points().getFirst().outcomes()));
+            point -> assertThat(point.outcomes()).isSameAs(result.points().getFirst().outcomes()));
     assertThat(result.points().getFirst().outcomes())
         .anyMatch(RecipeBranchExamples.Outcome::exaltRecovery);
   }
