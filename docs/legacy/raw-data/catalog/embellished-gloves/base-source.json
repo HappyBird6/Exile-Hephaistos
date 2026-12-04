@@ -1,0 +1,239 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesInt3Cruel",
+        "Tags": "int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesInt03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Embellished Gloves",
+      "requirements": "Requires:  Level 51, 64 Int",
+      "properties": [
+        "Energy Shield: 37"
+      ],
+      "className": "Gloves",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt03.webp",
+      "sha256": "b0d9f85a56bf93b3785d1bedbe5c0b927cdb229558eacfd28f2a8427a624586c",
+      "url": "https://poe2db.tw/us/Embellished_Gloves"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesInt3Cruel",
+        "Tags": "int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesInt03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "장식된 장갑",
+      "requirements": "요구 사항:  레벨 51, 64 지능",
+      "properties": [
+        "에너지 보호막: 37"
+      ],
+      "className": "장갑",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt03.webp",
+      "sha256": "e68487e5bff4c8122522953b90a82c6c5f982590bd37f6eb5d35b74b68406fac",
+      "url": "https://poe2db.tw/kr/Embellished_Gloves"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesInt3Cruel",
+        "Tags": "int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesInt03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "华饰手套",
+      "requirements": "需求：  等级 51, 64 智慧",
+      "properties": [
+        "能量护盾: 37"
+      ],
+      "className": "手套",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt03.webp",
+      "sha256": "7adacc210afd2359548e106d47960ac3bc998673ca37bafd5156cc9df99f0531",
+      "url": "https://poe2db.tw/cn/Embellished_Gloves"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesInt3Cruel",
+        "Tags": "int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesInt03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "點綴手套",
+      "requirements": "需求:  等級 51, 64 智慧",
+      "properties": [
+        "能量護盾: 37"
+      ],
+      "className": "手套",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt03.webp",
+      "sha256": "a586856a127de0eaa9c99db8dd11a045cffa80d740769239ebb9d38f760c068f",
+      "url": "https://poe2db.tw/tw/Embellished_Gloves"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesInt3Cruel",
+        "Tags": "int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesInt03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "装飾付き手袋",
+      "requirements": "装備条件： レベル 51, 64 知性",
+      "properties": [
+        "エナジーシールド: 37"
+      ],
+      "className": "手袋",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt03.webp",
+      "sha256": "7c04f64120588a3c5bace3ad6079a3c9c8bc7be4923c0256d4d97287d3ef28ce",
+      "url": "https://poe2db.tw/jp/Embellished_Gloves"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesInt3Cruel",
+        "Tags": "int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesInt03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Guantes embellecidos",
+      "requirements": "Requiere:  Nivel 51, 64 Int",
+      "properties": [
+        "Escudo de energía: 37"
+      ],
+      "className": "Guantes",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt03.webp",
+      "sha256": "e83b6ea0e3cebca6241a2d903e08d38e05b46c5cdf68c8867a2dff6b8aeb4213",
+      "url": "https://poe2db.tw/sp/Embellished_Gloves"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesInt3Cruel",
+        "Tags": "int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesInt03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Разукрашенные перчатки",
+      "requirements": "Требуется:  Уровень 51, 64 Инт.",
+      "properties": [
+        "Энергетический щит: 37"
+      ],
+      "className": "Перчатки",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt03.webp",
+      "sha256": "e9e5e946906a759b3136ee99d94521bcc1ee78f73d4781a64d18277f8e85b75d",
+      "url": "https://poe2db.tw/ru/Embellished_Gloves"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesInt3Cruel",
+        "Tags": "int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesInt03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Embellished Gloves",
+      "requirements": "ต้องการ:  เลเวล 51, 64 Int",
+      "properties": [
+        "โล่พลังงาน: 37"
+      ],
+      "className": "ถุงมือ",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt03.webp",
+      "sha256": "09bbdc2d5bcb58a13c9901a4108bacf0e4710f2c2e41a73ec819cc0c7b65f075",
+      "url": "https://poe2db.tw/th/Embellished_Gloves"
+    }
+  },
+  "reviewedPool": "sirenscale",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/gloves/sirenscale-gloves/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/sirenscale-gloves/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "81b8b4057124fbe1ef25316d53471be19edb092801045d7aefef2910706b230a",
+  "verifiedOrdinaryRows": 178,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Gloves_int",
+    "sha256": "290e803baa450defe4daf33c1eca317e943514ba8319c4c7c3eae3513434ae70",
+    "normalRows": 178,
+    "allModifierRows": 534,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "int_armour",
+    "gloves",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, gloves",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Gloves"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "Metadata/Items/Armours/Boots/FourBootsInt4",
+  "sourceRef": "src3147",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "silk-slippers",
+    "slug": "Silk_Slippers",
+    "archetype": "int",
+    "family": "boots",
+    "sourceSha256": "0b23f19cc8e470491a56f0bd34ae0acb1c4deda8cdf2df3cdca56a04ec650ccd",
+    "sourceTags": [
+      "int_armour",
+      "maraketh_basetype",
+      "boots",
+      "armour"
+    ],
+    "requiredLevel": 27,
+    "strength": 0,
+    "intelligence": 38,
+    "maximumQuality": 20,
+    "dexterity": 0,
+    "order": 324,
+    "armour": 0,
+    "evasion": 0,
+    "energyShield": 36
+  }
+}

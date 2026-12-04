@@ -1,0 +1,239 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDex5Endgame",
+        "Tags": "dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Trapper Hood",
+      "requirements": "Requires:  Level 75, 107 Dex",
+      "properties": [
+        "Evasion Rating: 326"
+      ],
+      "className": "Helmets",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex05.webp",
+      "sha256": "f6eb990d35c81cdcdf69bb39897f53c7ef063b57b14b728477df65b11c549db1",
+      "url": "https://poe2db.tw/us/Trapper_Hood"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDex5Endgame",
+        "Tags": "dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "덫사냥꾼 두건",
+      "requirements": "요구 사항:  레벨 75, 107 민첩",
+      "properties": [
+        "회피: 326"
+      ],
+      "className": "투구",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex05.webp",
+      "sha256": "816f545f88b504be2ed5e9b7024ff7e5be1b3686371457b85ff6fbbfc5ddbee3",
+      "url": "https://poe2db.tw/kr/Trapper_Hood"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDex5Endgame",
+        "Tags": "dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "猎人兜帽",
+      "requirements": "需求：  等级 75, 107 敏捷",
+      "properties": [
+        "闪避值: 326"
+      ],
+      "className": "头盔",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex05.webp",
+      "sha256": "53981b12d18b0063d2f642e18be52e77405ee1194e600ad09fa6c50f9bce2174",
+      "url": "https://poe2db.tw/cn/Trapper_Hood"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDex5Endgame",
+        "Tags": "dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "捕獵者之兜",
+      "requirements": "需求:  等級 75, 107 敏捷",
+      "properties": [
+        "閃避值: 326"
+      ],
+      "className": "頭部",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex05.webp",
+      "sha256": "e3d3e9fbaf890e73d8b34793ffa048130e4badb387d66df4f8725eefd8f606db",
+      "url": "https://poe2db.tw/tw/Trapper_Hood"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDex5Endgame",
+        "Tags": "dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "罠師のフード",
+      "requirements": "装備条件： レベル 75, 107 器用さ",
+      "properties": [
+        "回避力: 326"
+      ],
+      "className": "兜",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex05.webp",
+      "sha256": "a3250a7838dd6c81760c3e0bbe23fded4a9ca925545f14fff751dc0d16b69cea",
+      "url": "https://poe2db.tw/jp/Trapper_Hood"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDex5Endgame",
+        "Tags": "dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Capucha de trampero",
+      "requirements": "Requiere:  Nivel 75, 107 Des",
+      "properties": [
+        "Evasión: 326"
+      ],
+      "className": "Cascos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex05.webp",
+      "sha256": "fad997f48b52e23159e1ed472518f97be004e672bb4340e070a00b4a26618ec5",
+      "url": "https://poe2db.tw/sp/Trapper_Hood"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDex5Endgame",
+        "Tags": "dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Капюшон ловчего",
+      "requirements": "Требуется:  Уровень 75, 107 Ловк.",
+      "properties": [
+        "Уклонение: 326"
+      ],
+      "className": "Шлемы",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex05.webp",
+      "sha256": "17a3ee78e3ab1c698a93d9509a98383fd841d2df0b3b27968833b22b09127591",
+      "url": "https://poe2db.tw/ru/Trapper_Hood"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDex5Endgame",
+        "Tags": "dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Trapper Hood",
+      "requirements": "ต้องการ:  เลเวล 75, 107 Dex",
+      "properties": [
+        "อัตราการหลบหลีก: 326"
+      ],
+      "className": "หมวก",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex05.webp",
+      "sha256": "657349b111b1e381569aaaa08ff9e90f474d9cf3a089492c258e0031cfb1736b",
+      "url": "https://poe2db.tw/th/Trapper_Hood"
+    }
+  },
+  "reviewedPool": "freebooter",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/helmets/freebooter-cap/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/freebooter-cap/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "bb949e6fbef77ed4246cea1812777fc0bc24f9e7fd8b78f5ca4840292d9351d7",
+  "verifiedOrdinaryRows": 137,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Helmets_dex",
+    "sha256": "ad0310d8518aecdc7888202f3426486793e6ece4b187882f308da30cc81b14ae",
+    "normalRows": 137,
+    "allModifierRows": 478,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "dex_armour",
+    "helmet",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, helmet",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Helm"
+  }
+}

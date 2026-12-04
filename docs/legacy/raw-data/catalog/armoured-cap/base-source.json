@@ -1,0 +1,239 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDex11",
+        "Tags": "dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDex01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Armoured Cap",
+      "requirements": "Requires:  Level 65, 91 Dex",
+      "properties": [
+        "Evasion Rating: 296"
+      ],
+      "className": "Helmets",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex01.webp",
+      "sha256": "c385ca51afd0e5a7d50f01e5ee53aa2d5395b2e8816bbb1f981dba1b3c8d6957",
+      "url": "https://poe2db.tw/us/Armoured_Cap"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDex11",
+        "Tags": "dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDex01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "장갑을 두른 모자",
+      "requirements": "요구 사항:  레벨 65, 91 민첩",
+      "properties": [
+        "회피: 296"
+      ],
+      "className": "투구",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex01.webp",
+      "sha256": "154f3a25826b9c3f63eb91e231302f4dd4b18b675a06a03fe2eef5d9bcc521dc",
+      "url": "https://poe2db.tw/kr/Armoured_Cap"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDex11",
+        "Tags": "dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDex01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "覆甲帽",
+      "requirements": "需求：  等级 65, 91 敏捷",
+      "properties": [
+        "闪避值: 296"
+      ],
+      "className": "头盔",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex01.webp",
+      "sha256": "dc5f69940a397eb32e4cc72d58cf5b7e546e1402737bfbab73e8181df173dd1b",
+      "url": "https://poe2db.tw/cn/Armoured_Cap"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDex11",
+        "Tags": "dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDex01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "裝甲便帽",
+      "requirements": "需求:  等級 65, 91 敏捷",
+      "properties": [
+        "閃避值: 296"
+      ],
+      "className": "頭部",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex01.webp",
+      "sha256": "baf31f6e344ad7c6057579ce6ee1cd8408f91dfd28a5b5aba490329bb9a2653e",
+      "url": "https://poe2db.tw/tw/Armoured_Cap"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDex11",
+        "Tags": "dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDex01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "装甲帽子",
+      "requirements": "装備条件： レベル 65, 91 器用さ",
+      "properties": [
+        "回避力: 296"
+      ],
+      "className": "兜",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex01.webp",
+      "sha256": "fe43eb231b09e1cbbadc28cc01bab79ba8ada2e927ba9e0c4f4870c3c888b62a",
+      "url": "https://poe2db.tw/jp/Armoured_Cap"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDex11",
+        "Tags": "dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDex01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Gorro reforzado",
+      "requirements": "Requiere:  Nivel 65, 91 Des",
+      "properties": [
+        "Evasión: 296"
+      ],
+      "className": "Cascos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex01.webp",
+      "sha256": "d51fdf1a9f2380cdfdf73233baaad27fa0e31a34632c8e184753199232846b0d",
+      "url": "https://poe2db.tw/sp/Armoured_Cap"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDex11",
+        "Tags": "dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDex01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Защитный капюшон",
+      "requirements": "Требуется:  Уровень 65, 91 Ловк.",
+      "properties": [
+        "Уклонение: 296"
+      ],
+      "className": "Шлемы",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex01.webp",
+      "sha256": "85f3bdce0f6d0e824486399eae416ac8e87c5bd8f9765e487c9381c2b8c8f02f",
+      "url": "https://poe2db.tw/ru/Armoured_Cap"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDex11",
+        "Tags": "dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDex01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Armoured Cap",
+      "requirements": "ต้องการ:  เลเวล 65, 91 Dex",
+      "properties": [
+        "อัตราการหลบหลีก: 296"
+      ],
+      "className": "หมวก",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex01.webp",
+      "sha256": "992e4effc74f1af32ae839da202cd5558ce55b331b64536b636049539c283175",
+      "url": "https://poe2db.tw/th/Armoured_Cap"
+    }
+  },
+  "reviewedPool": "freebooter",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/helmets/freebooter-cap/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/freebooter-cap/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "bb949e6fbef77ed4246cea1812777fc0bc24f9e7fd8b78f5ca4840292d9351d7",
+  "verifiedOrdinaryRows": 137,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Helmets_dex",
+    "sha256": "ad0310d8518aecdc7888202f3426486793e6ece4b187882f308da30cc81b14ae",
+    "normalRows": 137,
+    "allModifierRows": 478,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "dex_armour",
+    "helmet",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, helmet",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Helm"
+  }
+}

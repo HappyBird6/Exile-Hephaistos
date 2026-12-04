@@ -1,0 +1,222 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStr7Cruel",
+        "Tags": "str_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Heavy Plate",
+      "requirements": "Requires:  Level 59, 94 Str",
+      "properties": [
+        "Armour: 453",
+        "Base Movement Speed: -0.05"
+      ],
+      "className": "Body Armours",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr07.webp",
+      "sha256": "06b7e6c0ab1e09d73c54aa616654fd2178cdcc7ee1daf64fa4110584d44d61cf",
+      "url": "https://poe2db.tw/us/Heavy_Plate"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStr7Cruel",
+        "Tags": "str_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "무거운 판금 갑옷",
+      "requirements": "요구 사항:  레벨 59, 94 힘",
+      "properties": [
+        "방어도: 453",
+        "Base Movement Speed: -0.05"
+      ],
+      "className": "갑옷",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr07.webp",
+      "sha256": "837fa5dbbf6afb6f866f9d77e879a50419b6b0eb1bb7c21dec541a1c1cff5b91",
+      "url": "https://poe2db.tw/kr/Heavy_Plate"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStr7Cruel",
+        "Tags": "str_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "重型战铠",
+      "requirements": "需求：  等级 59, 94 力量",
+      "properties": [
+        "护甲: 453",
+        "基础移动速度: -0.05"
+      ],
+      "className": "护甲",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr07.webp",
+      "sha256": "398f076c4242b15738e81bc41ea26b309f6e4ee6dbfbe6d919aabd770dbaa527",
+      "url": "https://poe2db.tw/cn/Heavy_Plate"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStr7Cruel",
+        "Tags": "str_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "重型鎧甲",
+      "requirements": "需求:  等級 59, 94 力量",
+      "properties": [
+        "護甲值: 453",
+        "基礎移動速度: -0.05"
+      ],
+      "className": "胸甲",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr07.webp",
+      "sha256": "1ebf755490f745932f5f7899eb73d6ccf00e0f4b54bed28b637f487fb3071397",
+      "url": "https://poe2db.tw/tw/Heavy_Plate"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStr7Cruel",
+        "Tags": "str_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "ヘビープレート",
+      "requirements": "装備条件： レベル 59, 94 筋力",
+      "properties": [
+        "アーマー: 453",
+        "Base Movement Speed: -0.05"
+      ],
+      "className": "鎧",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr07.webp",
+      "sha256": "c19acd7b8628198629d829364a4073ef30f33591817dc7cbd010d493d454d171",
+      "url": "https://poe2db.tw/jp/Heavy_Plate"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStr7Cruel",
+        "Tags": "str_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Peto pesado",
+      "requirements": "Requiere:  Nivel 59, 94 Fue",
+      "properties": [
+        "Armadura: 453",
+        "Base Movement Speed: -0.05"
+      ],
+      "className": "Armaduras corporales",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr07.webp",
+      "sha256": "2e5c2809c2aeb0136c992594b09faf815b72eb7952f9fa88cd9637d4e476da2e",
+      "url": "https://poe2db.tw/sp/Heavy_Plate"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStr7Cruel",
+        "Tags": "str_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Тяжёлые латы",
+      "requirements": "Требуется:  Уровень 59, 94 Сила",
+      "properties": [
+        "Броня: 453",
+        "Base Movement Speed: -0.05"
+      ],
+      "className": "Нательные доспехи",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr07.webp",
+      "sha256": "d01bd82fc16805e9da5ec6c9f02f014a6032f714389250f212ae31f6310c7391",
+      "url": "https://poe2db.tw/ru/Heavy_Plate"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStr7Cruel",
+        "Tags": "str_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Heavy Plate",
+      "requirements": "ต้องการ:  เลเวล 59, 94 Str",
+      "properties": [
+        "ค่าเกราะ: 453",
+        "Base Movement Speed: -0.05"
+      ],
+      "className": "เสื้อเกราะ",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr07.webp",
+      "sha256": "478badc10c9abc9d231cdcb06492decc4477ea60722b9852b20e37936f5f9ae3",
+      "url": "https://poe2db.tw/th/Heavy_Plate"
+    }
+  },
+  "reviewedPool": "soldier",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/body-armours/rusted-cuirass/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/rusted-cuirass/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "53e93866ed46009e84750e4c8e79ea200667e55749993668ecede92308cde466",
+  "verifiedOrdinaryRows": 144,
+  "matchedTags": [
+    "str_armour",
+    "body_armour",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, body_armour",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100",
+    "Mods.inventory_type": "BodyArmour"
+  }
+}

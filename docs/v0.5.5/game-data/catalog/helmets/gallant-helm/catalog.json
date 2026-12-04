@@ -1,0 +1,12 @@
+{
+  "metadata": {
+    "snapshotId": "poe2db-gallant-helm-20261204-48d3fa1e2b7e1f9f",
+    "retrievedAt": "2026-10-04T17:12:52.094Z",
+    "sourceRef": "src2230",
+    "weightPolicy": "POE2DB_AS_PUBLISHED",
+    "rawSha256": "6b42770f209e118a40d6f7fc416876183007b181bcfe304f6bf8bb6ba8a5db2d",
+    "detailsSha256": "dc327f70470403d76315c0a7dc864dbabe101ca89499098d1e3e60fddfa811a6"
+  },
+  "modifierPool": "gladiatorial-helm-snapshot",
+  "implicitModifiers": []
+}

@@ -1,0 +1,30 @@
+{
+  "id": "Metadata/Items/Armours/Helmets/FourHelmetInt9",
+  "sourceRef": "src3331",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "noble-circlet",
+    "slug": "Noble_Circlet",
+    "archetype": "int",
+    "family": "helmets",
+    "sourceSha256": "61fef892f5537b0c8af7b9049905760edf1d372621f07df3156a4e044b229416",
+    "sourceTags": [
+      "int_armour",
+      "helmet",
+      "armour"
+    ],
+    "requiredLevel": 52,
+    "strength": 0,
+    "intelligence": 74,
+    "maximumQuality": 20,
+    "dexterity": 0,
+    "order": 508,
+    "armour": 0,
+    "evasion": 0,
+    "energyShield": 76
+  }
+}

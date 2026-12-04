@@ -1,0 +1,40 @@
+{
+  "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4",
+  "sourceRef": "src3224",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "varnished-crossbow",
+    "slug": "Varnished_Crossbow",
+    "family": "crossbows",
+    "sourceSha256": "77eeaa87ff31bbaf0b70daa8e42a15d684e0c8ee830b0d07ff750ab975223a9c",
+    "sourceTags": [
+      "maraketh_basetype",
+      "crossbow",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "strength": 19,
+    "dexterity": 19,
+    "requiredLevel": 16,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "implicitLocalities": [],
+    "ordinarySocketMaximum": 2,
+    "order": 401,
+    "armour": 0,
+    "physicalDamage": "12-36",
+    "criticalHitChance": 5,
+    "attacksPerSecond": 1.6,
+    "reloadTime": 0.8,
+    "intelligence": 0
+  }
+}

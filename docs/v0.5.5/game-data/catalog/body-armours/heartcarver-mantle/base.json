@@ -1,0 +1,31 @@
+{
+  "id": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt6Cruel",
+  "sourceRef": "src3037",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "heartcarver-mantle",
+    "slug": "Heartcarver_Mantle",
+    "archetype": "str_int",
+    "family": "body",
+    "sourceSha256": "0fc3486894d4b30903b39c030210ebcf0fd8bedaf72fb3986789790a05ca323f",
+    "sourceTags": [
+      "str_int_armour",
+      "body_armour",
+      "armour"
+    ],
+    "requiredLevel": 62,
+    "strength": 54,
+    "intelligence": 54,
+    "maximumQuality": 20,
+    "dexterity": 0,
+    "order": 214,
+    "armour": 261,
+    "evasion": 0,
+    "energyShield": 73,
+    "baseMovementSpeed": -0.04
+  }
+}

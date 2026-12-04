@@ -1,0 +1,222 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyInt12",
+        "Tags": "int_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt12",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Plated Raiment",
+      "requirements": "Requires:  Level 58, 92 Int",
+      "properties": [
+        "Energy Shield: 126",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "Body Armours",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt12.webp",
+      "sha256": "cbf934f67e6deeeb27de4c724a26d214bb4bbe11d27c9744463402baa403602a",
+      "url": "https://poe2db.tw/us/Plated_Raiment"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyInt12",
+        "Tags": "int_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt12",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "판금 의복",
+      "requirements": "요구 사항:  레벨 58, 92 지능",
+      "properties": [
+        "에너지 보호막: 126",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "갑옷",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt12.webp",
+      "sha256": "8863d4557e3985b53d5e7ec2c0d2ba04bb8c22ddf1eaad155659ca42b35e0a32",
+      "url": "https://poe2db.tw/kr/Plated_Raiment"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyInt12",
+        "Tags": "int_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt12",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "嵌板之衣",
+      "requirements": "需求：  等级 58, 92 智慧",
+      "properties": [
+        "能量护盾: 126",
+        "基础移动速度: -0.03"
+      ],
+      "className": "护甲",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt12.webp",
+      "sha256": "bc4972fcc03d9bd99533a0104d72de4f6c5472040576a0440e47dd7df2237497",
+      "url": "https://poe2db.tw/cn/Plated_Raiment"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyInt12",
+        "Tags": "int_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt12",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "鎧甲之衣",
+      "requirements": "需求:  等級 58, 92 智慧",
+      "properties": [
+        "能量護盾: 126",
+        "基礎移動速度: -0.03"
+      ],
+      "className": "胸甲",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt12.webp",
+      "sha256": "2dcf1e133f34ee9927e390d4eb8ddb612df2d4578bb4a6dae3dc0f703387715b",
+      "url": "https://poe2db.tw/tw/Plated_Raiment"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyInt12",
+        "Tags": "int_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt12",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "装甲の装束",
+      "requirements": "装備条件： レベル 58, 92 知性",
+      "properties": [
+        "エナジーシールド: 126",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "鎧",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt12.webp",
+      "sha256": "e890969b14d06ced554d836c7fb6edfd2496182b4f35f68d20e22f948b436892",
+      "url": "https://poe2db.tw/jp/Plated_Raiment"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyInt12",
+        "Tags": "int_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt12",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Atuendo blindado",
+      "requirements": "Requiere:  Nivel 58, 92 Int",
+      "properties": [
+        "Escudo de energía: 126",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "Armaduras corporales",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt12.webp",
+      "sha256": "f6db674e8a98b92cf331a450124b98172a3b009009b489c0ef15a9c30f32f9ba",
+      "url": "https://poe2db.tw/sp/Plated_Raiment"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyInt12",
+        "Tags": "int_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt12",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Окованное одеяние",
+      "requirements": "Требуется:  Уровень 58, 92 Инт.",
+      "properties": [
+        "Энергетический щит: 126",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "Нательные доспехи",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt12.webp",
+      "sha256": "cd31bd4dd94114f9fef07e8d7048cf47a0d0a9b503303e7211c169cf45e39b9e",
+      "url": "https://poe2db.tw/ru/Plated_Raiment"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyInt12",
+        "Tags": "int_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt12",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Plated Raiment",
+      "requirements": "ต้องการ:  เลเวล 58, 92 Int",
+      "properties": [
+        "โล่พลังงาน: 126",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "เสื้อเกราะ",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt12.webp",
+      "sha256": "d1d9dcc5446aa4ded76d078b7db56eaf0a0e42eabdac303bf8149db0c0085476",
+      "url": "https://poe2db.tw/th/Plated_Raiment"
+    }
+  },
+  "reviewedPool": "vile",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/body-armours/vile-robe/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/vile-robe/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "107b5fd987dec2a9dcd42bb7ed1d2d1ac7c5b0e226a32aede4f0a98e3ee98769",
+  "verifiedOrdinaryRows": 141,
+  "matchedTags": [
+    "int_armour",
+    "body_armour",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, body_armour",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100",
+    "Mods.inventory_type": "BodyArmour"
+  }
+}

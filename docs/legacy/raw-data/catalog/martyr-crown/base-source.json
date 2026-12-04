@@ -1,0 +1,249 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrInt4",
+        "Tags": "str_int_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Martyr Crown",
+      "requirements": "Requires:  Level 28, 23 Str, 23 Int",
+      "properties": [
+        "Armour: 85",
+        "Energy Shield: 27"
+      ],
+      "className": "Helmets",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr04.webp",
+      "sha256": "153380c15b66200e4639ae060e82389957059df9d8f475d802c4a4b4ae417c98",
+      "url": "https://poe2db.tw/us/Martyr_Crown"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrInt4",
+        "Tags": "str_int_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "순교자 왕관",
+      "requirements": "요구 사항:  레벨 28, 23 힘, 23 지능",
+      "properties": [
+        "방어도: 85",
+        "에너지 보호막: 27"
+      ],
+      "className": "투구",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr04.webp",
+      "sha256": "15f738a66e41202bec1e58286924100b9cd94379aa4bc79e08231e9e39e9c231",
+      "url": "https://poe2db.tw/kr/Martyr_Crown"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrInt4",
+        "Tags": "str_int_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "英烈之冠",
+      "requirements": "需求：  等级 28, 23 力量, 23 智慧",
+      "properties": [
+        "护甲: 85",
+        "能量护盾: 27"
+      ],
+      "className": "头盔",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr04.webp",
+      "sha256": "eb05f666273b8f131d3cab0512a6339d8f9c13e255ba55d567ab2f1acfaa1b8a",
+      "url": "https://poe2db.tw/cn/Martyr_Crown"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrInt4",
+        "Tags": "str_int_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "殉難之冠",
+      "requirements": "需求:  等級 28, 23 力量, 23 智慧",
+      "properties": [
+        "護甲值: 85",
+        "能量護盾: 27"
+      ],
+      "className": "頭部",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr04.webp",
+      "sha256": "37b47813e9d0de9848cf82ca1ac605382480b6daed8d7cb31921baf239c0ec21",
+      "url": "https://poe2db.tw/tw/Martyr_Crown"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrInt4",
+        "Tags": "str_int_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "殉教者の冠",
+      "requirements": "装備条件： レベル 28, 23 筋力, 23 知性",
+      "properties": [
+        "アーマー: 85",
+        "エナジーシールド: 27"
+      ],
+      "className": "兜",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr04.webp",
+      "sha256": "effd418d35b2c6a42eb141f11ea36e464c1445eeb66444d3b6850333aa5c5f58",
+      "url": "https://poe2db.tw/jp/Martyr_Crown"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrInt4",
+        "Tags": "str_int_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Corona de mártir",
+      "requirements": "Requiere:  Nivel 28, 23 Fue, 23 Int",
+      "properties": [
+        "Armadura: 85",
+        "Escudo de energía: 27"
+      ],
+      "className": "Cascos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr04.webp",
+      "sha256": "eb66e31dfd548432370fe67591172f609f118012e952e32dfc81528faec2cde4",
+      "url": "https://poe2db.tw/sp/Martyr_Crown"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrInt4",
+        "Tags": "str_int_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Корона мученика",
+      "requirements": "Требуется:  Уровень 28, 23 Сила, 23 Инт.",
+      "properties": [
+        "Броня: 85",
+        "Энергетический щит: 27"
+      ],
+      "className": "Шлемы",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr04.webp",
+      "sha256": "83543b27e66c78f98ba5f67bc6336a82fff6aba6542a7d661f02c6400d5d0e76",
+      "url": "https://poe2db.tw/ru/Martyr_Crown"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrInt4",
+        "Tags": "str_int_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Martyr Crown",
+      "requirements": "ต้องการ:  เลเวล 28, 23 Str, 23 Int",
+      "properties": [
+        "ค่าเกราะ: 85",
+        "โล่พลังงาน: 27"
+      ],
+      "className": "หมวก",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr04.webp",
+      "sha256": "73de7774fcd65a6f8667188164e43972b26ce9bd3f57e41d9dcedbf0b01312ad",
+      "url": "https://poe2db.tw/th/Martyr_Crown"
+    }
+  },
+  "reviewedPool": "cryptic",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/helmets/cryptic-crown/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/cryptic-crown/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "46a342f265fc10ad8a8fb2f41d087a76fb0b439a119f7498dee731b7204e460e",
+  "verifiedOrdinaryRows": 135,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Helmets_str_int",
+    "sha256": "84839588ba36931170db2451f5a199ef1b4e53cf8d7645432eaf7fdf0d091305",
+    "normalRows": 135,
+    "allModifierRows": 478,
+    "irrelevantBaseTags": [
+      "karui_basetype",
+      "maraketh_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_int_armour",
+    "maraketh_basetype",
+    "helmet",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, helmet",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Helm"
+  }
+}

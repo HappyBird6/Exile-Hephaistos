@@ -1,0 +1,247 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrInt2Endgame",
+        "Tags": "str_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Ancient Cuffs",
+      "requirements": "Requires:  Level 70, 48 Str, 48 Int",
+      "properties": [
+        "Armour: 89",
+        "Energy Shield: 25"
+      ],
+      "className": "Gloves",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr02.webp",
+      "sha256": "d918a340453c9e6eaef7e1c9eba35bb66312a18af31a35007877d0da52bbdd1b",
+      "url": "https://poe2db.tw/us/Ancient_Cuffs"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrInt2Endgame",
+        "Tags": "str_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "고대의 수갑",
+      "requirements": "요구 사항:  레벨 70, 48 힘, 48 지능",
+      "properties": [
+        "방어도: 89",
+        "에너지 보호막: 25"
+      ],
+      "className": "장갑",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr02.webp",
+      "sha256": "9cdaac8eecea2f137f78fd246bf2fc760b2dbd82f8e191abc3360f845bf146c3",
+      "url": "https://poe2db.tw/kr/Ancient_Cuffs"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrInt2Endgame",
+        "Tags": "str_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "远古袖带",
+      "requirements": "需求：  等级 70, 48 力量, 48 智慧",
+      "properties": [
+        "护甲: 89",
+        "能量护盾: 25"
+      ],
+      "className": "手套",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr02.webp",
+      "sha256": "01afb07379eae4844f6653f1843406e0c08c98cb595585c6fa022a68383c3a31",
+      "url": "https://poe2db.tw/cn/Ancient_Cuffs"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrInt2Endgame",
+        "Tags": "str_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "遠古腕帶",
+      "requirements": "需求:  等級 70, 48 力量, 48 智慧",
+      "properties": [
+        "護甲值: 89",
+        "能量護盾: 25"
+      ],
+      "className": "手套",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr02.webp",
+      "sha256": "1f8c1279b8ac58a41606e164a7cfd516b341dd58d33142ad1d31a2501599ce9e",
+      "url": "https://poe2db.tw/tw/Ancient_Cuffs"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrInt2Endgame",
+        "Tags": "str_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "古代のカフス",
+      "requirements": "装備条件： レベル 70, 48 筋力, 48 知性",
+      "properties": [
+        "アーマー: 89",
+        "エナジーシールド: 25"
+      ],
+      "className": "手袋",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr02.webp",
+      "sha256": "3532a87659ffad86d811870f654fa4f3a54c56c59cad6eb1d234cad7ca9eb1e1",
+      "url": "https://poe2db.tw/jp/Ancient_Cuffs"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrInt2Endgame",
+        "Tags": "str_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Brazaletes antiguos",
+      "requirements": "Requiere:  Nivel 70, 48 Fue, 48 Int",
+      "properties": [
+        "Armadura: 89",
+        "Escudo de energía: 25"
+      ],
+      "className": "Guantes",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr02.webp",
+      "sha256": "df11f9ee944cdc578889523c2d0e682dd18f539b51f5a57fe1fb0ad8d1b158a6",
+      "url": "https://poe2db.tw/sp/Ancient_Cuffs"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrInt2Endgame",
+        "Tags": "str_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Древние манжеты",
+      "requirements": "Требуется:  Уровень 70, 48 Сила, 48 Инт.",
+      "properties": [
+        "Броня: 89",
+        "Энергетический щит: 25"
+      ],
+      "className": "Перчатки",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr02.webp",
+      "sha256": "a23df1c442c36e5d575627540db7f45224ed9a7af705eed12108e130060ff131",
+      "url": "https://poe2db.tw/ru/Ancient_Cuffs"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrInt2Endgame",
+        "Tags": "str_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Ancient Cuffs",
+      "requirements": "ต้องการ:  เลเวล 70, 48 Str, 48 Int",
+      "properties": [
+        "ค่าเกราะ: 89",
+        "โล่พลังงาน: 25"
+      ],
+      "className": "ถุงมือ",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr02.webp",
+      "sha256": "6cc99406e364a03617129e23e339efab3d0452d292aaa1182f81eedac2bfe6d4",
+      "url": "https://poe2db.tw/th/Ancient_Cuffs"
+    }
+  },
+  "reviewedPool": "adherent",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/gloves/adherent-cuffs/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/adherent-cuffs/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "e110bf2602b83c23d5e298f9e9668aedb8cdcf1bbf40d05f414443789826c9bc",
+  "verifiedOrdinaryRows": 188,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Gloves_str_int",
+    "sha256": "2803760993327adc36608b91bac71316e7381c309aed648e2e6d2faec88dcd39",
+    "normalRows": 188,
+    "allModifierRows": 544,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_int_armour",
+    "gloves",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, gloves",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Gloves"
+  }
+}

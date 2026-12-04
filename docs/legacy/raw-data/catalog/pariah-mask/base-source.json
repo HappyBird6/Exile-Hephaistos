@@ -1,0 +1,247 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDexInt4Cruel",
+        "Tags": "dex_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Pariah Mask",
+      "requirements": "Requires:  Level 54, 42 Dex, 42 Int",
+      "properties": [
+        "Evasion Rating: 137",
+        "Energy Shield: 43"
+      ],
+      "className": "Helmets",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt04.webp",
+      "sha256": "8bbcab72da14e979fd388df13a96158f90c0ade78ca40c4f2a349d00d1df5b04",
+      "url": "https://poe2db.tw/us/Pariah_Mask"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDexInt4Cruel",
+        "Tags": "dex_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "부랑자 가면",
+      "requirements": "요구 사항:  레벨 54, 42 민첩, 42 지능",
+      "properties": [
+        "회피: 137",
+        "에너지 보호막: 43"
+      ],
+      "className": "투구",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt04.webp",
+      "sha256": "a49eef2fe9080f595c6971b31121173123455a5715b92a42705b41d8c582b04d",
+      "url": "https://poe2db.tw/kr/Pariah_Mask"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDexInt4Cruel",
+        "Tags": "dex_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "贱民面具",
+      "requirements": "需求：  等级 54, 42 敏捷, 42 智慧",
+      "properties": [
+        "闪避值: 137",
+        "能量护盾: 43"
+      ],
+      "className": "头盔",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt04.webp",
+      "sha256": "2b8214bdc3ae89b3f03e9a0e1983557d596a16c127a0bb0b6c9fd4bfc43197c1",
+      "url": "https://poe2db.tw/cn/Pariah_Mask"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDexInt4Cruel",
+        "Tags": "dex_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "輕蔑之面",
+      "requirements": "需求:  等級 54, 42 敏捷, 42 智慧",
+      "properties": [
+        "閃避值: 137",
+        "能量護盾: 43"
+      ],
+      "className": "頭部",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt04.webp",
+      "sha256": "26fa3ae0c38523dab9e72a6b31ce1ceb44ce4821c0cc91063ac4ecd873a7226e",
+      "url": "https://poe2db.tw/tw/Pariah_Mask"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDexInt4Cruel",
+        "Tags": "dex_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "追放者の仮面",
+      "requirements": "装備条件： レベル 54, 42 器用さ, 42 知性",
+      "properties": [
+        "回避力: 137",
+        "エナジーシールド: 43"
+      ],
+      "className": "兜",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt04.webp",
+      "sha256": "6791303fd840b88f5a580d64a81a0258fdc042175c2414d3f2284532e6e4f4e9",
+      "url": "https://poe2db.tw/jp/Pariah_Mask"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDexInt4Cruel",
+        "Tags": "dex_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Máscara de paria",
+      "requirements": "Requiere:  Nivel 54, 42 Des, 42 Int",
+      "properties": [
+        "Evasión: 137",
+        "Escudo de energía: 43"
+      ],
+      "className": "Cascos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt04.webp",
+      "sha256": "c8739a000f9ac36283b6e00a2fd15a6085e4c6ffd0c7a214297862716e6c0102",
+      "url": "https://poe2db.tw/sp/Pariah_Mask"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDexInt4Cruel",
+        "Tags": "dex_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Маска парии",
+      "requirements": "Требуется:  Уровень 54, 42 Ловк., 42 Инт.",
+      "properties": [
+        "Уклонение: 137",
+        "Энергетический щит: 43"
+      ],
+      "className": "Шлемы",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt04.webp",
+      "sha256": "410d7de3d3b240e651717d1c74f2fdb9b822afa07098757e3edcb92e1072ffcb",
+      "url": "https://poe2db.tw/ru/Pariah_Mask"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDexInt4Cruel",
+        "Tags": "dex_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Pariah Mask",
+      "requirements": "ต้องการ:  เลเวล 54, 42 Dex, 42 Int",
+      "properties": [
+        "อัตราการหลบหลีก: 137",
+        "โล่พลังงาน: 43"
+      ],
+      "className": "หมวก",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt04.webp",
+      "sha256": "778b359d10ebd5a5b8a1379c3fd7bf4f4bdd0f51b280f1966f0f6ceda2506b69",
+      "url": "https://poe2db.tw/th/Pariah_Mask"
+    }
+  },
+  "reviewedPool": "grinning",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/helmets/grinning-mask/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/grinning-mask/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "3a16ef7f3b0bab1b93c85b1ac223a8b118e8561c999c0467d2050af4b0720a08",
+  "verifiedOrdinaryRows": 135,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Helmets_dex_int",
+    "sha256": "db277fa783c99a2074f66670113f38edb16453a554642fda7d67e46eb70a0a1b",
+    "normalRows": 135,
+    "allModifierRows": 477,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "dex_int_armour",
+    "helmet",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, helmet",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Helm"
+  }
+}

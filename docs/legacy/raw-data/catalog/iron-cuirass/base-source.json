@@ -1,0 +1,232 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStr3",
+        "Tags": "str_armour, ezomyte_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Iron Cuirass",
+      "requirements": "Requires:  Level 11, 21 Str",
+      "properties": [
+        "Armour: 115",
+        "Base Movement Speed: -0.05"
+      ],
+      "className": "Body Armours",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr03.webp",
+      "sha256": "c50842060668f3c20705d9117d57f2b16676c0e166de2c9c7b80f9e5be908f21",
+      "url": "https://poe2db.tw/us/Iron_Cuirass"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStr3",
+        "Tags": "str_armour, ezomyte_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "철 흉갑",
+      "requirements": "요구 사항:  레벨 11, 21 힘",
+      "properties": [
+        "방어도: 115",
+        "Base Movement Speed: -0.05"
+      ],
+      "className": "갑옷",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr03.webp",
+      "sha256": "fe0e9161932e0b2d5a8217b9570774e7d7916f257e0c94bf8952a2c1dfc84207",
+      "url": "https://poe2db.tw/kr/Iron_Cuirass"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStr3",
+        "Tags": "str_armour, ezomyte_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "铁锻胸甲",
+      "requirements": "需求：  等级 11, 21 力量",
+      "properties": [
+        "护甲: 115",
+        "基础移动速度: -0.05"
+      ],
+      "className": "护甲",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr03.webp",
+      "sha256": "e9279b6657e5a5abed9583bca84a1f762c7f8defa36237269e8086d55f7dae56",
+      "url": "https://poe2db.tw/cn/Iron_Cuirass"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStr3",
+        "Tags": "str_armour, ezomyte_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "鍛鐵胸甲",
+      "requirements": "需求:  等級 11, 21 力量",
+      "properties": [
+        "護甲值: 115",
+        "基礎移動速度: -0.05"
+      ],
+      "className": "胸甲",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr03.webp",
+      "sha256": "0ba2c50629e9b44ad8bc76760b3ab2e4502f03c98e3ec0661b181c7f1a32643c",
+      "url": "https://poe2db.tw/tw/Iron_Cuirass"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStr3",
+        "Tags": "str_armour, ezomyte_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "鉄の胴鎧",
+      "requirements": "装備条件： レベル 11, 21 筋力",
+      "properties": [
+        "アーマー: 115",
+        "Base Movement Speed: -0.05"
+      ],
+      "className": "鎧",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr03.webp",
+      "sha256": "5318acbc9381eb63a01fd679743c1ef2992ee338c9885cae573f64ee424a3275",
+      "url": "https://poe2db.tw/jp/Iron_Cuirass"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStr3",
+        "Tags": "str_armour, ezomyte_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Coraza de hierro",
+      "requirements": "Requiere:  Nivel 11, 21 Fue",
+      "properties": [
+        "Armadura: 115",
+        "Base Movement Speed: -0.05"
+      ],
+      "className": "Armaduras corporales",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr03.webp",
+      "sha256": "82c17c69828e52148505d2079a7aa289d3dd8f19ad5b6c98d94db827704ae284",
+      "url": "https://poe2db.tw/sp/Iron_Cuirass"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStr3",
+        "Tags": "str_armour, ezomyte_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Железная кираса",
+      "requirements": "Требуется:  Уровень 11, 21 Сила",
+      "properties": [
+        "Броня: 115",
+        "Base Movement Speed: -0.05"
+      ],
+      "className": "Нательные доспехи",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr03.webp",
+      "sha256": "684aceefc3332f2d827da96e066dbae95032218dad3457a1985752429c30d70a",
+      "url": "https://poe2db.tw/ru/Iron_Cuirass"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStr3",
+        "Tags": "str_armour, ezomyte_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Iron Cuirass",
+      "requirements": "ต้องการ:  เลเวล 11, 21 Str",
+      "properties": [
+        "ค่าเกราะ: 115",
+        "Base Movement Speed: -0.05"
+      ],
+      "className": "เสื้อเกราะ",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr03.webp",
+      "sha256": "5374c1275c459b6b7a271612051a76e2b21d2904b74e1b60886cd447b3cbc1a4",
+      "url": "https://poe2db.tw/th/Iron_Cuirass"
+    }
+  },
+  "reviewedPool": "soldier",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/body-armours/rusted-cuirass/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/rusted-cuirass/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "53e93866ed46009e84750e4c8e79ea200667e55749993668ecede92308cde466",
+  "verifiedOrdinaryRows": 144,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Body_Armours_str",
+    "sha256": "7442714da0c841088eb10e7296d47bbc78580f8784b4a83f7ef61a8e6db83c62",
+    "normalRows": 144,
+    "allModifierRows": 463,
+    "irrelevantBaseTags": [
+      "ezomyte_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_armour",
+    "ezomyte_basetype",
+    "body_armour",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, body_armour",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100",
+    "Mods.inventory_type": "BodyArmour"
+  }
+}

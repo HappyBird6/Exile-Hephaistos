@@ -1,0 +1,296 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt6Endgame",
+        "Tags": "str_int_armour, str_int_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Vaal Crest Shield",
+      "requirements": "Requires:  Level 75, 59 Str, 59 Int",
+      "properties": [
+        "Block chance: 25%",
+        "Armour: 134",
+        "Energy Shield: 37",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Shields",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest06.webp",
+      "sha256": "b854d42fae2a8f3a6593a205a22436daae2698f4fb5b4e19efb9f6bdffeab426",
+      "url": "https://poe2db.tw/us/Vaal_Crest_Shield",
+      "fixedTraits": [
+        "Grants Skill: Raise Shield"
+      ]
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt6Endgame",
+        "Tags": "str_int_armour, str_int_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "바알 문양 방패",
+      "requirements": "요구 사항:  레벨 75, 59 힘, 59 지능",
+      "properties": [
+        "막기 확률: 25%",
+        "방어도: 134",
+        "에너지 보호막: 37",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "방패",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest06.webp",
+      "sha256": "86e72f67b31dfd35860461118a3a4e4d4fcc5dad937119e7864d3dc02dbaa80f",
+      "url": "https://poe2db.tw/kr/Vaal_Crest_Shield",
+      "fixedTraits": [
+        "스킬 부여: 방패 들기"
+      ]
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt6Endgame",
+        "Tags": "str_int_armour, str_int_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "瓦尔纹章盾",
+      "requirements": "需求：  等级 75, 59 力量, 59 智慧",
+      "properties": [
+        "格挡几率: 25%",
+        "护甲: 134",
+        "能量护盾: 37",
+        "基础移动速度: -0.015"
+      ],
+      "className": "盾牌",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest06.webp",
+      "sha256": "fb0ccc559019179807e3ad0715dff1098a0037ccdcc4e7241ca680503dbc8750",
+      "url": "https://poe2db.tw/cn/Vaal_Crest_Shield",
+      "fixedTraits": [
+        "获得技能: 架盾"
+      ]
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt6Endgame",
+        "Tags": "str_int_armour, str_int_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "瓦爾紋章盾",
+      "requirements": "需求:  等級 75, 59 力量, 59 智慧",
+      "properties": [
+        "格擋機率: 25%",
+        "護甲值: 134",
+        "能量護盾: 37",
+        "基礎移動速度: -0.015"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest06.webp",
+      "sha256": "33a37801fc67572381d513156834d442923f20f1240cc465860aee42e2c38ca9",
+      "url": "https://poe2db.tw/tw/Vaal_Crest_Shield",
+      "fixedTraits": [
+        "賦予技能: 展開護盾"
+      ]
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt6Endgame",
+        "Tags": "str_int_armour, str_int_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "ヴァールのクレストシールド",
+      "requirements": "装備条件： レベル 75, 59 筋力, 59 知性",
+      "properties": [
+        "ブロック率: 25%",
+        "アーマー: 134",
+        "エナジーシールド: 37",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest06.webp",
+      "sha256": "4b4fa0dedef0bc1e93391b902e3a66e803c02a7cdca96abef4e3d4db39bb6bc1",
+      "url": "https://poe2db.tw/jp/Vaal_Crest_Shield",
+      "fixedTraits": [
+        "スキルを付与: レイズシールド"
+      ]
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt6Endgame",
+        "Tags": "str_int_armour, str_int_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Escudo heráldico vaal",
+      "requirements": "Requiere:  Nivel 75, 59 Fue, 59 Int",
+      "properties": [
+        "Probabilidad de bloqueo: 25%",
+        "Armadura: 134",
+        "Escudo de energía: 37",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Escudos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest06.webp",
+      "sha256": "c61e5a9eca5ab84e302be60a556d9a025fcc970dd34a3ff8b36e52e5cfcf1f8e",
+      "url": "https://poe2db.tw/sp/Vaal_Crest_Shield",
+      "fixedTraits": [
+        "Otorga la habilidad: Levantar escudo"
+      ]
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt6Endgame",
+        "Tags": "str_int_armour, str_int_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Гербовый щит ваал",
+      "requirements": "Требуется:  Уровень 75, 59 Сила, 59 Инт.",
+      "properties": [
+        "Шанс блока: 25%",
+        "Броня: 134",
+        "Энергетический щит: 37",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Щиты",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest06.webp",
+      "sha256": "1b0617db61a5ff6f7be52d956218e6e5eaff5967749090f4cfacd5268ff0a868",
+      "url": "https://poe2db.tw/ru/Vaal_Crest_Shield",
+      "fixedTraits": [
+        "Дарует умение: Поднять щит"
+      ]
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt6Endgame",
+        "Tags": "str_int_armour, str_int_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Vaal Crest Shield",
+      "requirements": "ต้องการ:  เลเวล 75, 59 Str, 59 Int",
+      "properties": [
+        "โอกาสบล็อค: 25%",
+        "ค่าเกราะ: 134",
+        "โล่พลังงาน: 37",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "โล่",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest06.webp",
+      "sha256": "140716163f3745fa8c3c1cc3ccaf8f51ee82b0df0699c4d4712c0264ef05b937",
+      "url": "https://poe2db.tw/th/Vaal_Crest_Shield",
+      "fixedTraits": [
+        "ให้สกิล: {ยกโล่}"
+      ]
+    }
+  },
+  "reviewedPool": "blacksteel-crest-shield",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/shields/blacksteel-crest-shield/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/blacksteel-crest-shield/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "3ad50522a85abd2f032eec46d922f98c82af67bccfe9d6df4ae64c9b5da9c5c5",
+  "verifiedOrdinaryRows": 132,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Shields_str_int",
+    "sha256": "06ea3aac17da2d99a1651556b802936b977a517050b15bf000da7fc3284a0c3f",
+    "normalRows": 132,
+    "allModifierRows": 386,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_int_armour",
+    "str_int_shield",
+    "shield",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, shield",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Offhand"
+  }
+}

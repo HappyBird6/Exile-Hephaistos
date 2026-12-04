@@ -3587,6 +3587,2686 @@
       "id": "n00jx",
       "sourceKey": "Stout_Crossbow",
       "retired": false
+    },
+    {
+      "id": "n00jy",
+      "sourceKey": "Adherent_Leggings",
+      "retired": false
+    },
+    {
+      "id": "n00jz",
+      "sourceKey": "Adherents_Raiment",
+      "retired": false
+    },
+    {
+      "id": "n00k0",
+      "sourceKey": "Adorned_Wraps",
+      "retired": false
+    },
+    {
+      "id": "n00k1",
+      "sourceKey": "Ancestor_Tower_Shield",
+      "retired": false
+    },
+    {
+      "id": "n00k2",
+      "sourceKey": "Apostle_Leggings",
+      "retired": false
+    },
+    {
+      "id": "n00k3",
+      "sourceKey": "Aureate_Targe",
+      "retired": false
+    },
+    {
+      "id": "n00k4",
+      "sourceKey": "Avian_Robe",
+      "retired": false
+    },
+    {
+      "id": "n00k5",
+      "sourceKey": "Bandage_Wraps",
+      "retired": false
+    },
+    {
+      "id": "n00k6",
+      "sourceKey": "Bearskin_Mantle",
+      "retired": false
+    },
+    {
+      "id": "n00k7",
+      "sourceKey": "Bound_Leggings",
+      "retired": false
+    },
+    {
+      "id": "n00k8",
+      "sourceKey": "Cambric_Wraps",
+      "retired": false
+    },
+    {
+      "id": "n00k9",
+      "sourceKey": "Ceremonial_Robe",
+      "retired": false
+    },
+    {
+      "id": "n00ka",
+      "sourceKey": "Chain_Vestments",
+      "retired": false
+    },
+    {
+      "id": "n00kb",
+      "sourceKey": "Clandestine_Jacket",
+      "retired": false
+    },
+    {
+      "id": "n00kc",
+      "sourceKey": "Closed_Helm",
+      "retired": false
+    },
+    {
+      "id": "n00kd",
+      "sourceKey": "Corsair_Cap",
+      "retired": false
+    },
+    {
+      "id": "n00ke",
+      "sourceKey": "Covered_Sabatons",
+      "retired": false
+    },
+    {
+      "id": "n00kf",
+      "sourceKey": "Crucible_Tower_Shield",
+      "retired": false
+    },
+    {
+      "id": "n00kg",
+      "sourceKey": "Cursespeakers_Robe",
+      "retired": false
+    },
+    {
+      "id": "n00kh",
+      "sourceKey": "Detailed_Mitts",
+      "retired": false
+    },
+    {
+      "id": "n00ki",
+      "sourceKey": "Elegant_Wraps",
+      "retired": false
+    },
+    {
+      "id": "n00kj",
+      "sourceKey": "Evangelist_Garb",
+      "retired": false
+    },
+    {
+      "id": "n00kk",
+      "sourceKey": "Exquisite_Vest",
+      "retired": false
+    },
+    {
+      "id": "n00kl",
+      "sourceKey": "Fine_Bracers",
+      "retired": false
+    },
+    {
+      "id": "n00km",
+      "sourceKey": "Flared_Boots",
+      "retired": false
+    },
+    {
+      "id": "n00kn",
+      "sourceKey": "Flax_Sandals",
+      "retired": false
+    },
+    {
+      "id": "n00ko",
+      "sourceKey": "Frenzied_Talisman",
+      "retired": false
+    },
+    {
+      "id": "n00kp",
+      "sourceKey": "Furtive_Wraps",
+      "retired": false
+    },
+    {
+      "id": "n00kq",
+      "sourceKey": "Gilded_Vestments",
+      "retired": false
+    },
+    {
+      "id": "n00kr",
+      "sourceKey": "Gilt_Leggings",
+      "retired": false
+    },
+    {
+      "id": "n00ks",
+      "sourceKey": "Gladiator_Armour",
+      "retired": false
+    },
+    {
+      "id": "n00kt",
+      "sourceKey": "Golden_Mail",
+      "retired": false
+    },
+    {
+      "id": "n00ku",
+      "sourceKey": "Hardleather_Coat",
+      "retired": false
+    },
+    {
+      "id": "n00kv",
+      "sourceKey": "Hatungo_Garb",
+      "retired": false
+    },
+    {
+      "id": "n00kw",
+      "sourceKey": "Havoc_Raiment",
+      "retired": false
+    },
+    {
+      "id": "n00kx",
+      "sourceKey": "Hawkers_Jacket",
+      "retired": false
+    },
+    {
+      "id": "n00ky",
+      "sourceKey": "Heartcarver_Mantle",
+      "retired": false
+    },
+    {
+      "id": "n00kz",
+      "sourceKey": "Hunting_Coat",
+      "retired": false
+    },
+    {
+      "id": "n00l0",
+      "sourceKey": "Imperial_Robe",
+      "retired": false
+    },
+    {
+      "id": "n00l1",
+      "sourceKey": "Itinerant_Jacket",
+      "retired": false
+    },
+    {
+      "id": "n00l2",
+      "sourceKey": "Jade_Tiara",
+      "retired": false
+    },
+    {
+      "id": "n00l3",
+      "sourceKey": "Kalguuran_Cuffs",
+      "retired": false
+    },
+    {
+      "id": "n00l4",
+      "sourceKey": "Lamellar_Mail",
+      "retired": false
+    },
+    {
+      "id": "n00l5",
+      "sourceKey": "Laminate_Buckler",
+      "retired": false
+    },
+    {
+      "id": "n00l6",
+      "sourceKey": "Layered_Vest",
+      "retired": false
+    },
+    {
+      "id": "n00l7",
+      "sourceKey": "Leatherbound_Hood",
+      "retired": false
+    },
+    {
+      "id": "n00l8",
+      "sourceKey": "Lizardscale_Coat",
+      "retired": false
+    },
+    {
+      "id": "n00l9",
+      "sourceKey": "Lumbering_Talisman",
+      "retired": false
+    },
+    {
+      "id": "n00la",
+      "sourceKey": "Luxurious_Robe",
+      "retired": false
+    },
+    {
+      "id": "n00lb",
+      "sourceKey": "Mantled_Mail",
+      "retired": false
+    },
+    {
+      "id": "n00lc",
+      "sourceKey": "Monastic_Garb",
+      "retired": false
+    },
+    {
+      "id": "n00ld",
+      "sourceKey": "Mosaic_Targe",
+      "retired": false
+    },
+    {
+      "id": "n00le",
+      "sourceKey": "Occultist_Mantle",
+      "retired": false
+    },
+    {
+      "id": "n00lf",
+      "sourceKey": "Oiled_Jacket",
+      "retired": false
+    },
+    {
+      "id": "n00lg",
+      "sourceKey": "Patchwork_Vest",
+      "retired": false
+    },
+    {
+      "id": "n00lh",
+      "sourceKey": "Pauascale_Gloves",
+      "retired": false
+    },
+    {
+      "id": "n00li",
+      "sourceKey": "Pearl_Buckler",
+      "retired": false
+    },
+    {
+      "id": "n00lj",
+      "sourceKey": "Pious_Leggings",
+      "retired": false
+    },
+    {
+      "id": "n00lk",
+      "sourceKey": "Plate_Gauntlets",
+      "retired": false
+    },
+    {
+      "id": "n00ll",
+      "sourceKey": "Plated_Raiment",
+      "retired": false
+    },
+    {
+      "id": "n00lm",
+      "sourceKey": "Plated_Vestments",
+      "retired": false
+    },
+    {
+      "id": "n00ln",
+      "sourceKey": "Reefsteel_Greaves",
+      "retired": false
+    },
+    {
+      "id": "n00lo",
+      "sourceKey": "Riding_Coat",
+      "retired": false
+    },
+    {
+      "id": "n00lp",
+      "sourceKey": "Ring_Mail",
+      "retired": false
+    },
+    {
+      "id": "n00lq",
+      "sourceKey": "River_Raiment",
+      "retired": false
+    },
+    {
+      "id": "n00lr",
+      "sourceKey": "Runed_Focus",
+      "retired": false
+    },
+    {
+      "id": "n00ls",
+      "sourceKey": "Runner_Vest",
+      "retired": false
+    },
+    {
+      "id": "n00lt",
+      "sourceKey": "Scoundrel_Armour",
+      "retired": false
+    },
+    {
+      "id": "n00lu",
+      "sourceKey": "Seer_Crest_Shield",
+      "retired": false
+    },
+    {
+      "id": "n00lv",
+      "sourceKey": "Shamanistic_Leggings",
+      "retired": false
+    },
+    {
+      "id": "n00lw",
+      "sourceKey": "Slayer_Armour",
+      "retired": false
+    },
+    {
+      "id": "n00lx",
+      "sourceKey": "Smooth_Quarterstaff",
+      "retired": false
+    },
+    {
+      "id": "n00ly",
+      "sourceKey": "Solid_Mask",
+      "retired": false
+    },
+    {
+      "id": "n00lz",
+      "sourceKey": "Spiritbone_Crown",
+      "retired": false
+    },
+    {
+      "id": "n00m0",
+      "sourceKey": "Steelpoint_Shoes",
+      "retired": false
+    },
+    {
+      "id": "n00m1",
+      "sourceKey": "Strider_Vest",
+      "retired": false
+    },
+    {
+      "id": "n00m2",
+      "sourceKey": "Templar_Vestments",
+      "retired": false
+    },
+    {
+      "id": "n00m3",
+      "sourceKey": "Torment_Jacket",
+      "retired": false
+    },
+    {
+      "id": "n00m4",
+      "sourceKey": "Trailblazer_Armour",
+      "retired": false
+    },
+    {
+      "id": "n00m5",
+      "sourceKey": "Utility_Wraps",
+      "retired": false
+    },
+    {
+      "id": "n00m6",
+      "sourceKey": "Vaal_Wraps",
+      "retired": false
+    },
+    {
+      "id": "n00m7",
+      "sourceKey": "Venerated_Mantle",
+      "retired": false
+    },
+    {
+      "id": "n00m8",
+      "sourceKey": "Vermeil_Circlet",
+      "retired": false
+    },
+    {
+      "id": "n00m9",
+      "sourceKey": "Wanderer_Armour",
+      "retired": false
+    },
+    {
+      "id": "n00ma",
+      "sourceKey": "Warlock_Leggings",
+      "retired": false
+    },
+    {
+      "id": "n00mb",
+      "sourceKey": "Wayward_Crest_Shield",
+      "retired": false
+    },
+    {
+      "id": "n00mc",
+      "sourceKey": "Whorl_Focus",
+      "retired": false
+    },
+    {
+      "id": "n00md",
+      "sourceKey": "Zenith_Vestments",
+      "retired": false
+    },
+    {
+      "id": "n00me",
+      "sourceKey": "Adorned_Gloves",
+      "retired": false
+    },
+    {
+      "id": "n00mf",
+      "sourceKey": "Aegis_Buckler",
+      "retired": false
+    },
+    {
+      "id": "n00mg",
+      "sourceKey": "Aged_Cuffs",
+      "retired": false
+    },
+    {
+      "id": "n00mh",
+      "sourceKey": "Aged_Tower_Shield",
+      "retired": false
+    },
+    {
+      "id": "n00mi",
+      "sourceKey": "Alloy_Crossbow",
+      "retired": false
+    },
+    {
+      "id": "n00mj",
+      "sourceKey": "Altar_Robe",
+      "retired": false
+    },
+    {
+      "id": "n00mk",
+      "sourceKey": "Ancestral_Mail",
+      "retired": false
+    },
+    {
+      "id": "n00ml",
+      "sourceKey": "Anchorite_Garb",
+      "retired": false
+    },
+    {
+      "id": "n00mm",
+      "sourceKey": "Ancient_Buckler",
+      "retired": false
+    },
+    {
+      "id": "n00mn",
+      "sourceKey": "Ancient_Cuffs",
+      "retired": false
+    },
+    {
+      "id": "n00mo",
+      "sourceKey": "Ancient_Mitts",
+      "retired": false
+    },
+    {
+      "id": "n00mp",
+      "sourceKey": "Anima_Quarterstaff",
+      "retired": false
+    },
+    {
+      "id": "n00mq",
+      "sourceKey": "Antler_Focus",
+      "retired": false
+    },
+    {
+      "id": "n00mr",
+      "sourceKey": "Archon_Crown",
+      "retired": false
+    },
+    {
+      "id": "n00ms",
+      "sourceKey": "Armoured_Cap",
+      "retired": false
+    },
+    {
+      "id": "n00mt",
+      "sourceKey": "Array_Buckler",
+      "retired": false
+    },
+    {
+      "id": "n00mu",
+      "sourceKey": "Arrayed_Focus",
+      "retired": false
+    },
+    {
+      "id": "n00mv",
+      "sourceKey": "Attuned_Focus",
+      "retired": false
+    },
+    {
+      "id": "n00mw",
+      "sourceKey": "Avian_Mask",
+      "retired": false
+    },
+    {
+      "id": "n00mx",
+      "sourceKey": "Avian_Targe",
+      "retired": false
+    },
+    {
+      "id": "n00my",
+      "sourceKey": "Avian_Tiara",
+      "retired": false
+    },
+    {
+      "id": "n00mz",
+      "sourceKey": "Bandit_Mask",
+      "retired": false
+    },
+    {
+      "id": "n00n0",
+      "sourceKey": "Bangled_Sandals",
+      "retired": false
+    },
+    {
+      "id": "n00n1",
+      "sourceKey": "Barbarous_Quarterstaff",
+      "retired": false
+    },
+    {
+      "id": "n00n2",
+      "sourceKey": "Barbed_Bracers",
+      "retired": false
+    },
+    {
+      "id": "n00n3",
+      "sourceKey": "Baroque_Gloves",
+      "retired": false
+    },
+    {
+      "id": "n00n4",
+      "sourceKey": "Baroque_Targe",
+      "retired": false
+    },
+    {
+      "id": "n00n5",
+      "sourceKey": "Barricade_Tower_Shield",
+      "retired": false
+    },
+    {
+      "id": "n00n6",
+      "sourceKey": "Bastion_Sabatons",
+      "retired": false
+    },
+    {
+      "id": "n00n7",
+      "sourceKey": "Beaded_Circlet",
+      "retired": false
+    },
+    {
+      "id": "n00n8",
+      "sourceKey": "Blackfire_Crossbow",
+      "retired": false
+    },
+    {
+      "id": "n00n9",
+      "sourceKey": "Blacksteel_Tower_Shield",
+      "retired": false
+    },
+    {
+      "id": "n00na",
+      "sourceKey": "Bladed_Quarterstaff",
+      "retired": false
+    },
+    {
+      "id": "n00nb",
+      "sourceKey": "Bladed_Shoes",
+      "retired": false
+    },
+    {
+      "id": "n00nc",
+      "sourceKey": "Bladeguard_Buckler",
+      "retired": false
+    },
+    {
+      "id": "n00nd",
+      "sourceKey": "Blazon_Crest_Shield",
+      "retired": false
+    },
+    {
+      "id": "n00ne",
+      "sourceKey": "Bold_Sabatons",
+      "retired": false
+    },
+    {
+      "id": "n00nf",
+      "sourceKey": "Bolstered_Mitts",
+      "retired": false
+    },
+    {
+      "id": "n00ng",
+      "sourceKey": "Bone_Raiment",
+      "retired": false
+    },
+    {
+      "id": "n00nh",
+      "sourceKey": "Bound_Boots",
+      "retired": false
+    },
+    {
+      "id": "n00ni",
+      "sourceKey": "Bound_Bracers",
+      "retired": false
+    },
+    {
+      "id": "n00nj",
+      "sourceKey": "Bound_Cuffs",
+      "retired": false
+    },
+    {
+      "id": "n00nk",
+      "sourceKey": "Bound_Sandals",
+      "retired": false
+    },
+    {
+      "id": "n00nl",
+      "sourceKey": "Braced_Sabatons",
+      "retired": false
+    },
+    {
+      "id": "n00nm",
+      "sourceKey": "Braced_Tower_Shield",
+      "retired": false
+    },
+    {
+      "id": "n00nn",
+      "sourceKey": "Braided_Cuffs",
+      "retired": false
+    },
+    {
+      "id": "n00no",
+      "sourceKey": "Brigand_Mask",
+      "retired": false
+    },
+    {
+      "id": "n00np",
+      "sourceKey": "Brimmed_Helm",
+      "retired": false
+    },
+    {
+      "id": "n00nq",
+      "sourceKey": "Bronze_Greaves",
+      "retired": false
+    },
+    {
+      "id": "n00nr",
+      "sourceKey": "Buckled_Wraps",
+      "retired": false
+    },
+    {
+      "id": "n00ns",
+      "sourceKey": "Bulwark_Greaves",
+      "retired": false
+    },
+    {
+      "id": "n00nt",
+      "sourceKey": "Bulwark_Tower_Shield",
+      "retired": false
+    },
+    {
+      "id": "n00nu",
+      "sourceKey": "Burnished_Gauntlets",
+      "retired": false
+    },
+    {
+      "id": "n00nv",
+      "sourceKey": "Cabalist_Helm",
+      "retired": false
+    },
+    {
+      "id": "n00nw",
+      "sourceKey": "Captain_Gauntlets",
+      "retired": false
+    },
+    {
+      "id": "n00nx",
+      "sourceKey": "Carved_Greaves",
+      "retired": false
+    },
+    {
+      "id": "n00ny",
+      "sourceKey": "Carved_Targe",
+      "retired": false
+    },
+    {
+      "id": "n00nz",
+      "sourceKey": "Cassis_Helm",
+      "retired": false
+    },
+    {
+      "id": "n00o0",
+      "sourceKey": "Cavalry_Boots",
+      "retired": false
+    },
+    {
+      "id": "n00o1",
+      "sourceKey": "Chain_Mail",
+      "retired": false
+    },
+    {
+      "id": "n00o2",
+      "sourceKey": "Chain_Tiara",
+      "retired": false
+    },
+    {
+      "id": "n00o3",
+      "sourceKey": "Champion_Helm",
+      "retired": false
+    },
+    {
+      "id": "n00o4",
+      "sourceKey": "Changeling_Talisman",
+      "retired": false
+    },
+    {
+      "id": "n00o5",
+      "sourceKey": "Charmed_Shoes",
+      "retired": false
+    },
+    {
+      "id": "n00o6",
+      "sourceKey": "Chiseled_Targe",
+      "retired": false
+    },
+    {
+      "id": "n00o7",
+      "sourceKey": "Cinched_Boots",
+      "retired": false
+    },
+    {
+      "id": "n00o8",
+      "sourceKey": "Cleric_Vestments",
+      "retired": false
+    },
+    {
+      "id": "n00o9",
+      "sourceKey": "Cloaked_Mail",
+      "retired": false
+    },
+    {
+      "id": "n00oa",
+      "sourceKey": "Coiled_Buckler",
+      "retired": false
+    },
+    {
+      "id": "n00ob",
+      "sourceKey": "Commander_Gauntlets",
+      "retired": false
+    },
+    {
+      "id": "n00oc",
+      "sourceKey": "Composite_Bow",
+      "retired": false
+    },
+    {
+      "id": "n00od",
+      "sourceKey": "Construct_Crossbow",
+      "retired": false
+    },
+    {
+      "id": "n00oe",
+      "sourceKey": "Corsair_Vest",
+      "retired": false
+    },
+    {
+      "id": "n00of",
+      "sourceKey": "Covert_Hood",
+      "retired": false
+    },
+    {
+      "id": "n00og",
+      "sourceKey": "Cowled_Helm",
+      "retired": false
+    },
+    {
+      "id": "n00oh",
+      "sourceKey": "Crescent_Quarterstaff",
+      "retired": false
+    },
+    {
+      "id": "n00oi",
+      "sourceKey": "Crescent_Targe",
+      "retired": false
+    },
+    {
+      "id": "n00oj",
+      "sourceKey": "Cruel_Talisman",
+      "retired": false
+    },
+    {
+      "id": "n00ok",
+      "sourceKey": "Cryptic_Helm",
+      "retired": false
+    },
+    {
+      "id": "n00ol",
+      "sourceKey": "Cryptic_Leggings",
+      "retired": false
+    },
+    {
+      "id": "n00om",
+      "sourceKey": "Crystal_Focus",
+      "retired": false
+    },
+    {
+      "id": "n00on",
+      "sourceKey": "Cultist_Crown",
+      "retired": false
+    },
+    {
+      "id": "n00oo",
+      "sourceKey": "Cultist_Focus",
+      "retired": false
+    },
+    {
+      "id": "n00op",
+      "sourceKey": "Cultist_Gauntlets",
+      "retired": false
+    },
+    {
+      "id": "n00oq",
+      "sourceKey": "Cultist_Tower_Shield",
+      "retired": false
+    },
+    {
+      "id": "n00or",
+      "sourceKey": "Death_Mask",
+      "retired": false
+    },
+    {
+      "id": "n00os",
+      "sourceKey": "Decorated_Helm",
+      "retired": false
+    },
+    {
+      "id": "n00ot",
+      "sourceKey": "Deerstalker_Hood",
+      "retired": false
+    },
+    {
+      "id": "n00ou",
+      "sourceKey": "Defiant_Tower_Shield",
+      "retired": false
+    },
+    {
+      "id": "n00ov",
+      "sourceKey": "Deified_Crest_Shield",
+      "retired": false
+    },
+    {
+      "id": "n00ow",
+      "sourceKey": "Dekharan_Crest_Shield",
+      "retired": false
+    },
+    {
+      "id": "n00ox",
+      "sourceKey": "Descry_Crest_Shield",
+      "retired": false
+    },
+    {
+      "id": "n00oy",
+      "sourceKey": "Desert_Cap",
+      "retired": false
+    },
+    {
+      "id": "n00oz",
+      "sourceKey": "Desert_Circlet",
+      "retired": false
+    },
+    {
+      "id": "n00p0",
+      "sourceKey": "Divine_Crown",
+      "retired": false
+    },
+    {
+      "id": "n00p1",
+      "sourceKey": "Domed_Helm",
+      "retired": false
+    },
+    {
+      "id": "n00p2",
+      "sourceKey": "Doubled_Gauntlets",
+      "retired": false
+    },
+    {
+      "id": "n00p3",
+      "sourceKey": "Dragonscale_Boots",
+      "retired": false
+    },
+    {
+      "id": "n00p4",
+      "sourceKey": "Druidic_Circlet",
+      "retired": false
+    },
+    {
+      "id": "n00p5",
+      "sourceKey": "Druidic_Crown",
+      "retired": false
+    },
+    {
+      "id": "n00p6",
+      "sourceKey": "Druidic_Focus",
+      "retired": false
+    },
+    {
+      "id": "n00p7",
+      "sourceKey": "Dunerunner_Sandals",
+      "retired": false
+    },
+    {
+      "id": "n00p8",
+      "sourceKey": "Edged_Buckler",
+      "retired": false
+    },
+    {
+      "id": "n00p9",
+      "sourceKey": "Effigial_Tower_Shield",
+      "retired": false
+    },
+    {
+      "id": "n00pa",
+      "sourceKey": "Elaborate_Sandals",
+      "retired": false
+    },
+    {
+      "id": "n00pb",
+      "sourceKey": "Elegant_Focus",
+      "retired": false
+    },
+    {
+      "id": "n00pc",
+      "sourceKey": "Elegant_Greaves",
+      "retired": false
+    },
+    {
+      "id": "n00pd",
+      "sourceKey": "Elegant_Mitts",
+      "retired": false
+    },
+    {
+      "id": "n00pe",
+      "sourceKey": "Elegant_Slippers",
+      "retired": false
+    },
+    {
+      "id": "n00pf",
+      "sourceKey": "Elementalist_Robe",
+      "retired": false
+    },
+    {
+      "id": "n00pg",
+      "sourceKey": "Embellished_Gloves",
+      "retired": false
+    },
+    {
+      "id": "n00ph",
+      "sourceKey": "Emblem_Crest_Shield",
+      "retired": false
+    },
+    {
+      "id": "n00pi",
+      "sourceKey": "Embossed_Boots",
+      "retired": false
+    },
+    {
+      "id": "n00pj",
+      "sourceKey": "Embroidered_Boots",
+      "retired": false
+    },
+    {
+      "id": "n00pk",
+      "sourceKey": "Embroidered_Gloves",
+      "retired": false
+    },
+    {
+      "id": "n00pl",
+      "sourceKey": "Empyreal_Crest_Shield",
+      "retired": false
+    },
+    {
+      "id": "n00pm",
+      "sourceKey": "Engraved_Bracers",
+      "retired": false
+    },
+    {
+      "id": "n00pn",
+      "sourceKey": "Engraved_Crest_Shield",
+      "retired": false
+    },
+    {
+      "id": "n00po",
+      "sourceKey": "Engraved_Focus",
+      "retired": false
+    },
+    {
+      "id": "n00pp",
+      "sourceKey": "Engraved_Helm",
+      "retired": false
+    },
+    {
+      "id": "n00pq",
+      "sourceKey": "Explorer_Armour",
+      "retired": false
+    },
+    {
+      "id": "n00pr",
+      "sourceKey": "Face_Mask",
+      "retired": false
+    },
+    {
+      "id": "n00ps",
+      "sourceKey": "Faridun_Mask",
+      "retired": false
+    },
+    {
+      "id": "n00pt",
+      "sourceKey": "Feathered_Mitts",
+      "retired": false
+    },
+    {
+      "id": "n00pu",
+      "sourceKey": "Feathered_Robe",
+      "retired": false
+    },
+    {
+      "id": "n00pv",
+      "sourceKey": "Feathered_Sandals",
+      "retired": false
+    },
+    {
+      "id": "n00pw",
+      "sourceKey": "Feathered_Targe",
+      "retired": false
+    },
+    {
+      "id": "n00px",
+      "sourceKey": "Feathered_Tiara",
+      "retired": false
+    },
+    {
+      "id": "n00py",
+      "sourceKey": "Felt_Cap",
+      "retired": false
+    },
+    {
+      "id": "n00pz",
+      "sourceKey": "Firm_Bracers",
+      "retired": false
+    },
+    {
+      "id": "n00q0",
+      "sourceKey": "Flexile_Sabatons",
+      "retired": false
+    },
+    {
+      "id": "n00q1",
+      "sourceKey": "Forest_Crown",
+      "retired": false
+    },
+    {
+      "id": "n00q2",
+      "sourceKey": "Fortress_Sabatons",
+      "retired": false
+    },
+    {
+      "id": "n00q3",
+      "sourceKey": "Fortress_Tower_Shield",
+      "retired": false
+    },
+    {
+      "id": "n00q4",
+      "sourceKey": "Frayed_Shoes",
+      "retired": false
+    },
+    {
+      "id": "n00q5",
+      "sourceKey": "Fur-lined_Targe",
+      "retired": false
+    },
+    {
+      "id": "n00q6",
+      "sourceKey": "Gallant_Helm",
+      "retired": false
+    },
+    {
+      "id": "n00q7",
+      "sourceKey": "Gauze_Wraps",
+      "retired": false
+    },
+    {
+      "id": "n00q8",
+      "sourceKey": "Gleaming_Cuffs",
+      "retired": false
+    },
+    {
+      "id": "n00q9",
+      "sourceKey": "Glowering_Crest_Shield",
+      "retired": false
+    },
+    {
+      "id": "n00qa",
+      "sourceKey": "Gold_Circlet",
+      "retired": false
+    },
+    {
+      "id": "n00qb",
+      "sourceKey": "Gold_Gloves",
+      "retired": false
+    },
+    {
+      "id": "n00qc",
+      "sourceKey": "Goldcast_Cuffs",
+      "retired": false
+    },
+    {
+      "id": "n00qd",
+      "sourceKey": "Goldwork_Sabatons",
+      "retired": false
+    },
+    {
+      "id": "n00qe",
+      "sourceKey": "Goldworked_Tower_Shield",
+      "retired": false
+    },
+    {
+      "id": "n00qf",
+      "sourceKey": "Gothic_Quarterstaff",
+      "retired": false
+    },
+    {
+      "id": "n00qg",
+      "sourceKey": "Graceful_Quarterstaff",
+      "retired": false
+    },
+    {
+      "id": "n00qh",
+      "sourceKey": "Grand_Bracers",
+      "retired": false
+    },
+    {
+      "id": "n00qi",
+      "sourceKey": "Grand_Mitts",
+      "retired": false
+    },
+    {
+      "id": "n00qj",
+      "sourceKey": "Grand_Targe",
+      "retired": false
+    },
+    {
+      "id": "n00qk",
+      "sourceKey": "Grim_Gloves",
+      "retired": false
+    },
+    {
+      "id": "n00ql",
+      "sourceKey": "Guarded_Helm",
+      "retired": false
+    },
+    {
+      "id": "n00qm",
+      "sourceKey": "Gutspike_Buckler",
+      "retired": false
+    },
+    {
+      "id": "n00qn",
+      "sourceKey": "Hallowed_Crown",
+      "retired": false
+    },
+    {
+      "id": "n00qo",
+      "sourceKey": "Hallowed_Focus",
+      "retired": false
+    },
+    {
+      "id": "n00qp",
+      "sourceKey": "Hardened_Bracers",
+      "retired": false
+    },
+    {
+      "id": "n00qq",
+      "sourceKey": "Hardwood_Targe",
+      "retired": false
+    },
+    {
+      "id": "n00qr",
+      "sourceKey": "Heavy_Crown",
+      "retired": false
+    },
+    {
+      "id": "n00qs",
+      "sourceKey": "Heirloom_Cuffs",
+      "retired": false
+    },
+    {
+      "id": "n00qt",
+      "sourceKey": "Heraldric_Tower_Shield",
+      "retired": false
+    },
+    {
+      "id": "n00qu",
+      "sourceKey": "Hermit_Garb",
+      "retired": false
+    },
+    {
+      "id": "n00qv",
+      "sourceKey": "Hewn_Mask",
+      "retired": false
+    },
+    {
+      "id": "n00qw",
+      "sourceKey": "Hexers_Robe",
+      "retired": false
+    },
+    {
+      "id": "n00qx",
+      "sourceKey": "Hooded_Mask",
+      "retired": false
+    },
+    {
+      "id": "n00qy",
+      "sourceKey": "Horned_Crown",
+      "retired": false
+    },
+    {
+      "id": "n00qz",
+      "sourceKey": "Hunter_Hood",
+      "retired": false
+    },
+    {
+      "id": "n00r0",
+      "sourceKey": "Hunting_Bracers",
+      "retired": false
+    },
+    {
+      "id": "n00r1",
+      "sourceKey": "Hunting_Shoes",
+      "retired": false
+    },
+    {
+      "id": "n00r2",
+      "sourceKey": "Inquisitor_Crown",
+      "retired": false
+    },
+    {
+      "id": "n00r3",
+      "sourceKey": "Intricate_Crest_Shield",
+      "retired": false
+    },
+    {
+      "id": "n00r4",
+      "sourceKey": "Intricate_Gloves",
+      "retired": false
+    },
+    {
+      "id": "n00r5",
+      "sourceKey": "Iron_Buckler",
+      "retired": false
+    },
+    {
+      "id": "n00r6",
+      "sourceKey": "Iron_Crown",
+      "retired": false
+    },
+    {
+      "id": "n00r7",
+      "sourceKey": "Iron_Greaves",
+      "retired": false
+    },
+    {
+      "id": "n00r8",
+      "sourceKey": "Ironclad_Vestments",
+      "retired": false
+    },
+    {
+      "id": "n00r9",
+      "sourceKey": "Ironmail_Gauntlets",
+      "retired": false
+    },
+    {
+      "id": "n00ra",
+      "sourceKey": "Ironwood_Targe",
+      "retired": false
+    },
+    {
+      "id": "n00rb",
+      "sourceKey": "Jewelled_Gloves",
+      "retired": false
+    },
+    {
+      "id": "n00rc",
+      "sourceKey": "Jingling_Buckler",
+      "retired": false
+    },
+    {
+      "id": "n00rd",
+      "sourceKey": "Jingling_Crest_Shield",
+      "retired": false
+    },
+    {
+      "id": "n00re",
+      "sourceKey": "Jingling_Focus",
+      "retired": false
+    },
+    {
+      "id": "n00rf",
+      "sourceKey": "Jungle_Tiara",
+      "retired": false
+    },
+    {
+      "id": "n00rg",
+      "sourceKey": "Kamasan_Tiara",
+      "retired": false
+    },
+    {
+      "id": "n00rh",
+      "sourceKey": "Keth_Raiment",
+      "retired": false
+    },
+    {
+      "id": "n00ri",
+      "sourceKey": "Knight_Armour",
+      "retired": false
+    },
+    {
+      "id": "n00rj",
+      "sourceKey": "Knightly_Mitts",
+      "retired": false
+    },
+    {
+      "id": "n00rk",
+      "sourceKey": "Lace_Hood",
+      "retired": false
+    },
+    {
+      "id": "n00rl",
+      "sourceKey": "Laced_Boots",
+      "retired": false
+    },
+    {
+      "id": "n00rm",
+      "sourceKey": "Laced_Sandals",
+      "retired": false
+    },
+    {
+      "id": "n00rn",
+      "sourceKey": "Lattice_Sandals",
+      "retired": false
+    },
+    {
+      "id": "n00ro",
+      "sourceKey": "Lavish_Crown",
+      "retired": false
+    },
+    {
+      "id": "n00rp",
+      "sourceKey": "Layered_Gauntlets",
+      "retired": false
+    },
+    {
+      "id": "n00rq",
+      "sourceKey": "Leather_Buckler",
+      "retired": false
+    },
+    {
+      "id": "n00rr",
+      "sourceKey": "Leather_Vest",
+      "retired": false
+    },
+    {
+      "id": "n00rs",
+      "sourceKey": "Leatherplate_Boots",
+      "retired": false
+    },
+    {
+      "id": "n00rt",
+      "sourceKey": "Leyline_Focus",
+      "retired": false
+    },
+    {
+      "id": "n00ru",
+      "sourceKey": "Linen_Wraps",
+      "retired": false
+    },
+    {
+      "id": "n00rv",
+      "sourceKey": "Lionheart_Greaves",
+      "retired": false
+    },
+    {
+      "id": "n00rw",
+      "sourceKey": "Lizardscale_Boots",
+      "retired": false
+    },
+    {
+      "id": "n00rx",
+      "sourceKey": "Lunar_Quarterstaff",
+      "retired": false
+    },
+    {
+      "id": "n00ry",
+      "sourceKey": "Luxurious_Slippers",
+      "retired": false
+    },
+    {
+      "id": "n00rz",
+      "sourceKey": "Magus_Focus",
+      "retired": false
+    },
+    {
+      "id": "n00s0",
+      "sourceKey": "Magus_Tiara",
+      "retired": false
+    },
+    {
+      "id": "n00s1",
+      "sourceKey": "Mail_Sabatons",
+      "retired": false
+    },
+    {
+      "id": "n00s2",
+      "sourceKey": "Mail_Vestments",
+      "retired": false
+    },
+    {
+      "id": "n00s3",
+      "sourceKey": "Mailed_Crown",
+      "retired": false
+    },
+    {
+      "id": "n00s4",
+      "sourceKey": "Makeshift_Crossbow",
+      "retired": false
+    },
+    {
+      "id": "n00s5",
+      "sourceKey": "Mammoth_Targe",
+      "retired": false
+    },
+    {
+      "id": "n00s6",
+      "sourceKey": "Marabout_Garb",
+      "retired": false
+    },
+    {
+      "id": "n00s7",
+      "sourceKey": "Martyr_Crown",
+      "retired": false
+    },
+    {
+      "id": "n00s8",
+      "sourceKey": "Mercenary_Targe",
+      "retired": false
+    },
+    {
+      "id": "n00s9",
+      "sourceKey": "Metalworked_Tower_Shield",
+      "retired": false
+    },
+    {
+      "id": "n00sa",
+      "sourceKey": "Monument_Greaves",
+      "retired": false
+    },
+    {
+      "id": "n00sb",
+      "sourceKey": "Moulded_Mitts",
+      "retired": false
+    },
+    {
+      "id": "n00sc",
+      "sourceKey": "Mystic_Raiment",
+      "retired": false
+    },
+    {
+      "id": "n00sd",
+      "sourceKey": "Narrow_Hood",
+      "retired": false
+    },
+    {
+      "id": "n00se",
+      "sourceKey": "Nettle_Talisman",
+      "retired": false
+    },
+    {
+      "id": "n00sf",
+      "sourceKey": "Noble_Circlet",
+      "retired": false
+    },
+    {
+      "id": "n00sg",
+      "sourceKey": "Noble_Sabatons",
+      "retired": false
+    },
+    {
+      "id": "n00sh",
+      "sourceKey": "Noble_Tower_Shield",
+      "retired": false
+    },
+    {
+      "id": "n00si",
+      "sourceKey": "Oak_Buckler",
+      "retired": false
+    },
+    {
+      "id": "n00sj",
+      "sourceKey": "Oak_Mask",
+      "retired": false
+    },
+    {
+      "id": "n00sk",
+      "sourceKey": "Omen_Crest_Shield",
+      "retired": false
+    },
+    {
+      "id": "n00sl",
+      "sourceKey": "Ominous_Gloves",
+      "retired": false
+    },
+    {
+      "id": "n00sm",
+      "sourceKey": "Opulent_Gloves",
+      "retired": false
+    },
+    {
+      "id": "n00sn",
+      "sourceKey": "Ornate_Cuffs",
+      "retired": false
+    },
+    {
+      "id": "n00so",
+      "sourceKey": "Ornate_Gauntlets",
+      "retired": false
+    },
+    {
+      "id": "n00sp",
+      "sourceKey": "Ornate_Greaves",
+      "retired": false
+    },
+    {
+      "id": "n00sq",
+      "sourceKey": "Ornate_Mitts",
+      "retired": false
+    },
+    {
+      "id": "n00sr",
+      "sourceKey": "Padded_Leggings",
+      "retired": false
+    },
+    {
+      "id": "n00ss",
+      "sourceKey": "Painted_Buckler",
+      "retired": false
+    },
+    {
+      "id": "n00st",
+      "sourceKey": "Painted_Crest_Shield",
+      "retired": false
+    },
+    {
+      "id": "n00su",
+      "sourceKey": "Painted_Tower_Shield",
+      "retired": false
+    },
+    {
+      "id": "n00sv",
+      "sourceKey": "Pariah_Mask",
+      "retired": false
+    },
+    {
+      "id": "n00sw",
+      "sourceKey": "Pathfinder_Coat",
+      "retired": false
+    },
+    {
+      "id": "n00sx",
+      "sourceKey": "Pelage_Targe",
+      "retired": false
+    },
+    {
+      "id": "n00sy",
+      "sourceKey": "Pelt_Leggings",
+      "retired": false
+    },
+    {
+      "id": "n00sz",
+      "sourceKey": "Pelt_Mantle",
+      "retired": false
+    },
+    {
+      "id": "n00t0",
+      "sourceKey": "Phalanx_Tower_Shield",
+      "retired": false
+    },
+    {
+      "id": "n00t1",
+      "sourceKey": "Pilgrim_Vestments",
+      "retired": false
+    },
+    {
+      "id": "n00t2",
+      "sourceKey": "Plated_Buckler",
+      "retired": false
+    },
+    {
+      "id": "n00t3",
+      "sourceKey": "Plated_Greaves",
+      "retired": false
+    },
+    {
+      "id": "n00t4",
+      "sourceKey": "Plated_Mitts",
+      "retired": false
+    },
+    {
+      "id": "n00t5",
+      "sourceKey": "Plumed_Focus",
+      "retired": false
+    },
+    {
+      "id": "n00t6",
+      "sourceKey": "Polished_Targe",
+      "retired": false
+    },
+    {
+      "id": "n00t7",
+      "sourceKey": "Quartered_Crest_Shield",
+      "retired": false
+    },
+    {
+      "id": "n00t8",
+      "sourceKey": "Quickslip_Shoes",
+      "retired": false
+    },
+    {
+      "id": "n00t9",
+      "sourceKey": "Quilted_Vest",
+      "retired": false
+    },
+    {
+      "id": "n00ta",
+      "sourceKey": "Rampart_Tower_Shield",
+      "retired": false
+    },
+    {
+      "id": "n00tb",
+      "sourceKey": "Rawhide_Boots",
+      "retired": false
+    },
+    {
+      "id": "n00tc",
+      "sourceKey": "Razor_Quarterstaff",
+      "retired": false
+    },
+    {
+      "id": "n00td",
+      "sourceKey": "Recurve_Bow",
+      "retired": false
+    },
+    {
+      "id": "n00te",
+      "sourceKey": "Refined_Bracers",
+      "retired": false
+    },
+    {
+      "id": "n00tf",
+      "sourceKey": "Rhoahide_Coat",
+      "retired": false
+    },
+    {
+      "id": "n00tg",
+      "sourceKey": "Ridged_Buckler",
+      "retired": false
+    },
+    {
+      "id": "n00th",
+      "sourceKey": "Righteous_Cuffs",
+      "retired": false
+    },
+    {
+      "id": "n00ti",
+      "sourceKey": "Ringed_Buckler",
+      "retired": false
+    },
+    {
+      "id": "n00tj",
+      "sourceKey": "Ringmail_Gauntlets",
+      "retired": false
+    },
+    {
+      "id": "n00tk",
+      "sourceKey": "Riveted_Mitts",
+      "retired": false
+    },
+    {
+      "id": "n00tl",
+      "sourceKey": "Rogue_Armour",
+      "retired": false
+    },
+    {
+      "id": "n00tm",
+      "sourceKey": "Rope_Cuffs",
+      "retired": false
+    },
+    {
+      "id": "n00tn",
+      "sourceKey": "Rotted_Hood",
+      "retired": false
+    },
+    {
+      "id": "n00to",
+      "sourceKey": "Rough_Greaves",
+      "retired": false
+    },
+    {
+      "id": "n00tp",
+      "sourceKey": "Royal_Tower_Shield",
+      "retired": false
+    },
+    {
+      "id": "n00tq",
+      "sourceKey": "Sacred_Focus",
+      "retired": false
+    },
+    {
+      "id": "n00tr",
+      "sourceKey": "Sacrificial_Mantle",
+      "retired": false
+    },
+    {
+      "id": "n00ts",
+      "sourceKey": "Saintly_Crown",
+      "retired": false
+    },
+    {
+      "id": "n00tt",
+      "sourceKey": "Sandsworn_Sandals",
+      "retired": false
+    },
+    {
+      "id": "n00tu",
+      "sourceKey": "Sandsworn_Tiara",
+      "retired": false
+    },
+    {
+      "id": "n00tv",
+      "sourceKey": "Scale_Mail",
+      "retired": false
+    },
+    {
+      "id": "n00tw",
+      "sourceKey": "Scalpers_Jacket",
+      "retired": false
+    },
+    {
+      "id": "n00tx",
+      "sourceKey": "Scoundrel_Jacket",
+      "retired": false
+    },
+    {
+      "id": "n00ty",
+      "sourceKey": "Scouts_Vest",
+      "retired": false
+    },
+    {
+      "id": "n00tz",
+      "sourceKey": "Sectarian_Crest_Shield",
+      "retired": false
+    },
+    {
+      "id": "n00u0",
+      "sourceKey": "Sectioned_Bracers",
+      "retired": false
+    },
+    {
+      "id": "n00u1",
+      "sourceKey": "Secured_Leggings",
+      "retired": false
+    },
+    {
+      "id": "n00u2",
+      "sourceKey": "Secured_Wraps",
+      "retired": false
+    },
+    {
+      "id": "n00u3",
+      "sourceKey": "Sekheman_Crest_Shield",
+      "retired": false
+    },
+    {
+      "id": "n00u4",
+      "sourceKey": "Serpentscale_Boots",
+      "retired": false
+    },
+    {
+      "id": "n00u5",
+      "sourceKey": "Serpentscale_Coat",
+      "retired": false
+    },
+    {
+      "id": "n00u6",
+      "sourceKey": "Shabby_Hood",
+      "retired": false
+    },
+    {
+      "id": "n00u7",
+      "sourceKey": "Shaded_Mask",
+      "retired": false
+    },
+    {
+      "id": "n00u8",
+      "sourceKey": "Shaman_Mantle",
+      "retired": false
+    },
+    {
+      "id": "n00u9",
+      "sourceKey": "Shielded_Helm",
+      "retired": false
+    },
+    {
+      "id": "n00ua",
+      "sourceKey": "Shortbow",
+      "retired": false
+    },
+    {
+      "id": "n00ub",
+      "sourceKey": "Shrouded_Vest",
+      "retired": false
+    },
+    {
+      "id": "n00uc",
+      "sourceKey": "Sigil_Crest_Shield",
+      "retired": false
+    },
+    {
+      "id": "n00ud",
+      "sourceKey": "Signet_Cuffs",
+      "retired": false
+    },
+    {
+      "id": "n00ue",
+      "sourceKey": "Silk_Robe",
+      "retired": false
+    },
+    {
+      "id": "n00uf",
+      "sourceKey": "Silk_Slippers",
+      "retired": false
+    },
+    {
+      "id": "n00ug",
+      "sourceKey": "Silverbuckled_Shoes",
+      "retired": false
+    },
+    {
+      "id": "n00uh",
+      "sourceKey": "Sinister_Quarterstaff",
+      "retired": false
+    },
+    {
+      "id": "n00ui",
+      "sourceKey": "Skulking_Mask",
+      "retired": false
+    },
+    {
+      "id": "n00uj",
+      "sourceKey": "Skycrown_Tiara",
+      "retired": false
+    },
+    {
+      "id": "n00uk",
+      "sourceKey": "Sleek_Boots",
+      "retired": false
+    },
+    {
+      "id": "n00ul",
+      "sourceKey": "Slicing_Quarterstaff",
+      "retired": false
+    },
+    {
+      "id": "n00um",
+      "sourceKey": "Smuggler_Coat",
+      "retired": false
+    },
+    {
+      "id": "n00un",
+      "sourceKey": "Soaring_Mask",
+      "retired": false
+    },
+    {
+      "id": "n00uo",
+      "sourceKey": "Soaring_Targe",
+      "retired": false
+    },
+    {
+      "id": "n00up",
+      "sourceKey": "Soldier_Helm",
+      "retired": false
+    },
+    {
+      "id": "n00uq",
+      "sourceKey": "Soldiering_Sabatons",
+      "retired": false
+    },
+    {
+      "id": "n00ur",
+      "sourceKey": "Sombre_Gloves",
+      "retired": false
+    },
+    {
+      "id": "n00us",
+      "sourceKey": "Sorcerous_Tiara",
+      "retired": false
+    },
+    {
+      "id": "n00ut",
+      "sourceKey": "Spiked_Bracers",
+      "retired": false
+    },
+    {
+      "id": "n00uu",
+      "sourceKey": "Spiked_Buckler",
+      "retired": false
+    },
+    {
+      "id": "n00uv",
+      "sourceKey": "Spikeward_Buckler",
+      "retired": false
+    },
+    {
+      "id": "n00uw",
+      "sourceKey": "Spined_Bracers",
+      "retired": false
+    },
+    {
+      "id": "n00ux",
+      "sourceKey": "Spiny_Talisman",
+      "retired": false
+    },
+    {
+      "id": "n00uy",
+      "sourceKey": "Spiral_Wraps",
+      "retired": false
+    },
+    {
+      "id": "n00uz",
+      "sourceKey": "Splintered_Tower_Shield",
+      "retired": false
+    },
+    {
+      "id": "n00v0",
+      "sourceKey": "Stacked_Sabatons",
+      "retired": false
+    },
+    {
+      "id": "n00v1",
+      "sourceKey": "Staghorn_Focus",
+      "retired": false
+    },
+    {
+      "id": "n00v2",
+      "sourceKey": "Stalking_Bracers",
+      "retired": false
+    },
+    {
+      "id": "n00v3",
+      "sourceKey": "Steelmail_Gauntlets",
+      "retired": false
+    },
+    {
+      "id": "n00v4",
+      "sourceKey": "Steelpoint_Quarterstaff",
+      "retired": false
+    },
+    {
+      "id": "n00v5",
+      "sourceKey": "Steeltoe_Boots",
+      "retired": false
+    },
+    {
+      "id": "n00v6",
+      "sourceKey": "Stitched_Gloves",
+      "retired": false
+    },
+    {
+      "id": "n00v7",
+      "sourceKey": "Stoic_Crest_Shield",
+      "retired": false
+    },
+    {
+      "id": "n00v8",
+      "sourceKey": "Stone_Greaves",
+      "retired": false
+    },
+    {
+      "id": "n00v9",
+      "sourceKey": "Stone_Targe",
+      "retired": false
+    },
+    {
+      "id": "n00va",
+      "sourceKey": "Stone_Tower_Shield",
+      "retired": false
+    },
+    {
+      "id": "n00vb",
+      "sourceKey": "Stratified_Targe",
+      "retired": false
+    },
+    {
+      "id": "n00vc",
+      "sourceKey": "Straw_Sandals",
+      "retired": false
+    },
+    {
+      "id": "n00vd",
+      "sourceKey": "Studded_Boots",
+      "retired": false
+    },
+    {
+      "id": "n00ve",
+      "sourceKey": "Studded_Sandals",
+      "retired": false
+    },
+    {
+      "id": "n00vf",
+      "sourceKey": "Studded_Targe",
+      "retired": false
+    },
+    {
+      "id": "n00vg",
+      "sourceKey": "Studded_Vest",
+      "retired": false
+    },
+    {
+      "id": "n00vh",
+      "sourceKey": "Sturdy_Crossbow",
+      "retired": false
+    },
+    {
+      "id": "n00vi",
+      "sourceKey": "Suede_Bracers",
+      "retired": false
+    },
+    {
+      "id": "n00vj",
+      "sourceKey": "Swathed_Cap",
+      "retired": false
+    },
+    {
+      "id": "n00vk",
+      "sourceKey": "Swift_Bracers",
+      "retired": false
+    },
+    {
+      "id": "n00vl",
+      "sourceKey": "Tattered_Robe",
+      "retired": false
+    },
+    {
+      "id": "n00vm",
+      "sourceKey": "Tempered_Mitts",
+      "retired": false
+    },
+    {
+      "id": "n00vn",
+      "sourceKey": "Threaded_Shoes",
+      "retired": false
+    },
+    {
+      "id": "n00vo",
+      "sourceKey": "Tideseer_Mantle",
+      "retired": false
+    },
+    {
+      "id": "n00vp",
+      "sourceKey": "Titan_Mitts",
+      "retired": false
+    },
+    {
+      "id": "n00vq",
+      "sourceKey": "Tonal_Focus",
+      "retired": false
+    },
+    {
+      "id": "n00vr",
+      "sourceKey": "Torn_Gloves",
+      "retired": false
+    },
+    {
+      "id": "n00vs",
+      "sourceKey": "Totemic_Greaves",
+      "retired": false
+    },
+    {
+      "id": "n00vt",
+      "sourceKey": "Trapper_Hood",
+      "retired": false
+    },
+    {
+      "id": "n00vu",
+      "sourceKey": "Treerunner_Shoes",
+      "retired": false
+    },
+    {
+      "id": "n00vv",
+      "sourceKey": "Tribal_Bow",
+      "retired": false
+    },
+    {
+      "id": "n00vw",
+      "sourceKey": "Tribal_Mask",
+      "retired": false
+    },
+    {
+      "id": "n00vx",
+      "sourceKey": "Trimmed_Greaves",
+      "retired": false
+    },
+    {
+      "id": "n00vy",
+      "sourceKey": "Twig_Circlet",
+      "retired": false
+    },
+    {
+      "id": "n00vz",
+      "sourceKey": "Twig_Focus",
+      "retired": false
+    },
+    {
+      "id": "n00w0",
+      "sourceKey": "Twilight_Tiara",
+      "retired": false
+    },
+    {
+      "id": "n00w1",
+      "sourceKey": "Vaal_Crest_Shield",
+      "retired": false
+    },
+    {
+      "id": "n00w2",
+      "sourceKey": "Vaal_Gloves",
+      "retired": false
+    },
+    {
+      "id": "n00w3",
+      "sourceKey": "Vaal_Greaves",
+      "retired": false
+    },
+    {
+      "id": "n00w4",
+      "sourceKey": "Vaal_Mitts",
+      "retired": false
+    },
+    {
+      "id": "n00w5",
+      "sourceKey": "Vaal_Tower_Shield",
+      "retired": false
+    },
+    {
+      "id": "n00w6",
+      "sourceKey": "Vagabond_Armour",
+      "retired": false
+    },
+    {
+      "id": "n00w7",
+      "sourceKey": "Varnished_Crossbow",
+      "retired": false
+    },
+    {
+      "id": "n00w8",
+      "sourceKey": "Veiled_Mask",
+      "retired": false
+    },
+    {
+      "id": "n00w9",
+      "sourceKey": "Velour_Shoes",
+      "retired": false
+    },
+    {
+      "id": "n00wa",
+      "sourceKey": "Velvet_Cap",
+      "retired": false
+    },
+    {
+      "id": "n00wb",
+      "sourceKey": "Veteran_Sabatons",
+      "retired": false
+    },
+    {
+      "id": "n00wc",
+      "sourceKey": "Vicious_Talisman",
+      "retired": false
+    },
+    {
+      "id": "n00wd",
+      "sourceKey": "Viper_Cap",
+      "retired": false
+    },
+    {
+      "id": "n00we",
+      "sourceKey": "Visored_Helm",
+      "retired": false
+    },
+    {
+      "id": "n00wf",
+      "sourceKey": "Voodoo_Focus",
+      "retired": false
+    },
+    {
+      "id": "n00wg",
+      "sourceKey": "Votive_Raiment",
+      "retired": false
+    },
+    {
+      "id": "n00wh",
+      "sourceKey": "Wanderer_Shoes",
+      "retired": false
+    },
+    {
+      "id": "n00wi",
+      "sourceKey": "Warded_Helm",
+      "retired": false
+    },
+    {
+      "id": "n00wj",
+      "sourceKey": "Waxed_Jacket",
+      "retired": false
+    },
+    {
+      "id": "n00wk",
+      "sourceKey": "Waxing_Quarterstaff",
+      "retired": false
+    },
+    {
+      "id": "n00wl",
+      "sourceKey": "Wayfarer_Jacket",
+      "retired": false
+    },
+    {
+      "id": "n00wm",
+      "sourceKey": "Wayfarer_Shoes",
+      "retired": false
+    },
+    {
+      "id": "n00wn",
+      "sourceKey": "Weaver_Leggings",
+      "retired": false
+    },
+    {
+      "id": "n00wo",
+      "sourceKey": "Wicker_Tiara",
+      "retired": false
+    },
+    {
+      "id": "n00wp",
+      "sourceKey": "Wildwood_Talisman",
+      "retired": false
+    },
+    {
+      "id": "n00wq",
+      "sourceKey": "Wingbeat_Talisman",
+      "retired": false
+    },
+    {
+      "id": "n00wr",
+      "sourceKey": "Wooden_Buckler",
+      "retired": false
+    },
+    {
+      "id": "n00ws",
+      "sourceKey": "Wool_Cap",
+      "retired": false
+    },
+    {
+      "id": "n00wt",
+      "sourceKey": "Woven_Cap",
+      "retired": false
+    },
+    {
+      "id": "n00wu",
+      "sourceKey": "Woven_Focus",
+      "retired": false
+    },
+    {
+      "id": "n00wv",
+      "sourceKey": "Wrapped_Cap",
+      "retired": false
+    },
+    {
+      "id": "n00ww",
+      "sourceKey": "Wrapped_Quarterstaff",
+      "retired": false
+    },
+    {
+      "id": "n00wx",
+      "sourceKey": "Wrapped_Sandals",
+      "retired": false
+    },
+    {
+      "id": "n00wy",
+      "sourceKey": "Wreath_Focus",
+      "retired": false
+    },
+    {
+      "id": "n00wz",
+      "sourceKey": "Wyrm_Quarterstaff",
+      "retired": false
+    },
+    {
+      "id": "n00x0",
+      "sourceKey": "Zealot_Bow",
+      "retired": false
+    },
+    {
+      "id": "n00x1",
+      "sourceKey": "Zealot_Crown",
+      "retired": false
+    },
+    {
+      "id": "n00x2",
+      "sourceKey": "Zealot_Gauntlets",
+      "retired": false
+    },
+    {
+      "id": "n00x3",
+      "sourceKey": "Bandit_Mace",
+      "retired": false
+    },
+    {
+      "id": "n00x4",
+      "sourceKey": "Barbarian_Plate",
+      "retired": false
+    },
+    {
+      "id": "n00x5",
+      "sourceKey": "Brigand_Mace",
+      "retired": false
+    },
+    {
+      "id": "n00x6",
+      "sourceKey": "Champion_Cuirass",
+      "retired": false
+    },
+    {
+      "id": "n00x7",
+      "sourceKey": "Chieftain_Cuirass",
+      "retired": false
+    },
+    {
+      "id": "n00x8",
+      "sourceKey": "Colosseum_Plate",
+      "retired": false
+    },
+    {
+      "id": "n00x9",
+      "sourceKey": "Commander_Greathelm",
+      "retired": false
+    },
+    {
+      "id": "n00xa",
+      "sourceKey": "Corroded_Greathelm",
+      "retired": false
+    },
+    {
+      "id": "n00xb",
+      "sourceKey": "Crown_Mace",
+      "retired": false
+    },
+    {
+      "id": "n00xc",
+      "sourceKey": "Elegant_Greathelm",
+      "retired": false
+    },
+    {
+      "id": "n00xd",
+      "sourceKey": "Elegant_Plate",
+      "retired": false
+    },
+    {
+      "id": "n00xe",
+      "sourceKey": "Elite_Greathelm",
+      "retired": false
+    },
+    {
+      "id": "n00xf",
+      "sourceKey": "Execratus_Hammer",
+      "retired": false
+    },
+    {
+      "id": "n00xg",
+      "sourceKey": "Felled_Greatclub",
+      "retired": false
+    },
+    {
+      "id": "n00xh",
+      "sourceKey": "Fierce_Greathelm",
+      "retired": false
+    },
+    {
+      "id": "n00xi",
+      "sourceKey": "Flanged_Mace",
+      "retired": false
+    },
+    {
+      "id": "n00xj",
+      "sourceKey": "Flared_Mace",
+      "retired": false
+    },
+    {
+      "id": "n00xk",
+      "sourceKey": "Full_Plate",
+      "retired": false
+    },
+    {
+      "id": "n00xl",
+      "sourceKey": "Fur_Plate",
+      "retired": false
+    },
+    {
+      "id": "n00xm",
+      "sourceKey": "Giant_Maul",
+      "retired": false
+    },
+    {
+      "id": "n00xn",
+      "sourceKey": "Glorious_Plate",
+      "retired": false
+    },
+    {
+      "id": "n00xo",
+      "sourceKey": "Goliath_Greathelm",
+      "retired": false
+    },
+    {
+      "id": "n00xp",
+      "sourceKey": "Greatmace",
+      "retired": false
+    },
+    {
+      "id": "n00xq",
+      "sourceKey": "Guardian_Greathelm",
+      "retired": false
+    },
+    {
+      "id": "n00xr",
+      "sourceKey": "Heavy_Greathammer",
+      "retired": false
+    },
+    {
+      "id": "n00xs",
+      "sourceKey": "Heavy_Plate",
+      "retired": false
+    },
+    {
+      "id": "n00xt",
+      "sourceKey": "Homeguard_Greathelm",
+      "retired": false
+    },
+    {
+      "id": "n00xu",
+      "sourceKey": "Iron_Cuirass",
+      "retired": false
+    },
+    {
+      "id": "n00xv",
+      "sourceKey": "Juggernaut_Plate",
+      "retired": false
+    },
+    {
+      "id": "n00xw",
+      "sourceKey": "Leaden_Greathammer",
+      "retired": false
+    },
+    {
+      "id": "n00xx",
+      "sourceKey": "Lumen_Mace",
+      "retired": false
+    },
+    {
+      "id": "n00xy",
+      "sourceKey": "Maraketh_Cuirass",
+      "retired": false
+    },
+    {
+      "id": "n00xz",
+      "sourceKey": "Marauding_Mace",
+      "retired": false
+    },
+    {
+      "id": "n00y0",
+      "sourceKey": "Marching_Mace",
+      "retired": false
+    },
+    {
+      "id": "n00y1",
+      "sourceKey": "Masked_Greathelm",
+      "retired": false
+    },
+    {
+      "id": "n00y2",
+      "sourceKey": "Massive_Greathammer",
+      "retired": false
+    },
+    {
+      "id": "n00y3",
+      "sourceKey": "Mercenary_Greathelm",
+      "retired": false
+    },
+    {
+      "id": "n00y4",
+      "sourceKey": "Morning_Star",
+      "retired": false
+    },
+    {
+      "id": "n00y5",
+      "sourceKey": "Noble_Greathelm",
+      "retired": false
+    },
+    {
+      "id": "n00y6",
+      "sourceKey": "Paragon_Greathelm",
+      "retired": false
+    },
+    {
+      "id": "n00y7",
+      "sourceKey": "Plated_Mace",
+      "retired": false
+    },
+    {
+      "id": "n00y8",
+      "sourceKey": "Pointed_Maul",
+      "retired": false
+    },
+    {
+      "id": "n00y9",
+      "sourceKey": "Precise_Greathammer",
+      "retired": false
+    },
+    {
+      "id": "n00ya",
+      "sourceKey": "Raider_Plate",
+      "retired": false
+    },
+    {
+      "id": "n00yb",
+      "sourceKey": "Rugged_Cuirass",
+      "retired": false
+    },
+    {
+      "id": "n00yc",
+      "sourceKey": "Sacred_Maul",
+      "retired": false
+    },
+    {
+      "id": "n00yd",
+      "sourceKey": "Sandsworn_Cuirass",
+      "retired": false
+    },
+    {
+      "id": "n00ye",
+      "sourceKey": "Sentinel_Greathelm",
+      "retired": false
+    },
+    {
+      "id": "n00yf",
+      "sourceKey": "Slim_Mace",
+      "retired": false
+    },
+    {
+      "id": "n00yg",
+      "sourceKey": "Soldier_Greathelm",
+      "retired": false
+    },
+    {
+      "id": "n00yh",
+      "sourceKey": "Solemn_Maul",
+      "retired": false
+    },
+    {
+      "id": "n00yi",
+      "sourceKey": "Spiked_Club",
+      "retired": false
+    },
+    {
+      "id": "n00yj",
+      "sourceKey": "Spired_Greathelm",
+      "retired": false
+    },
+    {
+      "id": "n00yk",
+      "sourceKey": "Steel_Plate",
+      "retired": false
+    },
+    {
+      "id": "n00yl",
+      "sourceKey": "Stone_Cuirass",
+      "retired": false
+    },
+    {
+      "id": "n00ym",
+      "sourceKey": "Studded_Greatclub",
+      "retired": false
+    },
+    {
+      "id": "n00yn",
+      "sourceKey": "Temple_Maul",
+      "retired": false
+    },
+    {
+      "id": "n00yo",
+      "sourceKey": "Torment_Club",
+      "retired": false
+    },
+    {
+      "id": "n00yp",
+      "sourceKey": "Vaal_Cuirass",
+      "retired": false
+    },
+    {
+      "id": "n00yq",
+      "sourceKey": "Warmonger_Greathelm",
+      "retired": false
+    },
+    {
+      "id": "n00yr",
+      "sourceKey": "Warrior_Greathelm",
+      "retired": false
+    },
+    {
+      "id": "n00ys",
+      "sourceKey": "Wooden_Club",
+      "retired": false
+    },
+    {
+      "id": "n00yt",
+      "sourceKey": "Wrapped_Greathelm",
+      "retired": false
     }
   ]
 }

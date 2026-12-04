@@ -1,0 +1,239 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStr4Endgame",
+        "Tags": "str_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Ornate Greaves",
+      "requirements": "Requires:  Level 70, 93 Str",
+      "properties": [
+        "Armour: 256"
+      ],
+      "className": "Boots",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr04.webp",
+      "sha256": "3f7687d51a3f483b6b223fb458f38ad1b187eaacec3b556875c1c14eed69bc86",
+      "url": "https://poe2db.tw/us/Ornate_Greaves"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStr4Endgame",
+        "Tags": "str_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "화려한 각반",
+      "requirements": "요구 사항:  레벨 70, 93 힘",
+      "properties": [
+        "방어도: 256"
+      ],
+      "className": "장화",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr04.webp",
+      "sha256": "773d84886537b2f15f05bfcc484c667b5ae3dacd1ddac99dd666c85706cb9715",
+      "url": "https://poe2db.tw/kr/Ornate_Greaves"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStr4Endgame",
+        "Tags": "str_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "华丽胫甲",
+      "requirements": "需求：  等级 70, 93 力量",
+      "properties": [
+        "护甲: 256"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr04.webp",
+      "sha256": "d7513f2d87ca90180d082eda2b9989dce6ebd2acdead730b37a49991bbf85e24",
+      "url": "https://poe2db.tw/cn/Ornate_Greaves"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStr4Endgame",
+        "Tags": "str_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "華麗脛甲",
+      "requirements": "需求:  等級 70, 93 力量",
+      "properties": [
+        "護甲值: 256"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr04.webp",
+      "sha256": "ab3ff7a51dd4afaeefae6b02887ae198fb7cb45ffcdd4d7901b01f50b8b53879",
+      "url": "https://poe2db.tw/tw/Ornate_Greaves"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStr4Endgame",
+        "Tags": "str_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "華美なグリーヴ",
+      "requirements": "装備条件： レベル 70, 93 筋力",
+      "properties": [
+        "アーマー: 256"
+      ],
+      "className": "靴",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr04.webp",
+      "sha256": "8d1b6bd6d26813625fa7cecebe425dba04f1af77a8a300564e1cc5544f617884",
+      "url": "https://poe2db.tw/jp/Ornate_Greaves"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStr4Endgame",
+        "Tags": "str_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Grebas ornamentadas",
+      "requirements": "Requiere:  Nivel 70, 93 Fue",
+      "properties": [
+        "Armadura: 256"
+      ],
+      "className": "Botas",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr04.webp",
+      "sha256": "c61979c43ed825d83457025546c923129d0f76cf32657b6b3dbb6a4b463f0493",
+      "url": "https://poe2db.tw/sp/Ornate_Greaves"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStr4Endgame",
+        "Tags": "str_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Украшенные поножи",
+      "requirements": "Требуется:  Уровень 70, 93 Сила",
+      "properties": [
+        "Броня: 256"
+      ],
+      "className": "Сапоги",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr04.webp",
+      "sha256": "fd896b6eae90a3c107d97462983115ee3c2d17510e3e9e822ea0e976c0efc64f",
+      "url": "https://poe2db.tw/ru/Ornate_Greaves"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStr4Endgame",
+        "Tags": "str_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Ornate Greaves",
+      "requirements": "ต้องการ:  เลเวล 70, 93 Str",
+      "properties": [
+        "ค่าเกราะ: 256"
+      ],
+      "className": "รองเท้า",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr04.webp",
+      "sha256": "cc8ab8ef237f230a973d5e4ebd50a8222bce50c52b022f78ce55861502f06e18",
+      "url": "https://poe2db.tw/th/Ornate_Greaves"
+    }
+  },
+  "reviewedPool": "tasalian",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/boots/tasalian-greaves/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/tasalian-greaves/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "4134882173311e2cd7f9e74a011fdd18a96f100654474cb27bdb5bfaac94d8a7",
+  "verifiedOrdinaryRows": 129,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Boots_str",
+    "sha256": "31f1d1022c5016b94c156fe5e1072dbeff0a375ac5ff3497061d15878fcd7ca3",
+    "normalRows": 129,
+    "allModifierRows": 440,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_armour",
+    "boots",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, boots",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Boots"
+  }
+}

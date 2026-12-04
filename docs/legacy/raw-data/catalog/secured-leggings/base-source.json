@@ -1,0 +1,248 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrInt2",
+        "Tags": "str_int_armour, maraketh_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Secured Leggings",
+      "requirements": "Requires:  Level 16, 14 Str, 14 Int",
+      "properties": [
+        "Armour: 41",
+        "Energy Shield: 15"
+      ],
+      "className": "Boots",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr02.webp",
+      "sha256": "e1730f334c54fd7e2b4e189fd6f9714d88bb6b4483ecd9ffd837fa2d9ecd40c5",
+      "url": "https://poe2db.tw/us/Secured_Leggings"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrInt2",
+        "Tags": "str_int_armour, maraketh_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "보안 레깅스",
+      "requirements": "요구 사항:  레벨 16, 14 힘, 14 지능",
+      "properties": [
+        "방어도: 41",
+        "에너지 보호막: 15"
+      ],
+      "className": "장화",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr02.webp",
+      "sha256": "d13912c50efe204e1c40ce20e876e53c76769ba59eec425ee4f327d254835c01",
+      "url": "https://poe2db.tw/kr/Secured_Leggings"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrInt2",
+        "Tags": "str_int_armour, maraketh_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "牢靠绑腿",
+      "requirements": "需求：  等级 16, 14 力量, 14 智慧",
+      "properties": [
+        "护甲: 41",
+        "能量护盾: 15"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr02.webp",
+      "sha256": "45bbfaabba0382084e416018fde3f2de499a0a8fdb722b3e275a932e65be0864",
+      "url": "https://poe2db.tw/cn/Secured_Leggings"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrInt2",
+        "Tags": "str_int_armour, maraketh_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "牢固護腿",
+      "requirements": "需求:  等級 16, 14 力量, 14 智慧",
+      "properties": [
+        "護甲值: 41",
+        "能量護盾: 15"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr02.webp",
+      "sha256": "bc0ecc2e93fdd2142de2bb04192f8a0abe4d162ed2b72f114a4d22a10b203823",
+      "url": "https://poe2db.tw/tw/Secured_Leggings"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrInt2",
+        "Tags": "str_int_armour, maraketh_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "留め具付きのレギンス",
+      "requirements": "装備条件： レベル 16, 14 筋力, 14 知性",
+      "properties": [
+        "アーマー: 41",
+        "エナジーシールド: 15"
+      ],
+      "className": "靴",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr02.webp",
+      "sha256": "8a0fa0a568401ae3d085c472ec384cf98172c2d7f363f35a6427133eda9c5443",
+      "url": "https://poe2db.tw/jp/Secured_Leggings"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrInt2",
+        "Tags": "str_int_armour, maraketh_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Botines con broches",
+      "requirements": "Requiere:  Nivel 16, 14 Fue, 14 Int",
+      "properties": [
+        "Armadura: 41",
+        "Escudo de energía: 15"
+      ],
+      "className": "Botas",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr02.webp",
+      "sha256": "3b3cade6aa0a1705714d353b4fd2dfc891b5f60b737fa8a09cfbc29ff59452a5",
+      "url": "https://poe2db.tw/sp/Secured_Leggings"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrInt2",
+        "Tags": "str_int_armour, maraketh_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Меховые сапоги",
+      "requirements": "Требуется:  Уровень 16, 14 Сила, 14 Инт.",
+      "properties": [
+        "Броня: 41",
+        "Энергетический щит: 15"
+      ],
+      "className": "Сапоги",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr02.webp",
+      "sha256": "e22a6ab992bf5da695f447b9a18eb7c934fbb679d52cbabab01e18e108fc4fa1",
+      "url": "https://poe2db.tw/ru/Secured_Leggings"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrInt2",
+        "Tags": "str_int_armour, maraketh_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Secured Leggings",
+      "requirements": "ต้องการ:  เลเวล 16, 14 Str, 14 Int",
+      "properties": [
+        "ค่าเกราะ: 41",
+        "โล่พลังงาน: 15"
+      ],
+      "className": "รองเท้า",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr02.webp",
+      "sha256": "e28b3baef27b308ac6bc634ecf4ffb7298ea7f8b1d376d85574e4b51fa765c3b",
+      "url": "https://poe2db.tw/th/Secured_Leggings"
+    }
+  },
+  "reviewedPool": "faithful",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/boots/faithful-leggings/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/faithful-leggings/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "b27067a47a84428f3705b85fe430747a447bf04e1f283a713c969674be93adb2",
+  "verifiedOrdinaryRows": 135,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Boots_str_int",
+    "sha256": "ac05a95242b5de5e4614f85440438077cae15c003833b25f23aa670bc85be2bc",
+    "normalRows": 135,
+    "allModifierRows": 446,
+    "irrelevantBaseTags": [
+      "maraketh_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_int_armour",
+    "maraketh_basetype",
+    "boots",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, boots",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Boots"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "Metadata/Items/Armours/BodyArmours/FourBodyInt10",
+  "sourceRef": "src3106",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "mystic-raiment",
+    "slug": "Mystic_Raiment",
+    "archetype": "int",
+    "family": "body",
+    "sourceSha256": "4fbedeb45dde96c6a921fc0220cbb1be081c3401fdad70dc6120dbf230b98ea6",
+    "sourceTags": [
+      "int_armour",
+      "karui_basetype",
+      "body_armour",
+      "armour"
+    ],
+    "requiredLevel": 49,
+    "strength": 0,
+    "intelligence": 78,
+    "maximumQuality": 20,
+    "dexterity": 0,
+    "order": 283,
+    "armour": 0,
+    "evasion": 0,
+    "energyShield": 110,
+    "baseMovementSpeed": -0.03
+  }
+}

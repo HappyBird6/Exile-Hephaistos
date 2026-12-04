@@ -1,0 +1,247 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrInt6",
+        "Tags": "str_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Signet Cuffs",
+      "requirements": "Requires:  Level 65, 44 Str, 44 Int",
+      "properties": [
+        "Armour: 89",
+        "Energy Shield: 25"
+      ],
+      "className": "Gloves",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr01.webp",
+      "sha256": "b2059c892cd738043780a63f7184251ccc74ed34b1810810b3d1ccb0f4cc7631",
+      "url": "https://poe2db.tw/us/Signet_Cuffs"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrInt6",
+        "Tags": "str_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "인장 수갑",
+      "requirements": "요구 사항:  레벨 65, 44 힘, 44 지능",
+      "properties": [
+        "방어도: 89",
+        "에너지 보호막: 25"
+      ],
+      "className": "장갑",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr01.webp",
+      "sha256": "42d75fc5d4af912e8a1388dd2688db6b3109a8df07985aaf3979689b4b6bc366",
+      "url": "https://poe2db.tw/kr/Signet_Cuffs"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrInt6",
+        "Tags": "str_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "纹饰袖带",
+      "requirements": "需求：  等级 65, 44 力量, 44 智慧",
+      "properties": [
+        "护甲: 89",
+        "能量护盾: 25"
+      ],
+      "className": "手套",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr01.webp",
+      "sha256": "fb7636cfccbcd716f3c18a81ee18f8901f21a8c1eea4b90e4e64e1a4220514c6",
+      "url": "https://poe2db.tw/cn/Signet_Cuffs"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrInt6",
+        "Tags": "str_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "徽印腕帶",
+      "requirements": "需求:  等級 65, 44 力量, 44 智慧",
+      "properties": [
+        "護甲值: 89",
+        "能量護盾: 25"
+      ],
+      "className": "手套",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr01.webp",
+      "sha256": "3e99b1ea435527841b016c94a95427b439770b0e0af36b29fdb141eb20e2c60c",
+      "url": "https://poe2db.tw/tw/Signet_Cuffs"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrInt6",
+        "Tags": "str_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "印章のカフス",
+      "requirements": "装備条件： レベル 65, 44 筋力, 44 知性",
+      "properties": [
+        "アーマー: 89",
+        "エナジーシールド: 25"
+      ],
+      "className": "手袋",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr01.webp",
+      "sha256": "3ae5e4a3674d89527c76cf850d7b8094c04d9fb78381bb53c173bfe7cc6f26b0",
+      "url": "https://poe2db.tw/jp/Signet_Cuffs"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrInt6",
+        "Tags": "str_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Brazaletes sellados",
+      "requirements": "Requiere:  Nivel 65, 44 Fue, 44 Int",
+      "properties": [
+        "Armadura: 89",
+        "Escudo de energía: 25"
+      ],
+      "className": "Guantes",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr01.webp",
+      "sha256": "eb5d7e4a594475398324ef673b18e8f22512b8c9f0e6f30fd765d5b6dce813ff",
+      "url": "https://poe2db.tw/sp/Signet_Cuffs"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrInt6",
+        "Tags": "str_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Манжеты с печаткой",
+      "requirements": "Требуется:  Уровень 65, 44 Сила, 44 Инт.",
+      "properties": [
+        "Броня: 89",
+        "Энергетический щит: 25"
+      ],
+      "className": "Перчатки",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr01.webp",
+      "sha256": "dffeb86cf4c7a844ba0a68d9d956c6e493cbdde68ec7f035f206536881cf5a89",
+      "url": "https://poe2db.tw/ru/Signet_Cuffs"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrInt6",
+        "Tags": "str_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Signet Cuffs",
+      "requirements": "ต้องการ:  เลเวล 65, 44 Str, 44 Int",
+      "properties": [
+        "ค่าเกราะ: 89",
+        "โล่พลังงาน: 25"
+      ],
+      "className": "ถุงมือ",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr01.webp",
+      "sha256": "df654b371de48531fc97256726dfba3363e9aeb022aa2f9eba080f32b70d8046",
+      "url": "https://poe2db.tw/th/Signet_Cuffs"
+    }
+  },
+  "reviewedPool": "adherent",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/gloves/adherent-cuffs/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/adherent-cuffs/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "e110bf2602b83c23d5e298f9e9668aedb8cdcf1bbf40d05f414443789826c9bc",
+  "verifiedOrdinaryRows": 188,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Gloves_str_int",
+    "sha256": "2803760993327adc36608b91bac71316e7381c309aed648e2e6d2faec88dcd39",
+    "normalRows": 188,
+    "allModifierRows": 544,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_int_armour",
+    "gloves",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, gloves",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Gloves"
+  }
+}

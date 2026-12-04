@@ -1,0 +1,241 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDex6",
+        "Tags": "dex_armour, vaal_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDex06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Viper Cap",
+      "requirements": "Requires:  Level 38, 54 Dex",
+      "properties": [
+        "Evasion Rating: 179"
+      ],
+      "className": "Helmets",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex06.webp",
+      "sha256": "eb39c51bf7c2b7286c83b75b25f969b7b19b6b4478ffef2e63e7259469606ae2",
+      "url": "https://poe2db.tw/us/Viper_Cap"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDex6",
+        "Tags": "dex_armour, vaal_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDex06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "독사 모자",
+      "requirements": "요구 사항:  레벨 38, 54 민첩",
+      "properties": [
+        "회피: 179"
+      ],
+      "className": "투구",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex06.webp",
+      "sha256": "d88ce516581d6d8cbeaffe0b1056c7e3f8ce70a8d4631ab9dbb52bf515408f33",
+      "url": "https://poe2db.tw/kr/Viper_Cap"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDex6",
+        "Tags": "dex_armour, vaal_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDex06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "毒蝰帽",
+      "requirements": "需求：  等级 38, 54 敏捷",
+      "properties": [
+        "闪避值: 179"
+      ],
+      "className": "头盔",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex06.webp",
+      "sha256": "6e41fc47be7eb466fdb064341c337c93bc701df34b5149091e22f68235fbb5ba",
+      "url": "https://poe2db.tw/cn/Viper_Cap"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDex6",
+        "Tags": "dex_armour, vaal_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDex06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "毒蛇便帽",
+      "requirements": "需求:  等級 38, 54 敏捷",
+      "properties": [
+        "閃避值: 179"
+      ],
+      "className": "頭部",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex06.webp",
+      "sha256": "3dfcffd24410a4f18f7e80805dfc00bc7429e1d419a44021c0c14bdaae78feea",
+      "url": "https://poe2db.tw/tw/Viper_Cap"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDex6",
+        "Tags": "dex_armour, vaal_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDex06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "毒蛇の帽子",
+      "requirements": "装備条件： レベル 38, 54 器用さ",
+      "properties": [
+        "回避力: 179"
+      ],
+      "className": "兜",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex06.webp",
+      "sha256": "b774e593616e90e459e3afe3da23b156e4ccb310c28335f5f164ad5185366754",
+      "url": "https://poe2db.tw/jp/Viper_Cap"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDex6",
+        "Tags": "dex_armour, vaal_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDex06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Gorro de víbora",
+      "requirements": "Requiere:  Nivel 38, 54 Des",
+      "properties": [
+        "Evasión: 179"
+      ],
+      "className": "Cascos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex06.webp",
+      "sha256": "214e2b8f59137ce6b04f3726b17c9abc5784672ac975b8776d2885c245f44219",
+      "url": "https://poe2db.tw/sp/Viper_Cap"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDex6",
+        "Tags": "dex_armour, vaal_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDex06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Голова гадюки",
+      "requirements": "Требуется:  Уровень 38, 54 Ловк.",
+      "properties": [
+        "Уклонение: 179"
+      ],
+      "className": "Шлемы",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex06.webp",
+      "sha256": "60a9a761086aa36565b1043ea108681902099a9fbab9742caf8dd414ac4933f3",
+      "url": "https://poe2db.tw/ru/Viper_Cap"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDex6",
+        "Tags": "dex_armour, vaal_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDex06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Viper Cap",
+      "requirements": "ต้องการ:  เลเวล 38, 54 Dex",
+      "properties": [
+        "อัตราการหลบหลีก: 179"
+      ],
+      "className": "หมวก",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex06.webp",
+      "sha256": "80db00544ef96ad91c30c2ce7afa07489998dde6a3b2d69f82912ee9b4b65dde",
+      "url": "https://poe2db.tw/th/Viper_Cap"
+    }
+  },
+  "reviewedPool": "freebooter",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/helmets/freebooter-cap/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/freebooter-cap/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "bb949e6fbef77ed4246cea1812777fc0bc24f9e7fd8b78f5ca4840292d9351d7",
+  "verifiedOrdinaryRows": 137,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Helmets_dex",
+    "sha256": "ad0310d8518aecdc7888202f3426486793e6ece4b187882f308da30cc81b14ae",
+    "normalRows": 137,
+    "allModifierRows": 478,
+    "irrelevantBaseTags": [
+      "karui_basetype",
+      "vaal_basetype"
+    ]
+  },
+  "matchedTags": [
+    "dex_armour",
+    "vaal_basetype",
+    "helmet",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, helmet",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Helm"
+  }
+}

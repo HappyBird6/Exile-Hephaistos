@@ -1,0 +1,31 @@
+{
+  "id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt3",
+  "sourceRef": "src3280",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "spiral-wraps",
+    "slug": "Spiral_Wraps",
+    "archetype": "dex_int",
+    "family": "gloves",
+    "sourceSha256": "95484beae16c4cd79d1780615894e81eccdf559a5f6adb5ae4a091dcf1275519",
+    "sourceTags": [
+      "dex_int_armour",
+      "vaal_basetype",
+      "gloves",
+      "armour"
+    ],
+    "requiredLevel": 33,
+    "strength": 0,
+    "intelligence": 24,
+    "maximumQuality": 20,
+    "dexterity": 24,
+    "order": 457,
+    "armour": 0,
+    "evasion": 43,
+    "energyShield": 15
+  }
+}

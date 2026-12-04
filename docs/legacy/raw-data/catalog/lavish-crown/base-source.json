@@ -1,0 +1,247 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrInt7",
+        "Tags": "str_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Lavish Crown",
+      "requirements": "Requires:  Level 52, 41 Str, 41 Int",
+      "properties": [
+        "Armour: 146",
+        "Energy Shield: 42"
+      ],
+      "className": "Helmets",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr07.webp",
+      "sha256": "5037e3392a610b8d84903f9ee2ab066cc52bab282e44029b601b069d6ab1a244",
+      "url": "https://poe2db.tw/us/Lavish_Crown"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrInt7",
+        "Tags": "str_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "아낌없는 왕관",
+      "requirements": "요구 사항:  레벨 52, 41 힘, 41 지능",
+      "properties": [
+        "방어도: 146",
+        "에너지 보호막: 42"
+      ],
+      "className": "투구",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr07.webp",
+      "sha256": "fc019b88e913a313a61edb6f9306e07aa8a11e391070ca2188672bb4c84c6dfd",
+      "url": "https://poe2db.tw/kr/Lavish_Crown"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrInt7",
+        "Tags": "str_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "奢华王冠",
+      "requirements": "需求：  等级 52, 41 力量, 41 智慧",
+      "properties": [
+        "护甲: 146",
+        "能量护盾: 42"
+      ],
+      "className": "头盔",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr07.webp",
+      "sha256": "9d917049154c9a2fc9028f2d805092d3cde86788c2067c1e343eb1bc84a62cc1",
+      "url": "https://poe2db.tw/cn/Lavish_Crown"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrInt7",
+        "Tags": "str_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "奢華之冠",
+      "requirements": "需求:  等級 52, 41 力量, 41 智慧",
+      "properties": [
+        "護甲值: 146",
+        "能量護盾: 42"
+      ],
+      "className": "頭部",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr07.webp",
+      "sha256": "9b3268545fbe20256e17299d0716ae0220218e4468377569a0ab0839af8e15b9",
+      "url": "https://poe2db.tw/tw/Lavish_Crown"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrInt7",
+        "Tags": "str_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "豪華な冠",
+      "requirements": "装備条件： レベル 52, 41 筋力, 41 知性",
+      "properties": [
+        "アーマー: 146",
+        "エナジーシールド: 42"
+      ],
+      "className": "兜",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr07.webp",
+      "sha256": "8038f5e8f5d411ddb93f9f65f32c4e01e3336454ece5b9fef0ad2b957c54440e",
+      "url": "https://poe2db.tw/jp/Lavish_Crown"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrInt7",
+        "Tags": "str_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Corona lujosa",
+      "requirements": "Requiere:  Nivel 52, 41 Fue, 41 Int",
+      "properties": [
+        "Armadura: 146",
+        "Escudo de energía: 42"
+      ],
+      "className": "Cascos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr07.webp",
+      "sha256": "030017e94d42ceeb258fbbf51bb518610fef6c37d4fa6e5a71778f04d76e6a18",
+      "url": "https://poe2db.tw/sp/Lavish_Crown"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrInt7",
+        "Tags": "str_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Богатая корона",
+      "requirements": "Требуется:  Уровень 52, 41 Сила, 41 Инт.",
+      "properties": [
+        "Броня: 146",
+        "Энергетический щит: 42"
+      ],
+      "className": "Шлемы",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr07.webp",
+      "sha256": "18476264d2972001c899b817476be86399d15c484790ae120e2ed3b5e8b1d0cc",
+      "url": "https://poe2db.tw/ru/Lavish_Crown"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrInt7",
+        "Tags": "str_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Lavish Crown",
+      "requirements": "ต้องการ:  เลเวล 52, 41 Str, 41 Int",
+      "properties": [
+        "ค่าเกราะ: 146",
+        "โล่พลังงาน: 42"
+      ],
+      "className": "หมวก",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr07.webp",
+      "sha256": "c6835cd2688b426d74aaf410c65900c9333e453ad62bdff25f07bb794af4a0f7",
+      "url": "https://poe2db.tw/th/Lavish_Crown"
+    }
+  },
+  "reviewedPool": "cryptic",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/helmets/cryptic-crown/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/cryptic-crown/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "46a342f265fc10ad8a8fb2f41d087a76fb0b439a119f7498dee731b7204e460e",
+  "verifiedOrdinaryRows": 135,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Helmets_str_int",
+    "sha256": "84839588ba36931170db2451f5a199ef1b4e53cf8d7645432eaf7fdf0d091305",
+    "normalRows": 135,
+    "allModifierRows": 478,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_int_armour",
+    "helmet",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, helmet",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Helm"
+  }
+}

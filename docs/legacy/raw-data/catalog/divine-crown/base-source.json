@@ -1,0 +1,247 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrInt5Endgame",
+        "Tags": "str_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Divine Crown",
+      "requirements": "Requires:  Level 75, 59 Str, 59 Int",
+      "properties": [
+        "Armour: 197",
+        "Energy Shield: 55"
+      ],
+      "className": "Helmets",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr05.webp",
+      "sha256": "037998087a9511d186da88092f23098b7afbdf41b3c3d2c3d90b20c981e3b9b3",
+      "url": "https://poe2db.tw/us/Divine_Crown"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrInt5Endgame",
+        "Tags": "str_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "신성한 왕관",
+      "requirements": "요구 사항:  레벨 75, 59 힘, 59 지능",
+      "properties": [
+        "방어도: 197",
+        "에너지 보호막: 55"
+      ],
+      "className": "투구",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr05.webp",
+      "sha256": "1a177bbd13e303bb67e00adaf03f36f53df054bc03276924ab10e547fc09df8f",
+      "url": "https://poe2db.tw/kr/Divine_Crown"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrInt5Endgame",
+        "Tags": "str_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "神礼王冠",
+      "requirements": "需求：  等级 75, 59 力量, 59 智慧",
+      "properties": [
+        "护甲: 197",
+        "能量护盾: 55"
+      ],
+      "className": "头盔",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr05.webp",
+      "sha256": "dc035b74369298b994a2c3bfb1ea56aced616d4ebd1c0b4a60dbace878b11b78",
+      "url": "https://poe2db.tw/cn/Divine_Crown"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrInt5Endgame",
+        "Tags": "str_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "神聖之冠",
+      "requirements": "需求:  等級 75, 59 力量, 59 智慧",
+      "properties": [
+        "護甲值: 197",
+        "能量護盾: 55"
+      ],
+      "className": "頭部",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr05.webp",
+      "sha256": "7b0efd1a5b5fbfdb9363cba5599d067044a423bfe78a1aa7e63673742d31b110",
+      "url": "https://poe2db.tw/tw/Divine_Crown"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrInt5Endgame",
+        "Tags": "str_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "神の冠",
+      "requirements": "装備条件： レベル 75, 59 筋力, 59 知性",
+      "properties": [
+        "アーマー: 197",
+        "エナジーシールド: 55"
+      ],
+      "className": "兜",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr05.webp",
+      "sha256": "301fdbb080a297616324012d715c54dfb9c161c6d7c506d23488cc252be527ce",
+      "url": "https://poe2db.tw/jp/Divine_Crown"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrInt5Endgame",
+        "Tags": "str_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Corona divina",
+      "requirements": "Requiere:  Nivel 75, 59 Fue, 59 Int",
+      "properties": [
+        "Armadura: 197",
+        "Escudo de energía: 55"
+      ],
+      "className": "Cascos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr05.webp",
+      "sha256": "c29785c5d9c3a4913510c9a5ef1f74bba0a37b7291a5b3daa7a814781d41607a",
+      "url": "https://poe2db.tw/sp/Divine_Crown"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrInt5Endgame",
+        "Tags": "str_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Корона божества",
+      "requirements": "Требуется:  Уровень 75, 59 Сила, 59 Инт.",
+      "properties": [
+        "Броня: 197",
+        "Энергетический щит: 55"
+      ],
+      "className": "Шлемы",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr05.webp",
+      "sha256": "c6a657dd038b85ccbdc14969307b53d35bbdcee381be1f79ec3b0059df6c002c",
+      "url": "https://poe2db.tw/ru/Divine_Crown"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrInt5Endgame",
+        "Tags": "str_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Divine Crown",
+      "requirements": "ต้องการ:  เลเวล 75, 59 Str, 59 Int",
+      "properties": [
+        "ค่าเกราะ: 197",
+        "โล่พลังงาน: 55"
+      ],
+      "className": "หมวก",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr05.webp",
+      "sha256": "6a2485479a2273a11373423b604b8a5cce5f0851ee62d3d025ebd91c558c2a07",
+      "url": "https://poe2db.tw/th/Divine_Crown"
+    }
+  },
+  "reviewedPool": "cryptic",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/helmets/cryptic-crown/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/cryptic-crown/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "46a342f265fc10ad8a8fb2f41d087a76fb0b439a119f7498dee731b7204e460e",
+  "verifiedOrdinaryRows": 135,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Helmets_str_int",
+    "sha256": "84839588ba36931170db2451f5a199ef1b4e53cf8d7645432eaf7fdf0d091305",
+    "normalRows": 135,
+    "allModifierRows": 478,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_int_armour",
+    "helmet",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, helmet",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Helm"
+  }
+}

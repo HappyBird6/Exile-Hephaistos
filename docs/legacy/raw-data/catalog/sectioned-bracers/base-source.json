@@ -1,0 +1,241 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDex4",
+        "Tags": "dex_armour, maraketh_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDex04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Sectioned Bracers",
+      "requirements": "Requires:  Level 28, 36 Dex",
+      "properties": [
+        "Evasion Rating: 68"
+      ],
+      "className": "Gloves",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex04.webp",
+      "sha256": "4292af49b7206446879cd5c2263d25aca137a3625d0156fc670dc57f5a3272b9",
+      "url": "https://poe2db.tw/us/Sectioned_Bracers"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDex4",
+        "Tags": "dex_armour, maraketh_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDex04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "절개된 팔보호구",
+      "requirements": "요구 사항:  레벨 28, 36 민첩",
+      "properties": [
+        "회피: 68"
+      ],
+      "className": "장갑",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex04.webp",
+      "sha256": "9aa5b4227a04a04b88cd3d6ed33138c73363ee04e4831093d36d7abcb712b837",
+      "url": "https://poe2db.tw/kr/Sectioned_Bracers"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDex4",
+        "Tags": "dex_armour, maraketh_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDex04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "截片护腕",
+      "requirements": "需求：  等级 28, 36 敏捷",
+      "properties": [
+        "闪避值: 68"
+      ],
+      "className": "手套",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex04.webp",
+      "sha256": "51ca20d469e458f71aabc8bc2cb5a742521113061e1d98234b49ac56b8ae55bb",
+      "url": "https://poe2db.tw/cn/Sectioned_Bracers"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDex4",
+        "Tags": "dex_armour, maraketh_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDex04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "分段護腕",
+      "requirements": "需求:  等級 28, 36 敏捷",
+      "properties": [
+        "閃避值: 68"
+      ],
+      "className": "手套",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex04.webp",
+      "sha256": "9dc2a3328b39f8a81b24a1fa5539dc8fe8fe2c056f816ec2da3e8e7d0696c0f5",
+      "url": "https://poe2db.tw/tw/Sectioned_Bracers"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDex4",
+        "Tags": "dex_armour, maraketh_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDex04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "分割式の弓籠手",
+      "requirements": "装備条件： レベル 28, 36 器用さ",
+      "properties": [
+        "回避力: 68"
+      ],
+      "className": "手袋",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex04.webp",
+      "sha256": "fbcce7796b4c2df96e763ae0bea44d09bbc1efb355003893785a8007dcb35279",
+      "url": "https://poe2db.tw/jp/Sectioned_Bracers"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDex4",
+        "Tags": "dex_armour, maraketh_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDex04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Brazales divididos",
+      "requirements": "Requiere:  Nivel 28, 36 Des",
+      "properties": [
+        "Evasión: 68"
+      ],
+      "className": "Guantes",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex04.webp",
+      "sha256": "9bb15b1f13cfda3d87708954da49e15d5691b9794d6149edc3915c8b2f07aa64",
+      "url": "https://poe2db.tw/sp/Sectioned_Bracers"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDex4",
+        "Tags": "dex_armour, maraketh_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDex04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Сегментные наручи",
+      "requirements": "Требуется:  Уровень 28, 36 Ловк.",
+      "properties": [
+        "Уклонение: 68"
+      ],
+      "className": "Перчатки",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex04.webp",
+      "sha256": "5f6fd106217144748fcf74fa9d37e48318ce9326ddbfd842e3cf67122df49c32",
+      "url": "https://poe2db.tw/ru/Sectioned_Bracers"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDex4",
+        "Tags": "dex_armour, maraketh_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDex04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Sectioned Bracers",
+      "requirements": "ต้องการ:  เลเวล 28, 36 Dex",
+      "properties": [
+        "อัตราการหลบหลีก: 68"
+      ],
+      "className": "ถุงมือ",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex04.webp",
+      "sha256": "cf98e43895105afe1e0ab1a8b4ee048e9e32da7da83bf6244fce5cf54f8b09d5",
+      "url": "https://poe2db.tw/th/Sectioned_Bracers"
+    }
+  },
+  "reviewedPool": "polished",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/gloves/polished-bracers/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/polished-bracers/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "e59e634258870f572f2eee6fb2d87d04b14251d00deca3b4ae1b30ddec29e4af",
+  "verifiedOrdinaryRows": 174,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Gloves_dex",
+    "sha256": "269437f7bb0c05d4999a5b20f96a67344e10096e7d8ea5bc2a850961611f4b78",
+    "normalRows": 174,
+    "allModifierRows": 528,
+    "irrelevantBaseTags": [
+      "karui_basetype",
+      "maraketh_basetype"
+    ]
+  },
+  "matchedTags": [
+    "dex_armour",
+    "maraketh_basetype",
+    "gloves",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, gloves",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Gloves"
+  }
+}

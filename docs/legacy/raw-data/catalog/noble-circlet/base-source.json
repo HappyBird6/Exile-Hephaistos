@@ -1,0 +1,239 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetInt9",
+        "Tags": "int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Noble Circlet",
+      "requirements": "Requires:  Level 52, 74 Int",
+      "properties": [
+        "Energy Shield: 76"
+      ],
+      "className": "Helmets",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt01.webp",
+      "sha256": "61fef892f5537b0c8af7b9049905760edf1d372621f07df3156a4e044b229416",
+      "url": "https://poe2db.tw/us/Noble_Circlet"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetInt9",
+        "Tags": "int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "귀족 관",
+      "requirements": "요구 사항:  레벨 52, 74 지능",
+      "properties": [
+        "에너지 보호막: 76"
+      ],
+      "className": "투구",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt01.webp",
+      "sha256": "e1bf69d6ceec5298c8129d2e9db4b9e249d151e9cb45e25a2cbb515ed8b2e974",
+      "url": "https://poe2db.tw/kr/Noble_Circlet"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetInt9",
+        "Tags": "int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "贵族头冠",
+      "requirements": "需求：  等级 52, 74 智慧",
+      "properties": [
+        "能量护盾: 76"
+      ],
+      "className": "头盔",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt01.webp",
+      "sha256": "0a592a98d0486e38b08e384d52e093065a66768cecaba9d2a55837c1fb688c8c",
+      "url": "https://poe2db.tw/cn/Noble_Circlet"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetInt9",
+        "Tags": "int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "貴族頭環",
+      "requirements": "需求:  等級 52, 74 智慧",
+      "properties": [
+        "能量護盾: 76"
+      ],
+      "className": "頭部",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt01.webp",
+      "sha256": "58f48075bb9d35bae28354d7ab9f6453b5c85ec5b89f31efefcddfdf19a7bc9a",
+      "url": "https://poe2db.tw/tw/Noble_Circlet"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetInt9",
+        "Tags": "int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "貴族のサークレット",
+      "requirements": "装備条件： レベル 52, 74 知性",
+      "properties": [
+        "エナジーシールド: 76"
+      ],
+      "className": "兜",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt01.webp",
+      "sha256": "2cc9078096f8ff94ecbaf912c4ab21457fc1a21a124c7c335dc7ebf4275503c3",
+      "url": "https://poe2db.tw/jp/Noble_Circlet"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetInt9",
+        "Tags": "int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Diadema noble",
+      "requirements": "Requiere:  Nivel 52, 74 Int",
+      "properties": [
+        "Escudo de energía: 76"
+      ],
+      "className": "Cascos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt01.webp",
+      "sha256": "59ce6c4a17ec0ebe7d1b78d0e41cfe16ae625f3f564aaace2541fefb8f15ec79",
+      "url": "https://poe2db.tw/sp/Noble_Circlet"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetInt9",
+        "Tags": "int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Венец аристократа",
+      "requirements": "Требуется:  Уровень 52, 74 Инт.",
+      "properties": [
+        "Энергетический щит: 76"
+      ],
+      "className": "Шлемы",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt01.webp",
+      "sha256": "86ddd181f78d865ec43ae5cada9ea88f97f3cd2ce7d524d66428bce6deb42963",
+      "url": "https://poe2db.tw/ru/Noble_Circlet"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetInt9",
+        "Tags": "int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Noble Circlet",
+      "requirements": "ต้องการ:  เลเวล 52, 74 Int",
+      "properties": [
+        "โล่พลังงาน: 76"
+      ],
+      "className": "หมวก",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt01.webp",
+      "sha256": "5cb8021ccad0a270b54519103bd373dca22b0dde3f56feb5cd28f74bc03045c6",
+      "url": "https://poe2db.tw/th/Noble_Circlet"
+    }
+  },
+  "reviewedPool": "ancestral",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/helmets/ancestral-tiara/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/ancestral-tiara/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "8d79533c7da89993541c367fc0d0cd295c633dccae63baf528d648c80b1c58b3",
+  "verifiedOrdinaryRows": 125,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Helmets_int",
+    "sha256": "9e38d7f413649a866869704c640e1a097da522e7c9a6de36001ed348b99f51d0",
+    "normalRows": 125,
+    "allModifierRows": 465,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "int_armour",
+    "helmet",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, helmet",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Helm"
+  }
+}

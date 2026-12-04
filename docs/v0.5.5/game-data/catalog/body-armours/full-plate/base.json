@@ -1,0 +1,29 @@
+{
+  "id": "Metadata/Items/Armours/BodyArmours/FourBodyStr7",
+  "sourceRef": "src3477",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "full-plate",
+    "family": "body",
+    "slug": "Full_Plate",
+    "sourceSha256": "0ed8455e8c4df4564d3f3bb3c84cd9f8ea6fd4256b47dde0a2dd07524ee3d873",
+    "sourceTags": [
+      "str_armour",
+      "vaal_basetype",
+      "body_armour",
+      "armour"
+    ],
+    "requiredLevel": 33,
+    "strength": 54,
+    "maximumQuality": 20,
+    "order": 654,
+    "armour": 270,
+    "baseMovementSpeed": -0.05,
+    "dexterity": 0,
+    "intelligence": 0
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrDex3Endgame",
+        "Tags": "str_dex_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Fortress Sabatons",
+      "requirements": "Requires:  Level 75, 56 Str, 56 Dex",
+      "properties": [
+        "Armour: 147",
+        "Evasion Rating: 134"
+      ],
+      "className": "Boots",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03.webp",
+      "sha256": "268387664bc880d33ef12de5896f66256d8c328153e2765e83d114a745846cd2",
+      "url": "https://poe2db.tw/us/Fortress_Sabatons"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrDex3Endgame",
+        "Tags": "str_dex_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "요새 발 덮개",
+      "requirements": "요구 사항:  레벨 75, 56 힘, 56 민첩",
+      "properties": [
+        "방어도: 147",
+        "회피: 134"
+      ],
+      "className": "장화",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03.webp",
+      "sha256": "f287701682875d9308cd94f3aec32a46b2cd06d08f13b77fad641646eba57143",
+      "url": "https://poe2db.tw/kr/Fortress_Sabatons"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrDex3Endgame",
+        "Tags": "str_dex_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "要塞战靴",
+      "requirements": "需求：  等级 75, 56 力量, 56 敏捷",
+      "properties": [
+        "护甲: 147",
+        "闪避值: 134"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03.webp",
+      "sha256": "4ada96a384d43f8475b4dd23c054d5a576af6317455f3ecad31ecc1dc45d4d34",
+      "url": "https://poe2db.tw/cn/Fortress_Sabatons"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrDex3Endgame",
+        "Tags": "str_dex_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "要塞鎧靴",
+      "requirements": "需求:  等級 75, 56 力量, 56 敏捷",
+      "properties": [
+        "護甲值: 147",
+        "閃避值: 134"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03.webp",
+      "sha256": "6b95d7b639abb30d3cd32d7e61829a27a2bf50a73d77fa7dc4ed2551ef1b1135",
+      "url": "https://poe2db.tw/tw/Fortress_Sabatons"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrDex3Endgame",
+        "Tags": "str_dex_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "要塞のサバトン",
+      "requirements": "装備条件： レベル 75, 56 筋力, 56 器用さ",
+      "properties": [
+        "アーマー: 147",
+        "回避力: 134"
+      ],
+      "className": "靴",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03.webp",
+      "sha256": "39a4f1f2122df3fcd2b2368ee8048a2613abdbecd96c8197162725c292ab3fbb",
+      "url": "https://poe2db.tw/jp/Fortress_Sabatons"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrDex3Endgame",
+        "Tags": "str_dex_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Escarpes de fortaleza",
+      "requirements": "Requiere:  Nivel 75, 56 Fue, 56 Des",
+      "properties": [
+        "Armadura: 147",
+        "Evasión: 134"
+      ],
+      "className": "Botas",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03.webp",
+      "sha256": "00cf6e3f2cc48b7c0372a0febb3115843a2e7c37c2bdbf65a3fc9223593c95fb",
+      "url": "https://poe2db.tw/sp/Fortress_Sabatons"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrDex3Endgame",
+        "Tags": "str_dex_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Сабатоны оплота",
+      "requirements": "Требуется:  Уровень 75, 56 Сила, 56 Ловк.",
+      "properties": [
+        "Броня: 147",
+        "Уклонение: 134"
+      ],
+      "className": "Сапоги",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03.webp",
+      "sha256": "a74075f7dbb4c6ae05cc07c77e56f83c18cc6f28a885a33d4df1ca3d918f1258",
+      "url": "https://poe2db.tw/ru/Fortress_Sabatons"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrDex3Endgame",
+        "Tags": "str_dex_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Fortress Sabatons",
+      "requirements": "ต้องการ:  เลเวล 75, 56 Str, 56 Dex",
+      "properties": [
+        "ค่าเกราะ: 147",
+        "อัตราการหลบหลีก: 134"
+      ],
+      "className": "รองเท้า",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03.webp",
+      "sha256": "d9cf8a5f9ceccef5d3dd2eca971e84af1ac661710d68caeac8261b1b55088364",
+      "url": "https://poe2db.tw/th/Fortress_Sabatons"
+    }
+  },
+  "reviewedPool": "blacksteel-boots",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/boots/blacksteel-sabatons/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/blacksteel-sabatons/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "31fcd3e59846ed45a93910401c65970cfc4cf3374808cdd849d0a44a5fe038d2",
+  "verifiedOrdinaryRows": 139,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Boots_str_dex",
+    "sha256": "262cd6e5dd1924670c257286fa7dea5126f27898b4fe6ceac718089cb2c56bad",
+    "normalRows": 139,
+    "allModifierRows": 450,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_dex_armour",
+    "boots",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, boots",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Boots"
+  }
+}

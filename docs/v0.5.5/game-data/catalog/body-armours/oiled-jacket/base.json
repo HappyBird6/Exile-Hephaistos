@@ -1,0 +1,31 @@
+{
+  "id": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt2Cruel",
+  "sourceRef": "src3038",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "oiled-jacket",
+    "slug": "Oiled_Jacket",
+    "archetype": "dex_int",
+    "family": "body",
+    "sourceSha256": "af89b20214a69a9aedaca4693e1e0ab870fa2b3f7a9431c9b4a8af48b73b8517",
+    "sourceTags": [
+      "dex_int_armour",
+      "body_armour",
+      "armour"
+    ],
+    "requiredLevel": 48,
+    "strength": 0,
+    "intelligence": 43,
+    "maximumQuality": 20,
+    "dexterity": 43,
+    "order": 215,
+    "armour": 0,
+    "evasion": 187,
+    "energyShield": 60,
+    "baseMovementSpeed": -0.03
+  }
+}

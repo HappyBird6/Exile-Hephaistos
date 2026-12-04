@@ -1,0 +1,31 @@
+{
+  "id": "Metadata/Items/Armours/Helmets/FourHelmetInt5",
+  "sourceRef": "src3329",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "feathered-tiara",
+    "slug": "Feathered_Tiara",
+    "archetype": "int",
+    "family": "helmets",
+    "sourceSha256": "94bf5be5aeb0d3ae40927d6ca63bf90c3fa2628a22756d11fcc5a47ab399d4bc",
+    "sourceTags": [
+      "int_armour",
+      "vaal_basetype",
+      "helmet",
+      "armour"
+    ],
+    "requiredLevel": 33,
+    "strength": 0,
+    "intelligence": 48,
+    "maximumQuality": 20,
+    "dexterity": 0,
+    "order": 506,
+    "armour": 0,
+    "evasion": 0,
+    "energyShield": 54
+  }
+}

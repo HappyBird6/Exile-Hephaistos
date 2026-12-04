@@ -1,0 +1,249 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDexInt1",
+        "Tags": "dex_int_armour, ezomyte_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Frayed Shoes",
+      "requirements": "Requires:  Level 5, 7 Dex, 7 Int",
+      "properties": [
+        "Evasion Rating: 15",
+        "Energy Shield: 10"
+      ],
+      "className": "Boots",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01.webp",
+      "sha256": "fcfd02bcfc68d2df9c1bcb17647b08d0d86900fb679cc0708d3c162591cf07af",
+      "url": "https://poe2db.tw/us/Frayed_Shoes"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDexInt1",
+        "Tags": "dex_int_armour, ezomyte_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "흐트러진 신발",
+      "requirements": "요구 사항:  레벨 5, 7 민첩, 7 지능",
+      "properties": [
+        "회피: 15",
+        "에너지 보호막: 10"
+      ],
+      "className": "장화",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01.webp",
+      "sha256": "a45ad1d79e6d209f9764a748ad659b5c5ff2993bf756ef2c62caa47b78d59d39",
+      "url": "https://poe2db.tw/kr/Frayed_Shoes"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDexInt1",
+        "Tags": "dex_int_armour, ezomyte_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "磨损便鞋",
+      "requirements": "需求：  等级 5, 7 敏捷, 7 智慧",
+      "properties": [
+        "闪避值: 15",
+        "能量护盾: 10"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01.webp",
+      "sha256": "5d746a421e88657edc6a900519a2c4df487cd5a979caed182ceb12dc07eb3b53",
+      "url": "https://poe2db.tw/cn/Frayed_Shoes"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDexInt1",
+        "Tags": "dex_int_armour, ezomyte_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "磨損輕鞋",
+      "requirements": "需求:  等級 5, 7 敏捷, 7 智慧",
+      "properties": [
+        "閃避值: 15",
+        "能量護盾: 10"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01.webp",
+      "sha256": "90d66bcdf34d42ba568d1831790a84c5559a2187d832d1db61d7f97e9822f2dc",
+      "url": "https://poe2db.tw/tw/Frayed_Shoes"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDexInt1",
+        "Tags": "dex_int_armour, ezomyte_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "擦り切れた靴",
+      "requirements": "装備条件： レベル 5, 7 器用さ, 7 知性",
+      "properties": [
+        "回避力: 15",
+        "エナジーシールド: 10"
+      ],
+      "className": "靴",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01.webp",
+      "sha256": "4f6087cd5d17c49e54bdc30a097b99e7a129dec22ee62739b5c6a4ff23a6813d",
+      "url": "https://poe2db.tw/jp/Frayed_Shoes"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDexInt1",
+        "Tags": "dex_int_armour, ezomyte_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Zapatos raídos",
+      "requirements": "Requiere:  Nivel 5, 7 Des, 7 Int",
+      "properties": [
+        "Evasión: 15",
+        "Escudo de energía: 10"
+      ],
+      "className": "Botas",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01.webp",
+      "sha256": "bd259d545fec55fdd4dca4e5ab2394fede56bb80e64d52c159e859fd6beab719",
+      "url": "https://poe2db.tw/sp/Frayed_Shoes"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDexInt1",
+        "Tags": "dex_int_armour, ezomyte_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Потёртые ботинки",
+      "requirements": "Требуется:  Уровень 5, 7 Ловк., 7 Инт.",
+      "properties": [
+        "Уклонение: 15",
+        "Энергетический щит: 10"
+      ],
+      "className": "Сапоги",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01.webp",
+      "sha256": "bffc532d3a9e3163be8456f1574ec1779ea1176a9933040ebf51e99c1ce1eacd",
+      "url": "https://poe2db.tw/ru/Frayed_Shoes"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDexInt1",
+        "Tags": "dex_int_armour, ezomyte_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Frayed Shoes",
+      "requirements": "ต้องการ:  เลเวล 5, 7 Dex, 7 Int",
+      "properties": [
+        "อัตราการหลบหลีก: 15",
+        "โล่พลังงาน: 10"
+      ],
+      "className": "รองเท้า",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01.webp",
+      "sha256": "83c8cfb76468408ab437d77c319f96a8a75c1439dc554f63861ecccc1d591307",
+      "url": "https://poe2db.tw/th/Frayed_Shoes"
+    }
+  },
+  "reviewedPool": "daggerfoot",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/boots/daggerfoot-shoes/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/daggerfoot-shoes/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "5417848699bc6c1c95f81be66463008c27ce58ec5c9a1f0c9933c07102e6399b",
+  "verifiedOrdinaryRows": 135,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Boots_dex_int",
+    "sha256": "406a4d1feaaccd4e1ed257f666ce9acec7a3afdc16675ea47263fbd83a9efd1b",
+    "normalRows": 135,
+    "allModifierRows": 446,
+    "irrelevantBaseTags": [
+      "ezomyte_basetype",
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "dex_int_armour",
+    "ezomyte_basetype",
+    "boots",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, boots",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Boots"
+  }
+}

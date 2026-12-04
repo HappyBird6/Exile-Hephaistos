@@ -1,0 +1,32 @@
+{
+  "id": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt2",
+  "sourceRef": "src3124",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "waxed-jacket",
+    "slug": "Waxed_Jacket",
+    "archetype": "dex_int",
+    "family": "body",
+    "sourceSha256": "491d907ae9d7bec619db2a219c18f452ec574d2d61993634cc647d1bbe7b2e4c",
+    "sourceTags": [
+      "dex_int_armour",
+      "ezomyte_basetype",
+      "body_armour",
+      "armour"
+    ],
+    "requiredLevel": 11,
+    "strength": 0,
+    "intelligence": 13,
+    "maximumQuality": 20,
+    "dexterity": 13,
+    "order": 301,
+    "armour": 0,
+    "evasion": 53,
+    "energyShield": 25,
+    "baseMovementSpeed": -0.03
+  }
+}

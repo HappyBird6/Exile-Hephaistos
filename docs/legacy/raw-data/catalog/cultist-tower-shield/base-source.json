@@ -1,0 +1,288 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStr5Cruel",
+        "Tags": "str_armour, str_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Tower05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Cultist Tower Shield",
+      "requirements": "Requires:  Level 51, 73 Str",
+      "properties": [
+        "Block chance: 26%",
+        "Armour: 163",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "Shields",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower05.webp",
+      "sha256": "3f251985673007bc9be24e912e521ce5f3928eb0ea673bed706e1d13fb231379",
+      "url": "https://poe2db.tw/us/Cultist_Tower_Shield",
+      "fixedTraits": [
+        "Grants Skill: Raise Shield"
+      ]
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStr5Cruel",
+        "Tags": "str_armour, str_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Tower05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "광신자 거대 방패",
+      "requirements": "요구 사항:  레벨 51, 73 힘",
+      "properties": [
+        "막기 확률: 26%",
+        "방어도: 163",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "방패",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower05.webp",
+      "sha256": "63a2ca221afce77b810a4c2f70e1d76ca4dea4b3736a8051106d7c1fa1792578",
+      "url": "https://poe2db.tw/kr/Cultist_Tower_Shield",
+      "fixedTraits": [
+        "스킬 부여: 방패 들기"
+      ]
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStr5Cruel",
+        "Tags": "str_armour, str_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Tower05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "密会塔盾",
+      "requirements": "需求：  等级 51, 73 力量",
+      "properties": [
+        "格挡几率: 26%",
+        "护甲: 163",
+        "基础移动速度: -0.03"
+      ],
+      "className": "盾牌",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower05.webp",
+      "sha256": "0c29d3cf1f2821108817defac90308dbc777a90f47ccdff746c60cfbc9fc965d",
+      "url": "https://poe2db.tw/cn/Cultist_Tower_Shield",
+      "fixedTraits": [
+        "获得技能: 架盾"
+      ]
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStr5Cruel",
+        "Tags": "str_armour, str_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Tower05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "教徒塔盾",
+      "requirements": "需求:  等級 51, 73 力量",
+      "properties": [
+        "格擋機率: 26%",
+        "護甲值: 163",
+        "基礎移動速度: -0.03"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower05.webp",
+      "sha256": "b1fd628327316f9087264f746db631cd48ba2043391d296cd2e3363b1dfcbcf2",
+      "url": "https://poe2db.tw/tw/Cultist_Tower_Shield",
+      "fixedTraits": [
+        "賦予技能: 展開護盾"
+      ]
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStr5Cruel",
+        "Tags": "str_armour, str_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Tower05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "邪教徒のタワーシールド",
+      "requirements": "装備条件： レベル 51, 73 筋力",
+      "properties": [
+        "ブロック率: 26%",
+        "アーマー: 163",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower05.webp",
+      "sha256": "37e4b3c238e4b5d78693d480592197f52a71a55ec472055980560f2110d022cb",
+      "url": "https://poe2db.tw/jp/Cultist_Tower_Shield",
+      "fixedTraits": [
+        "スキルを付与: レイズシールド"
+      ]
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStr5Cruel",
+        "Tags": "str_armour, str_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Tower05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Escudo torre de cultista",
+      "requirements": "Requiere:  Nivel 51, 73 Fue",
+      "properties": [
+        "Probabilidad de bloqueo: 26%",
+        "Armadura: 163",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "Escudos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower05.webp",
+      "sha256": "9ec0a82b6def0f86ade91a3f0892e8635d0856c5137589c13a9183d6cbf590f3",
+      "url": "https://poe2db.tw/sp/Cultist_Tower_Shield",
+      "fixedTraits": [
+        "Otorga la habilidad: Levantar escudo"
+      ]
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStr5Cruel",
+        "Tags": "str_armour, str_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Tower05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Культовый ростовой щит",
+      "requirements": "Требуется:  Уровень 51, 73 Сила",
+      "properties": [
+        "Шанс блока: 26%",
+        "Броня: 163",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "Щиты",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower05.webp",
+      "sha256": "0177c23ccbf5983ac0b74b878f8e816462076a5b3a564b21b9cfa019f537107d",
+      "url": "https://poe2db.tw/ru/Cultist_Tower_Shield",
+      "fixedTraits": [
+        "Дарует умение: Поднять щит"
+      ]
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStr5Cruel",
+        "Tags": "str_armour, str_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Tower05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Cultist Tower Shield",
+      "requirements": "ต้องการ:  เลเวล 51, 73 Str",
+      "properties": [
+        "โอกาสบล็อค: 26%",
+        "ค่าเกราะ: 163",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "โล่",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower05.webp",
+      "sha256": "0fc6c94a15339adc305e12e7c78fa41ca1ff726c44e021846ddf8ab2d5597468",
+      "url": "https://poe2db.tw/th/Cultist_Tower_Shield",
+      "fixedTraits": [
+        "ให้สกิล: {ยกโล่}"
+      ]
+    }
+  },
+  "reviewedPool": "tawhoan-tower-shield",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/shields/tawhoan-tower-shield/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/tawhoan-tower-shield/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "b82852746a43ff8fbf732417b181493b17c004c1dd435f09cb96e2418b440fcd",
+  "verifiedOrdinaryRows": 123,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Shields_str",
+    "sha256": "ad1bf6f1336ac98a878e9a34c0788aadca622fb3d4e00e780929d0f321091b36",
+    "normalRows": 123,
+    "allModifierRows": 375,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_armour",
+    "str_shield",
+    "shield",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, shield",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Offhand"
+  }
+}

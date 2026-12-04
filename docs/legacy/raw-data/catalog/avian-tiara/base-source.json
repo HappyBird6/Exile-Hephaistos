@@ -1,0 +1,239 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetInt2Cruel",
+        "Tags": "int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Avian Tiara",
+      "requirements": "Requires:  Level 48, 69 Int",
+      "properties": [
+        "Energy Shield: 71"
+      ],
+      "className": "Helmets",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt02.webp",
+      "sha256": "96b43e0359589cb3188f5cd604ed1853cbf053ef8f85837b6aeb1fa32688e02d",
+      "url": "https://poe2db.tw/us/Avian_Tiara"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetInt2Cruel",
+        "Tags": "int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "새의 티아라",
+      "requirements": "요구 사항:  레벨 48, 69 지능",
+      "properties": [
+        "에너지 보호막: 71"
+      ],
+      "className": "투구",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt02.webp",
+      "sha256": "c74c32bb248c57462a82bfb2d18d929a05c018dbcc981bbb923d2f3ede99dad0",
+      "url": "https://poe2db.tw/kr/Avian_Tiara"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetInt2Cruel",
+        "Tags": "int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "飞羽冠冕",
+      "requirements": "需求：  等级 48, 69 智慧",
+      "properties": [
+        "能量护盾: 71"
+      ],
+      "className": "头盔",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt02.webp",
+      "sha256": "e68d7aef8cbd60417f4647506cd8e6194d259028f0101036861083284a0a0dd6",
+      "url": "https://poe2db.tw/cn/Avian_Tiara"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetInt2Cruel",
+        "Tags": "int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "飛羽頭冠",
+      "requirements": "需求:  等級 48, 69 智慧",
+      "properties": [
+        "能量護盾: 71"
+      ],
+      "className": "頭部",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt02.webp",
+      "sha256": "7b34ee5e259ca37771436a054257eff8d8d0913ae51e2e035be62f8547dbf1f9",
+      "url": "https://poe2db.tw/tw/Avian_Tiara"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetInt2Cruel",
+        "Tags": "int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "鳥のティアラ",
+      "requirements": "装備条件： レベル 48, 69 知性",
+      "properties": [
+        "エナジーシールド: 71"
+      ],
+      "className": "兜",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt02.webp",
+      "sha256": "d8a5ec40aff9069b7b6149baf06c9d6b278020569b65cebbf7a58bbbc357641f",
+      "url": "https://poe2db.tw/jp/Avian_Tiara"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetInt2Cruel",
+        "Tags": "int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Tiara aviar",
+      "requirements": "Requiere:  Nivel 48, 69 Int",
+      "properties": [
+        "Escudo de energía: 71"
+      ],
+      "className": "Cascos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt02.webp",
+      "sha256": "ca6d3547596016e8892f92e267670944a18e6c39ef63982a8de9d0d2bce2f114",
+      "url": "https://poe2db.tw/sp/Avian_Tiara"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetInt2Cruel",
+        "Tags": "int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Тиара из перьев",
+      "requirements": "Требуется:  Уровень 48, 69 Инт.",
+      "properties": [
+        "Энергетический щит: 71"
+      ],
+      "className": "Шлемы",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt02.webp",
+      "sha256": "83660abb9c79425308bc309c9818e96e37d2368442dd3eb82361028579942924",
+      "url": "https://poe2db.tw/ru/Avian_Tiara"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetInt2Cruel",
+        "Tags": "int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Avian Tiara",
+      "requirements": "ต้องการ:  เลเวล 48, 69 Int",
+      "properties": [
+        "โล่พลังงาน: 71"
+      ],
+      "className": "หมวก",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt02.webp",
+      "sha256": "cfbababf40789e3fc0ed0be6c4ba1f3ca318a0a09dc79aed0b424d1ab460b4e6",
+      "url": "https://poe2db.tw/th/Avian_Tiara"
+    }
+  },
+  "reviewedPool": "ancestral",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/helmets/ancestral-tiara/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/ancestral-tiara/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "8d79533c7da89993541c367fc0d0cd295c633dccae63baf528d648c80b1c58b3",
+  "verifiedOrdinaryRows": 125,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Helmets_int",
+    "sha256": "9e38d7f413649a866869704c640e1a097da522e7c9a6de36001ed348b99f51d0",
+    "normalRows": 125,
+    "allModifierRows": 465,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "int_armour",
+    "helmet",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, helmet",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Helm"
+  }
+}

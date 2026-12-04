@@ -1,0 +1,241 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDex3",
+        "Tags": "dex_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Lace Hood",
+      "requirements": "Requires:  Level 16, 25 Dex",
+      "properties": [
+        "Evasion Rating: 84"
+      ],
+      "className": "Helmets",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex03.webp",
+      "sha256": "1ea46b71e8af31373499e6267343bfcd1cc848fb91303cf8fa7dfe388c947b3f",
+      "url": "https://poe2db.tw/us/Lace_Hood"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDex3",
+        "Tags": "dex_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "레이스 두건",
+      "requirements": "요구 사항:  레벨 16, 25 민첩",
+      "properties": [
+        "회피: 84"
+      ],
+      "className": "투구",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex03.webp",
+      "sha256": "0512f75d5d366939655dbd49ebe499353e47932350f83bf0cba1c2e1f6ce8880",
+      "url": "https://poe2db.tw/kr/Lace_Hood"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDex3",
+        "Tags": "dex_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "花边兜帽",
+      "requirements": "需求：  等级 16, 25 敏捷",
+      "properties": [
+        "闪避值: 84"
+      ],
+      "className": "头盔",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex03.webp",
+      "sha256": "c8f8be38f2b752b7fb03660abb826982a2583be95a5f15b9634e83772e71e9b8",
+      "url": "https://poe2db.tw/cn/Lace_Hood"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDex3",
+        "Tags": "dex_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "綁帶兜帽",
+      "requirements": "需求:  等級 16, 25 敏捷",
+      "properties": [
+        "閃避值: 84"
+      ],
+      "className": "頭部",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex03.webp",
+      "sha256": "8ff499603171af3e4a49c2aba54972068720ad2a9cf96947abfd15a38c993b05",
+      "url": "https://poe2db.tw/tw/Lace_Hood"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDex3",
+        "Tags": "dex_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "レースのフード",
+      "requirements": "装備条件： レベル 16, 25 器用さ",
+      "properties": [
+        "回避力: 84"
+      ],
+      "className": "兜",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex03.webp",
+      "sha256": "89753e44966f82a2cffef5286d1ede31fda6801732a2fb00d9889eb80f060c17",
+      "url": "https://poe2db.tw/jp/Lace_Hood"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDex3",
+        "Tags": "dex_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Capucha de tela",
+      "requirements": "Requiere:  Nivel 16, 25 Des",
+      "properties": [
+        "Evasión: 84"
+      ],
+      "className": "Cascos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex03.webp",
+      "sha256": "f9ba452b6c2ea1b08156021433ff16623fb531c3ba06b9766ed06a6f2a6230f7",
+      "url": "https://poe2db.tw/sp/Lace_Hood"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDex3",
+        "Tags": "dex_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Вышитый капюшон",
+      "requirements": "Требуется:  Уровень 16, 25 Ловк.",
+      "properties": [
+        "Уклонение: 84"
+      ],
+      "className": "Шлемы",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex03.webp",
+      "sha256": "6c8079cfc69129701bcfb1b83c01532428e31cf15ccba058a835a26566ba6a9a",
+      "url": "https://poe2db.tw/ru/Lace_Hood"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDex3",
+        "Tags": "dex_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Lace Hood",
+      "requirements": "ต้องการ:  เลเวล 16, 25 Dex",
+      "properties": [
+        "อัตราการหลบหลีก: 84"
+      ],
+      "className": "หมวก",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDex03.webp",
+      "sha256": "5999c3563b276624fa8f156eb6edf2a97fe80a396b52bf790fb37320189f6818",
+      "url": "https://poe2db.tw/th/Lace_Hood"
+    }
+  },
+  "reviewedPool": "freebooter",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/helmets/freebooter-cap/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/freebooter-cap/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "bb949e6fbef77ed4246cea1812777fc0bc24f9e7fd8b78f5ca4840292d9351d7",
+  "verifiedOrdinaryRows": 137,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Helmets_dex",
+    "sha256": "ad0310d8518aecdc7888202f3426486793e6ece4b187882f308da30cc81b14ae",
+    "normalRows": 137,
+    "allModifierRows": 478,
+    "irrelevantBaseTags": [
+      "karui_basetype",
+      "maraketh_basetype"
+    ]
+  },
+  "matchedTags": [
+    "dex_armour",
+    "maraketh_basetype",
+    "helmet",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, helmet",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Helm"
+  }
+}

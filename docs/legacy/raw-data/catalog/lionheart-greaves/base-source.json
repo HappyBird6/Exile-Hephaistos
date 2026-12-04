@@ -1,0 +1,239 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStr3Cruel",
+        "Tags": "str_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Lionheart Greaves",
+      "requirements": "Requires:  Level 51, 68 Str",
+      "properties": [
+        "Armour: 195"
+      ],
+      "className": "Boots",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr03.webp",
+      "sha256": "b1e4516699c73f1985d11ec56ffd46ee9299d4d7082c056d1de62a6269cded8d",
+      "url": "https://poe2db.tw/us/Lionheart_Greaves"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStr3Cruel",
+        "Tags": "str_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "사자심장 각반",
+      "requirements": "요구 사항:  레벨 51, 68 힘",
+      "properties": [
+        "방어도: 195"
+      ],
+      "className": "장화",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr03.webp",
+      "sha256": "c2839a5ce6c280784604605504e6a45b674ba1b5304c13f8e9f0f10f94942961",
+      "url": "https://poe2db.tw/kr/Lionheart_Greaves"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStr3Cruel",
+        "Tags": "str_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "狮心胫甲",
+      "requirements": "需求：  等级 51, 68 力量",
+      "properties": [
+        "护甲: 195"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr03.webp",
+      "sha256": "5caeefcdb1eacf0194a60dc05a9482a74fee5eb1d31f7ef8491941004d612c87",
+      "url": "https://poe2db.tw/cn/Lionheart_Greaves"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStr3Cruel",
+        "Tags": "str_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "獅心脛甲",
+      "requirements": "需求:  等級 51, 68 力量",
+      "properties": [
+        "護甲值: 195"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr03.webp",
+      "sha256": "e80e28224f0df985b132307da379be06ce82510772dc804cd68866b33ce64deb",
+      "url": "https://poe2db.tw/tw/Lionheart_Greaves"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStr3Cruel",
+        "Tags": "str_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "ライオンハートグリーヴ",
+      "requirements": "装備条件： レベル 51, 68 筋力",
+      "properties": [
+        "アーマー: 195"
+      ],
+      "className": "靴",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr03.webp",
+      "sha256": "eec1ba9b3ebbf29e500e43b335544f791a46832182b55932f2b146318dd09685",
+      "url": "https://poe2db.tw/jp/Lionheart_Greaves"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStr3Cruel",
+        "Tags": "str_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Grebas de corazón de león",
+      "requirements": "Requiere:  Nivel 51, 68 Fue",
+      "properties": [
+        "Armadura: 195"
+      ],
+      "className": "Botas",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr03.webp",
+      "sha256": "abcc91bb0364c9ac39fdd8d192b4aa3efe7b0e328f56ab38842359447c46c7d5",
+      "url": "https://poe2db.tw/sp/Lionheart_Greaves"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStr3Cruel",
+        "Tags": "str_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Поножи львиного сердца",
+      "requirements": "Требуется:  Уровень 51, 68 Сила",
+      "properties": [
+        "Броня: 195"
+      ],
+      "className": "Сапоги",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr03.webp",
+      "sha256": "612ae6851d27892903f2572832ff893ab4e30eac87637e91def4a123aa1d052a",
+      "url": "https://poe2db.tw/ru/Lionheart_Greaves"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStr3Cruel",
+        "Tags": "str_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Lionheart Greaves",
+      "requirements": "ต้องการ:  เลเวล 51, 68 Str",
+      "properties": [
+        "ค่าเกราะ: 195"
+      ],
+      "className": "รองเท้า",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr03.webp",
+      "sha256": "9b6063839c5b99a9311b24a4b54a75e8070711c70ca4555ad5988dd39b20ba01",
+      "url": "https://poe2db.tw/th/Lionheart_Greaves"
+    }
+  },
+  "reviewedPool": "tasalian",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/boots/tasalian-greaves/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/tasalian-greaves/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "4134882173311e2cd7f9e74a011fdd18a96f100654474cb27bdb5bfaac94d8a7",
+  "verifiedOrdinaryRows": 129,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Boots_str",
+    "sha256": "31f1d1022c5016b94c156fe5e1072dbeff0a375ac5ff3497061d15878fcd7ca3",
+    "normalRows": 129,
+    "allModifierRows": 440,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_armour",
+    "boots",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, boots",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Boots"
+  }
+}

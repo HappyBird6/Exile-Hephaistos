@@ -1,0 +1,249 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDexInt4",
+        "Tags": "dex_int_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Veiled Mask",
+      "requirements": "Requires:  Level 28, 23 Dex, 23 Int",
+      "properties": [
+        "Evasion Rating: 75",
+        "Energy Shield: 27"
+      ],
+      "className": "Helmets",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt04.webp",
+      "sha256": "13147f409e919b5a3dec6de07b81ab5ab8137ebfd80f576ec9e447e6a6a8af1f",
+      "url": "https://poe2db.tw/us/Veiled_Mask"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDexInt4",
+        "Tags": "dex_int_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "장막 가면",
+      "requirements": "요구 사항:  레벨 28, 23 민첩, 23 지능",
+      "properties": [
+        "회피: 75",
+        "에너지 보호막: 27"
+      ],
+      "className": "투구",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt04.webp",
+      "sha256": "eadf1afb43e98c11a8feccb3fb333e790f66f10b2355f639dab6c38cc4e7c0ad",
+      "url": "https://poe2db.tw/kr/Veiled_Mask"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDexInt4",
+        "Tags": "dex_int_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "蒙纱之面",
+      "requirements": "需求：  等级 28, 23 敏捷, 23 智慧",
+      "properties": [
+        "闪避值: 75",
+        "能量护盾: 27"
+      ],
+      "className": "头盔",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt04.webp",
+      "sha256": "6ade8c19a4ed0e50f2ba918b9a5a34bdedc787bcf081bab0449ab73c7f7f82cb",
+      "url": "https://poe2db.tw/cn/Veiled_Mask"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDexInt4",
+        "Tags": "dex_int_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "隱匿之面",
+      "requirements": "需求:  等級 28, 23 敏捷, 23 智慧",
+      "properties": [
+        "閃避值: 75",
+        "能量護盾: 27"
+      ],
+      "className": "頭部",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt04.webp",
+      "sha256": "cae7978ff1497f2559aed65d52c722480ca8bc5501ba72340654ecc4113145b0",
+      "url": "https://poe2db.tw/tw/Veiled_Mask"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDexInt4",
+        "Tags": "dex_int_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "ベール付きの仮面",
+      "requirements": "装備条件： レベル 28, 23 器用さ, 23 知性",
+      "properties": [
+        "回避力: 75",
+        "エナジーシールド: 27"
+      ],
+      "className": "兜",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt04.webp",
+      "sha256": "412fe5a78095d3fbd49e70da828154ce4d74ef04468d0285fa660c5cf68eabdd",
+      "url": "https://poe2db.tw/jp/Veiled_Mask"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDexInt4",
+        "Tags": "dex_int_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Máscara con velo",
+      "requirements": "Requiere:  Nivel 28, 23 Des, 23 Int",
+      "properties": [
+        "Evasión: 75",
+        "Escudo de energía: 27"
+      ],
+      "className": "Cascos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt04.webp",
+      "sha256": "da129418288472a6c1ee8b3c14fa39dc7b36d4add2172b89d195beb456fd0553",
+      "url": "https://poe2db.tw/sp/Veiled_Mask"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDexInt4",
+        "Tags": "dex_int_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Маска с вуалью",
+      "requirements": "Требуется:  Уровень 28, 23 Ловк., 23 Инт.",
+      "properties": [
+        "Уклонение: 75",
+        "Энергетический щит: 27"
+      ],
+      "className": "Шлемы",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt04.webp",
+      "sha256": "a803a32a475cde181ccfc6ac914498547cc9ef20cf59d7484679755ff68ed5b6",
+      "url": "https://poe2db.tw/ru/Veiled_Mask"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDexInt4",
+        "Tags": "dex_int_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Veiled Mask",
+      "requirements": "ต้องการ:  เลเวล 28, 23 Dex, 23 Int",
+      "properties": [
+        "อัตราการหลบหลีก: 75",
+        "โล่พลังงาน: 27"
+      ],
+      "className": "หมวก",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt04.webp",
+      "sha256": "ee379074014a72f983b02ff43844453aff5509e779c19c3a03ba1f1e929047c1",
+      "url": "https://poe2db.tw/th/Veiled_Mask"
+    }
+  },
+  "reviewedPool": "grinning",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/helmets/grinning-mask/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/grinning-mask/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "3a16ef7f3b0bab1b93c85b1ac223a8b118e8561c999c0467d2050af4b0720a08",
+  "verifiedOrdinaryRows": 135,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Helmets_dex_int",
+    "sha256": "db277fa783c99a2074f66670113f38edb16453a554642fda7d67e46eb70a0a1b",
+    "normalRows": 135,
+    "allModifierRows": 477,
+    "irrelevantBaseTags": [
+      "karui_basetype",
+      "maraketh_basetype"
+    ]
+  },
+  "matchedTags": [
+    "dex_int_armour",
+    "maraketh_basetype",
+    "helmet",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, helmet",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Helm"
+  }
+}

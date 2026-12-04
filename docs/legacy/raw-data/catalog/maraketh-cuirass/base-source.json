@@ -1,0 +1,232 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStr5",
+        "Tags": "str_armour, maraketh_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Maraketh Cuirass",
+      "requirements": "Requires:  Level 20, 34 Str",
+      "properties": [
+        "Armour: 178",
+        "Base Movement Speed: -0.05"
+      ],
+      "className": "Body Armours",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr05.webp",
+      "sha256": "3c00d53cf4757404ed5b81b78138186705c47cbc202ac70d282032302e85ab88",
+      "url": "https://poe2db.tw/us/Maraketh_Cuirass"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStr5",
+        "Tags": "str_armour, maraketh_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "마라케스 흉갑",
+      "requirements": "요구 사항:  레벨 20, 34 힘",
+      "properties": [
+        "방어도: 178",
+        "Base Movement Speed: -0.05"
+      ],
+      "className": "갑옷",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr05.webp",
+      "sha256": "8d01c215329196e75ece519ea165967570b1406e9f8cb67d29239da9d7529db6",
+      "url": "https://poe2db.tw/kr/Maraketh_Cuirass"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStr5",
+        "Tags": "str_armour, maraketh_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "马拉克斯胸甲",
+      "requirements": "需求：  等级 20, 34 力量",
+      "properties": [
+        "护甲: 178",
+        "基础移动速度: -0.05"
+      ],
+      "className": "护甲",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr05.webp",
+      "sha256": "b4a867c167cf6177385a19f1780698f5add892d9c6ead89afe65b015f1d6a02a",
+      "url": "https://poe2db.tw/cn/Maraketh_Cuirass"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStr5",
+        "Tags": "str_armour, maraketh_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "馬拉克斯胸甲",
+      "requirements": "需求:  等級 20, 34 力量",
+      "properties": [
+        "護甲值: 178",
+        "基礎移動速度: -0.05"
+      ],
+      "className": "胸甲",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr05.webp",
+      "sha256": "19bd12d6815c87d58c0b88ddc396c3714a722050738ca3d50781d624fdfa8bc9",
+      "url": "https://poe2db.tw/tw/Maraketh_Cuirass"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStr5",
+        "Tags": "str_armour, maraketh_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "マラケスの胴鎧",
+      "requirements": "装備条件： レベル 20, 34 筋力",
+      "properties": [
+        "アーマー: 178",
+        "Base Movement Speed: -0.05"
+      ],
+      "className": "鎧",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr05.webp",
+      "sha256": "c989b31d0aac374270dd995689386bdeb300bc3190f9cb7d49856bf73a308d33",
+      "url": "https://poe2db.tw/jp/Maraketh_Cuirass"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStr5",
+        "Tags": "str_armour, maraketh_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Coraza maraketh",
+      "requirements": "Requiere:  Nivel 20, 34 Fue",
+      "properties": [
+        "Armadura: 178",
+        "Base Movement Speed: -0.05"
+      ],
+      "className": "Armaduras corporales",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr05.webp",
+      "sha256": "d9f89d8a3070b03bcf523173d05c449328d75fd41efd186660d9ed0135ca6ca1",
+      "url": "https://poe2db.tw/sp/Maraketh_Cuirass"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStr5",
+        "Tags": "str_armour, maraketh_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Маракетская кираса",
+      "requirements": "Требуется:  Уровень 20, 34 Сила",
+      "properties": [
+        "Броня: 178",
+        "Base Movement Speed: -0.05"
+      ],
+      "className": "Нательные доспехи",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr05.webp",
+      "sha256": "88a30098049686855c4d6df49a8c97824b5353bd2fda4e18707c21ca12417dcb",
+      "url": "https://poe2db.tw/ru/Maraketh_Cuirass"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStr5",
+        "Tags": "str_armour, maraketh_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Maraketh Cuirass",
+      "requirements": "ต้องการ:  เลเวล 20, 34 Str",
+      "properties": [
+        "ค่าเกราะ: 178",
+        "Base Movement Speed: -0.05"
+      ],
+      "className": "เสื้อเกราะ",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr05.webp",
+      "sha256": "cbf4a73b23ccc00091065287eeebcd0faac100a6b3b0639c3e3ff2fc5060406b",
+      "url": "https://poe2db.tw/th/Maraketh_Cuirass"
+    }
+  },
+  "reviewedPool": "soldier",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/body-armours/rusted-cuirass/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/rusted-cuirass/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "53e93866ed46009e84750e4c8e79ea200667e55749993668ecede92308cde466",
+  "verifiedOrdinaryRows": 144,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Body_Armours_str",
+    "sha256": "7442714da0c841088eb10e7296d47bbc78580f8784b4a83f7ef61a8e6db83c62",
+    "normalRows": 144,
+    "allModifierRows": 463,
+    "irrelevantBaseTags": [
+      "maraketh_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_armour",
+    "maraketh_basetype",
+    "body_armour",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, body_armour",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100",
+    "Mods.inventory_type": "BodyArmour"
+  }
+}

@@ -1,0 +1,241 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetInt4",
+        "Tags": "int_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Chain Tiara",
+      "requirements": "Requires:  Level 26, 38 Int",
+      "properties": [
+        "Energy Shield: 47"
+      ],
+      "className": "Helmets",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt04.webp",
+      "sha256": "c26a7b2d922ca7f8d79d85f4219a76d5c3cf7dd02b568ad54c3f1840ddf3148c",
+      "url": "https://poe2db.tw/us/Chain_Tiara"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetInt4",
+        "Tags": "int_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "사슬 티아라",
+      "requirements": "요구 사항:  레벨 26, 38 지능",
+      "properties": [
+        "에너지 보호막: 47"
+      ],
+      "className": "투구",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt04.webp",
+      "sha256": "73ba389368f2462933f966eb7184c8708466b761266a0a896eed37e32f901ebe",
+      "url": "https://poe2db.tw/kr/Chain_Tiara"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetInt4",
+        "Tags": "int_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "锁链冠冕",
+      "requirements": "需求：  等级 26, 38 智慧",
+      "properties": [
+        "能量护盾: 47"
+      ],
+      "className": "头盔",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt04.webp",
+      "sha256": "5dcfdf0c2f334343e73b287008e4853c7d7324ef1449dc023c3e3d7696993ac2",
+      "url": "https://poe2db.tw/cn/Chain_Tiara"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetInt4",
+        "Tags": "int_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "鎖鍊頭冠",
+      "requirements": "需求:  等級 26, 38 智慧",
+      "properties": [
+        "能量護盾: 47"
+      ],
+      "className": "頭部",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt04.webp",
+      "sha256": "aac7c9249320545f962884d05d5d7b2f7326080cef83842ee11837524edf1d7f",
+      "url": "https://poe2db.tw/tw/Chain_Tiara"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetInt4",
+        "Tags": "int_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "鎖のティアラ",
+      "requirements": "装備条件： レベル 26, 38 知性",
+      "properties": [
+        "エナジーシールド: 47"
+      ],
+      "className": "兜",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt04.webp",
+      "sha256": "d96d29a7e920b2b639fc84872b1ee17f78cf8f3960da4b30ad8e0001352afc51",
+      "url": "https://poe2db.tw/jp/Chain_Tiara"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetInt4",
+        "Tags": "int_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Tiara de cadena",
+      "requirements": "Requiere:  Nivel 26, 38 Int",
+      "properties": [
+        "Escudo de energía: 47"
+      ],
+      "className": "Cascos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt04.webp",
+      "sha256": "3127851d61642c205187c0ce28405c29d03b9fbe11899448dc0dcbf1e0aa66d9",
+      "url": "https://poe2db.tw/sp/Chain_Tiara"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetInt4",
+        "Tags": "int_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Цепная тиара",
+      "requirements": "Требуется:  Уровень 26, 38 Инт.",
+      "properties": [
+        "Энергетический щит: 47"
+      ],
+      "className": "Шлемы",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt04.webp",
+      "sha256": "9b6732e59f2a0d0699d938a8e812d279d2f9b69588890bd2db9f6fcf814b0df8",
+      "url": "https://poe2db.tw/ru/Chain_Tiara"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetInt4",
+        "Tags": "int_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Chain Tiara",
+      "requirements": "ต้องการ:  เลเวล 26, 38 Int",
+      "properties": [
+        "โล่พลังงาน: 47"
+      ],
+      "className": "หมวก",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt04.webp",
+      "sha256": "134b3e2a3aa4516016db118853d953b001663ddc0dbed6ce0ca022da768debed",
+      "url": "https://poe2db.tw/th/Chain_Tiara"
+    }
+  },
+  "reviewedPool": "ancestral",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/helmets/ancestral-tiara/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/ancestral-tiara/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "8d79533c7da89993541c367fc0d0cd295c633dccae63baf528d648c80b1c58b3",
+  "verifiedOrdinaryRows": 125,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Helmets_int",
+    "sha256": "9e38d7f413649a866869704c640e1a097da522e7c9a6de36001ed348b99f51d0",
+    "normalRows": 125,
+    "allModifierRows": 465,
+    "irrelevantBaseTags": [
+      "karui_basetype",
+      "maraketh_basetype"
+    ]
+  },
+  "matchedTags": [
+    "int_armour",
+    "maraketh_basetype",
+    "helmet",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, helmet",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Helm"
+  }
+}

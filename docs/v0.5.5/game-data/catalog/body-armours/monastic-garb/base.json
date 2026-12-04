@@ -1,0 +1,31 @@
+{
+  "id": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt10",
+  "sourceRef": "src3012",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "monastic-garb",
+    "slug": "Monastic_Garb",
+    "archetype": "dex_int",
+    "family": "body",
+    "sourceSha256": "a9c9db75b4050b22f004426861ad34ef7eebec48a4d3959ca8a252e1f38d5d95",
+    "sourceTags": [
+      "dex_int_armour",
+      "body_armour",
+      "armour"
+    ],
+    "requiredLevel": 56,
+    "strength": 0,
+    "intelligence": 50,
+    "maximumQuality": 20,
+    "dexterity": 50,
+    "order": 189,
+    "armour": 0,
+    "evasion": 216,
+    "energyShield": 67,
+    "baseMovementSpeed": -0.03
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyInt10",
+        "Tags": "int_armour, karui_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt10",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Mystic Raiment",
+      "requirements": "Requires:  Level 49, 78 Int",
+      "properties": [
+        "Energy Shield: 110",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "Body Armours",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt10.webp",
+      "sha256": "4fbedeb45dde96c6a921fc0220cbb1be081c3401fdad70dc6120dbf230b98ea6",
+      "url": "https://poe2db.tw/us/Mystic_Raiment"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyInt10",
+        "Tags": "int_armour, karui_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt10",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "신비한 의복",
+      "requirements": "요구 사항:  레벨 49, 78 지능",
+      "properties": [
+        "에너지 보호막: 110",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "갑옷",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt10.webp",
+      "sha256": "8306bc920c8345a703e1cc875b7e1d6ec8c32cc428fc54981739e067ab987a59",
+      "url": "https://poe2db.tw/kr/Mystic_Raiment"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyInt10",
+        "Tags": "int_armour, karui_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt10",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "密士之衣",
+      "requirements": "需求：  等级 49, 78 智慧",
+      "properties": [
+        "能量护盾: 110",
+        "基础移动速度: -0.03"
+      ],
+      "className": "护甲",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt10.webp",
+      "sha256": "55a4540ea80f1b256c42c2b31991f0e06421dad8f63c46456b8515a755b8e5c8",
+      "url": "https://poe2db.tw/cn/Mystic_Raiment"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyInt10",
+        "Tags": "int_armour, karui_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt10",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "神秘之衣",
+      "requirements": "需求:  等級 49, 78 智慧",
+      "properties": [
+        "能量護盾: 110",
+        "基礎移動速度: -0.03"
+      ],
+      "className": "胸甲",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt10.webp",
+      "sha256": "a2d22c53043c074c2d595479faba8892ce3ca17f3e2423a87c7c7f30b7d152b8",
+      "url": "https://poe2db.tw/tw/Mystic_Raiment"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyInt10",
+        "Tags": "int_armour, karui_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt10",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "神秘の装束",
+      "requirements": "装備条件： レベル 49, 78 知性",
+      "properties": [
+        "エナジーシールド: 110",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "鎧",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt10.webp",
+      "sha256": "944408d0e465200e08604957033fcc2c5f092cf6e54e597608b108044eaf8525",
+      "url": "https://poe2db.tw/jp/Mystic_Raiment"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyInt10",
+        "Tags": "int_armour, karui_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt10",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Atuendo místico",
+      "requirements": "Requiere:  Nivel 49, 78 Int",
+      "properties": [
+        "Escudo de energía: 110",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "Armaduras corporales",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt10.webp",
+      "sha256": "477d52c365e77d472e2c20ba3d970866846677132db2d2d9ea1bbc4dabd75ef9",
+      "url": "https://poe2db.tw/sp/Mystic_Raiment"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyInt10",
+        "Tags": "int_armour, karui_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt10",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Наряд мистика",
+      "requirements": "Требуется:  Уровень 49, 78 Инт.",
+      "properties": [
+        "Энергетический щит: 110",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "Нательные доспехи",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt10.webp",
+      "sha256": "800ddf100ab70606d46ac78c7ef00f7d0763263d8af32a872e4c8ace89fdeb46",
+      "url": "https://poe2db.tw/ru/Mystic_Raiment"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyInt10",
+        "Tags": "int_armour, karui_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt10",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Mystic Raiment",
+      "requirements": "ต้องการ:  เลเวล 49, 78 Int",
+      "properties": [
+        "โล่พลังงาน: 110",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "เสื้อเกราะ",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyInt10.webp",
+      "sha256": "be86df598e02ddd2fe8e3768267f56b3c048839a2da17bf4870bb8be0bc55d95",
+      "url": "https://poe2db.tw/th/Mystic_Raiment"
+    }
+  },
+  "reviewedPool": "vile",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/body-armours/vile-robe/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/vile-robe/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "107b5fd987dec2a9dcd42bb7ed1d2d1ac7c5b0e226a32aede4f0a98e3ee98769",
+  "verifiedOrdinaryRows": 141,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Body_Armours_int",
+    "sha256": "58f244567ae2042b802cd6c1ef00e6e024ec1359a6fe388adf91ebd25851e40f",
+    "normalRows": 141,
+    "allModifierRows": 461,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "int_armour",
+    "karui_basetype",
+    "body_armour",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, body_armour",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100",
+    "Mods.inventory_type": "BodyArmour"
+  }
+}

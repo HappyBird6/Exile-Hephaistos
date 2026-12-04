@@ -1,0 +1,239 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDex5Cruel",
+        "Tags": "dex_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Spiked Bracers",
+      "requirements": "Requires:  Level 59, 73 Dex",
+      "properties": [
+        "Evasion Rating: 135"
+      ],
+      "className": "Gloves",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex05.webp",
+      "sha256": "59c250bc814b44bea0cd31ff80256f7941389561c27ec69ed5a333693611b8e8",
+      "url": "https://poe2db.tw/us/Spiked_Bracers"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDex5Cruel",
+        "Tags": "dex_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "가시 팔보호구",
+      "requirements": "요구 사항:  레벨 59, 73 민첩",
+      "properties": [
+        "회피: 135"
+      ],
+      "className": "장갑",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex05.webp",
+      "sha256": "53fc644676ef152aabe6f7575ac7898bcfb4a8814b307cff93aa79037f9d6dbc",
+      "url": "https://poe2db.tw/kr/Spiked_Bracers"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDex5Cruel",
+        "Tags": "dex_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "尖刺护腕",
+      "requirements": "需求：  等级 59, 73 敏捷",
+      "properties": [
+        "闪避值: 135"
+      ],
+      "className": "手套",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex05.webp",
+      "sha256": "da03cef4e0a1147f77292748f8d12e1438ebe57de4f278e3728d178ca6f8bccb",
+      "url": "https://poe2db.tw/cn/Spiked_Bracers"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDex5Cruel",
+        "Tags": "dex_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "尖刺護腕",
+      "requirements": "需求:  等級 59, 73 敏捷",
+      "properties": [
+        "閃避值: 135"
+      ],
+      "className": "手套",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex05.webp",
+      "sha256": "e636f01cae6012fc87b511311fd8877ca1c7fcbcd8a4285dc1fbf4ee5de76843",
+      "url": "https://poe2db.tw/tw/Spiked_Bracers"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDex5Cruel",
+        "Tags": "dex_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "スパイク付きの弓籠手",
+      "requirements": "装備条件： レベル 59, 73 器用さ",
+      "properties": [
+        "回避力: 135"
+      ],
+      "className": "手袋",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex05.webp",
+      "sha256": "ccb7ad02292aba970c9b3ad49cc562c626a52f5fe484155d122bf66fab8b3576",
+      "url": "https://poe2db.tw/jp/Spiked_Bracers"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDex5Cruel",
+        "Tags": "dex_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Brazales con pinchos",
+      "requirements": "Requiere:  Nivel 59, 73 Des",
+      "properties": [
+        "Evasión: 135"
+      ],
+      "className": "Guantes",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex05.webp",
+      "sha256": "f70dd4bcf1fdfdaeed1f8cb4108dfc1fbf4f67b7b62a6b14d67486b3772f61ed",
+      "url": "https://poe2db.tw/sp/Spiked_Bracers"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDex5Cruel",
+        "Tags": "dex_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Шипастые наручи",
+      "requirements": "Требуется:  Уровень 59, 73 Ловк.",
+      "properties": [
+        "Уклонение: 135"
+      ],
+      "className": "Перчатки",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex05.webp",
+      "sha256": "3141147082ba69b4e05be9eb31f2812b6ca9e2bde05c8941e591a500dad35105",
+      "url": "https://poe2db.tw/ru/Spiked_Bracers"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDex5Cruel",
+        "Tags": "dex_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Spiked Bracers",
+      "requirements": "ต้องการ:  เลเวล 59, 73 Dex",
+      "properties": [
+        "อัตราการหลบหลีก: 135"
+      ],
+      "className": "ถุงมือ",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex05.webp",
+      "sha256": "c7ce8ac1f67b10abbc7919fe796c6c90df5ab81450c8b495f5dda6760a693614",
+      "url": "https://poe2db.tw/th/Spiked_Bracers"
+    }
+  },
+  "reviewedPool": "polished",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/gloves/polished-bracers/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/polished-bracers/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "e59e634258870f572f2eee6fb2d87d04b14251d00deca3b4ae1b30ddec29e4af",
+  "verifiedOrdinaryRows": 174,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Gloves_dex",
+    "sha256": "269437f7bb0c05d4999a5b20f96a67344e10096e7d8ea5bc2a850961611f4b78",
+    "normalRows": 174,
+    "allModifierRows": 528,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "dex_armour",
+    "gloves",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, gloves",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Gloves"
+  }
+}

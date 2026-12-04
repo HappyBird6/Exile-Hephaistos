@@ -1,0 +1,288 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStr12",
+        "Tags": "str_armour, str_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Tower01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Defiant Tower Shield",
+      "requirements": "Requires:  Level 58, 82 Str",
+      "properties": [
+        "Block chance: 26%",
+        "Armour: 183",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "Shields",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower01.webp",
+      "sha256": "a26cf9a0e3954a93369530f2708dcc8153ca9895d186bdfbd1acd2849956cf9e",
+      "url": "https://poe2db.tw/us/Defiant_Tower_Shield",
+      "fixedTraits": [
+        "Grants Skill: Raise Shield"
+      ]
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStr12",
+        "Tags": "str_armour, str_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Tower01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "저항 거대 방패",
+      "requirements": "요구 사항:  레벨 58, 82 힘",
+      "properties": [
+        "막기 확률: 26%",
+        "방어도: 183",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "방패",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower01.webp",
+      "sha256": "1a4e595c516f718a0cb0ee830331a336db5ea1389ae078008f9e31395ebaf018",
+      "url": "https://poe2db.tw/kr/Defiant_Tower_Shield",
+      "fixedTraits": [
+        "스킬 부여: 방패 들기"
+      ]
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStr12",
+        "Tags": "str_armour, str_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Tower01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "无畏塔盾",
+      "requirements": "需求：  等级 58, 82 力量",
+      "properties": [
+        "格挡几率: 26%",
+        "护甲: 183",
+        "基础移动速度: -0.03"
+      ],
+      "className": "盾牌",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower01.webp",
+      "sha256": "361801902fe58ec7ed885262c9c91a352f45f88bc5f42aee19ea2eb38704235b",
+      "url": "https://poe2db.tw/cn/Defiant_Tower_Shield",
+      "fixedTraits": [
+        "获得技能: 架盾"
+      ]
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStr12",
+        "Tags": "str_armour, str_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Tower01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "忤逆塔盾",
+      "requirements": "需求:  等級 58, 82 力量",
+      "properties": [
+        "格擋機率: 26%",
+        "護甲值: 183",
+        "基礎移動速度: -0.03"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower01.webp",
+      "sha256": "e915391a82c41eca120fa80c8cc24a07426c2fa40748217101226f7b32504f3c",
+      "url": "https://poe2db.tw/tw/Defiant_Tower_Shield",
+      "fixedTraits": [
+        "賦予技能: 展開護盾"
+      ]
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStr12",
+        "Tags": "str_armour, str_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Tower01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "反抗のタワーシールド",
+      "requirements": "装備条件： レベル 58, 82 筋力",
+      "properties": [
+        "ブロック率: 26%",
+        "アーマー: 183",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower01.webp",
+      "sha256": "c52f415610090d03ea7534b75fc2aa665881e25cdc3b595341bbe00755cc4379",
+      "url": "https://poe2db.tw/jp/Defiant_Tower_Shield",
+      "fixedTraits": [
+        "スキルを付与: レイズシールド"
+      ]
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStr12",
+        "Tags": "str_armour, str_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Tower01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Escudo torre desafiante",
+      "requirements": "Requiere:  Nivel 58, 82 Fue",
+      "properties": [
+        "Probabilidad de bloqueo: 26%",
+        "Armadura: 183",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "Escudos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower01.webp",
+      "sha256": "5ab4f76e54696659dda721e3d9bc31f6b9a2d17f48d4805b95ac01ca5f2787e5",
+      "url": "https://poe2db.tw/sp/Defiant_Tower_Shield",
+      "fixedTraits": [
+        "Otorga la habilidad: Levantar escudo"
+      ]
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStr12",
+        "Tags": "str_armour, str_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Tower01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Непокорный ростовой щит",
+      "requirements": "Требуется:  Уровень 58, 82 Сила",
+      "properties": [
+        "Шанс блока: 26%",
+        "Броня: 183",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "Щиты",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower01.webp",
+      "sha256": "602d4f6d3b05034b27370bfba9006346741acb7ee286014e7f482012ad5059a9",
+      "url": "https://poe2db.tw/ru/Defiant_Tower_Shield",
+      "fixedTraits": [
+        "Дарует умение: Поднять щит"
+      ]
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStr12",
+        "Tags": "str_armour, str_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Tower01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Defiant Tower Shield",
+      "requirements": "ต้องการ:  เลเวล 58, 82 Str",
+      "properties": [
+        "โอกาสบล็อค: 26%",
+        "ค่าเกราะ: 183",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "โล่",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower01.webp",
+      "sha256": "5371036ff2d75ad185881a158f18a71c2e4ea26bb1df45095626747667647028",
+      "url": "https://poe2db.tw/th/Defiant_Tower_Shield",
+      "fixedTraits": [
+        "ให้สกิล: {ยกโล่}"
+      ]
+    }
+  },
+  "reviewedPool": "tawhoan-tower-shield",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/shields/tawhoan-tower-shield/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/tawhoan-tower-shield/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "b82852746a43ff8fbf732417b181493b17c004c1dd435f09cb96e2418b440fcd",
+  "verifiedOrdinaryRows": 123,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Shields_str",
+    "sha256": "ad1bf6f1336ac98a878e9a34c0788aadca622fb3d4e00e780929d0f321091b36",
+    "normalRows": 123,
+    "allModifierRows": 375,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_armour",
+    "str_shield",
+    "shield",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, shield",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Offhand"
+  }
+}

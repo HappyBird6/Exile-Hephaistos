@@ -1,0 +1,281 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex7Cruel",
+        "Tags": "dex_armour, dex_shield, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Jingling Buckler",
+      "requirements": "Requires:  Level 59, 83 Dex",
+      "properties": [
+        "Block chance: 20%",
+        "Evasion Rating: 135"
+      ],
+      "className": "Bucklers",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler07.webp",
+      "sha256": "ab31d71e82fcdc7576ee38032c9074224bab77e866a912c25c18638a445fefed",
+      "url": "https://poe2db.tw/us/Jingling_Buckler",
+      "fixedTraits": [
+        "Grants Skill: Parry"
+      ]
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex7Cruel",
+        "Tags": "dex_armour, dex_shield, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "방울 버클러",
+      "requirements": "요구 사항:  레벨 59, 83 민첩",
+      "properties": [
+        "막기 확률: 20%",
+        "회피: 135"
+      ],
+      "className": "버클러",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler07.webp",
+      "sha256": "9bb0af090b16c7487bb9c35c095e62370bef19b0beab2bb4f984f993ea0a564f",
+      "url": "https://poe2db.tw/kr/Jingling_Buckler",
+      "fixedTraits": [
+        "스킬 부여: 흘려보내기"
+      ]
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex7Cruel",
+        "Tags": "dex_armour, dex_shield, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "铃鸣轻盾",
+      "requirements": "需求：  等级 59, 83 敏捷",
+      "properties": [
+        "格挡几率: 20%",
+        "闪避值: 135"
+      ],
+      "className": "轻盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler07.webp",
+      "sha256": "e96cbcd11f790131f0e123eae0612b4b7b2d066f042071dd7f15c8c5181e72c8",
+      "url": "https://poe2db.tw/cn/Jingling_Buckler",
+      "fixedTraits": [
+        "获得技能: 招架"
+      ]
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex7Cruel",
+        "Tags": "dex_armour, dex_shield, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "響聲輕盾",
+      "requirements": "需求:  等級 59, 83 敏捷",
+      "properties": [
+        "格擋機率: 20%",
+        "閃避值: 135"
+      ],
+      "className": "輕盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler07.webp",
+      "sha256": "159efa2ef19bf87048e8adb842aa24aa32f63ad84cb601550228198adecc9e1b",
+      "url": "https://poe2db.tw/tw/Jingling_Buckler",
+      "fixedTraits": [
+        "賦予技能: 招架"
+      ]
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex7Cruel",
+        "Tags": "dex_armour, dex_shield, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "鈴音のバックラー",
+      "requirements": "装備条件： レベル 59, 83 器用さ",
+      "properties": [
+        "ブロック率: 20%",
+        "回避力: 135"
+      ],
+      "className": "バックラー",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler07.webp",
+      "sha256": "8565362f6458e48f9575cf67d1fcab976a58dbf6f1390412d241d68ac42278cb",
+      "url": "https://poe2db.tw/jp/Jingling_Buckler",
+      "fixedTraits": [
+        "スキルを付与: パリィ"
+      ]
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex7Cruel",
+        "Tags": "dex_armour, dex_shield, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Broquel tintineante",
+      "requirements": "Requiere:  Nivel 59, 83 Des",
+      "properties": [
+        "Probabilidad de bloqueo: 20%",
+        "Evasión: 135"
+      ],
+      "className": "Broqueles",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler07.webp",
+      "sha256": "47fc1c9cfd892111091cc70d68dabe7faf3dcd79cc6472832f5c93074bc2809c",
+      "url": "https://poe2db.tw/sp/Jingling_Buckler",
+      "fixedTraits": [
+        "Otorga la habilidad: Parada"
+      ]
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex7Cruel",
+        "Tags": "dex_armour, dex_shield, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Звенящий баклер",
+      "requirements": "Требуется:  Уровень 59, 83 Ловк.",
+      "properties": [
+        "Шанс блока: 20%",
+        "Уклонение: 135"
+      ],
+      "className": "Баклеры",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler07.webp",
+      "sha256": "aec954875b2cbecdec2407dfad3162b5d4b3dad9d6e5626736193f95ccee4d5d",
+      "url": "https://poe2db.tw/ru/Jingling_Buckler",
+      "fixedTraits": [
+        "Дарует умение: Парирование"
+      ]
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex7Cruel",
+        "Tags": "dex_armour, dex_shield, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Jingling Buckler",
+      "requirements": "ต้องการ:  เลเวล 59, 83 Dex",
+      "properties": [
+        "โอกาสบล็อค: 20%",
+        "อัตราการหลบหลีก: 135"
+      ],
+      "className": "บัคเลอร์",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler07.webp",
+      "sha256": "8f846e0d334606351180eaa476e996e10e0fde2d9bff78b1a41bdf5f91ad1eb0",
+      "url": "https://poe2db.tw/th/Jingling_Buckler",
+      "fixedTraits": [
+        "ให้สกิล: {แพรี่}"
+      ]
+    }
+  },
+  "reviewedPool": "desert-buckler",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/bucklers/desert-buckler/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/desert-buckler/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "c07f4f3a80dac6b98aa78a33dc47da093157d607e54bfa1069148e07b42b2d0b",
+  "verifiedOrdinaryRows": 118,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Bucklers",
+    "sha256": "ef8512fc5053e61335b61d09f2964bf161bd681371c426d76d862347f6602227",
+    "normalRows": 118,
+    "allModifierRows": 357,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "dex_armour",
+    "dex_shield",
+    "buckler",
+    "shield",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, buckler, shield",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Offhand"
+  }
+}

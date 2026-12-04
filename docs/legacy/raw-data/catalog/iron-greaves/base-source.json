@@ -1,0 +1,241 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStr2",
+        "Tags": "str_armour, ezomyte_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Iron Greaves",
+      "requirements": "Requires:  Level 11, 17 Str",
+      "properties": [
+        "Armour: 57"
+      ],
+      "className": "Boots",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr02.webp",
+      "sha256": "fb2bf6aaf359ad8107d4b4bb4f06bfae75e3f77566b2388ffed1b8a34c2ba101",
+      "url": "https://poe2db.tw/us/Iron_Greaves"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStr2",
+        "Tags": "str_armour, ezomyte_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "철제 각반",
+      "requirements": "요구 사항:  레벨 11, 17 힘",
+      "properties": [
+        "방어도: 57"
+      ],
+      "className": "장화",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr02.webp",
+      "sha256": "8230b4d29fc9487f62708a265123d5b1469b9aefa7e89381d9916b9f7ee00f39",
+      "url": "https://poe2db.tw/kr/Iron_Greaves"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStr2",
+        "Tags": "str_armour, ezomyte_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "铁锻胫甲",
+      "requirements": "需求：  等级 11, 17 力量",
+      "properties": [
+        "护甲: 57"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr02.webp",
+      "sha256": "464d127a3cc40d34c3b9bd0a04f790024747635986e047ffebcb94d3eca37efb",
+      "url": "https://poe2db.tw/cn/Iron_Greaves"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStr2",
+        "Tags": "str_armour, ezomyte_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "鐵鍛脛甲",
+      "requirements": "需求:  等級 11, 17 力量",
+      "properties": [
+        "護甲值: 57"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr02.webp",
+      "sha256": "93886c4ec78503d48cc8bbc53e75c3b793c48fb7de511ce522a7033de735bfec",
+      "url": "https://poe2db.tw/tw/Iron_Greaves"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStr2",
+        "Tags": "str_armour, ezomyte_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "鉄のグリーヴ",
+      "requirements": "装備条件： レベル 11, 17 筋力",
+      "properties": [
+        "アーマー: 57"
+      ],
+      "className": "靴",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr02.webp",
+      "sha256": "f2ece03333b54d8707d08c5d269111e59439ad6382385c0223c51647be63170b",
+      "url": "https://poe2db.tw/jp/Iron_Greaves"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStr2",
+        "Tags": "str_armour, ezomyte_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Grebas de hierro",
+      "requirements": "Requiere:  Nivel 11, 17 Fue",
+      "properties": [
+        "Armadura: 57"
+      ],
+      "className": "Botas",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr02.webp",
+      "sha256": "68a5806436613d39fef7a11350683b04913da6e8d25abbf1efd49137f90a33a6",
+      "url": "https://poe2db.tw/sp/Iron_Greaves"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStr2",
+        "Tags": "str_armour, ezomyte_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Железные поножи",
+      "requirements": "Требуется:  Уровень 11, 17 Сила",
+      "properties": [
+        "Броня: 57"
+      ],
+      "className": "Сапоги",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr02.webp",
+      "sha256": "6681da44bbde6401219cdabc66f53a7c476ad953e8cfdf2d33775a777bdd9c84",
+      "url": "https://poe2db.tw/ru/Iron_Greaves"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStr2",
+        "Tags": "str_armour, ezomyte_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Iron Greaves",
+      "requirements": "ต้องการ:  เลเวล 11, 17 Str",
+      "properties": [
+        "ค่าเกราะ: 57"
+      ],
+      "className": "รองเท้า",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr02.webp",
+      "sha256": "bd0216f5d417b4515ce0f5e9c909a3b19230af54283acd8d096547c94274fb45",
+      "url": "https://poe2db.tw/th/Iron_Greaves"
+    }
+  },
+  "reviewedPool": "tasalian",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/boots/tasalian-greaves/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/tasalian-greaves/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "4134882173311e2cd7f9e74a011fdd18a96f100654474cb27bdb5bfaac94d8a7",
+  "verifiedOrdinaryRows": 129,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Boots_str",
+    "sha256": "31f1d1022c5016b94c156fe5e1072dbeff0a375ac5ff3497061d15878fcd7ca3",
+    "normalRows": 129,
+    "allModifierRows": 440,
+    "irrelevantBaseTags": [
+      "ezomyte_basetype",
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_armour",
+    "ezomyte_basetype",
+    "boots",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, boots",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Boots"
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex3Cruel",
+        "Tags": "str_dex_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Wanderer Armour",
+      "requirements": "Requires:  Level 51, 45 Str, 45 Dex",
+      "properties": [
+        "Armour: 218",
+        "Evasion Rating: 197",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "Body Armours",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex03.webp",
+      "sha256": "0de21b7f5d32cfb8e3959b0823bda30f2ee9412f62da37cf95a61518434fcbd3",
+      "url": "https://poe2db.tw/us/Wanderer_Armour"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex3Cruel",
+        "Tags": "str_dex_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "방랑자 방어구",
+      "requirements": "요구 사항:  레벨 51, 45 힘, 45 민첩",
+      "properties": [
+        "방어도: 218",
+        "회피: 197",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "갑옷",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex03.webp",
+      "sha256": "d84d2d41ab9e03f5fe0c6a245cebcb1d6b543681b90f8f836341a5b7c3464ff4",
+      "url": "https://poe2db.tw/kr/Wanderer_Armour"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex3Cruel",
+        "Tags": "str_dex_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "流浪者护甲",
+      "requirements": "需求：  等级 51, 45 力量, 45 敏捷",
+      "properties": [
+        "护甲: 218",
+        "闪避值: 197",
+        "基础移动速度: -0.04"
+      ],
+      "className": "护甲",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex03.webp",
+      "sha256": "1317c37b094696025006b7c718f464fcf70b542c8dc1152d4120d3dc11dae48a",
+      "url": "https://poe2db.tw/cn/Wanderer_Armour"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex3Cruel",
+        "Tags": "str_dex_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "漫遊者護甲",
+      "requirements": "需求:  等級 51, 45 力量, 45 敏捷",
+      "properties": [
+        "護甲值: 218",
+        "閃避值: 197",
+        "基礎移動速度: -0.04"
+      ],
+      "className": "胸甲",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex03.webp",
+      "sha256": "f6e597a5ca7bcf63ec948889e7abe81d18491707064f990da40c8fadd4640ec4",
+      "url": "https://poe2db.tw/tw/Wanderer_Armour"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex3Cruel",
+        "Tags": "str_dex_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "放浪者の鎧",
+      "requirements": "装備条件： レベル 51, 45 筋力, 45 器用さ",
+      "properties": [
+        "アーマー: 218",
+        "回避力: 197",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "鎧",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex03.webp",
+      "sha256": "0d43a98d8f02888f425ba944723fbe6c3b59c077606b87d6152052e623fda0e8",
+      "url": "https://poe2db.tw/jp/Wanderer_Armour"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex3Cruel",
+        "Tags": "str_dex_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Armadura de nómada",
+      "requirements": "Requiere:  Nivel 51, 45 Fue, 45 Des",
+      "properties": [
+        "Armadura: 218",
+        "Evasión: 197",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "Armaduras corporales",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex03.webp",
+      "sha256": "fbf76b5e2acc88bdeee156f6a5f1d8d11063d2c5fecb3f44c7292fa28379a77f",
+      "url": "https://poe2db.tw/sp/Wanderer_Armour"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex3Cruel",
+        "Tags": "str_dex_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Доспех странника",
+      "requirements": "Требуется:  Уровень 51, 45 Сила, 45 Ловк.",
+      "properties": [
+        "Броня: 218",
+        "Уклонение: 197",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "Нательные доспехи",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex03.webp",
+      "sha256": "ebe3ed817cb74b1431496b37c9182d8e79df2e8133399a604c2bb9e3239abb41",
+      "url": "https://poe2db.tw/ru/Wanderer_Armour"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex3Cruel",
+        "Tags": "str_dex_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Wanderer Armour",
+      "requirements": "ต้องการ:  เลเวล 51, 45 Str, 45 Dex",
+      "properties": [
+        "ค่าเกราะ: 218",
+        "อัตราการหลบหลีก: 197",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "เสื้อเกราะ",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex03.webp",
+      "sha256": "888c5df8045910a8c44458624a35d5843a6a25cbd74c19addce5f21ed1a1aa23",
+      "url": "https://poe2db.tw/th/Wanderer_Armour"
+    }
+  },
+  "reviewedPool": "death-mail",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/body-armours/death-mail/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/death-mail/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "c5d072f169682a74b66e4b04c1bd58e6059ef9652dd8964f022f540114a2c2b6",
+  "verifiedOrdinaryRows": 155,
+  "matchedTags": [
+    "str_dex_armour",
+    "body_armour",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, body_armour",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100",
+    "Mods.inventory_type": "BodyArmour"
+  }
+}

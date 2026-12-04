@@ -1,0 +1,241 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDex4",
+        "Tags": "dex_armour, maraketh_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDex04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Steeltoe Boots",
+      "requirements": "Requires:  Level 28, 39 Dex",
+      "properties": [
+        "Evasion Rating: 102"
+      ],
+      "className": "Boots",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex04.webp",
+      "sha256": "3c4e76f27a621d5424f275a77d5aef0abc67471613826de1d137e8aa69000505",
+      "url": "https://poe2db.tw/us/Steeltoe_Boots"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDex4",
+        "Tags": "dex_armour, maraketh_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDex04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "강철코 장화",
+      "requirements": "요구 사항:  레벨 28, 39 민첩",
+      "properties": [
+        "회피: 102"
+      ],
+      "className": "장화",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex04.webp",
+      "sha256": "b3c0e3dd3bad8fe5a1efd7089fabccd2fa285060726fa2285dbca0b5a0095f5a",
+      "url": "https://poe2db.tw/kr/Steeltoe_Boots"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDex4",
+        "Tags": "dex_armour, maraketh_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDex04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "钢趾靴",
+      "requirements": "需求：  等级 28, 39 敏捷",
+      "properties": [
+        "闪避值: 102"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex04.webp",
+      "sha256": "73b33e9742ce71f8917d945567aeb7139634a11d6faa1d733c092a5b47e927a7",
+      "url": "https://poe2db.tw/cn/Steeltoe_Boots"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDex4",
+        "Tags": "dex_armour, maraketh_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDex04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "鐵趾長靴",
+      "requirements": "需求:  等級 28, 39 敏捷",
+      "properties": [
+        "閃避值: 102"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex04.webp",
+      "sha256": "6c2a96dd0a33668c74ad7d6cd721ebd582979548e553dbb343b8c686776f3904",
+      "url": "https://poe2db.tw/tw/Steeltoe_Boots"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDex4",
+        "Tags": "dex_armour, maraketh_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDex04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "鋼製つま先ブーツ",
+      "requirements": "装備条件： レベル 28, 39 器用さ",
+      "properties": [
+        "回避力: 102"
+      ],
+      "className": "靴",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex04.webp",
+      "sha256": "7ef775613e3cd80aa163fa67b6d0a244427cf63e5d6a2e488100492109e4c03d",
+      "url": "https://poe2db.tw/jp/Steeltoe_Boots"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDex4",
+        "Tags": "dex_armour, maraketh_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDex04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Botas con tacón de acero",
+      "requirements": "Requiere:  Nivel 28, 39 Des",
+      "properties": [
+        "Evasión: 102"
+      ],
+      "className": "Botas",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex04.webp",
+      "sha256": "185b094a832483687e5cd9e479dd414e31785b6d1f9e0179ef63659779b408c2",
+      "url": "https://poe2db.tw/sp/Steeltoe_Boots"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDex4",
+        "Tags": "dex_armour, maraketh_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDex04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Сапоги со стальным носком",
+      "requirements": "Требуется:  Уровень 28, 39 Ловк.",
+      "properties": [
+        "Уклонение: 102"
+      ],
+      "className": "Сапоги",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex04.webp",
+      "sha256": "f969b28fd6f3ae7041f6a4072d5e50b5f47d6e1dc5a7f64453cb5cf901216670",
+      "url": "https://poe2db.tw/ru/Steeltoe_Boots"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDex4",
+        "Tags": "dex_armour, maraketh_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDex04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Steeltoe Boots",
+      "requirements": "ต้องการ:  เลเวล 28, 39 Dex",
+      "properties": [
+        "อัตราการหลบหลีก: 102"
+      ],
+      "className": "รองเท้า",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex04.webp",
+      "sha256": "50975c58f228493726bef94b479bd80ebed0cfc66b77f44a5ceb2bbc97b7026d",
+      "url": "https://poe2db.tw/th/Steeltoe_Boots"
+    }
+  },
+  "reviewedPool": "drakeskin",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/boots/drakeskin-boots/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/drakeskin-boots/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "3ff21d557f0daaeba3f0196595930a528c32e7834446e32ea471c53abbde7f65",
+  "verifiedOrdinaryRows": 129,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Boots_dex",
+    "sha256": "9d5b0a5ff672283926c3b95684ab21e42e2bf51b43684d0316b57f82676bb7c7",
+    "normalRows": 129,
+    "allModifierRows": 440,
+    "irrelevantBaseTags": [
+      "karui_basetype",
+      "maraketh_basetype"
+    ]
+  },
+  "matchedTags": [
+    "dex_armour",
+    "maraketh_basetype",
+    "boots",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, boots",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Boots"
+  }
+}

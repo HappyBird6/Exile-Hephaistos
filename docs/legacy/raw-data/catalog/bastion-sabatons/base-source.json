@@ -1,0 +1,247 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrDex3Cruel",
+        "Tags": "str_dex_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Bastion Sabatons",
+      "requirements": "Requires:  Level 59, 44 Str, 44 Dex",
+      "properties": [
+        "Armour: 123",
+        "Evasion Rating: 111"
+      ],
+      "className": "Boots",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03.webp",
+      "sha256": "f922ad38f968347d136058c599430bd86bccf2d592eda0577cb77c216cef5bb7",
+      "url": "https://poe2db.tw/us/Bastion_Sabatons"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrDex3Cruel",
+        "Tags": "str_dex_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "보루 발 덮개",
+      "requirements": "요구 사항:  레벨 59, 44 힘, 44 민첩",
+      "properties": [
+        "방어도: 123",
+        "회피: 111"
+      ],
+      "className": "장화",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03.webp",
+      "sha256": "915a06e2fd95fb1a08fe3c415fe4f9376803d7564e1842f297408b22505f9ad0",
+      "url": "https://poe2db.tw/kr/Bastion_Sabatons"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrDex3Cruel",
+        "Tags": "str_dex_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "坚城壁垒战靴",
+      "requirements": "需求：  等级 59, 44 力量, 44 敏捷",
+      "properties": [
+        "护甲: 123",
+        "闪避值: 111"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03.webp",
+      "sha256": "5aea480d13d980ed8c5474479bd8d3da73d473fcb0369135452c99ba719fcbbc",
+      "url": "https://poe2db.tw/cn/Bastion_Sabatons"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrDex3Cruel",
+        "Tags": "str_dex_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "堅堡鎧靴",
+      "requirements": "需求:  等級 59, 44 力量, 44 敏捷",
+      "properties": [
+        "護甲值: 123",
+        "閃避值: 111"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03.webp",
+      "sha256": "74c4fe5ee9815a5fa046e0e569136cefef3b22fb10a246536e26c607e3e5cc08",
+      "url": "https://poe2db.tw/tw/Bastion_Sabatons"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrDex3Cruel",
+        "Tags": "str_dex_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "要塞のサバトン",
+      "requirements": "装備条件： レベル 59, 44 筋力, 44 器用さ",
+      "properties": [
+        "アーマー: 123",
+        "回避力: 111"
+      ],
+      "className": "靴",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03.webp",
+      "sha256": "940049d0abca9196354c6773264bec29c85f95c35f01b45a8dd04cfe6322f6ed",
+      "url": "https://poe2db.tw/jp/Bastion_Sabatons"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrDex3Cruel",
+        "Tags": "str_dex_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Escarpes de bastión",
+      "requirements": "Requiere:  Nivel 59, 44 Fue, 44 Des",
+      "properties": [
+        "Armadura: 123",
+        "Evasión: 111"
+      ],
+      "className": "Botas",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03.webp",
+      "sha256": "c0a8a0bd176edccf184977fd3a2f73c4c886d43aa4a82fd85434b8b30af188f2",
+      "url": "https://poe2db.tw/sp/Bastion_Sabatons"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrDex3Cruel",
+        "Tags": "str_dex_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Сабатоны бастиона",
+      "requirements": "Требуется:  Уровень 59, 44 Сила, 44 Ловк.",
+      "properties": [
+        "Броня: 123",
+        "Уклонение: 111"
+      ],
+      "className": "Сапоги",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03.webp",
+      "sha256": "fdfacfc8bc1a13e65749633134a802a587cab0d7bf27129e62c9bf0f87664bca",
+      "url": "https://poe2db.tw/ru/Bastion_Sabatons"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrDex3Cruel",
+        "Tags": "str_dex_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Bastion Sabatons",
+      "requirements": "ต้องการ:  เลเวล 59, 44 Str, 44 Dex",
+      "properties": [
+        "ค่าเกราะ: 123",
+        "อัตราการหลบหลีก: 111"
+      ],
+      "className": "รองเท้า",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03.webp",
+      "sha256": "81e3f57f537ef2e734e616487e5e7e7a2df93ea79ef86d2fe94e93f16642a8a1",
+      "url": "https://poe2db.tw/th/Bastion_Sabatons"
+    }
+  },
+  "reviewedPool": "blacksteel-boots",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/boots/blacksteel-sabatons/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/blacksteel-sabatons/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "31fcd3e59846ed45a93910401c65970cfc4cf3374808cdd849d0a44a5fe038d2",
+  "verifiedOrdinaryRows": 139,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Boots_str_dex",
+    "sha256": "262cd6e5dd1924670c257286fa7dea5126f27898b4fe6ceac718089cb2c56bad",
+    "normalRows": 139,
+    "allModifierRows": 450,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_dex_armour",
+    "boots",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, boots",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Boots"
+  }
+}

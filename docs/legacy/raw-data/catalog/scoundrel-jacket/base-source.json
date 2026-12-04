@@ -1,0 +1,240 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt7",
+        "Tags": "dex_int_armour, karui_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Scoundrel Jacket",
+      "requirements": "Requires:  Level 45, 41 Dex, 41 Int",
+      "properties": [
+        "Evasion Rating: 176",
+        "Energy Shield: 57",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "Body Armours",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt07.webp",
+      "sha256": "ac172686b074197a879d95277743e2ba238a64ddc5d090052fca217feae3df2c",
+      "url": "https://poe2db.tw/us/Scoundrel_Jacket"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt7",
+        "Tags": "dex_int_armour, karui_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "불한당 재킷",
+      "requirements": "요구 사항:  레벨 45, 41 민첩, 41 지능",
+      "properties": [
+        "회피: 176",
+        "에너지 보호막: 57",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "갑옷",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt07.webp",
+      "sha256": "ca2d1036fab55c2afde7864b6cd47cf30d2cb745b3fcd14c30ecb4cf4f841161",
+      "url": "https://poe2db.tw/kr/Scoundrel_Jacket"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt7",
+        "Tags": "dex_int_armour, karui_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "流贼外衣",
+      "requirements": "需求：  等级 45, 41 敏捷, 41 智慧",
+      "properties": [
+        "闪避值: 176",
+        "能量护盾: 57",
+        "基础移动速度: -0.03"
+      ],
+      "className": "护甲",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt07.webp",
+      "sha256": "eb21235b6cc0ea2f5f1aecba8b52ee86d6b7c38b7d22c5d5e0aab7e567b2d58c",
+      "url": "https://poe2db.tw/cn/Scoundrel_Jacket"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt7",
+        "Tags": "dex_int_armour, karui_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "流氓外衣",
+      "requirements": "需求:  等級 45, 41 敏捷, 41 智慧",
+      "properties": [
+        "閃避值: 176",
+        "能量護盾: 57",
+        "基礎移動速度: -0.03"
+      ],
+      "className": "胸甲",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt07.webp",
+      "sha256": "e9a80c6d9af825664be0949d08ace9a4beec8847361cb3dc11359f90f29de8ab",
+      "url": "https://poe2db.tw/tw/Scoundrel_Jacket"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt7",
+        "Tags": "dex_int_armour, karui_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "ならず者のジャケット",
+      "requirements": "装備条件： レベル 45, 41 器用さ, 41 知性",
+      "properties": [
+        "回避力: 176",
+        "エナジーシールド: 57",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "鎧",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt07.webp",
+      "sha256": "cb4e9f002d9cae74dab186bd3b0434becd15d369d680287ed72c298487f1e433",
+      "url": "https://poe2db.tw/jp/Scoundrel_Jacket"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt7",
+        "Tags": "dex_int_armour, karui_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Chaqueta de bellaco",
+      "requirements": "Requiere:  Nivel 45, 41 Des, 41 Int",
+      "properties": [
+        "Evasión: 176",
+        "Escudo de energía: 57",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "Armaduras corporales",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt07.webp",
+      "sha256": "22d0e57750ea2c92d87f2544bfa71693fc1c510a1685d14ae1b74b0e68e1c77c",
+      "url": "https://poe2db.tw/sp/Scoundrel_Jacket"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt7",
+        "Tags": "dex_int_armour, karui_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Плащ пройдохи",
+      "requirements": "Требуется:  Уровень 45, 41 Ловк., 41 Инт.",
+      "properties": [
+        "Уклонение: 176",
+        "Энергетический щит: 57",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "Нательные доспехи",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt07.webp",
+      "sha256": "53142a607858354750b4feb0563f30cae769bc9e6822b100156f7bbf7dfc23f5",
+      "url": "https://poe2db.tw/ru/Scoundrel_Jacket"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt7",
+        "Tags": "dex_int_armour, karui_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Scoundrel Jacket",
+      "requirements": "ต้องการ:  เลเวล 45, 41 Dex, 41 Int",
+      "properties": [
+        "อัตราการหลบหลีก: 176",
+        "โล่พลังงาน: 57",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "เสื้อเกราะ",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt07.webp",
+      "sha256": "bc10c8d69ff6366d174f6086484fb3e1befad78bc9b438956d2c9571d2debdcb",
+      "url": "https://poe2db.tw/th/Scoundrel_Jacket"
+    }
+  },
+  "reviewedPool": "sleek",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/body-armours/sleek-jacket/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/sleek-jacket/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "b4121b81c69926d4ec2cd67a6b6ee0e6cb5d96df708ff677e2cd9ad20c1d3a22",
+  "verifiedOrdinaryRows": 152,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Body_Armours_dex_int",
+    "sha256": "afb1c50e2c7c33ea14db06cf602f7122d9c26a2a4ce11b6a7125474189174133",
+    "normalRows": 152,
+    "allModifierRows": 474,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "dex_int_armour",
+    "karui_basetype",
+    "body_armour",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, body_armour",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100",
+    "Mods.inventory_type": "BodyArmour"
+  }
+}

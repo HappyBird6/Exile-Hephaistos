@@ -1,0 +1,40 @@
+{
+  "id": "Metadata/Items/Armours/Shields/FourShieldStrInt2",
+  "sourceRef": "src3430",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "sigil-crest-shield",
+    "slug": "Sigil_Crest_Shield",
+    "family": "shields",
+    "sourceSha256": "fd7c3b96fb371c53f724c6b3e364ed9f42dce52e5d23d9ac4c76228f67ba8bd6",
+    "sourceTags": [
+      "str_int_armour",
+      "str_int_shield",
+      "ezomyte_basetype",
+      "shield",
+      "armour"
+    ],
+    "strength": 8,
+    "dexterity": 0,
+    "intelligence": 8,
+    "requiredLevel": 7,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "ordinarySocketMaximum": 1,
+    "classId": 26,
+    "grantedSkill": "Raise_Shield",
+    "order": 607,
+    "armour": 20,
+    "evasion": 0,
+    "energyShield": 9,
+    "blockChance": 25,
+    "baseMovementSpeed": -0.015
+  }
+}

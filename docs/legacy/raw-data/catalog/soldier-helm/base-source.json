@@ -1,0 +1,247 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrDex3Cruel",
+        "Tags": "str_dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Soldier Helm",
+      "requirements": "Requires:  Level 51, 40 Str, 40 Dex",
+      "properties": [
+        "Armour: 143",
+        "Evasion Rating: 129"
+      ],
+      "className": "Helmets",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex03.webp",
+      "sha256": "aebfc2b69ab9bc0dbf5bba65ec77ccc828cd5f1d57c8f4ec0b5213c03887e444",
+      "url": "https://poe2db.tw/us/Soldier_Helm"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrDex3Cruel",
+        "Tags": "str_dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "병사 헬름",
+      "requirements": "요구 사항:  레벨 51, 40 힘, 40 민첩",
+      "properties": [
+        "방어도: 143",
+        "회피: 129"
+      ],
+      "className": "투구",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex03.webp",
+      "sha256": "f7c2210c923ef407cac2cafe7329a3414459412263c7bb365b9175afabba3cde",
+      "url": "https://poe2db.tw/kr/Soldier_Helm"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrDex3Cruel",
+        "Tags": "str_dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "士兵头盔",
+      "requirements": "需求：  等级 51, 40 力量, 40 敏捷",
+      "properties": [
+        "护甲: 143",
+        "闪避值: 129"
+      ],
+      "className": "头盔",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex03.webp",
+      "sha256": "7a47e4b65415e551460554280861220328c94112c8be35eb029ffc2e81f75852",
+      "url": "https://poe2db.tw/cn/Soldier_Helm"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrDex3Cruel",
+        "Tags": "str_dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "士兵之盔",
+      "requirements": "需求:  等級 51, 40 力量, 40 敏捷",
+      "properties": [
+        "護甲值: 143",
+        "閃避值: 129"
+      ],
+      "className": "頭部",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex03.webp",
+      "sha256": "e23bd859a8376469fe17b18a378b573e4328f6d4d903f55b1010e54e38aa1de6",
+      "url": "https://poe2db.tw/tw/Soldier_Helm"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrDex3Cruel",
+        "Tags": "str_dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "兵士の兜",
+      "requirements": "装備条件： レベル 51, 40 筋力, 40 器用さ",
+      "properties": [
+        "アーマー: 143",
+        "回避力: 129"
+      ],
+      "className": "兜",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex03.webp",
+      "sha256": "be18349123a7b6c402e3c3dd0dd6758f254b531da420f0a478c8cbcab92e3de1",
+      "url": "https://poe2db.tw/jp/Soldier_Helm"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrDex3Cruel",
+        "Tags": "str_dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Yelmo de soldado",
+      "requirements": "Requiere:  Nivel 51, 40 Fue, 40 Des",
+      "properties": [
+        "Armadura: 143",
+        "Evasión: 129"
+      ],
+      "className": "Cascos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex03.webp",
+      "sha256": "a39170be760f920f776f4c0a1f06771cba0b0c8a1728edde329718dd8a35eb58",
+      "url": "https://poe2db.tw/sp/Soldier_Helm"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrDex3Cruel",
+        "Tags": "str_dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Солдатский шлем",
+      "requirements": "Требуется:  Уровень 51, 40 Сила, 40 Ловк.",
+      "properties": [
+        "Броня: 143",
+        "Уклонение: 129"
+      ],
+      "className": "Шлемы",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex03.webp",
+      "sha256": "45eea98c690523ffdeb5a2abc80b3386a286d100b423056b8402056a6020dc0a",
+      "url": "https://poe2db.tw/ru/Soldier_Helm"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrDex3Cruel",
+        "Tags": "str_dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Soldier Helm",
+      "requirements": "ต้องการ:  เลเวล 51, 40 Str, 40 Dex",
+      "properties": [
+        "ค่าเกราะ: 143",
+        "อัตราการหลบหลีก: 129"
+      ],
+      "className": "หมวก",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex03.webp",
+      "sha256": "1f07302d573ea281d11404f03617169f55e4449b0298fe07cdc0390d283cdde0",
+      "url": "https://poe2db.tw/th/Soldier_Helm"
+    }
+  },
+  "reviewedPool": "gladiatorial",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/helmets/gladiatorial-helm/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/gladiatorial-helm/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "dc327f70470403d76315c0a7dc864dbabe101ca89499098d1e3e60fddfa811a6",
+  "verifiedOrdinaryRows": 147,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Helmets_str_dex",
+    "sha256": "1cc12d051e4a22d88171c43a2d9632148dbc7999191f8c792b24c87b54ce58c3",
+    "normalRows": 147,
+    "allModifierRows": 491,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_dex_armour",
+    "helmet",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, helmet",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Helm"
+  }
+}

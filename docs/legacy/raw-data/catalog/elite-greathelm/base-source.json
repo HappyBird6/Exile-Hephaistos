@@ -1,0 +1,241 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStr5",
+        "Tags": "str_armour, vaal_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStr05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Elite Greathelm",
+      "requirements": "Requires:  Level 33, 48 Str",
+      "properties": [
+        "Armour: 177"
+      ],
+      "className": "Helmets",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr05.webp",
+      "sha256": "ddb86c87579aa1c99ade8e35746e4a37410e700e9e094d1c813819c834496b6a",
+      "url": "https://poe2db.tw/us/Elite_Greathelm"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStr5",
+        "Tags": "str_armour, vaal_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStr05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "정예병 대헬름",
+      "requirements": "요구 사항:  레벨 33, 48 힘",
+      "properties": [
+        "방어도: 177"
+      ],
+      "className": "투구",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr05.webp",
+      "sha256": "d361d0a697628aba58ee265484b7cecbcf3d3ec55f7d6b8a558d70c2c0189b3d",
+      "url": "https://poe2db.tw/kr/Elite_Greathelm"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStr5",
+        "Tags": "str_armour, vaal_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStr05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "精锐巨盔",
+      "requirements": "需求：  等级 33, 48 力量",
+      "properties": [
+        "护甲: 177"
+      ],
+      "className": "头盔",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr05.webp",
+      "sha256": "bb229d1f4979400985d7abf2167fdcbf399d911504b98e136df470211cfdd139",
+      "url": "https://poe2db.tw/cn/Elite_Greathelm"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStr5",
+        "Tags": "str_armour, vaal_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStr05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "菁英巨盔",
+      "requirements": "需求:  等級 33, 48 力量",
+      "properties": [
+        "護甲值: 177"
+      ],
+      "className": "頭部",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr05.webp",
+      "sha256": "c66d81aa8ec44ff29192fbba2b2b4cd410ba4c94e6e0f31ef7c560bfce0cb69d",
+      "url": "https://poe2db.tw/tw/Elite_Greathelm"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStr5",
+        "Tags": "str_armour, vaal_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStr05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "精鋭のグレートヘルム",
+      "requirements": "装備条件： レベル 33, 48 筋力",
+      "properties": [
+        "アーマー: 177"
+      ],
+      "className": "兜",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr05.webp",
+      "sha256": "3d906f6665c0073cadb476953874b6203e87ce67aa5c8c9d3bf742d273bda3ef",
+      "url": "https://poe2db.tw/jp/Elite_Greathelm"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStr5",
+        "Tags": "str_armour, vaal_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStr05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Gran yelmo de élite",
+      "requirements": "Requiere:  Nivel 33, 48 Fue",
+      "properties": [
+        "Armadura: 177"
+      ],
+      "className": "Cascos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr05.webp",
+      "sha256": "4646052119db6397505082a86a6738ba7604be550ef6724600663a6e72ea6ba2",
+      "url": "https://poe2db.tw/sp/Elite_Greathelm"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStr5",
+        "Tags": "str_armour, vaal_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStr05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Большой шлем элиты",
+      "requirements": "Требуется:  Уровень 33, 48 Сила",
+      "properties": [
+        "Броня: 177"
+      ],
+      "className": "Шлемы",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr05.webp",
+      "sha256": "8da89e08aa9e9f22803756351c028c677f0987fdab5a901552a81e2677e4cfb1",
+      "url": "https://poe2db.tw/ru/Elite_Greathelm"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStr5",
+        "Tags": "str_armour, vaal_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStr05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Elite Greathelm",
+      "requirements": "ต้องการ:  เลเวล 33, 48 Str",
+      "properties": [
+        "ค่าเกราะ: 177"
+      ],
+      "className": "หมวก",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStr05.webp",
+      "sha256": "c48442f2211b29c9b91c9623ff518041369d7f77c572a512fe291983a2c82a8a",
+      "url": "https://poe2db.tw/th/Elite_Greathelm"
+    }
+  },
+  "reviewedPool": "imperial",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/helmets/rusted-greathelm/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/rusted-greathelm/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "9b659cdd16035ba4a96323426c606244529b22307abb0f41068d91d61eb5768e",
+  "verifiedOrdinaryRows": 137,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Helmets_str",
+    "sha256": "5365f6bf5f1ff6d4a0a27cb8fe334215da9dbf1c1bf75420b3f99c30e824e80e",
+    "normalRows": 137,
+    "allModifierRows": 479,
+    "irrelevantBaseTags": [
+      "karui_basetype",
+      "vaal_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_armour",
+    "vaal_basetype",
+    "helmet",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, helmet",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Helm"
+  }
+}

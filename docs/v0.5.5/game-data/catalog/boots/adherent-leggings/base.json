@@ -1,0 +1,30 @@
+{
+  "id": "Metadata/Items/Armours/Boots/FourBootsStrInt1Cruel",
+  "sourceRef": "src3050",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "adherent-leggings",
+    "slug": "Adherent_Leggings",
+    "archetype": "str_int",
+    "family": "boots",
+    "sourceSha256": "6a610a06a9f2ef6da94c3a5a014185d61b17c9d8d19f01ccfb4fa5a82a08d16a",
+    "sourceTags": [
+      "str_int_armour",
+      "boots",
+      "armour"
+    ],
+    "requiredLevel": 45,
+    "strength": 34,
+    "intelligence": 34,
+    "maximumQuality": 20,
+    "dexterity": 0,
+    "order": 227,
+    "armour": 96,
+    "evasion": 0,
+    "energyShield": 28
+  }
+}

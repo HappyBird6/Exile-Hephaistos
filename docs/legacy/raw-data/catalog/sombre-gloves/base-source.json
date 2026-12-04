@@ -1,0 +1,241 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesInt2",
+        "Tags": "int_armour, ezomyte_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Sombre Gloves",
+      "requirements": "Requires:  Level 12, 17 Int",
+      "properties": [
+        "Energy Shield: 15"
+      ],
+      "className": "Gloves",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt02.webp",
+      "sha256": "c9ef08bb65bb46ba7cc798b620162bf92d093e9019f01582cae54676fdfb7960",
+      "url": "https://poe2db.tw/us/Sombre_Gloves"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesInt2",
+        "Tags": "int_armour, ezomyte_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "암울한 장갑",
+      "requirements": "요구 사항:  레벨 12, 17 지능",
+      "properties": [
+        "에너지 보호막: 15"
+      ],
+      "className": "장갑",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt02.webp",
+      "sha256": "b1648feab1a040f85cbe5cf260428b7a22c20f12c8ab2a32047869545b718c73",
+      "url": "https://poe2db.tw/kr/Sombre_Gloves"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesInt2",
+        "Tags": "int_armour, ezomyte_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "肃穆手套",
+      "requirements": "需求：  等级 12, 17 智慧",
+      "properties": [
+        "能量护盾: 15"
+      ],
+      "className": "手套",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt02.webp",
+      "sha256": "34fd9673a04824d49b38f1065f8037ef8a0b8b25699173a01ea3ea3abd3df191",
+      "url": "https://poe2db.tw/cn/Sombre_Gloves"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesInt2",
+        "Tags": "int_armour, ezomyte_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "暗淡手套",
+      "requirements": "需求:  等級 12, 17 智慧",
+      "properties": [
+        "能量護盾: 15"
+      ],
+      "className": "手套",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt02.webp",
+      "sha256": "03e5cfbc31612a4413dec89ac2e9fe0dbc14c357061b75ff891029c4862a91ca",
+      "url": "https://poe2db.tw/tw/Sombre_Gloves"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesInt2",
+        "Tags": "int_armour, ezomyte_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "陰鬱な手袋",
+      "requirements": "装備条件： レベル 12, 17 知性",
+      "properties": [
+        "エナジーシールド: 15"
+      ],
+      "className": "手袋",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt02.webp",
+      "sha256": "179f45d21046322dff834a64fda1034d871652ae4c1d85f6ae5596da49770dd9",
+      "url": "https://poe2db.tw/jp/Sombre_Gloves"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesInt2",
+        "Tags": "int_armour, ezomyte_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Guantes sombríos",
+      "requirements": "Requiere:  Nivel 12, 17 Int",
+      "properties": [
+        "Escudo de energía: 15"
+      ],
+      "className": "Guantes",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt02.webp",
+      "sha256": "c1645b2d779652bf1abe226fb5af72e146456dae86acae09aaedcbb138722c8b",
+      "url": "https://poe2db.tw/sp/Sombre_Gloves"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesInt2",
+        "Tags": "int_armour, ezomyte_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Тёмные перчатки",
+      "requirements": "Требуется:  Уровень 12, 17 Инт.",
+      "properties": [
+        "Энергетический щит: 15"
+      ],
+      "className": "Перчатки",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt02.webp",
+      "sha256": "b44b6f2b97399fa8119a0be9f95030c8d08055070917a77d19c187c9aad86bee",
+      "url": "https://poe2db.tw/ru/Sombre_Gloves"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesInt2",
+        "Tags": "int_armour, ezomyte_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Sombre Gloves",
+      "requirements": "ต้องการ:  เลเวล 12, 17 Int",
+      "properties": [
+        "โล่พลังงาน: 15"
+      ],
+      "className": "ถุงมือ",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt02.webp",
+      "sha256": "bdbd9526f90157d6a5e0c120bab655cb47dc8102e364cdc29fcf78d1fb71a7ed",
+      "url": "https://poe2db.tw/th/Sombre_Gloves"
+    }
+  },
+  "reviewedPool": "sirenscale",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/gloves/sirenscale-gloves/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/sirenscale-gloves/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "81b8b4057124fbe1ef25316d53471be19edb092801045d7aefef2910706b230a",
+  "verifiedOrdinaryRows": 178,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Gloves_int",
+    "sha256": "290e803baa450defe4daf33c1eca317e943514ba8319c4c7c3eae3513434ae70",
+    "normalRows": 178,
+    "allModifierRows": 534,
+    "irrelevantBaseTags": [
+      "ezomyte_basetype",
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "int_armour",
+    "ezomyte_basetype",
+    "gloves",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, gloves",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Gloves"
+  }
+}

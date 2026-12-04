@@ -1,0 +1,32 @@
+{
+  "id": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt4",
+  "sourceRef": "src3118",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "shaman-mantle",
+    "slug": "Shaman_Mantle",
+    "archetype": "str_int",
+    "family": "body",
+    "sourceSha256": "f6706ff8f026f896bc79db3956064afe3e5e25b8272583f45e23beab947c60ae",
+    "sourceTags": [
+      "str_int_armour",
+      "maraketh_basetype",
+      "body_armour",
+      "armour"
+    ],
+    "requiredLevel": 28,
+    "strength": 26,
+    "intelligence": 26,
+    "maximumQuality": 20,
+    "dexterity": 0,
+    "order": 295,
+    "armour": 129,
+    "evasion": 0,
+    "energyShield": 41,
+    "baseMovementSpeed": -0.04
+  }
+}

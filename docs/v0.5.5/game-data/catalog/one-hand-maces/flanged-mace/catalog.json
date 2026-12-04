@@ -1,0 +1,12 @@
+{
+  "metadata": {
+    "snapshotId": "poe2db-flanged-mace-20261204-e4b55c8db2270b84",
+    "retrievedAt": "2026-10-05T07:00:13.884Z",
+    "sourceRef": "src2237",
+    "weightPolicy": "POE2DB_AS_PUBLISHED",
+    "rawSha256": "394925c19bb8eb9beba71e9284ceac57fbef3bbaf558b446564275d851fdeffc",
+    "detailsSha256": "f02d45240bb8c3fcca5823bc27b6faa2ec1ddf3988eb1960a2447c55a18cf24c"
+  },
+  "modifierPool": "default",
+  "implicitModifiers": []
+}

@@ -1,0 +1,32 @@
+{
+  "id": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt6",
+  "sourceRef": "src3128",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "scalpers-jacket",
+    "slug": "Scalpers_Jacket",
+    "archetype": "dex_int",
+    "family": "body",
+    "sourceSha256": "a9f5055c597b1dce6c24c11111e193d2717c7cba9cd5ad4cea21897af5914f81",
+    "sourceTags": [
+      "dex_int_armour",
+      "vaal_basetype",
+      "body_armour",
+      "armour"
+    ],
+    "requiredLevel": 39,
+    "strength": 0,
+    "intelligence": 35,
+    "maximumQuality": 20,
+    "dexterity": 35,
+    "order": 305,
+    "armour": 0,
+    "evasion": 154,
+    "energyShield": 51,
+    "baseMovementSpeed": -0.03
+  }
+}

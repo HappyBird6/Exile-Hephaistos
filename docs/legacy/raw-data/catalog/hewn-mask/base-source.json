@@ -1,0 +1,249 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDexInt1",
+        "Tags": "dex_int_armour, ezomyte_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Hewn Mask",
+      "requirements": "Requires:  Level 5, 7 Dex, 7 Int",
+      "properties": [
+        "Evasion Rating: 20",
+        "Energy Shield: 13"
+      ],
+      "className": "Helmets",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt01.webp",
+      "sha256": "8ae3cdc3c610833672282d2a0af2d72520c6bf661961ac4cbf07136b1962a3a3",
+      "url": "https://poe2db.tw/us/Hewn_Mask"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDexInt1",
+        "Tags": "dex_int_armour, ezomyte_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "깎아낸 가면",
+      "requirements": "요구 사항:  레벨 5, 7 민첩, 7 지능",
+      "properties": [
+        "회피: 20",
+        "에너지 보호막: 13"
+      ],
+      "className": "투구",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt01.webp",
+      "sha256": "97e058012188808985bdcca48244338e069c0b63911d057f8e271aa853a15525",
+      "url": "https://poe2db.tw/kr/Hewn_Mask"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDexInt1",
+        "Tags": "dex_int_armour, ezomyte_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "凿制之面",
+      "requirements": "需求：  等级 5, 7 敏捷, 7 智慧",
+      "properties": [
+        "闪避值: 20",
+        "能量护盾: 13"
+      ],
+      "className": "头盔",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt01.webp",
+      "sha256": "1618711708d3c3cf007fe0a88c402985d7e8459ac75446c7375a74390fd2fc0b",
+      "url": "https://poe2db.tw/cn/Hewn_Mask"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDexInt1",
+        "Tags": "dex_int_armour, ezomyte_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "粗製之面",
+      "requirements": "需求:  等級 5, 7 敏捷, 7 智慧",
+      "properties": [
+        "閃避值: 20",
+        "能量護盾: 13"
+      ],
+      "className": "頭部",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt01.webp",
+      "sha256": "ecb34656158f58376221cbc9807b1d967f313d484df0f05693344ace24c8caa0",
+      "url": "https://poe2db.tw/tw/Hewn_Mask"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDexInt1",
+        "Tags": "dex_int_armour, ezomyte_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "粗削りの仮面",
+      "requirements": "装備条件： レベル 5, 7 器用さ, 7 知性",
+      "properties": [
+        "回避力: 20",
+        "エナジーシールド: 13"
+      ],
+      "className": "兜",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt01.webp",
+      "sha256": "48ad096e28c65045f8587fc60bdce111ba254dc779f7f59653f5fb3f08214d80",
+      "url": "https://poe2db.tw/jp/Hewn_Mask"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDexInt1",
+        "Tags": "dex_int_armour, ezomyte_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Máscara labrada",
+      "requirements": "Requiere:  Nivel 5, 7 Des, 7 Int",
+      "properties": [
+        "Evasión: 20",
+        "Escudo de energía: 13"
+      ],
+      "className": "Cascos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt01.webp",
+      "sha256": "389db48dd3d8600f59f613434597bcfc6c10174af91d5aa09342a0c14405ec4f",
+      "url": "https://poe2db.tw/sp/Hewn_Mask"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDexInt1",
+        "Tags": "dex_int_armour, ezomyte_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Обтёсанная маска",
+      "requirements": "Требуется:  Уровень 5, 7 Ловк., 7 Инт.",
+      "properties": [
+        "Уклонение: 20",
+        "Энергетический щит: 13"
+      ],
+      "className": "Шлемы",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt01.webp",
+      "sha256": "c4c2c02dcef9f2abcf787deb3d8b59e60661495ba12e85db159072632e4a1b84",
+      "url": "https://poe2db.tw/ru/Hewn_Mask"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDexInt1",
+        "Tags": "dex_int_armour, ezomyte_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Hewn Mask",
+      "requirements": "ต้องการ:  เลเวล 5, 7 Dex, 7 Int",
+      "properties": [
+        "อัตราการหลบหลีก: 20",
+        "โล่พลังงาน: 13"
+      ],
+      "className": "หมวก",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt01.webp",
+      "sha256": "8e0c6f6e33c2718b59ebcc892134abde24e474915b20a2ee84c9870d83ddf5ef",
+      "url": "https://poe2db.tw/th/Hewn_Mask"
+    }
+  },
+  "reviewedPool": "grinning",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/helmets/grinning-mask/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/grinning-mask/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "3a16ef7f3b0bab1b93c85b1ac223a8b118e8561c999c0467d2050af4b0720a08",
+  "verifiedOrdinaryRows": 135,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Helmets_dex_int",
+    "sha256": "db277fa783c99a2074f66670113f38edb16453a554642fda7d67e46eb70a0a1b",
+    "normalRows": 135,
+    "allModifierRows": 477,
+    "irrelevantBaseTags": [
+      "ezomyte_basetype",
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "dex_int_armour",
+    "ezomyte_basetype",
+    "helmet",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, helmet",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Helm"
+  }
+}

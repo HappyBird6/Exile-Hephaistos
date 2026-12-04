@@ -1,0 +1,247 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDexInt6",
+        "Tags": "dex_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Bladed Shoes",
+      "requirements": "Requires:  Level 65, 47 Dex, 47 Int",
+      "properties": [
+        "Evasion Rating: 122",
+        "Energy Shield: 37"
+      ],
+      "className": "Boots",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01.webp",
+      "sha256": "9d431366f8a15813f2b068ef85d6c75d5b329acd903be63d879e2c9eef1e2c5f",
+      "url": "https://poe2db.tw/us/Bladed_Shoes"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDexInt6",
+        "Tags": "dex_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "톱날 신발",
+      "requirements": "요구 사항:  레벨 65, 47 민첩, 47 지능",
+      "properties": [
+        "회피: 122",
+        "에너지 보호막: 37"
+      ],
+      "className": "장화",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01.webp",
+      "sha256": "8020834fd039fbcf28391962f8c292b7fe66dddb2a16c30789c7575e750eb492",
+      "url": "https://poe2db.tw/kr/Bladed_Shoes"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDexInt6",
+        "Tags": "dex_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "嵌刃便鞋",
+      "requirements": "需求：  等级 65, 47 敏捷, 47 智慧",
+      "properties": [
+        "闪避值: 122",
+        "能量护盾: 37"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01.webp",
+      "sha256": "e36ffaedf3d571ab4e260a2dbeb2adcbcae7fef1026ee911e36a97a900001253",
+      "url": "https://poe2db.tw/cn/Bladed_Shoes"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDexInt6",
+        "Tags": "dex_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "片狀輕鞋",
+      "requirements": "需求:  等級 65, 47 敏捷, 47 智慧",
+      "properties": [
+        "閃避值: 122",
+        "能量護盾: 37"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01.webp",
+      "sha256": "08e26ae4089389f465ee0e2a70675d4e4e08dd57e6cbc2cf7d2c506e2270cc9c",
+      "url": "https://poe2db.tw/tw/Bladed_Shoes"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDexInt6",
+        "Tags": "dex_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "刃付きシューズ",
+      "requirements": "装備条件： レベル 65, 47 器用さ, 47 知性",
+      "properties": [
+        "回避力: 122",
+        "エナジーシールド: 37"
+      ],
+      "className": "靴",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01.webp",
+      "sha256": "377ce65b42271c0f88b3bf38130904a54bbb7c0112286518537a9881dbdf488f",
+      "url": "https://poe2db.tw/jp/Bladed_Shoes"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDexInt6",
+        "Tags": "dex_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Zapatos afilados",
+      "requirements": "Requiere:  Nivel 65, 47 Des, 47 Int",
+      "properties": [
+        "Evasión: 122",
+        "Escudo de energía: 37"
+      ],
+      "className": "Botas",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01.webp",
+      "sha256": "e0b9ebaf66c01ea8398b70718c76cb79ef5263117d2feb628db64f2703ce3dfd",
+      "url": "https://poe2db.tw/sp/Bladed_Shoes"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDexInt6",
+        "Tags": "dex_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Клинковые ботинки",
+      "requirements": "Требуется:  Уровень 65, 47 Ловк., 47 Инт.",
+      "properties": [
+        "Уклонение: 122",
+        "Энергетический щит: 37"
+      ],
+      "className": "Сапоги",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01.webp",
+      "sha256": "2b67348580161979b671e0a98a2077c7c87aaedddf81b64d7dc0011c631da473",
+      "url": "https://poe2db.tw/ru/Bladed_Shoes"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDexInt6",
+        "Tags": "dex_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Bladed Shoes",
+      "requirements": "ต้องการ:  เลเวล 65, 47 Dex, 47 Int",
+      "properties": [
+        "อัตราการหลบหลีก: 122",
+        "โล่พลังงาน: 37"
+      ],
+      "className": "รองเท้า",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01.webp",
+      "sha256": "96ce96d7c5ab3d0c7011725e4ebc5137b619ed2e6d456b34308fe9d5ea2e4c45",
+      "url": "https://poe2db.tw/th/Bladed_Shoes"
+    }
+  },
+  "reviewedPool": "daggerfoot",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/boots/daggerfoot-shoes/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/daggerfoot-shoes/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "5417848699bc6c1c95f81be66463008c27ce58ec5c9a1f0c9933c07102e6399b",
+  "verifiedOrdinaryRows": 135,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Boots_dex_int",
+    "sha256": "406a4d1feaaccd4e1ed257f666ce9acec7a3afdc16675ea47263fbd83a9efd1b",
+    "normalRows": 135,
+    "allModifierRows": 446,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "dex_int_armour",
+    "boots",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, boots",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Boots"
+  }
+}

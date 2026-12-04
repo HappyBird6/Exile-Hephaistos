@@ -1,0 +1,30 @@
+{
+  "id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt4Cruel",
+  "sourceRef": "src3373",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "hallowed-crown",
+    "slug": "Hallowed_Crown",
+    "archetype": "str_int",
+    "family": "helmets",
+    "sourceSha256": "87630c8f32c9400e0585b6a8b18d3726c7bb74ac2d20d9e2c7b538005bd7e801",
+    "sourceTags": [
+      "str_int_armour",
+      "helmet",
+      "armour"
+    ],
+    "requiredLevel": 54,
+    "strength": 42,
+    "intelligence": 42,
+    "maximumQuality": 20,
+    "dexterity": 0,
+    "order": 550,
+    "armour": 151,
+    "evasion": 0,
+    "energyShield": 43
+  }
+}

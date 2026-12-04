@@ -1,0 +1,239 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Focii/FourFocus6Cruel",
+        "Tags": "int_armour, focus, armour",
+        "Icon": "Art/2DItems/Offhand/Foci/Basetypes/Focus06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, focus",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Arrayed Focus",
+      "requirements": "Requires:  Level 54, 77 Int",
+      "properties": [
+        "Energy Shield: 49"
+      ],
+      "className": "Foci",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus06.webp",
+      "sha256": "69e421c05bf9eecd677f6aa8688be4b6f685e38bd74b64bfe7ccc53ec4c75131",
+      "url": "https://poe2db.tw/us/Arrayed_Focus"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Focii/FourFocus6Cruel",
+        "Tags": "int_armour, focus, armour",
+        "Icon": "Art/2DItems/Offhand/Foci/Basetypes/Focus06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, focus",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "도열한 집중구",
+      "requirements": "요구 사항:  레벨 54, 77 지능",
+      "properties": [
+        "에너지 보호막: 49"
+      ],
+      "className": "집중구",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus06.webp",
+      "sha256": "4c116d298940f55b26903534b202417fbce94ff36112784f3708b54ab6504e25",
+      "url": "https://poe2db.tw/kr/Arrayed_Focus"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Focii/FourFocus6Cruel",
+        "Tags": "int_armour, focus, armour",
+        "Icon": "Art/2DItems/Offhand/Foci/Basetypes/Focus06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, focus",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "排列法器",
+      "requirements": "需求：  等级 54, 77 智慧",
+      "properties": [
+        "能量护盾: 49"
+      ],
+      "className": "法器",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus06.webp",
+      "sha256": "d06032f05b619a7d23cc70174ae6dd97b840f7ad8796f7ea4f20a0c374da4cbf",
+      "url": "https://poe2db.tw/cn/Arrayed_Focus"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Focii/FourFocus6Cruel",
+        "Tags": "int_armour, focus, armour",
+        "Icon": "Art/2DItems/Offhand/Foci/Basetypes/Focus06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, focus",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "陣列法器",
+      "requirements": "需求:  等級 54, 77 智慧",
+      "properties": [
+        "能量護盾: 49"
+      ],
+      "className": "法器",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus06.webp",
+      "sha256": "58e857774aa098b9ec9b563506875b6e5a264bacb9159cde1c9d1ea192c6348c",
+      "url": "https://poe2db.tw/tw/Arrayed_Focus"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Focii/FourFocus6Cruel",
+        "Tags": "int_armour, focus, armour",
+        "Icon": "Art/2DItems/Offhand/Foci/Basetypes/Focus06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, focus",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "整列のフォーカス",
+      "requirements": "装備条件： レベル 54, 77 知性",
+      "properties": [
+        "エナジーシールド: 49"
+      ],
+      "className": "フォーカス",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus06.webp",
+      "sha256": "cabbe3e516b71a9cd8969966b8cdf64be4903034b82cfb6bae0ca805b27ae4b5",
+      "url": "https://poe2db.tw/jp/Arrayed_Focus"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Focii/FourFocus6Cruel",
+        "Tags": "int_armour, focus, armour",
+        "Icon": "Art/2DItems/Offhand/Foci/Basetypes/Focus06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, focus",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Foco engalanado",
+      "requirements": "Requiere:  Nivel 54, 77 Int",
+      "properties": [
+        "Escudo de energía: 49"
+      ],
+      "className": "Focos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus06.webp",
+      "sha256": "e2838ae9b14d53883d2fc83a801987fb6e331ec3e30052df326611d8beb32c4b",
+      "url": "https://poe2db.tw/sp/Arrayed_Focus"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Focii/FourFocus6Cruel",
+        "Tags": "int_armour, focus, armour",
+        "Icon": "Art/2DItems/Offhand/Foci/Basetypes/Focus06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, focus",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Узорный фокус",
+      "requirements": "Требуется:  Уровень 54, 77 Инт.",
+      "properties": [
+        "Энергетический щит: 49"
+      ],
+      "className": "Фокусы",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus06.webp",
+      "sha256": "a1fa46356909fd8f6e010d0052537731807528cead8dc212cd6de3d69314d9f7",
+      "url": "https://poe2db.tw/ru/Arrayed_Focus"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Focii/FourFocus6Cruel",
+        "Tags": "int_armour, focus, armour",
+        "Icon": "Art/2DItems/Offhand/Foci/Basetypes/Focus06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, focus",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Arrayed Focus",
+      "requirements": "ต้องการ:  เลเวล 54, 77 Int",
+      "properties": [
+        "โล่พลังงาน: 49"
+      ],
+      "className": "โฟกัส",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus06.webp",
+      "sha256": "edc68c46b9c5d2433340568bdabbc9d817be73f3d1595e6cd24c735cb5d3ae3b",
+      "url": "https://poe2db.tw/th/Arrayed_Focus"
+    }
+  },
+  "reviewedPool": "tasalian-focus",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/foci/tasalian-focus/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/tasalian-focus/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "042a6200c6f79925668ef8ae57d0787c8effbbeb827e91c881d5e4e519f04a7b",
+  "verifiedOrdinaryRows": 140,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Foci",
+    "sha256": "8e104bdfcd894c7c28833dacb02c7bb694340dc7677711e3182de2329d1bea79",
+    "normalRows": 140,
+    "allModifierRows": 374,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "int_armour",
+    "focus",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, focus",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Offhand"
+  }
+}

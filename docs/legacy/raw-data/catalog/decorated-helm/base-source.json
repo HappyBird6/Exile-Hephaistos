@@ -1,0 +1,247 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrDex7",
+        "Tags": "str_dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Decorated Helm",
+      "requirements": "Requires:  Level 52, 41 Str, 41 Dex",
+      "properties": [
+        "Armour: 146",
+        "Evasion Rating: 132"
+      ],
+      "className": "Helmets",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex07.webp",
+      "sha256": "3f942125a6568d1578b2c0a5968093651c09db0586521abbe9e0b07becc3c633",
+      "url": "https://poe2db.tw/us/Decorated_Helm"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrDex7",
+        "Tags": "str_dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "장식된 헬름",
+      "requirements": "요구 사항:  레벨 52, 41 힘, 41 민첩",
+      "properties": [
+        "방어도: 146",
+        "회피: 132"
+      ],
+      "className": "투구",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex07.webp",
+      "sha256": "25da88fe99d749a02ebc80206f62f7ae79aec9036a08390b82a279505551100b",
+      "url": "https://poe2db.tw/kr/Decorated_Helm"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrDex7",
+        "Tags": "str_dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "华饰之盔",
+      "requirements": "需求：  等级 52, 41 力量, 41 敏捷",
+      "properties": [
+        "护甲: 146",
+        "闪避值: 132"
+      ],
+      "className": "头盔",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex07.webp",
+      "sha256": "df9ce4836207d68143665a3d8cfd8427240292597fd93b270545b4fdde0c3cba",
+      "url": "https://poe2db.tw/cn/Decorated_Helm"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrDex7",
+        "Tags": "str_dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "裝飾之盔",
+      "requirements": "需求:  等級 52, 41 力量, 41 敏捷",
+      "properties": [
+        "護甲值: 146",
+        "閃避值: 132"
+      ],
+      "className": "頭部",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex07.webp",
+      "sha256": "fecba3eaafd755ccc61605607829319a04b727fed282b01df6effefc8a30bf40",
+      "url": "https://poe2db.tw/tw/Decorated_Helm"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrDex7",
+        "Tags": "str_dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "装飾兜",
+      "requirements": "装備条件： レベル 52, 41 筋力, 41 器用さ",
+      "properties": [
+        "アーマー: 146",
+        "回避力: 132"
+      ],
+      "className": "兜",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex07.webp",
+      "sha256": "dc8bfb924131710f74873098dbd69a519fc2a995b68e7e2ea79bd8367a293a47",
+      "url": "https://poe2db.tw/jp/Decorated_Helm"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrDex7",
+        "Tags": "str_dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Yelmo decorado",
+      "requirements": "Requiere:  Nivel 52, 41 Fue, 41 Des",
+      "properties": [
+        "Armadura: 146",
+        "Evasión: 132"
+      ],
+      "className": "Cascos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex07.webp",
+      "sha256": "38586b9e98dd5bd05c1e7023a7286e14a2d4c7960a69b1226381c6c3d32c3b09",
+      "url": "https://poe2db.tw/sp/Decorated_Helm"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrDex7",
+        "Tags": "str_dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Украшенный шлем",
+      "requirements": "Требуется:  Уровень 52, 41 Сила, 41 Ловк.",
+      "properties": [
+        "Броня: 146",
+        "Уклонение: 132"
+      ],
+      "className": "Шлемы",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex07.webp",
+      "sha256": "c5f73be61c27d08f43b161ffda065376cab0ded9d7e73dbe7f67c7c70feb4b45",
+      "url": "https://poe2db.tw/ru/Decorated_Helm"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrDex7",
+        "Tags": "str_dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Decorated Helm",
+      "requirements": "ต้องการ:  เลเวล 52, 41 Str, 41 Dex",
+      "properties": [
+        "ค่าเกราะ: 146",
+        "อัตราการหลบหลีก: 132"
+      ],
+      "className": "หมวก",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex07.webp",
+      "sha256": "2e07ac1bd91422fadab60699430b53ab2a150c808300fe899775502f914e7996",
+      "url": "https://poe2db.tw/th/Decorated_Helm"
+    }
+  },
+  "reviewedPool": "gladiatorial",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/helmets/gladiatorial-helm/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/gladiatorial-helm/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "dc327f70470403d76315c0a7dc864dbabe101ca89499098d1e3e60fddfa811a6",
+  "verifiedOrdinaryRows": 147,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Helmets_str_dex",
+    "sha256": "1cc12d051e4a22d88171c43a2d9632148dbc7999191f8c792b24c87b54ce58c3",
+    "normalRows": 147,
+    "allModifierRows": 491,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_dex_armour",
+    "helmet",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, helmet",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Helm"
+  }
+}

@@ -1,0 +1,239 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDex2Cruel",
+        "Tags": "dex_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDex02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Bound Boots",
+      "requirements": "Requires:  Level 45, 60 Dex",
+      "properties": [
+        "Evasion Rating: 157"
+      ],
+      "className": "Boots",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex02.webp",
+      "sha256": "5c802be052faf4bd0a0ece59300eedd39d99cfcff029a52decc64544ff977df7",
+      "url": "https://poe2db.tw/us/Bound_Boots"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDex2Cruel",
+        "Tags": "dex_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDex02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "속박된 장화",
+      "requirements": "요구 사항:  레벨 45, 60 민첩",
+      "properties": [
+        "회피: 157"
+      ],
+      "className": "장화",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex02.webp",
+      "sha256": "7f91c96a6832372b199771c73523a614477264652b6474aacd1add69c9de1b4c",
+      "url": "https://poe2db.tw/kr/Bound_Boots"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDex2Cruel",
+        "Tags": "dex_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDex02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "缚革长靴",
+      "requirements": "需求：  等级 45, 60 敏捷",
+      "properties": [
+        "闪避值: 157"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex02.webp",
+      "sha256": "1bb7c118ccb3df4dc9322ceadb31360cfcde9bc4ace508f1be7e97dccb06b28e",
+      "url": "https://poe2db.tw/cn/Bound_Boots"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDex2Cruel",
+        "Tags": "dex_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDex02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "綑綁長靴",
+      "requirements": "需求:  等級 45, 60 敏捷",
+      "properties": [
+        "閃避值: 157"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex02.webp",
+      "sha256": "fc8b6b6a173b3817dd07b22bd1fda0ab515a77bf8c2e1a364110ea73356060c5",
+      "url": "https://poe2db.tw/tw/Bound_Boots"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDex2Cruel",
+        "Tags": "dex_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDex02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "縁取りのブーツ",
+      "requirements": "装備条件： レベル 45, 60 器用さ",
+      "properties": [
+        "回避力: 157"
+      ],
+      "className": "靴",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex02.webp",
+      "sha256": "caf7c48290c3489e29e5b9cf6a5be11a9a7248333272c0b3dfd21db874e9daa1",
+      "url": "https://poe2db.tw/jp/Bound_Boots"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDex2Cruel",
+        "Tags": "dex_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDex02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Botas apretadas",
+      "requirements": "Requiere:  Nivel 45, 60 Des",
+      "properties": [
+        "Evasión: 157"
+      ],
+      "className": "Botas",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex02.webp",
+      "sha256": "5a19bf877ac102a89468e3d853deaa104a12b7581b26ac9a2b3e247b305ad472",
+      "url": "https://poe2db.tw/sp/Bound_Boots"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDex2Cruel",
+        "Tags": "dex_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDex02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Сапоги с завязками",
+      "requirements": "Требуется:  Уровень 45, 60 Ловк.",
+      "properties": [
+        "Уклонение: 157"
+      ],
+      "className": "Сапоги",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex02.webp",
+      "sha256": "441458a6ea43c2d6907a8637924651466b4957b8a45c4e182fd7b25027ccfe54",
+      "url": "https://poe2db.tw/ru/Bound_Boots"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDex2Cruel",
+        "Tags": "dex_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDex02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Bound Boots",
+      "requirements": "ต้องการ:  เลเวล 45, 60 Dex",
+      "properties": [
+        "อัตราการหลบหลีก: 157"
+      ],
+      "className": "รองเท้า",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex02.webp",
+      "sha256": "5090ee2d00515cc70c3b8ee87399c6ae4deaa73517bdc6c02d4cd0d75b2597cf",
+      "url": "https://poe2db.tw/th/Bound_Boots"
+    }
+  },
+  "reviewedPool": "drakeskin",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/boots/drakeskin-boots/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/drakeskin-boots/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "3ff21d557f0daaeba3f0196595930a528c32e7834446e32ea471c53abbde7f65",
+  "verifiedOrdinaryRows": 129,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Boots_dex",
+    "sha256": "9d5b0a5ff672283926c3b95684ab21e42e2bf51b43684d0316b57f82676bb7c7",
+    "normalRows": 129,
+    "allModifierRows": 440,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "dex_armour",
+    "boots",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, boots",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Boots"
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt2Endgame",
+        "Tags": "str_int_armour, str_int_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Intricate Crest Shield",
+      "requirements": "Requires:  Level 65, 50 Str, 50 Int",
+      "properties": [
+        "Block chance: 25%",
+        "Armour: 112",
+        "Energy Shield: 31",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Shields",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest02.webp",
+      "sha256": "19aafa9b47c92ffd5f393aee88a761522d2d65f7d70c3b98f3890fd0c1fe589a",
+      "url": "https://poe2db.tw/us/Intricate_Crest_Shield",
+      "fixedTraits": [
+        "Grants Skill: Raise Shield"
+      ]
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt2Endgame",
+        "Tags": "str_int_armour, str_int_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "복잡한 문양 방패",
+      "requirements": "요구 사항:  레벨 65, 50 힘, 50 지능",
+      "properties": [
+        "막기 확률: 25%",
+        "방어도: 112",
+        "에너지 보호막: 31",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "방패",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest02.webp",
+      "sha256": "7e82631104e9e313beac0b06a611c56f163ecb938178603cac4756fcdd33569c",
+      "url": "https://poe2db.tw/kr/Intricate_Crest_Shield",
+      "fixedTraits": [
+        "스킬 부여: 방패 들기"
+      ]
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt2Endgame",
+        "Tags": "str_int_armour, str_int_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "精巧纹章盾",
+      "requirements": "需求：  等级 65, 50 力量, 50 智慧",
+      "properties": [
+        "格挡几率: 25%",
+        "护甲: 112",
+        "能量护盾: 31",
+        "基础移动速度: -0.015"
+      ],
+      "className": "盾牌",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest02.webp",
+      "sha256": "3a48c24a896e4bb80b1f7f48b63968d0c795a17cc1f6ec703f660aafb0cde852",
+      "url": "https://poe2db.tw/cn/Intricate_Crest_Shield",
+      "fixedTraits": [
+        "获得技能: 架盾"
+      ]
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt2Endgame",
+        "Tags": "str_int_armour, str_int_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "錯綜紋章盾",
+      "requirements": "需求:  等級 65, 50 力量, 50 智慧",
+      "properties": [
+        "格擋機率: 25%",
+        "護甲值: 112",
+        "能量護盾: 31",
+        "基礎移動速度: -0.015"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest02.webp",
+      "sha256": "87aec6250c4c7e55f6423bf3a251e968f570ce5f3b4a83607a003fe93a63c832",
+      "url": "https://poe2db.tw/tw/Intricate_Crest_Shield",
+      "fixedTraits": [
+        "賦予技能: 展開護盾"
+      ]
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt2Endgame",
+        "Tags": "str_int_armour, str_int_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "精緻なクレストシールド",
+      "requirements": "装備条件： レベル 65, 50 筋力, 50 知性",
+      "properties": [
+        "ブロック率: 25%",
+        "アーマー: 112",
+        "エナジーシールド: 31",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest02.webp",
+      "sha256": "b8a47a21803047a952b0e8a5572242353b1d5ae1c4012ecc78622969877e3e41",
+      "url": "https://poe2db.tw/jp/Intricate_Crest_Shield",
+      "fixedTraits": [
+        "スキルを付与: レイズシールド"
+      ]
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt2Endgame",
+        "Tags": "str_int_armour, str_int_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Escudo heráldico intrincado",
+      "requirements": "Requiere:  Nivel 65, 50 Fue, 50 Int",
+      "properties": [
+        "Probabilidad de bloqueo: 25%",
+        "Armadura: 112",
+        "Escudo de energía: 31",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Escudos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest02.webp",
+      "sha256": "9add6376da4c0f9b5a6f20bab6c643b51a89ec6fffb41c4e5a785b6f266955f4",
+      "url": "https://poe2db.tw/sp/Intricate_Crest_Shield",
+      "fixedTraits": [
+        "Otorga la habilidad: Levantar escudo"
+      ]
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt2Endgame",
+        "Tags": "str_int_armour, str_int_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Затейливый гербовый щит",
+      "requirements": "Требуется:  Уровень 65, 50 Сила, 50 Инт.",
+      "properties": [
+        "Шанс блока: 25%",
+        "Броня: 112",
+        "Энергетический щит: 31",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Щиты",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest02.webp",
+      "sha256": "aa61201e068c2ebfedcee4088a3299f728e553704d72d9036462b4b1889542d0",
+      "url": "https://poe2db.tw/ru/Intricate_Crest_Shield",
+      "fixedTraits": [
+        "Дарует умение: Поднять щит"
+      ]
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt2Endgame",
+        "Tags": "str_int_armour, str_int_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Intricate Crest Shield",
+      "requirements": "ต้องการ:  เลเวล 65, 50 Str, 50 Int",
+      "properties": [
+        "โอกาสบล็อค: 25%",
+        "ค่าเกราะ: 112",
+        "โล่พลังงาน: 31",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "โล่",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest02.webp",
+      "sha256": "1465da73915bbcb65ff8ee5c03dcd5dc8b3b3640b0642ace69ec26f8c45998ff",
+      "url": "https://poe2db.tw/th/Intricate_Crest_Shield",
+      "fixedTraits": [
+        "ให้สกิล: {ยกโล่}"
+      ]
+    }
+  },
+  "reviewedPool": "blacksteel-crest-shield",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/shields/blacksteel-crest-shield/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/blacksteel-crest-shield/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "3ad50522a85abd2f032eec46d922f98c82af67bccfe9d6df4ae64c9b5da9c5c5",
+  "verifiedOrdinaryRows": 132,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Shields_str_int",
+    "sha256": "06ea3aac17da2d99a1651556b802936b977a517050b15bf000da7fc3284a0c3f",
+    "normalRows": 132,
+    "allModifierRows": 386,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_int_armour",
+    "str_int_shield",
+    "shield",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, shield",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Offhand"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "Metadata/Items/Armours/Gloves/FourGlovesStr2Endgame",
+  "sourceRef": "src3300",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "knightly-mitts",
+    "slug": "Knightly_Mitts",
+    "archetype": "str",
+    "family": "gloves",
+    "sourceSha256": "fd1af7a93f2ddc3a1ef83e1cca63dad773a07c7907f06d43a9af4ab3fe650694",
+    "sourceTags": [
+      "str_armour",
+      "gloves",
+      "armour"
+    ],
+    "requiredLevel": 65,
+    "strength": 80,
+    "intelligence": 0,
+    "maximumQuality": 20,
+    "order": 477,
+    "armour": 162,
+    "energyShield": 0,
+    "dexterity": 0
+  }
+}

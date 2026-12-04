@@ -1,0 +1,249 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrDex3",
+        "Tags": "str_dex_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Visored Helm",
+      "requirements": "Requires:  Level 16, 15 Str, 15 Dex",
+      "properties": [
+        "Armour: 54",
+        "Evasion Rating: 46"
+      ],
+      "className": "Helmets",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex03.webp",
+      "sha256": "2be91d730212591334c94f8cf83af767d12a49e49c0e5a0fa7ca66b6d9769251",
+      "url": "https://poe2db.tw/us/Visored_Helm"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrDex3",
+        "Tags": "str_dex_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "차양 단 헬름",
+      "requirements": "요구 사항:  레벨 16, 15 힘, 15 민첩",
+      "properties": [
+        "방어도: 54",
+        "회피: 46"
+      ],
+      "className": "투구",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex03.webp",
+      "sha256": "ca376ab63fc9353986d6080905a939100a97ec3f7e453b59af48350dd5fdfd9e",
+      "url": "https://poe2db.tw/kr/Visored_Helm"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrDex3",
+        "Tags": "str_dex_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "护面之盔",
+      "requirements": "需求：  等级 16, 15 力量, 15 敏捷",
+      "properties": [
+        "护甲: 54",
+        "闪避值: 46"
+      ],
+      "className": "头盔",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex03.webp",
+      "sha256": "e0630db81ee0a0a2faa0eac86de59156c794811896de03d6323e32c9227d2697",
+      "url": "https://poe2db.tw/cn/Visored_Helm"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrDex3",
+        "Tags": "str_dex_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "假面之盔",
+      "requirements": "需求:  等級 16, 15 力量, 15 敏捷",
+      "properties": [
+        "護甲值: 54",
+        "閃避值: 46"
+      ],
+      "className": "頭部",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex03.webp",
+      "sha256": "9e0e44bed2ca30e8b24e7626272b2a4053a0401c3577625adbe54f2d14104ce3",
+      "url": "https://poe2db.tw/tw/Visored_Helm"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrDex3",
+        "Tags": "str_dex_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "バイザー付き兜",
+      "requirements": "装備条件： レベル 16, 15 筋力, 15 器用さ",
+      "properties": [
+        "アーマー: 54",
+        "回避力: 46"
+      ],
+      "className": "兜",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex03.webp",
+      "sha256": "8f6a3b61a88af71d37a9e6cdd9d639fe093934c6ce4a01b3b3c62b97de904ec9",
+      "url": "https://poe2db.tw/jp/Visored_Helm"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrDex3",
+        "Tags": "str_dex_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Yelmo con visor",
+      "requirements": "Requiere:  Nivel 16, 15 Fue, 15 Des",
+      "properties": [
+        "Armadura: 54",
+        "Evasión: 46"
+      ],
+      "className": "Cascos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex03.webp",
+      "sha256": "22816b3b9cf445d1595f5a7f58463826f2a584b2cfa4a295f34084bbdc84d5f9",
+      "url": "https://poe2db.tw/sp/Visored_Helm"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrDex3",
+        "Tags": "str_dex_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Шлем с козырьком",
+      "requirements": "Требуется:  Уровень 16, 15 Сила, 15 Ловк.",
+      "properties": [
+        "Броня: 54",
+        "Уклонение: 46"
+      ],
+      "className": "Шлемы",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex03.webp",
+      "sha256": "f2f4cec21b2ff00b3879775eb99d1158615809383da2ad04774c1a973cc40794",
+      "url": "https://poe2db.tw/ru/Visored_Helm"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrDex3",
+        "Tags": "str_dex_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Visored Helm",
+      "requirements": "ต้องการ:  เลเวล 16, 15 Str, 15 Dex",
+      "properties": [
+        "ค่าเกราะ: 54",
+        "อัตราการหลบหลีก: 46"
+      ],
+      "className": "หมวก",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex03.webp",
+      "sha256": "5a3fe33a9e7d48b0f6e643291ac5e75564350852d8d4e2c9f44ce2db729403a6",
+      "url": "https://poe2db.tw/th/Visored_Helm"
+    }
+  },
+  "reviewedPool": "gladiatorial",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/helmets/gladiatorial-helm/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/gladiatorial-helm/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "dc327f70470403d76315c0a7dc864dbabe101ca89499098d1e3e60fddfa811a6",
+  "verifiedOrdinaryRows": 147,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Helmets_str_dex",
+    "sha256": "1cc12d051e4a22d88171c43a2d9632148dbc7999191f8c792b24c87b54ce58c3",
+    "normalRows": 147,
+    "allModifierRows": 491,
+    "irrelevantBaseTags": [
+      "karui_basetype",
+      "maraketh_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_dex_armour",
+    "maraketh_basetype",
+    "helmet",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, helmet",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Helm"
+  }
+}

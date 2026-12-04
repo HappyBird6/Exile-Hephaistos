@@ -1,0 +1,239 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStr4Cruel",
+        "Tags": "str_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Elegant Greaves",
+      "requirements": "Requires:  Level 54, 72 Str",
+      "properties": [
+        "Armour: 206"
+      ],
+      "className": "Boots",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr04.webp",
+      "sha256": "8bf37c23ac4ca833f48b06871074cb7f5c908701730ff39c22a55b75146a3c43",
+      "url": "https://poe2db.tw/us/Elegant_Greaves"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStr4Cruel",
+        "Tags": "str_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "우아한 각반",
+      "requirements": "요구 사항:  레벨 54, 72 힘",
+      "properties": [
+        "방어도: 206"
+      ],
+      "className": "장화",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr04.webp",
+      "sha256": "db81095adb770bd113cf945a035ed1a9d2018185f9a1bce7e896d53b56d6ef22",
+      "url": "https://poe2db.tw/kr/Elegant_Greaves"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStr4Cruel",
+        "Tags": "str_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "雅致胫甲",
+      "requirements": "需求：  等级 54, 72 力量",
+      "properties": [
+        "护甲: 206"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr04.webp",
+      "sha256": "0f6ff39b5f5189d38f1a86d394a764e2befb4531b31ed26ad67ecab1eb77f031",
+      "url": "https://poe2db.tw/cn/Elegant_Greaves"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStr4Cruel",
+        "Tags": "str_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "優雅脛甲",
+      "requirements": "需求:  等級 54, 72 力量",
+      "properties": [
+        "護甲值: 206"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr04.webp",
+      "sha256": "fd0710f4109093358a7e7d7b811a7fc46d12f83e161e597a1689f754867917e7",
+      "url": "https://poe2db.tw/tw/Elegant_Greaves"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStr4Cruel",
+        "Tags": "str_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "エレガントグリーヴ",
+      "requirements": "装備条件： レベル 54, 72 筋力",
+      "properties": [
+        "アーマー: 206"
+      ],
+      "className": "靴",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr04.webp",
+      "sha256": "0341f36caf1aeaea6de81581ab195f701d2f1d44fbd154d5f1e99dbd2c2ece10",
+      "url": "https://poe2db.tw/jp/Elegant_Greaves"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStr4Cruel",
+        "Tags": "str_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Grebas elegantes",
+      "requirements": "Requiere:  Nivel 54, 72 Fue",
+      "properties": [
+        "Armadura: 206"
+      ],
+      "className": "Botas",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr04.webp",
+      "sha256": "e3832587ab03a4356acd8b2aa256754684fa78fb081329fc45afe4ec28a5f217",
+      "url": "https://poe2db.tw/sp/Elegant_Greaves"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStr4Cruel",
+        "Tags": "str_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Элегантные поножи",
+      "requirements": "Требуется:  Уровень 54, 72 Сила",
+      "properties": [
+        "Броня: 206"
+      ],
+      "className": "Сапоги",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr04.webp",
+      "sha256": "1c9a2840ed9855c92f100111a3344e1e2dbcf8f2d5643a90e33ed3051d45c07e",
+      "url": "https://poe2db.tw/ru/Elegant_Greaves"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStr4Cruel",
+        "Tags": "str_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Elegant Greaves",
+      "requirements": "ต้องการ:  เลเวล 54, 72 Str",
+      "properties": [
+        "ค่าเกราะ: 206"
+      ],
+      "className": "รองเท้า",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr04.webp",
+      "sha256": "bf5370e467b63162093fdea183a7b125669aaf7294f74bd67d7d367239feefc5",
+      "url": "https://poe2db.tw/th/Elegant_Greaves"
+    }
+  },
+  "reviewedPool": "tasalian",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/boots/tasalian-greaves/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/tasalian-greaves/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "4134882173311e2cd7f9e74a011fdd18a96f100654474cb27bdb5bfaac94d8a7",
+  "verifiedOrdinaryRows": 129,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Boots_str",
+    "sha256": "31f1d1022c5016b94c156fe5e1072dbeff0a375ac5ff3497061d15878fcd7ca3",
+    "normalRows": 129,
+    "allModifierRows": 440,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_armour",
+    "boots",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, boots",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Boots"
+  }
+}

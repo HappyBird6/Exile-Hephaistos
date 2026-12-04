@@ -1,0 +1,296 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt6Cruel",
+        "Tags": "str_int_armour, str_int_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Glowering Crest Shield",
+      "requirements": "Requires:  Level 62, 48 Str, 48 Int",
+      "properties": [
+        "Block chance: 25%",
+        "Armour: 107",
+        "Energy Shield: 30",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Shields",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest06.webp",
+      "sha256": "5674a956623ece92eae55601c46af7dc53618a7991862dcb8c9064f458e29147",
+      "url": "https://poe2db.tw/us/Glowering_Crest_Shield",
+      "fixedTraits": [
+        "Grants Skill: Raise Shield"
+      ]
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt6Cruel",
+        "Tags": "str_int_armour, str_int_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "험한 눈빛의 문양 방패",
+      "requirements": "요구 사항:  레벨 62, 48 힘, 48 지능",
+      "properties": [
+        "막기 확률: 25%",
+        "방어도: 107",
+        "에너지 보호막: 30",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "방패",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest06.webp",
+      "sha256": "80ea99d11f6e2375e05512dc225a62acb183f885fec6d530f7b223f427fc9184",
+      "url": "https://poe2db.tw/kr/Glowering_Crest_Shield",
+      "fixedTraits": [
+        "스킬 부여: 방패 들기"
+      ]
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt6Cruel",
+        "Tags": "str_int_armour, str_int_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "怒视纹章盾",
+      "requirements": "需求：  等级 62, 48 力量, 48 智慧",
+      "properties": [
+        "格挡几率: 25%",
+        "护甲: 107",
+        "能量护盾: 30",
+        "基础移动速度: -0.015"
+      ],
+      "className": "盾牌",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest06.webp",
+      "sha256": "043b8f168e27e9d0d2ec39e170f7a0c696ce7079a82a7582233a6938dbbca594",
+      "url": "https://poe2db.tw/cn/Glowering_Crest_Shield",
+      "fixedTraits": [
+        "获得技能: 架盾"
+      ]
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt6Cruel",
+        "Tags": "str_int_armour, str_int_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "怒視紋章盾",
+      "requirements": "需求:  等級 62, 48 力量, 48 智慧",
+      "properties": [
+        "格擋機率: 25%",
+        "護甲值: 107",
+        "能量護盾: 30",
+        "基礎移動速度: -0.015"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest06.webp",
+      "sha256": "0a92073abbe1db0956ff271c40b218d1137fc3ae4779ee77c6623c9d2c630ae1",
+      "url": "https://poe2db.tw/tw/Glowering_Crest_Shield",
+      "fixedTraits": [
+        "賦予技能: 展開護盾"
+      ]
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt6Cruel",
+        "Tags": "str_int_armour, str_int_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "威圧的なクレストシールド",
+      "requirements": "装備条件： レベル 62, 48 筋力, 48 知性",
+      "properties": [
+        "ブロック率: 25%",
+        "アーマー: 107",
+        "エナジーシールド: 30",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest06.webp",
+      "sha256": "c95a44287a44eed91a76c2a1b5d6c8a18906d9007d7cfa1496eeffcf789543d3",
+      "url": "https://poe2db.tw/jp/Glowering_Crest_Shield",
+      "fixedTraits": [
+        "スキルを付与: レイズシールド"
+      ]
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt6Cruel",
+        "Tags": "str_int_armour, str_int_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Escudo heráldico amenazador",
+      "requirements": "Requiere:  Nivel 62, 48 Fue, 48 Int",
+      "properties": [
+        "Probabilidad de bloqueo: 25%",
+        "Armadura: 107",
+        "Escudo de energía: 30",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Escudos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest06.webp",
+      "sha256": "751bf46a5cf306715c3a91f7b2728be1b93996841af9ee9c999d5d4899d19cd8",
+      "url": "https://poe2db.tw/sp/Glowering_Crest_Shield",
+      "fixedTraits": [
+        "Otorga la habilidad: Levantar escudo"
+      ]
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt6Cruel",
+        "Tags": "str_int_armour, str_int_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Угрожающий гербовый щит",
+      "requirements": "Требуется:  Уровень 62, 48 Сила, 48 Инт.",
+      "properties": [
+        "Шанс блока: 25%",
+        "Броня: 107",
+        "Энергетический щит: 30",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Щиты",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest06.webp",
+      "sha256": "de850de15251a83a435a8a8c15faf7ffc176647e09abd99648c3dfbc72f7cc96",
+      "url": "https://poe2db.tw/ru/Glowering_Crest_Shield",
+      "fixedTraits": [
+        "Дарует умение: Поднять щит"
+      ]
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt6Cruel",
+        "Tags": "str_int_armour, str_int_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Glowering Crest Shield",
+      "requirements": "ต้องการ:  เลเวล 62, 48 Str, 48 Int",
+      "properties": [
+        "โอกาสบล็อค: 25%",
+        "ค่าเกราะ: 107",
+        "โล่พลังงาน: 30",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "โล่",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest06.webp",
+      "sha256": "912f418c02fab512a6f5c74dc2eaab6dcf47e0e06507f11c80fd43545c29069f",
+      "url": "https://poe2db.tw/th/Glowering_Crest_Shield",
+      "fixedTraits": [
+        "ให้สกิล: {ยกโล่}"
+      ]
+    }
+  },
+  "reviewedPool": "blacksteel-crest-shield",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/shields/blacksteel-crest-shield/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/blacksteel-crest-shield/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "3ad50522a85abd2f032eec46d922f98c82af67bccfe9d6df4ae64c9b5da9c5c5",
+  "verifiedOrdinaryRows": 132,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Shields_str_int",
+    "sha256": "06ea3aac17da2d99a1651556b802936b977a517050b15bf000da7fc3284a0c3f",
+    "normalRows": 132,
+    "allModifierRows": 386,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_int_armour",
+    "str_int_shield",
+    "shield",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, shield",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Offhand"
+  }
+}

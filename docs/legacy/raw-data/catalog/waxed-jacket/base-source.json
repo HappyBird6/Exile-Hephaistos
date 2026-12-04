@@ -1,0 +1,240 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt2",
+        "Tags": "dex_int_armour, ezomyte_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Waxed Jacket",
+      "requirements": "Requires:  Level 11, 13 Dex, 13 Int",
+      "properties": [
+        "Evasion Rating: 53",
+        "Energy Shield: 25",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "Body Armours",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt02.webp",
+      "sha256": "491d907ae9d7bec619db2a219c18f452ec574d2d61993634cc647d1bbe7b2e4c",
+      "url": "https://poe2db.tw/us/Waxed_Jacket"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt2",
+        "Tags": "dex_int_armour, ezomyte_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "밀랍재질 재킷",
+      "requirements": "요구 사항:  레벨 11, 13 민첩, 13 지능",
+      "properties": [
+        "회피: 53",
+        "에너지 보호막: 25",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "갑옷",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt02.webp",
+      "sha256": "e13ba790b6986f4e25ee5ef0652ff57485b6f81a7e8024df21662e38fb7b6760",
+      "url": "https://poe2db.tw/kr/Waxed_Jacket"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt2",
+        "Tags": "dex_int_armour, ezomyte_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "防水外衣",
+      "requirements": "需求：  等级 11, 13 敏捷, 13 智慧",
+      "properties": [
+        "闪避值: 53",
+        "能量护盾: 25",
+        "基础移动速度: -0.03"
+      ],
+      "className": "护甲",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt02.webp",
+      "sha256": "6c60035520980ed390c70ab210909e64fc4fa046f4857d4553dabf4b1a626f35",
+      "url": "https://poe2db.tw/cn/Waxed_Jacket"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt2",
+        "Tags": "dex_int_armour, ezomyte_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "打蠟外衣",
+      "requirements": "需求:  等級 11, 13 敏捷, 13 智慧",
+      "properties": [
+        "閃避值: 53",
+        "能量護盾: 25",
+        "基礎移動速度: -0.03"
+      ],
+      "className": "胸甲",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt02.webp",
+      "sha256": "56d155b3d03079ec46f73cd907db10d8c441aefe246b789446a82694d2086fcd",
+      "url": "https://poe2db.tw/tw/Waxed_Jacket"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt2",
+        "Tags": "dex_int_armour, ezomyte_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "ワックスジャケット",
+      "requirements": "装備条件： レベル 11, 13 器用さ, 13 知性",
+      "properties": [
+        "回避力: 53",
+        "エナジーシールド: 25",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "鎧",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt02.webp",
+      "sha256": "acf2e98800b194dc81cbbb8060f493659a841e1ac8881b6db3f9c626c8afcb4b",
+      "url": "https://poe2db.tw/jp/Waxed_Jacket"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt2",
+        "Tags": "dex_int_armour, ezomyte_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Chaqueta encerada",
+      "requirements": "Requiere:  Nivel 11, 13 Des, 13 Int",
+      "properties": [
+        "Evasión: 53",
+        "Escudo de energía: 25",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "Armaduras corporales",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt02.webp",
+      "sha256": "8ee5779d59cc152083084ab6f5ac9b0bd82e8791b1c06852f73b26c9ac9e3035",
+      "url": "https://poe2db.tw/sp/Waxed_Jacket"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt2",
+        "Tags": "dex_int_armour, ezomyte_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Вощёный плащ",
+      "requirements": "Требуется:  Уровень 11, 13 Ловк., 13 Инт.",
+      "properties": [
+        "Уклонение: 53",
+        "Энергетический щит: 25",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "Нательные доспехи",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt02.webp",
+      "sha256": "0a625aaa473ffe75bb73a73e54773fc85123c99bb12bd7c837cfd6f34e6d42f7",
+      "url": "https://poe2db.tw/ru/Waxed_Jacket"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt2",
+        "Tags": "dex_int_armour, ezomyte_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Waxed Jacket",
+      "requirements": "ต้องการ:  เลเวล 11, 13 Dex, 13 Int",
+      "properties": [
+        "อัตราการหลบหลีก: 53",
+        "โล่พลังงาน: 25",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "เสื้อเกราะ",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt02.webp",
+      "sha256": "cb9be9a40784370419185d4340b7120d5883fe7326e294aaabb5faeccd6e5b14",
+      "url": "https://poe2db.tw/th/Waxed_Jacket"
+    }
+  },
+  "reviewedPool": "sleek",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/body-armours/sleek-jacket/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/sleek-jacket/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "b4121b81c69926d4ec2cd67a6b6ee0e6cb5d96df708ff677e2cd9ad20c1d3a22",
+  "verifiedOrdinaryRows": 152,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Body_Armours_dex_int",
+    "sha256": "afb1c50e2c7c33ea14db06cf602f7122d9c26a2a4ce11b6a7125474189174133",
+    "normalRows": 152,
+    "allModifierRows": 474,
+    "irrelevantBaseTags": [
+      "ezomyte_basetype"
+    ]
+  },
+  "matchedTags": [
+    "dex_int_armour",
+    "ezomyte_basetype",
+    "body_armour",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, body_armour",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100",
+    "Mods.inventory_type": "BodyArmour"
+  }
+}

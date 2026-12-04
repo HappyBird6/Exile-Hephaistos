@@ -1,0 +1,239 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetInt5Cruel",
+        "Tags": "int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Jungle Tiara",
+      "requirements": "Requires:  Level 59, 83 Int",
+      "properties": [
+        "Energy Shield: 84"
+      ],
+      "className": "Helmets",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt05.webp",
+      "sha256": "37b83b088084dcd6710eba64363d8efebb4c40e714e5fd8a56946957b90d4642",
+      "url": "https://poe2db.tw/us/Jungle_Tiara"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetInt5Cruel",
+        "Tags": "int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "밀림 티아라",
+      "requirements": "요구 사항:  레벨 59, 83 지능",
+      "properties": [
+        "에너지 보호막: 84"
+      ],
+      "className": "투구",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt05.webp",
+      "sha256": "0fdc9bbffa96c5adb11eea81888e9d9486f17b335d8a5606bad7e1cfedcf50ec",
+      "url": "https://poe2db.tw/kr/Jungle_Tiara"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetInt5Cruel",
+        "Tags": "int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "丛林冠冕",
+      "requirements": "需求：  等级 59, 83 智慧",
+      "properties": [
+        "能量护盾: 84"
+      ],
+      "className": "头盔",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt05.webp",
+      "sha256": "b9b0063c1842771b6bc673d06d595e62649bc3f4c313bcdefaabc728904f0d3a",
+      "url": "https://poe2db.tw/cn/Jungle_Tiara"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetInt5Cruel",
+        "Tags": "int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "叢林頭冠",
+      "requirements": "需求:  等級 59, 83 智慧",
+      "properties": [
+        "能量護盾: 84"
+      ],
+      "className": "頭部",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt05.webp",
+      "sha256": "1cae2a224b503f5c4ba1834097570c68c74aa4ea8b0300e35061504b82b194cb",
+      "url": "https://poe2db.tw/tw/Jungle_Tiara"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetInt5Cruel",
+        "Tags": "int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "ジャングルティアラ",
+      "requirements": "装備条件： レベル 59, 83 知性",
+      "properties": [
+        "エナジーシールド: 84"
+      ],
+      "className": "兜",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt05.webp",
+      "sha256": "f13f9412f9239b2da5120a93a389fe7343b8fb92f63bdcdd60211e61a079af66",
+      "url": "https://poe2db.tw/jp/Jungle_Tiara"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetInt5Cruel",
+        "Tags": "int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Tiara de la jungla",
+      "requirements": "Requiere:  Nivel 59, 83 Int",
+      "properties": [
+        "Escudo de energía: 84"
+      ],
+      "className": "Cascos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt05.webp",
+      "sha256": "ea797841a79c7624fd75ccbdc477cbc50c39e15b8247b5998040f175b94dab9f",
+      "url": "https://poe2db.tw/sp/Jungle_Tiara"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetInt5Cruel",
+        "Tags": "int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Тиара джунглей",
+      "requirements": "Требуется:  Уровень 59, 83 Инт.",
+      "properties": [
+        "Энергетический щит: 84"
+      ],
+      "className": "Шлемы",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt05.webp",
+      "sha256": "38ed843dc68719690b7414165903fc75adbb5b16fd447c6dbf2d26a17a190ae3",
+      "url": "https://poe2db.tw/ru/Jungle_Tiara"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetInt5Cruel",
+        "Tags": "int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Jungle Tiara",
+      "requirements": "ต้องการ:  เลเวล 59, 83 Int",
+      "properties": [
+        "โล่พลังงาน: 84"
+      ],
+      "className": "หมวก",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetInt05.webp",
+      "sha256": "d2c521726b14351a1467c569f75f74f4eba7380fe8bd98f051b98a528ac87943",
+      "url": "https://poe2db.tw/th/Jungle_Tiara"
+    }
+  },
+  "reviewedPool": "ancestral",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/helmets/ancestral-tiara/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/ancestral-tiara/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "8d79533c7da89993541c367fc0d0cd295c633dccae63baf528d648c80b1c58b3",
+  "verifiedOrdinaryRows": 125,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Helmets_int",
+    "sha256": "9e38d7f413649a866869704c640e1a097da522e7c9a6de36001ed348b99f51d0",
+    "normalRows": 125,
+    "allModifierRows": 465,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "int_armour",
+    "helmet",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, helmet",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Helm"
+  }
+}

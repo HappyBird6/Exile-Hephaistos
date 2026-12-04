@@ -1,0 +1,288 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStr6Endgame",
+        "Tags": "str_armour, str_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Tower06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Fortress Tower Shield",
+      "requirements": "Requires:  Level 70, 99 Str",
+      "properties": [
+        "Block chance: 26%",
+        "Armour: 223",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "Shields",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower06.webp",
+      "sha256": "23d52e5c6ad2c2bd0071f372b009c686c627cfd5437158aaac70c4ebb6baf85c",
+      "url": "https://poe2db.tw/us/Fortress_Tower_Shield",
+      "fixedTraits": [
+        "Grants Skill: Raise Shield"
+      ]
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStr6Endgame",
+        "Tags": "str_armour, str_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Tower06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "요새 거대 방패",
+      "requirements": "요구 사항:  레벨 70, 99 힘",
+      "properties": [
+        "막기 확률: 26%",
+        "방어도: 223",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "방패",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower06.webp",
+      "sha256": "5067711bcbee414c5df1781e0de3087f8c00c4c8b45e6212ff48a66a67c5aae6",
+      "url": "https://poe2db.tw/kr/Fortress_Tower_Shield",
+      "fixedTraits": [
+        "스킬 부여: 방패 들기"
+      ]
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStr6Endgame",
+        "Tags": "str_armour, str_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Tower06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "要塞塔盾",
+      "requirements": "需求：  等级 70, 99 力量",
+      "properties": [
+        "格挡几率: 26%",
+        "护甲: 223",
+        "基础移动速度: -0.03"
+      ],
+      "className": "盾牌",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower06.webp",
+      "sha256": "cc2d6e98f90c7bddf25d321ea957879ba8320fa61830d668be9dfe2b4f4363f7",
+      "url": "https://poe2db.tw/cn/Fortress_Tower_Shield",
+      "fixedTraits": [
+        "获得技能: 架盾"
+      ]
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStr6Endgame",
+        "Tags": "str_armour, str_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Tower06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "要塞塔盾",
+      "requirements": "需求:  等級 70, 99 力量",
+      "properties": [
+        "格擋機率: 26%",
+        "護甲值: 223",
+        "基礎移動速度: -0.03"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower06.webp",
+      "sha256": "d75d6b1a155a09675de4f1e6539e5db35b0c07cb011ed831842cb20e5d77a895",
+      "url": "https://poe2db.tw/tw/Fortress_Tower_Shield",
+      "fixedTraits": [
+        "賦予技能: 展開護盾"
+      ]
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStr6Endgame",
+        "Tags": "str_armour, str_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Tower06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "要塞のタワーシールド",
+      "requirements": "装備条件： レベル 70, 99 筋力",
+      "properties": [
+        "ブロック率: 26%",
+        "アーマー: 223",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower06.webp",
+      "sha256": "8a3ac746e85d9b99d84f2614c6e0311b2c034116f8ed5a92ef12ef7b328c200b",
+      "url": "https://poe2db.tw/jp/Fortress_Tower_Shield",
+      "fixedTraits": [
+        "スキルを付与: レイズシールド"
+      ]
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStr6Endgame",
+        "Tags": "str_armour, str_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Tower06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Escudo torre de fortaleza",
+      "requirements": "Requiere:  Nivel 70, 99 Fue",
+      "properties": [
+        "Probabilidad de bloqueo: 26%",
+        "Armadura: 223",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "Escudos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower06.webp",
+      "sha256": "37e884395f5c954fd92417467c113e4061c61dc555e7365a0b9bfd2de209265c",
+      "url": "https://poe2db.tw/sp/Fortress_Tower_Shield",
+      "fixedTraits": [
+        "Otorga la habilidad: Levantar escudo"
+      ]
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStr6Endgame",
+        "Tags": "str_armour, str_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Tower06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Крепостной ростовой щит",
+      "requirements": "Требуется:  Уровень 70, 99 Сила",
+      "properties": [
+        "Шанс блока: 26%",
+        "Броня: 223",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "Щиты",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower06.webp",
+      "sha256": "f7fe4e118cdf2fffe76f595c590ce31f00d3a5a628134a11eeebe9230eb4c100",
+      "url": "https://poe2db.tw/ru/Fortress_Tower_Shield",
+      "fixedTraits": [
+        "Дарует умение: Поднять щит"
+      ]
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStr6Endgame",
+        "Tags": "str_armour, str_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Tower06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Fortress Tower Shield",
+      "requirements": "ต้องการ:  เลเวล 70, 99 Str",
+      "properties": [
+        "โอกาสบล็อค: 26%",
+        "ค่าเกราะ: 223",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "โล่",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower06.webp",
+      "sha256": "322a9c73f7ed852253eb51379c6122f071bb94e64578ef8f299f6fc05b66828b",
+      "url": "https://poe2db.tw/th/Fortress_Tower_Shield",
+      "fixedTraits": [
+        "ให้สกิล: {ยกโล่}"
+      ]
+    }
+  },
+  "reviewedPool": "tawhoan-tower-shield",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/shields/tawhoan-tower-shield/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/tawhoan-tower-shield/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "b82852746a43ff8fbf732417b181493b17c004c1dd435f09cb96e2418b440fcd",
+  "verifiedOrdinaryRows": 123,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Shields_str",
+    "sha256": "ad1bf6f1336ac98a878e9a34c0788aadca622fb3d4e00e780929d0f321091b36",
+    "normalRows": 123,
+    "allModifierRows": 375,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_armour",
+    "str_shield",
+    "shield",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, shield",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Offhand"
+  }
+}

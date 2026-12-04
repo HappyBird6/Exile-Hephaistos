@@ -1,0 +1,239 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsInt4Cruel",
+        "Tags": "int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Elegant Slippers",
+      "requirements": "Requires:  Level 54, 72 Int",
+      "properties": [
+        "Energy Shield: 58"
+      ],
+      "className": "Boots",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt04.webp",
+      "sha256": "410ef4c1849d5f0effcd211dcc9b4f43be6062a2a4364b5012e4951160dd57a3",
+      "url": "https://poe2db.tw/us/Elegant_Slippers"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsInt4Cruel",
+        "Tags": "int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "우아한 슬리퍼",
+      "requirements": "요구 사항:  레벨 54, 72 지능",
+      "properties": [
+        "에너지 보호막: 58"
+      ],
+      "className": "장화",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt04.webp",
+      "sha256": "1ded4e20b8923c7237ffc2f97a4d36cb6c148f723f9831338e2f6536a097896f",
+      "url": "https://poe2db.tw/kr/Elegant_Slippers"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsInt4Cruel",
+        "Tags": "int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "雅致便鞋",
+      "requirements": "需求：  等级 54, 72 智慧",
+      "properties": [
+        "能量护盾: 58"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt04.webp",
+      "sha256": "e2815fe92151b2d8d372455b5fc32c766833db9d36c594c425bae0a1143e298b",
+      "url": "https://poe2db.tw/cn/Elegant_Slippers"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsInt4Cruel",
+        "Tags": "int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "優雅便鞋",
+      "requirements": "需求:  等級 54, 72 智慧",
+      "properties": [
+        "能量護盾: 58"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt04.webp",
+      "sha256": "969cdf63c6d91a7f7397dbfc1c10a33c38cef12476fe656be123e4d5f4748d8f",
+      "url": "https://poe2db.tw/tw/Elegant_Slippers"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsInt4Cruel",
+        "Tags": "int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "エレガントスリッパ",
+      "requirements": "装備条件： レベル 54, 72 知性",
+      "properties": [
+        "エナジーシールド: 58"
+      ],
+      "className": "靴",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt04.webp",
+      "sha256": "1268b5e530b3e45f72b856b80dcadea39a0c86c8dc4500a004048967d3a9d561",
+      "url": "https://poe2db.tw/jp/Elegant_Slippers"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsInt4Cruel",
+        "Tags": "int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Escarpines elegantes",
+      "requirements": "Requiere:  Nivel 54, 72 Int",
+      "properties": [
+        "Escudo de energía: 58"
+      ],
+      "className": "Botas",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt04.webp",
+      "sha256": "6f15b697732d32e8166112f921aeaf846ff6ab57bde249b666f470df54700c18",
+      "url": "https://poe2db.tw/sp/Elegant_Slippers"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsInt4Cruel",
+        "Tags": "int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Нарядные тапочки",
+      "requirements": "Требуется:  Уровень 54, 72 Инт.",
+      "properties": [
+        "Энергетический щит: 58"
+      ],
+      "className": "Сапоги",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt04.webp",
+      "sha256": "9960e13823f42b76a4241b77910fea2ca6ebc84675340c71e6e733bc9ed7f93b",
+      "url": "https://poe2db.tw/ru/Elegant_Slippers"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsInt4Cruel",
+        "Tags": "int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Elegant Slippers",
+      "requirements": "ต้องการ:  เลเวล 54, 72 Int",
+      "properties": [
+        "โล่พลังงาน: 58"
+      ],
+      "className": "รองเท้า",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt04.webp",
+      "sha256": "dc52b28a2661a7586f2571a6f5e9d00e612317049d3a0c7ae55488070d4d8a72",
+      "url": "https://poe2db.tw/th/Elegant_Slippers"
+    }
+  },
+  "reviewedPool": "sekhema",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/boots/sekhema-sandals/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/sekhema-sandals/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "07e07f6e5783cc4ddca0ef5b6a1def6c5b5b815ec1e0055a033d4feef09de767",
+  "verifiedOrdinaryRows": 125,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Boots_int",
+    "sha256": "46c9b3c5ca85be2dd7b9c1faa51fd159154530b3119bde29f733b1cfeddd9f68",
+    "normalRows": 125,
+    "allModifierRows": 436,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "int_armour",
+    "boots",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, boots",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Boots"
+  }
+}

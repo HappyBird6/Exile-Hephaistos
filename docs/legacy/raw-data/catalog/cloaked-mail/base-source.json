@@ -1,0 +1,240 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex4",
+        "Tags": "str_dex_armour, maraketh_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Cloaked Mail",
+      "requirements": "Requires:  Level 26, 25 Str, 25 Dex",
+      "properties": [
+        "Armour: 121",
+        "Evasion Rating: 107",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "Body Armours",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex04.webp",
+      "sha256": "be5323ddb392fe6ccba6c3c7e92869a68ac02cbacca7134feefebca4b9aa8e2d",
+      "url": "https://poe2db.tw/us/Cloaked_Mail"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex4",
+        "Tags": "str_dex_armour, maraketh_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "은폐 사슬옷",
+      "requirements": "요구 사항:  레벨 26, 25 힘, 25 민첩",
+      "properties": [
+        "방어도: 121",
+        "회피: 107",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "갑옷",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex04.webp",
+      "sha256": "6e2ec96179513723e24d7c5e431d5f091a11e89a30b4ac80b715336d8da1b053",
+      "url": "https://poe2db.tw/kr/Cloaked_Mail"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex4",
+        "Tags": "str_dex_armour, maraketh_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "披风锁甲",
+      "requirements": "需求：  等级 26, 25 力量, 25 敏捷",
+      "properties": [
+        "护甲: 121",
+        "闪避值: 107",
+        "基础移动速度: -0.04"
+      ],
+      "className": "护甲",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex04.webp",
+      "sha256": "6a3ce9893e2818d467cb6a137bbd506076136afa802b7f8707a68c2a764672e3",
+      "url": "https://poe2db.tw/cn/Cloaked_Mail"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex4",
+        "Tags": "str_dex_armour, maraketh_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "斗篷鎖甲",
+      "requirements": "需求:  等級 26, 25 力量, 25 敏捷",
+      "properties": [
+        "護甲值: 121",
+        "閃避值: 107",
+        "基礎移動速度: -0.04"
+      ],
+      "className": "胸甲",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex04.webp",
+      "sha256": "53ad0dde7ccf9ab4280b99e7f4b26005af9fa748f6549cb0fcc9559f803b06d3",
+      "url": "https://poe2db.tw/tw/Cloaked_Mail"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex4",
+        "Tags": "str_dex_armour, maraketh_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "クロークメイル",
+      "requirements": "装備条件： レベル 26, 25 筋力, 25 器用さ",
+      "properties": [
+        "アーマー: 121",
+        "回避力: 107",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "鎧",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex04.webp",
+      "sha256": "cba1e34e4955b83085843a88a197d1824e00206cf7d3e6f9661aa421126dd040",
+      "url": "https://poe2db.tw/jp/Cloaked_Mail"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex4",
+        "Tags": "str_dex_armour, maraketh_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Cota de malla cubierta",
+      "requirements": "Requiere:  Nivel 26, 25 Fue, 25 Des",
+      "properties": [
+        "Armadura: 121",
+        "Evasión: 107",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "Armaduras corporales",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex04.webp",
+      "sha256": "43c599a3e97d459dd9b3a9c54cb26a8a2f3787021d99d9de713c557d6cfe1b46",
+      "url": "https://poe2db.tw/sp/Cloaked_Mail"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex4",
+        "Tags": "str_dex_armour, maraketh_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Доспех с кольцами",
+      "requirements": "Требуется:  Уровень 26, 25 Сила, 25 Ловк.",
+      "properties": [
+        "Броня: 121",
+        "Уклонение: 107",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "Нательные доспехи",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex04.webp",
+      "sha256": "ac9ce518be7214e3608c53eabee45ca093cd7003e7e9a0a0dd1e5db00f6fbdc1",
+      "url": "https://poe2db.tw/ru/Cloaked_Mail"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex4",
+        "Tags": "str_dex_armour, maraketh_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Cloaked Mail",
+      "requirements": "ต้องการ:  เลเวล 26, 25 Str, 25 Dex",
+      "properties": [
+        "ค่าเกราะ: 121",
+        "อัตราการหลบหลีก: 107",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "เสื้อเกราะ",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex04.webp",
+      "sha256": "82c90793a86498bacd5acdb2b75ee68b80aba7629e0274ba33d81b453bd92873",
+      "url": "https://poe2db.tw/th/Cloaked_Mail"
+    }
+  },
+  "reviewedPool": "death-mail",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/body-armours/death-mail/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/death-mail/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "c5d072f169682a74b66e4b04c1bd58e6059ef9652dd8964f022f540114a2c2b6",
+  "verifiedOrdinaryRows": 155,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Body_Armours_str_dex",
+    "sha256": "05e85cdb0de6874887ecd2028e53050dad2849c61969ccf5534110bd191d4989",
+    "normalRows": 155,
+    "allModifierRows": 476,
+    "irrelevantBaseTags": [
+      "maraketh_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_dex_armour",
+    "maraketh_basetype",
+    "body_armour",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, body_armour",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100",
+    "Mods.inventory_type": "BodyArmour"
+  }
+}

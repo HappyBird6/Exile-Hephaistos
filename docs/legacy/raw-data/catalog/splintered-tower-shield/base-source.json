@@ -1,0 +1,290 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStr1",
+        "Tags": "str_armour, str_shield, ezomyte_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Tower01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Splintered Tower Shield",
+      "requirements": "",
+      "properties": [
+        "Block chance: 26%",
+        "Armour: 18",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "Shields",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower01.webp",
+      "sha256": "1eff3fc25aeefd9b395f48957eff025954559a33ef5cb2a98dc55da478d5b5b9",
+      "url": "https://poe2db.tw/us/Splintered_Tower_Shield",
+      "fixedTraits": [
+        "Grants Skill: Raise Shield"
+      ]
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStr1",
+        "Tags": "str_armour, str_shield, ezomyte_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Tower01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "쪼개진 거대 방패",
+      "requirements": "",
+      "properties": [
+        "막기 확률: 26%",
+        "방어도: 18",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "방패",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower01.webp",
+      "sha256": "5f76ec18863994773f3baaaa76cb00823185d331a39af2812f09143cc89162e9",
+      "url": "https://poe2db.tw/kr/Splintered_Tower_Shield",
+      "fixedTraits": [
+        "스킬 부여: 방패 들기"
+      ]
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStr1",
+        "Tags": "str_armour, str_shield, ezomyte_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Tower01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "朽木塔盾",
+      "requirements": "",
+      "properties": [
+        "格挡几率: 26%",
+        "护甲: 18",
+        "基础移动速度: -0.03"
+      ],
+      "className": "盾牌",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower01.webp",
+      "sha256": "7885f4df6f314f9877aeb4ab7b892b0be45d1e8b33214248da24fedd2ca4cb94",
+      "url": "https://poe2db.tw/cn/Splintered_Tower_Shield",
+      "fixedTraits": [
+        "获得技能: 架盾"
+      ]
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStr1",
+        "Tags": "str_armour, str_shield, ezomyte_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Tower01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "朽木塔盾",
+      "requirements": "",
+      "properties": [
+        "格擋機率: 26%",
+        "護甲值: 18",
+        "基礎移動速度: -0.03"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower01.webp",
+      "sha256": "ce8ca46c2c0a8dd6537ff1ba838ce4f090b72552864cffe47444ea25389e3819",
+      "url": "https://poe2db.tw/tw/Splintered_Tower_Shield",
+      "fixedTraits": [
+        "賦予技能: 展開護盾"
+      ]
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStr1",
+        "Tags": "str_armour, str_shield, ezomyte_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Tower01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "割れたタワーシールド",
+      "requirements": "",
+      "properties": [
+        "ブロック率: 26%",
+        "アーマー: 18",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower01.webp",
+      "sha256": "7aaadc003beda9c973cbb56f3a352eccda5d96a787c7ad17cec4c6510ffb6a10",
+      "url": "https://poe2db.tw/jp/Splintered_Tower_Shield",
+      "fixedTraits": [
+        "スキルを付与: レイズシールド"
+      ]
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStr1",
+        "Tags": "str_armour, str_shield, ezomyte_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Tower01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Escudo torre astillado",
+      "requirements": "",
+      "properties": [
+        "Probabilidad de bloqueo: 26%",
+        "Armadura: 18",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "Escudos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower01.webp",
+      "sha256": "55b96592ca99871592cae7c515c759c592ae0a907c67d0958e0390caf3120a74",
+      "url": "https://poe2db.tw/sp/Splintered_Tower_Shield",
+      "fixedTraits": [
+        "Otorga la habilidad: Levantar escudo"
+      ]
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStr1",
+        "Tags": "str_armour, str_shield, ezomyte_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Tower01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Обшарпанный ростовой щит",
+      "requirements": "",
+      "properties": [
+        "Шанс блока: 26%",
+        "Броня: 18",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "Щиты",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower01.webp",
+      "sha256": "f147ce098b895dc59a175d2dbacd6dc72d2e9f1062d77a2276a83814f53589cf",
+      "url": "https://poe2db.tw/ru/Splintered_Tower_Shield",
+      "fixedTraits": [
+        "Дарует умение: Поднять щит"
+      ]
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStr1",
+        "Tags": "str_armour, str_shield, ezomyte_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Tower01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Splintered Tower Shield",
+      "requirements": "",
+      "properties": [
+        "โอกาสบล็อค: 26%",
+        "ค่าเกราะ: 18",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "โล่",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower01.webp",
+      "sha256": "0c51151788d80a7a2dbb153d766cb83d7c8acaefbf95cda628efddef2e0b993b",
+      "url": "https://poe2db.tw/th/Splintered_Tower_Shield",
+      "fixedTraits": [
+        "ให้สกิล: {ยกโล่}"
+      ]
+    }
+  },
+  "reviewedPool": "tawhoan-tower-shield",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/shields/tawhoan-tower-shield/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/tawhoan-tower-shield/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "b82852746a43ff8fbf732417b181493b17c004c1dd435f09cb96e2418b440fcd",
+  "verifiedOrdinaryRows": 123,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Shields_str",
+    "sha256": "ad1bf6f1336ac98a878e9a34c0788aadca622fb3d4e00e780929d0f321091b36",
+    "normalRows": 123,
+    "allModifierRows": 375,
+    "irrelevantBaseTags": [
+      "ezomyte_basetype",
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_armour",
+    "str_shield",
+    "ezomyte_basetype",
+    "shield",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, shield",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Offhand"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "metadata": {
+    "snapshotId": "poe2db-hardwood-targe-20261204-4e90f66ff0a4995c",
+    "retrievedAt": "2026-10-05T04:15:47.212Z",
+    "sourceRef": "src2243",
+    "weightPolicy": "POE2DB_AS_PUBLISHED",
+    "rawSha256": "06ca27d9124c51b70f5e0d9e5d4b19deaacd7b7873a11f03ebc15db3dca81d78",
+    "detailsSha256": "adccca6b765a47f1bd8754b5302ef9e3e2ecccdfc876a42e83564eba95413476"
+  },
+  "modifierPool": "golden-targe-snapshot",
+  "implicitModifiers": []
+}

@@ -1,0 +1,241 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Focii/FourFocus4",
+        "Tags": "int_armour, maraketh_basetype, focus, armour",
+        "Icon": "Art/2DItems/Offhand/Foci/Basetypes/Focus04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, focus",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Engraved Focus",
+      "requirements": "Requires:  Level 16, 25 Int",
+      "properties": [
+        "Energy Shield: 22"
+      ],
+      "className": "Foci",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus04.webp",
+      "sha256": "893260e54b85e748177f45f8d046bdfbe1e0b7fe33f20500cb0c2410ac6d85bb",
+      "url": "https://poe2db.tw/us/Engraved_Focus"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Focii/FourFocus4",
+        "Tags": "int_armour, maraketh_basetype, focus, armour",
+        "Icon": "Art/2DItems/Offhand/Foci/Basetypes/Focus04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, focus",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "아로새긴 집중구",
+      "requirements": "요구 사항:  레벨 16, 25 지능",
+      "properties": [
+        "에너지 보호막: 22"
+      ],
+      "className": "집중구",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus04.webp",
+      "sha256": "e711168a213e342edcec12b375e0304cdf18c4c06215bdb38bcb35e17428469b",
+      "url": "https://poe2db.tw/kr/Engraved_Focus"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Focii/FourFocus4",
+        "Tags": "int_armour, maraketh_basetype, focus, armour",
+        "Icon": "Art/2DItems/Offhand/Foci/Basetypes/Focus04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, focus",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "铭刻法器",
+      "requirements": "需求：  等级 16, 25 智慧",
+      "properties": [
+        "能量护盾: 22"
+      ],
+      "className": "法器",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus04.webp",
+      "sha256": "cdacadf4021abfb85c79553c952a3d13dd6aee4f86077f25d532008b50dd0252",
+      "url": "https://poe2db.tw/cn/Engraved_Focus"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Focii/FourFocus4",
+        "Tags": "int_armour, maraketh_basetype, focus, armour",
+        "Icon": "Art/2DItems/Offhand/Foci/Basetypes/Focus04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, focus",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "紋刻法器",
+      "requirements": "需求:  等級 16, 25 智慧",
+      "properties": [
+        "能量護盾: 22"
+      ],
+      "className": "法器",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus04.webp",
+      "sha256": "f704ad50926cfc66f281d0151f1dd15d2d632344a4f7fc55abe17deae9964ea7",
+      "url": "https://poe2db.tw/tw/Engraved_Focus"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Focii/FourFocus4",
+        "Tags": "int_armour, maraketh_basetype, focus, armour",
+        "Icon": "Art/2DItems/Offhand/Foci/Basetypes/Focus04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, focus",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "彫刻のフォーカス",
+      "requirements": "装備条件： レベル 16, 25 知性",
+      "properties": [
+        "エナジーシールド: 22"
+      ],
+      "className": "フォーカス",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus04.webp",
+      "sha256": "b11004b3c9465236de696d99a538fd5c2eb2638090411cea66581bd9252872cc",
+      "url": "https://poe2db.tw/jp/Engraved_Focus"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Focii/FourFocus4",
+        "Tags": "int_armour, maraketh_basetype, focus, armour",
+        "Icon": "Art/2DItems/Offhand/Foci/Basetypes/Focus04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, focus",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Foco grabado",
+      "requirements": "Requiere:  Nivel 16, 25 Int",
+      "properties": [
+        "Escudo de energía: 22"
+      ],
+      "className": "Focos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus04.webp",
+      "sha256": "cede179c49b3eafe634b8bdf9b332d1e8c745e1f87acc650d67158fd24ce0af5",
+      "url": "https://poe2db.tw/sp/Engraved_Focus"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Focii/FourFocus4",
+        "Tags": "int_armour, maraketh_basetype, focus, armour",
+        "Icon": "Art/2DItems/Offhand/Foci/Basetypes/Focus04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, focus",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Резной фокус",
+      "requirements": "Требуется:  Уровень 16, 25 Инт.",
+      "properties": [
+        "Энергетический щит: 22"
+      ],
+      "className": "Фокусы",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus04.webp",
+      "sha256": "1db097b4bcbd958d61e04052042ffdb2327c667b08e48b61c3b5f98cc5afd956",
+      "url": "https://poe2db.tw/ru/Engraved_Focus"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Focii/FourFocus4",
+        "Tags": "int_armour, maraketh_basetype, focus, armour",
+        "Icon": "Art/2DItems/Offhand/Foci/Basetypes/Focus04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, focus",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Engraved Focus",
+      "requirements": "ต้องการ:  เลเวล 16, 25 Int",
+      "properties": [
+        "โล่พลังงาน: 22"
+      ],
+      "className": "โฟกัส",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus04.webp",
+      "sha256": "7ff03e3e0cab30a1a66caa013478b67fbfd0d64907ae4b7e903ad23a05e707c2",
+      "url": "https://poe2db.tw/th/Engraved_Focus"
+    }
+  },
+  "reviewedPool": "tasalian-focus",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/foci/tasalian-focus/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/tasalian-focus/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "042a6200c6f79925668ef8ae57d0787c8effbbeb827e91c881d5e4e519f04a7b",
+  "verifiedOrdinaryRows": 140,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Foci",
+    "sha256": "8e104bdfcd894c7c28833dacb02c7bb694340dc7677711e3182de2329d1bea79",
+    "normalRows": 140,
+    "allModifierRows": 374,
+    "irrelevantBaseTags": [
+      "karui_basetype",
+      "maraketh_basetype"
+    ]
+  },
+  "matchedTags": [
+    "int_armour",
+    "maraketh_basetype",
+    "focus",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, focus",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Offhand"
+  }
+}

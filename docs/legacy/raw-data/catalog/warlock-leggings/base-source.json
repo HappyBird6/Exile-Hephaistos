@@ -1,0 +1,238 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrInt3Endgame",
+        "Tags": "str_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Warlock Leggings",
+      "requirements": "Requires:  Level 75, 56 Str, 56 Int",
+      "properties": [
+        "Armour: 134",
+        "Energy Shield: 37"
+      ],
+      "className": "Boots",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr03.webp",
+      "sha256": "3822b47048360bf9fd0edfc237162c38940b1976f574f4c39a8b6271f857356d",
+      "url": "https://poe2db.tw/us/Warlock_Leggings"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrInt3Endgame",
+        "Tags": "str_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "마법사 레깅스",
+      "requirements": "요구 사항:  레벨 75, 56 힘, 56 지능",
+      "properties": [
+        "방어도: 134",
+        "에너지 보호막: 37"
+      ],
+      "className": "장화",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr03.webp",
+      "sha256": "66bc65e540233d4a9a90d5a0f13721ad1d6ef6f1880237c80fadffca94d36b38",
+      "url": "https://poe2db.tw/kr/Warlock_Leggings"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrInt3Endgame",
+        "Tags": "str_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "术士护腿",
+      "requirements": "需求：  等级 75, 56 力量, 56 智慧",
+      "properties": [
+        "护甲: 134",
+        "能量护盾: 37"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr03.webp",
+      "sha256": "29d5d412fe4224079f54e0ae2d0cdffb8053a5a8d83ed26653ab6c268815c8f0",
+      "url": "https://poe2db.tw/cn/Warlock_Leggings"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrInt3Endgame",
+        "Tags": "str_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "術士護腿",
+      "requirements": "需求:  等級 75, 56 力量, 56 智慧",
+      "properties": [
+        "護甲值: 134",
+        "能量護盾: 37"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr03.webp",
+      "sha256": "b728777262e290080376aeb4e3ff8125ff625b5007b379a841338a5e4d87fa07",
+      "url": "https://poe2db.tw/tw/Warlock_Leggings"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrInt3Endgame",
+        "Tags": "str_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "ウォーロックレギンス",
+      "requirements": "装備条件： レベル 75, 56 筋力, 56 知性",
+      "properties": [
+        "アーマー: 134",
+        "エナジーシールド: 37"
+      ],
+      "className": "靴",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr03.webp",
+      "sha256": "249fbe2ff9c60b54b1214c14e43df57136785e62279cb36efa1c962a483c77f8",
+      "url": "https://poe2db.tw/jp/Warlock_Leggings"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrInt3Endgame",
+        "Tags": "str_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Botines de brujo",
+      "requirements": "Requiere:  Nivel 75, 56 Fue, 56 Int",
+      "properties": [
+        "Armadura: 134",
+        "Escudo de energía: 37"
+      ],
+      "className": "Botas",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr03.webp",
+      "sha256": "52f6a7edc3553045a60d91f25ba3dd008fdb680d2000c4a978d4d9a4c70c7517",
+      "url": "https://poe2db.tw/sp/Warlock_Leggings"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrInt3Endgame",
+        "Tags": "str_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Сапоги ведуна",
+      "requirements": "Требуется:  Уровень 75, 56 Сила, 56 Инт.",
+      "properties": [
+        "Броня: 134",
+        "Энергетический щит: 37"
+      ],
+      "className": "Сапоги",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr03.webp",
+      "sha256": "a71a5807e8f98379d6eee1605a07ccebe6c269046c77efb572ec8edd24f890af",
+      "url": "https://poe2db.tw/ru/Warlock_Leggings"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrInt3Endgame",
+        "Tags": "str_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Warlock Leggings",
+      "requirements": "ต้องการ:  เลเวล 75, 56 Str, 56 Int",
+      "properties": [
+        "ค่าเกราะ: 134",
+        "โล่พลังงาน: 37"
+      ],
+      "className": "รองเท้า",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr03.webp",
+      "sha256": "38388996545f942ff8cb2166ece5c8f7906596c76c9e1bed3050541a2b1c5aab",
+      "url": "https://poe2db.tw/th/Warlock_Leggings"
+    }
+  },
+  "reviewedPool": "faithful",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/boots/faithful-leggings/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/faithful-leggings/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "b27067a47a84428f3705b85fe430747a447bf04e1f283a713c969674be93adb2",
+  "verifiedOrdinaryRows": 135,
+  "matchedTags": [
+    "str_int_armour",
+    "boots",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, boots",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Boots"
+  }
+}

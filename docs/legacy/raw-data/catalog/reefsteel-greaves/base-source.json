@@ -1,0 +1,231 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStr6",
+        "Tags": "str_armour, karui_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStr06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Reefsteel Greaves",
+      "requirements": "Requires:  Level 45, 60 Str",
+      "properties": [
+        "Armour: 174"
+      ],
+      "className": "Boots",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr06.webp",
+      "sha256": "6ef1af9125caeb0651527295348436591ab3961e5644ef311fd15088abaaeaa0",
+      "url": "https://poe2db.tw/us/Reefsteel_Greaves"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStr6",
+        "Tags": "str_armour, karui_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStr06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "암초강철 각반",
+      "requirements": "요구 사항:  레벨 45, 60 힘",
+      "properties": [
+        "방어도: 174"
+      ],
+      "className": "장화",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr06.webp",
+      "sha256": "14bed9f7875e66f9fadb29da14692f5d65f221d91592859b099a0bd030754d3e",
+      "url": "https://poe2db.tw/kr/Reefsteel_Greaves"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStr6",
+        "Tags": "str_armour, karui_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStr06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "卷钢胫甲",
+      "requirements": "需求：  等级 45, 60 力量",
+      "properties": [
+        "护甲: 174"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr06.webp",
+      "sha256": "012e020597d115abe8966cd6e44dfa68f7a214351acced07bb8f2d51d49fb429",
+      "url": "https://poe2db.tw/cn/Reefsteel_Greaves"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStr6",
+        "Tags": "str_armour, karui_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStr06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "礁鋼脛甲",
+      "requirements": "需求:  等級 45, 60 力量",
+      "properties": [
+        "護甲值: 174"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr06.webp",
+      "sha256": "a3065bb0827b0657351c18f7865c6dee03f7ea9b4542779977f53416ad5605cd",
+      "url": "https://poe2db.tw/tw/Reefsteel_Greaves"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStr6",
+        "Tags": "str_armour, karui_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStr06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "リーフスチールグリーヴ",
+      "requirements": "装備条件： レベル 45, 60 筋力",
+      "properties": [
+        "アーマー: 174"
+      ],
+      "className": "靴",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr06.webp",
+      "sha256": "bdf7f31743323e303fdb82630dcbcce3f95fd4a8459a3d78d0fa29642cc559f7",
+      "url": "https://poe2db.tw/jp/Reefsteel_Greaves"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStr6",
+        "Tags": "str_armour, karui_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStr06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Grebas de acero de arrecife",
+      "requirements": "Requiere:  Nivel 45, 60 Fue",
+      "properties": [
+        "Armadura: 174"
+      ],
+      "className": "Botas",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr06.webp",
+      "sha256": "6966af73ad2dc571add7e8609fe5f0239a7485f490e7b8a8e88f725ef35fc295",
+      "url": "https://poe2db.tw/sp/Reefsteel_Greaves"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStr6",
+        "Tags": "str_armour, karui_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStr06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Стальные рифлёные поножи",
+      "requirements": "Требуется:  Уровень 45, 60 Сила",
+      "properties": [
+        "Броня: 174"
+      ],
+      "className": "Сапоги",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr06.webp",
+      "sha256": "51b30438e070ea9268b4ae6ad49edef5358eca1c87bea0cce7ed5d5bac853826",
+      "url": "https://poe2db.tw/ru/Reefsteel_Greaves"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStr6",
+        "Tags": "str_armour, karui_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStr06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Reefsteel Greaves",
+      "requirements": "ต้องการ:  เลเวล 45, 60 Str",
+      "properties": [
+        "ค่าเกราะ: 174"
+      ],
+      "className": "รองเท้า",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStr06.webp",
+      "sha256": "e4904884daa961c18c2f1c0f29f2a7f26c17e8f767fe74e30ea42adad56953e7",
+      "url": "https://poe2db.tw/th/Reefsteel_Greaves"
+    }
+  },
+  "reviewedPool": "tasalian",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/boots/tasalian-greaves/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/tasalian-greaves/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "4134882173311e2cd7f9e74a011fdd18a96f100654474cb27bdb5bfaac94d8a7",
+  "verifiedOrdinaryRows": 129,
+  "matchedTags": [
+    "str_armour",
+    "karui_basetype",
+    "boots",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, boots",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Boots"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "Metadata/Items/Armours/Gloves/FourGlovesStr3",
+  "sourceRef": "src3249",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "tempered-mitts",
+    "slug": "Tempered_Mitts",
+    "archetype": "str",
+    "family": "gloves",
+    "sourceSha256": "04c05a68807c47cd9fdb3f18271f0ffa5ff56009d1f763537aac15c71ddc0dbb",
+    "sourceTags": [
+      "str_armour",
+      "maraketh_basetype",
+      "gloves",
+      "armour"
+    ],
+    "requiredLevel": 16,
+    "strength": 22,
+    "intelligence": 0,
+    "maximumQuality": 20,
+    "order": 426,
+    "armour": 49,
+    "energyShield": 0,
+    "dexterity": 0
+  }
+}

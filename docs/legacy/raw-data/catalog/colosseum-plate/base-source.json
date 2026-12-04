@@ -1,0 +1,222 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStr11",
+        "Tags": "str_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Colosseum Plate",
+      "requirements": "Requires:  Level 52, 83 Str",
+      "properties": [
+        "Armour: 404",
+        "Base Movement Speed: -0.05"
+      ],
+      "className": "Body Armours",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr01.webp",
+      "sha256": "51c4679d8fa2243a9e0144fecd321d2f03f523eaa117ffe03867783abf9fa2bc",
+      "url": "https://poe2db.tw/us/Colosseum_Plate"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStr11",
+        "Tags": "str_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "원형 경기장 판금 갑옷",
+      "requirements": "요구 사항:  레벨 52, 83 힘",
+      "properties": [
+        "방어도: 404",
+        "Base Movement Speed: -0.05"
+      ],
+      "className": "갑옷",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr01.webp",
+      "sha256": "0258753c8b3ebdfee450ff7660ab55e114c4ad52491b1c38116576cda774bcfb",
+      "url": "https://poe2db.tw/kr/Colosseum_Plate"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStr11",
+        "Tags": "str_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "决斗之铠",
+      "requirements": "需求：  等级 52, 83 力量",
+      "properties": [
+        "护甲: 404",
+        "基础移动速度: -0.05"
+      ],
+      "className": "护甲",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr01.webp",
+      "sha256": "02740c09874d7ae59967491b8420dcf2e057ad8cd0baa651e7f42764dd0be574",
+      "url": "https://poe2db.tw/cn/Colosseum_Plate"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStr11",
+        "Tags": "str_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "決鬥之鎧",
+      "requirements": "需求:  等級 52, 83 力量",
+      "properties": [
+        "護甲值: 404",
+        "基礎移動速度: -0.05"
+      ],
+      "className": "胸甲",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr01.webp",
+      "sha256": "256dfa6dbd5e80121ce3d1b6b08450c591e7c94f8893d67b87a8801ad79be9da",
+      "url": "https://poe2db.tw/tw/Colosseum_Plate"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStr11",
+        "Tags": "str_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "コロシアムプレート",
+      "requirements": "装備条件： レベル 52, 83 筋力",
+      "properties": [
+        "アーマー: 404",
+        "Base Movement Speed: -0.05"
+      ],
+      "className": "鎧",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr01.webp",
+      "sha256": "ea09a068f9d87f71a056e9fc2ba988f806e55f467618f104a8abce15e3eb8fa9",
+      "url": "https://poe2db.tw/jp/Colosseum_Plate"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStr11",
+        "Tags": "str_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Peto de coliseo",
+      "requirements": "Requiere:  Nivel 52, 83 Fue",
+      "properties": [
+        "Armadura: 404",
+        "Base Movement Speed: -0.05"
+      ],
+      "className": "Armaduras corporales",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr01.webp",
+      "sha256": "a5a0550bd64bba1a94008002b7c9ccf1e2298af0dfa5f0e84e896af924add133",
+      "url": "https://poe2db.tw/sp/Colosseum_Plate"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStr11",
+        "Tags": "str_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Доспех поединщика",
+      "requirements": "Требуется:  Уровень 52, 83 Сила",
+      "properties": [
+        "Броня: 404",
+        "Base Movement Speed: -0.05"
+      ],
+      "className": "Нательные доспехи",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr01.webp",
+      "sha256": "7b1754c262825221ecd85c3a37a154474a6eaf77698b3cf1a9af6f5d36c6caac",
+      "url": "https://poe2db.tw/ru/Colosseum_Plate"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStr11",
+        "Tags": "str_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Colosseum Plate",
+      "requirements": "ต้องการ:  เลเวล 52, 83 Str",
+      "properties": [
+        "ค่าเกราะ: 404",
+        "Base Movement Speed: -0.05"
+      ],
+      "className": "เสื้อเกราะ",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr01.webp",
+      "sha256": "c47278fc6e94579377147d3b67695c3b06a2ed8cf3a456c834e730104facf051",
+      "url": "https://poe2db.tw/th/Colosseum_Plate"
+    }
+  },
+  "reviewedPool": "soldier",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/body-armours/rusted-cuirass/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/rusted-cuirass/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "53e93866ed46009e84750e4c8e79ea200667e55749993668ecede92308cde466",
+  "verifiedOrdinaryRows": 144,
+  "matchedTags": [
+    "str_armour",
+    "body_armour",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, body_armour",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100",
+    "Mods.inventory_type": "BodyArmour"
+  }
+}

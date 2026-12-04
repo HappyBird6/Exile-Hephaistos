@@ -1,0 +1,32 @@
+{
+  "id": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt3",
+  "sourceRef": "src3125",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "marabout-garb",
+    "slug": "Marabout_Garb",
+    "archetype": "dex_int",
+    "family": "body",
+    "sourceSha256": "87c673d0da124830ee32516e4dadb623733e3e4b24b1d6e7006f946082d56984",
+    "sourceTags": [
+      "dex_int_armour",
+      "maraketh_basetype",
+      "body_armour",
+      "armour"
+    ],
+    "requiredLevel": 16,
+    "strength": 0,
+    "intelligence": 17,
+    "maximumQuality": 20,
+    "dexterity": 17,
+    "order": 302,
+    "armour": 0,
+    "evasion": 71,
+    "energyShield": 30,
+    "baseMovementSpeed": -0.03
+  }
+}

@@ -1,0 +1,239 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsInt7",
+        "Tags": "int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Studded Sandals",
+      "requirements": "Requires:  Level 52, 69 Int",
+      "properties": [
+        "Energy Shield: 57"
+      ],
+      "className": "Boots",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt01.webp",
+      "sha256": "900e8212d70d0620ad44f9433cf52626cf6f1bfe383a7f14e9c5875f12ca6157",
+      "url": "https://poe2db.tw/us/Studded_Sandals"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsInt7",
+        "Tags": "int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "징 박힌 샌들",
+      "requirements": "요구 사항:  레벨 52, 69 지능",
+      "properties": [
+        "에너지 보호막: 57"
+      ],
+      "className": "장화",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt01.webp",
+      "sha256": "406004672d76a93e71c7d69d97278ee0b0243d9d39cfe32599251fda481074be",
+      "url": "https://poe2db.tw/kr/Studded_Sandals"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsInt7",
+        "Tags": "int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "镶钉鞋履",
+      "requirements": "需求：  等级 52, 69 智慧",
+      "properties": [
+        "能量护盾: 57"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt01.webp",
+      "sha256": "2cb82b6dbd401b51552ae3245f1fa65d268d5552ec27141e0a66fed1bdf26f1d",
+      "url": "https://poe2db.tw/cn/Studded_Sandals"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsInt7",
+        "Tags": "int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "鑲釘便鞋",
+      "requirements": "需求:  等級 52, 69 智慧",
+      "properties": [
+        "能量護盾: 57"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt01.webp",
+      "sha256": "b7c6585bbecc55db0948846ac44f9199fd0ae14a57ea87bb3339c5263708c9f5",
+      "url": "https://poe2db.tw/tw/Studded_Sandals"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsInt7",
+        "Tags": "int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "鋲付きのサンダル",
+      "requirements": "装備条件： レベル 52, 69 知性",
+      "properties": [
+        "エナジーシールド: 57"
+      ],
+      "className": "靴",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt01.webp",
+      "sha256": "247d158a103dd697f783afaa1b4419a20a43ac94cea3dda710fef112e97761b3",
+      "url": "https://poe2db.tw/jp/Studded_Sandals"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsInt7",
+        "Tags": "int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Sandalias remachadas",
+      "requirements": "Requiere:  Nivel 52, 69 Int",
+      "properties": [
+        "Escudo de energía: 57"
+      ],
+      "className": "Botas",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt01.webp",
+      "sha256": "bc01ca7d644166b2087f46aff4226f8b601b6c08f42d9e96170c42e967f88890",
+      "url": "https://poe2db.tw/sp/Studded_Sandals"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsInt7",
+        "Tags": "int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Клёпаные сандалии",
+      "requirements": "Требуется:  Уровень 52, 69 Инт.",
+      "properties": [
+        "Энергетический щит: 57"
+      ],
+      "className": "Сапоги",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt01.webp",
+      "sha256": "06e206afd01523001c0a3372805ab90ea988bb8e71f22e2cdf5a820a807f7b0a",
+      "url": "https://poe2db.tw/ru/Studded_Sandals"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsInt7",
+        "Tags": "int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Studded Sandals",
+      "requirements": "ต้องการ:  เลเวล 52, 69 Int",
+      "properties": [
+        "โล่พลังงาน: 57"
+      ],
+      "className": "รองเท้า",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt01.webp",
+      "sha256": "8e08422245b047d65924a2851bcf2f113c086f665ac451b923dd0b6756b77c8b",
+      "url": "https://poe2db.tw/th/Studded_Sandals"
+    }
+  },
+  "reviewedPool": "sekhema",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/boots/sekhema-sandals/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/sekhema-sandals/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "07e07f6e5783cc4ddca0ef5b6a1def6c5b5b815ec1e0055a033d4feef09de767",
+  "verifiedOrdinaryRows": 125,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Boots_int",
+    "sha256": "46c9b3c5ca85be2dd7b9c1faa51fd159154530b3119bde29f733b1cfeddd9f68",
+    "normalRows": 125,
+    "allModifierRows": 436,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "int_armour",
+    "boots",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, boots",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Boots"
+  }
+}

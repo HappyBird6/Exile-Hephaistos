@@ -1,0 +1,30 @@
+{
+  "id": "Metadata/Items/Armours/Boots/FourBootsDex2Endgame",
+  "sourceRef": "src3186",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "cinched-boots",
+    "slug": "Cinched_Boots",
+    "archetype": "dex",
+    "family": "boots",
+    "sourceSha256": "0f0fa9f845df74ce94120218f0a8a9e66e2c2b4db5e5096a854fa9dfae276a7a",
+    "sourceTags": [
+      "dex_armour",
+      "boots",
+      "armour"
+    ],
+    "requiredLevel": 65,
+    "strength": 0,
+    "intelligence": 0,
+    "maximumQuality": 20,
+    "dexterity": 86,
+    "order": 363,
+    "armour": 0,
+    "evasion": 222,
+    "energyShield": 0
+  }
+}

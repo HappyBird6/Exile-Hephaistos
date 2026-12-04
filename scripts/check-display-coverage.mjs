@@ -123,13 +123,26 @@ for (const [baseKey, base] of Object.entries(
     ),
   ),
 )) {
+  const currentEvidence = baseImages[base.id]?.source?.endsWith("/base-source.json")
+    ? currentBaseEvidence(base.id)
+    : null;
   for (const l of locales) {
     assert.equal(
       terms[l][base.slug]?.itemKey,
       base.id,
       `${l}:top-base:${base.id}`,
     );
-    if (addedLocales.includes(l)) {
+    if (currentEvidence) {
+      const source = currentEvidence[l];
+      assert.equal(source.fields.Type, base.id, `${l}:source base identity:${base.id}`);
+      assert.deepEqual(base.sourceProperties[l], source.properties, `${l}:source properties:${base.id}`);
+      assert.equal(base.requirements[l], source.requirements, `${l}:source requirements:${base.id}`);
+      if (source.requirements === "") {
+        assert.equal(base.requiredLevel, 0, `${l}:source has no character requirement:${base.id}`);
+        for (const attribute of ["strength", "dexterity", "intelligence"])
+          assert.equal(base[attribute] ?? 0, 0, `${l}:source has no ${attribute} requirement:${base.id}`);
+      }
+    } else if (addedLocales.includes(l)) {
       const legacySource = addedSources.baseSources[baseKey]?.[l];
       const current = legacySource ? null : currentBaseEvidence(base.id)[l];
       const source = legacySource ?? {

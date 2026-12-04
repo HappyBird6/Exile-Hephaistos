@@ -1,0 +1,231 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStr6",
+        "Tags": "str_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStr06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Detailed Mitts",
+      "requirements": "Requires:  Level 45, 56 Str",
+      "properties": [
+        "Armour: 116"
+      ],
+      "className": "Gloves",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr06.webp",
+      "sha256": "7f3081e9b4181686d48131dca1ce758b075a0e63524d2c5d02e43a58eb25abb5",
+      "url": "https://poe2db.tw/us/Detailed_Mitts"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStr6",
+        "Tags": "str_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStr06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "정교한 미트",
+      "requirements": "요구 사항:  레벨 45, 56 힘",
+      "properties": [
+        "방어도: 116"
+      ],
+      "className": "장갑",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr06.webp",
+      "sha256": "3e8199098378c5ab05c3fcfffa121a4e9cbd801b534080d457e3fc4d75994a6c",
+      "url": "https://poe2db.tw/kr/Detailed_Mitts"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStr6",
+        "Tags": "str_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStr06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "精工护手",
+      "requirements": "需求：  等级 45, 56 力量",
+      "properties": [
+        "护甲: 116"
+      ],
+      "className": "手套",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr06.webp",
+      "sha256": "063e1c8110a45675f65468c2deb777f07d9573368330354a1b731181a05e6c42",
+      "url": "https://poe2db.tw/cn/Detailed_Mitts"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStr6",
+        "Tags": "str_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStr06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "精細長手套",
+      "requirements": "需求:  等級 45, 56 力量",
+      "properties": [
+        "護甲值: 116"
+      ],
+      "className": "手套",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr06.webp",
+      "sha256": "f5d67e5b10ec810ae3516e82c3864b2f782bab469d939fab722f9649f1a4d031",
+      "url": "https://poe2db.tw/tw/Detailed_Mitts"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStr6",
+        "Tags": "str_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStr06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "精巧なミット",
+      "requirements": "装備条件： レベル 45, 56 筋力",
+      "properties": [
+        "アーマー: 116"
+      ],
+      "className": "手袋",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr06.webp",
+      "sha256": "a90ec07a3e98d90902bf8ae803cc21f375302cfe3c4d7511999d668ca2b4b443",
+      "url": "https://poe2db.tw/jp/Detailed_Mitts"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStr6",
+        "Tags": "str_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStr06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Manoplas detalladas",
+      "requirements": "Requiere:  Nivel 45, 56 Fue",
+      "properties": [
+        "Armadura: 116"
+      ],
+      "className": "Guantes",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr06.webp",
+      "sha256": "fa22eb5b7f9d96dfc37da6d4c571c5bcfde783a4a855e9743e701ca1ebe5456e",
+      "url": "https://poe2db.tw/sp/Detailed_Mitts"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStr6",
+        "Tags": "str_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStr06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Украшенные рукавицы",
+      "requirements": "Требуется:  Уровень 45, 56 Сила",
+      "properties": [
+        "Броня: 116"
+      ],
+      "className": "Перчатки",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr06.webp",
+      "sha256": "d67fb222a4d47b3f0cc0ac330ce5448e8651dad9cfda6bbf33f70823e0357307",
+      "url": "https://poe2db.tw/ru/Detailed_Mitts"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStr6",
+        "Tags": "str_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStr06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Detailed Mitts",
+      "requirements": "ต้องการ:  เลเวล 45, 56 Str",
+      "properties": [
+        "ค่าเกราะ: 116"
+      ],
+      "className": "ถุงมือ",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr06.webp",
+      "sha256": "656753d670c2eb33a7b2b53e4a95d618c8f1cbbb15107a024574b62b1ddb7047",
+      "url": "https://poe2db.tw/th/Detailed_Mitts"
+    }
+  },
+  "reviewedPool": "massive",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/gloves/massive-mitts/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/massive-mitts/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "30d517d58b038aafb4dcf1df9210832b406788f5b47c34562ed3f91cf2a7cc58",
+  "verifiedOrdinaryRows": 182,
+  "matchedTags": [
+    "str_armour",
+    "karui_basetype",
+    "gloves",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, gloves",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Gloves"
+  }
+}

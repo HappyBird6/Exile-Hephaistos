@@ -1,0 +1,30 @@
+{
+  "id": "Metadata/Items/Armours/Gloves/FourGlovesStr5",
+  "sourceRef": "src3251",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "moulded-mitts",
+    "slug": "Moulded_Mitts",
+    "archetype": "str",
+    "family": "gloves",
+    "sourceSha256": "9aac0d238d13a76d6f32e73d3d1610982020aa41c2359f8ef6d038e4ee500a7e",
+    "sourceTags": [
+      "str_armour",
+      "vaal_basetype",
+      "gloves",
+      "armour"
+    ],
+    "requiredLevel": 33,
+    "strength": 42,
+    "intelligence": 0,
+    "maximumQuality": 20,
+    "order": 428,
+    "armour": 89,
+    "energyShield": 0,
+    "dexterity": 0
+  }
+}

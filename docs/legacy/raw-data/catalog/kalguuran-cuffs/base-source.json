@@ -1,0 +1,239 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrInt4",
+        "Tags": "str_int_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Kalguuran Cuffs",
+      "requirements": "Requires:  Level 45, 32 Str, 32 Int",
+      "properties": [
+        "Armour: 64",
+        "Energy Shield: 19"
+      ],
+      "className": "Gloves",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr04.webp",
+      "sha256": "8485154a45b199e7c738a04296627e1f46218ef7a2e0ae7fa25378b7180948bc",
+      "url": "https://poe2db.tw/us/Kalguuran_Cuffs"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrInt4",
+        "Tags": "str_int_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "칼구르 수갑",
+      "requirements": "요구 사항:  레벨 45, 32 힘, 32 지능",
+      "properties": [
+        "방어도: 64",
+        "에너지 보호막: 19"
+      ],
+      "className": "장갑",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr04.webp",
+      "sha256": "c50c1ae2166232ac7728c730acae24cb426a3d1a5a431911826fb121fb32a6ee",
+      "url": "https://poe2db.tw/kr/Kalguuran_Cuffs"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrInt4",
+        "Tags": "str_int_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "卡古兰袖带",
+      "requirements": "需求：  等级 45, 32 力量, 32 智慧",
+      "properties": [
+        "护甲: 64",
+        "能量护盾: 19"
+      ],
+      "className": "手套",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr04.webp",
+      "sha256": "b629ffd4250b9d3a64922b14ed01df2bfeaf8aa038d5cdb1a4778e14419bbde4",
+      "url": "https://poe2db.tw/cn/Kalguuran_Cuffs"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrInt4",
+        "Tags": "str_int_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "卡爾葛腕帶",
+      "requirements": "需求:  等級 45, 32 力量, 32 智慧",
+      "properties": [
+        "護甲值: 64",
+        "能量護盾: 19"
+      ],
+      "className": "手套",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr04.webp",
+      "sha256": "6a8763fd5372ac4cd83bddcf90b3c8f0122bfda4360f55a7d821d083c852c072",
+      "url": "https://poe2db.tw/tw/Kalguuran_Cuffs"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrInt4",
+        "Tags": "str_int_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "カルグールのカフス",
+      "requirements": "装備条件： レベル 45, 32 筋力, 32 知性",
+      "properties": [
+        "アーマー: 64",
+        "エナジーシールド: 19"
+      ],
+      "className": "手袋",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr04.webp",
+      "sha256": "63fb6bff794bcc0236a58b4d24e76fe6932df99f8b6940b84b838d087759b71e",
+      "url": "https://poe2db.tw/jp/Kalguuran_Cuffs"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrInt4",
+        "Tags": "str_int_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Brazaletes kalguranos",
+      "requirements": "Requiere:  Nivel 45, 32 Fue, 32 Int",
+      "properties": [
+        "Armadura: 64",
+        "Escudo de energía: 19"
+      ],
+      "className": "Guantes",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr04.webp",
+      "sha256": "99daa342bc30785f4b95a948f798cca59c0bdb8acd172fe2c4abe466c4c6f22f",
+      "url": "https://poe2db.tw/sp/Kalguuran_Cuffs"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrInt4",
+        "Tags": "str_int_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Калгууранские манжеты",
+      "requirements": "Требуется:  Уровень 45, 32 Сила, 32 Инт.",
+      "properties": [
+        "Броня: 64",
+        "Энергетический щит: 19"
+      ],
+      "className": "Перчатки",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr04.webp",
+      "sha256": "74587713867dd21e623056fd07be455f33ea9c01bc9b512adc1d211982aff1aa",
+      "url": "https://poe2db.tw/ru/Kalguuran_Cuffs"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrInt4",
+        "Tags": "str_int_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Kalguuran Cuffs",
+      "requirements": "ต้องการ:  เลเวล 45, 32 Str, 32 Int",
+      "properties": [
+        "ค่าเกราะ: 64",
+        "โล่พลังงาน: 19"
+      ],
+      "className": "ถุงมือ",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr04.webp",
+      "sha256": "2b54a1d595f4ed3e63c547e6207d2abb27833adb40750177689751e08ded1d61",
+      "url": "https://poe2db.tw/th/Kalguuran_Cuffs"
+    }
+  },
+  "reviewedPool": "adherent",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/gloves/adherent-cuffs/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/adherent-cuffs/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "e110bf2602b83c23d5e298f9e9668aedb8cdcf1bbf40d05f414443789826c9bc",
+  "verifiedOrdinaryRows": 188,
+  "matchedTags": [
+    "str_int_armour",
+    "karui_basetype",
+    "gloves",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, gloves",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Gloves"
+  }
+}

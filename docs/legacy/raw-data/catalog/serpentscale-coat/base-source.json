@@ -1,0 +1,232 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyDex8",
+        "Tags": "dex_armour, vaal_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDex08",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Serpentscale Coat",
+      "requirements": "Requires:  Level 36, 59 Dex",
+      "properties": [
+        "Evasion Rating: 260",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "Body Armours",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDex08.webp",
+      "sha256": "2e9969052c99a93bd67994514362924220a371383bd59bf1a203679a64028146",
+      "url": "https://poe2db.tw/us/Serpentscale_Coat"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyDex8",
+        "Tags": "dex_armour, vaal_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDex08",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "뱀 비늘 외투",
+      "requirements": "요구 사항:  레벨 36, 59 민첩",
+      "properties": [
+        "회피: 260",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "갑옷",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDex08.webp",
+      "sha256": "b731c1c8a111983494da2d5dcd1466589972f57ee1fbd51dbb55faa35ee3bdc5",
+      "url": "https://poe2db.tw/kr/Serpentscale_Coat"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyDex8",
+        "Tags": "dex_armour, vaal_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDex08",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "蛇鳞外套",
+      "requirements": "需求：  等级 36, 59 敏捷",
+      "properties": [
+        "闪避值: 260",
+        "基础移动速度: -0.03"
+      ],
+      "className": "护甲",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDex08.webp",
+      "sha256": "b5107932fa394918973c86ab7c4c3a0d52bbd6826e96e283a264a84bc4ce2353",
+      "url": "https://poe2db.tw/cn/Serpentscale_Coat"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyDex8",
+        "Tags": "dex_armour, vaal_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDex08",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "蛇鱗外套",
+      "requirements": "需求:  等級 36, 59 敏捷",
+      "properties": [
+        "閃避值: 260",
+        "基礎移動速度: -0.03"
+      ],
+      "className": "胸甲",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDex08.webp",
+      "sha256": "27ce4b54f7e3d40c27b3dab54cae9b1813fe07fe2df80c197f8990c46bb09475",
+      "url": "https://poe2db.tw/tw/Serpentscale_Coat"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyDex8",
+        "Tags": "dex_armour, vaal_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDex08",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "サーペントスケイルコート",
+      "requirements": "装備条件： レベル 36, 59 器用さ",
+      "properties": [
+        "回避力: 260",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "鎧",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDex08.webp",
+      "sha256": "de6f46ee31ca13eed8f16cef0b470d37bbfc582daf0d2493241c1cd49827ca87",
+      "url": "https://poe2db.tw/jp/Serpentscale_Coat"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyDex8",
+        "Tags": "dex_armour, vaal_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDex08",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Coselete de piel de serpiente",
+      "requirements": "Requiere:  Nivel 36, 59 Des",
+      "properties": [
+        "Evasión: 260",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "Armaduras corporales",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDex08.webp",
+      "sha256": "8cc5b2887be8b5dc45fad69633627fe3bc622214316661bffb4675f424a0055a",
+      "url": "https://poe2db.tw/sp/Serpentscale_Coat"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyDex8",
+        "Tags": "dex_armour, vaal_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDex08",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Доспех из змеиной чешуи",
+      "requirements": "Требуется:  Уровень 36, 59 Ловк.",
+      "properties": [
+        "Уклонение: 260",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "Нательные доспехи",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDex08.webp",
+      "sha256": "c4446521ebd984d15dddf185e139536514e08ee85a77860613a211f1f4179324",
+      "url": "https://poe2db.tw/ru/Serpentscale_Coat"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyDex8",
+        "Tags": "dex_armour, vaal_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDex08",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Serpentscale Coat",
+      "requirements": "ต้องการ:  เลเวล 36, 59 Dex",
+      "properties": [
+        "อัตราการหลบหลีก: 260",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "เสื้อเกราะ",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDex08.webp",
+      "sha256": "3544ca2ec9201aabae7df5b40367c6fea92c28a4ab1045870003c42e47eed95c",
+      "url": "https://poe2db.tw/th/Serpentscale_Coat"
+    }
+  },
+  "reviewedPool": "slipstrike",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/body-armours/slipstrike-vest/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/slipstrike-vest/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "829d0fba4b648fc08a1855a7d8296131572aa5ef25418c9843505769c7a95c65",
+  "verifiedOrdinaryRows": 144,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Body_Armours_dex",
+    "sha256": "ab0b250a6d1b12c4dfbcde9006ebc5c83a5c2cedf3ed5d7566a279634d165e3f",
+    "normalRows": 144,
+    "allModifierRows": 465,
+    "irrelevantBaseTags": [
+      "vaal_basetype"
+    ]
+  },
+  "matchedTags": [
+    "dex_armour",
+    "vaal_basetype",
+    "body_armour",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, body_armour",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100",
+    "Mods.inventory_type": "BodyArmour"
+  }
+}

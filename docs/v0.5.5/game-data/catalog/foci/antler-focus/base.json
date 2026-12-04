@@ -1,0 +1,37 @@
+{
+  "id": "Metadata/Items/Armours/Focii/FourFocus3",
+  "sourceRef": "src3230",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "antler-focus",
+    "slug": "Antler_Focus",
+    "family": "foci",
+    "sourceSha256": "cac5395a175d3c1416154e338b1835e99471b319fac2d5c7ee7b5da891a15fa9",
+    "sourceTags": [
+      "int_armour",
+      "ezomyte_basetype",
+      "focus",
+      "armour"
+    ],
+    "strength": 0,
+    "dexterity": 0,
+    "intelligence": 17,
+    "requiredLevel": 10,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "ordinarySocketMaximum": 1,
+    "classId": 81,
+    "grantedSkill": null,
+    "order": 407,
+    "armour": 0,
+    "evasion": 0,
+    "energyShield": 18
+  }
+}

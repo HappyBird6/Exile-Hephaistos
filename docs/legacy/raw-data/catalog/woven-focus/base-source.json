@@ -1,0 +1,241 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Focii/FourFocus2",
+        "Tags": "int_armour, ezomyte_basetype, focus, armour",
+        "Icon": "Art/2DItems/Offhand/Foci/Basetypes/Focus02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, focus",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Woven Focus",
+      "requirements": "Requires:  Level 6, 11 Int",
+      "properties": [
+        "Energy Shield: 15"
+      ],
+      "className": "Foci",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus02.webp",
+      "sha256": "d50f55002b305646f3bcce295f408216cefc967dff4cd2e8237e18800be06927",
+      "url": "https://poe2db.tw/us/Woven_Focus"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Focii/FourFocus2",
+        "Tags": "int_armour, ezomyte_basetype, focus, armour",
+        "Icon": "Art/2DItems/Offhand/Foci/Basetypes/Focus02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, focus",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "엮은 집중구",
+      "requirements": "요구 사항:  레벨 6, 11 지능",
+      "properties": [
+        "에너지 보호막: 15"
+      ],
+      "className": "집중구",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus02.webp",
+      "sha256": "d32e61b1fce6ea28f3da2677f2dacbf2ef01b26a9cd6c8c0fb388320b22bcebc",
+      "url": "https://poe2db.tw/kr/Woven_Focus"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Focii/FourFocus2",
+        "Tags": "int_armour, ezomyte_basetype, focus, armour",
+        "Icon": "Art/2DItems/Offhand/Foci/Basetypes/Focus02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, focus",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "织造法器",
+      "requirements": "需求：  等级 6, 11 智慧",
+      "properties": [
+        "能量护盾: 15"
+      ],
+      "className": "法器",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus02.webp",
+      "sha256": "c18f19879da225f1b909d2231e5be287187d068f0fddf9c402b336c3e2240123",
+      "url": "https://poe2db.tw/cn/Woven_Focus"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Focii/FourFocus2",
+        "Tags": "int_armour, ezomyte_basetype, focus, armour",
+        "Icon": "Art/2DItems/Offhand/Foci/Basetypes/Focus02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, focus",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "編織法器",
+      "requirements": "需求:  等級 6, 11 智慧",
+      "properties": [
+        "能量護盾: 15"
+      ],
+      "className": "法器",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus02.webp",
+      "sha256": "4038f52e3c27bd71391f36675e5baf282bcb471dcd3596017a5522c0706b12a4",
+      "url": "https://poe2db.tw/tw/Woven_Focus"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Focii/FourFocus2",
+        "Tags": "int_armour, ezomyte_basetype, focus, armour",
+        "Icon": "Art/2DItems/Offhand/Foci/Basetypes/Focus02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, focus",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "編み物のフォーカス",
+      "requirements": "装備条件： レベル 6, 11 知性",
+      "properties": [
+        "エナジーシールド: 15"
+      ],
+      "className": "フォーカス",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus02.webp",
+      "sha256": "ff9d6e5b059fba3a87fffaa3dbb7de7d620a66882e6e5887b5a6da5713173dd8",
+      "url": "https://poe2db.tw/jp/Woven_Focus"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Focii/FourFocus2",
+        "Tags": "int_armour, ezomyte_basetype, focus, armour",
+        "Icon": "Art/2DItems/Offhand/Foci/Basetypes/Focus02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, focus",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Foco tejido",
+      "requirements": "Requiere:  Nivel 6, 11 Int",
+      "properties": [
+        "Escudo de energía: 15"
+      ],
+      "className": "Focos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus02.webp",
+      "sha256": "397d61a12f5ca10aafb9a2f80515ba08f81b0f42c07f500beea7c2d846bf0ea0",
+      "url": "https://poe2db.tw/sp/Woven_Focus"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Focii/FourFocus2",
+        "Tags": "int_armour, ezomyte_basetype, focus, armour",
+        "Icon": "Art/2DItems/Offhand/Foci/Basetypes/Focus02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, focus",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Плетёный фокус",
+      "requirements": "Требуется:  Уровень 6, 11 Инт.",
+      "properties": [
+        "Энергетический щит: 15"
+      ],
+      "className": "Фокусы",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus02.webp",
+      "sha256": "e3270e5727e002d168558d00c5887a77958c3341b6e6481fbb8de77d0a2ca322",
+      "url": "https://poe2db.tw/ru/Woven_Focus"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Focii/FourFocus2",
+        "Tags": "int_armour, ezomyte_basetype, focus, armour",
+        "Icon": "Art/2DItems/Offhand/Foci/Basetypes/Focus02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, focus",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Woven Focus",
+      "requirements": "ต้องการ:  เลเวล 6, 11 Int",
+      "properties": [
+        "โล่พลังงาน: 15"
+      ],
+      "className": "โฟกัส",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus02.webp",
+      "sha256": "eb76ad8faece10765c5cea9a6831d1288f8eb752e0b4541e0b34c8e524d25df2",
+      "url": "https://poe2db.tw/th/Woven_Focus"
+    }
+  },
+  "reviewedPool": "tasalian-focus",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/foci/tasalian-focus/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/tasalian-focus/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "042a6200c6f79925668ef8ae57d0787c8effbbeb827e91c881d5e4e519f04a7b",
+  "verifiedOrdinaryRows": 140,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Foci",
+    "sha256": "8e104bdfcd894c7c28833dacb02c7bb694340dc7677711e3182de2329d1bea79",
+    "normalRows": 140,
+    "allModifierRows": 374,
+    "irrelevantBaseTags": [
+      "ezomyte_basetype",
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "int_armour",
+    "ezomyte_basetype",
+    "focus",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, focus",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Offhand"
+  }
+}

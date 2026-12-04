@@ -1,0 +1,40 @@
+{
+  "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8",
+  "sourceRef": "src3226",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "construct-crossbow",
+    "slug": "Construct_Crossbow",
+    "family": "crossbows",
+    "sourceSha256": "b5b70052cfe9fb04232ae217c4918ee29c8556fa79d165bcbd3a83e17811b4fd",
+    "sourceTags": [
+      "vaal_basetype",
+      "crossbow",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "strength": 39,
+    "dexterity": 39,
+    "requiredLevel": 38,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "implicitLocalities": [],
+    "ordinarySocketMaximum": 2,
+    "order": 403,
+    "armour": 0,
+    "physicalDamage": "18-72",
+    "criticalHitChance": 5,
+    "attacksPerSecond": 1.6,
+    "reloadTime": 0.8,
+    "intelligence": 0
+  }
+}

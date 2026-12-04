@@ -14,6 +14,7 @@ import com.poe2craft.craftingsupport.goal.infrastructure.BundledGoalCatalogs;
 import com.poe2craft.craftingsupport.goal.infrastructure.GoalDefinitionsLoader;
 import com.poe2craft.craftingsupport.testroutes.application.RecipeRoutePlanner.Step;
 import com.poe2craft.craftingsupport.testroutes.application.TestRouteService;
+import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
 import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ManualRevealCatalog;
 import com.poe2craft.shared.item.ModifierDefinition;
@@ -34,6 +35,66 @@ import org.junit.jupiter.api.Test;
  * </ul>
  */
 class GoalCatalogParityTest {
+  /** 신규 장비군 대표 베이스는 일반 제작에서 시작해 저장 상태로 다시 제작할 수 있다. */
+  @Test
+  void expandedBasesCanBeCraftedAndRestoredFromTheirOwnCatalog() throws Exception {
+    var cfg = new CatalogConfiguration();
+    var itemCatalog = cfg.itemCatalog(cfg.workbenchDefinitions());
+    var workbench =
+        cfg.workbenchService(
+            itemCatalog, cfg.workbenchSimulator(itemCatalog, cfg.craftingEngine(itemCatalog)));
+    var goalFilters = new CraftingSupportConfiguration().goalFilterService(workbench);
+    var json = new ObjectMapper();
+    for (var key :
+        List.of(
+            "leather-vest",
+            "rough-greaves",
+            "shortbow",
+            "leather-buckler",
+            "makeshift-crossbow",
+            "twig-focus",
+            "riveted-mitts",
+            "shabby-hood",
+            "wrapped-quarterstaff",
+            "morning-star",
+            "greatmace",
+            "fur-plate",
+            "wrapped-greathelm",
+            "splintered-tower-shield",
+            "changeling-talisman")) {
+      var initial = workbench.initial(key, 82);
+      var bucket = initial.state();
+      var state =
+          new ItemState(
+              bucket.snapshotId(),
+              bucket.baseItemId(),
+              bucket.itemLevel(),
+              bucket.rarity(),
+              bucket.implicits(),
+              List.of(),
+              bucket.conditions(),
+              initial.augmentSockets());
+      assertThat(state.rarity()).as(key).isEqualTo(ItemState.Rarity.NORMAL);
+      var after =
+          workbench.apply(state, WorkbenchCurrency.TRANSMUTATION, Set.of(), new Random(74)).state();
+      assertThat(after.rarity()).as(key).isEqualTo(ItemState.Rarity.MAGIC);
+      assertThat(after.baseItemId()).isEqualTo(state.baseItemId());
+      assertThat(after.snapshotId()).isEqualTo(state.snapshotId());
+      assertThat(after.explicits())
+          .singleElement()
+          .satisfies(
+              modifier -> assertThat(initial.modifiers()).containsKey(modifier.modifierId()));
+      var restored = json.readValue(json.writeValueAsBytes(after), ItemState.class);
+      assertThat(restored).isEqualTo(after);
+      var context = new Context(restored.snapshotId(), restored.baseItemId(), restored.itemLevel());
+      assertThat(goalFilters.catalog(context).stats()).as(key).isNotEmpty();
+      var rare =
+          workbench.apply(restored, WorkbenchCurrency.REGAL, Set.of(), new Random(18)).state();
+      assertThat(rare.rarity()).as(key).isEqualTo(ItemState.Rarity.RARE);
+      assertThat(rare.explicits()).containsAll(after.explicits());
+    }
+  }
+
   @Test
   void bowReplayKeepsBothBoneOmensAndCompletesAfterDoubleExalt() {
     var cfg = new CatalogConfiguration();

@@ -1,0 +1,239 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesInt7",
+        "Tags": "int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesInt07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Embroidered Gloves",
+      "requirements": "Requires:  Level 52, 64 Int",
+      "properties": [
+        "Energy Shield: 38"
+      ],
+      "className": "Gloves",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt07.webp",
+      "sha256": "8893511b058b20f02f4137f55ea1742053a37d142911fd3aeb6949c38170ecd1",
+      "url": "https://poe2db.tw/us/Embroidered_Gloves"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesInt7",
+        "Tags": "int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesInt07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "수놓은 장갑",
+      "requirements": "요구 사항:  레벨 52, 64 지능",
+      "properties": [
+        "에너지 보호막: 38"
+      ],
+      "className": "장갑",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt07.webp",
+      "sha256": "19502f5c2e1a4ce014de77b8f0894423665720b4f07c13edfcb7e42188022fe7",
+      "url": "https://poe2db.tw/kr/Embroidered_Gloves"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesInt7",
+        "Tags": "int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesInt07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "刺绣手套",
+      "requirements": "需求：  等级 52, 64 智慧",
+      "properties": [
+        "能量护盾: 38"
+      ],
+      "className": "手套",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt07.webp",
+      "sha256": "1bb08b7772313dba065e8ca209b8c7fd23abd5b71b059a9806abafac1b118d13",
+      "url": "https://poe2db.tw/cn/Embroidered_Gloves"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesInt7",
+        "Tags": "int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesInt07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "刺繡手套",
+      "requirements": "需求:  等級 52, 64 智慧",
+      "properties": [
+        "能量護盾: 38"
+      ],
+      "className": "手套",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt07.webp",
+      "sha256": "bd50289696818385b301d9b46b739b73a226f0fa654e0464b9264d127aec878d",
+      "url": "https://poe2db.tw/tw/Embroidered_Gloves"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesInt7",
+        "Tags": "int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesInt07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "刺繍入りの手袋",
+      "requirements": "装備条件： レベル 52, 64 知性",
+      "properties": [
+        "エナジーシールド: 38"
+      ],
+      "className": "手袋",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt07.webp",
+      "sha256": "b7f1767baee93a38f46c5d8af611d5f56b65072d5e6f2ba3e2734f62b2eed72a",
+      "url": "https://poe2db.tw/jp/Embroidered_Gloves"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesInt7",
+        "Tags": "int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesInt07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Guantes bordados",
+      "requirements": "Requiere:  Nivel 52, 64 Int",
+      "properties": [
+        "Escudo de energía: 38"
+      ],
+      "className": "Guantes",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt07.webp",
+      "sha256": "3c857e4373f3c01b6e97a9845a725a6526ab3a8000b1f7ad2fb5fa3ae4cd09db",
+      "url": "https://poe2db.tw/sp/Embroidered_Gloves"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesInt7",
+        "Tags": "int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesInt07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Расшитые перчатки",
+      "requirements": "Требуется:  Уровень 52, 64 Инт.",
+      "properties": [
+        "Энергетический щит: 38"
+      ],
+      "className": "Перчатки",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt07.webp",
+      "sha256": "825dddc9e9b047a19301d6edabf4d29b64f96391cc25fca521d6ed1ce3ec909e",
+      "url": "https://poe2db.tw/ru/Embroidered_Gloves"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesInt7",
+        "Tags": "int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesInt07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Embroidered Gloves",
+      "requirements": "ต้องการ:  เลเวล 52, 64 Int",
+      "properties": [
+        "โล่พลังงาน: 38"
+      ],
+      "className": "ถุงมือ",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesInt07.webp",
+      "sha256": "71b8ab1f24c31bba5fbceda86be6377cf682b2473cec7a17aea9abbc254bbc49",
+      "url": "https://poe2db.tw/th/Embroidered_Gloves"
+    }
+  },
+  "reviewedPool": "sirenscale",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/gloves/sirenscale-gloves/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/sirenscale-gloves/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "81b8b4057124fbe1ef25316d53471be19edb092801045d7aefef2910706b230a",
+  "verifiedOrdinaryRows": 178,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Gloves_int",
+    "sha256": "290e803baa450defe4daf33c1eca317e943514ba8319c4c7c3eae3513434ae70",
+    "normalRows": 178,
+    "allModifierRows": 534,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "int_armour",
+    "gloves",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, gloves",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Gloves"
+  }
+}

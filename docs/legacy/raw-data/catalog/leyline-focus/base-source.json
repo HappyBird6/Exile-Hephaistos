@@ -1,0 +1,239 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Focii/FourFocus6Endgame",
+        "Tags": "int_armour, focus, armour",
+        "Icon": "Art/2DItems/Offhand/Foci/Basetypes/Focus06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, focus",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Leyline Focus",
+      "requirements": "Requires:  Level 70, 99 Int",
+      "properties": [
+        "Energy Shield: 71"
+      ],
+      "className": "Foci",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus06.webp",
+      "sha256": "80b3ae6812e7508185703ab93e58b7374d4c36926cd5befd4da22f55110c655a",
+      "url": "https://poe2db.tw/us/Leyline_Focus"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Focii/FourFocus6Endgame",
+        "Tags": "int_armour, focus, armour",
+        "Icon": "Art/2DItems/Offhand/Foci/Basetypes/Focus06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, focus",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "지맥 집중구",
+      "requirements": "요구 사항:  레벨 70, 99 지능",
+      "properties": [
+        "에너지 보호막: 71"
+      ],
+      "className": "집중구",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus06.webp",
+      "sha256": "d4512df4ec902cd14a213e43c3a6942a4d1c66760374c3fd485b16bfbf88b88f",
+      "url": "https://poe2db.tw/kr/Leyline_Focus"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Focii/FourFocus6Endgame",
+        "Tags": "int_armour, focus, armour",
+        "Icon": "Art/2DItems/Offhand/Foci/Basetypes/Focus06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, focus",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "荒凉原野法器",
+      "requirements": "需求：  等级 70, 99 智慧",
+      "properties": [
+        "能量护盾: 71"
+      ],
+      "className": "法器",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus06.webp",
+      "sha256": "9df3dbd392590d51322a7f65c27b54889d0329557289f1b87afb2bda15725b13",
+      "url": "https://poe2db.tw/cn/Leyline_Focus"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Focii/FourFocus6Endgame",
+        "Tags": "int_armour, focus, armour",
+        "Icon": "Art/2DItems/Offhand/Foci/Basetypes/Focus06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, focus",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "地脈法器",
+      "requirements": "需求:  等級 70, 99 智慧",
+      "properties": [
+        "能量護盾: 71"
+      ],
+      "className": "法器",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus06.webp",
+      "sha256": "8121472425de77b3d268005c62ed055e07ead755052b76813a0bb81d3b547aab",
+      "url": "https://poe2db.tw/tw/Leyline_Focus"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Focii/FourFocus6Endgame",
+        "Tags": "int_armour, focus, armour",
+        "Icon": "Art/2DItems/Offhand/Foci/Basetypes/Focus06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, focus",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "レイラインフォーカス",
+      "requirements": "装備条件： レベル 70, 99 知性",
+      "properties": [
+        "エナジーシールド: 71"
+      ],
+      "className": "フォーカス",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus06.webp",
+      "sha256": "615a990be88033a52497838496292cd89bf9140eda459bfb59ddb07d94227a89",
+      "url": "https://poe2db.tw/jp/Leyline_Focus"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Focii/FourFocus6Endgame",
+        "Tags": "int_armour, focus, armour",
+        "Icon": "Art/2DItems/Offhand/Foci/Basetypes/Focus06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, focus",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Foco de líneas ley",
+      "requirements": "Requiere:  Nivel 70, 99 Int",
+      "properties": [
+        "Escudo de energía: 71"
+      ],
+      "className": "Focos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus06.webp",
+      "sha256": "e0ea563686a912250a14410ceaa0cd68ddd4fa4f14706f16db9bf24b5dcf4381",
+      "url": "https://poe2db.tw/sp/Leyline_Focus"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Focii/FourFocus6Endgame",
+        "Tags": "int_armour, focus, armour",
+        "Icon": "Art/2DItems/Offhand/Foci/Basetypes/Focus06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, focus",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Фокус лучей",
+      "requirements": "Требуется:  Уровень 70, 99 Инт.",
+      "properties": [
+        "Энергетический щит: 71"
+      ],
+      "className": "Фокусы",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus06.webp",
+      "sha256": "8f43eb560af694f620f2446d6f869f3e6d02300730246cfb5875de0e6af23869",
+      "url": "https://poe2db.tw/ru/Leyline_Focus"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Focii/FourFocus6Endgame",
+        "Tags": "int_armour, focus, armour",
+        "Icon": "Art/2DItems/Offhand/Foci/Basetypes/Focus06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, focus",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Leyline Focus",
+      "requirements": "ต้องการ:  เลเวล 70, 99 Int",
+      "properties": [
+        "โล่พลังงาน: 71"
+      ],
+      "className": "โฟกัส",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Basetypes/Focus06.webp",
+      "sha256": "273c9656d2782f6dc0029d49478dee5f4eec5492b5319259e8d9478d422b3d1c",
+      "url": "https://poe2db.tw/th/Leyline_Focus"
+    }
+  },
+  "reviewedPool": "tasalian-focus",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/foci/tasalian-focus/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/tasalian-focus/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "042a6200c6f79925668ef8ae57d0787c8effbbeb827e91c881d5e4e519f04a7b",
+  "verifiedOrdinaryRows": 140,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Foci",
+    "sha256": "8e104bdfcd894c7c28833dacb02c7bb694340dc7677711e3182de2329d1bea79",
+    "normalRows": 140,
+    "allModifierRows": 374,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "int_armour",
+    "focus",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, focus",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Offhand"
+  }
+}

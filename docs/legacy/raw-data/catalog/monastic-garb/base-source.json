@@ -1,0 +1,230 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt10",
+        "Tags": "dex_int_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt10",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Monastic Garb",
+      "requirements": "Requires:  Level 56, 50 Dex, 50 Int",
+      "properties": [
+        "Evasion Rating: 216",
+        "Energy Shield: 67",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "Body Armours",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt10.webp",
+      "sha256": "a9c9db75b4050b22f004426861ad34ef7eebec48a4d3959ca8a252e1f38d5d95",
+      "url": "https://poe2db.tw/us/Monastic_Garb"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt10",
+        "Tags": "dex_int_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt10",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "수도원 의복",
+      "requirements": "요구 사항:  레벨 56, 50 민첩, 50 지능",
+      "properties": [
+        "회피: 216",
+        "에너지 보호막: 67",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "갑옷",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt10.webp",
+      "sha256": "0c27979db7be7813926ffdc188297f037926adc9eb58ce6c991e851cb85af512",
+      "url": "https://poe2db.tw/kr/Monastic_Garb"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt10",
+        "Tags": "dex_int_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt10",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "修行束衣",
+      "requirements": "需求：  等级 56, 50 敏捷, 50 智慧",
+      "properties": [
+        "闪避值: 216",
+        "能量护盾: 67",
+        "基础移动速度: -0.03"
+      ],
+      "className": "护甲",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt10.webp",
+      "sha256": "cbdd94bdd591eb2027a3604c0bfa92ce986771a9d9ac46aa39809e086d05b0c3",
+      "url": "https://poe2db.tw/cn/Monastic_Garb"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt10",
+        "Tags": "dex_int_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt10",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "僧侶裝束",
+      "requirements": "需求:  等級 56, 50 敏捷, 50 智慧",
+      "properties": [
+        "閃避值: 216",
+        "能量護盾: 67",
+        "基礎移動速度: -0.03"
+      ],
+      "className": "胸甲",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt10.webp",
+      "sha256": "38bdf14e03c31d5d1c9ad55821d2ab4eaecf748111acfc6ef94c2ef9b510e380",
+      "url": "https://poe2db.tw/tw/Monastic_Garb"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt10",
+        "Tags": "dex_int_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt10",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "修道士の服",
+      "requirements": "装備条件： レベル 56, 50 器用さ, 50 知性",
+      "properties": [
+        "回避力: 216",
+        "エナジーシールド: 67",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "鎧",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt10.webp",
+      "sha256": "c1161a664ac285e014b686f6fe98086cc7b9c2a1e72f43759d0afeb2f282075c",
+      "url": "https://poe2db.tw/jp/Monastic_Garb"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt10",
+        "Tags": "dex_int_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt10",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Traje monasterial",
+      "requirements": "Requiere:  Nivel 56, 50 Des, 50 Int",
+      "properties": [
+        "Evasión: 216",
+        "Escudo de energía: 67",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "Armaduras corporales",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt10.webp",
+      "sha256": "673013c82fa3f19cde9e37d99c7bc36959d4583d6a4ce727e40e1f6e03c07563",
+      "url": "https://poe2db.tw/sp/Monastic_Garb"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt10",
+        "Tags": "dex_int_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt10",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Монастырское одеяние",
+      "requirements": "Требуется:  Уровень 56, 50 Ловк., 50 Инт.",
+      "properties": [
+        "Уклонение: 216",
+        "Энергетический щит: 67",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "Нательные доспехи",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt10.webp",
+      "sha256": "9e3e73d32b27346526cea54784f75ee5eca4ba79a9021852bfaa3e9ae93fcab0",
+      "url": "https://poe2db.tw/ru/Monastic_Garb"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt10",
+        "Tags": "dex_int_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt10",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Monastic Garb",
+      "requirements": "ต้องการ:  เลเวล 56, 50 Dex, 50 Int",
+      "properties": [
+        "อัตราการหลบหลีก: 216",
+        "โล่พลังงาน: 67",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "เสื้อเกราะ",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt10.webp",
+      "sha256": "0a50414c868721253f400a2b16772ee7362008b17696a74643d4e7832c1aa6f0",
+      "url": "https://poe2db.tw/th/Monastic_Garb"
+    }
+  },
+  "reviewedPool": "sleek",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/body-armours/sleek-jacket/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/sleek-jacket/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "b4121b81c69926d4ec2cd67a6b6ee0e6cb5d96df708ff677e2cd9ad20c1d3a22",
+  "verifiedOrdinaryRows": 152,
+  "matchedTags": [
+    "dex_int_armour",
+    "body_armour",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, body_armour",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100",
+    "Mods.inventory_type": "BodyArmour"
+  }
+}

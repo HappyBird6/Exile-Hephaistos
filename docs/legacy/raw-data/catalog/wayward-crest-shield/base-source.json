@@ -1,0 +1,288 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt7",
+        "Tags": "str_int_armour, str_int_shield, karui_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Wayward Crest Shield",
+      "requirements": "Requires:  Level 45, 36 Str, 36 Int",
+      "properties": [
+        "Block chance: 25%",
+        "Armour: 80",
+        "Energy Shield: 23",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Shields",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest07.webp",
+      "sha256": "bc71de4b7c2af53a7be668c4f927f0442541d1a586055f144f3ea46d36dfbb89",
+      "url": "https://poe2db.tw/us/Wayward_Crest_Shield",
+      "fixedTraits": [
+        "Grants Skill: Raise Shield"
+      ]
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt7",
+        "Tags": "str_int_armour, str_int_shield, karui_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "버릇없는 문양 방패",
+      "requirements": "요구 사항:  레벨 45, 36 힘, 36 지능",
+      "properties": [
+        "막기 확률: 25%",
+        "방어도: 80",
+        "에너지 보호막: 23",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "방패",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest07.webp",
+      "sha256": "84410dfc74004c6cf9ae79d0dbd72233fb7bd8dc25d098d17bfcd5f115a0d777",
+      "url": "https://poe2db.tw/kr/Wayward_Crest_Shield",
+      "fixedTraits": [
+        "스킬 부여: 방패 들기"
+      ]
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt7",
+        "Tags": "str_int_armour, str_int_shield, karui_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "无定纹章盾",
+      "requirements": "需求：  等级 45, 36 力量, 36 智慧",
+      "properties": [
+        "格挡几率: 25%",
+        "护甲: 80",
+        "能量护盾: 23",
+        "基础移动速度: -0.015"
+      ],
+      "className": "盾牌",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest07.webp",
+      "sha256": "78decc1002005fa0f9b96978d75742b17192d388be8756a8d3b99cbb54aee357",
+      "url": "https://poe2db.tw/cn/Wayward_Crest_Shield",
+      "fixedTraits": [
+        "获得技能: 架盾"
+      ]
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt7",
+        "Tags": "str_int_armour, str_int_shield, karui_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "剛愎紋章盾",
+      "requirements": "需求:  等級 45, 36 力量, 36 智慧",
+      "properties": [
+        "格擋機率: 25%",
+        "護甲值: 80",
+        "能量護盾: 23",
+        "基礎移動速度: -0.015"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest07.webp",
+      "sha256": "cd4592e58878a22739f1241336797edf5d42e1353147da74d5c728482247c51a",
+      "url": "https://poe2db.tw/tw/Wayward_Crest_Shield",
+      "fixedTraits": [
+        "賦予技能: 展開護盾"
+      ]
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt7",
+        "Tags": "str_int_armour, str_int_shield, karui_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "気まぐれなクレストシールド",
+      "requirements": "装備条件： レベル 45, 36 筋力, 36 知性",
+      "properties": [
+        "ブロック率: 25%",
+        "アーマー: 80",
+        "エナジーシールド: 23",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest07.webp",
+      "sha256": "e28aad4e05aaa1384a85ac9e74d0acec78a46ee1b145a7993dd2620ef607eaea",
+      "url": "https://poe2db.tw/jp/Wayward_Crest_Shield",
+      "fixedTraits": [
+        "スキルを付与: レイズシールド"
+      ]
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt7",
+        "Tags": "str_int_armour, str_int_shield, karui_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Escudo heráldico caprichoso",
+      "requirements": "Requiere:  Nivel 45, 36 Fue, 36 Int",
+      "properties": [
+        "Probabilidad de bloqueo: 25%",
+        "Armadura: 80",
+        "Escudo de energía: 23",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Escudos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest07.webp",
+      "sha256": "7a785ce93420fc4975ee2f1440a57215db2303af69f14b0001ac16e0ae9dd2d4",
+      "url": "https://poe2db.tw/sp/Wayward_Crest_Shield",
+      "fixedTraits": [
+        "Otorga la habilidad: Levantar escudo"
+      ]
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt7",
+        "Tags": "str_int_armour, str_int_shield, karui_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Неуступчивый гербовый щит",
+      "requirements": "Требуется:  Уровень 45, 36 Сила, 36 Инт.",
+      "properties": [
+        "Шанс блока: 25%",
+        "Броня: 80",
+        "Энергетический щит: 23",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Щиты",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest07.webp",
+      "sha256": "37ac6bbadb8c67555c1b716a6734d016c0f70262341766102af837d6faeae951",
+      "url": "https://poe2db.tw/ru/Wayward_Crest_Shield",
+      "fixedTraits": [
+        "Дарует умение: Поднять щит"
+      ]
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt7",
+        "Tags": "str_int_armour, str_int_shield, karui_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Wayward Crest Shield",
+      "requirements": "ต้องการ:  เลเวล 45, 36 Str, 36 Int",
+      "properties": [
+        "โอกาสบล็อค: 25%",
+        "ค่าเกราะ: 80",
+        "โล่พลังงาน: 23",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "โล่",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest07.webp",
+      "sha256": "2f3a8ad17ebca3c5017b3569ccf5f392f4e9df0a4995fa547b02391ec7de17f2",
+      "url": "https://poe2db.tw/th/Wayward_Crest_Shield",
+      "fixedTraits": [
+        "ให้สกิล: {ยกโล่}"
+      ]
+    }
+  },
+  "reviewedPool": "blacksteel-crest-shield",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/shields/blacksteel-crest-shield/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/blacksteel-crest-shield/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "3ad50522a85abd2f032eec46d922f98c82af67bccfe9d6df4ae64c9b5da9c5c5",
+  "verifiedOrdinaryRows": 132,
+  "matchedTags": [
+    "str_int_armour",
+    "str_int_shield",
+    "karui_basetype",
+    "shield",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, shield",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Offhand"
+  }
+}

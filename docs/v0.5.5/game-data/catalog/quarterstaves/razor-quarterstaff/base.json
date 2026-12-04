@@ -1,0 +1,39 @@
+{
+  "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff7Endgame",
+  "sourceRef": "src3408",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "razor-quarterstaff",
+    "slug": "Razor_Quarterstaff",
+    "family": "quarterstaves",
+    "sourceSha256": "6e9815843091e9e24ae300c5aee3045116282d6f025c656c6d8c9f980bfb8318",
+    "sourceTags": [
+      "warstaff",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "strength": 0,
+    "dexterity": 127,
+    "intelligence": 50,
+    "requiredLevel": 77,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "implicitLocalities": [],
+    "ordinarySocketMaximum": 2,
+    "classId": 58,
+    "order": 585,
+    "armour": 0,
+    "physicalDamage": "65-108",
+    "criticalHitChance": 10,
+    "attacksPerSecond": 1.4,
+    "weaponRange": 1.4
+  }
+}

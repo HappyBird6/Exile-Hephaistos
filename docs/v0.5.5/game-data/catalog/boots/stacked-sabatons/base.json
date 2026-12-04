@@ -1,0 +1,31 @@
+{
+  "id": "Metadata/Items/Armours/Boots/FourBootsStrDex3",
+  "sourceRef": "src3153",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "stacked-sabatons",
+    "slug": "Stacked_Sabatons",
+    "archetype": "str_dex",
+    "family": "boots",
+    "sourceSha256": "24f95cb12b8d738b3589e9e2430e8ad27cfce19114da4d900412128f4cc44438",
+    "sourceTags": [
+      "str_dex_armour",
+      "vaal_basetype",
+      "boots",
+      "armour"
+    ],
+    "requiredLevel": 33,
+    "strength": 26,
+    "intelligence": 0,
+    "maximumQuality": 20,
+    "dexterity": 26,
+    "order": 330,
+    "armour": 73,
+    "evasion": 65,
+    "energyShield": 0
+  }
+}

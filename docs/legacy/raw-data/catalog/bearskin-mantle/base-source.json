@@ -1,0 +1,230 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt2Cruel",
+        "Tags": "str_int_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Bearskin Mantle",
+      "requirements": "Requires:  Level 48, 43 Str, 43 Int",
+      "properties": [
+        "Armour: 207",
+        "Energy Shield: 60",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "Body Armours",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr02.webp",
+      "sha256": "7cf166886be651b245b4f22a64641d605897bf0b7412bf90eda1bbc315d6deee",
+      "url": "https://poe2db.tw/us/Bearskin_Mantle"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt2Cruel",
+        "Tags": "str_int_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "곰가죽 외투",
+      "requirements": "요구 사항:  레벨 48, 43 힘, 43 지능",
+      "properties": [
+        "방어도: 207",
+        "에너지 보호막: 60",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "갑옷",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr02.webp",
+      "sha256": "ab6b388b269843a9aa4f9b8c4909ba1e9c527cb4bd1fff63288a94c42a870b45",
+      "url": "https://poe2db.tw/kr/Bearskin_Mantle"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt2Cruel",
+        "Tags": "str_int_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "熊皮斗篷",
+      "requirements": "需求：  等级 48, 43 力量, 43 智慧",
+      "properties": [
+        "护甲: 207",
+        "能量护盾: 60",
+        "基础移动速度: -0.04"
+      ],
+      "className": "护甲",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr02.webp",
+      "sha256": "ce488ad15b626d1a67dca06cbebd2ebf28a0fb0868ac196d29b9ed74f4028d93",
+      "url": "https://poe2db.tw/cn/Bearskin_Mantle"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt2Cruel",
+        "Tags": "str_int_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "熊皮披肩",
+      "requirements": "需求:  等級 48, 43 力量, 43 智慧",
+      "properties": [
+        "護甲值: 207",
+        "能量護盾: 60",
+        "基礎移動速度: -0.04"
+      ],
+      "className": "胸甲",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr02.webp",
+      "sha256": "d7bb62fbbaacbfce0115a8c12475dc9906bf7b3b71e5c81c72612be89ab652a8",
+      "url": "https://poe2db.tw/tw/Bearskin_Mantle"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt2Cruel",
+        "Tags": "str_int_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "熊皮の外套",
+      "requirements": "装備条件： レベル 48, 43 筋力, 43 知性",
+      "properties": [
+        "アーマー: 207",
+        "エナジーシールド: 60",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "鎧",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr02.webp",
+      "sha256": "68e1b046941c930a22e1aeed5efa5d47bf4184335fe9f73ff015a4c899eef8ba",
+      "url": "https://poe2db.tw/jp/Bearskin_Mantle"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt2Cruel",
+        "Tags": "str_int_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Manto de piel de oso",
+      "requirements": "Requiere:  Nivel 48, 43 Fue, 43 Int",
+      "properties": [
+        "Armadura: 207",
+        "Escudo de energía: 60",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "Armaduras corporales",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr02.webp",
+      "sha256": "b5bee6318fc9eef0b6b54c10583d5585eef180e2b6bbd4ec19d7a83e93a2b79a",
+      "url": "https://poe2db.tw/sp/Bearskin_Mantle"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt2Cruel",
+        "Tags": "str_int_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Покров из медвежьих шкур",
+      "requirements": "Требуется:  Уровень 48, 43 Сила, 43 Инт.",
+      "properties": [
+        "Броня: 207",
+        "Энергетический щит: 60",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "Нательные доспехи",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr02.webp",
+      "sha256": "071b530b117c9c559d6069977999d604c2957773305da53e2156f75a1da0ae1c",
+      "url": "https://poe2db.tw/ru/Bearskin_Mantle"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt2Cruel",
+        "Tags": "str_int_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Bearskin Mantle",
+      "requirements": "ต้องการ:  เลเวล 48, 43 Str, 43 Int",
+      "properties": [
+        "ค่าเกราะ: 207",
+        "โล่พลังงาน: 60",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "เสื้อเกราะ",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr02.webp",
+      "sha256": "999ca0ac072a1c288e5d15170a2ad86b2231ecc6cdd09ca929c35d2ef4c5e10e",
+      "url": "https://poe2db.tw/th/Bearskin_Mantle"
+    }
+  },
+  "reviewedPool": "wolfskin",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/body-armours/wolfskin-mantle/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/wolfskin-mantle/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "91c032c292a5a288c7ee3c59c6ce460ccc0f044270fe1b036356018166a72d5e",
+  "verifiedOrdinaryRows": 152,
+  "matchedTags": [
+    "str_int_armour",
+    "body_armour",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, body_armour",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100",
+    "Mods.inventory_type": "BodyArmour"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "Metadata/Items/Armours/Shields/FourShieldStr4",
+  "sourceRef": "src3412",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "barricade-tower-shield",
+    "slug": "Barricade_Tower_Shield",
+    "family": "shields",
+    "sourceSha256": "210b9ba2418a84f3e2b9d2d28aa80d3803284121a7e6416c377c8bb7f22472f8",
+    "sourceTags": [
+      "str_armour",
+      "str_shield",
+      "maraketh_basetype",
+      "shield",
+      "armour"
+    ],
+    "strength": 25,
+    "dexterity": 0,
+    "intelligence": 0,
+    "requiredLevel": 16,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "ordinarySocketMaximum": 1,
+    "classId": 26,
+    "grantedSkill": "Raise_Shield",
+    "order": 589,
+    "armour": 62,
+    "evasion": 0,
+    "energyShield": 0,
+    "blockChance": 26,
+    "baseMovementSpeed": -0.03
+  }
+}

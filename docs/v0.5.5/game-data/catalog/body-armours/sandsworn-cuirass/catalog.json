@@ -1,0 +1,12 @@
+{
+  "metadata": {
+    "snapshotId": "poe2db-sandsworn-cuirass-20261204-50bb5bdb3c9df650",
+    "retrievedAt": "2026-10-03T14:55:06.681Z",
+    "sourceRef": "src2205",
+    "weightPolicy": "POE2DB_AS_PUBLISHED",
+    "rawSha256": "d7167bf9f969bc893dea6b3c439d30ea6bf60a44eeb9ac146da67148e596a43d",
+    "detailsSha256": "53e93866ed46009e84750e4c8e79ea200667e55749993668ecede92308cde466"
+  },
+  "modifierPool": "rusted-cuirass-snapshot",
+  "implicitModifiers": []
+}

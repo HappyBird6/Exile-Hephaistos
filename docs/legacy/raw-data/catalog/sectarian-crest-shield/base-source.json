@@ -1,0 +1,298 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt5",
+        "Tags": "str_int_armour, str_int_shield, vaal_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Sectarian Crest Shield",
+      "requirements": "Requires:  Level 33, 27 Str, 27 Int",
+      "properties": [
+        "Block chance: 25%",
+        "Armour: 61",
+        "Energy Shield: 19",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Shields",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest05.webp",
+      "sha256": "07f1d4eadd9a8b01e357fa2d7639a3ee5c1d8c065df4ac835f57b81e347932a9",
+      "url": "https://poe2db.tw/us/Sectarian_Crest_Shield",
+      "fixedTraits": [
+        "Grants Skill: Raise Shield"
+      ]
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt5",
+        "Tags": "str_int_armour, str_int_shield, vaal_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "종파 문양 방패",
+      "requirements": "요구 사항:  레벨 33, 27 힘, 27 지능",
+      "properties": [
+        "막기 확률: 25%",
+        "방어도: 61",
+        "에너지 보호막: 19",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "방패",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest05.webp",
+      "sha256": "1f92dbbdd958a31cfdac54095c3a0d632eef3b44e0b6e8ffb45d55a3a57591c2",
+      "url": "https://poe2db.tw/kr/Sectarian_Crest_Shield",
+      "fixedTraits": [
+        "스킬 부여: 방패 들기"
+      ]
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt5",
+        "Tags": "str_int_armour, str_int_shield, vaal_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "宗室纹章盾",
+      "requirements": "需求：  等级 33, 27 力量, 27 智慧",
+      "properties": [
+        "格挡几率: 25%",
+        "护甲: 61",
+        "能量护盾: 19",
+        "基础移动速度: -0.015"
+      ],
+      "className": "盾牌",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest05.webp",
+      "sha256": "bbe1b18ca3a77941bb196d580cfff4d3f920b504a733a307f01a0f0e68266fad",
+      "url": "https://poe2db.tw/cn/Sectarian_Crest_Shield",
+      "fixedTraits": [
+        "获得技能: 架盾"
+      ]
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt5",
+        "Tags": "str_int_armour, str_int_shield, vaal_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "宗派紋章盾",
+      "requirements": "需求:  等級 33, 27 力量, 27 智慧",
+      "properties": [
+        "格擋機率: 25%",
+        "護甲值: 61",
+        "能量護盾: 19",
+        "基礎移動速度: -0.015"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest05.webp",
+      "sha256": "138e4e9e6313cbd3d7931fe6638321421da3745e0658e49b1bb73eed8973f7ab",
+      "url": "https://poe2db.tw/tw/Sectarian_Crest_Shield",
+      "fixedTraits": [
+        "賦予技能: 展開護盾"
+      ]
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt5",
+        "Tags": "str_int_armour, str_int_shield, vaal_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "教団のクレストシールド",
+      "requirements": "装備条件： レベル 33, 27 筋力, 27 知性",
+      "properties": [
+        "ブロック率: 25%",
+        "アーマー: 61",
+        "エナジーシールド: 19",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest05.webp",
+      "sha256": "a5a36c2e96b8b6e8569746d506eee71f89257f17434f0f9c720a53d08835ad65",
+      "url": "https://poe2db.tw/jp/Sectarian_Crest_Shield",
+      "fixedTraits": [
+        "スキルを付与: レイズシールド"
+      ]
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt5",
+        "Tags": "str_int_armour, str_int_shield, vaal_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Escudo heráldico de secta",
+      "requirements": "Requiere:  Nivel 33, 27 Fue, 27 Int",
+      "properties": [
+        "Probabilidad de bloqueo: 25%",
+        "Armadura: 61",
+        "Escudo de energía: 19",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Escudos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest05.webp",
+      "sha256": "0a9fb044e7ec27f525aab6cd7ce3406e3a501cc671a7c4cab5ff9cb923b7b748",
+      "url": "https://poe2db.tw/sp/Sectarian_Crest_Shield",
+      "fixedTraits": [
+        "Otorga la habilidad: Levantar escudo"
+      ]
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt5",
+        "Tags": "str_int_armour, str_int_shield, vaal_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Гербовый щит сектанта",
+      "requirements": "Требуется:  Уровень 33, 27 Сила, 27 Инт.",
+      "properties": [
+        "Шанс блока: 25%",
+        "Броня: 61",
+        "Энергетический щит: 19",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Щиты",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest05.webp",
+      "sha256": "0ac84113ae0564cb0e1c37bb62e1ee6dd95f131498ed91972bb768be7db1e942",
+      "url": "https://poe2db.tw/ru/Sectarian_Crest_Shield",
+      "fixedTraits": [
+        "Дарует умение: Поднять щит"
+      ]
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt5",
+        "Tags": "str_int_armour, str_int_shield, vaal_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Sectarian Crest Shield",
+      "requirements": "ต้องการ:  เลเวล 33, 27 Str, 27 Int",
+      "properties": [
+        "โอกาสบล็อค: 25%",
+        "ค่าเกราะ: 61",
+        "โล่พลังงาน: 19",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "โล่",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest05.webp",
+      "sha256": "e7ba62a564d8aae2e3ed49711e4ceaf9e1332a34d9fba490ad9695f9f2254f86",
+      "url": "https://poe2db.tw/th/Sectarian_Crest_Shield",
+      "fixedTraits": [
+        "ให้สกิล: {ยกโล่}"
+      ]
+    }
+  },
+  "reviewedPool": "blacksteel-crest-shield",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/shields/blacksteel-crest-shield/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/blacksteel-crest-shield/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "3ad50522a85abd2f032eec46d922f98c82af67bccfe9d6df4ae64c9b5da9c5c5",
+  "verifiedOrdinaryRows": 132,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Shields_str_int",
+    "sha256": "06ea3aac17da2d99a1651556b802936b977a517050b15bf000da7fc3284a0c3f",
+    "normalRows": 132,
+    "allModifierRows": 386,
+    "irrelevantBaseTags": [
+      "karui_basetype",
+      "vaal_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_int_armour",
+    "str_int_shield",
+    "vaal_basetype",
+    "shield",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, shield",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Offhand"
+  }
+}

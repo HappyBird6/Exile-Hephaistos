@@ -1,0 +1,249 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrDex3",
+        "Tags": "str_dex_armour, vaal_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Stacked Sabatons",
+      "requirements": "Requires:  Level 33, 26 Str, 26 Dex",
+      "properties": [
+        "Armour: 73",
+        "Evasion Rating: 65"
+      ],
+      "className": "Boots",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03.webp",
+      "sha256": "24f95cb12b8d738b3589e9e2430e8ad27cfce19114da4d900412128f4cc44438",
+      "url": "https://poe2db.tw/us/Stacked_Sabatons"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrDex3",
+        "Tags": "str_dex_armour, vaal_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "중첩된 발 덮개",
+      "requirements": "요구 사항:  레벨 33, 26 힘, 26 민첩",
+      "properties": [
+        "방어도: 73",
+        "회피: 65"
+      ],
+      "className": "장화",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03.webp",
+      "sha256": "52c996f6c89dc96e76b31b524e8e2e1b97add81dde2f29b7ed375f5983bb137c",
+      "url": "https://poe2db.tw/kr/Stacked_Sabatons"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrDex3",
+        "Tags": "str_dex_armour, vaal_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "层钢战靴",
+      "requirements": "需求：  等级 33, 26 力量, 26 敏捷",
+      "properties": [
+        "护甲: 73",
+        "闪避值: 65"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03.webp",
+      "sha256": "cbd2b54a257d78a29a981925b8125413d0164e0fc5d2fd8ef839a6fa2983cc25",
+      "url": "https://poe2db.tw/cn/Stacked_Sabatons"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrDex3",
+        "Tags": "str_dex_armour, vaal_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "疊層鎧靴",
+      "requirements": "需求:  等級 33, 26 力量, 26 敏捷",
+      "properties": [
+        "護甲值: 73",
+        "閃避值: 65"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03.webp",
+      "sha256": "851db706668817efaeac59fb58cc411de08bd99bbcaa67cb589673ffcf5702ba",
+      "url": "https://poe2db.tw/tw/Stacked_Sabatons"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrDex3",
+        "Tags": "str_dex_armour, vaal_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "多層サバトン",
+      "requirements": "装備条件： レベル 33, 26 筋力, 26 器用さ",
+      "properties": [
+        "アーマー: 73",
+        "回避力: 65"
+      ],
+      "className": "靴",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03.webp",
+      "sha256": "6e873d3b57eb0c76cc57973c25789e4890e74df39430979b652d028d9b459f34",
+      "url": "https://poe2db.tw/jp/Stacked_Sabatons"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrDex3",
+        "Tags": "str_dex_armour, vaal_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Escarpes fortificados",
+      "requirements": "Requiere:  Nivel 33, 26 Fue, 26 Des",
+      "properties": [
+        "Armadura: 73",
+        "Evasión: 65"
+      ],
+      "className": "Botas",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03.webp",
+      "sha256": "22957fc65d9e5945c546c98f445ad2dedcaa5e976a87cdffd4c672bc8f66c211",
+      "url": "https://poe2db.tw/sp/Stacked_Sabatons"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrDex3",
+        "Tags": "str_dex_armour, vaal_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Пластинчатые сабатоны",
+      "requirements": "Требуется:  Уровень 33, 26 Сила, 26 Ловк.",
+      "properties": [
+        "Броня: 73",
+        "Уклонение: 65"
+      ],
+      "className": "Сапоги",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03.webp",
+      "sha256": "b28d507ed4251828cd868e80fc3f374cd56a2313d79fb1c409e763094622f292",
+      "url": "https://poe2db.tw/ru/Stacked_Sabatons"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrDex3",
+        "Tags": "str_dex_armour, vaal_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Stacked Sabatons",
+      "requirements": "ต้องการ:  เลเวล 33, 26 Str, 26 Dex",
+      "properties": [
+        "ค่าเกราะ: 73",
+        "อัตราการหลบหลีก: 65"
+      ],
+      "className": "รองเท้า",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex03.webp",
+      "sha256": "22be47e93389efa49fce8edc59ab990c80ce4517b21e3707fc63a4d04729e936",
+      "url": "https://poe2db.tw/th/Stacked_Sabatons"
+    }
+  },
+  "reviewedPool": "blacksteel-boots",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/boots/blacksteel-sabatons/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/blacksteel-sabatons/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "31fcd3e59846ed45a93910401c65970cfc4cf3374808cdd849d0a44a5fe038d2",
+  "verifiedOrdinaryRows": 139,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Boots_str_dex",
+    "sha256": "262cd6e5dd1924670c257286fa7dea5126f27898b4fe6ceac718089cb2c56bad",
+    "normalRows": 139,
+    "allModifierRows": 450,
+    "irrelevantBaseTags": [
+      "karui_basetype",
+      "vaal_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_dex_armour",
+    "vaal_basetype",
+    "boots",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, boots",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Boots"
+  }
+}

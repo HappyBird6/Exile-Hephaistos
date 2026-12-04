@@ -1,0 +1,247 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrDex5Cruel",
+        "Tags": "str_dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Cassis Helm",
+      "requirements": "Requires:  Level 59, 46 Str, 46 Dex",
+      "properties": [
+        "Armour: 163",
+        "Evasion Rating: 149"
+      ],
+      "className": "Helmets",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex05.webp",
+      "sha256": "38da1c842461395c90ecad3f2bba3fdf9ee0006f24faf634dd83b56463980383",
+      "url": "https://poe2db.tw/us/Cassis_Helm"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrDex5Cruel",
+        "Tags": "str_dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "카시스 헬름",
+      "requirements": "요구 사항:  레벨 59, 46 힘, 46 민첩",
+      "properties": [
+        "방어도: 163",
+        "회피: 149"
+      ],
+      "className": "투구",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex05.webp",
+      "sha256": "69db9b370c487f7f5a1aee97138c10375ceb1bcf015ec2067d9783cacd327056",
+      "url": "https://poe2db.tw/kr/Cassis_Helm"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrDex5Cruel",
+        "Tags": "str_dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "海螺头盔",
+      "requirements": "需求：  等级 59, 46 力量, 46 敏捷",
+      "properties": [
+        "护甲: 163",
+        "闪避值: 149"
+      ],
+      "className": "头盔",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex05.webp",
+      "sha256": "56be252b8205aeecc0b8edfaedf1cc4ae14033405f6f12ccb34e7dc35967949b",
+      "url": "https://poe2db.tw/cn/Cassis_Helm"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrDex5Cruel",
+        "Tags": "str_dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "卡賽斯之盔",
+      "requirements": "需求:  等級 59, 46 力量, 46 敏捷",
+      "properties": [
+        "護甲值: 163",
+        "閃避值: 149"
+      ],
+      "className": "頭部",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex05.webp",
+      "sha256": "8f7332b5d1683646cc359356885446a008a5c4408259ab3dff2f87ba6e43e341",
+      "url": "https://poe2db.tw/tw/Cassis_Helm"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrDex5Cruel",
+        "Tags": "str_dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "カシスヘルム",
+      "requirements": "装備条件： レベル 59, 46 筋力, 46 器用さ",
+      "properties": [
+        "アーマー: 163",
+        "回避力: 149"
+      ],
+      "className": "兜",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex05.webp",
+      "sha256": "cc77a59a8a13b963ec37a5e5f1e69d5eb0f831b678e98271f42b7271dc2febef",
+      "url": "https://poe2db.tw/jp/Cassis_Helm"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrDex5Cruel",
+        "Tags": "str_dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Yelmo de cassis",
+      "requirements": "Requiere:  Nivel 59, 46 Fue, 46 Des",
+      "properties": [
+        "Armadura: 163",
+        "Evasión: 149"
+      ],
+      "className": "Cascos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex05.webp",
+      "sha256": "959609ecb1dff966d66040fc53253ec06b79c7763608bff41260528771620e20",
+      "url": "https://poe2db.tw/sp/Cassis_Helm"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrDex5Cruel",
+        "Tags": "str_dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Шлем с бевором",
+      "requirements": "Требуется:  Уровень 59, 46 Сила, 46 Ловк.",
+      "properties": [
+        "Броня: 163",
+        "Уклонение: 149"
+      ],
+      "className": "Шлемы",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex05.webp",
+      "sha256": "aa55576879b15fdc042cf9747d6aea456400693781903817f9d8523d86a64d84",
+      "url": "https://poe2db.tw/ru/Cassis_Helm"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrDex5Cruel",
+        "Tags": "str_dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Cassis Helm",
+      "requirements": "ต้องการ:  เลเวล 59, 46 Str, 46 Dex",
+      "properties": [
+        "ค่าเกราะ: 163",
+        "อัตราการหลบหลีก: 149"
+      ],
+      "className": "หมวก",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex05.webp",
+      "sha256": "1d007cdad62441f8da1bdcbab9682649557dd7b367aa29e350eab0ba313da322",
+      "url": "https://poe2db.tw/th/Cassis_Helm"
+    }
+  },
+  "reviewedPool": "gladiatorial",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/helmets/gladiatorial-helm/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/gladiatorial-helm/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "dc327f70470403d76315c0a7dc864dbabe101ca89499098d1e3e60fddfa811a6",
+  "verifiedOrdinaryRows": 147,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Helmets_str_dex",
+    "sha256": "1cc12d051e4a22d88171c43a2d9632148dbc7999191f8c792b24c87b54ce58c3",
+    "normalRows": 147,
+    "allModifierRows": 491,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_dex_armour",
+    "helmet",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, helmet",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Helm"
+  }
+}

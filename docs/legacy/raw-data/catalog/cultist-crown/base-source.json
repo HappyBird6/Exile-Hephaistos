@@ -1,0 +1,249 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrInt3",
+        "Tags": "str_int_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Cultist Crown",
+      "requirements": "Requires:  Level 16, 15 Str, 15 Int",
+      "properties": [
+        "Armour: 54",
+        "Energy Shield: 19"
+      ],
+      "className": "Helmets",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr03.webp",
+      "sha256": "14a56abb3e6b43094b6c8c1917897ab95feee23e84e35f5f37bef378fe57f23d",
+      "url": "https://poe2db.tw/us/Cultist_Crown"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrInt3",
+        "Tags": "str_int_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "광신자 왕관",
+      "requirements": "요구 사항:  레벨 16, 15 힘, 15 지능",
+      "properties": [
+        "방어도: 54",
+        "에너지 보호막: 19"
+      ],
+      "className": "투구",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr03.webp",
+      "sha256": "4805b9a1b58b18f32a1064f57519f2b66c8690e36c98cee1c409a653a204a7c9",
+      "url": "https://poe2db.tw/kr/Cultist_Crown"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrInt3",
+        "Tags": "str_int_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "密教头冠",
+      "requirements": "需求：  等级 16, 15 力量, 15 智慧",
+      "properties": [
+        "护甲: 54",
+        "能量护盾: 19"
+      ],
+      "className": "头盔",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr03.webp",
+      "sha256": "4bf667c5ba180160624b5bdf54ca17309656be8237628bb651d56b14a3a1d68a",
+      "url": "https://poe2db.tw/cn/Cultist_Crown"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrInt3",
+        "Tags": "str_int_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "教徒之冠",
+      "requirements": "需求:  等級 16, 15 力量, 15 智慧",
+      "properties": [
+        "護甲值: 54",
+        "能量護盾: 19"
+      ],
+      "className": "頭部",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr03.webp",
+      "sha256": "8bd4f477bd542da1c196d1d65b7a19cfdd7a4e243e2857fccf9512ecae60fc68",
+      "url": "https://poe2db.tw/tw/Cultist_Crown"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrInt3",
+        "Tags": "str_int_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "カルト信者の冠",
+      "requirements": "装備条件： レベル 16, 15 筋力, 15 知性",
+      "properties": [
+        "アーマー: 54",
+        "エナジーシールド: 19"
+      ],
+      "className": "兜",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr03.webp",
+      "sha256": "7727adb08f591723a99eb2229447367537321db4b1453e172478cf7285a4178c",
+      "url": "https://poe2db.tw/jp/Cultist_Crown"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrInt3",
+        "Tags": "str_int_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Corona de cultista",
+      "requirements": "Requiere:  Nivel 16, 15 Fue, 15 Int",
+      "properties": [
+        "Armadura: 54",
+        "Escudo de energía: 19"
+      ],
+      "className": "Cascos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr03.webp",
+      "sha256": "b2a31ba2ab84ba7c31141c3308e48c772325ef540076e8acdd1d28728d2f23d1",
+      "url": "https://poe2db.tw/sp/Cultist_Crown"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrInt3",
+        "Tags": "str_int_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Корона культиста",
+      "requirements": "Требуется:  Уровень 16, 15 Сила, 15 Инт.",
+      "properties": [
+        "Броня: 54",
+        "Энергетический щит: 19"
+      ],
+      "className": "Шлемы",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr03.webp",
+      "sha256": "b49d656f806199bc701bc67ffeb37b7f5f0889b6ecc11c6d83e09ded67272827",
+      "url": "https://poe2db.tw/ru/Cultist_Crown"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrInt3",
+        "Tags": "str_int_armour, maraketh_basetype, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Cultist Crown",
+      "requirements": "ต้องการ:  เลเวล 16, 15 Str, 15 Int",
+      "properties": [
+        "ค่าเกราะ: 54",
+        "โล่พลังงาน: 19"
+      ],
+      "className": "หมวก",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr03.webp",
+      "sha256": "5ad6deba6c423c800fc9a70e8bed3db2723ae71601f180c39b34c65a7db26bd0",
+      "url": "https://poe2db.tw/th/Cultist_Crown"
+    }
+  },
+  "reviewedPool": "cryptic",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/helmets/cryptic-crown/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/cryptic-crown/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "46a342f265fc10ad8a8fb2f41d087a76fb0b439a119f7498dee731b7204e460e",
+  "verifiedOrdinaryRows": 135,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Helmets_str_int",
+    "sha256": "84839588ba36931170db2451f5a199ef1b4e53cf8d7645432eaf7fdf0d091305",
+    "normalRows": 135,
+    "allModifierRows": 478,
+    "irrelevantBaseTags": [
+      "karui_basetype",
+      "maraketh_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_int_armour",
+    "maraketh_basetype",
+    "helmet",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, helmet",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Helm"
+  }
+}

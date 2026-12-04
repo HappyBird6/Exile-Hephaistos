@@ -1,0 +1,39 @@
+{
+  "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace6Endgame",
+  "sourceRef": "src3533",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "sacred-maul",
+    "slug": "Sacred_Maul",
+    "family": "two-hand-maces",
+    "sourceSha256": "57e7c0af7a39f2b0017bb1b1cea49ee319d040af500b419ba888c0c3dc7883e2",
+    "sourceTags": [
+      "mace",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "strength": 149,
+    "dexterity": 0,
+    "requiredLevel": 72,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "implicitLocalities": [],
+    "ordinarySocketMaximum": 2,
+    "classId": 17,
+    "order": 710,
+    "armour": 0,
+    "physicalDamage": "76-158",
+    "criticalHitChance": 5,
+    "attacksPerSecond": 1.2,
+    "weaponRange": 1.5,
+    "intelligence": 0
+  }
+}

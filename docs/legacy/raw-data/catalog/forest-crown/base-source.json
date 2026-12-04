@@ -1,0 +1,247 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrInt2Cruel",
+        "Tags": "str_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Forest Crown",
+      "requirements": "Requires:  Level 48, 38 Str, 38 Int",
+      "properties": [
+        "Armour: 136",
+        "Energy Shield: 39"
+      ],
+      "className": "Helmets",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr02.webp",
+      "sha256": "b6ed97a4560ecabe7d883de96554e9542209bc2c17e1351cd29c0cf922d1a0d5",
+      "url": "https://poe2db.tw/us/Forest_Crown"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrInt2Cruel",
+        "Tags": "str_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "숲 왕관",
+      "requirements": "요구 사항:  레벨 48, 38 힘, 38 지능",
+      "properties": [
+        "방어도: 136",
+        "에너지 보호막: 39"
+      ],
+      "className": "투구",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr02.webp",
+      "sha256": "ae200a833904b69fae21b812faf4aec609847d80a6ccb8573b9a909f5d536159",
+      "url": "https://poe2db.tw/kr/Forest_Crown"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrInt2Cruel",
+        "Tags": "str_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "森林王冠",
+      "requirements": "需求：  等级 48, 38 力量, 38 智慧",
+      "properties": [
+        "护甲: 136",
+        "能量护盾: 39"
+      ],
+      "className": "头盔",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr02.webp",
+      "sha256": "c78aa65f8f0618f246549c15a54e6e9559c2e9fda69facf5f4676ae7ca42bcd0",
+      "url": "https://poe2db.tw/cn/Forest_Crown"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrInt2Cruel",
+        "Tags": "str_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "森林之冠",
+      "requirements": "需求:  等級 48, 38 力量, 38 智慧",
+      "properties": [
+        "護甲值: 136",
+        "能量護盾: 39"
+      ],
+      "className": "頭部",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr02.webp",
+      "sha256": "32c4203dea9d0d30bb5be9ce892147e07fef8d5348638f8dbc0761e728e1bb4e",
+      "url": "https://poe2db.tw/tw/Forest_Crown"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrInt2Cruel",
+        "Tags": "str_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "森の冠",
+      "requirements": "装備条件： レベル 48, 38 筋力, 38 知性",
+      "properties": [
+        "アーマー: 136",
+        "エナジーシールド: 39"
+      ],
+      "className": "兜",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr02.webp",
+      "sha256": "40e76fb017b8ea0943399892e9a6c5ef562a9d6e5d39fc5689147ef5dc56a8c8",
+      "url": "https://poe2db.tw/jp/Forest_Crown"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrInt2Cruel",
+        "Tags": "str_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Corona del bosque",
+      "requirements": "Requiere:  Nivel 48, 38 Fue, 38 Int",
+      "properties": [
+        "Armadura: 136",
+        "Escudo de energía: 39"
+      ],
+      "className": "Cascos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr02.webp",
+      "sha256": "904df0d81f24f1016f56bfacf17aa7f5480bc199b80ac7bcb537693e4119bb0f",
+      "url": "https://poe2db.tw/sp/Forest_Crown"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrInt2Cruel",
+        "Tags": "str_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Корона леса",
+      "requirements": "Требуется:  Уровень 48, 38 Сила, 38 Инт.",
+      "properties": [
+        "Броня: 136",
+        "Энергетический щит: 39"
+      ],
+      "className": "Шлемы",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr02.webp",
+      "sha256": "fa8f2a77826f54b6e488db8ba9ea3a65bf4a0a5d2fd0b6f1be1466854889450a",
+      "url": "https://poe2db.tw/ru/Forest_Crown"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrInt2Cruel",
+        "Tags": "str_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Forest Crown",
+      "requirements": "ต้องการ:  เลเวล 48, 38 Str, 38 Int",
+      "properties": [
+        "ค่าเกราะ: 136",
+        "โล่พลังงาน: 39"
+      ],
+      "className": "หมวก",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetIntStr02.webp",
+      "sha256": "1853b4557c373d8a0a77566f06125ad415f891bee832403fb1968b515069dead",
+      "url": "https://poe2db.tw/th/Forest_Crown"
+    }
+  },
+  "reviewedPool": "cryptic",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/helmets/cryptic-crown/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/cryptic-crown/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "46a342f265fc10ad8a8fb2f41d087a76fb0b439a119f7498dee731b7204e460e",
+  "verifiedOrdinaryRows": 135,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Helmets_str_int",
+    "sha256": "84839588ba36931170db2451f5a199ef1b4e53cf8d7645432eaf7fdf0d091305",
+    "normalRows": 135,
+    "allModifierRows": 478,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_int_armour",
+    "helmet",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, helmet",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Helm"
+  }
+}

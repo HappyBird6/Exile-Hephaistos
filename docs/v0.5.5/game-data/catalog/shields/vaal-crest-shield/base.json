@@ -1,0 +1,39 @@
+{
+  "id": "Metadata/Items/Armours/Shields/FourShieldStrInt6Endgame",
+  "sourceRef": "src3464",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "vaal-crest-shield",
+    "slug": "Vaal_Crest_Shield",
+    "family": "shields",
+    "sourceSha256": "b854d42fae2a8f3a6593a205a22436daae2698f4fb5b4e19efb9f6bdffeab426",
+    "sourceTags": [
+      "str_int_armour",
+      "str_int_shield",
+      "shield",
+      "armour"
+    ],
+    "strength": 59,
+    "dexterity": 0,
+    "intelligence": 59,
+    "requiredLevel": 75,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "ordinarySocketMaximum": 1,
+    "classId": 26,
+    "grantedSkill": "Raise_Shield",
+    "order": 641,
+    "armour": 134,
+    "evasion": 0,
+    "energyShield": 37,
+    "blockChance": 25,
+    "baseMovementSpeed": -0.015
+  }
+}

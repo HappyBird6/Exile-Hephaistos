@@ -1,0 +1,30 @@
+{
+  "id": "Metadata/Items/Armours/Boots/FourBootsStrDex3Cruel",
+  "sourceRef": "src3179",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "bastion-sabatons",
+    "slug": "Bastion_Sabatons",
+    "archetype": "str_dex",
+    "family": "boots",
+    "sourceSha256": "f922ad38f968347d136058c599430bd86bccf2d592eda0577cb77c216cef5bb7",
+    "sourceTags": [
+      "str_dex_armour",
+      "boots",
+      "armour"
+    ],
+    "requiredLevel": 59,
+    "strength": 44,
+    "intelligence": 0,
+    "maximumQuality": 20,
+    "dexterity": 44,
+    "order": 356,
+    "armour": 123,
+    "evasion": 111,
+    "energyShield": 0
+  }
+}

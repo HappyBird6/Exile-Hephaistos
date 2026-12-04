@@ -1,0 +1,232 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStr4",
+        "Tags": "str_armour, maraketh_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Raider Plate",
+      "requirements": "Requires:  Level 16, 28 Str",
+      "properties": [
+        "Armour: 150",
+        "Base Movement Speed: -0.05"
+      ],
+      "className": "Body Armours",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr04.webp",
+      "sha256": "98445ef04cecfe9d853657c2f3d5c3ef0430f73b119d5832e9de496a56ff1a6b",
+      "url": "https://poe2db.tw/us/Raider_Plate"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStr4",
+        "Tags": "str_armour, maraketh_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "레이더 판금 갑옷",
+      "requirements": "요구 사항:  레벨 16, 28 힘",
+      "properties": [
+        "방어도: 150",
+        "Base Movement Speed: -0.05"
+      ],
+      "className": "갑옷",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr04.webp",
+      "sha256": "e13c74efc52249ea750eb68fb7ea05f0c473c3dc5b2ce15259e12914bb874eba",
+      "url": "https://poe2db.tw/kr/Raider_Plate"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStr4",
+        "Tags": "str_armour, maraketh_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "劫掠之铠",
+      "requirements": "需求：  等级 16, 28 力量",
+      "properties": [
+        "护甲: 150",
+        "基础移动速度: -0.05"
+      ],
+      "className": "护甲",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr04.webp",
+      "sha256": "8641cff6dc68450e3c72fc5bf6f6dd0cf0aafcb2bb38c2dcd8919217b0134cea",
+      "url": "https://poe2db.tw/cn/Raider_Plate"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStr4",
+        "Tags": "str_armour, maraketh_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "俠客鎧甲",
+      "requirements": "需求:  等級 16, 28 力量",
+      "properties": [
+        "護甲值: 150",
+        "基礎移動速度: -0.05"
+      ],
+      "className": "胸甲",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr04.webp",
+      "sha256": "49cf70c8a28bb3a0ed61d958cde550edaa7d702b2fdf629dad756b0633d368ce",
+      "url": "https://poe2db.tw/tw/Raider_Plate"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStr4",
+        "Tags": "str_armour, maraketh_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "襲撃者のプレート",
+      "requirements": "装備条件： レベル 16, 28 筋力",
+      "properties": [
+        "アーマー: 150",
+        "Base Movement Speed: -0.05"
+      ],
+      "className": "鎧",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr04.webp",
+      "sha256": "af9a96c7976206bcb2c30e4388a54005bcfdfb2d344ef26c591ea44e17d28ef7",
+      "url": "https://poe2db.tw/jp/Raider_Plate"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStr4",
+        "Tags": "str_armour, maraketh_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Peto de incursor",
+      "requirements": "Requiere:  Nivel 16, 28 Fue",
+      "properties": [
+        "Armadura: 150",
+        "Base Movement Speed: -0.05"
+      ],
+      "className": "Armaduras corporales",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr04.webp",
+      "sha256": "fe892c7f66bfa14ff5aac66bbb0f449153b7895200ef99c2784342f888d7ed55",
+      "url": "https://poe2db.tw/sp/Raider_Plate"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStr4",
+        "Tags": "str_armour, maraketh_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Рейдерский нагрудник",
+      "requirements": "Требуется:  Уровень 16, 28 Сила",
+      "properties": [
+        "Броня: 150",
+        "Base Movement Speed: -0.05"
+      ],
+      "className": "Нательные доспехи",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr04.webp",
+      "sha256": "ab563740be83d8fa8c1ecb2cc488696480e0fa9325977c7b36fefc1f1a16fb11",
+      "url": "https://poe2db.tw/ru/Raider_Plate"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStr4",
+        "Tags": "str_armour, maraketh_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Raider Plate",
+      "requirements": "ต้องการ:  เลเวล 16, 28 Str",
+      "properties": [
+        "ค่าเกราะ: 150",
+        "Base Movement Speed: -0.05"
+      ],
+      "className": "เสื้อเกราะ",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr04.webp",
+      "sha256": "e9588448f28d3e4bb27af7148b5a89d39a596ef37e91d3118d08e655287b8a84",
+      "url": "https://poe2db.tw/th/Raider_Plate"
+    }
+  },
+  "reviewedPool": "soldier",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/body-armours/rusted-cuirass/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/rusted-cuirass/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "53e93866ed46009e84750e4c8e79ea200667e55749993668ecede92308cde466",
+  "verifiedOrdinaryRows": 144,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Body_Armours_str",
+    "sha256": "7442714da0c841088eb10e7296d47bbc78580f8784b4a83f7ef61a8e6db83c62",
+    "normalRows": 144,
+    "allModifierRows": 463,
+    "irrelevantBaseTags": [
+      "maraketh_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_armour",
+    "maraketh_basetype",
+    "body_armour",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, body_armour",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100",
+    "Mods.inventory_type": "BodyArmour"
+  }
+}

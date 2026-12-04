@@ -1,0 +1,231 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDex6",
+        "Tags": "dex_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDex06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Fine Bracers",
+      "requirements": "Requires:  Level 45, 56 Dex",
+      "properties": [
+        "Evasion Rating: 105"
+      ],
+      "className": "Gloves",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex06.webp",
+      "sha256": "c7d2cebd74fe3e08fefbc34d4c711115ce3008761511f6ad303546257664cf99",
+      "url": "https://poe2db.tw/us/Fine_Bracers"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDex6",
+        "Tags": "dex_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDex06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "섬세한 팔보호구",
+      "requirements": "요구 사항:  레벨 45, 56 민첩",
+      "properties": [
+        "회피: 105"
+      ],
+      "className": "장갑",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex06.webp",
+      "sha256": "3881955cbc22b0baf050a6d366ed0f69f5e6248f5b6436eb16c8ffde90cb23fe",
+      "url": "https://poe2db.tw/kr/Fine_Bracers"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDex6",
+        "Tags": "dex_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDex06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "精工护腕",
+      "requirements": "需求：  等级 45, 56 敏捷",
+      "properties": [
+        "闪避值: 105"
+      ],
+      "className": "手套",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex06.webp",
+      "sha256": "dab999c902930c78f1315cdc2391bda98753d5e2150fc84fda024873422ac75e",
+      "url": "https://poe2db.tw/cn/Fine_Bracers"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDex6",
+        "Tags": "dex_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDex06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "精良護腕",
+      "requirements": "需求:  等級 45, 56 敏捷",
+      "properties": [
+        "閃避值: 105"
+      ],
+      "className": "手套",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex06.webp",
+      "sha256": "74c3960908a9f256e6d05648c4ec91584c5633587753d5d248a08559cc2deef7",
+      "url": "https://poe2db.tw/tw/Fine_Bracers"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDex6",
+        "Tags": "dex_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDex06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "上質な弓籠手",
+      "requirements": "装備条件： レベル 45, 56 器用さ",
+      "properties": [
+        "回避力: 105"
+      ],
+      "className": "手袋",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex06.webp",
+      "sha256": "78cdb4af6d713e0857dbff0855994276524117a5d445d68c957b10ebcc2c59e1",
+      "url": "https://poe2db.tw/jp/Fine_Bracers"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDex6",
+        "Tags": "dex_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDex06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Brazales elegantes",
+      "requirements": "Requiere:  Nivel 45, 56 Des",
+      "properties": [
+        "Evasión: 105"
+      ],
+      "className": "Guantes",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex06.webp",
+      "sha256": "36d9633a02345425824ceb6d15c6e964f9d1f13040d068d50ceb16ebadeaa23d",
+      "url": "https://poe2db.tw/sp/Fine_Bracers"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDex6",
+        "Tags": "dex_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDex06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Искусные наручи",
+      "requirements": "Требуется:  Уровень 45, 56 Ловк.",
+      "properties": [
+        "Уклонение: 105"
+      ],
+      "className": "Перчатки",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex06.webp",
+      "sha256": "8f270eb96786dfd0254e06c88d4ff509bda24543b6d6867c92ddc77a871729e9",
+      "url": "https://poe2db.tw/ru/Fine_Bracers"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDex6",
+        "Tags": "dex_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDex06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Fine Bracers",
+      "requirements": "ต้องการ:  เลเวล 45, 56 Dex",
+      "properties": [
+        "อัตราการหลบหลีก: 105"
+      ],
+      "className": "ถุงมือ",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDex06.webp",
+      "sha256": "1305039954f4e7f0ec45c05435f4c92d195f003180456d3ab341472401a555f2",
+      "url": "https://poe2db.tw/th/Fine_Bracers"
+    }
+  },
+  "reviewedPool": "polished",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/gloves/polished-bracers/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/polished-bracers/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "e59e634258870f572f2eee6fb2d87d04b14251d00deca3b4ae1b30ddec29e4af",
+  "verifiedOrdinaryRows": 174,
+  "matchedTags": [
+    "dex_armour",
+    "karui_basetype",
+    "gloves",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, gloves",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Gloves"
+  }
+}

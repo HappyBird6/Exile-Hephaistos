@@ -1,0 +1,31 @@
+{
+  "id": "Metadata/Items/Armours/Boots/FourBootsStrDex2",
+  "sourceRef": "src3152",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "braced-sabatons",
+    "slug": "Braced_Sabatons",
+    "archetype": "str_dex",
+    "family": "boots",
+    "sourceSha256": "e20a201138a309c479861602409d15a3494de7a8432d19174dba4ce8a3378f48",
+    "sourceTags": [
+      "str_dex_armour",
+      "maraketh_basetype",
+      "boots",
+      "armour"
+    ],
+    "requiredLevel": 16,
+    "strength": 14,
+    "intelligence": 0,
+    "maximumQuality": 20,
+    "dexterity": 14,
+    "order": 329,
+    "armour": 41,
+    "evasion": 35,
+    "energyShield": 0
+  }
+}

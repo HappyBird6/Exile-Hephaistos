@@ -1,0 +1,12 @@
+{
+  "metadata": {
+    "snapshotId": "poe2db-ring-mail-20261204-4522aa3fb7b627ca",
+    "retrievedAt": "2026-10-04T17:53:47.207Z",
+    "sourceRef": "src2209",
+    "weightPolicy": "POE2DB_AS_PUBLISHED",
+    "rawSha256": "49722459c2dc49daab2a5627c3d7d7dd594a18355d65f86e69f10e6124fdcc21",
+    "detailsSha256": "c5d072f169682a74b66e4b04c1bd58e6059ef9652dd8964f022f540114a2c2b6"
+  },
+  "modifierPool": "default",
+  "implicitModifiers": []
+}

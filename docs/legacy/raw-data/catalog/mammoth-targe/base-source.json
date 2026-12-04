@@ -1,0 +1,296 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex2Endgame",
+        "Tags": "str_dex_armour, str_dex_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Mammoth Targe",
+      "requirements": "Requires:  Level 65, 50 Str, 50 Dex",
+      "properties": [
+        "Block chance: 25%",
+        "Armour: 112",
+        "Evasion Rating: 102",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Shields",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield02.webp",
+      "sha256": "804ffef1368ba2f66ffddd6f43705feb67a1dc1469ac89031892638da9ed5b89",
+      "url": "https://poe2db.tw/us/Mammoth_Targe",
+      "fixedTraits": [
+        "Grants Skill: Raise Shield"
+      ]
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex2Endgame",
+        "Tags": "str_dex_armour, str_dex_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "매머드 타지",
+      "requirements": "요구 사항:  레벨 65, 50 힘, 50 민첩",
+      "properties": [
+        "막기 확률: 25%",
+        "방어도: 112",
+        "회피: 102",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "방패",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield02.webp",
+      "sha256": "95466504b715eb424f790944133d62170f298960da50daadbe3ce494f3058e27",
+      "url": "https://poe2db.tw/kr/Mammoth_Targe",
+      "fixedTraits": [
+        "스킬 부여: 방패 들기"
+      ]
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex2Endgame",
+        "Tags": "str_dex_armour, str_dex_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "猛犸圆盾",
+      "requirements": "需求：  等级 65, 50 力量, 50 敏捷",
+      "properties": [
+        "格挡几率: 25%",
+        "护甲: 112",
+        "闪避值: 102",
+        "基础移动速度: -0.015"
+      ],
+      "className": "盾牌",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield02.webp",
+      "sha256": "d46e31ea9c092b298e763845db0684bccd62638446fb6448a03b10e949b19e39",
+      "url": "https://poe2db.tw/cn/Mammoth_Targe",
+      "fixedTraits": [
+        "获得技能: 架盾"
+      ]
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex2Endgame",
+        "Tags": "str_dex_armour, str_dex_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "猛獁圓盾",
+      "requirements": "需求:  等級 65, 50 力量, 50 敏捷",
+      "properties": [
+        "格擋機率: 25%",
+        "護甲值: 112",
+        "閃避值: 102",
+        "基礎移動速度: -0.015"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield02.webp",
+      "sha256": "19d631a1e5e84b43eeec14073a4680bce6bb8327e19ba11d38a989de4357d940",
+      "url": "https://poe2db.tw/tw/Mammoth_Targe",
+      "fixedTraits": [
+        "賦予技能: 展開護盾"
+      ]
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex2Endgame",
+        "Tags": "str_dex_armour, str_dex_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "マンモスのタージ",
+      "requirements": "装備条件： レベル 65, 50 筋力, 50 器用さ",
+      "properties": [
+        "ブロック率: 25%",
+        "アーマー: 112",
+        "回避力: 102",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield02.webp",
+      "sha256": "e054712881c894aa8126b74d3b582cbb541aa0502e591d6e4166611c7f5c7cdf",
+      "url": "https://poe2db.tw/jp/Mammoth_Targe",
+      "fixedTraits": [
+        "スキルを付与: レイズシールド"
+      ]
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex2Endgame",
+        "Tags": "str_dex_armour, str_dex_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Targe de mamut",
+      "requirements": "Requiere:  Nivel 65, 50 Fue, 50 Des",
+      "properties": [
+        "Probabilidad de bloqueo: 25%",
+        "Armadura: 112",
+        "Evasión: 102",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Escudos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield02.webp",
+      "sha256": "c8c0513cde42bb535df747006277e3cfc42c03ce29e3a61968c7f885716c2ba9",
+      "url": "https://poe2db.tw/sp/Mammoth_Targe",
+      "fixedTraits": [
+        "Otorga la habilidad: Levantar escudo"
+      ]
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex2Endgame",
+        "Tags": "str_dex_armour, str_dex_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Тарджет на меху мамонта",
+      "requirements": "Требуется:  Уровень 65, 50 Сила, 50 Ловк.",
+      "properties": [
+        "Шанс блока: 25%",
+        "Броня: 112",
+        "Уклонение: 102",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Щиты",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield02.webp",
+      "sha256": "7c87000982fa48f712ce8ae2fe7b8d1fad6ff5f96423f312545694814c6c76a5",
+      "url": "https://poe2db.tw/ru/Mammoth_Targe",
+      "fixedTraits": [
+        "Дарует умение: Поднять щит"
+      ]
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex2Endgame",
+        "Tags": "str_dex_armour, str_dex_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Mammoth Targe",
+      "requirements": "ต้องการ:  เลเวล 65, 50 Str, 50 Dex",
+      "properties": [
+        "โอกาสบล็อค: 25%",
+        "ค่าเกราะ: 112",
+        "อัตราการหลบหลีก: 102",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "โล่",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield02.webp",
+      "sha256": "d90d9d351f312c91477e9b345fb26a7e24b4cfb4b6ac9573d224cd8d116ff065",
+      "url": "https://poe2db.tw/th/Mammoth_Targe",
+      "fixedTraits": [
+        "ให้สกิล: {ยกโล่}"
+      ]
+    }
+  },
+  "reviewedPool": "golden-targe",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/shields/golden-targe/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/golden-targe/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "adccca6b765a47f1bd8754b5302ef9e3e2ecccdfc876a42e83564eba95413476",
+  "verifiedOrdinaryRows": 134,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Shields_str_dex",
+    "sha256": "6fe5bd27f63c71a14d5d800d876318aebdee3556a1a9a386b0d23bebf19b2f90",
+    "normalRows": 134,
+    "allModifierRows": 388,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_dex_armour",
+    "str_dex_shield",
+    "shield",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, shield",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Offhand"
+  }
+}

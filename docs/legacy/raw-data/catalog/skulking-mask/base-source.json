@@ -1,0 +1,247 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDexInt3Cruel",
+        "Tags": "dex_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Skulking Mask",
+      "requirements": "Requires:  Level 51, 40 Dex, 40 Int",
+      "properties": [
+        "Evasion Rating: 129",
+        "Energy Shield: 41"
+      ],
+      "className": "Helmets",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt03.webp",
+      "sha256": "426423074073bc3bfa42d6dc36fd8de0ef68ec9e86ec2b4d8878c474cebf27f9",
+      "url": "https://poe2db.tw/us/Skulking_Mask"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDexInt3Cruel",
+        "Tags": "dex_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "숨은 가면",
+      "requirements": "요구 사항:  레벨 51, 40 민첩, 40 지능",
+      "properties": [
+        "회피: 129",
+        "에너지 보호막: 41"
+      ],
+      "className": "투구",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt03.webp",
+      "sha256": "2a1eb425079bd85fbce115654154fafcbf1e26912a9ea42f2f2dcd46df336d5d",
+      "url": "https://poe2db.tw/kr/Skulking_Mask"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDexInt3Cruel",
+        "Tags": "dex_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "潜行面具",
+      "requirements": "需求：  等级 51, 40 敏捷, 40 智慧",
+      "properties": [
+        "闪避值: 129",
+        "能量护盾: 41"
+      ],
+      "className": "头盔",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt03.webp",
+      "sha256": "155d2c042b2443afb23c39fbe4f82ea8dba65c3e871f0b2f4009f04ed194deaa",
+      "url": "https://poe2db.tw/cn/Skulking_Mask"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDexInt3Cruel",
+        "Tags": "dex_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "潛伏之面",
+      "requirements": "需求:  等級 51, 40 敏捷, 40 智慧",
+      "properties": [
+        "閃避值: 129",
+        "能量護盾: 41"
+      ],
+      "className": "頭部",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt03.webp",
+      "sha256": "93006f79a403800acb2963198f2c7c2e02f45ec027e693a8743c32bb330af72d",
+      "url": "https://poe2db.tw/tw/Skulking_Mask"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDexInt3Cruel",
+        "Tags": "dex_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "隠密の仮面",
+      "requirements": "装備条件： レベル 51, 40 器用さ, 40 知性",
+      "properties": [
+        "回避力: 129",
+        "エナジーシールド: 41"
+      ],
+      "className": "兜",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt03.webp",
+      "sha256": "3e66f352b147876d57e6eb0c6b04987bc68b77f349f325ff34a053faf434310c",
+      "url": "https://poe2db.tw/jp/Skulking_Mask"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDexInt3Cruel",
+        "Tags": "dex_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Máscara de merodeador",
+      "requirements": "Requiere:  Nivel 51, 40 Des, 40 Int",
+      "properties": [
+        "Evasión: 129",
+        "Escudo de energía: 41"
+      ],
+      "className": "Cascos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt03.webp",
+      "sha256": "e00ac951c4eed842c74a6e01f8efcbcc342e241f7b1d4e78328478b229fa94bc",
+      "url": "https://poe2db.tw/sp/Skulking_Mask"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDexInt3Cruel",
+        "Tags": "dex_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Таящаяся маска",
+      "requirements": "Требуется:  Уровень 51, 40 Ловк., 40 Инт.",
+      "properties": [
+        "Уклонение: 129",
+        "Энергетический щит: 41"
+      ],
+      "className": "Шлемы",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt03.webp",
+      "sha256": "4f9c18e32bd3eb5430ec6c32c6957fac8414d52050a33e5f42f0271d3ea834ad",
+      "url": "https://poe2db.tw/ru/Skulking_Mask"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDexInt3Cruel",
+        "Tags": "dex_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Skulking Mask",
+      "requirements": "ต้องการ:  เลเวล 51, 40 Dex, 40 Int",
+      "properties": [
+        "อัตราการหลบหลีก: 129",
+        "โล่พลังงาน: 41"
+      ],
+      "className": "หมวก",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt03.webp",
+      "sha256": "67b7b0ce407706f03dc74aeeb3d9c187261891261b2187e4ed364e6b304bcdce",
+      "url": "https://poe2db.tw/th/Skulking_Mask"
+    }
+  },
+  "reviewedPool": "grinning",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/helmets/grinning-mask/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/grinning-mask/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "3a16ef7f3b0bab1b93c85b1ac223a8b118e8561c999c0467d2050af4b0720a08",
+  "verifiedOrdinaryRows": 135,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Helmets_dex_int",
+    "sha256": "db277fa783c99a2074f66670113f38edb16453a554642fda7d67e46eb70a0a1b",
+    "normalRows": 135,
+    "allModifierRows": 477,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "dex_int_armour",
+    "helmet",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, helmet",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Helm"
+  }
+}

@@ -1,0 +1,288 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStr3Cruel",
+        "Tags": "str_armour, str_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Tower03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Metalworked Tower Shield",
+      "requirements": "Requires:  Level 48, 69 Str",
+      "properties": [
+        "Block chance: 26%",
+        "Armour: 154",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "Shields",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower03.webp",
+      "sha256": "aecd26ee80b964fbd6cc36ccdf7afafdb121b54d34d7cfd6a4cd60c7e2fdc260",
+      "url": "https://poe2db.tw/us/Metalworked_Tower_Shield",
+      "fixedTraits": [
+        "Grants Skill: Raise Shield"
+      ]
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStr3Cruel",
+        "Tags": "str_armour, str_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Tower03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "금속가공 거대 방패",
+      "requirements": "요구 사항:  레벨 48, 69 힘",
+      "properties": [
+        "막기 확률: 26%",
+        "방어도: 154",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "방패",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower03.webp",
+      "sha256": "a03d7f4ce8cde8c9bdcf2e3beb445d638e05d75c89c424029df1e1bf39adfc2e",
+      "url": "https://poe2db.tw/kr/Metalworked_Tower_Shield",
+      "fixedTraits": [
+        "스킬 부여: 방패 들기"
+      ]
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStr3Cruel",
+        "Tags": "str_armour, str_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Tower03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "匠工塔盾",
+      "requirements": "需求：  等级 48, 69 力量",
+      "properties": [
+        "格挡几率: 26%",
+        "护甲: 154",
+        "基础移动速度: -0.03"
+      ],
+      "className": "盾牌",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower03.webp",
+      "sha256": "b8c5d1b443f0faaa9e9f4c4ed310da94cd903538847292e779afeadf7b47e53f",
+      "url": "https://poe2db.tw/cn/Metalworked_Tower_Shield",
+      "fixedTraits": [
+        "获得技能: 架盾"
+      ]
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStr3Cruel",
+        "Tags": "str_armour, str_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Tower03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "金屬塔盾",
+      "requirements": "需求:  等級 48, 69 力量",
+      "properties": [
+        "格擋機率: 26%",
+        "護甲值: 154",
+        "基礎移動速度: -0.03"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower03.webp",
+      "sha256": "a8729a797266ada116c4dd4536c2b4c6d8e64ae575ffd90dfe751d91386fede9",
+      "url": "https://poe2db.tw/tw/Metalworked_Tower_Shield",
+      "fixedTraits": [
+        "賦予技能: 展開護盾"
+      ]
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStr3Cruel",
+        "Tags": "str_armour, str_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Tower03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "金属細工のタワーシールド",
+      "requirements": "装備条件： レベル 48, 69 筋力",
+      "properties": [
+        "ブロック率: 26%",
+        "アーマー: 154",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower03.webp",
+      "sha256": "37f646976b7fc32928311e666f8299e538d3addcf62989d3281ce4626a30ad7f",
+      "url": "https://poe2db.tw/jp/Metalworked_Tower_Shield",
+      "fixedTraits": [
+        "スキルを付与: レイズシールド"
+      ]
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStr3Cruel",
+        "Tags": "str_armour, str_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Tower03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Escudo torre metálico",
+      "requirements": "Requiere:  Nivel 48, 69 Fue",
+      "properties": [
+        "Probabilidad de bloqueo: 26%",
+        "Armadura: 154",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "Escudos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower03.webp",
+      "sha256": "cd8fa16d29c5de5630b003aaf8033f65c7974bdf41588c1304979be49769ce7f",
+      "url": "https://poe2db.tw/sp/Metalworked_Tower_Shield",
+      "fixedTraits": [
+        "Otorga la habilidad: Levantar escudo"
+      ]
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStr3Cruel",
+        "Tags": "str_armour, str_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Tower03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Обитый металлом ростовой щит",
+      "requirements": "Требуется:  Уровень 48, 69 Сила",
+      "properties": [
+        "Шанс блока: 26%",
+        "Броня: 154",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "Щиты",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower03.webp",
+      "sha256": "fa02bfb760b07b9ac41aaaf0f6bbc8d9ba09597d871b007bd9916b61588c6824",
+      "url": "https://poe2db.tw/ru/Metalworked_Tower_Shield",
+      "fixedTraits": [
+        "Дарует умение: Поднять щит"
+      ]
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStr3Cruel",
+        "Tags": "str_armour, str_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Tower03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Metalworked Tower Shield",
+      "requirements": "ต้องการ:  เลเวล 48, 69 Str",
+      "properties": [
+        "โอกาสบล็อค: 26%",
+        "ค่าเกราะ: 154",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "โล่",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Tower03.webp",
+      "sha256": "c7874adc84974d918fa5f34d0c987986383b142b199da37d7368f4434244dcb7",
+      "url": "https://poe2db.tw/th/Metalworked_Tower_Shield",
+      "fixedTraits": [
+        "ให้สกิล: {ยกโล่}"
+      ]
+    }
+  },
+  "reviewedPool": "tawhoan-tower-shield",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/shields/tawhoan-tower-shield/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/tawhoan-tower-shield/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "b82852746a43ff8fbf732417b181493b17c004c1dd435f09cb96e2418b440fcd",
+  "verifiedOrdinaryRows": 123,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Shields_str",
+    "sha256": "ad1bf6f1336ac98a878e9a34c0788aadca622fb3d4e00e780929d0f321091b36",
+    "normalRows": 123,
+    "allModifierRows": 375,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_armour",
+    "str_shield",
+    "shield",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, shield",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Offhand"
+  }
+}

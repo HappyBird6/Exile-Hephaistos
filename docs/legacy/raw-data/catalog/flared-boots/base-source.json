@@ -1,0 +1,231 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDex6",
+        "Tags": "dex_armour, karui_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDex06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Flared Boots",
+      "requirements": "Requires:  Level 45, 60 Dex",
+      "properties": [
+        "Evasion Rating: 157"
+      ],
+      "className": "Boots",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex06.webp",
+      "sha256": "5d8057a45aa0d4a7cdedc7df3230a6731aaf53fb593c0977aa1fd1bf3c984604",
+      "url": "https://poe2db.tw/us/Flared_Boots"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDex6",
+        "Tags": "dex_armour, karui_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDex06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "번쩍이는 장화",
+      "requirements": "요구 사항:  레벨 45, 60 민첩",
+      "properties": [
+        "회피: 157"
+      ],
+      "className": "장화",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex06.webp",
+      "sha256": "c0548fb0c3af5070881e30f2ddd432bd73eb335c2c490760049595c984e0cb0d",
+      "url": "https://poe2db.tw/kr/Flared_Boots"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDex6",
+        "Tags": "dex_armour, karui_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDex06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "宽口靴",
+      "requirements": "需求：  等级 45, 60 敏捷",
+      "properties": [
+        "闪避值: 157"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex06.webp",
+      "sha256": "ee71d431503ab32ce860b665a6f6adb80fa6087457c00ead9a84e020beb66f8a",
+      "url": "https://poe2db.tw/cn/Flared_Boots"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDex6",
+        "Tags": "dex_armour, karui_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDex06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "閃耀長靴",
+      "requirements": "需求:  等級 45, 60 敏捷",
+      "properties": [
+        "閃避值: 157"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex06.webp",
+      "sha256": "18cfd17e4806dc7d0e5c6c958b7cbe240d7bf0b3b260ecf196608fc48d5da7eb",
+      "url": "https://poe2db.tw/tw/Flared_Boots"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDex6",
+        "Tags": "dex_armour, karui_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDex06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "フレアブーツ",
+      "requirements": "装備条件： レベル 45, 60 器用さ",
+      "properties": [
+        "回避力: 157"
+      ],
+      "className": "靴",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex06.webp",
+      "sha256": "8734316ae790b00405d70bc309cbbb78083deeb9760f00ac86d6a30cf2b1fbc7",
+      "url": "https://poe2db.tw/jp/Flared_Boots"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDex6",
+        "Tags": "dex_armour, karui_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDex06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Botas anchas",
+      "requirements": "Requiere:  Nivel 45, 60 Des",
+      "properties": [
+        "Evasión: 157"
+      ],
+      "className": "Botas",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex06.webp",
+      "sha256": "b02a29be732efe6c05bec152549fbd70ead518d9722c44b0e5c1d833b092c63b",
+      "url": "https://poe2db.tw/sp/Flared_Boots"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDex6",
+        "Tags": "dex_armour, karui_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDex06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Ботфорты",
+      "requirements": "Требуется:  Уровень 45, 60 Ловк.",
+      "properties": [
+        "Уклонение: 157"
+      ],
+      "className": "Сапоги",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex06.webp",
+      "sha256": "5f419193138a8ca9e4e4ea6337afc335c6b4a82a16ffdc8e3dc70b484578d027",
+      "url": "https://poe2db.tw/ru/Flared_Boots"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDex6",
+        "Tags": "dex_armour, karui_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDex06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Flared Boots",
+      "requirements": "ต้องการ:  เลเวล 45, 60 Dex",
+      "properties": [
+        "อัตราการหลบหลีก: 157"
+      ],
+      "className": "รองเท้า",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex06.webp",
+      "sha256": "710ad956cc844c7a96788b244b9743af0a16f479367f02ffb65225afdda455e1",
+      "url": "https://poe2db.tw/th/Flared_Boots"
+    }
+  },
+  "reviewedPool": "drakeskin",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/boots/drakeskin-boots/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/drakeskin-boots/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "3ff21d557f0daaeba3f0196595930a528c32e7834446e32ea471c53abbde7f65",
+  "verifiedOrdinaryRows": 129,
+  "matchedTags": [
+    "dex_armour",
+    "karui_basetype",
+    "boots",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, boots",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Boots"
+  }
+}

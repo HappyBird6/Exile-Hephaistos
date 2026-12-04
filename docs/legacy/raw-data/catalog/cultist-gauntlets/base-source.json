@@ -1,0 +1,247 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrDex3Endgame",
+        "Tags": "str_dex_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Cultist Gauntlets",
+      "requirements": "Requires:  Level 75, 52 Str, 52 Dex",
+      "properties": [
+        "Armour: 98",
+        "Evasion Rating: 90"
+      ],
+      "className": "Gloves",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex03.webp",
+      "sha256": "c5dc9c5d4aba823aae18dc101a3580fa23a2ad14e72e12885cc400b76fc305a6",
+      "url": "https://poe2db.tw/us/Cultist_Gauntlets"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrDex3Endgame",
+        "Tags": "str_dex_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "광신자 건틀릿",
+      "requirements": "요구 사항:  레벨 75, 52 힘, 52 민첩",
+      "properties": [
+        "방어도: 98",
+        "회피: 90"
+      ],
+      "className": "장갑",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex03.webp",
+      "sha256": "95f9907dbf109905e488feb36e0f8fc01b4675354fc27c72f71dec98fd07b7ea",
+      "url": "https://poe2db.tw/kr/Cultist_Gauntlets"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrDex3Endgame",
+        "Tags": "str_dex_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "密会手甲",
+      "requirements": "需求：  等级 75, 52 力量, 52 敏捷",
+      "properties": [
+        "护甲: 98",
+        "闪避值: 90"
+      ],
+      "className": "手套",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex03.webp",
+      "sha256": "0926a342d80d841c6b49909402289297b87b608a30a666793ec6dcab69320cfa",
+      "url": "https://poe2db.tw/cn/Cultist_Gauntlets"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrDex3Endgame",
+        "Tags": "str_dex_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "教徒護手",
+      "requirements": "需求:  等級 75, 52 力量, 52 敏捷",
+      "properties": [
+        "護甲值: 98",
+        "閃避值: 90"
+      ],
+      "className": "手套",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex03.webp",
+      "sha256": "6469b88984001fb8adf66d7b2d568a5c91a51ff59c6d738c67956f1d1da74767",
+      "url": "https://poe2db.tw/tw/Cultist_Gauntlets"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrDex3Endgame",
+        "Tags": "str_dex_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "カルト信者のガントレット",
+      "requirements": "装備条件： レベル 75, 52 筋力, 52 器用さ",
+      "properties": [
+        "アーマー: 98",
+        "回避力: 90"
+      ],
+      "className": "手袋",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex03.webp",
+      "sha256": "4cb0566d64f45c4b9d2abbb9f99762d8f190ed98521d2d8dd0da6f4d2d48635f",
+      "url": "https://poe2db.tw/jp/Cultist_Gauntlets"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrDex3Endgame",
+        "Tags": "str_dex_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Guanteletes de cultista",
+      "requirements": "Requiere:  Nivel 75, 52 Fue, 52 Des",
+      "properties": [
+        "Armadura: 98",
+        "Evasión: 90"
+      ],
+      "className": "Guantes",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex03.webp",
+      "sha256": "4f6beb83dfbf67c58faa808ffe707ef61cdfc6c6fbf50316fc38e95debbb39f2",
+      "url": "https://poe2db.tw/sp/Cultist_Gauntlets"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrDex3Endgame",
+        "Tags": "str_dex_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Перчатки культиста",
+      "requirements": "Требуется:  Уровень 75, 52 Сила, 52 Ловк.",
+      "properties": [
+        "Броня: 98",
+        "Уклонение: 90"
+      ],
+      "className": "Перчатки",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex03.webp",
+      "sha256": "bde6dc6a9647f013b205b91561c7f66eeaeaed529b771a3e46d659e3a837e8af",
+      "url": "https://poe2db.tw/ru/Cultist_Gauntlets"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrDex3Endgame",
+        "Tags": "str_dex_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Cultist Gauntlets",
+      "requirements": "ต้องการ:  เลเวล 75, 52 Str, 52 Dex",
+      "properties": [
+        "ค่าเกราะ: 98",
+        "อัตราการหลบหลีก: 90"
+      ],
+      "className": "ถุงมือ",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex03.webp",
+      "sha256": "0c1cb943c398df941f29bf14e174d73531739d985c3d7a3ede7b91b8971aec56",
+      "url": "https://poe2db.tw/th/Cultist_Gauntlets"
+    }
+  },
+  "reviewedPool": "blacksteel-gloves",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/gloves/blacksteel-gauntlets/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/blacksteel-gauntlets/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "3e59ea9f2b5123557920844ce1ce4c17072819459f9f9c575982e1dd3bf996c8",
+  "verifiedOrdinaryRows": 184,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Gloves_str_dex",
+    "sha256": "3e11b89a34a2e99d8a8f465f5419bccfdf0026f385e3e31ce36b9441bb3cda3f",
+    "normalRows": 184,
+    "allModifierRows": 538,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_dex_armour",
+    "gloves",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, gloves",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Gloves"
+  }
+}

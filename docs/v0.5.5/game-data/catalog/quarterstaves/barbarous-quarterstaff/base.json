@@ -1,0 +1,39 @@
+{
+  "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff3Cruel",
+  "sourceRef": "src3403",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "barbarous-quarterstaff",
+    "slug": "Barbarous_Quarterstaff",
+    "family": "quarterstaves",
+    "sourceSha256": "4c9e8984486e277216f9d11e80a76e2213c1ba54cb3fd8b4eb5b172d484fe245",
+    "sourceTags": [
+      "warstaff",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "strength": 0,
+    "dexterity": 67,
+    "intelligence": 27,
+    "requiredLevel": 48,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "implicitLocalities": [],
+    "ordinarySocketMaximum": 2,
+    "classId": 58,
+    "order": 580,
+    "armour": 0,
+    "physicalDamage": "42-71",
+    "criticalHitChance": 12,
+    "attacksPerSecond": 1.4,
+    "weaponRange": 1.4
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex3Cruel",
+  "sourceRef": "src3367",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "soldier-helm",
+    "slug": "Soldier_Helm",
+    "archetype": "str_dex",
+    "family": "helmets",
+    "sourceSha256": "aebfc2b69ab9bc0dbf5bba65ec77ccc828cd5f1d57c8f4ec0b5213c03887e444",
+    "sourceTags": [
+      "str_dex_armour",
+      "helmet",
+      "armour"
+    ],
+    "requiredLevel": 51,
+    "strength": 40,
+    "intelligence": 0,
+    "maximumQuality": 20,
+    "dexterity": 40,
+    "order": 544,
+    "armour": 143,
+    "evasion": 129,
+    "energyShield": 0
+  }
+}

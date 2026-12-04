@@ -1,0 +1,31 @@
+{
+  "id": "Metadata/Items/Armours/Boots/FourBootsStrInt4Endgame",
+  "sourceRef": "src3195",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "cryptic-leggings",
+    "slug": "Cryptic_Leggings",
+    "archetype": "str_int",
+    "family": "boots",
+    "sourceSha256": "f040e44cdd4e10bd8fc7d275c21f763ca6664def6d613752df8b7ee15116e6da",
+    "sourceTags": [
+      "str_int_armour",
+      "karui_basetype",
+      "boots",
+      "armour"
+    ],
+    "requiredLevel": 80,
+    "strength": 59,
+    "intelligence": 59,
+    "maximumQuality": 20,
+    "dexterity": 0,
+    "order": 372,
+    "armour": 134,
+    "evasion": 0,
+    "energyShield": 37
+  }
+}

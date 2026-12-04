@@ -1,0 +1,30 @@
+{
+  "id": "Metadata/Items/Armours/Helmets/FourHelmetInt4Endgame",
+  "sourceRef": "src3384",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "sorcerous-tiara",
+    "slug": "Sorcerous_Tiara",
+    "archetype": "int",
+    "family": "helmets",
+    "sourceSha256": "2fee0174cd4c8d1d678e68335c82997a8feb80d814f11941aafafc7de5fc92be",
+    "sourceTags": [
+      "int_armour",
+      "helmet",
+      "armour"
+    ],
+    "requiredLevel": 70,
+    "strength": 0,
+    "intelligence": 99,
+    "maximumQuality": 20,
+    "dexterity": 0,
+    "order": 561,
+    "armour": 0,
+    "evasion": 0,
+    "energyShield": 97
+  }
+}

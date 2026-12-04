@@ -1,0 +1,247 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDexInt1Cruel",
+        "Tags": "dex_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Oak Mask",
+      "requirements": "Requires:  Level 45, 36 Dex, 36 Int",
+      "properties": [
+        "Evasion Rating: 115",
+        "Energy Shield: 37"
+      ],
+      "className": "Helmets",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt01.webp",
+      "sha256": "400946e4c5b1a84b12b1d3c87d459a2766067e2e7efb7c3ddf359b8edcc468d7",
+      "url": "https://poe2db.tw/us/Oak_Mask"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDexInt1Cruel",
+        "Tags": "dex_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "참나무 가면",
+      "requirements": "요구 사항:  레벨 45, 36 민첩, 36 지능",
+      "properties": [
+        "회피: 115",
+        "에너지 보호막: 37"
+      ],
+      "className": "투구",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt01.webp",
+      "sha256": "45879c7b0d13c243dc23ebfad558b86a009e3aee555ce8128b7bba0c6ce42126",
+      "url": "https://poe2db.tw/kr/Oak_Mask"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDexInt1Cruel",
+        "Tags": "dex_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "欧克面具",
+      "requirements": "需求：  等级 45, 36 敏捷, 36 智慧",
+      "properties": [
+        "闪避值: 115",
+        "能量护盾: 37"
+      ],
+      "className": "头盔",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt01.webp",
+      "sha256": "077891bf8d63542dfa882bc5cfb3734dfd67b480a4fd814fa4427f9b4296efe0",
+      "url": "https://poe2db.tw/cn/Oak_Mask"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDexInt1Cruel",
+        "Tags": "dex_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "橡木之面",
+      "requirements": "需求:  等級 45, 36 敏捷, 36 智慧",
+      "properties": [
+        "閃避值: 115",
+        "能量護盾: 37"
+      ],
+      "className": "頭部",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt01.webp",
+      "sha256": "67ba4426177f7cf79668b8c6fff588bf15b7c8f9d86525a4be21a6db6531f613",
+      "url": "https://poe2db.tw/tw/Oak_Mask"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDexInt1Cruel",
+        "Tags": "dex_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "オークの仮面",
+      "requirements": "装備条件： レベル 45, 36 器用さ, 36 知性",
+      "properties": [
+        "回避力: 115",
+        "エナジーシールド: 37"
+      ],
+      "className": "兜",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt01.webp",
+      "sha256": "f2dff66f373402037ab66d734fd54fadc6705441b76f921462c2fd0377753960",
+      "url": "https://poe2db.tw/jp/Oak_Mask"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDexInt1Cruel",
+        "Tags": "dex_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Máscara de roble",
+      "requirements": "Requiere:  Nivel 45, 36 Des, 36 Int",
+      "properties": [
+        "Evasión: 115",
+        "Escudo de energía: 37"
+      ],
+      "className": "Cascos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt01.webp",
+      "sha256": "f61ac97e43ff62f4e6b2aa21b3fe2eb49063302268a45d9b15b353d3b789bdfc",
+      "url": "https://poe2db.tw/sp/Oak_Mask"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDexInt1Cruel",
+        "Tags": "dex_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Дубовая маска",
+      "requirements": "Требуется:  Уровень 45, 36 Ловк., 36 Инт.",
+      "properties": [
+        "Уклонение: 115",
+        "Энергетический щит: 37"
+      ],
+      "className": "Шлемы",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt01.webp",
+      "sha256": "48673b0444738d0773862079cef0ea0805819b129e51731d92383f7c6ca5dda6",
+      "url": "https://poe2db.tw/ru/Oak_Mask"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetDexInt1Cruel",
+        "Tags": "dex_int_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Oak Mask",
+      "requirements": "ต้องการ:  เลเวล 45, 36 Dex, 36 Int",
+      "properties": [
+        "อัตราการหลบหลีก: 115",
+        "โล่พลังงาน: 37"
+      ],
+      "className": "หมวก",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetDexInt01.webp",
+      "sha256": "2caec0171d4f385894a3e963ed18b047d985d1efed61378653bf73fcfb3eee4e",
+      "url": "https://poe2db.tw/th/Oak_Mask"
+    }
+  },
+  "reviewedPool": "grinning",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/helmets/grinning-mask/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/grinning-mask/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "3a16ef7f3b0bab1b93c85b1ac223a8b118e8561c999c0467d2050af4b0720a08",
+  "verifiedOrdinaryRows": 135,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Helmets_dex_int",
+    "sha256": "db277fa783c99a2074f66670113f38edb16453a554642fda7d67e46eb70a0a1b",
+    "normalRows": 135,
+    "allModifierRows": 477,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "dex_int_armour",
+    "helmet",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, helmet",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Helm"
+  }
+}

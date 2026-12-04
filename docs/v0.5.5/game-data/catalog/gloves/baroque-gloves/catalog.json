@@ -1,0 +1,12 @@
+{
+  "metadata": {
+    "snapshotId": "poe2db-baroque-gloves-20261204-b4bf3a4188ca7eee",
+    "retrievedAt": "2026-10-04T16:02:39.448Z",
+    "sourceRef": "src2225",
+    "weightPolicy": "POE2DB_AS_PUBLISHED",
+    "rawSha256": "e3c28c5201c69d56002e8246e1cbf77ec269d3949e07f54ecc22f737f6bda222",
+    "detailsSha256": "81b8b4057124fbe1ef25316d53471be19edb092801045d7aefef2910706b230a"
+  },
+  "modifierPool": "sirenscale-gloves-snapshot",
+  "implicitModifiers": []
+}

@@ -1,0 +1,248 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDexInt4",
+        "Tags": "dex_int_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Buckled Wraps",
+      "requirements": "Requires:  Level 45, 32 Dex, 32 Int",
+      "properties": [
+        "Evasion Rating: 58",
+        "Energy Shield: 19"
+      ],
+      "className": "Gloves",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt04.webp",
+      "sha256": "78bd56c3d4a0a1554cf4a0d424acfc8a43b3bb867220a112db52d15bca63927b",
+      "url": "https://poe2db.tw/us/Buckled_Wraps"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDexInt4",
+        "Tags": "dex_int_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "버클 싸개",
+      "requirements": "요구 사항:  레벨 45, 32 민첩, 32 지능",
+      "properties": [
+        "회피: 58",
+        "에너지 보호막: 19"
+      ],
+      "className": "장갑",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt04.webp",
+      "sha256": "c0adb4c349914326d5e8e6970081744f3ca6ac40bc947783104195ac24430e3b",
+      "url": "https://poe2db.tw/kr/Buckled_Wraps"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDexInt4",
+        "Tags": "dex_int_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "扣带裹手",
+      "requirements": "需求：  等级 45, 32 敏捷, 32 智慧",
+      "properties": [
+        "闪避值: 58",
+        "能量护盾: 19"
+      ],
+      "className": "手套",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt04.webp",
+      "sha256": "5d85b3de718173f8b7807710173446185d882b07ab0a239a67c1ff197fa0a1f3",
+      "url": "https://poe2db.tw/cn/Buckled_Wraps"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDexInt4",
+        "Tags": "dex_int_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "帶扣裹手",
+      "requirements": "需求:  等級 45, 32 敏捷, 32 智慧",
+      "properties": [
+        "閃避值: 58",
+        "能量護盾: 19"
+      ],
+      "className": "手套",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt04.webp",
+      "sha256": "4124e30501907b273db94ff805b1f80f47895895cd17eedb661179a5fa578151",
+      "url": "https://poe2db.tw/tw/Buckled_Wraps"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDexInt4",
+        "Tags": "dex_int_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "バックル付きのラップ",
+      "requirements": "装備条件： レベル 45, 32 器用さ, 32 知性",
+      "properties": [
+        "回避力: 58",
+        "エナジーシールド: 19"
+      ],
+      "className": "手袋",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt04.webp",
+      "sha256": "6766da8da9702831de88a18fdf5dd5454b90e5554e28d50cd6817b1cd7c904c8",
+      "url": "https://poe2db.tw/jp/Buckled_Wraps"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDexInt4",
+        "Tags": "dex_int_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Vendajes con hebillas",
+      "requirements": "Requiere:  Nivel 45, 32 Des, 32 Int",
+      "properties": [
+        "Evasión: 58",
+        "Escudo de energía: 19"
+      ],
+      "className": "Guantes",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt04.webp",
+      "sha256": "4e03036d69575df8e6f34f2dfe54b94417ae0f07383bdd10528ef3b7cd8fc37a",
+      "url": "https://poe2db.tw/sp/Buckled_Wraps"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDexInt4",
+        "Tags": "dex_int_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Обмотки с пряжками",
+      "requirements": "Требуется:  Уровень 45, 32 Ловк., 32 Инт.",
+      "properties": [
+        "Уклонение: 58",
+        "Энергетический щит: 19"
+      ],
+      "className": "Перчатки",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt04.webp",
+      "sha256": "11878aa4bcd7994d814d00f9cd856fb59b98b39f0ac24d9778e539d0944081a1",
+      "url": "https://poe2db.tw/ru/Buckled_Wraps"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDexInt4",
+        "Tags": "dex_int_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Buckled Wraps",
+      "requirements": "ต้องการ:  เลเวล 45, 32 Dex, 32 Int",
+      "properties": [
+        "อัตราการหลบหลีก: 58",
+        "โล่พลังงาน: 19"
+      ],
+      "className": "ถุงมือ",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt04.webp",
+      "sha256": "db31162e676b5b92f063373e082a1941247622dc93ce90aa419f555515e9b615",
+      "url": "https://poe2db.tw/th/Buckled_Wraps"
+    }
+  },
+  "reviewedPool": "war-wraps",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/gloves/war-wraps/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/war-wraps/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "acac37bfaeeb182634f8888f15c9bd6626fc20d7b8e84b0439ed8958d6428144",
+  "verifiedOrdinaryRows": 180,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Gloves_dex_int",
+    "sha256": "ffc9dc0fa91a7083ee54ea1ec384d3f267e545ea8ca32ba3663cab034168a023",
+    "normalRows": 180,
+    "allModifierRows": 538,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "dex_int_armour",
+    "karui_basetype",
+    "gloves",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, gloves",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Gloves"
+  }
+}

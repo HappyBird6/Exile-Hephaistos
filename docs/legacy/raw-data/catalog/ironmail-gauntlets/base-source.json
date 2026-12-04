@@ -1,0 +1,247 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrDex1Cruel",
+        "Tags": "str_dex_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Ironmail Gauntlets",
+      "requirements": "Requires:  Level 45, 32 Str, 32 Dex",
+      "properties": [
+        "Armour: 64",
+        "Evasion Rating: 58"
+      ],
+      "className": "Gloves",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex01.webp",
+      "sha256": "97aa15d949d5a70410179739e659a6bcbf61e37ba9dd1b3537ad3b3b5c770ea7",
+      "url": "https://poe2db.tw/us/Ironmail_Gauntlets"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrDex1Cruel",
+        "Tags": "str_dex_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "철사슬 건틀릿",
+      "requirements": "요구 사항:  레벨 45, 32 힘, 32 민첩",
+      "properties": [
+        "방어도: 64",
+        "회피: 58"
+      ],
+      "className": "장갑",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex01.webp",
+      "sha256": "7a0c64111dc246ff3f0b4bf5e528d487d81e0187654386996f74270b4e3a07a0",
+      "url": "https://poe2db.tw/kr/Ironmail_Gauntlets"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrDex1Cruel",
+        "Tags": "str_dex_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "铁甲手套",
+      "requirements": "需求：  等级 45, 32 力量, 32 敏捷",
+      "properties": [
+        "护甲: 64",
+        "闪避值: 58"
+      ],
+      "className": "手套",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex01.webp",
+      "sha256": "6c12cf3b29798b1fe18489a0c455593f6d7b9b663cb740b0131d7df2fc3f4760",
+      "url": "https://poe2db.tw/cn/Ironmail_Gauntlets"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrDex1Cruel",
+        "Tags": "str_dex_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "鐵鎖護手",
+      "requirements": "需求:  等級 45, 32 力量, 32 敏捷",
+      "properties": [
+        "護甲值: 64",
+        "閃避值: 58"
+      ],
+      "className": "手套",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex01.webp",
+      "sha256": "a69a550d5730dfd4eff7415385b3d1ff3256c229050f97b7e19cb3b5427225f7",
+      "url": "https://poe2db.tw/tw/Ironmail_Gauntlets"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrDex1Cruel",
+        "Tags": "str_dex_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "アイアンメイルガントレット",
+      "requirements": "装備条件： レベル 45, 32 筋力, 32 器用さ",
+      "properties": [
+        "アーマー: 64",
+        "回避力: 58"
+      ],
+      "className": "手袋",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex01.webp",
+      "sha256": "1e1435aafa18c743e254f65bf7f41f13ef8f05d497ce65745d1608f6f8f5bca4",
+      "url": "https://poe2db.tw/jp/Ironmail_Gauntlets"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrDex1Cruel",
+        "Tags": "str_dex_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Guanteletes de malla de hierro",
+      "requirements": "Requiere:  Nivel 45, 32 Fue, 32 Des",
+      "properties": [
+        "Armadura: 64",
+        "Evasión: 58"
+      ],
+      "className": "Guantes",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex01.webp",
+      "sha256": "92e359d59e6d9895fa77cdbe384df9fdffef1f793ef0e6afa74d517bfca4b5a9",
+      "url": "https://poe2db.tw/sp/Ironmail_Gauntlets"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrDex1Cruel",
+        "Tags": "str_dex_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Железные кольчужные перчатки",
+      "requirements": "Требуется:  Уровень 45, 32 Сила, 32 Ловк.",
+      "properties": [
+        "Броня: 64",
+        "Уклонение: 58"
+      ],
+      "className": "Перчатки",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex01.webp",
+      "sha256": "f4c66ebd3986a1527bd0ddcdb6e4fbaed1ad8f29376578a38cc8aa1e0808e15e",
+      "url": "https://poe2db.tw/ru/Ironmail_Gauntlets"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrDex1Cruel",
+        "Tags": "str_dex_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Ironmail Gauntlets",
+      "requirements": "ต้องการ:  เลเวล 45, 32 Str, 32 Dex",
+      "properties": [
+        "ค่าเกราะ: 64",
+        "อัตราการหลบหลีก: 58"
+      ],
+      "className": "ถุงมือ",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex01.webp",
+      "sha256": "d1602201d76678375ae81da0d7fa6e1e4818b61c75efa79dd81d8feb333f583e",
+      "url": "https://poe2db.tw/th/Ironmail_Gauntlets"
+    }
+  },
+  "reviewedPool": "blacksteel-gloves",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/gloves/blacksteel-gauntlets/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/blacksteel-gauntlets/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "3e59ea9f2b5123557920844ce1ce4c17072819459f9f9c575982e1dd3bf996c8",
+  "verifiedOrdinaryRows": 184,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Gloves_str_dex",
+    "sha256": "3e11b89a34a2e99d8a8f465f5419bccfdf0026f385e3e31ce36b9441bb3cda3f",
+    "normalRows": 184,
+    "allModifierRows": 538,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_dex_armour",
+    "gloves",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, gloves",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Gloves"
+  }
+}

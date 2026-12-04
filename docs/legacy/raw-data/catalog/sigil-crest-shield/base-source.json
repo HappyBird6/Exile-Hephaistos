@@ -1,0 +1,298 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt2",
+        "Tags": "str_int_armour, str_int_shield, ezomyte_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Sigil Crest Shield",
+      "requirements": "Requires:  Level 7, 8 Str, 8 Int",
+      "properties": [
+        "Block chance: 25%",
+        "Armour: 20",
+        "Energy Shield: 9",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Shields",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest02.webp",
+      "sha256": "fd7c3b96fb371c53f724c6b3e364ed9f42dce52e5d23d9ac4c76228f67ba8bd6",
+      "url": "https://poe2db.tw/us/Sigil_Crest_Shield",
+      "fixedTraits": [
+        "Grants Skill: Raise Shield"
+      ]
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt2",
+        "Tags": "str_int_armour, str_int_shield, ezomyte_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "부적 문양 방패",
+      "requirements": "요구 사항:  레벨 7, 8 힘, 8 지능",
+      "properties": [
+        "막기 확률: 25%",
+        "방어도: 20",
+        "에너지 보호막: 9",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "방패",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest02.webp",
+      "sha256": "5cee27fd44eb8f5b0bda85c5c31b7934312019684e35ec34915301d2250faba2",
+      "url": "https://poe2db.tw/kr/Sigil_Crest_Shield",
+      "fixedTraits": [
+        "스킬 부여: 방패 들기"
+      ]
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt2",
+        "Tags": "str_int_armour, str_int_shield, ezomyte_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "魔印纹章盾",
+      "requirements": "需求：  等级 7, 8 力量, 8 智慧",
+      "properties": [
+        "格挡几率: 25%",
+        "护甲: 20",
+        "能量护盾: 9",
+        "基础移动速度: -0.015"
+      ],
+      "className": "盾牌",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest02.webp",
+      "sha256": "0bb93796621d6ca3c3c388fb036427412421b82b74c429773542bdc6ca7ee418",
+      "url": "https://poe2db.tw/cn/Sigil_Crest_Shield",
+      "fixedTraits": [
+        "获得技能: 架盾"
+      ]
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt2",
+        "Tags": "str_int_armour, str_int_shield, ezomyte_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "符印紋章盾",
+      "requirements": "需求:  等級 7, 8 力量, 8 智慧",
+      "properties": [
+        "格擋機率: 25%",
+        "護甲值: 20",
+        "能量護盾: 9",
+        "基礎移動速度: -0.015"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest02.webp",
+      "sha256": "11ce58cc10a3462eeb0e370a1db63f033d55144737013c44aa2eb447c71e032d",
+      "url": "https://poe2db.tw/tw/Sigil_Crest_Shield",
+      "fixedTraits": [
+        "賦予技能: 展開護盾"
+      ]
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt2",
+        "Tags": "str_int_armour, str_int_shield, ezomyte_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "刻印のクレストシールド",
+      "requirements": "装備条件： レベル 7, 8 筋力, 8 知性",
+      "properties": [
+        "ブロック率: 25%",
+        "アーマー: 20",
+        "エナジーシールド: 9",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest02.webp",
+      "sha256": "b7b4d8b5c49bdc45d71e49d8423bed2e12ed6419dd06256b4dea67a2a96db09b",
+      "url": "https://poe2db.tw/jp/Sigil_Crest_Shield",
+      "fixedTraits": [
+        "スキルを付与: レイズシールド"
+      ]
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt2",
+        "Tags": "str_int_armour, str_int_shield, ezomyte_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Escudo heráldico con sello",
+      "requirements": "Requiere:  Nivel 7, 8 Fue, 8 Int",
+      "properties": [
+        "Probabilidad de bloqueo: 25%",
+        "Armadura: 20",
+        "Escudo de energía: 9",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Escudos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest02.webp",
+      "sha256": "455c5cbe7eb781c0980369c889e01562b49d869bcb0dc4a25a2a138c56a0f2c5",
+      "url": "https://poe2db.tw/sp/Sigil_Crest_Shield",
+      "fixedTraits": [
+        "Otorga la habilidad: Levantar escudo"
+      ]
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt2",
+        "Tags": "str_int_armour, str_int_shield, ezomyte_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Гербовый щит с символикой",
+      "requirements": "Требуется:  Уровень 7, 8 Сила, 8 Инт.",
+      "properties": [
+        "Шанс блока: 25%",
+        "Броня: 20",
+        "Энергетический щит: 9",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Щиты",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest02.webp",
+      "sha256": "0bcebff36131ad62e34c98ccb2b9b717b9cd5e6dd67b1c7a1107ad342a2f1f00",
+      "url": "https://poe2db.tw/ru/Sigil_Crest_Shield",
+      "fixedTraits": [
+        "Дарует умение: Поднять щит"
+      ]
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt2",
+        "Tags": "str_int_armour, str_int_shield, ezomyte_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Sigil Crest Shield",
+      "requirements": "ต้องการ:  เลเวล 7, 8 Str, 8 Int",
+      "properties": [
+        "โอกาสบล็อค: 25%",
+        "ค่าเกราะ: 20",
+        "โล่พลังงาน: 9",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "โล่",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest02.webp",
+      "sha256": "00825e4802509c34bd3258628c61599c10f59da3e95866dcab332b94b0195053",
+      "url": "https://poe2db.tw/th/Sigil_Crest_Shield",
+      "fixedTraits": [
+        "ให้สกิล: {ยกโล่}"
+      ]
+    }
+  },
+  "reviewedPool": "blacksteel-crest-shield",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/shields/blacksteel-crest-shield/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/blacksteel-crest-shield/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "3ad50522a85abd2f032eec46d922f98c82af67bccfe9d6df4ae64c9b5da9c5c5",
+  "verifiedOrdinaryRows": 132,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Shields_str_int",
+    "sha256": "06ea3aac17da2d99a1651556b802936b977a517050b15bf000da7fc3284a0c3f",
+    "normalRows": 132,
+    "allModifierRows": 386,
+    "irrelevantBaseTags": [
+      "ezomyte_basetype",
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_int_armour",
+    "str_int_shield",
+    "ezomyte_basetype",
+    "shield",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, shield",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Offhand"
+  }
+}

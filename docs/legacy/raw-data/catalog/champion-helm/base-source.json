@@ -1,0 +1,247 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrDex5Endgame",
+        "Tags": "str_dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Champion Helm",
+      "requirements": "Requires:  Level 75, 59 Str, 59 Dex",
+      "properties": [
+        "Armour: 197",
+        "Evasion Rating: 179"
+      ],
+      "className": "Helmets",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex05.webp",
+      "sha256": "57c247615265de4491815ae92adbb9d37efeaf16c38f1fa2bac4419778358153",
+      "url": "https://poe2db.tw/us/Champion_Helm"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrDex5Endgame",
+        "Tags": "str_dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "용사 헬름",
+      "requirements": "요구 사항:  레벨 75, 59 힘, 59 민첩",
+      "properties": [
+        "방어도: 197",
+        "회피: 179"
+      ],
+      "className": "투구",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex05.webp",
+      "sha256": "fc2cefd6da4ee3791039703559122923d88205cfc25267932bb4cd7ecc2e202c",
+      "url": "https://poe2db.tw/kr/Champion_Helm"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrDex5Endgame",
+        "Tags": "str_dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "勇士头盔",
+      "requirements": "需求：  等级 75, 59 力量, 59 敏捷",
+      "properties": [
+        "护甲: 197",
+        "闪避值: 179"
+      ],
+      "className": "头盔",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex05.webp",
+      "sha256": "648745cb2c0b3fd6db1e48b5b64eed8e5c8b865b68435f4f699de6aef984a32a",
+      "url": "https://poe2db.tw/cn/Champion_Helm"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrDex5Endgame",
+        "Tags": "str_dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "勇士之盔",
+      "requirements": "需求:  等級 75, 59 力量, 59 敏捷",
+      "properties": [
+        "護甲值: 197",
+        "閃避值: 179"
+      ],
+      "className": "頭部",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex05.webp",
+      "sha256": "d0d9ce64ffcf71acf449ae035aaba9b3a13e7e2a7e5b00a2ac00671e3ae86749",
+      "url": "https://poe2db.tw/tw/Champion_Helm"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrDex5Endgame",
+        "Tags": "str_dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "王者の兜",
+      "requirements": "装備条件： レベル 75, 59 筋力, 59 器用さ",
+      "properties": [
+        "アーマー: 197",
+        "回避力: 179"
+      ],
+      "className": "兜",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex05.webp",
+      "sha256": "e50b0c9d13cf2972f640aa8272f5174c24d7492ea6d9c8aa85eca2c88da27012",
+      "url": "https://poe2db.tw/jp/Champion_Helm"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrDex5Endgame",
+        "Tags": "str_dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Yelmo de campeón",
+      "requirements": "Requiere:  Nivel 75, 59 Fue, 59 Des",
+      "properties": [
+        "Armadura: 197",
+        "Evasión: 179"
+      ],
+      "className": "Cascos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex05.webp",
+      "sha256": "a634ec00e9e926be69bc937dec3ec1f55aaf04e2033627abd6a893c8b6143802",
+      "url": "https://poe2db.tw/sp/Champion_Helm"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrDex5Endgame",
+        "Tags": "str_dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Шлем чемпиона",
+      "requirements": "Требуется:  Уровень 75, 59 Сила, 59 Ловк.",
+      "properties": [
+        "Броня: 197",
+        "Уклонение: 179"
+      ],
+      "className": "Шлемы",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex05.webp",
+      "sha256": "124077e0468445b3620731f33e9265b03422a45c0c98db5868a32b2d0bf2b25b",
+      "url": "https://poe2db.tw/ru/Champion_Helm"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Helmets/FourHelmetStrDex5Endgame",
+        "Tags": "str_dex_armour, helmet, armour",
+        "Icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, helmet",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Helm",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Champion Helm",
+      "requirements": "ต้องการ:  เลเวล 75, 59 Str, 59 Dex",
+      "properties": [
+        "ค่าเกราะ: 197",
+        "อัตราการหลบหลีก: 179"
+      ],
+      "className": "หมวก",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Basetypes/HelmetStrDex05.webp",
+      "sha256": "27e1b95a26da7a725d05cbfa662d36e65241ec365a5226cf54b8314f41f6085d",
+      "url": "https://poe2db.tw/th/Champion_Helm"
+    }
+  },
+  "reviewedPool": "gladiatorial",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/helmets/gladiatorial-helm/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/gladiatorial-helm/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "dc327f70470403d76315c0a7dc864dbabe101ca89499098d1e3e60fddfa811a6",
+  "verifiedOrdinaryRows": 147,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Helmets_str_dex",
+    "sha256": "1cc12d051e4a22d88171c43a2d9632148dbc7999191f8c792b24c87b54ce58c3",
+    "normalRows": 147,
+    "allModifierRows": 491,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_dex_armour",
+    "helmet",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, helmet",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Helm"
+  }
+}

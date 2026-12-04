@@ -1,0 +1,247 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrDex3Cruel",
+        "Tags": "str_dex_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Zealot Gauntlets",
+      "requirements": "Requires:  Level 59, 41 Str, 41 Dex",
+      "properties": [
+        "Armour: 82",
+        "Evasion Rating: 74"
+      ],
+      "className": "Gloves",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex03.webp",
+      "sha256": "dedd2f3f132b36f5b3bf07d1eecd51154fc6860eff7c2e98fb54bd19dfb18662",
+      "url": "https://poe2db.tw/us/Zealot_Gauntlets"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrDex3Cruel",
+        "Tags": "str_dex_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "맹신자 건틀릿",
+      "requirements": "요구 사항:  레벨 59, 41 힘, 41 민첩",
+      "properties": [
+        "방어도: 82",
+        "회피: 74"
+      ],
+      "className": "장갑",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex03.webp",
+      "sha256": "10793f0d4b9dd89e3cf023e534185f3a52468eb31a726bc730e8599e3fc201eb",
+      "url": "https://poe2db.tw/kr/Zealot_Gauntlets"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrDex3Cruel",
+        "Tags": "str_dex_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "狂热者手套",
+      "requirements": "需求：  等级 59, 41 力量, 41 敏捷",
+      "properties": [
+        "护甲: 82",
+        "闪避值: 74"
+      ],
+      "className": "手套",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex03.webp",
+      "sha256": "eaae672ea5c2ef7886705a1fb819b1bb0f7cb82813574791b5706b6842d69fb5",
+      "url": "https://poe2db.tw/cn/Zealot_Gauntlets"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrDex3Cruel",
+        "Tags": "str_dex_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "狂熱護手",
+      "requirements": "需求:  等級 59, 41 力量, 41 敏捷",
+      "properties": [
+        "護甲值: 82",
+        "閃避值: 74"
+      ],
+      "className": "手套",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex03.webp",
+      "sha256": "60b8850d114695aad02db38c1f4236d72c90bdd17a96513c453dfa99b05ac02e",
+      "url": "https://poe2db.tw/tw/Zealot_Gauntlets"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrDex3Cruel",
+        "Tags": "str_dex_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "狂信者のガントレット",
+      "requirements": "装備条件： レベル 59, 41 筋力, 41 器用さ",
+      "properties": [
+        "アーマー: 82",
+        "回避力: 74"
+      ],
+      "className": "手袋",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex03.webp",
+      "sha256": "710d9778947b5dd9a09f07b29f73bb0d9bc8e3e27198abf7a9118935f43de4db",
+      "url": "https://poe2db.tw/jp/Zealot_Gauntlets"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrDex3Cruel",
+        "Tags": "str_dex_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Guanteletes de fanático",
+      "requirements": "Requiere:  Nivel 59, 41 Fue, 41 Des",
+      "properties": [
+        "Armadura: 82",
+        "Evasión: 74"
+      ],
+      "className": "Guantes",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex03.webp",
+      "sha256": "7d3d523a7a3b60d5be293b01ec7b1a39324b2773da628037f22f68d46218f729",
+      "url": "https://poe2db.tw/sp/Zealot_Gauntlets"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrDex3Cruel",
+        "Tags": "str_dex_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Перчатки подвижника",
+      "requirements": "Требуется:  Уровень 59, 41 Сила, 41 Ловк.",
+      "properties": [
+        "Броня: 82",
+        "Уклонение: 74"
+      ],
+      "className": "Перчатки",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex03.webp",
+      "sha256": "98023896a36b93a512e51caca6bdb91f0f93a83db7fecaf586ed280b86c81955",
+      "url": "https://poe2db.tw/ru/Zealot_Gauntlets"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrDex3Cruel",
+        "Tags": "str_dex_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Zealot Gauntlets",
+      "requirements": "ต้องการ:  เลเวล 59, 41 Str, 41 Dex",
+      "properties": [
+        "ค่าเกราะ: 82",
+        "อัตราการหลบหลีก: 74"
+      ],
+      "className": "ถุงมือ",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex03.webp",
+      "sha256": "9bf2ede8381d91f3cb4be47093565c7961553d4c28bb9e750338de4ff4fd2417",
+      "url": "https://poe2db.tw/th/Zealot_Gauntlets"
+    }
+  },
+  "reviewedPool": "blacksteel-gloves",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/gloves/blacksteel-gauntlets/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/blacksteel-gauntlets/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "3e59ea9f2b5123557920844ce1ce4c17072819459f9f9c575982e1dd3bf996c8",
+  "verifiedOrdinaryRows": 184,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Gloves_str_dex",
+    "sha256": "3e11b89a34a2e99d8a8f465f5419bccfdf0026f385e3e31ce36b9441bb3cda3f",
+    "normalRows": 184,
+    "allModifierRows": 538,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_dex_armour",
+    "gloves",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, gloves",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Gloves"
+  }
+}

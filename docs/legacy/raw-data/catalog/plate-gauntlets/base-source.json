@@ -1,0 +1,239 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrDex4",
+        "Tags": "str_dex_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Plate Gauntlets",
+      "requirements": "Requires:  Level 45, 32 Str, 32 Dex",
+      "properties": [
+        "Armour: 64",
+        "Evasion Rating: 58"
+      ],
+      "className": "Gloves",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex04.webp",
+      "sha256": "53f22bcf4eabff5b23e48c7f40b03cce8cafae782bbc0a6980e62143e6185412",
+      "url": "https://poe2db.tw/us/Plate_Gauntlets"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrDex4",
+        "Tags": "str_dex_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "판금 건틀릿",
+      "requirements": "요구 사항:  레벨 45, 32 힘, 32 민첩",
+      "properties": [
+        "방어도: 64",
+        "회피: 58"
+      ],
+      "className": "장갑",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex04.webp",
+      "sha256": "ee1c583a339d5d4553eb356928c0257127f72491530e5c8cca03481d52829385",
+      "url": "https://poe2db.tw/kr/Plate_Gauntlets"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrDex4",
+        "Tags": "str_dex_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "铁板护手",
+      "requirements": "需求：  等级 45, 32 力量, 32 敏捷",
+      "properties": [
+        "护甲: 64",
+        "闪避值: 58"
+      ],
+      "className": "手套",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex04.webp",
+      "sha256": "c19066c74b4bcab1d886f644192d26f2eebfd841f68bdf3f8dbfc4995831f0aa",
+      "url": "https://poe2db.tw/cn/Plate_Gauntlets"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrDex4",
+        "Tags": "str_dex_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "鎧甲護手",
+      "requirements": "需求:  等級 45, 32 力量, 32 敏捷",
+      "properties": [
+        "護甲值: 64",
+        "閃避值: 58"
+      ],
+      "className": "手套",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex04.webp",
+      "sha256": "7d45617a97f6305a3987989c16aa63fe841ae4d9b94e3f3d97f2066285b4ceaf",
+      "url": "https://poe2db.tw/tw/Plate_Gauntlets"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrDex4",
+        "Tags": "str_dex_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "プレートガントレット",
+      "requirements": "装備条件： レベル 45, 32 筋力, 32 器用さ",
+      "properties": [
+        "アーマー: 64",
+        "回避力: 58"
+      ],
+      "className": "手袋",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex04.webp",
+      "sha256": "884d06b20fe29f1ff50668c3566b05537366e43937c1e8f03cafc51f333030d8",
+      "url": "https://poe2db.tw/jp/Plate_Gauntlets"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrDex4",
+        "Tags": "str_dex_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Guanteletes de placas",
+      "requirements": "Requiere:  Nivel 45, 32 Fue, 32 Des",
+      "properties": [
+        "Armadura: 64",
+        "Evasión: 58"
+      ],
+      "className": "Guantes",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex04.webp",
+      "sha256": "64cbdb79d88838b22215a91f21f5918b39842eeef54b6b93250a7f13924ee41c",
+      "url": "https://poe2db.tw/sp/Plate_Gauntlets"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrDex4",
+        "Tags": "str_dex_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Латные перчатки",
+      "requirements": "Требуется:  Уровень 45, 32 Сила, 32 Ловк.",
+      "properties": [
+        "Броня: 64",
+        "Уклонение: 58"
+      ],
+      "className": "Перчатки",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex04.webp",
+      "sha256": "1941ebecf89d05a3e88214cd509e1812affb2f80caefc0cd48b19500dd9df7cb",
+      "url": "https://poe2db.tw/ru/Plate_Gauntlets"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrDex4",
+        "Tags": "str_dex_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Plate Gauntlets",
+      "requirements": "ต้องการ:  เลเวล 45, 32 Str, 32 Dex",
+      "properties": [
+        "ค่าเกราะ: 64",
+        "อัตราการหลบหลีก: 58"
+      ],
+      "className": "ถุงมือ",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesStrDex04.webp",
+      "sha256": "7704865a03a26559e3eae4fc3ff41d14f5cb1abba3b69a7a971f2a30b15e61fe",
+      "url": "https://poe2db.tw/th/Plate_Gauntlets"
+    }
+  },
+  "reviewedPool": "blacksteel-gloves",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/gloves/blacksteel-gauntlets/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/blacksteel-gauntlets/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "3e59ea9f2b5123557920844ce1ce4c17072819459f9f9c575982e1dd3bf996c8",
+  "verifiedOrdinaryRows": 184,
+  "matchedTags": [
+    "str_dex_armour",
+    "karui_basetype",
+    "gloves",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, gloves",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Gloves"
+  }
+}

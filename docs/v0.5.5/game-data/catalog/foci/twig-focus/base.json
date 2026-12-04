@@ -1,0 +1,37 @@
+{
+  "id": "Metadata/Items/Armours/Focii/FourFocus1",
+  "sourceRef": "src3228",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "twig-focus",
+    "slug": "Twig_Focus",
+    "family": "foci",
+    "sourceSha256": "957f0fa362e1dd541c4ec7bd73c26e3893d6ca7f7bddd0ad5ca349233dc9f0ec",
+    "sourceTags": [
+      "int_armour",
+      "ezomyte_basetype",
+      "focus",
+      "armour"
+    ],
+    "strength": 0,
+    "dexterity": 0,
+    "intelligence": 0,
+    "requiredLevel": 0,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "ordinarySocketMaximum": 1,
+    "classId": 81,
+    "grantedSkill": null,
+    "order": 405,
+    "armour": 0,
+    "evasion": 0,
+    "energyShield": 12
+  }
+}

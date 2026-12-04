@@ -1,0 +1,36 @@
+{
+  "id": "Metadata/Items/Armours/Focii/FourFocus5Cruel",
+  "sourceRef": "src3241",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "jingling-focus",
+    "slug": "Jingling_Focus",
+    "family": "foci",
+    "sourceSha256": "2fb57770081c7e864d547faacf3dc99a8cf6691aeeccd3f21b45b32b9c4f7cd2",
+    "sourceTags": [
+      "int_armour",
+      "focus",
+      "armour"
+    ],
+    "strength": 0,
+    "dexterity": 0,
+    "intelligence": 73,
+    "requiredLevel": 51,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "ordinarySocketMaximum": 1,
+    "classId": 81,
+    "grantedSkill": null,
+    "order": 418,
+    "armour": 0,
+    "evasion": 0,
+    "energyShield": 47
+  }
+}

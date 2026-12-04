@@ -1,0 +1,30 @@
+{
+  "id": "Metadata/Items/Armours/Boots/FourBootsDex8",
+  "sourceRef": "src3143",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "embroidered-boots",
+    "slug": "Embroidered_Boots",
+    "archetype": "dex",
+    "family": "boots",
+    "sourceSha256": "dc198b63911e7036b71dd3564095eeff3fe626cd12b3736d123a98c24229cac9",
+    "sourceTags": [
+      "dex_armour",
+      "boots",
+      "armour"
+    ],
+    "requiredLevel": 65,
+    "strength": 0,
+    "intelligence": 0,
+    "maximumQuality": 20,
+    "dexterity": 86,
+    "order": 320,
+    "armour": 0,
+    "evasion": 222,
+    "energyShield": 0
+  }
+}

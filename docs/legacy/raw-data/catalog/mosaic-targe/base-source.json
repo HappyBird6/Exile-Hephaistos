@@ -1,0 +1,288 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex9",
+        "Tags": "str_dex_armour, str_dex_shield, karui_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield09",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Mosaic Targe",
+      "requirements": "Requires:  Level 52, 41 Str, 41 Dex",
+      "properties": [
+        "Block chance: 25%",
+        "Armour: 91",
+        "Evasion Rating: 82",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Shields",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield09.webp",
+      "sha256": "c8c00cba019e38d07d042b5f90541639884cdf8e819b6bdc675a7d2c23c84377",
+      "url": "https://poe2db.tw/us/Mosaic_Targe",
+      "fixedTraits": [
+        "Grants Skill: Raise Shield"
+      ]
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex9",
+        "Tags": "str_dex_armour, str_dex_shield, karui_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield09",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "모자이크 타지",
+      "requirements": "요구 사항:  레벨 52, 41 힘, 41 민첩",
+      "properties": [
+        "막기 확률: 25%",
+        "방어도: 91",
+        "회피: 82",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "방패",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield09.webp",
+      "sha256": "21b9d9e55cfb312a148259e8cd019c735317af238cf1b53e675f0b3d62dbf95d",
+      "url": "https://poe2db.tw/kr/Mosaic_Targe",
+      "fixedTraits": [
+        "스킬 부여: 방패 들기"
+      ]
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex9",
+        "Tags": "str_dex_armour, str_dex_shield, karui_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield09",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "厚装圆盾",
+      "requirements": "需求：  等级 52, 41 力量, 41 敏捷",
+      "properties": [
+        "格挡几率: 25%",
+        "护甲: 91",
+        "闪避值: 82",
+        "基础移动速度: -0.015"
+      ],
+      "className": "盾牌",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield09.webp",
+      "sha256": "bb6b38514993875c272c05283b74e41e0ad8ca60ac45adf52e5715fd8b1e769c",
+      "url": "https://poe2db.tw/cn/Mosaic_Targe",
+      "fixedTraits": [
+        "获得技能: 架盾"
+      ]
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex9",
+        "Tags": "str_dex_armour, str_dex_shield, karui_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield09",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "鑲嵌圓盾",
+      "requirements": "需求:  等級 52, 41 力量, 41 敏捷",
+      "properties": [
+        "格擋機率: 25%",
+        "護甲值: 91",
+        "閃避值: 82",
+        "基礎移動速度: -0.015"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield09.webp",
+      "sha256": "d19a99264e217e56daacb8a965c9e40bfd17b7ecd4211a706a09ec957ee42fd3",
+      "url": "https://poe2db.tw/tw/Mosaic_Targe",
+      "fixedTraits": [
+        "賦予技能: 展開護盾"
+      ]
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex9",
+        "Tags": "str_dex_armour, str_dex_shield, karui_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield09",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "モザイクタージ",
+      "requirements": "装備条件： レベル 52, 41 筋力, 41 器用さ",
+      "properties": [
+        "ブロック率: 25%",
+        "アーマー: 91",
+        "回避力: 82",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield09.webp",
+      "sha256": "8c8b78b746457083096bdf2e7404cf2a470d71f6d626fd1c469ae270f1d911c1",
+      "url": "https://poe2db.tw/jp/Mosaic_Targe",
+      "fixedTraits": [
+        "スキルを付与: レイズシールド"
+      ]
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex9",
+        "Tags": "str_dex_armour, str_dex_shield, karui_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield09",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Targe de mosaico",
+      "requirements": "Requiere:  Nivel 52, 41 Fue, 41 Des",
+      "properties": [
+        "Probabilidad de bloqueo: 25%",
+        "Armadura: 91",
+        "Evasión: 82",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Escudos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield09.webp",
+      "sha256": "a661b0bd53aae026d84d2e063428a892b85be5d12e1fef6f1db34dd761d29991",
+      "url": "https://poe2db.tw/sp/Mosaic_Targe",
+      "fixedTraits": [
+        "Otorga la habilidad: Levantar escudo"
+      ]
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex9",
+        "Tags": "str_dex_armour, str_dex_shield, karui_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield09",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Мозаичный тарджет",
+      "requirements": "Требуется:  Уровень 52, 41 Сила, 41 Ловк.",
+      "properties": [
+        "Шанс блока: 25%",
+        "Броня: 91",
+        "Уклонение: 82",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Щиты",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield09.webp",
+      "sha256": "4f36338d878e78abe31d2b60b603a7a6854d8851b3fbb10842407a2fa5f6b99a",
+      "url": "https://poe2db.tw/ru/Mosaic_Targe",
+      "fixedTraits": [
+        "Дарует умение: Поднять щит"
+      ]
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex9",
+        "Tags": "str_dex_armour, str_dex_shield, karui_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield09",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Mosaic Targe",
+      "requirements": "ต้องการ:  เลเวล 52, 41 Str, 41 Dex",
+      "properties": [
+        "โอกาสบล็อค: 25%",
+        "ค่าเกราะ: 91",
+        "อัตราการหลบหลีก: 82",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "โล่",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield09.webp",
+      "sha256": "ba2f37cfed84a78c5bd410b7ef97f2792530f37a1c94534b990541e7a97efff6",
+      "url": "https://poe2db.tw/th/Mosaic_Targe",
+      "fixedTraits": [
+        "ให้สกิล: {ยกโล่}"
+      ]
+    }
+  },
+  "reviewedPool": "golden-targe",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/shields/golden-targe/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/golden-targe/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "adccca6b765a47f1bd8754b5302ef9e3e2ecccdfc876a42e83564eba95413476",
+  "verifiedOrdinaryRows": 134,
+  "matchedTags": [
+    "str_dex_armour",
+    "str_dex_shield",
+    "karui_basetype",
+    "shield",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, shield",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Offhand"
+  }
+}

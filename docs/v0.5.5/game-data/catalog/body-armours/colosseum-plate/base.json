@@ -1,0 +1,28 @@
+{
+  "id": "Metadata/Items/Armours/BodyArmours/FourBodyStr11",
+  "sourceRef": "src3481",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "colosseum-plate",
+    "family": "body",
+    "slug": "Colosseum_Plate",
+    "sourceSha256": "51c4679d8fa2243a9e0144fecd321d2f03f523eaa117ffe03867783abf9fa2bc",
+    "sourceTags": [
+      "str_armour",
+      "body_armour",
+      "armour"
+    ],
+    "requiredLevel": 52,
+    "strength": 83,
+    "maximumQuality": 20,
+    "order": 658,
+    "armour": 404,
+    "baseMovementSpeed": -0.05,
+    "dexterity": 0,
+    "intelligence": 0
+  }
+}

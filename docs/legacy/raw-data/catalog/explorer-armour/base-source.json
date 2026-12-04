@@ -1,0 +1,240 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex5",
+        "Tags": "str_dex_armour, vaal_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Explorer Armour",
+      "requirements": "Requires:  Level 33, 31 Str, 31 Dex",
+      "properties": [
+        "Armour: 149",
+        "Evasion Rating: 132",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "Body Armours",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex05.webp",
+      "sha256": "f313cd3b9c1d147da8998b6a2499db742184b6ef717d466682a04894cc77b30c",
+      "url": "https://poe2db.tw/us/Explorer_Armour"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex5",
+        "Tags": "str_dex_armour, vaal_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "탐험가 방어구",
+      "requirements": "요구 사항:  레벨 33, 31 힘, 31 민첩",
+      "properties": [
+        "방어도: 149",
+        "회피: 132",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "갑옷",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex05.webp",
+      "sha256": "d34462bb4691bb415d115405647aaf2c4f627b819fa387242d7a5fc5481fdbfc",
+      "url": "https://poe2db.tw/kr/Explorer_Armour"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex5",
+        "Tags": "str_dex_armour, vaal_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "探索者护甲",
+      "requirements": "需求：  等级 33, 31 力量, 31 敏捷",
+      "properties": [
+        "护甲: 149",
+        "闪避值: 132",
+        "基础移动速度: -0.04"
+      ],
+      "className": "护甲",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex05.webp",
+      "sha256": "9ff54062f1b74ec777a50fb60f8150d876babc133a09b1de03a5d283ae654fc5",
+      "url": "https://poe2db.tw/cn/Explorer_Armour"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex5",
+        "Tags": "str_dex_armour, vaal_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "探索者護甲",
+      "requirements": "需求:  等級 33, 31 力量, 31 敏捷",
+      "properties": [
+        "護甲值: 149",
+        "閃避值: 132",
+        "基礎移動速度: -0.04"
+      ],
+      "className": "胸甲",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex05.webp",
+      "sha256": "ce66133d5da5233f9fbc4933c4270d2d6eb530ab709cf0c4eb6715def751a7ac",
+      "url": "https://poe2db.tw/tw/Explorer_Armour"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex5",
+        "Tags": "str_dex_armour, vaal_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "探検家の鎧",
+      "requirements": "装備条件： レベル 33, 31 筋力, 31 器用さ",
+      "properties": [
+        "アーマー: 149",
+        "回避力: 132",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "鎧",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex05.webp",
+      "sha256": "755251af788efa58361a0b7ee34143fe9fa79ede640e2b751f25246fef6077ef",
+      "url": "https://poe2db.tw/jp/Explorer_Armour"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex5",
+        "Tags": "str_dex_armour, vaal_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Armadura de explorador",
+      "requirements": "Requiere:  Nivel 33, 31 Fue, 31 Des",
+      "properties": [
+        "Armadura: 149",
+        "Evasión: 132",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "Armaduras corporales",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex05.webp",
+      "sha256": "efcbfa978b26a50a6a58efd132ac82890fdc74f5286477a3da8911e10e67c90b",
+      "url": "https://poe2db.tw/sp/Explorer_Armour"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex5",
+        "Tags": "str_dex_armour, vaal_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Броня исследователя",
+      "requirements": "Требуется:  Уровень 33, 31 Сила, 31 Ловк.",
+      "properties": [
+        "Броня: 149",
+        "Уклонение: 132",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "Нательные доспехи",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex05.webp",
+      "sha256": "fa025a0a2c2e6e866f2347a6dbc7b75be1d07ca1548bd6a2a9e3424448d71e85",
+      "url": "https://poe2db.tw/ru/Explorer_Armour"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex5",
+        "Tags": "str_dex_armour, vaal_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Explorer Armour",
+      "requirements": "ต้องการ:  เลเวล 33, 31 Str, 31 Dex",
+      "properties": [
+        "ค่าเกราะ: 149",
+        "อัตราการหลบหลีก: 132",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "เสื้อเกราะ",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex05.webp",
+      "sha256": "1a6b23ab367a49ef5d56996799b8cff7d0ef809801c3864f8b4bbd972094e540",
+      "url": "https://poe2db.tw/th/Explorer_Armour"
+    }
+  },
+  "reviewedPool": "death-mail",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/body-armours/death-mail/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/death-mail/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "c5d072f169682a74b66e4b04c1bd58e6059ef9652dd8964f022f540114a2c2b6",
+  "verifiedOrdinaryRows": 155,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Body_Armours_str_dex",
+    "sha256": "05e85cdb0de6874887ecd2028e53050dad2849c61969ccf5534110bd191d4989",
+    "normalRows": 155,
+    "allModifierRows": 476,
+    "irrelevantBaseTags": [
+      "vaal_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_dex_armour",
+    "vaal_basetype",
+    "body_armour",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, body_armour",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100",
+    "Mods.inventory_type": "BodyArmour"
+  }
+}

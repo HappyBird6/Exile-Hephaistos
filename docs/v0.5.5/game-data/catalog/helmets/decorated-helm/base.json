@@ -1,0 +1,30 @@
+{
+  "id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex7",
+  "sourceRef": "src3339",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "decorated-helm",
+    "slug": "Decorated_Helm",
+    "archetype": "str_dex",
+    "family": "helmets",
+    "sourceSha256": "3f942125a6568d1578b2c0a5968093651c09db0586521abbe9e0b07becc3c633",
+    "sourceTags": [
+      "str_dex_armour",
+      "helmet",
+      "armour"
+    ],
+    "requiredLevel": 52,
+    "strength": 41,
+    "intelligence": 0,
+    "maximumQuality": 20,
+    "dexterity": 41,
+    "order": 516,
+    "armour": 146,
+    "evasion": 132,
+    "energyShield": 0
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDexInt2Endgame",
+        "Tags": "dex_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Charmed Shoes",
+      "requirements": "Requires:  Level 70, 51 Dex, 51 Int",
+      "properties": [
+        "Evasion Rating: 128",
+        "Energy Shield: 39"
+      ],
+      "className": "Boots",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt02.webp",
+      "sha256": "09a0c0f614f6b31f9e0c0ff97f18f9ae5e2146d954968306e2fab3631975851c",
+      "url": "https://poe2db.tw/us/Charmed_Shoes"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDexInt2Endgame",
+        "Tags": "dex_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "홀린 신발",
+      "requirements": "요구 사항:  레벨 70, 51 민첩, 51 지능",
+      "properties": [
+        "회피: 128",
+        "에너지 보호막: 39"
+      ],
+      "className": "장화",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt02.webp",
+      "sha256": "366b4790f44b39692519abdd48f28d58803a07f7188ff30f0abb935937d53c1b",
+      "url": "https://poe2db.tw/kr/Charmed_Shoes"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDexInt2Endgame",
+        "Tags": "dex_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "魅力便鞋",
+      "requirements": "需求：  等级 70, 51 敏捷, 51 智慧",
+      "properties": [
+        "闪避值: 128",
+        "能量护盾: 39"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt02.webp",
+      "sha256": "d7fa6b72fefde90bee0935fbcd47b67f5d5b9ceddc780f003340e122f6bb9783",
+      "url": "https://poe2db.tw/cn/Charmed_Shoes"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDexInt2Endgame",
+        "Tags": "dex_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "護符輕鞋",
+      "requirements": "需求:  等級 70, 51 敏捷, 51 智慧",
+      "properties": [
+        "閃避值: 128",
+        "能量護盾: 39"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt02.webp",
+      "sha256": "4d6b4801c5653c6ec36590774ca31810717b88b7707c43e6c93234ad884750f7",
+      "url": "https://poe2db.tw/tw/Charmed_Shoes"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDexInt2Endgame",
+        "Tags": "dex_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "チャームドシューズ",
+      "requirements": "装備条件： レベル 70, 51 器用さ, 51 知性",
+      "properties": [
+        "回避力: 128",
+        "エナジーシールド: 39"
+      ],
+      "className": "靴",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt02.webp",
+      "sha256": "6af76fde0329a16e0e0f87e5b7a95f13f4dd4fcd94ca6e5aeb3ee0a9e10d6c06",
+      "url": "https://poe2db.tw/jp/Charmed_Shoes"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDexInt2Endgame",
+        "Tags": "dex_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Zapatos encantados",
+      "requirements": "Requiere:  Nivel 70, 51 Des, 51 Int",
+      "properties": [
+        "Evasión: 128",
+        "Escudo de energía: 39"
+      ],
+      "className": "Botas",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt02.webp",
+      "sha256": "7edbfefbc515d857d6856042bea3f94db5053f388ad313a74fc09fa6477111fd",
+      "url": "https://poe2db.tw/sp/Charmed_Shoes"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDexInt2Endgame",
+        "Tags": "dex_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Зачарованные ботинки",
+      "requirements": "Требуется:  Уровень 70, 51 Ловк., 51 Инт.",
+      "properties": [
+        "Уклонение: 128",
+        "Энергетический щит: 39"
+      ],
+      "className": "Сапоги",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt02.webp",
+      "sha256": "76f71ecb54f072055d3860a934467229c46627524e6ec7e2822a2188e1c680ae",
+      "url": "https://poe2db.tw/ru/Charmed_Shoes"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDexInt2Endgame",
+        "Tags": "dex_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Charmed Shoes",
+      "requirements": "ต้องการ:  เลเวล 70, 51 Dex, 51 Int",
+      "properties": [
+        "อัตราการหลบหลีก: 128",
+        "โล่พลังงาน: 39"
+      ],
+      "className": "รองเท้า",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt02.webp",
+      "sha256": "0e5e37058e0002005cd11d5143ce6e5cd32b6dbe5e8601c1cb4d8af22210afdc",
+      "url": "https://poe2db.tw/th/Charmed_Shoes"
+    }
+  },
+  "reviewedPool": "daggerfoot",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/boots/daggerfoot-shoes/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/daggerfoot-shoes/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "5417848699bc6c1c95f81be66463008c27ce58ec5c9a1f0c9933c07102e6399b",
+  "verifiedOrdinaryRows": 135,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Boots_dex_int",
+    "sha256": "406a4d1feaaccd4e1ed257f666ce9acec7a3afdc16675ea47263fbd83a9efd1b",
+    "normalRows": 135,
+    "allModifierRows": 446,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "dex_int_armour",
+    "boots",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, boots",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Boots"
+  }
+}

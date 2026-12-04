@@ -1,0 +1,241 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsInt5",
+        "Tags": "int_armour, vaal_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsInt05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Feathered Sandals",
+      "requirements": "Requires:  Level 33, 45 Int",
+      "properties": [
+        "Energy Shield: 41"
+      ],
+      "className": "Boots",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt05.webp",
+      "sha256": "80ce527d3e16f36223e0070513b86d6e41f50f364330553d28129bcecaeaef70",
+      "url": "https://poe2db.tw/us/Feathered_Sandals"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsInt5",
+        "Tags": "int_armour, vaal_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsInt05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "깃털 샌들",
+      "requirements": "요구 사항:  레벨 33, 45 지능",
+      "properties": [
+        "에너지 보호막: 41"
+      ],
+      "className": "장화",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt05.webp",
+      "sha256": "abe5745663ed13266052fa180c0691099b81e32d70d8fac81e936ffc92f38a45",
+      "url": "https://poe2db.tw/kr/Feathered_Sandals"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsInt5",
+        "Tags": "int_armour, vaal_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsInt05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "羽饰鞋履",
+      "requirements": "需求：  等级 33, 45 智慧",
+      "properties": [
+        "能量护盾: 41"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt05.webp",
+      "sha256": "5dc7be84507da776557c2c73beb374d1d7b91980132caa6c8ece7ff5d2d374cd",
+      "url": "https://poe2db.tw/cn/Feathered_Sandals"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsInt5",
+        "Tags": "int_armour, vaal_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsInt05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "羽毛便鞋",
+      "requirements": "需求:  等級 33, 45 智慧",
+      "properties": [
+        "能量護盾: 41"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt05.webp",
+      "sha256": "286e2387576986c0f602747032df6e2ee0e91c2a647b05bf338ff0b01fb0f993",
+      "url": "https://poe2db.tw/tw/Feathered_Sandals"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsInt5",
+        "Tags": "int_armour, vaal_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsInt05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "羽根付きのサンダル",
+      "requirements": "装備条件： レベル 33, 45 知性",
+      "properties": [
+        "エナジーシールド: 41"
+      ],
+      "className": "靴",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt05.webp",
+      "sha256": "81e1c17468347179754a026fdcf6014ab5c72a46e70f797a8953d49b47eace5e",
+      "url": "https://poe2db.tw/jp/Feathered_Sandals"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsInt5",
+        "Tags": "int_armour, vaal_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsInt05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Sandalias con plumas",
+      "requirements": "Requiere:  Nivel 33, 45 Int",
+      "properties": [
+        "Escudo de energía: 41"
+      ],
+      "className": "Botas",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt05.webp",
+      "sha256": "04d1c8d04333618f99728544a6851104414e2ccc2fe7c4e0f70de45568bdb834",
+      "url": "https://poe2db.tw/sp/Feathered_Sandals"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsInt5",
+        "Tags": "int_armour, vaal_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsInt05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Пернатые сандалии",
+      "requirements": "Требуется:  Уровень 33, 45 Инт.",
+      "properties": [
+        "Энергетический щит: 41"
+      ],
+      "className": "Сапоги",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt05.webp",
+      "sha256": "50d950ad8ad2acea279dcce630bbd5655f927af8f285ad72853d42a33723278b",
+      "url": "https://poe2db.tw/ru/Feathered_Sandals"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsInt5",
+        "Tags": "int_armour, vaal_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsInt05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Feathered Sandals",
+      "requirements": "ต้องการ:  เลเวล 33, 45 Int",
+      "properties": [
+        "โล่พลังงาน: 41"
+      ],
+      "className": "รองเท้า",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsInt05.webp",
+      "sha256": "3b65ff80c12db0feecd9d62f36c0a13fb5e99a28cc4948d852bff22efc330392",
+      "url": "https://poe2db.tw/th/Feathered_Sandals"
+    }
+  },
+  "reviewedPool": "sekhema",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/boots/sekhema-sandals/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/sekhema-sandals/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "07e07f6e5783cc4ddca0ef5b6a1def6c5b5b815ec1e0055a033d4feef09de767",
+  "verifiedOrdinaryRows": 125,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Boots_int",
+    "sha256": "46c9b3c5ca85be2dd7b9c1faa51fd159154530b3119bde29f733b1cfeddd9f68",
+    "normalRows": 125,
+    "allModifierRows": 436,
+    "irrelevantBaseTags": [
+      "karui_basetype",
+      "vaal_basetype"
+    ]
+  },
+  "matchedTags": [
+    "int_armour",
+    "vaal_basetype",
+    "boots",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, boots",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Boots"
+  }
+}

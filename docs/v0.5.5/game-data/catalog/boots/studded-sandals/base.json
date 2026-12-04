@@ -1,0 +1,30 @@
+{
+  "id": "Metadata/Items/Armours/Boots/FourBootsInt7",
+  "sourceRef": "src3149",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "studded-sandals",
+    "slug": "Studded_Sandals",
+    "archetype": "int",
+    "family": "boots",
+    "sourceSha256": "900e8212d70d0620ad44f9433cf52626cf6f1bfe383a7f14e9c5875f12ca6157",
+    "sourceTags": [
+      "int_armour",
+      "boots",
+      "armour"
+    ],
+    "requiredLevel": 52,
+    "strength": 0,
+    "intelligence": 69,
+    "maximumQuality": 20,
+    "dexterity": 0,
+    "order": 326,
+    "armour": 0,
+    "evasion": 0,
+    "energyShield": 57
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex10",
+        "Tags": "dex_armour, dex_shield, karui_basetype, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler10",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Pearl Buckler",
+      "requirements": "Requires:  Level 50, 71 Dex",
+      "properties": [
+        "Block chance: 20%",
+        "Evasion Rating: 116"
+      ],
+      "className": "Bucklers",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler10.webp",
+      "sha256": "4cda6a792fe64cf6d26233a867e54c3b463a93a54bc7edaa14b90d635fb7cfad",
+      "url": "https://poe2db.tw/us/Pearl_Buckler",
+      "fixedTraits": [
+        "Grants Skill: Parry"
+      ]
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex10",
+        "Tags": "dex_armour, dex_shield, karui_basetype, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler10",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "진주 버클러",
+      "requirements": "요구 사항:  레벨 50, 71 민첩",
+      "properties": [
+        "막기 확률: 20%",
+        "회피: 116"
+      ],
+      "className": "버클러",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler10.webp",
+      "sha256": "60067e2d84aa138844b03a65dd16115c50d7f5cfc9b8d5907a2f8649d9d2c0ce",
+      "url": "https://poe2db.tw/kr/Pearl_Buckler",
+      "fixedTraits": [
+        "스킬 부여: 흘려보내기"
+      ]
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex10",
+        "Tags": "dex_armour, dex_shield, karui_basetype, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler10",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "珠光轻盾",
+      "requirements": "需求：  等级 50, 71 敏捷",
+      "properties": [
+        "格挡几率: 20%",
+        "闪避值: 116"
+      ],
+      "className": "轻盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler10.webp",
+      "sha256": "e066dae449a1b16593a3f3d18ccd16ff2d95d9c9da19b066ea871dac8193049e",
+      "url": "https://poe2db.tw/cn/Pearl_Buckler",
+      "fixedTraits": [
+        "获得技能: 招架"
+      ]
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex10",
+        "Tags": "dex_armour, dex_shield, karui_basetype, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler10",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "珍珠輕盾",
+      "requirements": "需求:  等級 50, 71 敏捷",
+      "properties": [
+        "格擋機率: 20%",
+        "閃避值: 116"
+      ],
+      "className": "輕盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler10.webp",
+      "sha256": "9f0d88a581ee4f7d21ac790321ac0a8ec98638e50fd627eb4a7c0ffbeaa8c147",
+      "url": "https://poe2db.tw/tw/Pearl_Buckler",
+      "fixedTraits": [
+        "賦予技能: 招架"
+      ]
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex10",
+        "Tags": "dex_armour, dex_shield, karui_basetype, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler10",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "真珠のバックラー",
+      "requirements": "装備条件： レベル 50, 71 器用さ",
+      "properties": [
+        "ブロック率: 20%",
+        "回避力: 116"
+      ],
+      "className": "バックラー",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler10.webp",
+      "sha256": "e6279336df7d069bec868c34967b63b1a0566903027cd95f8d8c78cea93b4f44",
+      "url": "https://poe2db.tw/jp/Pearl_Buckler",
+      "fixedTraits": [
+        "スキルを付与: パリィ"
+      ]
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex10",
+        "Tags": "dex_armour, dex_shield, karui_basetype, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler10",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Broquel perlado",
+      "requirements": "Requiere:  Nivel 50, 71 Des",
+      "properties": [
+        "Probabilidad de bloqueo: 20%",
+        "Evasión: 116"
+      ],
+      "className": "Broqueles",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler10.webp",
+      "sha256": "bd7be852b7ec0d1d1ef701240b30075abb2fc3b0d5609d8b477a51f0d3924643",
+      "url": "https://poe2db.tw/sp/Pearl_Buckler",
+      "fixedTraits": [
+        "Otorga la habilidad: Parada"
+      ]
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex10",
+        "Tags": "dex_armour, dex_shield, karui_basetype, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler10",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Перламутровый баклер",
+      "requirements": "Требуется:  Уровень 50, 71 Ловк.",
+      "properties": [
+        "Шанс блока: 20%",
+        "Уклонение: 116"
+      ],
+      "className": "Баклеры",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler10.webp",
+      "sha256": "a5b2840daa691df8dd3aaca2cde8e2732a5cee3d608cc37cc1103a02ff8cb42e",
+      "url": "https://poe2db.tw/ru/Pearl_Buckler",
+      "fixedTraits": [
+        "Дарует умение: Парирование"
+      ]
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex10",
+        "Tags": "dex_armour, dex_shield, karui_basetype, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler10",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Pearl Buckler",
+      "requirements": "ต้องการ:  เลเวล 50, 71 Dex",
+      "properties": [
+        "โอกาสบล็อค: 20%",
+        "อัตราการหลบหลีก: 116"
+      ],
+      "className": "บัคเลอร์",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler10.webp",
+      "sha256": "6dc2860a6de236c341c4dddbdb9280b6ebdd044383e6984956aefbff5ad20e61",
+      "url": "https://poe2db.tw/th/Pearl_Buckler",
+      "fixedTraits": [
+        "ให้สกิล: {แพรี่}"
+      ]
+    }
+  },
+  "reviewedPool": "desert-buckler",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/bucklers/desert-buckler/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/desert-buckler/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "c07f4f3a80dac6b98aa78a33dc47da093157d607e54bfa1069148e07b42b2d0b",
+  "verifiedOrdinaryRows": 118,
+  "matchedTags": [
+    "dex_armour",
+    "dex_shield",
+    "karui_basetype",
+    "buckler",
+    "shield",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, buckler, shield",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Offhand"
+  }
+}

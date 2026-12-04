@@ -1,0 +1,30 @@
+{
+  "id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt5",
+  "sourceRef": "src3064",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "furtive-wraps",
+    "slug": "Furtive_Wraps",
+    "archetype": "dex_int",
+    "family": "gloves",
+    "sourceSha256": "6666f2419129f48ac9889beabec62891c738f7f2df893602d366a4846e91c30f",
+    "sourceTags": [
+      "dex_int_armour",
+      "gloves",
+      "armour"
+    ],
+    "requiredLevel": 52,
+    "strength": 0,
+    "intelligence": 36,
+    "maximumQuality": 20,
+    "dexterity": 36,
+    "order": 241,
+    "armour": 0,
+    "evasion": 66,
+    "energyShield": 21
+  }
+}

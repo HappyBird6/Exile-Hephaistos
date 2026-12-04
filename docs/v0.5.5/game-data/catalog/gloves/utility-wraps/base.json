@@ -1,0 +1,30 @@
+{
+  "id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt6",
+  "sourceRef": "src3065",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "utility-wraps",
+    "slug": "Utility_Wraps",
+    "archetype": "dex_int",
+    "family": "gloves",
+    "sourceSha256": "d43f82b8f2d7156dde5008df7f974640b0180eff223a39cd9a92d8fdad3b2ec4",
+    "sourceTags": [
+      "dex_int_armour",
+      "gloves",
+      "armour"
+    ],
+    "requiredLevel": 65,
+    "strength": 0,
+    "intelligence": 44,
+    "maximumQuality": 20,
+    "dexterity": 44,
+    "order": 242,
+    "armour": 0,
+    "evasion": 81,
+    "energyShield": 25
+  }
+}

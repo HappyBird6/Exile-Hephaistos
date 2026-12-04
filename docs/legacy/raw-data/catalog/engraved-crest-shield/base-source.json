@@ -1,0 +1,296 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt2Cruel",
+        "Tags": "str_int_armour, str_int_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Engraved Crest Shield",
+      "requirements": "Requires:  Level 48, 38 Str, 38 Int",
+      "properties": [
+        "Block chance: 25%",
+        "Armour: 85",
+        "Energy Shield: 24",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Shields",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest02.webp",
+      "sha256": "4e98a71f9739d3daea0961435df46b4f718eeb0293704aedb54f4aad659ac404",
+      "url": "https://poe2db.tw/us/Engraved_Crest_Shield",
+      "fixedTraits": [
+        "Grants Skill: Raise Shield"
+      ]
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt2Cruel",
+        "Tags": "str_int_armour, str_int_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "아로새긴 문양 방패",
+      "requirements": "요구 사항:  레벨 48, 38 힘, 38 지능",
+      "properties": [
+        "막기 확률: 25%",
+        "방어도: 85",
+        "에너지 보호막: 24",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "방패",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest02.webp",
+      "sha256": "fc581c556d5a67b46996e1712baaf41c50b9309ea21157fa6a1b0ea0e6cf9a73",
+      "url": "https://poe2db.tw/kr/Engraved_Crest_Shield",
+      "fixedTraits": [
+        "스킬 부여: 방패 들기"
+      ]
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt2Cruel",
+        "Tags": "str_int_armour, str_int_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "雕饰纹章盾",
+      "requirements": "需求：  等级 48, 38 力量, 38 智慧",
+      "properties": [
+        "格挡几率: 25%",
+        "护甲: 85",
+        "能量护盾: 24",
+        "基础移动速度: -0.015"
+      ],
+      "className": "盾牌",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest02.webp",
+      "sha256": "d1eba148647280af07bc50683b05c140a81eecab49444dbe6c0fef4bc60616de",
+      "url": "https://poe2db.tw/cn/Engraved_Crest_Shield",
+      "fixedTraits": [
+        "获得技能: 架盾"
+      ]
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt2Cruel",
+        "Tags": "str_int_armour, str_int_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "紋刻紋章盾",
+      "requirements": "需求:  等級 48, 38 力量, 38 智慧",
+      "properties": [
+        "格擋機率: 25%",
+        "護甲值: 85",
+        "能量護盾: 24",
+        "基礎移動速度: -0.015"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest02.webp",
+      "sha256": "7f1f762984639b7b9bb94e747c4d36906296c0cb5dabbcbc3f8848ba111413ea",
+      "url": "https://poe2db.tw/tw/Engraved_Crest_Shield",
+      "fixedTraits": [
+        "賦予技能: 展開護盾"
+      ]
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt2Cruel",
+        "Tags": "str_int_armour, str_int_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "彫刻のクレストシールド",
+      "requirements": "装備条件： レベル 48, 38 筋力, 38 知性",
+      "properties": [
+        "ブロック率: 25%",
+        "アーマー: 85",
+        "エナジーシールド: 24",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest02.webp",
+      "sha256": "922541842580d68f0697f5cfda0c91fece7b1bb0fa9cb649f2e5ea980b775aff",
+      "url": "https://poe2db.tw/jp/Engraved_Crest_Shield",
+      "fixedTraits": [
+        "スキルを付与: レイズシールド"
+      ]
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt2Cruel",
+        "Tags": "str_int_armour, str_int_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Escudo heráldico grabado",
+      "requirements": "Requiere:  Nivel 48, 38 Fue, 38 Int",
+      "properties": [
+        "Probabilidad de bloqueo: 25%",
+        "Armadura: 85",
+        "Escudo de energía: 24",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Escudos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest02.webp",
+      "sha256": "ac8d730249a83cb74a4b2f97b7e194d25b7ca5e2c2c24a71e6998d53ceb041cd",
+      "url": "https://poe2db.tw/sp/Engraved_Crest_Shield",
+      "fixedTraits": [
+        "Otorga la habilidad: Levantar escudo"
+      ]
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt2Cruel",
+        "Tags": "str_int_armour, str_int_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Гербовый щит с гравировкой",
+      "requirements": "Требуется:  Уровень 48, 38 Сила, 38 Инт.",
+      "properties": [
+        "Шанс блока: 25%",
+        "Броня: 85",
+        "Энергетический щит: 24",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Щиты",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest02.webp",
+      "sha256": "bf6d154ae1243964bbb17254547429e14dd055b02334842ecb58e6f27eac05c5",
+      "url": "https://poe2db.tw/ru/Engraved_Crest_Shield",
+      "fixedTraits": [
+        "Дарует умение: Поднять щит"
+      ]
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt2Cruel",
+        "Tags": "str_int_armour, str_int_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Engraved Crest Shield",
+      "requirements": "ต้องการ:  เลเวล 48, 38 Str, 38 Int",
+      "properties": [
+        "โอกาสบล็อค: 25%",
+        "ค่าเกราะ: 85",
+        "โล่พลังงาน: 24",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "โล่",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest02.webp",
+      "sha256": "6d3a802b6a68573625fffcf501fed0bfdc9c1f1a5c6700a5596ba4147862b276",
+      "url": "https://poe2db.tw/th/Engraved_Crest_Shield",
+      "fixedTraits": [
+        "ให้สกิล: {ยกโล่}"
+      ]
+    }
+  },
+  "reviewedPool": "blacksteel-crest-shield",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/shields/blacksteel-crest-shield/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/blacksteel-crest-shield/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "3ad50522a85abd2f032eec46d922f98c82af67bccfe9d6df4ae64c9b5da9c5c5",
+  "verifiedOrdinaryRows": 132,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Shields_str_int",
+    "sha256": "06ea3aac17da2d99a1651556b802936b977a517050b15bf000da7fc3284a0c3f",
+    "normalRows": 132,
+    "allModifierRows": 386,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_int_armour",
+    "str_int_shield",
+    "shield",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, shield",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Offhand"
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt5Cruel",
+        "Tags": "str_int_armour, str_int_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Quartered Crest Shield",
+      "requirements": "Requires:  Level 59, 46 Str, 46 Int",
+      "properties": [
+        "Block chance: 25%",
+        "Armour: 102",
+        "Energy Shield: 29",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Shields",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest05.webp",
+      "sha256": "a9a73ff462269b4e9707a79df5293646f989c0a5af1ae63f56100bb3965d4b90",
+      "url": "https://poe2db.tw/us/Quartered_Crest_Shield",
+      "fixedTraits": [
+        "Grants Skill: Raise Shield"
+      ]
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt5Cruel",
+        "Tags": "str_int_armour, str_int_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "쪼개진 문양 방패",
+      "requirements": "요구 사항:  레벨 59, 46 힘, 46 지능",
+      "properties": [
+        "막기 확률: 25%",
+        "방어도: 102",
+        "에너지 보호막: 29",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "방패",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest05.webp",
+      "sha256": "45f21077223418bd1129086d66c546c82e657b36503b6de070aa72de7f7df90e",
+      "url": "https://poe2db.tw/kr/Quartered_Crest_Shield",
+      "fixedTraits": [
+        "스킬 부여: 방패 들기"
+      ]
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt5Cruel",
+        "Tags": "str_int_armour, str_int_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "四分纹章盾",
+      "requirements": "需求：  等级 59, 46 力量, 46 智慧",
+      "properties": [
+        "格挡几率: 25%",
+        "护甲: 102",
+        "能量护盾: 29",
+        "基础移动速度: -0.015"
+      ],
+      "className": "盾牌",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest05.webp",
+      "sha256": "037966c8cdf17192c946dcdd85679d40577d9c6d6b1fea54f7c145f21f71dbe6",
+      "url": "https://poe2db.tw/cn/Quartered_Crest_Shield",
+      "fixedTraits": [
+        "获得技能: 架盾"
+      ]
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt5Cruel",
+        "Tags": "str_int_armour, str_int_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "四分紋章盾",
+      "requirements": "需求:  等級 59, 46 力量, 46 智慧",
+      "properties": [
+        "格擋機率: 25%",
+        "護甲值: 102",
+        "能量護盾: 29",
+        "基礎移動速度: -0.015"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest05.webp",
+      "sha256": "588f27620a8661a507072bc60e01abb52bd8d75bf3d7de58516a89472255a9b5",
+      "url": "https://poe2db.tw/tw/Quartered_Crest_Shield",
+      "fixedTraits": [
+        "賦予技能: 展開護盾"
+      ]
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt5Cruel",
+        "Tags": "str_int_armour, str_int_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "四分割のクレストシールド",
+      "requirements": "装備条件： レベル 59, 46 筋力, 46 知性",
+      "properties": [
+        "ブロック率: 25%",
+        "アーマー: 102",
+        "エナジーシールド: 29",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest05.webp",
+      "sha256": "a71115d082d80cbb227c9d5b3f99b1bb66865d40b585fff5a87c3bb7fc1f05c6",
+      "url": "https://poe2db.tw/jp/Quartered_Crest_Shield",
+      "fixedTraits": [
+        "スキルを付与: レイズシールド"
+      ]
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt5Cruel",
+        "Tags": "str_int_armour, str_int_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Escudo heráldico cuartelado",
+      "requirements": "Requiere:  Nivel 59, 46 Fue, 46 Int",
+      "properties": [
+        "Probabilidad de bloqueo: 25%",
+        "Armadura: 102",
+        "Escudo de energía: 29",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Escudos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest05.webp",
+      "sha256": "200515e74bc74ab8cf73e0681923718c0f48e07d0d6f278b9c80003182851cc0",
+      "url": "https://poe2db.tw/sp/Quartered_Crest_Shield",
+      "fixedTraits": [
+        "Otorga la habilidad: Levantar escudo"
+      ]
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt5Cruel",
+        "Tags": "str_int_armour, str_int_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Расчетверённый гербовый щит",
+      "requirements": "Требуется:  Уровень 59, 46 Сила, 46 Инт.",
+      "properties": [
+        "Шанс блока: 25%",
+        "Броня: 102",
+        "Энергетический щит: 29",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Щиты",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest05.webp",
+      "sha256": "09c7622f41f6ba8b9aa17fae9433eac5eb625908ffa0a6970dd3ee8809206823",
+      "url": "https://poe2db.tw/ru/Quartered_Crest_Shield",
+      "fixedTraits": [
+        "Дарует умение: Поднять щит"
+      ]
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt5Cruel",
+        "Tags": "str_int_armour, str_int_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Quartered Crest Shield",
+      "requirements": "ต้องการ:  เลเวล 59, 46 Str, 46 Int",
+      "properties": [
+        "โอกาสบล็อค: 25%",
+        "ค่าเกราะ: 102",
+        "โล่พลังงาน: 29",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "โล่",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest05.webp",
+      "sha256": "dc63cda12a5baf890b8b6201b09c788808e2c7cfefd76f8f144a348560acea3c",
+      "url": "https://poe2db.tw/th/Quartered_Crest_Shield",
+      "fixedTraits": [
+        "ให้สกิล: {ยกโล่}"
+      ]
+    }
+  },
+  "reviewedPool": "blacksteel-crest-shield",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/shields/blacksteel-crest-shield/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/blacksteel-crest-shield/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "3ad50522a85abd2f032eec46d922f98c82af67bccfe9d6df4ae64c9b5da9c5c5",
+  "verifiedOrdinaryRows": 132,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Shields_str_int",
+    "sha256": "06ea3aac17da2d99a1651556b802936b977a517050b15bf000da7fc3284a0c3f",
+    "normalRows": 132,
+    "allModifierRows": 386,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_int_armour",
+    "str_int_shield",
+    "shield",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, shield",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Offhand"
+  }
+}

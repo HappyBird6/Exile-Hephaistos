@@ -1,0 +1,31 @@
+{
+  "id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt4",
+  "sourceRef": "src3344",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "martyr-crown",
+    "slug": "Martyr_Crown",
+    "archetype": "str_int",
+    "family": "helmets",
+    "sourceSha256": "153380c15b66200e4639ae060e82389957059df9d8f475d802c4a4b4ae417c98",
+    "sourceTags": [
+      "str_int_armour",
+      "maraketh_basetype",
+      "helmet",
+      "armour"
+    ],
+    "requiredLevel": 28,
+    "strength": 23,
+    "intelligence": 23,
+    "maximumQuality": 20,
+    "dexterity": 0,
+    "order": 521,
+    "armour": 85,
+    "evasion": 0,
+    "energyShield": 27
+  }
+}

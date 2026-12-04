@@ -1,0 +1,40 @@
+{
+  "id": "Metadata/Items/Armours/Shields/FourShieldDex5",
+  "sourceRef": "src3208",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "ridged-buckler",
+    "slug": "Ridged_Buckler",
+    "family": "bucklers",
+    "sourceSha256": "cab7d58ff22bf1690d0f37bad4b5ed85a4e21b83b6703d4a8a1c6b4ded0fb193",
+    "sourceTags": [
+      "dex_armour",
+      "dex_shield",
+      "maraketh_basetype",
+      "buckler",
+      "shield",
+      "armour"
+    ],
+    "strength": 0,
+    "dexterity": 33,
+    "intelligence": 0,
+    "requiredLevel": 22,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "ordinarySocketMaximum": 1,
+    "classId": 94,
+    "grantedSkill": "Parry",
+    "order": 385,
+    "armour": 0,
+    "evasion": 55,
+    "energyShield": 0,
+    "blockChance": 20
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDexInt2Endgame",
+        "Tags": "dex_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Elegant Wraps",
+      "requirements": "Requires:  Level 70, 48 Dex, 48 Int",
+      "properties": [
+        "Evasion Rating: 85",
+        "Energy Shield: 26"
+      ],
+      "className": "Gloves",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt02.webp",
+      "sha256": "da13f84c9067276894fcde56af853e89564a7fd7020e6b25e00f69870e9eebb2",
+      "url": "https://poe2db.tw/us/Elegant_Wraps"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDexInt2Endgame",
+        "Tags": "dex_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "우아한 싸개",
+      "requirements": "요구 사항:  레벨 70, 48 민첩, 48 지능",
+      "properties": [
+        "회피: 85",
+        "에너지 보호막: 26"
+      ],
+      "className": "장갑",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt02.webp",
+      "sha256": "c24bf11f490c1d280b9921609ef8793d28ac0c43bcf29735055c404e3adec32c",
+      "url": "https://poe2db.tw/kr/Elegant_Wraps"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDexInt2Endgame",
+        "Tags": "dex_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "雅致裹手",
+      "requirements": "需求：  等级 70, 48 敏捷, 48 智慧",
+      "properties": [
+        "闪避值: 85",
+        "能量护盾: 26"
+      ],
+      "className": "手套",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt02.webp",
+      "sha256": "33029e0bd2f670fe0a452e43a3f2f0dac56d97c7719135ce6badf0f994bb44d0",
+      "url": "https://poe2db.tw/cn/Elegant_Wraps"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDexInt2Endgame",
+        "Tags": "dex_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "優雅裹手",
+      "requirements": "需求:  等級 70, 48 敏捷, 48 智慧",
+      "properties": [
+        "閃避值: 85",
+        "能量護盾: 26"
+      ],
+      "className": "手套",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt02.webp",
+      "sha256": "4f5c75f65cd54e669843e88e6f19c096e113233c21449058e0cb09cf0d2d7ac3",
+      "url": "https://poe2db.tw/tw/Elegant_Wraps"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDexInt2Endgame",
+        "Tags": "dex_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "エレガントラップ",
+      "requirements": "装備条件： レベル 70, 48 器用さ, 48 知性",
+      "properties": [
+        "回避力: 85",
+        "エナジーシールド: 26"
+      ],
+      "className": "手袋",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt02.webp",
+      "sha256": "5d2b1b5587a1c1b43ddadedfa78f5e188b3aa0d9705ed447dc9adb9117d35651",
+      "url": "https://poe2db.tw/jp/Elegant_Wraps"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDexInt2Endgame",
+        "Tags": "dex_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Vendajes elegantes",
+      "requirements": "Requiere:  Nivel 70, 48 Des, 48 Int",
+      "properties": [
+        "Evasión: 85",
+        "Escudo de energía: 26"
+      ],
+      "className": "Guantes",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt02.webp",
+      "sha256": "ee07c8e8da71d1b4cea23fdce109a58b1f3f0e56d10e3aa64321d86b809e5b1e",
+      "url": "https://poe2db.tw/sp/Elegant_Wraps"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDexInt2Endgame",
+        "Tags": "dex_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Утончённые обмотки",
+      "requirements": "Требуется:  Уровень 70, 48 Ловк., 48 Инт.",
+      "properties": [
+        "Уклонение: 85",
+        "Энергетический щит: 26"
+      ],
+      "className": "Перчатки",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt02.webp",
+      "sha256": "7cdcfcdbd81b412e6a0b412669bcb8e4e1a5d4f7bc0dd389be6682e9c0cb3744",
+      "url": "https://poe2db.tw/ru/Elegant_Wraps"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDexInt2Endgame",
+        "Tags": "dex_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Elegant Wraps",
+      "requirements": "ต้องการ:  เลเวล 70, 48 Dex, 48 Int",
+      "properties": [
+        "อัตราการหลบหลีก: 85",
+        "โล่พลังงาน: 26"
+      ],
+      "className": "ถุงมือ",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt02.webp",
+      "sha256": "07f68b66a07fd79171a6f73862b961f9aeff89a8ff50ec1e6958dd22b4ec98b0",
+      "url": "https://poe2db.tw/th/Elegant_Wraps"
+    }
+  },
+  "reviewedPool": "war-wraps",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/gloves/war-wraps/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/war-wraps/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "acac37bfaeeb182634f8888f15c9bd6626fc20d7b8e84b0439ed8958d6428144",
+  "verifiedOrdinaryRows": 180,
+  "matchedTags": [
+    "dex_int_armour",
+    "gloves",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, gloves",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Gloves"
+  }
+}

@@ -1,0 +1,283 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex1",
+        "Tags": "dex_armour, dex_shield, ezomyte_basetype, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Leather Buckler",
+      "requirements": "",
+      "properties": [
+        "Block chance: 20%",
+        "Evasion Rating: 10"
+      ],
+      "className": "Bucklers",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler01.webp",
+      "sha256": "7cdd0368c2e540904943fd287f4338b13796639e31343569c5814419112b9df5",
+      "url": "https://poe2db.tw/us/Leather_Buckler",
+      "fixedTraits": [
+        "Grants Skill: Parry"
+      ]
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex1",
+        "Tags": "dex_armour, dex_shield, ezomyte_basetype, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "가죽 버클러",
+      "requirements": "",
+      "properties": [
+        "막기 확률: 20%",
+        "회피: 10"
+      ],
+      "className": "버클러",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler01.webp",
+      "sha256": "d1114937a6ade9ef7c1647a7e34194a1e1ab27fa4ad5faec708fc0e9cf164be3",
+      "url": "https://poe2db.tw/kr/Leather_Buckler",
+      "fixedTraits": [
+        "스킬 부여: 흘려보내기"
+      ]
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex1",
+        "Tags": "dex_armour, dex_shield, ezomyte_basetype, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "皮制轻盾",
+      "requirements": "",
+      "properties": [
+        "格挡几率: 20%",
+        "闪避值: 10"
+      ],
+      "className": "轻盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler01.webp",
+      "sha256": "14ce17ff949354b6403a9db2d869c0368b99dacdb108f963afc30dbaad8a9773",
+      "url": "https://poe2db.tw/cn/Leather_Buckler",
+      "fixedTraits": [
+        "获得技能: 招架"
+      ]
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex1",
+        "Tags": "dex_armour, dex_shield, ezomyte_basetype, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "皮革輕盾",
+      "requirements": "",
+      "properties": [
+        "格擋機率: 20%",
+        "閃避值: 10"
+      ],
+      "className": "輕盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler01.webp",
+      "sha256": "6f1c30d8513b39bcdf8c68662f377cf030430a6f239a5f98dec15e50d608637a",
+      "url": "https://poe2db.tw/tw/Leather_Buckler",
+      "fixedTraits": [
+        "賦予技能: 招架"
+      ]
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex1",
+        "Tags": "dex_armour, dex_shield, ezomyte_basetype, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "革のバックラー",
+      "requirements": "",
+      "properties": [
+        "ブロック率: 20%",
+        "回避力: 10"
+      ],
+      "className": "バックラー",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler01.webp",
+      "sha256": "4d9625a8ee8a6c540d5290e16c8723984e0cbf88629f4bcfeeeaf3232c9f7545",
+      "url": "https://poe2db.tw/jp/Leather_Buckler",
+      "fixedTraits": [
+        "スキルを付与: パリィ"
+      ]
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex1",
+        "Tags": "dex_armour, dex_shield, ezomyte_basetype, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Broquel de cuero",
+      "requirements": "",
+      "properties": [
+        "Probabilidad de bloqueo: 20%",
+        "Evasión: 10"
+      ],
+      "className": "Broqueles",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler01.webp",
+      "sha256": "9ecda9e5b918152a2a3206869d1fe87b126cdbddf0461d6fe706fc0ecfb06da5",
+      "url": "https://poe2db.tw/sp/Leather_Buckler",
+      "fixedTraits": [
+        "Otorga la habilidad: Parada"
+      ]
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex1",
+        "Tags": "dex_armour, dex_shield, ezomyte_basetype, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Кожаный баклер",
+      "requirements": "",
+      "properties": [
+        "Шанс блока: 20%",
+        "Уклонение: 10"
+      ],
+      "className": "Баклеры",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler01.webp",
+      "sha256": "310ee4fcd6e797cbe7906c8cb2136d9449ea14cb49223153074c2e707899a49d",
+      "url": "https://poe2db.tw/ru/Leather_Buckler",
+      "fixedTraits": [
+        "Дарует умение: Парирование"
+      ]
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex1",
+        "Tags": "dex_armour, dex_shield, ezomyte_basetype, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Leather Buckler",
+      "requirements": "",
+      "properties": [
+        "โอกาสบล็อค: 20%",
+        "อัตราการหลบหลีก: 10"
+      ],
+      "className": "บัคเลอร์",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler01.webp",
+      "sha256": "bda258cb033d6b8a27b0ba06f38be8e37433637e8146f00c7bea34f2f5715c15",
+      "url": "https://poe2db.tw/th/Leather_Buckler",
+      "fixedTraits": [
+        "ให้สกิล: {แพรี่}"
+      ]
+    }
+  },
+  "reviewedPool": "desert-buckler",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/bucklers/desert-buckler/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/desert-buckler/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "c07f4f3a80dac6b98aa78a33dc47da093157d607e54bfa1069148e07b42b2d0b",
+  "verifiedOrdinaryRows": 118,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Bucklers",
+    "sha256": "ef8512fc5053e61335b61d09f2964bf161bd681371c426d76d862347f6602227",
+    "normalRows": 118,
+    "allModifierRows": 357,
+    "irrelevantBaseTags": [
+      "ezomyte_basetype",
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "dex_armour",
+    "dex_shield",
+    "ezomyte_basetype",
+    "buckler",
+    "shield",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, buckler, shield",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Offhand"
+  }
+}

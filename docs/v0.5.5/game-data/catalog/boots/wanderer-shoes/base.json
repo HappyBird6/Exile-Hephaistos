@@ -1,0 +1,30 @@
+{
+  "id": "Metadata/Items/Armours/Boots/FourBootsDexInt1Endgame",
+  "sourceRef": "src3196",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "wanderer-shoes",
+    "slug": "Wanderer_Shoes",
+    "archetype": "dex_int",
+    "family": "boots",
+    "sourceSha256": "e8652ea408b314f609d9c607285b910d7739e64f0f3949eaf3715c120187e517",
+    "sourceTags": [
+      "dex_int_armour",
+      "boots",
+      "armour"
+    ],
+    "requiredLevel": 65,
+    "strength": 0,
+    "intelligence": 47,
+    "maximumQuality": 20,
+    "dexterity": 47,
+    "order": 373,
+    "armour": 0,
+    "evasion": 122,
+    "energyShield": 37
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex5",
+  "sourceRef": "src3271",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "burnished-gauntlets",
+    "slug": "Burnished_Gauntlets",
+    "archetype": "str_dex",
+    "family": "gloves",
+    "sourceSha256": "5423d98e4734ee44aeb5f20b7624a7f475a383a5cb58df49efdb8bf711f2e070",
+    "sourceTags": [
+      "str_dex_armour",
+      "gloves",
+      "armour"
+    ],
+    "requiredLevel": 52,
+    "strength": 36,
+    "intelligence": 0,
+    "maximumQuality": 20,
+    "dexterity": 36,
+    "order": 448,
+    "armour": 73,
+    "evasion": 66,
+    "energyShield": 0
+  }
+}

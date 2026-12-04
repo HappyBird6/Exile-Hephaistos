@@ -1,0 +1,40 @@
+{
+  "id": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman2Endgame",
+  "sourceRef": "src3470",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "spiny-talisman",
+    "slug": "Spiny_Talisman",
+    "family": "talismans",
+    "sourceSha256": "e4b85d9d629191004c3eedadd3b3dd6d703b50cbc6fa188ef4187e5e78a5d574",
+    "sourceTags": [
+      "ezomyte_basetype",
+      "talisman",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "strength": 86,
+    "dexterity": 0,
+    "intelligence": 65,
+    "requiredLevel": 67,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "implicitLocalities": [],
+    "ordinarySocketMaximum": 2,
+    "classId": 110,
+    "order": 647,
+    "armour": 0,
+    "physicalDamage": "60-99",
+    "criticalHitChance": 11,
+    "attacksPerSecond": 1.25,
+    "weaponRange": 1.2
+  }
+}

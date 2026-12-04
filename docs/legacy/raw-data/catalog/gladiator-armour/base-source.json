@@ -1,0 +1,230 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex10",
+        "Tags": "str_dex_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Gladiator Armour",
+      "requirements": "Requires:  Level 58, 51 Str, 51 Dex",
+      "properties": [
+        "Armour: 245",
+        "Evasion Rating: 223",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "Body Armours",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex01.webp",
+      "sha256": "9577dc292c5130e65c23ff0f724d07597fd2648f1d57f0572e131fddaffb7395",
+      "url": "https://poe2db.tw/us/Gladiator_Armour"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex10",
+        "Tags": "str_dex_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "검투사 방어구",
+      "requirements": "요구 사항:  레벨 58, 51 힘, 51 민첩",
+      "properties": [
+        "방어도: 245",
+        "회피: 223",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "갑옷",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex01.webp",
+      "sha256": "84c2229f643ec4f85050f40364142b8872c77c4210e05eb31616730adf18cbab",
+      "url": "https://poe2db.tw/kr/Gladiator_Armour"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex10",
+        "Tags": "str_dex_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "角斗士护甲",
+      "requirements": "需求：  等级 58, 51 力量, 51 敏捷",
+      "properties": [
+        "护甲: 245",
+        "闪避值: 223",
+        "基础移动速度: -0.04"
+      ],
+      "className": "护甲",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex01.webp",
+      "sha256": "b7195d42e6c9967e45501695867315267e002de107f5b76fbbd8edaadcab578e",
+      "url": "https://poe2db.tw/cn/Gladiator_Armour"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex10",
+        "Tags": "str_dex_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "衛士護甲",
+      "requirements": "需求:  等級 58, 51 力量, 51 敏捷",
+      "properties": [
+        "護甲值: 245",
+        "閃避值: 223",
+        "基礎移動速度: -0.04"
+      ],
+      "className": "胸甲",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex01.webp",
+      "sha256": "bad8df30cdf7c3422cc189372f3e0c426ca8686bdf0bbe0fbafdfdba5e4fa8ff",
+      "url": "https://poe2db.tw/tw/Gladiator_Armour"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex10",
+        "Tags": "str_dex_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "剣闘士の鎧",
+      "requirements": "装備条件： レベル 58, 51 筋力, 51 器用さ",
+      "properties": [
+        "アーマー: 245",
+        "回避力: 223",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "鎧",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex01.webp",
+      "sha256": "02736a58c85f9d37952208aacfffc56ef5a43fee6a2ec03593e452eae436ef9a",
+      "url": "https://poe2db.tw/jp/Gladiator_Armour"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex10",
+        "Tags": "str_dex_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Armadura de gladiador",
+      "requirements": "Requiere:  Nivel 58, 51 Fue, 51 Des",
+      "properties": [
+        "Armadura: 245",
+        "Evasión: 223",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "Armaduras corporales",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex01.webp",
+      "sha256": "bced9df2b26c3f311b5af0d9614a5f463ef60f0e2e24508d72740e52a9281f7a",
+      "url": "https://poe2db.tw/sp/Gladiator_Armour"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex10",
+        "Tags": "str_dex_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Броня гладиатора",
+      "requirements": "Требуется:  Уровень 58, 51 Сила, 51 Ловк.",
+      "properties": [
+        "Броня: 245",
+        "Уклонение: 223",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "Нательные доспехи",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex01.webp",
+      "sha256": "a872e775b0a79bf6cc8c69fed833d7ab272baae8142344a97ebdc6648134f8ee",
+      "url": "https://poe2db.tw/ru/Gladiator_Armour"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex10",
+        "Tags": "str_dex_armour, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Gladiator Armour",
+      "requirements": "ต้องการ:  เลเวล 58, 51 Str, 51 Dex",
+      "properties": [
+        "ค่าเกราะ: 245",
+        "อัตราการหลบหลีก: 223",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "เสื้อเกราะ",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex01.webp",
+      "sha256": "07234cfbb816d33a65bab6157853ec0c2c32e9de6b22bfcca388de0c05a86aa3",
+      "url": "https://poe2db.tw/th/Gladiator_Armour"
+    }
+  },
+  "reviewedPool": "death-mail",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/body-armours/death-mail/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/death-mail/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "c5d072f169682a74b66e4b04c1bd58e6059ef9652dd8964f022f540114a2c2b6",
+  "verifiedOrdinaryRows": 155,
+  "matchedTags": [
+    "str_dex_armour",
+    "body_armour",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, body_armour",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100",
+    "Mods.inventory_type": "BodyArmour"
+  }
+}

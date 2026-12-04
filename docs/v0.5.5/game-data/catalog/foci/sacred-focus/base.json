@@ -1,0 +1,36 @@
+{
+  "id": "Metadata/Items/Armours/Focii/FourFocus8Endgame",
+  "sourceRef": "src3247",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "sacred-focus",
+    "slug": "Sacred_Focus",
+    "family": "foci",
+    "sourceSha256": "0212f494014db3acb650b861e9fc518a71b12beec8064bb7fccfb6d1fce5e73d",
+    "sourceTags": [
+      "int_armour",
+      "focus",
+      "armour"
+    ],
+    "strength": 0,
+    "dexterity": 0,
+    "intelligence": 107,
+    "requiredLevel": 75,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "ordinarySocketMaximum": 1,
+    "classId": 81,
+    "grantedSkill": null,
+    "order": 424,
+    "armour": 0,
+    "evasion": 0,
+    "energyShield": 81
+  }
+}

@@ -1,0 +1,298 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt4",
+        "Tags": "str_int_armour, str_int_shield, maraketh_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Jingling Crest Shield",
+      "requirements": "Requires:  Level 28, 23 Str, 23 Int",
+      "properties": [
+        "Block chance: 25%",
+        "Armour: 53",
+        "Energy Shield: 17",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Shields",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest04.webp",
+      "sha256": "7a182fb2a8ceb25c7dffad045072790ddcb03c90e362f7412a3c6fc602e4189b",
+      "url": "https://poe2db.tw/us/Jingling_Crest_Shield",
+      "fixedTraits": [
+        "Grants Skill: Raise Shield"
+      ]
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt4",
+        "Tags": "str_int_armour, str_int_shield, maraketh_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "방울 문양 방패",
+      "requirements": "요구 사항:  레벨 28, 23 힘, 23 지능",
+      "properties": [
+        "막기 확률: 25%",
+        "방어도: 53",
+        "에너지 보호막: 17",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "방패",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest04.webp",
+      "sha256": "bd9caff779ce872fa6934c79f5cc037e3e93ab4ee8866147941ab540841d1871",
+      "url": "https://poe2db.tw/kr/Jingling_Crest_Shield",
+      "fixedTraits": [
+        "스킬 부여: 방패 들기"
+      ]
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt4",
+        "Tags": "str_int_armour, str_int_shield, maraketh_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "铃鸣纹章盾",
+      "requirements": "需求：  等级 28, 23 力量, 23 智慧",
+      "properties": [
+        "格挡几率: 25%",
+        "护甲: 53",
+        "能量护盾: 17",
+        "基础移动速度: -0.015"
+      ],
+      "className": "盾牌",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest04.webp",
+      "sha256": "67de24aa34d4d03fa36eed697db500ee739cb8cbe137c946257392fce2a16d3c",
+      "url": "https://poe2db.tw/cn/Jingling_Crest_Shield",
+      "fixedTraits": [
+        "获得技能: 架盾"
+      ]
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt4",
+        "Tags": "str_int_armour, str_int_shield, maraketh_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "響聲紋章盾",
+      "requirements": "需求:  等級 28, 23 力量, 23 智慧",
+      "properties": [
+        "格擋機率: 25%",
+        "護甲值: 53",
+        "能量護盾: 17",
+        "基礎移動速度: -0.015"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest04.webp",
+      "sha256": "b579c796ee87cc953ddd88fa0b4ed0af996bf59e6691351a71fb1930922e7e1f",
+      "url": "https://poe2db.tw/tw/Jingling_Crest_Shield",
+      "fixedTraits": [
+        "賦予技能: 展開護盾"
+      ]
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt4",
+        "Tags": "str_int_armour, str_int_shield, maraketh_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "鈴音のクレストシールド",
+      "requirements": "装備条件： レベル 28, 23 筋力, 23 知性",
+      "properties": [
+        "ブロック率: 25%",
+        "アーマー: 53",
+        "エナジーシールド: 17",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest04.webp",
+      "sha256": "d4a94b6ebe64b706a56e5ee024196a95d519d2cc863cea737c7685673f9fefe5",
+      "url": "https://poe2db.tw/jp/Jingling_Crest_Shield",
+      "fixedTraits": [
+        "スキルを付与: レイズシールド"
+      ]
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt4",
+        "Tags": "str_int_armour, str_int_shield, maraketh_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Escudo heráldico tintineante",
+      "requirements": "Requiere:  Nivel 28, 23 Fue, 23 Int",
+      "properties": [
+        "Probabilidad de bloqueo: 25%",
+        "Armadura: 53",
+        "Escudo de energía: 17",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Escudos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest04.webp",
+      "sha256": "0d342043aee938f7c54777386adb51c572c9eecf5ef4fb3f805edeae5cbab791",
+      "url": "https://poe2db.tw/sp/Jingling_Crest_Shield",
+      "fixedTraits": [
+        "Otorga la habilidad: Levantar escudo"
+      ]
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt4",
+        "Tags": "str_int_armour, str_int_shield, maraketh_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Звенящий гербовый щит",
+      "requirements": "Требуется:  Уровень 28, 23 Сила, 23 Инт.",
+      "properties": [
+        "Шанс блока: 25%",
+        "Броня: 53",
+        "Энергетический щит: 17",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Щиты",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest04.webp",
+      "sha256": "b595f40e9719f9eed6fdf42dba2ae68efe99604d43733b0ee2965f8725b5b6d4",
+      "url": "https://poe2db.tw/ru/Jingling_Crest_Shield",
+      "fixedTraits": [
+        "Дарует умение: Поднять щит"
+      ]
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt4",
+        "Tags": "str_int_armour, str_int_shield, maraketh_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Jingling Crest Shield",
+      "requirements": "ต้องการ:  เลเวล 28, 23 Str, 23 Int",
+      "properties": [
+        "โอกาสบล็อค: 25%",
+        "ค่าเกราะ: 53",
+        "โล่พลังงาน: 17",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "โล่",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest04.webp",
+      "sha256": "58cc765eee71d8a3cf9cde83bf14a799b704175619d805dd1d5714d267de66b5",
+      "url": "https://poe2db.tw/th/Jingling_Crest_Shield",
+      "fixedTraits": [
+        "ให้สกิล: {ยกโล่}"
+      ]
+    }
+  },
+  "reviewedPool": "blacksteel-crest-shield",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/shields/blacksteel-crest-shield/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/blacksteel-crest-shield/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "3ad50522a85abd2f032eec46d922f98c82af67bccfe9d6df4ae64c9b5da9c5c5",
+  "verifiedOrdinaryRows": 132,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Shields_str_int",
+    "sha256": "06ea3aac17da2d99a1651556b802936b977a517050b15bf000da7fc3284a0c3f",
+    "normalRows": 132,
+    "allModifierRows": 386,
+    "irrelevantBaseTags": [
+      "karui_basetype",
+      "maraketh_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_int_armour",
+    "str_int_shield",
+    "maraketh_basetype",
+    "shield",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, shield",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Offhand"
+  }
+}

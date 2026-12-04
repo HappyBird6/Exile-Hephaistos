@@ -1,0 +1,37 @@
+{
+  "id": "Metadata/Items/Armours/Focii/FourFocus5",
+  "sourceRef": "src3232",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "tonal-focus",
+    "slug": "Tonal_Focus",
+    "family": "foci",
+    "sourceSha256": "b58d855588f83fcdcb4200cf353a7e4da83d5c1aff66053efe299c1f1a24d845",
+    "sourceTags": [
+      "int_armour",
+      "maraketh_basetype",
+      "focus",
+      "armour"
+    ],
+    "strength": 0,
+    "dexterity": 0,
+    "intelligence": 33,
+    "requiredLevel": 22,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "ordinarySocketMaximum": 1,
+    "classId": 81,
+    "grantedSkill": null,
+    "order": 409,
+    "armour": 0,
+    "evasion": 0,
+    "energyShield": 26
+  }
+}

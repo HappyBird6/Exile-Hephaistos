@@ -1,0 +1,40 @@
+{
+  "id": "Metadata/Items/Armours/Shields/FourShieldDex6",
+  "sourceRef": "src3209",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "spiked-buckler",
+    "slug": "Spiked_Buckler",
+    "family": "bucklers",
+    "sourceSha256": "31068530b02767866001869fd7977ef52c95cfed51fb014e6f56704034e65786",
+    "sourceTags": [
+      "dex_armour",
+      "dex_shield",
+      "maraketh_basetype",
+      "buckler",
+      "shield",
+      "armour"
+    ],
+    "strength": 0,
+    "dexterity": 38,
+    "intelligence": 0,
+    "requiredLevel": 26,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "ordinarySocketMaximum": 1,
+    "classId": 94,
+    "grantedSkill": "Parry",
+    "order": 386,
+    "armour": 0,
+    "evasion": 64,
+    "energyShield": 0,
+    "blockChance": 20
+  }
+}

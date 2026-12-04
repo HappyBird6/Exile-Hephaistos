@@ -1,0 +1,31 @@
+{
+  "id": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex5Cruel",
+  "sourceRef": "src3030",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "trailblazer-armour",
+    "slug": "Trailblazer_Armour",
+    "archetype": "str_dex",
+    "family": "body",
+    "sourceSha256": "2f7a6634cb02cbec5a64a8d6338fc2548e365cbc7126c451a8b5bb7e51756f5f",
+    "sourceTags": [
+      "str_dex_armour",
+      "body_armour",
+      "armour"
+    ],
+    "requiredLevel": 59,
+    "strength": 52,
+    "intelligence": 0,
+    "maximumQuality": 20,
+    "dexterity": 52,
+    "order": 207,
+    "armour": 249,
+    "evasion": 226,
+    "energyShield": 0,
+    "baseMovementSpeed": -0.04
+  }
+}

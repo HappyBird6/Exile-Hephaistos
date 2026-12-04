@@ -1,0 +1,12 @@
+{
+  "metadata": {
+    "snapshotId": "poe2db-heavy-greathammer-20261204-2b22bffff560be81",
+    "retrievedAt": "2026-10-05T07:00:15.898Z",
+    "sourceRef": "src2248",
+    "weightPolicy": "POE2DB_AS_PUBLISHED",
+    "rawSha256": "c7e52c38d3b4d452e5036c7cfab1f2b907f1edf260e973377475cb4c94b63292",
+    "detailsSha256": "9702d26e56e579e053e4be8775df7d8a3d4f2de7c0b1bdd6eff1e25a7ff3b3e2"
+  },
+  "modifierPool": "default",
+  "implicitModifiers": []
+}

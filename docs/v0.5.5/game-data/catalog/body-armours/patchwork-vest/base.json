@@ -1,0 +1,31 @@
+{
+  "id": "Metadata/Items/Armours/BodyArmours/FourBodyDex2Cruel",
+  "sourceRef": "src3014",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "patchwork-vest",
+    "slug": "Patchwork_Vest",
+    "archetype": "dex",
+    "family": "body",
+    "sourceSha256": "59e3abf8bcf66cda8fbbedc7b2b6e8a2c5bdb6c83a8661f2e68052a61d5dcda9",
+    "sourceTags": [
+      "dex_armour",
+      "body_armour",
+      "armour"
+    ],
+    "requiredLevel": 45,
+    "strength": 0,
+    "intelligence": 0,
+    "maximumQuality": 20,
+    "dexterity": 72,
+    "order": 191,
+    "armour": 0,
+    "evasion": 320,
+    "energyShield": 0,
+    "baseMovementSpeed": -0.03
+  }
+}

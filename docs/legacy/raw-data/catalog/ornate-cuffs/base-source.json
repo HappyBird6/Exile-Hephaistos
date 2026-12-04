@@ -1,0 +1,247 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrInt3Cruel",
+        "Tags": "str_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Ornate Cuffs",
+      "requirements": "Requires:  Level 59, 41 Str, 41 Int",
+      "properties": [
+        "Armour: 82",
+        "Energy Shield: 23"
+      ],
+      "className": "Gloves",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr03.webp",
+      "sha256": "38a6c5ac94b4af3dcbbb6651c05844e6ce483fca302c9dc9273ee66424f52f05",
+      "url": "https://poe2db.tw/us/Ornate_Cuffs"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrInt3Cruel",
+        "Tags": "str_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "화려한 수갑",
+      "requirements": "요구 사항:  레벨 59, 41 힘, 41 지능",
+      "properties": [
+        "방어도: 82",
+        "에너지 보호막: 23"
+      ],
+      "className": "장갑",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr03.webp",
+      "sha256": "7475d9c4aef765ad433e15699a3a99602d27aa435ef455c752a13e03e063071f",
+      "url": "https://poe2db.tw/kr/Ornate_Cuffs"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrInt3Cruel",
+        "Tags": "str_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "华丽袖带",
+      "requirements": "需求：  等级 59, 41 力量, 41 智慧",
+      "properties": [
+        "护甲: 82",
+        "能量护盾: 23"
+      ],
+      "className": "手套",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr03.webp",
+      "sha256": "73919c070020006f9da43e00c5202ad4fe8083a0779cf88bcc958445686583d6",
+      "url": "https://poe2db.tw/cn/Ornate_Cuffs"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrInt3Cruel",
+        "Tags": "str_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "華麗腕帶",
+      "requirements": "需求:  等級 59, 41 力量, 41 智慧",
+      "properties": [
+        "護甲值: 82",
+        "能量護盾: 23"
+      ],
+      "className": "手套",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr03.webp",
+      "sha256": "409fb8c035d315dd9efd9f9edd06f1bec15924089794dd9c20dfa34c0ab35317",
+      "url": "https://poe2db.tw/tw/Ornate_Cuffs"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrInt3Cruel",
+        "Tags": "str_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "華美なカフス",
+      "requirements": "装備条件： レベル 59, 41 筋力, 41 知性",
+      "properties": [
+        "アーマー: 82",
+        "エナジーシールド: 23"
+      ],
+      "className": "手袋",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr03.webp",
+      "sha256": "e72c4fa67abb8dcdf4d200321d6b0a60242cde482bffc5e52ddd84cf1f8e99ab",
+      "url": "https://poe2db.tw/jp/Ornate_Cuffs"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrInt3Cruel",
+        "Tags": "str_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Brazaletes ornamentados",
+      "requirements": "Requiere:  Nivel 59, 41 Fue, 41 Int",
+      "properties": [
+        "Armadura: 82",
+        "Escudo de energía: 23"
+      ],
+      "className": "Guantes",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr03.webp",
+      "sha256": "5b65e410a1d286f2e9afd4ec19be9ff0a4fcb3484554ca9d25ffb6465f458fba",
+      "url": "https://poe2db.tw/sp/Ornate_Cuffs"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrInt3Cruel",
+        "Tags": "str_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Изысканные манжеты",
+      "requirements": "Требуется:  Уровень 59, 41 Сила, 41 Инт.",
+      "properties": [
+        "Броня: 82",
+        "Энергетический щит: 23"
+      ],
+      "className": "Перчатки",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr03.webp",
+      "sha256": "f7f07c7083f033df2f399296675b4d519ba46cf6570feaf1f7b430f0d4533800",
+      "url": "https://poe2db.tw/ru/Ornate_Cuffs"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrInt3Cruel",
+        "Tags": "str_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Ornate Cuffs",
+      "requirements": "ต้องการ:  เลเวล 59, 41 Str, 41 Int",
+      "properties": [
+        "ค่าเกราะ: 82",
+        "โล่พลังงาน: 23"
+      ],
+      "className": "ถุงมือ",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr03.webp",
+      "sha256": "2bbd3744f16cba8b300e51855f5f7d4f062bff8489f726bd9b4147a65a068034",
+      "url": "https://poe2db.tw/th/Ornate_Cuffs"
+    }
+  },
+  "reviewedPool": "adherent",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/gloves/adherent-cuffs/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/adherent-cuffs/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "e110bf2602b83c23d5e298f9e9668aedb8cdcf1bbf40d05f414443789826c9bc",
+  "verifiedOrdinaryRows": 188,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Gloves_str_int",
+    "sha256": "2803760993327adc36608b91bac71316e7381c309aed648e2e6d2faec88dcd39",
+    "normalRows": 188,
+    "allModifierRows": 544,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_int_armour",
+    "gloves",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, gloves",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Gloves"
+  }
+}

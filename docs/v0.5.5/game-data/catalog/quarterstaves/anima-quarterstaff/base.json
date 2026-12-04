@@ -1,0 +1,39 @@
+{
+  "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff11",
+  "sourceRef": "src3400",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "anima-quarterstaff",
+    "slug": "Anima_Quarterstaff",
+    "family": "quarterstaves",
+    "sourceSha256": "297035b7587a08fcc6b30c06f5a2ea1957d0c1dcdd80a7005331122bb28a0708",
+    "sourceTags": [
+      "warstaff",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "strength": 0,
+    "dexterity": 72,
+    "intelligence": 29,
+    "requiredLevel": 52,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "implicitLocalities": [],
+    "ordinarySocketMaximum": 2,
+    "classId": 58,
+    "order": 577,
+    "armour": 0,
+    "physicalDamage": "47-79",
+    "criticalHitChance": 10,
+    "attacksPerSecond": 1.4,
+    "weaponRange": 1.4
+  }
+}

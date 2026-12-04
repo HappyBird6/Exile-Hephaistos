@@ -1,0 +1,247 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrDex2Cruel",
+        "Tags": "str_dex_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Goldwork Sabatons",
+      "requirements": "Requires:  Level 51, 38 Str, 38 Dex",
+      "properties": [
+        "Armour: 107",
+        "Evasion Rating: 97"
+      ],
+      "className": "Boots",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex02.webp",
+      "sha256": "d3960fe835f5716ea50c1639cb2ac60f673e0f98b04b09a16802c5b6686a9c91",
+      "url": "https://poe2db.tw/us/Goldwork_Sabatons"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrDex2Cruel",
+        "Tags": "str_dex_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "금가공 발 덮개",
+      "requirements": "요구 사항:  레벨 51, 38 힘, 38 민첩",
+      "properties": [
+        "방어도: 107",
+        "회피: 97"
+      ],
+      "className": "장화",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex02.webp",
+      "sha256": "12fee929ead4ea8125ff19cd9312fbc97dab110c4ccd6487c9f92a565391eec2",
+      "url": "https://poe2db.tw/kr/Goldwork_Sabatons"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrDex2Cruel",
+        "Tags": "str_dex_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "金工战靴",
+      "requirements": "需求：  等级 51, 38 力量, 38 敏捷",
+      "properties": [
+        "护甲: 107",
+        "闪避值: 97"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex02.webp",
+      "sha256": "3d777d3feb96938a8f09b3daae6fa64e8ede1fc37a25726c7c39c2b0033eb54d",
+      "url": "https://poe2db.tw/cn/Goldwork_Sabatons"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrDex2Cruel",
+        "Tags": "str_dex_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "金刺繡鎧靴",
+      "requirements": "需求:  等級 51, 38 力量, 38 敏捷",
+      "properties": [
+        "護甲值: 107",
+        "閃避值: 97"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex02.webp",
+      "sha256": "ec327c56cec5889b0cf0754b029158906503d5e0d6b0ac4b735a2c87e57ed2dc",
+      "url": "https://poe2db.tw/tw/Goldwork_Sabatons"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrDex2Cruel",
+        "Tags": "str_dex_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "金細工のサバトン",
+      "requirements": "装備条件： レベル 51, 38 筋力, 38 器用さ",
+      "properties": [
+        "アーマー: 107",
+        "回避力: 97"
+      ],
+      "className": "靴",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex02.webp",
+      "sha256": "66ce7a95f856b48a669973923bce3d2753f9507de2af6e92dc9c6200bb28c34b",
+      "url": "https://poe2db.tw/jp/Goldwork_Sabatons"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrDex2Cruel",
+        "Tags": "str_dex_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Escarpes de orfebrería",
+      "requirements": "Requiere:  Nivel 51, 38 Fue, 38 Des",
+      "properties": [
+        "Armadura: 107",
+        "Evasión: 97"
+      ],
+      "className": "Botas",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex02.webp",
+      "sha256": "36668f87dfe637044846e473b534da30ec56074a33b326325c9b4f51c43e3fd4",
+      "url": "https://poe2db.tw/sp/Goldwork_Sabatons"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrDex2Cruel",
+        "Tags": "str_dex_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Золочёные сабатоны",
+      "requirements": "Требуется:  Уровень 51, 38 Сила, 38 Ловк.",
+      "properties": [
+        "Броня: 107",
+        "Уклонение: 97"
+      ],
+      "className": "Сапоги",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex02.webp",
+      "sha256": "18d85ed9afaaeb5162691b86982a56aa30c603ab8068f100790c4a2f65960fe2",
+      "url": "https://poe2db.tw/ru/Goldwork_Sabatons"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrDex2Cruel",
+        "Tags": "str_dex_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Goldwork Sabatons",
+      "requirements": "ต้องการ:  เลเวล 51, 38 Str, 38 Dex",
+      "properties": [
+        "ค่าเกราะ: 107",
+        "อัตราการหลบหลีก: 97"
+      ],
+      "className": "รองเท้า",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex02.webp",
+      "sha256": "747fe14512facf94aab0fbb56daa0ee751fd63b4292dfad49e34d69b955c88cd",
+      "url": "https://poe2db.tw/th/Goldwork_Sabatons"
+    }
+  },
+  "reviewedPool": "blacksteel-boots",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/boots/blacksteel-sabatons/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/blacksteel-sabatons/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "31fcd3e59846ed45a93910401c65970cfc4cf3374808cdd849d0a44a5fe038d2",
+  "verifiedOrdinaryRows": 139,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Boots_str_dex",
+    "sha256": "262cd6e5dd1924670c257286fa7dea5126f27898b4fe6ceac718089cb2c56bad",
+    "normalRows": 139,
+    "allModifierRows": 450,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_dex_armour",
+    "boots",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, boots",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Boots"
+  }
+}

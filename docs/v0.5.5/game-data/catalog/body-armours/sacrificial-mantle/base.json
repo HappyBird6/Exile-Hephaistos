@@ -1,0 +1,32 @@
+{
+  "id": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt6",
+  "sourceRef": "src3120",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "sacrificial-mantle",
+    "slug": "Sacrificial_Mantle",
+    "archetype": "str_int",
+    "family": "body",
+    "sourceSha256": "f47aeb91982dc4dd057e1cf327d82ec073fd044e64f8a69f941628753e93c5c9",
+    "sourceTags": [
+      "str_int_armour",
+      "vaal_basetype",
+      "body_armour",
+      "armour"
+    ],
+    "requiredLevel": 36,
+    "strength": 33,
+    "intelligence": 33,
+    "maximumQuality": 20,
+    "dexterity": 0,
+    "order": 297,
+    "armour": 160,
+    "evasion": 0,
+    "energyShield": 48,
+    "baseMovementSpeed": -0.04
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "Metadata/Items/Armours/Boots/FourBootsStrDex6",
+  "sourceRef": "src3155",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "bold-sabatons",
+    "slug": "Bold_Sabatons",
+    "archetype": "str_dex",
+    "family": "boots",
+    "sourceSha256": "ee22cb1d5757f9ad74072e3d35ff10f120348a9f1b92b019d4ce7020522bffc6",
+    "sourceTags": [
+      "str_dex_armour",
+      "boots",
+      "armour"
+    ],
+    "requiredLevel": 65,
+    "strength": 47,
+    "intelligence": 0,
+    "maximumQuality": 20,
+    "dexterity": 47,
+    "order": 332,
+    "armour": 134,
+    "evasion": 122,
+    "energyShield": 0
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDexInt4Endgame",
+        "Tags": "dex_int_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Secured Wraps",
+      "requirements": "Requires:  Level 80, 55 Dex, 55 Int",
+      "properties": [
+        "Evasion Rating: 94",
+        "Energy Shield: 29"
+      ],
+      "className": "Gloves",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt04.webp",
+      "sha256": "d02b0d64d8c8dbc60e84a5696e2f83cf35c15638cbb93ba96bb7341a3513480f",
+      "url": "https://poe2db.tw/us/Secured_Wraps"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDexInt4Endgame",
+        "Tags": "dex_int_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "고정된 싸개",
+      "requirements": "요구 사항:  레벨 80, 55 민첩, 55 지능",
+      "properties": [
+        "회피: 94",
+        "에너지 보호막: 29"
+      ],
+      "className": "장갑",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt04.webp",
+      "sha256": "9c572abb840d6f1c6f6bb904c5976304305b1858603ccd5c28ea911ae4603f3e",
+      "url": "https://poe2db.tw/kr/Secured_Wraps"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDexInt4Endgame",
+        "Tags": "dex_int_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "坚固裹手",
+      "requirements": "需求：  等级 80, 55 敏捷, 55 智慧",
+      "properties": [
+        "闪避值: 94",
+        "能量护盾: 29"
+      ],
+      "className": "手套",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt04.webp",
+      "sha256": "8331c0bf1cd74237f889d0ccadd6a1ee6fd774e4cbf0076c8f8a2f84f4331ddb",
+      "url": "https://poe2db.tw/cn/Secured_Wraps"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDexInt4Endgame",
+        "Tags": "dex_int_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "牢固裹手",
+      "requirements": "需求:  等級 80, 55 敏捷, 55 智慧",
+      "properties": [
+        "閃避值: 94",
+        "能量護盾: 29"
+      ],
+      "className": "手套",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt04.webp",
+      "sha256": "35b1c3932f06d7205e94695d6b75dbc597781a4d02f83238b00925d56dc1bc43",
+      "url": "https://poe2db.tw/tw/Secured_Wraps"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDexInt4Endgame",
+        "Tags": "dex_int_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "固定されたラップ",
+      "requirements": "装備条件： レベル 80, 55 器用さ, 55 知性",
+      "properties": [
+        "回避力: 94",
+        "エナジーシールド: 29"
+      ],
+      "className": "手袋",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt04.webp",
+      "sha256": "0e6cdeab07a5470506230f477d45f434293187d3a84166cd4b5fc25ca793a56b",
+      "url": "https://poe2db.tw/jp/Secured_Wraps"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDexInt4Endgame",
+        "Tags": "dex_int_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Vendajes asegurados",
+      "requirements": "Requiere:  Nivel 80, 55 Des, 55 Int",
+      "properties": [
+        "Evasión: 94",
+        "Escudo de energía: 29"
+      ],
+      "className": "Guantes",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt04.webp",
+      "sha256": "fa83fced6f499a72304aa8c1effde0cd049dab207dd78f0ed18a57e9519e9e84",
+      "url": "https://poe2db.tw/sp/Secured_Wraps"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDexInt4Endgame",
+        "Tags": "dex_int_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Крепкие обмотки",
+      "requirements": "Требуется:  Уровень 80, 55 Ловк., 55 Инт.",
+      "properties": [
+        "Уклонение: 94",
+        "Энергетический щит: 29"
+      ],
+      "className": "Перчатки",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt04.webp",
+      "sha256": "dc6eee632520cb8e02376ce6ea8abaed65b285f466d7ee47cef1d551daa585bc",
+      "url": "https://poe2db.tw/ru/Secured_Wraps"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDexInt4Endgame",
+        "Tags": "dex_int_armour, karui_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Secured Wraps",
+      "requirements": "ต้องการ:  เลเวล 80, 55 Dex, 55 Int",
+      "properties": [
+        "อัตราการหลบหลีก: 94",
+        "โล่พลังงาน: 29"
+      ],
+      "className": "ถุงมือ",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt04.webp",
+      "sha256": "5e958f6d24a761bef0ad9f97b960402d4e62f50c5466d8cf0297972b45bd70bb",
+      "url": "https://poe2db.tw/th/Secured_Wraps"
+    }
+  },
+  "reviewedPool": "war-wraps",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/gloves/war-wraps/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/war-wraps/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "acac37bfaeeb182634f8888f15c9bd6626fc20d7b8e84b0439ed8958d6428144",
+  "verifiedOrdinaryRows": 180,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Gloves_dex_int",
+    "sha256": "ffc9dc0fa91a7083ee54ea1ec384d3f267e545ea8ca32ba3663cab034168a023",
+    "normalRows": 180,
+    "allModifierRows": 538,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "dex_int_armour",
+    "karui_basetype",
+    "gloves",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, gloves",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Gloves"
+  }
+}

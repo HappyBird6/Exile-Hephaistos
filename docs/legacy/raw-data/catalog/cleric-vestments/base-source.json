@@ -1,0 +1,240 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt7",
+        "Tags": "str_int_armour, karui_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Cleric Vestments",
+      "requirements": "Requires:  Level 45, 41 Str, 41 Int",
+      "properties": [
+        "Armour: 195",
+        "Energy Shield: 57",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "Body Armours",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr07.webp",
+      "sha256": "01a5827052e37adac00e7ccee1462879285625d956bd5b96956931be65865513",
+      "url": "https://poe2db.tw/us/Cleric_Vestments"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt7",
+        "Tags": "str_int_armour, karui_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "성직자 법의",
+      "requirements": "요구 사항:  레벨 45, 41 힘, 41 지능",
+      "properties": [
+        "방어도: 195",
+        "에너지 보호막: 57",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "갑옷",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr07.webp",
+      "sha256": "da38d502674c6bbff4c05604259e1856a5fdcc63ce4f807eb9b7c5fba4c5c1c7",
+      "url": "https://poe2db.tw/kr/Cleric_Vestments"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt7",
+        "Tags": "str_int_armour, karui_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "圣徒长衣",
+      "requirements": "需求：  等级 45, 41 力量, 41 智慧",
+      "properties": [
+        "护甲: 195",
+        "能量护盾: 57",
+        "基础移动速度: -0.04"
+      ],
+      "className": "护甲",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr07.webp",
+      "sha256": "4b289556a0cdb00ca934b9769fc8754da5957d05d8cb02cfa539a226ad5da797",
+      "url": "https://poe2db.tw/cn/Cleric_Vestments"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt7",
+        "Tags": "str_int_armour, karui_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "教士法衣",
+      "requirements": "需求:  等級 45, 41 力量, 41 智慧",
+      "properties": [
+        "護甲值: 195",
+        "能量護盾: 57",
+        "基礎移動速度: -0.04"
+      ],
+      "className": "胸甲",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr07.webp",
+      "sha256": "5e9aac79e63d14b753137bd625009abeedc6378e9f6ead08f91990bdfc02aba0",
+      "url": "https://poe2db.tw/tw/Cleric_Vestments"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt7",
+        "Tags": "str_int_armour, karui_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "聖職者の祭服",
+      "requirements": "装備条件： レベル 45, 41 筋力, 41 知性",
+      "properties": [
+        "アーマー: 195",
+        "エナジーシールド: 57",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "鎧",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr07.webp",
+      "sha256": "223f4bb5bc834c17a35594ea6373c2aa9bf88de48691cde556e81f5aa7b37b5c",
+      "url": "https://poe2db.tw/jp/Cleric_Vestments"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt7",
+        "Tags": "str_int_armour, karui_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Vestimenta de clérigo",
+      "requirements": "Requiere:  Nivel 45, 41 Fue, 41 Int",
+      "properties": [
+        "Armadura: 195",
+        "Escudo de energía: 57",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "Armaduras corporales",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr07.webp",
+      "sha256": "63e5e5cc83ff6c5bc4ac9466be68224f39bd93fc779d6fb6c39e94644d400bdf",
+      "url": "https://poe2db.tw/sp/Cleric_Vestments"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt7",
+        "Tags": "str_int_armour, karui_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Одеяние клирика",
+      "requirements": "Требуется:  Уровень 45, 41 Сила, 41 Инт.",
+      "properties": [
+        "Броня: 195",
+        "Энергетический щит: 57",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "Нательные доспехи",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr07.webp",
+      "sha256": "5a4dc7d68a54f18e173e71dfa4a5cb400b2e3f058a37bcd90e42a7f3ded89b60",
+      "url": "https://poe2db.tw/ru/Cleric_Vestments"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt7",
+        "Tags": "str_int_armour, karui_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Cleric Vestments",
+      "requirements": "ต้องการ:  เลเวล 45, 41 Str, 41 Int",
+      "properties": [
+        "ค่าเกราะ: 195",
+        "โล่พลังงาน: 57",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "เสื้อเกราะ",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr07.webp",
+      "sha256": "5901352d8a9648bc2dff3ae5b36152e69cdebdf18dcf571d580ccdd594895597",
+      "url": "https://poe2db.tw/th/Cleric_Vestments"
+    }
+  },
+  "reviewedPool": "wolfskin",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/body-armours/wolfskin-mantle/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/wolfskin-mantle/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "91c032c292a5a288c7ee3c59c6ce460ccc0f044270fe1b036356018166a72d5e",
+  "verifiedOrdinaryRows": 152,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Body_Armours_str_int",
+    "sha256": "4455dbf8cf263b9eb54cad3f7a5efd9f0b90a6d6cbd8327a72cd3fc694b472c7",
+    "normalRows": 152,
+    "allModifierRows": 472,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_int_armour",
+    "karui_basetype",
+    "body_armour",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, body_armour",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100",
+    "Mods.inventory_type": "BodyArmour"
+  }
+}

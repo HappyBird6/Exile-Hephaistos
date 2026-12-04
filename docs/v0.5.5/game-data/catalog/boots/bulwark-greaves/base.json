@@ -1,0 +1,30 @@
+{
+  "id": "Metadata/Items/Armours/Boots/FourBootsStr2Endgame",
+  "sourceRef": "src3183",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "bulwark-greaves",
+    "slug": "Bulwark_Greaves",
+    "archetype": "str",
+    "family": "boots",
+    "sourceSha256": "5b780852018fbe363fd657ca0b678187721fcbdbd2bc60a5202fbbe49bebbb12",
+    "sourceTags": [
+      "str_armour",
+      "boots",
+      "armour"
+    ],
+    "requiredLevel": 65,
+    "strength": 86,
+    "intelligence": 0,
+    "maximumQuality": 20,
+    "dexterity": 0,
+    "order": 360,
+    "armour": 244,
+    "evasion": 0,
+    "energyShield": 0
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrInt1Cruel",
+        "Tags": "str_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Adherent Leggings",
+      "requirements": "Requires:  Level 45, 34 Str, 34 Int",
+      "properties": [
+        "Armour: 96",
+        "Energy Shield: 28"
+      ],
+      "className": "Boots",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr01.webp",
+      "sha256": "6a610a06a9f2ef6da94c3a5a014185d61b17c9d8d19f01ccfb4fa5a82a08d16a",
+      "url": "https://poe2db.tw/us/Adherent_Leggings"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrInt1Cruel",
+        "Tags": "str_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "지지자 레깅스",
+      "requirements": "요구 사항:  레벨 45, 34 힘, 34 지능",
+      "properties": [
+        "방어도: 96",
+        "에너지 보호막: 28"
+      ],
+      "className": "장화",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr01.webp",
+      "sha256": "c08a221d3c1655f61e8d60082b47cc721971f494557ab312c405030b51852d58",
+      "url": "https://poe2db.tw/kr/Adherent_Leggings"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrInt1Cruel",
+        "Tags": "str_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "联排绑腿",
+      "requirements": "需求：  等级 45, 34 力量, 34 智慧",
+      "properties": [
+        "护甲: 96",
+        "能量护盾: 28"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr01.webp",
+      "sha256": "1210d415f648782f18c2031fa9038d3e891f6e32fc2c5e0599cdb30f2849f864",
+      "url": "https://poe2db.tw/cn/Adherent_Leggings"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrInt1Cruel",
+        "Tags": "str_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "信徒護腿",
+      "requirements": "需求:  等級 45, 34 力量, 34 智慧",
+      "properties": [
+        "護甲值: 96",
+        "能量護盾: 28"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr01.webp",
+      "sha256": "9970d9f218d0c0b1d4a0f3771a478c479c6cb6192ddcf0959a72fc290d510afa",
+      "url": "https://poe2db.tw/tw/Adherent_Leggings"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrInt1Cruel",
+        "Tags": "str_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "密着したレギンス",
+      "requirements": "装備条件： レベル 45, 34 筋力, 34 知性",
+      "properties": [
+        "アーマー: 96",
+        "エナジーシールド: 28"
+      ],
+      "className": "靴",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr01.webp",
+      "sha256": "81de218cc90c5c5efe33716fd76f1d7e2f8a05cf5325744d24ad14150e34d885",
+      "url": "https://poe2db.tw/jp/Adherent_Leggings"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrInt1Cruel",
+        "Tags": "str_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Botines adherentes",
+      "requirements": "Requiere:  Nivel 45, 34 Fue, 34 Int",
+      "properties": [
+        "Armadura: 96",
+        "Escudo de energía: 28"
+      ],
+      "className": "Botas",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr01.webp",
+      "sha256": "643cbb0b53e18e12fc3b86ddee5106d8496e09406a2240a548f4627c140438ce",
+      "url": "https://poe2db.tw/sp/Adherent_Leggings"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrInt1Cruel",
+        "Tags": "str_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Сапоги приверженца",
+      "requirements": "Требуется:  Уровень 45, 34 Сила, 34 Инт.",
+      "properties": [
+        "Броня: 96",
+        "Энергетический щит: 28"
+      ],
+      "className": "Сапоги",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr01.webp",
+      "sha256": "a6ca02ae7105a39642ba5b2d3ebd264797829646200ec1fc17b2e9c743d0bbb3",
+      "url": "https://poe2db.tw/ru/Adherent_Leggings"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrInt1Cruel",
+        "Tags": "str_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr01",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Adherent Leggings",
+      "requirements": "ต้องการ:  เลเวล 45, 34 Str, 34 Int",
+      "properties": [
+        "ค่าเกราะ: 96",
+        "โล่พลังงาน: 28"
+      ],
+      "className": "รองเท้า",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr01.webp",
+      "sha256": "3bcbcc04ea3ecbe4626cbc9fa6a758103f8f2de59ab6f5b2670bb56fe1be9722",
+      "url": "https://poe2db.tw/th/Adherent_Leggings"
+    }
+  },
+  "reviewedPool": "faithful",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/boots/faithful-leggings/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/faithful-leggings/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "b27067a47a84428f3705b85fe430747a447bf04e1f283a713c969674be93adb2",
+  "verifiedOrdinaryRows": 135,
+  "matchedTags": [
+    "str_int_armour",
+    "boots",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, boots",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Boots"
+  }
+}

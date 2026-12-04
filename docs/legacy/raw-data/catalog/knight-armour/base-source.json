@@ -1,0 +1,240 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex7",
+        "Tags": "str_dex_armour, karui_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Knight Armour",
+      "requirements": "Requires:  Level 45, 41 Str, 41 Dex",
+      "properties": [
+        "Armour: 195",
+        "Evasion Rating: 176",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "Body Armours",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex07.webp",
+      "sha256": "75f21907fe4a2db9cedd543b641bed6c6b7f97f368041930f6e3b443e2defb79",
+      "url": "https://poe2db.tw/us/Knight_Armour"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex7",
+        "Tags": "str_dex_armour, karui_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "기사 방어구",
+      "requirements": "요구 사항:  레벨 45, 41 힘, 41 민첩",
+      "properties": [
+        "방어도: 195",
+        "회피: 176",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "갑옷",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex07.webp",
+      "sha256": "76ddd70f230420ea01b9d29fd91355707d472873883bb07c046879340ab3e751",
+      "url": "https://poe2db.tw/kr/Knight_Armour"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex7",
+        "Tags": "str_dex_armour, karui_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "骑士护甲",
+      "requirements": "需求：  等级 45, 41 力量, 41 敏捷",
+      "properties": [
+        "护甲: 195",
+        "闪避值: 176",
+        "基础移动速度: -0.04"
+      ],
+      "className": "护甲",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex07.webp",
+      "sha256": "8029a852aafc17ec82151c0fd9058d9159249ebba9c1a4f0740aa9f83359d542",
+      "url": "https://poe2db.tw/cn/Knight_Armour"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex7",
+        "Tags": "str_dex_armour, karui_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "騎士護甲",
+      "requirements": "需求:  等級 45, 41 力量, 41 敏捷",
+      "properties": [
+        "護甲值: 195",
+        "閃避值: 176",
+        "基礎移動速度: -0.04"
+      ],
+      "className": "胸甲",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex07.webp",
+      "sha256": "aca4380c268dc546d56f38c1d7697a623b75fa7ff8a0c49a8f4fe87ed369c26a",
+      "url": "https://poe2db.tw/tw/Knight_Armour"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex7",
+        "Tags": "str_dex_armour, karui_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "騎士の鎧",
+      "requirements": "装備条件： レベル 45, 41 筋力, 41 器用さ",
+      "properties": [
+        "アーマー: 195",
+        "回避力: 176",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "鎧",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex07.webp",
+      "sha256": "4d767f7c6dd91ba276f785dedbf47d8c339da1c6fbcee322f8fdb928a625dd4a",
+      "url": "https://poe2db.tw/jp/Knight_Armour"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex7",
+        "Tags": "str_dex_armour, karui_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Armadura de caballero",
+      "requirements": "Requiere:  Nivel 45, 41 Fue, 41 Des",
+      "properties": [
+        "Armadura: 195",
+        "Evasión: 176",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "Armaduras corporales",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex07.webp",
+      "sha256": "385524ae34c937ac438d869d9a08050f02281710b6112bfca27956b177afc499",
+      "url": "https://poe2db.tw/sp/Knight_Armour"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex7",
+        "Tags": "str_dex_armour, karui_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Рыцарский доспех",
+      "requirements": "Требуется:  Уровень 45, 41 Сила, 41 Ловк.",
+      "properties": [
+        "Броня: 195",
+        "Уклонение: 176",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "Нательные доспехи",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex07.webp",
+      "sha256": "4728f1d90878700eda569864972244563f81bde31b8de8df7a3a3a29eb2ac18b",
+      "url": "https://poe2db.tw/ru/Knight_Armour"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex7",
+        "Tags": "str_dex_armour, karui_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Knight Armour",
+      "requirements": "ต้องการ:  เลเวล 45, 41 Str, 41 Dex",
+      "properties": [
+        "ค่าเกราะ: 195",
+        "อัตราการหลบหลีก: 176",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "เสื้อเกราะ",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStrDex07.webp",
+      "sha256": "d1a8c03c2b8300dcbe71ccf09e4d9c2e209a30c494a8bfb819c5a5c58712cf11",
+      "url": "https://poe2db.tw/th/Knight_Armour"
+    }
+  },
+  "reviewedPool": "death-mail",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/body-armours/death-mail/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/death-mail/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "c5d072f169682a74b66e4b04c1bd58e6059ef9652dd8964f022f540114a2c2b6",
+  "verifiedOrdinaryRows": 155,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Body_Armours_str_dex",
+    "sha256": "05e85cdb0de6874887ecd2028e53050dad2849c61969ccf5534110bd191d4989",
+    "normalRows": 155,
+    "allModifierRows": 476,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_dex_armour",
+    "karui_basetype",
+    "body_armour",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, body_armour",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100",
+    "Mods.inventory_type": "BodyArmour"
+  }
+}

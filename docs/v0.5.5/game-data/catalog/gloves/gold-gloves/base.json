@@ -1,0 +1,29 @@
+{
+  "id": "Metadata/Items/Armours/Gloves/FourGlovesInt5Cruel",
+  "sourceRef": "src3293",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "gold-gloves",
+    "slug": "Gold_Gloves",
+    "archetype": "int",
+    "family": "gloves",
+    "sourceSha256": "19234e91913a9b66462aa1eae0e50e2da81b8861f72458cd071be33b1b698ff7",
+    "sourceTags": [
+      "int_armour",
+      "gloves",
+      "armour"
+    ],
+    "requiredLevel": 59,
+    "strength": 0,
+    "intelligence": 73,
+    "maximumQuality": 20,
+    "order": 470,
+    "armour": 0,
+    "energyShield": 42,
+    "dexterity": 0
+  }
+}

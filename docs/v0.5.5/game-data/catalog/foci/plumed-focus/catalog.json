@@ -1,0 +1,12 @@
+{
+  "metadata": {
+    "snapshotId": "poe2db-plumed-focus-20261204-c2865b6bd4d8faa0",
+    "retrievedAt": "2026-10-05T04:15:51.320Z",
+    "sourceRef": "src2220",
+    "weightPolicy": "POE2DB_AS_PUBLISHED",
+    "rawSha256": "878058b57759d18ac3f8346dcbd7fc7dfa28c78528dfe659286e4b93af24cfa6",
+    "detailsSha256": "042a6200c6f79925668ef8ae57d0787c8effbbeb827e91c881d5e4e519f04a7b"
+  },
+  "modifierPool": "default",
+  "implicitModifiers": []
+}

@@ -1,0 +1,31 @@
+{
+  "id": "Metadata/Items/Armours/BodyArmours/FourBodyDex6Cruel",
+  "sourceRef": "src3017",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "layered-vest",
+    "slug": "Layered_Vest",
+    "archetype": "dex",
+    "family": "body",
+    "sourceSha256": "6652d617f9ba012cac020f51bd94f71b96fc37a3434ff1d578b16f2043a5d63d",
+    "sourceTags": [
+      "dex_armour",
+      "body_armour",
+      "armour"
+    ],
+    "requiredLevel": 54,
+    "strength": 0,
+    "intelligence": 0,
+    "maximumQuality": 20,
+    "dexterity": 86,
+    "order": 194,
+    "armour": 0,
+    "evasion": 379,
+    "energyShield": 0,
+    "baseMovementSpeed": -0.03
+  }
+}

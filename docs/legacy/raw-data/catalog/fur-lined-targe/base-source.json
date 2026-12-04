@@ -1,0 +1,296 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex2Cruel",
+        "Tags": "str_dex_armour, str_dex_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Fur-lined Targe",
+      "requirements": "Requires:  Level 48, 38 Str, 38 Dex",
+      "properties": [
+        "Block chance: 25%",
+        "Armour: 85",
+        "Evasion Rating: 76",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Shields",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield02.webp",
+      "sha256": "9ed60a43436d29bdff76474f06333c0b8e265942dca832c68670d6f9d23749e1",
+      "url": "https://poe2db.tw/us/Fur-lined_Targe",
+      "fixedTraits": [
+        "Grants Skill: Raise Shield"
+      ]
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex2Cruel",
+        "Tags": "str_dex_armour, str_dex_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "모피 안감 타지",
+      "requirements": "요구 사항:  레벨 48, 38 힘, 38 민첩",
+      "properties": [
+        "막기 확률: 25%",
+        "방어도: 85",
+        "회피: 76",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "방패",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield02.webp",
+      "sha256": "83b9bc990fcf15ff6be92cb89a586f8a762646501c60e9eb99994f03d63d21f4",
+      "url": "https://poe2db.tw/kr/Fur-lined_Targe",
+      "fixedTraits": [
+        "스킬 부여: 방패 들기"
+      ]
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex2Cruel",
+        "Tags": "str_dex_armour, str_dex_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "毛皮衬里圆盾",
+      "requirements": "需求：  等级 48, 38 力量, 38 敏捷",
+      "properties": [
+        "格挡几率: 25%",
+        "护甲: 85",
+        "闪避值: 76",
+        "基础移动速度: -0.015"
+      ],
+      "className": "盾牌",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield02.webp",
+      "sha256": "34a11e6175a6ffe26a372f3dd69ac36fc5e379a3cb34a2216d4c06c069f9ad0e",
+      "url": "https://poe2db.tw/cn/Fur-lined_Targe",
+      "fixedTraits": [
+        "获得技能: 架盾"
+      ]
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex2Cruel",
+        "Tags": "str_dex_armour, str_dex_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "皮襯圓盾",
+      "requirements": "需求:  等級 48, 38 力量, 38 敏捷",
+      "properties": [
+        "格擋機率: 25%",
+        "護甲值: 85",
+        "閃避值: 76",
+        "基礎移動速度: -0.015"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield02.webp",
+      "sha256": "16da306bc945458e38489ce6a838e78c2a0d834041ab1cd88a4e0adf24841ea0",
+      "url": "https://poe2db.tw/tw/Fur-lined_Targe",
+      "fixedTraits": [
+        "賦予技能: 展開護盾"
+      ]
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex2Cruel",
+        "Tags": "str_dex_armour, str_dex_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "毛皮張りのタージ",
+      "requirements": "装備条件： レベル 48, 38 筋力, 38 器用さ",
+      "properties": [
+        "ブロック率: 25%",
+        "アーマー: 85",
+        "回避力: 76",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield02.webp",
+      "sha256": "e99650ff29d209568e55c4bc3e7c5627ce4dfa60e317e7e4ca8e1ce0e7a9737a",
+      "url": "https://poe2db.tw/jp/Fur-lined_Targe",
+      "fixedTraits": [
+        "スキルを付与: レイズシールド"
+      ]
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex2Cruel",
+        "Tags": "str_dex_armour, str_dex_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Targe forrado de piel",
+      "requirements": "Requiere:  Nivel 48, 38 Fue, 38 Des",
+      "properties": [
+        "Probabilidad de bloqueo: 25%",
+        "Armadura: 85",
+        "Evasión: 76",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Escudos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield02.webp",
+      "sha256": "b698aed9ad046b3a44c481949d4d0c6ed43a9bbc4d432344aa8a8026ffeac797",
+      "url": "https://poe2db.tw/sp/Fur-lined_Targe",
+      "fixedTraits": [
+        "Otorga la habilidad: Levantar escudo"
+      ]
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex2Cruel",
+        "Tags": "str_dex_armour, str_dex_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Подбитый мехом тарджет",
+      "requirements": "Требуется:  Уровень 48, 38 Сила, 38 Ловк.",
+      "properties": [
+        "Шанс блока: 25%",
+        "Броня: 85",
+        "Уклонение: 76",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Щиты",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield02.webp",
+      "sha256": "53a50c2a08758181397f1ce76e62ba9bb6ba63ce782ee04a20c7d891a35d3c46",
+      "url": "https://poe2db.tw/ru/Fur-lined_Targe",
+      "fixedTraits": [
+        "Дарует умение: Поднять щит"
+      ]
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex2Cruel",
+        "Tags": "str_dex_armour, str_dex_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Fur-lined Targe",
+      "requirements": "ต้องการ:  เลเวล 48, 38 Str, 38 Dex",
+      "properties": [
+        "โอกาสบล็อค: 25%",
+        "ค่าเกราะ: 85",
+        "อัตราการหลบหลีก: 76",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "โล่",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield02.webp",
+      "sha256": "4fb45279924aaa6c756e26e1d20b8a3e400a6acee0b046089ca3b9a0e93c0da7",
+      "url": "https://poe2db.tw/th/Fur-lined_Targe",
+      "fixedTraits": [
+        "ให้สกิล: {ยกโล่}"
+      ]
+    }
+  },
+  "reviewedPool": "golden-targe",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/shields/golden-targe/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/golden-targe/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "adccca6b765a47f1bd8754b5302ef9e3e2ecccdfc876a42e83564eba95413476",
+  "verifiedOrdinaryRows": 134,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Shields_str_dex",
+    "sha256": "6fe5bd27f63c71a14d5d800d876318aebdee3556a1a9a386b0d23bebf19b2f90",
+    "normalRows": 134,
+    "allModifierRows": 388,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_dex_armour",
+    "str_dex_shield",
+    "shield",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, shield",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Offhand"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt2",
+  "sourceRef": "src3279",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "linen-wraps",
+    "slug": "Linen_Wraps",
+    "archetype": "dex_int",
+    "family": "gloves",
+    "sourceSha256": "07d3a90e5670d2b7ec213843e29e3015d3d48b2e70b2e7b30e2f106fc1dc2282",
+    "sourceTags": [
+      "dex_int_armour",
+      "maraketh_basetype",
+      "gloves",
+      "armour"
+    ],
+    "requiredLevel": 16,
+    "strength": 0,
+    "intelligence": 13,
+    "maximumQuality": 20,
+    "dexterity": 13,
+    "order": 456,
+    "armour": 0,
+    "evasion": 23,
+    "energyShield": 10
+  }
+}

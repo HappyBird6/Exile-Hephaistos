@@ -1,0 +1,40 @@
+{
+  "id": "Metadata/Items/Armours/Shields/FourShieldStrDex10",
+  "sourceRef": "src3082",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "aureate-targe",
+    "slug": "Aureate_Targe",
+    "family": "shields",
+    "sourceSha256": "9348e9e1948e6ccb68c337f427717b817048d812d8b3219395dad1513b91804c",
+    "sourceTags": [
+      "str_dex_armour",
+      "str_dex_shield",
+      "karui_basetype",
+      "shield",
+      "armour"
+    ],
+    "strength": 45,
+    "dexterity": 45,
+    "intelligence": 0,
+    "requiredLevel": 57,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "ordinarySocketMaximum": 1,
+    "classId": 26,
+    "grantedSkill": "Raise_Shield",
+    "order": 259,
+    "armour": 99,
+    "evasion": 90,
+    "energyShield": 0,
+    "blockChance": 25,
+    "baseMovementSpeed": -0.015
+  }
+}

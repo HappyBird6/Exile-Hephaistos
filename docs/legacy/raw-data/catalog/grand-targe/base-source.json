@@ -1,0 +1,296 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex11",
+        "Tags": "str_dex_armour, str_dex_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield11",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Grand Targe",
+      "requirements": "Requires:  Level 65, 50 Str, 50 Dex",
+      "properties": [
+        "Block chance: 25%",
+        "Armour: 112",
+        "Evasion Rating: 102",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Shields",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield11.webp",
+      "sha256": "bdc8e6e4624e0b44a1318661013c58e6fb8e8e9cc6dc5eb709cd01b65e96c7a7",
+      "url": "https://poe2db.tw/us/Grand_Targe",
+      "fixedTraits": [
+        "Grants Skill: Raise Shield"
+      ]
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex11",
+        "Tags": "str_dex_armour, str_dex_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield11",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "우수한 타지",
+      "requirements": "요구 사항:  레벨 65, 50 힘, 50 민첩",
+      "properties": [
+        "막기 확률: 25%",
+        "방어도: 112",
+        "회피: 102",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "방패",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield11.webp",
+      "sha256": "b7f1040f8599d4449b01586f0972a5ffc6a0be5d6563720ac1e0c04cce8685bf",
+      "url": "https://poe2db.tw/kr/Grand_Targe",
+      "fixedTraits": [
+        "스킬 부여: 방패 들기"
+      ]
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex11",
+        "Tags": "str_dex_armour, str_dex_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield11",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "华丽圆盾",
+      "requirements": "需求：  等级 65, 50 力量, 50 敏捷",
+      "properties": [
+        "格挡几率: 25%",
+        "护甲: 112",
+        "闪避值: 102",
+        "基础移动速度: -0.015"
+      ],
+      "className": "盾牌",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield11.webp",
+      "sha256": "163e7cbafee2de1a8ea5726af45d3f0a3f7b4151e9afcf729f8659ac7697d79b",
+      "url": "https://poe2db.tw/cn/Grand_Targe",
+      "fixedTraits": [
+        "获得技能: 架盾"
+      ]
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex11",
+        "Tags": "str_dex_armour, str_dex_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield11",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "宏偉圓盾",
+      "requirements": "需求:  等級 65, 50 力量, 50 敏捷",
+      "properties": [
+        "格擋機率: 25%",
+        "護甲值: 112",
+        "閃避值: 102",
+        "基礎移動速度: -0.015"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield11.webp",
+      "sha256": "547ad1ebfdd1215662d2556bc80e360d16f3c3008828fce4bfac92ed3b884fb2",
+      "url": "https://poe2db.tw/tw/Grand_Targe",
+      "fixedTraits": [
+        "賦予技能: 展開護盾"
+      ]
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex11",
+        "Tags": "str_dex_armour, str_dex_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield11",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "大いなるタージ",
+      "requirements": "装備条件： レベル 65, 50 筋力, 50 器用さ",
+      "properties": [
+        "ブロック率: 25%",
+        "アーマー: 112",
+        "回避力: 102",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield11.webp",
+      "sha256": "3266fb33fde0d66a9fc871103b7c671571305d7dfe7d052ddefa660cb3b70547",
+      "url": "https://poe2db.tw/jp/Grand_Targe",
+      "fixedTraits": [
+        "スキルを付与: レイズシールド"
+      ]
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex11",
+        "Tags": "str_dex_armour, str_dex_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield11",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Targe grandioso",
+      "requirements": "Requiere:  Nivel 65, 50 Fue, 50 Des",
+      "properties": [
+        "Probabilidad de bloqueo: 25%",
+        "Armadura: 112",
+        "Evasión: 102",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Escudos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield11.webp",
+      "sha256": "cdca55c9b9c9a90059cce78ef4197d0cd833349f711799a0aaec5a1a8ac76c6a",
+      "url": "https://poe2db.tw/sp/Grand_Targe",
+      "fixedTraits": [
+        "Otorga la habilidad: Levantar escudo"
+      ]
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex11",
+        "Tags": "str_dex_armour, str_dex_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield11",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Великолепный тарджет",
+      "requirements": "Требуется:  Уровень 65, 50 Сила, 50 Ловк.",
+      "properties": [
+        "Шанс блока: 25%",
+        "Броня: 112",
+        "Уклонение: 102",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Щиты",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield11.webp",
+      "sha256": "2ec05d8e20e0306d4c8e3b050e848ae6b7d602870fffe52191ff7888debd6feb",
+      "url": "https://poe2db.tw/ru/Grand_Targe",
+      "fixedTraits": [
+        "Дарует умение: Поднять щит"
+      ]
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex11",
+        "Tags": "str_dex_armour, str_dex_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield11",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Grand Targe",
+      "requirements": "ต้องการ:  เลเวล 65, 50 Str, 50 Dex",
+      "properties": [
+        "โอกาสบล็อค: 25%",
+        "ค่าเกราะ: 112",
+        "อัตราการหลบหลีก: 102",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "โล่",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield11.webp",
+      "sha256": "ad89c1d69d43b60ebd5ecf126bbf9558dfee6b8029eecef17c9683dabf86eb65",
+      "url": "https://poe2db.tw/th/Grand_Targe",
+      "fixedTraits": [
+        "ให้สกิล: {ยกโล่}"
+      ]
+    }
+  },
+  "reviewedPool": "golden-targe",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/shields/golden-targe/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/golden-targe/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "adccca6b765a47f1bd8754b5302ef9e3e2ecccdfc876a42e83564eba95413476",
+  "verifiedOrdinaryRows": 134,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Shields_str_dex",
+    "sha256": "6fe5bd27f63c71a14d5d800d876318aebdee3556a1a9a386b0d23bebf19b2f90",
+    "normalRows": 134,
+    "allModifierRows": 388,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_dex_armour",
+    "str_dex_shield",
+    "shield",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, shield",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Offhand"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "Metadata/Items/Armours/Boots/FourBootsStrInt1",
+  "sourceRef": "src3156",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "padded-leggings",
+    "slug": "Padded_Leggings",
+    "archetype": "str_int",
+    "family": "boots",
+    "sourceSha256": "bc79819bbdedd5a1b7a9e9266b2ef035ed447ed05cf98b9fc03ce288c23af38b",
+    "sourceTags": [
+      "str_int_armour",
+      "ezomyte_basetype",
+      "boots",
+      "armour"
+    ],
+    "requiredLevel": 5,
+    "strength": 7,
+    "intelligence": 7,
+    "maximumQuality": 20,
+    "dexterity": 0,
+    "order": 333,
+    "armour": 20,
+    "evasion": 0,
+    "energyShield": 10
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt4",
+        "Tags": "str_int_armour, maraketh_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Shaman Mantle",
+      "requirements": "Requires:  Level 28, 26 Str, 26 Int",
+      "properties": [
+        "Armour: 129",
+        "Energy Shield: 41",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "Body Armours",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr04.webp",
+      "sha256": "f6706ff8f026f896bc79db3956064afe3e5e25b8272583f45e23beab947c60ae",
+      "url": "https://poe2db.tw/us/Shaman_Mantle"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt4",
+        "Tags": "str_int_armour, maraketh_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "주술사 외투",
+      "requirements": "요구 사항:  레벨 28, 26 힘, 26 지능",
+      "properties": [
+        "방어도: 129",
+        "에너지 보호막: 41",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "갑옷",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr04.webp",
+      "sha256": "5452fc6a5ea8a15f574b3b2b6472288df0551c740ac298e6cdfa68dcad11160e",
+      "url": "https://poe2db.tw/kr/Shaman_Mantle"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt4",
+        "Tags": "str_int_armour, maraketh_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "萨满斗篷",
+      "requirements": "需求：  等级 28, 26 力量, 26 智慧",
+      "properties": [
+        "护甲: 129",
+        "能量护盾: 41",
+        "基础移动速度: -0.04"
+      ],
+      "className": "护甲",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr04.webp",
+      "sha256": "0ceba750b2ff0e193d50fe78686bd6e8f9babc42ee8ac507b5130232f94d6c52",
+      "url": "https://poe2db.tw/cn/Shaman_Mantle"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt4",
+        "Tags": "str_int_armour, maraketh_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "薩滿披肩",
+      "requirements": "需求:  等級 28, 26 力量, 26 智慧",
+      "properties": [
+        "護甲值: 129",
+        "能量護盾: 41",
+        "基礎移動速度: -0.04"
+      ],
+      "className": "胸甲",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr04.webp",
+      "sha256": "423c4f454b833974f10f8b93a0fc0b2a23b6f04dacff21dd3c2d849205152a5c",
+      "url": "https://poe2db.tw/tw/Shaman_Mantle"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt4",
+        "Tags": "str_int_armour, maraketh_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "シャーマンの外套",
+      "requirements": "装備条件： レベル 28, 26 筋力, 26 知性",
+      "properties": [
+        "アーマー: 129",
+        "エナジーシールド: 41",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "鎧",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr04.webp",
+      "sha256": "9362f8a1296d45cc15f557afbdaa9dbe2c82d563d249342990367a044604c5c9",
+      "url": "https://poe2db.tw/jp/Shaman_Mantle"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt4",
+        "Tags": "str_int_armour, maraketh_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Manto de chamán",
+      "requirements": "Requiere:  Nivel 28, 26 Fue, 26 Int",
+      "properties": [
+        "Armadura: 129",
+        "Escudo de energía: 41",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "Armaduras corporales",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr04.webp",
+      "sha256": "d9f8179021806373b8274ba1c80c60c9978f084560cfe6a6ca14a55f107d256a",
+      "url": "https://poe2db.tw/sp/Shaman_Mantle"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt4",
+        "Tags": "str_int_armour, maraketh_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Наряд шамана",
+      "requirements": "Требуется:  Уровень 28, 26 Сила, 26 Инт.",
+      "properties": [
+        "Броня: 129",
+        "Энергетический щит: 41",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "Нательные доспехи",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr04.webp",
+      "sha256": "3b162ede303062b5c52fd2fbae86badd7b2aad1f54c3e530b03250911fabc041",
+      "url": "https://poe2db.tw/ru/Shaman_Mantle"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt4",
+        "Tags": "str_int_armour, maraketh_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Shaman Mantle",
+      "requirements": "ต้องการ:  เลเวล 28, 26 Str, 26 Int",
+      "properties": [
+        "ค่าเกราะ: 129",
+        "โล่พลังงาน: 41",
+        "Base Movement Speed: -0.04"
+      ],
+      "className": "เสื้อเกราะ",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyIntStr04.webp",
+      "sha256": "ab90c764728bc4d8bf2b32bffdb2e46c45cae2f7ace6e1f4db3ccff159c29211",
+      "url": "https://poe2db.tw/th/Shaman_Mantle"
+    }
+  },
+  "reviewedPool": "wolfskin",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/body-armours/wolfskin-mantle/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/wolfskin-mantle/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "91c032c292a5a288c7ee3c59c6ce460ccc0f044270fe1b036356018166a72d5e",
+  "verifiedOrdinaryRows": 152,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Body_Armours_str_int",
+    "sha256": "4455dbf8cf263b9eb54cad3f7a5efd9f0b90a6d6cbd8327a72cd3fc694b472c7",
+    "normalRows": 152,
+    "allModifierRows": 472,
+    "irrelevantBaseTags": [
+      "maraketh_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_int_armour",
+    "maraketh_basetype",
+    "body_armour",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, body_armour",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100",
+    "Mods.inventory_type": "BodyArmour"
+  }
+}

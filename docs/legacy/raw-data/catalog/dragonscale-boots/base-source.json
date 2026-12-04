@@ -1,0 +1,239 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDex5Endgame",
+        "Tags": "dex_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Dragonscale Boots",
+      "requirements": "Requires:  Level 75, 101 Dex",
+      "properties": [
+        "Evasion Rating: 244"
+      ],
+      "className": "Boots",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex05.webp",
+      "sha256": "7e8b7eaccadbed62fc720144049d2feccec95f297fb7e4db43caa88a637e0fc0",
+      "url": "https://poe2db.tw/us/Dragonscale_Boots"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDex5Endgame",
+        "Tags": "dex_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "용 비늘 장화",
+      "requirements": "요구 사항:  레벨 75, 101 민첩",
+      "properties": [
+        "회피: 244"
+      ],
+      "className": "장화",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex05.webp",
+      "sha256": "0a51e466eb589fd8da4cba48ee8c5600e35dcca04ce0e990251dd439067bf594",
+      "url": "https://poe2db.tw/kr/Dragonscale_Boots"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDex5Endgame",
+        "Tags": "dex_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "龙鳞长靴",
+      "requirements": "需求：  等级 75, 101 敏捷",
+      "properties": [
+        "闪避值: 244"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex05.webp",
+      "sha256": "8441436a999cfe2a59fe6742bab4a7357416ace8b2b11a25645032619d16fae2",
+      "url": "https://poe2db.tw/cn/Dragonscale_Boots"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDex5Endgame",
+        "Tags": "dex_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "龍鱗長靴",
+      "requirements": "需求:  等級 75, 101 敏捷",
+      "properties": [
+        "閃避值: 244"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex05.webp",
+      "sha256": "6b4b83d85fa78cca256fd87cd77d6e84ed0ba7ec1d3f229e0cc4c1d27e37772c",
+      "url": "https://poe2db.tw/tw/Dragonscale_Boots"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDex5Endgame",
+        "Tags": "dex_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "竜鱗のブーツ",
+      "requirements": "装備条件： レベル 75, 101 器用さ",
+      "properties": [
+        "回避力: 244"
+      ],
+      "className": "靴",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex05.webp",
+      "sha256": "aaa5be97e2dc8f806149bc491329e251340819bb69d7a82dd3dc8e40e5285645",
+      "url": "https://poe2db.tw/jp/Dragonscale_Boots"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDex5Endgame",
+        "Tags": "dex_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Botas de cuero de dragón",
+      "requirements": "Requiere:  Nivel 75, 101 Des",
+      "properties": [
+        "Evasión: 244"
+      ],
+      "className": "Botas",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex05.webp",
+      "sha256": "f2cc6635a8c24624929f168bb0c68531c7962325677d44416000ecbe86b227b2",
+      "url": "https://poe2db.tw/sp/Dragonscale_Boots"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDex5Endgame",
+        "Tags": "dex_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Сапоги из кожи дракона",
+      "requirements": "Требуется:  Уровень 75, 101 Ловк.",
+      "properties": [
+        "Уклонение: 244"
+      ],
+      "className": "Сапоги",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex05.webp",
+      "sha256": "9f2ec1cb47bea0e5434577f0bf830b9fe3d6e5f415b09eda047d744f8bc6621c",
+      "url": "https://poe2db.tw/ru/Dragonscale_Boots"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDex5Endgame",
+        "Tags": "dex_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDex05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Dragonscale Boots",
+      "requirements": "ต้องการ:  เลเวล 75, 101 Dex",
+      "properties": [
+        "อัตราการหลบหลีก: 244"
+      ],
+      "className": "รองเท้า",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDex05.webp",
+      "sha256": "2b475f7d549822910ecb5cf67388c4f889a27e1c53d3138d179b9c6ede5a5f65",
+      "url": "https://poe2db.tw/th/Dragonscale_Boots"
+    }
+  },
+  "reviewedPool": "drakeskin",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/boots/drakeskin-boots/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/drakeskin-boots/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "3ff21d557f0daaeba3f0196595930a528c32e7834446e32ea471c53abbde7f65",
+  "verifiedOrdinaryRows": 129,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Boots_dex",
+    "sha256": "9d5b0a5ff672283926c3b95684ab21e42e2bf51b43684d0316b57f82676bb7c7",
+    "normalRows": 129,
+    "allModifierRows": 440,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "dex_armour",
+    "boots",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, boots",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Boots"
+  }
+}

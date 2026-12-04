@@ -1,0 +1,283 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex8",
+        "Tags": "dex_armour, dex_shield, vaal_basetype, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler08",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Edged Buckler",
+      "requirements": "Requires:  Level 39, 56 Dex",
+      "properties": [
+        "Block chance: 20%",
+        "Evasion Rating: 92"
+      ],
+      "className": "Bucklers",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler08.webp",
+      "sha256": "7242a51414709266970cbffaf0210b7b702c3eaa76101280c22e12323e309b0a",
+      "url": "https://poe2db.tw/us/Edged_Buckler",
+      "fixedTraits": [
+        "Grants Skill: Parry"
+      ]
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex8",
+        "Tags": "dex_armour, dex_shield, vaal_basetype, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler08",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "칼날 버클러",
+      "requirements": "요구 사항:  레벨 39, 56 민첩",
+      "properties": [
+        "막기 확률: 20%",
+        "회피: 92"
+      ],
+      "className": "버클러",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler08.webp",
+      "sha256": "a346838353e92f49cd693df4e93b9e4f137dad94bcc593a789fc5de1192df96b",
+      "url": "https://poe2db.tw/kr/Edged_Buckler",
+      "fixedTraits": [
+        "스킬 부여: 흘려보내기"
+      ]
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex8",
+        "Tags": "dex_armour, dex_shield, vaal_basetype, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler08",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "锋缘轻盾",
+      "requirements": "需求：  等级 39, 56 敏捷",
+      "properties": [
+        "格挡几率: 20%",
+        "闪避值: 92"
+      ],
+      "className": "轻盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler08.webp",
+      "sha256": "e86f281192abb9a7ed4a920e70deda65ad8f17c4c9f35757ea709feebf34662b",
+      "url": "https://poe2db.tw/cn/Edged_Buckler",
+      "fixedTraits": [
+        "获得技能: 招架"
+      ]
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex8",
+        "Tags": "dex_armour, dex_shield, vaal_basetype, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler08",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "刃緣輕盾",
+      "requirements": "需求:  等級 39, 56 敏捷",
+      "properties": [
+        "格擋機率: 20%",
+        "閃避值: 92"
+      ],
+      "className": "輕盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler08.webp",
+      "sha256": "272a38470399ad3929d6ba25185eae7531d25545289f699a1be45605082d2c49",
+      "url": "https://poe2db.tw/tw/Edged_Buckler",
+      "fixedTraits": [
+        "賦予技能: 招架"
+      ]
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex8",
+        "Tags": "dex_armour, dex_shield, vaal_basetype, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler08",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "エッジバックラー",
+      "requirements": "装備条件： レベル 39, 56 器用さ",
+      "properties": [
+        "ブロック率: 20%",
+        "回避力: 92"
+      ],
+      "className": "バックラー",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler08.webp",
+      "sha256": "9026fff3a42c5624ee569b0de1fe76a8334fbeed84ddd4350a5f5abc94ccabca",
+      "url": "https://poe2db.tw/jp/Edged_Buckler",
+      "fixedTraits": [
+        "スキルを付与: パリィ"
+      ]
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex8",
+        "Tags": "dex_armour, dex_shield, vaal_basetype, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler08",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Broquel puntiagudo",
+      "requirements": "Requiere:  Nivel 39, 56 Des",
+      "properties": [
+        "Probabilidad de bloqueo: 20%",
+        "Evasión: 92"
+      ],
+      "className": "Broqueles",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler08.webp",
+      "sha256": "ba7ce057041fc9291b9f9d2553b22f0a160e229cc5ce5c2ce314f0177f8c0ca8",
+      "url": "https://poe2db.tw/sp/Edged_Buckler",
+      "fixedTraits": [
+        "Otorga la habilidad: Parada"
+      ]
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex8",
+        "Tags": "dex_armour, dex_shield, vaal_basetype, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler08",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Баклер с остриём",
+      "requirements": "Требуется:  Уровень 39, 56 Ловк.",
+      "properties": [
+        "Шанс блока: 20%",
+        "Уклонение: 92"
+      ],
+      "className": "Баклеры",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler08.webp",
+      "sha256": "2c4c8432a69b9a47e49faadb9dfa155307ba6f2014fecc03732b6f094464ff22",
+      "url": "https://poe2db.tw/ru/Edged_Buckler",
+      "fixedTraits": [
+        "Дарует умение: Парирование"
+      ]
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex8",
+        "Tags": "dex_armour, dex_shield, vaal_basetype, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler08",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Edged Buckler",
+      "requirements": "ต้องการ:  เลเวล 39, 56 Dex",
+      "properties": [
+        "โอกาสบล็อค: 20%",
+        "อัตราการหลบหลีก: 92"
+      ],
+      "className": "บัคเลอร์",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler08.webp",
+      "sha256": "6e6ba31f4d9354755ccc4ee1575efc8fe6abdb657584578a30e251cb20ae69c4",
+      "url": "https://poe2db.tw/th/Edged_Buckler",
+      "fixedTraits": [
+        "ให้สกิล: {แพรี่}"
+      ]
+    }
+  },
+  "reviewedPool": "desert-buckler",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/bucklers/desert-buckler/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/desert-buckler/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "c07f4f3a80dac6b98aa78a33dc47da093157d607e54bfa1069148e07b42b2d0b",
+  "verifiedOrdinaryRows": 118,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Bucklers",
+    "sha256": "ef8512fc5053e61335b61d09f2964bf161bd681371c426d76d862347f6602227",
+    "normalRows": 118,
+    "allModifierRows": 357,
+    "irrelevantBaseTags": [
+      "karui_basetype",
+      "vaal_basetype"
+    ]
+  },
+  "matchedTags": [
+    "dex_armour",
+    "dex_shield",
+    "vaal_basetype",
+    "buckler",
+    "shield",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, buckler, shield",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Offhand"
+  }
+}

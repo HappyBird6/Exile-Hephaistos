@@ -1,0 +1,240 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt4",
+        "Tags": "dex_int_armour, maraketh_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Wayfarer Jacket",
+      "requirements": "Requires:  Level 28, 26 Dex, 26 Int",
+      "properties": [
+        "Evasion Rating: 114",
+        "Energy Shield: 41",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "Body Armours",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt04.webp",
+      "sha256": "aa678f169ef938c7bfc9dbfa3b3453990d3c624cb7a623f24e6834f30a16090b",
+      "url": "https://poe2db.tw/us/Wayfarer_Jacket"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt4",
+        "Tags": "dex_int_armour, maraketh_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "나그네 재킷",
+      "requirements": "요구 사항:  레벨 28, 26 민첩, 26 지능",
+      "properties": [
+        "회피: 114",
+        "에너지 보호막: 41",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "갑옷",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt04.webp",
+      "sha256": "86660411af5986133231345552f810ec395415101c99be8bcdd1331a2d369e61",
+      "url": "https://poe2db.tw/kr/Wayfarer_Jacket"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt4",
+        "Tags": "dex_int_armour, maraketh_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "远行者外衣",
+      "requirements": "需求：  等级 28, 26 敏捷, 26 智慧",
+      "properties": [
+        "闪避值: 114",
+        "能量护盾: 41",
+        "基础移动速度: -0.03"
+      ],
+      "className": "护甲",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt04.webp",
+      "sha256": "6a801891172b6a8f8959727c854b93bfbeee7eca621dc64a000ddf7d8a79dda2",
+      "url": "https://poe2db.tw/cn/Wayfarer_Jacket"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt4",
+        "Tags": "dex_int_armour, maraketh_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "旅人外衣",
+      "requirements": "需求:  等級 28, 26 敏捷, 26 智慧",
+      "properties": [
+        "閃避值: 114",
+        "能量護盾: 41",
+        "基礎移動速度: -0.03"
+      ],
+      "className": "胸甲",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt04.webp",
+      "sha256": "5e519dda52f9bb9eeb4ad35f8aa63eab03df752b6268b6b14141bf5aae299901",
+      "url": "https://poe2db.tw/tw/Wayfarer_Jacket"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt4",
+        "Tags": "dex_int_armour, maraketh_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "旅人のジャケット",
+      "requirements": "装備条件： レベル 28, 26 器用さ, 26 知性",
+      "properties": [
+        "回避力: 114",
+        "エナジーシールド: 41",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "鎧",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt04.webp",
+      "sha256": "12e6eb49361d84c49e7b1435010b98d62b1cf1bee3399e0a097db865291ce53e",
+      "url": "https://poe2db.tw/jp/Wayfarer_Jacket"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt4",
+        "Tags": "dex_int_armour, maraketh_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Chaqueta de viajero",
+      "requirements": "Requiere:  Nivel 28, 26 Des, 26 Int",
+      "properties": [
+        "Evasión: 114",
+        "Escudo de energía: 41",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "Armaduras corporales",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt04.webp",
+      "sha256": "de064008c013f0b9c3a3979043929cfb26a0abbde9e069bf15e370ea02876017",
+      "url": "https://poe2db.tw/sp/Wayfarer_Jacket"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt4",
+        "Tags": "dex_int_armour, maraketh_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Плащ путника",
+      "requirements": "Требуется:  Уровень 28, 26 Ловк., 26 Инт.",
+      "properties": [
+        "Уклонение: 114",
+        "Энергетический щит: 41",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "Нательные доспехи",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt04.webp",
+      "sha256": "e422d8518a6679078c93bcb800b8f646049359368996378e550c956ee36bbe1d",
+      "url": "https://poe2db.tw/ru/Wayfarer_Jacket"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt4",
+        "Tags": "dex_int_armour, maraketh_basetype, body_armour, armour",
+        "Icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, body_armour",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "BodyArmour",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Wayfarer Jacket",
+      "requirements": "ต้องการ:  เลเวล 28, 26 Dex, 26 Int",
+      "properties": [
+        "อัตราการหลบหลีก: 114",
+        "โล่พลังงาน: 41",
+        "Base Movement Speed: -0.03"
+      ],
+      "className": "เสื้อเกราะ",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt04.webp",
+      "sha256": "29a288cea9668a58c2f5481da6ed7c00d89ae6380dd26a0f8775294d81512fd8",
+      "url": "https://poe2db.tw/th/Wayfarer_Jacket"
+    }
+  },
+  "reviewedPool": "sleek",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/body-armours/sleek-jacket/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/sleek-jacket/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "b4121b81c69926d4ec2cd67a6b6ee0e6cb5d96df708ff677e2cd9ad20c1d3a22",
+  "verifiedOrdinaryRows": 152,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Body_Armours_dex_int",
+    "sha256": "afb1c50e2c7c33ea14db06cf602f7122d9c26a2a4ce11b6a7125474189174133",
+    "normalRows": 152,
+    "allModifierRows": 474,
+    "irrelevantBaseTags": [
+      "maraketh_basetype"
+    ]
+  },
+  "matchedTags": [
+    "dex_int_armour",
+    "maraketh_basetype",
+    "body_armour",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, body_armour",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100",
+    "Mods.inventory_type": "BodyArmour"
+  }
+}

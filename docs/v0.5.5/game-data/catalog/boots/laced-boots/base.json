@@ -1,0 +1,31 @@
+{
+  "id": "Metadata/Items/Armours/Boots/FourBootsDex2",
+  "sourceRef": "src3138",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "laced-boots",
+    "slug": "Laced_Boots",
+    "archetype": "dex",
+    "family": "boots",
+    "sourceSha256": "b42ace235ffae78c7f4621f94a59e5238a9d1ed4443c71d771bb8fd98f55cf0e",
+    "sourceTags": [
+      "dex_armour",
+      "ezomyte_basetype",
+      "boots",
+      "armour"
+    ],
+    "requiredLevel": 11,
+    "strength": 0,
+    "intelligence": 0,
+    "maximumQuality": 20,
+    "dexterity": 17,
+    "order": 315,
+    "armour": 0,
+    "evasion": 47,
+    "energyShield": 0
+  }
+}

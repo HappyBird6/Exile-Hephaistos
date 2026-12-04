@@ -1,0 +1,31 @@
+{
+  "id": "Metadata/Items/Armours/BodyArmours/FourBodyDex11",
+  "sourceRef": "src2999",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "strider-vest",
+    "slug": "Strider_Vest",
+    "archetype": "dex",
+    "family": "body",
+    "sourceSha256": "cff2097d4e2137c6f4745b2185553b7a6d21d589afbbb91540a34fc0b18c9dc0",
+    "sourceTags": [
+      "dex_armour",
+      "body_armour",
+      "armour"
+    ],
+    "requiredLevel": 52,
+    "strength": 0,
+    "intelligence": 0,
+    "maximumQuality": 20,
+    "dexterity": 83,
+    "order": 176,
+    "armour": 0,
+    "evasion": 366,
+    "energyShield": 0,
+    "baseMovementSpeed": -0.03
+  }
+}

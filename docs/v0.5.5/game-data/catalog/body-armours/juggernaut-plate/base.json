@@ -1,0 +1,29 @@
+{
+  "id": "Metadata/Items/Armours/BodyArmours/FourBodyStr9",
+  "sourceRef": "src3479",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "juggernaut-plate",
+    "family": "body",
+    "slug": "Juggernaut_Plate",
+    "sourceSha256": "0f19015070ab40ba928b6f8e0ff202208379936fd7fa0a41960f91dc57b6e20c",
+    "sourceTags": [
+      "str_armour",
+      "karui_basetype",
+      "body_armour",
+      "armour"
+    ],
+    "requiredLevel": 45,
+    "strength": 72,
+    "maximumQuality": 20,
+    "order": 656,
+    "armour": 355,
+    "baseMovementSpeed": -0.05,
+    "dexterity": 0,
+    "intelligence": 0
+  }
+}

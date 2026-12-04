@@ -1,0 +1,30 @@
+{
+  "id": "Metadata/Items/Armours/Boots/FourBootsInt8",
+  "sourceRef": "src3150",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "elaborate-sandals",
+    "slug": "Elaborate_Sandals",
+    "archetype": "int",
+    "family": "boots",
+    "sourceSha256": "35bfc7b3aecc0f1684048ad079f127ab046ac97a7327d5ae89808ee0bb93e20b",
+    "sourceTags": [
+      "int_armour",
+      "boots",
+      "armour"
+    ],
+    "requiredLevel": 65,
+    "strength": 0,
+    "intelligence": 86,
+    "maximumQuality": 20,
+    "dexterity": 0,
+    "order": 327,
+    "armour": 0,
+    "evasion": 0,
+    "energyShield": 68
+  }
+}

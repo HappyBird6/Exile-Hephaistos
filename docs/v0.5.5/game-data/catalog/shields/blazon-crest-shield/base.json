@@ -1,0 +1,40 @@
+{
+  "id": "Metadata/Items/Armours/Shields/FourShieldStrInt1",
+  "sourceRef": "src3429",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "blazon-crest-shield",
+    "slug": "Blazon_Crest_Shield",
+    "family": "shields",
+    "sourceSha256": "310f4053bb0cd5d1616b1bd065b4f118ceead454d8262eb763e90f6dfe515a62",
+    "sourceTags": [
+      "str_int_armour",
+      "str_int_shield",
+      "ezomyte_basetype",
+      "shield",
+      "armour"
+    ],
+    "strength": 0,
+    "dexterity": 0,
+    "intelligence": 0,
+    "requiredLevel": 0,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "ordinarySocketMaximum": 1,
+    "classId": 26,
+    "grantedSkill": "Raise_Shield",
+    "order": 606,
+    "armour": 10,
+    "evasion": 0,
+    "energyShield": 6,
+    "blockChance": 25,
+    "baseMovementSpeed": -0.015
+  }
+}

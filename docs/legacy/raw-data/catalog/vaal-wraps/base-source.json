@@ -1,0 +1,238 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDexInt3Endgame",
+        "Tags": "dex_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Vaal Wraps",
+      "requirements": "Requires:  Level 75, 52 Dex, 52 Int",
+      "properties": [
+        "Evasion Rating: 90",
+        "Energy Shield: 27"
+      ],
+      "className": "Gloves",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt03.webp",
+      "sha256": "675633d3492f251b65b9efeffe4c9352dfdbbf7b9565b471c5da65a02728bfca",
+      "url": "https://poe2db.tw/us/Vaal_Wraps"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDexInt3Endgame",
+        "Tags": "dex_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "바알 싸개",
+      "requirements": "요구 사항:  레벨 75, 52 민첩, 52 지능",
+      "properties": [
+        "회피: 90",
+        "에너지 보호막: 27"
+      ],
+      "className": "장갑",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt03.webp",
+      "sha256": "29a2905b296fc0ff80e82d8ef67f0d117d189128526fc09ec607194286e34e02",
+      "url": "https://poe2db.tw/kr/Vaal_Wraps"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDexInt3Endgame",
+        "Tags": "dex_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "瓦尔裹手",
+      "requirements": "需求：  等级 75, 52 敏捷, 52 智慧",
+      "properties": [
+        "闪避值: 90",
+        "能量护盾: 27"
+      ],
+      "className": "手套",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt03.webp",
+      "sha256": "a2e10c6a60c7496b594b3e24e798f0c4503fb1569b175ded952559a6c8976038",
+      "url": "https://poe2db.tw/cn/Vaal_Wraps"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDexInt3Endgame",
+        "Tags": "dex_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "瓦爾裹手",
+      "requirements": "需求:  等級 75, 52 敏捷, 52 智慧",
+      "properties": [
+        "閃避值: 90",
+        "能量護盾: 27"
+      ],
+      "className": "手套",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt03.webp",
+      "sha256": "6ef9d1dbbb6436dfa4cecf8a3961a2f7575614ef918d91be3d475621bb30736f",
+      "url": "https://poe2db.tw/tw/Vaal_Wraps"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDexInt3Endgame",
+        "Tags": "dex_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "ヴァールのラップ",
+      "requirements": "装備条件： レベル 75, 52 器用さ, 52 知性",
+      "properties": [
+        "回避力: 90",
+        "エナジーシールド: 27"
+      ],
+      "className": "手袋",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt03.webp",
+      "sha256": "b5f80b528899087f319a7742a473209129d6e3f80215e423cb5f90cb611c03e4",
+      "url": "https://poe2db.tw/jp/Vaal_Wraps"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDexInt3Endgame",
+        "Tags": "dex_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Vendajes vaal",
+      "requirements": "Requiere:  Nivel 75, 52 Des, 52 Int",
+      "properties": [
+        "Evasión: 90",
+        "Escudo de energía: 27"
+      ],
+      "className": "Guantes",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt03.webp",
+      "sha256": "d75998f7ac1a1225f2f92ed402bcc02afaf903e87b7cf323bae2fdc92b1eb3ae",
+      "url": "https://poe2db.tw/sp/Vaal_Wraps"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDexInt3Endgame",
+        "Tags": "dex_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Обмотки ваал",
+      "requirements": "Требуется:  Уровень 75, 52 Ловк., 52 Инт.",
+      "properties": [
+        "Уклонение: 90",
+        "Энергетический щит: 27"
+      ],
+      "className": "Перчатки",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt03.webp",
+      "sha256": "1610a66a11f4d6bc1d86cb501b214aedc8628afd248536d21135f71b37ea04da",
+      "url": "https://poe2db.tw/ru/Vaal_Wraps"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDexInt3Endgame",
+        "Tags": "dex_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Vaal Wraps",
+      "requirements": "ต้องการ:  เลเวล 75, 52 Dex, 52 Int",
+      "properties": [
+        "อัตราการหลบหลีก: 90",
+        "โล่พลังงาน: 27"
+      ],
+      "className": "ถุงมือ",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt03.webp",
+      "sha256": "ccc75960d8979e11a7a96a3f0129fc2de13b03077e164cc82c76a9b7faa0b838",
+      "url": "https://poe2db.tw/th/Vaal_Wraps"
+    }
+  },
+  "reviewedPool": "war-wraps",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/gloves/war-wraps/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/war-wraps/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "acac37bfaeeb182634f8888f15c9bd6626fc20d7b8e84b0439ed8958d6428144",
+  "verifiedOrdinaryRows": 180,
+  "matchedTags": [
+    "dex_int_armour",
+    "gloves",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, gloves",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Gloves"
+  }
+}

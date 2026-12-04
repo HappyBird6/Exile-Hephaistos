@@ -1,0 +1,247 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrInt5",
+        "Tags": "str_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr05png",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Righteous Cuffs",
+      "requirements": "Requires:  Level 52, 36 Str, 36 Int",
+      "properties": [
+        "Armour: 73",
+        "Energy Shield: 21"
+      ],
+      "className": "Gloves",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr05png.webp",
+      "sha256": "1af8d8635aa9d1a079b0bb6db948d7a3512d0a38ed4314467cee124b84db1e31",
+      "url": "https://poe2db.tw/us/Righteous_Cuffs"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrInt5",
+        "Tags": "str_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr05png",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "정의로운 수갑",
+      "requirements": "요구 사항:  레벨 52, 36 힘, 36 지능",
+      "properties": [
+        "방어도: 73",
+        "에너지 보호막: 21"
+      ],
+      "className": "장갑",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr05png.webp",
+      "sha256": "a477c4ffbdaa9f7eeec7de31d4c83e97b51839ac3b1743fa5a43cae6e939f3ec",
+      "url": "https://poe2db.tw/kr/Righteous_Cuffs"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrInt5",
+        "Tags": "str_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr05png",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "正义袖带",
+      "requirements": "需求：  等级 52, 36 力量, 36 智慧",
+      "properties": [
+        "护甲: 73",
+        "能量护盾: 21"
+      ],
+      "className": "手套",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr05png.webp",
+      "sha256": "f5628b8889f05a615e41b3c0b2d9d12f5083b3866e82d45d29e34bc139b9df02",
+      "url": "https://poe2db.tw/cn/Righteous_Cuffs"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrInt5",
+        "Tags": "str_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr05png",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "正義腕帶",
+      "requirements": "需求:  等級 52, 36 力量, 36 智慧",
+      "properties": [
+        "護甲值: 73",
+        "能量護盾: 21"
+      ],
+      "className": "手套",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr05png.webp",
+      "sha256": "0e1d6a2fc4bdec95982ad6435d433bd40d5b7e686a4e92ca7a0fe563c063000f",
+      "url": "https://poe2db.tw/tw/Righteous_Cuffs"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrInt5",
+        "Tags": "str_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr05png",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "正義のカフス",
+      "requirements": "装備条件： レベル 52, 36 筋力, 36 知性",
+      "properties": [
+        "アーマー: 73",
+        "エナジーシールド: 21"
+      ],
+      "className": "手袋",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr05png.webp",
+      "sha256": "297ccbee67372f1f8e7af37ed811d0df48fa5d29b57566e1c423040c796536b1",
+      "url": "https://poe2db.tw/jp/Righteous_Cuffs"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrInt5",
+        "Tags": "str_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr05png",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Brazaletes justos",
+      "requirements": "Requiere:  Nivel 52, 36 Fue, 36 Int",
+      "properties": [
+        "Armadura: 73",
+        "Escudo de energía: 21"
+      ],
+      "className": "Guantes",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr05png.webp",
+      "sha256": "979f61e1c137ceaf81a291931a19b1a99b603b4b0cfc5b9d9697d52f565573a9",
+      "url": "https://poe2db.tw/sp/Righteous_Cuffs"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrInt5",
+        "Tags": "str_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr05png",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Манжеты праведника",
+      "requirements": "Требуется:  Уровень 52, 36 Сила, 36 Инт.",
+      "properties": [
+        "Броня: 73",
+        "Энергетический щит: 21"
+      ],
+      "className": "Перчатки",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr05png.webp",
+      "sha256": "764da5ae4a33018575705465d0027b3f97e31948600b3d08265caa08d5cde75c",
+      "url": "https://poe2db.tw/ru/Righteous_Cuffs"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesStrInt5",
+        "Tags": "str_int_armour, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr05png",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Righteous Cuffs",
+      "requirements": "ต้องการ:  เลเวล 52, 36 Str, 36 Int",
+      "properties": [
+        "ค่าเกราะ: 73",
+        "โล่พลังงาน: 21"
+      ],
+      "className": "ถุงมือ",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesIntStr05png.webp",
+      "sha256": "f5f726592d481baf8768727d09bb5fdc0ecd3deedf35a622bb6cb23f950d7794",
+      "url": "https://poe2db.tw/th/Righteous_Cuffs"
+    }
+  },
+  "reviewedPool": "adherent",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/gloves/adherent-cuffs/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/adherent-cuffs/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "e110bf2602b83c23d5e298f9e9668aedb8cdcf1bbf40d05f414443789826c9bc",
+  "verifiedOrdinaryRows": 188,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Gloves_str_int",
+    "sha256": "2803760993327adc36608b91bac71316e7381c309aed648e2e6d2faec88dcd39",
+    "normalRows": 188,
+    "allModifierRows": 544,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_int_armour",
+    "gloves",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, gloves",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Gloves"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "Metadata/Items/Armours/Boots/FourBootsInt2",
+  "sourceRef": "src3145",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "wrapped-sandals",
+    "slug": "Wrapped_Sandals",
+    "archetype": "int",
+    "family": "boots",
+    "sourceSha256": "736622c8b832580e5aadb3f81575bf3a93a554ec0f53e9bff7bd03e809dab450",
+    "sourceTags": [
+      "int_armour",
+      "ezomyte_basetype",
+      "boots",
+      "armour"
+    ],
+    "requiredLevel": 11,
+    "strength": 0,
+    "intelligence": 17,
+    "maximumQuality": 20,
+    "dexterity": 0,
+    "order": 322,
+    "armour": 0,
+    "evasion": 0,
+    "energyShield": 22
+  }
+}

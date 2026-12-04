@@ -1,0 +1,296 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex7",
+        "Tags": "str_dex_armour, str_dex_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Stratified Targe",
+      "requirements": "Requires:  Level 46, 37 Str, 37 Dex",
+      "properties": [
+        "Block chance: 25%",
+        "Armour: 82",
+        "Evasion Rating: 74",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Shields",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield07.webp",
+      "sha256": "dc36741d10975328557953864e9b6ce6604c5225bb6f3e5c08cc99142f887996",
+      "url": "https://poe2db.tw/us/Stratified_Targe",
+      "fixedTraits": [
+        "Grants Skill: Raise Shield"
+      ]
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex7",
+        "Tags": "str_dex_armour, str_dex_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "계층화된 타지",
+      "requirements": "요구 사항:  레벨 46, 37 힘, 37 민첩",
+      "properties": [
+        "막기 확률: 25%",
+        "방어도: 82",
+        "회피: 74",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "방패",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield07.webp",
+      "sha256": "e89ddb5a64c72cd76f7a9d497e11f4b4c411b80a0e789ec9c8d0aff63f375302",
+      "url": "https://poe2db.tw/kr/Stratified_Targe",
+      "fixedTraits": [
+        "스킬 부여: 방패 들기"
+      ]
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex7",
+        "Tags": "str_dex_armour, str_dex_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "分层圆盾",
+      "requirements": "需求：  等级 46, 37 力量, 37 敏捷",
+      "properties": [
+        "格挡几率: 25%",
+        "护甲: 82",
+        "闪避值: 74",
+        "基础移动速度: -0.015"
+      ],
+      "className": "盾牌",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield07.webp",
+      "sha256": "4996e9b5077500df3be58881cfabc71a79fdf3e1cc4fff1dac042b8d6b18523e",
+      "url": "https://poe2db.tw/cn/Stratified_Targe",
+      "fixedTraits": [
+        "获得技能: 架盾"
+      ]
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex7",
+        "Tags": "str_dex_armour, str_dex_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "分層圓盾",
+      "requirements": "需求:  等級 46, 37 力量, 37 敏捷",
+      "properties": [
+        "格擋機率: 25%",
+        "護甲值: 82",
+        "閃避值: 74",
+        "基礎移動速度: -0.015"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield07.webp",
+      "sha256": "d5caf33009c0de5e461f2b2ccbe0fa2f76fbb89d402b2bf0acd590db0b6ad3dc",
+      "url": "https://poe2db.tw/tw/Stratified_Targe",
+      "fixedTraits": [
+        "賦予技能: 展開護盾"
+      ]
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex7",
+        "Tags": "str_dex_armour, str_dex_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "重層タージ",
+      "requirements": "装備条件： レベル 46, 37 筋力, 37 器用さ",
+      "properties": [
+        "ブロック率: 25%",
+        "アーマー: 82",
+        "回避力: 74",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield07.webp",
+      "sha256": "e06dbf8d44bfd8baa98aa5fa848d013f6ecb869c027bf9e3b135583b0f08f484",
+      "url": "https://poe2db.tw/jp/Stratified_Targe",
+      "fixedTraits": [
+        "スキルを付与: レイズシールド"
+      ]
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex7",
+        "Tags": "str_dex_armour, str_dex_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Targe estratificado",
+      "requirements": "Requiere:  Nivel 46, 37 Fue, 37 Des",
+      "properties": [
+        "Probabilidad de bloqueo: 25%",
+        "Armadura: 82",
+        "Evasión: 74",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Escudos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield07.webp",
+      "sha256": "a039f353f1eaa29e25b499abd6c699f1a8059745beb27d018e65aa1b14d3e557",
+      "url": "https://poe2db.tw/sp/Stratified_Targe",
+      "fixedTraits": [
+        "Otorga la habilidad: Levantar escudo"
+      ]
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex7",
+        "Tags": "str_dex_armour, str_dex_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Многослойный тарджет",
+      "requirements": "Требуется:  Уровень 46, 37 Сила, 37 Ловк.",
+      "properties": [
+        "Шанс блока: 25%",
+        "Броня: 82",
+        "Уклонение: 74",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Щиты",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield07.webp",
+      "sha256": "5c51dd98b2080705203ddb40342d4e573d7a57e54115be4a178f7a70864abf98",
+      "url": "https://poe2db.tw/ru/Stratified_Targe",
+      "fixedTraits": [
+        "Дарует умение: Поднять щит"
+      ]
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex7",
+        "Tags": "str_dex_armour, str_dex_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield07",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Stratified Targe",
+      "requirements": "ต้องการ:  เลเวล 46, 37 Str, 37 Dex",
+      "properties": [
+        "โอกาสบล็อค: 25%",
+        "ค่าเกราะ: 82",
+        "อัตราการหลบหลีก: 74",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "โล่",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield07.webp",
+      "sha256": "ad1940181ff4794941348fd13a77b41ffdebcc14642089222c08e7d3e1caf50c",
+      "url": "https://poe2db.tw/th/Stratified_Targe",
+      "fixedTraits": [
+        "ให้สกิล: {ยกโล่}"
+      ]
+    }
+  },
+  "reviewedPool": "golden-targe",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/shields/golden-targe/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/golden-targe/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "adccca6b765a47f1bd8754b5302ef9e3e2ecccdfc876a42e83564eba95413476",
+  "verifiedOrdinaryRows": 134,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Shields_str_dex",
+    "sha256": "6fe5bd27f63c71a14d5d800d876318aebdee3556a1a9a386b0d23bebf19b2f90",
+    "normalRows": 134,
+    "allModifierRows": 388,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_dex_armour",
+    "str_dex_shield",
+    "shield",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, shield",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Offhand"
+  }
+}

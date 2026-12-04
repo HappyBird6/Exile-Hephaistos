@@ -1,0 +1,238 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrInt2Endgame",
+        "Tags": "str_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Apostle Leggings",
+      "requirements": "Requires:  Level 70, 51 Str, 51 Int",
+      "properties": [
+        "Armour: 134",
+        "Energy Shield: 37"
+      ],
+      "className": "Boots",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr02.webp",
+      "sha256": "4faf7c2d88854f36e10e7566798f2c736e75429dd6c8e17822c9f33a51f47e78",
+      "url": "https://poe2db.tw/us/Apostle_Leggings"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrInt2Endgame",
+        "Tags": "str_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "사도 레깅스",
+      "requirements": "요구 사항:  레벨 70, 51 힘, 51 지능",
+      "properties": [
+        "방어도: 134",
+        "에너지 보호막: 37"
+      ],
+      "className": "장화",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr02.webp",
+      "sha256": "3647cd44e072f964d5ef9ceb201ee10f63ab361543b0732ae9ff0f0ed6efb972",
+      "url": "https://poe2db.tw/kr/Apostle_Leggings"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrInt2Endgame",
+        "Tags": "str_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "使徒护腿",
+      "requirements": "需求：  等级 70, 51 力量, 51 智慧",
+      "properties": [
+        "护甲: 134",
+        "能量护盾: 37"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr02.webp",
+      "sha256": "0d61d903c8eaecc62575c9f7edd19fae41a4d189766fbf65c0b43149e80733bf",
+      "url": "https://poe2db.tw/cn/Apostle_Leggings"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrInt2Endgame",
+        "Tags": "str_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "使徒護腿",
+      "requirements": "需求:  等級 70, 51 力量, 51 智慧",
+      "properties": [
+        "護甲值: 134",
+        "能量護盾: 37"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr02.webp",
+      "sha256": "d842944825969ffff12e9e9f684041d1fcb8d751acae254c9c4336db32a50eb1",
+      "url": "https://poe2db.tw/tw/Apostle_Leggings"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrInt2Endgame",
+        "Tags": "str_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "使徒のレギンス",
+      "requirements": "装備条件： レベル 70, 51 筋力, 51 知性",
+      "properties": [
+        "アーマー: 134",
+        "エナジーシールド: 37"
+      ],
+      "className": "靴",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr02.webp",
+      "sha256": "49ce6b9d0cea53a0080eaa9fe2d2bc680d53e1827b210f5c3333e968acb493f9",
+      "url": "https://poe2db.tw/jp/Apostle_Leggings"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrInt2Endgame",
+        "Tags": "str_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Botines de apóstol",
+      "requirements": "Requiere:  Nivel 70, 51 Fue, 51 Int",
+      "properties": [
+        "Armadura: 134",
+        "Escudo de energía: 37"
+      ],
+      "className": "Botas",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr02.webp",
+      "sha256": "08a1bb9afa38caa48fb38d45d5c51bc9aa5aab92712853d801f46641d8b5a13b",
+      "url": "https://poe2db.tw/sp/Apostle_Leggings"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrInt2Endgame",
+        "Tags": "str_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Сапоги поборника",
+      "requirements": "Требуется:  Уровень 70, 51 Сила, 51 Инт.",
+      "properties": [
+        "Броня: 134",
+        "Энергетический щит: 37"
+      ],
+      "className": "Сапоги",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr02.webp",
+      "sha256": "08381bf0336b9560683db7408b30710748e1dfed127804a4e0fcf7717fee0da3",
+      "url": "https://poe2db.tw/ru/Apostle_Leggings"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrInt2Endgame",
+        "Tags": "str_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Apostle Leggings",
+      "requirements": "ต้องการ:  เลเวล 70, 51 Str, 51 Int",
+      "properties": [
+        "ค่าเกราะ: 134",
+        "โล่พลังงาน: 37"
+      ],
+      "className": "รองเท้า",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr02.webp",
+      "sha256": "37639b475f178fd4af56b1b45090c5751459639ad7a6afb1ef0d977319772c4a",
+      "url": "https://poe2db.tw/th/Apostle_Leggings"
+    }
+  },
+  "reviewedPool": "faithful",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/boots/faithful-leggings/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/faithful-leggings/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "b27067a47a84428f3705b85fe430747a447bf04e1f283a713c969674be93adb2",
+  "verifiedOrdinaryRows": 135,
+  "matchedTags": [
+    "str_int_armour",
+    "boots",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, boots",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Boots"
+  }
+}

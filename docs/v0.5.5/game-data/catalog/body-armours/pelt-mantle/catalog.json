@@ -1,0 +1,12 @@
+{
+  "metadata": {
+    "snapshotId": "poe2db-pelt-mantle-20261204-9bf444cef8ae5891",
+    "retrievedAt": "2026-10-04T17:54:38.345Z",
+    "sourceRef": "src2207",
+    "weightPolicy": "POE2DB_AS_PUBLISHED",
+    "rawSha256": "66b5fb02e6e03881a91fde56e596e0d81d39267825cb486c3a8f1e9a96b6a7c1",
+    "detailsSha256": "91c032c292a5a288c7ee3c59c6ce460ccc0f044270fe1b036356018166a72d5e"
+  },
+  "modifierPool": "conjurer-mantle-snapshot",
+  "implicitModifiers": []
+}

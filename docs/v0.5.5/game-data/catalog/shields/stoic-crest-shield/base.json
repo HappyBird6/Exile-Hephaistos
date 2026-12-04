@@ -1,0 +1,39 @@
+{
+  "id": "Metadata/Items/Armours/Shields/FourShieldStrInt9",
+  "sourceRef": "src3435",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "stoic-crest-shield",
+    "slug": "Stoic_Crest_Shield",
+    "family": "shields",
+    "sourceSha256": "6b1c6e4294ea842dc6bef939f409d9aa21473faeaf357b21833f4b2209073aa3",
+    "sourceTags": [
+      "str_int_armour",
+      "str_int_shield",
+      "shield",
+      "armour"
+    ],
+    "strength": 41,
+    "dexterity": 0,
+    "intelligence": 41,
+    "requiredLevel": 52,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "ordinarySocketMaximum": 1,
+    "classId": 26,
+    "grantedSkill": "Raise_Shield",
+    "order": 612,
+    "armour": 91,
+    "evasion": 0,
+    "energyShield": 26,
+    "blockChance": 25,
+    "baseMovementSpeed": -0.015
+  }
+}

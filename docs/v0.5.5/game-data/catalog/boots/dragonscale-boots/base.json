@@ -1,0 +1,30 @@
+{
+  "id": "Metadata/Items/Armours/Boots/FourBootsDex5Endgame",
+  "sourceRef": "src3188",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "dragonscale-boots",
+    "slug": "Dragonscale_Boots",
+    "archetype": "dex",
+    "family": "boots",
+    "sourceSha256": "7e8b7eaccadbed62fc720144049d2feccec95f297fb7e4db43caa88a637e0fc0",
+    "sourceTags": [
+      "dex_armour",
+      "boots",
+      "armour"
+    ],
+    "requiredLevel": 75,
+    "strength": 0,
+    "intelligence": 0,
+    "maximumQuality": 20,
+    "dexterity": 101,
+    "order": 365,
+    "armour": 0,
+    "evasion": 244,
+    "energyShield": 0
+  }
+}

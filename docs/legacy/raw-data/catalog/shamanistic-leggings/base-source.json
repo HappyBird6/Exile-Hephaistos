@@ -1,0 +1,238 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrInt3Cruel",
+        "Tags": "str_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Shamanistic Leggings",
+      "requirements": "Requires:  Level 59, 44 Str, 44 Int",
+      "properties": [
+        "Armour: 123",
+        "Energy Shield: 34"
+      ],
+      "className": "Boots",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr03.webp",
+      "sha256": "1df6745033c55fd4007d18d178e8b7e729e4a96c1d07fd57b5000fd6133daf60",
+      "url": "https://poe2db.tw/us/Shamanistic_Leggings"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrInt3Cruel",
+        "Tags": "str_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "주술사의 레깅스",
+      "requirements": "요구 사항:  레벨 59, 44 힘, 44 지능",
+      "properties": [
+        "방어도: 123",
+        "에너지 보호막: 34"
+      ],
+      "className": "장화",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr03.webp",
+      "sha256": "171633d8838df25519a11f79071b7ece79b730a4310ec6dd5046c9bbf2e5eae0",
+      "url": "https://poe2db.tw/kr/Shamanistic_Leggings"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrInt3Cruel",
+        "Tags": "str_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "萨满绑腿",
+      "requirements": "需求：  等级 59, 44 力量, 44 智慧",
+      "properties": [
+        "护甲: 123",
+        "能量护盾: 34"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr03.webp",
+      "sha256": "04834d28c36f802b911c70234ba4805047f412e18aa69ad21b5e7b46cd037ae7",
+      "url": "https://poe2db.tw/cn/Shamanistic_Leggings"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrInt3Cruel",
+        "Tags": "str_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "薩滿護腿",
+      "requirements": "需求:  等級 59, 44 力量, 44 智慧",
+      "properties": [
+        "護甲值: 123",
+        "能量護盾: 34"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr03.webp",
+      "sha256": "c5b73b1ecf321ed26b2da5910b0c5c8e509544d1c5fa1d5db99a323fd52f2ff4",
+      "url": "https://poe2db.tw/tw/Shamanistic_Leggings"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrInt3Cruel",
+        "Tags": "str_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "シャーマンのレギンス",
+      "requirements": "装備条件： レベル 59, 44 筋力, 44 知性",
+      "properties": [
+        "アーマー: 123",
+        "エナジーシールド: 34"
+      ],
+      "className": "靴",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr03.webp",
+      "sha256": "d8913be26e11ad01840d7cd47a307487c8b361b0585f8b764badc0ab38baa5c8",
+      "url": "https://poe2db.tw/jp/Shamanistic_Leggings"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrInt3Cruel",
+        "Tags": "str_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Botines chamanísticos",
+      "requirements": "Requiere:  Nivel 59, 44 Fue, 44 Int",
+      "properties": [
+        "Armadura: 123",
+        "Escudo de energía: 34"
+      ],
+      "className": "Botas",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr03.webp",
+      "sha256": "5c6373b16db0ae71f396465d9897fb6d216499826abd965bc3e2e0be0f9b039a",
+      "url": "https://poe2db.tw/sp/Shamanistic_Leggings"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrInt3Cruel",
+        "Tags": "str_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Шаманские сапоги",
+      "requirements": "Требуется:  Уровень 59, 44 Сила, 44 Инт.",
+      "properties": [
+        "Броня: 123",
+        "Энергетический щит: 34"
+      ],
+      "className": "Сапоги",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr03.webp",
+      "sha256": "cea85cbd2fe2dd9a663b488ceaa10bae9a843eebdb290904b33d6eb9b11c2394",
+      "url": "https://poe2db.tw/ru/Shamanistic_Leggings"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrInt3Cruel",
+        "Tags": "str_int_armour, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Shamanistic Leggings",
+      "requirements": "ต้องการ:  เลเวล 59, 44 Str, 44 Int",
+      "properties": [
+        "ค่าเกราะ: 123",
+        "โล่พลังงาน: 34"
+      ],
+      "className": "รองเท้า",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsIntStr03.webp",
+      "sha256": "58685051e2dfb39bfb30910c7affa657404ffebaf593fda578e533575716f8fe",
+      "url": "https://poe2db.tw/th/Shamanistic_Leggings"
+    }
+  },
+  "reviewedPool": "faithful",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/boots/faithful-leggings/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/faithful-leggings/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "b27067a47a84428f3705b85fe430747a447bf04e1f283a713c969674be93adb2",
+  "verifiedOrdinaryRows": 135,
+  "matchedTags": [
+    "str_int_armour",
+    "boots",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, boots",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Boots"
+  }
+}

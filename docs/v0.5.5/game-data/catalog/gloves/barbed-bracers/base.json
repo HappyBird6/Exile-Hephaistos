@@ -1,0 +1,30 @@
+{
+  "id": "Metadata/Items/Armours/Gloves/FourGlovesDex5Endgame",
+  "sourceRef": "src3305",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "barbed-bracers",
+    "slug": "Barbed_Bracers",
+    "archetype": "dex",
+    "family": "gloves",
+    "sourceSha256": "0966f63a08ae62ea569d3eaa6dcd11c4a33725600abf3c8c998b956ad1f84516",
+    "sourceTags": [
+      "dex_armour",
+      "gloves",
+      "armour"
+    ],
+    "requiredLevel": 75,
+    "strength": 0,
+    "intelligence": 0,
+    "maximumQuality": 20,
+    "dexterity": 94,
+    "order": 482,
+    "armour": 0,
+    "evasion": 163,
+    "energyShield": 0
+  }
+}

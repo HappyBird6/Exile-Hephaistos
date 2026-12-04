@@ -1,0 +1,30 @@
+{
+  "id": "Metadata/Items/Armours/Boots/FourBootsStrDex1Cruel",
+  "sourceRef": "src3177",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "soldiering-sabatons",
+    "slug": "Soldiering_Sabatons",
+    "archetype": "str_dex",
+    "family": "boots",
+    "sourceSha256": "afcd67a43d86f0cca074189362251afa1b196c27ca665de72786b461a03a4f4c",
+    "sourceTags": [
+      "str_dex_armour",
+      "boots",
+      "armour"
+    ],
+    "requiredLevel": 45,
+    "strength": 34,
+    "intelligence": 0,
+    "maximumQuality": 20,
+    "dexterity": 34,
+    "order": 354,
+    "armour": 96,
+    "evasion": 86,
+    "energyShield": 0
+  }
+}

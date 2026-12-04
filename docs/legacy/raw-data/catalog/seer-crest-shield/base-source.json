@@ -1,0 +1,288 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt8",
+        "Tags": "str_int_armour, str_int_shield, karui_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest08",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Seer Crest Shield",
+      "requirements": "Requires:  Level 50, 39 Str, 39 Int",
+      "properties": [
+        "Block chance: 25%",
+        "Armour: 88",
+        "Energy Shield: 25",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Shields",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest08.webp",
+      "sha256": "a7faefff7e49fed0b150351945c600623bcfba766a37900939da107d746e2394",
+      "url": "https://poe2db.tw/us/Seer_Crest_Shield",
+      "fixedTraits": [
+        "Grants Skill: Raise Shield"
+      ]
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt8",
+        "Tags": "str_int_armour, str_int_shield, karui_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest08",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "예견자 문양 방패",
+      "requirements": "요구 사항:  레벨 50, 39 힘, 39 지능",
+      "properties": [
+        "막기 확률: 25%",
+        "방어도: 88",
+        "에너지 보호막: 25",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "방패",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest08.webp",
+      "sha256": "7f823fbc35b836bf75e0b3ecf039c51d2cafc2356259fa89a60ff325788ad908",
+      "url": "https://poe2db.tw/kr/Seer_Crest_Shield",
+      "fixedTraits": [
+        "스킬 부여: 방패 들기"
+      ]
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt8",
+        "Tags": "str_int_armour, str_int_shield, karui_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest08",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "先知纹章盾",
+      "requirements": "需求：  等级 50, 39 力量, 39 智慧",
+      "properties": [
+        "格挡几率: 25%",
+        "护甲: 88",
+        "能量护盾: 25",
+        "基础移动速度: -0.015"
+      ],
+      "className": "盾牌",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest08.webp",
+      "sha256": "4dfa6e024e89daa15f09ab40d44aebb6c1681bc0f644c7050569631e19cd5f86",
+      "url": "https://poe2db.tw/cn/Seer_Crest_Shield",
+      "fixedTraits": [
+        "获得技能: 架盾"
+      ]
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt8",
+        "Tags": "str_int_armour, str_int_shield, karui_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest08",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "先知紋章盾",
+      "requirements": "需求:  等級 50, 39 力量, 39 智慧",
+      "properties": [
+        "格擋機率: 25%",
+        "護甲值: 88",
+        "能量護盾: 25",
+        "基礎移動速度: -0.015"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest08.webp",
+      "sha256": "491e981386348df1b8608253b9446e20c599ed6067ba846b87660a68578632f9",
+      "url": "https://poe2db.tw/tw/Seer_Crest_Shield",
+      "fixedTraits": [
+        "賦予技能: 展開護盾"
+      ]
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt8",
+        "Tags": "str_int_armour, str_int_shield, karui_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest08",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "先見のクレストシールド",
+      "requirements": "装備条件： レベル 50, 39 筋力, 39 知性",
+      "properties": [
+        "ブロック率: 25%",
+        "アーマー: 88",
+        "エナジーシールド: 25",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest08.webp",
+      "sha256": "df15489f9749950a3d8198eaa0274af4f11cf03cc9651ba712a21d295b85537d",
+      "url": "https://poe2db.tw/jp/Seer_Crest_Shield",
+      "fixedTraits": [
+        "スキルを付与: レイズシールド"
+      ]
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt8",
+        "Tags": "str_int_armour, str_int_shield, karui_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest08",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Escudo heráldico de vidente",
+      "requirements": "Requiere:  Nivel 50, 39 Fue, 39 Int",
+      "properties": [
+        "Probabilidad de bloqueo: 25%",
+        "Armadura: 88",
+        "Escudo de energía: 25",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Escudos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest08.webp",
+      "sha256": "c8248f8e463c84efe020f1aa4e6ad178ee1609404b80d563841d8216269c48c1",
+      "url": "https://poe2db.tw/sp/Seer_Crest_Shield",
+      "fixedTraits": [
+        "Otorga la habilidad: Levantar escudo"
+      ]
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt8",
+        "Tags": "str_int_armour, str_int_shield, karui_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest08",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Гербовый щит провидца",
+      "requirements": "Требуется:  Уровень 50, 39 Сила, 39 Инт.",
+      "properties": [
+        "Шанс блока: 25%",
+        "Броня: 88",
+        "Энергетический щит: 25",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Щиты",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest08.webp",
+      "sha256": "d4ce3d1765f92676c7a9df74abd7be0d869f5bf47948c571ec3e657b0275eebf",
+      "url": "https://poe2db.tw/ru/Seer_Crest_Shield",
+      "fixedTraits": [
+        "Дарует умение: Поднять щит"
+      ]
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt8",
+        "Tags": "str_int_armour, str_int_shield, karui_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest08",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Seer Crest Shield",
+      "requirements": "ต้องการ:  เลเวล 50, 39 Str, 39 Int",
+      "properties": [
+        "โอกาสบล็อค: 25%",
+        "ค่าเกราะ: 88",
+        "โล่พลังงาน: 25",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "โล่",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest08.webp",
+      "sha256": "8704fb4d2b011fcdf8434d03dcb7b4e23ef8ff2a6d9ef4d0dd96512ca922277c",
+      "url": "https://poe2db.tw/th/Seer_Crest_Shield",
+      "fixedTraits": [
+        "ให้สกิล: {ยกโล่}"
+      ]
+    }
+  },
+  "reviewedPool": "blacksteel-crest-shield",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/shields/blacksteel-crest-shield/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/blacksteel-crest-shield/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "3ad50522a85abd2f032eec46d922f98c82af67bccfe9d6df4ae64c9b5da9c5c5",
+  "verifiedOrdinaryRows": 132,
+  "matchedTags": [
+    "str_int_armour",
+    "str_int_shield",
+    "karui_basetype",
+    "shield",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, shield",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Offhand"
+  }
+}

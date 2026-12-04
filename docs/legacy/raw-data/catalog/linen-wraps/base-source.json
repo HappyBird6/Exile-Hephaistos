@@ -1,0 +1,248 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDexInt2",
+        "Tags": "dex_int_armour, maraketh_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Linen Wraps",
+      "requirements": "Requires:  Level 16, 13 Dex, 13 Int",
+      "properties": [
+        "Evasion Rating: 23",
+        "Energy Shield: 10"
+      ],
+      "className": "Gloves",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt02.webp",
+      "sha256": "07d3a90e5670d2b7ec213843e29e3015d3d48b2e70b2e7b30e2f106fc1dc2282",
+      "url": "https://poe2db.tw/us/Linen_Wraps"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDexInt2",
+        "Tags": "dex_int_armour, maraketh_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "리넨 싸개",
+      "requirements": "요구 사항:  레벨 16, 13 민첩, 13 지능",
+      "properties": [
+        "회피: 23",
+        "에너지 보호막: 10"
+      ],
+      "className": "장갑",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt02.webp",
+      "sha256": "45fcec7948b38d5d11a5812d5d9c00dc18f6ac0b229e2fa532a4aac5406f61ae",
+      "url": "https://poe2db.tw/kr/Linen_Wraps"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDexInt2",
+        "Tags": "dex_int_armour, maraketh_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "亚麻裹手",
+      "requirements": "需求：  等级 16, 13 敏捷, 13 智慧",
+      "properties": [
+        "闪避值: 23",
+        "能量护盾: 10"
+      ],
+      "className": "手套",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt02.webp",
+      "sha256": "502881a3355387fb32e72a9ea2074cf84e74d36a2bcac85343660f03c9637e33",
+      "url": "https://poe2db.tw/cn/Linen_Wraps"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDexInt2",
+        "Tags": "dex_int_armour, maraketh_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "麻布裹手",
+      "requirements": "需求:  等級 16, 13 敏捷, 13 智慧",
+      "properties": [
+        "閃避值: 23",
+        "能量護盾: 10"
+      ],
+      "className": "手套",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt02.webp",
+      "sha256": "b6504e34d9c39bad189bd4f84c6d38462a22bba4a7dc5ebd897eff7bcf0f1fa0",
+      "url": "https://poe2db.tw/tw/Linen_Wraps"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDexInt2",
+        "Tags": "dex_int_armour, maraketh_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "リネンのラップ",
+      "requirements": "装備条件： レベル 16, 13 器用さ, 13 知性",
+      "properties": [
+        "回避力: 23",
+        "エナジーシールド: 10"
+      ],
+      "className": "手袋",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt02.webp",
+      "sha256": "8399bb71ba3c4dec7df2840c47d86e9bb94a64e591275221cd5292557cd6d8c8",
+      "url": "https://poe2db.tw/jp/Linen_Wraps"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDexInt2",
+        "Tags": "dex_int_armour, maraketh_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Vendajes de lino",
+      "requirements": "Requiere:  Nivel 16, 13 Des, 13 Int",
+      "properties": [
+        "Evasión: 23",
+        "Escudo de energía: 10"
+      ],
+      "className": "Guantes",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt02.webp",
+      "sha256": "a8487417c7f51efd3ce88ba8825c4f8c4dd747fe3dc1bc4f855bb48a28bb21b7",
+      "url": "https://poe2db.tw/sp/Linen_Wraps"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDexInt2",
+        "Tags": "dex_int_armour, maraketh_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Льняные обмотки",
+      "requirements": "Требуется:  Уровень 16, 13 Ловк., 13 Инт.",
+      "properties": [
+        "Уклонение: 23",
+        "Энергетический щит: 10"
+      ],
+      "className": "Перчатки",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt02.webp",
+      "sha256": "855007275b551f0385d757139324be77c9c6d4293c66087284008b0e3699d5c8",
+      "url": "https://poe2db.tw/ru/Linen_Wraps"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Gloves/FourGlovesDexInt2",
+        "Tags": "dex_int_armour, maraketh_basetype, gloves, armour",
+        "Icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, gloves",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Gloves",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Linen Wraps",
+      "requirements": "ต้องการ:  เลเวล 16, 13 Dex, 13 Int",
+      "properties": [
+        "อัตราการหลบหลีก: 23",
+        "โล่พลังงาน: 10"
+      ],
+      "className": "ถุงมือ",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt02.webp",
+      "sha256": "f79814eb7b3535d8171ff776dc4fad8e2d87c6b60167cb18ed23a7e86893d284",
+      "url": "https://poe2db.tw/th/Linen_Wraps"
+    }
+  },
+  "reviewedPool": "war-wraps",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/gloves/war-wraps/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/war-wraps/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "acac37bfaeeb182634f8888f15c9bd6626fc20d7b8e84b0439ed8958d6428144",
+  "verifiedOrdinaryRows": 180,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Gloves_dex_int",
+    "sha256": "ffc9dc0fa91a7083ee54ea1ec384d3f267e545ea8ca32ba3663cab034168a023",
+    "normalRows": 180,
+    "allModifierRows": 538,
+    "irrelevantBaseTags": [
+      "maraketh_basetype"
+    ]
+  },
+  "matchedTags": [
+    "dex_int_armour",
+    "maraketh_basetype",
+    "gloves",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, gloves",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Gloves"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "Metadata/Items/Armours/Shields/FourShieldStrInt4Cruel",
+  "sourceRef": "src3453",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "dekharan-crest-shield",
+    "slug": "Dekharan_Crest_Shield",
+    "family": "shields",
+    "sourceSha256": "2201c849e9054a76c1ed4a24450f838ae6e4831a965f819a0e729b0ef413016d",
+    "sourceTags": [
+      "str_int_armour",
+      "str_int_shield",
+      "shield",
+      "armour"
+    ],
+    "strength": 42,
+    "dexterity": 0,
+    "intelligence": 42,
+    "requiredLevel": 54,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "ordinarySocketMaximum": 1,
+    "classId": 26,
+    "grantedSkill": "Raise_Shield",
+    "order": 630,
+    "armour": 94,
+    "evasion": 0,
+    "energyShield": 27,
+    "blockChance": 25,
+    "baseMovementSpeed": -0.015
+  }
+}

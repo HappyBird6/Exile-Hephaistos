@@ -1,0 +1,30 @@
+{
+  "id": "Metadata/Items/Armours/Boots/FourBootsDex3Cruel",
+  "sourceRef": "src3170",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "sleek-boots",
+    "slug": "Sleek_Boots",
+    "archetype": "dex",
+    "family": "boots",
+    "sourceSha256": "114eeeac1251dfc6a2d3946b3eb86a6beee80aef8a4db63cb6c56d7cfcf68203",
+    "sourceTags": [
+      "dex_armour",
+      "boots",
+      "armour"
+    ],
+    "requiredLevel": 51,
+    "strength": 0,
+    "intelligence": 0,
+    "maximumQuality": 20,
+    "dexterity": 68,
+    "order": 347,
+    "armour": 0,
+    "evasion": 177,
+    "energyShield": 0
+  }
+}

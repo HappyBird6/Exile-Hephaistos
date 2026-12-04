@@ -1,0 +1,29 @@
+{
+  "id": "Metadata/Items/Armours/Gloves/FourGlovesInt3Cruel",
+  "sourceRef": "src3291",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "embellished-gloves",
+    "slug": "Embellished_Gloves",
+    "archetype": "int",
+    "family": "gloves",
+    "sourceSha256": "b0d9f85a56bf93b3785d1bedbe5c0b927cdb229558eacfd28f2a8427a624586c",
+    "sourceTags": [
+      "int_armour",
+      "gloves",
+      "armour"
+    ],
+    "requiredLevel": 51,
+    "strength": 0,
+    "intelligence": 64,
+    "maximumQuality": 20,
+    "order": 468,
+    "armour": 0,
+    "energyShield": 37,
+    "dexterity": 0
+  }
+}

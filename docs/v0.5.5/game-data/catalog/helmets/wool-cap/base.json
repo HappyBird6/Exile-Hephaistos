@@ -1,0 +1,30 @@
+{
+  "id": "Metadata/Items/Armours/Helmets/FourHelmetDex2Cruel",
+  "sourceRef": "src3356",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "wool-cap",
+    "slug": "Wool_Cap",
+    "archetype": "dex",
+    "family": "helmets",
+    "sourceSha256": "64e4f5c4546a1568d9a9699b689bd42eb6e58d89c7574986cbcd9b66c058602e",
+    "sourceTags": [
+      "dex_armour",
+      "helmet",
+      "armour"
+    ],
+    "requiredLevel": 48,
+    "strength": 0,
+    "intelligence": 0,
+    "maximumQuality": 20,
+    "dexterity": 69,
+    "order": 533,
+    "armour": 0,
+    "evasion": 222,
+    "energyShield": 0
+  }
+}

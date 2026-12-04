@@ -1,0 +1,12 @@
+{
+  "metadata": {
+    "snapshotId": "poe2db-rawhide-boots-20261204-467a20cc6528d12a",
+    "retrievedAt": "2026-10-04T18:57:49.389Z",
+    "sourceRef": "src2213",
+    "weightPolicy": "POE2DB_AS_PUBLISHED",
+    "rawSha256": "088ad193d6ff5b181c3c6dad2f2b73bb3ccc582c5cbadd5382d73e936f90d569",
+    "detailsSha256": "3ff21d557f0daaeba3f0196595930a528c32e7834446e32ea471c53abbde7f65"
+  },
+  "modifierPool": "drakeskin-boots-snapshot",
+  "implicitModifiers": []
+}

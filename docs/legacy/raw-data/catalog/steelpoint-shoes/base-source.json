@@ -1,0 +1,239 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDexInt4",
+        "Tags": "dex_int_armour, karui_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Steelpoint Shoes",
+      "requirements": "Requires:  Level 45, 34 Dex, 34 Int",
+      "properties": [
+        "Evasion Rating: 86",
+        "Energy Shield: 28"
+      ],
+      "className": "Boots",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt04.webp",
+      "sha256": "8b9801e9db3974581576b5ab8b266d764b21e377427e1b4c073a6b078481ac67",
+      "url": "https://poe2db.tw/us/Steelpoint_Shoes"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDexInt4",
+        "Tags": "dex_int_armour, karui_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "강철침 신발",
+      "requirements": "요구 사항:  레벨 45, 34 민첩, 34 지능",
+      "properties": [
+        "회피: 86",
+        "에너지 보호막: 28"
+      ],
+      "className": "장화",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt04.webp",
+      "sha256": "6a518d7a62b9f01cb42d43cc9ea51f8daef32aa9626896400776ece0d9213c5a",
+      "url": "https://poe2db.tw/kr/Steelpoint_Shoes"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDexInt4",
+        "Tags": "dex_int_armour, karui_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "钢缘便鞋",
+      "requirements": "需求：  等级 45, 34 敏捷, 34 智慧",
+      "properties": [
+        "闪避值: 86",
+        "能量护盾: 28"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt04.webp",
+      "sha256": "1ba814dd3c20ae5504ec5d18464bd62bd4f3d74765c2ab47ae85ea48ae9cc7df",
+      "url": "https://poe2db.tw/cn/Steelpoint_Shoes"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDexInt4",
+        "Tags": "dex_int_armour, karui_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "鋼尖輕鞋",
+      "requirements": "需求:  等級 45, 34 敏捷, 34 智慧",
+      "properties": [
+        "閃避值: 86",
+        "能量護盾: 28"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt04.webp",
+      "sha256": "adf9022d777229b96b776d8228b6bbdcdbb41000a0c0e0fc78899390a057f74f",
+      "url": "https://poe2db.tw/tw/Steelpoint_Shoes"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDexInt4",
+        "Tags": "dex_int_armour, karui_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "スチールポイントシューズ",
+      "requirements": "装備条件： レベル 45, 34 器用さ, 34 知性",
+      "properties": [
+        "回避力: 86",
+        "エナジーシールド: 28"
+      ],
+      "className": "靴",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt04.webp",
+      "sha256": "64af3b9223e6f9a18f7c7800e94f82627867be3cc5ef73f4dba0b8b1ca8ba623",
+      "url": "https://poe2db.tw/jp/Steelpoint_Shoes"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDexInt4",
+        "Tags": "dex_int_armour, karui_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Zapatos con punta de acero",
+      "requirements": "Requiere:  Nivel 45, 34 Des, 34 Int",
+      "properties": [
+        "Evasión: 86",
+        "Escudo de energía: 28"
+      ],
+      "className": "Botas",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt04.webp",
+      "sha256": "990ae68bb82ed159e5a56c3d15650c72179b4ce1ea06d77a8a925f6cfddcec20",
+      "url": "https://poe2db.tw/sp/Steelpoint_Shoes"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDexInt4",
+        "Tags": "dex_int_armour, karui_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Ботинки со стальным носком",
+      "requirements": "Требуется:  Уровень 45, 34 Ловк., 34 Инт.",
+      "properties": [
+        "Уклонение: 86",
+        "Энергетический щит: 28"
+      ],
+      "className": "Сапоги",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt04.webp",
+      "sha256": "3f2942c5b340e051b5b625b03b4550a6ffa1db63b0d8419c16a3ac95ea0064ee",
+      "url": "https://poe2db.tw/ru/Steelpoint_Shoes"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDexInt4",
+        "Tags": "dex_int_armour, karui_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt04",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Steelpoint Shoes",
+      "requirements": "ต้องการ:  เลเวล 45, 34 Dex, 34 Int",
+      "properties": [
+        "อัตราการหลบหลีก: 86",
+        "โล่พลังงาน: 28"
+      ],
+      "className": "รองเท้า",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt04.webp",
+      "sha256": "e8b4cea714adeb21195205ac8b8287624d7bf5306f910a3c9cadc2bb57801f8b",
+      "url": "https://poe2db.tw/th/Steelpoint_Shoes"
+    }
+  },
+  "reviewedPool": "daggerfoot",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/boots/daggerfoot-shoes/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/daggerfoot-shoes/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "5417848699bc6c1c95f81be66463008c27ce58ec5c9a1f0c9933c07102e6399b",
+  "verifiedOrdinaryRows": 135,
+  "matchedTags": [
+    "dex_int_armour",
+    "karui_basetype",
+    "boots",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, boots",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Boots"
+  }
+}

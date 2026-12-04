@@ -1,0 +1,296 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex6Endgame",
+        "Tags": "str_dex_armour, str_dex_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Soaring Targe",
+      "requirements": "Requires:  Level 75, 59 Str, 59 Dex",
+      "properties": [
+        "Block chance: 25%",
+        "Armour: 134",
+        "Evasion Rating: 122",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Shields",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield06.webp",
+      "sha256": "8cf3a9fb0f944d5d85c8b69322f19b9dd853a86a4a783902ec8d0ea97452272c",
+      "url": "https://poe2db.tw/us/Soaring_Targe",
+      "fixedTraits": [
+        "Grants Skill: Raise Shield"
+      ]
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex6Endgame",
+        "Tags": "str_dex_armour, str_dex_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "솟구치는 타지",
+      "requirements": "요구 사항:  레벨 75, 59 힘, 59 민첩",
+      "properties": [
+        "막기 확률: 25%",
+        "방어도: 134",
+        "회피: 122",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "방패",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield06.webp",
+      "sha256": "940d3d8997285e2628a0da8ac8c12808a1644cec07fbae4b9cac7c73e6102204",
+      "url": "https://poe2db.tw/kr/Soaring_Targe",
+      "fixedTraits": [
+        "스킬 부여: 방패 들기"
+      ]
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex6Endgame",
+        "Tags": "str_dex_armour, str_dex_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "翱翔圆盾",
+      "requirements": "需求：  等级 75, 59 力量, 59 敏捷",
+      "properties": [
+        "格挡几率: 25%",
+        "护甲: 134",
+        "闪避值: 122",
+        "基础移动速度: -0.015"
+      ],
+      "className": "盾牌",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield06.webp",
+      "sha256": "707064fa21fe46b41a93a5acb6be61e8738986f8f2073ee2a11c39c1480bcd33",
+      "url": "https://poe2db.tw/cn/Soaring_Targe",
+      "fixedTraits": [
+        "获得技能: 架盾"
+      ]
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex6Endgame",
+        "Tags": "str_dex_armour, str_dex_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "翱翔圓盾",
+      "requirements": "需求:  等級 75, 59 力量, 59 敏捷",
+      "properties": [
+        "格擋機率: 25%",
+        "護甲值: 134",
+        "閃避值: 122",
+        "基礎移動速度: -0.015"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield06.webp",
+      "sha256": "10559ec1997e7dbb02ed5479f99967bcca48bf900c7a5a6adc29a28e699a26f8",
+      "url": "https://poe2db.tw/tw/Soaring_Targe",
+      "fixedTraits": [
+        "賦予技能: 展開護盾"
+      ]
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex6Endgame",
+        "Tags": "str_dex_armour, str_dex_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "飛翔のタージ",
+      "requirements": "装備条件： レベル 75, 59 筋力, 59 器用さ",
+      "properties": [
+        "ブロック率: 25%",
+        "アーマー: 134",
+        "回避力: 122",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield06.webp",
+      "sha256": "580f6f987474e739ca62ac528a07a10d542ff52db1c4573fcc03fa7c2c51a538",
+      "url": "https://poe2db.tw/jp/Soaring_Targe",
+      "fixedTraits": [
+        "スキルを付与: レイズシールド"
+      ]
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex6Endgame",
+        "Tags": "str_dex_armour, str_dex_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Targe alado",
+      "requirements": "Requiere:  Nivel 75, 59 Fue, 59 Des",
+      "properties": [
+        "Probabilidad de bloqueo: 25%",
+        "Armadura: 134",
+        "Evasión: 122",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Escudos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield06.webp",
+      "sha256": "e7204fef5b38c9e6cab8810ed4eeda38931108e2a6273970c62a0be4925b5b30",
+      "url": "https://poe2db.tw/sp/Soaring_Targe",
+      "fixedTraits": [
+        "Otorga la habilidad: Levantar escudo"
+      ]
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex6Endgame",
+        "Tags": "str_dex_armour, str_dex_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Парящий тарджет",
+      "requirements": "Требуется:  Уровень 75, 59 Сила, 59 Ловк.",
+      "properties": [
+        "Шанс блока: 25%",
+        "Броня: 134",
+        "Уклонение: 122",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Щиты",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield06.webp",
+      "sha256": "3451b67ed3015ba9caa4192983afcac01f806bfb50830bef83ddd4e076012a22",
+      "url": "https://poe2db.tw/ru/Soaring_Targe",
+      "fixedTraits": [
+        "Дарует умение: Поднять щит"
+      ]
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex6Endgame",
+        "Tags": "str_dex_armour, str_dex_shield, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield06",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Soaring Targe",
+      "requirements": "ต้องการ:  เลเวล 75, 59 Str, 59 Dex",
+      "properties": [
+        "โอกาสบล็อค: 25%",
+        "ค่าเกราะ: 134",
+        "อัตราการหลบหลีก: 122",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "โล่",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield06.webp",
+      "sha256": "ca7988c2c1d8a97f89c0e26f249dae36d6f906ee9f8a7d9dae0a6caf9d26f732",
+      "url": "https://poe2db.tw/th/Soaring_Targe",
+      "fixedTraits": [
+        "ให้สกิล: {ยกโล่}"
+      ]
+    }
+  },
+  "reviewedPool": "golden-targe",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/shields/golden-targe/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/golden-targe/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "adccca6b765a47f1bd8754b5302ef9e3e2ecccdfc876a42e83564eba95413476",
+  "verifiedOrdinaryRows": 134,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Shields_str_dex",
+    "sha256": "6fe5bd27f63c71a14d5d800d876318aebdee3556a1a9a386b0d23bebf19b2f90",
+    "normalRows": 134,
+    "allModifierRows": 388,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_dex_armour",
+    "str_dex_shield",
+    "shield",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, shield",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Offhand"
+  }
+}

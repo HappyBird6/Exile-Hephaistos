@@ -1,0 +1,31 @@
+{
+  "id": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt2Cruel",
+  "sourceRef": "src3033",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "bearskin-mantle",
+    "slug": "Bearskin_Mantle",
+    "archetype": "str_int",
+    "family": "body",
+    "sourceSha256": "7cf166886be651b245b4f22a64641d605897bf0b7412bf90eda1bbc315d6deee",
+    "sourceTags": [
+      "str_int_armour",
+      "body_armour",
+      "armour"
+    ],
+    "requiredLevel": 48,
+    "strength": 43,
+    "intelligence": 43,
+    "maximumQuality": 20,
+    "dexterity": 0,
+    "order": 210,
+    "armour": 207,
+    "evasion": 0,
+    "energyShield": 60,
+    "baseMovementSpeed": -0.04
+  }
+}

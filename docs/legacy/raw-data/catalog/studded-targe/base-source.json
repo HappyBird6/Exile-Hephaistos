@@ -1,0 +1,298 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex3",
+        "Tags": "str_dex_armour, str_dex_shield, maraketh_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Studded Targe",
+      "requirements": "Requires:  Level 16, 15 Str, 15 Dex",
+      "properties": [
+        "Block chance: 25%",
+        "Armour: 34",
+        "Evasion Rating: 29",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Shields",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield03.webp",
+      "sha256": "0c713e027d758aee295cca10a3958318b22e513c8c9a05ef545b9e6760b1d521",
+      "url": "https://poe2db.tw/us/Studded_Targe",
+      "fixedTraits": [
+        "Grants Skill: Raise Shield"
+      ]
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex3",
+        "Tags": "str_dex_armour, str_dex_shield, maraketh_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "징 박힌 타지",
+      "requirements": "요구 사항:  레벨 16, 15 힘, 15 민첩",
+      "properties": [
+        "막기 확률: 25%",
+        "방어도: 34",
+        "회피: 29",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "방패",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield03.webp",
+      "sha256": "078f79b210e41b6470f2538d6ac575d4e96166493a2f8edb53a2a42588336680",
+      "url": "https://poe2db.tw/kr/Studded_Targe",
+      "fixedTraits": [
+        "스킬 부여: 방패 들기"
+      ]
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex3",
+        "Tags": "str_dex_armour, str_dex_shield, maraketh_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "镶钉圆盾",
+      "requirements": "需求：  等级 16, 15 力量, 15 敏捷",
+      "properties": [
+        "格挡几率: 25%",
+        "护甲: 34",
+        "闪避值: 29",
+        "基础移动速度: -0.015"
+      ],
+      "className": "盾牌",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield03.webp",
+      "sha256": "60342cd9b07fd247c398bfe7e77b0522f92a7795a7a170639b48b3bca2b005cf",
+      "url": "https://poe2db.tw/cn/Studded_Targe",
+      "fixedTraits": [
+        "获得技能: 架盾"
+      ]
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex3",
+        "Tags": "str_dex_armour, str_dex_shield, maraketh_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "鑲釘圓盾",
+      "requirements": "需求:  等級 16, 15 力量, 15 敏捷",
+      "properties": [
+        "格擋機率: 25%",
+        "護甲值: 34",
+        "閃避值: 29",
+        "基礎移動速度: -0.015"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield03.webp",
+      "sha256": "5bcbb313986039c5618032b44a8bc71c6b95253741759faf754bdc80c30d360b",
+      "url": "https://poe2db.tw/tw/Studded_Targe",
+      "fixedTraits": [
+        "賦予技能: 展開護盾"
+      ]
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex3",
+        "Tags": "str_dex_armour, str_dex_shield, maraketh_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "鋲付きのタージ",
+      "requirements": "装備条件： レベル 16, 15 筋力, 15 器用さ",
+      "properties": [
+        "ブロック率: 25%",
+        "アーマー: 34",
+        "回避力: 29",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield03.webp",
+      "sha256": "a8df680a9b50bfaa2d8161b2e57b0b87600a3ae91c59eee8ea0de8f6220d1637",
+      "url": "https://poe2db.tw/jp/Studded_Targe",
+      "fixedTraits": [
+        "スキルを付与: レイズシールド"
+      ]
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex3",
+        "Tags": "str_dex_armour, str_dex_shield, maraketh_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Targe remachado",
+      "requirements": "Requiere:  Nivel 16, 15 Fue, 15 Des",
+      "properties": [
+        "Probabilidad de bloqueo: 25%",
+        "Armadura: 34",
+        "Evasión: 29",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Escudos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield03.webp",
+      "sha256": "ad649de488b10fe6930ff8ea0f4d564cd317c517d2b2369e333ecbacae4d2047",
+      "url": "https://poe2db.tw/sp/Studded_Targe",
+      "fixedTraits": [
+        "Otorga la habilidad: Levantar escudo"
+      ]
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex3",
+        "Tags": "str_dex_armour, str_dex_shield, maraketh_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Тарджет с заклёпками",
+      "requirements": "Требуется:  Уровень 16, 15 Сила, 15 Ловк.",
+      "properties": [
+        "Шанс блока: 25%",
+        "Броня: 34",
+        "Уклонение: 29",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Щиты",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield03.webp",
+      "sha256": "d4d34aa33dad9134855f034d18c297e6c3112cfb355c4b7f8b851178f677d9e4",
+      "url": "https://poe2db.tw/ru/Studded_Targe",
+      "fixedTraits": [
+        "Дарует умение: Поднять щит"
+      ]
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex3",
+        "Tags": "str_dex_armour, str_dex_shield, maraketh_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Studded Targe",
+      "requirements": "ต้องการ:  เลเวล 16, 15 Str, 15 Dex",
+      "properties": [
+        "โอกาสบล็อค: 25%",
+        "ค่าเกราะ: 34",
+        "อัตราการหลบหลีก: 29",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "โล่",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield03.webp",
+      "sha256": "7ce291eb20124aeaa149b7dc1df37fba04f1d0b28c1fd28145468053a5b03535",
+      "url": "https://poe2db.tw/th/Studded_Targe",
+      "fixedTraits": [
+        "ให้สกิล: {ยกโล่}"
+      ]
+    }
+  },
+  "reviewedPool": "golden-targe",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/shields/golden-targe/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/golden-targe/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "adccca6b765a47f1bd8754b5302ef9e3e2ecccdfc876a42e83564eba95413476",
+  "verifiedOrdinaryRows": 134,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Shields_str_dex",
+    "sha256": "6fe5bd27f63c71a14d5d800d876318aebdee3556a1a9a386b0d23bebf19b2f90",
+    "normalRows": 134,
+    "allModifierRows": 388,
+    "irrelevantBaseTags": [
+      "karui_basetype",
+      "maraketh_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_dex_armour",
+    "str_dex_shield",
+    "maraketh_basetype",
+    "shield",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, shield",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Offhand"
+  }
+}

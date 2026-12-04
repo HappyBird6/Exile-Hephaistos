@@ -1,0 +1,249 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDexInt2",
+        "Tags": "dex_int_armour, maraketh_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Threaded Shoes",
+      "requirements": "Requires:  Level 16, 14 Dex, 14 Int",
+      "properties": [
+        "Evasion Rating: 35",
+        "Energy Shield: 15"
+      ],
+      "className": "Boots",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt02.webp",
+      "sha256": "facaf7ede3e251cb3e6fb74771a16c453d5306ad3cca0154f8231ff7a2d51b41",
+      "url": "https://poe2db.tw/us/Threaded_Shoes"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDexInt2",
+        "Tags": "dex_int_armour, maraketh_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "실타래 신발",
+      "requirements": "요구 사항:  레벨 16, 14 민첩, 14 지능",
+      "properties": [
+        "회피: 35",
+        "에너지 보호막: 15"
+      ],
+      "className": "장화",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt02.webp",
+      "sha256": "3bad104da8f1a10ab8cbb39ee78f2434f50cb21e8b30f8934f3fa4e6eeabc400",
+      "url": "https://poe2db.tw/kr/Threaded_Shoes"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDexInt2",
+        "Tags": "dex_int_armour, maraketh_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "线缝便鞋",
+      "requirements": "需求：  等级 16, 14 敏捷, 14 智慧",
+      "properties": [
+        "闪避值: 35",
+        "能量护盾: 15"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt02.webp",
+      "sha256": "9717cd4f690c41182631f288c684a0b7fd40cb09dedf932ffb631eeb23017c72",
+      "url": "https://poe2db.tw/cn/Threaded_Shoes"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDexInt2",
+        "Tags": "dex_int_armour, maraketh_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "縫紉輕鞋",
+      "requirements": "需求:  等級 16, 14 敏捷, 14 智慧",
+      "properties": [
+        "閃避值: 35",
+        "能量護盾: 15"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt02.webp",
+      "sha256": "62bf274e8c277292891507f00e24bbfab02525f879e552973b397ab10c4c66ef",
+      "url": "https://poe2db.tw/tw/Threaded_Shoes"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDexInt2",
+        "Tags": "dex_int_armour, maraketh_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "スレッドシューズ",
+      "requirements": "装備条件： レベル 16, 14 器用さ, 14 知性",
+      "properties": [
+        "回避力: 35",
+        "エナジーシールド: 15"
+      ],
+      "className": "靴",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt02.webp",
+      "sha256": "297de036d5ddd03fdb7c3b118394c91c8751c527f35ea2794a2b32c5f57c7b26",
+      "url": "https://poe2db.tw/jp/Threaded_Shoes"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDexInt2",
+        "Tags": "dex_int_armour, maraketh_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Zapatos con hilos",
+      "requirements": "Requiere:  Nivel 16, 14 Des, 14 Int",
+      "properties": [
+        "Evasión: 35",
+        "Escudo de energía: 15"
+      ],
+      "className": "Botas",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt02.webp",
+      "sha256": "6b9e586947b1a2de3f2fd01a643c2dca26987b9153ff30316a26d4ac7dc1a4ce",
+      "url": "https://poe2db.tw/sp/Threaded_Shoes"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDexInt2",
+        "Tags": "dex_int_armour, maraketh_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Прошитые ботинки",
+      "requirements": "Требуется:  Уровень 16, 14 Ловк., 14 Инт.",
+      "properties": [
+        "Уклонение: 35",
+        "Энергетический щит: 15"
+      ],
+      "className": "Сапоги",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt02.webp",
+      "sha256": "0da6fdc2f2fc1146f0c769a965932dba5cc8160c28d2a20189b278e0b2116596",
+      "url": "https://poe2db.tw/ru/Threaded_Shoes"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsDexInt2",
+        "Tags": "dex_int_armour, maraketh_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Threaded Shoes",
+      "requirements": "ต้องการ:  เลเวล 16, 14 Dex, 14 Int",
+      "properties": [
+        "อัตราการหลบหลีก: 35",
+        "โล่พลังงาน: 15"
+      ],
+      "className": "รองเท้า",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsDexInt02.webp",
+      "sha256": "56cbbd04b3b1f8e2f44bc7c3cd075499bcb9a71b8c6aef042a04043625af8be1",
+      "url": "https://poe2db.tw/th/Threaded_Shoes"
+    }
+  },
+  "reviewedPool": "daggerfoot",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/boots/daggerfoot-shoes/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/daggerfoot-shoes/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "5417848699bc6c1c95f81be66463008c27ce58ec5c9a1f0c9933c07102e6399b",
+  "verifiedOrdinaryRows": 135,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Boots_dex_int",
+    "sha256": "406a4d1feaaccd4e1ed257f666ce9acec7a3afdc16675ea47263fbd83a9efd1b",
+    "normalRows": 135,
+    "allModifierRows": 446,
+    "irrelevantBaseTags": [
+      "karui_basetype",
+      "maraketh_basetype"
+    ]
+  },
+  "matchedTags": [
+    "dex_int_armour",
+    "maraketh_basetype",
+    "boots",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, boots",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Boots"
+  }
+}

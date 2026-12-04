@@ -1,0 +1,36 @@
+{
+  "id": "Metadata/Items/Armours/Focii/FourFocus7Cruel",
+  "sourceRef": "src3243",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "cultist-focus",
+    "slug": "Cultist_Focus",
+    "family": "foci",
+    "sourceSha256": "a57e8a6603ecda76499821416abb8b2f63c2103d4c171f172a79f9c291637b7f",
+    "sourceTags": [
+      "int_armour",
+      "focus",
+      "armour"
+    ],
+    "strength": 0,
+    "dexterity": 0,
+    "intelligence": 83,
+    "requiredLevel": 59,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "ordinarySocketMaximum": 1,
+    "classId": 81,
+    "grantedSkill": null,
+    "order": 420,
+    "armour": 0,
+    "evasion": 0,
+    "energyShield": 52
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex3Cruel",
+        "Tags": "dex_armour, dex_shield, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Painted Buckler",
+      "requirements": "Requires:  Level 48, 69 Dex",
+      "properties": [
+        "Block chance: 20%",
+        "Evasion Rating: 111"
+      ],
+      "className": "Bucklers",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler03.webp",
+      "sha256": "5ecd06869e64b89616f0161bdedb7cefcda0c2cdbf1e7931c57e8293cf30dd6e",
+      "url": "https://poe2db.tw/us/Painted_Buckler",
+      "fixedTraits": [
+        "Grants Skill: Parry"
+      ]
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex3Cruel",
+        "Tags": "dex_armour, dex_shield, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "도색된 버클러",
+      "requirements": "요구 사항:  레벨 48, 69 민첩",
+      "properties": [
+        "막기 확률: 20%",
+        "회피: 111"
+      ],
+      "className": "버클러",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler03.webp",
+      "sha256": "9f588acde7aee76430024bf6d476b7586c4ff9d4b16e49693b5982ec2c422b9a",
+      "url": "https://poe2db.tw/kr/Painted_Buckler",
+      "fixedTraits": [
+        "스킬 부여: 흘려보내기"
+      ]
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex3Cruel",
+        "Tags": "dex_armour, dex_shield, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "彩绘轻盾",
+      "requirements": "需求：  等级 48, 69 敏捷",
+      "properties": [
+        "格挡几率: 20%",
+        "闪避值: 111"
+      ],
+      "className": "轻盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler03.webp",
+      "sha256": "0088c5c54e5956c70291fa8fe2b01bca8441a35c0a1e30ecb2538af23f30bd77",
+      "url": "https://poe2db.tw/cn/Painted_Buckler",
+      "fixedTraits": [
+        "获得技能: 招架"
+      ]
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex3Cruel",
+        "Tags": "dex_armour, dex_shield, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "彩繪輕盾",
+      "requirements": "需求:  等級 48, 69 敏捷",
+      "properties": [
+        "格擋機率: 20%",
+        "閃避值: 111"
+      ],
+      "className": "輕盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler03.webp",
+      "sha256": "796bec3cbb7a138202eca38531c3387c0a7183322c2a6c12195a625df8357208",
+      "url": "https://poe2db.tw/tw/Painted_Buckler",
+      "fixedTraits": [
+        "賦予技能: 招架"
+      ]
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex3Cruel",
+        "Tags": "dex_armour, dex_shield, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "彩色されたバックラー",
+      "requirements": "装備条件： レベル 48, 69 器用さ",
+      "properties": [
+        "ブロック率: 20%",
+        "回避力: 111"
+      ],
+      "className": "バックラー",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler03.webp",
+      "sha256": "f53e3d8e92bc0a85d233c805727697413531574685a4d0b273be13eb5f1fa6d3",
+      "url": "https://poe2db.tw/jp/Painted_Buckler",
+      "fixedTraits": [
+        "スキルを付与: パリィ"
+      ]
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex3Cruel",
+        "Tags": "dex_armour, dex_shield, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Broquel pintado",
+      "requirements": "Requiere:  Nivel 48, 69 Des",
+      "properties": [
+        "Probabilidad de bloqueo: 20%",
+        "Evasión: 111"
+      ],
+      "className": "Broqueles",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler03.webp",
+      "sha256": "44834146bdd65b5d7b654c32ddb5e43ab0b7eade801f5b3d46d97bf6bdfaea2a",
+      "url": "https://poe2db.tw/sp/Painted_Buckler",
+      "fixedTraits": [
+        "Otorga la habilidad: Parada"
+      ]
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex3Cruel",
+        "Tags": "dex_armour, dex_shield, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Расписной баклер",
+      "requirements": "Требуется:  Уровень 48, 69 Ловк.",
+      "properties": [
+        "Шанс блока: 20%",
+        "Уклонение: 111"
+      ],
+      "className": "Баклеры",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler03.webp",
+      "sha256": "9460b082e9e544666e0e64e1b63f2d0ad0c2ea3c5f1b829b52ecfc8425d7b836",
+      "url": "https://poe2db.tw/ru/Painted_Buckler",
+      "fixedTraits": [
+        "Дарует умение: Парирование"
+      ]
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex3Cruel",
+        "Tags": "dex_armour, dex_shield, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Painted Buckler",
+      "requirements": "ต้องการ:  เลเวล 48, 69 Dex",
+      "properties": [
+        "โอกาสบล็อค: 20%",
+        "อัตราการหลบหลีก: 111"
+      ],
+      "className": "บัคเลอร์",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler03.webp",
+      "sha256": "400766d6f8484c606460c2aafcb4026a6d0ef549ef59aeb248372554df2b901a",
+      "url": "https://poe2db.tw/th/Painted_Buckler",
+      "fixedTraits": [
+        "ให้สกิล: {แพรี่}"
+      ]
+    }
+  },
+  "reviewedPool": "desert-buckler",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/bucklers/desert-buckler/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/desert-buckler/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "c07f4f3a80dac6b98aa78a33dc47da093157d607e54bfa1069148e07b42b2d0b",
+  "verifiedOrdinaryRows": 118,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Bucklers",
+    "sha256": "ef8512fc5053e61335b61d09f2964bf161bd681371c426d76d862347f6602227",
+    "normalRows": 118,
+    "allModifierRows": 357,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "dex_armour",
+    "dex_shield",
+    "buckler",
+    "shield",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, buckler, shield",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Offhand"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "Metadata/Items/Armours/Shields/FourShieldStrDex6Endgame",
+  "sourceRef": "src3461",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "soaring-targe",
+    "slug": "Soaring_Targe",
+    "family": "shields",
+    "sourceSha256": "8cf3a9fb0f944d5d85c8b69322f19b9dd853a86a4a783902ec8d0ea97452272c",
+    "sourceTags": [
+      "str_dex_armour",
+      "str_dex_shield",
+      "shield",
+      "armour"
+    ],
+    "strength": 59,
+    "dexterity": 59,
+    "intelligence": 0,
+    "requiredLevel": 75,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "ordinarySocketMaximum": 1,
+    "classId": 26,
+    "grantedSkill": "Raise_Shield",
+    "order": 638,
+    "armour": 134,
+    "evasion": 122,
+    "energyShield": 0,
+    "blockChance": 25,
+    "baseMovementSpeed": -0.015
+  }
+}

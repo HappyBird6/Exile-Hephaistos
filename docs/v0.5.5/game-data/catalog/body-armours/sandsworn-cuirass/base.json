@@ -1,0 +1,28 @@
+{
+  "id": "Metadata/Items/Armours/BodyArmours/FourBodyStr5Cruel",
+  "sourceRef": "src3486",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "sandsworn-cuirass",
+    "family": "body",
+    "slug": "Sandsworn_Cuirass",
+    "sourceSha256": "50bb5bdb3c9df6508c2d711607071be7ec3a24f368881b7a65004f5fcda62b5d",
+    "sourceTags": [
+      "str_armour",
+      "body_armour",
+      "armour"
+    ],
+    "requiredLevel": 51,
+    "strength": 82,
+    "maximumQuality": 20,
+    "order": 663,
+    "armour": 397,
+    "baseMovementSpeed": -0.05,
+    "dexterity": 0,
+    "intelligence": 0
+  }
+}

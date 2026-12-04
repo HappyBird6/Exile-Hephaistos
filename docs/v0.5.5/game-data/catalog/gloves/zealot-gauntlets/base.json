@@ -1,0 +1,30 @@
+{
+  "id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex3Cruel",
+  "sourceRef": "src3296",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "zealot-gauntlets",
+    "slug": "Zealot_Gauntlets",
+    "archetype": "str_dex",
+    "family": "gloves",
+    "sourceSha256": "dedd2f3f132b36f5b3bf07d1eecd51154fc6860eff7c2e98fb54bd19dfb18662",
+    "sourceTags": [
+      "str_dex_armour",
+      "gloves",
+      "armour"
+    ],
+    "requiredLevel": 59,
+    "strength": 41,
+    "intelligence": 0,
+    "maximumQuality": 20,
+    "dexterity": 41,
+    "order": 473,
+    "armour": 82,
+    "evasion": 74,
+    "energyShield": 0
+  }
+}

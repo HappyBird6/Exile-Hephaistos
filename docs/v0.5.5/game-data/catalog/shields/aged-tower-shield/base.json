@@ -1,0 +1,39 @@
+{
+  "id": "Metadata/Items/Armours/Shields/FourShieldStr2Cruel",
+  "sourceRef": "src3438",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "aged-tower-shield",
+    "slug": "Aged_Tower_Shield",
+    "family": "shields",
+    "sourceSha256": "1fe9030ed835e2b32bbaab6d5c9fc5a0d4fd904adf33e6e57ef9712bcad89798",
+    "sourceTags": [
+      "str_armour",
+      "str_shield",
+      "shield",
+      "armour"
+    ],
+    "strength": 64,
+    "dexterity": 0,
+    "intelligence": 0,
+    "requiredLevel": 45,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "ordinarySocketMaximum": 1,
+    "classId": 26,
+    "grantedSkill": "Raise_Shield",
+    "order": 615,
+    "armour": 145,
+    "evasion": 0,
+    "energyShield": 0,
+    "blockChance": 26,
+    "baseMovementSpeed": -0.03
+  }
+}

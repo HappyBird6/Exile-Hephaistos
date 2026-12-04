@@ -1,0 +1,30 @@
+{
+  "id": "Metadata/Items/Armours/Boots/FourBootsDexInt2Endgame",
+  "sourceRef": "src3197",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "charmed-shoes",
+    "slug": "Charmed_Shoes",
+    "archetype": "dex_int",
+    "family": "boots",
+    "sourceSha256": "09a0c0f614f6b31f9e0c0ff97f18f9ae5e2146d954968306e2fab3631975851c",
+    "sourceTags": [
+      "dex_int_armour",
+      "boots",
+      "armour"
+    ],
+    "requiredLevel": 70,
+    "strength": 0,
+    "intelligence": 51,
+    "maximumQuality": 20,
+    "dexterity": 51,
+    "order": 374,
+    "armour": 0,
+    "evasion": 128,
+    "energyShield": 39
+  }
+}

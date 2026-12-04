@@ -1,0 +1,39 @@
+{
+  "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff7Cruel",
+  "sourceRef": "src3405",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "bladed-quarterstaff",
+    "slug": "Bladed_Quarterstaff",
+    "family": "quarterstaves",
+    "sourceSha256": "eca22b44b070d0d712947beb0eaa4667ebf0408c3bce13b608854a33943c37ca",
+    "sourceTags": [
+      "warstaff",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "strength": 0,
+    "dexterity": 81,
+    "intelligence": 33,
+    "requiredLevel": 59,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "implicitLocalities": [],
+    "ordinarySocketMaximum": 2,
+    "classId": 58,
+    "order": 582,
+    "armour": 0,
+    "physicalDamage": "45-94",
+    "criticalHitChance": 10,
+    "attacksPerSecond": 1.4,
+    "weaponRange": 1.4
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrDex2",
+        "Tags": "str_dex_armour, maraketh_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Braced Sabatons",
+      "requirements": "Requires:  Level 16, 14 Str, 14 Dex",
+      "properties": [
+        "Armour: 41",
+        "Evasion Rating: 35"
+      ],
+      "className": "Boots",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex02.webp",
+      "sha256": "e20a201138a309c479861602409d15a3494de7a8432d19174dba4ce8a3378f48",
+      "url": "https://poe2db.tw/us/Braced_Sabatons"
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrDex2",
+        "Tags": "str_dex_armour, maraketh_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "죔쇠 발 덮개",
+      "requirements": "요구 사항:  레벨 16, 14 힘, 14 민첩",
+      "properties": [
+        "방어도: 41",
+        "회피: 35"
+      ],
+      "className": "장화",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex02.webp",
+      "sha256": "d59e2b72b0474312d6b4608a3f56188f5f060b970d800bd9155dfdb6c890e4a1",
+      "url": "https://poe2db.tw/kr/Braced_Sabatons"
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrDex2",
+        "Tags": "str_dex_armour, maraketh_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "加固战靴",
+      "requirements": "需求：  等级 16, 14 力量, 14 敏捷",
+      "properties": [
+        "护甲: 41",
+        "闪避值: 35"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex02.webp",
+      "sha256": "9fac1173fc37946de424b97d99caf03a8bcaa5288a90351a69bc09cbf2ba9018",
+      "url": "https://poe2db.tw/cn/Braced_Sabatons"
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrDex2",
+        "Tags": "str_dex_armour, maraketh_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "加固鎧靴",
+      "requirements": "需求:  等級 16, 14 力量, 14 敏捷",
+      "properties": [
+        "護甲值: 41",
+        "閃避值: 35"
+      ],
+      "className": "鞋子",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex02.webp",
+      "sha256": "c8743f432d344b5f0ebe854fa955ca681ff42f21f817eadfc2d258fc6268b4c2",
+      "url": "https://poe2db.tw/tw/Braced_Sabatons"
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrDex2",
+        "Tags": "str_dex_armour, maraketh_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "補強されたサバトン",
+      "requirements": "装備条件： レベル 16, 14 筋力, 14 器用さ",
+      "properties": [
+        "アーマー: 41",
+        "回避力: 35"
+      ],
+      "className": "靴",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex02.webp",
+      "sha256": "5d2c38e8692055d2dbfc5b7d5c024ee6377d8e5e040aca175e93766fe1af60b1",
+      "url": "https://poe2db.tw/jp/Braced_Sabatons"
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrDex2",
+        "Tags": "str_dex_armour, maraketh_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Escarpes reforzados",
+      "requirements": "Requiere:  Nivel 16, 14 Fue, 14 Des",
+      "properties": [
+        "Armadura: 41",
+        "Evasión: 35"
+      ],
+      "className": "Botas",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex02.webp",
+      "sha256": "440d0946f0a684fb2ba6a05d62a88299fdbad66720b51a65ea0420c8c8792ba2",
+      "url": "https://poe2db.tw/sp/Braced_Sabatons"
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrDex2",
+        "Tags": "str_dex_armour, maraketh_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Сабатоны с ремнями",
+      "requirements": "Требуется:  Уровень 16, 14 Сила, 14 Ловк.",
+      "properties": [
+        "Броня: 41",
+        "Уклонение: 35"
+      ],
+      "className": "Сапоги",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex02.webp",
+      "sha256": "0b85dfe269d1b14434d19453ae0e4baeee952fb105d1ab0e7909e9fc7d960718",
+      "url": "https://poe2db.tw/ru/Braced_Sabatons"
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Boots/FourBootsStrDex2",
+        "Tags": "str_dex_armour, maraketh_basetype, boots, armour",
+        "Icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, boots",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Boots",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100"
+      },
+      "name": "Braced Sabatons",
+      "requirements": "ต้องการ:  เลเวล 16, 14 Str, 14 Dex",
+      "properties": [
+        "ค่าเกราะ: 41",
+        "อัตราการหลบหลีก: 35"
+      ],
+      "className": "รองเท้า",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Basetypes/BootsStrDex02.webp",
+      "sha256": "c9e78601c9f8af1fcdf00fa7209d2bee44fb1101d5717863445e773f849ecc61",
+      "url": "https://poe2db.tw/th/Braced_Sabatons"
+    }
+  },
+  "reviewedPool": "blacksteel-boots",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/boots/blacksteel-sabatons/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/blacksteel-sabatons/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "31fcd3e59846ed45a93910401c65970cfc4cf3374808cdd849d0a44a5fe038d2",
+  "verifiedOrdinaryRows": 139,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Boots_str_dex",
+    "sha256": "262cd6e5dd1924670c257286fa7dea5126f27898b4fe6ceac718089cb2c56bad",
+    "normalRows": 139,
+    "allModifierRows": 450,
+    "irrelevantBaseTags": [
+      "karui_basetype",
+      "maraketh_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_dex_armour",
+    "maraketh_basetype",
+    "boots",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, boots",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Boots"
+  }
+}

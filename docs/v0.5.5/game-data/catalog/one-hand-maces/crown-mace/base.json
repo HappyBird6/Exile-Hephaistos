@@ -1,0 +1,39 @@
+{
+  "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace6Endgame",
+  "sourceRef": "src3521",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "crown-mace",
+    "slug": "Crown_Mace",
+    "family": "one-hand-maces",
+    "sourceSha256": "b68b7aa156c04a8c72e745fe6d38dbe26837137f657ca9d714bd64fbde17d9ad",
+    "sourceTags": [
+      "mace",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "strength": 149,
+    "dexterity": 0,
+    "requiredLevel": 72,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "implicitLocalities": [],
+    "ordinarySocketMaximum": 1,
+    "classId": 12,
+    "order": 698,
+    "armour": 0,
+    "physicalDamage": "43-89",
+    "criticalHitChance": 5,
+    "attacksPerSecond": 1.4,
+    "weaponRange": 1.3,
+    "intelligence": 0
+  }
+}

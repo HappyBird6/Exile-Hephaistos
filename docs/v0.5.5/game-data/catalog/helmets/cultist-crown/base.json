@@ -1,0 +1,31 @@
+{
+  "id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt3",
+  "sourceRef": "src3343",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "cultist-crown",
+    "slug": "Cultist_Crown",
+    "archetype": "str_int",
+    "family": "helmets",
+    "sourceSha256": "14a56abb3e6b43094b6c8c1917897ab95feee23e84e35f5f37bef378fe57f23d",
+    "sourceTags": [
+      "str_int_armour",
+      "maraketh_basetype",
+      "helmet",
+      "armour"
+    ],
+    "requiredLevel": 16,
+    "strength": 15,
+    "intelligence": 15,
+    "maximumQuality": 20,
+    "dexterity": 0,
+    "order": 520,
+    "armour": 54,
+    "evasion": 0,
+    "energyShield": 19
+  }
+}

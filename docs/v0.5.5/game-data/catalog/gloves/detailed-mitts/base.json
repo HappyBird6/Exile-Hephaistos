@@ -1,0 +1,30 @@
+{
+  "id": "Metadata/Items/Armours/Gloves/FourGlovesStr6",
+  "sourceRef": "src3059",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "detailed-mitts",
+    "slug": "Detailed_Mitts",
+    "archetype": "str",
+    "family": "gloves",
+    "sourceSha256": "7f3081e9b4181686d48131dca1ce758b075a0e63524d2c5d02e43a58eb25abb5",
+    "sourceTags": [
+      "str_armour",
+      "karui_basetype",
+      "gloves",
+      "armour"
+    ],
+    "requiredLevel": 45,
+    "strength": 56,
+    "intelligence": 0,
+    "maximumQuality": 20,
+    "order": 236,
+    "armour": 116,
+    "energyShield": 0,
+    "dexterity": 0
+  }
+}

@@ -5,6 +5,7 @@ import os from 'node:os'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { spawnSync } from 'node:child_process'
+import { createHash } from 'node:crypto'
 import { gameDataOutputs } from '../game-data-outputs.mjs'
 import { allocate, domains, synchronize, versionRoot } from '../versioned-game-data.mjs'
 
@@ -298,4 +299,66 @@ test('reviewed plain crossbows reach both pickers and use the validated crossbow
     assert.equal(assets[id].sourceSha256, source.localized.en.sha256)
     assert.equal(Object.keys(source.localized).length, 8)
   }
+})
+
+test('expanded bases retain reviewed catalog and material behavior in both projections', () => {
+  const bytes = file => fs.readFileSync(path.join(repository, file))
+  const load = file => JSON.parse(bytes(file))
+  const sha256 = file => createHash('sha256').update(bytes(file)).digest('hex')
+  const server = load('backend/src/main/resources/catalog/top-bases.json')
+  const browser = load('frontend/src/features/crafting/topBases.json')
+  const assets = load('frontend/src/features/crafting/base-picker/baseImageSources.json')
+  const registry = load('backend/src/main/resources/crafting/registry-v2.json')
+  const verification = load('frontend/src/features/crafting/materialVerification.json')
+  const augments = load('frontend/src/features/crafting/augmentCrafting.json')
+  const catalogs = new Map()
+  function catalog(pool) {
+    if (!catalogs.has(pool)) {
+      catalogs.set(pool, load(`backend/src/main/resources/catalog/${pool}/catalog.json`))
+    }
+    return catalogs.get(pool)
+  }
+  const tested = []
+  for (const base of Object.values(server)) {
+    const image = assets[base.id]
+    if (!image?.source.endsWith('/base-source.json')) continue
+    const proof = load(image.source)
+    if (!proof.reviewedOrdinaryEvidence) continue
+
+    const parent = server[proof.reviewedPool]
+    const sources = Object.values(proof.localized)
+    const newCatalog = catalog(base.pool)
+    const parentCatalog = catalog(parent.pool)
+    assert.deepEqual(browser[base.key], base, base.key)
+    assert.equal(registry.workbenchBases[base.key].baseItemId, base.id, base.key)
+    assert.equal(newCatalog.base.id, base.id, base.key)
+    assert.notEqual(newCatalog.metadata.snapshotId, parentCatalog.metadata.snapshotId, base.key)
+    if (proof.withoutParentImplicit) {
+      assert.equal(newCatalog.base.implicitModifierId, '', base.key)
+      assert(sources.every(source => !source.fixedTraits?.length), base.key)
+      assert.deepEqual(newCatalog.modifiers, parentCatalog.modifiers.filter(modifier => modifier.layer !== 'IMPLICIT'), base.key)
+    } else {
+      assert.equal(newCatalog.base.implicitModifierId, parentCatalog.base.implicitModifierId, base.key)
+      assert.deepEqual(newCatalog.modifiers, parentCatalog.modifiers, base.key)
+    }
+    assert.equal(verification.byBase[base.key], verification.byBase[parent.key], base.key)
+    assert.deepEqual(augments.pools[base.id], augments.pools[parent.id], base.key)
+    assert.equal(proof.reviewedOrdinaryEvidenceSha256, sha256(proof.reviewedOrdinaryEvidence), base.key)
+    assert.equal(image.sourceSha256, proof.localized.en.sha256, base.key)
+    assert.equal(image.sha256, sha256(`frontend/src/features/crafting/base-picker/images/${image.file}`), base.key)
+    assert.equal(sources.length, 8, base.key)
+    for (const [locale, source] of Object.entries(proof.localized)) {
+      assert.equal(source.fields.Type, base.id, `${base.key}/${locale}`)
+      assert.deepEqual(base.sourceProperties[locale], source.properties, `${base.key}/${locale}`)
+    }
+    const differingTags = new Set(base.sourceTags).symmetricDifference(new Set(parent.sourceTags))
+    assert.deepEqual([...differingTags].sort(), proof.livePool?.irrelevantBaseTags ?? [], base.key)
+    if (proof.livePool) {
+      assert.equal(proof.livePool.normalRows, proof.verifiedOrdinaryRows, base.key)
+      assert(proof.livePool.allModifierRows >= proof.livePool.normalRows, base.key)
+    }
+    tested.push(base.key)
+  }
+  assert(tested.includes('strider-vest'))
+  assert(tested.includes('rough-greaves'))
 })

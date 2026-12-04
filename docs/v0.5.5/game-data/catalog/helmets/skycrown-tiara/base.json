@@ -1,0 +1,30 @@
+{
+  "id": "Metadata/Items/Armours/Helmets/FourHelmetInt2Endgame",
+  "sourceRef": "src3383",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "skycrown-tiara",
+    "slug": "Skycrown_Tiara",
+    "archetype": "int",
+    "family": "helmets",
+    "sourceSha256": "ad2815536c469a611867f04cde6e2497cac073f4fcef90481ac69adda922b6a6",
+    "sourceTags": [
+      "int_armour",
+      "helmet",
+      "armour"
+    ],
+    "requiredLevel": 65,
+    "strength": 0,
+    "intelligence": 91,
+    "maximumQuality": 20,
+    "dexterity": 0,
+    "order": 560,
+    "armour": 0,
+    "evasion": 0,
+    "energyShield": 90
+  }
+}

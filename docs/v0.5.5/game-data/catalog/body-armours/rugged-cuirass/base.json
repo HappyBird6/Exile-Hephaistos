@@ -1,0 +1,28 @@
+{
+  "id": "Metadata/Items/Armours/BodyArmours/FourBodyStr3Cruel",
+  "sourceRef": "src3485",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "rugged-cuirass",
+    "family": "body",
+    "slug": "Rugged_Cuirass",
+    "sourceSha256": "db32ffc4c541e0dee917216a016523d9d35f11e37f5d682c8f4d60ceb8d9f6b5",
+    "sourceTags": [
+      "str_armour",
+      "body_armour",
+      "armour"
+    ],
+    "requiredLevel": 48,
+    "strength": 77,
+    "maximumQuality": 20,
+    "order": 662,
+    "armour": 376,
+    "baseMovementSpeed": -0.05,
+    "dexterity": 0,
+    "intelligence": 0
+  }
+}

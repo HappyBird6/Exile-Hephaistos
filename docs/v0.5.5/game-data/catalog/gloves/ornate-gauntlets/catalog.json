@@ -1,0 +1,12 @@
+{
+  "metadata": {
+    "snapshotId": "poe2db-ornate-gauntlets-20261204-498eb735a6631839",
+    "retrievedAt": "2026-10-04T17:08:12.400Z",
+    "sourceRef": "src2222",
+    "weightPolicy": "POE2DB_AS_PUBLISHED",
+    "rawSha256": "8891cd065ebaac8d004e957f3ebf5b864734f9ff82f84a4e4d439ae5f5730e6f",
+    "detailsSha256": "3e59ea9f2b5123557920844ce1ce4c17072819459f9f9c575982e1dd3bf996c8"
+  },
+  "modifierPool": "blacksteel-gauntlets-snapshot",
+  "implicitModifiers": []
+}

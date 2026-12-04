@@ -1,0 +1,30 @@
+{
+  "id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt8",
+  "sourceRef": "src3347",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "archon-crown",
+    "slug": "Archon_Crown",
+    "archetype": "str_int",
+    "family": "helmets",
+    "sourceSha256": "6de9c822b1c3bb602cd74c9e22b2edc4f3d38135b90192c6dfe90a2a4d8f91af",
+    "sourceTags": [
+      "str_int_armour",
+      "helmet",
+      "armour"
+    ],
+    "requiredLevel": 65,
+    "strength": 50,
+    "intelligence": 50,
+    "maximumQuality": 20,
+    "dexterity": 0,
+    "order": 524,
+    "armour": 179,
+    "evasion": 0,
+    "energyShield": 50
+  }
+}

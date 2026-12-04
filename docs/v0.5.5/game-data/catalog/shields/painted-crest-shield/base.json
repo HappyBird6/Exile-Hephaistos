@@ -1,0 +1,39 @@
+{
+  "id": "Metadata/Items/Armours/Shields/FourShieldStrInt1Cruel",
+  "sourceRef": "src3450",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "painted-crest-shield",
+    "slug": "Painted_Crest_Shield",
+    "family": "shields",
+    "sourceSha256": "ac68b91e1fa69871803e0d67bb48a4029a235a2b12ccd654b45c40aec3a8df43",
+    "sourceTags": [
+      "str_int_armour",
+      "str_int_shield",
+      "shield",
+      "armour"
+    ],
+    "strength": 36,
+    "dexterity": 0,
+    "intelligence": 36,
+    "requiredLevel": 45,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "ordinarySocketMaximum": 1,
+    "classId": 26,
+    "grantedSkill": "Raise_Shield",
+    "order": 627,
+    "armour": 80,
+    "evasion": 0,
+    "energyShield": 23,
+    "blockChance": 25,
+    "baseMovementSpeed": -0.015
+  }
+}

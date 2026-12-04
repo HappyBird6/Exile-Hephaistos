@@ -1,0 +1,30 @@
+{
+  "id": "Metadata/Items/Armours/Helmets/FourHelmetInt10",
+  "sourceRef": "src3332",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "twilight-tiara",
+    "slug": "Twilight_Tiara",
+    "archetype": "int",
+    "family": "helmets",
+    "sourceSha256": "3c6438f2610008c2fdc9c113ca7ec1f8746985f7c6d12c6d5ddc384bf35c2711",
+    "sourceTags": [
+      "int_armour",
+      "helmet",
+      "armour"
+    ],
+    "requiredLevel": 58,
+    "strength": 0,
+    "intelligence": 82,
+    "maximumQuality": 20,
+    "dexterity": 0,
+    "order": 509,
+    "armour": 0,
+    "evasion": 0,
+    "energyShield": 82
+  }
+}

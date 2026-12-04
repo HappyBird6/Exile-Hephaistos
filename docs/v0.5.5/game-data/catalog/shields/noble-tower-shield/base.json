@@ -1,0 +1,39 @@
+{
+  "id": "Metadata/Items/Armours/Shields/FourShieldStr7Cruel",
+  "sourceRef": "src3442",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "noble-tower-shield",
+    "slug": "Noble_Tower_Shield",
+    "family": "shields",
+    "sourceSha256": "6e9c913fc4f72773c19014384b51bbb7bdf22ebd4ad6576e02dded9c122b89c1",
+    "sourceTags": [
+      "str_armour",
+      "str_shield",
+      "shield",
+      "armour"
+    ],
+    "strength": 83,
+    "dexterity": 0,
+    "intelligence": 0,
+    "requiredLevel": 59,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "ordinarySocketMaximum": 1,
+    "classId": 26,
+    "grantedSkill": "Raise_Shield",
+    "order": 619,
+    "armour": 186,
+    "evasion": 0,
+    "energyShield": 0,
+    "blockChance": 26,
+    "baseMovementSpeed": -0.03
+  }
+}

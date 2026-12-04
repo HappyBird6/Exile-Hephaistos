@@ -1,0 +1,32 @@
+{
+  "id": "Metadata/Items/Armours/BodyArmours/FourBodyDex5",
+  "sourceRef": "src3091",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "rhoahide-coat",
+    "slug": "Rhoahide_Coat",
+    "archetype": "dex",
+    "family": "body",
+    "sourceSha256": "7c47c863bcd19aca40e8c6653171ed603bd60aa944951c1918015a0689675d7b",
+    "sourceTags": [
+      "dex_armour",
+      "maraketh_basetype",
+      "body_armour",
+      "armour"
+    ],
+    "requiredLevel": 22,
+    "strength": 0,
+    "intelligence": 0,
+    "maximumQuality": 20,
+    "dexterity": 37,
+    "order": 268,
+    "armour": 0,
+    "evasion": 168,
+    "energyShield": 0,
+    "baseMovementSpeed": -0.03
+  }
+}

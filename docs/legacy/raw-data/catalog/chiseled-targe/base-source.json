@@ -1,0 +1,298 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex5",
+        "Tags": "str_dex_armour, str_dex_shield, vaal_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Chiseled Targe",
+      "requirements": "Requires:  Level 33, 27 Str, 27 Dex",
+      "properties": [
+        "Block chance: 25%",
+        "Armour: 61",
+        "Evasion Rating: 54",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Shields",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield05.webp",
+      "sha256": "021910f9d48a2fd5c7de2d1bff107d5f6fd68bb1c1d0b8ac5c991bb74f99e62a",
+      "url": "https://poe2db.tw/us/Chiseled_Targe",
+      "fixedTraits": [
+        "Grants Skill: Raise Shield"
+      ]
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex5",
+        "Tags": "str_dex_armour, str_dex_shield, vaal_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "깎아놓은 타지",
+      "requirements": "요구 사항:  레벨 33, 27 힘, 27 민첩",
+      "properties": [
+        "막기 확률: 25%",
+        "방어도: 61",
+        "회피: 54",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "방패",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield05.webp",
+      "sha256": "8007a3436648d06c3b94f85052be242aba6d48a084c1bd21b0ecea60c59c15a3",
+      "url": "https://poe2db.tw/kr/Chiseled_Targe",
+      "fixedTraits": [
+        "스킬 부여: 방패 들기"
+      ]
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex5",
+        "Tags": "str_dex_armour, str_dex_shield, vaal_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "镌凿圆盾",
+      "requirements": "需求：  等级 33, 27 力量, 27 敏捷",
+      "properties": [
+        "格挡几率: 25%",
+        "护甲: 61",
+        "闪避值: 54",
+        "基础移动速度: -0.015"
+      ],
+      "className": "盾牌",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield05.webp",
+      "sha256": "13a67fbaeac4a09041e12c92a2526cad34e850a202d6582f15b1b102e7002864",
+      "url": "https://poe2db.tw/cn/Chiseled_Targe",
+      "fixedTraits": [
+        "获得技能: 架盾"
+      ]
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex5",
+        "Tags": "str_dex_armour, str_dex_shield, vaal_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "鑿刻圓盾",
+      "requirements": "需求:  等級 33, 27 力量, 27 敏捷",
+      "properties": [
+        "格擋機率: 25%",
+        "護甲值: 61",
+        "閃避值: 54",
+        "基礎移動速度: -0.015"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield05.webp",
+      "sha256": "79dcff5a162f275ff8fafe66d44762baaec32dd1ff9f588a87841a1e4843c958",
+      "url": "https://poe2db.tw/tw/Chiseled_Targe",
+      "fixedTraits": [
+        "賦予技能: 展開護盾"
+      ]
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex5",
+        "Tags": "str_dex_armour, str_dex_shield, vaal_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "彫り込みのあるタージ",
+      "requirements": "装備条件： レベル 33, 27 筋力, 27 器用さ",
+      "properties": [
+        "ブロック率: 25%",
+        "アーマー: 61",
+        "回避力: 54",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield05.webp",
+      "sha256": "c078c73c0b3a03794c1d435c5adbda25ede2492073e13caabe356b4a8431def3",
+      "url": "https://poe2db.tw/jp/Chiseled_Targe",
+      "fixedTraits": [
+        "スキルを付与: レイズシールド"
+      ]
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex5",
+        "Tags": "str_dex_armour, str_dex_shield, vaal_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Targe cincelado",
+      "requirements": "Requiere:  Nivel 33, 27 Fue, 27 Des",
+      "properties": [
+        "Probabilidad de bloqueo: 25%",
+        "Armadura: 61",
+        "Evasión: 54",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Escudos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield05.webp",
+      "sha256": "696d4aa8a912a207d0075ff0c104c217255ab8a33599367f8460129e6c192e28",
+      "url": "https://poe2db.tw/sp/Chiseled_Targe",
+      "fixedTraits": [
+        "Otorga la habilidad: Levantar escudo"
+      ]
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex5",
+        "Tags": "str_dex_armour, str_dex_shield, vaal_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Рельефный тарджет",
+      "requirements": "Требуется:  Уровень 33, 27 Сила, 27 Ловк.",
+      "properties": [
+        "Шанс блока: 25%",
+        "Броня: 61",
+        "Уклонение: 54",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Щиты",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield05.webp",
+      "sha256": "603b26cd6a35edf305b820b361f25dd83c7b0b62055f4c23433532afe7546de9",
+      "url": "https://poe2db.tw/ru/Chiseled_Targe",
+      "fixedTraits": [
+        "Дарует умение: Поднять щит"
+      ]
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex5",
+        "Tags": "str_dex_armour, str_dex_shield, vaal_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield05",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Chiseled Targe",
+      "requirements": "ต้องการ:  เลเวล 33, 27 Str, 27 Dex",
+      "properties": [
+        "โอกาสบล็อค: 25%",
+        "ค่าเกราะ: 61",
+        "อัตราการหลบหลีก: 54",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "โล่",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield05.webp",
+      "sha256": "7e55311439da4cd2e84963b2361b66c66151d37a829f7257af44201532a6398d",
+      "url": "https://poe2db.tw/th/Chiseled_Targe",
+      "fixedTraits": [
+        "ให้สกิล: {ยกโล่}"
+      ]
+    }
+  },
+  "reviewedPool": "golden-targe",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/shields/golden-targe/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/golden-targe/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "adccca6b765a47f1bd8754b5302ef9e3e2ecccdfc876a42e83564eba95413476",
+  "verifiedOrdinaryRows": 134,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Shields_str_dex",
+    "sha256": "6fe5bd27f63c71a14d5d800d876318aebdee3556a1a9a386b0d23bebf19b2f90",
+    "normalRows": 134,
+    "allModifierRows": 388,
+    "irrelevantBaseTags": [
+      "karui_basetype",
+      "vaal_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_dex_armour",
+    "str_dex_shield",
+    "vaal_basetype",
+    "shield",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, shield",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Offhand"
+  }
+}

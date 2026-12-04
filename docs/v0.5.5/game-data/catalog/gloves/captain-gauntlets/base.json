@@ -1,0 +1,30 @@
+{
+  "id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex2Cruel",
+  "sourceRef": "src3295",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "captain-gauntlets",
+    "slug": "Captain_Gauntlets",
+    "archetype": "str_dex",
+    "family": "gloves",
+    "sourceSha256": "81d9e1d0b6b7bf90a83fcad9e87e5e58a814071317dfa0afcc02f376d6445011",
+    "sourceTags": [
+      "str_dex_armour",
+      "gloves",
+      "armour"
+    ],
+    "requiredLevel": 51,
+    "strength": 35,
+    "intelligence": 0,
+    "maximumQuality": 20,
+    "dexterity": 35,
+    "order": 472,
+    "armour": 72,
+    "evasion": 65,
+    "energyShield": 0
+  }
+}

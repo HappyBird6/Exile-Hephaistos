@@ -1,0 +1,12 @@
+{
+  "metadata": {
+    "snapshotId": "poe2db-buckled-wraps-20261204-78bd56c3d4a0a155",
+    "retrievedAt": "2026-10-04T17:08:38.191Z",
+    "sourceRef": "src2226",
+    "weightPolicy": "POE2DB_AS_PUBLISHED",
+    "rawSha256": "1c11531498f4aa683b79b8c44b2e560e25ea69f4ae978c0db89e4278f39719ff",
+    "detailsSha256": "acac37bfaeeb182634f8888f15c9bd6626fc20d7b8e84b0439ed8958d6428144"
+  },
+  "modifierPool": "war-wraps-snapshot",
+  "implicitModifiers": []
+}

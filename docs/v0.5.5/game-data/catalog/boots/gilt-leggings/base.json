@@ -1,0 +1,30 @@
+{
+  "id": "Metadata/Items/Armours/Boots/FourBootsStrInt5",
+  "sourceRef": "src3047",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "gilt-leggings",
+    "slug": "Gilt_Leggings",
+    "archetype": "str_int",
+    "family": "boots",
+    "sourceSha256": "e4cd6d05f277b9bff9ecb012efef3b5bb791546a318a2ebd06632d57bdc1f7e6",
+    "sourceTags": [
+      "str_int_armour",
+      "boots",
+      "armour"
+    ],
+    "requiredLevel": 52,
+    "strength": 38,
+    "intelligence": 38,
+    "maximumQuality": 20,
+    "dexterity": 0,
+    "order": 224,
+    "armour": 109,
+    "evasion": 0,
+    "energyShield": 31
+  }
+}

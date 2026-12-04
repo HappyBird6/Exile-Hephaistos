@@ -1,0 +1,39 @@
+{
+  "id": "Metadata/Items/Armours/Shields/FourShieldStrDex4Cruel",
+  "sourceRef": "src3447",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "polished-targe",
+    "slug": "Polished_Targe",
+    "family": "shields",
+    "sourceSha256": "54cb61286407c233645eefeda190b5b8dbc291e19570942e78db33838d793936",
+    "sourceTags": [
+      "str_dex_armour",
+      "str_dex_shield",
+      "shield",
+      "armour"
+    ],
+    "strength": 42,
+    "dexterity": 42,
+    "intelligence": 0,
+    "requiredLevel": 54,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "ordinarySocketMaximum": 1,
+    "classId": 26,
+    "grantedSkill": "Raise_Shield",
+    "order": 624,
+    "armour": 94,
+    "evasion": 85,
+    "energyShield": 0,
+    "blockChance": 25,
+    "baseMovementSpeed": -0.015
+  }
+}

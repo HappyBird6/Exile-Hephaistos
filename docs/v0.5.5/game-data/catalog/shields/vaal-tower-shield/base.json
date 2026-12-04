@@ -1,0 +1,39 @@
+{
+  "id": "Metadata/Items/Armours/Shields/FourShieldStr8Endgame",
+  "sourceRef": "src3458",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "vaal-tower-shield",
+    "slug": "Vaal_Tower_Shield",
+    "family": "shields",
+    "sourceSha256": "ab31d1a61d9fd72a5738cd2ec049a53b637d420bf57cf70cf7a669f66c4ac7d0",
+    "sourceTags": [
+      "str_armour",
+      "str_shield",
+      "shield",
+      "armour"
+    ],
+    "strength": 107,
+    "dexterity": 0,
+    "intelligence": 0,
+    "requiredLevel": 75,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "ordinarySocketMaximum": 1,
+    "classId": 26,
+    "grantedSkill": "Raise_Shield",
+    "order": 635,
+    "armour": 244,
+    "evasion": 0,
+    "energyShield": 0,
+    "blockChance": 26,
+    "baseMovementSpeed": -0.03
+  }
+}

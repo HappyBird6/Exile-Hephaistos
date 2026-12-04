@@ -1,0 +1,29 @@
+{
+  "id": "Metadata/Items/Armours/Gloves/FourGlovesStr5Cruel",
+  "sourceRef": "src3285",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "feathered-mitts",
+    "slug": "Feathered_Mitts",
+    "archetype": "str",
+    "family": "gloves",
+    "sourceSha256": "9d191a47faf7f0b7509ecf128093c2a245be97accc3de82490d277d834a2c337",
+    "sourceTags": [
+      "str_armour",
+      "gloves",
+      "armour"
+    ],
+    "requiredLevel": 59,
+    "strength": 73,
+    "intelligence": 0,
+    "maximumQuality": 20,
+    "order": 462,
+    "armour": 149,
+    "energyShield": 0,
+    "dexterity": 0
+  }
+}

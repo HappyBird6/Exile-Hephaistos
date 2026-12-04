@@ -1,0 +1,39 @@
+{
+  "id": "Metadata/Items/Armours/Shields/FourShieldStrDex4Endgame",
+  "sourceRef": "src3460",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "baroque-targe",
+    "slug": "Baroque_Targe",
+    "family": "shields",
+    "sourceSha256": "a93eb4ba9fe65f99d01543c8ecc8202afc81b691e2edb2b6d308098ca8f1a439",
+    "sourceTags": [
+      "str_dex_armour",
+      "str_dex_shield",
+      "shield",
+      "armour"
+    ],
+    "strength": 54,
+    "dexterity": 54,
+    "intelligence": 0,
+    "requiredLevel": 70,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "ordinarySocketMaximum": 1,
+    "classId": 26,
+    "grantedSkill": "Raise_Shield",
+    "order": 637,
+    "armour": 123,
+    "evasion": 112,
+    "energyShield": 0,
+    "blockChance": 25,
+    "baseMovementSpeed": -0.015
+  }
+}

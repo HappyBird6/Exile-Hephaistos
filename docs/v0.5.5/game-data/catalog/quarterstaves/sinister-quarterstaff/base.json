@@ -1,0 +1,39 @@
+{
+  "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff3Endgame",
+  "sourceRef": "src3406",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "sinister-quarterstaff",
+    "slug": "Sinister_Quarterstaff",
+    "family": "quarterstaves",
+    "sourceSha256": "ec69866594f03d7d1077fa20157b5e52ee03b187ddac6c5a7c43cda248e24c9f",
+    "sourceTags": [
+      "warstaff",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "strength": 0,
+    "dexterity": 104,
+    "intelligence": 41,
+    "requiredLevel": 67,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "implicitLocalities": [],
+    "ordinarySocketMaximum": 2,
+    "classId": 58,
+    "order": 583,
+    "armour": 0,
+    "physicalDamage": "55-91",
+    "criticalHitChance": 12,
+    "attacksPerSecond": 1.4,
+    "weaponRange": 1.4
+  }
+}

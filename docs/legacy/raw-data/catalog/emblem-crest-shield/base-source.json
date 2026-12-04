@@ -1,0 +1,298 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt3",
+        "Tags": "str_int_armour, str_int_shield, maraketh_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Emblem Crest Shield",
+      "requirements": "Requires:  Level 16, 15 Str, 15 Int",
+      "properties": [
+        "Block chance: 25%",
+        "Armour: 34",
+        "Energy Shield: 12",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Shields",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest03.webp",
+      "sha256": "3a433167657bad03d173aef318647e0e797e6c63aa77f9c44e21944e64148f95",
+      "url": "https://poe2db.tw/us/Emblem_Crest_Shield",
+      "fixedTraits": [
+        "Grants Skill: Raise Shield"
+      ]
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt3",
+        "Tags": "str_int_armour, str_int_shield, maraketh_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "상징 문양 방패",
+      "requirements": "요구 사항:  레벨 16, 15 힘, 15 지능",
+      "properties": [
+        "막기 확률: 25%",
+        "방어도: 34",
+        "에너지 보호막: 12",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "방패",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest03.webp",
+      "sha256": "eb22acdbbdb6890c3c91511ba8d79a20e8b09e4730e522384451421ee4cc4cda",
+      "url": "https://poe2db.tw/kr/Emblem_Crest_Shield",
+      "fixedTraits": [
+        "스킬 부여: 방패 들기"
+      ]
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt3",
+        "Tags": "str_int_armour, str_int_shield, maraketh_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "圣徽纹章盾",
+      "requirements": "需求：  等级 16, 15 力量, 15 智慧",
+      "properties": [
+        "格挡几率: 25%",
+        "护甲: 34",
+        "能量护盾: 12",
+        "基础移动速度: -0.015"
+      ],
+      "className": "盾牌",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest03.webp",
+      "sha256": "4b0ec58a22ddfb2c6d5bcea2d74ec8513939446f1ed1e8b6e7dd3e4bd04b1c73",
+      "url": "https://poe2db.tw/cn/Emblem_Crest_Shield",
+      "fixedTraits": [
+        "获得技能: 架盾"
+      ]
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt3",
+        "Tags": "str_int_armour, str_int_shield, maraketh_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "徽印紋章盾",
+      "requirements": "需求:  等級 16, 15 力量, 15 智慧",
+      "properties": [
+        "格擋機率: 25%",
+        "護甲值: 34",
+        "能量護盾: 12",
+        "基礎移動速度: -0.015"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest03.webp",
+      "sha256": "14562254e9adeabe547e0dc4d863802e362d8a05ddbfe7e91cc561420f5847fa",
+      "url": "https://poe2db.tw/tw/Emblem_Crest_Shield",
+      "fixedTraits": [
+        "賦予技能: 展開護盾"
+      ]
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt3",
+        "Tags": "str_int_armour, str_int_shield, maraketh_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "紋章のクレストシールド",
+      "requirements": "装備条件： レベル 16, 15 筋力, 15 知性",
+      "properties": [
+        "ブロック率: 25%",
+        "アーマー: 34",
+        "エナジーシールド: 12",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest03.webp",
+      "sha256": "492b18a253f49b22e3f4a9972ea2c1bd158a589b8646ca364a76ef212f2bb9d0",
+      "url": "https://poe2db.tw/jp/Emblem_Crest_Shield",
+      "fixedTraits": [
+        "スキルを付与: レイズシールド"
+      ]
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt3",
+        "Tags": "str_int_armour, str_int_shield, maraketh_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Escudo heráldico con emblema",
+      "requirements": "Requiere:  Nivel 16, 15 Fue, 15 Int",
+      "properties": [
+        "Probabilidad de bloqueo: 25%",
+        "Armadura: 34",
+        "Escudo de energía: 12",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Escudos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest03.webp",
+      "sha256": "87018e9ef9997041ee3367f78b7fc1ab5d26201c57ad197df910dd4d1a2b2d6c",
+      "url": "https://poe2db.tw/sp/Emblem_Crest_Shield",
+      "fixedTraits": [
+        "Otorga la habilidad: Levantar escudo"
+      ]
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt3",
+        "Tags": "str_int_armour, str_int_shield, maraketh_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Гербовый щит с эмблемой",
+      "requirements": "Требуется:  Уровень 16, 15 Сила, 15 Инт.",
+      "properties": [
+        "Шанс блока: 25%",
+        "Броня: 34",
+        "Энергетический щит: 12",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Щиты",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest03.webp",
+      "sha256": "f685d9e7a4a9705fb12223668a28030ed9afcfa92097446816c10c4f951f21d7",
+      "url": "https://poe2db.tw/ru/Emblem_Crest_Shield",
+      "fixedTraits": [
+        "Дарует умение: Поднять щит"
+      ]
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrInt3",
+        "Tags": "str_int_armour, str_int_shield, maraketh_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Crest03",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Emblem Crest Shield",
+      "requirements": "ต้องการ:  เลเวล 16, 15 Str, 15 Int",
+      "properties": [
+        "โอกาสบล็อค: 25%",
+        "ค่าเกราะ: 34",
+        "โล่พลังงาน: 12",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "โล่",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest03.webp",
+      "sha256": "140a16f4971a5c9a61abbe48002cb800b6553c1e3df3dda25fd4e5b840363f9e",
+      "url": "https://poe2db.tw/th/Emblem_Crest_Shield",
+      "fixedTraits": [
+        "ให้สกิล: {ยกโล่}"
+      ]
+    }
+  },
+  "reviewedPool": "blacksteel-crest-shield",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/shields/blacksteel-crest-shield/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/blacksteel-crest-shield/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "3ad50522a85abd2f032eec46d922f98c82af67bccfe9d6df4ae64c9b5da9c5c5",
+  "verifiedOrdinaryRows": 132,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Shields_str_int",
+    "sha256": "06ea3aac17da2d99a1651556b802936b977a517050b15bf000da7fc3284a0c3f",
+    "normalRows": 132,
+    "allModifierRows": 386,
+    "irrelevantBaseTags": [
+      "karui_basetype",
+      "maraketh_basetype"
+    ]
+  },
+  "matchedTags": [
+    "str_int_armour",
+    "str_int_shield",
+    "maraketh_basetype",
+    "shield",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, shield",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Offhand"
+  }
+}

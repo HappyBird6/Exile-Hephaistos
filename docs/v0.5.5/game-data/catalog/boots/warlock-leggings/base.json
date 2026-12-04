@@ -1,0 +1,30 @@
+{
+  "id": "Metadata/Items/Armours/Boots/FourBootsStrInt3Endgame",
+  "sourceRef": "src3054",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "warlock-leggings",
+    "slug": "Warlock_Leggings",
+    "archetype": "str_int",
+    "family": "boots",
+    "sourceSha256": "3822b47048360bf9fd0edfc237162c38940b1976f574f4c39a8b6271f857356d",
+    "sourceTags": [
+      "str_int_armour",
+      "boots",
+      "armour"
+    ],
+    "requiredLevel": 75,
+    "strength": 56,
+    "intelligence": 56,
+    "maximumQuality": 20,
+    "dexterity": 0,
+    "order": 231,
+    "armour": 134,
+    "evasion": 0,
+    "energyShield": 37
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex2Cruel",
+  "sourceRef": "src3366",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "engraved-helm",
+    "slug": "Engraved_Helm",
+    "archetype": "str_dex",
+    "family": "helmets",
+    "sourceSha256": "6a302b5eb5e563ab9d8779bc21d871bb14f7bbedd10c31aaba254929614bbe2e",
+    "sourceTags": [
+      "str_dex_armour",
+      "helmet",
+      "armour"
+    ],
+    "requiredLevel": 48,
+    "strength": 38,
+    "intelligence": 0,
+    "maximumQuality": 20,
+    "dexterity": 38,
+    "order": 543,
+    "armour": 136,
+    "evasion": 122,
+    "energyShield": 0
+  }
+}

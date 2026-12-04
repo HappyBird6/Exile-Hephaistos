@@ -1,0 +1,30 @@
+{
+  "id": "Metadata/Items/Armours/Boots/FourBootsStr4Cruel",
+  "sourceRef": "src3167",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "elegant-greaves",
+    "slug": "Elegant_Greaves",
+    "archetype": "str",
+    "family": "boots",
+    "sourceSha256": "8bf37c23ac4ca833f48b06871074cb7f5c908701730ff39c22a55b75146a3c43",
+    "sourceTags": [
+      "str_armour",
+      "boots",
+      "armour"
+    ],
+    "requiredLevel": 54,
+    "strength": 72,
+    "intelligence": 0,
+    "maximumQuality": 20,
+    "dexterity": 0,
+    "order": 344,
+    "armour": 206,
+    "evasion": 0,
+    "energyShield": 0
+  }
+}

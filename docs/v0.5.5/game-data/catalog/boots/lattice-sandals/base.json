@@ -1,0 +1,31 @@
+{
+  "id": "Metadata/Items/Armours/Boots/FourBootsInt3",
+  "sourceRef": "src3146",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "lattice-sandals",
+    "slug": "Lattice_Sandals",
+    "archetype": "int",
+    "family": "boots",
+    "sourceSha256": "a58e6f81343c9562842440eb7c1d2e04ec8f96231f490f2b09948d261af9b709",
+    "sourceTags": [
+      "int_armour",
+      "maraketh_basetype",
+      "boots",
+      "armour"
+    ],
+    "requiredLevel": 16,
+    "strength": 0,
+    "intelligence": 23,
+    "maximumQuality": 20,
+    "dexterity": 0,
+    "order": 323,
+    "armour": 0,
+    "evasion": 0,
+    "energyShield": 27
+  }
+}

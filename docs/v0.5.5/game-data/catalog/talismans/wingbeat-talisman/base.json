@@ -1,0 +1,39 @@
+{
+  "id": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman12",
+  "sourceRef": "src3468",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "wingbeat-talisman",
+    "slug": "Wingbeat_Talisman",
+    "family": "talismans",
+    "sourceSha256": "7c7c5bc2fff02285b52d947db3fd7fe7d45908af7adcb1bde5b7fcfaf90b0be1",
+    "sourceTags": [
+      "talisman",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "strength": 74,
+    "dexterity": 0,
+    "intelligence": 52,
+    "requiredLevel": 65,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "implicitLocalities": [],
+    "ordinarySocketMaximum": 2,
+    "classId": 110,
+    "order": 645,
+    "armour": 0,
+    "physicalDamage": "45-83",
+    "criticalHitChance": 7,
+    "attacksPerSecond": 1.45,
+    "weaponRange": 1.2
+  }
+}

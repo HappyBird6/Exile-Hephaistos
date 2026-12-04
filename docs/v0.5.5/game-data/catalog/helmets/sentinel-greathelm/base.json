@@ -1,0 +1,27 @@
+{
+  "id": "Metadata/Items/Armours/Helmets/FourHelmetStr9",
+  "sourceRef": "src3497",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "sentinel-greathelm",
+    "family": "helmet",
+    "slug": "Sentinel_Greathelm",
+    "sourceSha256": "d36b921b11dcfcd24e1f2fbe04a595eadfbf1c1b7841cd9d42ffd9bfc1e7f772",
+    "sourceTags": [
+      "str_armour",
+      "helmet",
+      "armour"
+    ],
+    "requiredLevel": 52,
+    "strength": 74,
+    "maximumQuality": 20,
+    "order": 674,
+    "armour": 265,
+    "dexterity": 0,
+    "intelligence": 0
+  }
+}

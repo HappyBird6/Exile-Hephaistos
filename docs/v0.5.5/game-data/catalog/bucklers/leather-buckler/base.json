@@ -1,0 +1,40 @@
+{
+  "id": "Metadata/Items/Armours/Shields/FourShieldDex1",
+  "sourceRef": "src3204",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "leather-buckler",
+    "slug": "Leather_Buckler",
+    "family": "bucklers",
+    "sourceSha256": "7cdd0368c2e540904943fd287f4338b13796639e31343569c5814419112b9df5",
+    "sourceTags": [
+      "dex_armour",
+      "dex_shield",
+      "ezomyte_basetype",
+      "buckler",
+      "shield",
+      "armour"
+    ],
+    "strength": 0,
+    "dexterity": 0,
+    "intelligence": 0,
+    "requiredLevel": 0,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "ordinarySocketMaximum": 1,
+    "classId": 94,
+    "grantedSkill": "Parry",
+    "order": 381,
+    "armour": 0,
+    "evasion": 10,
+    "energyShield": 0,
+    "blockChance": 20
+  }
+}

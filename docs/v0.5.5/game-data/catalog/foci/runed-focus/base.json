@@ -1,0 +1,37 @@
+{
+  "id": "Metadata/Items/Armours/Focii/FourFocus9",
+  "sourceRef": "src3057",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "runed-focus",
+    "slug": "Runed_Focus",
+    "family": "foci",
+    "sourceSha256": "84a1daa12b0f9cd60e8c838028cfc3fa8d47b45e3c4209bdc47e6e748403c0b1",
+    "sourceTags": [
+      "int_armour",
+      "karui_basetype",
+      "focus",
+      "armour"
+    ],
+    "strength": 0,
+    "dexterity": 0,
+    "intelligence": 64,
+    "requiredLevel": 45,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "ordinarySocketMaximum": 1,
+    "classId": 81,
+    "grantedSkill": null,
+    "order": 234,
+    "armour": 0,
+    "evasion": 0,
+    "energyShield": 42
+  }
+}

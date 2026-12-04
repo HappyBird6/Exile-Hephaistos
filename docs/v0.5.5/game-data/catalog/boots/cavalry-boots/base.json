@@ -1,0 +1,30 @@
+{
+  "id": "Metadata/Items/Armours/Boots/FourBootsDex4Endgame",
+  "sourceRef": "src3187",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "cavalry-boots",
+    "slug": "Cavalry_Boots",
+    "archetype": "dex",
+    "family": "boots",
+    "sourceSha256": "89e09c624b1044d3372eb30660969c8ebb1651ff14384b91d79dd39d1bb65172",
+    "sourceTags": [
+      "dex_armour",
+      "boots",
+      "armour"
+    ],
+    "requiredLevel": 70,
+    "strength": 0,
+    "intelligence": 0,
+    "maximumQuality": 20,
+    "dexterity": 93,
+    "order": 364,
+    "armour": 0,
+    "evasion": 233,
+    "energyShield": 0
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "Metadata/Items/Armours/Gloves/FourGlovesStr5Endgame",
+  "sourceRef": "src3302",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "vaal-mitts",
+    "slug": "Vaal_Mitts",
+    "archetype": "str",
+    "family": "gloves",
+    "sourceSha256": "de52a6432a6e9b5b81b2803ebc16fb90c93ff460454c7b1c78b5be2f1c32e1e0",
+    "sourceTags": [
+      "str_armour",
+      "gloves",
+      "armour"
+    ],
+    "requiredLevel": 75,
+    "strength": 94,
+    "intelligence": 0,
+    "maximumQuality": 20,
+    "order": 479,
+    "armour": 179,
+    "energyShield": 0,
+    "dexterity": 0
+  }
+}

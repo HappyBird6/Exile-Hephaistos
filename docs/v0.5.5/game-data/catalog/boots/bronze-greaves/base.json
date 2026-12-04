@@ -1,0 +1,31 @@
+{
+  "id": "Metadata/Items/Armours/Boots/FourBootsStr3",
+  "sourceRef": "src3132",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "bronze-greaves",
+    "slug": "Bronze_Greaves",
+    "archetype": "str",
+    "family": "boots",
+    "sourceSha256": "285f761f5078e23aa542b0fc2c61ec22defb23b15de516b4182881954a0aa118",
+    "sourceTags": [
+      "str_armour",
+      "maraketh_basetype",
+      "boots",
+      "armour"
+    ],
+    "requiredLevel": 16,
+    "strength": 23,
+    "intelligence": 0,
+    "maximumQuality": 20,
+    "dexterity": 0,
+    "order": 309,
+    "armour": 74,
+    "evasion": 0,
+    "energyShield": 0
+  }
+}

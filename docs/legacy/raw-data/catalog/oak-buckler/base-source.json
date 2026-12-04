@@ -1,0 +1,281 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex2Cruel",
+        "Tags": "dex_armour, dex_shield, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Oak Buckler",
+      "requirements": "Requires:  Level 45, 64 Dex",
+      "properties": [
+        "Block chance: 20%",
+        "Evasion Rating: 105"
+      ],
+      "className": "Bucklers",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler02.webp",
+      "sha256": "a66b54f24d253ded2fa5f34cb2466083a71a5f8841039491b3db3dabaf8c4bcb",
+      "url": "https://poe2db.tw/us/Oak_Buckler",
+      "fixedTraits": [
+        "Grants Skill: Parry"
+      ]
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex2Cruel",
+        "Tags": "dex_armour, dex_shield, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "참나무 버클러",
+      "requirements": "요구 사항:  레벨 45, 64 민첩",
+      "properties": [
+        "막기 확률: 20%",
+        "회피: 105"
+      ],
+      "className": "버클러",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler02.webp",
+      "sha256": "e2c0e0a884a533c459853760514c468d8dc2dc5a36deab71865dfcf5b7fa793a",
+      "url": "https://poe2db.tw/kr/Oak_Buckler",
+      "fixedTraits": [
+        "스킬 부여: 흘려보내기"
+      ]
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex2Cruel",
+        "Tags": "dex_armour, dex_shield, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "橡木轻盾",
+      "requirements": "需求：  等级 45, 64 敏捷",
+      "properties": [
+        "格挡几率: 20%",
+        "闪避值: 105"
+      ],
+      "className": "轻盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler02.webp",
+      "sha256": "a0903acd032b0030bf3a9dde5d53b0c0a9a0568637dab59b6886ad1d71127cb9",
+      "url": "https://poe2db.tw/cn/Oak_Buckler",
+      "fixedTraits": [
+        "获得技能: 招架"
+      ]
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex2Cruel",
+        "Tags": "dex_armour, dex_shield, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "橡木輕盾",
+      "requirements": "需求:  等級 45, 64 敏捷",
+      "properties": [
+        "格擋機率: 20%",
+        "閃避值: 105"
+      ],
+      "className": "輕盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler02.webp",
+      "sha256": "fef63a286b17557b43256d5a6404f2f2a603607191301d4d132365d83a9da6b2",
+      "url": "https://poe2db.tw/tw/Oak_Buckler",
+      "fixedTraits": [
+        "賦予技能: 招架"
+      ]
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex2Cruel",
+        "Tags": "dex_armour, dex_shield, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "オークのバックラー",
+      "requirements": "装備条件： レベル 45, 64 器用さ",
+      "properties": [
+        "ブロック率: 20%",
+        "回避力: 105"
+      ],
+      "className": "バックラー",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler02.webp",
+      "sha256": "404bf727879e2d5f4fa4281346365bde0c167c8c1e180be2157d852d8ac4422e",
+      "url": "https://poe2db.tw/jp/Oak_Buckler",
+      "fixedTraits": [
+        "スキルを付与: パリィ"
+      ]
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex2Cruel",
+        "Tags": "dex_armour, dex_shield, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Broquel de roble",
+      "requirements": "Requiere:  Nivel 45, 64 Des",
+      "properties": [
+        "Probabilidad de bloqueo: 20%",
+        "Evasión: 105"
+      ],
+      "className": "Broqueles",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler02.webp",
+      "sha256": "a9ca768ab6ed17eae8b84940ebd84b0f865e10cda00c25983c6bd44a5a6e4605",
+      "url": "https://poe2db.tw/sp/Oak_Buckler",
+      "fixedTraits": [
+        "Otorga la habilidad: Parada"
+      ]
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex2Cruel",
+        "Tags": "dex_armour, dex_shield, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Дубовый баклер",
+      "requirements": "Требуется:  Уровень 45, 64 Ловк.",
+      "properties": [
+        "Шанс блока: 20%",
+        "Уклонение: 105"
+      ],
+      "className": "Баклеры",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler02.webp",
+      "sha256": "110933deac88a7649d1c0c43d89044c62da89b16054833ed38011ded12354283",
+      "url": "https://poe2db.tw/ru/Oak_Buckler",
+      "fixedTraits": [
+        "Дарует умение: Парирование"
+      ]
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldDex2Cruel",
+        "Tags": "dex_armour, dex_shield, buckler, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Buckler02",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, buckler, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Oak Buckler",
+      "requirements": "ต้องการ:  เลเวล 45, 64 Dex",
+      "properties": [
+        "โอกาสบล็อค: 20%",
+        "อัตราการหลบหลีก: 105"
+      ],
+      "className": "บัคเลอร์",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Buckler02.webp",
+      "sha256": "6ac9e03bc0c86a9da70b42bf03d3b0731e6d753fe139a9a6a6c486565911cccf",
+      "url": "https://poe2db.tw/th/Oak_Buckler",
+      "fixedTraits": [
+        "ให้สกิล: {แพรี่}"
+      ]
+    }
+  },
+  "reviewedPool": "desert-buckler",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/bucklers/desert-buckler/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/desert-buckler/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "c07f4f3a80dac6b98aa78a33dc47da093157d607e54bfa1069148e07b42b2d0b",
+  "verifiedOrdinaryRows": 118,
+  "livePool": {
+    "url": "https://poe2db.tw/us/Bucklers",
+    "sha256": "ef8512fc5053e61335b61d09f2964bf161bd681371c426d76d862347f6602227",
+    "normalRows": 118,
+    "allModifierRows": 357,
+    "irrelevantBaseTags": [
+      "karui_basetype"
+    ]
+  },
+  "matchedTags": [
+    "dex_armour",
+    "dex_shield",
+    "buckler",
+    "shield",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, buckler, shield",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Offhand"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "Metadata/Items/Armours/Shields/FourShieldStrDex9",
+  "sourceRef": "src3081",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "mosaic-targe",
+    "slug": "Mosaic_Targe",
+    "family": "shields",
+    "sourceSha256": "c8c00cba019e38d07d042b5f90541639884cdf8e819b6bdc675a7d2c23c84377",
+    "sourceTags": [
+      "str_dex_armour",
+      "str_dex_shield",
+      "karui_basetype",
+      "shield",
+      "armour"
+    ],
+    "strength": 41,
+    "dexterity": 41,
+    "intelligence": 0,
+    "requiredLevel": 52,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "ordinarySocketMaximum": 1,
+    "classId": 26,
+    "grantedSkill": "Raise_Shield",
+    "order": 258,
+    "armour": 91,
+    "evasion": 82,
+    "energyShield": 0,
+    "blockChance": 25,
+    "baseMovementSpeed": -0.015
+  }
+}

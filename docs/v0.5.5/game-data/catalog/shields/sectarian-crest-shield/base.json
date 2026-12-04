@@ -1,0 +1,40 @@
+{
+  "id": "Metadata/Items/Armours/Shields/FourShieldStrInt5",
+  "sourceRef": "src3433",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "sectarian-crest-shield",
+    "slug": "Sectarian_Crest_Shield",
+    "family": "shields",
+    "sourceSha256": "07f1d4eadd9a8b01e357fa2d7639a3ee5c1d8c065df4ac835f57b81e347932a9",
+    "sourceTags": [
+      "str_int_armour",
+      "str_int_shield",
+      "vaal_basetype",
+      "shield",
+      "armour"
+    ],
+    "strength": 27,
+    "dexterity": 0,
+    "intelligence": 27,
+    "requiredLevel": 33,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "ordinarySocketMaximum": 1,
+    "classId": 26,
+    "grantedSkill": "Raise_Shield",
+    "order": 610,
+    "armour": 61,
+    "evasion": 0,
+    "energyShield": 19,
+    "blockChance": 25,
+    "baseMovementSpeed": -0.015
+  }
+}

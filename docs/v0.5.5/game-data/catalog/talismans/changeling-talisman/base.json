@@ -1,0 +1,40 @@
+{
+  "id": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman1",
+  "sourceRef": "src3465",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "changeling-talisman",
+    "slug": "Changeling_Talisman",
+    "family": "talismans",
+    "sourceSha256": "6991906d38b079c9ed72869386cbe7aac96c32b65576fc4bd9c9d40516ce395f",
+    "sourceTags": [
+      "ezomyte_basetype",
+      "talisman",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "strength": 0,
+    "dexterity": 0,
+    "intelligence": 0,
+    "requiredLevel": 0,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "implicitLocalities": [],
+    "ordinarySocketMaximum": 2,
+    "classId": 110,
+    "order": 642,
+    "armour": 0,
+    "physicalDamage": "9-15",
+    "criticalHitChance": 8,
+    "attacksPerSecond": 1.25,
+    "weaponRange": 1.2
+  }
+}

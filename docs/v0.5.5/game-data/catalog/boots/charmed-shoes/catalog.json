@@ -1,0 +1,12 @@
+{
+  "metadata": {
+    "snapshotId": "poe2db-charmed-shoes-20261204-09a0c0f614f6b31f",
+    "retrievedAt": "2026-10-04T18:58:33.972Z",
+    "sourceRef": "src2212",
+    "weightPolicy": "POE2DB_AS_PUBLISHED",
+    "rawSha256": "0328739702830492e2e2ccb60eabbd7e45148f6fd89a51a7a258720b1e50def7",
+    "detailsSha256": "5417848699bc6c1c95f81be66463008c27ce58ec5c9a1f0c9933c07102e6399b"
+  },
+  "modifierPool": "daggerfoot-shoes-snapshot",
+  "implicitModifiers": []
+}

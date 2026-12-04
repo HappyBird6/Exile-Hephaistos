@@ -1,0 +1,31 @@
+{
+  "id": "Metadata/Items/Armours/Boots/FourBootsDex1",
+  "sourceRef": "src3137",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "rawhide-boots",
+    "slug": "Rawhide_Boots",
+    "archetype": "dex",
+    "family": "boots",
+    "sourceSha256": "467a20cc6528d12ab9cfd914c59f19e68574bb614b475ea3b363d3fbaa20b508",
+    "sourceTags": [
+      "dex_armour",
+      "ezomyte_basetype",
+      "boots",
+      "armour"
+    ],
+    "requiredLevel": 0,
+    "strength": 0,
+    "intelligence": 0,
+    "maximumQuality": 20,
+    "dexterity": 0,
+    "order": 314,
+    "armour": 0,
+    "evasion": 15,
+    "energyShield": 0
+  }
+}

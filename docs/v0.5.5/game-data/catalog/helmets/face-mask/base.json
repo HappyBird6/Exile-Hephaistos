@@ -1,0 +1,31 @@
+{
+  "id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt2",
+  "sourceRef": "src3349",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "face-mask",
+    "slug": "Face_Mask",
+    "archetype": "dex_int",
+    "family": "helmets",
+    "sourceSha256": "af4451a29450936fdff601783cf321068d1296e48088001136b33d8c971f44fc",
+    "sourceTags": [
+      "dex_int_armour",
+      "ezomyte_basetype",
+      "helmet",
+      "armour"
+    ],
+    "requiredLevel": 10,
+    "strength": 0,
+    "intelligence": 10,
+    "maximumQuality": 20,
+    "dexterity": 10,
+    "order": 526,
+    "armour": 0,
+    "evasion": 32,
+    "energyShield": 16
+  }
+}

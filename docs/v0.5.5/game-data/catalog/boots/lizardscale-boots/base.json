@@ -1,0 +1,31 @@
+{
+  "id": "Metadata/Items/Armours/Boots/FourBootsDex5",
+  "sourceRef": "src3141",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "lizardscale-boots",
+    "slug": "Lizardscale_Boots",
+    "archetype": "dex",
+    "family": "boots",
+    "sourceSha256": "452dca61203e22f4103ba65b94c32bdf9e3151369d98646b802b5e1f1f2cb3c5",
+    "sourceTags": [
+      "dex_armour",
+      "vaal_basetype",
+      "boots",
+      "armour"
+    ],
+    "requiredLevel": 33,
+    "strength": 0,
+    "intelligence": 0,
+    "maximumQuality": 20,
+    "dexterity": 45,
+    "order": 318,
+    "armour": 0,
+    "evasion": 118,
+    "energyShield": 0
+  }
+}

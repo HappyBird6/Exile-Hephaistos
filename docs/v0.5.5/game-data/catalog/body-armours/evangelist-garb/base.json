@@ -1,0 +1,31 @@
+{
+  "id": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt3Cruel",
+  "sourceRef": "src3039",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "evangelist-garb",
+    "slug": "Evangelist_Garb",
+    "archetype": "dex_int",
+    "family": "body",
+    "sourceSha256": "250489a0518031c95da680f7421537bed3e6a89d698a2bfdf9f13466fe6a8746",
+    "sourceTags": [
+      "dex_int_armour",
+      "body_armour",
+      "armour"
+    ],
+    "requiredLevel": 51,
+    "strength": 0,
+    "intelligence": 45,
+    "maximumQuality": 20,
+    "dexterity": 45,
+    "order": 216,
+    "armour": 0,
+    "evasion": 197,
+    "energyShield": 63,
+    "baseMovementSpeed": -0.03
+  }
+}

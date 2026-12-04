@@ -1,0 +1,38 @@
+{
+  "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow10",
+  "sourceRef": "src3203",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "tribal-bow",
+    "slug": "Tribal_Bow",
+    "family": "bows",
+    "sourceSha256": "4680c0f852d1816cb05c15eb694db972804160eb7a45c0318d797c96dee02a2c",
+    "sourceTags": [
+      "karui_basetype",
+      "bow",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "strength": 0,
+    "dexterity": 89,
+    "requiredLevel": 50,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "implicitLocalities": [],
+    "order": 380,
+    "armour": 0,
+    "physicalDamage": "38-57",
+    "criticalHitChance": 5,
+    "attacksPerSecond": 1.2,
+    "intelligence": 0
+  }
+}

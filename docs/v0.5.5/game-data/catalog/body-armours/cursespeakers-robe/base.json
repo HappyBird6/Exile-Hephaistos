@@ -1,0 +1,31 @@
+{
+  "id": "Metadata/Items/Armours/BodyArmours/FourBodyInt3Cruel",
+  "sourceRef": "src3021",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "cursespeakers-robe",
+    "slug": "Cursespeakers_Robe",
+    "archetype": "int",
+    "family": "body",
+    "sourceSha256": "77e90a031c874cddddb692e5766cb2da9215570b1fb0bfc97a6de06bf7af7059",
+    "sourceTags": [
+      "int_armour",
+      "body_armour",
+      "armour"
+    ],
+    "requiredLevel": 48,
+    "strength": 0,
+    "intelligence": 77,
+    "maximumQuality": 20,
+    "dexterity": 0,
+    "order": 198,
+    "armour": 0,
+    "evasion": 0,
+    "energyShield": 109,
+    "baseMovementSpeed": -0.03
+  }
+}

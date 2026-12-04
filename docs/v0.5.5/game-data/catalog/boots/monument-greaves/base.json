@@ -1,0 +1,30 @@
+{
+  "id": "Metadata/Items/Armours/Boots/FourBootsStr7",
+  "sourceRef": "src3135",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "monument-greaves",
+    "slug": "Monument_Greaves",
+    "archetype": "str",
+    "family": "boots",
+    "sourceSha256": "05be63f858f7dd502c6bfceeee48b0c122ae37b41a95345d15dd3c0dd64fbd5e",
+    "sourceTags": [
+      "str_armour",
+      "boots",
+      "armour"
+    ],
+    "requiredLevel": 52,
+    "strength": 69,
+    "intelligence": 0,
+    "maximumQuality": 20,
+    "dexterity": 0,
+    "order": 312,
+    "armour": 199,
+    "evasion": 0,
+    "energyShield": 0
+  }
+}

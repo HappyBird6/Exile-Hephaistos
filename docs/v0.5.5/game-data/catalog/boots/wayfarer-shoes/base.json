@@ -1,0 +1,30 @@
+{
+  "id": "Metadata/Items/Armours/Boots/FourBootsDexInt1Cruel",
+  "sourceRef": "src3180",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "wayfarer-shoes",
+    "slug": "Wayfarer_Shoes",
+    "archetype": "dex_int",
+    "family": "boots",
+    "sourceSha256": "ba3d552be864505e68a4a86d7fbbbb48e2da1fea4aa7844d9bfe4a59159da14a",
+    "sourceTags": [
+      "dex_int_armour",
+      "boots",
+      "armour"
+    ],
+    "requiredLevel": 45,
+    "strength": 0,
+    "intelligence": 34,
+    "maximumQuality": 20,
+    "dexterity": 34,
+    "order": 357,
+    "armour": 0,
+    "evasion": 86,
+    "energyShield": 28
+  }
+}

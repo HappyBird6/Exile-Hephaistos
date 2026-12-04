@@ -1,0 +1,30 @@
+{
+  "id": "Metadata/Items/Armours/Gloves/FourGlovesDex2Endgame",
+  "sourceRef": "src3303",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "stalking-bracers",
+    "slug": "Stalking_Bracers",
+    "archetype": "dex",
+    "family": "gloves",
+    "sourceSha256": "17de53e9428c3e25c09a7f5afef54e8c470b68ff995aaee6afaec5633ea2a6ae",
+    "sourceTags": [
+      "dex_armour",
+      "gloves",
+      "armour"
+    ],
+    "requiredLevel": 65,
+    "strength": 0,
+    "intelligence": 0,
+    "maximumQuality": 20,
+    "dexterity": 80,
+    "order": 480,
+    "armour": 0,
+    "evasion": 148,
+    "energyShield": 0
+  }
+}

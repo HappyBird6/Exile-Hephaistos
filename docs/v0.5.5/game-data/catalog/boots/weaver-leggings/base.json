@@ -1,0 +1,31 @@
+{
+  "id": "Metadata/Items/Armours/Boots/FourBootsStrInt4",
+  "sourceRef": "src3159",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "weaver-leggings",
+    "slug": "Weaver_Leggings",
+    "archetype": "str_int",
+    "family": "boots",
+    "sourceSha256": "635e4f154443960ac0f6819dbbc8a63b034743d2b50d1f2ce5962023ca356c66",
+    "sourceTags": [
+      "str_int_armour",
+      "karui_basetype",
+      "boots",
+      "armour"
+    ],
+    "requiredLevel": 45,
+    "strength": 34,
+    "intelligence": 34,
+    "maximumQuality": 20,
+    "dexterity": 0,
+    "order": 336,
+    "armour": 96,
+    "evasion": 0,
+    "energyShield": 28
+  }
+}

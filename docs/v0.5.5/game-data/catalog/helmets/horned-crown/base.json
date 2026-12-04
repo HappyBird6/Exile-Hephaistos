@@ -1,0 +1,31 @@
+{
+  "id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt2",
+  "sourceRef": "src3342",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "horned-crown",
+    "slug": "Horned_Crown",
+    "archetype": "str_int",
+    "family": "helmets",
+    "sourceSha256": "06d943ca4e6362ec19a1558bf0a86f099471365da153560e3a25d4d90629040a",
+    "sourceTags": [
+      "str_int_armour",
+      "ezomyte_basetype",
+      "helmet",
+      "armour"
+    ],
+    "requiredLevel": 10,
+    "strength": 10,
+    "intelligence": 10,
+    "maximumQuality": 20,
+    "dexterity": 0,
+    "order": 519,
+    "armour": 39,
+    "evasion": 0,
+    "energyShield": 16
+  }
+}

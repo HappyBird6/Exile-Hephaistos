@@ -1,0 +1,30 @@
+{
+  "id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex4Cruel",
+  "sourceRef": "src3368",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "cabalist-helm",
+    "slug": "Cabalist_Helm",
+    "archetype": "str_dex",
+    "family": "helmets",
+    "sourceSha256": "e3dc0506b8d5d61e35302c4b2a94406c6aaeb70651cac60e1d92d3044942c449",
+    "sourceTags": [
+      "str_dex_armour",
+      "helmet",
+      "armour"
+    ],
+    "requiredLevel": 54,
+    "strength": 42,
+    "intelligence": 0,
+    "maximumQuality": 20,
+    "dexterity": 42,
+    "order": 545,
+    "armour": 151,
+    "evasion": 137,
+    "energyShield": 0
+  }
+}

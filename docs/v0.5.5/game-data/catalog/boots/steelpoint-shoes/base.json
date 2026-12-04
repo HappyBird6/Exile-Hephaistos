@@ -1,0 +1,31 @@
+{
+  "id": "Metadata/Items/Armours/Boots/FourBootsDexInt4",
+  "sourceRef": "src3049",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "steelpoint-shoes",
+    "slug": "Steelpoint_Shoes",
+    "archetype": "dex_int",
+    "family": "boots",
+    "sourceSha256": "8b9801e9db3974581576b5ab8b266d764b21e377427e1b4c073a6b078481ac67",
+    "sourceTags": [
+      "dex_int_armour",
+      "karui_basetype",
+      "boots",
+      "armour"
+    ],
+    "requiredLevel": 45,
+    "strength": 0,
+    "intelligence": 34,
+    "maximumQuality": 20,
+    "dexterity": 34,
+    "order": 226,
+    "armour": 0,
+    "evasion": 86,
+    "energyShield": 28
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow6",
+  "sourceRef": "src3225",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "alloy-crossbow",
+    "slug": "Alloy_Crossbow",
+    "family": "crossbows",
+    "sourceSha256": "331eaf6f34ee8890826e65a6d405ef9396727cdc422075062d10dc2d8e851c9b",
+    "sourceTags": [
+      "maraketh_basetype",
+      "crossbow",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "strength": 28,
+    "dexterity": 28,
+    "requiredLevel": 26,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "implicitLocalities": [],
+    "ordinarySocketMaximum": 2,
+    "order": 402,
+    "armour": 0,
+    "physicalDamage": "12-50",
+    "criticalHitChance": 5,
+    "attacksPerSecond": 1.7,
+    "reloadTime": 0.7,
+    "intelligence": 0
+  }
+}

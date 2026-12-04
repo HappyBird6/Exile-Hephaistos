@@ -1,0 +1,288 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex10",
+        "Tags": "str_dex_armour, str_dex_shield, karui_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield10",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Aureate Targe",
+      "requirements": "Requires:  Level 57, 45 Str, 45 Dex",
+      "properties": [
+        "Block chance: 25%",
+        "Armour: 99",
+        "Evasion Rating: 90",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Shields",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield10.webp",
+      "sha256": "9348e9e1948e6ccb68c337f427717b817048d812d8b3219395dad1513b91804c",
+      "url": "https://poe2db.tw/us/Aureate_Targe",
+      "fixedTraits": [
+        "Grants Skill: Raise Shield"
+      ]
+    },
+    "ko": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex10",
+        "Tags": "str_dex_armour, str_dex_shield, karui_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield10",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "금빛 타지",
+      "requirements": "요구 사항:  레벨 57, 45 힘, 45 민첩",
+      "properties": [
+        "막기 확률: 25%",
+        "방어도: 99",
+        "회피: 90",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "방패",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield10.webp",
+      "sha256": "208c821c961929410ab9e13557785c94796430cc0d3bab5fb062782d615e29f9",
+      "url": "https://poe2db.tw/kr/Aureate_Targe",
+      "fixedTraits": [
+        "스킬 부여: 방패 들기"
+      ]
+    },
+    "zh-CN": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex10",
+        "Tags": "str_dex_armour, str_dex_shield, karui_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield10",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "金辉圆盾",
+      "requirements": "需求：  等级 57, 45 力量, 45 敏捷",
+      "properties": [
+        "格挡几率: 25%",
+        "护甲: 99",
+        "闪避值: 90",
+        "基础移动速度: -0.015"
+      ],
+      "className": "盾牌",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield10.webp",
+      "sha256": "94514a00112007383207ecb96d85ca6753208fa14b4f6ac0f290e96a972f5258",
+      "url": "https://poe2db.tw/cn/Aureate_Targe",
+      "fixedTraits": [
+        "获得技能: 架盾"
+      ]
+    },
+    "zh-TW": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex10",
+        "Tags": "str_dex_armour, str_dex_shield, karui_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield10",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "鍍金圓盾",
+      "requirements": "需求:  等級 57, 45 力量, 45 敏捷",
+      "properties": [
+        "格擋機率: 25%",
+        "護甲值: 99",
+        "閃避值: 90",
+        "基礎移動速度: -0.015"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield10.webp",
+      "sha256": "0c069a108623b3b56326030bce1ed15b43fbeb0963e144c0551adf11bb42eac8",
+      "url": "https://poe2db.tw/tw/Aureate_Targe",
+      "fixedTraits": [
+        "賦予技能: 展開護盾"
+      ]
+    },
+    "ja": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex10",
+        "Tags": "str_dex_armour, str_dex_shield, karui_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield10",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "金色のタージ",
+      "requirements": "装備条件： レベル 57, 45 筋力, 45 器用さ",
+      "properties": [
+        "ブロック率: 25%",
+        "アーマー: 99",
+        "回避力: 90",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "盾",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield10.webp",
+      "sha256": "93a2741748eafae59cb7115c8137acd1cd32f614d0c05c74e7bd3a326eed7d2a",
+      "url": "https://poe2db.tw/jp/Aureate_Targe",
+      "fixedTraits": [
+        "スキルを付与: レイズシールド"
+      ]
+    },
+    "es": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex10",
+        "Tags": "str_dex_armour, str_dex_shield, karui_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield10",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Targe dorado",
+      "requirements": "Requiere:  Nivel 57, 45 Fue, 45 Des",
+      "properties": [
+        "Probabilidad de bloqueo: 25%",
+        "Armadura: 99",
+        "Evasión: 90",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Escudos",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield10.webp",
+      "sha256": "29769e1da599a517c1ac1f51a2bf7e85571650f45d3559458509d65c5f747d54",
+      "url": "https://poe2db.tw/sp/Aureate_Targe",
+      "fixedTraits": [
+        "Otorga la habilidad: Levantar escudo"
+      ]
+    },
+    "ru": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex10",
+        "Tags": "str_dex_armour, str_dex_shield, karui_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield10",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Золочёный тарджет",
+      "requirements": "Требуется:  Уровень 57, 45 Сила, 45 Ловк.",
+      "properties": [
+        "Шанс блока: 25%",
+        "Броня: 99",
+        "Уклонение: 90",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "Щиты",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield10.webp",
+      "sha256": "38fe46ea49ff3bbbf4340668d5cc9dd499d64d64d832b96a9a0ddb406dbe055e",
+      "url": "https://poe2db.tw/ru/Aureate_Targe",
+      "fixedTraits": [
+        "Дарует умение: Поднять щит"
+      ]
+    },
+    "th": {
+      "fields": {
+        "Type": "Metadata/Items/Armours/Shields/FourShieldStrDex10",
+        "Tags": "str_dex_armour, str_dex_shield, karui_basetype, shield, armour",
+        "Icon": "Art/2DItems/Offhand/Shields/Shield10",
+        "Base.base_level": "1",
+        "Base.tag": "default, armour, shield",
+        "Base.x_size": "2",
+        "Base.y_size": "2",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Offhand",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100",
+        "Shield.block_percentage": "0"
+      },
+      "name": "Aureate Targe",
+      "requirements": "ต้องการ:  เลเวล 57, 45 Str, 45 Dex",
+      "properties": [
+        "โอกาสบล็อค: 25%",
+        "ค่าเกราะ: 99",
+        "อัตราการหลบหลีก: 90",
+        "Base Movement Speed: -0.015"
+      ],
+      "className": "โล่",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Shield10.webp",
+      "sha256": "e080514aa25e50f31ec227921a0cbde104e812948b511ac65642d5ae63c9be09",
+      "url": "https://poe2db.tw/th/Aureate_Targe",
+      "fixedTraits": [
+        "ให้สกิล: {ยกโล่}"
+      ]
+    }
+  },
+  "reviewedPool": "golden-targe",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/shields/golden-targe/catalog.json",
+  "reviewedOrdinaryEvidence": "docs/legacy/raw-data/catalog/golden-targe/details.raw.json",
+  "reviewedOrdinaryEvidenceSha256": "adccca6b765a47f1bd8754b5302ef9e3e2ecccdfc876a42e83564eba95413476",
+  "verifiedOrdinaryRows": 134,
+  "matchedTags": [
+    "str_dex_armour",
+    "str_dex_shield",
+    "karui_basetype",
+    "shield",
+    "armour"
+  ],
+  "matchedBaseFields": {
+    "Base.tag": "default, armour, shield",
+    "Mods.enable_rarity": "normal, magic, rare, unique",
+    "Quality.max_quality": "20",
+    "Sockets.socket_info": "1:5:100",
+    "Mods.inventory_type": "Offhand"
+  }
+}

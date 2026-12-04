@@ -1,0 +1,32 @@
+{
+  "id": "Metadata/Items/Armours/BodyArmours/FourBodyInt2",
+  "sourceRef": "src3098",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "feathered-robe",
+    "slug": "Feathered_Robe",
+    "archetype": "int",
+    "family": "body",
+    "sourceSha256": "b12b3bbeb96821be5fdd49e12d1a031bbf7ff302b2e729326c083c9812cd5083",
+    "sourceTags": [
+      "int_armour",
+      "ezomyte_basetype",
+      "body_armour",
+      "armour"
+    ],
+    "requiredLevel": 5,
+    "strength": 0,
+    "intelligence": 11,
+    "maximumQuality": 20,
+    "dexterity": 0,
+    "order": 275,
+    "armour": 0,
+    "evasion": 0,
+    "energyShield": 35,
+    "baseMovementSpeed": -0.03
+  }
+}

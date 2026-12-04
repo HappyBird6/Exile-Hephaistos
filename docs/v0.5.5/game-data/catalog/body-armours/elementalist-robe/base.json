@@ -1,0 +1,32 @@
+{
+  "id": "Metadata/Items/Armours/BodyArmours/FourBodyInt9",
+  "sourceRef": "src3105",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "elementalist-robe",
+    "slug": "Elementalist_Robe",
+    "archetype": "int",
+    "family": "body",
+    "sourceSha256": "46124b0c3b304b4f2d74f5c80dec3930b61637101369e3e83d0adddb463da384",
+    "sourceTags": [
+      "int_armour",
+      "karui_basetype",
+      "body_armour",
+      "armour"
+    ],
+    "requiredLevel": 45,
+    "strength": 0,
+    "intelligence": 72,
+    "maximumQuality": 20,
+    "dexterity": 0,
+    "order": 282,
+    "armour": 0,
+    "evasion": 0,
+    "energyShield": 103,
+    "baseMovementSpeed": -0.03
+  }
+}

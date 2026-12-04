@@ -1,0 +1,27 @@
+{
+  "id": "Metadata/Items/Armours/Helmets/FourHelmetStr5Cruel",
+  "sourceRef": "src3504",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "noble-greathelm",
+    "family": "helmet",
+    "slug": "Noble_Greathelm",
+    "sourceSha256": "4ce51be5fa198a6cb2fe6c952bfdd7aae14ef26b5d5987d0cf21fc816f49394c",
+    "sourceTags": [
+      "str_armour",
+      "helmet",
+      "armour"
+    ],
+    "requiredLevel": 59,
+    "strength": 83,
+    "maximumQuality": 20,
+    "order": 681,
+    "armour": 297,
+    "dexterity": 0,
+    "intelligence": 0
+  }
+}

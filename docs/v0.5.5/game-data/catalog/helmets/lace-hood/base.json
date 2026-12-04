@@ -1,0 +1,31 @@
+{
+  "id": "Metadata/Items/Armours/Helmets/FourHelmetDex3",
+  "sourceRef": "src3318",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "lace-hood",
+    "slug": "Lace_Hood",
+    "archetype": "dex",
+    "family": "helmets",
+    "sourceSha256": "1ea46b71e8af31373499e6267343bfcd1cc848fb91303cf8fa7dfe388c947b3f",
+    "sourceTags": [
+      "dex_armour",
+      "maraketh_basetype",
+      "helmet",
+      "armour"
+    ],
+    "requiredLevel": 16,
+    "strength": 0,
+    "intelligence": 0,
+    "maximumQuality": 20,
+    "dexterity": 25,
+    "order": 495,
+    "armour": 0,
+    "evasion": 84,
+    "energyShield": 0
+  }
+}

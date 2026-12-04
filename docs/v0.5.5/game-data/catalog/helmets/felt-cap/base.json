@@ -1,0 +1,31 @@
+{
+  "id": "Metadata/Items/Armours/Helmets/FourHelmetDex2",
+  "sourceRef": "src3317",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "felt-cap",
+    "slug": "Felt_Cap",
+    "archetype": "dex",
+    "family": "helmets",
+    "sourceSha256": "792e30023d2e724c6a00dd1f75b0e69c6dee4894f226393c0d4e5c9ecfb5436c",
+    "sourceTags": [
+      "dex_armour",
+      "ezomyte_basetype",
+      "helmet",
+      "armour"
+    ],
+    "requiredLevel": 10,
+    "strength": 0,
+    "intelligence": 0,
+    "maximumQuality": 20,
+    "dexterity": 17,
+    "order": 494,
+    "armour": 0,
+    "evasion": 58,
+    "energyShield": 0
+  }
+}

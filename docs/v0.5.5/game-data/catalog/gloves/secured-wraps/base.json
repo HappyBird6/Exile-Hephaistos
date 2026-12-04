@@ -1,0 +1,31 @@
+{
+  "id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt4Endgame",
+  "sourceRef": "src3315",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "secured-wraps",
+    "slug": "Secured_Wraps",
+    "archetype": "dex_int",
+    "family": "gloves",
+    "sourceSha256": "d02b0d64d8c8dbc60e84a5696e2f83cf35c15638cbb93ba96bb7341a3513480f",
+    "sourceTags": [
+      "dex_int_armour",
+      "karui_basetype",
+      "gloves",
+      "armour"
+    ],
+    "requiredLevel": 80,
+    "strength": 0,
+    "intelligence": 55,
+    "maximumQuality": 20,
+    "dexterity": 55,
+    "order": 492,
+    "armour": 0,
+    "evasion": 94,
+    "energyShield": 29
+  }
+}

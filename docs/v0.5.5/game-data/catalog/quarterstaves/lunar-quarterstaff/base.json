@@ -1,0 +1,39 @@
+{
+  "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff5Endgame",
+  "sourceRef": "src3407",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "lunar-quarterstaff",
+    "slug": "Lunar_Quarterstaff",
+    "family": "quarterstaves",
+    "sourceSha256": "81cc3de28f16c8d9f4e3da12e354c0cbeefa552cc1b46a7eac647a0e5fbe09fe",
+    "sourceTags": [
+      "warstaff",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "strength": 0,
+    "dexterity": 115,
+    "intelligence": 46,
+    "requiredLevel": 72,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "implicitLocalities": [],
+    "ordinarySocketMaximum": 2,
+    "classId": 58,
+    "order": 584,
+    "armour": 0,
+    "physicalDamage": "50-103",
+    "criticalHitChance": 10,
+    "attacksPerSecond": 1.5,
+    "weaponRange": 1.4
+  }
+}

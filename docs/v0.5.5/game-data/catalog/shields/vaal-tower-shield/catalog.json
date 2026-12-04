@@ -1,0 +1,12 @@
+{
+  "metadata": {
+    "snapshotId": "poe2db-vaal-tower-shield-20261204-ab31d1a61d9fd72a",
+    "retrievedAt": "2026-10-05T04:15:46.812Z",
+    "sourceRef": "src2244",
+    "weightPolicy": "POE2DB_AS_PUBLISHED",
+    "rawSha256": "975b2762e8881bb12dd058336922971e1c39b59ffdf583e8caaab25b3952550b",
+    "detailsSha256": "b82852746a43ff8fbf732417b181493b17c004c1dd435f09cb96e2418b440fcd"
+  },
+  "modifierPool": "tawhoan-tower-shield-snapshot",
+  "implicitModifiers": []
+}

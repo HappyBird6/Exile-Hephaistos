@@ -1,0 +1,30 @@
+{
+  "id": "Metadata/Items/Armours/Boots/FourBootsStrDex5",
+  "sourceRef": "src3154",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "flexile-sabatons",
+    "slug": "Flexile_Sabatons",
+    "archetype": "str_dex",
+    "family": "boots",
+    "sourceSha256": "e245921dad5d0573f2d2d7c2990e9c4a66ca2d0f82bf6fae1210a1fd94ccab32",
+    "sourceTags": [
+      "str_dex_armour",
+      "boots",
+      "armour"
+    ],
+    "requiredLevel": 52,
+    "strength": 38,
+    "intelligence": 0,
+    "maximumQuality": 20,
+    "dexterity": 38,
+    "order": 331,
+    "armour": 109,
+    "evasion": 99,
+    "energyShield": 0
+  }
+}

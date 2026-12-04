@@ -1,0 +1,27 @@
+{
+  "id": "Metadata/Items/Armours/Helmets/FourHelmetStr5Endgame",
+  "sourceRef": "src3507",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "paragon-greathelm",
+    "family": "helmet",
+    "slug": "Paragon_Greathelm",
+    "sourceSha256": "a2198824b95c2b051bbb447ae8790a61f3211867ba5fc976abcc78f46da33e29",
+    "sourceTags": [
+      "str_armour",
+      "helmet",
+      "armour"
+    ],
+    "requiredLevel": 75,
+    "strength": 107,
+    "maximumQuality": 20,
+    "order": 684,
+    "armour": 357,
+    "dexterity": 0,
+    "intelligence": 0
+  }
+}

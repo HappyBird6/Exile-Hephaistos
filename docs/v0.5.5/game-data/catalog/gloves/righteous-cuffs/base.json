@@ -1,0 +1,29 @@
+{
+  "id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt5",
+  "sourceRef": "src3276",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "righteous-cuffs",
+    "slug": "Righteous_Cuffs",
+    "archetype": "str_int",
+    "family": "gloves",
+    "sourceSha256": "1af8d8635aa9d1a079b0bb6db948d7a3512d0a38ed4314467cee124b84db1e31",
+    "sourceTags": [
+      "str_int_armour",
+      "gloves",
+      "armour"
+    ],
+    "requiredLevel": 52,
+    "strength": 36,
+    "intelligence": 36,
+    "maximumQuality": 20,
+    "order": 453,
+    "armour": 73,
+    "energyShield": 21,
+    "dexterity": 0
+  }
+}

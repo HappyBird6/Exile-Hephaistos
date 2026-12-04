@@ -1,0 +1,31 @@
+{
+  "id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex3",
+  "sourceRef": "src3270",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "doubled-gauntlets",
+    "slug": "Doubled_Gauntlets",
+    "archetype": "str_dex",
+    "family": "gloves",
+    "sourceSha256": "e2901e20b4f869bc6a6aa7f110893ccd5af74d345e8dbcab552952ca8956418c",
+    "sourceTags": [
+      "str_dex_armour",
+      "vaal_basetype",
+      "gloves",
+      "armour"
+    ],
+    "requiredLevel": 33,
+    "strength": 24,
+    "intelligence": 0,
+    "maximumQuality": 20,
+    "dexterity": 24,
+    "order": 447,
+    "armour": 49,
+    "evasion": 43,
+    "energyShield": 0
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace1",
+  "sourceRef": "src3523",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "felled-greatclub",
+    "slug": "Felled_Greatclub",
+    "family": "two-hand-maces",
+    "sourceSha256": "ff67ba047bce98e63762ea25bbfbd35b7aa636cb5c38edaefa561e061f86683b",
+    "sourceTags": [
+      "ezomyte_basetype",
+      "mace",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "strength": 0,
+    "dexterity": 0,
+    "requiredLevel": 0,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "implicitLocalities": [],
+    "ordinarySocketMaximum": 2,
+    "classId": 17,
+    "order": 700,
+    "armour": 0,
+    "physicalDamage": "13-18",
+    "criticalHitChance": 5,
+    "attacksPerSecond": 1.1,
+    "weaponRange": 1.5,
+    "intelligence": 0
+  }
+}

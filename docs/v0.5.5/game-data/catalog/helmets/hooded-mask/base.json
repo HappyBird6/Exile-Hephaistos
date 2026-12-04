@@ -1,0 +1,31 @@
+{
+  "id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt3",
+  "sourceRef": "src3350",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "hooded-mask",
+    "slug": "Hooded_Mask",
+    "archetype": "dex_int",
+    "family": "helmets",
+    "sourceSha256": "d67bf3176ec21590b888f0811df6732d8e3bd0af495fa08623c9e21e386c2b19",
+    "sourceTags": [
+      "dex_int_armour",
+      "maraketh_basetype",
+      "helmet",
+      "armour"
+    ],
+    "requiredLevel": 16,
+    "strength": 0,
+    "intelligence": 15,
+    "maximumQuality": 20,
+    "dexterity": 15,
+    "order": 527,
+    "armour": 0,
+    "evasion": 46,
+    "energyShield": 19
+  }
+}
