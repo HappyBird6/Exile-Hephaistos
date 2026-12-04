@@ -162,11 +162,18 @@ function baseCatalystProjection(
     )
   )
     return { values, status: 'UNREVIEWED_NUMERIC_SEMANTICS' }
+  const fixedAmuletSpellLevel =
+    /^amulet:suffix:of-the-(mage|enchanter|sorcerer)$/.test(d.id)
   const displayed = Object.fromEntries(
-    Object.entries(values).map(([id, value]) => [
-      id,
-      roundQualityRatio(BigInt(value) * BigInt(100 + quality.amount), 100n),
-    ]),
+    Object.entries(values).map(([id, value]) => {
+      const numerator = BigInt(value) * BigInt(100 + quality.amount)
+      return [
+        id,
+        fixedAmuletSpellLevel
+          ? Number(numerator / 100n)
+          : roundQualityRatio(numerator, 100n),
+      ]
+    }),
   )
   if (!Object.values(displayed).every(Number.isSafeInteger))
     return { values, status: 'UNREVIEWED_NUMERIC_SEMANTICS' }

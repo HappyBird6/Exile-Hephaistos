@@ -140,16 +140,27 @@ public final class CatalystQualityDisplay {
             && (d.stats().stream().anyMatch(s -> s.min() < 0)
                 || m.values().values().stream().anyMatch(v -> v < 0))))
       return new Projection(m.modifierId(), m.values(), m.values(), "UNREVIEWED_NUMERIC_SEMANTICS");
+    boolean fixedAmuletSpellLevel =
+        switch (d.id()) {
+          case "amulet:suffix:of-the-mage",
+              "amulet:suffix:of-the-enchanter",
+              "amulet:suffix:of-the-sorcerer" ->
+              true;
+          default -> false;
+        };
     var scaled = new java.util.TreeMap<String, Long>();
     m.values()
         .forEach(
-            (id, value) ->
-                scaled.put(
-                    id,
-                    QualityRoundingPolicy.roundRatio(
-                        BigInteger.valueOf(value)
-                            .multiply(BigInteger.valueOf(100L + quality.amount())),
-                        BigInteger.valueOf(100))));
+            (id, value) -> {
+              var numerator =
+                  BigInteger.valueOf(value).multiply(BigInteger.valueOf(100L + quality.amount()));
+              var denominator = BigInteger.valueOf(100);
+              scaled.put(
+                  id,
+                  fixedAmuletSpellLevel
+                      ? numerator.divide(denominator).longValueExact()
+                      : QualityRoundingPolicy.roundRatio(numerator, denominator));
+            });
     return new Projection(m.modifierId(), m.values(), scaled, "SCALED_INTEGER");
   }
 

@@ -15,7 +15,7 @@ import org.springframework.core.io.ClassPathResource;
  *
  * <ul>
  *   <li>{@code TEMPLATE_SHA256}: 256; 초기값 {@code
- *       "99b10ffb548f337b0693339ac5523d3c23aa6d1036e4ad47d7b1f6cd9dcb6593"} ({@code String}).
+ *       "0f3c755500b5d9010bfa07845f3d6d7a92caae666d24486f0c8f45b2e76e10c2"} ({@code String}).
  * </ul>
  *
  * <p>생성자·메서드:
@@ -30,7 +30,7 @@ public final class ModifierTextResources {
   private ModifierTextResources() {}
 
   public static final String TEMPLATE_SHA256 =
-      "99b10ffb548f337b0693339ac5523d3c23aa6d1036e4ad47d7b1f6cd9dcb6593";
+      "0f3c755500b5d9010bfa07845f3d6d7a92caae666d24486f0c8f45b2e76e10c2";
 
   public static byte[] read() throws IOException {
     try (var stream =

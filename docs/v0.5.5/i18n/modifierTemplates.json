@@ -1856,7 +1856,8 @@
       "englishText": "+2 to Level of all Spell Skills",
       "values": ["+2"],
       "template": "modifier.ee41e2f4cb612842",
-      "sourceCode": null
+      "sourceCode": null,
+      "valueStats": [{ "id": "spell_skill_gem_level_+", "divisor": 1 }]
     },
     "amulet:suffix:of-the-falcon": {
       "stats": [
@@ -2186,7 +2187,8 @@
       "englishText": "+1 to Level of all Spell Skills",
       "values": ["+1"],
       "template": "modifier.26cf695b329f6fec",
-      "sourceCode": null
+      "sourceCode": null,
+      "valueStats": [{ "id": "spell_skill_gem_level_+", "divisor": 1 }]
     },
     "amulet:suffix:of-the-meteor": {
       "stats": [
@@ -2479,7 +2481,8 @@
       "englishText": "+3 to Level of all Spell Skills",
       "values": ["+3"],
       "template": "modifier.03575210a88a06f4",
-      "sourceCode": null
+      "sourceCode": null,
+      "valueStats": [{ "id": "spell_skill_gem_level_+", "divisor": 1 }]
     },
     "amulet:suffix:of-the-span": {
       "stats": [
