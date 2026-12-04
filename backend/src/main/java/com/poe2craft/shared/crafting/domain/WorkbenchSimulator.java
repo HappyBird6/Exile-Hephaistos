@@ -1206,12 +1206,19 @@ public final class WorkbenchSimulator {
 
   /** 제작지원에서 공개 전에 가능한 분열 결과를 전부 반환한다. 각 실물 명시 옵션은 같은 확률로 한 번씩 들어간다. */
   public List<ItemState> fractureOutcomes(ItemState state) {
+    return fractureOutcomes(state, null);
+  }
+
+  /** 지정한 결과만 생성하더라도 추첨 분모는 원본 아이템의 모든 실물 명시 옵션이다. */
+  public List<ItemState> fractureOutcomes(ItemState state, String requestedModifierId) {
     if (!state.conditions().isEmpty()
         || state.desecrated().stream().anyMatch(slot -> slot.modifierId() != null)
         || !availability(state, WorkbenchCurrency.FRACTURING, Set.of()).available())
       return List.of();
     var outcomes = new ArrayList<ItemState>();
     for (int index = 0; index < state.explicits().size(); index++) {
+      if (requestedModifierId != null
+          && !state.explicits().get(index).modifierId().equals(requestedModifierId)) continue;
       var explicits = new ArrayList<>(state.explicits());
       fractureAt(explicits, index);
       var next = copy(state, state.rarity(), state.implicits(), explicits);

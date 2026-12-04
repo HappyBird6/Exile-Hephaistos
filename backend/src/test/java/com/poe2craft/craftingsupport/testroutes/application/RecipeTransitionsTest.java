@@ -161,6 +161,45 @@ class RecipeTransitionsTest {
             org.mockito.ArgumentMatchers.eq(omens));
   }
 
+  @Test
+  void revealOnlyBowTargetDoesNotRequireAnExaltPriorityPass() {
+    var bow = ItemCatalogLoader.loadTopBase("obliterator");
+    var simulator = new WorkbenchSimulator(bow, new CraftingEngine(bow));
+    var target = "reveal:AbyssModBowSpearAmanamuSuffixChancePierceAdditionalTime";
+    assertThat(simulator.catalog().find(target).orElseThrow().weight()).isZero();
+    var start =
+        new ItemState(
+            bow.metadata().snapshotId(),
+            bow.base().id(),
+            82,
+            ItemState.Rarity.RARE,
+            bow.base().hasImplicit()
+                ? List.of(minimum(bow.find(bow.base().implicitModifierId()).orElseThrow()))
+                : List.of(),
+            List.of(),
+            Set.of(),
+            0);
+    var omens = Set.of(WorkbenchOmen.GREATER_EXALTATION);
+    var action = WorkbenchCurrency.EXALTED;
+    int budget = 32;
+    var expected =
+        new RecipeTransitions(simulator, true)
+            .successors(start, action.name(), omens, Set.of(), budget);
+    var observed = org.mockito.Mockito.spy(simulator);
+    org.mockito.Mockito.doReturn(observed).when(observed).forItem(start);
+    var actual =
+        new RecipeTransitions(observed, true)
+            .successors(start, action.name(), omens, Set.of(target), budget);
+    assertThat(actual).isEqualTo(expected);
+    assertThat(actual.outcomes()).hasSize(budget);
+    org.mockito.Mockito.verify(observed, org.mockito.Mockito.times(1))
+        .exaltSequencePool(
+            org.mockito.ArgumentMatchers.eq(start),
+            org.mockito.ArgumentMatchers.argThat(item -> item.explicits().size() == 1),
+            org.mockito.ArgumentMatchers.eq(action),
+            org.mockito.ArgumentMatchers.eq(omens));
+  }
+
   /** 목표 티어의 가중치를 더하되 새 수치는 입력 방향과 그 화폐의 실제 후보에서 고른다. 시작 보유 수치는 보존한다. */
   @Test
   void eachAcquisitionUsesTheAvailableTierBoundaryAndKeepsOtherValues() {

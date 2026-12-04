@@ -653,6 +653,7 @@ public final class RecipeRoutePlanner {
   private final WorkbenchSimulator simulator;
   private final ItemStateValidator slots;
   private final RouteCards.Card card;
+  private final Predicate<ItemState> baseGoal;
   private final Predicate<ItemState> matchesGoal;
   private final boolean presenceOnly;
   private final Integer minimumQuality;
@@ -742,7 +743,11 @@ public final class RecipeRoutePlanner {
     moves = new RecipeMoves(simulator, fixedSteps != null);
     this.card = card;
     this.cardIndex = cardIndex;
-    this.matchesGoal = matchesGoal;
+    baseGoal = matchesGoal;
+    this.matchesGoal =
+        requestedFracture == null
+            ? baseGoal
+            : item -> baseGoal.test(item) && hasFracture(item, requestedFracture);
     remaining = outcomeBudget;
     for (var opt : card.options()) {
       allowed.put(opt.number(), opt.tiers().keySet());
@@ -861,14 +866,11 @@ public final class RecipeRoutePlanner {
       Set<String> numericSourceStatIds,
       WorkbenchCurrency qualityCatalyst,
       String requestedFracture) {
-    if (requestedFracture != null) {
-      var baseGoal = matchesGoal;
-      matchesGoal = state -> baseGoal.test(state) && hasFracture(state, requestedFracture);
-    }
     var trace = new SearchTrace();
     if (outcomeBudget < 1)
       throw new IllegalArgumentException("Positive route outcome budget required");
     if (matchesGoal.test(start)
+        && (requestedFracture == null || hasFracture(start, requestedFracture))
         && (!Objects.equals(minimumQuality, 40) || qualityHeld(start, qualityCatalyst))) {
       var ids =
           start.explicits().stream()
@@ -1147,10 +1149,6 @@ public final class RecipeRoutePlanner {
             .filter(Objects::nonNull)
             .findFirst()
             .orElse(null);
-    Predicate<ItemState> replayGoal =
-        requestedFracture == null
-            ? matchesGoal
-            : item -> matchesGoal.test(item) && hasFracture(item, requestedFracture);
     int available = outcomeBudget;
     var omenBudget = new OmenBudget(outcomeBudget);
     boolean verified = true;
@@ -1160,7 +1158,7 @@ public final class RecipeRoutePlanner {
               simulator,
               0,
               card,
-              replayGoal,
+              matchesGoal,
               available,
               presenceOnly,
               minimumQuality,
@@ -1553,7 +1551,10 @@ public final class RecipeRoutePlanner {
           && !matchesGoal.test(item)) {
         // 최종 희귀도에 도달한 아이템에서만 수치를 마무리한다.
         choices.addAll(RecipeMoves.rarityPreparation(0, item));
-        if (!presenceOnly && !item.explicits().isEmpty() && card.rarities().contains(item.rarity()))
+        if (!presenceOnly
+            && !item.explicits().isEmpty()
+            && card.rarities().contains(item.rarity())
+            && (required != null || requestedFracture == null || !baseGoal.test(item)))
           choices.add(new Choice(0, new Move(WorkbenchCurrency.DIVINE.name()), true, null));
       }
       // 새 권고는 단일 결정 상태에서 비교하고, 고정 재생은 지정 ID의 모든 실제 부모 질량을 합친다.
@@ -1570,8 +1571,12 @@ public final class RecipeRoutePlanner {
                 || item.explicits().stream().allMatch(m -> targets.contains(m.modifierId()));
         for (var choice : extra) {
           if (choices.contains(choice)) continue;
-          // 지정 분열은 목표 ID와 명시 개수로 확정한다. 다른 옵션의 실제 티어는 적중률에 영향이 없다.
-          if ((requestedFracture != null && choice.purpose() == Purpose.FRACTURE)
+          // 지정 분열과 엑잘 준비는 각 부모에서 작업대 자격과 결과를 확인한다. 자동 분열의 비교에는 단일 상태가 필요하다.
+          boolean requestedStep =
+              requestedFracture != null
+                  && (choice.purpose() == Purpose.FRACTURE
+                      || choice.purpose() == Purpose.FRACTURE_PREPARATION);
+          if (requestedStep
               || (identifiable && (fixedSteps != null || current.masses.size() == 1))) {
             choices.add(choice);
           } else {
@@ -2092,10 +2097,13 @@ public final class RecipeRoutePlanner {
         firstLaws.put(trial, bounded.firstHits());
         preparation.firstKnown &= bounded.firstHits().complete();
         remaining -= Math.max(1, bounded.work());
+      } else if (requestedFracture != null
+          && move.omens().isEmpty()
+          && move.action().equals(WorkbenchCurrency.FRACTURING.name())) {
+        law = transitions.requestedFracture(item, requestedFracture);
+        remaining -= Math.max(1, law.outcomes().size());
       } else {
         var interested = replayHit ? selectedTargets : targets;
-        if (requestedFracture != null && move.action().equals(WorkbenchCurrency.FRACTURING.name()))
-          interested = Set.of(requestedFracture);
         if (move.action().equals(WorkbenchCurrency.ESSENCE_BREACH.name())
             && intents.stream().anyMatch(c -> c.target() == 0)) {
           interested = new HashSet<>(interested);
@@ -2137,8 +2145,15 @@ public final class RecipeRoutePlanner {
       preparation.complete &= law.complete();
       if (move.action().equals(WorkbenchCurrency.DIVINE.name()))
         divine.add(prior.weight.exact(), law, matchesGoal);
+      // 보유 목표가 모두 채워진 지정 분열에서 제왕의 모든 적격 결과는 다음 단계로 이어진다.
+      boolean upgradesForFracture =
+          requestedFracture != null
+              && before.containsValue(requestedFracture)
+              && before.size() == allowed.size()
+              && RecipeMoves.baseMove(move).action().equals(WorkbenchCurrency.REGAL.name());
       if (prepares
           && !replayHit
+          && !upgradesForFracture
           && intents.stream().noneMatch(c -> c.purpose() == Purpose.FRACTURE_PREPARATION))
         countDummyMisses(preparation, item, before, prior.weight, law, intents);
 

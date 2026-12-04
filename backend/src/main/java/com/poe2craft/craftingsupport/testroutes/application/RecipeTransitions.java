@@ -307,6 +307,17 @@ public final class RecipeTransitions {
         workbench, draws, crafted, targetModifierIds, remainingOutcomes, true, includeMisses);
   }
 
+  /** 지정 분열은 적중 상태만 생성하고, 미적중까지 포함한 원래 분모를 유지한다. */
+  Law requestedFracture(ItemState item, String modifierId) {
+    var results = simulator.forItem(item).fractureOutcomes(item, modifierId);
+    if (results.isEmpty()) return Law.empty(true);
+    var probability = Fraction.of(1, item.explicits().size());
+    return new Law(
+        results.stream().map(state -> new Outcome(state, probability, Set.of())).toList(),
+        true,
+        Set.of());
+  }
+
   /** 첫 추첨 순서와 목표 우선순위를 유지하며, 두 번째 풀은 방문할 때만 만든다. */
   private Law exaltSequence(
       ItemState start,
@@ -356,9 +367,20 @@ public final class RecipeTransitions {
                       return exaltDraw(workbench, current, pool, previous.probability());
                     })
                 .iterator();
-    var priorities = targets.isEmpty() ? List.of(false) : List.of(true, false);
+    // 두 추첨은 같은 증강 적용 카탈로그와 아이템 레벨을 사용한다. 가중치가 없는 공개 전용 목표는 둘 다 배제된다.
+    var priorityTargets =
+        targets.stream()
+            .filter(
+                id ->
+                    workbench
+                        .catalog()
+                        .find(id)
+                        .filter(d -> d.weight() > 0 && d.requiredItemLevel() <= start.itemLevel())
+                        .isPresent())
+            .collect(Collectors.toUnmodifiableSet());
+    var priorities = priorityTargets.isEmpty() ? List.of(false) : List.of(true, false);
     return enumerate(
-        workbench, second, false, targets, limit, first.complete(), priorities, Set.of());
+        workbench, second, false, priorityTargets, limit, first.complete(), priorities, Set.of());
   }
 
   private static Draw exaltDraw(

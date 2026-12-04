@@ -38,6 +38,8 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 import org.junit.jupiter.api.Test;
+import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.ValueSource;
 import org.springframework.http.MediaType;
 import org.springframework.test.web.servlet.MockMvc;
 import org.springframework.test.web.servlet.ResultActions;
@@ -438,12 +440,19 @@ class TestRouteControllerTest {
     grade(input).andExpect(status().isBadRequest());
   }
 
-  @Test
-  void fillsTheFourthAffixBeforeFracturingAnAlreadyHeldTarget() throws Exception {
+  @ParameterizedTest
+  @ValueSource(booleans = {false, true})
+  void fillsTheFourthAffixBeforeFracturingAnAlreadyHeldTarget(boolean startsMagic)
+      throws Exception {
     var input = body.deepCopy();
     var item = (ObjectNode) input.path("item");
     var explicits = item.withArray("explicits");
-    for (var id : List.of("amulet:suffix:of-the-seal", "amulet:suffix:of-the-brute")) {
+    var otherAffixes =
+        startsMagic
+            ? List.of("amulet:suffix:of-the-seal")
+            : List.of("amulet:suffix:of-the-seal", "amulet:suffix:of-the-brute");
+    if (startsMagic) item.put("rarity", "MAGIC");
+    for (var id : otherAffixes) {
       var values = new java.util.HashMap<String, Long>();
       catalog.find(id).orElseThrow().stats().forEach(stat -> values.put(stat.id(), stat.min()));
       explicits.add(json.valueToTree(new ModifierInstance(id, values)));
@@ -451,13 +460,19 @@ class TestRouteControllerTest {
     var target = explicits.get(0).required("modifierId").asText();
     input.put("fractureModifierId", target);
     var search = response(request(input));
-    var route = search.required("routes").required(0);
+    var expected =
+        startsMagic ? List.of("REGAL", "EXALTED", "FRACTURING") : List.of("EXALTED", "FRACTURING");
+    var route =
+        java.util.stream.StreamSupport.stream(search.required("routes").spliterator(), false)
+            .filter(r -> r.required("steps").findValuesAsText("action").equals(expected))
+            .findFirst()
+            .orElseThrow(() -> new AssertionError("Missing route " + expected));
     var steps = route.required("steps");
-    assertThat(steps).hasSize(2);
-    assertThat(steps.get(0).required("action").asText()).isEqualTo("EXALTED");
-    assertThat(steps.get(1).required("action").asText()).isEqualTo("FRACTURING");
-    assertThat(steps.get(1).required("fracturedModifierId").asText()).isEqualTo(target);
-    assertThat(steps.get(1).at("/chance/probability").asDouble()).isEqualTo(0.25);
+    var fracture = steps.get(steps.size() - 1);
+    assertThat(fracture.required("fracturedModifierId").asText()).isEqualTo(target);
+    assertThat(fracture.at("/chance/probability").asDouble())
+        .as("route %s, diagnostics %s", route, search.path("diagnostics"))
+        .isEqualTo(0.25);
     assertThat(route.required("probability").asDouble()).isEqualTo(0.25);
     var fixed = input.deepCopy();
     fixed.remove("fractureModifierId");
@@ -472,8 +487,14 @@ class TestRouteControllerTest {
     var replayRoute = replay.required("routes").required(0);
     assertThat(replayRoute.required("steps")).isEqualTo(steps);
     assertThat(replayRoute.required("probability")).isEqualTo(route.required("probability"));
-    var finalState = search.required("states").required(route.at("/stateIndices/1").asInt());
-    assertThat(replay.required("states").required(replayRoute.at("/stateIndices/1").asInt()))
+    var finalState =
+        search
+            .required("states")
+            .required(route.required("stateIndices").get(steps.size() - 1).asInt());
+    assertThat(
+            replay
+                .required("states")
+                .required(replayRoute.required("stateIndices").get(steps.size() - 1).asInt()))
         .isEqualTo(finalState);
     assertThat(finalState.required("explicits")).hasSize(4);
   }
