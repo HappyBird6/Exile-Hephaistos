@@ -441,17 +441,22 @@ class TestRouteControllerTest {
   }
 
   @ParameterizedTest
-  @ValueSource(booleans = {false, true})
-  void fillsTheFourthAffixBeforeFracturingAnAlreadyHeldTarget(boolean startsMagic)
-      throws Exception {
+  @ValueSource(strings = {"rare", "magic", "concealed"})
+  void fillsTheFourthAffixBeforeFracturingAnAlreadyHeldTarget(String startType) throws Exception {
+    boolean startsMagic = startType.equals("magic");
+    boolean hasConcealedSlot = startType.equals("concealed");
     var input = body.deepCopy();
     var item = (ObjectNode) input.path("item");
     var explicits = item.withArray("explicits");
     var otherAffixes =
-        startsMagic
+        startsMagic || hasConcealedSlot
             ? List.of("amulet:suffix:of-the-seal")
             : List.of("amulet:suffix:of-the-seal", "amulet:suffix:of-the-brute");
     if (startsMagic) item.put("rarity", "MAGIC");
+    var concealedSlot =
+        new ItemState.DesecratedSlot(
+            "hidden-prefix", ModifierDefinition.AffixType.PREFIX, null, 40);
+    if (hasConcealedSlot) item.putArray("desecrated").add(json.valueToTree(concealedSlot));
     for (var id : otherAffixes) {
       var values = new java.util.HashMap<String, Long>();
       catalog.find(id).orElseThrow().stats().forEach(stat -> values.put(stat.id(), stat.min()));
@@ -469,11 +474,12 @@ class TestRouteControllerTest {
             .orElseThrow(() -> new AssertionError("Missing route " + expected));
     var steps = route.required("steps");
     var fracture = steps.get(steps.size() - 1);
+    double chance = hasConcealedSlot ? 1.0 / 3 : 0.25;
     assertThat(fracture.required("fracturedModifierId").asText()).isEqualTo(target);
     assertThat(fracture.at("/chance/probability").asDouble())
         .as("route %s, diagnostics %s", route, search.path("diagnostics"))
-        .isEqualTo(0.25);
-    assertThat(route.required("probability").asDouble()).isEqualTo(0.25);
+        .isEqualTo(chance);
+    assertThat(route.required("probability").asDouble()).isEqualTo(chance);
     var fixed = input.deepCopy();
     fixed.remove("fractureModifierId");
     fixed.set("cardIndex", route.required("cardIndex"));
@@ -496,7 +502,16 @@ class TestRouteControllerTest {
                 .required("states")
                 .required(replayRoute.required("stateIndices").get(steps.size() - 1).asInt()))
         .isEqualTo(finalState);
-    assertThat(finalState.required("explicits")).hasSize(4);
+    assertThat(finalState.required("explicits")).hasSize(hasConcealedSlot ? 3 : 4);
+    if (hasConcealedSlot) {
+      assertThat(json.treeToValue(finalState, ItemState.class).desecrated())
+          .containsExactly(concealedSlot);
+      assertThat(finalState.required("explicits"))
+          .anyMatch(
+              mod ->
+                  mod.path("modifierId").asText().equals(target)
+                      && mod.path("fractured").asBoolean());
+    }
   }
 
   @Test

@@ -187,9 +187,13 @@ final class RecipeMoves {
               null,
               Purpose.FRACTURE,
               Set.of()));
-    if (item.explicits().size() != 3 || !item.desecrated().isEmpty()) return List.of();
+    // 공개된 훼손은 위에서 제외했다. 미공개 슬롯은 사용 자격을 위한 점유에 포함한다.
+    if (item.explicits().size() + item.desecrated().size() != 3) return List.of();
 
-    var reserved = preferredReveals(item, card, held, Set.of(), protectedIds);
+    var reserved =
+        item.desecrated().isEmpty()
+            ? preferredReveals(item, card, held, Set.of(), protectedIds)
+            : Map.<Integer, Set<String>>of();
     var result = new LinkedHashSet<Choice>();
     for (var option : card.options()) {
       var tiers = reserved.get(option.number());
