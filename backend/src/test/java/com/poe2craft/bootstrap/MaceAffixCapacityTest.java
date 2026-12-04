@@ -13,6 +13,7 @@ import com.poe2craft.craftingsupport.testroutes.application.TestRouteService;
 import com.poe2craft.shared.crafting.domain.WorkbenchSimulator;
 import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ModifierInstance;
+import java.math.BigDecimal;
 import java.util.Arrays;
 import java.util.List;
 import java.util.Map;
@@ -132,6 +133,54 @@ class MaceAffixCapacityTest {
               var last = found.states().get(route.stateIndices().getLast());
               assertThat(last.explicits()).contains(STRENGTH, LIFE, MANA);
               assertThat(goals.compile(last, goal).apply(last)).isEqualTo(GoalFilter.Status.MATCH);
+            });
+  }
+
+  @Test
+  void opensFreeSuffixBeforeAdjustingAHeldRoll() {
+    var item = start(STRENGTH, LIFE, MANA);
+    var original =
+        goal(
+            "additional_strength",
+            "base_life_gained_on_enemy_death",
+            "base_mana_gained_on_enemy_death");
+    var rows = new java.util.ArrayList<>(original.groups().getFirst().entries());
+    var strength = rows.getFirst();
+    rows.set(
+        0,
+        new GoalFilter.Entry(
+            "additional_strength",
+            strength.statId(),
+            strength.unit(),
+            new GoalFilter.Range(BigDecimal.valueOf(8), null),
+            null,
+            false));
+    var goal =
+        new GoalFilter(
+            original.version(),
+            original.catalogVersion(),
+            new GoalFilter.General(
+                initial.baseItemId(),
+                original.general().itemLevel(),
+                original.general().rarities(),
+                null,
+                new GoalFilter.Layout(null, 1, null, null)),
+            List.of(new GoalFilter.Group("items", GoalFilter.Type.AND, false, null, rows)));
+    var found = service.calculate(item, goal);
+    assertThat(found.routes())
+        .anySatisfy(
+            route -> {
+              assertThat(route.steps())
+                  .extracting(Step::action)
+                  .containsExactly("Serles_Triumph", "DIVINE");
+              var replay = service.calculate(item, goal, route.cardIndex(), route.steps());
+              assertThat(replay.routes())
+                  .singleElement()
+                  .satisfies(
+                      replayed -> {
+                        assertThat(replayed.steps()).isEqualTo(route.steps());
+                        assertThat(replayed.probability()).isEqualTo(route.probability());
+                      });
             });
   }
 

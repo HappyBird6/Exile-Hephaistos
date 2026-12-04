@@ -3,6 +3,7 @@ package com.poe2craft.craftingsupport.testroutes.application;
 import com.poe2craft.shared.crafting.domain.AbyssCraftingState;
 import com.poe2craft.shared.crafting.domain.AugmentSocketRules;
 import com.poe2craft.shared.crafting.domain.DesecrationCurrency;
+import com.poe2craft.shared.crafting.domain.QualityCurrencyRules;
 import com.poe2craft.shared.crafting.domain.QualityLimitRules;
 import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
 import com.poe2craft.shared.crafting.domain.WorkbenchOmen;
@@ -1119,6 +1120,25 @@ final class RecipeMoves {
                     .isEmpty());
   }
 
+  List<Choice> equipmentQualityPreparation(ItemState item, int minimumQuality) {
+    if (item.equipmentQuality() == null
+        || !item.conditions().isEmpty()
+        || item.rarity() == ItemState.Rarity.UNIQUE) return List.of();
+    if (QualityCurrencyRules.maximum(item) >= minimumQuality) {
+      for (var currency : WorkbenchCurrency.values()) {
+        if (QualityCurrencyRules.isQuality(currency)
+            && QualityCurrencyRules.refusal(item, currency).isEmpty())
+          return List.of(new Choice(0, new Move(currency.name()), true, null));
+      }
+      return List.of();
+    }
+    if (minimumQuality > AugmentCraftingRules.effect("Legacy_of_Serles_Grit").maximumQuality())
+      return List.of();
+    var installs = new LinkedHashSet<Choice>();
+    install(installs, 0, item, "Legacy_of_Serles_Grit");
+    return List.copyOf(installs);
+  }
+
   /** 실제 베이스·상한·제작 한도에서 균열 준비, 접두 획득, 품질 작업 중 다음 단계만 제공한다. */
   List<Choice> qualityPreparation(
       ItemState item,
@@ -1126,15 +1146,9 @@ final class RecipeMoves {
       Map<Integer, String> held,
       Set<String> protectedIds,
       WorkbenchCurrency catalyst) {
-    if (SocketAugments.supports(item.baseItemId(), "Legacy_of_Serles_Grit")) {
-      if (item.equipmentQuality() == null || !item.conditions().isEmpty()) return List.of();
-      if (AugmentCraftingRules.maximumQuality(item) >= 40) {
-        return List.of(new Choice(0, new Move("BLACKSMITHS_WHETSTONE"), true, null));
-      }
-      var installs = new LinkedHashSet<Choice>();
-      install(installs, 0, item, "Legacy_of_Serles_Grit");
-      return List.copyOf(installs);
-    }
+    if (item.equipmentQuality() != null
+        || SocketAugments.supports(item.baseItemId(), "Legacy_of_Serles_Grit"))
+      return equipmentQualityPreparation(item, 40);
     if (!BaseRegistry.maximumQualityBreach(item.baseItemId()) || !item.conditions().isEmpty())
       return List.of();
     var workbench = simulator.forItem(item);

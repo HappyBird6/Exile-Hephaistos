@@ -63,6 +63,75 @@ class RecipeBranchBudgetTest {
   }
 
   @Test
+  void exhaustedRecoveryBudgetReusesObservationsAcrossDistinctQualityHistories() {
+    var start = fixture.item(ItemState.Rarity.RARE, fixture.life);
+    var hit = fixture.item(ItemState.Rarity.RARE, fixture.life, fixture.strength);
+    var draw =
+        new RecipeRoutePlanner.Step(
+            "EXALTED",
+            List.of(),
+            List.of(1),
+            List.of(),
+            null,
+            new RecipeRoutePlanner.Chance(.1, null),
+            null,
+            null);
+    var quality = route("QUALITY_40", 0).steps().getFirst();
+    var original = List.of(start, hit);
+    var routes =
+        java.util.stream.IntStream.rangeClosed(1, 20)
+            .mapToObj(
+                count -> {
+                  var steps =
+                      new java.util.ArrayList<>(java.util.Collections.nCopies(count, quality));
+                  steps.add(draw);
+                  var frames = new java.util.ArrayList<>(java.util.Collections.nCopies(count, 0));
+                  frames.add(1);
+                  return new Route(0, List.of(1), steps, .1, frames);
+                })
+            .toList();
+    var card =
+        new RouteCards.Card(
+            List.of(
+                new RouteCards.Option(
+                    1,
+                    Map.of(
+                        fixture.strength,
+                        List.of(new RouteCards.Source("B", null, RouteCards.Frequency.M))))),
+            0);
+    var request =
+        new RecipeRoutePlanner.RecoveryRequest(
+            state -> state.explicits().containsAll(hit.explicits()),
+            true,
+            null,
+            Set.of(),
+            null,
+            ignored -> true);
+    int drawBudget =
+        collect(
+                fixture.workbench,
+                fixture.strength,
+                start,
+                original,
+                List.of(routes.getFirst()),
+                10000)
+            .stats()
+            .used();
+    var result =
+        RecipeBranchExamples.collect(
+            fixture.workbench, start, List.of(card), routes, original, null, drawBudget, request);
+    assertThat(result.stats().inputsEvaluated()).isOne();
+    assertThat(result.stats().used()).isEqualTo(drawBudget);
+    assertThat(result.stats().budgetLimited()).isTrue();
+    assertThat(result.points())
+        .hasSize(20)
+        .allSatisfy(
+            point -> assertThat(point.outcomes()).isEqualTo(result.points().getFirst().outcomes()));
+    assertThat(result.points().getFirst().outcomes())
+        .anyMatch(RecipeBranchExamples.Outcome::exaltRecovery);
+  }
+
+  @Test
   void sharesARecoveryProofOnlyAfterOrdinaryEquivalentPreparation() {
     var start = fixture.item(ItemState.Rarity.RARE, fixture.life, fixture.strength);
     var before = fixture.item(ItemState.Rarity.RARE, fixture.life);

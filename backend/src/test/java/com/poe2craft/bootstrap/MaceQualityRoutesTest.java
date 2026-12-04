@@ -46,6 +46,31 @@ class MaceQualityRoutesTest {
             new GoalFilter.General(
                 item.baseItemId(), new GoalFilter.Range(null, null), List.of(item.rarity()), 40),
             List.of(new GoalFilter.Group("quality", GoalFilter.Type.AND, true, null, List.of())));
+    var ordinaryGoal =
+        new GoalFilter(
+            goal.version(),
+            goal.catalogVersion(),
+            new GoalFilter.General(
+                item.baseItemId(), goal.general().itemLevel(), List.of(item.rarity()), 20),
+            goal.groups());
+    var ordinary = service.calculate(item, ordinaryGoal);
+    assertThat(ordinary.routes())
+        .singleElement()
+        .satisfies(
+            route -> {
+              assertThat(route.steps())
+                  .extracting(Step::action)
+                  .containsExactly("BLACKSMITHS_WHETSTONE");
+              assertThat(route.probability()).isOne();
+              assertThat(ordinary.states().get(route.stateIndices().getLast()).equipmentQuality())
+                  .isEqualTo(20);
+              assertThat(
+                      service
+                          .calculate(item, ordinaryGoal, route.cardIndex(), route.steps())
+                          .routes())
+                  .singleElement()
+                  .satisfies(replayed -> assertThat(replayed.steps()).isEqualTo(route.steps()));
+            });
     var open =
         new ItemState(
                 item.snapshotId(),

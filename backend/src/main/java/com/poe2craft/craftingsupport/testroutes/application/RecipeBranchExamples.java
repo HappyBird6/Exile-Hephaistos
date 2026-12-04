@@ -167,6 +167,8 @@ public final class RecipeBranchExamples {
     record RecoveryInput(Input input, List<Integer> target, Object history) {}
     var seen = new HashSet<RecoveryInput>();
     var laws = new HashMap<Input, RecipeTransitions.Law>();
+    record Draw(Input input, List<Integer> target) {}
+    var drawOutcomes = new HashMap<Draw, List<Outcome>>();
     var points = new ArrayList<Point>();
     var currencies = new HashSet<String>();
     for (var currency : WorkbenchCurrency.values()) currencies.add(currency.name());
@@ -197,6 +199,12 @@ public final class RecipeBranchExamples {
         if (draw && history == null) history = new Visit(i, j);
         if (!seen.add(new RecoveryInput(input, draw ? step.acquired() : List.of(), history)))
           continue;
+        var drawKey = draw ? new Draw(input, step.acquired()) : null;
+        if (drawKey != null && drawOutcomes.containsKey(drawKey)) {
+          var outcomes = drawOutcomes.get(drawKey);
+          if (!outcomes.isEmpty()) points.add(new Point(i, j, outcomes));
+          continue;
+        }
         var law = laws.get(input);
         if (law == null) {
           if (remaining == 0) {
@@ -229,10 +237,6 @@ public final class RecipeBranchExamples {
           }
           continue;
         }
-        boolean exaltRecovery =
-            request != null
-                && !step.acquired().isEmpty()
-                && Set.of("EXALTED", "GREATER_EXALTED", "PERFECT_EXALTED").contains(step.action());
         var weights = new HashMap<ItemState, Fraction>();
         var examples = new LinkedHashMap<Observation, ItemState>();
         boolean temporaryCap = temporaryCaps.get(route.cardIndex());
@@ -242,7 +246,7 @@ public final class RecipeBranchExamples {
         boolean replacementEssence = Step.replacementEssence(step.action());
         for (var outcome : law.outcomes()) {
           var after = outcome.state();
-          if (exaltRecovery && outcome.probability() != null)
+          if (draw && outcome.probability() != null)
             weights.merge(after, outcome.probability(), Fraction::add);
           var lost = new ArrayList<Integer>();
           var acquired = new ArrayList<Integer>();
@@ -286,18 +290,20 @@ public final class RecipeBranchExamples {
                   hiddenLoss != RecipeMoves.HiddenSlotLoss.NONE,
                   removedCap,
                   blocked,
-                  exaltRecovery ? after : null,
+                  draw ? after : null,
                   remainingRevealConditions(after)),
               after);
         }
-        if (examples.size() < 2) continue;
+        if (examples.size() < 2) {
+          if (drawKey != null) drawOutcomes.put(drawKey, List.of());
+          continue;
+        }
         var outcomes = new ArrayList<Outcome>();
         for (var e : examples.entrySet()) {
           var event = e.getKey();
           var item = e.getValue();
           int index = stateIndex(item, states, indices);
-          boolean recovery =
-              exaltRecovery && !event.blocked() && !event.acquired().equals(step.acquired());
+          boolean recovery = draw && !event.blocked() && !event.acquired().equals(step.acquired());
           outcomes.add(
               new Outcome(
                   index,
@@ -309,7 +315,9 @@ public final class RecipeBranchExamples {
                   recovery ? RecipeRoutePlanner.decimal(weights.get(item)) : null,
                   List.of()));
         }
-        points.add(new Point(i, j, List.copyOf(outcomes)));
+        var shared = List.copyOf(outcomes);
+        if (drawKey != null) drawOutcomes.put(drawKey, shared);
+        points.add(new Point(i, j, shared));
       }
     }
     var recovered =
@@ -454,14 +462,17 @@ public final class RecipeBranchExamples {
     if (request == null || points.isEmpty())
       return new Recovery(List.copyOf(points), remaining, false);
     boolean limited = false;
-    record Job(Point point, int outcome, Policy policy, int peersLeft) {}
-    var first = new ArrayList<Job>();
-    var rest = new ArrayList<Job>();
+    var summaries = new IdentityHashMap<List<Outcome>, RecoveryOutcomes>();
     // Open boards admit both preserving and spending a donor. Give these decision points and
     // alternate target hits a turn before testing every modifier in a large Exalted pool.
     var actionable =
         points.stream()
-            .filter(point -> point.outcomes().stream().anyMatch(Outcome::exaltRecovery))
+            .filter(
+                point ->
+                    !summaries
+                        .computeIfAbsent(point.outcomes(), RecoveryOutcomes::of)
+                        .representatives()
+                        .isEmpty())
             .toList();
     if (actionable.isEmpty()) return new Recovery(List.copyOf(points), remaining, false);
     var decisions =
@@ -490,76 +501,80 @@ public final class RecipeBranchExamples {
       decisions.remove(firstVisible);
       decisions.add(1, firstVisible);
     }
-    for (var point : decisions) {
-      var seen = new HashSet<List<Integer>>();
-      var representatives = new ArrayList<Job>();
-      for (int i = 0; i < point.outcomes().size(); i++) {
-        var outcome = point.outcomes().get(i);
-        if (!outcome.exaltRecovery()) continue;
-        var jobs = seen.add(outcome.acquired()) ? representatives : rest;
-        var policies =
-            outcome.acquired().isEmpty()
-                ? List.of(Policy.KEEP, Policy.CONSUME)
-                : List.of(Policy.ACQUIRE);
-        for (var policy : policies) jobs.add(new Job(point, i, policy, 1));
+    var proofs = new IdentityHashMap<Point, Map<Outcome, List<Continuation>>>();
+    recovery:
+    for (boolean preferred : List.of(true, false)) {
+      for (var point : decisions) {
+        var summary = summaries.get(point.outcomes());
+        var candidates =
+            preferred ? summary.representatives().iterator() : summary.alternatives().iterator();
+        int peersLeft = preferred ? summary.representatives().size() : 1;
+        while (candidates.hasNext()) {
+          if (remaining == 0) {
+            limited = true;
+            break recovery;
+          }
+          var candidate = candidates.next();
+          int allowance = Math.max(1, remaining / peersLeft);
+          if (preferred) peersLeft--;
+          var route = routes.get(point.routeIndex());
+          int j = point.stepIndex();
+          var before = j == 0 ? start : states.get(route.stateIndices().get(j - 1));
+          var event = candidate.event();
+          var item = states.get(event.stateIndex());
+          var added =
+              item.explicits().stream().filter(m -> !before.explicits().contains(m)).toList();
+          if (added.size() != 1) continue;
+          var step = route.steps().get(j);
+          var prefix = new ArrayList<>(route.steps().subList(0, j));
+          prefix.add(new Step(step.action(), step.omens(), event.acquired(), event.lost(), null));
+          var frames = new ArrayList<ItemState>();
+          frames.add(start);
+          for (int id : route.stateIndices().subList(0, j)) frames.add(states.get(id));
+          frames.add(item);
+          var localIndices = new LinkedHashMap<ItemState, Integer>();
+          var recovered =
+              RecipeRoutePlanner.resumeExalt(
+                  simulator,
+                  cards.get(route.cardIndex()),
+                  route.cardIndex(),
+                  request,
+                  prefix,
+                  frames,
+                  added.getFirst().modifierId(),
+                  candidate.policy(),
+                  allowance,
+                  localIndices);
+          remaining -= recovered.used();
+          if (recovered.route() == null) {
+            limited |= recovered.limited();
+            continue;
+          }
+          var local = new ArrayList<>(localIndices.keySet());
+          var suffix =
+              recovered.route().remapStates(id -> stateIndex(local.get(id), states, indices));
+          proofs
+              .computeIfAbsent(point, ignored -> new IdentityHashMap<>())
+              .computeIfAbsent(event, ignored -> new ArrayList<>())
+              .add(new Continuation(candidate.policy(), suffix));
+        }
       }
-      for (int i = 0; i < representatives.size(); i++) {
-        var job = representatives.get(i);
-        first.add(new Job(point, job.outcome(), job.policy(), representatives.size() - i));
-      }
-    }
-    first.addAll(rest);
-    var proofs = new IdentityHashMap<Outcome, List<Continuation>>();
-    for (var job : first) {
-      if (remaining == 0) {
-        limited = true;
-        break;
-      }
-      var point = job.point();
-      var route = routes.get(point.routeIndex());
-      int j = point.stepIndex();
-      var before = j == 0 ? start : states.get(route.stateIndices().get(j - 1));
-      var event = point.outcomes().get(job.outcome());
-      var item = states.get(event.stateIndex());
-      var added = item.explicits().stream().filter(m -> !before.explicits().contains(m)).toList();
-      if (added.size() != 1) continue;
-      var step = route.steps().get(j);
-      var prefix = new ArrayList<>(route.steps().subList(0, j));
-      prefix.add(new Step(step.action(), step.omens(), event.acquired(), event.lost(), null));
-      var frames = new ArrayList<ItemState>();
-      frames.add(start);
-      for (int id : route.stateIndices().subList(0, j)) frames.add(states.get(id));
-      frames.add(item);
-      var localIndices = new LinkedHashMap<ItemState, Integer>();
-      var recovered =
-          RecipeRoutePlanner.resumeExalt(
-              simulator,
-              cards.get(route.cardIndex()),
-              route.cardIndex(),
-              request,
-              prefix,
-              frames,
-              added.getFirst().modifierId(),
-              job.policy(),
-              Math.max(1, remaining / job.peersLeft()),
-              localIndices);
-      remaining -= recovered.used();
-      if (recovered.route() == null) {
-        limited |= recovered.limited();
-        continue;
-      }
-      var local = new ArrayList<>(localIndices.keySet());
-      var suffix = recovered.route().remapStates(id -> stateIndex(local.get(id), states, indices));
-      proofs
-          .computeIfAbsent(event, ignored -> new ArrayList<>())
-          .add(new Continuation(job.policy(), suffix));
     }
     var completedPoints = new ArrayList<Point>();
     for (var point : points) {
+      var verified = proofs.get(point);
+      if (verified == null) {
+        completedPoints.add(
+            new Point(
+                point.routeIndex(),
+                point.stepIndex(),
+                summaries.get(point.outcomes()).fallbacks()));
+        continue;
+      }
       var outcomes = new ArrayList<Outcome>();
       var unverified = new HashSet<List<Integer>>();
       for (var event : point.outcomes()) {
-        var options = proofs.get(event);
+        var options = verified.get(event);
         if (options != null)
           outcomes.add(
               new Outcome(
@@ -576,6 +591,38 @@ public final class RecipeBranchExamples {
       completedPoints.add(new Point(point.routeIndex(), point.stepIndex(), List.copyOf(outcomes)));
     }
     return new Recovery(List.copyOf(completedPoints), remaining, limited);
+  }
+
+  private record Candidate(Outcome event, Policy policy) {
+    static java.util.stream.Stream<Candidate> forOutcome(Outcome event) {
+      return event.acquired().isEmpty()
+          ? java.util.stream.Stream.of(
+              new Candidate(event, Policy.KEEP), new Candidate(event, Policy.CONSUME))
+          : java.util.stream.Stream.of(new Candidate(event, Policy.ACQUIRE));
+    }
+  }
+
+  /** Observation lists may be shared by visits, but continuation proofs belong to each visit. */
+  private record RecoveryOutcomes(
+      List<Candidate> representatives, List<Outcome> otherMisses, List<Outcome> fallbacks) {
+    static RecoveryOutcomes of(List<Outcome> outcomes) {
+      var seen = new HashSet<List<Integer>>();
+      var representatives = new ArrayList<Candidate>();
+      var otherMisses = new ArrayList<Outcome>();
+      var fallbacks = new ArrayList<Outcome>();
+      for (var outcome : outcomes) {
+        if (!outcome.exaltRecovery()) fallbacks.add(outcome);
+        else if (seen.add(outcome.acquired())) {
+          Candidate.forOutcome(outcome).forEach(representatives::add);
+          fallbacks.add(outcome);
+        } else otherMisses.add(outcome);
+      }
+      return new RecoveryOutcomes(representatives, otherMisses, List.copyOf(fallbacks));
+    }
+
+    java.util.stream.Stream<Candidate> alternatives() {
+      return otherMisses.stream().flatMap(Candidate::forOutcome);
+    }
   }
 
   private static int stateIndex(

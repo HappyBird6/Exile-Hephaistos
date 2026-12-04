@@ -1154,7 +1154,8 @@ public final class RecipeRoutePlanner {
               .map(m -> m.modifierId())
               .collect(java.util.stream.Collectors.toSet());
       for (int i = 0; i < cards.size(); i++)
-        if ((!ids.contains(QualityLimitRules.BREACH_ID) || cards.get(i).requiresQualityCap())
+        if ((!cards.get(i).temporaryQualityCap(minimumQuality)
+                || !ids.contains(QualityLimitRules.BREACH_ID))
             && cards.get(i).options().stream()
                 .allMatch(o -> !Collections.disjoint(ids, o.tiers().keySet())))
           return new Result(
@@ -1822,7 +1823,11 @@ public final class RecipeRoutePlanner {
       boolean needsQuality =
           qualityWork && !abstractQualityDone && !qualityHeld(item, qualityCatalyst);
       boolean capPresent = QualityLimitRules.hasBreach(item);
-      boolean needsCleanup = !card.requiresQualityCap() && !needsQuality && capPresent;
+      boolean needsCleanup = temporaryQualityCap && !needsQuality && capPresent;
+      boolean needsEquipmentQuality =
+          minimumQuality != null
+              && item.equipmentQuality() != null
+              && item.equipmentQuality() < minimumQuality;
       boolean preserveCap = capPresent && card.requiresQualityCap();
       boolean mutableGoalCap =
           card.requiresQualityCap()
@@ -1937,6 +1942,8 @@ public final class RecipeRoutePlanner {
                   && RecipeMoves.baseMove(selected)
                       .action()
                       .equals(WorkbenchCurrency.CHAOS.name()))) continue;
+      if (!qualityWork && needsEquipmentQuality)
+        choices.addAll(moves.equipmentQualityPreparation(item, minimumQuality));
       if (needsQuality && (!seeking || capPresent || item.rarity() == ItemState.Rarity.RARE)) {
         var qualityChoices =
             moves.qualityPreparation(item, card, before, protectedIds, qualityCatalyst);
@@ -2021,6 +2028,7 @@ public final class RecipeRoutePlanner {
       if (needsQuality || needsCleanup) choices.removeIf(c -> c.move().action().equals("REVEAL"));
       if (!seeking
           && !qualityWork
+          && item.equipmentQuality() == null
           && minimumQuality != null
           && minimumQuality
               > (item.catalystQuality() == null ? 0 : item.catalystQuality().amount())) {
@@ -2077,6 +2085,7 @@ public final class RecipeRoutePlanner {
               && !needsCleanup
               && (minimumQuality == null
                   || qualityWork
+                  || (item.equipmentQuality() != null && !needsEquipmentQuality)
                   || minimumQuality
                       <= (item.catalystQuality() == null ? 0 : item.catalystQuality().amount()))
               && (before.size() == allowed.size()
@@ -3165,6 +3174,7 @@ public final class RecipeRoutePlanner {
         if (!law.complete()) preparation.covered = preparation.covered.plus(weight);
         if (move.socketIndex() == null
             && addedSuffix
+            && !(move.action().equals(WorkbenchCurrency.DIVINE.name()) && needsSuffixRune(item))
             && slots.slots(outcome.state()).usedSuffixes() <= slots.slots(older).maxSuffixes())
           continue;
         if (move.socketIndex() == null
@@ -3825,7 +3835,8 @@ public final class RecipeRoutePlanner {
           .flatMap(Collection::stream)
           .anyMatch(source -> source.label().equals("C") && c.move().action().equals(source.id()));
     }
-    if (rune.equals("Serles_Triumph"))
+    if (rune.equals("Serles_Triumph")) {
+      if (c.move().action().equals(WorkbenchCurrency.DIVINE.name())) return needsSuffixRune(item);
       return c.target() > 0
           && allowed.get(c.target()).stream()
               .anyMatch(
@@ -3835,11 +3846,20 @@ public final class RecipeRoutePlanner {
                           .find(id)
                           .map(d -> d.affixType() == AffixType.SUFFIX)
                           .orElse(false));
+    }
     if (!augmentIds.getOrDefault(c.target(), Set.of()).contains(rune)) return false;
     return switch (RecipeMoves.baseMove(c.move()).action()) {
       case "REGAL", "EXALTED", "CHAOS", "TRANSMUTATION", "AUGMENTATION" -> true;
       default -> false;
     };
+  }
+
+  private boolean needsSuffixRune(ItemState item) {
+    return card.layout() != null
+        && card.layout().minFreeSuffixes() != null
+        && slots.slots(item).remainingSuffixes()
+                - AugmentCraftingRules.effect("Serles_Triumph").suffixBonus()
+            < card.layout().minFreeSuffixes();
   }
 
   private boolean reaches(
@@ -3861,7 +3881,7 @@ public final class RecipeRoutePlanner {
     if (choice.target() == 0
         && choice.move().socketIndex() != null
         && RecipeMoves.runeId(choice.move().action()).equals("Serles_Triumph"))
-      return matchesGoal.test(outcome.state());
+      return slots.slots(outcome.state()).remainingSuffixes() >= card.layout().minFreeSuffixes();
     if (choice.purpose() == Purpose.FILL_REPLACEMENT_SIDE) return true;
     if (choice.purpose() == Purpose.LAYOUT_CLEANUP) {
       return Collections.disjoint(outcome.removedModifierIds(), before.values())

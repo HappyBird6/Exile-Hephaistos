@@ -79,6 +79,22 @@ class RecipeQualityWorkTest {
             });
   }
 
+  @Test
+  void keepsAStartingQualityCapWhenTheGoalDoesNotRequestQuality() {
+    var start = fixture.item(ItemState.Rarity.RARE, QualityLimitRules.BREACH_ID, fixture.life);
+    var card = new RouteCards.Card(List.of(baseOption(1, fixture.life)), 0);
+    var result =
+        RecipeRoutePlanner.calculate(
+            fixture.workbench, start, List.of(card), state -> true, 12000, true, null);
+    assertThat(result.routes())
+        .singleElement()
+        .satisfies(
+            route -> {
+              assertThat(route.steps()).isEmpty();
+              assertThat(route.probability()).isOne();
+            });
+  }
+
   /** 소멸을 먼저 쓰면 나중에 뽑을 접두가 제거 후보에 섞이지 않는다. */
   @Test
   void searchOffersRemovingTheCapBeforeDrawingTheNextPrefix() {
