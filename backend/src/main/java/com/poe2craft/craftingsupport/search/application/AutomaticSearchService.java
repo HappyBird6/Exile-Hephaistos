@@ -114,6 +114,8 @@ import java.util.function.Function;
  */
 public final class AutomaticSearchService implements AutoCloseable {
   public static final String VERSION = "automatic-method-job-v1";
+  public static final String PRE_MERGE_GOAL_CATALOG =
+      "hephaistos-goal-v1-80418b153a62c4d1d6d9d3abf4339444d153593a6c790f8cd9d3e85a919aae61";
 
   /**
    * {@code AutomaticSearchService}에서 사용하는 입력의 불변 값이다.
@@ -883,7 +885,8 @@ public final class AutomaticSearchService implements AutoCloseable {
         || ((AutomaticMethodGraph.VERSION.equals(saved.graph().version())
                 || "goal-directed-milestone-graph-v17-strict-exalted"
                     .equals(saved.graph().version()))
-            && ("approved-187-2026-11-18-first-chaos-v11"
+            && (PRE_MERGE_GOAL_CATALOG.equals(saved.request().goal().catalogVersion())
+                || "approved-187-2026-11-18-first-chaos-v11"
                     .equals(saved.graph().identity().policyVersion())
                 || "approved-187-2026-11-18-exalted-fallback-v10"
                     .equals(saved.graph().identity().policyVersion())

@@ -140,6 +140,38 @@ class LegacyAutomaticResultReaderTest {
   }
 
   @Test
+  void readsCompletedPreMergeCatalogWithoutChangingTheSavedJob() throws Exception {
+    ObjectNode saved;
+    try (var input =
+        new java.util.zip.GZIPInputStream(
+            getClass().getResourceAsStream("/legacy-v8/complete-386b07b5.json.gz"))) {
+      saved = (ObjectNode) json.readTree(input);
+    }
+    saved.put("expires", Long.MAX_VALUE);
+    var id = save(saved);
+    var before = bytes(id);
+    try (var service = open(true)) {
+      var view = service.get("legacy-owner", id);
+      assertThat(view.reason()).isEqualTo("LEGACY_READ_ONLY");
+      assertThat(view.complete()).isTrue();
+      assertThat(view.canResume()).isFalse();
+      assertThat(view.nodes()).hasSize(2);
+      assertThat(view.methods()).isNotEmpty();
+      assertThat(service.original("legacy-owner", id).goal().catalogVersion())
+          .isEqualTo(AutomaticSearchService.PRE_MERGE_GOAL_CATALOG);
+      assertThatThrownBy(
+              () ->
+                  service.control(
+                      "legacy-owner",
+                      id,
+                      new AutomaticSearchService.Control(
+                          "resume", view.revision(), view.generation(), "RESUME")))
+          .hasMessage("RECALCULATION_REQUIRED");
+    }
+    assertThat(bytes(id)).containsExactly(before);
+  }
+
+  @Test
   void previousSixAffixCatalogAndV12CursorRemainReadableWithoutMutation() throws Exception {
     var workbench = GoalDirectedPlannerScenariosTest.workbench;
     var goals = new CraftingSupportConfiguration().goalFilterService(workbench);
