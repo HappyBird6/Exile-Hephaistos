@@ -8,6 +8,8 @@ import com.poe2craft.shared.item.infrastructure.ItemCatalogLoader;
 import com.poe2craft.shared.probability.Fraction;
 import java.util.*;
 import org.junit.jupiter.api.Test;
+import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.ValueSource;
 
 /** 태양의 목걸이에서 후보 선별 전 확률, 보호 징조, 미관측 공개와 승급 전이를 대조한다. */
 class RecipeTransitionsTest {
@@ -141,18 +143,33 @@ class RecipeTransitionsTest {
     }
   }
 
-  @Test
-  void smallDoubleExaltBudgetDoesNotBuildEveryIntermediatePool() {
+  @ParameterizedTest
+  @ValueSource(strings = {"none", "held-family", "wrong-side"})
+  void smallDoubleExaltBudgetDoesNotBuildEveryIntermediatePool(String targetType) {
     var start = item(ItemState.Rarity.RARE, life, strength);
-    var omens = Set.of(WorkbenchOmen.GREATER_EXALTATION);
+    var omens =
+        targetType.equals("wrong-side")
+            ? Set.of(WorkbenchOmen.GREATER_EXALTATION, WorkbenchOmen.DEXTRAL_EXALTATION)
+            : Set.of(WorkbenchOmen.GREATER_EXALTATION);
+    Set<String> targets =
+        switch (targetType) {
+          case "held-family" -> Set.of(life, "amulet:prefix:virile");
+          case "wrong-side" -> Set.of("amulet:prefix:countess");
+          default -> Set.of();
+        };
     var currency = WorkbenchCurrency.EXALTED;
+    int budget = 8;
+    var expected =
+        new RecipeTransitions(workbench, true)
+            .successors(start, currency.name(), omens, Set.of(), budget);
     var observed = org.mockito.Mockito.spy(workbench);
     org.mockito.Mockito.doReturn(observed).when(observed).forItem(start);
     var result =
         new RecipeTransitions(observed, true)
-            .successors(start, currency.name(), omens, Set.of(), 8);
+            .successors(start, currency.name(), omens, targets, budget);
+    assertThat(result).isEqualTo(expected);
     assertThat(result.complete()).isFalse();
-    assertThat(result.outcomes()).hasSize(8);
+    assertThat(result.outcomes()).hasSize(budget);
     org.mockito.Mockito.verify(observed, org.mockito.Mockito.times(1))
         .exaltSequencePool(
             org.mockito.ArgumentMatchers.eq(start),

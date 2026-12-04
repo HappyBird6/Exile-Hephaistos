@@ -367,20 +367,31 @@ public final class RecipeTransitions {
                       return exaltDraw(workbench, current, pool, previous.probability());
                     })
                 .iterator();
-    // 두 추첨은 같은 증강 적용 카탈로그와 아이템 레벨을 사용한다. 가중치가 없는 공개 전용 목표는 둘 다 배제된다.
     var priorityTargets =
-        targets.stream()
-            .filter(
-                id ->
-                    workbench
-                        .catalog()
-                        .find(id)
-                        .filter(d -> d.weight() > 0 && d.requiredItemLevel() <= start.itemLevel())
-                        .isPresent())
-            .collect(Collectors.toUnmodifiableSet());
+        targets.isEmpty()
+            ? targets
+            : exaltPriorityTargets(start, omens, targets, workbench.catalog());
     var priorities = priorityTargets.isEmpty() ? List.of(false) : List.of(true, false);
     return enumerate(
         workbench, second, false, priorityTargets, limit, first.complete(), priorities, Set.of());
+  }
+
+  private static Set<String> exaltPriorityTargets(
+      ItemState start, Set<WorkbenchOmen> omens, Set<String> targets, ItemCatalog catalog) {
+    // 두 번째 추가도 원래 계열과 징조 방향을 유지한다. 추가 슬롯을 여는 주얼은 있어도 이미 붙은 계열이 열리지는 않는다.
+    var occupiedFamilies =
+        start.explicits().stream()
+            .map(m -> catalog.find(m.modifierId()).orElseThrow())
+            .flatMap(d -> d.familyIds().stream())
+            .collect(Collectors.toSet());
+    var side = omens.stream().map(WorkbenchOmen::affix).filter(Objects::nonNull).findFirst();
+    return targets.stream()
+        .flatMap(id -> catalog.find(id).stream())
+        .filter(d -> d.weight() > 0 && d.requiredItemLevel() <= start.itemLevel())
+        .filter(d -> side.isEmpty() || d.affixType() == side.get())
+        .filter(d -> Collections.disjoint(d.familyIds(), occupiedFamilies))
+        .map(ModifierDefinition::id)
+        .collect(Collectors.toUnmodifiableSet());
   }
 
   private static Draw exaltDraw(
