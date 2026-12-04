@@ -2,7 +2,6 @@ import { AppLink } from '../navigation/AppLink'
 import type { ReactNode } from 'react'
 import { useI18n } from '../i18n/i18n'
 import { LocaleSelector } from '../i18n/LocaleSelector'
-import { AccountMenu } from '../../features/account/AccountMenu'
 import { LeagueMark } from '../../features/crafting/currency-prices/LeagueMark'
 import './site-controls.css'
 /** Shared identity and header grid; each workspace owns its navigation and locks. */
@@ -31,7 +30,6 @@ export function SiteHeader({
           </span>
         </AppLink>
         <LeagueMark />
-        <AccountMenu />
       </div>
       {navigation}
       {languageControls ?? <LocaleSelector />}

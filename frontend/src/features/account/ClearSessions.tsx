@@ -1,3 +1,4 @@
+import './account.css'
 import { useId, useRef, useState } from 'react'
 import { useAccount } from './auth'
 import { useI18n } from '../../shared/i18n/i18n'

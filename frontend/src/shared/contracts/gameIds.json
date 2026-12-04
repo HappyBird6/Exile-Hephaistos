@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "identity": "game-ids-v1-5661d49ecdb7f3630f70ea4a07e044c050629fe7d168ad6a4cbd4ac15bdaf37b",
+  "identity": "game-ids-v1-cb1a5c507cbda60cc6df2ee61726d762df6134519c4104bc2562a05d7c0846ab",
   "domains": {
     "actions": {
       "c0001": "ADAPTIVE_ALLOY",
@@ -825,7 +825,23 @@
       "b009v": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman7Endgame",
       "b009w": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace10Endgame",
       "b009x": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace5Endgame",
-      "b009y": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace8Endgame"
+      "b009y": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace8Endgame",
+      "b009z": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow13",
+      "b00a0": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Endgame",
+      "b00a1": "cavalry-bow",
+      "b00a2": "heavy-bow",
+      "b00a3": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow11",
+      "b00a4": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow12",
+      "b00a5": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Cruel",
+      "b00a6": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Endgame",
+      "b00a7": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Cruel",
+      "b00a8": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8Cruel",
+      "b00a9": "double-limb-bow",
+      "b00aa": "greatbow",
+      "b00ab": "ironwood-shortbow",
+      "b00ac": "militant-bow",
+      "b00ad": "rider-bow",
+      "b00ae": "snakewood-shortbow"
     },
     "families": {
       "f0001": "AdditionalAmmo",

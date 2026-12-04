@@ -30,6 +30,7 @@ export type SessionBranch = {
   exaltRecovery?: boolean
   blocked?: boolean
   terminal: boolean
+  goalMatched?: boolean
 }
 
 // A choice is made before observing its outcome. Index histories once and only build
@@ -259,6 +260,12 @@ export function routeBranches(
           action: step.action,
           omens: step.omens,
           ...(fracturedModifierId ? { fracturedModifierId } : {}),
+          ...((step.lucky && example.acquired.length) ||
+          (step.dummy && example.acquired.length) ||
+          (step.action.endsWith('EXALTED') &&
+            example.acquired.some((n) => !step.acquired.includes(n)))
+            ? { lucky: true }
+            : {}),
           acquired: example.acquired,
           lost: example.lost,
           consumedDesecratedSlot: example.consumedDesecratedSlot,
@@ -276,6 +283,7 @@ export function routeBranches(
           event,
           ...observation,
           terminal: true,
+          ...(example.goalMatched ? { goalMatched: true } : {}),
           blocked: !!example.blocked,
           ...(example.exaltRecovery ? { exaltRecovery: true } : {}),
           ...(example.outcomeProbability != null
@@ -283,7 +291,11 @@ export function routeBranches(
             : {}),
         }
         if (!example.exaltRecovery) {
-          if (!options.has(key)) options.set(key, branch)
+          if (
+            (example.goalMatched || !step.action.endsWith('EXALTED')) &&
+            !options.has(key)
+          )
+            options.set(key, branch)
           continue
         }
         const currentState = example.stateIndex === route.stateIndices[i]
@@ -329,6 +341,7 @@ export function routeBranches(
               : {}),
           })
         else if (
+          example.goalMatched &&
           !currentState &&
           !candidates.length &&
           !example.continuations?.length

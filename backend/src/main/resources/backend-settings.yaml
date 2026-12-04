@@ -3,6 +3,10 @@
 # 변경 후 서버 재시작이 필요하다. BACKEND_... 환경변수로도 덮어쓸 수 있다.
 # 확률·weight·옵션 수·API 버전·저장 스키마는 운영 설정이 아니므로 여기에 넣지 않는다.
 backend:
+  # Keep legacy feature code and persisted data available for maintenance.
+  public-features:
+    account: false
+    community: false
   admin-logs:
     # 한국시간 오늘 외에 DB에서 조회할 지난 날짜 수. 사용: admin/application/RequestLogService.java.
     previous-days: 7

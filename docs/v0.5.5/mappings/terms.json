@@ -3517,6 +3517,46 @@
       "id": "n00jj",
       "sourceKey": "Zalatls_Soul_Core_of_Insulation",
       "retired": false
+    },
+    {
+      "id": "n00jk",
+      "sourceKey": "Cavalry_Bow",
+      "retired": false
+    },
+    {
+      "id": "n00jl",
+      "sourceKey": "Heavy_Bow",
+      "retired": false
+    },
+    {
+      "id": "n00jm",
+      "sourceKey": "Double_Limb_Bow",
+      "retired": false
+    },
+    {
+      "id": "n00jn",
+      "sourceKey": "Greatbow",
+      "retired": false
+    },
+    {
+      "id": "n00jo",
+      "sourceKey": "Ironwood_Shortbow",
+      "retired": false
+    },
+    {
+      "id": "n00jp",
+      "sourceKey": "Militant_Bow",
+      "retired": false
+    },
+    {
+      "id": "n00jq",
+      "sourceKey": "Rider_Bow",
+      "retired": false
+    },
+    {
+      "id": "n00jr",
+      "sourceKey": "Snakewood_Shortbow",
+      "retired": false
     }
   ]
 }

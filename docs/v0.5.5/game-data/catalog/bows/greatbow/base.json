@@ -1,0 +1,36 @@
+{
+  "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow11",
+  "sourceRef": "src2988",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "greatbow",
+    "slug": "Greatbow",
+    "family": "bows",
+    "sourceSha256": "fdfdd0460d761ab06b3434da59c75504300175a0080888af939b7cd479a9b809",
+    "sourceTags": [
+      "bow",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "armour": 0,
+    "strength": 92,
+    "dexterity": 92,
+    "requiredLevel": 52,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "implicitLocalities": [],
+    "physicalDamage": "40-82",
+    "criticalHitChance": 6.5,
+    "attacksPerSecond": 1.15,
+    "order": 165
+  }
+}

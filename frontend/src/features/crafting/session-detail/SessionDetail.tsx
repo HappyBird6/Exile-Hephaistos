@@ -15,6 +15,7 @@ export function SessionDetail({
   cursor,
   item,
   itemClassName,
+  itemFooter,
   className,
   onNavigate,
   stepControls,
@@ -35,6 +36,7 @@ export function SessionDetail({
   cursor: number
   item?: ReactNode
   itemClassName?: string
+  itemFooter?: ReactNode
   className?: string
   onNavigate?: (cursor: number) => void
   stepControls?: (frameIndex: number) => ReactNode
@@ -145,7 +147,7 @@ export function SessionDetail({
   )
   const record = (
     <>
-      <RouteChanceSummary film={film} />
+      {!itemFooter && <RouteChanceSummary film={film} />}
       {(film || !pendingSteps) && (
         <CraftingCostLine film={film ?? undefined} cursor={index}>
           {costControls}
@@ -194,6 +196,7 @@ export function SessionDetail({
           <div className="session-detail__item">
             {controls}
             {itemView}
+            {itemFooter}
           </div>
           <div className="session-detail__record">{record}</div>
         </>
@@ -201,6 +204,7 @@ export function SessionDetail({
         <>
           {controls}
           {itemView}
+          {itemFooter}
           {record}
           {actions}
         </>

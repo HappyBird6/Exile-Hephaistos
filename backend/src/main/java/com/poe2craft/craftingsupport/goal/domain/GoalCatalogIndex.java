@@ -69,6 +69,8 @@ public final class GoalCatalogIndex {
   private final Map<Context, Map<String, Stat>> knownContexts =
       new LinkedHashMap<>(16, 0.75f, true);
   private final Map<String, ItemCatalog> bases;
+  // 카탈로그 버전 안에서 레벨과 무관한 옵션-능력치 연결은 한 번만 구성한다.
+  private final Map<String, Map<String, List<ModifierDefinition>>> modifiersByStat;
   private final String version;
   private final GoalDefinitions definitions;
   private final Map<String, GoalDefinitions.Direct> directStats;
@@ -87,6 +89,21 @@ public final class GoalCatalogIndex {
         throw new IllegalArgumentException("Duplicate base catalog");
     }
     bases = Collections.unmodifiableMap(indexed);
+    var associations = new TreeMap<String, Map<String, List<ModifierDefinition>>>();
+    indexed.forEach(
+        (baseId, catalog) -> {
+          var byStat = new TreeMap<String, List<ModifierDefinition>>();
+          for (var modifier : catalog.modifiers().values())
+            for (var stat : modifier.stats())
+              byStat
+                  .computeIfAbsent(
+                      id(modifier.layer().name(), modifier.goalSource(stat)),
+                      key -> new ArrayList<>())
+                  .add(modifier);
+          byStat.replaceAll((key, rows) -> List.copyOf(rows));
+          associations.put(baseId, Collections.unmodifiableMap(byStat));
+        });
+    modifiersByStat = Collections.unmodifiableMap(associations);
     var signature = new Signature().append(definitions.ruleVersion());
     if (rulesetIdentity != null
         && !rulesetIdentity.equals(
@@ -230,13 +247,7 @@ public final class GoalCatalogIndex {
   }
 
   private List<Stat> stats(ItemCatalog catalog, int level) {
-    var definitions = new TreeMap<String, List<ModifierDefinition>>();
-    for (var modifier : catalog.modifiers().values())
-      for (var stat : modifier.stats())
-        definitions
-            .computeIfAbsent(
-                id(modifier.layer().name(), modifier.goalSource(stat)), key -> new ArrayList<>())
-            .add(modifier);
+    var definitions = modifiersByStat.get(catalog.base().id());
     var result = new TreeMap<String, Stat>();
     definitions.forEach(
         (key, modifiers) -> {

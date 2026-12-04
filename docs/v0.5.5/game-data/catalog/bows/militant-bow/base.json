@@ -1,0 +1,36 @@
+{
+  "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8Cruel",
+  "sourceRef": "src2990",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "militant-bow",
+    "slug": "Militant_Bow",
+    "family": "bows",
+    "sourceSha256": "a788cdf0a48b5e86b525f04e207d48b6ff8f6386b0d9d47fa289b6126bdea969",
+    "sourceTags": [
+      "bow",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "armour": 0,
+    "strength": 0,
+    "dexterity": 109,
+    "requiredLevel": 62,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "implicitLocalities": [],
+    "physicalDamage": "46-69",
+    "criticalHitChance": 5,
+    "attacksPerSecond": 1.2,
+    "order": 167
+  }
+}

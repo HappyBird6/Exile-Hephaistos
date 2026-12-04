@@ -73,7 +73,8 @@ import org.testcontainers.junit.jupiter.*;
  * </ul>
  */
 @Testcontainers
-@SpringBootTest
+@SpringBootTest(
+    properties = {"backend.public-features.account=true", "backend.public-features.community=true"})
 @AutoConfigureMockMvc
 class CommunityIntegrationTest {
   @Container

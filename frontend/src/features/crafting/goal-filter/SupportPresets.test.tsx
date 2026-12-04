@@ -150,6 +150,29 @@ it('restores a one-hand mace quality setup without carrying a jewellery catalyst
   ).rejects.toThrow()
 })
 
+it('lists and restores the guest IndexedDB preset after 35 days', async () => {
+  try {
+    const now = Date.now()
+    vi.setSystemTime(now - 35 * 86400000)
+    const key = await savePreset(
+      null,
+      'Old guest setup',
+      preset(),
+      catalog,
+      'en',
+    )
+    expect(key).toBeTruthy()
+    expect(localStorage.getItem(key!)).toBeNull()
+    vi.setSystemTime(now)
+    expect(await listPresets(null)).toEqual([
+      { key, name: 'Old guest setup', guest: true },
+    ])
+    expect(await loadPreset(null, key!)).toEqual(preset())
+  } finally {
+    vi.useRealTimers()
+  }
+})
+
 it('lets a logged-in user load guest setups on this browser and isolates other accounts', async () => {
   const guest = (await savePreset(null, 'Guest', preset(), catalog, 'en'))!
   const alice = (await savePreset(

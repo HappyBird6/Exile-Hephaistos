@@ -5,6 +5,7 @@ import jakarta.servlet.http.*;
 import java.io.IOException;
 import java.util.List;
 import org.springframework.beans.factory.annotation.Value;
+import org.springframework.boot.autoconfigure.condition.ConditionalOnProperty;
 import org.springframework.core.annotation.Order;
 import org.springframework.data.redis.core.StringRedisTemplate;
 import org.springframework.data.redis.core.script.DefaultRedisScript;
@@ -34,6 +35,7 @@ import org.springframework.web.util.UrlPathHelper;
  *       {@code s}(s), {@code chain}(필터연쇄). 사용하는 예외: {@code IOException}, {@code ServletException}.
  * </ul>
  */
+@ConditionalOnProperty(name = "backend.public-features.community", havingValue = "true")
 @Component
 @Order(3)
 public class CommunityWriteLimit extends OncePerRequestFilter {
@@ -41,7 +43,8 @@ public class CommunityWriteLimit extends OncePerRequestFilter {
   private final int limit;
   private static final DefaultRedisScript<Long> SCRIPT =
       new DefaultRedisScript<>(
-          "local n=redis.call('INCR',KEYS[1]); if n==1 then redis.call('EXPIRE',KEYS[1],60) end; return n",
+          "local n=redis.call('INCR',KEYS[1]); if n==1 then redis.call('EXPIRE',KEYS[1],60) end;"
+              + " return n",
           Long.class);
 
   public CommunityWriteLimit(

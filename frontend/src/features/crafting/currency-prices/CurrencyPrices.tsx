@@ -16,14 +16,22 @@ export function CoinAmount({
   kind,
   prefix = '',
   iconOnly = false,
+  digits,
 }: {
   value: number | null
   kind: 'Divine_Orb' | 'Exalted_Orb'
   prefix?: string
   iconOnly?: boolean
+  digits?: number
 }) {
   const { locale, name } = useI18n()
-  const amount = formatCurrencyAmount(value, kind, locale)
+  const amount =
+    digits !== undefined && value !== null
+      ? value.toLocaleString(locale, {
+          minimumFractionDigits: digits,
+          maximumFractionDigits: digits,
+        })
+      : formatCurrencyAmount(value, kind, locale)
   return (
     <span
       className="coin-amount"

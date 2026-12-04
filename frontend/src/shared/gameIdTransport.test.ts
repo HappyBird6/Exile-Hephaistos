@@ -73,7 +73,7 @@ describe('identifier transport', () => {
     vi.stubGlobal('fetch', fetch)
     await craftingFetch('/api/v1/crafting/workbench/initial')
     const response = await craftingFetch(
-      '/api/v1/crafting/support/goal-filters/test-routes',
+      '/api/v1/crafting/support/goal-filters/routes',
       { method: 'POST', headers: { 'X-Crafting-Ruleset': 'old' }, body: '{}' },
     )
     expect(fetch.mock.calls[1]![1].headers.get('X-Crafting-Ids-Body')).toBe(
@@ -83,7 +83,7 @@ describe('identifier transport', () => {
     expect(response.headers.get('X-Crafting-Ruleset')).toBe('new')
     expect(await response.json()).toEqual(problem)
     fetch.mockResolvedValueOnce(new Response('{}'))
-    await craftingFetch('/api/v1/crafting/support/goal-filters/test-routes', {
+    await craftingFetch('/api/v1/crafting/support/goal-filters/routes', {
       method: 'POST',
       headers: { 'X-Crafting-Ruleset': 'old' },
       body: JSON.stringify(fixture.plain),
@@ -114,7 +114,7 @@ describe('identifier transport', () => {
       vi.stubGlobal('fetch', fetch)
       await craftingFetch('/api/v1/crafting/workbench/initial')
       const result = craftingFetch(
-        '/api/v1/crafting/support/goal-filters/test-routes',
+        '/api/v1/crafting/support/goal-filters/routes',
         {
           method: 'POST',
           headers: { 'X-Crafting-Ruleset': 'old' },

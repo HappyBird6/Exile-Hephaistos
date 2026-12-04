@@ -1,6 +1,8 @@
 import { expect, it } from 'vitest'
 import { readFileSync } from 'node:fs'
 import reveal from './manualRevealDefinitions.json'
+import bases from './topBases.json'
+import policies from './basePolicies.json'
 import templates from '../../shared/i18n/modifierTemplates.json'
 import {
   localizedModifierText,
@@ -18,7 +20,15 @@ it('keeps manual definitions identical to the sealed backend catalog with no sam
     ),
   )
   expect(reveal.bases).toEqual(backend.bases)
-  expect(Object.keys(reveal.bases)).toHaveLength(179)
+  expect(Object.keys(reveal.bases).sort()).toEqual(
+    [
+      ...new Set(
+        [...Object.values(bases), ...Object.values(policies.legacy)].map(
+          (base) => base.id,
+        ),
+      ),
+    ].sort(),
+  )
   expect(Object.values(reveal.definitions)).toEqual(backend.definitions)
   expect(backend.definitions).toHaveLength(277)
   for (const definition of backend.definitions) {

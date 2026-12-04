@@ -1,28 +1,7 @@
 const AcquisitionOverviewPage = lazy(
-  () => import('../features/crafting/support-test/AcquisitionOverviewPage'),
+  () => import('../features/crafting/method-search/AcquisitionOverviewPage'),
 )
-const CommunityList = lazy(() =>
-  import('../features/community/CommunityList').then((m) => ({
-    default: m.CommunityList,
-  })),
-)
-const CommunityCompose = lazy(() =>
-  import('../features/community/CommunityCompose').then((m) => ({
-    default: m.CommunityCompose,
-  })),
-)
-const CommunityOverview = lazy(() =>
-  import('../features/community/CommunityOverview').then((m) => ({
-    default: m.CommunityOverview,
-  })),
-)
-const CommunityDetail = lazy(() =>
-  import('../features/community/CommunityDetail').then((m) => ({
-    default: m.CommunityDetail,
-  })),
-)
-import { navigate, useAppLocation } from '../shared/navigation/navigation'
-import { AccountBootstrap } from '../features/account/AccountBootstrap'
+import { useAppLocation } from '../shared/navigation/navigation'
 const AdminPage = lazy(() =>
   import('../features/admin/AdminPage').then((m) => ({ default: m.AdminPage })),
 )
@@ -52,12 +31,7 @@ export function App() {
     document.documentElement.lang = locale
   }, [locale])
 
-  if (location.pathname.startsWith('/admin')) return <AppContent />
-  return (
-    <AccountBootstrap>
-      <AppContent />
-    </AccountBootstrap>
-  )
+  return <AppContent />
 }
 function AppContent() {
   useAppLocation()
@@ -87,9 +61,6 @@ function AppContent() {
       </Suspense>
     )
 
-  if (['/support-test', '/support-test/overview'].includes(location.pathname))
-    return <SupportRedirect />
-
   if (
     location.pathname === '/support/overview' &&
     import.meta.env.VITE_CRAFT_SUPPORT_ENABLED !== 'false'
@@ -100,34 +71,6 @@ function AppContent() {
       </Suspense>
     )
 
-  if (location.pathname === '/community')
-    return (
-      <Suspense fallback={<p role="status">…</p>}>
-        <CommunityList />
-      </Suspense>
-    )
-  if (location.pathname === '/community/new')
-    return (
-      <Suspense fallback={<p role="status">…</p>}>
-        <CommunityCompose />
-      </Suspense>
-    )
-  const overview = location.pathname.match(
-    /^\/community\/post\/([0-9a-f-]+)\/overview$/i,
-  )
-  if (overview)
-    return (
-      <Suspense fallback={<p role="status">…</p>}>
-        <CommunityOverview id={overview[1]!} />
-      </Suspense>
-    )
-  const post = location.pathname.match(/^\/community\/post\/([0-9a-f-]+)$/i)
-  if (post)
-    return (
-      <Suspense fallback={<p role="status">…</p>}>
-        <CommunityDetail id={post[1]!} />
-      </Suspense>
-    )
   const local = window.location.pathname.match(/^\/history\/([^/]+)$/)
   if (local) {
     let id = ''
@@ -159,18 +102,4 @@ function AppContent() {
       <CraftingPage />
     </Suspense>
   )
-}
-
-function SupportRedirect() {
-  useEffect(() => {
-    const url = new URL(location.href)
-    if (url.pathname === '/support-test/overview')
-      url.pathname = '/support/overview'
-    else if (url.pathname === '/support-test') {
-      url.pathname = '/'
-      url.searchParams.set('workbench', 'support')
-    } else return
-    navigate(url.href, { replace: true, scroll: false })
-  }, [])
-  return null
 }

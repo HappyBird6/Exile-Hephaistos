@@ -10,8 +10,6 @@ export const acquisitionRouteMessages: Record<
     transferError: string
     chance: string
     example: string
-    minimumChance: string
-    maximumPrice: string
     unlimited: string
     ordinaryWeightRule: string
     repeatRule: string
@@ -26,8 +24,6 @@ export const acquisitionRouteMessages: Record<
 > = {
   en: {
     variants: 'Version',
-    minimumChance: 'Minimum success chance',
-    maximumPrice: 'Maximum cost (ex)',
     unlimited: 'No limit',
     ordinaryWeightRule:
       'Natural modifiers with a published weight of 1 use an estimated weight of 250 per tier.',
@@ -48,8 +44,6 @@ export const acquisitionRouteMessages: Record<
   },
   ko: {
     variants: '버전',
-    minimumChance: '최소 성공 확률',
-    maximumPrice: '최대 비용 (ex)',
     unlimited: '제한 없음',
     ordinaryWeightRule:
       '일반 옵션의 공개 가중치가 1인 경우 각 티어의 가중치를 250으로 가정합니다.',
@@ -71,8 +65,6 @@ export const acquisitionRouteMessages: Record<
   },
   'zh-CN': {
     variants: '版本',
-    minimumChance: '最低成功率',
-    maximumPrice: '最高费用（ex）',
     unlimited: '不限',
     ordinaryWeightRule:
       '普通词缀的公开权重为 1 时，每个阶级按估算权重 250 计算。',
@@ -93,8 +85,6 @@ export const acquisitionRouteMessages: Record<
   },
   'zh-TW': {
     variants: '版本',
-    minimumChance: '最低成功率',
-    maximumPrice: '最高費用（ex）',
     unlimited: '不限',
     ordinaryWeightRule:
       '一般詞綴的公開權重為 1 時，每個階級按估計權重 250 計算。',
@@ -115,8 +105,6 @@ export const acquisitionRouteMessages: Record<
   },
   ja: {
     variants: 'バージョン',
-    minimumChance: '最低成功率',
-    maximumPrice: '費用の上限（ex）',
     unlimited: '制限なし',
     ordinaryWeightRule:
       '通常モッドの公開ウェイトが 1 の場合、各ティアのウェイトを 250 と仮定します。',
@@ -137,8 +125,6 @@ export const acquisitionRouteMessages: Record<
   },
   es: {
     variants: 'Versión',
-    minimumChance: 'Probabilidad mínima de éxito',
-    maximumPrice: 'Coste máximo (ex)',
     unlimited: 'Sin límite',
     ordinaryWeightRule:
       'Para los modificadores normales con peso publicado de 1, se estima un peso de 250 por nivel.',
@@ -162,8 +148,6 @@ export const acquisitionRouteMessages: Record<
   },
   ru: {
     variants: 'Версия',
-    minimumChance: 'Минимальный шанс успеха',
-    maximumPrice: 'Максимальная стоимость (ex)',
     unlimited: 'Без ограничения',
     ordinaryWeightRule:
       'Для обычных свойств с опубликованным весом 1 используется оценочный вес 250 на каждом тире.',
@@ -185,8 +169,6 @@ export const acquisitionRouteMessages: Record<
   },
   th: {
     variants: 'เวอร์ชัน',
-    minimumChance: 'โอกาสสำเร็จขั้นต่ำ',
-    maximumPrice: 'ค่าใช้จ่ายสูงสุด (ex)',
     unlimited: 'ไม่จำกัด',
     ordinaryWeightRule:
       'ม็อดปกติที่มีค่าน้ำหนักเผยแพร่เป็น 1 จะใช้ค่าน้ำหนักประมาณ 250 ต่อเทียร์',

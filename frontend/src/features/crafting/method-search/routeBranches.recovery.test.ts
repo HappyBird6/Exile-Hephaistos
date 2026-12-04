@@ -179,28 +179,32 @@ it.each([
 )
 
 it.each([true, false])(
-  'preserves an unresolved Exalted observation and its blocked status (%s)',
-  (blocked) => {
+  'offers a dummy Exalted incident without a suffix only if the item already meets the goal (%s)',
+  (goalMatched) => {
     const { input, result, outcomes } = setup()
-    result.branchPoints![0]!.outcomes = [
+    const point = result.branchPoints![0]!
+    result.routes[point.routeIndex]!.steps[point.stepIndex]!.dummy = true
+    point.outcomes = [
       {
-        ...outcomes[1]!,
-        blocked,
-        outcomeProbability: null,
+        ...outcomes[0]!,
+        goalMatched,
         continuations: [],
       },
     ]
-    const branches = routeBranches(result, input)(0, 0)[0]!.branches
-    expect(branches).toHaveLength(1)
-    const example = branches[0]!
-    expect(example.terminal).toBe(true)
-    expect(!!example.blocked).toBe(blocked)
-    expect(example.continuation).toBeUndefined()
-    expect(example.outcomeProbability).toBeUndefined()
-    expect(branchExampleRoute(result, example)).toMatchObject({
-      stateIndices: [0, 5],
-      probability: null,
-    })
+    const branches = routeBranches(result, input)(0, 0).flatMap(
+      (group) => group.branches,
+    )
+    if (!goalMatched) {
+      expect(branches).toHaveLength(0)
+      return
+    }
+    expect(branches).toEqual([
+      expect.objectContaining({
+        event: expect.objectContaining({ lucky: true }),
+        terminal: true,
+        goalMatched: true,
+      }),
+    ])
   },
 )
 
@@ -257,22 +261,7 @@ it('shares the Exalted draw at the same item but keeps recovery proofs with the 
     'KEEP',
   ])
   const observed = branches(otherIndex, 1).flatMap((group) => group.branches)
-  expect(
-    observed.map((b) => [b.stateIndex, b.event.acquired, b.outcomeProbability]),
-  ).toEqual(
-    expect.arrayContaining([
-      [3, [3], 0.2],
-      [5, [], 0.7],
-    ]),
-  )
-  expect(observed).toHaveLength(2)
-  for (const b of observed) {
-    expect(b.continuation).toBeUndefined()
-    expect(b.terminal).toBe(true)
-    const filmRoute = branchExampleRoute(result, b)
-    expect(filmRoute.steps[0]).toEqual(otherPrefix)
-    expect(filmRoute.stateIndices).toEqual([0, b.stateIndex])
-  }
+  expect(observed).toEqual([])
 })
 
 it('attaches shared proofs only to declared visits and uses the selected history for their prefix', () => {

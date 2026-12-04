@@ -9,6 +9,7 @@ import com.poe2craft.account.application.AccountLibrary;
 import jakarta.servlet.http.*;
 import java.util.*;
 import org.springframework.beans.factory.annotation.Value;
+import org.springframework.boot.autoconfigure.condition.ConditionalOnProperty;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.server.ResponseStatusException;
@@ -18,6 +19,7 @@ import org.springframework.web.server.ResponseStatusException;
  * login과 logout은 세션 시작과 종료를 처리한다. library에 list·read·readBatch·save·clear 요청을 전달해 문서 조회·저장·세션 문서
  * 정리를 처리한다.
  */
+@ConditionalOnProperty(name = "backend.public-features.account", havingValue = "true")
 @RestController
 @RequestMapping("/api/account")
 public class AccountController {

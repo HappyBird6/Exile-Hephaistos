@@ -5,12 +5,14 @@ import com.poe2craft.community.api.dto.TextEdit;
 import com.poe2craft.community.application.SessionBoard;
 import jakarta.servlet.http.*;
 import java.util.*;
+import org.springframework.boot.autoconfigure.condition.ConditionalOnProperty;
 import org.springframework.web.bind.annotation.*;
 
 /**
  * 공유 제작 세션의 게시판 API다. identity는 작성자를 식별하고 board는 게시물을 관리한다. context와 options는 세션 정보와 검색 조건,
  * list·get·mine은 목록·상세·내 게시물을 반환한다. create·update·editText·delete는 작성·수정·본문 편집·삭제를 처리한다.
  */
+@ConditionalOnProperty(name = "backend.public-features.community", havingValue = "true")
 @RestController
 @RequestMapping("/api/community")
 public class CommunityController {

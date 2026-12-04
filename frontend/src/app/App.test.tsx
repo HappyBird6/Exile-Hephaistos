@@ -506,7 +506,7 @@ describe('Crafting workbench', async () => {
     expect(
       screen.queryByRole('button', { name: 'Scroll of Wisdom' }),
     ).not.toBeInTheDocument()
-    expect(screen.getAllByRole('tab')).toHaveLength(11)
+    expect(screen.getAllByRole('tab')).toHaveLength(10)
     expect(
       screen.getByRole('tab', { name: 'Crafting Workbench' }),
     ).toHaveAttribute('aria-selected', 'true')
@@ -529,7 +529,6 @@ describe('Crafting workbench', async () => {
       'Crafting Workbench',
       'Craft Support',
       'History',
-      'Session board',
     ])
     const base = screen.getByRole('button', { name: 'Select base' })
     await act(async () => {
@@ -643,18 +642,34 @@ it.each(locales)(
   },
 )
 
-it('preserves the old overview destination through StrictMode effects', async () => {
-  history.replaceState(null, '', '/support-test/overview?route=2&grades=3#item')
-  render(
-    <StrictMode>
-      <QueryClientProvider client={client}>
-        <App />
-      </QueryClientProvider>
-    </StrictMode>,
-  )
-  await waitFor(() =>
-    expect(location.pathname + location.search + location.hash).toBe(
-      '/support/overview?route=2&grades=3#item',
-    ),
-  )
-})
+it.each([
+  '/support-test',
+  '/support-test/overview',
+  '/community',
+  '/community/new',
+  '/community/post/a1',
+  '/community/post/a1/overview',
+])(
+  'opens the default workspace at the retired path %s',
+  async (path) => {
+    history.replaceState(null, '', path)
+    render(
+      <StrictMode>
+        <QueryClientProvider client={client}>
+          <App />
+        </QueryClientProvider>
+      </StrictMode>,
+    )
+    expect(
+      await screen.findByRole(
+        'tab',
+        { name: 'Crafting Workbench' },
+        { timeout: 12000 },
+      ),
+    ).toBeVisible()
+    expect(location.pathname).toBe(path)
+    expect(screen.queryByRole('tab', { name: 'Session board' })).toBeNull()
+    expect(screen.queryByRole('button', { name: /log in|sign in/i })).toBeNull()
+  },
+  15000,
+)

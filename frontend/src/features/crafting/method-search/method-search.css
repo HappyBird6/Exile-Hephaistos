@@ -708,10 +708,6 @@
   justify-content: space-between;
   gap: 0.4rem;
 }
-.acquisition-route-filters input[type='number'] {
-  width: 6em;
-  max-width: 100%;
-}
 .acquisition-route-filters [role='switch'] {
   appearance: none;
   width: 2.3rem;
@@ -759,24 +755,9 @@
 .acquisition-route-header .acquisition-route-filters {
   margin-left: auto;
 }
-.route-rules {
-  position: relative;
-}
-.route-rules ol {
-  position: absolute;
-  background: #202631;
-  border: 1px solid #796540;
-  min-width: 16rem;
-  z-index: 2;
-  padding: 1rem 1rem 1rem 2rem;
-}
 @media (max-width: 760px) {
   .acquisition-route-header .acquisition-route-filters {
     width: 100%;
-  }
-  .route-rules ol {
-    min-width: min(16rem, 75vw);
-    max-width: 80vw;
   }
 }
 

@@ -7,6 +7,7 @@ import java.nio.charset.StandardCharsets;
 import java.security.MessageDigest;
 import java.util.List;
 import org.springframework.beans.factory.annotation.Value;
+import org.springframework.boot.autoconfigure.condition.ConditionalOnProperty;
 import org.springframework.core.annotation.Order;
 import org.springframework.data.redis.core.StringRedisTemplate;
 import org.springframework.data.redis.core.script.DefaultRedisScript;
@@ -39,6 +40,7 @@ import org.springframework.web.util.UrlPathHelper;
  *       {@code r}(r), {@code s}(s), {@code limit}(한도). 반환: {@code boolean}.
  * </ul>
  */
+@ConditionalOnProperty(name = "backend.public-features.account", havingValue = "true")
 @Component
 @Order(2)
 public class AccountAccessFilter extends OncePerRequestFilter {
@@ -47,7 +49,8 @@ public class AccountAccessFilter extends OncePerRequestFilter {
   private final int newSessions;
   private static final DefaultRedisScript<Long> RATE =
       new DefaultRedisScript<>(
-          "local n=redis.call('INCR',KEYS[1]); if n==1 then redis.call('EXPIRE',KEYS[1],60) end; return n",
+          "local n=redis.call('INCR',KEYS[1]); if n==1 then redis.call('EXPIRE',KEYS[1],60) end;"
+              + " return n",
           Long.class);
 
   public AccountAccessFilter(

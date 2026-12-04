@@ -44,6 +44,7 @@ const legacyEntries = policies.legacy as Record<
   string,
   BasePolicy & { id: string; slug: string; initialText: string }
 >
+export const legacyBaseKeys = Object.keys(legacyEntries) as WorkbenchBaseKey[]
 export const baseSlugs = Object.fromEntries([
   ...Object.entries(topEntries).map(([key, base]) => [key, base.slug]),
   ...Object.entries(legacyEntries).map(([key, base]) => [key, base.slug]),

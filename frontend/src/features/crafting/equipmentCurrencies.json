@@ -2627,6 +2627,118 @@
     "Metadata/Items/Amulets/FourAmulet9": {
       "RUNIC_ALLOY": ["amulet:prefix:alloy-maximum-runic-ward"],
       "SOVEREIGN_ALLOY": ["equipment:prefix:alloy-effect-of-resistance-mods1"]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Endgame": {
+      "PROTECTIVE_ALLOY": ["equipment:suffix:alloy-maximum-runic-ward-weapon1"],
+      "PRISMATIC_ALLOY": ["equipment:suffix:alloy-ailment-magnitude1"],
+      "SOVEREIGN_ALLOY": [
+        "equipment:suffix:alloy-effect-of-socketed-augments1"
+      ],
+      "CELESTIAL_ALLOY": [
+        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+      ],
+      "TRANSCENDENT_ALLOY": [
+        "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
+      ],
+      "THE_RUNEBINDERS_ALLOY": ["equipment:suffix:alloy-mark-effect"]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow13": {
+      "PROTECTIVE_ALLOY": ["equipment:suffix:alloy-maximum-runic-ward-weapon1"],
+      "PRISMATIC_ALLOY": ["equipment:suffix:alloy-ailment-magnitude1"],
+      "SOVEREIGN_ALLOY": [
+        "equipment:suffix:alloy-effect-of-socketed-augments1"
+      ],
+      "CELESTIAL_ALLOY": [
+        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+      ],
+      "TRANSCENDENT_ALLOY": [
+        "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
+      ],
+      "THE_RUNEBINDERS_ALLOY": ["equipment:suffix:alloy-mark-effect"]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow12": {
+      "PROTECTIVE_ALLOY": ["equipment:suffix:alloy-maximum-runic-ward-weapon1"],
+      "PRISMATIC_ALLOY": ["equipment:suffix:alloy-ailment-magnitude1"],
+      "SOVEREIGN_ALLOY": [
+        "equipment:suffix:alloy-effect-of-socketed-augments1"
+      ],
+      "CELESTIAL_ALLOY": [
+        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+      ],
+      "TRANSCENDENT_ALLOY": [
+        "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
+      ],
+      "THE_RUNEBINDERS_ALLOY": ["equipment:suffix:alloy-mark-effect"]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow11": {
+      "PROTECTIVE_ALLOY": ["equipment:suffix:alloy-maximum-runic-ward-weapon1"],
+      "PRISMATIC_ALLOY": ["equipment:suffix:alloy-ailment-magnitude1"],
+      "SOVEREIGN_ALLOY": [
+        "equipment:suffix:alloy-effect-of-socketed-augments1"
+      ],
+      "CELESTIAL_ALLOY": [
+        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+      ],
+      "TRANSCENDENT_ALLOY": [
+        "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
+      ],
+      "THE_RUNEBINDERS_ALLOY": ["equipment:suffix:alloy-mark-effect"]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Endgame": {
+      "PROTECTIVE_ALLOY": ["equipment:suffix:alloy-maximum-runic-ward-weapon1"],
+      "PRISMATIC_ALLOY": ["equipment:suffix:alloy-ailment-magnitude1"],
+      "SOVEREIGN_ALLOY": [
+        "equipment:suffix:alloy-effect-of-socketed-augments1"
+      ],
+      "CELESTIAL_ALLOY": [
+        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+      ],
+      "TRANSCENDENT_ALLOY": [
+        "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
+      ],
+      "THE_RUNEBINDERS_ALLOY": ["equipment:suffix:alloy-mark-effect"]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8Cruel": {
+      "PROTECTIVE_ALLOY": ["equipment:suffix:alloy-maximum-runic-ward-weapon1"],
+      "PRISMATIC_ALLOY": ["equipment:suffix:alloy-ailment-magnitude1"],
+      "SOVEREIGN_ALLOY": [
+        "equipment:suffix:alloy-effect-of-socketed-augments1"
+      ],
+      "CELESTIAL_ALLOY": [
+        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+      ],
+      "TRANSCENDENT_ALLOY": [
+        "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
+      ],
+      "THE_RUNEBINDERS_ALLOY": ["equipment:suffix:alloy-mark-effect"]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Cruel": {
+      "PROTECTIVE_ALLOY": ["equipment:suffix:alloy-maximum-runic-ward-weapon1"],
+      "PRISMATIC_ALLOY": ["equipment:suffix:alloy-ailment-magnitude1"],
+      "SOVEREIGN_ALLOY": [
+        "equipment:suffix:alloy-effect-of-socketed-augments1"
+      ],
+      "CELESTIAL_ALLOY": [
+        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+      ],
+      "TRANSCENDENT_ALLOY": [
+        "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
+      ],
+      "THE_RUNEBINDERS_ALLOY": ["equipment:suffix:alloy-mark-effect"]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Cruel": {
+      "PROTECTIVE_ALLOY": ["equipment:suffix:alloy-maximum-runic-ward-weapon1"],
+      "PRISMATIC_ALLOY": ["equipment:suffix:alloy-ailment-magnitude1"],
+      "SOVEREIGN_ALLOY": [
+        "equipment:suffix:alloy-effect-of-socketed-augments1"
+      ],
+      "CELESTIAL_ALLOY": [
+        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+      ],
+      "TRANSCENDENT_ALLOY": [
+        "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
+      ],
+      "THE_RUNEBINDERS_ALLOY": ["equipment:suffix:alloy-mark-effect"]
     }
   },
   "previousSnapshots": {

@@ -21,7 +21,22 @@ import org.junit.jupiter.params.provider.ValueSource;
  */
 class ReviewedBowsTest {
   @ParameterizedTest
-  @ValueSource(strings = {"warmonger", "guardian", "gemini", "fanatic", "obliterator"})
+  @ValueSource(
+      strings = {
+        "warmonger",
+        "guardian",
+        "gemini",
+        "fanatic",
+        "obliterator",
+        "cavalry-bow",
+        "heavy-bow",
+        "double-limb-bow",
+        "greatbow",
+        "ironwood-shortbow",
+        "militant-bow",
+        "rider-bow",
+        "snakewood-shortbow"
+      })
   void completePoolRetainsLegacyDefinitionsAndDistinctImplicitRanges(String key) {
     var c = ItemCatalogLoader.loadTopBase(key);
     var legacy = ItemCatalogLoader.loadBow();
@@ -65,7 +80,31 @@ class ReviewedBowsTest {
           .containsEntry("local_weapon_implicit_hidden_added_maximum_chaos_damage", 64L);
     if (key.equals("obliterator"))
       assertThat(implicit.getFirst().values()).containsEntry("projectile_attack_range_+%", -50L);
-    if (key.equals("warmonger")) assertThat(implicit).isEmpty();
+    if (Set.of(
+            "warmonger",
+            "cavalry-bow",
+            "heavy-bow",
+            "double-limb-bow",
+            "greatbow",
+            "ironwood-shortbow",
+            "militant-bow",
+            "rider-bow",
+            "snakewood-shortbow")
+        .contains(key)) {
+      assertThat(implicit).isEmpty();
+      var simulator =
+          new com.poe2craft.shared.crafting.domain.WorkbenchSimulator(
+              c, new com.poe2craft.shared.crafting.domain.CraftingEngine(c));
+      var promoted =
+          simulator.apply(
+              root,
+              com.poe2craft.shared.crafting.domain.WorkbenchCurrency.TRANSMUTATION,
+              Set.of(),
+              new Random(11));
+      assertThat(promoted.applied()).isTrue();
+      assertThat(promoted.state().baseItemId()).isEqualTo(root.baseItemId());
+      assertThat(new ItemStateValidator(c).validate(promoted.state())).isEmpty();
+    }
     var glinting = c.find("crude-bow:prefix:glinting").orElseThrow();
     var honed = c.find("crude-bow:prefix:honed").orElseThrow();
     var conflict =

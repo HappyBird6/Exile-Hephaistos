@@ -12,7 +12,7 @@ import org.springframework.web.bind.annotation.*;
 
 /** 테스트 탭의 아이템·목표 요청을 기존 필터 형식으로 읽고 규칙 기반 결과를 반환한다. */
 @RestController
-@RequestMapping("/api/v1/crafting/support/goal-filters/test-routes")
+@RequestMapping("/api/v1/crafting/support/goal-filters/routes")
 public final class TestRouteController {
   private final TestRouteService routes;
   private final GoalRequestReader reader;

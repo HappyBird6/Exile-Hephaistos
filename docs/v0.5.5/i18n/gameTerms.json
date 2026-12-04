@@ -6547,6 +6547,54 @@
       "lines": ["Gloves: Can roll Decay modifiers"],
       "sourceUrl": "https://poe2db.tw/us/Katlas_Gloom",
       "itemKey": "Katlas_Gloom"
+    },
+    "Cavalry_Bow": {
+      "name": "Cavalry Bow",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Endgame",
+      "sourceUrl": "https://poe2db.tw/us/Cavalry_Bow"
+    },
+    "Heavy_Bow": {
+      "name": "Heavy Bow",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow13",
+      "sourceUrl": "https://poe2db.tw/us/Heavy_Bow"
+    },
+    "Double_Limb_Bow": {
+      "name": "Double Limb Bow",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow12",
+      "sourceUrl": "https://poe2db.tw/us/Double_Limb_Bow"
+    },
+    "Greatbow": {
+      "name": "Greatbow",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow11",
+      "sourceUrl": "https://poe2db.tw/us/Greatbow"
+    },
+    "Ironwood_Shortbow": {
+      "name": "Ironwood Shortbow",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Endgame",
+      "sourceUrl": "https://poe2db.tw/us/Ironwood_Shortbow"
+    },
+    "Militant_Bow": {
+      "name": "Militant Bow",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8Cruel",
+      "sourceUrl": "https://poe2db.tw/us/Militant_Bow"
+    },
+    "Rider_Bow": {
+      "name": "Rider Bow",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Cruel",
+      "sourceUrl": "https://poe2db.tw/us/Rider_Bow"
+    },
+    "Snakewood_Shortbow": {
+      "name": "Snakewood Shortbow",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Cruel",
+      "sourceUrl": "https://poe2db.tw/us/Snakewood_Shortbow"
     }
   },
   "ko": {
@@ -12991,6 +13039,54 @@
       "lines": ["장갑: 부패 속성 부여 가능"],
       "sourceUrl": "https://poe2db.tw/kr/Katlas_Gloom",
       "itemKey": "Katlas_Gloom"
+    },
+    "Cavalry_Bow": {
+      "name": "기병대 활",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Endgame",
+      "sourceUrl": "https://poe2db.tw/kr/Cavalry_Bow"
+    },
+    "Heavy_Bow": {
+      "name": "무거운 활",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow13",
+      "sourceUrl": "https://poe2db.tw/kr/Heavy_Bow"
+    },
+    "Double_Limb_Bow": {
+      "name": "이중날개 활",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow12",
+      "sourceUrl": "https://poe2db.tw/kr/Double_Limb_Bow"
+    },
+    "Greatbow": {
+      "name": "대궁",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow11",
+      "sourceUrl": "https://poe2db.tw/kr/Greatbow"
+    },
+    "Ironwood_Shortbow": {
+      "name": "철목 단궁",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Endgame",
+      "sourceUrl": "https://poe2db.tw/kr/Ironwood_Shortbow"
+    },
+    "Militant_Bow": {
+      "name": "호전적인 활",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8Cruel",
+      "sourceUrl": "https://poe2db.tw/kr/Militant_Bow"
+    },
+    "Rider_Bow": {
+      "name": "기수 활",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Cruel",
+      "sourceUrl": "https://poe2db.tw/kr/Rider_Bow"
+    },
+    "Snakewood_Shortbow": {
+      "name": "뱀나무 단궁",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Cruel",
+      "sourceUrl": "https://poe2db.tw/kr/Snakewood_Shortbow"
     }
   },
   "zh-CN": {
@@ -19272,6 +19368,54 @@
       "lines": ["手套: 可以重置腐蚀词缀"],
       "sourceUrl": "https://poe2db.tw/cn/Katlas_Gloom",
       "itemKey": "Katlas_Gloom"
+    },
+    "Cavalry_Bow": {
+      "name": "骑兵之弓",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Endgame",
+      "sourceUrl": "https://poe2db.tw/cn/Cavalry_Bow"
+    },
+    "Heavy_Bow": {
+      "name": "重装强弓",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow13",
+      "sourceUrl": "https://poe2db.tw/cn/Heavy_Bow"
+    },
+    "Double_Limb_Bow": {
+      "name": "双臂弓",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow12",
+      "sourceUrl": "https://poe2db.tw/cn/Double_Limb_Bow"
+    },
+    "Greatbow": {
+      "name": "巨弓",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow11",
+      "sourceUrl": "https://poe2db.tw/cn/Greatbow"
+    },
+    "Ironwood_Shortbow": {
+      "name": "铁木短弓",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Endgame",
+      "sourceUrl": "https://poe2db.tw/cn/Ironwood_Shortbow"
+    },
+    "Militant_Bow": {
+      "name": "军用战弓",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8Cruel",
+      "sourceUrl": "https://poe2db.tw/cn/Militant_Bow"
+    },
+    "Rider_Bow": {
+      "name": "骑射之弓",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Cruel",
+      "sourceUrl": "https://poe2db.tw/cn/Rider_Bow"
+    },
+    "Snakewood_Shortbow": {
+      "name": "蛇纹短弓",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Cruel",
+      "sourceUrl": "https://poe2db.tw/cn/Snakewood_Shortbow"
     }
   },
   "zh-TW": {
@@ -25533,6 +25677,54 @@
       "lines": ["手套: 可以骰出衰敗詞綴"],
       "sourceUrl": "https://poe2db.tw/tw/Katlas_Gloom",
       "itemKey": "Katlas_Gloom"
+    },
+    "Cavalry_Bow": {
+      "name": "騎兵之弓",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Endgame",
+      "sourceUrl": "https://poe2db.tw/tw/Cavalry_Bow"
+    },
+    "Heavy_Bow": {
+      "name": "重弓",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow13",
+      "sourceUrl": "https://poe2db.tw/tw/Heavy_Bow"
+    },
+    "Double_Limb_Bow": {
+      "name": "雙肢弓",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow12",
+      "sourceUrl": "https://poe2db.tw/tw/Double_Limb_Bow"
+    },
+    "Greatbow": {
+      "name": "巨弓",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow11",
+      "sourceUrl": "https://poe2db.tw/tw/Greatbow"
+    },
+    "Ironwood_Shortbow": {
+      "name": "鐵木短弓",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Endgame",
+      "sourceUrl": "https://poe2db.tw/tw/Ironwood_Shortbow"
+    },
+    "Militant_Bow": {
+      "name": "好戰者之弓",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8Cruel",
+      "sourceUrl": "https://poe2db.tw/tw/Militant_Bow"
+    },
+    "Rider_Bow": {
+      "name": "騎士之弓",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Cruel",
+      "sourceUrl": "https://poe2db.tw/tw/Rider_Bow"
+    },
+    "Snakewood_Shortbow": {
+      "name": "蛇木短弓",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Cruel",
+      "sourceUrl": "https://poe2db.tw/tw/Snakewood_Shortbow"
     }
   },
   "ja": {
@@ -32027,6 +32219,54 @@
       "lines": ["手袋: 腐敗モッドをロールできるようになる"],
       "sourceUrl": "https://poe2db.tw/jp/Katlas_Gloom",
       "itemKey": "Katlas_Gloom"
+    },
+    "Cavalry_Bow": {
+      "name": "騎兵隊の弓",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Endgame",
+      "sourceUrl": "https://poe2db.tw/jp/Cavalry_Bow"
+    },
+    "Heavy_Bow": {
+      "name": "ヘビーボウ",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow13",
+      "sourceUrl": "https://poe2db.tw/jp/Heavy_Bow"
+    },
+    "Double_Limb_Bow": {
+      "name": "ダブルリムボウ",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow12",
+      "sourceUrl": "https://poe2db.tw/jp/Double_Limb_Bow"
+    },
+    "Greatbow": {
+      "name": "大弓",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow11",
+      "sourceUrl": "https://poe2db.tw/jp/Greatbow"
+    },
+    "Ironwood_Shortbow": {
+      "name": "鉄木のショートボウ",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Endgame",
+      "sourceUrl": "https://poe2db.tw/jp/Ironwood_Shortbow"
+    },
+    "Militant_Bow": {
+      "name": "好戦的な弓",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8Cruel",
+      "sourceUrl": "https://poe2db.tw/jp/Militant_Bow"
+    },
+    "Rider_Bow": {
+      "name": "ライダーボウ",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Cruel",
+      "sourceUrl": "https://poe2db.tw/jp/Rider_Bow"
+    },
+    "Snakewood_Shortbow": {
+      "name": "蛇紋木のショートボウ",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Cruel",
+      "sourceUrl": "https://poe2db.tw/jp/Snakewood_Shortbow"
     }
   },
   "es": {
@@ -38535,6 +38775,54 @@
       "lines": ["Guantes: Puede generar modificadores de decaimiento"],
       "sourceUrl": "https://poe2db.tw/sp/Katlas_Gloom",
       "itemKey": "Katlas_Gloom"
+    },
+    "Cavalry_Bow": {
+      "name": "Arco de caballería",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Endgame",
+      "sourceUrl": "https://poe2db.tw/sp/Cavalry_Bow"
+    },
+    "Heavy_Bow": {
+      "name": "Arco pesado",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow13",
+      "sourceUrl": "https://poe2db.tw/sp/Heavy_Bow"
+    },
+    "Double_Limb_Bow": {
+      "name": "Arco de doble cuerpo",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow12",
+      "sourceUrl": "https://poe2db.tw/sp/Double_Limb_Bow"
+    },
+    "Greatbow": {
+      "name": "Arco largo",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow11",
+      "sourceUrl": "https://poe2db.tw/sp/Greatbow"
+    },
+    "Ironwood_Shortbow": {
+      "name": "Arco de palofierro",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Endgame",
+      "sourceUrl": "https://poe2db.tw/sp/Ironwood_Shortbow"
+    },
+    "Militant_Bow": {
+      "name": "Arco militante",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8Cruel",
+      "sourceUrl": "https://poe2db.tw/sp/Militant_Bow"
+    },
+    "Rider_Bow": {
+      "name": "Arco de jinete",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Cruel",
+      "sourceUrl": "https://poe2db.tw/sp/Rider_Bow"
+    },
+    "Snakewood_Shortbow": {
+      "name": "Arco de madera de serpiente",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Cruel",
+      "sourceUrl": "https://poe2db.tw/sp/Snakewood_Shortbow"
     }
   },
   "ru": {
@@ -44216,6 +44504,54 @@
       "lines": ["Перчатки: Позволяет получить свойства Разложения"],
       "sourceUrl": "https://poe2db.tw/ru/Katlas_Gloom",
       "itemKey": "Katlas_Gloom"
+    },
+    "Cavalry_Bow": {
+      "name": "Кавалерийский лук",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Endgame",
+      "sourceUrl": "https://poe2db.tw/ru/Cavalry_Bow"
+    },
+    "Heavy_Bow": {
+      "name": "Тяжёлый лук",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow13",
+      "sourceUrl": "https://poe2db.tw/ru/Heavy_Bow"
+    },
+    "Double_Limb_Bow": {
+      "name": "Лук с двойными плечами",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow12",
+      "sourceUrl": "https://poe2db.tw/ru/Double_Limb_Bow"
+    },
+    "Greatbow": {
+      "name": "Большой лук",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow11",
+      "sourceUrl": "https://poe2db.tw/ru/Greatbow"
+    },
+    "Ironwood_Shortbow": {
+      "name": "Короткий лук из железного дерева",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Endgame",
+      "sourceUrl": "https://poe2db.tw/ru/Ironwood_Shortbow"
+    },
+    "Militant_Bow": {
+      "name": "Лук ревнителя",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8Cruel",
+      "sourceUrl": "https://poe2db.tw/ru/Militant_Bow"
+    },
+    "Rider_Bow": {
+      "name": "Лук наездника",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Cruel",
+      "sourceUrl": "https://poe2db.tw/ru/Rider_Bow"
+    },
+    "Snakewood_Shortbow": {
+      "name": "Короткий лук из змеиного дерева",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Cruel",
+      "sourceUrl": "https://poe2db.tw/ru/Snakewood_Shortbow"
     }
   },
   "th": {
@@ -49831,6 +50167,54 @@
       "lines": ["ถุงมือ: สุ่มม็อด Decay ได้"],
       "sourceUrl": "https://poe2db.tw/th/Katlas_Gloom",
       "itemKey": "Katlas_Gloom"
+    },
+    "Cavalry_Bow": {
+      "name": "Cavalry Bow",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Endgame",
+      "sourceUrl": "https://poe2db.tw/th/Cavalry_Bow"
+    },
+    "Heavy_Bow": {
+      "name": "Heavy Bow",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow13",
+      "sourceUrl": "https://poe2db.tw/th/Heavy_Bow"
+    },
+    "Double_Limb_Bow": {
+      "name": "Double Limb Bow",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow12",
+      "sourceUrl": "https://poe2db.tw/th/Double_Limb_Bow"
+    },
+    "Greatbow": {
+      "name": "Greatbow",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow11",
+      "sourceUrl": "https://poe2db.tw/th/Greatbow"
+    },
+    "Ironwood_Shortbow": {
+      "name": "Ironwood Shortbow",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Endgame",
+      "sourceUrl": "https://poe2db.tw/th/Ironwood_Shortbow"
+    },
+    "Militant_Bow": {
+      "name": "Militant Bow",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8Cruel",
+      "sourceUrl": "https://poe2db.tw/th/Militant_Bow"
+    },
+    "Rider_Bow": {
+      "name": "Rider Bow",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Cruel",
+      "sourceUrl": "https://poe2db.tw/th/Rider_Bow"
+    },
+    "Snakewood_Shortbow": {
+      "name": "Snakewood Shortbow",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Cruel",
+      "sourceUrl": "https://poe2db.tw/th/Snakewood_Shortbow"
     }
   }
 }

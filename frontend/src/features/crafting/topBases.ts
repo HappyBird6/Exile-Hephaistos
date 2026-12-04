@@ -35,7 +35,13 @@ type TopBase = {
 }
 function withLocalizedDisplay(key: TopBaseKey): TopBase {
   const base = data[key]
-  const localized = display[key]
+  const localized = (
+    display as Partial<
+      Record<TopBaseKey, (typeof display)[keyof typeof display]>
+    >
+  )[key]
+  // Newly captured bases already carry all supported locales in the canonical catalog.
+  if (!localized) return base as TopBase
   return {
     ...base,
     requirements: {

@@ -3,6 +3,7 @@ import { BaseImage } from '../base-picker/BaseImage'
 /** Shared card geometry and selection behavior; callers provide their own metadata/actions. */
 export function SessionListCard({
   title,
+  titleContent,
   baseId,
   baseName,
   image,
@@ -14,6 +15,7 @@ export function SessionListCard({
   actions,
 }: {
   title: string
+  titleContent?: ReactNode
   baseId: string
   baseName: string
   image?: string | undefined
@@ -47,7 +49,7 @@ export function SessionListCard({
         >
           <BaseImage baseItemId={baseId} label={baseName} image={image} />
           <span className="wb-session-card__text">
-            <strong>{title}</strong>
+            <strong>{titleContent ?? title}</strong>
             {metadata ?? <small>{baseName}</small>}
           </span>
         </button>

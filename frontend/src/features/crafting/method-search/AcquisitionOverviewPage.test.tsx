@@ -1,9 +1,9 @@
-import { routeKeys } from '../method-search/routeIdentity'
+import { routeKeys } from './routeIdentity'
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
 import { render, screen } from '@testing-library/react'
 import { afterEach, expect, it, vi } from 'vitest'
 import { setLocale } from '../../../shared/i18n/i18n'
-import { saveSupport } from '../method-search/supportStorage'
+import { saveSupport } from './supportStorage'
 import { requestFixture } from '../path-tree/fixtures.test-support'
 import { rulesetHeader } from '../rulesetIdentity'
 import type { Film } from '../workbenchHistory'
@@ -197,8 +197,8 @@ it.each([
       url.replace('/support/overview?', '/?workbench=support&'),
     )
     expect(fetch.mock.calls.map((call) => call[0])).toEqual([
-      '/api/v1/crafting/support/goal-filters/test-routes',
-      '/api/v1/crafting/support/goal-filters/test-routes/grade',
+      '/api/v1/crafting/support/goal-filters/routes',
+      '/api/v1/crafting/support/goal-filters/routes/grade',
     ])
   },
 )

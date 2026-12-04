@@ -126,7 +126,7 @@ export function fixedRouteQuery(
         ? async ({ signal }) => {
             const { item, provenance } = request.start
             const response = await craftingFetch(
-              '/api/v1/crafting/support/goal-filters/test-routes/grade',
+              '/api/v1/crafting/support/goal-filters/routes/grade',
               {
                 method: 'POST',
                 signal,

@@ -562,3 +562,45 @@
   min-width: 0;
   max-width: 100%;
 }
+
+.crafting-rules {
+  width: min(42rem, calc(100vw - 2rem));
+  max-height: calc(100dvh - 2rem);
+  overflow: auto;
+}
+.crafting-rules header,
+.crafting-rules__legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+.crafting-rules section {
+  margin-block: 0.5rem;
+}
+.crafting-rules ul {
+  list-style: none;
+  padding: 0;
+}
+.crafting-rules li button {
+  width: 100%;
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  text-align: start;
+}
+.crafting-rules li img {
+  width: 1.5rem;
+  height: 1.5rem;
+  object-fit: contain;
+}
+.crafting-rules li button span:last-child {
+  margin-inline-start: auto;
+}
+.crafting-rules [data-status='0'] {
+  color: #7ad795;
+}
+.crafting-rules [data-status='1'] {
+  color: #ff9393;
+}

@@ -321,7 +321,7 @@ class AcquisitionQualityIntegrationTest {
     var codec = new GameIdCodec(mappings);
     var response =
         mvc.perform(
-                post(ROOT + "/test-routes" + suffix)
+                post(ROOT + "/routes" + suffix)
                     .header(RulesetBoundary.HEADER, RulesetBoundary.identity())
                     .header(GameIdMappings.HEADER, mappings.identity())
                     .header(GameIdTransport.BODY_HEADER, "compact")

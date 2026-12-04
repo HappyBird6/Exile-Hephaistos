@@ -527,6 +527,14 @@
     "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre1": "alloys-008",
     "Metadata/Items/Belts/FourBelt1": "alloys-010",
     "Metadata/Items/Armours/Helmets/FourHelmetStr1": "alloys-002",
-    "Metadata/Items/Rings/FourRing1": "alloys-006"
+    "Metadata/Items/Rings/FourRing1": "alloys-006",
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Endgame": "alloys-005",
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow13": "alloys-005",
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow12": "alloys-005",
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow11": "alloys-005",
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Endgame": "alloys-005",
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8Cruel": "alloys-005",
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Cruel": "alloys-005",
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Cruel": "alloys-005"
   }
 }

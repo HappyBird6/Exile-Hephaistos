@@ -45,6 +45,7 @@ public final class RecipeBranchExamples {
       boolean consumedDesecratedSlot,
       @JsonInclude(JsonInclude.Include.NON_DEFAULT) boolean blocked,
       @JsonInclude(JsonInclude.Include.NON_DEFAULT) boolean exaltRecovery,
+      @JsonInclude(JsonInclude.Include.NON_DEFAULT) boolean goalMatched,
       @JsonInclude(JsonInclude.Include.NON_NULL) Double outcomeProbability,
       @JsonInclude(JsonInclude.Include.NON_EMPTY) List<Continuation> continuations) {
     Outcome remap(java.util.function.IntUnaryOperator indices) {
@@ -59,6 +60,7 @@ public final class RecipeBranchExamples {
           consumedDesecratedSlot,
           blocked,
           exaltRecovery,
+          goalMatched,
           outcomeProbability,
           mapped);
     }
@@ -68,8 +70,29 @@ public final class RecipeBranchExamples {
         List<Integer> acquired,
         List<Integer> lost,
         boolean consumed,
+        boolean blocked,
+        boolean exaltRecovery,
+        Double outcomeProbability,
+        List<Continuation> continuations) {
+      this(
+          stateIndex,
+          acquired,
+          lost,
+          consumed,
+          blocked,
+          exaltRecovery,
+          false,
+          outcomeProbability,
+          continuations);
+    }
+
+    public Outcome(
+        int stateIndex,
+        List<Integer> acquired,
+        List<Integer> lost,
+        boolean consumed,
         boolean blocked) {
-      this(stateIndex, acquired, lost, consumed, blocked, false, null, List.of());
+      this(stateIndex, acquired, lost, consumed, blocked, false, false, null, List.of());
     }
   }
 
@@ -100,6 +123,7 @@ public final class RecipeBranchExamples {
       boolean consumed,
       boolean removedTemporaryQualityCap,
       boolean blocked,
+      boolean goalMatched,
       ItemState exaltState,
       Map<RevealCondition, Integer> remainingRevealConditions) {}
 
@@ -185,8 +209,8 @@ public final class RecipeBranchExamples {
             && original.get(route.stateIndices().get(j)).desecrated().size()
                 <= before.desecrated().size()) continue;
         var input = new Input(route.cardIndex(), previous, step.action(), step.omens());
-        boolean draw =
-            request != null && !step.acquired().isEmpty() && step.action().endsWith("EXALTED");
+        boolean exalt = request != null && step.action().endsWith("EXALTED");
+        boolean draw = exalt && !step.acquired().isEmpty();
         Object history = draw ? ordinaryPrefix(route, j, start, original) : null;
         if (draw && history == null) history = new Visit(i, j);
         if (!seen.add(new RecoveryInput(input, draw ? step.acquired() : List.of(), history)))
@@ -282,6 +306,7 @@ public final class RecipeBranchExamples {
                   hiddenLoss != RecipeMoves.HiddenSlotLoss.NONE,
                   removedCap,
                   blocked,
+                  exalt && !acquired.isEmpty() && request.matches().test(after),
                   draw ? after : null,
                   remainingRevealConditions(after)),
               after);
@@ -304,6 +329,7 @@ public final class RecipeBranchExamples {
                   event.consumed(),
                   event.blocked(),
                   recovery,
+                  event.goalMatched(),
                   recovery ? RecipeRoutePlanner.decimal(weights.get(item)) : null,
                   List.of()));
         }
@@ -586,9 +612,11 @@ public final class RecipeBranchExamples {
                   event.consumedDesecratedSlot(),
                   false,
                   true,
+                  event.goalMatched(),
                   event.outcomeProbability(),
                   List.copyOf(options)));
-        else if (!event.exaltRecovery() || unverified.add(event.acquired())) outcomes.add(event);
+        else if (!event.exaltRecovery() || event.goalMatched() || unverified.add(event.acquired()))
+          outcomes.add(event);
       }
       completedPoints.add(new Point(point.routeIndex(), point.stepIndex(), List.copyOf(outcomes)));
     }
@@ -613,7 +641,7 @@ public final class RecipeBranchExamples {
       var otherMisses = new ArrayList<Outcome>();
       var fallbacks = new ArrayList<Outcome>();
       for (var outcome : outcomes) {
-        if (!outcome.exaltRecovery()) fallbacks.add(outcome);
+        if (!outcome.exaltRecovery() || outcome.goalMatched()) fallbacks.add(outcome);
         else if (seen.add(outcome.acquired())) {
           Candidate.forOutcome(outcome).forEach(representatives::add);
           fallbacks.add(outcome);

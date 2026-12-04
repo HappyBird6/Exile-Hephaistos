@@ -6,6 +6,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { gameName, getLocale, useI18n } from '../../../shared/i18n/i18n'
 import { manualRevealDefinitions, materialNames } from '../catalogData'
 import type { Initial } from '../craftingApi'
+import { CoinAmount } from '../currency-prices/CurrencyPrices'
 import { useCurrencyMarket } from '../currency-prices/context'
 import { supportProbabilityText } from '../supportProbability'
 import {
@@ -61,7 +62,6 @@ import {
   fixedRouteQuery,
   fixedSteps,
   gradeActions,
-  gradeSearch,
   hasGradeOverride,
   readRouteGrades,
   routeGrades,
@@ -119,6 +119,7 @@ function stepLabel(step: AcquisitionStep) {
 
 export function AcquisitionRouteResults({
   request,
+  active = true,
   definitions,
   baseName,
   onRulesChanged,
@@ -163,6 +164,7 @@ export function AcquisitionRouteResults({
           <p role="status">{branchMessages[locale].examplesOmitted}</p>
         )}
       <RouteList
+        active={active}
         onRulesChanged={onRulesChanged}
         keys={keys}
         key={request.clientRequestId}
@@ -199,7 +201,6 @@ function writeSelection(
   requestId: string,
   keys: string[],
   index: number | null,
-  grades?: number[],
 ) {
   if (
     location.pathname !== '/' ||
@@ -216,13 +217,12 @@ function writeSelection(
     url.searchParams.set('route', String(index))
     url.searchParams.set('routeKey', keys[index]!)
   }
-  const encoded = index === null ? undefined : gradeSearch(grades)
-  if (encoded) url.searchParams.set('grades', encoded)
-  else url.searchParams.delete('grades')
+  url.searchParams.delete('grades')
   if (url.href !== location.href) history.replaceState(history.state, '', url)
 }
 
 function RouteList({
+  active,
   onRulesChanged,
   keys,
   result,
@@ -231,6 +231,7 @@ function RouteList({
   baseName,
 }: {
   onRulesChanged?: (() => void) | undefined
+  active?: boolean
   keys: string[]
   result: AcquisitionResult
   definitions: Initial['modifiers']
@@ -293,19 +294,8 @@ function RouteList({
     return preferred === null ? 'automatic' : 'selected'
   })
   const needsSelection = linkMode === 'missing'
-  const [choices, setChoices] = useState<Record<number, number[]>>(() => {
-    const params = new URLSearchParams(location.search)
-    if (
-      params.get('request') !== request.clientRequestId ||
-      preferred === null ||
-      params.get('routeKey') !== keys[preferred]
-    )
-      return {}
-    const grades = readRouteGrades(location.search, result.routes[preferred])
-    return grades && hasGradeOverride(result.routes[preferred], grades)
-      ? { [preferred]: grades }
-      : {}
-  })
+  const [choices, setChoices] = useState<Record<number, number[]>>({})
+  if (!active && Object.keys(choices).length) setChoices({})
   const [position, setPosition] = useState<{
     route: number
     step: number
@@ -318,8 +308,6 @@ function RouteList({
         false),
   )
   const [allowFracture, setAllowFracture] = useState(true)
-  const [priceCap, setPriceCap] = useState(Infinity)
-  const [minimum, setMinimum] = useState<number | null>(null)
   const [openingRoute, setOpeningRoute] = useState(preferred)
   const changedIndices = Object.keys(choices).map(Number)
   const replays = useQueries({
@@ -334,9 +322,6 @@ function RouteList({
     () => result.routes.map((route) => acquisitionRouteCost(route, market)),
     [result.routes, market],
   )
-  const editedStrategies = new Set(
-    changedIndices.map((index) => strategies.get(index)?.key),
-  )
   const fractureCopy = fractureMessages[locale]
   const groupKeys = useMemo(
     () => acquisitionGroupKeys(result, request.start.item, definitions),
@@ -344,49 +329,77 @@ function RouteList({
   )
   const chance = (route: AcquisitionRoute) =>
     supportProbabilityText(route, locale)
+  const rate = market?.exaltedPerDivine
+  const belowOne = {
+    en: 'Less than 1%',
+    ko: '1% 미만',
+    'zh-CN': '低于 1%',
+    'zh-TW': '低於 1%',
+    ja: '1% 未満',
+    es: 'Menos del 1%',
+    ru: 'Менее 1%',
+    th: 'ต่ำกว่า 1%',
+  }
+  function titleChance(route: AcquisitionRoute) {
+    const upper = route.probabilityBounds?.upper ?? route.probability
+    return upper !== null && upper < 0.01 ? belowOne[locale] : chance(route)
+  }
+  function displayCost(cost: (typeof baseCosts)[number], title: boolean) {
+    if (cost.retryMaterials?.length) return priceMessages[locale].unknownUses
+    if ((cost.incomplete && !cost.exalted) || (title && !rate)) return '—'
+    const divine = !!rate && (title || cost.exalted >= rate)
+    return (
+      <CoinAmount
+        kind={divine ? 'Divine_Orb' : 'Exalted_Orb'}
+        value={divine ? cost.exalted / rate : cost.exalted}
+        digits={divine ? 2 : 0}
+        prefix={cost.incomplete ? '≥ ' : ''}
+      />
+    )
+  }
   function routeSummary(
     route: AcquisitionRoute,
     cost: (typeof baseCosts)[number],
   ) {
-    const value = planTitle(cost, locale, chance(route))
-    return route.steps.some((s) => s.action === 'FRACTURING')
-      ? value + ' · ' + copy.fracture
-      : value
+    const costView = displayCost(cost, true)
+    const suffix =
+      ' · ' +
+      titleChance(route) +
+      (route.steps.some((s) => s.action === 'FRACTURING')
+        ? ' · ' + copy.fracture
+        : '')
+    const accessibleCost =
+      typeof costView === 'string'
+        ? costView
+        : (cost.incomplete ? '≥ ' : '') +
+          (cost.exalted / rate!).toLocaleString(locale, {
+            minimumFractionDigits: 2,
+            maximumFractionDigits: 2,
+          }) +
+          ' ' +
+          gameName('Divine_Orb', 'Divine Orb', locale)
+    return {
+      content: (
+        <>
+          {costView}
+          {suffix}
+        </>
+      ),
+      label: accessibleCost + suffix,
+    }
   }
   const rows = result.routes.map((route, index) => {
-    const entry = updated.get(index)
-    const active = entry ? entry.data?.routes[0] : route
-    const originalStrategy = strategies.get(index)
-    const strategy =
-      originalStrategy && !editedStrategies.has(originalStrategy.key)
-        ? originalStrategy
-        : undefined
-    const branchCost =
-      entry && active ? acquisitionRouteCost(active, market) : baseCosts[index]!
-    const cost = branchCost
-    const probability = active
-    const lower =
-      probability?.probability ?? probability?.probabilityBounds?.lower ?? 0
-    const price = active && !cost.incomplete ? cost.exalted : undefined
-    let summary = messages.unknown
-    if (active) {
-      summary = routeSummary(active, cost)
-    } else if (entry?.isPending) summary = messages.calculating
-    else if (entry?.isError) summary = messages.error
-    else if (entry?.data && coverageComplete(entry.data)) summary = copy.empty
+    const strategy = strategies.get(index)
     return {
       index,
       route,
-      active,
-      summary,
+      summary: routeSummary(route, baseCosts[index]!),
       strategy,
-      branchCost,
       group:
         strategy?.key ??
-        (entry || route.fractureStrategy ? index : (groupKeys[index] ?? index)),
-      lower,
-      price,
-      lucky: active?.lucky ?? route.lucky ?? false,
+        (route.fractureStrategy ? index : (groupKeys[index] ?? index)),
+      lower: route.probability ?? route.probabilityBounds?.lower ?? 0,
+      lucky: route.lucky ?? false,
     }
   })
   const eligible = rows.filter(
@@ -396,13 +409,8 @@ function RouteList({
         !row.route.steps.some((s) => s.action === 'FRACTURING')),
   )
 
-  const priced = eligible.filter(
-    (row) =>
-      !Number.isFinite(priceCap) ||
-      (row.price !== undefined && row.price <= priceCap),
-  )
   const groups = new Map<string | number, typeof rows>()
-  for (const row of priced) {
+  for (const row of eligible) {
     const group = groups.get(row.group)
     if (group) group.push(row)
     else groups.set(row.group, [row])
@@ -415,94 +423,34 @@ function RouteList({
   const cutoff = bestChance(rankedGroups[9] ?? [])
   // Returning from an overview should reopen the route the user explicitly chose.
   const opening = eligible.find((row) => row.index === openingRoute)
-  const lower = minimum ?? Math.min(cutoff, opening?.lower ?? cutoff)
+  const lower = Math.min(cutoff, opening?.lower ?? cutoff)
   const visibleGroups = rankedGroups
-    .map((group) =>
-      group.filter((row) => {
-        if (row.lower >= lower) return true
-        // Keep the grade selector available while retrying a previously visible method.
-        return (
-          !row.active &&
-          row.index === preferred &&
-          updated.has(preferred) &&
-          (row.route.probability ?? row.route.probabilityBounds?.lower ?? 0) >=
-            lower
-        )
-      }),
-    )
+    .map((group) => group.filter((row) => row.lower >= lower))
     .filter((group) => group.length > 0)
-  // Sub-sessions replay the original grades, so apply the filters to their original record.
-  const eligibleOriginals = useMemo(() => {
-    const matching = new Set<number>()
-    const priced = new Set<number>()
-    result.routes.forEach((route, index) => {
-      const chance = route.probability ?? route.probabilityBounds?.lower ?? 0
-      if (
-        chance < lower ||
-        (!showLucky && route.lucky) ||
-        (!allowFracture &&
-          route.steps.some((step) => step.action === 'FRACTURING'))
-      )
-        return
-      matching.add(index)
-      const cost = baseCosts[index]!
-      if (
-        !Number.isFinite(priceCap) ||
-        (!cost.incomplete && cost.exalted <= priceCap)
-      )
-        priced.add(index)
-    })
-    return { matching, priced }
-  }, [result.routes, baseCosts, lower, showLucky, allowFracture, priceCap])
+  const eligibleOriginals = new Set(
+    visibleGroups.flat().map((row) => row.index),
+  )
   const branchIndex = useMemo(
     () => routeBranches(result, request),
     [result, request],
   )
-  const childrenOf = useMemo(
-    () => (route: number, from: number) =>
-      branchIndex(
-        route,
-        from,
-        eligibleOriginals.priced,
-        eligibleOriginals.matching,
-      )
-        .map((group) => ({
-          ...group,
-          branches: group.branches.filter((branch) => {
-            if (!branch.continuation) return true
-            if (!showLucky && branch.continuation.route.lucky) return false
-            if (!Number.isFinite(priceCap)) return true
-            const cost = acquisitionRouteCost(
-              branchExampleRoute(result, branch),
-              market,
-            )
-            return !cost.incomplete && cost.exalted <= priceCap
-          }),
-        }))
-        .filter((group) => group.branches.length),
-    [branchIndex, eligibleOriginals, result, market, priceCap, showLucky],
-  )
+  const childrenOf = (route: number, from: number) =>
+    branchIndex(route, from, eligibleOriginals, eligibleOriginals)
+      .map((group) => ({
+        ...group,
+        branches: group.branches.filter(
+          (branch) =>
+            (showLucky ||
+              (!branch.event.lucky && !branch.continuation?.route.lucky)) &&
+            (allowFracture ||
+              !branch.continuation?.route.steps.some(
+                (step) => step.action === 'FRACTURING',
+              )),
+        ),
+      }))
+      .filter((group) => group.branches.length)
   const visible = visibleGroups.flat()
-  const allowed = new Set(visible.map((row) => row.index))
-  useEffect(() => {
-    console.info('[API] 제작 경로 화면 필터', {
-      request: request.clientRequestId,
-      received: rows.length,
-      afterLuckyFilter: eligible.length,
-      visible: visible.length,
-      showLucky,
-      minimumProbability: lower,
-      maximumCost: priceCap,
-    })
-  }, [
-    request.clientRequestId,
-    rows.length,
-    eligible.length,
-    visible.length,
-    showLucky,
-    lower,
-    priceCap,
-  ])
+  const allowed = eligibleOriginals
   const mainSelection =
     visible.find((row) => row.index === preferred)?.index ??
     (preferred !== null
@@ -511,11 +459,7 @@ function RouteList({
     visible[0]?.index ??
     -1
   let branch: SessionBranch | null = null
-  if (
-    branchSelection &&
-    branchSelection.root === mainSelection &&
-    !updated.has(mainSelection)
-  ) {
+  if (branchSelection && branchSelection.root === mainSelection) {
     let parent = mainSelection
     let from = 0
     for (const child of [
@@ -542,71 +486,42 @@ function RouteList({
     setPosition(null)
   }
   const selection = branch?.route ?? mainSelection
+  if (changedIndices.some((index) => index !== selection)) setChoices({})
   const linkedIndex = branch?.terminal ? mainSelection : selection
-  const linkedGrades = branch ? undefined : choices[selection]
   useEffect(() => {
-    if (linkMode !== 'selected') return
+    if (linkMode !== 'selected' || !active) return
     writeSelection(
       request.clientRequestId,
       keys,
       linkedIndex >= 0 ? linkedIndex : null,
-      linkedGrades,
     )
-  }, [linkMode, request.clientRequestId, keys, linkedIndex, linkedGrades])
+  }, [active, linkMode, request.clientRequestId, keys, linkedIndex])
   const cursor = position?.route === selection ? position.step : null
   function setCursor(step: number | null) {
     setPosition(step === null ? null : { route: selection, step })
   }
-  const [rulesOpen, setRulesOpen] = useState(false)
-  const notice = (
-    <>
-      {!coverageComplete(result) && (
-        <span role="status">{messages.partial}</span>
-      )}
-      <div
-        className="route-rules"
-        onPointerEnter={() => setRulesOpen(true)}
-        onPointerLeave={() => setRulesOpen(false)}
-        onBlur={() => setRulesOpen(false)}
-        onKeyDown={(e) => {
-          if (e.key === 'Escape') setRulesOpen(false)
-        }}
-      >
-        <button
-          type="button"
-          aria-expanded={rulesOpen}
-          onFocus={() => setRulesOpen(true)}
-          onClick={() => setRulesOpen(true)}
-        >
-          {copy.rules}
-        </button>
-        <ol hidden={!rulesOpen}>
-          <li>{priceMessages[locale].assumedReveal}</li>
-          <li>{copy.ordinaryWeightRule}</li>
-          <li>{copy.repeatRule}</li>
-          <li>{copy.fractureRule}</li>
-        </ol>
-      </div>
-    </>
+  const notice = !coverageComplete(result) && (
+    <span role="status">{messages.partial}</span>
   )
   const filters = (
     <AcquisitionRouteFilters
-      lower={lower}
-      cap={priceCap}
       lucky={showLucky}
       fracture={allowFracture}
       setFracture={setAllowFracture}
-      setLower={setMinimum}
-      setCap={setPriceCap}
       setLucky={(checked) => {
         setShowLucky(checked)
         if (!checked && opening?.lucky) setOpeningRoute(null)
-        if (!checked && preferred !== null && rows[preferred]?.lucky)
+        if (!checked && preferred !== null && rows[preferred]?.lucky) {
+          setChoices({})
+          setBranchSelection(null)
+          setLinkMode('selected')
+          setPosition(null)
           setSelection(null)
+        }
       }}
     />
   )
-  const replay = branch ? undefined : updated.get(selection)
+  const replay = branch?.terminal ? undefined : updated.get(selection)
   const base = result.routes[selection]
   const replayData = replay?.data
   const changed = !!replay
@@ -637,8 +552,7 @@ function RouteList({
         {coverageComplete(result) ? copy.empty : messages.unknown}
       </p>
     )
-  const card = result.cards[base.cardIndex]!
-  const grades = (!branch && choices[selection]) || routeGrades(base)
+  const grades = choices[selection] ?? routeGrades(base)
   const steps = selected?.steps ?? fixedSteps(base, grades)
   const pendingSteps: NotationStep[] = film
     ? []
@@ -663,35 +577,6 @@ function RouteList({
       }))
   const optionText = (option: RouteOption) =>
     acquisitionTierText(option.modifierIds, definitions, locale, option)
-  const goalLabel = (number: number) => {
-    const option = card.options.find((target) => target.number === number)
-    return option ? optionText(option) : String(number)
-  }
-  const frameIndex = cursor ?? steps.length
-  const selectedState = film?.frames[frameIndex]?.state
-  const acquiredLabels = (selected?.steps[frameIndex - 1]?.acquired ?? []).map(
-    (number) => {
-      const option = card.options.find((target) => target.number === number)
-      const mod = selectedState?.explicits.find((instance) =>
-        option?.modifierIds.includes(instance.modifierId),
-      )
-      const definition = mod && definitions[mod.modifierId]
-      return selectedState && mod && definition
-        ? localizedModifierText(
-            definition,
-            displayedModifierValues(
-              selectedState,
-              definition,
-              mod,
-              'explicits',
-            ),
-            locale,
-          )
-        : option
-          ? optionText(option)
-          : String(number)
-    },
-  )
   const title = (route: AcquisitionRoute) => {
     const options = result.cards[route.cardIndex]?.options ?? []
     const labels = route.order.map((number) => {
@@ -709,7 +594,8 @@ function RouteList({
       original ? undefined : choices[index],
       keys[index],
     )
-  function select(index: number) {
+  function select(index: number | null) {
+    if (branch || selection !== index) setChoices({})
     setBranchSelection(null)
     setLinkMode('selected')
     if (branch || selection !== index) setCursor(null)
@@ -717,17 +603,10 @@ function RouteList({
   }
   function changeGrade(stepIndex: number, grade: number) {
     setLinkMode('selected')
-    setBranchSelection(null)
-    setSelection(selection)
     const next = [...grades]
     next[stepIndex] = grade
     const override = hasGradeOverride(base, next)
-    setChoices((stored) => {
-      const edited = { ...stored }
-      if (override) edited[selection] = next
-      else delete edited[selection]
-      return edited
-    })
+    setChoices(override ? { [selection]: next } : {})
   }
   function openOverview(index: number, original = false) {
     const entry = original ? undefined : updated.get(index)
@@ -741,19 +620,21 @@ function RouteList({
           acquisitionRouteFilm(request, view, entry ? 0 : index, locale, index)
     if (example && uniqueKeys.has(keys[index]!))
       cache.setQueryData(['plan-film', href(index, original)], example)
-    writeSelection(
-      request.clientRequestId,
-      keys,
-      index,
-      original ? undefined : choices[index],
-    )
+    writeSelection(request.clientRequestId, keys, index)
     if (!original) select(index)
+    setChoices({})
   }
   const selectedRow = rows[selection]!
-  const { strategy } = selectedRow
-  const summary = branch
-    ? routeSummary(base, baseCosts[selection]!)
-    : selectedRow.summary
+  const strategy = changed ? undefined : selectedRow.strategy
+  const summary = selected
+    ? routeSummary(selected, acquisitionRouteCost(selected, market)).content
+    : replay?.isPending
+      ? messages.calculating
+      : replay?.isError
+        ? messages.error
+        : replay?.data && coverageComplete(replay.data)
+          ? copy.empty
+          : messages.unknown
   const meta = selected?.fractureStrategy
   const fractureIndex =
     selected?.steps.findIndex((step) => step.action === 'FRACTURING') ?? -1
@@ -876,7 +757,7 @@ function RouteList({
       labels.push(branchMessages[locale].removedQualityCap)
     if (event.lost.length)
       labels.push(changes.removed + ' ' + event.lost.map(name).join(', '))
-    if (event.acquired.length && b.exaltRecovery) {
+    if (event.acquired.length && (b.exaltRecovery || event.lucky)) {
       for (const n of event.acquired) {
         const target = targets.find((option) => option.number === n)
         const mod = state?.explicits.find((m) =>
@@ -932,6 +813,7 @@ function RouteList({
     ancestors: SessionBranch[],
   ) {
     setLinkMode('selected')
+    setChoices({})
     setSelection(root)
     setBranchSelection({ root, branch: b, ancestors })
     setPosition({ route: b.route, step: b.step })
@@ -943,6 +825,7 @@ function RouteList({
   const rolledModifier = branch && exampleExaltModifier(branch)
   const branchBlocked =
     branch &&
+    !branch.goalMatched &&
     (branch.blocked ||
       (!branch.event.action.endsWith('EXALTED') && coverageComplete(result)))
   const terminalFilm = branch?.terminal
@@ -1022,7 +905,8 @@ function RouteList({
                   resources={historyResources}
                   showOverview={false}
                   terminalLabel={
-                    branch.continuation ? undefined : branchBlocked ? (
+                    branch.continuation ||
+                    branch.goalMatched ? undefined : branchBlocked ? (
                       <span
                         className="route-failure"
                         role="img"
@@ -1136,6 +1020,18 @@ function RouteList({
                   )
                 }
                 {...(!film ? { item: status, pendingSteps } : {})}
+                itemFooter={
+                  selected && (
+                    <>
+                      <p>
+                        {copy.chance} · {chance(selected)}
+                      </p>
+                      {film?.projectedRouteChance?.assumesEligibleReveal && (
+                        <p>{priceMessages[locale].assumedReveal}</p>
+                      )}
+                    </>
+                  )
+                }
                 stepControls={(frameIndex) => {
                   const action = steps[frameIndex - 1]!.action
                   const available = gradeActions(base.steps[frameIndex - 1]!)
@@ -1152,97 +1048,37 @@ function RouteList({
                 }}
                 resources={historyResources}
                 showOverview={uniqueKeys.has(keys[selection]!)}
-                overviewHref={href(selection, !!branch)}
+                overviewHref={href(selection)}
                 itemClassName="wb-history-preview__item"
               />
-              {acquiredLabels.length > 0 && (
-                <p>
-                  {changes.added} {acquiredLabels.join(' · ')}
-                </p>
-              )}
-              {selected && !film?.projectedRouteChance && (
-                <p>
-                  {copy.chance} · {chance(selected)}
-                </p>
-              )}
-              {card.options.length + steps.length > 0 && (
-                <details>
-                  <summary>{copy.order}</summary>
-                  <div role="region" aria-label={copy.order}>
-                    {steps.length > 0 && (
-                      <ol>
-                        {steps.map((step, index) => (
-                          <li key={index}>
-                            <strong>{stepLabel(step)}</strong>
-                            {'consumedDesecratedSlot' in step &&
-                              step.consumedDesecratedSlot && (
-                                <>
-                                  {' '}
-                                  · {changes.removed}{' '}
-                                  {abyssWorkbenchMessages[locale].hidden}
-                                </>
-                              )}
-                            {step.lost.length > 0 && (
-                              <>
-                                {' '}
-                                · {changes.removed}{' '}
-                                {step.lost.map(goalLabel).join(', ')}
-                              </>
-                            )}
-                            {step.acquired.length > 0 && (
-                              <>
-                                {' '}
-                                · {changes.added}{' '}
-                                {step.acquired.map(goalLabel).join(', ')}
-                              </>
-                            )}
-                          </li>
-                        ))}
-                      </ol>
-                    )}
-                  </div>
-                </details>
-              )}
               {selected && (
                 <>
-                  <h4>{copy.chance}</h4>
-                  <ol>
-                    {selected.steps.map((step, i) => {
-                      const previous =
-                        i === 0
-                          ? 1
-                          : selected.steps[i - 1]?.reachChance?.probability
+                  {(() => {
+                    const rows = selected.steps.flatMap((step, i) => {
                       const reached = step.reachChance
-                      return (
-                        <li key={i}>
-                          {previous != null
-                            ? supportProbabilityText(
-                                { probability: previous },
-                                locale,
-                              )
-                            : '—'}{' '}
+                      if (step.chance?.probability === 1) return []
+                      return [
+                        <li key={i} value={i + 1}>
                           ×{' '}
-                          {previous != null &&
-                          previous > 0 &&
-                          reached?.probability != null
-                            ? supportProbabilityText(
-                                {
-                                  probability: Math.min(
-                                    1,
-                                    reached.probability / previous,
-                                  ),
-                                },
-                                locale,
-                              )
-                            : '—'}{' '}
-                          ={' '}
+                          {step.chance
+                            ? supportProbabilityText(step.chance, locale)
+                            : '—'}
+                          {' = '}
                           {reached
                             ? supportProbabilityText(reached, locale)
                             : '—'}
-                        </li>
+                        </li>,
+                      ]
+                    })
+                    return (
+                      rows.length > 0 && (
+                        <>
+                          <h4>{copy.chance}</h4>
+                          <ol>{rows}</ol>
+                        </>
                       )
-                    })}
-                  </ol>
+                    )
+                  })()}
                   <h4>{copy.costs}</h4>
                   <ol>
                     {selected.steps.map((step, i) => {
@@ -1250,13 +1086,7 @@ function RouteList({
                         { ...selected, steps: [step] },
                         market,
                       )
-                      return (
-                        <li key={i}>
-                          {amount.incomplete
-                            ? '—'
-                            : amount.exalted.toLocaleString(locale) + ' ex'}
-                        </li>
-                      )
+                      return <li key={i}>{displayCost(amount, false)}</li>
                     })}
                   </ol>
                 </>
@@ -1266,7 +1096,7 @@ function RouteList({
         }
       >
         {visibleGroups.map((group, rank) => {
-          const { index, route, active, summary, strategy } =
+          const { index, route, summary, strategy } =
             group.find((row) => row.index === mainSelection) ?? group[0]!
           const options = [
             title(route),
@@ -1281,16 +1111,17 @@ function RouteList({
             <div role="listitem" key={group[0]!.index}>
               <SessionBranches
                 route={index}
-                childrenOf={updated.has(index) ? () => [] : childrenOf}
+                childrenOf={childrenOf}
                 renderCard={(toggle) => (
                   <SessionListCard
-                    title={summary}
+                    title={summary.label}
+                    titleContent={summary.content}
                     baseId={request.start.item.baseItemId}
                     baseName={baseName}
                     selected={
                       !needsSelection && !branch && index === mainSelection
                     }
-                    selectLabel={`${rank + 1}. ${options} · ${summary}`}
+                    selectLabel={`${rank + 1}. ${options} · ${summary.label}`}
                     metadata={
                       <small>
                         {baseName} · {options}
@@ -1306,10 +1137,10 @@ function RouteList({
                     actions={
                       <>
                         {toggle}
-                        {active && uniqueKeys.has(keys[index]!) && (
+                        {uniqueKeys.has(keys[index]!) && (
                           <SessionPlanOverviewLink
-                            href={href(index)}
-                            onClick={() => openOverview(index)}
+                            href={href(index, true)}
+                            onClick={() => openOverview(index, true)}
                           />
                         )}
                         {!strategy && group.length > 1 && (
@@ -1331,13 +1162,9 @@ function RouteList({
                     : exampleExaltModifier(b)
                   return (
                     <SessionListCard
-                      title={
-                        b.terminal
-                          ? label
-                          : routeSummary(
-                              result.routes[b.route]!,
-                              baseCosts[b.route]!,
-                            )
+                      title={b.terminal ? label : rows[b.route]!.summary.label}
+                      titleContent={
+                        b.terminal ? label : rows[b.route]!.summary.content
                       }
                       baseId={request.start.item.baseItemId}
                       baseName={baseName}

@@ -25,7 +25,7 @@ async function show(fromTestTab = false, goalKey = 'support-test-flat-goal') {
     vi.fn(async (url: RequestInfo | URL, init?: RequestInit) => {
       if (String(url).endsWith('/workbench/registry'))
         return jsonResponse({ workbenchBases: { solar: {} }, entries: [] })
-      if (String(url).endsWith('/goal-filters/test-routes'))
+      if (String(url).endsWith('/goal-filters/routes'))
         return jsonResponse({
           cards: [],
           routes: [],
@@ -131,9 +131,7 @@ it('redirects the former test URL to Craft Support and submits its selected base
   ).toBeVisible()
   const [, init] = vi
     .mocked(fetch)
-    .mock.calls.find(([url]) =>
-      String(url).endsWith('/goal-filters/test-routes'),
-    )!
+    .mock.calls.find(([url]) => String(url).endsWith('/goal-filters/routes'))!
   expect(init?.method).toBe('POST')
   const sent = JSON.parse(String(init?.body))
   expect(sent.item).toMatchObject({ baseItemId: 'solar', rarity: 'RARE' })

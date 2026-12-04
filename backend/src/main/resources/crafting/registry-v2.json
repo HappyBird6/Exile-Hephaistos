@@ -4150,7 +4150,15 @@
         "jade-talisman",
         "aegis-quarterstaff",
         "bolting-quarterstaff",
-        "dreaming-quarterstaff"
+        "dreaming-quarterstaff",
+        "cavalry-bow",
+        "heavy-bow",
+        "double-limb-bow",
+        "greatbow",
+        "ironwood-shortbow",
+        "militant-bow",
+        "rider-bow",
+        "snakewood-shortbow"
       ],
       "name": "Blacksmith's Whetstone"
     },
@@ -8388,6 +8396,151 @@
           "locality": "Local"
         }
       ]
+    },
+    "cavalry-bow": {
+      "ruleVersion": "bow-workbench-perfect-essence-v2",
+      "ledgerVersion": "bow-unverified-numeric-assumptions-v1",
+      "numericModelStatus": "UNVERIFIED",
+      "source": "https://poe2db.tw/us/Cavalry_Bow",
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Endgame",
+      "sourceSha256": "de7115147d2c35a74b79f83a3099c7244dbf53fe4f340452342e507c3cc15032",
+      "implicit": "NONE_IN_REVIEWED_BASE",
+      "requiredCharacterLevel": 72,
+      "requiredDexterity": 149,
+      "weaponProperties": [
+        "Physical Damage: 49-82",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.2"
+      ],
+      "implicitLocalities": [],
+      "augmentSockets": null
+    },
+    "heavy-bow": {
+      "ruleVersion": "bow-workbench-perfect-essence-v2",
+      "ledgerVersion": "bow-unverified-numeric-assumptions-v1",
+      "numericModelStatus": "UNVERIFIED",
+      "source": "https://poe2db.tw/us/Heavy_Bow",
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow13",
+      "sourceSha256": "56aeb99ca363717d36f1249240e9bad089c4fcbc6fd975ae8535d6b26816981b",
+      "implicit": "NONE_IN_REVIEWED_BASE",
+      "requiredCharacterLevel": 65,
+      "requiredDexterity": 114,
+      "weaponProperties": [
+        "Physical Damage: 45-75",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.2"
+      ],
+      "implicitLocalities": [],
+      "augmentSockets": null
+    },
+    "double-limb-bow": {
+      "ruleVersion": "bow-workbench-perfect-essence-v2",
+      "ledgerVersion": "bow-unverified-numeric-assumptions-v1",
+      "numericModelStatus": "UNVERIFIED",
+      "source": "https://poe2db.tw/us/Double_Limb_Bow",
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow12",
+      "sourceSha256": "6d6760761f7d97527422b2224f0a7ab4ae9157d612dc6581b1408a00f316a157",
+      "implicit": "NONE_IN_REVIEWED_BASE",
+      "requiredCharacterLevel": 56,
+      "requiredDexterity": 99,
+      "weaponProperties": [
+        "Physical Damage: 42-63",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.2"
+      ],
+      "implicitLocalities": [],
+      "augmentSockets": null
+    },
+    "greatbow": {
+      "ruleVersion": "bow-workbench-perfect-essence-v2",
+      "ledgerVersion": "bow-unverified-numeric-assumptions-v1",
+      "numericModelStatus": "UNVERIFIED",
+      "source": "https://poe2db.tw/us/Greatbow",
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow11",
+      "sourceSha256": "fdfdd0460d761ab06b3434da59c75504300175a0080888af939b7cd479a9b809",
+      "implicit": "NONE_IN_REVIEWED_BASE",
+      "requiredCharacterLevel": 52,
+      "requiredDexterity": 92,
+      "weaponProperties": [
+        "Physical Damage: 40-82",
+        "Critical Hit Chance: 6.5%",
+        "Attacks per Second: 1.15"
+      ],
+      "implicitLocalities": [],
+      "augmentSockets": null,
+      "requiredStrength": 92
+    },
+    "ironwood-shortbow": {
+      "ruleVersion": "bow-workbench-perfect-essence-v2",
+      "ledgerVersion": "bow-unverified-numeric-assumptions-v1",
+      "numericModelStatus": "UNVERIFIED",
+      "source": "https://poe2db.tw/us/Ironwood_Shortbow",
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Endgame",
+      "sourceSha256": "83067b5445c42e428cebbbc26c4f7d64b95cac0e2c81a44ee880beacb745b820",
+      "implicit": "NONE_IN_REVIEWED_BASE",
+      "requiredCharacterLevel": 67,
+      "requiredDexterity": 134,
+      "weaponProperties": [
+        "Physical Damage: 41-76",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.25"
+      ],
+      "implicitLocalities": [],
+      "augmentSockets": null
+    },
+    "militant-bow": {
+      "ruleVersion": "bow-workbench-perfect-essence-v2",
+      "ledgerVersion": "bow-unverified-numeric-assumptions-v1",
+      "numericModelStatus": "UNVERIFIED",
+      "source": "https://poe2db.tw/us/Militant_Bow",
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8Cruel",
+      "sourceSha256": "a788cdf0a48b5e86b525f04e207d48b6ff8f6386b0d9d47fa289b6126bdea969",
+      "implicit": "NONE_IN_REVIEWED_BASE",
+      "requiredCharacterLevel": 62,
+      "requiredDexterity": 109,
+      "weaponProperties": [
+        "Physical Damage: 46-69",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.2"
+      ],
+      "implicitLocalities": [],
+      "augmentSockets": null
+    },
+    "rider-bow": {
+      "ruleVersion": "bow-workbench-perfect-essence-v2",
+      "ledgerVersion": "bow-unverified-numeric-assumptions-v1",
+      "numericModelStatus": "UNVERIFIED",
+      "source": "https://poe2db.tw/us/Rider_Bow",
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Cruel",
+      "sourceSha256": "8ce48a41c92264bd09e9263739951d930202bc3b3229dbb3e5873ffd2f84452d",
+      "implicit": "NONE_IN_REVIEWED_BASE",
+      "requiredCharacterLevel": 51,
+      "requiredDexterity": 91,
+      "weaponProperties": [
+        "Physical Damage: 36-61",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.2"
+      ],
+      "implicitLocalities": [],
+      "augmentSockets": null
+    },
+    "snakewood-shortbow": {
+      "ruleVersion": "bow-workbench-perfect-essence-v2",
+      "ledgerVersion": "bow-unverified-numeric-assumptions-v1",
+      "numericModelStatus": "UNVERIFIED",
+      "source": "https://poe2db.tw/us/Snakewood_Shortbow",
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Cruel",
+      "sourceSha256": "712a0eca995e6f9f33a35f76d43bf5cbced52ce30cedbdcf5a8dd5866c525ccc",
+      "implicit": "NONE_IN_REVIEWED_BASE",
+      "requiredCharacterLevel": 45,
+      "requiredDexterity": 80,
+      "weaponProperties": [
+        "Physical Damage: 29-54",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.25"
+      ],
+      "implicitLocalities": [],
+      "augmentSockets": null
     }
   },
   "serviceScope": {

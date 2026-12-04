@@ -29,6 +29,18 @@ const addedLocales = ["ru", "th"];
 const baseDisplay = JSON.parse(
   fs.readFileSync("frontend/src/shared/i18n/baseDisplay.json", "utf8"),
 );
+const baseImages = JSON.parse(
+  fs.readFileSync("frontend/src/features/crafting/base-picker/baseImageSources.json", "utf8"),
+);
+function currentBaseEvidence(baseId) {
+  const path = baseImages[baseId]?.source;
+  assert(
+    path?.startsWith("docs/legacy/raw-data/catalog/") &&
+      path.endsWith("/base-source.json"),
+    `Missing localized source capture: ${baseId}`,
+  );
+  return JSON.parse(fs.readFileSync(path, "utf8")).localized;
+}
 const augmentDisplay = JSON.parse(
   fs.readFileSync("frontend/src/shared/i18n/augmentDisplay.json", "utf8"),
 );
@@ -118,8 +130,18 @@ for (const [baseKey, base] of Object.entries(
       `${l}:top-base:${base.id}`,
     );
     if (addedLocales.includes(l)) {
-      const source = addedSources.baseSources[baseKey][l];
-      const display = baseDisplay[baseKey][l];
+      const legacySource = addedSources.baseSources[baseKey]?.[l];
+      const current = legacySource ? null : currentBaseEvidence(base.id)[l];
+      const source = legacySource ?? {
+        baseId: current.fields.Type,
+        requirements: current.requirements,
+      };
+      const display = baseDisplay[baseKey]?.[l] ?? {
+        requirements: base.requirements[l],
+      };
+      if (current)
+        assert.deepEqual(base.sourceProperties[l], current.properties,
+          `${l}:source properties:${base.id}`);
       assert.equal(
         source.baseId,
         base.id,

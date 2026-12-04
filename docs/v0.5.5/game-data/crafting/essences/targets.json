@@ -4611,6 +4611,14 @@
     "Metadata/Items/Rings/FourRing1": "essences-iron-ring",
     "Metadata/Items/Armours/Helmets/FourHelmetStr7Endgame": "essences-imperial",
     "Metadata/Items/Belts/FourBelt1": "essences-belt",
-    "Metadata/Items/Armours/Helmets/FourHelmetStr1": "essences-imperial"
+    "Metadata/Items/Armours/Helmets/FourHelmetStr1": "essences-imperial",
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Endgame": "essences-023",
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow13": "essences-023",
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow12": "essences-023",
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow11": "essences-023",
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Endgame": "essences-023",
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8Cruel": "essences-023",
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Cruel": "essences-023",
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Cruel": "essences-023"
   }
 }

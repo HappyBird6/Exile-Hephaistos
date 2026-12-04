@@ -1792,6 +1792,86 @@
       "id": "b009y",
       "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace8Endgame",
       "retired": false
+    },
+    {
+      "id": "b009z",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow13",
+      "retired": false
+    },
+    {
+      "id": "b00a0",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00a1",
+      "sourceKey": "cavalry-bow",
+      "retired": false
+    },
+    {
+      "id": "b00a2",
+      "sourceKey": "heavy-bow",
+      "retired": false
+    },
+    {
+      "id": "b00a3",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow11",
+      "retired": false
+    },
+    {
+      "id": "b00a4",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow12",
+      "retired": false
+    },
+    {
+      "id": "b00a5",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00a6",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00a7",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00a8",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00a9",
+      "sourceKey": "double-limb-bow",
+      "retired": false
+    },
+    {
+      "id": "b00aa",
+      "sourceKey": "greatbow",
+      "retired": false
+    },
+    {
+      "id": "b00ab",
+      "sourceKey": "ironwood-shortbow",
+      "retired": false
+    },
+    {
+      "id": "b00ac",
+      "sourceKey": "militant-bow",
+      "retired": false
+    },
+    {
+      "id": "b00ad",
+      "sourceKey": "rider-bow",
+      "retired": false
+    },
+    {
+      "id": "b00ae",
+      "sourceKey": "snakewood-shortbow",
+      "retired": false
     }
   ]
 }

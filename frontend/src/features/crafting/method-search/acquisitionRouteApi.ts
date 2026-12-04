@@ -72,6 +72,7 @@ export interface BranchContinuation {
 }
 
 export interface BranchOutcome {
+  goalMatched?: boolean
   exaltRecovery?: boolean
   outcomeProbability?: number | null
   continuations?: BranchContinuation[]
@@ -140,7 +141,7 @@ export async function loadAcquisitionRoutes(
 ): Promise<AcquisitionResult> {
   const { item, provenance } = request.start
   const response = await craftingFetch(
-    '/api/v1/crafting/support/goal-filters/test-routes',
+    '/api/v1/crafting/support/goal-filters/routes',
     {
       method: 'POST',
       signal,

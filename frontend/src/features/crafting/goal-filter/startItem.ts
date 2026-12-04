@@ -8,49 +8,31 @@ import {
 } from '../itemCardData'
 import { localizedModifierText } from '../localizedModifiers'
 import { supportsConcreteStateShape } from '../workbenchStateShape'
-import { baseClass, baseSlugs, newBaseSelectionAllowed } from '../baseRegistry'
+import {
+  baseSlugs,
+  baseTexts,
+  legacyBaseKeys,
+  newBaseSelectionAllowed,
+} from '../baseRegistry'
 import type { WorkbenchBaseKey } from '../baseRegistry'
-import { topBase } from '../topBases'
 import {
   isWorkbenchJewel,
   jewelCapacity,
   reviewedBasicJewel,
 } from '../basicJewel'
 
-// Preserve legacy selector order; derive reviewed additions from the shared registry.
-const legacyStartBases = [
-  ['solar', 'Amulets', 'Solar Amulet'],
-  ['stocky', 'Gloves', 'Stocky Mitts'],
-  ['bow', 'Bows', 'Crude Bow'],
-  ['wand', 'Wands', 'Attuned Wand'],
-  ['body', 'Body Armours', 'Rusted Cuirass'],
-  ['sceptre', 'Sceptres', 'Rattling Sceptre'],
-  ['belt', 'Belts', 'Rawhide Belt'],
-  ['helmet', 'Helmets', 'Rusted Greathelm'],
-  ['ring', 'Rings', 'Iron Ring'],
-  ['ruby', 'Jewels', 'Ruby'],
-  ['emerald', 'Jewels', 'Emerald'],
-  ['sapphire', 'Jewels', 'Sapphire'],
-  ['diamond', 'Jewels', 'Diamond'],
-  ['time-lost-ruby', 'Jewels', 'Time-Lost Ruby'],
-  ['time-lost-emerald', 'Jewels', 'Time-Lost Emerald'],
-  ['time-lost-sapphire', 'Jewels', 'Time-Lost Sapphire'],
-  ['time-lost-diamond', 'Jewels', 'Time-Lost Diamond'],
-] as const
 export type StartBase = readonly [WorkbenchBaseKey, string, string]
 export const startBases: readonly StartBase[] = [
-  ...legacyStartBases,
-  ...(Object.keys(baseSlugs) as WorkbenchBaseKey[])
-    .filter(
-      (key) =>
-        !legacyStartBases.some((base) => base[0] === key) &&
-        newBaseSelectionAllowed(key),
-    )
-    .flatMap((key): StartBase[] => {
-      const base = topBase(key)
-      return base ? [[key, baseClass(key), base.name]] : []
-    }),
+  ...new Set([
+    ...legacyBaseKeys,
+    ...(Object.keys(baseSlugs) as WorkbenchBaseKey[]),
+  ]),
 ]
+  .filter(newBaseSelectionAllowed)
+  .map((key) => {
+    const [itemClass, , name] = baseTexts[key].split('\n', 3)
+    return [key, itemClass!.slice('Item Class: '.length), name!]
+  })
 // Exact aliases already accepted by the item parser/mapper contracts. No name guessing.
 export function startClassMatches(expected: string, actual: string): boolean {
   return expected === actual || (expected === 'Amulets' && actual === 'Amulet')

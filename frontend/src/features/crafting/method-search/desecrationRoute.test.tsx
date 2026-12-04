@@ -118,7 +118,7 @@ it('stores and renders a paid bone, an intervening craft and the free reveal as 
   vi.stubGlobal('indexedDB', new IDBFactory())
   vi.stubGlobal('crypto', webcrypto)
   vi.stubGlobal('fetch', (url: RequestInfo | URL, init?: RequestInit) =>
-    String(url).endsWith('/test-routes')
+    String(url).endsWith('/routes')
       ? Promise.resolve(
           new Response(JSON.stringify(result), {
             headers: { [rulesetHeader]: catalog.rulesetIdentity },

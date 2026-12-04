@@ -1,22 +1,19 @@
 import { isRulesetMismatch } from '../goal-filter/api'
-import { useRouteKeys, resolveRoute } from '../method-search/routeIdentity'
+import { useRouteKeys, resolveRoute } from './routeIdentity'
 import { useQuery, useQueryClient } from '@tanstack/react-query'
 import { useI18n } from '../../../shared/i18n/i18n'
 import { craftStartMessages } from '../goal-filter/craftStartMessages'
 import { hasActiveTotalGoal } from '../goal-filter/types'
 import { isFlatRouteGoal } from '../goal-filter/testRouteGoal'
 import { loadStart } from '../goal-filter/savedStart'
-import {
-  acquisitionRouteQuery,
-  coverageComplete,
-} from '../method-search/acquisitionRouteApi'
-import { acquisitionRouteFilm } from '../method-search/acquisitionRouteFilm'
+import { acquisitionRouteQuery, coverageComplete } from './acquisitionRouteApi'
+import { acquisitionRouteFilm } from './acquisitionRouteFilm'
 import {
   readRouteGrades,
   hasGradeOverride,
   fixedRouteQuery,
   evaluatedRouteResult,
-} from '../method-search/fixedRouteGrades'
+} from './fixedRouteGrades'
 import { pathTreeMessages } from '../path-tree/messages'
 import { historyMessages } from '../session-history/messages'
 import { SessionOverviewLayout } from '../session-history/SessionOverviewLayout'

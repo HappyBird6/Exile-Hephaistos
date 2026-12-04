@@ -5,6 +5,7 @@ import com.poe2craft.community.api.dto.Recommendation;
 import com.poe2craft.community.application.CommunityReactions;
 import jakarta.servlet.http.*;
 import java.util.*;
+import org.springframework.boot.autoconfigure.condition.ConditionalOnProperty;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.server.ResponseStatusException;
@@ -13,6 +14,7 @@ import org.springframework.web.server.ResponseStatusException;
  * identity로 이용자를 식별하고 reactions에 게시물 반응을 전달한다. stats는 반응 통계, download는 이용 기록, recommend는 추천 상태 변경을
  * 처리한다.
  */
+@ConditionalOnProperty(name = "backend.public-features.community", havingValue = "true")
 @RestController
 @RequestMapping("/api/community/posts/{id}")
 public class CommunityReactionController {

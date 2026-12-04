@@ -8553,5 +8553,513 @@
       "rareSuffixes": 5
     },
     "implicitText": "-2 Prefix Modifiers allowed\n+2 Suffix Modifiers allowed"
+  },
+  "cavalry-bow": {
+    "key": "cavalry-bow",
+    "family": "bows",
+    "pool": "cavalry-bow",
+    "slug": "Cavalry_Bow",
+    "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Endgame",
+    "name": "Cavalry Bow",
+    "sourceUrl": "https://poe2db.tw/us/Cavalry_Bow",
+    "sourceSha256": "de7115147d2c35a74b79f83a3099c7244dbf53fe4f340452342e507c3cc15032",
+    "sourceTags": ["bow", "ranged", "two_hand_weapon", "twohand", "weapon"],
+    "armour": 0,
+    "strength": 0,
+    "dexterity": 149,
+    "requiredLevel": 72,
+    "maximumQuality": 20,
+    "implicitModifierId": "",
+    "implicitStats": [],
+    "implicitLocalities": [],
+    "physicalDamage": "49-82",
+    "criticalHitChance": 5,
+    "attacksPerSecond": 1.2,
+    "requirements": {
+      "en": "Requires:  Level 72, 149 Dex",
+      "ko": "요구 사항:  레벨 72, 149 민첩",
+      "zh-CN": "需求：  等级 72, 149 敏捷",
+      "zh-TW": "需求:  等級 72, 149 敏捷",
+      "ja": "装備条件： レベル 72, 149 器用さ",
+      "es": "Requiere:  Nivel 72, 149 Des",
+      "ru": "Требуется:  Уровень 72, 149 Ловк.",
+      "th": "ต้องการ:  เลเวล 72, 149 Dex"
+    },
+    "sourceProperties": {
+      "en": [
+        "Physical Damage: 49-82",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.2"
+      ],
+      "ko": ["물리 피해: 49-82", "치명타 명중 확률: 5%", "초당 공격 횟수: 1.2"],
+      "zh-CN": ["物理伤害: 49-82", "暴击率: 5%", "每秒攻击次数: 1.2"],
+      "zh-TW": ["物理傷害: 49-82", "暴擊率: 5%", "每秒攻擊次數: 1.2"],
+      "ja": [
+        "物理ダメージ: 49-82",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.2"
+      ],
+      "es": [
+        "Daño físico: 49-82",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.2"
+      ],
+      "ru": [
+        "Физический урон: 49-82",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.2"
+      ],
+      "th": [
+        "ความเสียหายกายภาพ: 49-82",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.2"
+      ]
+    }
+  },
+  "heavy-bow": {
+    "key": "heavy-bow",
+    "family": "bows",
+    "pool": "heavy-bow",
+    "slug": "Heavy_Bow",
+    "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow13",
+    "name": "Heavy Bow",
+    "sourceUrl": "https://poe2db.tw/us/Heavy_Bow",
+    "sourceSha256": "56aeb99ca363717d36f1249240e9bad089c4fcbc6fd975ae8535d6b26816981b",
+    "sourceTags": ["bow", "ranged", "two_hand_weapon", "twohand", "weapon"],
+    "armour": 0,
+    "strength": 0,
+    "dexterity": 114,
+    "requiredLevel": 65,
+    "maximumQuality": 20,
+    "implicitModifierId": "",
+    "implicitStats": [],
+    "implicitLocalities": [],
+    "physicalDamage": "45-75",
+    "criticalHitChance": 5,
+    "attacksPerSecond": 1.2,
+    "requirements": {
+      "en": "Requires:  Level 65, 114 Dex",
+      "ko": "요구 사항:  레벨 65, 114 민첩",
+      "zh-CN": "需求：  等级 65, 114 敏捷",
+      "zh-TW": "需求:  等級 65, 114 敏捷",
+      "ja": "装備条件： レベル 65, 114 器用さ",
+      "es": "Requiere:  Nivel 65, 114 Des",
+      "ru": "Требуется:  Уровень 65, 114 Ловк.",
+      "th": "ต้องการ:  เลเวล 65, 114 Dex"
+    },
+    "sourceProperties": {
+      "en": [
+        "Physical Damage: 45-75",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.2"
+      ],
+      "ko": ["물리 피해: 45-75", "치명타 명중 확률: 5%", "초당 공격 횟수: 1.2"],
+      "zh-CN": ["物理伤害: 45-75", "暴击率: 5%", "每秒攻击次数: 1.2"],
+      "zh-TW": ["物理傷害: 45-75", "暴擊率: 5%", "每秒攻擊次數: 1.2"],
+      "ja": [
+        "物理ダメージ: 45-75",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.2"
+      ],
+      "es": [
+        "Daño físico: 45-75",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.2"
+      ],
+      "ru": [
+        "Физический урон: 45-75",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.2"
+      ],
+      "th": [
+        "ความเสียหายกายภาพ: 45-75",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.2"
+      ]
+    }
+  },
+  "double-limb-bow": {
+    "key": "double-limb-bow",
+    "family": "bows",
+    "pool": "double-limb-bow",
+    "slug": "Double_Limb_Bow",
+    "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow12",
+    "name": "Double Limb Bow",
+    "sourceUrl": "https://poe2db.tw/us/Double_Limb_Bow",
+    "sourceSha256": "6d6760761f7d97527422b2224f0a7ab4ae9157d612dc6581b1408a00f316a157",
+    "sourceTags": ["bow", "ranged", "two_hand_weapon", "twohand", "weapon"],
+    "armour": 0,
+    "strength": 0,
+    "dexterity": 99,
+    "requiredLevel": 56,
+    "maximumQuality": 20,
+    "implicitModifierId": "",
+    "implicitStats": [],
+    "implicitLocalities": [],
+    "physicalDamage": "42-63",
+    "criticalHitChance": 5,
+    "attacksPerSecond": 1.2,
+    "requirements": {
+      "en": "Requires:  Level 56, 99 Dex",
+      "ko": "요구 사항:  레벨 56, 99 민첩",
+      "zh-CN": "需求：  等级 56, 99 敏捷",
+      "zh-TW": "需求:  等級 56, 99 敏捷",
+      "ja": "装備条件： レベル 56, 99 器用さ",
+      "es": "Requiere:  Nivel 56, 99 Des",
+      "ru": "Требуется:  Уровень 56, 99 Ловк.",
+      "th": "ต้องการ:  เลเวล 56, 99 Dex"
+    },
+    "sourceProperties": {
+      "en": [
+        "Physical Damage: 42-63",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.2"
+      ],
+      "ko": ["물리 피해: 42-63", "치명타 명중 확률: 5%", "초당 공격 횟수: 1.2"],
+      "zh-CN": ["物理伤害: 42-63", "暴击率: 5%", "每秒攻击次数: 1.2"],
+      "zh-TW": ["物理傷害: 42-63", "暴擊率: 5%", "每秒攻擊次數: 1.2"],
+      "ja": [
+        "物理ダメージ: 42-63",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.2"
+      ],
+      "es": [
+        "Daño físico: 42-63",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.2"
+      ],
+      "ru": [
+        "Физический урон: 42-63",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.2"
+      ],
+      "th": [
+        "ความเสียหายกายภาพ: 42-63",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.2"
+      ]
+    }
+  },
+  "greatbow": {
+    "key": "greatbow",
+    "family": "bows",
+    "pool": "greatbow",
+    "slug": "Greatbow",
+    "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow11",
+    "name": "Greatbow",
+    "sourceUrl": "https://poe2db.tw/us/Greatbow",
+    "sourceSha256": "fdfdd0460d761ab06b3434da59c75504300175a0080888af939b7cd479a9b809",
+    "sourceTags": ["bow", "ranged", "two_hand_weapon", "twohand", "weapon"],
+    "armour": 0,
+    "strength": 92,
+    "dexterity": 92,
+    "requiredLevel": 52,
+    "maximumQuality": 20,
+    "implicitModifierId": "",
+    "implicitStats": [],
+    "implicitLocalities": [],
+    "physicalDamage": "40-82",
+    "criticalHitChance": 6.5,
+    "attacksPerSecond": 1.15,
+    "requirements": {
+      "en": "Requires:  Level 52, 92 Str, 92 Dex",
+      "ko": "요구 사항:  레벨 52, 92 힘, 92 민첩",
+      "zh-CN": "需求：  等级 52, 92 力量, 92 敏捷",
+      "zh-TW": "需求:  等級 52, 92 力量, 92 敏捷",
+      "ja": "装備条件： レベル 52, 92 筋力, 92 器用さ",
+      "es": "Requiere:  Nivel 52, 92 Fue, 92 Des",
+      "ru": "Требуется:  Уровень 52, 92 Сила, 92 Ловк.",
+      "th": "ต้องการ:  เลเวล 52, 92 Str, 92 Dex"
+    },
+    "sourceProperties": {
+      "en": [
+        "Physical Damage: 40-82",
+        "Critical Hit Chance: 6.5%",
+        "Attacks per Second: 1.15"
+      ],
+      "ko": [
+        "물리 피해: 40-82",
+        "치명타 명중 확률: 6.5%",
+        "초당 공격 횟수: 1.15"
+      ],
+      "zh-CN": ["物理伤害: 40-82", "暴击率: 6.5%", "每秒攻击次数: 1.15"],
+      "zh-TW": ["物理傷害: 40-82", "暴擊率: 6.5%", "每秒攻擊次數: 1.15"],
+      "ja": [
+        "物理ダメージ: 40-82",
+        "クリティカルヒット率: 6.5%",
+        "秒間アタック回数: 1.15"
+      ],
+      "es": [
+        "Daño físico: 40-82",
+        "Probabilidad de impacto crítico: 6.5%",
+        "Ataques por segundo: 1.15"
+      ],
+      "ru": [
+        "Физический урон: 40-82",
+        "Шанс крит. попадания: 6.5%",
+        "Атак в секунду: 1.15"
+      ],
+      "th": [
+        "ความเสียหายกายภาพ: 40-82",
+        "โอกาสปะทะคริติคอล: 6.5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.15"
+      ]
+    }
+  },
+  "ironwood-shortbow": {
+    "key": "ironwood-shortbow",
+    "family": "bows",
+    "pool": "ironwood-shortbow",
+    "slug": "Ironwood_Shortbow",
+    "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Endgame",
+    "name": "Ironwood Shortbow",
+    "sourceUrl": "https://poe2db.tw/us/Ironwood_Shortbow",
+    "sourceSha256": "83067b5445c42e428cebbbc26c4f7d64b95cac0e2c81a44ee880beacb745b820",
+    "sourceTags": ["bow", "ranged", "two_hand_weapon", "twohand", "weapon"],
+    "armour": 0,
+    "strength": 0,
+    "dexterity": 134,
+    "requiredLevel": 67,
+    "maximumQuality": 20,
+    "implicitModifierId": "",
+    "implicitStats": [],
+    "implicitLocalities": [],
+    "physicalDamage": "41-76",
+    "criticalHitChance": 5,
+    "attacksPerSecond": 1.25,
+    "requirements": {
+      "en": "Requires:  Level 67, 134 Dex",
+      "ko": "요구 사항:  레벨 67, 134 민첩",
+      "zh-CN": "需求：  等级 67, 134 敏捷",
+      "zh-TW": "需求:  等級 67, 134 敏捷",
+      "ja": "装備条件： レベル 67, 134 器用さ",
+      "es": "Requiere:  Nivel 67, 134 Des",
+      "ru": "Требуется:  Уровень 67, 134 Ловк.",
+      "th": "ต้องการ:  เลเวล 67, 134 Dex"
+    },
+    "sourceProperties": {
+      "en": [
+        "Physical Damage: 41-76",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.25"
+      ],
+      "ko": [
+        "물리 피해: 41-76",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.25"
+      ],
+      "zh-CN": ["物理伤害: 41-76", "暴击率: 5%", "每秒攻击次数: 1.25"],
+      "zh-TW": ["物理傷害: 41-76", "暴擊率: 5%", "每秒攻擊次數: 1.25"],
+      "ja": [
+        "物理ダメージ: 41-76",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.25"
+      ],
+      "es": [
+        "Daño físico: 41-76",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.25"
+      ],
+      "ru": [
+        "Физический урон: 41-76",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.25"
+      ],
+      "th": [
+        "ความเสียหายกายภาพ: 41-76",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.25"
+      ]
+    }
+  },
+  "militant-bow": {
+    "key": "militant-bow",
+    "family": "bows",
+    "pool": "militant-bow",
+    "slug": "Militant_Bow",
+    "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8Cruel",
+    "name": "Militant Bow",
+    "sourceUrl": "https://poe2db.tw/us/Militant_Bow",
+    "sourceSha256": "a788cdf0a48b5e86b525f04e207d48b6ff8f6386b0d9d47fa289b6126bdea969",
+    "sourceTags": ["bow", "ranged", "two_hand_weapon", "twohand", "weapon"],
+    "armour": 0,
+    "strength": 0,
+    "dexterity": 109,
+    "requiredLevel": 62,
+    "maximumQuality": 20,
+    "implicitModifierId": "",
+    "implicitStats": [],
+    "implicitLocalities": [],
+    "physicalDamage": "46-69",
+    "criticalHitChance": 5,
+    "attacksPerSecond": 1.2,
+    "requirements": {
+      "en": "Requires:  Level 62, 109 Dex",
+      "ko": "요구 사항:  레벨 62, 109 민첩",
+      "zh-CN": "需求：  等级 62, 109 敏捷",
+      "zh-TW": "需求:  等級 62, 109 敏捷",
+      "ja": "装備条件： レベル 62, 109 器用さ",
+      "es": "Requiere:  Nivel 62, 109 Des",
+      "ru": "Требуется:  Уровень 62, 109 Ловк.",
+      "th": "ต้องการ:  เลเวล 62, 109 Dex"
+    },
+    "sourceProperties": {
+      "en": [
+        "Physical Damage: 46-69",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.2"
+      ],
+      "ko": ["물리 피해: 46-69", "치명타 명중 확률: 5%", "초당 공격 횟수: 1.2"],
+      "zh-CN": ["物理伤害: 46-69", "暴击率: 5%", "每秒攻击次数: 1.2"],
+      "zh-TW": ["物理傷害: 46-69", "暴擊率: 5%", "每秒攻擊次數: 1.2"],
+      "ja": [
+        "物理ダメージ: 46-69",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.2"
+      ],
+      "es": [
+        "Daño físico: 46-69",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.2"
+      ],
+      "ru": [
+        "Физический урон: 46-69",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.2"
+      ],
+      "th": [
+        "ความเสียหายกายภาพ: 46-69",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.2"
+      ]
+    }
+  },
+  "rider-bow": {
+    "key": "rider-bow",
+    "family": "bows",
+    "pool": "rider-bow",
+    "slug": "Rider_Bow",
+    "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Cruel",
+    "name": "Rider Bow",
+    "sourceUrl": "https://poe2db.tw/us/Rider_Bow",
+    "sourceSha256": "8ce48a41c92264bd09e9263739951d930202bc3b3229dbb3e5873ffd2f84452d",
+    "sourceTags": ["bow", "ranged", "two_hand_weapon", "twohand", "weapon"],
+    "armour": 0,
+    "strength": 0,
+    "dexterity": 91,
+    "requiredLevel": 51,
+    "maximumQuality": 20,
+    "implicitModifierId": "",
+    "implicitStats": [],
+    "implicitLocalities": [],
+    "physicalDamage": "36-61",
+    "criticalHitChance": 5,
+    "attacksPerSecond": 1.2,
+    "requirements": {
+      "en": "Requires:  Level 51, 91 Dex",
+      "ko": "요구 사항:  레벨 51, 91 민첩",
+      "zh-CN": "需求：  等级 51, 91 敏捷",
+      "zh-TW": "需求:  等級 51, 91 敏捷",
+      "ja": "装備条件： レベル 51, 91 器用さ",
+      "es": "Requiere:  Nivel 51, 91 Des",
+      "ru": "Требуется:  Уровень 51, 91 Ловк.",
+      "th": "ต้องการ:  เลเวล 51, 91 Dex"
+    },
+    "sourceProperties": {
+      "en": [
+        "Physical Damage: 36-61",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.2"
+      ],
+      "ko": ["물리 피해: 36-61", "치명타 명중 확률: 5%", "초당 공격 횟수: 1.2"],
+      "zh-CN": ["物理伤害: 36-61", "暴击率: 5%", "每秒攻击次数: 1.2"],
+      "zh-TW": ["物理傷害: 36-61", "暴擊率: 5%", "每秒攻擊次數: 1.2"],
+      "ja": [
+        "物理ダメージ: 36-61",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.2"
+      ],
+      "es": [
+        "Daño físico: 36-61",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.2"
+      ],
+      "ru": [
+        "Физический урон: 36-61",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.2"
+      ],
+      "th": [
+        "ความเสียหายกายภาพ: 36-61",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.2"
+      ]
+    }
+  },
+  "snakewood-shortbow": {
+    "key": "snakewood-shortbow",
+    "family": "bows",
+    "pool": "snakewood-shortbow",
+    "slug": "Snakewood_Shortbow",
+    "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Cruel",
+    "name": "Snakewood Shortbow",
+    "sourceUrl": "https://poe2db.tw/us/Snakewood_Shortbow",
+    "sourceSha256": "712a0eca995e6f9f33a35f76d43bf5cbced52ce30cedbdcf5a8dd5866c525ccc",
+    "sourceTags": ["bow", "ranged", "two_hand_weapon", "twohand", "weapon"],
+    "armour": 0,
+    "strength": 0,
+    "dexterity": 80,
+    "requiredLevel": 45,
+    "maximumQuality": 20,
+    "implicitModifierId": "",
+    "implicitStats": [],
+    "implicitLocalities": [],
+    "physicalDamage": "29-54",
+    "criticalHitChance": 5,
+    "attacksPerSecond": 1.25,
+    "requirements": {
+      "en": "Requires:  Level 45, 80 Dex",
+      "ko": "요구 사항:  레벨 45, 80 민첩",
+      "zh-CN": "需求：  等级 45, 80 敏捷",
+      "zh-TW": "需求:  等級 45, 80 敏捷",
+      "ja": "装備条件： レベル 45, 80 器用さ",
+      "es": "Requiere:  Nivel 45, 80 Des",
+      "ru": "Требуется:  Уровень 45, 80 Ловк.",
+      "th": "ต้องการ:  เลเวล 45, 80 Dex"
+    },
+    "sourceProperties": {
+      "en": [
+        "Physical Damage: 29-54",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.25"
+      ],
+      "ko": [
+        "물리 피해: 29-54",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.25"
+      ],
+      "zh-CN": ["物理伤害: 29-54", "暴击率: 5%", "每秒攻击次数: 1.25"],
+      "zh-TW": ["物理傷害: 29-54", "暴擊率: 5%", "每秒攻擊次數: 1.25"],
+      "ja": [
+        "物理ダメージ: 29-54",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.25"
+      ],
+      "es": [
+        "Daño físico: 29-54",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.25"
+      ],
+      "ru": [
+        "Физический урон: 29-54",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.25"
+      ],
+      "th": [
+        "ความเสียหายกายภาพ: 29-54",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.25"
+      ]
+    }
   }
 }

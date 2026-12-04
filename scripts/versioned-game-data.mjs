@@ -98,6 +98,24 @@ export function collect(resources) {
   return keys
 }
 
+// The start picker accepts the generated modifier ranges as-is. The goal evaluator
+// requires an explicit unit mapping for shared stats, except modifier-specific goal rows.
+function unreviewedGoalStats(resources) {
+  const goal = resources.get('game-data/crafting/goalfilter/definitions-v1.json')
+  if (!goal) return []
+  const direct = new Set(goal.stats.map(stat => stat.sourceStatId))
+  const missing = new Set()
+  for (const [name, document] of resources) {
+    if (!name.startsWith('game-data/catalog/')) continue
+    for (const modifier of document.modifiers ?? []) {
+      if (modifier.tags.includes('reveal_only') ||
+        modifier.stats.some(stat => stat.id === 'display_source_value' || stat.id === 'display_condition_present')) continue
+      for (const stat of modifier.stats) if (!direct.has(stat.id)) missing.add(stat.id)
+    }
+  }
+  return [...missing].sort()
+}
+
 export function synchronize(root, write = false) {
   const directory = path.join(root, versionRoot)
   const target = path.join(directory, 'manifest.json')
@@ -129,6 +147,8 @@ export function synchronize(root, write = false) {
   })
   const orphaned = [...runtimeGameFiles, ...previousMirrors].filter(file => !runtimePaths.has(file))
   assert.deepEqual([...new Set(orphaned)], [], 'Source data was removed or a runtime file has no canonical source; review and archive it explicitly')
+  const unreviewed = unreviewedGoalStats(resources)
+  if (unreviewed.length) console.log(`Goal stats requiring a unit or evaluation rule (${unreviewed.length}): ${unreviewed.join(', ')}`)
   const keys = collect(resources), mappings = []
   // Validate every mapping before writing any runtime mirrors.
   const outputs = []

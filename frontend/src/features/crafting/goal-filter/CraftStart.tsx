@@ -1,3 +1,4 @@
+import { CraftingRules } from './CraftingRules'
 import { augmentEffect } from '../socketAugments'
 import { supportLayoutMessages } from '../supportLayoutMessages'
 import { resetMessages } from './resetMessages'
@@ -1184,6 +1185,7 @@ export function CraftStart({
                 ) : (
                   <p>{copy.previewEmpty}</p>
                 )}
+                <CraftingRules />
               </section>
               <section className="craft-start-stats" aria-label={copy.target}>
                 {context && (

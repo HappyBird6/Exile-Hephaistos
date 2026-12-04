@@ -10,7 +10,7 @@ import {
 } from './supportStorage'
 import { requestFixture } from '../path-tree/fixtures.test-support'
 import { routeThrough } from './routeSelection'
-it('rejects corrupt, expired, oversized and wrong-version local state', () => {
+it('retains old valid state and rejects corrupt, oversized and wrong-version local state', () => {
   const key = 'hephaistos.support.v2:[null,"run"]'
   const data = {
     request: 'r',
@@ -21,11 +21,19 @@ it('rejects corrupt, expired, oversized and wrong-version local state', () => {
   }
   expect(saveSupport('run', data)).toBe(true)
   expect(readSupport('run', validRun)).toEqual(data)
+  const old = JSON.stringify({
+    version: 1,
+    savedAt: Date.now() - 35 * 86400000,
+    data,
+  })
+  localStorage.setItem(key, old)
+  expect(readSupport('run', validRun)).toEqual(data)
+  expect(localStorage.getItem(key)).toBe(old)
   for (const raw of [
     '{',
     'x'.repeat(131073),
     JSON.stringify({ version: 2, savedAt: Date.now(), data }),
-    JSON.stringify({ version: 1, savedAt: 0, data }),
+    JSON.stringify({ version: 1, savedAt: null, data }),
   ]) {
     localStorage.setItem(key, raw)
     expect(readSupport('run', validRun)).toBeNull()

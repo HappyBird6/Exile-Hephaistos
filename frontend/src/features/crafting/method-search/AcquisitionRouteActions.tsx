@@ -3,7 +3,6 @@ import { useEffect, useRef, useState } from 'react'
 import { useI18n } from '../../../shared/i18n/i18n'
 import { navigate } from '../../../shared/navigation/navigation'
 import { accountScope } from '../../account/auth'
-import { communityText } from '../../community/messages'
 import { useHistoryInitial } from '../session-history/useHistoryInitial'
 import { sessionLibraryMessages } from '../session-library/sessionLibraryMessages'
 import type { Film } from '../workbenchHistory'
@@ -86,13 +85,6 @@ export function AcquisitionRouteActions({
         onClick={() => void open('simulation')}
       >
         {sessionLibraryMessages[locale].resume}
-      </button>
-      <button
-        type="button"
-        disabled={busy}
-        onClick={() => void open('community')}
-      >
-        {communityText(locale).newPost}
       </button>
       {failed && <p role="alert">{copy.transferError}</p>}
     </div>

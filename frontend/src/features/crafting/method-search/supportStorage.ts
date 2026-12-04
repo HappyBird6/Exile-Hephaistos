@@ -53,7 +53,6 @@ export function hasImplicitGoal(goal: GoalFilter) {
     g.entries.some((e) => e.statId.startsWith('hephaistos:v1:implicit:')),
   )
 }
-const ttl = 24 * 60 * 60 * 1000
 const limit = 128 * 1024
 export function readSupport<T>(
   key: string,
@@ -68,7 +67,6 @@ export function readSupport<T>(
     if (
       value.version !== 1 ||
       !Number.isFinite(value.savedAt) ||
-      Date.now() - value.savedAt > ttl ||
       value.savedAt > Date.now() + 60000 ||
       !valid(value.data)
     )

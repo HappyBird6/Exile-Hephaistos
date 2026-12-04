@@ -4,11 +4,13 @@ import com.poe2craft.community.api.dto.Write;
 import com.poe2craft.community.application.CommunityComments;
 import jakarta.servlet.http.*;
 import java.util.UUID;
+import org.springframework.boot.autoconfigure.condition.ConditionalOnProperty;
 import org.springframework.web.bind.annotation.*;
 
 /**
  * identity로 작성자를 확인하고 comments로 댓글을 관리한다. list는 댓글 목록을 돌려주고 create·update·delete는 작성·수정·삭제를 처리한다.
  */
+@ConditionalOnProperty(name = "backend.public-features.community", havingValue = "true")
 @RestController
 @RequestMapping("/api/community/posts/{post}/comments")
 public class CommunityCommentController {

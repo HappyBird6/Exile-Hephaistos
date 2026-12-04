@@ -47,7 +47,7 @@ import org.springframework.test.web.servlet.setup.MockMvcBuilders;
 
 /** 실제 목표 판정·경로 계산·HTTP 읽기 경계에 같은 제작 시작 요청을 넣어 검증한다. */
 class TestRouteControllerTest {
-  private static final String URL = "/api/v1/crafting/support/goal-filters/test-routes";
+  private static final String URL = "/api/v1/crafting/support/goal-filters/routes";
   private static final String LIFE = "base_maximum_life";
 
   /** HTTP 입력에 사용하는 작업대와 같은 검증된 카탈로그다. */
@@ -186,6 +186,35 @@ class TestRouteControllerTest {
                       .valueStream()
                       .noneMatch(m -> m.path("crafted").asBoolean());
             });
+  }
+
+  /** 제작·훼손 조건을 독립적으로 적용하며 포함은 해당 옵션을 강제하지 않는다. */
+  @Test
+  void finalLayoutAppliesIndependentPermissionFlags() {
+    var initial = SolarAmulet.initial(catalog);
+    var crafted =
+        new ModifierInstance(
+            "amulet:suffix:of-the-seal", Map.of("base_cold_damage_resistance_%", 6L), false, true);
+    var state =
+        new ItemState(
+                initial.snapshotId(),
+                initial.baseItemId(),
+                initial.itemLevel(),
+                ItemState.Rarity.RARE,
+                initial.implicits(),
+                List.of(crafted),
+                Set.of())
+            .withDesecrated(
+                List.of(
+                    new ItemState.DesecratedSlot("p", ModifierDefinition.AffixType.PREFIX, null)));
+    for (boolean allowCrafted : new boolean[] {false, true})
+      for (boolean allowDesecrated : new boolean[] {false, true}) {
+        var layout = new GoalFilter.Layout(null, null, allowCrafted, allowDesecrated);
+        assertThat(layout.violations(initial, catalog)).isZero();
+        assertThat(layout.violations(state, catalog))
+            .isEqualTo((allowCrafted ? 0 : 1) + (allowDesecrated ? 0 : 1));
+      }
+    assertThat(new GoalFilter.Layout(null, null, null, null).violations(state, catalog)).isZero();
   }
 
   private ResultActions request(ObjectNode data) throws Exception {

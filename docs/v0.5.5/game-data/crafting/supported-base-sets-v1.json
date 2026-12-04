@@ -180,7 +180,15 @@
       "dusk-ring",
       "gloam-ring",
       "penumbra-ring",
-      "tenebrous-ring"
+      "tenebrous-ring",
+      "cavalry-bow",
+      "heavy-bow",
+      "double-limb-bow",
+      "greatbow",
+      "ironwood-shortbow",
+      "militant-bow",
+      "rider-bow",
+      "snakewood-shortbow"
     ],
     "fracturing-orb": [
       "solar",
@@ -353,7 +361,15 @@
       "dusk-ring",
       "gloam-ring",
       "penumbra-ring",
-      "tenebrous-ring"
+      "tenebrous-ring",
+      "cavalry-bow",
+      "heavy-bow",
+      "double-limb-bow",
+      "greatbow",
+      "ironwood-shortbow",
+      "militant-bow",
+      "rider-bow",
+      "snakewood-shortbow"
     ],
     "divine-orb": [
       "solar",
@@ -533,7 +549,15 @@
       "dusk-ring",
       "gloam-ring",
       "penumbra-ring",
-      "tenebrous-ring"
+      "tenebrous-ring",
+      "cavalry-bow",
+      "heavy-bow",
+      "double-limb-bow",
+      "greatbow",
+      "ironwood-shortbow",
+      "militant-bow",
+      "rider-bow",
+      "snakewood-shortbow"
     ],
     "lesser-essence-of-the-body": [
       "solar",
@@ -804,7 +828,15 @@
       "akoyan-spear",
       "maji-talisman",
       "fungal-talisman",
-      "jade-talisman"
+      "jade-talisman",
+      "cavalry-bow",
+      "heavy-bow",
+      "double-limb-bow",
+      "greatbow",
+      "ironwood-shortbow",
+      "militant-bow",
+      "rider-bow",
+      "snakewood-shortbow"
     ],
     "lesser-essence-of-ruin": [
       "solar",
@@ -1106,7 +1138,15 @@
       "sceptre",
       "belt",
       "helmet",
-      "ring"
+      "ring",
+      "cavalry-bow",
+      "heavy-bow",
+      "double-limb-bow",
+      "greatbow",
+      "ironwood-shortbow",
+      "militant-bow",
+      "rider-bow",
+      "snakewood-shortbow"
     ],
     "greater-essence-of-the-body": [
       "solar",
@@ -1241,7 +1281,15 @@
       "akoyan-spear",
       "maji-talisman",
       "fungal-talisman",
-      "jade-talisman"
+      "jade-talisman",
+      "cavalry-bow",
+      "heavy-bow",
+      "double-limb-bow",
+      "greatbow",
+      "ironwood-shortbow",
+      "militant-bow",
+      "rider-bow",
+      "snakewood-shortbow"
     ],
     "perfect-essence-of-the-body": [
       "body",
@@ -1380,7 +1428,15 @@
       "sanctified-staff",
       "maji-talisman",
       "fungal-talisman",
-      "jade-talisman"
+      "jade-talisman",
+      "cavalry-bow",
+      "heavy-bow",
+      "double-limb-bow",
+      "greatbow",
+      "ironwood-shortbow",
+      "militant-bow",
+      "rider-bow",
+      "snakewood-shortbow"
     ],
     "essence-of-hysteria": [
       "solar",
@@ -1677,7 +1733,15 @@
       "sceptre",
       "belt",
       "helmet",
-      "ring"
+      "ring",
+      "cavalry-bow",
+      "heavy-bow",
+      "double-limb-bow",
+      "greatbow",
+      "ironwood-shortbow",
+      "militant-bow",
+      "rider-bow",
+      "snakewood-shortbow"
     ],
     "essence-of-the-breach": [
       "solar",

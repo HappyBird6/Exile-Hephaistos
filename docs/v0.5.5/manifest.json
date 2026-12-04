@@ -7,8 +7,8 @@
     {
       "path": "mappings/bases.json",
       "domain": "bases",
-      "count": 358,
-      "sha256": "a46b28c9d9dec5be69364befa7033bbf530bf46be26d686332c09cba0657f8c4"
+      "count": 374,
+      "sha256": "edf305c1ef466f3e0cba6f77d2403543f36361e7f132cf8dc4617de4104085f9"
     },
     {
       "path": "mappings/modifiers.json",
@@ -73,8 +73,8 @@
     {
       "path": "mappings/terms.json",
       "domain": "terms",
-      "count": 703,
-      "sha256": "955f83cb6c931f59c8c4b1c97228159bbf8c41d235a3db3cef9b3f0bd7642486"
+      "count": 711,
+      "sha256": "70c5b3d5dccd080379286255c0dcc136682892c5c559fc45a69b890c5c39f645"
     },
     {
       "path": "mappings/templates.json",
@@ -92,7 +92,7 @@
   "resources": [
     {
       "path": "game-data/assets/base-images.json",
-      "sha256": "fa29fa42c35623703e8afb7c522111bb97b8f1815e224a0dae7fb77f6b3c9927"
+      "sha256": "6973341f4b646c07605940c542839e08c69578f75ce637f4be5d5aa90f3ccd8e"
     },
     {
       "path": "game-data/catalog/amulets/absent-amulet/base.json",
@@ -679,6 +679,14 @@
       "sha256": "9cd64f6d4d26140c29711718ab8e7ab2a9735305367811c50c62eca4f84e6ab3"
     },
     {
+      "path": "game-data/catalog/bows/cavalry-bow/base.json",
+      "sha256": "3371c93f5c12a3dd78e288cf096b5960398364d61f399180194fc96ac478778a"
+    },
+    {
+      "path": "game-data/catalog/bows/cavalry-bow/catalog.json",
+      "sha256": "c47800e03cb223fc32ac725b04a1e15cf9dab42354bdcfaf10db3a601da0550b"
+    },
+    {
       "path": "game-data/catalog/bows/crude-bow/base.json",
       "sha256": "5d347627feab0d69b34bbf438144f6372646886bd7f74fd44954b1b61e2a9d37"
     },
@@ -689,6 +697,14 @@
     {
       "path": "game-data/catalog/bows/crude-bow/perfect-essences.catalog.json",
       "sha256": "83deb899b114f476efeceaad3e4ab9eacff372bb81c54b177cab86b1d6d4f5fd"
+    },
+    {
+      "path": "game-data/catalog/bows/double-limb-bow/base.json",
+      "sha256": "4e92ecbecf67d0c2aa750d27e063a7893af5f047ba59a9d2ecf959208d94aaa4"
+    },
+    {
+      "path": "game-data/catalog/bows/double-limb-bow/catalog.json",
+      "sha256": "6ae5258c87771407b9d7a602bcd965eb63a03aab307d57d01feca49c50cff4e0"
     },
     {
       "path": "game-data/catalog/bows/fanatic-bow/base.json",
@@ -707,12 +723,44 @@
       "sha256": "a2c1323463c3a078e45a59d6db489bf394a6dc2bb186e287067a29e73638330d"
     },
     {
+      "path": "game-data/catalog/bows/greatbow/base.json",
+      "sha256": "078bf72e9b6475c7643e4b3a616414babcebfbe1142168700736761293cbd1c0"
+    },
+    {
+      "path": "game-data/catalog/bows/greatbow/catalog.json",
+      "sha256": "0e6428edb4c0e82b16e068c0a54467bb347ae94a871416e9f00a54e999e810bb"
+    },
+    {
       "path": "game-data/catalog/bows/guardian-bow/base.json",
       "sha256": "fff3c05cd926eedc1748e0754b87456cfe8f3116cc522b9a0750b7c02fb4bf67"
     },
     {
       "path": "game-data/catalog/bows/guardian-bow/catalog.json",
       "sha256": "975e0e13711be6aab87873e257defbb60ce6d06be82265f64d174e8c5d5337d6"
+    },
+    {
+      "path": "game-data/catalog/bows/heavy-bow/base.json",
+      "sha256": "c87f2e9dafd0e9079acca45d57f9c79a7ba290560514bce4c2fa08372c0271a4"
+    },
+    {
+      "path": "game-data/catalog/bows/heavy-bow/catalog.json",
+      "sha256": "c08ab69a49696a4b9d29ebf885f031f17a838b469f88c32b7476287303666d83"
+    },
+    {
+      "path": "game-data/catalog/bows/ironwood-shortbow/base.json",
+      "sha256": "cfdefa8b5fbb0866e982b460e31c1e19c68d1e10debed6fb104e51134893c583"
+    },
+    {
+      "path": "game-data/catalog/bows/ironwood-shortbow/catalog.json",
+      "sha256": "6120b7cf9926fe3cb6f43bb22bb6c3e3a9833c067caebd32cbe7581497822926"
+    },
+    {
+      "path": "game-data/catalog/bows/militant-bow/base.json",
+      "sha256": "ad4e00702b85d4161aaaaba1507b042db95cc67b75afc07b4109484a847ef096"
+    },
+    {
+      "path": "game-data/catalog/bows/militant-bow/catalog.json",
+      "sha256": "1bf98bcff89f5f74ff9ba9e4a48989b11354c35edc378c69c2e1af95e9eabeb4"
     },
     {
       "path": "game-data/catalog/bows/modifier-pools.json",
@@ -725,6 +773,22 @@
     {
       "path": "game-data/catalog/bows/obliterator-bow/catalog.json",
       "sha256": "0b4a31b0df9c63ba542714f73f06c38a18c0dbfbc28f38aed838fc656f7a3d20"
+    },
+    {
+      "path": "game-data/catalog/bows/rider-bow/base.json",
+      "sha256": "00fa08fdfe662a23b8b2f8f13a9c6934a9c14e30d20256874dadaf594145c456"
+    },
+    {
+      "path": "game-data/catalog/bows/rider-bow/catalog.json",
+      "sha256": "9f26f216dd92daef0bcbfa3e21a540f13130e104c69e415f9fe6516d19add72f"
+    },
+    {
+      "path": "game-data/catalog/bows/snakewood-shortbow/base.json",
+      "sha256": "ea3a05dbd13e871cc934c3facdeaa8f785da9ee6cbe032a9925fa476e29c2477"
+    },
+    {
+      "path": "game-data/catalog/bows/snakewood-shortbow/catalog.json",
+      "sha256": "b6c8435c861b0e185d1468d041776d7c59e014553e9bfecf861f74dc3838382d"
     },
     {
       "path": "game-data/catalog/bows/warmonger-bow/base.json",
@@ -1688,7 +1752,7 @@
     },
     {
       "path": "game-data/crafting/alloys/targets.json",
-      "sha256": "a1e2c59c98c37e5d17f66e29e432e7c2722f37c20fa2cdb406fccc67a6589df7"
+      "sha256": "ecdecd464472406ca7d068a06f4ea9298149d3ddf9f2ef1ce8405be5526b08bb"
     },
     {
       "path": "game-data/crafting/augments/items.json",
@@ -1696,7 +1760,7 @@
     },
     {
       "path": "game-data/crafting/augments/rules.json",
-      "sha256": "6b0e426bb09597a3c5a7e895be6e9ad380bc451362b54c0d3ecefa02e52a6644"
+      "sha256": "321d980c92242ba3b80296f517db4d1a2cb144c58464dc567e3a5c3f7fbb8eb6"
     },
     {
       "path": "game-data/crafting/automatic-currency-policy-v1.json",
@@ -1704,7 +1768,7 @@
     },
     {
       "path": "game-data/crafting/essences/targets.json",
-      "sha256": "52d3cb9c56db52d7794f4379c76a9ab5b780cfdff788e6ca8fedd0105d30878d"
+      "sha256": "78c252e7731f2c90a0d5905d847733d4c5f71064e19fb15392be93db71c8cc5f"
     },
     {
       "path": "game-data/crafting/goalfilter/base-inventory-v5-readonly.json",
@@ -1776,7 +1840,7 @@
     },
     {
       "path": "game-data/crafting/registry-v2.json",
-      "sha256": "20a988fc12c87628dde015b1c359d99af713e326fd7288b956b52674719d71b3"
+      "sha256": "ecd94b134a418e980b7d617e11c860afb6b1b8956f1107ad21fff7b97d6981e2"
     },
     {
       "path": "game-data/crafting/reveal/held-options.json",
@@ -1784,15 +1848,15 @@
     },
     {
       "path": "game-data/crafting/reveal/options.json",
-      "sha256": "0ea5f8d8d2616a56cb5b86dee197993728451b32a38b288513321706d4e4fcef"
+      "sha256": "c9f0d0b2cbf6ce66dd55ee5472e943f9e81664dab8c2c65b793c8aa6e0d30d05"
     },
     {
       "path": "game-data/crafting/ruleset-v1.json",
-      "sha256": "abbf9378bad28d28f5381b9e36ee22c297b334de1652bc3aa9c327079efc0ada"
+      "sha256": "b7ac4786fdc0a2a030dc2e123abdd5b38a38e77c6bd82ba84f59d291703cd622"
     },
     {
       "path": "game-data/crafting/supported-base-sets-v1.json",
-      "sha256": "b35b4a130df1903c95a6d94909cbabc0fa93e390f03cbb2bce743b061d43c664"
+      "sha256": "e0bf998bab58fb0e4fed24b8fd753ccdcdfef6507998c23b4031f02b487e9c75"
     },
     {
       "path": "game-data/crafting/workbench-definitions-v1.json",
@@ -1892,7 +1956,7 @@
     },
     {
       "path": "game-data/sources.json",
-      "sha256": "00c6eeae8e0af3cff7abb11c3a19ad302a76ae2d062d261b54278d08e9ebb50b"
+      "sha256": "49a400e780a2e2eb5722081097f2781ee04c2c35f106202be81318ca04c8adea"
     },
     {
       "path": "i18n/augmentDisplay.json",
@@ -1916,7 +1980,7 @@
     },
     {
       "path": "i18n/catalog/bases.json",
-      "sha256": "a189dc70f401f7d556ac220356bfc5876a683fd2a70d43d561a18d38af91440f"
+      "sha256": "9cd31ccf7c462df2d7e322f3f9a82ce0ff128dca132fc0073fa2ff88c6102139"
     },
     {
       "path": "i18n/catalog/legacy-initial-text.json",
@@ -1928,7 +1992,7 @@
     },
     {
       "path": "i18n/gameTerms.json",
-      "sha256": "9b8ab612adaa17ddeb5bc34fdebb7f064dc7c6dc2ac7335c9f1d4b2160e4f23d"
+      "sha256": "fb11c71920a2d7cf76ef2b919ccaf93e0adedc8c5a13f0b1ba5eb4234f64b71c"
     },
     {
       "path": "i18n/itemClassNames.json",
@@ -1998,7 +2062,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/augment-crafting.json",
-      "sha256": "458ef044fe68b9e352ae43f34057bbfd0d9a9d99cd4ba8646f494eea14ba77dc"
+      "sha256": "e86c07f89433685f79838d98358d199c5d40b16f2a74459e6dabc7c2856052e4"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/augment-effect-templates.json",
@@ -2055,6 +2119,10 @@
     {
       "runtimePath": "backend/src/main/resources/catalog/broadhead-quiver/catalog.json",
       "sha256": "b41f838e8bb0a520e54dd16176d49523a89fb59578e51c992272a67012bca6f5"
+    },
+    {
+      "runtimePath": "backend/src/main/resources/catalog/cavalry-bow/catalog.json",
+      "sha256": "9f385a158adce1683d8e8229219f5b0971f77278621a27820715377411fa923f"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/clasped-sceptre/catalog.json",
@@ -2133,6 +2201,10 @@
       "sha256": "4ab9a61d2585610357f1bab248fc46af100c1bbf60d765204a4a4b310eded70f"
     },
     {
+      "runtimePath": "backend/src/main/resources/catalog/double-limb-bow/catalog.json",
+      "sha256": "6a96819d6b5ad0b778e809f386d8b1a12c0c8c198be4f5f31141357d627a39b5"
+    },
+    {
       "runtimePath": "backend/src/main/resources/catalog/drakeskin-boots/catalog.json",
       "sha256": "63734881157c32cd37727c9f8cb73ea164c407ca0d391a78a0970ac777f1c1d6"
     },
@@ -2170,7 +2242,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/equipment-currencies.json",
-      "sha256": "19f2f77c2e25640a95ee3e0d03e41caf84d42ea7c1101eb9d0fc9e662ceae8a8"
+      "sha256": "22310bf92983dc6c3ff54e5be5b06d3cca491148f4253bd2e7209cb1526ab27b"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/faithful-leggings/catalog.json",
@@ -2269,6 +2341,10 @@
       "sha256": "fb63c05d487aebf864bb7f96a606f399268a3b9baa1d8aee52c93f1de1e24a01"
     },
     {
+      "runtimePath": "backend/src/main/resources/catalog/greatbow/catalog.json",
+      "sha256": "62e8a1f30172bf8bc2d08a9123a862de999bd3e027be6b192c2b3aab2717b969"
+    },
+    {
       "runtimePath": "backend/src/main/resources/catalog/grinning-mask/catalog.json",
       "sha256": "b4fc22d661dc628747332e8706d5295bedcc0382646242dfa36b4e888c48209e"
     },
@@ -2285,6 +2361,10 @@
       "sha256": "bcbaa89b29a395eceebb1699d13b697498ddada34d74b6ed0704ae98771de122"
     },
     {
+      "runtimePath": "backend/src/main/resources/catalog/heavy-bow/catalog.json",
+      "sha256": "4a65d057f2b69571e9f637280dee953a92637796a7bf627ae5bc4e7d8ea99838"
+    },
+    {
       "runtimePath": "backend/src/main/resources/catalog/invoking-belt/catalog.json",
       "sha256": "de98c85afc5b5894dae5f1a3e9f9479cd4dcb8b75fcaccc776949229cae04f9a"
     },
@@ -2295,6 +2375,10 @@
     {
       "runtimePath": "backend/src/main/resources/catalog/iron-ring/perfect-essences.catalog.json",
       "sha256": "d2ad89a18e1a1977f5744e444785bf3dc3f3d6ef8601a774545d882679488b56"
+    },
+    {
+      "runtimePath": "backend/src/main/resources/catalog/ironwood-shortbow/catalog.json",
+      "sha256": "3d8c7b593f3e554f710663c0a57ad1233bd40fb377e72a6184de5ecb099064d2"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/jade-amulet/catalog.json",
@@ -2346,11 +2430,15 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/manual-reveal.json",
-      "sha256": "750adde3625752b8db2c2c1d4f6744b60c3ae1839d63758ff087c294df5f9640"
+      "sha256": "9eae13121bf873a29f5385c488458f65d1eff7d2b1ba72467f2df4bf2fbd4ad9"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/massive-mitts/catalog.json",
       "sha256": "aa7eaa87cfb431b3706e2d06bcd66447004316f698f1bb42c847d0d0664e5596"
+    },
+    {
+      "runtimePath": "backend/src/main/resources/catalog/militant-bow/catalog.json",
+      "sha256": "789b270f33837aaa8defb45ac0f04f8c06970fe9664ba97b80d9d775b938551f"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/mnemonic-ring/catalog.json",
@@ -2455,6 +2543,10 @@
     {
       "runtimePath": "backend/src/main/resources/catalog/reflecting-staff/catalog.json",
       "sha256": "fe7af01ebc382534a2886229db70ca2c3500b81f8586b2c36e03d87dbd7adeef"
+    },
+    {
+      "runtimePath": "backend/src/main/resources/catalog/rider-bow/catalog.json",
+      "sha256": "278dc7c0618ec4dfb06779d96aa693b934c88f02d3eda858a035c35a7ccafc65"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/ruby-ring-ring/catalog.json",
@@ -2563,6 +2655,10 @@
     {
       "runtimePath": "backend/src/main/resources/catalog/slipstrike-vest/catalog.json",
       "sha256": "643e435057ea418c82b16110c2eeef29e4a3aea58872320d7c0303451735f6db"
+    },
+    {
+      "runtimePath": "backend/src/main/resources/catalog/snakewood-shortbow/catalog.json",
+      "sha256": "4b4ca6ae0e828bc79c3faee25b3af70c00f9f0f4cc3933d147444374ea29dbc1"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/solar-amulet/abyss-essence.catalog.json",
@@ -2674,11 +2770,11 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/top-base-essences.json",
-      "sha256": "7d499d54882bab4d4f4647046c7a6bc3fbf1bc3f8b6e81de0e3a8c2adba51866"
+      "sha256": "f37d5704ffa5a05a91229f9cfcb389164dea2d9849cc1d97fd5af5c5650bbe78"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/top-bases.json",
-      "sha256": "6816f004c91911021a0bc91685ad8612651a554e8c52050f5c765b25f8111d70"
+      "sha256": "7944d612459212c2ec87df2351fc79ff7530b7adb116b4b916f0b290f8ab7db5"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/topaz-ring/catalog.json",
@@ -2810,23 +2906,23 @@
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/registry-v2.json",
-      "sha256": "0f48940c48a81cbc12d395e8a1b5b52a77aea95db61f699e31fd520d8d34a1c1"
+      "sha256": "781b9d6113dbd676c13712392cc092de9fa6bd0be7343cc5010a3c20e23296a4"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/ruleset-v1.json",
-      "sha256": "abbf9378bad28d28f5381b9e36ee22c297b334de1652bc3aa9c327079efc0ada"
+      "sha256": "b7ac4786fdc0a2a030dc2e123abdd5b38a38e77c6bd82ba84f59d291703cd622"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/supported-base-sets-v1.json",
-      "sha256": "b35b4a130df1903c95a6d94909cbabc0fa93e390f03cbb2bce743b061d43c664"
+      "sha256": "e0bf998bab58fb0e4fed24b8fd753ccdcdfef6507998c23b4031f02b487e9c75"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/workbench-definitions-v1.json",
-      "sha256": "36bbe8195797feb33ffe6645f5753bdff10cd514c979a8b826c036d484cc484d"
+      "sha256": "ba84d5378b90abc6a63bb9e77ffecda91cb525bc1d063cdfeaeb442e4b315a40"
     },
     {
       "runtimePath": "frontend/src/features/crafting/base-picker/baseImageSources.json",
-      "sha256": "fa29fa42c35623703e8afb7c522111bb97b8f1815e224a0dae7fb77f6b3c9927"
+      "sha256": "6973341f4b646c07605940c542839e08c69578f75ce637f4be5d5aa90f3ccd8e"
     },
     {
       "runtimePath": "frontend/src/features/crafting/basicJewelDefinitions.json",
@@ -2838,7 +2934,7 @@
     },
     {
       "runtimePath": "frontend/src/features/crafting/manualRevealDefinitions.json",
-      "sha256": "47e63e79aae5e641a78b53ba2ee193a5d805dfd8e05c7aa3b48cb3b6b838ba94"
+      "sha256": "9f88d1ac851f35408e44f9dfe1596c6aab54c3c533ec0bd2a97a0c07c20c9605"
     },
     {
       "runtimePath": "frontend/src/features/crafting/materialTargetClasses.json",
@@ -2850,7 +2946,7 @@
     },
     {
       "runtimePath": "frontend/src/features/crafting/materialVerification.json",
-      "sha256": "b3e83ba32eb6e205d823016cdb9d3891aa2fa6ed1f7e5792bc226d8fefb61920"
+      "sha256": "d02303477e9534e737d04476c2240504672df95f54f2c663a40518d8d0731fd3"
     },
     {
       "runtimePath": "frontend/src/shared/i18n/augmentDisplay.json",
@@ -2862,7 +2958,7 @@
     },
     {
       "runtimePath": "frontend/src/shared/i18n/gameTerms.json",
-      "sha256": "9b8ab612adaa17ddeb5bc34fdebb7f064dc7c6dc2ac7335c9f1d4b2160e4f23d"
+      "sha256": "fb11c71920a2d7cf76ef2b919ccaf93e0adedc8c5a13f0b1ba5eb4234f64b71c"
     },
     {
       "runtimePath": "frontend/src/shared/i18n/itemClassNames.json",

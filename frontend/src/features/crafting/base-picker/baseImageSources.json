@@ -1429,5 +1429,69 @@
     "file": "c9fd18da2fb352f0276c.webp",
     "sha256": "c9fd18da2fb352f0276cdd91699b5cce031f5739df92105c7029a2302fe5eb30",
     "retrievedAt": "2026-11-10"
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Endgame": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Bows/Basetypes/Bow05.webp",
+    "source": "docs/legacy/raw-data/catalog/cavalry-bow/base-source.json",
+    "sourceSha256": "de7115147d2c35a74b79f83a3099c7244dbf53fe4f340452342e507c3cc15032",
+    "file": "4aba44fd9dca2f1d0879.webp",
+    "sha256": "4aba44fd9dca2f1d0879258108fa1a747d8cfdc174cc73d882e78b0dbb518963",
+    "size": 10132
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow13": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Bows/Basetypes/Bow13.webp",
+    "source": "docs/legacy/raw-data/catalog/heavy-bow/base-source.json",
+    "sourceSha256": "56aeb99ca363717d36f1249240e9bad089c4fcbc6fd975ae8535d6b26816981b",
+    "file": "76eff125a0159980b363.webp",
+    "sha256": "76eff125a0159980b363ea23f17b9a372eb95d2d6ba2fdd9e688d64b9c94b291",
+    "size": 10508
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow12": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Bows/Basetypes/Bow12.webp",
+    "source": "docs/legacy/raw-data/catalog/double-limb-bow/base-source.json",
+    "sourceSha256": "6d6760761f7d97527422b2224f0a7ab4ae9157d612dc6581b1408a00f316a157",
+    "file": "0e13959142a264eee777.webp",
+    "sha256": "0e13959142a264eee77765f49f868e80577d93703205435e5ae266d40f5e9a05",
+    "size": 13766
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow11": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Bows/Basetypes/Bow01.webp",
+    "source": "docs/legacy/raw-data/catalog/greatbow/base-source.json",
+    "sourceSha256": "fdfdd0460d761ab06b3434da59c75504300175a0080888af939b7cd479a9b809",
+    "file": "eb36e102f0934337628e.webp",
+    "sha256": "eb36e102f0934337628e352cba0ecadcb9b75c070d1113594a812ea540e52f94",
+    "size": 13828
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Endgame": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Bows/Basetypes/Bow02.webp",
+    "source": "docs/legacy/raw-data/catalog/ironwood-shortbow/base-source.json",
+    "sourceSha256": "83067b5445c42e428cebbbc26c4f7d64b95cac0e2c81a44ee880beacb745b820",
+    "file": "0c22621e1c7ebfba7f95.webp",
+    "sha256": "0c22621e1c7ebfba7f95b55a55ae94512cba653bc8cbe504c26d460ffb4dd98d",
+    "size": 11962
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8Cruel": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Bows/Basetypes/Bow08.webp",
+    "source": "docs/legacy/raw-data/catalog/militant-bow/base-source.json",
+    "sourceSha256": "a788cdf0a48b5e86b525f04e207d48b6ff8f6386b0d9d47fa289b6126bdea969",
+    "file": "a7aa145e2a1714809fbc.webp",
+    "sha256": "a7aa145e2a1714809fbcb0680d32acc308d94bfc99e002bdb9a4347b6c4c8e52",
+    "size": 14932
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Cruel": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Bows/Basetypes/Bow05.webp",
+    "source": "docs/legacy/raw-data/catalog/rider-bow/base-source.json",
+    "sourceSha256": "8ce48a41c92264bd09e9263739951d930202bc3b3229dbb3e5873ffd2f84452d",
+    "file": "4aba44fd9dca2f1d0879.webp",
+    "sha256": "4aba44fd9dca2f1d0879258108fa1a747d8cfdc174cc73d882e78b0dbb518963",
+    "size": 10132
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Cruel": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Bows/Basetypes/Bow02.webp",
+    "source": "docs/legacy/raw-data/catalog/snakewood-shortbow/base-source.json",
+    "sourceSha256": "712a0eca995e6f9f33a35f76d43bf5cbced52ce30cedbdcf5a8dd5866c525ccc",
+    "file": "0c22621e1c7ebfba7f95.webp",
+    "sha256": "0c22621e1c7ebfba7f95b55a55ae94512cba653bc8cbe504c26d460ffb4dd98d",
+    "size": 11962
   }
 }

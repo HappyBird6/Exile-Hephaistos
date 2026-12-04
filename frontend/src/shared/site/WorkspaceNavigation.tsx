@@ -2,10 +2,9 @@ import { workspacePath, type Workspace } from './workspaceRoutes'
 import { useEffect } from 'react'
 import { useI18n } from '../i18n/i18n'
 import { navigate } from '../navigation/navigation'
-import { communityText } from '../../features/community/messages'
 import { sessionLibraryMessages } from '../../features/crafting/session-library/sessionLibraryMessages'
 import { CurrencyTicker } from '../../features/crafting/currency-prices/CurrencyPrices'
-const tabs = (['workbench', 'support', 'history', 'community'] as const).filter(
+const tabs = (['workbench', 'support', 'history'] as const).filter(
   (tab) =>
     tab !== 'support' || import.meta.env.VITE_CRAFT_SUPPORT_ENABLED !== 'false',
 )
@@ -13,7 +12,6 @@ const panels = {
   workbench: 'workbench-panel-simulation',
   support: 'panel-support',
   history: 'workbench-panel-history',
-  community: 'community-panel',
 }
 let focusTarget: Workspace | null = null
 export function WorkspaceNavigation({
@@ -68,11 +66,9 @@ export function WorkspaceNavigation({
               onSelect(next)
             }}
           >
-            {tab === 'community'
-              ? communityText(locale).board
-              : tab === 'history'
-                ? sessionLibraryMessages[locale].history
-                : t(`workspace.${tab}`)}
+            {tab === 'history'
+              ? sessionLibraryMessages[locale].history
+              : t(`workspace.${tab}`)}
           </button>
         ))}
       </div>

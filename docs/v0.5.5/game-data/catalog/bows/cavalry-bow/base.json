@@ -1,0 +1,36 @@
+{
+  "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Endgame",
+  "sourceRef": "src2985",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "cavalry-bow",
+    "slug": "Cavalry_Bow",
+    "family": "bows",
+    "sourceSha256": "de7115147d2c35a74b79f83a3099c7244dbf53fe4f340452342e507c3cc15032",
+    "sourceTags": [
+      "bow",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "armour": 0,
+    "strength": 0,
+    "dexterity": 149,
+    "requiredLevel": 72,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "implicitLocalities": [],
+    "physicalDamage": "49-82",
+    "criticalHitChance": 5,
+    "attacksPerSecond": 1.2,
+    "order": 162
+  }
+}

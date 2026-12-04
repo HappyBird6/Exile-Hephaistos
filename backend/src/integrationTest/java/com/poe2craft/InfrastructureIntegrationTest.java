@@ -179,6 +179,38 @@ class InfrastructureIntegrationTest {
     mvc.perform(post("/api/v1/presets")).andExpect(status().isNotFound());
   }
 
+  /** 기본 설정에서는 브라우저에 기존 세션이 있어도 사용자 계정과 게시판을 공개하지 않는다. */
+  @Test
+  void publicAccountAndBoardRequestsAreUnavailable() throws Exception {
+    var session = new org.springframework.mock.web.MockHttpSession();
+    session.setAttribute("account.csrf", "previous-token");
+    for (var path :
+        java.util.List.of(
+            "/api/account/me",
+            "/api/account/library",
+            "/api/community/context",
+            "/api/community/posts")) {
+      mvc.perform(get(path).session(session)).andExpect(status().isNotFound());
+    }
+    for (var path :
+        java.util.List.of(
+            "/api/account/login",
+            "/api/account/library/read-batch",
+            "/api/community/posts",
+            "/api/v1/crafting/support/goal-filters/test-routes")) {
+      mvc.perform(
+              post(path)
+                  .session(session)
+                  .header("X-CSRF-Token", "previous-token")
+                  .header(
+                      com.poe2craft.shared.ruleset.api.RulesetBoundary.HEADER,
+                      com.poe2craft.shared.ruleset.api.RulesetBoundary.identity())
+                  .contentType(org.springframework.http.MediaType.APPLICATION_JSON)
+                  .content("{}"))
+          .andExpect(status().isNotFound());
+    }
+  }
+
   @Test
   void removedSessionSharingEndpointsAreUnavailable() throws Exception {
     mvc.perform(post("/api/v1/session-snapshots").contentType("application/json").content("{}"))

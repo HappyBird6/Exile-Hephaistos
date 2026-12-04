@@ -54,6 +54,35 @@ async function downloadedFilm(film: Film) {
   return decoded.document.film
 }
 
+it('reopens a 35-day-old guest session without reading account sessions', async () => {
+  const factory = new IDBFactory()
+  const old = start()
+  old.films[0]!.createdAt = new Date(Date.now() - 35 * 86400000).toISOString()
+  const guest = new IndexedFilmRepository(localStorage, factory)
+  const account = new IndexedFilmRepository(
+    localStorage,
+    factory,
+    'private-account',
+  )
+  await guest.load()
+  await account.load()
+  await guest.save(old)
+  const privateFilm = {
+    ...old.films[0]!,
+    id: 'private',
+    title: 'Private session',
+  }
+  await account.save({ ...old, active: privateFilm.id, films: [privateFilm] })
+  await guest.close()
+  await account.close()
+  const returningGuest = new IndexedFilmRepository(localStorage, factory)
+  try {
+    expect((await returningGuest.load()).films).toEqual(old.films)
+  } finally {
+    await returningGuest.close()
+  }
+})
+
 it.each(['frames', 'bytes', 'nodes'] as const)(
   'exports and restores a conflicting film that exceeds the portable %s limit',
   async (limit) => {
