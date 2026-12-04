@@ -269,4 +269,35 @@ class CatalystQualityTest {
     assertThat(projection.displayedValues()).containsEntry("minion_skill_gem_level_+", 4L);
     assertThat(projection.originalValues()).containsEntry("minion_skill_gem_level_+", 3L);
   }
+
+  @Test
+  void sibilantQualityProjectsAbsentAmuletSpellLevelsWithoutChangingTheRawRoll() {
+    var absent = ItemCatalogLoader.loadTopBase("absent-amulet");
+    var mod =
+        new ModifierInstance(
+            "amulet:suffix:of-the-sorcerer", Map.of("spell_skill_gem_level_+", 3L));
+    var implicit =
+        new ModifierInstance(
+            absent.base().implicitModifierId(),
+            Map.of(
+                "local_maximum_prefixes_allowed_+", -1L, "local_maximum_suffixes_allowed_+", -1L));
+    for (int quality : List.of(33, 34, 40)) {
+      var item =
+          new ItemState(
+              absent.metadata().snapshotId(),
+              absent.base().id(),
+              82,
+              ItemState.Rarity.RARE,
+              List.of(implicit),
+              List.of(mod),
+              Set.of(),
+              null,
+              new CatalystQuality(CatalystQuality.Type.SIBILANT, quality));
+      var row = CatalystQualityDisplay.describe(item, absent).getLast();
+      assertThat(row.status()).isEqualTo("SCALED_INTEGER");
+      assertThat(row.originalValues()).containsEntry("spell_skill_gem_level_+", 3L);
+      assertThat(row.displayedValues())
+          .containsEntry("spell_skill_gem_level_+", quality == 33 ? 3L : 4L);
+    }
+  }
 }

@@ -1,3 +1,4 @@
+import absentCatalog from '../../../../backend/src/main/resources/catalog/absent-amulet/catalog.json'
 import solarCatalog from '../../../../backend/src/main/resources/catalog/solar-amulet/catalog.json'
 import { localizedModifierText } from './localizedModifiers'
 import { modifierClipboardText } from './item-text/modifierClipboardText'
@@ -294,3 +295,28 @@ it('projects fixed minion skill levels through catalyst quality into localized a
   )
   expect(values).toEqual({ 'minion_skill_gem_level_+': 3 })
 })
+
+it.each([
+  ['of-the-mage', 1, 40, 1],
+  ['of-the-enchanter', 2, 40, 2],
+  ['of-the-sorcerer', 3, 33, 3],
+  ['of-the-sorcerer', 3, 34, 4],
+  ['of-the-sorcerer', 3, 40, 4],
+])(
+  'projects a fixed spell level on Absent Amulet (%s, +%i, Q%i)',
+  (name, raw, quality, displayed) => {
+    const definition = absentCatalog.modifiers.find(
+      (d) => d.id === `amulet:suffix:${name}`,
+    )! as Definition
+    const original = { 'spell_skill_gem_level_+': raw }
+    const projected = catalystProjection(definition, original, {
+      type: 'SIBILANT',
+      amount: quality,
+    })
+    expect(projected.status).toBe('SCALED_INTEGER')
+    expect(localizedModifierText(definition, projected.values, 'ko')).toBe(
+      `모든 주문 스킬 레벨 +${displayed}`,
+    )
+    expect(original).toEqual({ 'spell_skill_gem_level_+': raw })
+  },
+)

@@ -1936,7 +1936,7 @@
     },
     {
       "path": "i18n/modifierTemplates.json",
-      "sha256": "dfa1561878a18cb86629885b585ddfb0bced61d0b096d0107d8d89627e915891"
+      "sha256": "efa3890bc6b06a6639a6373e05a10830ef83e4eae0912991d8ff78871d8fdb63"
     }
   ],
   "generated": [
@@ -2858,7 +2858,7 @@
     },
     {
       "runtimePath": "frontend/src/shared/i18n/modifierTemplates.json",
-      "sha256": "dfa1561878a18cb86629885b585ddfb0bced61d0b096d0107d8d89627e915891"
+      "sha256": "efa3890bc6b06a6639a6373e05a10830ef83e4eae0912991d8ff78871d8fdb63"
     }
   ]
 }

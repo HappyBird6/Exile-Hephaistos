@@ -142,7 +142,7 @@ describe('remaining display coverage', () => {
       'pearlescent:implicit:allresistances',
       'stellar:implicit:allattributes',
     ])
-    // Preserve all historical bindings and cover 18 new numeric Crossbow bindings.
+    // The core set includes the three fixed amulet spell-level bindings.
     expect(
       single.filter(
         ([id]) =>
@@ -150,7 +150,7 @@ describe('remaining display coverage', () => {
             id,
           ),
       ),
-    ).toHaveLength(420)
+    ).toHaveLength(423)
     expect(
       single.filter(([id]) => /^(crossbow|.+-crossbow):/.test(id)),
     ).toHaveLength(18)
@@ -172,7 +172,7 @@ describe('remaining display coverage', () => {
         ),
       ),
     ).toHaveLength(1)
-    expect(single).toHaveLength(528)
+    expect(single).toHaveLength(531)
     expect(
       single
         .filter(([id]) =>
