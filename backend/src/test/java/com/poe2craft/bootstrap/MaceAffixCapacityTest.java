@@ -22,6 +22,8 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 import org.junit.jupiter.api.Test;
+import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.CsvSource;
 
 class MaceAffixCapacityTest {
   private static final ModifierInstance STRENGTH =
@@ -117,8 +119,14 @@ class MaceAffixCapacityTest {
         List.of(new GoalFilter.Group("items", GoalFilter.Type.AND, false, null, rows)));
   }
 
-  @Test
-  void gradesARegalSetupHitAfterTheWhetstone() {
+  @ParameterizedTest
+  @CsvSource({"20, 1,", "30, 1, Legacy_of_Serles_Grit", "30, 0, ARTIFICER+Legacy_of_Serles_Grit"})
+  void gradesARegalSetupHitAfterEquipmentQuality(
+      int minimumQuality, int sockets, String runeAction) {
+    var expectedActions =
+        runeAction == null
+            ? List.of("BLACKSMITHS_WHETSTONE", "REGAL")
+            : List.of(runeAction, "BLACKSMITHS_WHETSTONE", "REGAL");
     var item =
         new ItemState(
                 initial.snapshotId(),
@@ -128,7 +136,7 @@ class MaceAffixCapacityTest {
                 initial.implicits(),
                 List.of(DONOR),
                 Set.of(),
-                1)
+                sockets)
             .withEquipmentQuality(0);
     var original = goal("melee_skill_gem_level_+");
     var row = original.groups().getFirst().entries().getFirst();
@@ -140,7 +148,7 @@ class MaceAffixCapacityTest {
                 initial.baseItemId(),
                 original.general().itemLevel(),
                 original.general().rarities(),
-                20),
+                minimumQuality),
             List.of(
                 new GoalFilter.Group(
                     "items",
@@ -158,12 +166,7 @@ class MaceAffixCapacityTest {
     var found = service.calculate(item, goal);
     var route =
         found.routes().stream()
-            .filter(
-                r ->
-                    r.steps().stream()
-                        .map(Step::action)
-                        .toList()
-                        .equals(List.of("BLACKSMITHS_WHETSTONE", "REGAL")))
+            .filter(r -> r.steps().stream().map(Step::action).toList().equals(expectedActions))
             .findFirst()
             .orElseThrow();
     assertThat(route.steps().getLast().acquired()).containsExactly(1);

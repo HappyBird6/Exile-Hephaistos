@@ -1432,14 +1432,16 @@ public final class RecipeRoutePlanner {
     boolean explicitRepeat = selectedSteps.stream().anyMatch(Step::repeatingChaos);
     if (explicitRepeat && !canSeekChaos(card, start))
       return new Result(List.of(), true, List.of(), trace);
-    // Equipment quality can precede the first setup draw without changing its affix pool.
+    // The equipment quality cap rune and quality currencies leave the setup draw pool unchanged.
     var firstSetupStep =
         selectedSteps.stream()
             .dropWhile(
                 step ->
                     switch (step.action()) {
                       case "ARMOURERS_SCRAP", "BLACKSMITHS_WHETSTONE", "ARCANISTS_ETCHER" -> true;
-                      default -> false;
+                      default ->
+                          step.socketIndex() != null
+                              && RecipeMoves.runeId(step.action()).equals("Legacy_of_Serles_Grit");
                     })
             .findFirst()
             .orElse(null);
