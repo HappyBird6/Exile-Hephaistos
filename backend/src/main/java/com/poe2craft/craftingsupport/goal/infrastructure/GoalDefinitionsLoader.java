@@ -69,6 +69,10 @@ public final class GoalDefinitionsLoader {
     return mapper.treeToValue(data, GoalDefinitions.class);
   }
 
+  public static GoalDefinitions loadHistoricalV7() {
+    return bundled("definitions-v7-readonly.json");
+  }
+
   public static GoalDefinitions loadHistoricalV6() {
     return bundled("definitions-v6-readonly.json");
   }

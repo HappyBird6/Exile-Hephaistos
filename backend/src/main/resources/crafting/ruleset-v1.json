@@ -213,11 +213,12 @@
     "crafting/automatic-currency-policy-v1.json": "ebdacee97fd0d5649b884ff1f941f25bc310520bd4ac187dd3090fb3558be3a4",
     "crafting/goalfilter/base-inventory-v5-readonly.json": "756fa1dcb805143311b5b620b314d472034a477b908dca6c9292c2d2f8bdd473",
     "crafting/goalfilter/bases-v1.json": "eb436d8b327e5d3646be426914a66939dd918e39fb07ff05bd66aea6bf24763f",
-    "crafting/goalfilter/definitions-v1.json": "681a63a173be73b43b850ab860d12de47863c10c293c6385fbe54999a71732e3",
+    "crafting/goalfilter/definitions-v1.json": "d67351cc368dfb8a2b67f31241f577d142daa19401241ce7f43b6d2e926ce4d9",
     "crafting/goalfilter/definitions-v3-readonly.json": "370f5d76382cd5735a1862ee5bd2ffd637f9150f777052b91849bd8417c50d48",
     "crafting/goalfilter/definitions-v4-readonly.json": "2eaf293caf99cd63415e4e52badd98cee3e2730d72c2fc4130ebcaa6454d6e36",
     "crafting/goalfilter/definitions-v5-readonly.json": "01f0dcb28e930f5c6c1e511dd177f54f4ee46a430c764929d632312e9599be07",
     "crafting/goalfilter/definitions-v6-readonly.json": "2f82aede35201999e31b84304b008f54c113b9f1909d148c483795f0a7ee4189",
+    "crafting/goalfilter/definitions-v7-readonly.json": "681a63a173be73b43b850ab860d12de47863c10c293c6385fbe54999a71732e3",
     "crafting/registry-v2.json": "6edd9253e7128d35f96fd00689c30ca893b0b460c7996b921c6de75a230eed2f",
     "crafting/supported-base-sets-v1.json": "b35b4a130df1903c95a6d94909cbabc0fa93e390f03cbb2bce743b061d43c664",
     "crafting/workbench-definitions-v1.json": "36bbe8195797feb33ffe6645f5753bdff10cd514c979a8b826c036d484cc484d"

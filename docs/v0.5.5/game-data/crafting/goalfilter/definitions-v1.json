@@ -1,7 +1,37 @@
 {
   "schemaVersion": 1,
-  "ruleVersion": "goal-catalog-source-units-v7-reviewed-equipment-evaluation/solar-numeric-addition-v1/uniform-integer-roll-v1",
+  "ruleVersion": "goal-catalog-source-units-v8-reviewed-equipment-evaluation/solar-numeric-addition-v1/uniform-integer-roll-v1",
   "stats": [
+    {
+      "sourceStatId": "surpassing_chance_%_to_gain_1_puppeteer_stack_on_using_command_skill",
+      "label": "Puppet Master stack gain chance on using a Command Skill",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "max_puppet_master_stacks_+",
+      "label": "Additional maximum Puppet Master stacks",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_spirit_+%",
+      "label": "Local increased Spirit",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "attack_skill_gem_level_+",
+      "label": "Level of all Attack Skills",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "additional_ballista_totems_allowed",
+      "label": "Additional maximum Summoned Ballista Totems",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
     {
       "sourceStatId": "local_energy_shield",
       "label": "Local maximum Energy Shield",

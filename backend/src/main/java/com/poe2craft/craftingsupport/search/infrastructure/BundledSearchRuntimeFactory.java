@@ -148,6 +148,7 @@ public final class BundledSearchRuntimeFactory implements AutomaticRuntimeFactor
           for (var definitions :
               java.util.List.of(
                   GoalDefinitionsLoader.load(),
+                  GoalDefinitionsLoader.loadHistoricalV7(),
                   GoalDefinitionsLoader.loadHistoricalV6(),
                   GoalDefinitionsLoader.loadHistoricalV3(),
                   GoalDefinitionsLoader.loadHistoricalV4(),
