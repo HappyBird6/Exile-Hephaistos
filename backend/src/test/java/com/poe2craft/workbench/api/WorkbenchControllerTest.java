@@ -436,6 +436,37 @@ class WorkbenchControllerTest {
     }
   }
 
+  @org.junit.jupiter.params.ParameterizedTest
+  @org.junit.jupiter.params.provider.CsvSource({
+    "stalking-belt,2,Soul_Core_of_Xopec",
+    "grasping-ring,1,Soul_Core_of_Puhuarte"
+  })
+  void applyAndAugmentInstallationRequireTheBaseSocketCount(
+      String base, int initialSockets, String augment) throws Exception {
+    var initial = service.initial(base, 82);
+    var state = (ObjectNode) mapper.valueToTree(initial.state());
+    state.remove("modifierIds");
+    state.putArray("explicits");
+    for (int count = 0; count < initialSockets; count++) {
+      state.put("augmentSockets", count);
+      workbenchPost("apply", Map.of("state", state, "action", "ARTIFICER"))
+          .andExpect(status().isUnprocessableEntity());
+      workbenchPost(
+              "augments/install", Map.of("state", state, "slotIndex", 0, "augmentId", augment))
+          .andExpect(status().isUnprocessableEntity());
+    }
+    state.put("augmentSockets", initialSockets);
+    workbenchPost("apply", Map.of("state", state, "action", "ARTIFICER"))
+        .andExpect(status().isOk())
+        .andExpect(jsonPath("$.applied").value(false));
+    workbenchPost(
+            "augments/install",
+            Map.of("state", state, "slotIndex", initialSockets - 1, "augmentId", augment))
+        .andExpect(status().isOk())
+        .andExpect(jsonPath("$.state.augmentSockets").value(initialSockets))
+        .andExpect(jsonPath("$.state.installedAugments[0].slotIndex").value(initialSockets - 1));
+  }
+
   /** 실제 규칙 헤더와 운영 JSON 직렬화를 사용하는 작업대 POST 요청이다. */
   private ResultActions workbenchPost(String endpoint, Map<String, ?> body) throws Exception {
     return mvc.perform(

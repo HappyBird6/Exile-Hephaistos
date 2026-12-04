@@ -65,12 +65,13 @@ class RecipeBranchBudgetTest {
   /** 실제 태양 목걸이에서 개별 수치 확률과 남은 완주 조건을 검증한다. */
   @org.junit.jupiter.params.ParameterizedTest
   @org.junit.jupiter.params.provider.ValueSource(
-      strings = {"threshold", "quality", "fracture", "ordinary"})
+      strings = {"threshold", "quality", "fracture", "ordinary", "ordinaryPartial"})
   void exaltUsesExactSpiritRollsAndCompletionConditions(String condition) {
     String spirit = com.poe2craft.shared.item.SolarAmulet.SPIRIT_STAT;
     String tier = "amulet:prefix:countess";
     var start = fixture.item(ItemState.Rarity.RARE, fixture.life);
-    boolean ordinary = condition.equals("ordinary");
+    boolean partial = condition.equals("ordinaryPartial");
+    boolean ordinary = partial || condition.equals("ordinary");
     var donor =
         fixture.item(ItemState.Rarity.RARE, fixture.life, ordinary ? tier : fixture.strength);
     var certain = new RecipeRoutePlanner.Chance(1.0, null);
@@ -94,6 +95,12 @@ class RecipeBranchBudgetTest {
             null,
             false);
     var route = new Route(0, List.of(), List.of(roll), 1.0, List.of(0));
+    var quality = route("QUALITY_40", 1).steps().getFirst();
+    var partialRoutes =
+        List.of(
+            new Route(0, List.of(1), List.of(quality, roll), .1, List.of(1, 0)),
+            new Route(0, List.of(1), List.of(roll), .1, List.of(0)),
+            new Route(0, List.of(1), List.of(quality, quality, roll), .1, List.of(1, 1, 0)));
     var target =
         new RouteCards.Option(
             1, Map.of(tier, List.of(new RouteCards.Source("B", null, RouteCards.Frequency.L))));
@@ -129,17 +136,21 @@ class RecipeBranchBudgetTest {
             fixture.workbench,
             start,
             List.of(card),
-            List.of(route),
-            List.of(donor),
+            partial ? partialRoutes : List.of(route),
+            partial ? List.of(donor, start) : List.of(donor),
             requiredQuality,
-            ordinary ? 1000 : 4,
+            ordinary && !partial ? 1000 : 4,
             request);
     assertThat(result.states().getFirst()).isEqualTo(donor);
+    if (partial)
+      assertThat(result.stats()).isEqualTo(new RecipeBranchExamples.Stats(4, 4, 1, 4, true));
     assertThat(result.points())
-        .singleElement()
-        .satisfies(
+        .hasSize(partial ? 2 : 1)
+        .allSatisfy(
             point -> {
-              assertThat(point.stepIndex()).isZero();
+              assertThat(point.stepIndex())
+                  .isEqualTo(partial ? (point.routeIndex() == 0 ? 1 : 2) : 0);
+              assertThat(point.partial()).isEqualTo(partial);
               var found = new java.util.TreeMap<Long, Boolean>();
               for (var outcome : point.outcomes()) {
                 var item = result.states().get(outcome.stateIndex());
@@ -160,6 +171,76 @@ class RecipeBranchBudgetTest {
                 assertThat(found.values()).containsOnly(false);
               }
             });
+  }
+
+  @Test
+  void sameOptionSpiritRollsCanSkipDivineWhileAnotherOptionIsStillMissing() {
+    String spirit = com.poe2craft.shared.item.SolarAmulet.SPIRIT_STAT;
+    String tier = "amulet:prefix:countess";
+    var start = fixture.item(ItemState.Rarity.RARE, fixture.life);
+    var first = fixture.item(ItemState.Rarity.RARE, fixture.life, tier);
+    var last = fixture.item(ItemState.Rarity.RARE, fixture.life, tier, fixture.strength);
+    var chance = new RecipeRoutePlanner.Chance(.1, null);
+    var roll =
+        new RecipeRoutePlanner.Step(
+            "EXALTED", List.of(), List.of(1), List.of(), null, chance, null, null);
+    var next =
+        new RecipeRoutePlanner.Step(
+            "EXALTED", List.of(), List.of(2), List.of(), null, chance, null, null);
+    var divine =
+        new RecipeRoutePlanner.Step(
+            "DIVINE", List.of(), List.of(), List.of(), null, chance, null, null);
+    var route = new Route(0, List.of(1, 2), List.of(roll, next, divine), .01, List.of(0, 1, 1));
+    var card =
+        new RouteCards.Card(
+            List.of(
+                new RouteCards.Option(
+                    1,
+                    Map.of(
+                        tier, List.of(new RouteCards.Source("B", null, RouteCards.Frequency.L)))),
+                new RouteCards.Option(
+                    2,
+                    Map.of(
+                        fixture.strength,
+                        List.of(new RouteCards.Source("B", null, RouteCards.Frequency.M))))),
+            0);
+    java.util.function.ToLongFunction<ItemState> spiritValue =
+        item -> item.explicits().stream().mapToLong(m -> m.values().getOrDefault(spirit, 0L)).sum();
+    var request =
+        new RecipeRoutePlanner.RecoveryRequest(
+            item ->
+                spiritValue.applyAsLong(item) >= 48
+                    && item.explicits().stream()
+                        .anyMatch(m -> m.modifierId().equals(fixture.strength)),
+            false,
+            null,
+            Set.of(spirit),
+            null,
+            item -> spiritValue.applyAsLong(item) == 0 || spiritValue.applyAsLong(item) >= 48,
+            null);
+    var result =
+        RecipeBranchExamples.collect(
+            fixture.workbench,
+            start,
+            List.of(card),
+            List.of(route),
+            List.of(first, last),
+            null,
+            4096,
+            request);
+    var point = result.points().stream().filter(p -> p.stepIndex() == 0).findFirst().orElseThrow();
+    var noDivine = new java.util.TreeSet<Long>();
+    for (var outcome : point.outcomes()) {
+      if (!outcome.acquired().equals(List.of(1))) continue;
+      assertThat(outcome.goalMatched()).isFalse();
+      var value = spiritValue.applyAsLong(result.states().get(outcome.stateIndex()));
+      for (var continuation : outcome.continuations()) {
+        assertThat(continuation.route().order()).contains(2);
+        if (continuation.route().steps().stream().noneMatch(step -> step.action().equals("DIVINE")))
+          noDivine.add(value);
+      }
+    }
+    assertThat(noDivine).containsExactly(48L, 49L, 50L);
   }
 
   @org.junit.jupiter.params.ParameterizedTest

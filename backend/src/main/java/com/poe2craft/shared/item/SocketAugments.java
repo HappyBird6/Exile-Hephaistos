@@ -140,6 +140,8 @@ public final class SocketAugments {
   }
 
   public static ItemState install(ItemState state, int slot, String id) {
+    if (!BaseRegistry.supportsAugmentSocketCount(state.baseItemId(), state.augmentSockets()))
+      throw new IllegalArgumentException("Unsupported concrete item state");
     var selected = BY_ID.get(id);
     boolean selectable = selected != null && selected.path("selectionEnabled").asBoolean(false);
     if (!selectable)

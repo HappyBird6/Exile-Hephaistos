@@ -31,11 +31,7 @@ public final class AugmentSocketRules {
   private AugmentSocketRules() {}
 
   public static boolean supportedState(ItemState state) {
-    if (state.augmentSockets() == null) return true;
-    var maximum = BaseRegistry.socketExecutionMaximum(state.baseItemId());
-    return maximum != null
-        && state.augmentSockets() >= BaseRegistry.initialAugmentSockets(state.baseItemId())
-        && state.augmentSockets() <= maximum;
+    return BaseRegistry.supportsAugmentSocketCount(state.baseItemId(), state.augmentSockets());
   }
 
   public static String refusal(ItemState state) {

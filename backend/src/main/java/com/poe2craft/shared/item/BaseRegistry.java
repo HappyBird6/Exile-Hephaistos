@@ -494,6 +494,13 @@ public final class BaseRegistry {
     return policy.initialAugmentSockets() == null ? 0 : policy.initialAugmentSockets();
   }
 
+  /** 명시된 홈 개수는 베이스의 기본 홈과 작업대 한도 사이여야 한다. */
+  public static boolean supportsAugmentSocketCount(String id, Integer count) {
+    if (count == null) return true;
+    var maximum = socketExecutionMaximum(id);
+    return maximum != null && count >= initialAugmentSockets(id) && count <= maximum;
+  }
+
   /** 접두나 품질 주입 전에 적용되는 이 베이스의 기폭제 상한이다. */
   public static int baseCatalystQualityMaximum(String id) {
     var policy = policy(id);

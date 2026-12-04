@@ -85,6 +85,7 @@ export interface BranchOutcome {
 
 export interface AcquisitionResult {
   branchPoints?: {
+    partial?: boolean
     routeIndex: number
     stepIndex: number
     outcomes: BranchOutcome[]

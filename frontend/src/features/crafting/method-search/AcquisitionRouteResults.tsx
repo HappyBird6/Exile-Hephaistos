@@ -160,7 +160,8 @@ export function AcquisitionRouteResults({
   return (
     <>
       {coverageComplete(query.data) &&
-        query.data.diagnostics?.branchExamples?.budgetLimited && (
+        (query.data.diagnostics?.branchExamples?.budgetLimited ||
+          query.data.branchPoints?.some((point) => point.partial)) && (
           <p role="status">{branchMessages[locale].examplesOmitted}</p>
         )}
       <RouteList

@@ -388,9 +388,11 @@ it.each([
   { complete: true, limited: false, showNotice: false },
   { complete: true, limited: undefined, showNotice: false },
   { complete: false, limited: true, showNotice: false },
+  { complete: true, limited: undefined, partial: true, showNotice: true },
+  { complete: true, limited: true, partial: true, showNotice: true },
 ])(
-  'reports omitted sub-session examples once for completed search (coverage $complete, limited $limited)',
-  async ({ complete, limited, showNotice }) => {
+  'reports omitted sub-session examples once (coverage $complete, limited $limited, partial $partial)',
+  async ({ complete, limited, partial, showNotice }) => {
     await setLocale('en')
     serve({
       complete: true,
@@ -407,6 +409,13 @@ it.each([
           lucky: true,
         },
       ],
+      ...(partial
+        ? {
+            branchPoints: [
+              { routeIndex: 0, stepIndex: 0, partial, outcomes: [] },
+            ],
+          }
+        : {}),
       ...(limited === undefined
         ? {}
         : {
@@ -428,14 +437,14 @@ it.each([
     const list = await screen.findByRole('list', { name: 'Crafting methods' })
     const notice =
       'Some sub-session examples were omitted because the calculation limit was reached.'
-    const partial = /Partial calculation/
+    const partialNotice = /Partial calculation/
     expect(within(list).queryAllByRole('listitem')).toHaveLength(0)
     expect(screen.queryAllByText(notice)).toHaveLength(showNotice ? 1 : 0)
-    expect(screen.queryAllByText(partial)).toHaveLength(complete ? 0 : 1)
+    expect(screen.queryAllByText(partialNotice)).toHaveLength(complete ? 0 : 1)
     fireEvent.click(screen.getByRole('switch', { name: 'Chance routes' }))
     expect(within(list).getAllByRole('listitem')).toHaveLength(1)
     expect(screen.queryAllByText(notice)).toHaveLength(showNotice ? 1 : 0)
-    expect(screen.queryAllByText(partial)).toHaveLength(complete ? 0 : 1)
+    expect(screen.queryAllByText(partialNotice)).toHaveLength(complete ? 0 : 1)
   },
 )
 
