@@ -1,0 +1,38 @@
+{
+  "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8Cruel",
+  "sourceRef": "src2993",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "bleak-crossbow",
+    "slug": "Bleak_Crossbow",
+    "family": "crossbows",
+    "sourceSha256": "2bfbd19ed37c57642db485a23acbfeaff0468260e24e3d0c2d90b9b10210eb05",
+    "sourceTags": [
+      "crossbow",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "armour": 0,
+    "strength": 60,
+    "dexterity": 60,
+    "requiredLevel": 62,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "implicitLocalities": [],
+    "physicalDamage": "27-109",
+    "criticalHitChance": 5,
+    "attacksPerSecond": 1.6,
+    "reloadTime": 0.8,
+    "ordinarySocketMaximum": 2,
+    "order": 170
+  }
+}

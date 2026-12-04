@@ -169,7 +169,7 @@ export function routeBranches(
       }
       // The same input and grade can produce the same actual roll on a different history.
       // A verified suffix belongs to the originating history and its server-verified equivalents.
-      if (event.acquired.length && !decision.recovery) {
+      if ((event.acquired.length || event.dummy) && !decision.recovery) {
         const rolls = recoveryByInput.get(inputKey)
         if (rolls)
           decision.recovery = {

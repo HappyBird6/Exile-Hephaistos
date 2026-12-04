@@ -9061,5 +9061,545 @@
         "จำนวนครั้งการโจมตีต่อวินาที: 1.25"
       ]
     }
+  },
+  "bleak-crossbow": {
+    "key": "bleak-crossbow",
+    "family": "crossbows",
+    "pool": "bleak-crossbow",
+    "slug": "Bleak_Crossbow",
+    "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8Cruel",
+    "name": "Bleak Crossbow",
+    "sourceUrl": "https://poe2db.tw/us/Bleak_Crossbow",
+    "sourceSha256": "2bfbd19ed37c57642db485a23acbfeaff0468260e24e3d0c2d90b9b10210eb05",
+    "sourceTags": [
+      "crossbow",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "armour": 0,
+    "strength": 60,
+    "dexterity": 60,
+    "requiredLevel": 62,
+    "maximumQuality": 20,
+    "implicitModifierId": "",
+    "implicitStats": [],
+    "implicitLocalities": [],
+    "physicalDamage": "27-109",
+    "criticalHitChance": 5,
+    "attacksPerSecond": 1.6,
+    "reloadTime": 0.8,
+    "ordinarySocketMaximum": 2,
+    "requirements": {
+      "en": "Requires:  Level 62, 60 Str, 60 Dex",
+      "ko": "요구 사항:  레벨 62, 60 힘, 60 민첩",
+      "zh-CN": "需求：  等级 62, 60 力量, 60 敏捷",
+      "zh-TW": "需求:  等級 62, 60 力量, 60 敏捷",
+      "ja": "装備条件： レベル 62, 60 筋力, 60 器用さ",
+      "es": "Requiere:  Nivel 62, 60 Fue, 60 Des",
+      "ru": "Требуется:  Уровень 62, 60 Сила, 60 Ловк.",
+      "th": "ต้องการ:  เลเวล 62, 60 Str, 60 Dex"
+    },
+    "sourceProperties": {
+      "en": [
+        "Physical Damage: 27-109",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.6",
+        "Reload Time: 0.8"
+      ],
+      "ko": [
+        "물리 피해: 27-109",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.6",
+        "재장전 시간: 0.8"
+      ],
+      "zh-CN": [
+        "物理伤害: 27-109",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.6",
+        "装填时间: 0.8"
+      ],
+      "zh-TW": [
+        "物理傷害: 27-109",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.6",
+        "重新裝填時間: 0.8"
+      ],
+      "ja": [
+        "物理ダメージ: 27-109",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.6",
+        "再装填時間: 0.8"
+      ],
+      "es": [
+        "Daño físico: 27-109",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.6",
+        "Tiempo de recarga: 0.8"
+      ],
+      "ru": [
+        "Физический урон: 27-109",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.6",
+        "Время перезарядки: 0.8"
+      ],
+      "th": [
+        "ความเสียหายกายภาพ: 27-109",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.6",
+        "เวลารีโหลด: 0.8"
+      ]
+    }
+  },
+  "dedalian-crossbow": {
+    "key": "dedalian-crossbow",
+    "family": "crossbows",
+    "pool": "dedalian-crossbow",
+    "slug": "Dedalian_Crossbow",
+    "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow12",
+    "name": "Dedalian Crossbow",
+    "sourceUrl": "https://poe2db.tw/us/Dedalian_Crossbow",
+    "sourceSha256": "0ca3d21c82e07665cd54d75c78d47abf70c7fb6c35c61c646b44c733e1daead5",
+    "sourceTags": [
+      "crossbow",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "armour": 0,
+    "strength": 55,
+    "dexterity": 55,
+    "requiredLevel": 56,
+    "maximumQuality": 20,
+    "implicitModifierId": "",
+    "implicitStats": [],
+    "implicitLocalities": [],
+    "physicalDamage": "25-99",
+    "criticalHitChance": 7,
+    "attacksPerSecond": 1.55,
+    "reloadTime": 0.85,
+    "ordinarySocketMaximum": 2,
+    "requirements": {
+      "en": "Requires:  Level 56, 55 Str, 55 Dex",
+      "ko": "요구 사항:  레벨 56, 55 힘, 55 민첩",
+      "zh-CN": "需求：  等级 56, 55 力量, 55 敏捷",
+      "zh-TW": "需求:  等級 56, 55 力量, 55 敏捷",
+      "ja": "装備条件： レベル 56, 55 筋力, 55 器用さ",
+      "es": "Requiere:  Nivel 56, 55 Fue, 55 Des",
+      "ru": "Требуется:  Уровень 56, 55 Сила, 55 Ловк.",
+      "th": "ต้องการ:  เลเวล 56, 55 Str, 55 Dex"
+    },
+    "sourceProperties": {
+      "en": [
+        "Physical Damage: 25-99",
+        "Critical Hit Chance: 7%",
+        "Attacks per Second: 1.55",
+        "Reload Time: 0.85"
+      ],
+      "ko": [
+        "물리 피해: 25-99",
+        "치명타 명중 확률: 7%",
+        "초당 공격 횟수: 1.55",
+        "재장전 시간: 0.85"
+      ],
+      "zh-CN": [
+        "物理伤害: 25-99",
+        "暴击率: 7%",
+        "每秒攻击次数: 1.55",
+        "装填时间: 0.85"
+      ],
+      "zh-TW": [
+        "物理傷害: 25-99",
+        "暴擊率: 7%",
+        "每秒攻擊次數: 1.55",
+        "重新裝填時間: 0.85"
+      ],
+      "ja": [
+        "物理ダメージ: 25-99",
+        "クリティカルヒット率: 7%",
+        "秒間アタック回数: 1.55",
+        "再装填時間: 0.85"
+      ],
+      "es": [
+        "Daño físico: 25-99",
+        "Probabilidad de impacto crítico: 7%",
+        "Ataques por segundo: 1.55",
+        "Tiempo de recarga: 0.85"
+      ],
+      "ru": [
+        "Физический урон: 25-99",
+        "Шанс крит. попадания: 7%",
+        "Атак в секунду: 1.55",
+        "Время перезарядки: 0.85"
+      ],
+      "th": [
+        "ความเสียหายกายภาพ: 25-99",
+        "โอกาสปะทะคริติคอล: 7%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.55",
+        "เวลารีโหลด: 0.85"
+      ]
+    }
+  },
+  "esoteric-crossbow": {
+    "key": "esoteric-crossbow",
+    "family": "crossbows",
+    "pool": "esoteric-crossbow",
+    "slug": "Esoteric_Crossbow",
+    "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow13",
+    "name": "Esoteric Crossbow",
+    "sourceUrl": "https://poe2db.tw/us/Esoteric_Crossbow",
+    "sourceSha256": "f6ea3a916c38c50b2e20f2d91d21cb569eebaeb35a7d854cc6f5b4c05e5fe2a7",
+    "sourceTags": [
+      "crossbow",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "armour": 0,
+    "strength": 63,
+    "dexterity": 63,
+    "requiredLevel": 65,
+    "maximumQuality": 20,
+    "implicitModifierId": "",
+    "implicitStats": [],
+    "implicitLocalities": [],
+    "physicalDamage": "28-113",
+    "criticalHitChance": 5,
+    "attacksPerSecond": 1.6,
+    "reloadTime": 0.8,
+    "ordinarySocketMaximum": 2,
+    "requirements": {
+      "en": "Requires:  Level 65, 63 Str, 63 Dex",
+      "ko": "요구 사항:  레벨 65, 63 힘, 63 민첩",
+      "zh-CN": "需求：  等级 65, 63 力量, 63 敏捷",
+      "zh-TW": "需求:  等級 65, 63 力量, 63 敏捷",
+      "ja": "装備条件： レベル 65, 63 筋力, 63 器用さ",
+      "es": "Requiere:  Nivel 65, 63 Fue, 63 Des",
+      "ru": "Требуется:  Уровень 65, 63 Сила, 63 Ловк.",
+      "th": "ต้องการ:  เลเวล 65, 63 Str, 63 Dex"
+    },
+    "sourceProperties": {
+      "en": [
+        "Physical Damage: 28-113",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.6",
+        "Reload Time: 0.8"
+      ],
+      "ko": [
+        "물리 피해: 28-113",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.6",
+        "재장전 시간: 0.8"
+      ],
+      "zh-CN": [
+        "物理伤害: 28-113",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.6",
+        "装填时间: 0.8"
+      ],
+      "zh-TW": [
+        "物理傷害: 28-113",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.6",
+        "重新裝填時間: 0.8"
+      ],
+      "ja": [
+        "物理ダメージ: 28-113",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.6",
+        "再装填時間: 0.8"
+      ],
+      "es": [
+        "Daño físico: 28-113",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.6",
+        "Tiempo de recarga: 0.8"
+      ],
+      "ru": [
+        "Физический урон: 28-113",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.6",
+        "Время перезарядки: 0.8"
+      ],
+      "th": [
+        "ความเสียหายกายภาพ: 28-113",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.6",
+        "เวลารีโหลด: 0.8"
+      ]
+    }
+  },
+  "painted-crossbow": {
+    "key": "painted-crossbow",
+    "family": "crossbows",
+    "pool": "painted-crossbow",
+    "slug": "Painted_Crossbow",
+    "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Cruel",
+    "name": "Painted Crossbow",
+    "sourceUrl": "https://poe2db.tw/us/Painted_Crossbow",
+    "sourceSha256": "e4b9d2dee87231d3d6d1207cc4bc300d5f7a29f1ab18bedc6144efd06e5c4e29",
+    "sourceTags": [
+      "crossbow",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "armour": 0,
+    "strength": 50,
+    "dexterity": 50,
+    "requiredLevel": 51,
+    "maximumQuality": 20,
+    "implicitModifierId": "",
+    "implicitStats": [],
+    "implicitLocalities": [],
+    "physicalDamage": "23-92",
+    "criticalHitChance": 5,
+    "attacksPerSecond": 1.6,
+    "reloadTime": 0.8,
+    "ordinarySocketMaximum": 2,
+    "requirements": {
+      "en": "Requires:  Level 51, 50 Str, 50 Dex",
+      "ko": "요구 사항:  레벨 51, 50 힘, 50 민첩",
+      "zh-CN": "需求：  等级 51, 50 力量, 50 敏捷",
+      "zh-TW": "需求:  等級 51, 50 力量, 50 敏捷",
+      "ja": "装備条件： レベル 51, 50 筋力, 50 器用さ",
+      "es": "Requiere:  Nivel 51, 50 Fue, 50 Des",
+      "ru": "Требуется:  Уровень 51, 50 Сила, 50 Ловк.",
+      "th": "ต้องการ:  เลเวล 51, 50 Str, 50 Dex"
+    },
+    "sourceProperties": {
+      "en": [
+        "Physical Damage: 23-92",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.6",
+        "Reload Time: 0.8"
+      ],
+      "ko": [
+        "물리 피해: 23-92",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.6",
+        "재장전 시간: 0.8"
+      ],
+      "zh-CN": [
+        "物理伤害: 23-92",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.6",
+        "装填时间: 0.8"
+      ],
+      "zh-TW": [
+        "物理傷害: 23-92",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.6",
+        "重新裝填時間: 0.8"
+      ],
+      "ja": [
+        "物理ダメージ: 23-92",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.6",
+        "再装填時間: 0.8"
+      ],
+      "es": [
+        "Daño físico: 23-92",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.6",
+        "Tiempo de recarga: 0.8"
+      ],
+      "ru": [
+        "Физический урон: 23-92",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.6",
+        "Время перезарядки: 0.8"
+      ],
+      "th": [
+        "ความเสียหายกายภาพ: 23-92",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.6",
+        "เวลารีโหลด: 0.8"
+      ]
+    }
+  },
+  "robust-crossbow": {
+    "key": "robust-crossbow",
+    "family": "crossbows",
+    "pool": "robust-crossbow",
+    "slug": "Robust_Crossbow",
+    "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Cruel",
+    "name": "Robust Crossbow",
+    "sourceUrl": "https://poe2db.tw/us/Robust_Crossbow",
+    "sourceSha256": "555aa16470fe14443e065ae848783b3c5979910a4302722dea54c70dd1bdf998",
+    "sourceTags": [
+      "crossbow",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "armour": 0,
+    "strength": 48,
+    "dexterity": 48,
+    "requiredLevel": 48,
+    "maximumQuality": 20,
+    "implicitModifierId": "",
+    "implicitStats": [],
+    "implicitLocalities": [],
+    "physicalDamage": "22-89",
+    "criticalHitChance": 5,
+    "attacksPerSecond": 1.55,
+    "reloadTime": 0.75,
+    "ordinarySocketMaximum": 2,
+    "requirements": {
+      "en": "Requires:  Level 48, 48 Str, 48 Dex",
+      "ko": "요구 사항:  레벨 48, 48 힘, 48 민첩",
+      "zh-CN": "需求：  等级 48, 48 力量, 48 敏捷",
+      "zh-TW": "需求:  等級 48, 48 力量, 48 敏捷",
+      "ja": "装備条件： レベル 48, 48 筋力, 48 器用さ",
+      "es": "Requiere:  Nivel 48, 48 Fue, 48 Des",
+      "ru": "Требуется:  Уровень 48, 48 Сила, 48 Ловк.",
+      "th": "ต้องการ:  เลเวล 48, 48 Str, 48 Dex"
+    },
+    "sourceProperties": {
+      "en": [
+        "Physical Damage: 22-89",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.55",
+        "Reload Time: 0.75"
+      ],
+      "ko": [
+        "물리 피해: 22-89",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.55",
+        "재장전 시간: 0.75"
+      ],
+      "zh-CN": [
+        "物理伤害: 22-89",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.55",
+        "装填时间: 0.75"
+      ],
+      "zh-TW": [
+        "物理傷害: 22-89",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.55",
+        "重新裝填時間: 0.75"
+      ],
+      "ja": [
+        "物理ダメージ: 22-89",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.55",
+        "再装填時間: 0.75"
+      ],
+      "es": [
+        "Daño físico: 22-89",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.55",
+        "Tiempo de recarga: 0.75"
+      ],
+      "ru": [
+        "Физический урон: 22-89",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.55",
+        "Время перезарядки: 0.75"
+      ],
+      "th": [
+        "ความเสียหายกายภาพ: 22-89",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.55",
+        "เวลารีโหลด: 0.75"
+      ]
+    }
+  },
+  "stout-crossbow": {
+    "key": "stout-crossbow",
+    "family": "crossbows",
+    "pool": "stout-crossbow",
+    "slug": "Stout_Crossbow",
+    "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Endgame",
+    "name": "Stout Crossbow",
+    "sourceUrl": "https://poe2db.tw/us/Stout_Crossbow",
+    "sourceSha256": "66a4fe892c815df746ad874e8a16a7554e65af63efe7e4206a798c916f0fdb0f",
+    "sourceTags": [
+      "crossbow",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "armour": 0,
+    "strength": 74,
+    "dexterity": 74,
+    "requiredLevel": 67,
+    "maximumQuality": 20,
+    "implicitModifierId": "",
+    "implicitStats": [],
+    "implicitLocalities": [],
+    "physicalDamage": "30-119",
+    "criticalHitChance": 5,
+    "attacksPerSecond": 1.55,
+    "reloadTime": 0.75,
+    "ordinarySocketMaximum": 2,
+    "requirements": {
+      "en": "Requires:  Level 67, 74 Str, 74 Dex",
+      "ko": "요구 사항:  레벨 67, 74 힘, 74 민첩",
+      "zh-CN": "需求：  等级 67, 74 力量, 74 敏捷",
+      "zh-TW": "需求:  等級 67, 74 力量, 74 敏捷",
+      "ja": "装備条件： レベル 67, 74 筋力, 74 器用さ",
+      "es": "Requiere:  Nivel 67, 74 Fue, 74 Des",
+      "ru": "Требуется:  Уровень 67, 74 Сила, 74 Ловк.",
+      "th": "ต้องการ:  เลเวล 67, 74 Str, 74 Dex"
+    },
+    "sourceProperties": {
+      "en": [
+        "Physical Damage: 30-119",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.55",
+        "Reload Time: 0.75"
+      ],
+      "ko": [
+        "물리 피해: 30-119",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.55",
+        "재장전 시간: 0.75"
+      ],
+      "zh-CN": [
+        "物理伤害: 30-119",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.55",
+        "装填时间: 0.75"
+      ],
+      "zh-TW": [
+        "物理傷害: 30-119",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.55",
+        "重新裝填時間: 0.75"
+      ],
+      "ja": [
+        "物理ダメージ: 30-119",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.55",
+        "再装填時間: 0.75"
+      ],
+      "es": [
+        "Daño físico: 30-119",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.55",
+        "Tiempo de recarga: 0.75"
+      ],
+      "ru": [
+        "Физический урон: 30-119",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.55",
+        "Время перезарядки: 0.75"
+      ],
+      "th": [
+        "ความเสียหายกายภาพ: 30-119",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.55",
+        "เวลารีโหลด: 0.75"
+      ]
+    }
   }
 }

@@ -1,0 +1,344 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "url": "https://poe2db.tw/us/Esoteric_Crossbow",
+      "sha256": "f6ea3a916c38c50b2e20f2d91d21cb569eebaeb35a7d854cc6f5b4c05e5fe2a7",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow13",
+        "Tags": "crossbow, ranged, two_hand_weapon, twohand, weapon",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04",
+        "Base.base_level": "1",
+        "Base.tag": "default, weapon, twohand, crossbow, ranged, two_hand_weapon",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Weapon",
+        "AttributeRequirements.strength_requirement": "100",
+        "AttributeRequirements.dexterity_requirement": "0",
+        "AttributeRequirements.intelligence_requirement": "0",
+        "Weapon.minimum_attack_distance": "0",
+        "Weapon.maximum_attack_distance": "3",
+        "Weapon.minimum_damage": "5",
+        "Weapon.maximum_damage": "10",
+        "Weapon.weapon_speed": "833",
+        "Weapon.critical_chance": "500",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Esoteric Crossbow",
+      "requirements": "Requires:  Level 65, 63 Str, 63 Dex",
+      "properties": [
+        "Physical Damage: 28-113",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.6",
+        "Reload Time: 0.8"
+      ],
+      "allProperties": [
+        "Crossbows",
+        "Physical Damage: 28-113",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.6",
+        "Reload Time: 0.8"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04.webp"
+    },
+    "ko": {
+      "url": "https://poe2db.tw/kr/Esoteric_Crossbow",
+      "sha256": "98b74b9a70e2be33eb8e17896225e6b207e5f72d16e9ba8b8aefbaf554c99960",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow13",
+        "Tags": "crossbow, ranged, two_hand_weapon, twohand, weapon",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04",
+        "Base.base_level": "1",
+        "Base.tag": "default, weapon, twohand, crossbow, ranged, two_hand_weapon",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Weapon",
+        "AttributeRequirements.strength_requirement": "100",
+        "AttributeRequirements.dexterity_requirement": "0",
+        "AttributeRequirements.intelligence_requirement": "0",
+        "Weapon.minimum_attack_distance": "0",
+        "Weapon.maximum_attack_distance": "3",
+        "Weapon.minimum_damage": "5",
+        "Weapon.maximum_damage": "10",
+        "Weapon.weapon_speed": "833",
+        "Weapon.critical_chance": "500",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "신비로운 석궁",
+      "requirements": "요구 사항:  레벨 65, 63 힘, 63 민첩",
+      "properties": [
+        "물리 피해: 28-113",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.6",
+        "재장전 시간: 0.8"
+      ],
+      "allProperties": [
+        "쇠뇌",
+        "물리 피해: 28-113",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.6",
+        "재장전 시간: 0.8"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04.webp"
+    },
+    "zh-CN": {
+      "url": "https://poe2db.tw/cn/Esoteric_Crossbow",
+      "sha256": "93356db26a23aa615fa45ac06c4fc6ca222fdf844ade534f923fb23075437af9",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow13",
+        "Tags": "crossbow, ranged, two_hand_weapon, twohand, weapon",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04",
+        "Base.base_level": "1",
+        "Base.tag": "default, weapon, twohand, crossbow, ranged, two_hand_weapon",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Weapon",
+        "AttributeRequirements.strength_requirement": "100",
+        "AttributeRequirements.dexterity_requirement": "0",
+        "AttributeRequirements.intelligence_requirement": "0",
+        "Weapon.minimum_attack_distance": "0",
+        "Weapon.maximum_attack_distance": "3",
+        "Weapon.minimum_damage": "5",
+        "Weapon.maximum_damage": "10",
+        "Weapon.weapon_speed": "833",
+        "Weapon.critical_chance": "500",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "玄奥战弩",
+      "requirements": "需求：  等级 65, 63 力量, 63 敏捷",
+      "properties": [
+        "物理伤害: 28-113",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.6",
+        "装填时间: 0.8"
+      ],
+      "allProperties": [
+        "战弩",
+        "物理伤害: 28-113",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.6",
+        "装填时间: 0.8"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04.webp"
+    },
+    "zh-TW": {
+      "url": "https://poe2db.tw/tw/Esoteric_Crossbow",
+      "sha256": "fbe7e030d86f44aa9b2444809b4dca3d451b4f5856aaeab2632538d966c38238",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow13",
+        "Tags": "crossbow, ranged, two_hand_weapon, twohand, weapon",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04",
+        "Base.base_level": "1",
+        "Base.tag": "default, weapon, twohand, crossbow, ranged, two_hand_weapon",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Weapon",
+        "AttributeRequirements.strength_requirement": "100",
+        "AttributeRequirements.dexterity_requirement": "0",
+        "AttributeRequirements.intelligence_requirement": "0",
+        "Weapon.minimum_attack_distance": "0",
+        "Weapon.maximum_attack_distance": "3",
+        "Weapon.minimum_damage": "5",
+        "Weapon.maximum_damage": "10",
+        "Weapon.weapon_speed": "833",
+        "Weapon.critical_chance": "500",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "秘傳十字弓",
+      "requirements": "需求:  等級 65, 63 力量, 63 敏捷",
+      "properties": [
+        "物理傷害: 28-113",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.6",
+        "重新裝填時間: 0.8"
+      ],
+      "allProperties": [
+        "十字弓",
+        "物理傷害: 28-113",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.6",
+        "重新裝填時間: 0.8"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04.webp"
+    },
+    "ja": {
+      "url": "https://poe2db.tw/jp/Esoteric_Crossbow",
+      "sha256": "434063e6d48dd711c9eba147c700f2fc905e9008d4d2cc8fa1849ea05ad88628",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow13",
+        "Tags": "crossbow, ranged, two_hand_weapon, twohand, weapon",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04",
+        "Base.base_level": "1",
+        "Base.tag": "default, weapon, twohand, crossbow, ranged, two_hand_weapon",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Weapon",
+        "AttributeRequirements.strength_requirement": "100",
+        "AttributeRequirements.dexterity_requirement": "0",
+        "AttributeRequirements.intelligence_requirement": "0",
+        "Weapon.minimum_attack_distance": "0",
+        "Weapon.maximum_attack_distance": "3",
+        "Weapon.minimum_damage": "5",
+        "Weapon.maximum_damage": "10",
+        "Weapon.weapon_speed": "833",
+        "Weapon.critical_chance": "500",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "秘伝のクロスボウ",
+      "requirements": "装備条件： レベル 65, 63 筋力, 63 器用さ",
+      "properties": [
+        "物理ダメージ: 28-113",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.6",
+        "再装填時間: 0.8"
+      ],
+      "allProperties": [
+        "クロスボウ",
+        "物理ダメージ: 28-113",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.6",
+        "再装填時間: 0.8"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04.webp"
+    },
+    "es": {
+      "url": "https://poe2db.tw/sp/Esoteric_Crossbow",
+      "sha256": "7ef77a58b1bdb1b5dbe785418ad9785a6cc804089b9d9cac20e8ea1f4fee9446",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow13",
+        "Tags": "crossbow, ranged, two_hand_weapon, twohand, weapon",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04",
+        "Base.base_level": "1",
+        "Base.tag": "default, weapon, twohand, crossbow, ranged, two_hand_weapon",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Weapon",
+        "AttributeRequirements.strength_requirement": "100",
+        "AttributeRequirements.dexterity_requirement": "0",
+        "AttributeRequirements.intelligence_requirement": "0",
+        "Weapon.minimum_attack_distance": "0",
+        "Weapon.maximum_attack_distance": "3",
+        "Weapon.minimum_damage": "5",
+        "Weapon.maximum_damage": "10",
+        "Weapon.weapon_speed": "833",
+        "Weapon.critical_chance": "500",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Ballesta esotérica",
+      "requirements": "Requiere:  Nivel 65, 63 Fue, 63 Des",
+      "properties": [
+        "Daño físico: 28-113",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.6",
+        "Tiempo de recarga: 0.8"
+      ],
+      "allProperties": [
+        "Ballestas",
+        "Daño físico: 28-113",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.6",
+        "Tiempo de recarga: 0.8"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04.webp"
+    },
+    "ru": {
+      "url": "https://poe2db.tw/ru/Esoteric_Crossbow",
+      "sha256": "65a6a72f9e1a953f352a0184a9dd574add6d974a1d348273005cbe18a73874dd",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow13",
+        "Tags": "crossbow, ranged, two_hand_weapon, twohand, weapon",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04",
+        "Base.base_level": "1",
+        "Base.tag": "default, weapon, twohand, crossbow, ranged, two_hand_weapon",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Weapon",
+        "AttributeRequirements.strength_requirement": "100",
+        "AttributeRequirements.dexterity_requirement": "0",
+        "AttributeRequirements.intelligence_requirement": "0",
+        "Weapon.minimum_attack_distance": "0",
+        "Weapon.maximum_attack_distance": "3",
+        "Weapon.minimum_damage": "5",
+        "Weapon.maximum_damage": "10",
+        "Weapon.weapon_speed": "833",
+        "Weapon.critical_chance": "500",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Тайный самострел",
+      "requirements": "Требуется:  Уровень 65, 63 Сила, 63 Ловк.",
+      "properties": [
+        "Физический урон: 28-113",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.6",
+        "Время перезарядки: 0.8"
+      ],
+      "allProperties": [
+        "Самострелы",
+        "Физический урон: 28-113",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.6",
+        "Время перезарядки: 0.8"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04.webp"
+    },
+    "th": {
+      "url": "https://poe2db.tw/th/Esoteric_Crossbow",
+      "sha256": "131e1b755486d010d240bf6269dff5c82a28b7b927f0d11b533db786f9ee827c",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow13",
+        "Tags": "crossbow, ranged, two_hand_weapon, twohand, weapon",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04",
+        "Base.base_level": "1",
+        "Base.tag": "default, weapon, twohand, crossbow, ranged, two_hand_weapon",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Weapon",
+        "AttributeRequirements.strength_requirement": "100",
+        "AttributeRequirements.dexterity_requirement": "0",
+        "AttributeRequirements.intelligence_requirement": "0",
+        "Weapon.minimum_attack_distance": "0",
+        "Weapon.maximum_attack_distance": "3",
+        "Weapon.minimum_damage": "5",
+        "Weapon.maximum_damage": "10",
+        "Weapon.weapon_speed": "833",
+        "Weapon.critical_chance": "500",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Esoteric Crossbow",
+      "requirements": "ต้องการ:  เลเวล 65, 63 Str, 63 Dex",
+      "properties": [
+        "ความเสียหายกายภาพ: 28-113",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.6",
+        "เวลารีโหลด: 0.8"
+      ],
+      "allProperties": [
+        "หน้าไม้",
+        "ความเสียหายกายภาพ: 28-113",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.6",
+        "เวลารีโหลด: 0.8"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04.webp"
+    }
+  },
+  "reviewedPool": "engraved-crossbow",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/crossbows/engraved-crossbow/catalog.json",
+  "verifiedOrdinaryRows": 146
+}

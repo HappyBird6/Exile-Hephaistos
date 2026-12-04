@@ -1,0 +1,344 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "url": "https://poe2db.tw/us/Robust_Crossbow",
+      "sha256": "555aa16470fe14443e065ae848783b3c5979910a4302722dea54c70dd1bdf998",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Cruel",
+        "Tags": "crossbow, ranged, two_hand_weapon, twohand, weapon",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow03",
+        "Base.base_level": "1",
+        "Base.tag": "default, weapon, twohand, crossbow, ranged, two_hand_weapon",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Weapon",
+        "AttributeRequirements.strength_requirement": "100",
+        "AttributeRequirements.dexterity_requirement": "0",
+        "AttributeRequirements.intelligence_requirement": "0",
+        "Weapon.minimum_attack_distance": "0",
+        "Weapon.maximum_attack_distance": "3",
+        "Weapon.minimum_damage": "5",
+        "Weapon.maximum_damage": "10",
+        "Weapon.weapon_speed": "833",
+        "Weapon.critical_chance": "500",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Robust Crossbow",
+      "requirements": "Requires:  Level 48, 48 Str, 48 Dex",
+      "properties": [
+        "Physical Damage: 22-89",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.55",
+        "Reload Time: 0.75"
+      ],
+      "allProperties": [
+        "Crossbows",
+        "Physical Damage: 22-89",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.55",
+        "Reload Time: 0.75"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow03.webp"
+    },
+    "ko": {
+      "url": "https://poe2db.tw/kr/Robust_Crossbow",
+      "sha256": "4ac5cdf899edb7eb3f85af60d9112bcf9f2c165bf29eaa96547a9980d45b48af",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Cruel",
+        "Tags": "crossbow, ranged, two_hand_weapon, twohand, weapon",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow03",
+        "Base.base_level": "1",
+        "Base.tag": "default, weapon, twohand, crossbow, ranged, two_hand_weapon",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Weapon",
+        "AttributeRequirements.strength_requirement": "100",
+        "AttributeRequirements.dexterity_requirement": "0",
+        "AttributeRequirements.intelligence_requirement": "0",
+        "Weapon.minimum_attack_distance": "0",
+        "Weapon.maximum_attack_distance": "3",
+        "Weapon.minimum_damage": "5",
+        "Weapon.maximum_damage": "10",
+        "Weapon.weapon_speed": "833",
+        "Weapon.critical_chance": "500",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "탄탄한 석궁",
+      "requirements": "요구 사항:  레벨 48, 48 힘, 48 민첩",
+      "properties": [
+        "물리 피해: 22-89",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.55",
+        "재장전 시간: 0.75"
+      ],
+      "allProperties": [
+        "쇠뇌",
+        "물리 피해: 22-89",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.55",
+        "재장전 시간: 0.75"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow03.webp"
+    },
+    "zh-CN": {
+      "url": "https://poe2db.tw/cn/Robust_Crossbow",
+      "sha256": "284c7d700f897ef71d3637e79b03456b295d56431467d58a481b85ec046ef3d1",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Cruel",
+        "Tags": "crossbow, ranged, two_hand_weapon, twohand, weapon",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow03",
+        "Base.base_level": "1",
+        "Base.tag": "default, weapon, twohand, crossbow, ranged, two_hand_weapon",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Weapon",
+        "AttributeRequirements.strength_requirement": "100",
+        "AttributeRequirements.dexterity_requirement": "0",
+        "AttributeRequirements.intelligence_requirement": "0",
+        "Weapon.minimum_attack_distance": "0",
+        "Weapon.maximum_attack_distance": "3",
+        "Weapon.minimum_damage": "5",
+        "Weapon.maximum_damage": "10",
+        "Weapon.weapon_speed": "833",
+        "Weapon.critical_chance": "500",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "坚固战弩",
+      "requirements": "需求：  等级 48, 48 力量, 48 敏捷",
+      "properties": [
+        "物理伤害: 22-89",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.55",
+        "装填时间: 0.75"
+      ],
+      "allProperties": [
+        "战弩",
+        "物理伤害: 22-89",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.55",
+        "装填时间: 0.75"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow03.webp"
+    },
+    "zh-TW": {
+      "url": "https://poe2db.tw/tw/Robust_Crossbow",
+      "sha256": "415c22864c67909d6205164c5356f81b9328c26bb298b8a58e70c83652591819",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Cruel",
+        "Tags": "crossbow, ranged, two_hand_weapon, twohand, weapon",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow03",
+        "Base.base_level": "1",
+        "Base.tag": "default, weapon, twohand, crossbow, ranged, two_hand_weapon",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Weapon",
+        "AttributeRequirements.strength_requirement": "100",
+        "AttributeRequirements.dexterity_requirement": "0",
+        "AttributeRequirements.intelligence_requirement": "0",
+        "Weapon.minimum_attack_distance": "0",
+        "Weapon.maximum_attack_distance": "3",
+        "Weapon.minimum_damage": "5",
+        "Weapon.maximum_damage": "10",
+        "Weapon.weapon_speed": "833",
+        "Weapon.critical_chance": "500",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "強健十字弓",
+      "requirements": "需求:  等級 48, 48 力量, 48 敏捷",
+      "properties": [
+        "物理傷害: 22-89",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.55",
+        "重新裝填時間: 0.75"
+      ],
+      "allProperties": [
+        "十字弓",
+        "物理傷害: 22-89",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.55",
+        "重新裝填時間: 0.75"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow03.webp"
+    },
+    "ja": {
+      "url": "https://poe2db.tw/jp/Robust_Crossbow",
+      "sha256": "98dd7df95c6bee1dca6ea22bda5a4a0a73b54256fcd4a94e7de3467a285fb3a0",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Cruel",
+        "Tags": "crossbow, ranged, two_hand_weapon, twohand, weapon",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow03",
+        "Base.base_level": "1",
+        "Base.tag": "default, weapon, twohand, crossbow, ranged, two_hand_weapon",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Weapon",
+        "AttributeRequirements.strength_requirement": "100",
+        "AttributeRequirements.dexterity_requirement": "0",
+        "AttributeRequirements.intelligence_requirement": "0",
+        "Weapon.minimum_attack_distance": "0",
+        "Weapon.maximum_attack_distance": "3",
+        "Weapon.minimum_damage": "5",
+        "Weapon.maximum_damage": "10",
+        "Weapon.weapon_speed": "833",
+        "Weapon.critical_chance": "500",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "剛健のクロスボウ",
+      "requirements": "装備条件： レベル 48, 48 筋力, 48 器用さ",
+      "properties": [
+        "物理ダメージ: 22-89",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.55",
+        "再装填時間: 0.75"
+      ],
+      "allProperties": [
+        "クロスボウ",
+        "物理ダメージ: 22-89",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.55",
+        "再装填時間: 0.75"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow03.webp"
+    },
+    "es": {
+      "url": "https://poe2db.tw/sp/Robust_Crossbow",
+      "sha256": "3640ef864b69d96818021baa10ccca5770d35cf6e9ce898a04f17841e2996897",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Cruel",
+        "Tags": "crossbow, ranged, two_hand_weapon, twohand, weapon",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow03",
+        "Base.base_level": "1",
+        "Base.tag": "default, weapon, twohand, crossbow, ranged, two_hand_weapon",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Weapon",
+        "AttributeRequirements.strength_requirement": "100",
+        "AttributeRequirements.dexterity_requirement": "0",
+        "AttributeRequirements.intelligence_requirement": "0",
+        "Weapon.minimum_attack_distance": "0",
+        "Weapon.maximum_attack_distance": "3",
+        "Weapon.minimum_damage": "5",
+        "Weapon.maximum_damage": "10",
+        "Weapon.weapon_speed": "833",
+        "Weapon.critical_chance": "500",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Ballesta robusta",
+      "requirements": "Requiere:  Nivel 48, 48 Fue, 48 Des",
+      "properties": [
+        "Daño físico: 22-89",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.55",
+        "Tiempo de recarga: 0.75"
+      ],
+      "allProperties": [
+        "Ballestas",
+        "Daño físico: 22-89",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.55",
+        "Tiempo de recarga: 0.75"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow03.webp"
+    },
+    "ru": {
+      "url": "https://poe2db.tw/ru/Robust_Crossbow",
+      "sha256": "e8a878b8df843388c8af7e97af406469ff062d222df0d9840718db7c7324acd6",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Cruel",
+        "Tags": "crossbow, ranged, two_hand_weapon, twohand, weapon",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow03",
+        "Base.base_level": "1",
+        "Base.tag": "default, weapon, twohand, crossbow, ranged, two_hand_weapon",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Weapon",
+        "AttributeRequirements.strength_requirement": "100",
+        "AttributeRequirements.dexterity_requirement": "0",
+        "AttributeRequirements.intelligence_requirement": "0",
+        "Weapon.minimum_attack_distance": "0",
+        "Weapon.maximum_attack_distance": "3",
+        "Weapon.minimum_damage": "5",
+        "Weapon.maximum_damage": "10",
+        "Weapon.weapon_speed": "833",
+        "Weapon.critical_chance": "500",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Крепкий самострел",
+      "requirements": "Требуется:  Уровень 48, 48 Сила, 48 Ловк.",
+      "properties": [
+        "Физический урон: 22-89",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.55",
+        "Время перезарядки: 0.75"
+      ],
+      "allProperties": [
+        "Самострелы",
+        "Физический урон: 22-89",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.55",
+        "Время перезарядки: 0.75"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow03.webp"
+    },
+    "th": {
+      "url": "https://poe2db.tw/th/Robust_Crossbow",
+      "sha256": "a322e8caa0e187c87cc2accc84ea087c0bcb8979d24dd69903ae883404097576",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Cruel",
+        "Tags": "crossbow, ranged, two_hand_weapon, twohand, weapon",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow03",
+        "Base.base_level": "1",
+        "Base.tag": "default, weapon, twohand, crossbow, ranged, two_hand_weapon",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Weapon",
+        "AttributeRequirements.strength_requirement": "100",
+        "AttributeRequirements.dexterity_requirement": "0",
+        "AttributeRequirements.intelligence_requirement": "0",
+        "Weapon.minimum_attack_distance": "0",
+        "Weapon.maximum_attack_distance": "3",
+        "Weapon.minimum_damage": "5",
+        "Weapon.maximum_damage": "10",
+        "Weapon.weapon_speed": "833",
+        "Weapon.critical_chance": "500",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Robust Crossbow",
+      "requirements": "ต้องการ:  เลเวล 48, 48 Str, 48 Dex",
+      "properties": [
+        "ความเสียหายกายภาพ: 22-89",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.55",
+        "เวลารีโหลด: 0.75"
+      ],
+      "allProperties": [
+        "หน้าไม้",
+        "ความเสียหายกายภาพ: 22-89",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.55",
+        "เวลารีโหลด: 0.75"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow03.webp"
+    }
+  },
+  "reviewedPool": "engraved-crossbow",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/crossbows/engraved-crossbow/catalog.json",
+  "verifiedOrdinaryRows": 146
+}

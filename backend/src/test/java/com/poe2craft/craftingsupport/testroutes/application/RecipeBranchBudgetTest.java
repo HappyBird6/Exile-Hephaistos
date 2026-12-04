@@ -62,6 +62,82 @@ class RecipeBranchBudgetTest {
         workbench, before, List.of(card), routes, states, null, budget);
   }
 
+  /** 실제 태양 목걸이에서 교체용 엑잘이 정신력 47을 굴린 상태와 후속 완주를 구분한다. */
+  @Test
+  void certainDonorExaltEnumeratesTheRealSpirit47Roll() {
+    String spirit = com.poe2craft.shared.item.SolarAmulet.SPIRIT_STAT;
+    String tier = "amulet:prefix:countess";
+    String breach = com.poe2craft.shared.crafting.domain.QualityLimitRules.BREACH_ID;
+    var start = fixture.item(ItemState.Rarity.RARE, fixture.life);
+    var donor = fixture.item(ItemState.Rarity.RARE, fixture.life, fixture.strength);
+    var finished = fixture.item(ItemState.Rarity.RARE, fixture.life, breach);
+    var certain = new RecipeRoutePlanner.Chance(1.0, null);
+    var roll =
+        new RecipeRoutePlanner.Step(
+            "EXALTED", List.of(), List.of(), List.of(), null, certain, null, null, null, null,
+            false, true, null, certain, false, null, false);
+    var essence =
+        new RecipeRoutePlanner.Step(
+            "ESSENCE_BREACH", List.of(), List.of(2), List.of(), null, certain, null, null);
+    var route = new Route(0, List.of(2), List.of(roll, essence), 1.0, List.of(0, 1));
+    var spiritOnly =
+        new RouteCards.Option(
+            1, Map.of(tier, List.of(new RouteCards.Source("B", null, RouteCards.Frequency.L))));
+    var cap =
+        new RouteCards.Option(
+            2,
+            Map.of(
+                breach,
+                List.of(new RouteCards.Source("C", "ESSENCE_BREACH", RouteCards.Frequency.H))));
+    var card = new RouteCards.Card(List.of(spiritOnly, cap), 0);
+    var request =
+        new RecipeRoutePlanner.RecoveryRequest(
+            item ->
+                item.explicits().stream().anyMatch(m -> m.modifierId().equals(breach))
+                    && item.explicits().stream()
+                        .anyMatch(m -> m.values().getOrDefault(spirit, 0L) >= 47),
+            false,
+            null,
+            Set.of(spirit),
+            null,
+            ignored -> true,
+            null);
+    var draws =
+        new RecipeTransitions(fixture.workbench, false, Set.of(spirit), card.options())
+            .successors(start, "EXALTED", Set.of(), Set.of(), 10_000);
+    assertThat(draws.complete()).isTrue();
+    var result =
+        RecipeBranchExamples.collect(
+            fixture.workbench,
+            start,
+            List.of(card),
+            List.of(route),
+            List.of(donor, finished),
+            null,
+            draws.outcomes().size(),
+            request);
+    assertThat(result.states().subList(0, 2)).containsExactly(donor, finished);
+    assertThat(result.points())
+        .singleElement()
+        .satisfies(
+            point -> {
+              assertThat(point.stepIndex()).isZero();
+              assertThat(point.outcomes())
+                  .anySatisfy(
+                      outcome -> {
+                        assertThat(result.states().get(outcome.stateIndex()).explicits())
+                            .anyMatch(
+                                m ->
+                                    m.modifierId().equals(tier)
+                                        && m.values().getOrDefault(spirit, 0L) == 47);
+                        assertThat(outcome.acquired()).containsExactly(1);
+                        assertThat(outcome.outcomeProbability()).isPositive();
+                        assertThat(outcome.goalMatched()).isFalse();
+                        assertThat(outcome.continuations()).isEmpty();
+                      });
+            });
+  }
+
   @Test
   void exhaustedRecoveryBudgetReusesObservationsAcrossDistinctQualityHistories() {
     var start = fixture.item(ItemState.Rarity.RARE, fixture.life);

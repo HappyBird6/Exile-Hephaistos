@@ -1,0 +1,344 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "url": "https://poe2db.tw/us/Painted_Crossbow",
+      "sha256": "e4b9d2dee87231d3d6d1207cc4bc300d5f7a29f1ab18bedc6144efd06e5c4e29",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Cruel",
+        "Tags": "crossbow, ranged, two_hand_weapon, twohand, weapon",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04",
+        "Base.base_level": "1",
+        "Base.tag": "default, weapon, twohand, crossbow, ranged, two_hand_weapon",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Weapon",
+        "AttributeRequirements.strength_requirement": "100",
+        "AttributeRequirements.dexterity_requirement": "0",
+        "AttributeRequirements.intelligence_requirement": "0",
+        "Weapon.minimum_attack_distance": "0",
+        "Weapon.maximum_attack_distance": "3",
+        "Weapon.minimum_damage": "5",
+        "Weapon.maximum_damage": "10",
+        "Weapon.weapon_speed": "833",
+        "Weapon.critical_chance": "500",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Painted Crossbow",
+      "requirements": "Requires:  Level 51, 50 Str, 50 Dex",
+      "properties": [
+        "Physical Damage: 23-92",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.6",
+        "Reload Time: 0.8"
+      ],
+      "allProperties": [
+        "Crossbows",
+        "Physical Damage: 23-92",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.6",
+        "Reload Time: 0.8"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04.webp"
+    },
+    "ko": {
+      "url": "https://poe2db.tw/kr/Painted_Crossbow",
+      "sha256": "f49e2a9a02d194cb64aadd803a4fd784acee7eef20434fcebaf6bc6def9fa6a0",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Cruel",
+        "Tags": "crossbow, ranged, two_hand_weapon, twohand, weapon",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04",
+        "Base.base_level": "1",
+        "Base.tag": "default, weapon, twohand, crossbow, ranged, two_hand_weapon",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Weapon",
+        "AttributeRequirements.strength_requirement": "100",
+        "AttributeRequirements.dexterity_requirement": "0",
+        "AttributeRequirements.intelligence_requirement": "0",
+        "Weapon.minimum_attack_distance": "0",
+        "Weapon.maximum_attack_distance": "3",
+        "Weapon.minimum_damage": "5",
+        "Weapon.maximum_damage": "10",
+        "Weapon.weapon_speed": "833",
+        "Weapon.critical_chance": "500",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "도색된 석궁",
+      "requirements": "요구 사항:  레벨 51, 50 힘, 50 민첩",
+      "properties": [
+        "물리 피해: 23-92",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.6",
+        "재장전 시간: 0.8"
+      ],
+      "allProperties": [
+        "쇠뇌",
+        "물리 피해: 23-92",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.6",
+        "재장전 시간: 0.8"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04.webp"
+    },
+    "zh-CN": {
+      "url": "https://poe2db.tw/cn/Painted_Crossbow",
+      "sha256": "4379aadfad5c2194d87e0a402bde8902f1b30536cc529d19070b925a8eac30eb",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Cruel",
+        "Tags": "crossbow, ranged, two_hand_weapon, twohand, weapon",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04",
+        "Base.base_level": "1",
+        "Base.tag": "default, weapon, twohand, crossbow, ranged, two_hand_weapon",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Weapon",
+        "AttributeRequirements.strength_requirement": "100",
+        "AttributeRequirements.dexterity_requirement": "0",
+        "AttributeRequirements.intelligence_requirement": "0",
+        "Weapon.minimum_attack_distance": "0",
+        "Weapon.maximum_attack_distance": "3",
+        "Weapon.minimum_damage": "5",
+        "Weapon.maximum_damage": "10",
+        "Weapon.weapon_speed": "833",
+        "Weapon.critical_chance": "500",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "彩绘战弩",
+      "requirements": "需求：  等级 51, 50 力量, 50 敏捷",
+      "properties": [
+        "物理伤害: 23-92",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.6",
+        "装填时间: 0.8"
+      ],
+      "allProperties": [
+        "战弩",
+        "物理伤害: 23-92",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.6",
+        "装填时间: 0.8"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04.webp"
+    },
+    "zh-TW": {
+      "url": "https://poe2db.tw/tw/Painted_Crossbow",
+      "sha256": "091beb02d3a2498b1e8b5b4674adc65e2ddc071c159108ee783c872040bd239b",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Cruel",
+        "Tags": "crossbow, ranged, two_hand_weapon, twohand, weapon",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04",
+        "Base.base_level": "1",
+        "Base.tag": "default, weapon, twohand, crossbow, ranged, two_hand_weapon",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Weapon",
+        "AttributeRequirements.strength_requirement": "100",
+        "AttributeRequirements.dexterity_requirement": "0",
+        "AttributeRequirements.intelligence_requirement": "0",
+        "Weapon.minimum_attack_distance": "0",
+        "Weapon.maximum_attack_distance": "3",
+        "Weapon.minimum_damage": "5",
+        "Weapon.maximum_damage": "10",
+        "Weapon.weapon_speed": "833",
+        "Weapon.critical_chance": "500",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "彩繪十字弓",
+      "requirements": "需求:  等級 51, 50 力量, 50 敏捷",
+      "properties": [
+        "物理傷害: 23-92",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.6",
+        "重新裝填時間: 0.8"
+      ],
+      "allProperties": [
+        "十字弓",
+        "物理傷害: 23-92",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.6",
+        "重新裝填時間: 0.8"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04.webp"
+    },
+    "ja": {
+      "url": "https://poe2db.tw/jp/Painted_Crossbow",
+      "sha256": "085c03d1e1d2d51bd9f6afc51a03cca763a984bad2eac3cd4affca6bbd7f9e02",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Cruel",
+        "Tags": "crossbow, ranged, two_hand_weapon, twohand, weapon",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04",
+        "Base.base_level": "1",
+        "Base.tag": "default, weapon, twohand, crossbow, ranged, two_hand_weapon",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Weapon",
+        "AttributeRequirements.strength_requirement": "100",
+        "AttributeRequirements.dexterity_requirement": "0",
+        "AttributeRequirements.intelligence_requirement": "0",
+        "Weapon.minimum_attack_distance": "0",
+        "Weapon.maximum_attack_distance": "3",
+        "Weapon.minimum_damage": "5",
+        "Weapon.maximum_damage": "10",
+        "Weapon.weapon_speed": "833",
+        "Weapon.critical_chance": "500",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "彩色のクロスボウ",
+      "requirements": "装備条件： レベル 51, 50 筋力, 50 器用さ",
+      "properties": [
+        "物理ダメージ: 23-92",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.6",
+        "再装填時間: 0.8"
+      ],
+      "allProperties": [
+        "クロスボウ",
+        "物理ダメージ: 23-92",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.6",
+        "再装填時間: 0.8"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04.webp"
+    },
+    "es": {
+      "url": "https://poe2db.tw/sp/Painted_Crossbow",
+      "sha256": "a6e3a497806a4f5a763910fda9e26dccd737c32df6d806406c6e2fd6fa4270b2",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Cruel",
+        "Tags": "crossbow, ranged, two_hand_weapon, twohand, weapon",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04",
+        "Base.base_level": "1",
+        "Base.tag": "default, weapon, twohand, crossbow, ranged, two_hand_weapon",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Weapon",
+        "AttributeRequirements.strength_requirement": "100",
+        "AttributeRequirements.dexterity_requirement": "0",
+        "AttributeRequirements.intelligence_requirement": "0",
+        "Weapon.minimum_attack_distance": "0",
+        "Weapon.maximum_attack_distance": "3",
+        "Weapon.minimum_damage": "5",
+        "Weapon.maximum_damage": "10",
+        "Weapon.weapon_speed": "833",
+        "Weapon.critical_chance": "500",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Ballesta pintada",
+      "requirements": "Requiere:  Nivel 51, 50 Fue, 50 Des",
+      "properties": [
+        "Daño físico: 23-92",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.6",
+        "Tiempo de recarga: 0.8"
+      ],
+      "allProperties": [
+        "Ballestas",
+        "Daño físico: 23-92",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.6",
+        "Tiempo de recarga: 0.8"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04.webp"
+    },
+    "ru": {
+      "url": "https://poe2db.tw/ru/Painted_Crossbow",
+      "sha256": "5a42f67d2a66e6b596a2e487ce39291ca26346d26aa12c87421246f617ddbf05",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Cruel",
+        "Tags": "crossbow, ranged, two_hand_weapon, twohand, weapon",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04",
+        "Base.base_level": "1",
+        "Base.tag": "default, weapon, twohand, crossbow, ranged, two_hand_weapon",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Weapon",
+        "AttributeRequirements.strength_requirement": "100",
+        "AttributeRequirements.dexterity_requirement": "0",
+        "AttributeRequirements.intelligence_requirement": "0",
+        "Weapon.minimum_attack_distance": "0",
+        "Weapon.maximum_attack_distance": "3",
+        "Weapon.minimum_damage": "5",
+        "Weapon.maximum_damage": "10",
+        "Weapon.weapon_speed": "833",
+        "Weapon.critical_chance": "500",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Украшенный самострел",
+      "requirements": "Требуется:  Уровень 51, 50 Сила, 50 Ловк.",
+      "properties": [
+        "Физический урон: 23-92",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.6",
+        "Время перезарядки: 0.8"
+      ],
+      "allProperties": [
+        "Самострелы",
+        "Физический урон: 23-92",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.6",
+        "Время перезарядки: 0.8"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04.webp"
+    },
+    "th": {
+      "url": "https://poe2db.tw/th/Painted_Crossbow",
+      "sha256": "d8b0c18117688de6b2db0b6595e8fd831e01a2d05456cb9e828e09865dc274e0",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Cruel",
+        "Tags": "crossbow, ranged, two_hand_weapon, twohand, weapon",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04",
+        "Base.base_level": "1",
+        "Base.tag": "default, weapon, twohand, crossbow, ranged, two_hand_weapon",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Weapon",
+        "AttributeRequirements.strength_requirement": "100",
+        "AttributeRequirements.dexterity_requirement": "0",
+        "AttributeRequirements.intelligence_requirement": "0",
+        "Weapon.minimum_attack_distance": "0",
+        "Weapon.maximum_attack_distance": "3",
+        "Weapon.minimum_damage": "5",
+        "Weapon.maximum_damage": "10",
+        "Weapon.weapon_speed": "833",
+        "Weapon.critical_chance": "500",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Painted Crossbow",
+      "requirements": "ต้องการ:  เลเวล 51, 50 Str, 50 Dex",
+      "properties": [
+        "ความเสียหายกายภาพ: 23-92",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.6",
+        "เวลารีโหลด: 0.8"
+      ],
+      "allProperties": [
+        "หน้าไม้",
+        "ความเสียหายกายภาพ: 23-92",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.6",
+        "เวลารีโหลด: 0.8"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04.webp"
+    }
+  },
+  "reviewedPool": "engraved-crossbow",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/crossbows/engraved-crossbow/catalog.json",
+  "verifiedOrdinaryRows": 146
+}

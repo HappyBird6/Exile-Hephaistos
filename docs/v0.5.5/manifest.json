@@ -7,8 +7,8 @@
     {
       "path": "mappings/bases.json",
       "domain": "bases",
-      "count": 374,
-      "sha256": "edf305c1ef466f3e0cba6f77d2403543f36361e7f132cf8dc4617de4104085f9"
+      "count": 386,
+      "sha256": "563871785aaf7c5f4fc7c3ede074038ed2544787581ebc48245dd63058961370"
     },
     {
       "path": "mappings/modifiers.json",
@@ -73,8 +73,8 @@
     {
       "path": "mappings/terms.json",
       "domain": "terms",
-      "count": 711,
-      "sha256": "70c5b3d5dccd080379286255c0dcc136682892c5c559fc45a69b890c5c39f645"
+      "count": 717,
+      "sha256": "e530c5de789a4af7090a73f6a61afac1b10354e57ea9324453eb107f20ebeae2"
     },
     {
       "path": "mappings/templates.json",
@@ -92,7 +92,7 @@
   "resources": [
     {
       "path": "game-data/assets/base-images.json",
-      "sha256": "6973341f4b646c07605940c542839e08c69578f75ce637f4be5d5aa90f3ccd8e"
+      "sha256": "e59552743985e0b1a0f239c011328f3dff5eed5d2451df2a6d963540bf2987f6"
     },
     {
       "path": "game-data/catalog/amulets/absent-amulet/base.json",
@@ -815,6 +815,22 @@
       "sha256": "bed1a6f1f45ee98dfa2ddec77b68a159003f84e2d4a0a38e670e3fe2f59d1d59"
     },
     {
+      "path": "game-data/catalog/crossbows/bleak-crossbow/base.json",
+      "sha256": "36e3e32bd7f9575f931e8c3b4e6623ec9def5c7d7eafd649cf347a1790640b41"
+    },
+    {
+      "path": "game-data/catalog/crossbows/bleak-crossbow/catalog.json",
+      "sha256": "978efdb9b997e67975c110c67d000c71840868d431936db7761b86e5b39b9116"
+    },
+    {
+      "path": "game-data/catalog/crossbows/dedalian-crossbow/base.json",
+      "sha256": "daf1816fedd04639d768f1913511586191d43b09950d0d7daf68dbddb2c3c0dd"
+    },
+    {
+      "path": "game-data/catalog/crossbows/dedalian-crossbow/catalog.json",
+      "sha256": "e325e4d99e3d9358baf5357639ddc824e9afc40e560343488f3a4845166e0a64"
+    },
+    {
       "path": "game-data/catalog/crossbows/desolate-crossbow/base.json",
       "sha256": "c707d7b47d532345e35083fa47254575aa07ca1c91f5ddf5146de3cc29832754"
     },
@@ -839,6 +855,14 @@
       "sha256": "c0d5ebb8d4e3be203a791ea01bf8390a9abb2a911e9465334c37404b15713800"
     },
     {
+      "path": "game-data/catalog/crossbows/esoteric-crossbow/base.json",
+      "sha256": "5704886cf6c921f129d02ca85a1d7d41aee57794fb15138f5e7ccae153bba00f"
+    },
+    {
+      "path": "game-data/catalog/crossbows/esoteric-crossbow/catalog.json",
+      "sha256": "65311132e9513c91487669509d65281db8cd148060be3f89e1f29e59cae0f5ee"
+    },
+    {
       "path": "game-data/catalog/crossbows/flexed-crossbow/base.json",
       "sha256": "be91c39cd82fc89297c9ba7d69b80cf798e51681a7e57bf9c257c2368d1fab59"
     },
@@ -859,12 +883,36 @@
       "sha256": "1d2b3d6a9b61152991352ee7c337e696c365bcb77f69cc313680d2275a66bffe"
     },
     {
+      "path": "game-data/catalog/crossbows/painted-crossbow/base.json",
+      "sha256": "8ba2cbe73c2011c2c21042a82a34db7004ad4bdd6fbd2fcbbb3edd5f2158fc38"
+    },
+    {
+      "path": "game-data/catalog/crossbows/painted-crossbow/catalog.json",
+      "sha256": "0b697f6d36ac144dc57fb79d2cf035922e9fbe148d6c464a135b3049041a9286"
+    },
+    {
+      "path": "game-data/catalog/crossbows/robust-crossbow/base.json",
+      "sha256": "b28c5863825670429a440dfb218c72294832eb25d874f9ed6eeb9b71ac4d9de8"
+    },
+    {
+      "path": "game-data/catalog/crossbows/robust-crossbow/catalog.json",
+      "sha256": "85672e68247df122be13bc1d711c8fa74ae12e24f220cef396b3924f68784993"
+    },
+    {
       "path": "game-data/catalog/crossbows/siege-crossbow/base.json",
       "sha256": "2c5bb35f015a31a5067457d7c997b2fbc287961988ee9c41974638f496a9c161"
     },
     {
       "path": "game-data/catalog/crossbows/siege-crossbow/catalog.json",
       "sha256": "4bd8ccdc6604d7148949dc75579a479e5f4bcc581660585b2392fcc30eb94b24"
+    },
+    {
+      "path": "game-data/catalog/crossbows/stout-crossbow/base.json",
+      "sha256": "80731bb84e065dade837d3ae194395b3edaf5f98432a296b1c9432cde9eed887"
+    },
+    {
+      "path": "game-data/catalog/crossbows/stout-crossbow/catalog.json",
+      "sha256": "ecdebdadec10d085bbc922bdf322a2a98586c59ca374d390432eb1bce152fab6"
     },
     {
       "path": "game-data/catalog/foci/modifier-pools.json",
@@ -1752,7 +1800,7 @@
     },
     {
       "path": "game-data/crafting/alloys/targets.json",
-      "sha256": "ecdecd464472406ca7d068a06f4ea9298149d3ddf9f2ef1ce8405be5526b08bb"
+      "sha256": "8a5840d4456ae9142716dc22fb84686a25301f8e9dcb87cbd7c3a37ffe597123"
     },
     {
       "path": "game-data/crafting/augments/items.json",
@@ -1760,7 +1808,7 @@
     },
     {
       "path": "game-data/crafting/augments/rules.json",
-      "sha256": "321d980c92242ba3b80296f517db4d1a2cb144c58464dc567e3a5c3f7fbb8eb6"
+      "sha256": "756e8219b638ac153fc08594798d99231f0ace530009e5773ef1acb5f07a5d25"
     },
     {
       "path": "game-data/crafting/automatic-currency-policy-v1.json",
@@ -1768,7 +1816,7 @@
     },
     {
       "path": "game-data/crafting/essences/targets.json",
-      "sha256": "78c252e7731f2c90a0d5905d847733d4c5f71064e19fb15392be93db71c8cc5f"
+      "sha256": "125e9732dd3c1b99ed0f713b76aaa5245b55ee049dc7d8703ddf1e06d63d1555"
     },
     {
       "path": "game-data/crafting/goalfilter/base-inventory-v5-readonly.json",
@@ -1840,7 +1888,7 @@
     },
     {
       "path": "game-data/crafting/registry-v2.json",
-      "sha256": "ecd94b134a418e980b7d617e11c860afb6b1b8956f1107ad21fff7b97d6981e2"
+      "sha256": "96cb87366d4163664746729e376d7f4d94caf3e89885acaa8489495607a5ebb3"
     },
     {
       "path": "game-data/crafting/reveal/held-options.json",
@@ -1848,15 +1896,15 @@
     },
     {
       "path": "game-data/crafting/reveal/options.json",
-      "sha256": "c9f0d0b2cbf6ce66dd55ee5472e943f9e81664dab8c2c65b793c8aa6e0d30d05"
+      "sha256": "fea6d11c465f1799b3525a90a334dd650577e8984ed3d93fb7e7375257503985"
     },
     {
       "path": "game-data/crafting/ruleset-v1.json",
-      "sha256": "b7ac4786fdc0a2a030dc2e123abdd5b38a38e77c6bd82ba84f59d291703cd622"
+      "sha256": "0e1b1560bb1c05f195ecf653e725c4798049a5af1b97715eaa8d404934e9a06e"
     },
     {
       "path": "game-data/crafting/supported-base-sets-v1.json",
-      "sha256": "e0bf998bab58fb0e4fed24b8fd753ccdcdfef6507998c23b4031f02b487e9c75"
+      "sha256": "428b4b8824471b3e4bd797b69520c1919a36719adc73753a44f615d6ed07de58"
     },
     {
       "path": "game-data/crafting/workbench-definitions-v1.json",
@@ -1956,7 +2004,7 @@
     },
     {
       "path": "game-data/sources.json",
-      "sha256": "49a400e780a2e2eb5722081097f2781ee04c2c35f106202be81318ca04c8adea"
+      "sha256": "260b40226f3cb0ffe820ad1aa6e57da35897c0dd868dcf8b91715c35430c6136"
     },
     {
       "path": "i18n/augmentDisplay.json",
@@ -1980,7 +2028,7 @@
     },
     {
       "path": "i18n/catalog/bases.json",
-      "sha256": "9cd31ccf7c462df2d7e322f3f9a82ce0ff128dca132fc0073fa2ff88c6102139"
+      "sha256": "8d0e9a6546f0d8b7d8ed58acff2bfcb511519b2c5436573279386eaf677f1b2b"
     },
     {
       "path": "i18n/catalog/legacy-initial-text.json",
@@ -1992,7 +2040,7 @@
     },
     {
       "path": "i18n/gameTerms.json",
-      "sha256": "fb11c71920a2d7cf76ef2b919ccaf93e0adedc8c5a13f0b1ba5eb4234f64b71c"
+      "sha256": "ccec8da6a859df6c8977b3ae35ff9d70c229adba0c8a2492274e758e13bc1b72"
     },
     {
       "path": "i18n/itemClassNames.json",
@@ -2062,7 +2110,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/augment-crafting.json",
-      "sha256": "e86c07f89433685f79838d98358d199c5d40b16f2a74459e6dabc7c2856052e4"
+      "sha256": "8d7acb1cebcc8b82879cb7527b024e10ba57212204b8e0b7c31cc7e7600e77b4"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/augment-effect-templates.json",
@@ -2099,6 +2147,10 @@
     {
       "runtimePath": "backend/src/main/resources/catalog/blacksteel-sabatons/catalog.json",
       "sha256": "fa4fe3d72e746b25cd3947e0f8279c3c596952a755ff3a8bed82514d82895be4"
+    },
+    {
+      "runtimePath": "backend/src/main/resources/catalog/bleak-crossbow/catalog.json",
+      "sha256": "e9d0ddf1f6cde2eb4c032cf6cf8622cdcaf4c6c8f030d8df0f664687fa909f3a"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/bloodstone-amulet/catalog.json",
@@ -2181,6 +2233,10 @@
       "sha256": "7d17de70feedd8d37f7068c3d87ca14202e302b36fffc56f07419ac2c28112ca"
     },
     {
+      "runtimePath": "backend/src/main/resources/catalog/dedalian-crossbow/catalog.json",
+      "sha256": "e57daabe92fb1ae4da0ddcd8d64aa0fa72d92d09c87c05ed9d301550842f7c89"
+    },
+    {
       "runtimePath": "backend/src/main/resources/catalog/desert-buckler/catalog.json",
       "sha256": "578f643d0abde77ff1807720c04b996aaf018e9c0a55972b5d26ec141ac16418"
     },
@@ -2242,7 +2298,11 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/equipment-currencies.json",
-      "sha256": "22310bf92983dc6c3ff54e5be5b06d3cca491148f4253bd2e7209cb1526ab27b"
+      "sha256": "84b3c9b1b0dd8977359043a71aa4f0f3646a7a26e7b2fbaee278bf7ab2730591"
+    },
+    {
+      "runtimePath": "backend/src/main/resources/catalog/esoteric-crossbow/catalog.json",
+      "sha256": "e24f79c17f174edd82e07ae6432961f3022e2bf4276575f088f8aae5ed430403"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/faithful-leggings/catalog.json",
@@ -2430,7 +2490,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/manual-reveal.json",
-      "sha256": "9eae13121bf873a29f5385c488458f65d1eff7d2b1ba72467f2df4bf2fbd4ad9"
+      "sha256": "add6c4d7b4ccff18b8bd9e3f9dc5ed9afa0cd43cae94d35a5aa4193ea2ae2e3f"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/massive-mitts/catalog.json",
@@ -2463,6 +2523,10 @@
     {
       "runtimePath": "backend/src/main/resources/catalog/ornate-belt/catalog.json",
       "sha256": "5af5e9ea24b711ff0f3c96080068ff12e2c013bb29c16effb943b60aa01fd5d3"
+    },
+    {
+      "runtimePath": "backend/src/main/resources/catalog/painted-crossbow/catalog.json",
+      "sha256": "ad5abd1dc99effb768bcb3401c7ab3aabf640b9442aadabe7020a1916e88e36f"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/pearl-ring/catalog.json",
@@ -2547,6 +2611,10 @@
     {
       "runtimePath": "backend/src/main/resources/catalog/rider-bow/catalog.json",
       "sha256": "278dc7c0618ec4dfb06779d96aa693b934c88f02d3eda858a035c35a7ccafc65"
+    },
+    {
+      "runtimePath": "backend/src/main/resources/catalog/robust-crossbow/catalog.json",
+      "sha256": "ec522469b721094063467ed95d7ce93fd1bcb80ba13c57c911afdc63423498e6"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/ruby-ring-ring/catalog.json",
@@ -2721,6 +2789,10 @@
       "sha256": "b0dec985996faf2b4de23eb682752915e447087a0397d89543832a1857342053"
     },
     {
+      "runtimePath": "backend/src/main/resources/catalog/stout-crossbow/catalog.json",
+      "sha256": "483f4f4476ae419730b8ef05c3fa45865e771bed22460fae6fa69bf02627dc75"
+    },
+    {
       "runtimePath": "backend/src/main/resources/catalog/strife-pick/catalog.json",
       "sha256": "94fd640ef0f80b8dce0fb509d002fed227a72aa66fea0f1d2c0806cd752ed526"
     },
@@ -2770,11 +2842,11 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/top-base-essences.json",
-      "sha256": "f37d5704ffa5a05a91229f9cfcb389164dea2d9849cc1d97fd5af5c5650bbe78"
+      "sha256": "e724e53b783ad1edcbaa13c3c927895d8e7c6fb6a2f37db2ea5e4734f6197520"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/top-bases.json",
-      "sha256": "7944d612459212c2ec87df2351fc79ff7530b7adb116b4b916f0b290f8ab7db5"
+      "sha256": "ae27c23b74c429dfa0671e9b83caef60d11926d66afbbc5f62a8eec67c06b0a5"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/topaz-ring/catalog.json",
@@ -2906,23 +2978,23 @@
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/registry-v2.json",
-      "sha256": "781b9d6113dbd676c13712392cc092de9fa6bd0be7343cc5010a3c20e23296a4"
+      "sha256": "8b44a74c421f7ee0451291352d2db046cd7135f8d57dca4916d4413e7e0e3830"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/ruleset-v1.json",
-      "sha256": "b7ac4786fdc0a2a030dc2e123abdd5b38a38e77c6bd82ba84f59d291703cd622"
+      "sha256": "0e1b1560bb1c05f195ecf653e725c4798049a5af1b97715eaa8d404934e9a06e"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/supported-base-sets-v1.json",
-      "sha256": "e0bf998bab58fb0e4fed24b8fd753ccdcdfef6507998c23b4031f02b487e9c75"
+      "sha256": "428b4b8824471b3e4bd797b69520c1919a36719adc73753a44f615d6ed07de58"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/workbench-definitions-v1.json",
-      "sha256": "ba84d5378b90abc6a63bb9e77ffecda91cb525bc1d063cdfeaeb442e4b315a40"
+      "sha256": "f34beeb6a28444d597a05aea19f5d47bee8cb02a4bb012395f8cd6cd51b0cb27"
     },
     {
       "runtimePath": "frontend/src/features/crafting/base-picker/baseImageSources.json",
-      "sha256": "6973341f4b646c07605940c542839e08c69578f75ce637f4be5d5aa90f3ccd8e"
+      "sha256": "e59552743985e0b1a0f239c011328f3dff5eed5d2451df2a6d963540bf2987f6"
     },
     {
       "runtimePath": "frontend/src/features/crafting/basicJewelDefinitions.json",
@@ -2934,7 +3006,7 @@
     },
     {
       "runtimePath": "frontend/src/features/crafting/manualRevealDefinitions.json",
-      "sha256": "9f88d1ac851f35408e44f9dfe1596c6aab54c3c533ec0bd2a97a0c07c20c9605"
+      "sha256": "b416c99aa789e594e9d94aa2e2a3d2f20df5d8d2ddf6aa5cfd00b97f1408ae9f"
     },
     {
       "runtimePath": "frontend/src/features/crafting/materialTargetClasses.json",
@@ -2946,7 +3018,11 @@
     },
     {
       "runtimePath": "frontend/src/features/crafting/materialVerification.json",
-      "sha256": "d02303477e9534e737d04476c2240504672df95f54f2c663a40518d8d0731fd3"
+      "sha256": "3a0a760af5daac428955f7070fd7656ead3b7723d23ed4a1063aa912c73bc62c"
+    },
+    {
+      "runtimePath": "frontend/src/features/crafting/routeMaterialKinds.json",
+      "sha256": "f8bb1cce6a8d42d2c237a9bb1ad876a760c6156d391a5b634628dd79fb31b8d1"
     },
     {
       "runtimePath": "frontend/src/shared/i18n/augmentDisplay.json",
@@ -2958,7 +3034,7 @@
     },
     {
       "runtimePath": "frontend/src/shared/i18n/gameTerms.json",
-      "sha256": "fb11c71920a2d7cf76ef2b919ccaf93e0adedc8c5a13f0b1ba5eb4234f64b71c"
+      "sha256": "ccec8da6a859df6c8977b3ae35ff9d70c229adba0c8a2492274e758e13bc1b72"
     },
     {
       "runtimePath": "frontend/src/shared/i18n/itemClassNames.json",

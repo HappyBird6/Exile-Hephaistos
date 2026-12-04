@@ -3557,6 +3557,36 @@
       "id": "n00jr",
       "sourceKey": "Snakewood_Shortbow",
       "retired": false
+    },
+    {
+      "id": "n00js",
+      "sourceKey": "Bleak_Crossbow",
+      "retired": false
+    },
+    {
+      "id": "n00jt",
+      "sourceKey": "Dedalian_Crossbow",
+      "retired": false
+    },
+    {
+      "id": "n00ju",
+      "sourceKey": "Esoteric_Crossbow",
+      "retired": false
+    },
+    {
+      "id": "n00jv",
+      "sourceKey": "Painted_Crossbow",
+      "retired": false
+    },
+    {
+      "id": "n00jw",
+      "sourceKey": "Robust_Crossbow",
+      "retired": false
+    },
+    {
+      "id": "n00jx",
+      "sourceKey": "Stout_Crossbow",
+      "retired": false
     }
   ]
 }

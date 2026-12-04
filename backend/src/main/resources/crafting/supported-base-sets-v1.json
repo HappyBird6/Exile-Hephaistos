@@ -188,7 +188,13 @@
       "ironwood-shortbow",
       "militant-bow",
       "rider-bow",
-      "snakewood-shortbow"
+      "snakewood-shortbow",
+      "bleak-crossbow",
+      "dedalian-crossbow",
+      "esoteric-crossbow",
+      "painted-crossbow",
+      "robust-crossbow",
+      "stout-crossbow"
     ],
     "fracturing-orb": [
       "solar",
@@ -369,7 +375,13 @@
       "ironwood-shortbow",
       "militant-bow",
       "rider-bow",
-      "snakewood-shortbow"
+      "snakewood-shortbow",
+      "bleak-crossbow",
+      "dedalian-crossbow",
+      "esoteric-crossbow",
+      "painted-crossbow",
+      "robust-crossbow",
+      "stout-crossbow"
     ],
     "divine-orb": [
       "solar",
@@ -557,7 +569,13 @@
       "ironwood-shortbow",
       "militant-bow",
       "rider-bow",
-      "snakewood-shortbow"
+      "snakewood-shortbow",
+      "bleak-crossbow",
+      "dedalian-crossbow",
+      "esoteric-crossbow",
+      "painted-crossbow",
+      "robust-crossbow",
+      "stout-crossbow"
     ],
     "lesser-essence-of-the-body": [
       "solar",
@@ -836,7 +854,13 @@
       "ironwood-shortbow",
       "militant-bow",
       "rider-bow",
-      "snakewood-shortbow"
+      "snakewood-shortbow",
+      "bleak-crossbow",
+      "dedalian-crossbow",
+      "esoteric-crossbow",
+      "painted-crossbow",
+      "robust-crossbow",
+      "stout-crossbow"
     ],
     "lesser-essence-of-ruin": [
       "solar",
@@ -1146,7 +1170,13 @@
       "ironwood-shortbow",
       "militant-bow",
       "rider-bow",
-      "snakewood-shortbow"
+      "snakewood-shortbow",
+      "bleak-crossbow",
+      "dedalian-crossbow",
+      "esoteric-crossbow",
+      "painted-crossbow",
+      "robust-crossbow",
+      "stout-crossbow"
     ],
     "greater-essence-of-the-body": [
       "solar",
@@ -1289,7 +1319,13 @@
       "ironwood-shortbow",
       "militant-bow",
       "rider-bow",
-      "snakewood-shortbow"
+      "snakewood-shortbow",
+      "bleak-crossbow",
+      "dedalian-crossbow",
+      "esoteric-crossbow",
+      "painted-crossbow",
+      "robust-crossbow",
+      "stout-crossbow"
     ],
     "perfect-essence-of-the-body": [
       "body",
@@ -1436,7 +1472,13 @@
       "ironwood-shortbow",
       "militant-bow",
       "rider-bow",
-      "snakewood-shortbow"
+      "snakewood-shortbow",
+      "bleak-crossbow",
+      "dedalian-crossbow",
+      "esoteric-crossbow",
+      "painted-crossbow",
+      "robust-crossbow",
+      "stout-crossbow"
     ],
     "essence-of-hysteria": [
       "solar",
@@ -1741,7 +1783,13 @@
       "ironwood-shortbow",
       "militant-bow",
       "rider-bow",
-      "snakewood-shortbow"
+      "snakewood-shortbow",
+      "bleak-crossbow",
+      "dedalian-crossbow",
+      "esoteric-crossbow",
+      "painted-crossbow",
+      "robust-crossbow",
+      "stout-crossbow"
     ],
     "essence-of-the-breach": [
       "solar",
@@ -2018,7 +2066,13 @@
       "dusk-ring",
       "gloam-ring",
       "penumbra-ring",
-      "tenebrous-ring"
+      "tenebrous-ring",
+      "bleak-crossbow",
+      "dedalian-crossbow",
+      "esoteric-crossbow",
+      "painted-crossbow",
+      "robust-crossbow",
+      "stout-crossbow"
     ],
     "flesh-catalyst": [
       "solar",

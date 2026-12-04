@@ -1493,5 +1493,53 @@
     "file": "0c22621e1c7ebfba7f95.webp",
     "sha256": "0c22621e1c7ebfba7f95b55a55ae94512cba653bc8cbe504c26d460ffb4dd98d",
     "size": 11962
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8Cruel": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow08.webp",
+    "source": "docs/legacy/raw-data/catalog/bleak-crossbow/base-source.json",
+    "sourceSha256": "2bfbd19ed37c57642db485a23acbfeaff0468260e24e3d0c2d90b9b10210eb05",
+    "file": "c7b5b369f2a97c0a2a4f.webp",
+    "sha256": "c7b5b369f2a97c0a2a4fbde1482ad80d69ad4e13978349c98d97c89861e58235",
+    "size": 16596
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow12": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04.webp",
+    "source": "docs/legacy/raw-data/catalog/dedalian-crossbow/base-source.json",
+    "sourceSha256": "0ca3d21c82e07665cd54d75c78d47abf70c7fb6c35c61c646b44c733e1daead5",
+    "file": "ba8cf1f4f0658f5c5cbe.webp",
+    "sha256": "ba8cf1f4f0658f5c5cbee75b7aae44ceaa453022398fae9481d24ea51ddce841",
+    "size": 20238
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow13": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04.webp",
+    "source": "docs/legacy/raw-data/catalog/esoteric-crossbow/base-source.json",
+    "sourceSha256": "f6ea3a916c38c50b2e20f2d91d21cb569eebaeb35a7d854cc6f5b4c05e5fe2a7",
+    "file": "ba8cf1f4f0658f5c5cbe.webp",
+    "sha256": "ba8cf1f4f0658f5c5cbee75b7aae44ceaa453022398fae9481d24ea51ddce841",
+    "size": 20238
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Cruel": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04.webp",
+    "source": "docs/legacy/raw-data/catalog/painted-crossbow/base-source.json",
+    "sourceSha256": "e4b9d2dee87231d3d6d1207cc4bc300d5f7a29f1ab18bedc6144efd06e5c4e29",
+    "file": "ba8cf1f4f0658f5c5cbe.webp",
+    "sha256": "ba8cf1f4f0658f5c5cbee75b7aae44ceaa453022398fae9481d24ea51ddce841",
+    "size": 20238
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Cruel": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow03.webp",
+    "source": "docs/legacy/raw-data/catalog/robust-crossbow/base-source.json",
+    "sourceSha256": "555aa16470fe14443e065ae848783b3c5979910a4302722dea54c70dd1bdf998",
+    "file": "b75106a6dff72effa639.webp",
+    "sha256": "b75106a6dff72effa639ba3b1a2bc30cc8d07c6a774e976e05a5da410eb11844",
+    "size": 19146
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Endgame": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow03.webp",
+    "source": "docs/legacy/raw-data/catalog/stout-crossbow/base-source.json",
+    "sourceSha256": "66a4fe892c815df746ad874e8a16a7554e65af63efe7e4206a798c916f0fdb0f",
+    "file": "b75106a6dff72effa639.webp",
+    "sha256": "b75106a6dff72effa639ba3b1a2bc30cc8d07c6a774e976e05a5da410eb11844",
+    "size": 19146
   }
 }

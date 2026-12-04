@@ -11,8 +11,8 @@ import { CurrencyImage } from '../CurrencyImage'
 import { MaterialDescription } from '../MaterialTooltip'
 import { acquisitionRouteMessages } from '../method-search/acquisitionRouteMessages'
 import { priceMessages } from '../currency-prices/messages'
-import { isOrdinaryCatalyst } from './testRouteGoal'
-import { visibilityPolicy } from '../stash/visibilityPolicy'
+import { craftingMaterialRule } from './craftingMaterialRules'
+import { craftingMaterialDescription } from './craftingMaterialMessages'
 import type { WorkbenchResource } from '../stash/stashTypes'
 
 const resources: WorkbenchResource[] = [
@@ -52,135 +52,47 @@ const copy = {
 
 const explanations = {
   en: [
-    'The search considers this material when the item and objective allow its effect.',
     'The search leaves it out when the effect cannot advance the objective or would break a protected condition.',
     'The search does not offer this material in the current policy.',
-    'The search does not guarantee a route using this material.',
+    'This material has no reviewed automatic crafting rule.',
   ],
   ko: [
-    '아이템 상태와 목표가 효과를 허용하면 탐색 후보에 넣습니다.',
     '목표에 도움이 되지 않거나 보호 조건을 깨는 경우 제외합니다.',
     '현재 탐색 정책에서는 이 재료를 후보로 제공하지 않습니다.',
-    '현재 탐색에서는 이 재료를 사용하는 경로를 보장하지 않습니다.',
+    '이 재료의 자동 제작 규칙은 검증을 기다리고 있습니다.',
   ],
   'zh-CN': [
-    '物品状态和目标允许该效果时，搜索会考虑此材料。',
     '效果无法推进目标或会破坏保护条件时，搜索会排除它。',
     '当前搜索策略不提供此材料。',
-    '当前搜索不保证提供使用此材料的路线。',
+    '此材料的自动制作规则仍待验证。',
   ],
   'zh-TW': [
-    '物品狀態和目標允許此效果時，搜尋會考慮此材料。',
     '效果無法推進目標或會破壞保護條件時，搜尋會排除它。',
     '目前搜尋策略不提供此材料。',
-    '目前搜尋不保證提供使用此材料的路線。',
+    '此材料的自動製作規則仍待驗證。',
   ],
   ja: [
-    'アイテムの状態と目標に合う場合に候補になります。',
     '目標に近づけない場合や保護条件を崩す場合は除外します。',
     '現在の探索方針ではこの素材を候補に含めません。',
-    'この素材を使う経路が見つかるとは限りません。',
+    'この素材の自動クラフト規則は検証待ちです。',
   ],
   es: [
-    'La búsqueda considera el material si el objeto y el objetivo permiten su efecto.',
     'Lo descarta si no acerca al objetivo o rompe una condición protegida.',
     'La política de búsqueda actual no ofrece este material.',
-    'La búsqueda no garantiza una ruta que use este material.',
+    'La regla de fabricación automática de este material está pendiente de revisión.',
   ],
   ru: [
-    'Поиск учитывает материал, когда состояние предмета и цель допускают его эффект.',
     'Материал исключается, если он мешает цели или нарушает защищённое условие.',
     'Текущая политика поиска не предлагает этот материал.',
-    'Поиск не гарантирует маршрут с этим материалом.',
+    'Правило автоматического крафта для этого материала ещё проверяется.',
   ],
   th: [
-    'ระบบจะพิจารณาวัสดุนี้เมื่อสภาพไอเทมและเป้าหมายรองรับผลของมัน',
     'ระบบจะข้ามวัสดุที่ไม่ช่วยให้ถึงเป้าหมายหรือละเมิดเงื่อนไขที่ป้องกันไว้',
     'นโยบายค้นหาปัจจุบันไม่เสนอวัสดุนี้',
-    'ระบบไม่รับประกันว่าจะพบเส้นทางที่ใช้วัสดุนี้',
+    'กฎการคราฟต์อัตโนมัติของวัสดุนี้ยังรอการตรวจสอบ',
   ],
 } as const
-
-const conditions = {
-  en: [
-    'Adds a needed affix or a sacrificial affix when a Rare item has a free slot.',
-    'Looks for a target on a Rare item with an eligible modifier to replace.',
-    'Rerolls values when the current tiers can reach the target range.',
-  ],
-  ko: [
-    '희귀 아이템에 빈자리가 있으면 목표 옵션을 노리거나, 다음 에센스로 교체할 더미를 추가합니다.',
-    '희귀 아이템에 교체할 수 있는 옵션이 있으면 그 자리에 목표 옵션을 노립니다.',
-    '현재 티어의 수치 범위에서 목표에 도달할 수 있으면 수치를 다시 굴립니다.',
-  ],
-  'zh-CN': [
-    '稀有物品有空位时，尝试添加目标词缀或供后续替换的词缀。',
-    '稀有物品有可替换词缀时，尝试获得目标词缀。',
-    '当前阶级的数值可达到目标范围时，重骰数值。',
-  ],
-  'zh-TW': [
-    '稀有物品有空位時，嘗試加入目標詞綴或供後續替換的詞綴。',
-    '稀有物品有可替換詞綴時，嘗試取得目標詞綴。',
-    '目前階級的數值可達到目標範圍時，重骰數值。',
-  ],
-  ja: [
-    'レアアイテムに空きがあれば、目標のモッドや後で置換するモッドを追加します。',
-    'レアアイテムに置換できるモッドがあれば、目標のモッドを狙います。',
-    '現在のティアが目標範囲に届く場合に数値を振り直します。',
-  ],
-  es: [
-    'Añade un modificador objetivo o de sacrificio si un objeto raro tiene espacio.',
-    'Busca el modificador objetivo si el objeto raro tiene uno que se pueda sustituir.',
-    'Vuelve a tirar los valores si los rangos actuales alcanzan el objetivo.',
-  ],
-  ru: [
-    'Добавляет целевое или расходное свойство, если на редком предмете есть место.',
-    'Ищет целевое свойство, когда у редкого предмета есть заменяемое свойство.',
-    'Перебрасывает значения, если текущие уровни свойств позволяют достичь цели.',
-  ],
-  th: [
-    'เพิ่มม็อดเป้าหมายหรือม็อดสำหรับสละเมื่อไอเทมแรร์มีช่องว่าง',
-    'ค้นหาม็อดเป้าหมายเมื่อไอเทมแรร์มีม็อดที่แทนที่ได้',
-    'สุ่มค่าใหม่เมื่อระดับม็อดปัจจุบันไปถึงช่วงเป้าหมายได้',
-  ],
-} as const
-
 const symbols = ['●', '✕', '△', 'Ⅱ'] as const
-const used = new Set([
-  'Exalted_Orb',
-  'Chaos_Orb',
-  'Regal_Orb',
-  'Orb_of_Transmutation',
-  'Orb_of_Augmentation',
-])
-const conditional =
-  /^(Greater_(Exalted|Chaos|Regal)_Orb|Perfect_(Exalted|Chaos|Regal)_Orb|Divine_Orb|Orb_of_Annulment|Fracturing_Orb|Preserved_(?:Rib|Jawbone|Collarbone))$/
-// Synchronize the material families with the supported paths in RecipeMoves.
-function status(resource: WorkbenchResource) {
-  const { id, category } = resource
-  if (
-    !visibilityPolicy(resource) ||
-    /^(Lesser_Essence_|Gnawed_|Ancient_)/.test(id)
-  )
-    return 1
-  if (used.has(id)) return 0
-  if (
-    conditional.test(id) ||
-    ['Essence', 'Alloy', 'Liquid_Emotions', 'Augments'].includes(category) ||
-    isOrdinaryCatalyst(id) ||
-    (category === 'Omen' &&
-      /Annulment|Exaltation|Whittling|Crystallisation|Necromancy|Dextral|Sinistral|Light/.test(
-        id,
-      ))
-  )
-    return 2
-  return 3
-}
-
-function selectedRule(id: string | undefined, copy: readonly string[]) {
-  if (id?.endsWith('Exalted_Orb')) return copy[0]
-  if (id?.endsWith('Chaos_Orb')) return copy[1]
-  if (id === 'Divine_Orb') return copy[2]
-}
 
 export function CraftingRules() {
   const { locale, name, t } = useI18n()
@@ -193,19 +105,21 @@ export function CraftingRules() {
   const source = useRef<HTMLButtonElement>(null)
   const [query, setQuery] = useState('')
   const [selected, select] = useState<WorkbenchResource | null>(null)
-  const useCondition =
-    selectedRule(selected?.id, conditions[locale]) ?? lines[0]
+  const rule = selected && craftingMaterialRule(selected)
   const routeRules = acquisitionRouteMessages[locale]
-  const id = selected?.id
-  const limitation = id?.endsWith('Exalted_Orb')
-    ? routeRules.ordinaryWeightRule
-    : id?.endsWith('Chaos_Orb')
-      ? routeRules.repeatRule
-      : id === 'Fracturing_Orb'
-        ? routeRules.fractureRule
-        : id?.startsWith('Preserved_')
-          ? priceMessages[locale].assumedReveal
-          : lines[1]
+  const limitations = {
+    exalt: routeRules.ordinaryWeightRule,
+    perfectExalt: routeRules.ordinaryWeightRule,
+    previewExalt: routeRules.ordinaryWeightRule,
+    chaos: routeRules.repeatRule,
+    fracture: routeRules.fractureRule,
+    bone: priceMessages[locale].assumedReveal,
+  } as const
+  const meaning = rule && rule.meaning
+  const limitation =
+    meaning && Object.hasOwn(limitations, meaning)
+      ? limitations[meaning as keyof typeof limitations]
+      : lines[0]
 
   const [expanded, setExpanded] = useState(new Set<string>())
   function returnToList() {
@@ -290,7 +204,7 @@ export function CraftingRules() {
                 {open && (
                   <ul>
                     {rows.map((resource) => {
-                      const i = status(resource)
+                      const { status: i } = craftingMaterialRule(resource)
                       return (
                         <li key={resource.id}>
                           <button
@@ -315,7 +229,7 @@ export function CraftingRules() {
             )
           })}
         </div>
-        {selected && (
+        {selected && rule && (
           <section>
             <button
               type="button"
@@ -326,13 +240,13 @@ export function CraftingRules() {
             </button>
             <h4>{name(selected.id, selected.name)}</h4>
             <ol>
-              {status(selected) === 1 ? (
+              {rule.meaning === 'excluded' ? (
+                <li>{lines[1]}</li>
+              ) : rule.meaning === 'hold' ? (
                 <li>{lines[2]}</li>
-              ) : status(selected) === 3 ? (
-                <li>{lines[3]}</li>
               ) : (
                 <>
-                  <li>{useCondition}</li>
+                  <li>{craftingMaterialDescription(rule.meaning, locale)}</li>
                   <li>{limitation}</li>
                 </>
               )}

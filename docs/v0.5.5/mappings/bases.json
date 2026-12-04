@@ -1872,6 +1872,66 @@
       "id": "b00ae",
       "sourceKey": "snakewood-shortbow",
       "retired": false
+    },
+    {
+      "id": "b00af",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow12",
+      "retired": false
+    },
+    {
+      "id": "b00ag",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow13",
+      "retired": false
+    },
+    {
+      "id": "b00ah",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00ai",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00aj",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00ak",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00al",
+      "sourceKey": "bleak-crossbow",
+      "retired": false
+    },
+    {
+      "id": "b00am",
+      "sourceKey": "dedalian-crossbow",
+      "retired": false
+    },
+    {
+      "id": "b00an",
+      "sourceKey": "esoteric-crossbow",
+      "retired": false
+    },
+    {
+      "id": "b00ao",
+      "sourceKey": "painted-crossbow",
+      "retired": false
+    },
+    {
+      "id": "b00ap",
+      "sourceKey": "robust-crossbow",
+      "retired": false
+    },
+    {
+      "id": "b00aq",
+      "sourceKey": "stout-crossbow",
+      "retired": false
     }
   ]
 }

@@ -234,3 +234,68 @@ test('every published essence base has the same guaranteed targets in the workbe
     assert.deepEqual(new Set(published), new Set(applicable), entry.id)
   }
 })
+
+test('a new compound tier enters only the catalog pools that reference it', t => {
+  const { root, load, write } = fixture(t)
+  const source = `${versionRoot}/game-data/modifiers/bows.json`
+  const textSource = `${versionRoot}/i18n/catalog/modifiers.en.json`
+  const poolSource = `${versionRoot}/game-data/catalog/bows/modifier-pools.json`
+  const mappings = `${versionRoot}/mappings/modifiers.json`
+  const bowCatalog = 'backend/src/main/resources/catalog/cavalry-bow/catalog.json'
+  const amuletCatalog = 'backend/src/main/resources/catalog/solar-amulet/catalog.json'
+  const oldIds = load(mappings).entries
+  const modifiers = load(source)
+  const names = load(textSource)
+  const pools = load(poolSource)
+  const group = modifiers.normal.groups['crude-bow:prefix:LocalIncreasedPhysicalDamagePercentAndAccuracyRating']
+  const example = group.tiers['crude-bow:prefix:squire-s']
+  const id = 'fixture:compound-bow-tier'
+  const ranges = [[501, 550], [181, 190]]
+  group.tiers[id] = { ...example, tier: Math.max(...Object.values(group.tiers).map(row => row.tier)) + 1, requiredItemLevel: 82, ranges }
+  names[id] = { ...names['crude-bow:prefix:squire-s'], name: 'Fixture compound tier' }
+  pools.default.push(id)
+  write(source, modifiers)
+  write(textSource, names)
+  write(poolSource, pools)
+
+  synchronize(root, true)
+  synchronize(root)
+  const compound = load(bowCatalog).modifiers.find(row => row.id === id)
+  assert.equal(compound.requiredItemLevel, 82)
+  assert.deepEqual(compound.stats, [
+    { id: 'local_accuracy_rating', min: 501, max: 550 },
+    { id: 'local_physical_damage_+%', min: 181, max: 190 },
+  ])
+  assert(!load(amuletCatalog).modifiers.some(row => row.id === id))
+  const newEntries = new Map(load(mappings).entries.map(row => [row.sourceKey, row.id]))
+  assert(newEntries.has(id))
+  for (const { sourceKey, id: stableId } of oldIds) assert.equal(newEntries.get(sourceKey), stableId)
+})
+
+test('reviewed plain crossbows reach both pickers and use the validated crossbow pool', () => {
+  const load = file => JSON.parse(fs.readFileSync(path.join(repository, file), 'utf8'))
+  const server = load('backend/src/main/resources/catalog/top-bases.json')
+  const browser = load('frontend/src/features/crafting/topBases.json')
+  const catalog = key => load(`backend/src/main/resources/catalog/${key}/catalog.json`)
+  const augments = load('frontend/src/features/crafting/augmentCrafting.json')
+  const assets = load('frontend/src/features/crafting/base-picker/baseImageSources.json')
+  const verification = load('frontend/src/features/crafting/materialVerification.json')
+  const parent = catalog('engraved-crossbow')
+  for (const key of [
+    'bleak-crossbow', 'dedalian-crossbow', 'esoteric-crossbow',
+    'painted-crossbow', 'robust-crossbow', 'stout-crossbow',
+  ]) {
+    const source = load(`docs/legacy/raw-data/catalog/${key}/base-source.json`)
+    assert.equal(source.verifiedOrdinaryRows, 146)
+    const id = source.localized.en.fields.Type
+    assert.equal(server[key].id, id)
+    assert.deepEqual(browser[key], server[key])
+    assert.equal(catalog(key).base.id, id)
+    assert.equal(catalog(key).base.implicitModifierId, '')
+    assert.deepEqual(catalog(key).modifiers, parent.modifiers)
+    assert.deepEqual(augments.pools[id], augments.pools[parent.base.id])
+    assert.equal(verification.byBase[key], verification.byBase['engraved-crossbow'])
+    assert.equal(assets[id].sourceSha256, source.localized.en.sha256)
+    assert.equal(Object.keys(source.localized).length, 8)
+  }
+})

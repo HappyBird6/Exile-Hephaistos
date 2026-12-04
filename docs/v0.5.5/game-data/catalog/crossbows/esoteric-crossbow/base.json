@@ -1,0 +1,38 @@
+{
+  "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow13",
+  "sourceRef": "src2995",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "esoteric-crossbow",
+    "slug": "Esoteric_Crossbow",
+    "family": "crossbows",
+    "sourceSha256": "f6ea3a916c38c50b2e20f2d91d21cb569eebaeb35a7d854cc6f5b4c05e5fe2a7",
+    "sourceTags": [
+      "crossbow",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "armour": 0,
+    "strength": 63,
+    "dexterity": 63,
+    "requiredLevel": 65,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "implicitLocalities": [],
+    "physicalDamage": "28-113",
+    "criticalHitChance": 5,
+    "attacksPerSecond": 1.6,
+    "reloadTime": 0.8,
+    "ordinarySocketMaximum": 2,
+    "order": 172
+  }
+}

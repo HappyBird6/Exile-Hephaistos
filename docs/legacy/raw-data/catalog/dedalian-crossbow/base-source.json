@@ -1,0 +1,344 @@
+{
+  "retrievedAt": "2026-12-04",
+  "localized": {
+    "en": {
+      "url": "https://poe2db.tw/us/Dedalian_Crossbow",
+      "sha256": "0ca3d21c82e07665cd54d75c78d47abf70c7fb6c35c61c646b44c733e1daead5",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow12",
+        "Tags": "crossbow, ranged, two_hand_weapon, twohand, weapon",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04",
+        "Base.base_level": "1",
+        "Base.tag": "default, weapon, twohand, crossbow, ranged, two_hand_weapon",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Weapon",
+        "AttributeRequirements.strength_requirement": "100",
+        "AttributeRequirements.dexterity_requirement": "0",
+        "AttributeRequirements.intelligence_requirement": "0",
+        "Weapon.minimum_attack_distance": "0",
+        "Weapon.maximum_attack_distance": "3",
+        "Weapon.minimum_damage": "5",
+        "Weapon.maximum_damage": "10",
+        "Weapon.weapon_speed": "833",
+        "Weapon.critical_chance": "500",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Dedalian Crossbow",
+      "requirements": "Requires:  Level 56, 55 Str, 55 Dex",
+      "properties": [
+        "Physical Damage: 25-99",
+        "Critical Hit Chance: 7%",
+        "Attacks per Second: 1.55",
+        "Reload Time: 0.85"
+      ],
+      "allProperties": [
+        "Crossbows",
+        "Physical Damage: 25-99",
+        "Critical Hit Chance: 7%",
+        "Attacks per Second: 1.55",
+        "Reload Time: 0.85"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04.webp"
+    },
+    "ko": {
+      "url": "https://poe2db.tw/kr/Dedalian_Crossbow",
+      "sha256": "f0a479967fcf2bd414430518237e6437cf494d2f07b9d42616c2a26a35d89737",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow12",
+        "Tags": "crossbow, ranged, two_hand_weapon, twohand, weapon",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04",
+        "Base.base_level": "1",
+        "Base.tag": "default, weapon, twohand, crossbow, ranged, two_hand_weapon",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Weapon",
+        "AttributeRequirements.strength_requirement": "100",
+        "AttributeRequirements.dexterity_requirement": "0",
+        "AttributeRequirements.intelligence_requirement": "0",
+        "Weapon.minimum_attack_distance": "0",
+        "Weapon.maximum_attack_distance": "3",
+        "Weapon.minimum_damage": "5",
+        "Weapon.maximum_damage": "10",
+        "Weapon.weapon_speed": "833",
+        "Weapon.critical_chance": "500",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "복잡한 석궁",
+      "requirements": "요구 사항:  레벨 56, 55 힘, 55 민첩",
+      "properties": [
+        "물리 피해: 25-99",
+        "치명타 명중 확률: 7%",
+        "초당 공격 횟수: 1.55",
+        "재장전 시간: 0.85"
+      ],
+      "allProperties": [
+        "쇠뇌",
+        "물리 피해: 25-99",
+        "치명타 명중 확률: 7%",
+        "초당 공격 횟수: 1.55",
+        "재장전 시간: 0.85"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04.webp"
+    },
+    "zh-CN": {
+      "url": "https://poe2db.tw/cn/Dedalian_Crossbow",
+      "sha256": "250c46112f10d0ec40622726570ceac6f3a454c22b522e81f1c8963f8c45337e",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow12",
+        "Tags": "crossbow, ranged, two_hand_weapon, twohand, weapon",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04",
+        "Base.base_level": "1",
+        "Base.tag": "default, weapon, twohand, crossbow, ranged, two_hand_weapon",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Weapon",
+        "AttributeRequirements.strength_requirement": "100",
+        "AttributeRequirements.dexterity_requirement": "0",
+        "AttributeRequirements.intelligence_requirement": "0",
+        "Weapon.minimum_attack_distance": "0",
+        "Weapon.maximum_attack_distance": "3",
+        "Weapon.minimum_damage": "5",
+        "Weapon.maximum_damage": "10",
+        "Weapon.weapon_speed": "833",
+        "Weapon.critical_chance": "500",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "机巧战弩",
+      "requirements": "需求：  等级 56, 55 力量, 55 敏捷",
+      "properties": [
+        "物理伤害: 25-99",
+        "暴击率: 7%",
+        "每秒攻击次数: 1.55",
+        "装填时间: 0.85"
+      ],
+      "allProperties": [
+        "战弩",
+        "物理伤害: 25-99",
+        "暴击率: 7%",
+        "每秒攻击次数: 1.55",
+        "装填时间: 0.85"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04.webp"
+    },
+    "zh-TW": {
+      "url": "https://poe2db.tw/tw/Dedalian_Crossbow",
+      "sha256": "86b498cad1d2301f99cb3e0993f79b87b0570f2453e151d289ff1888691e9dd0",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow12",
+        "Tags": "crossbow, ranged, two_hand_weapon, twohand, weapon",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04",
+        "Base.base_level": "1",
+        "Base.tag": "default, weapon, twohand, crossbow, ranged, two_hand_weapon",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Weapon",
+        "AttributeRequirements.strength_requirement": "100",
+        "AttributeRequirements.dexterity_requirement": "0",
+        "AttributeRequirements.intelligence_requirement": "0",
+        "Weapon.minimum_attack_distance": "0",
+        "Weapon.maximum_attack_distance": "3",
+        "Weapon.minimum_damage": "5",
+        "Weapon.maximum_damage": "10",
+        "Weapon.weapon_speed": "833",
+        "Weapon.critical_chance": "500",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "精巧十字弓",
+      "requirements": "需求:  等級 56, 55 力量, 55 敏捷",
+      "properties": [
+        "物理傷害: 25-99",
+        "暴擊率: 7%",
+        "每秒攻擊次數: 1.55",
+        "重新裝填時間: 0.85"
+      ],
+      "allProperties": [
+        "十字弓",
+        "物理傷害: 25-99",
+        "暴擊率: 7%",
+        "每秒攻擊次數: 1.55",
+        "重新裝填時間: 0.85"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04.webp"
+    },
+    "ja": {
+      "url": "https://poe2db.tw/jp/Dedalian_Crossbow",
+      "sha256": "d38cc3e16c10b90344414912e944eb75cfffaa28a3fa56aa5f41f2aadec3f8d8",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow12",
+        "Tags": "crossbow, ranged, two_hand_weapon, twohand, weapon",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04",
+        "Base.base_level": "1",
+        "Base.tag": "default, weapon, twohand, crossbow, ranged, two_hand_weapon",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Weapon",
+        "AttributeRequirements.strength_requirement": "100",
+        "AttributeRequirements.dexterity_requirement": "0",
+        "AttributeRequirements.intelligence_requirement": "0",
+        "Weapon.minimum_attack_distance": "0",
+        "Weapon.maximum_attack_distance": "3",
+        "Weapon.minimum_damage": "5",
+        "Weapon.maximum_damage": "10",
+        "Weapon.weapon_speed": "833",
+        "Weapon.critical_chance": "500",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "デダリアンクロスボウ",
+      "requirements": "装備条件： レベル 56, 55 筋力, 55 器用さ",
+      "properties": [
+        "物理ダメージ: 25-99",
+        "クリティカルヒット率: 7%",
+        "秒間アタック回数: 1.55",
+        "再装填時間: 0.85"
+      ],
+      "allProperties": [
+        "クロスボウ",
+        "物理ダメージ: 25-99",
+        "クリティカルヒット率: 7%",
+        "秒間アタック回数: 1.55",
+        "再装填時間: 0.85"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04.webp"
+    },
+    "es": {
+      "url": "https://poe2db.tw/sp/Dedalian_Crossbow",
+      "sha256": "853531cb0236c9ca1238672a5c8db232a2a8a4bde3959ea266438cba20002500",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow12",
+        "Tags": "crossbow, ranged, two_hand_weapon, twohand, weapon",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04",
+        "Base.base_level": "1",
+        "Base.tag": "default, weapon, twohand, crossbow, ranged, two_hand_weapon",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Weapon",
+        "AttributeRequirements.strength_requirement": "100",
+        "AttributeRequirements.dexterity_requirement": "0",
+        "AttributeRequirements.intelligence_requirement": "0",
+        "Weapon.minimum_attack_distance": "0",
+        "Weapon.maximum_attack_distance": "3",
+        "Weapon.minimum_damage": "5",
+        "Weapon.maximum_damage": "10",
+        "Weapon.weapon_speed": "833",
+        "Weapon.critical_chance": "500",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Ballesta intrincada",
+      "requirements": "Requiere:  Nivel 56, 55 Fue, 55 Des",
+      "properties": [
+        "Daño físico: 25-99",
+        "Probabilidad de impacto crítico: 7%",
+        "Ataques por segundo: 1.55",
+        "Tiempo de recarga: 0.85"
+      ],
+      "allProperties": [
+        "Ballestas",
+        "Daño físico: 25-99",
+        "Probabilidad de impacto crítico: 7%",
+        "Ataques por segundo: 1.55",
+        "Tiempo de recarga: 0.85"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04.webp"
+    },
+    "ru": {
+      "url": "https://poe2db.tw/ru/Dedalian_Crossbow",
+      "sha256": "ff643f9130281f4096c83c9137242806429143566cff2a86c4836143824913f4",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow12",
+        "Tags": "crossbow, ranged, two_hand_weapon, twohand, weapon",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04",
+        "Base.base_level": "1",
+        "Base.tag": "default, weapon, twohand, crossbow, ranged, two_hand_weapon",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Weapon",
+        "AttributeRequirements.strength_requirement": "100",
+        "AttributeRequirements.dexterity_requirement": "0",
+        "AttributeRequirements.intelligence_requirement": "0",
+        "Weapon.minimum_attack_distance": "0",
+        "Weapon.maximum_attack_distance": "3",
+        "Weapon.minimum_damage": "5",
+        "Weapon.maximum_damage": "10",
+        "Weapon.weapon_speed": "833",
+        "Weapon.critical_chance": "500",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Хитроумный самострел",
+      "requirements": "Требуется:  Уровень 56, 55 Сила, 55 Ловк.",
+      "properties": [
+        "Физический урон: 25-99",
+        "Шанс крит. попадания: 7%",
+        "Атак в секунду: 1.55",
+        "Время перезарядки: 0.85"
+      ],
+      "allProperties": [
+        "Самострелы",
+        "Физический урон: 25-99",
+        "Шанс крит. попадания: 7%",
+        "Атак в секунду: 1.55",
+        "Время перезарядки: 0.85"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04.webp"
+    },
+    "th": {
+      "url": "https://poe2db.tw/th/Dedalian_Crossbow",
+      "sha256": "100d31bb3e67a63c179d87695ad34ab3f5b2019c45d318f8a6e2877e5db1ae60",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow12",
+        "Tags": "crossbow, ranged, two_hand_weapon, twohand, weapon",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04",
+        "Base.base_level": "1",
+        "Base.tag": "default, weapon, twohand, crossbow, ranged, two_hand_weapon",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Weapon",
+        "AttributeRequirements.strength_requirement": "100",
+        "AttributeRequirements.dexterity_requirement": "0",
+        "AttributeRequirements.intelligence_requirement": "0",
+        "Weapon.minimum_attack_distance": "0",
+        "Weapon.maximum_attack_distance": "3",
+        "Weapon.minimum_damage": "5",
+        "Weapon.maximum_damage": "10",
+        "Weapon.weapon_speed": "833",
+        "Weapon.critical_chance": "500",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100, 1:5:100 2:5:100"
+      },
+      "name": "Dedalian Crossbow",
+      "requirements": "ต้องการ:  เลเวล 56, 55 Str, 55 Dex",
+      "properties": [
+        "ความเสียหายกายภาพ: 25-99",
+        "โอกาสปะทะคริติคอล: 7%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.55",
+        "เวลารีโหลด: 0.85"
+      ],
+      "allProperties": [
+        "หน้าไม้",
+        "ความเสียหายกายภาพ: 25-99",
+        "โอกาสปะทะคริติคอล: 7%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.55",
+        "เวลารีโหลด: 0.85"
+      ],
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/2HCrossbow04.webp"
+    }
+  },
+  "reviewedPool": "engraved-crossbow",
+  "reviewedPoolPath": "docs/v0.5.5/game-data/catalog/crossbows/engraved-crossbow/catalog.json",
+  "verifiedOrdinaryRows": 146
+}

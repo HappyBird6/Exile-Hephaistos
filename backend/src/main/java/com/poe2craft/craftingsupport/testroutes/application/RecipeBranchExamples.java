@@ -182,7 +182,8 @@ public final class RecipeBranchExamples {
     for (int i = 0; i < original.size(); i++) indices.put(original.get(i), i);
     record RecoveryInput(Input input, List<Integer> target, Object history) {}
     var seen = new HashSet<RecoveryInput>();
-    var laws = new HashMap<Input, RecipeTransitions.Law>();
+    record LawInput(Input input, boolean numericDummy) {}
+    var laws = new HashMap<LawInput, RecipeTransitions.Law>();
     record Draw(Input input, List<Integer> target) {}
     var drawOutcomes = new HashMap<Draw, List<Outcome>>();
     var points = new ArrayList<Point>();
@@ -193,6 +194,7 @@ public final class RecipeBranchExamples {
         cards.stream().map(card -> card.temporaryQualityCap(minimumQuality)).toList();
     var protectedTiers = cards.stream().map(RouteCards.Card::protectedTiers).toList();
     var transitions = new HashMap<Integer, RecipeTransitions>();
+    var dummyTransitions = new HashMap<Integer, RecipeTransitions>();
     int remaining = budget, evaluated = 0, enumerated = 0;
     boolean limited = false;
     routes:
@@ -201,7 +203,9 @@ public final class RecipeBranchExamples {
       var card = cards.get(route.cardIndex());
       for (int j = 0; j < route.steps().size(); j++) {
         var step = route.steps().get(j);
-        if (!singleDraw(step)) continue;
+        // A dummy step is certain only for the preparation itself. Its alternate rolls are real.
+        boolean dummyExalt = request != null && step.dummy() && step.action().endsWith("EXALTED");
+        if (!dummyExalt && !singleDraw(step)) continue;
         int previous = j == 0 ? -1 : route.stateIndices().get(j - 1);
         var before = previous < 0 ? start : original.get(previous);
         boolean currency = currencies.contains(step.action());
@@ -210,7 +214,7 @@ public final class RecipeBranchExamples {
                 <= before.desecrated().size()) continue;
         var input = new Input(route.cardIndex(), previous, step.action(), step.omens());
         boolean exalt = request != null && step.action().endsWith("EXALTED");
-        boolean draw = exalt && !step.acquired().isEmpty();
+        boolean draw = exalt && (dummyExalt || !step.acquired().isEmpty());
         Object history = draw ? ordinaryPrefix(route, j, start, original) : null;
         if (draw && history == null) history = new Visit(i, j);
         if (!seen.add(new RecoveryInput(input, draw ? step.acquired() : List.of(), history)))
@@ -221,16 +225,24 @@ public final class RecipeBranchExamples {
           if (!outcomes.isEmpty()) points.add(new Point(i, j, outcomes));
           continue;
         }
-        var law = laws.get(input);
+        boolean numericDummy = dummyExalt && !request.presenceOnly();
+        var lawInput = new LawInput(input, numericDummy);
+        var law = laws.get(lawInput);
         if (law == null) {
           if (remaining == 0) {
             limited = true;
             continue;
           }
           var workbench =
-              transitions.computeIfAbsent(
-                  route.cardIndex(),
-                  unused -> new RecipeTransitions(simulator, true, Set.of(), card.options()));
+              numericDummy
+                  ? dummyTransitions.computeIfAbsent(
+                      route.cardIndex(),
+                      unused ->
+                          new RecipeTransitions(
+                              simulator, false, request.numeric(), card.options()))
+                  : transitions.computeIfAbsent(
+                      route.cardIndex(),
+                      unused -> new RecipeTransitions(simulator, true, Set.of(), card.options()));
           if (currency) {
             var omens = EnumSet.noneOf(WorkbenchOmen.class);
             step.omens().forEach(id -> omens.add(WorkbenchOmen.fromId(id)));
@@ -244,7 +256,7 @@ public final class RecipeBranchExamples {
           enumerated += count;
           // 상태를 한 건도 만들지 못한 조회도 무제한 반복되지 않도록 한 단위를 쓴다.
           remaining -= Math.max(1, count);
-          if (request != null && step.action().endsWith("EXALTED")) laws.put(input, law);
+          if (request != null && step.action().endsWith("EXALTED")) laws.put(lawInput, law);
         }
         if (!law.complete()) {
           if (!law.outcomes().isEmpty() && remaining == 0) {
@@ -275,6 +287,8 @@ public final class RecipeBranchExamples {
                 && after.explicits().stream().anyMatch(m -> ids.contains(m.modifierId())))
               acquired.add(target.number());
           }
+          // The original recipe already accounts for ordinary donor rolls.
+          if (dummyExalt && acquired.isEmpty()) continue;
           var hiddenLoss = RecipeMoves.HiddenSlotLoss.between(before, after);
           boolean removedCap = temporaryCapPresent && !QualityLimitRules.hasBreach(after);
           var fractured =
@@ -311,7 +325,7 @@ public final class RecipeBranchExamples {
                   remainingRevealConditions(after)),
               after);
         }
-        if (examples.size() < 2) {
+        if (examples.isEmpty() || (!dummyExalt && examples.size() < 2)) {
           if (drawKey != null) drawOutcomes.put(drawKey, List.of());
           continue;
         }

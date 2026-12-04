@@ -6595,6 +6595,42 @@
       "lines": [],
       "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Cruel",
       "sourceUrl": "https://poe2db.tw/us/Snakewood_Shortbow"
+    },
+    "Bleak_Crossbow": {
+      "name": "Bleak Crossbow",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8Cruel",
+      "sourceUrl": "https://poe2db.tw/us/Bleak_Crossbow"
+    },
+    "Dedalian_Crossbow": {
+      "name": "Dedalian Crossbow",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow12",
+      "sourceUrl": "https://poe2db.tw/us/Dedalian_Crossbow"
+    },
+    "Esoteric_Crossbow": {
+      "name": "Esoteric Crossbow",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow13",
+      "sourceUrl": "https://poe2db.tw/us/Esoteric_Crossbow"
+    },
+    "Painted_Crossbow": {
+      "name": "Painted Crossbow",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Cruel",
+      "sourceUrl": "https://poe2db.tw/us/Painted_Crossbow"
+    },
+    "Robust_Crossbow": {
+      "name": "Robust Crossbow",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Cruel",
+      "sourceUrl": "https://poe2db.tw/us/Robust_Crossbow"
+    },
+    "Stout_Crossbow": {
+      "name": "Stout Crossbow",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Endgame",
+      "sourceUrl": "https://poe2db.tw/us/Stout_Crossbow"
     }
   },
   "ko": {
@@ -13087,6 +13123,42 @@
       "lines": [],
       "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Cruel",
       "sourceUrl": "https://poe2db.tw/kr/Snakewood_Shortbow"
+    },
+    "Bleak_Crossbow": {
+      "name": "음산한 석궁",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8Cruel",
+      "sourceUrl": "https://poe2db.tw/kr/Bleak_Crossbow"
+    },
+    "Dedalian_Crossbow": {
+      "name": "복잡한 석궁",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow12",
+      "sourceUrl": "https://poe2db.tw/kr/Dedalian_Crossbow"
+    },
+    "Esoteric_Crossbow": {
+      "name": "신비로운 석궁",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow13",
+      "sourceUrl": "https://poe2db.tw/kr/Esoteric_Crossbow"
+    },
+    "Painted_Crossbow": {
+      "name": "도색된 석궁",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Cruel",
+      "sourceUrl": "https://poe2db.tw/kr/Painted_Crossbow"
+    },
+    "Robust_Crossbow": {
+      "name": "탄탄한 석궁",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Cruel",
+      "sourceUrl": "https://poe2db.tw/kr/Robust_Crossbow"
+    },
+    "Stout_Crossbow": {
+      "name": "완강한 석궁",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Endgame",
+      "sourceUrl": "https://poe2db.tw/kr/Stout_Crossbow"
     }
   },
   "zh-CN": {
@@ -19416,6 +19488,42 @@
       "lines": [],
       "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Cruel",
       "sourceUrl": "https://poe2db.tw/cn/Snakewood_Shortbow"
+    },
+    "Bleak_Crossbow": {
+      "name": "刺骨战弩",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8Cruel",
+      "sourceUrl": "https://poe2db.tw/cn/Bleak_Crossbow"
+    },
+    "Dedalian_Crossbow": {
+      "name": "机巧战弩",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow12",
+      "sourceUrl": "https://poe2db.tw/cn/Dedalian_Crossbow"
+    },
+    "Esoteric_Crossbow": {
+      "name": "玄奥战弩",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow13",
+      "sourceUrl": "https://poe2db.tw/cn/Esoteric_Crossbow"
+    },
+    "Painted_Crossbow": {
+      "name": "彩绘战弩",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Cruel",
+      "sourceUrl": "https://poe2db.tw/cn/Painted_Crossbow"
+    },
+    "Robust_Crossbow": {
+      "name": "坚固战弩",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Cruel",
+      "sourceUrl": "https://poe2db.tw/cn/Robust_Crossbow"
+    },
+    "Stout_Crossbow": {
+      "name": "粗壮战弩",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Endgame",
+      "sourceUrl": "https://poe2db.tw/cn/Stout_Crossbow"
     }
   },
   "zh-TW": {
@@ -25725,6 +25833,42 @@
       "lines": [],
       "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Cruel",
       "sourceUrl": "https://poe2db.tw/tw/Snakewood_Shortbow"
+    },
+    "Bleak_Crossbow": {
+      "name": "無情十字弓",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8Cruel",
+      "sourceUrl": "https://poe2db.tw/tw/Bleak_Crossbow"
+    },
+    "Dedalian_Crossbow": {
+      "name": "精巧十字弓",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow12",
+      "sourceUrl": "https://poe2db.tw/tw/Dedalian_Crossbow"
+    },
+    "Esoteric_Crossbow": {
+      "name": "秘傳十字弓",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow13",
+      "sourceUrl": "https://poe2db.tw/tw/Esoteric_Crossbow"
+    },
+    "Painted_Crossbow": {
+      "name": "彩繪十字弓",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Cruel",
+      "sourceUrl": "https://poe2db.tw/tw/Painted_Crossbow"
+    },
+    "Robust_Crossbow": {
+      "name": "強健十字弓",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Cruel",
+      "sourceUrl": "https://poe2db.tw/tw/Robust_Crossbow"
+    },
+    "Stout_Crossbow": {
+      "name": "牢固十字弓",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Endgame",
+      "sourceUrl": "https://poe2db.tw/tw/Stout_Crossbow"
     }
   },
   "ja": {
@@ -32267,6 +32411,42 @@
       "lines": [],
       "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Cruel",
       "sourceUrl": "https://poe2db.tw/jp/Snakewood_Shortbow"
+    },
+    "Bleak_Crossbow": {
+      "name": "陰鬱のクロスボウ",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8Cruel",
+      "sourceUrl": "https://poe2db.tw/jp/Bleak_Crossbow"
+    },
+    "Dedalian_Crossbow": {
+      "name": "デダリアンクロスボウ",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow12",
+      "sourceUrl": "https://poe2db.tw/jp/Dedalian_Crossbow"
+    },
+    "Esoteric_Crossbow": {
+      "name": "秘伝のクロスボウ",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow13",
+      "sourceUrl": "https://poe2db.tw/jp/Esoteric_Crossbow"
+    },
+    "Painted_Crossbow": {
+      "name": "彩色のクロスボウ",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Cruel",
+      "sourceUrl": "https://poe2db.tw/jp/Painted_Crossbow"
+    },
+    "Robust_Crossbow": {
+      "name": "剛健のクロスボウ",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Cruel",
+      "sourceUrl": "https://poe2db.tw/jp/Robust_Crossbow"
+    },
+    "Stout_Crossbow": {
+      "name": "堅牢なクロスボウ",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Endgame",
+      "sourceUrl": "https://poe2db.tw/jp/Stout_Crossbow"
     }
   },
   "es": {
@@ -38823,6 +39003,42 @@
       "lines": [],
       "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Cruel",
       "sourceUrl": "https://poe2db.tw/sp/Snakewood_Shortbow"
+    },
+    "Bleak_Crossbow": {
+      "name": "Ballesta lóbrega",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8Cruel",
+      "sourceUrl": "https://poe2db.tw/sp/Bleak_Crossbow"
+    },
+    "Dedalian_Crossbow": {
+      "name": "Ballesta intrincada",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow12",
+      "sourceUrl": "https://poe2db.tw/sp/Dedalian_Crossbow"
+    },
+    "Esoteric_Crossbow": {
+      "name": "Ballesta esotérica",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow13",
+      "sourceUrl": "https://poe2db.tw/sp/Esoteric_Crossbow"
+    },
+    "Painted_Crossbow": {
+      "name": "Ballesta pintada",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Cruel",
+      "sourceUrl": "https://poe2db.tw/sp/Painted_Crossbow"
+    },
+    "Robust_Crossbow": {
+      "name": "Ballesta robusta",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Cruel",
+      "sourceUrl": "https://poe2db.tw/sp/Robust_Crossbow"
+    },
+    "Stout_Crossbow": {
+      "name": "Ballesta gruesa",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Endgame",
+      "sourceUrl": "https://poe2db.tw/sp/Stout_Crossbow"
     }
   },
   "ru": {
@@ -44552,6 +44768,42 @@
       "lines": [],
       "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Cruel",
       "sourceUrl": "https://poe2db.tw/ru/Snakewood_Shortbow"
+    },
+    "Bleak_Crossbow": {
+      "name": "Мрачный самострел",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8Cruel",
+      "sourceUrl": "https://poe2db.tw/ru/Bleak_Crossbow"
+    },
+    "Dedalian_Crossbow": {
+      "name": "Хитроумный самострел",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow12",
+      "sourceUrl": "https://poe2db.tw/ru/Dedalian_Crossbow"
+    },
+    "Esoteric_Crossbow": {
+      "name": "Тайный самострел",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow13",
+      "sourceUrl": "https://poe2db.tw/ru/Esoteric_Crossbow"
+    },
+    "Painted_Crossbow": {
+      "name": "Украшенный самострел",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Cruel",
+      "sourceUrl": "https://poe2db.tw/ru/Painted_Crossbow"
+    },
+    "Robust_Crossbow": {
+      "name": "Крепкий самострел",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Cruel",
+      "sourceUrl": "https://poe2db.tw/ru/Robust_Crossbow"
+    },
+    "Stout_Crossbow": {
+      "name": "Добротный самострел",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Endgame",
+      "sourceUrl": "https://poe2db.tw/ru/Stout_Crossbow"
     }
   },
   "th": {
@@ -50215,6 +50467,42 @@
       "lines": [],
       "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Cruel",
       "sourceUrl": "https://poe2db.tw/th/Snakewood_Shortbow"
+    },
+    "Bleak_Crossbow": {
+      "name": "Bleak Crossbow",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8Cruel",
+      "sourceUrl": "https://poe2db.tw/th/Bleak_Crossbow"
+    },
+    "Dedalian_Crossbow": {
+      "name": "Dedalian Crossbow",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow12",
+      "sourceUrl": "https://poe2db.tw/th/Dedalian_Crossbow"
+    },
+    "Esoteric_Crossbow": {
+      "name": "Esoteric Crossbow",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow13",
+      "sourceUrl": "https://poe2db.tw/th/Esoteric_Crossbow"
+    },
+    "Painted_Crossbow": {
+      "name": "Painted Crossbow",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Cruel",
+      "sourceUrl": "https://poe2db.tw/th/Painted_Crossbow"
+    },
+    "Robust_Crossbow": {
+      "name": "Robust Crossbow",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Cruel",
+      "sourceUrl": "https://poe2db.tw/th/Robust_Crossbow"
+    },
+    "Stout_Crossbow": {
+      "name": "Stout Crossbow",
+      "lines": [],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Endgame",
+      "sourceUrl": "https://poe2db.tw/th/Stout_Crossbow"
     }
   }
 }

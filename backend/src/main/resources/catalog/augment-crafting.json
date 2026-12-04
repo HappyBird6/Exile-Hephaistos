@@ -5491,6 +5491,78 @@
         "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
         "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
       }
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8Cruel": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow12": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow13": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Cruel": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Cruel": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Endgame": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
     }
   },
   "effects": {

@@ -306,7 +306,9 @@ class GoalCatalogParityTest {
         cfg.workbenchService(solar, cfg.workbenchSimulator(solar, cfg.craftingEngine(solar)));
     var catalogs =
         BundledGoalCatalogs.load(workbench).stream().map(ManualRevealCatalog::enrich).toList();
-    assertThat(catalogs).hasSize(179);
+    assertThat(catalogs.stream().map(source -> source.base().id()))
+        .containsExactlyInAnyOrderElementsOf(
+            com.poe2craft.shared.item.BaseRegistry.supportedBaseIds());
     var index = new GoalCatalogIndex(catalogs, GoalDefinitionsLoader.load());
     for (var source : catalogs) {
       for (int level : new int[] {1, 82}) {

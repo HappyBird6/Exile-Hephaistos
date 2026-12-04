@@ -1321,6 +1321,12 @@
     "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Endgame": "reveal-016",
     "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8Cruel": "reveal-016",
     "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Cruel": "reveal-016",
-    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Cruel": "reveal-016"
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Cruel": "reveal-016",
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8Cruel": "reveal-022",
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow12": "reveal-022",
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow13": "reveal-022",
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Cruel": "reveal-022",
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Cruel": "reveal-022",
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Endgame": "reveal-022"
   }
 }

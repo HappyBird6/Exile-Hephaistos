@@ -3957,7 +3957,13 @@
         "ironwood-shortbow",
         "militant-bow",
         "rider-bow",
-        "snakewood-shortbow"
+        "snakewood-shortbow",
+        "bleak-crossbow",
+        "dedalian-crossbow",
+        "esoteric-crossbow",
+        "painted-crossbow",
+        "robust-crossbow",
+        "stout-crossbow"
       ]
     },
     {
@@ -8321,6 +8327,138 @@
       ],
       "implicitLocalities": [],
       "augmentSockets": null
+    },
+    "bleak-crossbow": {
+      "ruleVersion": "crossbow-workbench-v1",
+      "ledgerVersion": "crossbow-unverified-numeric-assumptions-v1",
+      "numericModelStatus": "UNVERIFIED",
+      "source": "https://poe2db.tw/us/Bleak_Crossbow",
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8Cruel",
+      "sourceSha256": "2bfbd19ed37c57642db485a23acbfeaff0468260e24e3d0c2d90b9b10210eb05",
+      "projection": "EXPLICIT_AFFIX_WITH_SOURCE_CROSSBOW_IMPLICIT",
+      "implicit": "NONE_IN_REVIEWED_BASE",
+      "weaponProperties": [
+        "Crossbows",
+        "Physical Damage: 27-109",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.6",
+        "Reload Time: 0.8"
+      ],
+      "requiredCharacterLevel": 62,
+      "requiredStrength": 60,
+      "requiredDexterity": 60,
+      "augmentSockets": null,
+      "ordinarySocketMaximum": 2
+    },
+    "dedalian-crossbow": {
+      "ruleVersion": "crossbow-workbench-v1",
+      "ledgerVersion": "crossbow-unverified-numeric-assumptions-v1",
+      "numericModelStatus": "UNVERIFIED",
+      "source": "https://poe2db.tw/us/Dedalian_Crossbow",
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow12",
+      "sourceSha256": "0ca3d21c82e07665cd54d75c78d47abf70c7fb6c35c61c646b44c733e1daead5",
+      "projection": "EXPLICIT_AFFIX_WITH_SOURCE_CROSSBOW_IMPLICIT",
+      "implicit": "NONE_IN_REVIEWED_BASE",
+      "weaponProperties": [
+        "Crossbows",
+        "Physical Damage: 25-99",
+        "Critical Hit Chance: 7%",
+        "Attacks per Second: 1.55",
+        "Reload Time: 0.85"
+      ],
+      "requiredCharacterLevel": 56,
+      "requiredStrength": 55,
+      "requiredDexterity": 55,
+      "augmentSockets": null,
+      "ordinarySocketMaximum": 2
+    },
+    "esoteric-crossbow": {
+      "ruleVersion": "crossbow-workbench-v1",
+      "ledgerVersion": "crossbow-unverified-numeric-assumptions-v1",
+      "numericModelStatus": "UNVERIFIED",
+      "source": "https://poe2db.tw/us/Esoteric_Crossbow",
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow13",
+      "sourceSha256": "f6ea3a916c38c50b2e20f2d91d21cb569eebaeb35a7d854cc6f5b4c05e5fe2a7",
+      "projection": "EXPLICIT_AFFIX_WITH_SOURCE_CROSSBOW_IMPLICIT",
+      "implicit": "NONE_IN_REVIEWED_BASE",
+      "weaponProperties": [
+        "Crossbows",
+        "Physical Damage: 28-113",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.6",
+        "Reload Time: 0.8"
+      ],
+      "requiredCharacterLevel": 65,
+      "requiredStrength": 63,
+      "requiredDexterity": 63,
+      "augmentSockets": null,
+      "ordinarySocketMaximum": 2
+    },
+    "painted-crossbow": {
+      "ruleVersion": "crossbow-workbench-v1",
+      "ledgerVersion": "crossbow-unverified-numeric-assumptions-v1",
+      "numericModelStatus": "UNVERIFIED",
+      "source": "https://poe2db.tw/us/Painted_Crossbow",
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Cruel",
+      "sourceSha256": "e4b9d2dee87231d3d6d1207cc4bc300d5f7a29f1ab18bedc6144efd06e5c4e29",
+      "projection": "EXPLICIT_AFFIX_WITH_SOURCE_CROSSBOW_IMPLICIT",
+      "implicit": "NONE_IN_REVIEWED_BASE",
+      "weaponProperties": [
+        "Crossbows",
+        "Physical Damage: 23-92",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.6",
+        "Reload Time: 0.8"
+      ],
+      "requiredCharacterLevel": 51,
+      "requiredStrength": 50,
+      "requiredDexterity": 50,
+      "augmentSockets": null,
+      "ordinarySocketMaximum": 2
+    },
+    "robust-crossbow": {
+      "ruleVersion": "crossbow-workbench-v1",
+      "ledgerVersion": "crossbow-unverified-numeric-assumptions-v1",
+      "numericModelStatus": "UNVERIFIED",
+      "source": "https://poe2db.tw/us/Robust_Crossbow",
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Cruel",
+      "sourceSha256": "555aa16470fe14443e065ae848783b3c5979910a4302722dea54c70dd1bdf998",
+      "projection": "EXPLICIT_AFFIX_WITH_SOURCE_CROSSBOW_IMPLICIT",
+      "implicit": "NONE_IN_REVIEWED_BASE",
+      "weaponProperties": [
+        "Crossbows",
+        "Physical Damage: 22-89",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.55",
+        "Reload Time: 0.75"
+      ],
+      "requiredCharacterLevel": 48,
+      "requiredStrength": 48,
+      "requiredDexterity": 48,
+      "augmentSockets": null,
+      "ordinarySocketMaximum": 2
+    },
+    "stout-crossbow": {
+      "ruleVersion": "crossbow-workbench-v1",
+      "ledgerVersion": "crossbow-unverified-numeric-assumptions-v1",
+      "numericModelStatus": "UNVERIFIED",
+      "source": "https://poe2db.tw/us/Stout_Crossbow",
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Endgame",
+      "sourceSha256": "66a4fe892c815df746ad874e8a16a7554e65af63efe7e4206a798c916f0fdb0f",
+      "projection": "EXPLICIT_AFFIX_WITH_SOURCE_CROSSBOW_IMPLICIT",
+      "implicit": "NONE_IN_REVIEWED_BASE",
+      "weaponProperties": [
+        "Crossbows",
+        "Physical Damage: 30-119",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.55",
+        "Reload Time: 0.75"
+      ],
+      "requiredCharacterLevel": 67,
+      "requiredStrength": 74,
+      "requiredDexterity": 74,
+      "augmentSockets": null,
+      "ordinarySocketMaximum": 2
     }
   },
   "serviceScope": {

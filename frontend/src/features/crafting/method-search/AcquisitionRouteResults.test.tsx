@@ -3156,6 +3156,8 @@ it.each([false, true])(
               acquired: [2],
               lost: [],
               consumedDesecratedSlot: false,
+              exaltRecovery: true,
+              outcomeProbability: 0.025,
               goalMatched,
             },
           ],

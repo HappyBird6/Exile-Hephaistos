@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "identity": "game-ids-v1-cb1a5c507cbda60cc6df2ee61726d762df6134519c4104bc2562a05d7c0846ab",
+  "identity": "game-ids-v1-b099b1e1ddd81fd7341b58300b77830cda8f890d96c932d9016e3f94d64f176d",
   "domains": {
     "actions": {
       "c0001": "ADAPTIVE_ALLOY",
@@ -841,7 +841,19 @@
       "b00ab": "ironwood-shortbow",
       "b00ac": "militant-bow",
       "b00ad": "rider-bow",
-      "b00ae": "snakewood-shortbow"
+      "b00ae": "snakewood-shortbow",
+      "b00af": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow12",
+      "b00ag": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow13",
+      "b00ah": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Cruel",
+      "b00ai": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Endgame",
+      "b00aj": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Cruel",
+      "b00ak": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8Cruel",
+      "b00al": "bleak-crossbow",
+      "b00am": "dedalian-crossbow",
+      "b00an": "esoteric-crossbow",
+      "b00ao": "painted-crossbow",
+      "b00ap": "robust-crossbow",
+      "b00aq": "stout-crossbow"
     },
     "families": {
       "f0001": "AdditionalAmmo",

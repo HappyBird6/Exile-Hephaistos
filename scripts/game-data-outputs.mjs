@@ -625,6 +625,11 @@ export function gameDataOutputs(directory) {
         }
         byBase[key] = rowIds.get(signature)
       }
+      const supportedActions = new Set(rows.flatMap(({ targets }) => Object.keys(targets)))
+      browser(
+        'routeMaterialKinds.json',
+        Object.fromEntries(Object.entries(actions).filter(([action]) => supportedActions.has(action))),
+      )
       browser('materialVerification.json', {
         actions,
         profiles: materialPolicies.profiles,

@@ -535,6 +535,12 @@
     "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Endgame": "alloys-005",
     "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8Cruel": "alloys-005",
     "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Cruel": "alloys-005",
-    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Cruel": "alloys-005"
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Cruel": "alloys-005",
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8Cruel": "alloys-011",
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow12": "alloys-011",
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow13": "alloys-011",
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Cruel": "alloys-011",
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Cruel": "alloys-011",
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Endgame": "alloys-011"
   }
 }
