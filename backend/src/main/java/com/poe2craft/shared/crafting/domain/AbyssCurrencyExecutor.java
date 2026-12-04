@@ -251,6 +251,9 @@ public final class AbyssCurrencyExecutor {
     state.validate(catalog);
     if (!state.item().conditions().isEmpty()) return List.of();
     if (!hasHidden(state)) return simulator.exaltChoices(state.knownItem(), action, activeOmens);
+    if (state.offer() != null) return List.of();
+    if (doubleExalt(action, activeOmens))
+      return simulator.exaltChoices(state.storedItem(), action, activeOmens);
     var plan = simulator.abyssPlan(state, action, simulator.triggeredOmens(action, activeOmens));
     if (!plan.available()) return List.of();
     var candidates = plan.branches().getFirst().candidates();
@@ -281,9 +284,12 @@ public final class AbyssCurrencyExecutor {
       Set<String> omens,
       RandomGenerator random,
       String selected) {
-    return hasHidden(state)
-        ? hiddenTransition(state, action, omens, random, selected)
-        : concreteTransition(state, action, omens, random, selected);
+    if (!hasHidden(state)) return concreteTransition(state, action, omens, random, selected);
+    if (state.offer() != null)
+      return new Transition(blocked(state, action, omens, "RESOLVE_OFFER_BEFORE_CURRENCY"), null);
+    return doubleExalt(action, omens)
+        ? concreteTransition(state, action, omens, random, selected)
+        : hiddenTransition(state, action, omens, random, selected);
   }
 
   private Transition concreteTransition(
@@ -293,7 +299,10 @@ public final class AbyssCurrencyExecutor {
       RandomGenerator random,
       String selected) {
     var input =
-        action == WorkbenchCurrency.FRACTURING && hasHidden(state)
+        hasHidden(state)
+                && (action == WorkbenchCurrency.FRACTURING
+                    || (action.baseAction() == CraftingAction.EXALTED
+                        && doubleExalt(action, omens)))
             ? state.storedItem()
             : state.knownItem();
     var result =
@@ -378,6 +387,11 @@ public final class AbyssCurrencyExecutor {
             remaining,
             QualityLimitRules.describe(next.storedItem(), catalog));
     return new Transition(outcome, receipt);
+  }
+
+  private boolean doubleExalt(WorkbenchCurrency action, Set<String> omens) {
+    return WorkbenchOmen.verifiedDoubleAddition(
+        simulator.triggeredOmens(action, omens).stream().map(WorkbenchOmen::fromId).toList());
   }
 
   private static boolean hasHidden(AbyssCraftingState state) {

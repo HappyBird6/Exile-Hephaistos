@@ -1265,17 +1265,16 @@ public final class WorkbenchSimulator {
     var side = matched.stream().map(WorkbenchOmen::affix).filter(Objects::nonNull).findFirst();
     int free =
         side.isEmpty()
-            ? slots.maxPrefixes() + slots.maxSuffixes() - state.explicits().size()
+            ? slots.maxPrefixes()
+                + slots.maxSuffixes()
+                - slots.usedPrefixes()
+                - slots.usedSuffixes()
             : (side.get() == ModifierDefinition.AffixType.PREFIX
                     ? slots.maxPrefixes()
                     : slots.maxSuffixes())
-                - (int)
-                    state.explicits().stream()
-                        .filter(
-                            m ->
-                                catalog.find(m.modifierId()).orElseThrow().affixType()
-                                    == side.get())
-                        .count();
+                - (side.get() == ModifierDefinition.AffixType.PREFIX
+                    ? slots.usedPrefixes()
+                    : slots.usedSuffixes());
     // The reviewed directional composition falls back to one addition and retains Greater.
     // Keep the existing two-slot requirement for the other Greater compositions.
     return side.isPresent() ? Math.min(2, Math.max(0, free)) : free >= 2 ? 2 : 0;
@@ -1294,10 +1293,16 @@ public final class WorkbenchSimulator {
               ? additionRules.existingTags(StateBucket.forModifierEligibility(original))
               : Set.<String>of();
       var side = matched.stream().map(WorkbenchOmen::affix).filter(Objects::nonNull).findFirst();
+      var slots = validator.slots(state);
       return additionRules
           .poolWithTags(StateBucket.forModifierEligibility(state), action, tags)
           .stream()
           .filter(d -> side.isEmpty() || d.affixType() == side.get())
+          .filter(
+              d ->
+                  d.affixType() == ModifierDefinition.AffixType.PREFIX
+                      ? slots.usedPrefixes() < slots.maxPrefixes()
+                      : slots.usedSuffixes() < slots.maxSuffixes())
           .toList();
     }
     return pool(state, action, matched.isEmpty() ? null : matched.getFirst());
