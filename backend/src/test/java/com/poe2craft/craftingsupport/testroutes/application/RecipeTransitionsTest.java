@@ -18,6 +18,24 @@ class RecipeTransitionsTest {
   final String strength = "amulet:suffix:of-the-brute";
   final String defences = "amulet:prefix:essence-global-defences";
 
+  @Test
+  void recognizesKnownEssenceRarityRefusalWithoutClaimingHiddenWhittlingIsVerified() {
+    var hidden =
+        item(ItemState.Rarity.RARE, strength)
+            .withDesecrated(
+                List.of(
+                    new ItemState.DesecratedSlot(
+                        "bone", ModifierDefinition.AffixType.PREFIX, null)));
+    var essence = law.successors(hidden, "GREATER_ESSENCE_BODY", Set.of(), Set.of(life), 20);
+    assertThat(essence.outcomes()).isEmpty();
+    assertThat(essence.complete()).isTrue();
+    assertThat(essence.unverifiedReason()).isNull();
+    var whittling =
+        law.successors(hidden, "CHAOS", Set.of(WorkbenchOmen.WHITTLING), Set.of(life), 20);
+    assertThat(whittling.complete()).isFalse();
+    assertThat(whittling.unverifiedReason()).isNotBlank();
+  }
+
   /** 분열은 후보별로 같은 실제 분모를 유지한다. 숨겨진 칸과 목표 적중만 남긴 작은 예산을 함께 확인한다. */
   @Test
   void fractureDrawsFromEveryKnownExplicitBeforeRevealAndKeepsTheDenominatorWhenLimited() {

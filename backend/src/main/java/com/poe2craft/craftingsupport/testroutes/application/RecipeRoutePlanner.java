@@ -1261,6 +1261,18 @@ public final class RecipeRoutePlanner {
     boolean atFixedEnd = fixedSteps != null && path.size() == fixedSteps.size();
     var required = fixedSteps == null || atFixedEnd ? null : fixedSteps.get(path.size());
     var selected = required == null ? null : required.move();
+    boolean replayEssencePreparation =
+        required != null
+            && required.acquired().isEmpty()
+            && required.action().startsWith("GREATER_ESSENCE_")
+            && fixedSteps.stream()
+                .anyMatch(step -> step.omens().contains(WorkbenchOmen.GREATER_EXALTATION.id()));
+
+    boolean replaySingleChaos =
+        required != null
+            && !required.repeatingChaos()
+            && selected.omens().isEmpty()
+            && RecipeMoves.baseMove(selected).action().equals("CHAOS");
     boolean replayExalt =
         selected != null
             && RecipeMoves.baseMove(selected).action().equals(WorkbenchCurrency.EXALTED.name());
@@ -1371,11 +1383,16 @@ public final class RecipeRoutePlanner {
               && item.explicits().stream()
                   .noneMatch(m -> !m.fractured() && lowIds.contains(m.modifierId()));
       boolean repeat =
-          seeking && !(capPresent && temporaryQualityCap) && OneOptionPreparation.ready(item);
+          seeking
+              && !replaySingleChaos
+              && !(capPresent && temporaryQualityCap)
+              && OneOptionPreparation.ready(item);
       var choices =
           new ArrayList<>(
               moves.choices(item, card, before, replayExalt, needsQuality && !capPresent));
-      boolean singleChaos = OneOptionPreparation.canTrySingleChaos(item);
+      boolean singleChaos =
+          OneOptionPreparation.canTrySingleChaos(item)
+              || (replaySingleChaos && OneOptionPreparation.ready(item));
       if (seeking) {
         // 증강물 풀에서만 얻는 목표도 같은 시작 아이템에 홈을 열고 장착한 뒤 반복할 수 있다.
         var installations =
@@ -1424,14 +1441,20 @@ public final class RecipeRoutePlanner {
                         && RecipeMoves.baseMove(c.move())
                             .action()
                             .equals(WorkbenchCurrency.CHAOS.name())));
+      if (replayEssencePreparation && item.rarity() == ItemState.Rarity.MAGIC)
+        choices.add(new Choice(0, selected, true, null));
       if (required != null
           && requestedFracture != null
+          && card.options().size() < 3
           && required.acquired().isEmpty()
           && (selected.action().equals("DIVINE")
               || replayExalt
               || selected.action().startsWith("GREATER_ESSENCE_")))
         choices.add(new Choice(0, selected, true, null));
-      if (required != null && requestedFracture != null && selected.action().equals("REVEAL")) {
+      if (required != null
+          && requestedFracture != null
+          && card.options().size() < 3
+          && selected.action().equals("REVEAL")) {
         for (int target : required.acquired())
           choices.add(
               new Choice(
@@ -1690,7 +1713,8 @@ public final class RecipeRoutePlanner {
       boolean explicitPreparation =
           required != null
               && !required.dummy()
-              && (requestedFracture != null
+              && ((requestedFracture != null && card.options().size() < 3)
+                  || replayEssencePreparation
                   || step.move().omens().contains(WorkbenchOmen.GREATER_EXALTATION));
       if (!explicitPreparation
           && (step.dummy()
@@ -2509,6 +2533,7 @@ public final class RecipeRoutePlanner {
       return true;
     if (fixedSteps != null
         && requestedFracture != null
+        && card.options().size() < 3
         && choice.target() == 0
         && choice.followup() == null) return true;
     // 엑잘이 마지막 명시 칸에 목표 대신 더미를 붙이면 이 분기는 실패다. 미공개 훼손 칸도 점유에 포함한다.

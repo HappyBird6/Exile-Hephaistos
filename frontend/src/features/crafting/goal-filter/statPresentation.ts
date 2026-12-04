@@ -14,7 +14,10 @@ export function presentGoalStat(
 ): Stat & { searchText: string } {
   if (stat.kind === 'PSEUDO') return { ...stat, searchText: stat.label }
   const effect = catalog.sourceModifiers?.[stat.sourceStatIds[0]!]
-  if (effect?.tags?.includes('otherworldly')) {
+  if (
+    effect?.tags?.includes('reveal_only') ||
+    effect?.tags?.includes('otherworldly')
+  ) {
     const label = localizedModifierText(effect, undefined, locale)
     return {
       ...stat,

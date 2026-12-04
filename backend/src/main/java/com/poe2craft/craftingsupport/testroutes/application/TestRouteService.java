@@ -134,14 +134,6 @@ public final class TestRouteService {
         RouteCards.build(
             simulator, item, goal, goalCatalog, settings.lowBelow(), settings.highFrom());
     boolean complete = generated.complete() && coveredByAcquisition(goal);
-    if (generated.cards().isEmpty()) {
-      return new View(
-          List.of(),
-          List.of(),
-          complete,
-          List.of(),
-          new Diagnostics("NO_ELIGIBLE_CARDS", settings.outcomeBudget(), null));
-    }
     var cards = generated.cards();
     if (fractureModifierId != null
         && (cardIndex != null
@@ -154,6 +146,14 @@ public final class TestRouteService {
                   "INVALID_FRACTURE_TARGET",
                   "/fractureModifierId",
                   "Choose a modifier of an active target.")));
+    if (cards.isEmpty()) {
+      return new View(
+          List.of(),
+          List.of(),
+          complete,
+          List.of(),
+          new Diagnostics("NO_ELIGIBLE_CARDS", settings.outcomeBudget(), null));
+    }
     if (cardIndex != null && (cardIndex < 0 || cardIndex >= cards.size()))
       throw new GoalFilterService.InvalidGoal(
           List.of(

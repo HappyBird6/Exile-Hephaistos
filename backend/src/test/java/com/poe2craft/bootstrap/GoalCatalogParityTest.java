@@ -34,6 +34,89 @@ import org.junit.jupiter.api.Test;
  */
 class GoalCatalogParityTest {
   @Test
+  void bowReplayKeepsBothBoneOmensAndCompletesAfterDoubleExalt() {
+    var cfg = new CatalogConfiguration();
+    var solar = cfg.itemCatalog(cfg.workbenchDefinitions());
+    var workbench =
+        cfg.workbenchService(solar, cfg.workbenchSimulator(solar, cfg.craftingEngine(solar)));
+    var goals = new CraftingSupportConfiguration().goalFilterService(workbench);
+    var initial = workbench.initial("obliterator", 82);
+    var root = initial.state();
+    var natural = initial.modifiers().get("crude-bow:prefix:dictator-s");
+    var values = new HashMap<String, Long>();
+    natural.stats().forEach(stat -> values.put(stat.id(), stat.min()));
+    var start =
+        new ItemState(
+                root.snapshotId(),
+                root.baseItemId(),
+                82,
+                ItemState.Rarity.MAGIC,
+                root.implicits(),
+                List.of(new ModifierInstance(natural.id(), values)),
+                Set.of(),
+                1)
+            .withEquipmentQuality(initial.equipmentQuality());
+    var catalog = goals.catalog(new Context(start.snapshotId(), start.baseItemId(), 82));
+    var modifierId = "reveal:AbyssModBowSpearAmanamuSuffixChancePierceAdditionalTime";
+    var row =
+        catalog.stats().stream()
+            .filter(stat -> stat.statId().equals(GoalCatalogIndex.id("explicit", modifierId)))
+            .findFirst()
+            .orElseThrow();
+    var goal =
+        new GoalFilter(
+            1,
+            catalog.catalogVersion(),
+            new General(start.baseItemId(), new Range(null, null), List.of(ItemState.Rarity.RARE)),
+            List.of(
+                new Group(
+                    "g",
+                    Type.AND,
+                    false,
+                    null,
+                    List.of(
+                        new Entry(
+                            "pierce",
+                            row.statId(),
+                            row.unit(),
+                            new Range(null, null),
+                            null,
+                            false)))));
+    var support = new TestRouteService(workbench, goals, BackendSettings.defaults().testRoutes());
+    var boneOmens = List.of("Omen_of_Dextral_Necromancy", "Omen_of_the_Liege");
+    for (var essence : List.of("GREATER_ESSENCE_ABRASION", "GREATER_ESSENCE_SEEKING")) {
+      var grade =
+          support.calculate(
+              start,
+              goal,
+              0,
+              List.of(
+                  new Step(essence, List.of(), List.of(), List.of(), null),
+                  new Step("Preserved_Jawbone", boneOmens, List.of(), List.of(), null),
+                  new Step(
+                      "PERFECT_EXALTED",
+                      List.of("Omen_of_Greater_Exaltation"),
+                      List.of(),
+                      List.of(),
+                      null),
+                  new Step("REVEAL", List.of(), List.of(1), List.of(), null)));
+      assertThat(grade.routes())
+          .singleElement()
+          .satisfies(
+              route -> {
+                assertThat(route.steps().get(1).omens())
+                    .containsExactlyInAnyOrderElementsOf(boneOmens);
+                var before = grade.states().get(route.stateIndices().get(1));
+                var after = grade.states().get(route.stateIndices().get(2));
+                assertThat(after.desecrated()).isEqualTo(before.desecrated());
+                assertThat(after.explicits()).hasSize(before.explicits().size() + 2);
+                assertThat(grade.states().get(route.stateIndices().getLast()).explicits())
+                    .anyMatch(mod -> modifierId.equals(mod.modifierId()));
+              });
+    }
+  }
+
+  @Test
   void explicitFractureOnAncestralTiaraCanBeSearchedAndReplayedWithTwoGoals() {
     var cfg = new CatalogConfiguration();
     var solar = cfg.itemCatalog(cfg.workbenchDefinitions());

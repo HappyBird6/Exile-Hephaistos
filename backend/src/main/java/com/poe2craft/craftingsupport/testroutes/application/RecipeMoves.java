@@ -354,7 +354,10 @@ final class RecipeMoves {
                     "Omen_of_the_Blackblooded",
                     "ULAMAN",
                     "Omen_of_the_Sovereign")
-                .entrySet()) {
+                .entrySet()
+                .stream()
+                .sorted(Map.Entry.comparingByKey())
+                .toList()) {
           if (!DesecrationCurrency.supportsRevealPool(item.baseItemId(), pool.getKey())) continue;
           var tiers =
               choice.eligibleTiers().stream()
