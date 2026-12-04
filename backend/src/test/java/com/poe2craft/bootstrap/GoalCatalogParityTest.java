@@ -12,9 +12,11 @@ import com.poe2craft.craftingsupport.goal.domain.GoalFilter;
 import com.poe2craft.craftingsupport.goal.domain.GoalFilter.*;
 import com.poe2craft.craftingsupport.goal.infrastructure.BundledGoalCatalogs;
 import com.poe2craft.craftingsupport.goal.infrastructure.GoalDefinitionsLoader;
+import com.poe2craft.craftingsupport.testroutes.application.RecipeRoutePlanner.Step;
 import com.poe2craft.craftingsupport.testroutes.application.TestRouteService;
 import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ModifierDefinition;
+import com.poe2craft.shared.item.ModifierDefinition.AffixType;
 import com.poe2craft.shared.item.ModifierInstance;
 import java.math.BigDecimal;
 import java.util.*;
@@ -31,6 +33,106 @@ import org.junit.jupiter.api.Test;
  * </ul>
  */
 class GoalCatalogParityTest {
+  @Test
+  void explicitFractureOnAncestralTiaraCanBeSearchedAndReplayedWithTwoGoals() {
+    var cfg = new CatalogConfiguration();
+    var solar = cfg.itemCatalog(cfg.workbenchDefinitions());
+    var workbench =
+        cfg.workbenchService(solar, cfg.workbenchSimulator(solar, cfg.craftingEngine(solar)));
+    var goals = new CraftingSupportConfiguration().goalFilterService(workbench);
+    var initial = workbench.initial("ancestral", 82);
+    var root = initial.state();
+    var modifierId = "vile-robe:prefix:dazzling";
+    var mods = new ArrayList<ModifierInstance>();
+    for (var id : List.of(modifierId, "stocky-mitts:suffix:of-the-whelpling")) {
+      var values = new HashMap<String, Long>();
+      initial.modifiers().get(id).stats().forEach(stat -> values.put(stat.id(), stat.min()));
+      mods.add(new ModifierInstance(id, values));
+    }
+    var start =
+        new ItemState(
+                root.snapshotId(),
+                root.baseItemId(),
+                82,
+                ItemState.Rarity.MAGIC,
+                root.implicits(),
+                mods,
+                Set.of(),
+                2)
+            .withEquipmentQuality(initial.equipmentQuality());
+    var catalog = goals.catalog(new Context(start.snapshotId(), start.baseItemId(), 82));
+    var entries =
+        List.of(
+            new Entry(
+                "shield",
+                GoalCatalogIndex.id("explicit", "local_energy_shield"),
+                "flat",
+                new Range(null, null),
+                null,
+                false),
+            new Entry(
+                "rarity",
+                GoalCatalogIndex.id("explicit", "base_item_found_rarity_+%"),
+                "percent",
+                new Range(null, null),
+                null,
+                false));
+    var goal =
+        new GoalFilter(
+            1,
+            catalog.catalogVersion(),
+            new General(start.baseItemId(), new Range(null, null), List.of(ItemState.Rarity.RARE)),
+            List.of(new Group("g", Type.AND, false, null, entries)));
+    var support = new TestRouteService(workbench, goals, BackendSettings.defaults().testRoutes());
+    var search = support.calculate(start, goal, null, List.of(), null, modifierId);
+    assertThat(search.routes())
+        .isNotEmpty()
+        .allSatisfy(
+            route ->
+                assertThat(route.steps())
+                    .anyMatch(step -> modifierId.equals(step.fracturedModifierId())));
+    int card =
+        java.util.stream.IntStream.range(0, search.cards().size())
+            .filter(
+                index ->
+                    search.cards().get(index).options().size() == 2
+                        && search.cards().get(index).options().stream()
+                            .anyMatch(row -> row.modifierIds().contains("amulet:prefix:hoarder-s")))
+            .findFirst()
+            .orElseThrow();
+    int rarity =
+        search.cards().get(card).options().stream()
+            .filter(row -> row.modifierIds().contains("amulet:prefix:hoarder-s"))
+            .findFirst()
+            .orElseThrow()
+            .number();
+    var steps =
+        List.of(
+            new Step("GREATER_ESSENCE_INFINITE", List.of(), List.of(), List.of(), null),
+            new Step(
+                "Ancient_Rib", List.of("Omen_of_Sinistral_Necromancy"), List.of(), List.of(), null),
+            new Step("DIVINE", List.of(), List.of(), List.of(), null),
+            new Step("FRACTURING", List.of(), List.of(), List.of(), null)
+                .withFracturedModifier(modifierId),
+            new Step("EXALTED", List.of("Omen_of_Dextral_Exaltation"), List.of(), List.of(), null),
+            new Step("EXALTED", List.of(), List.of(), List.of(), null),
+            new Step("REVEAL", List.of(), List.of(rarity), List.of(), null));
+    var grade = support.calculate(start, goal, card, steps);
+    assertThat(grade.routes())
+        .singleElement()
+        .satisfies(
+            route -> {
+              assertThat(route.steps())
+                  .extracting(Step::action)
+                  .containsExactlyElementsOf(steps.stream().map(Step::action).toList());
+              var finalItem = grade.states().get(route.stateIndices().getLast());
+              assertThat(finalItem.explicits())
+                  .anyMatch(m -> m.fractured() && m.modifierId().equals(modifierId));
+              assertThat(finalItem.desecrated())
+                  .anyMatch(d -> d.side() == AffixType.PREFIX && d.modifierId() != null);
+            });
+  }
+
   @Test
   void equipmentGoalsExposeFixedMaterialsAndReplayCommandOnRattlingSceptre() {
     var cfg = new CatalogConfiguration();

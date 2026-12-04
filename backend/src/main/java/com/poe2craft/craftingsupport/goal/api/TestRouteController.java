@@ -32,7 +32,8 @@ public final class TestRouteController {
         input.goal(),
         null,
         java.util.List.of(),
-        reader.qualityCatalyst(input.qualityCatalyst()));
+        reader.qualityCatalyst(input.qualityCatalyst()),
+        input.fractureModifierId());
   }
 
   /** 기본 경로 전체를 재탐색하지 않고 요청한 단계와 등급의 조합만 작업대 규칙으로 검증한다. */

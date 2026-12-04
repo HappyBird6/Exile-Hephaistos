@@ -70,6 +70,16 @@ public final class TestRouteService {
       Integer cardIndex,
       List<RecipeRoutePlanner.Step> steps,
       WorkbenchCurrency qualityCatalyst) {
+    return calculate(item, goal, cardIndex, steps, qualityCatalyst, null);
+  }
+
+  public View calculate(
+      ItemState item,
+      GoalFilter goal,
+      Integer cardIndex,
+      List<RecipeRoutePlanner.Step> steps,
+      WorkbenchCurrency qualityCatalyst,
+      String fractureModifierId) {
     // compile은 시작 아이템·목표·catalogVersion을 검증한 후 같은 필터 평가기를 재사용한다.
     var evaluate = goals.compileTestRoute(item, goal);
     var minimumQuality = goal.general().quality();
@@ -133,6 +143,17 @@ public final class TestRouteService {
           new Diagnostics("NO_ELIGIBLE_CARDS", settings.outcomeBudget(), null));
     }
     var cards = generated.cards();
+    if (fractureModifierId != null
+        && (cardIndex != null
+            || cards.stream()
+                .flatMap(card -> card.options().stream())
+                .noneMatch(option -> option.tiers().containsKey(fractureModifierId))))
+      throw new GoalFilterService.InvalidGoal(
+          List.of(
+              GoalFilter.Issue.error(
+                  "INVALID_FRACTURE_TARGET",
+                  "/fractureModifierId",
+                  "Choose a modifier of an active target.")));
     if (cardIndex != null && (cardIndex < 0 || cardIndex >= cards.size()))
       throw new GoalFilterService.InvalidGoal(
           List.of(
@@ -151,7 +172,8 @@ public final class TestRouteService {
               numerical != null && numerical.isEmpty(),
               minimumQuality,
               numerical,
-              qualityCatalyst);
+              qualityCatalyst,
+              fractureModifierId);
     } else {
       var card = cards.get(cardIndex);
       cards = List.of(card);

@@ -159,13 +159,20 @@ final class RecipeMoves {
 
   /** 서로 다른 실제 목표 셋과 L이 있으면 분열을 고려한다. 세 칸이면 최종 공개에 쓸 자리만 미리 연다. */
   List<Choice> fractureChoices(ItemState item, RouteCards.Card card, Map<Integer, String> held) {
+    return fractureChoices(item, card, held, null);
+  }
+
+  List<Choice> fractureChoices(
+      ItemState item, RouteCards.Card card, Map<Integer, String> held, String requestedFracture) {
     if (item.rarity() != ItemState.Rarity.RARE
-        || held.size() < 3
         || !item.conditions().isEmpty()
         || item.explicits().stream().anyMatch(ModifierInstance::fractured)
         || item.desecrated().stream().anyMatch(slot -> slot.modifierId() != null)
-        || Set.copyOf(held.values()).size() < 3) return List.of();
-    var protectedIds = heldLowTiers(card, held);
+        || (requestedFracture == null
+            ? Set.copyOf(held.values()).size() < 3
+            : !held.containsValue(requestedFracture))) return List.of();
+    var protectedIds =
+        requestedFracture == null ? heldLowTiers(card, held) : Set.of(requestedFracture);
     if (protectedIds.isEmpty()) return List.of();
     var workbench = simulator.forItem(item);
     if (workbench.availability(item, WorkbenchCurrency.FRACTURING, Set.of()).available())
