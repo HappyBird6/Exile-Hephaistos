@@ -2893,6 +2893,7 @@ public final class RecipeRoutePlanner {
           || !step.acquired().isEmpty()
           || !step.lost().isEmpty()
           || step.action().equals("REVEAL")
+          || step.move().omens().contains(WorkbenchOmen.WHITTLING)
           || boneIds.contains(step.action())
           || step.action().equals(WorkbenchCurrency.ANNULMENT.name())) {
         var hit = nextStates.complete ? ratio(weight.exact(), live) : null;
@@ -3110,6 +3111,8 @@ public final class RecipeRoutePlanner {
             || required != null
                 && (!required.acquired().equals(step.acquired())
                     || !required.lost().equals(step.lost()))) continue;
+        // 임시 상한 제거에서는 단계 확률을 계산하고, 다시 노릴 목표 옵션은 없다.
+        if (step.acquired().isEmpty()) continue;
         var ids = new HashSet<>(allowed.get(step.acquired().getFirst()));
         for (int n : step.acquired()) ids.retainAll(allowed.get(n));
         interests.put(step, ids);

@@ -1398,7 +1398,11 @@ it('ignores a saved link to a retired incidental continuation', async () => {
   try {
     const first = show(input)
     expect(await screen.findByRole('heading', { name: /25%/ })).toBeVisible()
-    expect(new URLSearchParams(location.search).get('routeKey')).toBe(keys[1])
+    await waitFor(() =>
+      expect(new URLSearchParams(location.search).get('routeKey')).toBe(
+        keys[1],
+      ),
+    )
     first.unmount()
     show(input)
     expect(await screen.findByRole('heading', { name: /25%/ })).toBeVisible()

@@ -203,7 +203,12 @@ class RecipeQualityWhittlingFallbackTest {
                   .contains(SPIRIT, MELEE, cold)
                   .doesNotContain(BREACH_ID, fixture.defences);
               assertThat(route.steps().get(1).acquired()).isEmpty();
-              assertThat(route.probability()).isPositive();
+              assertThat(route.steps().get(1).chance().probability()).isOne();
+              assertThat(
+                      route.probability() == null
+                          ? route.probabilityBounds().lower()
+                          : route.probability())
+                  .isPositive();
             });
 
     var two = fixture.item(ItemState.Rarity.RARE, SPIRIT, "amulet:prefix:azure", MELEE, cold);
