@@ -76,6 +76,17 @@ const definitions: Initial['modifiers'] = {
     affixType: 'PREFIX',
     familyIds: [],
   },
+  'sample-life': {
+    id: 'sample-life',
+    name: 'Life',
+    text: '+(10—20) to maximum Life',
+    stats: [{ id: 'base_maximum_life', min: 10, max: 20 }],
+    tier: 1,
+    affixType: 'PREFIX',
+    familyIds: [],
+    tags: ['life'],
+    weight: 1,
+  },
   'life-t2': {
     id: 'life-t2',
     name: 'Life',
@@ -3128,3 +3139,45 @@ it.each([false, true])(
     expect(screen.queryByRole('img', { name: 'Unreachable' })).toBeNull()
   },
 )
+
+it('displays the sampled non-goal roll with the catalyst from the sampled item', async () => {
+  await setLocale('en')
+  const planned = observed(null, 8)
+  const sample = {
+    ...observed(null, null),
+    explicits: [
+      { modifierId: 'sample-life', values: { base_maximum_life: 15 } },
+    ],
+    catalystQuality: { type: 'FLESH' as const, amount: 20 },
+  }
+  serve({
+    complete: true,
+    states: [planned],
+    cards: [{ options: [{ number: 1, modifierIds: ['cold'] }] }],
+    routes: [
+      {
+        cardIndex: 0,
+        order: [1],
+        stateIndices: [0],
+        probability: 0.25,
+        steps: [{ action: 'EXALTED', acquired: [1], lost: [], omens: [] }],
+      },
+    ],
+    nonTargetExamples: [
+      {
+        routeIndex: 0,
+        stepIndex: 0,
+        action: 'EXALTED',
+        state: sample,
+        modifiers: sample.explicits,
+      },
+    ],
+  })
+  show()
+  expect(
+    await screen.findByText('Non-goal roll example · +18 to maximum Life'),
+  ).toBeVisible()
+  expect(
+    screen.queryByText('Non-goal roll example · +15 to maximum Life'),
+  ).toBeNull()
+})

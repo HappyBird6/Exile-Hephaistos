@@ -28,6 +28,7 @@ export type SessionBranch = {
   remainingSlots: HiddenSlotConditions[]
   continuation?: BranchContinuation
   outcomeProbability?: number
+  groupedOutcomeProbability?: number
   outcomeProbabilityBounds?: AcquisitionChance['probabilityBounds']
   continuationUncalculated?: boolean
   exaltRecovery?: boolean
@@ -57,10 +58,7 @@ export function observedBranchChance(
 
 // A choice is made before observing its outcome. Index histories once and only build
 // the children of a displayed path when needed. Different choices stay separate.
-export function routeBranches(
-  result: AcquisitionResult,
-  request: CreateRequest,
-) {
+function indexRouteBranches(result: AcquisitionResult, request: CreateRequest) {
   type Decision = {
     continuations: Map<string, SessionBranch[]>
     examples: BranchOutcome[]
@@ -259,12 +257,12 @@ export function routeBranches(
       else continuations.delete(key)
     }
   }
-  return (
+  function collectBranches(
     routeIndex: number,
     from: number,
     eligible?: ReadonlySet<number>,
     recoveryMatches = eligible,
-  ) => {
+  ) {
     const route = result.routes[routeIndex]!
     const groups: { step: number; branches: SessionBranch[] }[] = []
     for (let i = from; i < route.steps.length; i++) {
@@ -400,14 +398,53 @@ export function routeBranches(
           })
       }
       options.delete(current)
-      const branches = mergeCompletedBranches(
-        result,
-        [...options.values()].filter((b) => b !== null),
-        `${request.clientRequestId}/${routeIndex}/${i}`,
-      )
+      const branches = [...options.values()].filter((b) => b !== null)
       if (branches.length) groups.push({ step: i + 1, branches })
     }
     return groups
+  }
+
+  return collectBranches
+}
+
+export function routeBranches(
+  result: AcquisitionResult,
+  request: CreateRequest,
+) {
+  const collectBranches = indexRouteBranches(result, request)
+  return (
+    routeIndex: number,
+    from: number,
+    eligible?: ReadonlySet<number>,
+    recoveryMatches = eligible,
+  ) =>
+    collectBranches(routeIndex, from, eligible, recoveryMatches).map(
+      ({ step, branches }) => ({
+        step,
+        branches: mergeCompletedBranches(
+          result,
+          branches,
+          `${request.clientRequestId}/${routeIndex}/${step - 1}`,
+        ),
+      }),
+    )
+}
+
+/** Restore the witnessed roll directly, regardless of which items the list merges or filters. */
+export function resolveBranchOverview(
+  result: AcquisitionResult,
+  request: CreateRequest,
+  routeIndex: number,
+  key: string,
+) {
+  for (const { branches } of indexRouteBranches(result, request)(
+    routeIndex,
+    0,
+  )) {
+    const branch = branches.find(
+      (candidate) => branchOverviewKey(candidate) === key,
+    )
+    if (branch) return branch
   }
 }
 
@@ -481,7 +518,7 @@ function mergeCompletedBranches(
     let roll = ((hash >>> 0) / 2 ** 32) * total
     const sample =
       items.find((item) => (roll -= item.outcomeProbability!) < 0) ?? items[0]!
-    displayed[index] = { ...sample, outcomeProbability: total }
+    displayed[index] = { ...sample, groupedOutcomeProbability: total }
   }
   return displayed
 }

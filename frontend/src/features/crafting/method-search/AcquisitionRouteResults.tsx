@@ -1084,7 +1084,12 @@ function RouteList({
                       return definition
                         ? localizedModifierText(
                             definition,
-                            modifier.values,
+                            displayedModifierValues(
+                              preview.state,
+                              definition,
+                              modifier,
+                              'explicits',
+                            ),
                             locale,
                           )
                         : gameName(
@@ -1243,6 +1248,19 @@ function RouteList({
                   const rolled = b.event.acquired.length
                     ? undefined
                     : exampleExaltModifier(b)
+                  const groupedChance =
+                    b.groupedOutcomeProbability == null
+                      ? undefined
+                      : `${branchMessages[locale].branchChance} · ${supportProbabilityText(
+                          { probability: b.groupedOutcomeProbability },
+                          locale,
+                        )}`
+                  const metadata = [
+                    rolled ?? (!b.terminal ? label : undefined),
+                    groupedChance,
+                  ]
+                    .filter(Boolean)
+                    .join(' · ')
                   return (
                     <SessionListCard
                       title={b.terminal ? label : rows[b.route]!.summary.label}
@@ -1257,12 +1275,10 @@ function RouteList({
                         branch?.route === b.route &&
                         branch?.continuation?.policy === b.continuation?.policy
                       }
-                      selectLabel={rolled ? `${label} · ${rolled}` : label}
-                      metadata={
-                        (rolled || !b.terminal) && (
-                          <small>{rolled ?? label}</small>
-                        )
-                      }
+                      selectLabel={[label, rolled, groupedChance]
+                        .filter(Boolean)
+                        .join(' · ')}
+                      metadata={metadata && <small>{metadata}</small>}
                       onSelect={() => selectBranch(index, b, ancestors)}
                       actions={
                         <>

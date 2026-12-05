@@ -282,7 +282,8 @@ public final class TestRouteService {
             dictionary,
             result.routes(),
             result.states(),
-            java.util.concurrent.ThreadLocalRandom.current()));
+            java.util.concurrent.ThreadLocalRandom.current(),
+            NonTargetExamples.REQUEST_ATTEMPTS));
   }
 
   /** 직접 수치 조건만 있으면 그 원본 ID를 넘긴다. 다른 점수·파생 규칙은 모든 수치를 보존한다. */

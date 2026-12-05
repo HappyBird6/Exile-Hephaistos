@@ -8,11 +8,7 @@ import { isFlatRouteGoal } from '../goal-filter/testRouteGoal'
 import { loadStart } from '../goal-filter/savedStart'
 import { acquisitionRouteQuery, coverageComplete } from './acquisitionRouteApi'
 import { acquisitionRouteFilm } from './acquisitionRouteFilm'
-import {
-  branchExampleRoute,
-  branchOverviewKey,
-  routeBranches,
-} from './routeBranches'
+import { branchExampleRoute, resolveBranchOverview } from './routeBranches'
 import {
   readRouteGrades,
   hasGradeOverride,
@@ -71,9 +67,7 @@ export default function AcquisitionOverviewPage() {
   const branchKey = params.get('branch')
   const branch =
     branchKey && request && base && recipe
-      ? routeBranches(base, request)(index, 0)
-          .flatMap((group) => group.branches)
-          .find((candidate) => branchOverviewKey(candidate) === branchKey)
+      ? resolveBranchOverview(base, request, index, branchKey)
       : undefined
   const shown =
     branch && base

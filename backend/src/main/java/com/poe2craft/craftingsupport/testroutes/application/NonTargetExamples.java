@@ -12,8 +12,42 @@ final class NonTargetExamples {
   /** 요청마다 같은 입력은 한 번만 굴린다. 예산이 작은 미적중 집합을 무제한 재시도하지 않는다. */
   private static final int ATTEMPTS = 32;
 
-  /** routeIndex와 stepIndex는 예시를 적용할 단계, action은 실제 등급, modifiers는 새로 붙은 옵션이다. */
-  record Preview(int routeIndex, int stepIndex, String action, List<ModifierInstance> modifiers) {}
+  /** 한 요청의 모든 경로와 등급에 걸쳐 허용하는 작업대 실행 횟수다. */
+  static final int REQUEST_ATTEMPTS = 1024;
+
+  /** 남은 실행 횟수다. 성공, 실패 또는 지원하지 않는 입력을 확인한 실행 모두 한 번 차감한다. */
+  private static final class Budget {
+    /** 아직 시도할 수 있는 횟수다. */
+    private int remaining;
+
+    /** 요청의 초기 한도를 보관한다. */
+    Budget(int remaining) {
+      this.remaining = remaining;
+    }
+
+    /** 서로 다른 새 입력을 평가할 수 있는지 확인한다. */
+    boolean available() {
+      return remaining > 0;
+    }
+
+    /** 실행 전에 한 단위를 차감하며, 더 쓸 수 없으면 false를 반환한다. */
+    boolean spend() {
+      if (!available()) return false;
+      remaining--;
+      return true;
+    }
+  }
+
+  /** 표본의 결과 상태와 그 상태에서 이번에 붙은 옵션을 보존한다. */
+  private record Sample(ItemState state, List<ModifierInstance> modifiers) {}
+
+  /** 경로·단계 번호와 화폐 등급은 예시 위치를, 결과 상태와 추가 옵션은 작업대와 동일한 표시를 제공한다. */
+  record Preview(
+      int routeIndex,
+      int stepIndex,
+      String action,
+      ItemState state,
+      List<ModifierInstance> modifiers) {}
 
   /** 같은 시작 상태와 목표 집합, 화폐와 징조를 사용하는 관측은 하나를 공유한다. */
   private record Draw(
@@ -28,9 +62,11 @@ final class NonTargetExamples {
       List<TestRouteService.Card> cards,
       List<RecipeRoutePlanner.Route> routes,
       List<ItemState> states,
-      RandomGenerator random) {
+      RandomGenerator random,
+      int attemptBudget) {
     var previews = new ArrayList<Preview>();
-    var samples = new HashMap<Draw, List<ModifierInstance>>();
+    var samples = new HashMap<Draw, Optional<Sample>>();
+    var budget = new Budget(attemptBudget);
     for (int i = 0; i < routes.size(); i++) {
       var route = routes.get(i);
       var goals = new HashSet<String>();
@@ -47,9 +83,16 @@ final class NonTargetExamples {
         for (var action : actions) {
           var draw =
               new Draw(before, goals, WorkbenchCurrency.valueOf(action), Set.copyOf(step.omens()));
-          var sample =
-              samples.computeIfAbsent(draw, key -> sample(simulator.forItem(before), key, random));
-          if (!sample.isEmpty()) previews.add(new Preview(i, j, action, sample));
+          var sample = samples.get(draw);
+          if (sample == null) {
+            if (!budget.available()) return List.copyOf(previews);
+            sample = sample(simulator.forItem(before), draw, random, budget);
+            samples.put(draw, sample);
+          }
+          if (sample.isPresent()) {
+            var roll = sample.get();
+            previews.add(new Preview(i, j, action, roll.state(), roll.modifiers()));
+          }
         }
       }
     }
@@ -57,25 +100,25 @@ final class NonTargetExamples {
   }
 
   /** 미적중을 조건으로 하는 거절 표본이다. 작업대가 동일한 방식으로 티어·수치·슬롯과 징조를 처리한다. */
-  private static List<ModifierInstance> sample(
-      WorkbenchSimulator workbench, Draw draw, RandomGenerator random) {
-    for (int i = 0; i < ATTEMPTS; i++) {
+  private static Optional<Sample> sample(
+      WorkbenchSimulator workbench, Draw draw, RandomGenerator random, Budget budget) {
+    for (int i = 0; i < ATTEMPTS && budget.spend(); i++) {
       WorkbenchSimulator.Result result;
       try {
         result = workbench.apply(draw.before(), draw.action(), draw.omens(), random);
       } catch (IllegalArgumentException unsupported) {
         // 탐색용 준비 상태가 실제 작업대 입력으로 유효하지 않으면 표시 예시가 없다.
-        return List.of();
+        return Optional.empty();
       }
-      if (!result.applied()) return List.of();
+      if (!result.applied()) return Optional.empty();
       var added =
           result.state().explicits().stream()
               .filter(modifier -> !draw.before().explicits().contains(modifier))
               .toList();
       if (!added.isEmpty()
           && added.stream().noneMatch(modifier -> draw.goals().contains(modifier.modifierId())))
-        return added;
+        return Optional.of(new Sample(result.state(), added));
     }
-    return List.of();
+    return Optional.empty();
   }
 }

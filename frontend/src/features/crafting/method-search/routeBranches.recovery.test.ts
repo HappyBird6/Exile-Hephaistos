@@ -8,7 +8,13 @@ import type {
   BranchOutcome,
 } from './acquisitionRouteApi'
 import { acquisitionRouteFilm } from './acquisitionRouteFilm'
-import { branchExampleRoute, routeBranches } from './routeBranches'
+import {
+  branchExampleRoute,
+  branchOverviewKey,
+  observedBranchChance,
+  resolveBranchOverview,
+  routeBranches,
+} from './routeBranches'
 
 function step(action: string, acquired: number[] = []): AcquisitionStep {
   return { action, omens: [], acquired, lost: [] }
@@ -367,16 +373,44 @@ it('merges equivalent recovery methods by outcome, counting each physical observ
     ],
   })
 
-  const branches = routeBranches(result, input)(0, 0)[0]!.branches.filter(
+  const branchIndex = routeBranches(result, input)
+  const branches = branchIndex(0, 0)[0]!.branches.filter(
     (branch) => !branch.event.acquired.length,
   )
   expect(branches).toHaveLength(2)
-  const merged = branches.find((branch) => branch.outcomeProbability === 0.5)!
+  const merged = branches.find(
+    (branch) => branch.groupedOutcomeProbability === 0.5,
+  )!
   expect(merged.continuation?.route.probability).toBe(0.25)
-  expect(branchExampleRoute(result, merged).stateIndices[1]).toBe(
-    merged.stateIndex,
-  )
+  const probability = merged.stateIndex === another ? 0.2 : 0.3
+  expect(observedBranchChance(merged)).toEqual({ probability })
+  const example = branchExampleRoute(result, merged)
+  expect(example.stateIndices[1]).toBe(merged.stateIndex)
+  expect(example.steps[1]!.chance).toEqual({ probability })
   expect(branches.find((branch) => branch !== merged)?.outcomeProbability).toBe(
     0.2,
+  )
+
+  // The normal route matching the sampled suffix can disappear from the list.
+  // Reloading an overview rebuilds the index without that filter.
+  result.routes.push(example)
+  const rebuilt = routeBranches(result, input)
+  const filtered = rebuilt(0, 0, new Set([0]))[0]!.branches.find(
+    (branch) => branch.continuation?.route.probability === 0.25,
+  )!
+  expect(filtered.stateIndex).not.toBe(merged.stateIndex)
+  const stillGrouped = rebuilt(0, 0)[0]!.branches.find(
+    (branch) => branch.groupedOutcomeProbability === 0.5,
+  )!
+  expect(stillGrouped.stateIndex).toBe(merged.stateIndex)
+  const restored = resolveBranchOverview(
+    result,
+    input,
+    0,
+    branchOverviewKey(filtered)!,
+  )!
+  expect(restored.stateIndex).toBe(filtered.stateIndex)
+  expect(branchExampleRoute(result, restored)).toEqual(
+    branchExampleRoute(result, filtered),
   )
 })

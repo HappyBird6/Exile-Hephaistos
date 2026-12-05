@@ -64,7 +64,13 @@ class NonTargetExamplesTest {
     for (int i = 0; i < 512; i++) {
       for (var preview :
           NonTargetExamples.collect(
-              workbench, start, cards, List.of(route), List.of(start), random)) {
+              workbench,
+              start,
+              cards,
+              List.of(route),
+              List.of(start),
+              random,
+              NonTargetExamples.REQUEST_ATTEMPTS)) {
         var modifier = preview.modifiers().getFirst();
         var id = modifier.modifierId();
         assertThat(id).isIn("low", "high");
@@ -78,6 +84,46 @@ class NonTargetExamplesTest {
     int high = counts.getOrDefault("high", 0);
     assertThat(low + high).isGreaterThan(300);
     assertThat((double) high / (low + high)).isBetween(0.68, 0.82);
+
+    // 한 번 성공한 결과는 같은 입력의 다른 경로에서도 쓸 수 있다. 다음 등급에서는 예산이 없다.
+    var dummyStep =
+        new RecipeRoutePlanner.Step(
+            "EXALTED", List.of(), List.of(), List.of(), null, null, null, null, null, null, false,
+            true, null, null, false, null, false);
+    var dummy = new RecipeRoutePlanner.Route(0, List.of(), List.of(dummyStep), 1.0, List.of(0));
+    var limited =
+        NonTargetExamples.collect(
+            workbench,
+            start,
+            List.of(new TestRouteService.Card(List.of())),
+            List.of(dummy, dummy, route),
+            List.of(start),
+            new Random(42),
+            1);
+    assertThat(limited).extracting(NonTargetExamples.Preview::routeIndex).containsExactly(0, 1, 2);
+    assertThat(limited)
+        .allSatisfy(
+            preview -> {
+              assertThat(preview.action()).isEqualTo("EXALTED");
+              assertThat(preview.state()).isSameAs(limited.getFirst().state());
+              assertThat(preview.state().explicits()).containsAll(preview.modifiers());
+            });
+
+    // 목표가 나와 표시용 표본으로 채택하지 않은 굴림도 전체 예산을 사용한다.
+    var allTargets =
+        new TestRouteService.Card(
+            List.of(new TestRouteService.Option(1, List.of("goal", "low", "high"), false, false)));
+    var later = new RecipeRoutePlanner.Route(1, List.of(), List.of(dummyStep), 1.0, List.of(0));
+    assertThat(
+            NonTargetExamples.collect(
+                workbench,
+                start,
+                List.of(allTargets, new TestRouteService.Card(List.of())),
+                List.of(dummy, later),
+                List.of(start),
+                new Random(42),
+                1))
+        .isEmpty();
   }
 
   /** 비목표 두 티어는 같은 그룹에 속하고 각 수치 범위는 네 정수다. */

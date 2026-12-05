@@ -89,6 +89,7 @@ export interface AcquisitionResult {
     routeIndex: number
     stepIndex: number
     action: string
+    state: ConcreteItem
     modifiers: ConcreteItem['explicits']
   }[]
   branchPoints?: {
