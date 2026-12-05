@@ -1,4 +1,5 @@
 import type {
+  AcquisitionChance,
   AcquisitionResult,
   AcquisitionRoute,
   AcquisitionStep,
@@ -27,10 +28,26 @@ export type SessionBranch = {
   remainingSlots: HiddenSlotConditions[]
   continuation?: BranchContinuation
   outcomeProbability?: number
+  outcomeProbabilityBounds?: AcquisitionChance['probabilityBounds']
+  continuationUncalculated?: boolean
   exaltRecovery?: boolean
   blocked?: boolean
   terminal: boolean
   goalMatched?: boolean
+}
+
+type ObservedOutcome = BranchOutcome & { drawPartial?: boolean }
+
+export function observedBranchChance(
+  branch: SessionBranch,
+): AcquisitionChance | undefined {
+  if (branch.outcomeProbabilityBounds)
+    return {
+      probability: null,
+      probabilityBounds: branch.outcomeProbabilityBounds,
+    }
+  if (branch.outcomeProbability != null)
+    return { probability: branch.outcomeProbability }
 }
 
 // A choice is made before observing its outcome. Index histories once and only build
@@ -43,7 +60,7 @@ export function routeBranches(
     continuations: Map<string, SessionBranch[]>
     examples: BranchOutcome[]
     recovery?: {
-      outcomes: Map<number, BranchOutcome>
+      outcomes: Map<number, ObservedOutcome>
       completed: Map<number, SessionBranch[]>
     }
   }
@@ -52,8 +69,8 @@ export function routeBranches(
   const decisions = new Map<string, Decision>()
   const examples = new Map<string, BranchOutcome[]>()
   const examplesByVisit = new Map<string, BranchOutcome[]>()
-  const recoveryByVisit = new Map<string, BranchOutcome[]>()
-  const recoveryByInput = new Map<string, BranchOutcome[]>()
+  const recoveryByVisit = new Map<string, ObservedOutcome[]>()
+  const recoveryByInput = new Map<string, ObservedOutcome[]>()
   function input(route: AcquisitionRoute, depth: number) {
     return JSON.stringify([
       route.cardIndex,
@@ -132,23 +149,23 @@ export function routeBranches(
         examplesByVisit.set(`${visit.routeIndex}/${visit.stepIndex}`, outcomes)
       }
     }
-    const verifiedFromHere = point.outcomes.filter(
-      (outcome) => outcome.exaltRecovery,
-    )
-    if (verifiedFromHere.length) {
+    const observedHere = point.outcomes
+      .filter((outcome) => outcome.exaltRecovery)
+      .map((outcome) => ({ ...outcome, drawPartial: point.partial === true }))
+    if (observedHere.length) {
       recoveryByVisit.set(
         `${point.routeIndex}/${point.stepIndex}`,
-        verifiedFromHere,
+        observedHere,
       )
       for (const visit of point.equivalentVisits ?? []) {
         recoveryByVisit.set(
           `${visit.routeIndex}/${visit.stepIndex}`,
-          verifiedFromHere,
+          observedHere,
         )
       }
       recoveryByInput.set(
         input(route, point.stepIndex),
-        verifiedFromHere.map((outcome) => ({
+        observedHere.map((outcome) => ({
           ...outcome,
           continuations: [],
           blocked: false,
@@ -183,9 +200,13 @@ export function routeBranches(
       if (observedHere) decision.examples = observedHere
       // The same input and grade can produce the same actual roll on a different history.
       // Completion and verified suffixes belong to the originating history and its proven equivalents.
-      if ((event.acquired.length || event.dummy) && !decision.recovery) {
-        const rolls = recoveryByInput.get(inputKey)
-        if (rolls)
+      if (!decision.recovery) {
+        const shared = recoveryByInput.get(inputKey)
+        const rolls =
+          event.acquired.length || event.dummy
+            ? shared
+            : shared?.filter((outcome) => outcome.drawPartial)
+        if (rolls?.length)
           decision.recovery = {
             outcomes: new Map(
               rolls.map((outcome) => [outcome.stateIndex, outcome]),
@@ -260,7 +281,7 @@ export function routeBranches(
             candidates.find((b) => !eligible || eligible.has(b.route)) ?? null,
           )
       }
-      const examples = decision.recovery
+      const examples: ObservedOutcome[] = decision.recovery
         ? [...decision.examples, ...decision.recovery.outcomes.values()]
         : decision.examples
       for (const example of examples) {
@@ -302,6 +323,9 @@ export function routeBranches(
           ...(example.exaltRecovery ? { exaltRecovery: true } : {}),
           ...(example.outcomeProbability != null
             ? { outcomeProbability: example.outcomeProbability }
+            : {}),
+          ...(example.outcomeProbabilityBounds
+            ? { outcomeProbabilityBounds: example.outcomeProbabilityBounds }
             : {}),
         }
         if (!example.exaltRecovery) {
@@ -353,14 +377,22 @@ export function routeBranches(
             ...(branch.outcomeProbability != null
               ? { outcomeProbability: branch.outcomeProbability }
               : {}),
+            ...(branch.outcomeProbabilityBounds
+              ? { outcomeProbabilityBounds: branch.outcomeProbabilityBounds }
+              : {}),
           })
         else if (
-          example.goalMatched &&
+          (example.goalMatched || example.drawPartial) &&
           !currentState &&
           !candidates.length &&
           !example.continuations?.length
         )
-          options.set(stateKey, branch)
+          options.set(stateKey, {
+            ...branch,
+            ...(example.drawPartial && !example.goalMatched
+              ? { continuationUncalculated: true }
+              : {}),
+          })
       }
       options.delete(current)
       const branches = [...options.values()].filter((b) => b !== null)
@@ -399,11 +431,10 @@ export function branchExampleRoute(
 ): AcquisitionRoute {
   const parent = result.routes[branch.route]!
   const suffix = branch.continuation?.route
+  const chance = observedBranchChance(branch)
   const event = {
     ...branch.event,
-    ...(branch.outcomeProbability != null
-      ? { chance: { probability: branch.outcomeProbability } }
-      : {}),
+    ...(chance ? { chance } : {}),
     ...(branch.continuation?.policy === 'CONSUME' ? { dummy: true } : {}),
   }
   // A suffix's reachChance starts at the observed item. It cannot describe a prefix from the original start.

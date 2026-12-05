@@ -75,6 +75,7 @@ export interface BranchOutcome {
   goalMatched?: boolean
   exaltRecovery?: boolean
   outcomeProbability?: number | null
+  outcomeProbabilityBounds?: ProbabilityBounds
   continuations?: BranchContinuation[]
   blocked?: boolean
   stateIndex: number

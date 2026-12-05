@@ -73,6 +73,7 @@ import { SessionBranches } from './SessionBranches'
 import { branchMessages } from './branchMessages'
 import {
   branchExampleRoute,
+  observedBranchChance,
   routeBranches,
   type SessionBranch,
 } from './routeBranches'
@@ -693,22 +694,26 @@ function RouteList({
         ? request.start.item
         : result.states[parent.stateIndices[b.step - 2]!]
     const after = result.states[b.stateIndex]
-    const mod = after?.explicits.find(
+    const added = after?.explicits.filter(
       (m) => !before?.explicits.some((old) => old.modifierId === m.modifierId),
     )
-    if (!mod || !after) return
-    const definition = definitions[mod.modifierId]
-    if (definition)
-      return localizedModifierText(
-        definition,
-        displayedModifierValues(after, definition, mod, 'explicits'),
-        locale,
-      )
-    const name = gameName(mod.modifierId, mod.modifierId, locale)
-    const values = Object.values(mod.values).map((value) =>
-      value.toLocaleString(locale),
-    )
-    return [name, ...values].join(' · ')
+    if (!after || !added?.length) return
+    return added
+      .map((mod) => {
+        const definition = definitions[mod.modifierId]
+        if (definition)
+          return localizedModifierText(
+            definition,
+            displayedModifierValues(after, definition, mod, 'explicits'),
+            locale,
+          )
+        const name = gameName(mod.modifierId, mod.modifierId, locale)
+        const values = Object.values(mod.values).map((value) =>
+          value.toLocaleString(locale),
+        )
+        return [name, ...values].join(' · ')
+      })
+      .join(' / ')
   }
   function branchLabel(b: SessionBranch) {
     const event = b.event
@@ -824,6 +829,7 @@ function RouteList({
         ?.scrollIntoView?.({ block: 'nearest' })
   }
   const rolledModifier = branch && exampleExaltModifier(branch)
+  const branchChance = branch && observedBranchChance(branch)
   const branchBlocked =
     branch &&
     !branch.goalMatched &&
@@ -877,16 +883,14 @@ function RouteList({
                   {branchMessages[locale].exampleRoll} · {rolledModifier}
                 </p>
               )}
-              {branch.outcomeProbability != null && (
+              {branchChance && (
                 <p>
-                  {branch.event.acquired.length
+                  {branch.event.acquired.length ||
+                  branch.continuationUncalculated ||
+                  branchChance.probabilityBounds
                     ? branchMessages[locale].branchChance
                     : branchMessages[locale].outcomeChance}{' '}
-                  ·{' '}
-                  {supportProbabilityText(
-                    { probability: branch.outcomeProbability },
-                    locale,
-                  )}
+                  · {supportProbabilityText(branchChance, locale)}
                 </p>
               )}
               {branch.continuation && (
@@ -915,6 +919,8 @@ function RouteList({
                       >
                         ×
                       </span>
+                    ) : branch.continuationUncalculated ? (
+                      branchMessages[locale].continuationUncalculated
                     ) : (
                       messages.unknown
                     )

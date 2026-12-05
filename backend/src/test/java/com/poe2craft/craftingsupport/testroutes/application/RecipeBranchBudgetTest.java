@@ -5,6 +5,8 @@ import static org.assertj.core.api.Assertions.assertThat;
 import com.poe2craft.craftingsupport.testroutes.application.RecipeRoutePlanner.Route;
 import com.poe2craft.shared.crafting.domain.CraftingEngine;
 import com.poe2craft.shared.crafting.domain.DesecrationCurrency;
+import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
+import com.poe2craft.shared.crafting.domain.WorkbenchOmen;
 import com.poe2craft.shared.crafting.domain.WorkbenchSimulator;
 import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ModifierDefinition.AffixType;
@@ -170,6 +172,101 @@ class RecipeBranchBudgetTest {
               } else {
                 assertThat(found.values()).containsOnly(false);
               }
+            });
+  }
+
+  /** 두 순서가 같은 아이템을 만들 때 부분 응답은 확인된 질량만을 하한으로 보낸다. */
+  @Test
+  void truncatedDoubleExaltReturnsLowerBoundForTheSameStateReachedInBothOrders() {
+    var start =
+        fixture.item(
+            ItemState.Rarity.RARE, fixture.life, fixture.strength, "amulet:suffix:of-the-penguin");
+    var omens = Set.of(WorkbenchOmen.GREATER_EXALTATION, WorkbenchOmen.SINISTRAL_EXALTATION);
+    var currency = WorkbenchCurrency.PERFECT_EXALTED;
+    var target = fixture.workbench.exaltSequencePool(start, start, currency, omens).getFirst().id();
+    var transitions = new RecipeTransitions(fixture.workbench, false, Set.of());
+    var limited = transitions.successors(start, currency.name(), omens, Set.of(target), 1);
+    var full = transitions.successors(start, currency.name(), omens, Set.of(target), 10000);
+    assertThat(limited.complete()).isFalse();
+    assertThat(full.complete()).isTrue();
+    var first = limited.outcomes().getFirst();
+    var sameState = full.outcomes().stream().filter(o -> o.state().equals(first.state())).toList();
+    assertThat(sameState).hasSize(2);
+    var exact =
+        sameState.stream()
+            .map(RecipeTransitions.Outcome::probability)
+            .reduce(Fraction.ZERO, Fraction::add);
+    var roll =
+        new RecipeRoutePlanner.Step(
+            currency.name(),
+            omens.stream().map(WorkbenchOmen::id).sorted().toList(),
+            List.of(1),
+            List.of(),
+            null,
+            new RecipeRoutePlanner.Chance(.1, null),
+            null,
+            null);
+    var route = new Route(0, List.of(1), List.of(roll), .1, List.of(0));
+    var card =
+        new RouteCards.Card(
+            List.of(
+                new RouteCards.Option(
+                    1,
+                    Map.of(
+                        target,
+                        List.of(new RouteCards.Source("B", null, RouteCards.Frequency.L))))),
+            0);
+    var request =
+        new RecipeRoutePlanner.RecoveryRequest(
+            item -> item.explicits().stream().anyMatch(mod -> mod.modifierId().equals(target)),
+            false,
+            null,
+            Set.of(),
+            null,
+            ignored -> true,
+            null);
+    var partial =
+        RecipeBranchExamples.collect(
+            fixture.workbench,
+            start,
+            List.of(card),
+            List.of(route),
+            List.of(first.state()),
+            null,
+            1,
+            request);
+    var complete =
+        RecipeBranchExamples.collect(
+            fixture.workbench,
+            start,
+            List.of(card),
+            List.of(route),
+            List.of(first.state()),
+            null,
+            10000,
+            request);
+    var partialPoint = partial.points().getFirst();
+    assertThat(partialPoint.partial()).isTrue();
+    assertThat(partialPoint.outcomes())
+        .singleElement()
+        .satisfies(
+            outcome -> {
+              assertThat(outcome.stateIndex()).isZero();
+              assertThat(outcome.outcomeProbability()).isNull();
+              assertThat(outcome.outcomeProbabilityBounds().upper()).isEqualTo(1);
+              assertThat(outcome.outcomeProbabilityBounds().lower())
+                  .isCloseTo(
+                      RecipeRoutePlanner.decimal(first.probability()),
+                      org.assertj.core.data.Offset.offset(1e-14))
+                  .isLessThan(RecipeRoutePlanner.decimal(exact));
+            });
+    assertThat(complete.points().getFirst().partial()).isFalse();
+    assertThat(complete.points().getFirst().outcomes())
+        .anySatisfy(
+            outcome -> {
+              assertThat(outcome.stateIndex()).isZero();
+              assertThat(outcome.outcomeProbabilityBounds()).isNull();
+              assertThat(outcome.outcomeProbability()).isEqualTo(RecipeRoutePlanner.decimal(exact));
             });
   }
 

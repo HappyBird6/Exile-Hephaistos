@@ -1,6 +1,7 @@
 package com.poe2craft.craftingsupport.testroutes.application;
 
 import com.fasterxml.jackson.annotation.JsonInclude;
+import com.poe2craft.craftingsupport.testroutes.application.RecipeRoutePlanner.ProbabilityBounds;
 import com.poe2craft.craftingsupport.testroutes.application.RecipeRoutePlanner.Route;
 import com.poe2craft.craftingsupport.testroutes.application.RecipeRoutePlanner.Step;
 import com.poe2craft.shared.crafting.domain.QualityLimitRules;
@@ -11,6 +12,7 @@ import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ModifierDefinition.AffixType;
 import com.poe2craft.shared.item.ModifierInstance;
 import com.poe2craft.shared.probability.Fraction;
+import java.math.BigDecimal;
 import java.util.*;
 
 /** 완주 경로의 실제 예시 상태에서 같은 화폐의 다른 관측을 찾는다. 추천 확률이나 탐색 예산에는 더하지 않는다. */
@@ -48,6 +50,7 @@ public final class RecipeBranchExamples {
       @JsonInclude(JsonInclude.Include.NON_DEFAULT) boolean exaltRecovery,
       @JsonInclude(JsonInclude.Include.NON_DEFAULT) boolean goalMatched,
       @JsonInclude(JsonInclude.Include.NON_NULL) Double outcomeProbability,
+      @JsonInclude(JsonInclude.Include.NON_NULL) ProbabilityBounds outcomeProbabilityBounds,
       @JsonInclude(JsonInclude.Include.NON_EMPTY) List<Continuation> continuations) {
     Outcome remap(java.util.function.IntUnaryOperator indices) {
       var mapped =
@@ -63,7 +66,31 @@ public final class RecipeBranchExamples {
           exaltRecovery,
           goalMatched,
           outcomeProbability,
+          outcomeProbabilityBounds,
           mapped);
+    }
+
+    public Outcome(
+        int stateIndex,
+        List<Integer> acquired,
+        List<Integer> lost,
+        boolean consumed,
+        boolean blocked,
+        boolean exaltRecovery,
+        boolean goalMatched,
+        Double outcomeProbability,
+        List<Continuation> continuations) {
+      this(
+          stateIndex,
+          acquired,
+          lost,
+          consumed,
+          blocked,
+          exaltRecovery,
+          goalMatched,
+          outcomeProbability,
+          null,
+          continuations);
     }
 
     public Outcome(
@@ -370,6 +397,10 @@ public final class RecipeBranchExamples {
               draw
                   && !event.blocked()
                   && (partial || splitTarget || !event.acquired().equals(step.acquired()));
+          var weight = recovery || partial ? weights.get(item) : null;
+          // A complete draw adds both orders. A truncated two-addition draw may know only one.
+          boolean mayHaveOtherOrders =
+              partial && item.explicits().size() == before.explicits().size() + 2;
           outcomes.add(
               new Outcome(
                   index,
@@ -378,7 +409,9 @@ public final class RecipeBranchExamples {
                   event.consumed(),
                   event.blocked(),
                   recovery,
-                  recovery || partial ? RecipeRoutePlanner.decimal(weights.get(item)) : null,
+                  false,
+                  mayHaveOtherOrders ? null : RecipeRoutePlanner.decimal(weight),
+                  mayHaveOtherOrders ? observedProbabilityBounds(weight) : null,
                   List.of()));
         }
         var shared = List.copyOf(outcomes);
@@ -468,6 +501,17 @@ public final class RecipeBranchExamples {
     return new OrdinaryPrefix(repeated, acquired);
   }
 
+  /** 부분 질량을 넘지 않는 표시용 하한을 만들고 미열거 순서에는 보수적인 상한을 둔다. */
+  private static ProbabilityBounds observedProbabilityBounds(Fraction weight) {
+    if (weight == null) return null;
+    double lower = RecipeRoutePlanner.decimal(weight);
+    if (BigDecimal.valueOf(lower)
+            .multiply(new BigDecimal(weight.denominator()))
+            .compareTo(new BigDecimal(weight.numerator()))
+        > 0) lower = Math.nextDown(lower);
+    return new ProbabilityBounds(lower, 1);
+  }
+
   /** A shared draw has no completion status until it is evaluated with the visiting path. */
   private static List<Outcome> completedOutcomes(
       List<Outcome> shared,
@@ -494,6 +538,7 @@ public final class RecipeBranchExamples {
               outcome.exaltRecovery(),
               true,
               outcome.outcomeProbability(),
+              outcome.outcomeProbabilityBounds(),
               outcome.continuations()));
     }
     if (completed == null) return shared;
@@ -710,6 +755,7 @@ public final class RecipeBranchExamples {
                   true,
                   event.goalMatched(),
                   event.outcomeProbability(),
+                  event.outcomeProbabilityBounds(),
                   List.copyOf(options)));
         else if (!event.exaltRecovery() || event.goalMatched() || unverified.add(event.acquired()))
           outcomes.add(event);

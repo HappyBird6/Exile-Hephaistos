@@ -3194,3 +3194,80 @@ it.each([false, true])(
     expect(main).toBeVisible()
   },
 )
+
+it.each([false, true])(
+  'shows a partial Spirit 49 observation while the continuation is uncalculated (bound: %s)',
+  async (bounded) => {
+    await setLocale('en')
+    const planned = observed(17, null)
+    const rolled = observed(null, null)
+    rolled.explicits.push({ modifierId: 'spirit', values: { spirit: 49 } })
+    if (bounded)
+      rolled.explicits.push({ modifierId: 'mana', values: { mana: 51 } })
+    serve({
+      cards: [
+        {
+          options: [
+            { number: 1, modifierIds: ['life'] },
+            { number: 2, modifierIds: ['spirit'] },
+          ],
+        },
+      ],
+      states: [planned, rolled],
+      complete: true,
+      routes: [
+        {
+          cardIndex: 0,
+          order: [1],
+          probability: 0.5,
+          stateIndices: [0],
+          steps: [
+            {
+              action: bounded ? 'PERFECT_EXALTED' : 'EXALTED',
+              acquired: [1],
+              lost: [],
+              omens: bounded ? ['Omen_of_Greater_Exaltation'] : [],
+            },
+          ],
+        },
+      ],
+      branchPoints: [
+        {
+          routeIndex: 0,
+          stepIndex: 0,
+          partial: true,
+          outcomes: [
+            {
+              stateIndex: 1,
+              acquired: [2],
+              lost: [],
+              consumedDesecratedSlot: false,
+              exaltRecovery: true,
+              ...(bounded
+                ? { outcomeProbabilityBounds: { lower: 0.025, upper: 1 } }
+                : { outcomeProbability: 0.025 }),
+            },
+          ],
+        },
+      ],
+    })
+    show()
+    const list = await screen.findByRole('list', { name: 'Crafting methods' })
+    fireEvent.click(screen.getByRole('switch', { name: 'Chance routes' }))
+    fireEvent.click(within(list).getByRole('button', { name: /Sub-sessions/ }))
+    fireEvent.click(within(list).getByRole('button', { name: /49 to Spirit/ }))
+    expect(await screen.findByText(/Continuation not calculated/)).toBeVisible()
+    expect(
+      screen.getByText(
+        bounded
+          ? 'Chance of this branch · ≥ 2.5%'
+          : 'Chance of this branch · 2.5%',
+      ),
+    ).toBeVisible()
+    if (bounded)
+      expect(
+        screen.getByText(/Example roll.*49 to Spirit.*51 to maximum Mana/),
+      ).toBeVisible()
+    expect(screen.queryByRole('img', { name: 'Unreachable' })).toBeNull()
+  },
+)
