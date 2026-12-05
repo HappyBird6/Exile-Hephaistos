@@ -707,7 +707,21 @@ it('reevaluates only the selected grades on the original method and keeps the ch
     stateIndices: [0, 1],
     probability: 0.2,
   }
+  const missExample = (action: string, mana: number) => {
+    const modifiers = [{ modifierId: 'mana', values: { mana } }]
+    return {
+      routeIndex: 0,
+      stepIndex: 0,
+      action,
+      state: { ...observed(null, null), explicits: modifiers },
+      modifiers,
+    }
+  }
   const base = {
+    nonTargetExamples: [
+      missExample('EXALTED', 50),
+      missExample('PERFECT_EXALTED', 52),
+    ],
     cards: [
       {
         options: [
@@ -760,6 +774,9 @@ it('reevaluates only the selected grades on the original method and keeps the ch
       name: 'Step 1 · Exalted Orb',
     })
     expect(trigger.parentElement?.closest('button')).toBeNull()
+    expect(
+      screen.getByText('Non-goal roll example · +50 to maximum Mana'),
+    ).toBeVisible()
     fireEvent.keyDown(trigger, { key: 'ArrowDown' })
     expect(
       within(history).getByRole('button', { name: 'Exalted Orb' }),
@@ -773,6 +790,12 @@ it('reevaluates only the selected grades on the original method and keeps the ch
     expect(perfect.querySelector('svg')).toBeInTheDocument()
     fireEvent.click(perfect)
     await waitFor(() => expect(post).toHaveBeenCalledTimes(2))
+    expect(
+      screen.getByText('Non-goal roll example · +52 to maximum Mana'),
+    ).toBeVisible()
+    expect(
+      screen.queryByText('Non-goal roll example · +50 to maximum Mana'),
+    ).toBeNull()
     const [path, init] = (
       post.mock.calls as unknown as [string, RequestInit][]
     )[1]!

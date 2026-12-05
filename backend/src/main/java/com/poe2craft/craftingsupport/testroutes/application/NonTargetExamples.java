@@ -74,10 +74,12 @@ final class NonTargetExamples {
       for (int j = 0; j < route.steps().size(); j++) {
         var step = route.steps().get(j);
         String base = step.action().replaceFirst("^(GREATER|PERFECT)_", "");
-        if (!base.equals("EXALTED") && !base.equals("CHAOS")) continue;
+        boolean exalt = base.equals("EXALTED");
+        if (!exalt && !base.equals("CHAOS")) continue;
         var before = j == 0 ? start : states.get(route.stateIndices().get(j - 1));
+        // 목표 적중 단계는 선택 가능한 등급마다 표본을 준비하고, 비목표 엑잘 단계는 기본 등급만 쓴다.
         var actions =
-            base.equals("EXALTED")
+            exalt && (step.dummy() || step.acquired().isEmpty())
                 ? List.of(base)
                 : step.dummy()
                     ? List.of(step.action())
@@ -87,7 +89,8 @@ final class NonTargetExamples {
               new Draw(before, goals, WorkbenchCurrency.valueOf(action), Set.copyOf(step.omens()));
           var sample = samples.get(draw);
           if (sample == null) {
-            if (!budget.available()) return List.copyOf(previews);
+            // 예산이 소진되어도 뒤에 나오는 동일 입력에는 이미 뽑은 표본을 연결한다.
+            if (!budget.available()) continue;
             sample = sample(simulator.forItem(before), draw, random, budget);
             samples.put(draw, sample);
           }
