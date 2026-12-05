@@ -22,6 +22,9 @@ public final class RecipeTransitions {
   private final WorkbenchSimulator simulator;
   private final boolean presenceOnly;
 
+  /** 분기 예시에서는 대표 상태의 실제 질량만 기록한다. */
+  private final boolean exactExampleMass;
+
   /** 활성 목표가 실제 수치로 평가하는 원본 stat ID다. 의존성을 모르면 기존처럼 모든 수치를 열거한다. */
   private final Set<String> numericSourceStatIds;
 
@@ -53,6 +56,24 @@ public final class RecipeTransitions {
       boolean presenceOnly,
       Set<String> numericSourceStatIds,
       List<RouteCards.Option> options) {
+    this(simulator, presenceOnly, numericSourceStatIds, options, false);
+  }
+
+  /** 열거 개수는 유지하면서 화면에 표시하는 구체 수치의 확률을 계산한다. */
+  static RecipeTransitions branchExamples(
+      WorkbenchSimulator simulator,
+      boolean presenceOnly,
+      Set<String> numericSourceStatIds,
+      List<RouteCards.Option> options) {
+    return new RecipeTransitions(simulator, presenceOnly, numericSourceStatIds, options, true);
+  }
+
+  private RecipeTransitions(
+      WorkbenchSimulator simulator,
+      boolean presenceOnly,
+      Set<String> numericSourceStatIds,
+      List<RouteCards.Option> options,
+      boolean exactExampleMass) {
     var tiers = new HashMap<String, Acquisition>();
     for (var option : options) {
       for (var entry : option.tiers().entrySet()) {
@@ -75,6 +96,7 @@ public final class RecipeTransitions {
     this.acquisitionTiers = Map.copyOf(tiers);
     this.simulator = Objects.requireNonNull(simulator);
     this.presenceOnly = presenceOnly;
+    this.exactExampleMass = exactExampleMass;
     this.numericSourceStatIds =
         numericSourceStatIds == null ? null : Set.copyOf(numericSourceStatIds);
   }
@@ -96,7 +118,10 @@ public final class RecipeTransitions {
     }
   }
 
-  /** outcomes는 열거된 분기, complete는 질량을 모두 확인했는지, removableModifierIds는 제한 전의 모든 제거 가능 대상이다. */
+  /**
+   * outcomes는 열거된 분기, complete는 지정한 열거가 끝났는지, removableModifierIds는 제한 전의 제거 가능 대상이다. 제작 경로의 분기 예시는
+   * complete여도 대표 상태의 실제 질량만 보존한다.
+   */
   public record Law(
       List<Outcome> outcomes,
       boolean complete,
@@ -1068,7 +1093,12 @@ public final class RecipeTransitions {
       var boundary = edges.getOrDefault(acquisitionTiers.get(tier.id()), tier);
       var group = regalDummies.get(boundary.id());
       var first = group == null ? null : firstByGroup.putIfAbsent(group, boundary);
-      weights.merge(first == null ? boundary : first, weight, Long::sum);
+      var representative = first == null ? boundary : first;
+      if (exactExampleMass) {
+        weights.putIfAbsent(representative, uniform ? 1L : (long) representative.weight());
+      } else {
+        weights.merge(representative, weight, Long::sum);
+      }
     }
     return weights;
   }
@@ -1086,7 +1116,7 @@ public final class RecipeTransitions {
     return true;
   }
 
-  /** 목표 획득은 티어 내부의 모든 굴림 질량을 경계 수치 한 개에 배정한다. 비목표는 실제 분포를 따른다. */
+  /** 목표 획득의 경계 수치를 고른다. 분기 예시에서는 그 한 수치의 개별 질량을 보존한다. */
   private boolean acquisitionRolls(
       WorkbenchSimulator workbench,
       ModifierDefinition definition,
@@ -1099,12 +1129,12 @@ public final class RecipeTransitions {
       return accept.test(
           new ModifierInstance(
               definition.id(), Map.of(stat.id(), maximum ? stat.max() : stat.min())),
-          Fraction.ONE);
+          exactExampleMass ? individualRollMass(stat.min(), stat.max()) : Fraction.ONE);
     }
     var cells = workbench.automaticJointRolls(definition);
     if (cells.isEmpty() || cells.get().isEmpty()) return false;
-    return accept.test(
-        (maximum ? cells.get().getLast() : cells.get().getFirst()).modifier(), Fraction.ONE);
+    var cell = maximum ? cells.get().getLast() : cells.get().getFirst();
+    return accept.test(cell.modifier(), exactExampleMass ? coupledRollMass(cell) : Fraction.ONE);
   }
 
   /** 일반 Divine의 모든 변경 가능 명시 수치를 함께 굴린다. unchanged·분열 옵션은 원래 인스턴스를 보존한다. */
@@ -1160,9 +1190,12 @@ public final class RecipeTransitions {
       var stat = definition.stats().getFirst();
       if (ignoresValues) {
         var minimum = new ModifierInstance(definition.id(), Map.of(stat.id(), stat.min()));
-        if (scalableRoll(minimum, workbench)) return accept.test(minimum, Fraction.ONE);
+        if (scalableRoll(minimum, workbench))
+          return accept.test(
+              minimum,
+              exactExampleMass ? individualRollMass(stat.min(), stat.max()) : Fraction.ONE);
       }
-      var mass = Fraction.of(1, Math.addExact(Math.subtractExact(stat.max(), stat.min()), 1));
+      var mass = individualRollMass(stat.min(), stat.max());
       for (long value = stat.min(); ; value++) {
         if (!accept.test(new ModifierInstance(definition.id(), Map.of(stat.id(), value)), mass))
           return false;
@@ -1173,14 +1206,24 @@ public final class RecipeTransitions {
     if (cells.isEmpty() || cells.get().isEmpty()) return false;
     if (ignoresValues) {
       // 결합 굴림은 검토된 분포에서 실제 가능한 한 셀을 예시로 남긴다.
-      var witness = cells.get().getFirst().modifier();
-      if (scalableRoll(witness, workbench)) return accept.test(witness, Fraction.ONE);
+      var cell = cells.get().getFirst();
+      if (scalableRoll(cell.modifier(), workbench))
+        return accept.test(
+            cell.modifier(), exactExampleMass ? coupledRollMass(cell) : Fraction.ONE);
     }
     for (var cell : cells.get())
-      if (!accept.test(
-          cell.modifier(), Fraction.of(cell.ticks(), CoupledStatRollModel.RESOLUTION + 1)))
-        return false;
+      if (!accept.test(cell.modifier(), coupledRollMass(cell))) return false;
     return true;
+  }
+
+  /** 단일 정수 굴림 한 값의 균등 질량이다. */
+  private static Fraction individualRollMass(long min, long max) {
+    return Fraction.of(1, Math.addExact(Math.subtractExact(max, min), 1));
+  }
+
+  /** 검토된 결합 분포에서 실제 한 수치 조합의 질량이다. */
+  private static Fraction coupledRollMass(CoupledStatRollModel.Cell cell) {
+    return Fraction.of(cell.ticks(), CoupledStatRollModel.RESOLUTION + 1);
   }
 
   /** 품질 한도나 허용 슬롯 수 등 제작 자격에 쓰이는 수치가 하나라도 있으면 전체 굴림을 검증한다. */

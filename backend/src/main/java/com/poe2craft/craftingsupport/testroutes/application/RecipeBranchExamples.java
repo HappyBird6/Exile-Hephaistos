@@ -225,7 +225,8 @@ public final class RecipeBranchExamples {
     var protectedTiers = cards.stream().map(RouteCards.Card::protectedTiers).toList();
     var transitions = new HashMap<Integer, RecipeTransitions>();
     var numericTransitions =
-        new RecipeTransitions(simulator, false, request == null ? null : request.numeric());
+        RecipeTransitions.branchExamples(
+            simulator, false, request == null ? null : request.numeric(), List.of());
     var dummyTransitions = new HashMap<Integer, RecipeTransitions>();
     int remaining = budget, evaluated = 0, enumerated = 0;
     boolean limited = false;
@@ -288,7 +289,8 @@ public final class RecipeBranchExamples {
                       : transitions.computeIfAbsent(
                           route.cardIndex(),
                           unused ->
-                              new RecipeTransitions(simulator, true, Set.of(), card.options()));
+                              RecipeTransitions.branchExamples(
+                                  simulator, true, Set.of(), card.options()));
           if (currency) {
             var omens = EnumSet.noneOf(WorkbenchOmen.class);
             step.omens().forEach(id -> omens.add(WorkbenchOmen.fromId(id)));

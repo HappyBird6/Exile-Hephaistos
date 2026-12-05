@@ -885,12 +885,8 @@ function RouteList({
               )}
               {branchChance && (
                 <p>
-                  {branch.event.acquired.length ||
-                  branch.continuationUncalculated ||
-                  branchChance.probabilityBounds
-                    ? branchMessages[locale].branchChance
-                    : branchMessages[locale].outcomeChance}{' '}
-                  · {supportProbabilityText(branchChance, locale)}
+                  {branchMessages[locale].branchChance} ·{' '}
+                  {supportProbabilityText(branchChance, locale)}
                 </p>
               )}
               {branch.continuation && (

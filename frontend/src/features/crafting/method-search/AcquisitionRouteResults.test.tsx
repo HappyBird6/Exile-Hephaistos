@@ -3005,7 +3005,7 @@ it('shows the actual acquired Exalt modifier and both playable miss policies wit
       name: /No target modifier gained.*Keep the modifier.*50.*maximum Mana/i,
     }),
   )
-  expect(screen.getByText(/Chance to roll this tier · 10%/)).toBeVisible()
+  expect(screen.getByText(/Chance of this branch · 10%/)).toBeVisible()
   expect(
     screen.getByText(/Completion chance after this outcome · 40%/),
   ).toBeVisible()

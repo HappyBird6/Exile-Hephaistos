@@ -175,6 +175,88 @@ class RecipeBranchBudgetTest {
             });
   }
 
+  @Test
+  void partialExaltWitnessUsesTheProbabilityOfLife85RatherThanTheWholeTier() {
+    String spirit = com.poe2craft.shared.item.SolarAmulet.SPIRIT_STAT;
+    String spiritTier = "amulet:prefix:countess";
+    String lifeTier = "amulet:prefix:rotund";
+    var start = fixture.item(ItemState.Rarity.RARE, fixture.strength);
+    var planned = fixture.item(ItemState.Rarity.RARE, fixture.strength, spiritTier);
+    var currency = WorkbenchCurrency.EXALTED;
+    var compact = new RecipeTransitions(fixture.workbench, false, Set.of(spirit));
+    var candidates = compact.successors(start, currency.name(), Set.of(), Set.of(spiritTier), 4096);
+    int lifeIndex =
+        java.util.stream.IntStream.range(0, candidates.outcomes().size())
+            .filter(
+                i ->
+                    candidates.outcomes().get(i).state().explicits().stream()
+                        .anyMatch(mod -> mod.modifierId().equals(lifeTier)))
+            .findFirst()
+            .orElseThrow();
+    int budget = lifeIndex + 1;
+    var roll =
+        new RecipeRoutePlanner.Step(
+            currency.name(),
+            List.of(),
+            List.of(1),
+            List.of(),
+            null,
+            new RecipeRoutePlanner.Chance(.1, null),
+            null,
+            null);
+    var route = new Route(0, List.of(1), List.of(roll), .1, List.of(0));
+    var card =
+        new RouteCards.Card(
+            List.of(
+                new RouteCards.Option(
+                    1,
+                    Map.of(
+                        spiritTier,
+                        List.of(new RouteCards.Source("B", null, RouteCards.Frequency.L))))),
+            0);
+    var request =
+        new RecipeRoutePlanner.RecoveryRequest(
+            item ->
+                item.explicits().stream()
+                    .anyMatch(mod -> mod.values().getOrDefault(spirit, 0L) >= 48),
+            false,
+            null,
+            Set.of(spirit),
+            null,
+            ignored -> true,
+            null);
+    var result =
+        RecipeBranchExamples.collect(
+            fixture.workbench,
+            start,
+            List.of(card),
+            List.of(route),
+            List.of(planned),
+            null,
+            budget,
+            request);
+    var point = result.points().getFirst();
+    assertThat(point.partial()).isTrue();
+    assertThat(result.stats().outcomesEnumerated()).isEqualTo(budget);
+    var wholeTier = candidates.outcomes().get(lifeIndex);
+    var expected = wholeTier.probability().divide(Fraction.of(15, 1));
+    assertThat(point.outcomes())
+        .filteredOn(outcome -> result.states().get(outcome.stateIndex()).equals(wholeTier.state()))
+        .singleElement()
+        .satisfies(
+            outcome -> {
+              var life =
+                  result.states().get(outcome.stateIndex()).explicits().stream()
+                      .filter(mod -> mod.modifierId().equals(lifeTier))
+                      .findFirst()
+                      .orElseThrow();
+              assertThat(life.values()).containsEntry("base_maximum_life", 85L);
+              assertThat(outcome.outcomeProbability())
+                  .isEqualTo(RecipeRoutePlanner.decimal(expected));
+              assertThat(outcome.outcomeProbabilityBounds()).isNull();
+            });
+  }
+
   /** 두 순서가 같은 아이템을 만들 때 부분 응답은 확인된 질량만을 하한으로 보낸다. */
   @Test
   void truncatedDoubleExaltReturnsLowerBoundForTheSameStateReachedInBothOrders() {
@@ -184,7 +266,8 @@ class RecipeBranchBudgetTest {
     var omens = Set.of(WorkbenchOmen.GREATER_EXALTATION, WorkbenchOmen.SINISTRAL_EXALTATION);
     var currency = WorkbenchCurrency.PERFECT_EXALTED;
     var target = fixture.workbench.exaltSequencePool(start, start, currency, omens).getFirst().id();
-    var transitions = new RecipeTransitions(fixture.workbench, false, Set.of());
+    var transitions =
+        RecipeTransitions.branchExamples(fixture.workbench, false, Set.of(), List.of());
     var limited = transitions.successors(start, currency.name(), omens, Set.of(target), 1);
     var full = transitions.successors(start, currency.name(), omens, Set.of(target), 10000);
     assertThat(limited.complete()).isFalse();
