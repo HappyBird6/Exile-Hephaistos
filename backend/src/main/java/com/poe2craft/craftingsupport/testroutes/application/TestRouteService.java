@@ -36,7 +36,9 @@ public final class TestRouteService {
       boolean coverageComplete,
       List<ItemState> states,
       Diagnostics diagnostics,
-      @JsonInclude(JsonInclude.Include.NON_EMPTY) List<RecipeBranchExamples.Point> branchPoints) {
+      @JsonInclude(JsonInclude.Include.NON_EMPTY) List<RecipeBranchExamples.Point> branchPoints,
+      @JsonInclude(JsonInclude.Include.NON_EMPTY)
+          List<NonTargetExamples.Preview> nonTargetExamples) {
     /** 이전 응답과 동일하게 추가 관측이 없는 결과를 반환한다. */
     public View(
         List<Card> cards,
@@ -44,7 +46,7 @@ public final class TestRouteService {
         boolean coverageComplete,
         List<ItemState> states,
         Diagnostics diagnostics) {
-      this(cards, routes, coverageComplete, states, diagnostics, List.of());
+      this(cards, routes, coverageComplete, states, diagnostics, List.of(), List.of());
     }
 
     /** 동기 탐색이 정상 종료되어 결과가 반환되면 참이다. */
@@ -273,7 +275,14 @@ public final class TestRouteService {
             settings.outcomeBudget(),
             result.trace(),
             examples.stats()),
-        examples.points());
+        examples.points(),
+        NonTargetExamples.collect(
+            simulator,
+            item,
+            dictionary,
+            result.routes(),
+            result.states(),
+            java.util.concurrent.ThreadLocalRandom.current()));
   }
 
   /** 직접 수치 조건만 있으면 그 원본 ID를 넘긴다. 다른 점수·파생 규칙은 모든 수치를 보존한다. */

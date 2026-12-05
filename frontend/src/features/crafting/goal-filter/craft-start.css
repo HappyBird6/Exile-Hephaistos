@@ -564,39 +564,97 @@
 }
 
 .crafting-rules {
-  width: min(42rem, calc(100vw - 2rem));
-  max-height: calc(100dvh - 2rem);
-  overflow: auto;
+  box-sizing: border-box;
+  width: min(42rem, calc(100vw - 1rem));
+  height: min(42rem, calc(100dvh - 1rem));
+  max-height: calc(100dvh - 1rem);
+  overflow: hidden;
+}
+.crafting-rules[open] {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
 }
 .crafting-rules header,
 .crafting-rules__legend {
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 0.75rem;
+  gap: 0.5rem;
 }
-.crafting-rules section {
-  margin-block: 0.5rem;
+.crafting-rules header h3 {
+  margin: 0;
+  font-size: 1.4rem;
 }
-.crafting-rules ul {
+.crafting-rules input[type='search'] {
+  box-sizing: border-box;
+  width: 100%;
+}
+.crafting-rules input::placeholder {
+  color: currentColor;
+  opacity: 0.55;
+}
+.crafting-rules__legend {
+  flex-wrap: wrap;
+  margin: 0;
+}
+.crafting-rules__categories {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.2rem;
+}
+.crafting-rules__categories button {
+  padding-inline: 0.15rem;
+  overflow-wrap: anywhere;
+}
+.crafting-rules__categories button[aria-pressed='true'] {
+  background: #3d3221;
+  border-color: #e0c687;
+  color: #f3da9d;
+}
+@media (min-width: 40rem) {
+  .crafting-rules__categories {
+    grid-template-columns: repeat(auto-fit, minmax(4rem, 1fr));
+  }
+}
+.crafting-rules__list {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: auto;
   list-style: none;
   padding: 0;
+  margin: 0;
 }
-.crafting-rules li button {
+.crafting-rules__list > li + li {
+  border-top: 1px solid #4a3d29;
+}
+.crafting-rules__list > li > button {
   width: 100%;
   display: flex;
-  gap: 0.5rem;
+  gap: 0.65rem;
   align-items: center;
   text-align: start;
+  border: none;
+  background: transparent;
+  padding: 0.55rem 0.35rem;
 }
-.crafting-rules li img {
+.crafting-rules__list > li > button:is(:hover, [aria-expanded='true']) {
+  background: #362d20;
+}
+.crafting-rules__list > li > button:focus-visible {
+  outline-offset: -2px;
+}
+.crafting-rules__list > li > button img {
   width: 1.5rem;
   height: 1.5rem;
   object-fit: contain;
 }
-.crafting-rules li button span:last-child {
+.crafting-rules__list > li > button [data-status] {
   margin-inline-start: auto;
+  text-align: end;
+}
+.crafting-rules__details {
+  padding: 0.1rem 0.65rem 0.65rem;
 }
 .crafting-rules [data-status='0'] {
   color: #7ad795;

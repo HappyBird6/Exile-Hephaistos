@@ -36,6 +36,11 @@ export type SessionBranch = {
   goalMatched?: boolean
 }
 
+export function branchOverviewKey(branch: SessionBranch) {
+  if (!branch.continuation && !branch.goalMatched) return null
+  return `${branch.step}.${branch.stateIndex}.${branch.continuation?.policy ?? 'complete'}`
+}
+
 type ObservedOutcome = BranchOutcome & { drawPartial?: boolean }
 
 export function observedBranchChance(
@@ -395,11 +400,90 @@ export function routeBranches(
           })
       }
       options.delete(current)
-      const branches = [...options.values()].filter((b) => b !== null)
+      const branches = mergeCompletedBranches(
+        result,
+        [...options.values()].filter((b) => b !== null),
+        `${request.clientRequestId}/${routeIndex}/${i}`,
+      )
       if (branches.length) groups.push({ step: i + 1, branches })
     }
     return groups
   }
+}
+
+/**
+ * A recovery policy and the rolled non-goal modifier are not crafting actions.
+ * Keep verified suffixes distinct when their actions, odds, costs or goal outcomes differ.
+ */
+function continuationKey(result: AcquisitionResult, branch: SessionBranch) {
+  const route = branch.continuation?.route
+  if (!route || route.probability == null || branch.outcomeProbability == null)
+    return null
+  const final = result.states[route.stateIndices.at(-1)!]
+  if (!final) return null
+  const targets = new Set(
+    result.cards[route.cardIndex]?.options.flatMap(
+      (option) => option.modifierIds,
+    ),
+  )
+  const { explicits, ...board } = final
+  // Retain the actual goal tiers and rolls, including fracture and other instance flags.
+  return JSON.stringify([
+    route.cardIndex,
+    route.probability,
+    route.probabilityBounds,
+    branch.event.acquired,
+    branch.event.lost,
+    route.steps.map((step) => ({
+      ...step,
+      reachChance: undefined,
+      omens: [...step.omens].sort(),
+    })),
+    board,
+    explicits
+      .filter((modifier) => targets.has(modifier.modifierId))
+      .sort((a, b) => a.modifierId.localeCompare(b.modifierId)),
+  ])
+}
+
+function mergeCompletedBranches(
+  result: AcquisitionResult,
+  branches: SessionBranch[],
+  seed: string,
+) {
+  const displayed: SessionBranch[] = []
+  const methods = new Map<
+    string,
+    { index: number; outcomes: Map<number, SessionBranch> }
+  >()
+  for (const branch of branches) {
+    const key = continuationKey(result, branch)
+    if (key === null) {
+      displayed.push(branch)
+      continue
+    }
+    let entry = methods.get(key)
+    if (!entry) {
+      entry = { index: displayed.length, outcomes: new Map() }
+      methods.set(key, entry)
+      displayed.push(branch)
+    }
+    // The same observed item can be verified under both KEEP and CONSUME.
+    if (!entry.outcomes.has(branch.stateIndex))
+      entry.outcomes.set(branch.stateIndex, branch)
+  }
+  let hash = 2166136261
+  for (const char of seed) hash = Math.imul(hash ^ char.charCodeAt(0), 16777619)
+  for (const { index, outcomes } of methods.values()) {
+    if (outcomes.size === 1) continue
+    const items = [...outcomes.values()]
+    const total = items.reduce((sum, item) => sum + item.outcomeProbability!, 0)
+    let roll = ((hash >>> 0) / 2 ** 32) * total
+    const sample =
+      items.find((item) => (roll -= item.outcomeProbability!) < 0) ?? items[0]!
+    displayed[index] = { ...sample, outcomeProbability: total }
+  }
+  return displayed
 }
 
 /** Same actions, observations and actual states denote the same continuation in the original results. */

@@ -158,13 +158,7 @@ class RecipeUpgradeBranchesTest {
                         && r.steps().getLast().omens().equals(List.of(prefixRemoval))
                         && r.steps().getLast().consumedDesecratedSlot())
             .toList();
-    assertThat(lucky)
-        .singleElement()
-        .satisfies(
-            r -> {
-              assertThat(r.lucky()).isTrue();
-              assertThat(r.probability()).isEqualTo(life.weight() / (2.0 * total));
-            });
+    assertThat(lucky).isEmpty();
     var noNewBone = new ArrayList<>(keep.getFirst().steps());
     noNewBone.set(1, noNewBone.get(1).withConsumedDesecratedSlot(true));
     assertThat(
@@ -182,12 +176,7 @@ class RecipeUpgradeBranchesTest {
             List.of(),
             null));
     for (var steps :
-        List.of(
-            keep.getFirst().steps(),
-            spend.steps(),
-            legacy,
-            rebuilt.getFirst().steps(),
-            lucky.getFirst().steps())) {
+        List.of(keep.getFirst().steps(), spend.steps(), legacy, rebuilt.getFirst().steps())) {
       var replay =
           RecipeRoutePlanner.evaluateFixed(
               fixture.workbench, base, card, complete, 100_000, true, null, steps);

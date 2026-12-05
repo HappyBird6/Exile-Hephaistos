@@ -83,7 +83,11 @@ function ResourceIcon({
       role="img"
       tabIndex={focusable ? 0 : undefined}
       aria-label={`${custom ? customExaltMessages[locale].title + ' · ' : ''}${label}${missing ? ` · ${text.imageUnavailable}` : ''}`}
-      {...(focusable && resource ? { 'data-material-tooltip': id } : {})}
+      {...(resource
+        ? focusable
+          ? { 'data-material-tooltip': id }
+          : { title: label }
+        : {})}
     >
       {custom && <b aria-hidden="true">C</b>}
       {missing ? (
@@ -260,38 +264,39 @@ export function NotationResources({
         {step.number}.
       </span>
       <span className="wb-session-notation__resources">
-        {step.socketOpening && (
-          <>
+        <span className="wb-session-notation__materials">
+          {step.socketOpening && (
+            <>
+              <ResourceIcon
+                id="Artificers_Orb"
+                resource={registry.get('Artificers_Orb')}
+                focusable={focusable}
+              />
+              <span aria-hidden="true">+</span>
+            </>
+          )}
+          {step.consumedOmenIds.map((id, index) => (
             <ResourceIcon
-              id="Artificers_Orb"
-              resource={registry.get('Artificers_Orb')}
+              key={`${id}-${index}`}
+              id={id}
+              resource={registry.get(id)}
+              omen
               focusable={focusable}
             />
-            <span aria-hidden="true">+</span>
-          </>
-        )}
-        {step.consumedOmenIds.map((id, index) => (
-          <ResourceIcon
-            key={`${id}-${index}`}
-            id={id}
-            resource={registry.get(id)}
-            omen
-            focusable={focusable}
-          />
-        ))}
-        {step.consumedOmenIds.length > 0 && <span aria-hidden="true">+</span>}
-        <span className="wb-session-notation__currency">
-          <ResourceIcon
-            custom={!!step.customExalt}
-            id={step.currencyId}
-            resource={registry.get(step.currencyId)}
-            focusable={focusable}
-          />
-          {rank && showRank && (
-            <span className="wb-session-notation__rank" aria-hidden="true">
-              <CurrencyRankIcon rank={rank} />
-            </span>
-          )}
+          ))}
+          <span className="wb-session-notation__currency">
+            <ResourceIcon
+              custom={!!step.customExalt}
+              id={step.currencyId}
+              resource={registry.get(step.currencyId)}
+              focusable={focusable}
+            />
+            {rank && showRank && (
+              <span className="wb-session-notation__rank" aria-hidden="true">
+                <CurrencyRankIcon rank={rank} />
+              </span>
+            )}
+          </span>
         </span>
         {step.customExalt && (
           <span

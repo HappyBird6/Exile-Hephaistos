@@ -152,13 +152,13 @@ class RecipeBranchBudgetTest {
             point -> {
               assertThat(point.stepIndex())
                   .isEqualTo(partial ? (point.routeIndex() == 0 ? 1 : 2) : 0);
-              assertThat(point.partial()).isEqualTo(partial);
+              assertThat(point.partial()).isEqualTo(partial || !ordinary);
               var found = new java.util.TreeMap<Long, Boolean>();
               for (var outcome : point.outcomes()) {
                 var item = result.states().get(outcome.stateIndex());
                 var mod =
                     item.explicits().stream().filter(m -> m.modifierId().equals(tier)).findFirst();
-                if (ordinary && mod.isEmpty()) continue;
+                if (mod.isEmpty()) continue;
                 var spiritRoll = mod.orElseThrow().values().get(spirit);
                 found.put(spiritRoll, outcome.goalMatched());
                 assertThat(outcome.acquired()).containsExactly(1);

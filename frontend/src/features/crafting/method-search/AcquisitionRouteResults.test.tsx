@@ -441,10 +441,6 @@ it.each([
     expect(within(list).queryAllByRole('listitem')).toHaveLength(0)
     expect(screen.queryAllByText(notice)).toHaveLength(showNotice ? 1 : 0)
     expect(screen.queryAllByText(partialNotice)).toHaveLength(complete ? 0 : 1)
-    fireEvent.click(screen.getByRole('switch', { name: 'Chance routes' }))
-    expect(within(list).getAllByRole('listitem')).toHaveLength(1)
-    expect(screen.queryAllByText(notice)).toHaveLength(showNotice ? 1 : 0)
-    expect(screen.queryAllByText(partialNotice)).toHaveLength(complete ? 0 : 1)
   },
 )
 
@@ -1243,8 +1239,8 @@ it('keeps the default tenth-group cutoff and ties without user thresholds', asyn
   })
   show()
   const list = await screen.findByRole('list', { name: 'Crafting methods' })
-  const lucky = screen.getByRole('switch', { name: 'Chance routes' })
-  expect(lucky).not.toBeChecked()
+  expect(screen.queryByRole('switch', { name: 'Chance routes' })).toBeNull()
+  expect(screen.getAllByRole('switch')).toHaveLength(1)
   expect(
     screen.queryByRole('spinbutton', { name: 'Minimum success chance (%)' }),
   ).toBeNull()
@@ -1253,71 +1249,9 @@ it('keeps the default tenth-group cutoff and ties without user thresholds', asyn
   ).toBeNull()
   expect(within(list).getAllByRole('listitem')).toHaveLength(11)
   expect(within(list).queryByRole('button', { name: /100%$/ })).toBeNull()
-  fireEvent.click(lucky)
-  expect(within(list).getAllByRole('listitem')).toHaveLength(10)
-  expect(within(list).getByRole('button', { name: /100%$/ })).toBeVisible()
 })
 
-it('hides an opened lucky route without retaining its cutoff or reopening it on reload', async () => {
-  await setLocale('en')
-  const ordinary = {
-    cardIndex: 0,
-    order: [1],
-    stateIndices: [0],
-    steps: [{ action: 'EXALTED', acquired: [1], lost: [], omens: [] }],
-  }
-  const result = {
-    cards: [{ options: [{ number: 1, modifierIds: ['life'] }] }],
-    states: [observed(17, null)],
-    complete: true,
-    routes: [
-      { ...ordinary, probability: 0.01, lucky: true },
-      ...Array.from({ length: 11 }, (_, i) => ({
-        ...ordinary,
-        probability: (95 - i) / 100,
-      })),
-    ],
-  }
-  serve(result)
-  const params = new URLSearchParams({
-    request: request.clientRequestId,
-    route: '0',
-    routeKey: (await routeKeys(result))[0]!,
-  })
-  window.history.replaceState(null, '', '/?workbench=support&' + params)
-  try {
-    const first = show()
-    const list = await screen.findByRole('list', { name: 'Crafting methods' })
-    const toggle = screen.getByRole('switch', { name: 'Chance routes' })
-    expect(toggle).toBeChecked()
-    expect(
-      within(list).getByRole('button', { pressed: true }),
-    ).toHaveAccessibleName(/1%$/)
-    fireEvent.click(toggle)
-    expect(within(list).getAllByRole('listitem')).toHaveLength(10)
-    expect(
-      within(list).getByRole('button', { pressed: true }),
-    ).toHaveAccessibleName(/95%$/)
-    fireEvent.click(toggle)
-    expect(within(list).getAllByRole('listitem')).toHaveLength(10)
-    fireEvent.click(toggle)
-    first.unmount()
-    show()
-    const reopened = await screen.findByRole('list', {
-      name: 'Crafting methods',
-    })
-    expect(
-      screen.getByRole('switch', { name: 'Chance routes' }),
-    ).not.toBeChecked()
-    expect(
-      within(reopened).getByRole('button', { pressed: true }),
-    ).toHaveAccessibleName(/95%$/)
-  } finally {
-    window.history.replaceState(null, '', '/')
-  }
-})
-
-it('links the highest chance regular route when chance routes are switched off', async () => {
+it('ignores a saved link to a retired incidental continuation', async () => {
   const { result, input } = fractureExample()
   for (const route of result.routes) {
     delete route.fractureStrategy
@@ -1339,9 +1273,7 @@ it('links the highest chance regular route when chance routes are switched off',
   window.history.replaceState(null, '', '/?' + params)
   try {
     const first = show(input)
-    const toggle = await screen.findByRole('switch', { name: 'Chance routes' })
-    fireEvent.click(toggle)
-    expect(screen.getByRole('heading', { name: /25%/ })).toBeVisible()
+    expect(await screen.findByRole('heading', { name: /25%/ })).toBeVisible()
     expect(new URLSearchParams(location.search).get('routeKey')).toBe(keys[1])
     first.unmount()
     show(input)
@@ -1351,7 +1283,7 @@ it('links the highest chance regular route when chance routes are switched off',
   }
 })
 
-it('clears an ambiguous fallback link when the chance toggle hides a previously selected route', async () => {
+it('clears an ambiguous fallback link to a retired incidental continuation', async () => {
   const { result, input } = fractureExample()
   for (const route of result.routes) {
     delete route.fractureStrategy
@@ -1380,10 +1312,7 @@ it('clears an ambiguous fallback link when the chance toggle hides a previously 
   )
   try {
     const first = show(input)
-    fireEvent.click(
-      await screen.findByRole('switch', { name: 'Chance routes' }),
-    )
-    expect(screen.getByRole('heading', { name: /15%/ })).toBeVisible()
+    expect(await screen.findByRole('heading', { name: /15%/ })).toBeVisible()
     expect(new URLSearchParams(location.search).has('routeKey')).toBe(false)
     expect(
       screen.queryAllByRole('link', { name: /Session overview/ }),
@@ -1505,21 +1434,17 @@ it('keeps the lucky hit grade editable on a route that also contains a locked du
         lucky: true,
         steps: [
           { ...exalt, dummy: true, chance: { probability: 1 } },
-          { ...exalt, acquired: [1], chance: { probability: 0.07 } },
+          {
+            ...exalt,
+            acquired: [1],
+            lucky: true,
+            chance: { probability: 0.07 },
+          },
         ],
       },
     ],
   })
   show()
-  const showLucky = await screen.findByRole('switch', {
-    name: 'Chance routes',
-  })
-  expect(showLucky).not.toBeChecked()
-  expect(screen.getByRole('status')).toHaveTextContent(
-    'No routes match these filters.',
-  )
-  expect(screen.queryByRole('region', { name: 'History' })).toBeNull()
-  fireEvent.click(showLucky)
   const history = await screen.findByRole('region', { name: 'History' })
   expect(
     within(history).queryByRole('button', { name: 'Step 1 · Exalted Orb' }),
@@ -1894,13 +1819,11 @@ it('filters the entire strategy when one possible continuation is unpriced or lu
   show(input)
   const list = await screen.findByRole('list', { name: 'Crafting methods' })
   expect(within(list).queryAllByRole('listitem')).toHaveLength(1)
-  fireEvent.click(screen.getByRole('switch', { name: 'Chance routes' }))
-  expect(within(list).getAllByRole('listitem')).toHaveLength(1)
   expect(
     within(
       screen.getByRole('combobox', { name: 'Fractured modifier' }),
     ).getAllByRole('option'),
-  ).toHaveLength(4)
+  ).toHaveLength(3)
 })
 
 function fractureRemovalExample() {
@@ -2809,54 +2732,7 @@ it.each([true, false])(
   },
 )
 
-it('restores the visible main session when a filter removes a completed sub-session', async () => {
-  const { result, input } = fractureExample()
-  result.routes[0]!.lucky = true
-  const keys = await routeKeys(result)
-  const params = new URLSearchParams({
-    workbench: 'support',
-    request: input.clientRequestId,
-    route: '3',
-    routeKey: keys[3]!,
-  })
-  window.history.replaceState(null, '', '/?' + params)
-  try {
-    serve(result)
-    const first = show(input)
-    const list = await screen.findByRole('list', { name: 'Crafting methods' })
-    const toggle = screen.getByRole('switch', { name: 'Chance routes' })
-    if (
-      toggle.getAttribute('aria-checked') !== 'true' &&
-      !(toggle as HTMLInputElement).checked
-    )
-      fireEvent.click(toggle)
-    fireEvent.click(within(list).getByRole('button', { name: /Sub-sessions/ }))
-    fireEvent.click(
-      within(list).getByRole('button', {
-        name: /Fracturing Orb.*maximum Life/i,
-      }),
-    )
-    expect(new URLSearchParams(location.search).get('routeKey')).toBe(keys[0])
-    fireEvent.click(toggle)
-    expect(
-      screen.getByRole('heading', { name: '0.02 Divine Orb · 25% · Fracture' }),
-    ).toBeVisible()
-    expect(new URLSearchParams(location.search).get('routeKey')).toBe(keys[3])
-    expect(new URLSearchParams(location.search).get('route')).toBe('3')
-
-    first.unmount()
-    show(input)
-    expect(
-      await screen.findByRole('heading', {
-        name: '0.02 Divine Orb · 25% · Fracture',
-      }),
-    ).toBeVisible()
-  } finally {
-    window.history.replaceState(null, '', '/')
-  }
-})
-
-it('shows the actual acquired Exalt modifier and both playable miss policies with separate conditional odds', async () => {
+it('shows playable miss policies with separate conditional odds and omits incidental follow-ups', async () => {
   await setLocale('en')
   const exalt = { action: 'EXALTED', omens: [], acquired: [2], lost: [] }
   const life = { ...exalt, acquired: [1] }
@@ -2951,7 +2827,7 @@ it('shows the actual acquired Exalt modifier and both playable miss policies wit
             continuations: [
               {
                 policy: 'KEEP',
-                route: { ...suffix([life, exalt], [5, 6], 0.4), lucky: true },
+                route: suffix([life, exalt], [5, 6], 0.4),
               },
               {
                 policy: 'CONSUME',
@@ -2980,26 +2856,9 @@ it('shows the actual acquired Exalt modifier and both playable miss policies wit
   expect(
     within(list).queryByRole('button', { name: /Gained .*9.*maximum Life/i }),
   ).toBeNull()
-  const lucky = screen.getByRole('switch', { name: 'Chance routes' })
-  fireEvent.click(lucky)
-  const acquire = within(list).getByRole('button', {
-    name: /Gained .*17.*maximum Life/i,
-  })
-  fireEvent.click(acquire)
-  expect(screen.getByText(/Example roll · .*17.*maximum Life/i)).toBeVisible()
-  expect(screen.getByText(/Chance of this branch · 3%/)).toBeVisible()
   expect(
-    screen.getByText(/Completion chance after this outcome · 20%/),
-  ).toBeVisible()
-  expect(screen.getByText('Step 1 / 2')).toBeVisible()
-  fireEvent.click(screen.getByRole('button', { name: /next crafting step/i }))
-  expect(screen.getByText('Step 2 / 2')).toBeVisible()
-  const keep = () =>
-    within(list).queryByRole('button', { name: /Keep the modifier/ })
-  expect(keep()).toBeVisible()
-  fireEvent.click(lucky)
-  expect(keep()).toBeNull()
-  fireEvent.click(lucky)
+    within(list).queryByRole('button', { name: /Gained .*17.*maximum Life/i }),
+  ).toBeNull()
   fireEvent.click(
     within(list).getByRole('button', {
       name: /No target modifier gained.*Keep the modifier.*50.*maximum Mana/i,
@@ -3121,7 +2980,7 @@ it('omits exact 100% steps, preserves step numbers, and chooses cost units befor
 })
 
 it.each([false, true])(
-  'keeps the dummy Exalt → Essence route and gates the Spirit 47 sub-session (%s)',
+  'keeps the dummy Exalt → Essence route and retains already completed Spirit 47 observations (%s)',
   async (goalMatched) => {
     await setLocale('en')
     const incident = observed(goalMatched ? 17 : null, null)
@@ -3184,7 +3043,6 @@ it.each([false, true])(
         name: 'Essence of the Breach',
       }),
     ).toBeVisible()
-    fireEvent.click(screen.getByRole('switch', { name: 'Chance routes' }))
     const branch = within(list).queryByRole('button', { name: /Sub-sessions/ })
     if (goalMatched) {
       expect(branch).not.toBeNull()
@@ -3253,7 +3111,6 @@ it.each([false, true])(
     })
     show()
     const list = await screen.findByRole('list', { name: 'Crafting methods' })
-    fireEvent.click(screen.getByRole('switch', { name: 'Chance routes' }))
     fireEvent.click(within(list).getByRole('button', { name: /Sub-sessions/ }))
     fireEvent.click(within(list).getByRole('button', { name: /49 to Spirit/ }))
     expect(await screen.findByText(/Continuation not calculated/)).toBeVisible()

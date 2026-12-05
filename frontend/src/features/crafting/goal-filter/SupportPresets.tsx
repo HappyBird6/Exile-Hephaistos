@@ -31,7 +31,6 @@ export function SupportPresets(props: Props) {
       key={owner === null ? 'guest' : 'account:' + owner}
       {...props}
       owner={owner}
-      identityReady={auth !== null}
     />
   )
 }
@@ -39,12 +38,11 @@ export function SupportPresets(props: Props) {
 function PresetControls({
   owner,
   locale,
-  identityReady,
   start,
   goal,
   catalog,
   onLoad,
-}: Props & { owner: string | null; identityReady: boolean }) {
+}: Props & { owner: string | null }) {
   const copy = presetMessages[locale]
   const [name, setName] = useState('')
   const [selected, choose] = useState('')
@@ -94,7 +92,7 @@ function PresetControls({
         </option>
       ))
   return (
-    <fieldset className="support-presets" disabled={!identityReady}>
+    <fieldset className="support-presets">
       <legend>{copy.title}</legend>
       <div>
         <input

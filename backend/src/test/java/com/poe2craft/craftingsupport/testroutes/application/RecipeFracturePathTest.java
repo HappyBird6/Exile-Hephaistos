@@ -257,10 +257,7 @@ class RecipeFracturePathTest {
     assertThat(limited.complete()).isFalse();
     assertThat(trace.budgetSkippedStates)
         .isPositive()
-        .isEqualTo(
-            trace.allocationExhaustedStates
-                + trace.queueAllowanceSkippedStates
-                + trace.stageAllowanceSkippedStates);
+        .isEqualTo(trace.allocationExhaustedStates + trace.stageAllowanceSkippedStates);
     // 검증된 무분열 경로가 100%이면 어떤 미확인 분열 결정도 추천 기준을 넘을 수 없다.
     assertThat(result.complete()).isTrue();
     // 접미 두 개 중 힘을 보존한 실물만 완주한다. 부모 하나의 질량으로 분열 결정 전체를 상계할 수 없다.

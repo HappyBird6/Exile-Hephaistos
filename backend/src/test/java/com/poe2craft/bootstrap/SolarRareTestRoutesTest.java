@@ -343,9 +343,9 @@ class SolarRareTestRoutesTest {
             });
   }
 
-  /** 일반 베이스에서 진화 적중과 미적중 후 소멸·카오스를 모두 운영 예산으로 완주한다. */
+  /** 일반 베이스에서 진화 미적중 후 소멸·카오스로 완주하고, 우연 적중 후속 탐색을 건너뛴다. */
   @Test
-  void normalStartFinishesViaBothTheMissedUpgradeChaosRouteAndTheLuckySpiritHit() {
+  void normalStartFinishesViaTheMissedUpgradeChaosRoute() {
     var entries =
         List.of(
             entry(SolarAmulet.SPIRIT_STAT, "flat", 47),
@@ -385,7 +385,7 @@ class SolarRareTestRoutesTest {
                   .anyMatch(m -> m.values().containsKey("base_cold_damage_resistance_%"));
             });
     assertThat(view.routes().stream().filter(RecipeRoutePlanner.Route::lucky))
-        .anyMatch(
+        .noneMatch(
             r ->
                 view.states().get(r.stateIndices().getFirst()).explicits().stream()
                     .anyMatch(m -> m.modifierId().equals(COUNTESS)));
@@ -521,8 +521,8 @@ class SolarRareTestRoutesTest {
     var fracture = new ModifierInstance(COUNTESS, Map.of(SolarAmulet.SPIRIT_STAT, 47L), true);
     for (var item : List.of(start(), start(fracture))) {
       var view = service.calculate(item, four);
-      if (item.explicits().contains(fracture))
-        assertThat(view.routes()).extracting(RecipeRoutePlanner.Route::lucky).contains(true, false);
+      assertThat(view.routes())
+          .noneMatch(route -> route.lucky() && !route.steps().getLast().lucky());
       assertThat(view.routes())
           .as("start %s", item.explicits())
           .anySatisfy(

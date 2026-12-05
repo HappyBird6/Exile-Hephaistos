@@ -629,7 +629,6 @@ public final class RecipeRoutePlanner {
     public int allocationExhaustedStates;
 
     /** 일반·럭키 중 다른 대기열에 예산이 남아 있어 현재 대기열에서 생략한 부모 상태 수. */
-    public int queueAllowanceSkippedStates;
 
     /** 현재 대기열에 작업량이 남았지만 한 단계의 배분량을 소진해 생략한 부모 상태 수. */
     public int stageAllowanceSkippedStates;
@@ -971,9 +970,8 @@ public final class RecipeRoutePlanner {
   private int remaining;
 
   /** 현재 경로를 전개하는 동안 다른 대기열에 남겨 둔 작업량. */
-  private int reservedForOtherQueue;
-
   private boolean complete = true;
+
   // A missing continuation after a fracture cannot increase the best no-fracture baseline.
   private boolean ordinaryComplete = true;
   private boolean afterFracture;
@@ -1719,13 +1717,10 @@ public final class RecipeRoutePlanner {
             .thenComparingInt(p -> p.path().size())
             .thenComparingLong(Pending::sequence);
     var regular = new PriorityQueue<>(order);
-    var lucky = new PriorityQueue<>(order);
     var doubleFills = new ArrayDeque<Pending>();
     regular.add(new Pending(initialPath, initial, 0, nextSequence++));
-    int regularWork = 0;
-    int luckyWork = 0;
-    while (!regular.isEmpty() || !lucky.isEmpty() || !doubleFills.isEmpty()) {
-      boolean filling = regular.isEmpty() && lucky.isEmpty();
+    while (!regular.isEmpty() || !doubleFills.isEmpty()) {
+      boolean filling = regular.isEmpty();
       if (filling && remaining == 0) {
         complete = false;
         if (doubleFills.stream()
@@ -1735,25 +1730,13 @@ public final class RecipeRoutePlanner {
         trace.allocationExhaustedStates += doubleFills.size();
         break;
       }
-      boolean takeLucky = !lucky.isEmpty() && (regular.isEmpty() || luckyWork < regularWork);
-      int budget = remaining;
-      boolean sharing = !regular.isEmpty() && !lucky.isEmpty();
-      if (sharing) {
-        // 어느 단계에서든 준비 중 목표가 우연히 붙은 경로와 일반 경로가 함께 있으면 예산을 나눈다.
-        int total = remaining + regularWork + luckyWork;
-        int otherWork = takeLucky ? regularWork : luckyWork;
-        remaining -= Math.min(remaining, Math.max(0, total / 2 - otherWork));
-      }
-      var next = filling ? doubleFills.removeFirst() : (takeLucky ? lucky : regular).remove();
-      int allowance = remaining;
-      reservedForOtherQueue = budget - allowance;
+      var next = filling ? doubleFills.removeFirst() : regular.remove();
       var children = new ArrayDeque<Pending>();
       int routesBefore = routes.size();
       long choicesBefore = trace.evaluatedChoices;
       int skippedBefore = trace.budgetSkippedStates;
       trace.expandedPaths++;
-      boolean postponed =
-          expand(next.path(), next.current(), children, regular.size() + lucky.size(), filling);
+      boolean postponed = expand(next.path(), next.current(), children, regular.size(), filling);
       if (postponed) doubleFills.addLast(next);
       trace.queuedPaths += children.size();
       if (!postponed && children.isEmpty() && routesBefore == routes.size()) {
@@ -1778,21 +1761,13 @@ public final class RecipeRoutePlanner {
               && children.size() > 1
               && children.stream().anyMatch(c -> c.path().getLast().guaranteedWork());
       for (var child : children) {
-        boolean onlyLucky =
-            fixedSteps == null
-                && child.current().masses.values().stream().allMatch(mass -> mass.witness.lucky);
         if (hasGuaranteedWork
-            && !onlyLucky
             && child.path().getLast().riskyTargetExalt()
             && child.current().incoming.fillMaterials.isEmpty())
           child =
               new Pending(child.path(), child.current(), child.progress(), child.sequence(), true);
-        (onlyLucky ? lucky : regular).add(child);
+        regular.add(child);
       }
-      int used = allowance - remaining;
-      if (takeLucky) luckyWork += used;
-      else regularWork += used;
-      remaining = budget - used;
       if (recovery && !routes.isEmpty() && !recoveryDonors.needsAlternative()) break;
     }
   }
@@ -1967,13 +1942,14 @@ public final class RecipeRoutePlanner {
         continue;
       }
       liveMass = liveMass.plus(entry.getValue().weight);
+      // 준비 도중 우연히 얻은 목표는 원래 질량에 남기고, 미완주 상태의 후속 제작은 탐색하지 않는다.
+      if (fixedSteps == null && entry.getValue().witness.lucky) continue;
       // 신성한 오브에서 빗나간 질량은 이 단계의 반복 계산에만 들어간다.
       if (atFixedEnd || finalDivine) continue;
       if (remaining == 0 || startingBudget - remaining >= stageAllowance) {
         markIncomplete();
         trace.budgetSkippedStates++;
         if (remaining > 0) trace.stageAllowanceSkippedStates++;
-        else if (reservedForOtherQueue > 0) trace.queueAllowanceSkippedStates++;
         else trace.allocationExhaustedStates++;
         skippedStates = true;
         continue;

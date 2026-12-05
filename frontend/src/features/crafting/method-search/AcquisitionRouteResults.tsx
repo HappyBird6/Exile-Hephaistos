@@ -73,6 +73,7 @@ import { SessionBranches } from './SessionBranches'
 import { branchMessages } from './branchMessages'
 import {
   branchExampleRoute,
+  branchOverviewKey,
   observedBranchChance,
   routeBranches,
   type SessionBranch,
@@ -302,15 +303,7 @@ function RouteList({
     route: number
     step: number
   } | null>(null)
-  const [showLucky, setShowLucky] = useState(
-    () =>
-      preferred !== null &&
-      (strategies.get(preferred)?.lucky ??
-        result.routes[preferred]?.lucky ??
-        false),
-  )
   const [allowFracture, setAllowFracture] = useState(true)
-  const [openingRoute, setOpeningRoute] = useState(preferred)
   const changedIndices = Object.keys(choices).map(Number)
   const replays = useQueries({
     queries: changedIndices.map((index) =>
@@ -401,12 +394,11 @@ function RouteList({
         strategy?.key ??
         (route.fractureStrategy ? index : (groupKeys[index] ?? index)),
       lower: route.probability ?? route.probabilityBounds?.lower ?? 0,
-      lucky: route.lucky ?? false,
     }
   })
   const eligible = rows.filter(
     (row) =>
-      (showLucky || !row.lucky) &&
+      (!row.route.lucky || row.route.steps.at(-1)?.lucky) &&
       (allowFracture ||
         !row.route.steps.some((s) => s.action === 'FRACTURING')),
   )
@@ -424,7 +416,7 @@ function RouteList({
   )
   const cutoff = bestChance(rankedGroups[9] ?? [])
   // Returning from an overview should reopen the route the user explicitly chose.
-  const opening = eligible.find((row) => row.index === openingRoute)
+  const opening = eligible.find((row) => row.index === preferred)
   const lower = Math.min(cutoff, opening?.lower ?? cutoff)
   const visibleGroups = rankedGroups
     .map((group) => group.filter((row) => row.lower >= lower))
@@ -442,8 +434,10 @@ function RouteList({
         ...group,
         branches: group.branches.filter(
           (branch) =>
-            (showLucky ||
-              (!branch.event.lucky && !branch.continuation?.route.lucky)) &&
+            !(
+              branch.continuation &&
+              (branch.event.lucky || branch.continuation.route.lucky)
+            ) &&
             (allowFracture ||
               !branch.continuation?.route.steps.some(
                 (step) => step.action === 'FRACTURING',
@@ -507,20 +501,8 @@ function RouteList({
   )
   const filters = (
     <AcquisitionRouteFilters
-      lucky={showLucky}
       fracture={allowFracture}
       setFracture={setAllowFracture}
-      setLucky={(checked) => {
-        setShowLucky(checked)
-        if (!checked && opening?.lucky) setOpeningRoute(null)
-        if (!checked && preferred !== null && rows[preferred]?.lucky) {
-          setChoices({})
-          setBranchSelection(null)
-          setLinkMode('selected')
-          setPosition(null)
-          setSelection(null)
-        }
-      }}
     />
   )
   const replay = branch?.terminal ? undefined : updated.get(selection)
@@ -828,6 +810,31 @@ function RouteList({
         ?.querySelector('.wb-history-preview')
         ?.scrollIntoView?.({ block: 'nearest' })
   }
+  const previewStep = (cursor ?? steps.length) - 1
+  const previewAction = steps[previewStep]?.action
+  // The original search already sampled all ranks from this input, so an override
+  // at this step reads the stored sample when the preceding method is unchanged.
+  const originalInput = steps
+    .slice(0, previewStep)
+    .every((step, index) => step.action === base.steps[index]?.action)
+  const preview = (
+    originalInput ? result : replayData
+  )?.nonTargetExamples?.find(
+    (example) =>
+      example.routeIndex === (originalInput ? selection : 0) &&
+      example.stepIndex === previewStep &&
+      example.action === previewAction,
+  )
+  const nonTargetLabel = {
+    en: 'Non-goal roll example',
+    ko: '비목표 옵션 예시',
+    'zh-CN': '非目标词缀示例',
+    'zh-TW': '非目標詞綴範例',
+    ja: '目標外のモッド例',
+    es: 'Ejemplo de modificador fuera del objetivo',
+    ru: 'Пример нецелевого свойства',
+    th: 'ตัวอย่างม็อดนอกเป้าหมาย',
+  }[locale]
   const rolledModifier = branch && exampleExaltModifier(branch)
   const branchChance = branch && observedBranchChance(branch)
   const branchBlocked =
@@ -835,15 +842,40 @@ function RouteList({
     !branch.goalMatched &&
     (branch.blocked ||
       (!branch.event.action.endsWith('EXALTED') && coverageComplete(result)))
-  const terminalFilm = branch?.terminal
+  const terminalRoute = branch?.terminal
+    ? branchExampleRoute(result, branch)
+    : null
+  const terminalFilm = terminalRoute
     ? acquisitionRouteFilm(
         request,
-        { ...result, routes: [branchExampleRoute(result, branch)] },
+        { ...result, routes: [terminalRoute] },
         0,
         locale,
         selection,
       )
     : null
+  const branchOverviewHref =
+    (branch?.continuation || branch?.goalMatched) && terminalFilm
+      ? href(selection, true) +
+        '&branch=' +
+        encodeURIComponent(branchOverviewKey(branch)!)
+      : undefined
+  function costBreakdown(route: AcquisitionRoute) {
+    return (
+      <>
+        <h4>{copy.costs}</h4>
+        <ol>
+          {route.steps.map((step, i) => {
+            const amount = acquisitionRouteCost(
+              { ...route, steps: [step] },
+              market,
+            )
+            return <li key={i}>{displayCost(amount, false)}</li>
+          })}
+        </ol>
+      </>
+    )
+  }
   const status = replay?.isError ? (
     <p role="alert">
       {messages.error}{' '}
@@ -876,6 +908,18 @@ function RouteList({
             <section
               className="wb-history-preview session-plan-steps"
               aria-label={sessionLibraryMessages[locale].finalState}
+              onClickCapture={(event) => {
+                if (
+                  terminalFilm &&
+                  branchOverviewHref &&
+                  event.target instanceof Element &&
+                  event.target.closest('a.session-overview-entry')
+                )
+                  cache.setQueryData(
+                    ['plan-film', branchOverviewHref],
+                    terminalFilm,
+                  )
+              }}
             >
               <h3>{branchLabel(branch)}</h3>
               {rolledModifier && (
@@ -899,12 +943,25 @@ function RouteList({
                 <SessionDetail
                   materialTooltips={false}
                   film={terminalFilm}
+                  itemFooter={<></>}
                   cursor={
                     branch.continuation ? (cursor ?? branch.step) : branch.step
                   }
                   {...(branch.continuation ? { onNavigate: setCursor } : {})}
                   resources={historyResources}
-                  showOverview={false}
+                  showOverview={!!branchOverviewHref}
+                  {...(branchOverviewHref
+                    ? {
+                        overviewHref: branchOverviewHref,
+                        actions: (
+                          <AcquisitionRouteActions
+                            key={branchOverviewHref}
+                            film={terminalFilm}
+                            cursor={cursor ?? branch.step}
+                          />
+                        ),
+                      }
+                    : {})}
                   terminalLabel={
                     branch.continuation ||
                     branch.goalMatched ? undefined : branchBlocked ? (
@@ -925,6 +982,17 @@ function RouteList({
                 />
               ) : (
                 <p role="status">{messages.unavailable}</p>
+              )}
+              {branchOverviewHref && terminalRoute && (
+                <>
+                  <p>
+                    {displayCost(
+                      acquisitionRouteCost(terminalRoute, market),
+                      false,
+                    )}
+                  </p>
+                  {costBreakdown(terminalRoute)}
+                </>
               )}
             </section>
           ) : (
@@ -1007,6 +1075,27 @@ function RouteList({
                   )}
                 </p>
               )}
+              {preview && (
+                <p>
+                  {nonTargetLabel} ·{' '}
+                  {preview.modifiers
+                    .map((modifier) => {
+                      const definition = definitions[modifier.modifierId]
+                      return definition
+                        ? localizedModifierText(
+                            definition,
+                            modifier.values,
+                            locale,
+                          )
+                        : gameName(
+                            modifier.modifierId,
+                            modifier.modifierId,
+                            locale,
+                          )
+                    })
+                    .join(', ')}
+                </p>
+              )}
               {film && <h4>{copy.example}</h4>}
               <SessionDetail
                 materialTooltips={false}
@@ -1082,16 +1171,7 @@ function RouteList({
                       )
                     )
                   })()}
-                  <h4>{copy.costs}</h4>
-                  <ol>
-                    {selected.steps.map((step, i) => {
-                      const amount = acquisitionRouteCost(
-                        { ...selected, steps: [step] },
-                        market,
-                      )
-                      return <li key={i}>{displayCost(amount, false)}</li>
-                    })}
-                  </ol>
+                  {costBreakdown(selected)}
                 </>
               )}
             </section>

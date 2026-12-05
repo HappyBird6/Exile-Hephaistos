@@ -85,6 +85,12 @@ export interface BranchOutcome {
 }
 
 export interface AcquisitionResult {
+  nonTargetExamples?: {
+    routeIndex: number
+    stepIndex: number
+    action: string
+    modifiers: ConcreteItem['explicits']
+  }[]
   branchPoints?: {
     partial?: boolean
     routeIndex: number

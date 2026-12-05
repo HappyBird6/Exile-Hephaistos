@@ -26,18 +26,18 @@ const resources: WorkbenchResource[] = [
 ]
 
 const copy = {
-  en: ['Crafting rules', 'Used', 'Excluded', 'Conditional', 'On hold', 'Back'],
-  ko: ['제작 규칙', '사용', '제외', '조건부 사용', '보류', '뒤로'],
-  'zh-CN': ['制作规则', '使用', '排除', '有条件使用', '暂缓', '返回'],
-  'zh-TW': ['製作規則', '使用', '排除', '有條件使用', '暫緩', '返回'],
-  ja: ['クラフトルール', '使用', '除外', '条件付き', '保留', '戻る'],
+  en: ['Crafting rules', 'Used', 'Excluded', 'Conditional', 'On hold', 'Close'],
+  ko: ['제작 규칙', '사용', '제외', '조건부 사용', '보류', '닫기'],
+  'zh-CN': ['制作规则', '使用', '排除', '有条件使用', '暂缓', '关闭'],
+  'zh-TW': ['製作規則', '使用', '排除', '有條件使用', '暫緩', '關閉'],
+  ja: ['クラフトルール', '使用', '除外', '条件付き', '保留', '閉じる'],
   es: [
     'Reglas de fabricación',
     'Se usa',
     'Excluido',
     'Condicional',
     'En espera',
-    'Volver',
+    'Cerrar',
   ],
   ru: [
     'Правила крафта',
@@ -45,9 +45,9 @@ const copy = {
     'Исключено',
     'Условно',
     'Отложено',
-    'Назад',
+    'Закрыть',
   ],
-  th: ['กฎการคราฟต์', 'ใช้', 'ไม่ใช้', 'ใช้ตามเงื่อนไข', 'พักไว้', 'ย้อนกลับ'],
+  th: ['กฎการคราฟต์', 'ใช้', 'ไม่ใช้', 'ใช้ตามเงื่อนไข', 'พักไว้', 'ปิด'],
 } as const
 
 const explanations = {
@@ -92,20 +92,42 @@ const explanations = {
     'กฎการคราฟต์อัตโนมัติของวัสดุนี้ยังรอการตรวจสอบ',
   ],
 } as const
+const searchLabels = {
+  en: 'Search currency',
+  ko: '화폐 검색',
+  'zh-CN': '搜索通货',
+  'zh-TW': '搜尋通貨',
+  ja: '通貨を検索',
+  es: 'Buscar moneda',
+  ru: 'Поиск валюты',
+  th: 'ค้นหาสกุลเงิน',
+} as const
 const symbols = ['●', '✕', '△', 'Ⅱ'] as const
 
 export function CraftingRules() {
   const { locale, name, t } = useI18n()
   const [heading, ...labels] = copy[locale]
-  const back = labels.pop()
+  const close = labels.pop()
   const lines = explanations[locale]
   const dialog = useRef<HTMLDialogElement>(null)
   const opener = useRef<HTMLButtonElement>(null)
   const search = useRef<HTMLInputElement>(null)
-  const source = useRef<HTMLButtonElement>(null)
   const [query, setQuery] = useState('')
   const [selected, select] = useState<WorkbenchResource | null>(null)
-  const rule = selected && craftingMaterialRule(selected)
+  const [category, setCategory] = useState<(typeof materialTabs)[number]['id']>(
+    materialTabs[0].id,
+  )
+  const categories = materialTabs.map((tab) => ({
+    ...tab,
+    rows: resources.filter(
+      (resource) =>
+        resource.category === tab.id &&
+        matchesGameName(resource.id, resource.name, query, locale),
+    ),
+  }))
+  const active =
+    categories.find((tab) => tab.id === category && tab.rows.length) ??
+    categories.find((tab) => tab.rows.length)
   const routeRules = acquisitionRouteMessages[locale]
   const limitations = {
     exalt: routeRules.ordinaryWeightRule,
@@ -115,17 +137,6 @@ export function CraftingRules() {
     fracture: routeRules.fractureRule,
     bone: priceMessages[locale].assumedReveal,
   } as const
-  const meaning = rule && rule.meaning
-  const limitation =
-    meaning && Object.hasOwn(limitations, meaning)
-      ? limitations[meaning as keyof typeof limitations]
-      : lines[0]
-
-  const [expanded, setExpanded] = useState(new Set<string>())
-  function returnToList() {
-    select(null)
-    requestAnimationFrame(() => source.current?.focus())
-  }
   return (
     <footer>
       <button
@@ -144,118 +155,98 @@ export function CraftingRules() {
         aria-label={heading}
         onClose={() => {
           select(null)
+          setQuery('')
+          setCategory(materialTabs[0]!.id)
           opener.current?.focus()
-        }}
-        onCancel={(event) => {
-          if (selected) {
-            event.preventDefault()
-            returnToList()
-          }
         }}
       >
         <header>
           <h3>{heading}</h3>
           <button type="button" onClick={() => dialog.current?.close()}>
-            {back}
+            {close}
           </button>
         </header>
-        <div hidden={!!selected}>
-          <p className="crafting-rules__legend">
-            {symbols.map((symbol, i) => (
-              <span data-status={i} key={symbol}>
-                {symbol} {labels[i]}
-              </span>
-            ))}
-          </p>
-          <input
-            ref={search}
-            type="search"
-            aria-label={t('ui.search')}
-            value={query}
-            onChange={(event) => {
-              setQuery(event.target.value)
-              setExpanded(new Set())
-            }}
-          />
-          {materialTabs.map(({ id, label }) => {
-            const rows = resources.filter(
-              (resource) =>
-                resource.category === id &&
-                matchesGameName(resource.id, resource.name, query, locale),
-            )
-            if (!rows.length) return null
-            const open = expanded.has(id) !== !!query.trim()
+        <input
+          ref={search}
+          type="search"
+          aria-label={searchLabels[locale]}
+          placeholder={searchLabels[locale]}
+          value={query}
+          onChange={(event) => {
+            setQuery(event.target.value)
+            select(null)
+          }}
+        />
+        <p className="crafting-rules__legend">
+          {symbols.map((symbol, i) => (
+            <span data-status={i} key={symbol}>
+              {symbol} {labels[i]}
+            </span>
+          ))}
+        </p>
+        <div
+          className="crafting-rules__categories"
+          role="group"
+          aria-label={heading}
+        >
+          {categories.map(({ id, label, rows }) => (
+            <button
+              key={id}
+              type="button"
+              aria-pressed={active?.id === id}
+              disabled={!rows.length}
+              onClick={() => {
+                setCategory(id)
+                select(null)
+              }}
+            >
+              {id === 'Augments' ? label : t(`stash.${id}`)}
+            </button>
+          ))}
+        </div>
+        <ul className="crafting-rules__list" key={active?.id}>
+          {active?.rows.map((resource) => {
+            const { status: i, meaning } = craftingMaterialRule(resource)
+            const open = selected === resource
+            const limitation = Object.hasOwn(limitations, meaning)
+              ? limitations[meaning as keyof typeof limitations]
+              : lines[0]
             return (
-              <section key={id}>
+              <li key={resource.id}>
                 <button
                   type="button"
                   aria-expanded={open}
-                  onClick={() =>
-                    setExpanded((current) => {
-                      const next = new Set(current)
-                      if (next.has(id)) next.delete(id)
-                      else next.add(id)
-                      return next
-                    })
-                  }
+                  onClick={() => select(open ? null : resource)}
                 >
-                  {id === 'Augments' ? label : t(`stash.${id}`)}
+                  <CurrencyImage {...resource} />
+                  <span>{name(resource.id, resource.name)}</span>
+                  <span data-status={i}>
+                    {symbols[i]} {labels[i]}
+                  </span>
                 </button>
                 {open && (
-                  <ul>
-                    {rows.map((resource) => {
-                      const { status: i } = craftingMaterialRule(resource)
-                      return (
-                        <li key={resource.id}>
-                          <button
-                            type="button"
-                            onClick={(event) => {
-                              source.current = event.currentTarget
-                              select(resource)
-                            }}
-                          >
-                            <CurrencyImage {...resource} />
-                            {name(resource.id, resource.name)}
-                            <span data-status={i}>
-                              {symbols[i]} {labels[i]}
-                            </span>
-                          </button>
-                        </li>
-                      )
-                    })}
-                  </ul>
+                  <section className="crafting-rules__details">
+                    <ol>
+                      {meaning === 'excluded' ? (
+                        <li>{lines[1]}</li>
+                      ) : meaning === 'hold' ? (
+                        <li>{lines[2]}</li>
+                      ) : (
+                        <>
+                          <li>
+                            {craftingMaterialDescription(meaning, locale)}
+                          </li>
+                          <li>{limitation}</li>
+                        </>
+                      )}
+                    </ol>
+                    <MaterialDescription materialId={resource.id} />
+                  </section>
                 )}
-              </section>
+              </li>
             )
           })}
-        </div>
-        {selected && rule && (
-          <section>
-            <button
-              type="button"
-              ref={(node) => node?.focus()}
-              onClick={returnToList}
-            >
-              {back}
-            </button>
-            <h4>{name(selected.id, selected.name)}</h4>
-            <ol>
-              {rule.meaning === 'excluded' ? (
-                <li>{lines[1]}</li>
-              ) : rule.meaning === 'hold' ? (
-                <li>{lines[2]}</li>
-              ) : (
-                <>
-                  <li>{craftingMaterialDescription(rule.meaning, locale)}</li>
-                  <li>{limitation}</li>
-                </>
-              )}
-            </ol>
-            <footer>
-              <MaterialDescription materialId={selected.id} />
-            </footer>
-          </section>
-        )}
+        </ul>
       </dialog>
     </footer>
   )

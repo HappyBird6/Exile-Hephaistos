@@ -227,7 +227,6 @@ public final class RecipeBranchExamples {
     var numericTransitions =
         RecipeTransitions.branchExamples(
             simulator, false, request == null ? null : request.numeric(), List.of());
-    var dummyTransitions = new HashMap<Integer, RecipeTransitions>();
     int remaining = budget, evaluated = 0, enumerated = 0;
     boolean limited = false;
     for (int i = 0; i < routes.size(); i++) {
@@ -281,25 +280,20 @@ public final class RecipeBranchExamples {
             continue;
           }
           var workbench =
-              dummyExalt
-                  ? dummyTransitions.computeIfAbsent(
-                      route.cardIndex(), unused -> new RecipeTransitions(simulator))
-                  : numericExalt
-                      ? numericTransitions
-                      : transitions.computeIfAbsent(
-                          route.cardIndex(),
-                          unused ->
-                              RecipeTransitions.branchExamples(
-                                  simulator, true, Set.of(), card.options()));
+              dummyExalt || numericExalt
+                  ? numericTransitions
+                  : transitions.computeIfAbsent(
+                      route.cardIndex(),
+                      unused ->
+                          RecipeTransitions.branchExamples(
+                              simulator, true, Set.of(), card.options()));
           if (currency) {
             var omens = EnumSet.noneOf(WorkbenchOmen.class);
             step.omens().forEach(id -> omens.add(WorkbenchOmen.fromId(id)));
             var targetIds = new HashSet<String>();
             if (dummyExalt || numericExalt)
               card.options().forEach(option -> targetIds.addAll(option.tiers().keySet()));
-            law =
-                workbench.successors(
-                    before, step.action(), omens, targetIds, remaining, !dummyExalt);
+            law = workbench.successors(before, step.action(), omens, targetIds, remaining, true);
           } else {
             law =
                 workbench.boneOutcomes(before, step.action(), Set.copyOf(step.omens()), remaining);
@@ -315,7 +309,7 @@ public final class RecipeBranchExamples {
         limited |= truncated;
         // Numerical Exalt outcomes have individual masses against the original draw denominator.
         // Keep those rolls even when the budget prevents enumeration of the rest of the pool.
-        boolean partial = truncated && numericExalt;
+        boolean partial = truncated && (numericExalt || dummyExalt);
         if (!law.complete() && !partial) continue;
         var weights = new HashMap<ItemState, Fraction>();
         var examples = new LinkedHashMap<Observation, ItemState>();
@@ -339,8 +333,6 @@ public final class RecipeBranchExamples {
                 && after.explicits().stream().anyMatch(m -> ids.contains(m.modifierId())))
               acquired.add(target.number());
           }
-          // The original recipe already accounts for ordinary donor rolls.
-          if (dummyExalt && acquired.isEmpty()) continue;
           var hiddenLoss = RecipeMoves.HiddenSlotLoss.between(before, after);
           boolean removedCap = temporaryCapPresent && !QualityLimitRules.hasBreach(after);
           var fractured =
@@ -398,7 +390,10 @@ public final class RecipeBranchExamples {
           boolean recovery =
               draw
                   && !event.blocked()
-                  && (partial || splitTarget || !event.acquired().equals(step.acquired()));
+                  && (partial
+                      || splitTarget
+                      || (dummyExalt && event.acquired().isEmpty())
+                      || !event.acquired().equals(step.acquired()));
           var weight = recovery || partial ? weights.get(item) : null;
           // A complete draw adds both orders. A truncated two-addition draw may know only one.
           boolean mayHaveOtherOrders =
@@ -631,7 +626,7 @@ public final class RecipeBranchExamples {
     if (request == null || points.isEmpty())
       return new Recovery(List.copyOf(points), remaining, false);
     boolean limited = false;
-    var summaries = new IdentityHashMap<List<Outcome>, RecoveryOutcomes>();
+    var summaries = new IdentityHashMap<Point, RecoveryOutcomes>();
     // Open boards admit both preserving and spending a donor. Give these decision points and
     // alternate target hits a turn before testing every modifier in a large Exalted pool.
     var actionable =
@@ -639,7 +634,16 @@ public final class RecipeBranchExamples {
             .filter(
                 point ->
                     !summaries
-                        .computeIfAbsent(point.outcomes(), RecoveryOutcomes::of)
+                        .computeIfAbsent(
+                            point,
+                            p ->
+                                RecoveryOutcomes.of(
+                                    p.outcomes(),
+                                    routes
+                                        .get(p.routeIndex())
+                                        .steps()
+                                        .get(p.stepIndex())
+                                        .acquired()))
                         .representatives()
                         .isEmpty())
             .toList();
@@ -674,7 +678,7 @@ public final class RecipeBranchExamples {
     recovery:
     for (boolean preferred : List.of(true, false)) {
       for (var point : decisions) {
-        var summary = summaries.get(point.outcomes());
+        var summary = summaries.get(point);
         var candidates =
             preferred ? summary.representatives().iterator() : summary.alternatives().iterator();
         int peersLeft = preferred ? summary.representatives().size() : 1;
@@ -730,6 +734,7 @@ public final class RecipeBranchExamples {
       }
     }
     var completedPoints = new ArrayList<Point>();
+    var sharedFallbacks = new HashMap<List<Outcome>, List<Outcome>>();
     for (var point : points) {
       var verified = proofs.get(point);
       if (verified == null) {
@@ -739,7 +744,7 @@ public final class RecipeBranchExamples {
                 : new Point(
                     point.routeIndex(),
                     point.stepIndex(),
-                    summaries.get(point.outcomes()).fallbacks()));
+                    sharedFallbacks.computeIfAbsent(summaries.get(point).fallbacks(), key -> key)));
         continue;
       }
       var outcomes = new ArrayList<Outcome>();
@@ -779,14 +784,17 @@ public final class RecipeBranchExamples {
   /** Observation lists may be shared by visits, but continuation proofs belong to each visit. */
   private record RecoveryOutcomes(
       List<Candidate> representatives, List<Outcome> otherMisses, List<Outcome> fallbacks) {
-    static RecoveryOutcomes of(List<Outcome> outcomes) {
+    static RecoveryOutcomes of(List<Outcome> outcomes, List<Integer> intended) {
       var seen = new HashSet<List<Integer>>();
       var representatives = new ArrayList<Candidate>();
       var otherMisses = new ArrayList<Outcome>();
       var fallbacks = new ArrayList<Outcome>();
       for (var outcome : outcomes) {
         if (!outcome.exaltRecovery() || outcome.goalMatched()) fallbacks.add(outcome);
-        else if (seen.add(outcome.acquired())) {
+        else if (!intended.containsAll(outcome.acquired())) {
+          // 의도하지 않은 목표를 얻은 실제 관측은 보존하되 후속 제작 후보로 올리지 않는다.
+          if (seen.add(outcome.acquired())) fallbacks.add(outcome);
+        } else if (seen.add(outcome.acquired())) {
           Candidate.forOutcome(outcome).forEach(representatives::add);
           fallbacks.add(outcome);
         } else otherMisses.add(outcome);

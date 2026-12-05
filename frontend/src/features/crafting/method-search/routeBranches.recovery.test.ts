@@ -329,3 +329,54 @@ it.each([true, false])(
     ).toEqual([expect.objectContaining({ terminal: true, goalMatched: true })])
   },
 )
+
+it('merges equivalent recovery methods by outcome, counting each physical observation once', () => {
+  const { input, result, outcomes } = setup()
+  const original = outcomes[1]!
+  const keep = original.continuations![0]!
+  original.outcomeProbability = 0.3
+  original.continuations = [keep, { ...keep, policy: 'CONSUME' }]
+  const another = result.states.length
+  for (const state of result.states.slice(5, 8)) {
+    result.states.push({
+      ...state,
+      explicits: state.explicits.map((modifier) =>
+        modifier.modifierId === 'filler'
+          ? { ...modifier, modifierId: 'other-filler' }
+          : modifier,
+      ),
+    })
+  }
+  outcomes.push({
+    ...original,
+    stateIndex: another,
+    outcomeProbability: 0.2,
+    continuations: [
+      {
+        policy: 'KEEP',
+        route: { ...keep.route, stateIndices: [another + 1, another + 2] },
+      },
+      {
+        policy: 'CONSUME',
+        route: {
+          ...keep.route,
+          probability: 0.249999,
+          stateIndices: [another + 1, another + 2],
+        },
+      },
+    ],
+  })
+
+  const branches = routeBranches(result, input)(0, 0)[0]!.branches.filter(
+    (branch) => !branch.event.acquired.length,
+  )
+  expect(branches).toHaveLength(2)
+  const merged = branches.find((branch) => branch.outcomeProbability === 0.5)!
+  expect(merged.continuation?.route.probability).toBe(0.25)
+  expect(branchExampleRoute(result, merged).stateIndices[1]).toBe(
+    merged.stateIndex,
+  )
+  expect(branches.find((branch) => branch !== merged)?.outcomeProbability).toBe(
+    0.2,
+  )
+})

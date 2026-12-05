@@ -9,6 +9,11 @@ import { loadStart } from '../goal-filter/savedStart'
 import { acquisitionRouteQuery, coverageComplete } from './acquisitionRouteApi'
 import { acquisitionRouteFilm } from './acquisitionRouteFilm'
 import {
+  branchExampleRoute,
+  branchOverviewKey,
+  routeBranches,
+} from './routeBranches'
+import {
   readRouteGrades,
   hasGradeOverride,
   fixedRouteQuery,
@@ -63,15 +68,28 @@ export default function AcquisitionOverviewPage() {
         ? replay.data && evaluatedRouteResult(base, index, replay.data)
         : base
       : null
+  const branchKey = params.get('branch')
+  const branch =
+    branchKey && request && base && recipe
+      ? routeBranches(base, request)(index, 0)
+          .flatMap((group) => group.branches)
+          .find((candidate) => branchOverviewKey(candidate) === branchKey)
+      : undefined
+  const shown =
+    branch && base
+      ? { ...base, routes: [branchExampleRoute(base, branch)] }
+      : branchKey
+        ? null
+        : displayed
   const film =
     valid &&
     (cached ??
       (request &&
-        displayed &&
+        shown &&
         acquisitionRouteFilm(
           request,
-          displayed,
-          changed ? 0 : index,
+          shown,
+          changed || branch ? 0 : index,
           locale,
           index,
         )))

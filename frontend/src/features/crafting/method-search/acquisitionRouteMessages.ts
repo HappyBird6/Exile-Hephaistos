@@ -17,7 +17,6 @@ export const acquisitionRouteMessages: Record<
     rules: string
     costs: string
     fracture: string
-    showLucky: string
     noFilteredRoutes: string
     empty: string
   }
@@ -32,7 +31,6 @@ export const acquisitionRouteMessages: Record<
     rules: 'Calculation rules',
     costs: 'Cost breakdown',
     fracture: 'Fracture',
-    showLucky: 'Chance routes',
     noFilteredRoutes: 'No routes match these filters.',
     save: 'Save to session library',
     transferError: 'Could not open this session. Please try again.',
@@ -53,7 +51,6 @@ export const acquisitionRouteMessages: Record<
     rules: '계산 규칙',
     costs: '비용 세부사항',
     fracture: '분열',
-    showLucky: '우연성',
     noFilteredRoutes: '필터에 맞는 경로가 없습니다.',
     save: '세션 보관함에 저장',
     transferError: '세션을 열 수 없습니다. 다시 시도해 주세요.',
@@ -73,7 +70,6 @@ export const acquisitionRouteMessages: Record<
     rules: '计算规则',
     costs: '费用明细',
     fracture: '分裂',
-    showLucky: '偶然性',
     noFilteredRoutes: '没有符合筛选条件的路线。',
     save: '保存到会话库',
     transferError: '无法打开会话，请重试。',
@@ -93,7 +89,6 @@ export const acquisitionRouteMessages: Record<
     rules: '計算規則',
     costs: '費用明細',
     fracture: '分裂',
-    showLucky: '偶然性',
     noFilteredRoutes: '沒有符合篩選條件的路線。',
     save: '儲存至工作階段庫',
     transferError: '無法開啟工作階段，請再試一次。',
@@ -113,7 +108,6 @@ export const acquisitionRouteMessages: Record<
     rules: '計算ルール',
     costs: '費用内訳',
     fracture: 'フラクチャー',
-    showLucky: '偶然性',
     noFilteredRoutes: '条件に合う経路がありません。',
     save: 'セッション一覧に保存',
     transferError: 'セッションを開けませんでした。もう一度お試しください。',
@@ -135,7 +129,6 @@ export const acquisitionRouteMessages: Record<
     rules: 'Reglas de cálculo',
     costs: 'Desglose de costes',
     fracture: 'Fractura',
-    showLucky: 'Azar',
     noFilteredRoutes: 'Ninguna ruta coincide con estos filtros.',
     save: 'Guardar en la biblioteca de sesiones',
     transferError: 'No se pudo abrir la sesión. Vuelve a intentarlo.',
@@ -157,7 +150,6 @@ export const acquisitionRouteMessages: Record<
     rules: 'Правила расчёта',
     costs: 'Расходы по этапам',
     fracture: 'Раскол',
-    showLucky: 'Случайность',
     noFilteredRoutes: 'Нет путей, соответствующих фильтрам.',
     save: 'Сохранить в библиотеку сессий',
     transferError: 'Не удалось открыть сессию. Попробуйте ещё раз.',
@@ -177,7 +169,6 @@ export const acquisitionRouteMessages: Record<
     rules: 'กฎการคำนวณ',
     costs: 'รายละเอียดค่าใช้จ่าย',
     fracture: 'แตกหัก',
-    showLucky: 'ความบังเอิญ',
     noFilteredRoutes: 'ไม่มีเส้นทางที่ตรงกับตัวกรองเหล่านี้',
     save: 'บันทึกลงคลังเซสชัน',
     transferError: 'เปิดเซสชันไม่ได้ โปรดลองอีกครั้ง',
