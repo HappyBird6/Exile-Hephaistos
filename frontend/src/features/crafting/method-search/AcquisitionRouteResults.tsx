@@ -24,6 +24,7 @@ import { isRulesetMismatch } from '../goal-filter/api'
 import { craftStartMessages } from '../goal-filter/craftStartMessages'
 import { localizedAction } from '../localizedCrafting'
 import { localizedModifierText } from '../localizedModifiers'
+import { sameItemState } from '../crafting-state/itemIdentity'
 import { displayedModifierValues } from '../sanctification/preciseModifierProjection'
 import { pathTreeMessages } from '../path-tree/messages'
 import type { CreateRequest } from '../path-tree/types'
@@ -812,18 +813,27 @@ function RouteList({
   }
   const previewStep = (cursor ?? steps.length) - 1
   const previewAction = steps[previewStep]?.action
-  // Reuse the saved sample when the preceding method and sample currency match.
-  const originalInput = steps
-    .slice(0, previewStep)
-    .every((step, index) => step.action === base.steps[index]?.action)
-  const preview = (
-    originalInput ? result : replayData
-  )?.nonTargetExamples?.find(
-    (example) =>
-      example.routeIndex === (originalInput ? selection : 0) &&
-      example.stepIndex === previewStep &&
-      example.action === previewAction,
-  )
+  const findExample = (view: AcquisitionResult | undefined, index: number) =>
+    view?.nonTargetExamples?.find(
+      (example) =>
+        example.routeIndex === index &&
+        example.stepIndex === previewStep &&
+        example.action === previewAction,
+    )
+  const previousStep = previewStep - 1
+  const originalBefore = result.states[base.stateIndices[previousStep]!]
+  const replayBefore =
+    selected && replayData?.states[selected.stateIndices[previousStep]!]
+  // The initial item is shared. For later steps, the witnessed board must match.
+  const canReuseOriginal =
+    !changed ||
+    previewStep === 0 ||
+    (!!originalBefore &&
+      !!replayBefore &&
+      sameItemState(originalBefore, replayBefore))
+  const preview =
+    findExample(replayData, 0) ??
+    (canReuseOriginal ? findExample(result, selection) : undefined)
   const nonTargetLabel = {
     en: 'Non-goal roll example',
     ko: '비목표 옵션 예시',

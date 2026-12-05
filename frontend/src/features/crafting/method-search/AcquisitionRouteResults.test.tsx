@@ -860,6 +860,96 @@ it('reevaluates only the selected grades on the original method and keeps the ch
   }
 })
 
+it.each([
+  { original: false, replay: true, life: 10, expected: 53 },
+  { original: true, replay: true, life: 10, expected: 53 },
+  { original: true, replay: false, life: 10, expected: 50 },
+  { original: true, replay: false, life: 19, expected: null },
+])(
+  'uses the verified roll example or falls back only for an unchanged item (%j)',
+  async ({ original, replay, life, expected }) => {
+    await setLocale('en')
+    const first = { action: 'EXALTED', acquired: [1], lost: [], omens: [] }
+    const last = { ...first, acquired: [2] }
+    const route = {
+      cardIndex: 0,
+      order: [1, 2],
+      steps: [first, last],
+      stateIndices: [0, 1],
+      probability: 0.2,
+    }
+    const example = (mana: number) => {
+      const modifiers = [{ modifierId: 'mana', values: { mana } }]
+      return {
+        routeIndex: 0,
+        stepIndex: 1,
+        action: 'PERFECT_EXALTED',
+        state: { ...observed(null, null), explicits: modifiers },
+        modifiers,
+      }
+    }
+    const base: AcquisitionResult = {
+      complete: true,
+      cards: [
+        {
+          options: [
+            { number: 1, modifierIds: ['life'] },
+            { number: 2, modifierIds: ['cold'] },
+          ],
+        },
+      ],
+      routes: [route],
+      states: [observed(10, null), observed(10, 5)],
+      nonTargetExamples: original ? [example(50)] : [],
+    }
+    const evaluated: AcquisitionResult = {
+      ...base,
+      routes: [
+        {
+          ...route,
+          steps: [first, { ...last, action: 'PERFECT_EXALTED' }],
+          probability: 0.6,
+        },
+      ],
+      states: [observed(life, null), observed(life, 11)],
+      nonTargetExamples: replay ? [example(53)] : [],
+    }
+    vi.stubGlobal(
+      'fetch',
+      vi.fn(
+        async (url: RequestInfo | URL) =>
+          new Response(
+            JSON.stringify(String(url).endsWith('/grade') ? evaluated : base),
+            {
+              headers: {
+                [rulesetHeader]: request.start.provenance.rulesetIdentity,
+              },
+            },
+          ),
+      ),
+    )
+
+    show()
+    const history = await screen.findByRole('region', { name: 'History' })
+    fireEvent.click(
+      within(history).getByRole('button', { name: 'Step 2 · Exalted Orb' }),
+    )
+    fireEvent.click(
+      within(history).getByRole('button', { name: 'Perfect Exalted Orb' }),
+    )
+    expect(await screen.findByRole('heading', { name: /60%/ })).toBeVisible()
+    if (expected === null) {
+      expect(screen.queryByText(/Non-goal roll example/)).toBeNull()
+    } else {
+      expect(
+        screen.getByText(
+          `Non-goal roll example · +${expected} to maximum Mana`,
+        ),
+      ).toBeVisible()
+    }
+  },
+)
+
 it.each([true, false])(
   'keeps an unavailable grade editable when the evaluation is complete=%s',
   async (complete) => {
