@@ -51,11 +51,32 @@ public final class TestRouteController {
         // 생략된 관측은 false다. 명시적인 null이 Jackson의 primitive 기본값으로 재생되지 않게 한다.
         || body.path("steps").findValues("consumedDesecratedSlot").stream()
             .anyMatch(JsonNode::isNull)) throw new MalformedPayload();
+    var steps = input.steps().stream().map(GradeRouteRequest.GradeStep::step).toList();
+    var finish = input.exaltFinishFrom();
+    if (finish != null
+        && (finish < 0
+            || finish >= steps.size()
+            || steps.subList(finish, steps.size()).stream()
+                .anyMatch(
+                    step ->
+                        !java.util.Set.of("EXALTED", "GREATER_EXALTED", "PERFECT_EXALTED")
+                                .contains(step.action())
+                            || !step.lost().isEmpty()
+                            || step.acquired().isEmpty()
+                            || step.omens().stream()
+                                .anyMatch(
+                                    omen ->
+                                        !omen.equals(
+                                            com.poe2craft.shared.crafting.domain.WorkbenchOmen
+                                                .GREATER_EXALTATION
+                                                .id()))))) throw new MalformedPayload();
     return routes.calculate(
         input.item(),
         input.goal(),
         input.cardIndex(),
-        input.steps().stream().map(GradeRouteRequest.GradeStep::step).toList(),
-        reader.qualityCatalyst(input.qualityCatalyst()));
+        steps,
+        reader.qualityCatalyst(input.qualityCatalyst()),
+        null,
+        finish);
   }
 }

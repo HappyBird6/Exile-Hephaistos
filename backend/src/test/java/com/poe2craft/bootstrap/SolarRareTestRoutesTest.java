@@ -236,8 +236,15 @@ class SolarRareTestRoutesTest {
     var view = service.calculate(solar, five);
     boolean removedDummy = false;
     boolean removedHidden = false;
-    boolean recoveredGoal = false;
     for (var route : view.routes()) {
+      int firstEssence =
+          java.util.stream.IntStream.range(0, route.steps().size())
+              .filter(i -> route.steps().get(i).action().equals("PERFECT_ESSENCE_ENHANCEMENT"))
+              .findFirst()
+              .orElse(-1);
+      if (firstEssence >= 0)
+        assertThat(route.steps().subList(0, firstEssence))
+            .noneMatch(step -> step.action().endsWith("EXALTED") && !step.acquired().isEmpty());
       for (int i = 0; i + 1 < route.steps().size(); i++) {
         var add = route.steps().get(i);
         var use = route.steps().get(i + 1);
@@ -303,7 +310,6 @@ class SolarRareTestRoutesTest {
                   o ->
                       assertThat(end.explicits())
                           .anyMatch(m -> o.modifierIds().contains(m.modifierId())));
-          recoveredGoal = true;
         } else {
           assertThat(replaced.explicits()).doesNotContain(slot);
           assertThat(replaced.desecrated()).isEqualTo(after.desecrated());
@@ -313,7 +319,6 @@ class SolarRareTestRoutesTest {
     }
     assertThat(removedDummy).isTrue();
     assertThat(removedHidden).isTrue();
-    assertThat(recoveredGoal).isTrue();
   }
 
   /** 명시 정신력 +47을 계속 보존한다. 여유 공간에서 준비한 뼈는 마지막 목표까지 미공개로 둘 수 있다. */
@@ -527,7 +532,15 @@ class SolarRareTestRoutesTest {
           .as("start %s", item.explicits())
           .anySatisfy(
               route -> {
-                assertFinalReveal(item, view, route);
+                var actions = route.steps().stream().map(RecipeRoutePlanner.Step::action).toList();
+                assertThat(actions).contains("Preserved_Collarbone", "REVEAL");
+                int reveal = actions.indexOf("REVEAL");
+                assertThat(reveal).isGreaterThan(actions.indexOf("Preserved_Collarbone"));
+                assertThat(view.states().get(route.stateIndices().get(reveal)).desecrated())
+                    .allMatch(slot -> slot.modifierId() != null);
+                assertThat(route.steps().subList(0, reveal))
+                    .noneMatch(
+                        step -> step.action().endsWith("EXALTED") && !step.acquired().isEmpty());
                 var end = view.states().get(route.stateIndices().getLast());
                 assertThat(end.explicits()).anyMatch(m -> m.values().containsKey(armour));
                 if (!item.explicits().isEmpty())

@@ -134,6 +134,7 @@ function indexRouteBranches(result: AcquisitionResult, request: CreateRequest) {
       consumedSlot,
       remainingSlots,
       removedQualityCap,
+      event.action === 'REVEAL' ? stateIndex : null,
     ])
     return { key, removedQualityCap, consumedSlot, remainingSlots }
   }
@@ -265,17 +266,11 @@ function indexRouteBranches(result: AcquisitionResult, request: CreateRequest) {
   ) {
     const route = result.routes[routeIndex]!
     const groups: { step: number; branches: SessionBranch[] }[] = []
-    for (let i = from; i < route.steps.length; i++) {
+    for (let i = from; i < (route.exaltFinishFrom ?? route.steps.length); i++) {
       const { decision, current } = visits[routeIndex]![i]!
       const step = route.steps[i]!
-      // A chosen reveal or a roll inside a repeat is not a distinct witnessed branch.
-      if (
-        step.repeatUntilHit ||
-        step.maxUses != null ||
-        step.action === 'DIVINE' ||
-        step.action === 'REVEAL'
-      )
-        continue
+      // Compare completed continuations after the step, including a retained reveal or repeat result.
+      if (step.action === 'DIVINE') continue
       const options = new Map<string, SessionBranch | null>()
       for (const [key, candidates] of decision.continuations) {
         if (key !== current)
@@ -424,6 +419,8 @@ export function routeBranches(
         branches: mergeCompletedBranches(
           result,
           branches,
+          routeIndex,
+          step,
           `${request.clientRequestId}/${routeIndex}/${step - 1}`,
         ),
       }),
@@ -448,15 +445,26 @@ export function resolveBranchOverview(
   }
 }
 
-/**
- * A recovery policy and the rolled non-goal modifier are not crafting actions.
- * Keep verified suffixes distinct when their actions, odds, costs or goal outcomes differ.
- */
-function continuationKey(result: AcquisitionResult, branch: SessionBranch) {
-  const route = branch.continuation?.route
-  if (!route || route.probability == null || branch.outcomeProbability == null)
-    return null
-  const final = result.states[route.stateIndices.at(-1)!]
+/** Ordinary sessions already carry the cumulative chance of the observed state. */
+function conditionalSuffix(route: AcquisitionRoute, from: number) {
+  if (from === route.steps.length) return route.probability == null ? null : 1
+  const reached =
+    from === 0 ? 1 : route.steps[from - 1]?.reachChance?.probability
+  return route.probability != null && reached != null && reached > 0
+    ? route.probability / reached
+    : null
+}
+
+/** Exact actions, uses, odds and final goal rolls identify the same continuation. */
+function completionKey(
+  result: AcquisitionResult,
+  route: AcquisitionRoute,
+  from: number,
+  probability: number | null,
+  finalIndex = route.stateIndices.at(-1),
+) {
+  if (probability == null || finalIndex == null) return null
+  const final = result.states[finalIndex]
   if (!final) return null
   const targets = new Set(
     result.cards[route.cardIndex]?.options.flatMap(
@@ -464,17 +472,20 @@ function continuationKey(result: AcquisitionResult, branch: SessionBranch) {
     ),
   )
   const { explicits, ...board } = final
-  // Retain the actual goal tiers and rolls, including fracture and other instance flags.
   return JSON.stringify([
     route.cardIndex,
-    route.probability,
-    route.probabilityBounds,
-    branch.event.acquired,
-    branch.event.lost,
-    route.steps.map((step) => ({
-      ...step,
-      reachChance: undefined,
-      omens: [...step.omens].sort(),
+    probability,
+    route.steps.slice(from).map((step, i) => ({
+      method: choiceKey(step),
+      chance: step.chance,
+      expectedUses: step.expectedUses,
+      fractured: step.fracturedModifierId,
+      consumedSlot: !!step.consumedDesecratedSlot,
+      acquired:
+        route.exaltFinishFrom != null && from + i >= route.exaltFinishFrom
+          ? undefined
+          : step.acquired,
+      lost: step.lost,
     })),
     board,
     explicits
@@ -483,29 +494,76 @@ function continuationKey(result: AcquisitionResult, branch: SessionBranch) {
   ])
 }
 
+function continuationKey(result: AcquisitionResult, branch: SessionBranch) {
+  const suffix = branch.continuation?.route
+  if (suffix) return completionKey(result, suffix, 0, suffix.probability)
+  const route = result.routes[branch.route]!
+  if (!branch.terminal)
+    return completionKey(
+      result,
+      route,
+      branch.step,
+      conditionalSuffix(route, branch.step),
+    )
+  if (branch.goalMatched)
+    return completionKey(
+      result,
+      { ...route, steps: [] },
+      0,
+      1,
+      branch.stateIndex,
+    )
+  return null
+}
+
 function mergeCompletedBranches(
   result: AcquisitionResult,
   branches: SessionBranch[],
+  routeIndex: number,
+  step: number,
   seed: string,
 ) {
+  const route = result.routes[routeIndex]!
+  const main = completionKey(
+    result,
+    route,
+    step,
+    conditionalSuffix(route, step),
+  )
   const displayed: SessionBranch[] = []
   const methods = new Map<
     string,
     { index: number; outcomes: Map<number, SessionBranch> }
   >()
+  const finalDraw =
+    step === route.steps.length ? route.steps[step - 1] : undefined
   for (const branch of branches) {
+    // A final target Exalt already includes all rolls that satisfy that same goal.
+    if (
+      finalDraw?.action.endsWith('EXALTED') &&
+      finalDraw.acquired.length > 0 &&
+      !finalDraw.dummy &&
+      branch.goalMatched &&
+      !branch.continuation &&
+      JSON.stringify(branch.event.acquired) ===
+        JSON.stringify(finalDraw.acquired) &&
+      branch.event.lost.length === 0 &&
+      finalDraw.lost.length === 0
+    )
+      continue
     const key = continuationKey(result, branch)
     if (key === null) {
       displayed.push(branch)
       continue
     }
+    if (key === main) continue
     let entry = methods.get(key)
     if (!entry) {
       entry = { index: displayed.length, outcomes: new Map() }
       methods.set(key, entry)
       displayed.push(branch)
     }
-    // The same observed item can be verified under both KEEP and CONSUME.
+    // One concrete observation can have two policy names.
     if (!entry.outcomes.has(branch.stateIndex))
       entry.outcomes.set(branch.stateIndex, branch)
   }
@@ -514,6 +572,13 @@ function mergeCompletedBranches(
   for (const { index, outcomes } of methods.values()) {
     if (outcomes.size === 1) continue
     const items = [...outcomes.values()]
+    if (
+      items.some(
+        (item) =>
+          item.outcomeProbability == null || item.outcomeProbabilityBounds,
+      )
+    )
+      continue
     const total = items.reduce((sum, item) => sum + item.outcomeProbability!, 0)
     let roll = ((hash >>> 0) / 2 ** 32) * total
     const sample =
@@ -545,6 +610,47 @@ function sameContinuation(
   )
 }
 
+/** Reaching the parent, observing the roll and completing the suffix are distinct events. */
+export function branchCompletionChance(
+  result: AcquisitionResult,
+  branch: SessionBranch,
+  grouped: boolean,
+): AcquisitionChance {
+  const parent = result.routes[branch.route]!
+  const before: AcquisitionChance | null | undefined =
+    branch.step === 1
+      ? { probability: 1 }
+      : parent.steps[branch.step - 2]?.reachChance
+  const observed =
+    grouped && branch.groupedOutcomeProbability != null
+      ? { probability: branch.groupedOutcomeProbability }
+      : observedBranchChance(branch)
+  const suffix =
+    branch.continuation?.route ??
+    (branch.goalMatched ? { probability: 1 } : undefined)
+  if (!before || !observed || !suffix) return { probability: null }
+  const parts: AcquisitionChance[] = [before, observed, suffix]
+  if (parts.every((part) => part.probability != null))
+    return { probability: parts.reduce((p, part) => p * part.probability!, 1) }
+  if (
+    !parts.every((part) => part.probability != null || part.probabilityBounds)
+  )
+    return { probability: null }
+  return {
+    probability: null,
+    probabilityBounds: {
+      lower: parts.reduce(
+        (p, part) => p * (part.probability ?? part.probabilityBounds!.lower),
+        1,
+      ),
+      upper: parts.reduce(
+        (p, part) => p * (part.probability ?? part.probabilityBounds!.upper),
+        1,
+      ),
+    },
+  }
+}
+
 /** Combine the witnessed original prefix and the verified continuation of this particular item. */
 export function branchExampleRoute(
   result: AcquisitionResult,
@@ -568,7 +674,7 @@ export function branchExampleRoute(
     cardIndex: parent.cardIndex,
     order: steps.flatMap((s) => s.acquired),
     steps,
-    probability: null,
+    ...branchCompletionChance(result, branch, false),
     stateIndices: [
       ...parent.stateIndices.slice(0, branch.step - 1),
       branch.stateIndex,

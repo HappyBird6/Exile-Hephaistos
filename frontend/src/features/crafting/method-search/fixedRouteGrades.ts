@@ -120,6 +120,7 @@ export function fixedRouteQuery(
       request?.goal,
       route?.cardIndex,
       steps,
+      route?.exaltFinishFrom,
       ...(request?.qualityCatalyst ? [request.qualityCatalyst] : []),
     ],
     queryFn:
@@ -138,17 +139,35 @@ export function fixedRouteQuery(
                   qualityCatalyst: request.qualityCatalyst,
                   cardIndex: route.cardIndex,
                   steps,
+                  exaltFinishFrom: route.exaltFinishFrom,
                 }),
               },
             )
             const evaluation = await readAcquisitionResponse(response, request)
             const replay = evaluation.routes[0]
+            const from = route.exaltFinishFrom
+            const method = (input: AcquisitionStep[]) =>
+              input.map((step, i) =>
+                methodStep(
+                  from != null && i >= from ? { ...step, acquired: [] } : step,
+                ),
+              )
+            const targets = (input: AcquisitionStep[]) =>
+              from == null
+                ? []
+                : input
+                    .slice(from)
+                    .flatMap((step) => step.acquired)
+                    .sort()
             if (
               evaluation.routes.length > 1 ||
               (replay &&
                 (replay.cardIndex !== 0 ||
-                  JSON.stringify(replay.steps.map(methodStep)) !==
-                    JSON.stringify(steps.map(methodStep))))
+                  replay.exaltFinishFrom !== from ||
+                  JSON.stringify(method(replay.steps)) !==
+                    JSON.stringify(method(steps)) ||
+                  JSON.stringify(targets(replay.steps)) !==
+                    JSON.stringify(targets(steps))))
             ) {
               throw new Error('Grade evaluation returned another method')
             }

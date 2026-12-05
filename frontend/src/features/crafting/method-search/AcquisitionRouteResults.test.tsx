@@ -2199,7 +2199,7 @@ it.each([
   [false, true, false],
   [false, true, true],
 ])(
-  'opens nested outcomes at their absolute history step and stops at the observed item (coverage %s, blocked %s, consumed slot %s)',
+  'opens nested completions at their absolute steps and omits unchecked observations (coverage %s, blocked %s, consumed slot %s)',
   async (complete, blocked, consumedSlot) => {
     const { input, result } = fractureRemovalExample()
     result.coverageComplete = complete
@@ -2256,7 +2256,7 @@ it.each([
     const expand = within(list).getByRole('button', { name: /Sub-sessions/ })
     fireEvent.click(expand)
     expect(within(list).getByLabelText('Step 2')).toBeVisible()
-    expect(within(list).getByLabelText('Step 5')).toBeVisible()
+    expect(within(list).queryByLabelText('Step 5')).toBeNull()
     expect(within(list).queryByLabelText('Step 4')).toBeNull()
     const life = within(list).getByRole('button', {
       name: /Fracturing Orb.*maximum Life/i,
@@ -2273,21 +2273,13 @@ it.each([
       }),
     )
     expect(screen.getByText('Step 4 / 5')).toBeVisible()
-    fireEvent.click(
-      within(list).getByRole('button', {
+    expect(
+      within(list).queryByRole('button', {
         name: consumedSlot
           ? /Annulment.*Consumed unrevealed/i
           : /Annulment.*Removed/i,
       }),
-    )
-    const notation = screen.getByRole('region', { name: 'History' })
-    expect(within(notation).getAllByRole('listitem')).toHaveLength(6)
-    expect(
-      complete || blocked
-        ? within(notation).getByRole('img', { name: 'Unreachable' })
-        : within(notation).getByText('6. Not fully calculated'),
-    ).toBeVisible()
-    expect(within(notation).queryByRole('link')).toBeNull()
+    ).toBeNull()
     fireEvent.click(expand)
     expect(within(list).queryByLabelText('Step 5')).toBeNull()
   },
@@ -2665,7 +2657,7 @@ it('preserves the multiplicity of equivalent unrevealed slots', () => {
   ).toEqual([1, 3])
 })
 
-it('opens distinct annulment outcomes for the full set of remaining unrevealed slots', async () => {
+it('retains distinct annulment observations without listing them as completed sessions', async () => {
   const a = { id: 'a', side: 'PREFIX' as const, modifierId: null }
   const b = {
     ...a,
@@ -2702,32 +2694,18 @@ it('opens distinct annulment outcomes for the full set of remaining unrevealed s
   serve(result)
   show(input)
   const list = await screen.findByRole('list', { name: 'Crafting methods' })
-  fireEvent.click(within(list).getByRole('button', { name: /Sub-sessions/ }))
-  for (const [remaining, expectedSides] of [
-    ['P (Level ≥ 40, Altered Collarbone), S', ['Prefix', 'Suffix']],
-    ['P, S', ['Prefix', 'Suffix']],
-    ['P, P (Level ≥ 40, Altered Collarbone)', ['Prefix', 'Prefix']],
-  ] as const) {
-    const button = within(list).getByRole('button', {
-      name: (name) =>
-        name.includes('Consumed unrevealed') && name.endsWith(remaining),
-    })
-    fireEvent.click(button)
-    expect(button).toHaveAttribute('aria-pressed', 'true')
-    const detail = screen.getByRole('region', { name: 'Final item' })
-    const runes = within(detail).getAllByRole('img', {
-      name: 'Unrevealed desecrated modifier',
-    })
+  expect(
+    within(list).queryByRole('button', { name: /Sub-sessions/ }),
+  ).toBeNull()
+  const detail = screen.getByRole('region', { name: 'Final item' })
+  for (const remaining of [
+    'P (Level ≥ 40, Altered Collarbone), S',
+    'P, S',
+    'P, P (Level ≥ 40, Altered Collarbone)',
+  ]) {
     expect(
-      runes.map(
-        (rune) =>
-          rune.closest('.item-card__line')?.querySelector('.sr-only')
-            ?.textContent,
-      ),
-    ).toEqual(expectedSides)
-    expect(
-      within(detail).getByRole('img', { name: 'Unreachable' }),
-    ).toBeVisible()
+      within(detail).getByText((text) => text.includes(remaining)),
+    ).toBeInTheDocument()
   }
 })
 
@@ -2801,7 +2779,7 @@ it('finds another eligible continuation for the same fracture without classifyin
 })
 
 it.each([true, false])(
-  'returns from a hidden parent’s terminal result to the visible main session (blocked=%s)',
+  'keeps unfinished results out of a hidden parent’s session list (blocked=%s)',
   async (blocked) => {
     const { input, result } = fractureExample()
     const root = result.routes[3]!
@@ -2843,20 +2821,14 @@ it.each([true, false])(
     const life = within(list).getByRole('button', {
       name: /Fracturing Orb.*maximum Life/i,
     })
-    fireEvent.click(
-      within(life.closest('li')!).getByRole('button', { name: /Sub-sessions/ }),
-    )
-    fireEvent.click(
-      within(list).getByRole('button', { name: /Annulment.*Removed/i }),
-    )
-    const terminal = blocked
-      ? screen.getByRole('img', { name: 'Unreachable' })
-      : screen.getByText(/Not fully calculated/)
-    expect(terminal).toBeVisible()
-    fireEvent.click(
-      within(list).getByRole('button', { name: /25% · Fracture$/ }),
-    )
-    expect(terminal).not.toBeInTheDocument()
+    expect(
+      within(life.closest('li')!).queryByRole('button', {
+        name: /Sub-sessions/,
+      }),
+    ).toBeNull()
+    expect(
+      within(list).queryByRole('button', { name: /Annulment.*Removed/i }),
+    ).toBeNull()
   },
 )
 
@@ -3239,21 +3211,17 @@ it.each([false, true])(
     })
     show()
     const list = await screen.findByRole('list', { name: 'Crafting methods' })
-    fireEvent.click(within(list).getByRole('button', { name: /Sub-sessions/ }))
-    fireEvent.click(within(list).getByRole('button', { name: /49 to Spirit/ }))
-    expect(await screen.findByText(/Continuation not calculated/)).toBeVisible()
     expect(
-      screen.getByText(
-        bounded
-          ? 'Chance of this branch · ≥ 2.5%'
-          : 'Chance of this branch · 2.5%',
-      ),
-    ).toBeVisible()
-    if (bounded)
-      expect(
-        screen.getByText(/Example roll.*49 to Spirit.*51 to maximum Mana/),
-      ).toBeVisible()
-    expect(screen.queryByRole('img', { name: 'Unreachable' })).toBeNull()
+      within(list).queryByRole('button', { name: /Sub-sessions/ }),
+    ).toBeNull()
+    const detail = screen.getByRole('region', { name: 'Final item' })
+    expect(
+      within(detail).getByText(/49 to Spirit.*Continuation not calculated/),
+    ).toHaveTextContent(
+      bounded
+        ? 'Chance of this branch · ≥ 2.5%'
+        : 'Chance of this branch · 2.5%',
+    )
   },
 )
 

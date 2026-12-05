@@ -232,7 +232,9 @@ public final class RecipeBranchExamples {
     for (int i = 0; i < routes.size(); i++) {
       var route = routes.get(i);
       var card = cards.get(route.cardIndex());
-      for (int j = 0; j < route.steps().size(); j++) {
+      int branchEnd =
+          route.exaltFinishFrom() == null ? route.steps().size() : route.exaltFinishFrom();
+      for (int j = 0; j < branchEnd; j++) {
         var step = route.steps().get(j);
         // A dummy step is certain only for the preparation itself. Its alternate rolls are real.
         boolean dummyExalt = request != null && step.dummy() && step.action().endsWith("EXALTED");

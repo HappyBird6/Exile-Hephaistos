@@ -73,6 +73,7 @@ import { fractureSessions } from './fractureStrategy'
 import { SessionBranches } from './SessionBranches'
 import { branchMessages } from './branchMessages'
 import {
+  branchCompletionChance,
   branchExampleRoute,
   branchOverviewKey,
   observedBranchChance,
@@ -435,6 +436,9 @@ function RouteList({
         ...group,
         branches: group.branches.filter(
           (branch) =>
+            (!branch.terminal ||
+              !!branch.continuation ||
+              !!branch.goalMatched) &&
             !(
               branch.continuation &&
               (branch.event.lucky || branch.continuation.route.lucky)
@@ -844,6 +848,17 @@ function RouteList({
     ru: 'Пример нецелевого свойства',
     th: 'ตัวอย่างม็อดนอกเป้าหมาย',
   }[locale]
+  const observationExamples =
+    !changed && previewStep >= 0
+      ? (
+          branchIndex(selection, previewStep, allowed, allowed).find(
+            (group) => group.step === previewStep + 1,
+          )?.branches ?? []
+        ).filter(
+          (example) =>
+            example.terminal && !example.continuation && !example.goalMatched,
+        )
+      : []
   const rolledModifier = branch && exampleExaltModifier(branch)
   const branchChance = branch && observedBranchChance(branch)
   const branchBlocked =
@@ -948,6 +963,13 @@ function RouteList({
                   {supportProbabilityText(branch.continuation.route, locale)}
                 </p>
               )}
+              {terminalRoute &&
+                (terminalRoute.probability != null ||
+                  terminalRoute.probabilityBounds) && (
+                  <p>
+                    {copy.chance} · {chance(terminalRoute)}
+                  </p>
+                )}
               {terminalFilm ? (
                 <SessionDetail
                   materialTooltips={false}
@@ -1110,6 +1132,30 @@ function RouteList({
                     .join(', ')}
                 </p>
               )}
+              {observationExamples.length > 0 && (
+                <details>
+                  <summary>{branchMessages[locale].exampleRoll}</summary>
+                  <ul>
+                    {observationExamples.map((example) => {
+                      const observed = observedBranchChance(example)
+                      return (
+                        <li key={example.stateIndex}>
+                          {branchLabel(example)}
+                          {observed && (
+                            <>
+                              {' '}
+                              · {branchMessages[locale].branchChance} ·{' '}
+                              {supportProbabilityText(observed, locale)}
+                            </>
+                          )}
+                          {' · '}
+                          {branchMessages[locale].continuationUncalculated}
+                        </li>
+                      )
+                    })}
+                  </ul>
+                </details>
+              )}
               {film && <h4>{copy.example}</h4>}
               <SessionDetail
                 materialTooltips={false}
@@ -1254,6 +1300,18 @@ function RouteList({
                 )}
                 renderBranch={(b, toggle, ancestors) => {
                   const label = branchLabel(b)
+                  const example = b.terminal
+                    ? branchExampleRoute(result, b)
+                    : undefined
+                  const branchSummary = example
+                    ? routeSummary(
+                        {
+                          ...example,
+                          ...branchCompletionChance(result, b, true),
+                        },
+                        acquisitionRouteCost(example, market),
+                      )
+                    : rows[b.route]!.summary
                   const rolled = b.event.acquired.length
                     ? undefined
                     : exampleExaltModifier(b)
@@ -1265,6 +1323,7 @@ function RouteList({
                           locale,
                         )}`
                   const metadata = [
+                    b.terminal ? label : undefined,
                     rolled ?? (!b.terminal ? label : undefined),
                     groupedChance,
                   ]
@@ -1272,10 +1331,8 @@ function RouteList({
                     .join(' · ')
                   return (
                     <SessionListCard
-                      title={b.terminal ? label : rows[b.route]!.summary.label}
-                      titleContent={
-                        b.terminal ? label : rows[b.route]!.summary.content
-                      }
+                      title={branchSummary.label}
+                      titleContent={branchSummary.content}
                       baseId={request.start.item.baseItemId}
                       baseName={baseName}
                       selected={
@@ -1284,7 +1341,12 @@ function RouteList({
                         branch?.route === b.route &&
                         branch?.continuation?.policy === b.continuation?.policy
                       }
-                      selectLabel={[label, rolled, groupedChance]
+                      selectLabel={[
+                        label,
+                        rolled,
+                        groupedChance,
+                        branchSummary.label,
+                      ]
                         .filter(Boolean)
                         .join(' · ')}
                       metadata={metadata && <small>{metadata}</small>}

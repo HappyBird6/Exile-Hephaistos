@@ -15,7 +15,18 @@ public record GradeRouteRequest(
     GoalFilter goal,
     Integer cardIndex,
     List<GradeStep> steps,
-    String qualityCatalyst) {
+    String qualityCatalyst,
+    Integer exaltFinishFrom) {
+
+  /** 기존 고정 경로는 단계별 관측을 그대로 재생한다. */
+  public GradeRouteRequest(
+      ItemState item,
+      GoalFilter goal,
+      Integer cardIndex,
+      List<GradeStep> steps,
+      String qualityCatalyst) {
+    this(item, goal, cardIndex, steps, qualityCatalyst, null);
+  }
 
   /**
    * action은 선택한 등급의 화폐, omens·socketIndex는 재료 적용 조건, acquired·lost는 지켜야 할 목표 번호 기록이고 maxUses는 반복

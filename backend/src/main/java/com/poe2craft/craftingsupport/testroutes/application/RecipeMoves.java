@@ -73,14 +73,17 @@ final class RecipeMoves {
     ORDINARY,
     DIRECT_UPGRADE,
     FILL_REPLACEMENT_SIDE,
+    /** 현재 방향 에센스의 보존 확률을 높이는 일반 교체 후보를 하나 늘린다. */
+    PROTECTIVE_DONOR,
     /** 일반 추첨 목표 쪽에 빈칸을 만드는 소멸로, 그쪽의 실제 명시 옵션만 제거 결과로 인정한다. */
     OPEN_SLOT,
     LOW_PREPARATION,
     /** 균열 접두를 붙일 자리를 마련할 때 실제로 지정한 제작 옵션이 제거된 분기다. */
     QUALITY_CLEAR,
     LAYOUT_CLEANUP,
-    /** 품질 작업을 마친 뒤 임시 상한을 제거한다. 절사 카오스는 같은 사용으로 지정한 목표도 얻어야 한다. */
+    /** 품질 작업을 마친 뒤 임시 상한을 제거한다. 절사 카오스의 결과는 다음 제작의 제물일 수도 있다. */
     QUALITY_CAP_REMOVAL,
+    QUALITY_CLEANUP_REVEAL,
     /** 이미 확보한 실제 목표를 지키기 위해 한 번 분열한다. 어느 옵션이 고정되는지는 전이에서 판정한다. */
     FRACTURE,
     FRACTURE_PREPARATION,
@@ -399,8 +402,14 @@ final class RecipeMoves {
       if (item.rarity() != ItemState.Rarity.RARE || revealTiers != null)
         desecrationChoices(result, item, target, bones, pendingReveal, false);
     }
-    // 공개는 마지막 옵션을 얻는 행동이다. 뼈가 먼저 부여한 미공개 슬롯은 그때까지 실제 작업대 상태에 남는다.
-    if (held.size() + 1 < card.options().size())
+    // 엑잘로 마무리할 수 있을 때는 미공개 슬롯의 목표를 먼저 확정한다.
+    if (held.size() + 1 < card.options().size()
+        && result.stream().anyMatch(choice -> choice.move().action().equals("REVEAL"))
+        && card.options().stream()
+            .filter(
+                option ->
+                    !held.containsKey(option.number()) && !reserved.containsKey(option.number()))
+            .noneMatch(option -> exaltFinishDraw(item, option) != null))
       result.removeIf(c -> c.move().action().equals("REVEAL"));
     for (var choice : List.copyOf(result)) {
       var move = choice.move();
@@ -957,6 +966,29 @@ final class RecipeMoves {
     result.add(new Choice(target, move, true, null, Purpose.BONE, tiers));
   }
 
+  /** L 우선 규칙으로 일반 목표가 후보에서 생략되어도 마무리 배열에는 그 등급을 포함한다. */
+  Move exaltFinishDraw(ItemState item, RouteCards.Option option) {
+    var workbench = simulator.forItem(item);
+    for (var currency : List.of(WorkbenchCurrency.EXALTED, WorkbenchCurrency.PERFECT_EXALTED)) {
+      if (workbench.pool(item, currency, null).stream()
+          .anyMatch(
+              modifier ->
+                  option.tiers().getOrDefault(modifier.id(), List.of()).stream()
+                      .anyMatch(
+                          source ->
+                              (source.label().equals("B")
+                                      || (source.label().equals("A")
+                                          && item.installedAugments().stream()
+                                              .anyMatch(
+                                                  augment ->
+                                                      source.id().equals(augment.augmentId()))))
+                                  && (currency == WorkbenchCurrency.PERFECT_EXALTED
+                                      || source.frequency() != RouteCards.Frequency.L))))
+        return new Move(currency.name());
+    }
+    return null;
+  }
+
   /** 베이스 풀을 실제로 추첨할 수 있는 화폐와 목표 쪽 징조, 자리가 차면 제거 후보를 추가한다. */
   private void baseMoves(
       Set<Choice> result,
@@ -1084,6 +1116,34 @@ final class RecipeMoves {
               Purpose.QUALITY_CAP_REMOVAL,
               Set.of()));
     }
+    var targets =
+        card.options().stream()
+            .flatMap(option -> option.tiers().keySet().stream())
+            .collect(java.util.stream.Collectors.toSet());
+    var catalog = workbench.catalog();
+    int capLevel = catalog.find(cap).orElseThrow().requiredItemLevel();
+    var helpfulReveals = new HashSet<String>();
+    for (var slot : slots.slots()) {
+      if (slot.modifier() != null) continue;
+      boolean interferes =
+          WhittlingRecovery.OMEN_COMBINATIONS.stream()
+              .map(omens -> slots.chaosRemovalCandidates(omens, catalog))
+              .anyMatch(
+                  pool -> pool.contains(slot) && (capLevel > 1 || pool.contains(capSlot.get())));
+      if (!interferes) continue;
+      for (var id : slots.eligibleRevealIds(slot.id(), catalog))
+        if (!targets.contains(id) && catalog.find(id).orElseThrow().requiredItemLevel() > capLevel)
+          helpfulReveals.add(id);
+    }
+    if (!helpfulReveals.isEmpty())
+      result.add(
+          new Choice(
+              0,
+              new Move("REVEAL"),
+              true,
+              null,
+              Purpose.QUALITY_CLEANUP_REVEAL,
+              Set.copyOf(helpfulReveals)));
     if (held.size() == card.options().size()) return result;
     var hidden =
         item.desecrated().stream().anyMatch(slot -> slot.modifierId() == null) ? slots : null;
@@ -1097,6 +1157,19 @@ final class RecipeMoves {
       if (candidatesAfterCap == null || candidatesAfterCap.isEmpty()) continue;
       var pool = new HashSet<String>();
       for (var candidate : candidatesAfterCap) if (candidate.weight() > 0) pool.add(candidate.id());
+      if (card.options().stream()
+          .filter(o -> !held.containsKey(o.number()))
+          .flatMap(o -> o.tiers().values().stream())
+          .flatMap(List::stream)
+          .anyMatch(source -> source.label().equals("C")))
+        result.add(
+            new Choice(
+                0,
+                new Move(WorkbenchCurrency.CHAOS.name(), omens, null),
+                true,
+                null,
+                Purpose.QUALITY_CAP_REMOVAL,
+                Set.of()));
       for (var option : card.options()) {
         if (held.containsKey(option.number())) continue;
         var eligible = new HashSet<String>();
@@ -1543,6 +1616,50 @@ final class RecipeMoves {
       boolean emptyRemovalSide =
           !hiddenSides.isEmpty() && !mutableSides.contains(side) && !guaranteedReplacement;
       // 반대편에 확정 제물을 쓸 수 없다면 공개 예약과 같은 쪽에 한 칸을 더 붙여 그 칸만 제거하는 결과를 찾는다.
+      // 보호 옵션과 희생 가능한 옵션이 같은 방향의 균등 교체 풀에 함께 있으면,
+      // 사용 가능한 자유 슬롯 한 칸을 희생 후보로 추가해 보호 확률을 높인다.
+      int requiredFree =
+          card.layout() == null
+              ? 0
+              : Objects.requireNonNullElse(
+                  side == AffixType.PREFIX
+                      ? card.layout().minFreePrefixes()
+                      : card.layout().minFreeSuffixes(),
+                  0);
+      if (side == targetSide
+          && !guaranteedReplacement
+          && !(canPrepareSafeSide && !mutableSides.contains(otherSide))
+          && item.desecrated().isEmpty()
+          && free(slots, side) > requiredFree
+          && heldSides.contains(side)
+          && expendableSides.contains(side)) {
+        var workbench = simulator.forItem(item);
+        var plan = workbench.recipePlan(item, currency, next.omens());
+        if (plan.branches().stream()
+                .anyMatch(
+                    b ->
+                        b.remaining().explicits().stream()
+                            .map(ModifierInstance::modifierId)
+                            .toList()
+                            .containsAll(heldGoals))
+            && plan.branches().stream()
+                .anyMatch(
+                    b ->
+                        !b.remaining().explicits().stream()
+                            .map(ModifierInstance::modifierId)
+                            .toList()
+                            .containsAll(heldGoals))) {
+          var direction =
+              side == AffixType.PREFIX
+                  ? WorkbenchOmen.SINISTRAL_EXALTATION
+                  : WorkbenchOmen.DEXTRAL_EXALTATION;
+          var add =
+              free(slots, otherSide) == 0
+                  ? new Move(WorkbenchCurrency.EXALTED.name())
+                  : new Move(WorkbenchCurrency.EXALTED, direction);
+          result.add(new Choice(target, add, true, next, Purpose.PROTECTIVE_DONOR, Set.of()));
+        }
+      }
       if (hiddenSides.contains(side)) {
         if (!hasOtherRevealGoal
             || guaranteedReplacement

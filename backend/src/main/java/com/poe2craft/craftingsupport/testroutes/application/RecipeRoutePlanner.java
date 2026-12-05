@@ -523,8 +523,30 @@ public final class RecipeRoutePlanner {
       List<Integer> stateIndices,
       @JsonInclude(JsonInclude.Include.NON_NULL) ProbabilityBounds probabilityBounds,
       boolean lucky,
-      @JsonInclude(JsonInclude.Include.NON_NULL)
-          FractureStrategies.Recommendation fractureStrategy) {
+      @JsonInclude(JsonInclude.Include.NON_NULL) FractureStrategies.Recommendation fractureStrategy,
+      @JsonInclude(JsonInclude.Include.NON_NULL) Integer exaltFinishFrom) {
+    /** 마무리 계획이 없는 기존 경로와 분열 전략 생성에 사용한다. */
+    public Route(
+        int cardIndex,
+        List<Integer> order,
+        List<Step> steps,
+        Double probability,
+        List<Integer> stateIndices,
+        ProbabilityBounds probabilityBounds,
+        boolean lucky,
+        FractureStrategies.Recommendation fractureStrategy) {
+      this(
+          cardIndex,
+          order,
+          steps,
+          probability,
+          stateIndices,
+          probabilityBounds,
+          lucky,
+          fractureStrategy,
+          null);
+    }
+
     /** 같은 확률·단계 수이면 검증된 확정 작업이 목표 추첨보다 앞에 있는 경로를 우선한다. */
     int earlyExaltWork() {
       int draws = 0, work = 0;
@@ -557,7 +579,8 @@ public final class RecipeRoutePlanner {
           stateIndices,
           probabilityBounds,
           lucky,
-          recommendation);
+          recommendation,
+          exaltFinishFrom);
     }
 
     /** 반환된 경로만 참조하는 응답 상태 사전의 번호로 실제 단계들을 다시 연결한다. */
@@ -574,7 +597,8 @@ public final class RecipeRoutePlanner {
           stateIndices.stream().map(remap::applyAsInt).toList(),
           probabilityBounds,
           lucky,
-          fractureStrategy);
+          fractureStrategy,
+          exaltFinishFrom);
     }
 
     /** 시작부터 이미 달성한 경로 등 정확한 확률에는 추가 경계가 없다. */
@@ -699,6 +723,7 @@ public final class RecipeRoutePlanner {
   /** 엑잘에서 붙은 비목표, 교체할 목표 적중, 보유하기로 한 목표 적중을 구분한다. */
   private enum EssenceFiller {
     NON_GOAL,
+    PROTECTIVE_DONOR,
     SACRIFICED_HIT,
     RETAINED_HIT
   }
@@ -948,6 +973,10 @@ public final class RecipeRoutePlanner {
 
   private final Map<ItemState, Integer> stateIndices;
   private final List<Step> fixedSteps;
+
+  /** 고정 재생에서 획득 관측 대신 화폐 배열을 그대로 실행할 마무리 경계다. */
+  private Integer fixedExaltFinishFrom;
+
   private final String requestedFracture;
 
   /** 첫 카오스 방식을 선택한 탐색만 희귀 한 옵션 준비를 수행한다. */
@@ -1445,6 +1474,35 @@ public final class RecipeRoutePlanner {
       Set<String> numericSourceStatIds,
       WorkbenchCurrency qualityCatalyst,
       Predicate<ItemState> heldValuesMatch) {
+    return evaluateFixed(
+        simulator,
+        start,
+        card,
+        matchesGoal,
+        outcomeBudget,
+        presenceOnly,
+        minimumQuality,
+        selectedSteps,
+        numericSourceStatIds,
+        qualityCatalyst,
+        heldValuesMatch,
+        null);
+  }
+
+  /** 요청이 엑잘 마무리의 시작을 명시하면 같은 화폐 배열의 모든 관측을 다시 계산한다. */
+  static Result evaluateFixed(
+      WorkbenchSimulator simulator,
+      ItemState start,
+      RouteCards.Card card,
+      Predicate<ItemState> matchesGoal,
+      int outcomeBudget,
+      boolean presenceOnly,
+      Integer minimumQuality,
+      List<Step> selectedSteps,
+      Set<String> numericSourceStatIds,
+      WorkbenchCurrency qualityCatalyst,
+      Predicate<ItemState> heldValuesMatch,
+      Integer exaltFinishFrom) {
     var trace = new SearchTrace();
     if (outcomeBudget < 1)
       throw new IllegalArgumentException("Positive route outcome budget required");
@@ -1519,6 +1577,7 @@ public final class RecipeRoutePlanner {
               trace,
               heldValuesMatch,
               requestedFracture);
+      planner.fixedExaltFinishFrom = exaltFinishFrom;
       var initial = new Distribution(null);
       initial.add(start, RevealTierMass.known(Fraction.ONE), null, planner.stateGroups);
       planner.explore(List.of(), initial);
@@ -1778,6 +1837,158 @@ public final class RecipeRoutePlanner {
     }
   }
 
+  /** 목표를 획득하는 엑잘만 마무리 순서 제약에 포함한다. */
+  private static boolean targetExalt(Choice choice) {
+    return !choice.preparation() && RecipeMoves.baseMove(choice.move()).action().equals("EXALTED");
+  }
+
+  /** 같은 시작 제작 이력에서 확정한 화폐 배열과, 그 배열을 실행할 수 있는 실제 입력이다. */
+  private record ExaltInput(Mass mass, Set<Integer> missing) {}
+
+  /** 한 단계의 실제 상태, 지금까지의 질량과 대표 관측 기록이다. */
+  private record ExaltFrame(Witness witness, RevealTierMass weight, List<Step> steps) {}
+
+  /** 목표 순열 없이 완벽 엑잘부터 배치한다. 마지막 두 칸의 상위 찬미는 작업대에서 자격을 확인한다. */
+  private List<Move> exaltFinish(ItemState item, Set<Integer> missing, Collection<Move> draws) {
+    var scheduled = new ArrayList<>(draws);
+    var space = slots.slots(item);
+    if (missing.size() == 2
+        && item.explicits().size() == 4
+        && space.remainingPrefixes() == 1
+        && space.remainingSuffixes() == 1) {
+      var sides = new HashSet<AffixType>();
+      boolean oneSideEach = true;
+      for (int number : missing) {
+        var targetSides =
+            allowed.get(number).stream()
+                .map(id -> simulator.catalog().find(id).orElseThrow().affixType())
+                .collect(java.util.stream.Collectors.toSet());
+        if (targetSides.size() != 1) oneSideEach = false;
+        sides.addAll(targetSides);
+      }
+      if (oneSideEach && sides.size() == 2) {
+        var currency =
+            scheduled.stream().anyMatch(m -> m.action().equals("PERFECT_EXALTED"))
+                ? WorkbenchCurrency.PERFECT_EXALTED
+                : WorkbenchCurrency.EXALTED;
+        var omen = WorkbenchOmen.GREATER_EXALTATION;
+        if (simulator.forItem(item).availability(item, currency, Set.of(omen)).available())
+          return List.of(new Move(currency, omen));
+      }
+    }
+    scheduled.sort(Comparator.comparing(move -> !move.action().equals("PERFECT_EXALTED")));
+    return List.copyOf(scheduled);
+  }
+
+  /** 고정한 엑잘 배열을 실제 상태별로 전개한다. 탈락한 후보도 원래 추첨 분모에 포함된다. */
+  private void runExaltFinish(
+      List<Step> prefix, Distribution current, List<Move> schedule, List<ExaltInput> inputs) {
+    var live = new LinkedHashMap<ItemState, ExaltFrame>();
+    var interested = new HashSet<String>();
+    for (var input : inputs) {
+      var mass = input.mass();
+      live.merge(
+          mass.witness.state(),
+          new ExaltFrame(mass.witness, mass.weight, prefix),
+          (a, b) -> new ExaltFrame(a.witness(), a.weight().plus(b.weight()), a.steps()));
+      input.missing().forEach(number -> interested.addAll(allowed.get(number)));
+    }
+    boolean exhaustive = current.complete;
+    var previous = finishMass(live);
+    for (int index = 0; index < schedule.size(); index++) {
+      var move = schedule.get(index);
+      var next = new LinkedHashMap<ItemState, ExaltFrame>();
+      boolean last = index == schedule.size() - 1;
+      int added = move.omens().contains(WorkbenchOmen.GREATER_EXALTATION) ? 2 : 1;
+      for (var frame : live.values()) {
+        if (remaining == 0) {
+          exhaustive = false;
+          trace.budgetSkippedTrials++;
+          break;
+        }
+        var item = frame.witness().state();
+        var before = held(item);
+        var law =
+            cachedSuccessors(
+                item, move.action(), move.omens(), interested, added > 1, false, false, false);
+        var work = trace.actions.computeIfAbsent(move.action(), unused -> new ActionTrace());
+        work.trials++;
+        work.outcomes += law.outcomes().size();
+        exhaustive &= law.complete();
+        for (var outcome : law.outcomes()) {
+          var after = held(outcome.state());
+          if (!after.keySet().containsAll(before.keySet())) continue;
+          var acquired = after.keySet().stream().filter(n -> !before.containsKey(n)).toList();
+          // 화폐 횟수와 필요한 옵션 수가 같아 추가 횟수를 잃은 분기는 끝낼 수 없다.
+          if (acquired.size() != added || (last && !matchesGoal.test(outcome.state()))) continue;
+          work.accepted++;
+          var steps = new ArrayList<>(frame.steps());
+          steps.add(new Step(move, acquired, List.of(), null, null));
+          var witness = new Witness(outcome.state(), frame.witness(), false, false, false);
+          var value = new ExaltFrame(witness, frame.weight().times(outcome.probability()), steps);
+          next.merge(
+              outcome.state(),
+              value,
+              (a, b) -> new ExaltFrame(a.witness(), a.weight().plus(b.weight()), a.steps()));
+        }
+      }
+      if (!exhaustive) markIncomplete();
+      if (next.isEmpty()) return;
+      var passed = finishMass(next);
+      var range = RecipeProbabilityRange.event(passed, exhaustive, current.rawCap, Fraction.ZERO);
+      var stepChance =
+          Chance.measured(
+              exhaustive ? ratio(passed.exact(), previous.exact()) : null,
+              range.given(
+                  RecipeProbabilityRange.event(
+                      previous, exhaustive, current.rawCap, Fraction.ZERO)));
+      var shown = range.displayed(current.factorLow, current.factorHigh, current.displayedCap);
+      var reached =
+          Chance.measured(
+              exhaustive ? product(passed.exact(), current.preparationFactor) : null, shown);
+      final int stepIndex = prefix.size() + index;
+      next.replaceAll(
+          (state, frame) -> {
+            frame
+                .steps()
+                .set(
+                    stepIndex,
+                    frame
+                        .steps()
+                        .get(stepIndex)
+                        .measured(stepChance, null, null)
+                        .withProgress(reached, false));
+            return frame;
+          });
+      previous = passed;
+      live = next;
+      if (last) {
+        var witness = live.values().iterator().next();
+        if (reached.probability() == null) markIncomplete();
+        if (exhaustive && prefix.stream().noneMatch(step -> step.fracturedModifierId() != null))
+          ordinaryLower = RecipeProbabilityRange.max(ordinaryLower, shown.lower());
+        routes.add(
+            new Route(
+                cardIndex,
+                witness.steps().stream().flatMap(step -> step.acquired().stream()).toList(),
+                List.copyOf(witness.steps()),
+                reached.probability(),
+                witness.witness().indices(stateIndices),
+                reached.probabilityBounds(),
+                false,
+                null,
+                prefix.size()));
+      }
+    }
+  }
+
+  /** 상호 배타적인 마무리 상태의 질량을 합한다. */
+  private static RevealTierMass finishMass(Map<ItemState, ExaltFrame> states) {
+    var mass = RevealTierMass.known(Fraction.ZERO);
+    for (var frame : states.values()) mass = mass.plus(frame.weight());
+    return mass;
+  }
+
   /** 동일 관측 경로의 실제 아이템을 함께 전개해, 먼저 달성한 상태에서 즉시 멈춘다. */
   private boolean expand(
       List<Step> path,
@@ -1792,6 +2003,7 @@ public final class RecipeRoutePlanner {
     var successfulMass = RevealTierMass.known(Fraction.ZERO);
     var liveMass = RevealTierMass.known(Fraction.ZERO);
     var children = new LinkedHashMap<Step, Distribution>();
+    var finishes = new LinkedHashMap<List<Move>, List<ExaltInput>>();
     var preparations = new HashMap<Trial, PreparationMass>();
     var omenParents = new LinkedHashMap<Move, List<OmenParent>>();
     var equivalentDirections = new HashMap<Move, Integer>();
@@ -1960,6 +2172,29 @@ public final class RecipeRoutePlanner {
         skippedStates = true;
         continue;
       }
+      if (fixedExaltFinishFrom != null && path.size() == fixedExaltFinishFrom) {
+        var finalSteps = fixedSteps.subList(path.size(), fixedSteps.size());
+        var missing = new HashSet<>(allowed.keySet());
+        missing.removeAll(before.keySet());
+        int draws =
+            finalSteps.stream()
+                .mapToInt(
+                    step -> step.move().omens().contains(WorkbenchOmen.GREATER_EXALTATION) ? 2 : 1)
+                .sum();
+        if (draws == missing.size()
+            && !needsQuality
+            && !needsCleanup
+            && !needsEquipmentQuality
+            && revealToRestore.isEmpty()
+            && !current.awaitingFracture
+            && item.desecrated().stream().noneMatch(slot -> slot.modifierId() == null)) {
+          var schedule = finalSteps.stream().map(Step::move).toList();
+          finishes
+              .computeIfAbsent(schedule, unused -> new ArrayList<>())
+              .add(new ExaltInput(entry.getValue(), missing));
+        }
+        continue;
+      }
       var protectedIds = new HashSet<>(before.values());
       protectedIds.retainAll(lowIds);
       if (keepForRecovery != null) protectedIds.add(keepForRecovery);
@@ -2119,7 +2354,10 @@ public final class RecipeRoutePlanner {
         var cleanup =
             moves.qualityCleanup(item, card, before, firstChaosAvailable, directCapRemoval);
         var cleanupMoves =
-            cleanup.stream().map(Choice::move).collect(java.util.stream.Collectors.toSet());
+            cleanup.stream()
+                .filter(c -> c.purpose() != Purpose.QUALITY_CLEANUP_REVEAL)
+                .map(Choice::move)
+                .collect(java.util.stream.Collectors.toSet());
         // 같은 소멸 또는 절사를 일반 준비로도 평가하면 다른 옵션을 지운 결과까지 정리 성공에 합쳐진다.
         choices.removeIf(c -> cleanupMoves.contains(c.move()));
         if (directCapRemoval)
@@ -2145,11 +2383,15 @@ public final class RecipeRoutePlanner {
         var protectedFinal = whittlingProtected(before.values(), keepForRecovery);
         var finalChoices = moves.finalWhittling(item, finalGoal, protectedFinal, requiredRemoval);
         for (var candidate : finalChoices) {
-          if (requiredRemoval != null) choices.removeIf(c -> c.move().equals(candidate.move()));
+          if (requiredRemoval != null)
+            choices.removeIf(
+                c ->
+                    c.move().equals(candidate.move())
+                        && c.purpose() != Purpose.QUALITY_CAP_REMOVAL);
           if (!choices.contains(candidate)) choices.add(candidate);
         }
       }
-      if (needsQuality || needsCleanup) choices.removeIf(c -> c.move().action().equals("REVEAL"));
+      if (needsQuality) choices.removeIf(c -> c.move().action().equals("REVEAL"));
       if (!seeking
           && !qualityWork
           && item.equipmentQuality() == null
@@ -2316,7 +2558,11 @@ public final class RecipeRoutePlanner {
                               ? RecipeMoves.QUALITY_WORK
                               : qualityCatalyst.name()));
         } else if (needsCleanup && !repeatCleansCap) {
-          choices.removeIf(c -> c.purpose() != Purpose.QUALITY_CAP_REMOVAL);
+          choices.removeIf(
+              c ->
+                  c.purpose() != Purpose.QUALITY_CAP_REMOVAL
+                      && c.purpose() != Purpose.BONE
+                      && !c.move().action().equals("REVEAL"));
         } else if (item.desecrated().isEmpty()) {
           choices.removeIf(
               c ->
@@ -2370,6 +2616,41 @@ public final class RecipeRoutePlanner {
                         || installedRunes.contains(RecipeMoves.runeId(c.move().action()))
                     : installedRunes.stream().anyMatch(rune -> !usesInstalledRune(board, rune, c)));
       }
+      if (!recovery && fixedSteps == null && !doubleFillOnly && !current.awaitingFracture) {
+        var draws = choices.stream().filter(RecipeRoutePlanner::targetExalt).toList();
+        var missing = new HashSet<>(allowed.keySet());
+        missing.removeAll(before.keySet());
+        if (missing.size() > 1 && !draws.isEmpty() && !seeking) {
+          var drawsByTarget = new LinkedHashMap<Integer, Move>();
+          for (var option : card.options()) {
+            if (!missing.contains(option.number())) continue;
+            boolean assignedReveal =
+                draws.stream().noneMatch(draw -> draw.target() == option.number())
+                    && choices.stream()
+                        .anyMatch(
+                            choice ->
+                                choice.target() == option.number()
+                                    && (choice.purpose() == Purpose.BONE
+                                        || choice.move().action().equals("REVEAL")));
+            if (assignedReveal) continue;
+            var draw = moves.exaltFinishDraw(item, option);
+            if (draw != null) drawsByTarget.put(option.number(), draw);
+          }
+          if (drawsByTarget.size() != missing.size()) {
+            choices.removeIf(RecipeRoutePlanner::targetExalt);
+          } else if (!needsCleanup
+              && !needsQuality
+              && !needsEquipmentQuality
+              && revealToRestore.isEmpty()
+              && item.desecrated().stream().noneMatch(slot -> slot.modifierId() == null)) {
+            var schedule = exaltFinish(item, missing, drawsByTarget.values());
+            finishes
+                .computeIfAbsent(schedule, unused -> new ArrayList<>())
+                .add(new ExaltInput(entry.getValue(), missing));
+            choices.removeIf(RecipeRoutePlanner::targetExalt);
+          }
+        }
+      }
       // A double Exalt can enumerate a large conditional pool. Keep its parent for a second
       // pass after the current single-action routes, using the same request budget.
       if (fixedSteps == null) {
@@ -2405,6 +2686,9 @@ public final class RecipeRoutePlanner {
           required == null ? null : required.maxUses(),
           required == null ? null : required.originalAction());
     }
+    trace.evaluatedChoices += finishes.size();
+    for (var finish : finishes.entrySet())
+      runExaltFinish(path, current, finish.getKey(), finish.getValue());
     var live = liveMass.exact();
     var liveBounds =
         RecipeProbabilityRange.event(
@@ -3126,7 +3410,8 @@ public final class RecipeRoutePlanner {
                     c ->
                         c.purpose() == Purpose.BONE
                             || c.purpose() == Purpose.LOW_REVEAL
-                            || c.purpose() == Purpose.DESECRATION)) {
+                            || c.purpose() == Purpose.DESECRATION
+                            || c.purpose() == Purpose.QUALITY_CLEANUP_REVEAL)) {
           interested = new HashSet<>();
           for (var intent : intents) interested.addAll(intent.eligibleTiers());
           if (replayHit) interested.retainAll(selectedTargets);
@@ -3372,6 +3657,8 @@ public final class RecipeRoutePlanner {
           // 엑잘에서 적중한 옵션을 유지하거나 희생하는 두 이력에 같은 결과를 두 번 넣지 않는다.
           if (previousSlot.filler() == EssenceFiller.RETAINED_HIT && removed
               || previousSlot.filler() == EssenceFiller.SACRIFICED_HIT && !removed) continue;
+          if (previousSlot.filler() == EssenceFiller.PROTECTIVE_DONOR
+              && !Collections.disjoint(before.values(), outcome.removedModifierIds())) continue;
           if (previousSlot.filler() == EssenceFiller.NON_GOAL && !removed) {
             if (!step.consumedDesecratedSlot()
                 && !recoverableEssenceLoss(step, before, outcome, previousSlot.modifierId()))
@@ -3718,7 +4005,9 @@ public final class RecipeRoutePlanner {
         : new EssenceSlot(
             added.get().modifierId(),
             Set.copyOf(replacements),
-            acquiredGoal ? EssenceFiller.SACRIFICED_HIT : EssenceFiller.NON_GOAL);
+            intents.stream().anyMatch(c -> c.purpose() == Purpose.PROTECTIVE_DONOR)
+                ? EssenceFiller.PROTECTIVE_DONOR
+                : acquiredGoal ? EssenceFiller.SACRIFICED_HIT : EssenceFiller.NON_GOAL);
   }
 
   /** 모든 목표를 뽑은 제왕 다음에 분열·품질 작업·첫 카오스가 없고, 완료 또는 신성만 남는 카드다. */
@@ -3866,7 +4155,14 @@ public final class RecipeRoutePlanner {
             .toList();
     var acquired =
         after.keySet().stream().filter(n -> !before.containsKey(n) || lost.contains(n)).toList();
-    if (whittling && acquired.isEmpty()) return null;
+    if (whittling
+        && acquired.isEmpty()
+        && !(outcome.removedModifierIds().contains(QualityLimitRules.BREACH_ID)
+            && intents.stream()
+                .anyMatch(
+                    choice ->
+                        choice.purpose() == Purpose.QUALITY_CAP_REMOVAL && choice.target() == 0)))
+      return null;
     return new Step(
             move, acquired, lost, maxUses, repeatUntilHit ? intents.getFirst().target() : null)
         .withConsumedDesecratedSlot(consumedHidden);
@@ -4069,13 +4365,27 @@ public final class RecipeRoutePlanner {
           && card.layout().violations(outcome.state(), simulator.forItem(outcome.state()).catalog())
               < card.layout().violations(parent, simulator.forItem(parent).catalog());
     }
+    if (choice.purpose() == Purpose.QUALITY_CLEANUP_REVEAL) {
+      var catalog = simulator.forItem(parent).catalog();
+      var prior = AbyssCraftingState.from(parent, catalog);
+      var next = AbyssCraftingState.from(outcome.state(), catalog);
+      return WhittlingRecovery.OMEN_COMBINATIONS.stream()
+          .anyMatch(
+              omens -> {
+                var priorPool = prior.chaosRemovalCandidates(omens, catalog);
+                var nextPool = next.chaosRemovalCandidates(omens, catalog);
+                return canRemoveQualityCap(nextPool)
+                    && (!canRemoveQualityCap(priorPool) || nextPool.size() < priorPool.size());
+              });
+    }
     boolean removedCap = outcome.removedModifierIds().contains(QualityLimitRules.BREACH_ID);
     if (choice.purpose() == Purpose.QUALITY_CAP_REMOVAL
         || choice.purpose() == Purpose.FINAL_WHITTLING) {
       if (choice.purpose() == Purpose.QUALITY_CAP_REMOVAL && !removedCap) return false;
       if (choice.purpose() == Purpose.FINAL_WHITTLING && remainingDonor(outcome.state()) != null)
         return false;
-      if (choice.target() == 0) return true;
+      if (choice.target() == 0)
+        return Collections.disjoint(before.values(), outcome.removedModifierIds());
       return outcome.state().explicits().stream()
           .anyMatch(
               m ->
@@ -4174,6 +4484,14 @@ public final class RecipeRoutePlanner {
                     keepsProtected(b.remaining(), protectedIds)
                         && b.candidates().stream()
                             .anyMatch(m -> intendedTiers(choice).contains(m.id())));
+  }
+
+  private static boolean canRemoveQualityCap(List<AbyssCraftingState.Slot> pool) {
+    return pool.stream()
+        .anyMatch(
+            slot ->
+                slot.modifier() != null
+                    && slot.modifier().modifierId().equals(QualityLimitRules.BREACH_ID));
   }
 
   /** 작업대가 선택한 제거 이후에도 기존 보호 옵션이 모두 남았는지 검사한다. */

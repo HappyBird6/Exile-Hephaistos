@@ -4,8 +4,10 @@ import static com.poe2craft.shared.crafting.domain.QualityLimitRules.BREACH_ID;
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.offset;
 
+import com.poe2craft.craftingsupport.goal.domain.GoalFilter;
 import com.poe2craft.shared.crafting.domain.AbyssCraftingState;
 import com.poe2craft.shared.crafting.domain.DesecrationCurrency;
+import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
 import com.poe2craft.shared.crafting.domain.WorkbenchOmen;
 import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ItemStateValidator;
@@ -127,6 +129,104 @@ class RecipeQualityWhittlingFallbackTest {
       assertThat(route.steps().getLast().omenOutcomes().success().probability())
           .isEqualTo(route.probability());
     }
+  }
+
+  @Test
+  void usesTheRevealedRemovalLevelAndCountsBothSafeEssenceDonors() {
+    String cold = "amulet:suffix:of-haast";
+    var original = fixture.item(ItemState.Rarity.RARE, SPIRIT, BREACH_ID, MELEE, cold);
+    var whittling = Set.of(WorkbenchOmen.WHITTLING);
+    assertThat(
+            AbyssCraftingState.from(original, fixture.catalog)
+                .chaosRemovalCandidates(whittling, fixture.catalog))
+        .singleElement()
+        .satisfies(slot -> assertThat(slot.modifier().modifierId()).isEqualTo(BREACH_ID));
+
+    var hidden =
+        original.withDesecrated(
+            List.of(new ItemState.DesecratedSlot("hidden", AffixType.SUFFIX, null)));
+    var hiddenState = AbyssCraftingState.from(hidden, fixture.catalog);
+    assertThat(hiddenState.chaosRemovalCandidates(whittling, fixture.catalog))
+        .anyMatch(slot -> slot.modifier() == null);
+    assertThat(
+            hiddenState.chaosRemovalCandidates(
+                Set.of(WorkbenchOmen.WHITTLING, WorkbenchOmen.SINISTRAL_ERASURE), fixture.catalog))
+        .singleElement()
+        .satisfies(slot -> assertThat(slot.modifier().modifierId()).isEqualTo(BREACH_ID));
+
+    var moves = new RecipeMoves(fixture.workbench);
+    var essence = WorkbenchCurrency.PERFECT_ESSENCE_ENHANCEMENT;
+    var direction = Set.of(WorkbenchOmen.SINISTRAL_CRYSTALLISATION);
+    var card =
+        new RouteCards.Card(
+            List.of(
+                new RouteCards.Option(
+                    1,
+                    Map.of(
+                        SPIRIT, List.of(new RouteCards.Source("B", null, RouteCards.Frequency.L)))),
+                new RouteCards.Option(
+                    2,
+                    Map.of(
+                        fixture.defences,
+                        List.of(new RouteCards.Source("C", essence.name(), null)))),
+                new RouteCards.Option(
+                    3,
+                    Map.of(
+                        MELEE, List.of(new RouteCards.Source("B", null, RouteCards.Frequency.L))))),
+            0);
+    assertThat(moves.qualityCleanup(original, card, Map.of(1, SPIRIT, 3, MELEE), false, false))
+        .anyMatch(choice -> choice.target() == 0 && choice.move().omens().equals(whittling));
+    var cleanup =
+        RecipeRoutePlanner.evaluateFixed(
+            fixture.workbench,
+            original,
+            card,
+            state -> ids(state).containsAll(List.of(SPIRIT, MELEE, cold, fixture.defences)),
+            12000,
+            true,
+            40,
+            List.of(
+                fixedSteps(2).getFirst(),
+                new RecipeRoutePlanner.Step(
+                    "CHAOS", List.of(WorkbenchOmen.WHITTLING.id()), List.of(), List.of(), null),
+                new RecipeRoutePlanner.Step(
+                    essence.name(),
+                    List.of(WorkbenchOmen.SINISTRAL_CRYSTALLISATION.id()),
+                    List.of(2),
+                    List.of(),
+                    null)));
+    assertThat(cleanup.routes())
+        .anySatisfy(
+            route -> {
+              var afterWhittling = cleanup.states().get(route.stateIndices().get(1));
+              assertThat(ids(afterWhittling))
+                  .contains(SPIRIT, MELEE, cold)
+                  .doesNotContain(BREACH_ID, fixture.defences);
+              assertThat(route.steps().get(1).acquired()).isEmpty();
+              assertThat(route.probability()).isPositive();
+            });
+
+    var two = fixture.item(ItemState.Rarity.RARE, SPIRIT, "amulet:prefix:azure", MELEE, cold);
+    var three =
+        fixture.item(
+            ItemState.Rarity.RARE, SPIRIT, "amulet:prefix:azure", fixture.life, MELEE, cold);
+    var before = fixture.workbench.recipePlan(two, essence, direction).branches();
+    var after = fixture.workbench.recipePlan(three, essence, direction).branches();
+    assertThat(before)
+        .hasSize(2)
+        .filteredOn(branch -> ids(branch.remaining()).contains(SPIRIT))
+        .hasSize(1);
+    assertThat(after)
+        .hasSize(3)
+        .filteredOn(branch -> ids(branch.remaining()).contains(SPIRIT))
+        .hasSize(2);
+    assertThat(moves.choices(two, card, Map.of(1, SPIRIT, 3, MELEE)))
+        .anyMatch(choice -> choice.purpose() == RecipeMoves.Purpose.PROTECTIVE_DONOR);
+    var reserveOnePrefix =
+        new RouteCards.Card(
+            card.options(), 0, card.rarities(), new GoalFilter.Layout(1, null, null, null));
+    assertThat(moves.choices(two, reserveOnePrefix, Map.of(1, SPIRIT, 3, MELEE)))
+        .noneMatch(choice -> choice.purpose() == RecipeMoves.Purpose.PROTECTIVE_DONOR);
   }
 
   @Test

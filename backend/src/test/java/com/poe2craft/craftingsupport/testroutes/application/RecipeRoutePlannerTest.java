@@ -262,9 +262,9 @@ class RecipeRoutePlannerTest {
                     && r.probability() > 0);
   }
 
-  /** 출처가 둘 다 B인 목걸이에서 우연히 먼저 붙은 번호를 기준으로 서로 다른 실제 경로를 만든다. */
+  /** 출처가 둘 다 B인 목걸이에서 두 실제 적중 순서를 한 엑잘 계획에 합산한다. */
   @Test
-  void bothBaseAcquisitionOrdersHaveTheirOriginalProbability() {
+  void oneExaltPlanRetainsBothAcquisitionOrders() {
     var start = fixture.item(ItemState.Rarity.RARE);
     var raw = new RouteCards.Source("B", null, RouteCards.Frequency.M);
     var card =
@@ -294,8 +294,9 @@ class RecipeRoutePlannerTest {
                         && r.steps().stream()
                             .allMatch(s -> s.action().equals("EXALTED") && s.omens().isEmpty()))
             .toList();
-    assertThat(basic.stream().map(RecipeRoutePlanner.Route::order))
-        .containsExactlyInAnyOrder(List.of(1, 2), List.of(2, 1));
+    assertThat(basic)
+        .singleElement()
+        .satisfies(route -> assertThat(route.exaltFinishFrom()).isZero());
     var total =
         fixture
             .workbench
@@ -303,8 +304,8 @@ class RecipeRoutePlannerTest {
             .stream()
             .mapToLong(d -> d.weight())
             .sum();
-    for (var route : basic) {
-      String first = route.order().getFirst() == 1 ? life : strength;
+    double expected = 0;
+    for (String first : List.of(life, strength)) {
       String second = first.equals(life) ? strength : life;
       var next = fixture.item(ItemState.Rarity.RARE, first);
       var after =
@@ -312,16 +313,16 @@ class RecipeRoutePlannerTest {
               .workbench
               .pool(next, com.poe2craft.shared.crafting.domain.WorkbenchCurrency.EXALTED, null)
               .stream()
-              .mapToLong(d -> d.weight())
+              .mapToLong(ModifierDefinition::weight)
               .sum();
-      var expected =
+      expected +=
           (double) fixture.catalog.find(first).orElseThrow().weight()
               / total
               * fixture.catalog.find(second).orElseThrow().weight()
               / after;
-      assertThat(route.probability())
-          .isCloseTo(expected, org.assertj.core.data.Offset.offset(1e-15));
     }
+    assertThat(basic.getFirst().probability())
+        .isCloseTo(expected, org.assertj.core.data.Offset.offset(1e-15));
   }
 
   /** 접두·접미 여섯 목표 중 보유한 네 개를 재획득하지 않고 남은 두 목표를 어느 쪽부터든 완성한다. */

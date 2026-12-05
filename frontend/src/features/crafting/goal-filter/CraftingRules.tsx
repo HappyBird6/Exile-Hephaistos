@@ -102,6 +102,64 @@ const searchLabels = {
   ru: 'Поиск валюты',
   th: 'ค้นหาสกุลเงิน',
 } as const
+const searchPolicy = {
+  en: [
+    'Currency rules',
+    'Exalted Orbs that target a modifier come after objectives assigned to other crafting methods.',
+    'Preparation comes earlier when it enables the next craft or improves the chance of preserving a goal.',
+    'An Exalted finish uses one currency sequence. The search includes the actual orders in which the modifiers can roll.',
+    'A sub-session shows a verified alternative whose continuation or result differs.',
+  ],
+  ko: [
+    '화폐 규칙',
+    '엑잘티드 오브로 목표 옵션을 노리는 작업은 다른 방식에 배정된 목표 작업을 마친 뒤 진행합니다.',
+    '에센스의 교체 대상을 마련하거나 기존 목표의 보존 확률을 높이는 준비 작업은 먼저 할 수 있습니다.',
+    '엑잘 마무리의 화폐 사용 순서는 하나로 정하고, 옵션이 붙는 실제 순서의 확률은 모두 계산합니다.',
+    '다른 후속 제작이나 결과가 확인된 완주 대안은 서브세션에 표시합니다.',
+  ],
+  'zh-CN': [
+    '通货规则',
+    '用崇高石获取目标词缀时，先完成分配给其他制作方式的目标。',
+    '能启用下一项制作或提高目标词缀保留概率的准备操作可以先做。',
+    '崇高石收尾使用一个通货顺序，并计入词缀出现的实际顺序。',
+    '子会话显示后续操作或结果不同且已经验证的完成路线。',
+  ],
+  'zh-TW': [
+    '通貨規則',
+    '用崇高石取得目標詞綴時，先完成分配給其他製作方式的目標。',
+    '能啟用下一項製作或提高目標詞綴保留機率的準備操作可以先做。',
+    '崇高石收尾使用一個通貨順序，並計入詞綴出現的實際順序。',
+    '子工作階段顯示後續操作或結果不同且已驗證的完成路線。',
+  ],
+  ja: [
+    '通貨ルール',
+    '目標モッドを狙う高貴のオーブは、ほかの手段に割り当てた目標を達成してから使います。',
+    '次の加工を可能にしたり、目標モッドを残す確率を高めたりする準備は先に行えます。',
+    '仕上げでは通貨の使用順を一つに決め、モッドが付く実際の順序を確率に含めます。',
+    '後続の加工や結果が異なることを確認した完了経路をサブセッションに表示します。',
+  ],
+  es: [
+    'Reglas de monedas',
+    'Los orbes exaltados que buscan un modificador se usan después de cumplir los objetivos asignados a otros métodos.',
+    'La preparación puede ir primero si habilita el siguiente paso o mejora la probabilidad de conservar un objetivo.',
+    'El acabado con orbes exaltados fija la secuencia de monedas y cuenta los órdenes reales de aparición de los modificadores.',
+    'Una subsesión muestra una alternativa verificada con otros pasos posteriores o un resultado distinto.',
+  ],
+  ru: [
+    'Правила валюты',
+    'Сферы возвышения для целевых свойств применяются после достижения целей, назначенных другим способам.',
+    'Подготовку можно выполнять раньше, если она открывает следующий шаг или повышает шанс сохранить цель.',
+    'На финальном этапе порядок сфер фиксирован. В расчёт входят все возможные порядки появления свойств.',
+    'Подсеанс показывает проверенный вариант с другими дальнейшими действиями или итогом.',
+  ],
+  th: [
+    'กฎสกุลเงิน',
+    'ใช้ Exalted Orb เพื่อหาเป้าหมายหลังจากทำเป้าหมายของวิธีอื่นเสร็จแล้ว',
+    'ทำขั้นเตรียมก่อนได้เมื่อช่วยให้ทำขั้นถัดไปได้หรือเพิ่มโอกาสรักษาม็อดเป้าหมาย',
+    'แผนปิดท้ายกำหนดลำดับการใช้สกุลเงินหนึ่งแบบและรวมโอกาสของลำดับม็อดที่เกิดขึ้นจริง',
+    'เซสชันย่อยแสดงทางเลือกที่ยืนยันว่าทำสำเร็จได้และมีขั้นถัดไปหรือผลต่างกัน',
+  ],
+} as const
 const symbols = ['●', '✕', '△', 'Ⅱ'] as const
 
 export function CraftingRules() {
@@ -113,6 +171,8 @@ export function CraftingRules() {
   const opener = useRef<HTMLButtonElement>(null)
   const search = useRef<HTMLInputElement>(null)
   const [query, setQuery] = useState('')
+  const [tab, setTab] = useState<'search' | 'currency'>('search')
+  const [currenciesHeading, ...policy] = searchPolicy[locale]
   const [selected, select] = useState<WorkbenchResource | null>(null)
   const [category, setCategory] = useState<(typeof materialTabs)[number]['id']>(
     materialTabs[0].id,
@@ -144,7 +204,6 @@ export function CraftingRules() {
         ref={opener}
         onClick={() => {
           dialog.current?.showModal()
-          search.current?.focus()
         }}
       >
         {heading}
@@ -156,6 +215,7 @@ export function CraftingRules() {
         onClose={() => {
           select(null)
           setQuery('')
+          setTab('search')
           setCategory(materialTabs[0]!.id)
           opener.current?.focus()
         }}
@@ -166,87 +226,126 @@ export function CraftingRules() {
             {close}
           </button>
         </header>
-        <input
-          ref={search}
-          type="search"
-          aria-label={searchLabels[locale]}
-          placeholder={searchLabels[locale]}
-          value={query}
-          onChange={(event) => {
-            setQuery(event.target.value)
-            select(null)
-          }}
-        />
-        <p className="crafting-rules__legend">
-          {symbols.map((symbol, i) => (
-            <span data-status={i} key={symbol}>
-              {symbol} {labels[i]}
-            </span>
-          ))}
-        </p>
-        <div
-          className="crafting-rules__categories"
-          role="group"
-          aria-label={heading}
-        >
-          {categories.map(({ id, label, rows }) => (
-            <button
-              key={id}
-              type="button"
-              aria-pressed={active?.id === id}
-              disabled={!rows.length}
-              onClick={() => {
-                setCategory(id)
+        <div className="crafting-rules__tabs" role="group" aria-label={heading}>
+          <button
+            type="button"
+            aria-pressed={tab === 'search'}
+            onClick={() => {
+              setTab('search')
+              select(null)
+            }}
+          >
+            {heading}
+          </button>
+          <button
+            type="button"
+            aria-pressed={tab === 'currency'}
+            onClick={() => {
+              setTab('currency')
+              requestAnimationFrame(() => search.current?.focus())
+            }}
+          >
+            {currenciesHeading}
+          </button>
+        </div>
+        {tab === 'search' ? (
+          <ol className="crafting-rules__policy">
+            {policy.map((rule) => (
+              <li key={rule}>{rule}</li>
+            ))}
+          </ol>
+        ) : (
+          <>
+            <input
+              ref={search}
+              type="search"
+              aria-label={searchLabels[locale]}
+              placeholder={searchLabels[locale]}
+              value={query}
+              onChange={(event) => {
+                setQuery(event.target.value)
                 select(null)
               }}
+            />
+            <p className="crafting-rules__legend">
+              {symbols.map((symbol, i) => (
+                <span data-status={i} key={symbol}>
+                  {symbol} {labels[i]}
+                </span>
+              ))}
+            </p>
+            <div
+              className="crafting-rules__categories"
+              role="group"
+              aria-label={heading}
             >
-              {id === 'Augments' ? label : t(`stash.${id}`)}
-            </button>
-          ))}
-        </div>
-        <ul className="crafting-rules__list" key={active?.id}>
-          {active?.rows.map((resource) => {
-            const { status: i, meaning } = craftingMaterialRule(resource)
-            const open = selected === resource
-            const limitation = Object.hasOwn(limitations, meaning)
-              ? limitations[meaning as keyof typeof limitations]
-              : lines[0]
-            return (
-              <li key={resource.id}>
+              {categories.map(({ id, label, rows }) => (
                 <button
+                  key={id}
                   type="button"
-                  aria-expanded={open}
-                  onClick={() => select(open ? null : resource)}
+                  aria-pressed={active?.id === id}
+                  disabled={!rows.length}
+                  onClick={() => {
+                    setCategory(id)
+                    select(null)
+                  }}
                 >
-                  <CurrencyImage {...resource} />
-                  <span>{name(resource.id, resource.name)}</span>
-                  <span data-status={i}>
-                    {symbols[i]} {labels[i]}
-                  </span>
+                  {id === 'Augments' ? label : t(`stash.${id}`)}
                 </button>
-                {open && (
-                  <section className="crafting-rules__details">
-                    <ol>
-                      {meaning === 'excluded' ? (
-                        <li>{lines[1]}</li>
-                      ) : meaning === 'hold' ? (
-                        <li>{lines[2]}</li>
-                      ) : (
-                        <>
-                          <li>
-                            {craftingMaterialDescription(meaning, locale)}
-                          </li>
-                          <li>{limitation}</li>
-                        </>
-                      )}
-                    </ol>
-                    <MaterialDescription materialId={resource.id} />
-                  </section>
-                )}
-              </li>
-            )
-          })}
-        </ul>
+              ))}
+            </div>
+            <ul className="crafting-rules__list" key={active?.id}>
+              {active?.rows.map((resource) => {
+                const { status: i, meaning } = craftingMaterialRule(resource)
+                const open = selected === resource
+                const limitation = Object.hasOwn(limitations, meaning)
+                  ? limitations[meaning as keyof typeof limitations]
+                  : lines[0]
+                return (
+                  <li key={resource.id}>
+                    <button
+                      type="button"
+                      aria-expanded={open}
+                      onClick={() => select(open ? null : resource)}
+                    >
+                      <CurrencyImage {...resource} />
+                      <span>{name(resource.id, resource.name)}</span>
+                      <span data-status={i}>
+                        {symbols[i]} {labels[i]}
+                      </span>
+                    </button>
+                    {open && (
+                      <section className="crafting-rules__details">
+                        <ol>
+                          {meaning === 'excluded' ? (
+                            <li>{lines[1]}</li>
+                          ) : meaning === 'hold' ? (
+                            <li>{lines[2]}</li>
+                          ) : (
+                            <>
+                              <li>
+                                {craftingMaterialDescription(meaning, locale)}
+                              </li>
+                              <li>{limitation}</li>
+                            </>
+                          )}
+                          {(meaning.toLowerCase().includes('exalt') ||
+                            resource.category === 'Essence') && (
+                            <>
+                              <li>{policy[0]}</li>
+                              <li>{policy[1]}</li>
+                            </>
+                          )}
+                        </ol>
+                        <MaterialDescription materialId={resource.id} />
+                      </section>
+                    )}
+                  </li>
+                )
+              })}
+            </ul>
+          </>
+        )}
       </dialog>
     </footer>
   )

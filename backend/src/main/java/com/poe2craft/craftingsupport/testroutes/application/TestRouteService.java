@@ -103,6 +103,18 @@ public final class TestRouteService {
       List<RecipeRoutePlanner.Step> steps,
       WorkbenchCurrency qualityCatalyst,
       String fractureModifierId) {
+    return calculate(item, goal, cardIndex, steps, qualityCatalyst, fractureModifierId, null);
+  }
+
+  /** 고정 엑잘 마무리는 지정한 행동 순서로만 실행하며 목표 적중 관측은 다시 계산한다. */
+  public View calculate(
+      ItemState item,
+      GoalFilter goal,
+      Integer cardIndex,
+      List<RecipeRoutePlanner.Step> steps,
+      WorkbenchCurrency qualityCatalyst,
+      String fractureModifierId,
+      Integer exaltFinishFrom) {
     // compile은 시작 아이템·목표·catalogVersion을 검증한 후 같은 필터 평가기를 재사용한다.
     var evaluate = goals.compileTestRouteEvaluation(item, goal);
     var minimumQuality = goal.general().quality();
@@ -226,7 +238,8 @@ public final class TestRouteService {
               steps,
               numerical,
               qualityCatalyst,
-              heldValuesMatch);
+              heldValuesMatch,
+              exaltFinishFrom);
       // 이 응답은 한 가지 지정된 경로에 한정되므로 다른 후보의 미탐색 여부는 영향을 주지 않는다.
       complete = true;
     }

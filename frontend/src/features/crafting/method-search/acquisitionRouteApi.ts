@@ -54,6 +54,7 @@ export interface FractureStrategy {
 }
 
 export interface AcquisitionRoute {
+  exaltFinishFrom?: number
   fractureStrategy?: FractureStrategy
   lucky?: boolean
   cardIndex: number
