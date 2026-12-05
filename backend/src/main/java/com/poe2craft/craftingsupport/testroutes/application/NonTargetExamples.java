@@ -77,9 +77,11 @@ final class NonTargetExamples {
         if (!base.equals("EXALTED") && !base.equals("CHAOS")) continue;
         var before = j == 0 ? start : states.get(route.stateIndices().get(j - 1));
         var actions =
-            step.dummy()
-                ? List.of(step.action())
-                : List.of(base, "GREATER_" + base, "PERFECT_" + base);
+            base.equals("EXALTED")
+                ? List.of(base)
+                : step.dummy()
+                    ? List.of(step.action())
+                    : List.of(base, "GREATER_" + base, "PERFECT_" + base);
         for (var action : actions) {
           var draw =
               new Draw(before, goals, WorkbenchCurrency.valueOf(action), Set.copyOf(step.omens()));

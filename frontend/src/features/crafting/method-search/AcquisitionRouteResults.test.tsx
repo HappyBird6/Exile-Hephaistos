@@ -1429,49 +1429,53 @@ it('shows the rounded icon multiplier and full cost for unlimited Chaos, and loc
   expect(screen.getByText('Route success chance · 100%')).toBeVisible()
 })
 
-it('keeps the lucky hit grade editable on a route that also contains a locked dummy of the same currency', async () => {
-  await setLocale('en')
-  const exalt = { action: 'EXALTED', omens: [], acquired: [], lost: [] }
-  serve({
-    cards: [{ options: [{ number: 1, modifierIds: ['life'] }] }],
-    states: [observed(null, 7), observed(12, 7)],
-    complete: true,
-    routes: [
-      {
-        cardIndex: 0,
-        order: [1],
-        stateIndices: [0, 1],
-        probability: 0.07,
-        lucky: true,
-        steps: [
-          { ...exalt, dummy: true, chance: { probability: 1 } },
-          {
-            ...exalt,
-            acquired: [1],
-            lucky: true,
-            chance: { probability: 0.07 },
-          },
-        ],
-      },
-    ],
-  })
-  show()
-  const history = await screen.findByRole('region', { name: 'History' })
-  expect(
-    within(history).queryByRole('button', { name: 'Step 1 · Exalted Orb' }),
-  ).toBeNull()
-  fireEvent.click(
-    within(history).getByRole('button', { name: 'Step 2 · Exalted Orb' }),
-  )
-  expect(
-    within(history).getByRole('button', { name: 'Perfect Exalted Orb' }),
-  ).toBeVisible()
-  expect(screen.getByText('Step chance 7%')).toBeVisible()
-  fireEvent.click(within(history).getByRole('button', { name: 'Step 1' }))
-  expect(screen.getByText('One replaceable modifier')).toBeVisible()
-  expect(screen.getByText('Step chance 100%')).toBeVisible()
-  expect(screen.getByText('Route success chance · 7%')).toBeVisible()
-})
+it.each([true, false])(
+  'locks the non-goal Exalt while keeping the target hit editable (dummy: %s)',
+  async (dummy) => {
+    await setLocale('en')
+    const exalt = { action: 'EXALTED', omens: [], acquired: [], lost: [] }
+    serve({
+      cards: [{ options: [{ number: 1, modifierIds: ['life'] }] }],
+      states: [observed(null, 7), observed(12, 7)],
+      complete: true,
+      routes: [
+        {
+          cardIndex: 0,
+          order: [1],
+          stateIndices: [0, 1],
+          probability: 0.07,
+          lucky: true,
+          steps: [
+            { ...exalt, dummy, chance: { probability: 1 } },
+            {
+              ...exalt,
+              acquired: [1],
+              lucky: true,
+              chance: { probability: 0.07 },
+            },
+          ],
+        },
+      ],
+    })
+    show()
+    const history = await screen.findByRole('region', { name: 'History' })
+    expect(
+      within(history).queryByRole('button', { name: 'Step 1 · Exalted Orb' }),
+    ).toBeNull()
+    fireEvent.click(
+      within(history).getByRole('button', { name: 'Step 2 · Exalted Orb' }),
+    )
+    expect(
+      within(history).getByRole('button', { name: 'Perfect Exalted Orb' }),
+    ).toBeVisible()
+    expect(screen.getByText('Step chance 7%')).toBeVisible()
+    fireEvent.click(within(history).getByRole('button', { name: 'Step 1' }))
+    if (dummy)
+      expect(screen.getByText('One replaceable modifier')).toBeVisible()
+    expect(screen.getByText('Step chance 100%')).toBeVisible()
+    expect(screen.getByText('Route success chance · 7%')).toBeVisible()
+  },
+)
 
 it.each([true, false])(
   'displays the exact catalyst quantity and charge or untyped work (specified: %s)',

@@ -10,9 +10,10 @@ import type {
   AcquisitionStep,
 } from './acquisitionRouteApi'
 
-export function gradeActions({ action, dummy }: AcquisitionStep) {
+export function gradeActions({ action, acquired, dummy }: AcquisitionStep) {
   if (dummy || !currencyRank(action)) return null
   const basic = action.replace(/^(GREATER|PERFECT)_/, '')
+  if (basic === 'EXALTED' && acquired.length === 0) return null
   return [basic, 'GREATER_' + basic, 'PERFECT_' + basic]
 }
 

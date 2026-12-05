@@ -812,8 +812,7 @@ function RouteList({
   }
   const previewStep = (cursor ?? steps.length) - 1
   const previewAction = steps[previewStep]?.action
-  // The original search already sampled all ranks from this input, so an override
-  // at this step reads the stored sample when the preceding method is unchanged.
+  // Reuse the saved sample when the preceding method and sample currency match.
   const originalInput = steps
     .slice(0, previewStep)
     .every((step, index) => step.action === base.steps[index]?.action)

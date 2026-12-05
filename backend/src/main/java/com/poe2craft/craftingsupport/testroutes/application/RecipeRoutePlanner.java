@@ -232,6 +232,7 @@ public final class RecipeRoutePlanner {
     /** 선택한 반복 한도와 원본 화폐가 실제로 비교 가능한 제작인지 확인한다. */
     public boolean validGradeSelection() {
       if (action == null || action.isBlank()) return false;
+      if (tieredExalt() && acquired.isEmpty()) return false;
       if (consumedDesecratedSlot && !replacementEssence(action)) return false;
       if (action.equals(WorkbenchCurrency.FRACTURING.name())) {
         return fracturedModifierId != null
@@ -262,6 +263,11 @@ public final class RecipeRoutePlanner {
           || (!originalAction.isBlank()
               && !originalAction.equals(action)
               && base.equals(RecipeMoves.baseMove(new Move(originalAction))));
+    }
+
+    /** 상위·완벽 엑잘은 목표 옵션 적중을 요구하는 단계에만 사용한다. */
+    private boolean tieredExalt() {
+      return action.equals("GREATER_EXALTED") || action.equals("PERFECT_EXALTED");
     }
 
     /** 제물 대안 비교 시 조건부 확률·누적 확률만 별도로 비교한다. */
@@ -3356,7 +3362,7 @@ public final class RecipeRoutePlanner {
                 maxUses,
                 repeatUntilHit,
                 dummy);
-        if (step == null) continue;
+        if (step == null || (step.tieredExalt() && step.acquired().isEmpty())) continue;
         // 예약 복구용 뼈가 이미 맞춘 목표를 지우면 해당 결과는 실패다. 성공 분모에는 실제 제거 위험을 남긴다.
         if (!revealToRestore.isEmpty() && boneIds.contains(move.action()) && !step.lost().isEmpty())
           continue;
@@ -3389,7 +3395,7 @@ public final class RecipeRoutePlanner {
                     item, before, protectedIds, outcome, intents, !step.acquired().isEmpty(), plans)
                 : null;
         trace.actions.get(move.action()).accepted++;
-        if (slot != null) {
+        if (slot != null && !step.tieredExalt()) {
           var staged = new Step(move, List.of(), List.of(), null, null).asDummy();
           var group = children.computeIfAbsent(staged, ignored -> new Distribution(preparation));
           group.complete &= parentComplete && law.complete();
@@ -3402,8 +3408,8 @@ public final class RecipeRoutePlanner {
               false,
               prior.exactItem);
           if (!filling && step.acquired().isEmpty()) continue;
-          if (filling) slot = null; // the independent fill can keep either of its new affixes
         }
+        if (filling) slot = null; // the independent fill can keep either of its new affixes
         if (repeatUntilHit) preparation.repeatHits = preparation.repeatHits.plus(weight);
         var child =
             children.computeIfAbsent(step, ignored -> new Distribution(preparations.get(trial)));

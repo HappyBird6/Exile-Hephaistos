@@ -458,6 +458,9 @@ class TestRouteControllerTest {
         .andExpect(jsonPath("$.routes[0].steps[0].chance.probability").isNumber())
         .andExpect(jsonPath("$.routes[0].steps[0].reachChance.probability").isNumber())
         .andExpect(jsonPath("$.routes[0].stateIndices.length()").value(1));
+    step.putArray("acquired");
+    grade(input).andExpect(status().isBadRequest());
+    step.putArray("acquired").add(1);
     step.put("originalAction", "CHAOS");
     grade(input).andExpect(status().isBadRequest());
     step.remove("originalAction");

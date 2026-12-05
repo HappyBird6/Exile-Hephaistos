@@ -17,9 +17,9 @@ import org.junit.jupiter.api.Test;
 
 /** 실제 작업대 굴림을 미적중으로 조건화했을 때의 선택 및 등급 자격을 확인한다. */
 class NonTargetExamplesTest {
-  /** 목표 가중치 60을 제외하면 비목표 후보의 가중치는 1:3이며, 저레벨 티어는 상위 등급에서 불가능하다. */
+  /** 목표 가중치 60을 제외하면 비목표 후보의 가중치는 1:3이며, 성공 경로의 엑잘이 완벽 등급이어도 표본은 기본 등급을 쓴다. */
   @Test
-  void examplesRespectConditionalWeightsAndCurrencyGrade() {
+  void exaltedExamplesUseBaseGradeAndRespectConditionalWeights() {
     var original = ItemCatalogLoader.loadDefault();
     var metadata = original.metadata();
     var catalog =
@@ -56,7 +56,8 @@ class NonTargetExamplesTest {
         List.of(
             new TestRouteService.Card(
                 List.of(new TestRouteService.Option(1, List.of("goal"), false, false))));
-    var step = new RecipeRoutePlanner.Step("EXALTED", List.of(), List.of(1), List.of(), null);
+    var step =
+        new RecipeRoutePlanner.Step("PERFECT_EXALTED", List.of(), List.of(1), List.of(), null);
     var route = new RecipeRoutePlanner.Route(0, List.of(1), List.of(step), 0.9375, List.of(0));
     // 대부분 목표가 적중하는 풀의 유한 표본을 확인한다. 비교 분모는 실제 미적중 예시 수다.
     var random = new Random(42);
@@ -76,8 +77,8 @@ class NonTargetExamplesTest {
         assertThat(id).isIn("low", "high");
         long min = id.equals("low") ? 10 : 30;
         assertThat(modifier.values().get("value")).isBetween(min, min + 3);
-        if (preview.action().equals("EXALTED")) counts.merge(id, 1, Integer::sum);
-        else assertThat(id).isEqualTo("high");
+        assertThat(preview.action()).isEqualTo("EXALTED");
+        counts.merge(id, 1, Integer::sum);
       }
     }
     int low = counts.getOrDefault("low", 0);
@@ -85,7 +86,7 @@ class NonTargetExamplesTest {
     assertThat(low + high).isGreaterThan(300);
     assertThat((double) high / (low + high)).isBetween(0.68, 0.82);
 
-    // 한 번 성공한 결과는 같은 입력의 다른 경로에서도 쓸 수 있다. 다음 등급에서는 예산이 없다.
+    // 한 번 성공한 결과는 예산이 소진되어도 같은 입력의 다른 경로에서 재사용할 수 있다.
     var dummyStep =
         new RecipeRoutePlanner.Step(
             "EXALTED", List.of(), List.of(), List.of(), null, null, null, null, null, null, false,
