@@ -21,13 +21,34 @@ import { IDBFactory } from 'fake-indexeddb'
 import { webcrypto } from 'node:crypto'
 import { IndexedFilmRepository } from '../session-library/IndexedFilmRepository'
 import { fractureSessions } from './fractureStrategy'
-import { routeBranches } from './routeBranches'
+import {
+  branchCompletionChance,
+  routeBranches,
+  type SessionBranch,
+} from './routeBranches'
 import { fixedRouteQuery } from './fixedRouteGrades'
 import {
   loadAcquisitionRoutes,
   type AcquisitionResult,
   type AcquisitionRoute,
 } from './acquisitionRouteApi'
+
+it('reports total branch odds only when its concrete starting board is known', () => {
+  const branch = {
+    step: 1,
+    outcomeProbability: 0.25,
+    groupedOutcomeProbability: 0.5,
+    continuation: { policy: 'KEEP', route: { probability: 0.5 } },
+  } as SessionBranch
+  expect(branchCompletionChance(branch, false)).toEqual({ probability: 0.125 })
+  expect(branchCompletionChance(branch, true)).toEqual({ probability: 0.25 })
+  expect(branchCompletionChance({ ...branch, step: 2 }, false)).toEqual({
+    probability: null,
+  })
+  expect(branchCompletionChance({ ...branch, step: 2 }, true)).toEqual({
+    probability: null,
+  })
+})
 
 afterEach(() => vi.unstubAllGlobals())
 
@@ -2836,7 +2857,7 @@ it.each([true, false])(
   },
 )
 
-it('shows playable miss policies with separate conditional odds and omits incidental follow-ups', async () => {
+async function checkMissOdds(afterPrefix: boolean) {
   await setLocale('en')
   const exalt = { action: 'EXALTED', omens: [], acquired: [2], lost: [] }
   const life = { ...exalt, acquired: [1] }
@@ -2892,15 +2913,21 @@ it('shows playable miss policies with separate conditional odds and omits incide
       {
         cardIndex: 0,
         order: [2, 1],
-        steps: [exalt, life],
-        stateIndices: [0, 3],
+        steps: afterPrefix
+          ? [
+              { ...exalt, acquired: [], reachChance: { probability: 0.5 } },
+              exalt,
+              life,
+            ]
+          : [exalt, life],
+        stateIndices: afterPrefix ? [7, 0, 3] : [0, 3],
         probability: 0.04,
       },
     ],
     branchPoints: [
       {
         routeIndex: 0,
-        stepIndex: 0,
+        stepIndex: afterPrefix ? 1 : 0,
         outcomes: [
           {
             exaltRecovery: true,
@@ -2961,29 +2988,40 @@ it('shows playable miss policies with separate conditional odds and omits incide
     within(list).queryByRole('button', { name: /Gained .*9.*maximum Life/i }),
   ).toBeNull()
   expect(
-    within(list).queryByRole('button', { name: /Gained .*17.*maximum Life/i }),
+    within(list).queryByRole('button', {
+      name: /Gained .*17.*maximum Life/i,
+    }),
   ).toBeNull()
   fireEvent.click(
     within(list).getByRole('button', {
       name: /No target modifier gained.*Keep the modifier.*50.*maximum Mana/i,
     }),
   )
-  expect(screen.getByText(/Chance of this branch · 10%/)).toBeVisible()
+  const detail = within(screen.getByRole('region', { name: 'Final item' }))
+  expect(detail.getByText(/Chance of this branch · 10%/)).toBeVisible()
   expect(
-    screen.getByText(/Completion chance after this outcome · 40%/),
+    detail.getByText(/Completion chance after this outcome · 40%/),
   ).toBeVisible()
+  if (afterPrefix)
+    expect(detail.queryByText(/Route success chance ·/)).toBeNull()
+  else expect(detail.getByText(/Route success chance · ≈? ?4%/)).toBeVisible()
   fireEvent.click(
     within(list).getByRole('button', {
       name: /No target modifier gained.*Use as a dummy modifier.*50.*maximum Mana/i,
     }),
   )
   expect(
-    screen.getByText(/Completion chance after this outcome · 60%/),
+    detail.getByText(/Completion chance after this outcome · 60%/),
   ).toBeVisible()
   expect(
     within(list).queryByRole('button', { name: /accuracy.*27/i }),
   ).toBeNull()
-})
+}
+
+it.each([false, true])(
+  'shows separate miss and completion odds after an aggregate prefix (%s)',
+  checkMissOdds,
+)
 
 it.each([
   [0.00999, 'Less than 1%', '0.999%'],

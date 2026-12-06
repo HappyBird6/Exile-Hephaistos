@@ -610,17 +610,13 @@ function sameContinuation(
   )
 }
 
-/** Reaching the parent, observing the roll and completing the suffix are distinct events. */
+/** Only the first step starts from a known concrete item with probability one. */
 export function branchCompletionChance(
-  result: AcquisitionResult,
   branch: SessionBranch,
   grouped: boolean,
 ): AcquisitionChance {
-  const parent = result.routes[branch.route]!
-  const before: AcquisitionChance | null | undefined =
-    branch.step === 1
-      ? { probability: 1 }
-      : parent.steps[branch.step - 2]?.reachChance
+  // Later history entries pool several boards, while these odds describe one board.
+  if (branch.step !== 1) return { probability: null }
   const observed =
     grouped && branch.groupedOutcomeProbability != null
       ? { probability: branch.groupedOutcomeProbability }
@@ -628,8 +624,8 @@ export function branchCompletionChance(
   const suffix =
     branch.continuation?.route ??
     (branch.goalMatched ? { probability: 1 } : undefined)
-  if (!before || !observed || !suffix) return { probability: null }
-  const parts: AcquisitionChance[] = [before, observed, suffix]
+  if (!observed || !suffix) return { probability: null }
+  const parts: AcquisitionChance[] = [observed, suffix]
   if (parts.every((part) => part.probability != null))
     return { probability: parts.reduce((p, part) => p * part.probability!, 1) }
   if (
@@ -674,7 +670,7 @@ export function branchExampleRoute(
     cardIndex: parent.cardIndex,
     order: steps.flatMap((s) => s.acquired),
     steps,
-    ...branchCompletionChance(result, branch, false),
+    ...branchCompletionChance(branch, false),
     stateIndices: [
       ...parent.stateIndices.slice(0, branch.step - 1),
       branch.stateIndex,

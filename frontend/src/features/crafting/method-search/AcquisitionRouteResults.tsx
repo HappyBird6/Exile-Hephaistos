@@ -357,11 +357,11 @@ function RouteList({
   function routeSummary(
     route: AcquisitionRoute,
     cost: (typeof baseCosts)[number],
+    showChance = true,
   ) {
     const costView = displayCost(cost, true)
     const suffix =
-      ' · ' +
-      titleChance(route) +
+      (showChance ? ' · ' + titleChance(route) : '') +
       (route.steps.some((s) => s.action === 'FRACTURING')
         ? ' · ' + copy.fracture
         : '')
@@ -1307,9 +1307,10 @@ function RouteList({
                     ? routeSummary(
                         {
                           ...example,
-                          ...branchCompletionChance(result, b, true),
+                          ...branchCompletionChance(b, true),
                         },
                         acquisitionRouteCost(example, market),
+                        b.step === 1,
                       )
                     : rows[b.route]!.summary
                   const rolled = b.event.acquired.length
@@ -1322,10 +1323,19 @@ function RouteList({
                           { probability: b.groupedOutcomeProbability },
                           locale,
                         )}`
+                  const observed = observedBranchChance(b)
+                  const conditional =
+                    b.step > 1 ? b.continuation?.route : undefined
                   const metadata = [
                     b.terminal ? label : undefined,
                     rolled ?? (!b.terminal ? label : undefined),
-                    groupedChance,
+                    groupedChance ??
+                      (b.terminal && observed && b.step > 1
+                        ? `${branchMessages[locale].branchChance} · ${supportProbabilityText(observed, locale)}`
+                        : undefined),
+                    conditional
+                      ? `${branchMessages[locale].continuationChance} · ${supportProbabilityText(conditional, locale)}`
+                      : undefined,
                   ]
                     .filter(Boolean)
                     .join(' · ')
