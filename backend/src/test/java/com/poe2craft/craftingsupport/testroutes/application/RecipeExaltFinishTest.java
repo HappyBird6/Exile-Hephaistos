@@ -2,6 +2,11 @@ package com.poe2craft.craftingsupport.testroutes.application;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.offset;
+import static org.mockito.ArgumentMatchers.anyBoolean;
+import static org.mockito.ArgumentMatchers.anyList;
+import static org.mockito.ArgumentMatchers.eq;
+import static org.mockito.Mockito.CALLS_REAL_METHODS;
+import static org.mockito.Mockito.mockStatic;
 
 import com.poe2craft.shared.crafting.domain.BasicCurrencyFixture;
 import com.poe2craft.shared.crafting.domain.CraftingEngine;
@@ -17,6 +22,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 import org.junit.jupiter.api.Test;
+import org.mockito.ArgumentCaptor;
 
 class RecipeExaltFinishTest {
   private final BasicCurrencyFixture fixture = new BasicCurrencyFixture();
@@ -113,6 +119,7 @@ class RecipeExaltFinishTest {
             goal(item)
                 && item.explicits().stream()
                     .anyMatch(mod -> mod.modifierId().equals("a") && mod.values().get("a") >= 48);
+    double tierChance = (1.0 / 10) * (3.0 / 9) + (3.0 / 10) * (1.0 / 7);
     var result =
         RecipeRoutePlanner.calculate(
             simulator, start, List.of(card), matches, 10000, false, null, Set.of("a"), null);
@@ -121,7 +128,6 @@ class RecipeExaltFinishTest {
             .filter(route -> Integer.valueOf(0).equals(route.exaltFinishFrom()))
             .filter(route -> route.steps().stream().allMatch(step -> step.omens().isEmpty()))
             .toList();
-    double tierChance = (1.0 / 10) * (3.0 / 9) + (3.0 / 10) * (1.0 / 7);
     assertThat(plans).hasSize(2);
     var direct =
         plans.stream().filter(route -> route.steps().size() == 2).findFirst().orElseThrow();
@@ -153,6 +159,51 @@ class RecipeExaltFinishTest {
         .singleElement()
         .satisfies(
             route -> assertThat(route.probability()).isCloseTo(tierChance * 0.25, offset(1e-15)));
+  }
+
+  @Test
+  void suppliesUncappedDivineOddsToFractureComparison() {
+    int maxRoll = 4096;
+    var simulator = workbench(fixture.definition("a", AffixType.PREFIX, 1, maxRoll, 1));
+    var start = fixture.item(ItemState.Rarity.RARE, List.of(fixture.mod("a", 1)));
+    var card = card("a", "b", "p");
+    java.util.function.Predicate<ItemState> matches =
+        item ->
+            goal(item)
+                && item.explicits().stream().anyMatch(mod -> mod.modifierId().equals("p"))
+                && item.explicits().stream()
+                    .anyMatch(
+                        mod -> mod.modifierId().equals("a") && mod.values().get("a") == maxRoll);
+    try (var fracture = mockStatic(FractureStrategies.class, CALLS_REAL_METHODS)) {
+      RecipeRoutePlanner.calculate(
+          simulator, start, List.of(card), matches, 100000, false, null, Set.of("a"), null);
+      ArgumentCaptor<List<RecipeRoutePlanner.Route>> compared = ArgumentCaptor.captor();
+      ArgumentCaptor<Map<RecipeRoutePlanner.Route, RecipeRoutePlanner.Chance>> odds =
+          ArgumentCaptor.captor();
+      fracture.verify(
+          () ->
+              FractureStrategies.recommend(
+                  eq(start), compared.capture(), anyList(), anyBoolean(), odds.capture()));
+
+      // The two orders leave the same tiers to reroll. Each Divine has a 1/4096 hit chance.
+      double reachesDivine = (3.0 / 9) * (2.0 / 6) + (2.0 / 9) * (3.0 / 7);
+      double withinLimit = 1 - Math.pow(1 - 1.0 / maxRoll, DivineRepeatEstimate.MAX_USES);
+      assertThat(compared.getValue())
+          .filteredOn(
+              route ->
+                  Integer.valueOf(0).equals(route.exaltFinishFrom())
+                      && route.steps().getLast().action().equals("DIVINE")
+                      && route.steps().stream().allMatch(step -> step.omens().isEmpty()))
+          .singleElement()
+          .satisfies(
+              route -> {
+                assertThat(route.probability())
+                    .isCloseTo(reachesDivine * withinLimit, offset(1e-14));
+                assertThat(odds.getValue()).containsKey(route);
+                assertThat(odds.getValue().get(route).probability())
+                    .isCloseTo(reachesDivine, offset(1e-15));
+              });
+    }
   }
 
   @Test
@@ -211,16 +262,23 @@ class RecipeExaltFinishTest {
     var result =
         RecipeRoutePlanner.calculate(
             simulator, start, List.of(card), this::goal, 10000, true, null);
-    assertThat(result.routes())
-        .filteredOn(route -> Integer.valueOf(0).equals(route.exaltFinishFrom()))
+    var finishes =
+        result.routes().stream()
+            .filter(route -> Integer.valueOf(0).equals(route.exaltFinishFrom()))
+            .toList();
+    assertThat(finishes)
         .isNotEmpty()
         .allSatisfy(
             route -> {
               assertThat(route.steps())
                   .extracting(RecipeRoutePlanner.Step::action)
                   .containsExactly("PERFECT_EXALTED", "EXALTED");
+              assertThat(route.steps().getLast().omens()).isEmpty();
               assertThat(route.probability()).isPositive();
             });
+    assertThat(finishes)
+        .extracting(route -> route.steps().stream().map(RecipeRoutePlanner.Step::omens).toList())
+        .doesNotHaveDuplicates();
   }
 
   @Test

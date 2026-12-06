@@ -1975,7 +1975,8 @@ public final class RecipeRoutePlanner {
       Distribution current,
       List<Move> schedule,
       List<ExaltInput> inputs,
-      boolean allParents) {
+      boolean allParents,
+      Set<List<Move>> evaluatedSchedules) {
     var live = new LinkedHashMap<ItemState, ExaltFrame>();
     var interested = new HashSet<String>();
     for (var input : inputs) {
@@ -1988,8 +1989,14 @@ public final class RecipeRoutePlanner {
     }
     boolean exhaustive = current.complete && allParents;
     var previous = finishMass(live);
+    var actualSchedule = new ArrayList<>(schedule);
     for (int index = 0; index < schedule.size(); index++) {
-      var move = schedule.get(index);
+      if (fixedSteps == null && exhaustive) {
+        actualSchedule.set(
+            index, withoutEquivalentDirection(actualSchedule.get(index), live.keySet()));
+        if (evaluatedSchedules.contains(actualSchedule)) return;
+      }
+      var move = actualSchedule.get(index);
       var next = new LinkedHashMap<ItemState, ExaltFrame>();
       boolean last = index == schedule.size() - 1;
       int added = move.omens().contains(WorkbenchOmen.GREATER_EXALTATION) ? 2 : 1;
@@ -2036,6 +2043,7 @@ public final class RecipeRoutePlanner {
       if (!exhaustive) markIncomplete();
       if (next.isEmpty()) return;
       if (last) {
+        if (exhaustive && !evaluatedSchedules.add(List.copyOf(actualSchedule))) return;
         var hits = new LinkedHashMap<ItemState, ExaltFrame>();
         var misses = new LinkedHashMap<ItemState, ExaltFrame>();
         for (var entry : next.entrySet()) {
@@ -2057,6 +2065,8 @@ public final class RecipeRoutePlanner {
               measureExaltFrame(hit, hitMass, previous, exhaustive, current),
               finishChance(hitMass, exhaustive, current),
               prefix.size());
+          if (!current.preparationDivineSuccess.equals(Fraction.ONE))
+            recordWithoutDivineLimit(current, hitMass.exact(), exhaustive);
         }
         if (!misses.isEmpty() && (fixedSteps == null || replayDivine))
           finishWithDivine(misses, previous, exhaustive, current, prefix.size());
@@ -2070,6 +2080,24 @@ public final class RecipeRoutePlanner {
       previous = passed;
       live = next;
     }
+  }
+
+  /** 추가 수와 실제 가중치 풀이 모든 도달 상태에서 같을 때만 방향을 뺀다. */
+  private Move withoutEquivalentDirection(Move move, Set<ItemState> states) {
+    var plain = move.withoutDirection();
+    if (plain == move) return move;
+    var currency = WorkbenchCurrency.valueOf(move.action());
+    for (var state : states) {
+      var workbench = simulator.forItem(state);
+      int count = workbench.exaltSequenceLength(state, currency, move.omens());
+      if (count != 1
+          || workbench.exaltSequenceLength(state, currency, plain.omens()) != count
+          || !workbench
+              .exaltSequencePool(state, state, currency, move.omens())
+              .equals(workbench.exaltSequencePool(state, state, currency, plain.omens())))
+        return move;
+    }
+    return plain;
   }
 
   private static boolean endsWithDivine(List<Step> steps) {
@@ -2175,6 +2203,19 @@ public final class RecipeRoutePlanner {
             .withProgress(chance, false));
     appendExaltFinishRoute(
         new ExaltFrame(example.witness(), example.weight(), recorded), chance, start);
+    recordWithoutDivineLimit(current, estimate.possibleMass(landed.exact(), complete), complete);
+  }
+
+  /** 분열 비교에서는 실제 준비 확률을 반영하고 모든 신성 반복 한도를 제거한다. */
+  private void recordWithoutDivineLimit(
+      Distribution current, Fraction reachable, boolean complete) {
+    if (recovery || fixedSteps != null) return;
+    var possible = product(reachable, current.preparationFactor);
+    var normalized =
+        complete && possible != null
+            ? decimal(possible.divide(current.preparationDivineSuccess))
+            : null;
+    withoutDivineLimit.put(routes.getLast(), new Chance(normalized, null));
   }
 
   private void appendExaltFinishRoute(ExaltFrame frame, Chance chance, int start) {
@@ -2899,8 +2940,12 @@ public final class RecipeRoutePlanner {
           required == null ? null : required.originalAction());
     }
     trace.evaluatedChoices += finishes.size();
-    for (var finish : finishes.entrySet())
-      runExaltFinish(path, current, finish.getKey(), finish.getValue(), !skippedStates);
+    var evaluatedFinishes = new HashMap<List<ExaltInput>, Set<List<Move>>>();
+    for (var finish : finishes.entrySet()) {
+      var inputs = finish.getValue();
+      var schedules = evaluatedFinishes.computeIfAbsent(inputs, unused -> new HashSet<>());
+      runExaltFinish(path, current, finish.getKey(), inputs, !skippedStates, schedules);
+    }
     var live = liveMass.exact();
     var liveBounds =
         RecipeProbabilityRange.event(
@@ -2977,17 +3022,9 @@ public final class RecipeRoutePlanner {
         routes.clear();
         routes.add(chosen);
       }
-      if (!recovery
-          && fixedSteps == null
-          && (finalDivine || !current.preparationDivineSuccess.equals(Fraction.ONE))) {
-        var possible =
-            product(finalDivine ? current.possibleDivineMass : success, current.preparationFactor);
-        var normalized =
-            current.complete && possible != null
-                ? decimal(possible.divide(current.preparationDivineSuccess))
-                : null;
-        withoutDivineLimit.put(routes.getLast(), new Chance(normalized, null));
-      }
+      if (finalDivine || !current.preparationDivineSuccess.equals(Fraction.ONE))
+        recordWithoutDivineLimit(
+            current, finalDivine ? current.possibleDivineMass : success, current.complete);
     }
     // 유한 예산이어도 긴 반복 분기만 우선하지 않도록 직접 획득한 후보를 준비 후보보다 먼저 본다.
     // 한 단계의 모든 부모 상태에서 동등한 경우에만 비싼 행동을 제거한다.
