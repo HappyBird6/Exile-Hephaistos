@@ -8,7 +8,9 @@ import crypto from 'node:crypto'
 import { execFileSync } from 'node:child_process'
 import { fileURLToPath } from 'node:url'
 
-export const versionRoot = 'docs/v0.5.5'
+import { activeCatalogVersion, versionRoot } from './catalog-version.mjs'
+
+export { versionRoot }
 export const domains = {
   bases: 'b', modifiers: 'm', stats: 's', materials: 'r', actions: 'c',
   omens: 'o', augments: 'a', tags: 't', families: 'f', pseudos: 'p',
@@ -121,7 +123,7 @@ export function synchronize(root, write = false) {
   const target = path.join(directory, 'manifest.json')
   const manifest = read(target)
   assert([1, 2].includes(manifest.schemaVersion), 'Unknown source manifest version')
-  assert.equal(manifest.dataVersion, '0.5.5')
+  assert.equal(manifest.dataVersion, activeCatalogVersion)
   const emit = (file, contents) => {
     const unchanged = fs.existsSync(file) && fs.readFileSync(file).equals(Buffer.from(contents))
     if (write) {

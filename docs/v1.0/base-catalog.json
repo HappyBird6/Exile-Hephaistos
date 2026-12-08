@@ -1,0 +1,722 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "1.0",
+  "patchNotesUrl": "https://pathofexile2.com/community/post/683",
+  "rosterStatus": "partial",
+  "announcedMinimumCount": 121,
+  "announcedClasses": [
+    {
+      "itemClass": "One Hand Swords",
+      "minimumCount": 21
+    },
+    {
+      "itemClass": "Two Hand Swords",
+      "minimumCount": 21
+    },
+    {
+      "itemClass": "Daggers",
+      "minimumCount": 21
+    },
+    {
+      "itemClass": "Traps",
+      "minimumCount": 21
+    }
+  ],
+  "itemClassChanges": [
+    {
+      "itemClass": "Tower Shields",
+      "commonClass": "Shields"
+    },
+    {
+      "itemClass": "Crest Shields",
+      "commonClass": "Shields"
+    },
+    {
+      "itemClass": "Targes",
+      "commonClass": "Shields",
+      "grantedSkill": "Parry"
+    },
+    {
+      "itemClass": "Bucklers",
+      "commonClass": "Shields"
+    }
+  ],
+  "added": [
+    {
+      "key": "rending-staff",
+      "metadataId": null,
+      "name": "Rending Staff",
+      "itemClass": "Staves",
+      "grantedSkill": "Soul Rend",
+      "requiredLevel": null,
+      "implicitModifiers": null,
+      "baseStats": null,
+      "image": null,
+      "translations": null,
+      "modifierPool": null
+    }
+  ],
+  "changed": [
+    {
+      "previousName": "Aegis Quarterstaff",
+      "attacksPerSecond": 1.3,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Akoyan Club",
+      "attacksPerSecond": 1.4,
+      "implicitText": "Generate 1 Glory when you kill an enemy",
+      "baseDamage": null
+    },
+    {
+      "previousName": "Akoyan Spear",
+      "attacksPerSecond": 1.55,
+      "criticalHitChance": 7.5,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Alloy Crossbow",
+      "attacksPerSecond": 1.65,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Anvil Maul",
+      "attacksPerSecond": 1.1,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Arcing Quarterstaff",
+      "attacksPerSecond": 1.35,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Bandit Mace",
+      "attacksPerSecond": 1.4,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Barbarous Quarterstaff",
+      "attacksPerSecond": 1.3,
+      "criticalHitChance": 13.0,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Barrier Quarterstaff",
+      "attacksPerSecond": 1.3,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Battle Pick",
+      "attacksPerSecond": 1.4,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Blackfire Crossbow",
+      "attacksPerSecond": 1.5,
+      "implicitText": "30-40% increased Ignite Magnitude",
+      "fireDamage": {
+        "min": 6,
+        "max": 36
+      },
+      "baseDamage": null
+    },
+    {
+      "previousName": "Blacksmith Maul",
+      "attacksPerSecond": 1.1,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Blacksteel Tower Shield",
+      "requiredLevel": 61
+    },
+    {
+      "previousName": "Bladed Quarterstaff",
+      "attacksPerSecond": 1.35,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Bleak Crossbow",
+      "attacksPerSecond": 1.55,
+      "reloadSeconds": 1.0,
+      "implicitText": "Loads an additional Bolt",
+      "baseDamage": null
+    },
+    {
+      "previousName": "Bolting Quarterstaff",
+      "attacksPerSecond": 1.35,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Bombard Crossbow",
+      "attacksPerSecond": 1.55,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Brigand Mace",
+      "attacksPerSecond": 1.4,
+      "implicitText": "Hits Break 15-25 Armour",
+      "baseDamage": null
+    },
+    {
+      "previousName": "Calescent Hammer",
+      "attacksPerSecond": 1.4,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Cannonade Crossbow",
+      "attacksPerSecond": 1.55,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Conqueror Plate",
+      "requiredLevel": 67
+    },
+    {
+      "previousName": "Construct Crossbow",
+      "attacksPerSecond": 1.55,
+      "implicitText": "Loads an additional Bolt",
+      "baseDamage": null
+    },
+    {
+      "previousName": "Construct Hammer",
+      "attacksPerSecond": 1.3,
+      "implicitText": "25% chance for Slam Skills to create Jagged Ground",
+      "baseDamage": null
+    },
+    {
+      "previousName": "Corvus Mantle",
+      "requiredLevel": 67
+    },
+    {
+      "previousName": "Crackling Quarterstaff",
+      "attacksPerSecond": 1.35,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Crescent Quarterstaff",
+      "attacksPerSecond": 1.4,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Crossblade Spear",
+      "attacksPerSecond": 1.55,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Crown Mace",
+      "attacksPerSecond": 1.35,
+      "implicitText": "20-25% chance for Empowered Slams to cause an Aftershock",
+      "baseDamage": null
+    },
+    {
+      "previousName": "Death Mask",
+      "requiredLevel": 61
+    },
+    {
+      "previousName": "Desolate Crossbow",
+      "attacksPerSecond": 1.55,
+      "reloadSeconds": 1.0,
+      "implicitText": "Loads an additional Bolt",
+      "baseDamage": null
+    },
+    {
+      "previousName": "Dreaming Quarterstaff",
+      "attacksPerSecond": 1.4,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Dueling Wand",
+      "requiredLevel": 61
+    },
+    {
+      "previousName": "Dyad Crossbow",
+      "attacksPerSecond": 1.55,
+      "reloadSeconds": 0.8,
+      "implicitText": "Rain Skills fire an additional Projectile",
+      "baseDamage": null
+    },
+    {
+      "previousName": "Elegant Crossbow",
+      "attacksPerSecond": 1.55,
+      "criticalHitChance": 8.5,
+      "implicitText": "Bolts Pierce an additional target",
+      "baseDamage": null
+    },
+    {
+      "previousName": "Engraved Bracers",
+      "requiredLevel": 61
+    },
+    {
+      "previousName": "Engraved Crossbow",
+      "reloadSeconds": 0.6
+    },
+    {
+      "previousName": "Enlightened Robe",
+      "requiredLevel": 67
+    },
+    {
+      "previousName": "Execratus Hammer",
+      "requiredLevel": 57
+    },
+    {
+      "previousName": "Exquisite Vest",
+      "requiredLevel": 61
+    },
+    {
+      "previousName": "Felled Greatclub",
+      "attacksPerSecond": 1.2,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Flanged Mace",
+      "attacksPerSecond": 1.45,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Flared Mace",
+      "attacksPerSecond": 1.45,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Flying Spear",
+      "attacksPerSecond": 1.55,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Forge Maul",
+      "attacksPerSecond": 1.1,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Fortified Hammer",
+      "attacksPerSecond": 1.3,
+      "implicitText": "25% chance for Slam Skills to create Jagged Ground",
+      "baseDamage": null
+    },
+    {
+      "previousName": "Gemini Crossbow",
+      "attacksPerSecond": 1.55,
+      "reloadSeconds": 1.1,
+      "implicitText": "Rain Skills fire an additional Projectile",
+      "baseDamage": null
+    },
+    {
+      "previousName": "Giant Maul",
+      "requiredLevel": 61,
+      "attacksPerSecond": 1.0,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Gothic Quarterstaff",
+      "attacksPerSecond": 1.3,
+      "criticalHitChance": 13.0,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Guardian Quarterstaff",
+      "attacksPerSecond": 1.3,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Havoc Raiment",
+      "requiredLevel": 61
+    },
+    {
+      "previousName": "Heavy Bow",
+      "requiredLevel": 61
+    },
+    {
+      "previousName": "Hefty Quarterstaff",
+      "attacksPerSecond": 1.25,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Helix Spear",
+      "requiredLevel": 61
+    },
+    {
+      "previousName": "Heroic Armour",
+      "requiredLevel": 61
+    },
+    {
+      "previousName": "Ironwood Greathammer",
+      "attacksPerSecond": 1.05,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Jade Club",
+      "attacksPerSecond": 1.4,
+      "implicitText": "Generate 1 Glory when you kill an enemy",
+      "baseDamage": null
+    },
+    {
+      "previousName": "Linen Belt",
+      "implicitText": "30-40% increased Mana recovery from Flasks"
+    },
+    {
+      "previousName": "Long Quarterstaff",
+      "attacksPerSecond": 1.35,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Lunar Quarterstaff",
+      "attacksPerSecond": 1.4,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Magus Tiara",
+      "requiredLevel": 61
+    },
+    {
+      "previousName": "Marauding Mace",
+      "attacksPerSecond": 1.4,
+      "implicitText": "Hits Break 150-250 Armour",
+      "baseDamage": null
+    },
+    {
+      "previousName": "Marching Mace",
+      "attacksPerSecond": 1.35,
+      "implicitText": "20-25% chance for Empowered Slams to cause an Aftershock",
+      "baseDamage": null
+    },
+    {
+      "previousName": "Molten Hammer",
+      "attacksPerSecond": 1.4,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Morning Star",
+      "attacksPerSecond": 1.35,
+      "implicitText": "15-20% chance to Sunder Fully Broken Armour on Hit",
+      "baseDamage": null
+    },
+    {
+      "previousName": "Oak Greathammer",
+      "attacksPerSecond": 1.05,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Ornate Gauntlets",
+      "requiredLevel": 61
+    },
+    {
+      "previousName": "Painted Crossbow",
+      "reloadSeconds": 0.6
+    },
+    {
+      "previousName": "Paralysing Staff",
+      "requiredLevel": 54
+    },
+    {
+      "previousName": "Piercing Crossbow",
+      "attacksPerSecond": 1.55,
+      "criticalHitChance": 8.5,
+      "implicitText": "Bolts Pierce an additional target",
+      "baseDamage": null
+    },
+    {
+      "previousName": "Plated Mace",
+      "attacksPerSecond": 1.35,
+      "implicitText": "20-25% chance for Empowered Slams to cause an Aftershock",
+      "baseDamage": null
+    },
+    {
+      "previousName": "Rawhide Belt",
+      "implicitText": "30-40% increased Life recovery from Flasks"
+    },
+    {
+      "previousName": "Razor Quarterstaff",
+      "attacksPerSecond": 1.35,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Revered Vestments",
+      "requiredLevel": 61
+    },
+    {
+      "previousName": "Robust Crossbow",
+      "attacksPerSecond": 1.45,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Runeforged Bombard Crossbow",
+      "attacksPerSecond": 1.6,
+      "reloadSeconds": 0.65,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Runeforged Crescent Quarterstaff",
+      "attacksPerSecond": 1.4,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Runeforged Dyad Crossbow",
+      "attacksPerSecond": 1.55,
+      "reloadSeconds": 0.8,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Runeforged Felled Greatclub",
+      "attacksPerSecond": 1.2,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Runeforged Forge Maul",
+      "attacksPerSecond": 1.1,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Runeforged Gothic Quarterstaff",
+      "criticalHitChance": 13.0
+    },
+    {
+      "previousName": "Runeforged Long Quarterstaff",
+      "attacksPerSecond": 1.35,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Runeforged Marching Mace",
+      "attacksPerSecond": 1.35,
+      "implicitText": "20-25% chance for Empowered Slams to cause an Aftershock",
+      "baseDamage": null
+    },
+    {
+      "previousName": "Runeforged Morning Star",
+      "attacksPerSecond": 1.35,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Runeforged Oak Greathammer",
+      "attacksPerSecond": 1.05,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Runeforged Slim Mace",
+      "attacksPerSecond": 1.45,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Runeforged Spiked Club",
+      "attacksPerSecond": 1.4,
+      "implicitText": "25% increased Melee Strike Range with this weapon",
+      "baseDamage": null
+    },
+    {
+      "previousName": "Runeforged Studded Greatclub",
+      "attacksPerSecond": 1.15,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Runeforged Sturdy Crossbow",
+      "criticalHitChance": 5.0
+    },
+    {
+      "previousName": "Runeforged War Spear",
+      "attacksPerSecond": 1.55,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Runeforged Warpick",
+      "attacksPerSecond": 1.4,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Runeforged Winged Spear",
+      "attacksPerSecond": 1.6,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Runemastered Dyad Crossbow",
+      "attacksPerSecond": 1.55,
+      "criticalHitChance": 10.0,
+      "reloadSeconds": 0.5,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Runemastered Felled Greatclub",
+      "attacksPerSecond": 1.2,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Runemastered Gothic Quarterstaff",
+      "attacksPerSecond": 1.5,
+      "criticalHitChance": 13.0,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Runemastered Oak Greathammer",
+      "attacksPerSecond": 1.05,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Runemastered Studded Greatclub",
+      "attacksPerSecond": 1.15,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Sanctified Staff",
+      "requiredLevel": 58
+    },
+    {
+      "previousName": "Seaglass Spear",
+      "attacksPerSecond": 1.55,
+      "criticalHitChance": 7.5,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Siege Crossbow",
+      "attacksPerSecond": 1.55,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Sinister Quarterstaff",
+      "attacksPerSecond": 1.3,
+      "criticalHitChance": 13.0,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Skullcrusher Quarterstaff",
+      "attacksPerSecond": 1.25,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Slicing Quarterstaff",
+      "attacksPerSecond": 1.35,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Slim Mace",
+      "attacksPerSecond": 1.45,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Smithing Hammer",
+      "attacksPerSecond": 1.4,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Smooth Quarterstaff",
+      "attacksPerSecond": 1.4,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Soaring Spear",
+      "attacksPerSecond": 1.6,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Spiked Club",
+      "attacksPerSecond": 1.4,
+      "implicitText": "25% increased Melee Strike Range with this weapon",
+      "baseDamage": null
+    },
+    {
+      "previousName": "Steelpoint Quarterstaff",
+      "attacksPerSecond": 1.35,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Stout Crossbow",
+      "attacksPerSecond": 1.45,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Stratified Targe",
+      "requiredLevel": 45
+    },
+    {
+      "previousName": "Strife Pick",
+      "attacksPerSecond": 1.4,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Striking Quarterstaff",
+      "attacksPerSecond": 1.35,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Structured Hammer",
+      "attacksPerSecond": 1.3,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Studded Greatclub",
+      "attacksPerSecond": 1.15,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Sturdy Crossbow",
+      "attacksPerSecond": 1.45,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Swift Spear",
+      "attacksPerSecond": 1.55,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Sword Spear",
+      "name": "Bladed Spear",
+      "itemClass": "Spears"
+    },
+    {
+      "previousName": "Tense Crossbow",
+      "requiredLevel": 5
+    },
+    {
+      "previousName": "Torment Club",
+      "requiredLevel": 61
+    },
+    {
+      "previousName": "Toxic Quiver",
+      "implicitText": "15-25% increased Magnitude of Poisons you Inflict"
+    },
+    {
+      "previousName": "Trarthan Cannon Crossbow",
+      "additionalImplicitText": "15-25% increased Cooldown Recovery Rate for Grenade Skills"
+    },
+    {
+      "previousName": "Twin Crossbow",
+      "attacksPerSecond": 1.55,
+      "reloadSeconds": 0.8,
+      "implicitText": "Rain Skills fire an additional Projectile",
+      "baseDamage": null
+    },
+    {
+      "previousName": "Utility Wraps",
+      "requiredLevel": 61
+    },
+    {
+      "previousName": "Varnished Crossbow",
+      "reloadSeconds": 0.6
+    },
+    {
+      "previousName": "Voltfang Talisman",
+      "requiredLevel": 45
+    },
+    {
+      "previousName": "War Spear",
+      "attacksPerSecond": 1.55,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Warpick",
+      "attacksPerSecond": 1.4,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Waxing Quarterstaff",
+      "attacksPerSecond": 1.4,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Winged Spear",
+      "attacksPerSecond": 1.6,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Wyrm Quarterstaff",
+      "requiredLevel": 61
+    }
+  ]
+}

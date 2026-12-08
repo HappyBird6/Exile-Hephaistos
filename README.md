@@ -161,6 +161,8 @@ node scripts/versioned-game-data.mjs --write
 node scripts/versioned-game-data.mjs --check
 ```
 
+1.0 베이스 변경 원본은 [별도 카탈로그](docs/v1.0/base-catalog.json)에 둡니다. `node scripts/base-catalog-candidate.mjs --check`로 확인하고, `--write <새 JSON 경로>`로 기존 ID와 대조한 목록을 생성합니다. 후보 목록의 `baseline`은 ID 대조용이고 `null`은 미확정입니다. 새 버전의 실행 원본과 기존 ID 매핑을 준비한 뒤 [활성 버전](scripts/catalog-version.mjs)을 바꾸면 서버와 프런트의 생성기가 같은 버전을 읽습니다.
+
 **규칙 MD만 수정하면 생성 명령이 필요 없습니다.** 문서 문구를 실행 데이터의 해시에 포함하지 않습니다. 새 베이스·옵션은 위 구조와 참조 규칙에 맞게 추가합니다. 생성기는 원본 목록과 실행 결과 목록을 별도로 기록합니다. 새로운 종류의 원본을 추가할 때는 생성 규칙도 함께 정의합니다. `manifest.json`의 파일 목록·해시·경로는 직접 편집하지 않습니다.
 
 | 원본 폴더 | 자동 생성되는 실행 위치 |
