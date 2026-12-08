@@ -5,6 +5,7 @@ import static com.poe2craft.craftingsupport.search.application.PathSearchProtoco
 import com.fasterxml.jackson.databind.*;
 import com.fasterxml.jackson.databind.node.ObjectNode;
 import com.poe2craft.craftingsupport.search.domain.RareOutcomePolicy;
+import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ItemStateWireDefaults;
 import java.util.List;
 
@@ -88,8 +89,10 @@ public final class SearchInputReader {
       for (var general :
           List.of(
               body.path("goal").path("general"), body.path("request").path("goal").path("general")))
-        if (general instanceof ObjectNode object && !object.has("quality"))
-          object.putNull("quality");
+        if (general instanceof ObjectNode object) {
+          if (!object.has("quality")) object.putNull("quality");
+          if (!object.has("layout")) object.putNull("layout");
+        }
       for (var item :
           List.of(
               body.path("start").path("item"), body.path("request").path("start").path("item"))) {
@@ -101,9 +104,22 @@ public final class SearchInputReader {
           throw new IllegalArgumentException("Installed Augments require the manual workbench");
         if (!object.has("installedAugments")) object.putArray("installedAugments");
         var quality = object.path("equipmentQuality");
-        if (automatic && quality.isIntegralNumber() && quality.bigIntegerValue().signum() == 0)
+        if (automatic
+            && (quality.isMissingNode()
+                || quality.isIntegralNumber() && quality.bigIntegerValue().signum() == 0))
           object.putNull("equipmentQuality");
-        for (var field : List.of("equipmentQuality", "observations", "sanctification")) {
+        if (automatic && object.hasNonNull("equipmentQuality")) {
+          if (!quality.isIntegralNumber()
+              || !quality.canConvertToInt()
+              || quality.intValue() < 0
+              || quality.intValue() > ItemState.MAXIMUM_QUALITY)
+            throw new IllegalArgumentException("Invalid equipment quality");
+        }
+        var manualFields =
+            automatic
+                ? List.of("observations", "sanctification")
+                : List.of("equipmentQuality", "observations", "sanctification");
+        for (var field : manualFields) {
           if (object.hasNonNull(field))
             throw new IllegalArgumentException(
                 "Item property requires the manual workbench: " + field);

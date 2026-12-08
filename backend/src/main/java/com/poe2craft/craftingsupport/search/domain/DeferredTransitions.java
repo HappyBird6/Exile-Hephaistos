@@ -273,6 +273,7 @@ public final class DeferredTransitions {
                             item.augmentSockets(),
                             item.catalystQuality())
                         .withAugments(item.installedAugments())
+                        .withEquipmentQuality(item.equipmentQuality())
                         .withQualityInfused(item.qualityInfused()),
                     state.provenance());
             tiers.put(first.modifierId(), law.cell());

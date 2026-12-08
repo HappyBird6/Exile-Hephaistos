@@ -131,6 +131,11 @@ export function synchronize(root, write = false) {
     } else assert(unchanged, `Data drift: ${path.relative(root, file)}; review source and run node scripts/versioned-game-data.mjs --write`)
   }
   const generated = gameDataOutputs(directory)
+  const template = generated.get('frontend/src/shared/i18n/modifierTemplates.json')
+  assert(template, 'Missing generated modifier display templates')
+  generated.set('backend/src/main/resources/chaosrepeat/modifierTemplates.sha256', {
+    bytes: Buffer.from(digest(template.bytes) + '\n'), value: null,
+  })
   const runtimePaths = new Set(generated.keys())
   const sourceFiles = ['game-data', 'i18n'].flatMap(folder => files(path.join(directory, folder)))
   const entries = sourceFiles.map(file => ({ path: path.relative(directory, file).replaceAll('\\', '/'), sha256: digest(fs.readFileSync(file)) })).sort((a, b) => a.path.localeCompare(b.path, 'en'))

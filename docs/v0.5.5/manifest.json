@@ -9409,6 +9409,10 @@
       "sha256": "b180643dca5fd86c0f2f7a29a109301c80558940d4054697c43867c0a7b8942e"
     },
     {
+      "runtimePath": "backend/src/main/resources/chaosrepeat/modifierTemplates.sha256",
+      "sha256": "645a8706b94b00ce84def7327e252f4a57b7f5b4bbe5b9a31eb325c9d86a8f3a"
+    },
+    {
       "runtimePath": "backend/src/main/resources/crafting/automatic-currency-policy-v1.json",
       "sha256": "cb36941c9dd755ccd88c65501107a8d7cbcee2a525c7d327e6a0313513b84b84"
     },

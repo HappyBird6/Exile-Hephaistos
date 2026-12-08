@@ -21,9 +21,11 @@ export function stepProbabilities(
 ): ProbabilityStep[] {
   const last = first + frames.length - 1
   const firstChaos =
-    frames
+    method.cycle.some((action) => action.currency === 'CHAOS') &&
+    (frames
       .at(-1)
-      ?.projectedCurrencies?.some((c) => c.expectedUses !== undefined) ?? false
+      ?.projectedCurrencies?.some((c) => c.expectedUses !== undefined) ??
+      false)
   const fixed = (index: number, chance: Fraction): ProbabilityStep => ({
     first: first + index,
     last: first + index,

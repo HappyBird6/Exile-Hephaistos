@@ -734,6 +734,7 @@ public final class DeferredMixtures {
                 i.augmentSockets(),
                 i.catalystQuality())
             .withAugments(i.installedAugments())
+            .withEquipmentQuality(i.equipmentQuality())
             .withQualityInfused(i.qualityInfused()),
         state.provenance());
   }

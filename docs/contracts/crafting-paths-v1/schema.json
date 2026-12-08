@@ -73,6 +73,9 @@
             "maximum": 9007199254740991
           }
         },
+        "crafted": {
+          "type": "boolean"
+        },
         "fractured": {
           "type": "boolean"
         }
@@ -178,6 +181,21 @@
               "type": "null"
             }
           ]
+        },
+        "equipmentQuality": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 50
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "qualityInfused": {
+          "type": "boolean"
         },
         "desecrated": {
           "type": "array",

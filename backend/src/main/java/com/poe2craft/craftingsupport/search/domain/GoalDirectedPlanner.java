@@ -322,6 +322,7 @@ public final class GoalDirectedPlanner {
                 source.augmentSockets(),
                 source.catalystQuality())
             .withAugments(source.installedAugments())
+            .withEquipmentQuality(source.equipmentQuality())
             .withQualityInfused(source.qualityInfused());
     var emptyProgress = evaluate.apply(withoutAffixes);
     boolean acquired = false;

@@ -174,7 +174,7 @@ node scripts/versioned-game-data.mjs --check
 
 기존 실행 경로의 복사본은 서버·프런트 코드의 호환을 위해 유지합니다. 직접 편집하면 검사에서 불일치를 알립니다. 원본 파일을 제거할 때는 기존 실행 복사본도 검토해 함께 보관해야 하며 도구가 자동 삭제하지 않습니다. 발급한 ID 매핑을 지우고 재생성하지 않습니다.
 
-게임 수치·weight·단위·출처를 추측하지 않고 값과 배열 순서를 유지합니다. 수집 raw JSON은 `docs/legacy/raw-data/catalog/<베이스>/`에 당시 bytes 그대로 보관합니다. 서버 시작과 배포 JAR에서는 읽지 않으며, 과거 원자료 대조 테스트와 수집·감사 도구에서만 사용합니다. 서버는 ruleset에 봉인된 실행 JSON의 해시를 검증합니다. 번역 템플릿을 변경하면 Java `ModifierTextResources.TEMPLATE_SHA256`을 함께 검토·갱신하고 `node scripts/check-display-coverage.mjs`로 검증합니다. 새 메커니즘은 단일·반복·일반/훼손 제작, 저장 복원, 확률·표시의 직접 영향을 검사합니다. 과거 compatibility digest를 현재 값으로 덮어쓰지 않습니다.
+게임 수치·weight·단위·출처를 추측하지 않고 값과 배열 순서를 유지합니다. 수집 raw JSON은 `docs/legacy/raw-data/catalog/<베이스>/`에 당시 bytes 그대로 보관합니다. 서버 시작과 배포 JAR에서는 읽지 않으며, 과거 원자료 대조 테스트와 수집·감사 도구에서만 사용합니다. 서버는 ruleset에 봉인된 실행 JSON의 해시를 검증합니다. 버전 데이터를 생성할 때 옵션 문구 템플릿과 서버 검증용 SHA-256을 함께 갱신합니다. `node scripts/check-display-coverage.mjs`는 두 파일의 일치와 번역 범위를 검증합니다. 새 메커니즘은 단일·반복·일반/훼손 제작, 저장 복원, 확률·표시의 직접 영향을 검사합니다. 과거 compatibility digest를 현재 값으로 덮어쓰지 않습니다.
 
 번역 수집은 `collect-i18n-terms.mjs` / `collect-i18n-modifiers.mjs`의 `--output-dir`로 저장소 밖 검토 결과를 만들고 검토한 값만 i18n 원본에 반영합니다. legacy의 증거 숫자·결정을 현재 정책으로 덮어쓰지 않습니다.
 

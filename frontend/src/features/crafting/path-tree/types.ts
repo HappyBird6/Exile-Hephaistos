@@ -4,6 +4,7 @@ export type Range = { min: number | null; max: number | null }
 export type Modifier = {
   modifierId: string
   values: Record<string, number>
+  crafted?: boolean
   fractured: boolean
 }
 export type Item = {
@@ -16,6 +17,8 @@ export type Item = {
   conditions: Array<'CORRUPTED' | 'MIRRORED' | 'UNIDENTIFIED' | 'SANCTIFIED'>
   augmentSockets: number | null
   catalystQuality: { type: string; amount: number } | null
+  equipmentQuality?: number | null
+  qualityInfused?: boolean
   desecrated?: Array<{
     id: string
     side: 'PREFIX' | 'SUFFIX'

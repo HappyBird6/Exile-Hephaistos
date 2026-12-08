@@ -1,6 +1,7 @@
 package com.poe2craft.shared.item;
 
 import java.io.IOException;
+import java.nio.charset.StandardCharsets;
 import java.security.MessageDigest;
 import java.security.NoSuchAlgorithmException;
 import java.util.HexFormat;
@@ -14,8 +15,7 @@ import org.springframework.core.io.ClassPathResource;
  * <p>필드·상수:
  *
  * <ul>
- *   <li>{@code TEMPLATE_SHA256}: 256; 초기값 {@code
- *       "2c789c2bb21a75925d6e4090f9a795ffd89f2d55f2b2dbbe5792f04c59f671aa"} ({@code String}).
+ *   <li>{@code TEMPLATE_SHA256}: 활성 카탈로그를 생성할 때 봉인한 템플릿 해시.
  * </ul>
  *
  * <p>생성자·메서드:
@@ -29,8 +29,20 @@ import org.springframework.core.io.ClassPathResource;
 public final class ModifierTextResources {
   private ModifierTextResources() {}
 
-  public static final String TEMPLATE_SHA256 =
-      "2c789c2bb21a75925d6e4090f9a795ffd89f2d55f2b2dbbe5792f04c59f671aa";
+  public static final String TEMPLATE_SHA256 = readDigest();
+
+  /** 활성 버전과 함께 생성된 체크섬을 읽고 형식을 검증한다. */
+  private static String readDigest() {
+    try (var stream =
+        new ClassPathResource("chaosrepeat/modifierTemplates.sha256").getInputStream()) {
+      String digest = new String(stream.readAllBytes(), StandardCharsets.US_ASCII).trim();
+      if (!digest.matches("[a-f0-9]{64}"))
+        throw new IllegalStateException("Invalid modifier text source digest");
+      return digest;
+    } catch (IOException unavailable) {
+      throw new IllegalStateException("Missing modifier text source digest", unavailable);
+    }
+  }
 
   public static byte[] read() throws IOException {
     try (var stream =

@@ -10,6 +10,8 @@ import {
   readRouteGrades,
 } from './fixedRouteGrades'
 import { planTitle } from './probabilityPresentation'
+import { projectedFrames } from './projectedFrame'
+import type { AutomaticArrow } from './automaticApi'
 import {
   filmRulesetStatus,
   validStepChance,
@@ -419,6 +421,96 @@ it('validates the dummy grade on reload and omits derived dummy metadata when re
       originalAction: 'EXALTED',
     },
   ])
+})
+
+it('records and prices automatic quality materials with the server quantities', () => {
+  const count = (n: number) => {
+    const value = { numerator: String(n), denominator: '1' }
+    return {
+      lower: value,
+      upper: value,
+      arithmeticWidth: { numerator: '0', denominator: '1' },
+      exact: true,
+      confirmedPercent: null,
+    }
+  }
+  const outcome = { kind: 'GOAL', target: 1, probability: count(1) }
+  const method: AutomaticArrow = {
+    executionMode: 'SINGLE_PASS',
+    id: 'quality50',
+    source: 0,
+    initial: [
+      { currency: 'ESSENCE_BREACH', omens: [], purpose: 'QUALITY_CHECKPOINT' },
+      { currency: 'ESSENCE_BREACH', omens: [], purpose: 'GOAL_ACQUISITION' },
+      { currency: 'CATALYST_FLESH', omens: [], purpose: 'QUALITY_CURRENCY' },
+    ],
+    cycle: [
+      {
+        currency: 'VAAL_CATALYSING_INFUSER',
+        omens: [],
+        purpose: 'QUALITY_CURRENCY',
+      },
+    ],
+    reasons: [],
+    finished: true,
+    points: [
+      {
+        cycles: 1,
+        complete: true,
+        outcomes: [outcome],
+        initialUses: { ESSENCE_BREACH: count(1), CATALYST_FLESH: count(40) },
+        cycleUses: { VAAL_CATALYSING_INFUSER: count(1) },
+      },
+    ],
+  }
+  const frames = projectedFrames(
+    state,
+    method,
+    outcome,
+    {
+      id: 1,
+      depth: 1,
+      quality40: false,
+      item: state as typeof request.start.item,
+      progress: { goal: 'MATCH', entries: [] },
+      discoveryFinished: true,
+      directFinished: true,
+    },
+    1,
+    request.start.provenance.rulesetIdentity,
+  )!
+  const film = {
+    id: 'quality50',
+    createdAt: '2026-12-09T00:00:00Z',
+    frames: [{ state, action: null }, ...frames],
+  }
+  expect(
+    extractSessionNotation(film, 1)
+      .steps.filter((step) => !step.work)
+      .map((step) => [step.currencyId, step.uses]),
+  ).toEqual([
+    ['Essence_of_the_Breach', 1],
+    ['Flesh_Catalyst', 40],
+    ['Vaal_Catalysing_Infuser', 1],
+  ])
+  expect(
+    craftingCost(film, 1, {
+      ...snapshot,
+      prices: {
+        ...snapshot.prices,
+        'Essence of the Breach': {
+          name: 'Essence of the Breach',
+          divine: 0.03,
+          exalted: 3,
+        },
+        'Vaal Catalysing Infuser': {
+          name: 'Vaal Catalysing Infuser',
+          divine: 0.05,
+          exalted: 5,
+        },
+      },
+    }),
+  ).toMatchObject({ exalted: 88, incomplete: false, unknown: [] })
 })
 
 it.each([

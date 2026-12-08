@@ -31,8 +31,8 @@ import org.junit.jupiter.api.Test;
  *       비교한다. 사용하는 예외: {@code Exception}.
  *   <li>{@code explicitInvalidBooleanFlagsRemainRejected()}: 이름에 명시한 시나리오의 실제 결과·보존 상태를 기대값과 비교한다.
  *       사용하는 예외: {@code Exception}.
- *   <li>{@code unsupportedStateRemainsRejected()}: 이름에 명시한 시나리오의 실제 결과·보존 상태를 기대값과 비교한다. 사용하는 예외:
- *       {@code Exception}.
+ *   <li>{@code acceptsEquipmentQualityUpToTheHardCap()}: 이름에 명시한 시나리오의 실제 결과·보존 상태를 기대값과 비교한다. 사용하는
+ *       예외: {@code Exception}.
  * </ul>
  */
 class AutomaticSearchInputReaderTest {
@@ -61,7 +61,9 @@ class AutomaticSearchInputReaderTest {
   void canonicalInputRetainsStateAndOptionalGoalDefaults() throws Exception {
     var original = input();
     var body = (ObjectNode) json.valueToTree(original);
-    ((ObjectNode) body.path("request").path("goal").path("general")).remove("quality");
+    ((ObjectNode) body.path("request").path("goal").path("general"))
+        .remove(List.of("quality", "layout"));
+    ((ObjectNode) body.path("request").path("start").path("item")).remove("equipmentQuality");
     assertThat(reader.read(json.writeValueAsString(body), AutomaticSearchService.Input.class))
         .isEqualTo(original);
   }
@@ -91,11 +93,17 @@ class AutomaticSearchInputReaderTest {
   }
 
   @Test
-  void unsupportedStateRemainsRejected() throws Exception {
+  void acceptsEquipmentQualityUpToTheHardCap() throws Exception {
     var body = (ObjectNode) json.valueToTree(input());
-    ((ObjectNode) body.path("request").path("start").path("item")).put("equipmentQuality", 20);
-    assertThatThrownBy(
-            () -> reader.read(json.writeValueAsString(body), AutomaticSearchService.Input.class))
-        .isInstanceOf(PathSearchProtocol.Rejected.class);
+    var item = (ObjectNode) body.path("request").path("start").path("item");
+    item.put("equipmentQuality", 50);
+    var request = reader.read(json.writeValueAsString(body), AutomaticSearchService.Input.class);
+    assertThat(request.request().start().item().equipmentQuality()).isEqualTo(50);
+    for (var invalid : List.of("51", "-1", "1.5", "\"50\"")) {
+      item.set("equipmentQuality", json.readTree(invalid));
+      assertThatThrownBy(
+              () -> reader.read(json.writeValueAsString(body), AutomaticSearchService.Input.class))
+          .isInstanceOf(PathSearchProtocol.Rejected.class);
+    }
   }
 }

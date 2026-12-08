@@ -8,6 +8,7 @@ import com.poe2craft.shared.crafting.domain.AutomaticCraftingPlan;
 import com.poe2craft.shared.crafting.domain.AutomaticCurrencyPolicy;
 import com.poe2craft.shared.crafting.domain.BasicCurrencyState;
 import com.poe2craft.shared.crafting.domain.CoupledStatRollModel;
+import com.poe2craft.shared.crafting.domain.QualityInfuserRules;
 import com.poe2craft.shared.crafting.domain.QualityLimitRules;
 import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
 import com.poe2craft.shared.crafting.domain.WorkbenchOmen;
@@ -32,7 +33,7 @@ import java.util.*;
  * <p>필드·상수:
  *
  * <ul>
- *   <li>{@code VERSION}: 버전; 초기값 {@code "automatic-finite-kernel-v13-quality-currencies"} ({@code
+ *   <li>{@code VERSION}: 버전; 초기값 {@code "automatic-finite-kernel-v14-quality-goals"} ({@code
  *       String}).
  *   <li>{@code policy}: 정책 ({@code AutomaticCurrencyPolicy}).
  *   <li>{@code catalog}: 이 인스턴스가 사용하는 검증된 카탈로그 ({@code ItemCatalog}).
@@ -162,7 +163,7 @@ import java.util.*;
  * </ul>
  */
 public final class AutomaticCraftingKernel {
-  public static final String VERSION = "automatic-finite-kernel-v13-quality-currencies";
+  public static final String VERSION = "automatic-finite-kernel-v14-quality-goals";
 
   /**
    * {@code AutomaticCraftingKernel}에서 사용하는 정체성의 불변 값이다.
@@ -473,6 +474,7 @@ public final class AutomaticCraftingKernel {
                 item.catalystQuality(),
                 item.desecrated())
             .withAugments(item.installedAugments())
+            .withEquipmentQuality(item.equipmentQuality())
             .withQualityInfused(item.qualityInfused());
     return new Behavior(context, roles);
   }
@@ -496,6 +498,7 @@ public final class AutomaticCraftingKernel {
                 item.catalystQuality(),
                 item.desecrated())
             .withAugments(item.installedAugments())
+            .withEquipmentQuality(item.equipmentQuality())
             .withQualityInfused(item.qualityInfused());
     return List.of(context, roles);
   }
@@ -519,8 +522,11 @@ public final class AutomaticCraftingKernel {
   }
 
   public int workedQuality(ItemState item, int abstractQuality) {
-    return Math.max(
-        abstractQuality, item.catalystQuality() == null ? 0 : item.catalystQuality().amount());
+    int applied =
+        item.equipmentQuality() != null
+            ? item.equipmentQuality()
+            : item.catalystQuality() == null ? 0 : item.catalystQuality().amount();
+    return Math.max(abstractQuality, applied);
   }
 
   public boolean baseQualitySupported(ItemState item) {
@@ -535,12 +541,14 @@ public final class AutomaticCraftingKernel {
 
   /** 품질 상한 50을 목표로 하는 실제 기폭제·주입기 사용 순서를 구한다. */
   List<List<AutomaticCraftingAction>> qualityCurrencySequences(ItemState item) {
-    if (qualityGoal <= 40 || !baseQualitySupported(item) || QualityLimitRules.maximum(item) < 40)
+    if (qualityGoal <= 40
+        || !baseQualitySupported(item)
+        || QualityLimitRules.maximum(item) + QualityInfuserRules.INCREASE < qualityGoal)
       return List.of();
     var infuser = qualityCurrency(WorkbenchCurrency.VAAL_CATALYSING_INFUSER);
     var result = new ArrayList<List<AutomaticCraftingAction>>();
     var existing = item.catalystQuality();
-    if (existing != null && existing.amount() >= 40) {
+    if (existing != null) {
       var used = executeQualityCurrency(item, infuser);
       if (used.applied() && workedQuality(used.state(), 0) >= qualityGoal)
         return List.of(List.of(infuser));

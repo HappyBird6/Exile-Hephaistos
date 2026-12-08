@@ -219,15 +219,17 @@ public record DeferredItem(
     fullExplicit.addAll(orbitModifiers);
     return new BasicCurrencyState(
         new ItemState(
-            item().snapshotId(),
-            item().baseItemId(),
-            item().itemLevel(),
-            item().rarity(),
-            item().implicits(),
-            fullExplicit,
-            item().conditions(),
-            item().augmentSockets(),
-            item().catalystQuality()),
+                item().snapshotId(),
+                item().baseItemId(),
+                item().itemLevel(),
+                item().rarity(),
+                item().implicits(),
+                fullExplicit,
+                item().conditions(),
+                item().augmentSockets(),
+                item().catalystQuality())
+            .withEquipmentQuality(item().equipmentQuality())
+            .withQualityInfused(item().qualityInfused()),
         provenance());
   }
 

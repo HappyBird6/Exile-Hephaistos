@@ -11,18 +11,15 @@ process.chdir(
 const templateBytes = fs.readFileSync(
   "frontend/src/shared/i18n/modifierTemplates.json",
 );
-const runtimeSource = fs.readFileSync(
-  "backend/src/main/java/com/poe2craft/shared/item/ModifierTextResources.java",
+const runtimeHash = fs.readFileSync(
+  "backend/src/main/resources/chaosrepeat/modifierTemplates.sha256",
   "utf8",
-);
-const runtimeHash = runtimeSource.match(
-  /TEMPLATE_SHA256\s*=\s*"([a-f0-9]{64})"/,
-);
-assert(runtimeHash, "Backend runtime display template SHA-256 pin is missing");
+).trim();
+assert.match(runtimeHash, /^[a-f0-9]{64}$/, "Invalid backend display template SHA-256 pin");
 assert.equal(
   createHash("sha256").update(templateBytes).digest("hex"),
-  runtimeHash[1],
-  "Display templates changed without updating the backend startup SHA-256 pin",
+  runtimeHash,
+  "Display templates and backend startup SHA-256 pin differ",
 );
 const locales = localeCodes;
 const addedLocales = ["ru", "th"];

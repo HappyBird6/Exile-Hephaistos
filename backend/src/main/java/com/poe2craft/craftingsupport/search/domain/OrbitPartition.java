@@ -281,6 +281,7 @@ public final class OrbitPartition {
                     item.augmentSockets(),
                     item.catalystQuality())
                 .withAugments(item.installedAugments())
+                .withEquipmentQuality(item.equipmentQuality())
                 .withQualityInfused(item.qualityInfused()),
             state.provenance());
     return new DeferredItem(representative, keptRolls, keptTiers, orbitLaws);

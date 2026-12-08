@@ -49,6 +49,7 @@ export function projectedFrames(
   // Historical jobs can lack intermediate witnesses. Keep their original grouped record.
   const witnessed = intermediate.length + 1 === used.length
   const frames: Frame[] = []
+  const point = methodPoint(current, cycles)
   for (const [index, craft] of used.entries()) {
     let projectedWork: Frame['projectedWork']
     const projectedCurrencies: PlannedCurrency[] = []
@@ -59,20 +60,35 @@ export function projectedFrames(
       projectedWork = 'QUALITY_20'
     if (craft.purpose === 'QUALITY_CHECKPOINT') projectedWork = 'QUALITY_40'
     const id = craft.currency && currencyId(craft.currency)
-    if (id && !craft.purpose.startsWith('QUALITY_'))
+    if (
+      id &&
+      projectedWork !== 'QUALITY_20' &&
+      projectedWork !== 'QUALITY_40'
+    ) {
+      const phase =
+        index < current.initial.length ? point?.initialUses : point?.cycleUses
+      const usage = craft.currency ? phase?.[craft.currency] : undefined
+      const quantity = usage?.exact
+        ? Number(usage.lower.numerator) / Number(usage.lower.denominator)
+        : null
       projectedCurrencies.push({
         currencyId: id,
         omenIds: craft.omens.map(planOmenId),
-        ...(member?.expectedChaos && craft.currency === 'CHAOS'
-          ? {
-              expectedUses:
-                Number(member.expectedChaos.numerator) /
-                Number(member.expectedChaos.denominator),
-            }
-          : isRepeatable(current) && current.cycle.includes(craft)
-            ? { maxUses: cycles }
-            : {}),
+        ...(craft.purpose === 'QUALITY_CURRENCY'
+          ? quantity != null && Number.isSafeInteger(quantity) && quantity > 0
+            ? { quantity }
+            : { expectedUses: null }
+          : member?.expectedChaos && craft.currency === 'CHAOS'
+            ? {
+                expectedUses:
+                  Number(member.expectedChaos.numerator) /
+                  Number(member.expectedChaos.denominator),
+              }
+            : isRepeatable(current) && current.cycle.includes(craft)
+              ? { maxUses: cycles }
+              : {}),
       })
+    }
     const witness = witnessed ? intermediate[index] : undefined
     const state = witness
       ? ({
@@ -96,7 +112,6 @@ export function projectedFrames(
         ...(projectedWork ? { projectedWork } : {}),
       })
   }
-  const point = methodPoint(current, cycles)
   if (
     point?.complete &&
     !isRepeatable(current) &&

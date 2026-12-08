@@ -249,6 +249,89 @@ class AutomaticQualityGoalsTest {
     }
   }
 
+  /** 시작 장비의 실제 품질을 별도 작업 없이 목표에 반영한다. */
+  @Test
+  void appliedEquipmentQualitySatisfiesTheGoalWithoutAbstractWork() {
+    var workbench = GoalDirectedPlannerScenariosTest.workbench;
+    var base = workbench.initial("fortified-hammer", 82).state();
+    var equipment =
+        new ItemState(
+                base.snapshotId(),
+                base.baseItemId(),
+                82,
+                ItemState.Rarity.RARE,
+                base.implicits(),
+                List.of(),
+                base.conditions(),
+                null)
+            .withEquipmentQuality(50);
+    var policy = GoalDirectedPlannerScenariosTest.policy;
+    var kernel =
+        new AutomaticKernelFactory(workbench).create(equipment, policy).withQualityGoal(50);
+    try (var graph =
+        new AutomaticMethodGraph(
+            equipment,
+            policy,
+            kernel,
+            item -> new AutomaticMethodGraph.Progress(GoalFilter.Status.MATCH, List.of()),
+            CertifiedInterval.Precision.standard(),
+            64,
+            128,
+            20000,
+            5000)) {
+      assertThat(graph.nodes().getFirst().progress().goal()).isEqualTo(GoalFilter.Status.MATCH);
+      assertThat(graph.methods()).isEmpty();
+    }
+  }
+
+  /** 품질 35인 균열 반지에서는 기폭제 없이 주입 한 번으로 품질 45에 도달한다. */
+  @Test
+  void infuserAloneReachesQualityFortyFiveFromThirtyFive() {
+    var workbench = GoalDirectedPlannerScenariosTest.workbench;
+    var base = workbench.initial("breach-ring", 82).state();
+    var ring =
+        new ItemState(
+            base.snapshotId(),
+            base.baseItemId(),
+            82,
+            ItemState.Rarity.RARE,
+            base.implicits(),
+            List.of(),
+            base.conditions(),
+            null,
+            new CatalystQuality(CatalystQuality.Type.REAVER, 35));
+    var policy = GoalDirectedPlannerScenariosTest.policy;
+    var kernel = new AutomaticKernelFactory(workbench).create(ring, policy).withQualityGoal(45);
+    try (var graph =
+        new AutomaticMethodGraph(
+            ring,
+            policy,
+            kernel,
+            item -> new AutomaticMethodGraph.Progress(GoalFilter.Status.MATCH, List.of()),
+            CertifiedInterval.Precision.standard(),
+            64,
+            128,
+            20000,
+            5000)) {
+      fixture.exhaust(graph);
+      assertThat(graph.methods())
+          .singleElement()
+          .satisfies(
+              method -> {
+                assertThat(method.template().initial()).isEmpty();
+                assertThat(method.template().cycle())
+                    .extracting(AutomaticCraftingAction::currency)
+                    .containsExactly(WorkbenchCurrency.VAAL_CATALYSING_INFUSER);
+              });
+      assertThat(graph.nodes())
+          .anySatisfy(
+              node -> {
+                assertThat(node.progress().goal()).isEqualTo(GoalFilter.Status.MATCH);
+                assertThat(node.item().catalystQuality().amount()).isEqualTo(45);
+              });
+    }
+  }
+
   @Test
   void qualityFiftyUsesTheRealCatalystAndInfuserAndSurvivesGraphRestore() throws Exception {
     var workbench = GoalDirectedPlannerScenariosTest.workbench;

@@ -143,6 +143,14 @@ test('one CLI command updates seals, stable IDs, both mirrors and public policy'
   write(`${versionRoot}/game-data/crafting/workflow-test.json`, { modifiers: [{ id: 'workflow:test', affixType: 'PREFIX', stats: [] }] })
   const policy = 'backend/src/main/resources/contracts/chaos-repeat.json'
   write(policy, { ...load(policy), defaultUses: 700 })
+  const templateSource = `${versionRoot}/i18n/modifierTemplates.json`
+  const templateMirror = 'frontend/src/shared/i18n/modifierTemplates.json'
+  const checksum = 'backend/src/main/resources/chaosrepeat/modifierTemplates.sha256'
+  const oldChecksum = read(checksum).toString().trim()
+  const templates = load(templateSource)
+  const template = Object.values(templates.templates.en)[0]
+  template.name = 'Workflow test template'
+  write(templateSource, templates)
   const oldIds = load(`${versionRoot}/mappings/modifiers.json`).entries
   const run = flag => spawnSync(process.execPath, [path.join(root, 'scripts/versioned-game-data.mjs'), flag], {
     cwd: os.tmpdir(), encoding: 'utf8', env: { ...process.env, HEPHAISTOS_CONTRACT_ROOT: root },
@@ -151,6 +159,9 @@ test('one CLI command updates seals, stable IDs, both mirrors and public policy'
   const result = run('--write')
   assert.equal(result.status, 0, result.stderr)
   assert.equal(run('--check').status, 0)
+  const newChecksum = read(checksum).toString().trim()
+  assert.notEqual(newChecksum, oldChecksum)
+  assert.equal(newChecksum, createHash('sha256').update(read(templateMirror)).digest('hex'))
   assert.equal(load('backend/src/main/resources/catalog/top-bases.json').soldier.name, 'Workflow test base')
   assert.equal(load('frontend/src/features/crafting/topBases.json').soldier.name, 'Workflow test base')
   assert(load('backend/src/main/resources/crafting/ruleset-v1.json').files['catalog/solar-amulet/catalog.json'])
