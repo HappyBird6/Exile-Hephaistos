@@ -109,7 +109,7 @@ describe('user-selected equipment quality maximum policy', () => {
     },
   )
   it('rejects caps, unknown quality, Sanctified and mismatched target classes', () => {
-    for (const amount of [20, 30, 40, 100, null])
+    for (const amount of [20, 30, 40, 50, null])
       expect(
         equipmentQualityRefusal(
           state(armour, 'RARE', amount),
@@ -290,7 +290,7 @@ describe('user-selected equipment quality maximum policy', () => {
   })
 
   it('accepts a refusal only with unchanged quality, including inherited overcap values', async () => {
-    for (const amount of [20, 30, 40, 100, null]) {
+    for (const amount of [20, 30, 40, 50, null]) {
       const item = state(armour, 'RARE', amount)
       const response: AppliedItem = {
         ...result(item, 'ARMOURERS_SCRAP'),

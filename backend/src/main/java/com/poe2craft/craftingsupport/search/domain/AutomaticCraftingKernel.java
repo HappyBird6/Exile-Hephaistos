@@ -32,7 +32,7 @@ import java.util.*;
  * <p>필드·상수:
  *
  * <ul>
- *   <li>{@code VERSION}: 버전; 초기값 {@code "automatic-finite-kernel-v10-strict-exalted"} ({@code
+ *   <li>{@code VERSION}: 버전; 초기값 {@code "automatic-finite-kernel-v11-fractured-breach"} ({@code
  *       String}).
  *   <li>{@code policy}: 정책 ({@code AutomaticCurrencyPolicy}).
  *   <li>{@code catalog}: 이 인스턴스가 사용하는 검증된 카탈로그 ({@code ItemCatalog}).
@@ -162,7 +162,7 @@ import java.util.*;
  * </ul>
  */
 public final class AutomaticCraftingKernel {
-  public static final String VERSION = "automatic-finite-kernel-v10-strict-exalted";
+  public static final String VERSION = "automatic-finite-kernel-v11-fractured-breach";
 
   /**
    * {@code AutomaticCraftingKernel}에서 사용하는 정체성의 불변 값이다.
@@ -500,8 +500,13 @@ public final class AutomaticCraftingKernel {
     return List.of(context, roles);
   }
 
+  /** 자동 제작 그래프가 지원하는 품질 목표의 범위를 확인한다. */
+  public static boolean supportsQualityGoal(int quality) {
+    return quality >= 0 && quality <= 40;
+  }
+
   public AutomaticCraftingKernel withQualityGoal(int quality) {
-    if (quality < 0 || quality > 40) throw new IllegalArgumentException("Invalid quality goal");
+    if (!supportsQualityGoal(quality)) throw new IllegalArgumentException("Invalid quality goal");
     var configured =
         new AutomaticCraftingKernel(
             policy, catalog, simulator, family, partition, identity.rollPartition());
@@ -1125,6 +1130,7 @@ public final class AutomaticCraftingKernel {
         String unsupportedRoll) {
       this.budget = budget;
       this.unsupportedRoll = unsupportedRoll;
+      boolean fracturedBreach = execution.currency() == WorkbenchCurrency.ESSENCE_BREACH;
       if (execution.omens().contains(WorkbenchOmen.WHITTLING)) {
         var source =
             policy.document().entries().stream()
@@ -1220,7 +1226,11 @@ public final class AutomaticCraftingKernel {
                             .map(
                                 cell -> {
                                   var explicits = new ArrayList<>(branch.remaining().explicits());
-                                  explicits.add(cell.modifier());
+                                  explicits.add(
+                                      fracturedBreach
+                                          ? QualityLimitRules.replacement(
+                                              execution.currency(), cell.modifier())
+                                          : cell.modifier());
                                   var tiers = new HashMap<>(keptTiers);
                                   tiers.remove(candidate.id());
                                   return generated(
@@ -1267,8 +1277,13 @@ public final class AutomaticCraftingKernel {
                               done = end == range.max();
                               if (!done) value = end + 1;
                               var explicits = new ArrayList<>(branch.remaining().explicits());
+                              var rollResult =
+                                  new ModifierInstance(candidate.id(), Map.of(range.id(), start));
                               explicits.add(
-                                  new ModifierInstance(candidate.id(), Map.of(range.id(), start)));
+                                  fracturedBreach
+                                      ? QualityLimitRules.replacement(
+                                          execution.currency(), rollResult)
+                                      : rollResult);
                               var tiers = new HashMap<>(keptTiers);
                               tiers.remove(candidate.id());
                               var cellMass =
@@ -1279,7 +1294,7 @@ public final class AutomaticCraftingKernel {
                                               .add(BigInteger.ONE),
                                           BigInteger.ONE));
                               var member =
-                                  deferred
+                                  deferred && !fracturedBreach
                                       ? posterior.get(
                                           new TierPartition.BandKey(candidate.id(), start, end))
                                       : null;

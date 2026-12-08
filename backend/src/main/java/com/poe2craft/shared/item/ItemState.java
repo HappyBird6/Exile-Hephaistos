@@ -644,7 +644,7 @@ public record ItemState(
     }
     Objects.requireNonNull(rarity, "rarity");
     SocketAugments.validate(baseItemId, augmentSockets, installedAugments);
-    if (equipmentQuality != null && (equipmentQuality < 0 || equipmentQuality > 100))
+    if (equipmentQuality != null && (equipmentQuality < 0 || equipmentQuality > MAXIMUM_QUALITY))
       throw new IllegalArgumentException("Invalid observed equipment quality");
     implicits = canonical(implicits);
     explicits = canonical(explicits);

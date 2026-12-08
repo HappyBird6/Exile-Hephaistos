@@ -4,6 +4,7 @@ import { observationsShape } from './itemObservations'
 import { basePolicy, baseRarityAllowed } from './baseRegistry'
 // Preserve future/unsupported item data instead of accepting a lossy affix-only projection.
 import { catalystBase, qualityShape } from './catalystQuality'
+import { qualityHardCap } from './qualityLimit'
 const itemFields = new Set([
   'snapshotId',
   'baseItemId',
@@ -64,7 +65,7 @@ export function supportsConcreteStateShape(value: unknown): boolean {
     item.equipmentQuality != null &&
     (!Number.isInteger(item.equipmentQuality) ||
       Number(item.equipmentQuality) < 0 ||
-      Number(item.equipmentQuality) > 100 ||
+      Number(item.equipmentQuality) > qualityHardCap ||
       typeof item.baseItemId !== 'string' ||
       !basePolicy(item.baseItemId)?.qualityLimit ||
       catalystBase(item.baseItemId))

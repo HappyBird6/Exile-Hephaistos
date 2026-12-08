@@ -102,6 +102,9 @@ public final class BundledSearchRuntimeFactory implements AutomaticRuntimeFactor
           goalService.validate(
               new GoalFilter.Context(item.snapshotId(), item.baseItemId(), item.itemLevel()),
               request.goal());
+          int quality = general.quality() == null ? 0 : general.quality();
+          if (!AutomaticCraftingKernel.supportsQualityGoal(quality))
+            throw new PathSearchProtocol.Rejected(422, "UNSUPPORTED_AUTOMATIC_QUALITY_GOAL");
           try {
             return new AutomaticSearchService.Runtime(
                 new AutomaticKernelFactory(workbench)
@@ -109,7 +112,7 @@ public final class BundledSearchRuntimeFactory implements AutomaticRuntimeFactor
                     .withRollPartition(
                         goalService.rollPartition(item, request.goal()),
                         json.writeValueAsString(request.goal()))
-                    .withQualityGoal(general.quality() == null ? 0 : general.quality()),
+                    .withQualityGoal(quality),
                 progress(goalService, item, request.goal()),
                 json.writeValueAsString(request.goal()),
                 goalService.minimumExplicitModifiers(item, request.goal()));

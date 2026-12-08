@@ -34,12 +34,19 @@ import org.junit.jupiter.api.Test;
  */
 class QualityMaximumTest {
   @Test
+  void rejectsObservedEquipmentQualityAboveTheGlobalCap() {
+    var item = new StockyCraftingFixture().root;
+    assertThat(item.withEquipmentQuality(50).equipmentQuality()).isEqualTo(50);
+    assertThatIllegalArgumentException().isThrownBy(() -> item.withEquipmentQuality(51));
+  }
+
+  @Test
   void whetstoneReachesReviewedOrdinaryCapForEverySupportedRarityAndRefusesRepeatedUse() {
     var catalog = ItemCatalogLoader.loadBow();
     var simulator = new WorkbenchSimulator(catalog, new CraftingEngine(catalog));
     for (var rarity :
         List.of(ItemState.Rarity.NORMAL, ItemState.Rarity.MAGIC, ItemState.Rarity.RARE)) {
-      for (int quality : List.of(0, 7, 19, 20, 30, 40, 100)) {
+      for (int quality : List.of(0, 7, 19, 20, 30, 40, 50)) {
         var state =
             new ItemState(
                     catalog.metadata().snapshotId(),

@@ -87,13 +87,13 @@ it('retains observed equipment quality and rejects invalid or jewellery assignme
     baseItemId: 'Metadata/Items/Armours/BodyArmours/FourBodyStr3Endgame',
     implicits: [],
   }
-  expect(supportsConcreteStateShape({ ...armour, equipmentQuality: 20 })).toBe(
+  expect(supportsConcreteStateShape({ ...armour, equipmentQuality: 50 })).toBe(
     true,
   )
   expect(
     supportsConcreteStateShape({ ...armour, equipmentQuality: null }),
   ).toBe(true)
-  for (const equipmentQuality of [-1, 1.5, 101, '20'])
+  for (const equipmentQuality of [-1, 1.5, 51, 60, 101, '20'])
     expect(supportsConcreteStateShape({ ...armour, equipmentQuality })).toBe(
       false,
     )

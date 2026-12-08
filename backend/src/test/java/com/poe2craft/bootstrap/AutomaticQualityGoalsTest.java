@@ -13,8 +13,10 @@ import com.poe2craft.shared.crafting.domain.AutomaticCraftingAction;
 import com.poe2craft.shared.crafting.domain.AutomaticCurrencyPolicy;
 import com.poe2craft.shared.crafting.domain.QualityLimitRules;
 import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
+import com.poe2craft.shared.crafting.domain.WorkbenchOmen;
 import com.poe2craft.shared.item.CatalystQuality;
 import com.poe2craft.shared.item.ItemState;
+import com.poe2craft.shared.item.ModifierDefinition;
 import com.poe2craft.shared.item.ModifierInstance;
 import java.util.*;
 import org.junit.jupiter.api.Test;
@@ -113,7 +115,39 @@ class AutomaticQualityGoalsTest {
     var cap = law.outcomes().getFirst().item();
     assertThat(AutomaticCraftingKernel.hasQualityCap(cap)).isTrue();
     assertThat(cap.catalystQuality()).isNull();
-    assertThat(cap.explicits()).doesNotContain(fixture.life());
+    var expected =
+        new ModifierInstance(
+            QualityLimitRules.BREACH_ID, Map.of(QualityLimitRules.STAT_ID, 20L), true, true);
+    assertThat(cap.explicits()).containsExactly(expected);
+    var deferred = kernel.expandDeferred(root, Map.of(), breach, 5000);
+    assertThat(deferred.outcomes())
+        .singleElement()
+        .satisfies(
+            outcome -> {
+              assertThat(outcome.item()).isEqualTo(cap);
+              assertThat(outcome.probability()).isEqualTo(law.outcomes().getFirst().probability());
+              assertThat(outcome.tiers()).isEmpty();
+            });
+    var hiddenSlot =
+        new ItemState.DesecratedSlot("hidden", ModifierDefinition.AffixType.SUFFIX, null);
+    var hidden = root.withDesecrated(List.of(hiddenSlot));
+    var directionalBreach =
+        new AutomaticCraftingAction(
+            WorkbenchCurrency.ESSENCE_BREACH,
+            Set.of(WorkbenchOmen.SINISTRAL_CRYSTALLISATION),
+            AutomaticCurrencyPolicy.Purpose.ORDINARY);
+    assertThat(kernel.expand(hidden, directionalBreach, 5000).outcomes())
+        .singleElement()
+        .satisfies(
+            outcome -> {
+              assertThat(outcome.item().explicits()).containsExactly(expected);
+              assertThat(outcome.item().desecrated()).containsExactly(hiddenSlot);
+            });
+    var annul =
+        new AutomaticCraftingAction(
+            WorkbenchCurrency.ANNULMENT, Set.of(), AutomaticCurrencyPolicy.Purpose.ORDINARY);
+    assertThat(kernel.expand(cap, annul, 5000).outcomes()).isEmpty();
+    assertThat(kernel.expand(cap, breach, 5000).outcomes()).isEmpty();
     try (var execution =
         new AutomaticMethodExecution(
             cap,

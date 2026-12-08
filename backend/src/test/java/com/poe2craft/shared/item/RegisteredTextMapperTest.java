@@ -140,15 +140,20 @@ class RegisteredTextMapperTest {
     String source =
         "Item Class: Body Armours\nRarity: Normal\nSoldier Cuirass\n--------\nArmour: 684 (augmented)\nQuality: +20%\nItem Level: 82";
     var parsed = parser.parseText(source);
-    var result = new SolarTextMapper(ItemCatalogLoader.loadTopBase("soldier")).map(parsed);
+    var mapper = new SolarTextMapper(ItemCatalogLoader.loadTopBase("soldier"));
+    var result = mapper.map(parsed);
     assertThat(result.issues()).isEmpty();
     assertThat(result.state().explicits()).isEmpty();
     assertThat(parsed.text().originalText()).isEqualTo(source);
-    assertThat(
-            new SolarTextMapper(ItemCatalogLoader.loadTopBase("soldier"))
-                .map(parser.parseText(source.replace("684 (augmented)", "unknown")))
-                .state())
+    assertThat(mapper.map(parser.parseText(source.replace("684 (augmented)", "unknown"))).state())
         .isNull();
+    assertThat(
+            mapper.map(parser.parseText(source.replace("+20%", "+50%"))).state().equipmentQuality())
+        .isEqualTo(50);
+    var overCap = mapper.map(parser.parseText(source.replace("+20%", "+51%")));
+    assertThat(overCap.state()).isNull();
+    assertThat(overCap.issues())
+        .anyMatch(issue -> issue.message().equals("Invalid quality amount."));
   }
 
   @Test

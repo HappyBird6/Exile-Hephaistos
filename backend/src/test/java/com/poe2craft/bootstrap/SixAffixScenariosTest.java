@@ -261,6 +261,45 @@ class SixAffixScenariosTest {
   }
 
   @Test
+  void productionRejectsUnsupportedAutomaticQualityGoalsBeforeCreatingAGraph() throws Exception {
+    var json = new ObjectMapper();
+    try (var legacy =
+            new MethodSearchService(workbench.reviewedCatalogs(), goals, "quality", json);
+        var service =
+            new CraftingSupportConfiguration()
+                .automaticSearchService(workbench, goals, legacy, json, directory.toString())) {
+      var item = root(5);
+      var qualityGoal = f.goal(item, Map.of(LIFE, 1L));
+      for (int quality : List.of(41, 50)) {
+        var goal =
+            new GoalFilter(
+                qualityGoal.version(),
+                qualityGoal.catalogVersion(),
+                new GoalFilter.General(
+                    item.baseItemId(),
+                    qualityGoal.general().itemLevel(),
+                    qualityGoal.general().rarities(),
+                    quality),
+                qualityGoal.groups());
+        var request =
+            new MethodSearchProtocol.Create(
+                2,
+                "quality-" + quality,
+                new BasicCurrencyState(item, legacy.provenance(item.baseItemId())),
+                goal,
+                List.of());
+        assertThatThrownBy(() -> service.create("quality", request))
+            .isInstanceOfSatisfying(
+                com.poe2craft.craftingsupport.search.application.PathSearchProtocol.Rejected.class,
+                error -> {
+                  assertThat(error.status()).isEqualTo(422);
+                  assertThat(error.code()).isEqualTo("UNSUPPORTED_AUTOMATIC_QUALITY_GOAL");
+                });
+      }
+    }
+  }
+
+  @Test
   void priorFourAffixPolicyAndGoalCatalogRemainReadOnlyWithoutChangingSavedBytes()
       throws Exception {
     var json = new ObjectMapper();

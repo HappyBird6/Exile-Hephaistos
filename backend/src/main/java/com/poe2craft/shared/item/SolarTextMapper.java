@@ -206,7 +206,7 @@ public final class SolarTextMapper {
           && catalystType(property.key()) != null
           && property.value().matches("\\+?[0-9]{1,3}%(?: \\(augmented\\))?")) {
         int amount = Integer.parseInt(property.value().replaceFirst("^\\+", "").split("%", 2)[0]);
-        if (catalystQuality != null || amount > 100)
+        if (catalystQuality != null || amount > ItemState.MAXIMUM_QUALITY)
           issues.add(
               new Issue(property.source().number(), "Conflicting or invalid catalyst quality."));
         else catalystQuality = new CatalystQuality(catalystType(property.key()), amount);
@@ -217,7 +217,7 @@ public final class SolarTextMapper {
           && property.value().matches("\\+?[0-9]{1,3}%(?: \\(augmented\\))?")) {
         equipmentQuality =
             Integer.parseInt(property.value().replaceFirst("^\\+", "").split("%", 2)[0]);
-        if (equipmentQuality > 100)
+        if (equipmentQuality > ItemState.MAXIMUM_QUALITY)
           issues.add(new Issue(property.source().number(), "Invalid quality amount."));
       } else if (property.key().equals("Sockets") && property.value().trim().matches("S(?: S)*")) {
         observedSockets = property.value().trim().split(" ").length;
