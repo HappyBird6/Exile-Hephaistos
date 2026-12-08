@@ -2,11 +2,6 @@ package com.poe2craft.craftingsupport.testroutes.application;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.offset;
-import static org.mockito.ArgumentMatchers.anyBoolean;
-import static org.mockito.ArgumentMatchers.anyList;
-import static org.mockito.ArgumentMatchers.eq;
-import static org.mockito.Mockito.CALLS_REAL_METHODS;
-import static org.mockito.Mockito.mockStatic;
 
 import com.poe2craft.shared.crafting.domain.BasicCurrencyFixture;
 import com.poe2craft.shared.crafting.domain.CraftingEngine;
@@ -22,7 +17,6 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 import org.junit.jupiter.api.Test;
-import org.mockito.ArgumentCaptor;
 
 class RecipeExaltFinishTest {
   private final BasicCurrencyFixture fixture = new BasicCurrencyFixture();
@@ -162,7 +156,7 @@ class RecipeExaltFinishTest {
   }
 
   @Test
-  void suppliesUncappedDivineOddsToFractureComparison() {
+  void retainsFiniteDivineOddsWithoutOfferingFracture() {
     int maxRoll = 4096;
     var simulator = workbench(fixture.definition("a", AffixType.PREFIX, 1, maxRoll, 1));
     var start = fixture.item(ItemState.Rarity.RARE, List.of(fixture.mod("a", 1)));
@@ -174,36 +168,28 @@ class RecipeExaltFinishTest {
                 && item.explicits().stream()
                     .anyMatch(
                         mod -> mod.modifierId().equals("a") && mod.values().get("a") == maxRoll);
-    try (var fracture = mockStatic(FractureStrategies.class, CALLS_REAL_METHODS)) {
-      RecipeRoutePlanner.calculate(
-          simulator, start, List.of(card), matches, 100000, false, null, Set.of("a"), null);
-      ArgumentCaptor<List<RecipeRoutePlanner.Route>> compared = ArgumentCaptor.captor();
-      ArgumentCaptor<Map<RecipeRoutePlanner.Route, RecipeRoutePlanner.Chance>> odds =
-          ArgumentCaptor.captor();
-      fracture.verify(
-          () ->
-              FractureStrategies.recommend(
-                  eq(start), compared.capture(), anyList(), anyBoolean(), odds.capture()));
-
-      // The two orders leave the same tiers to reroll. Each Divine has a 1/4096 hit chance.
-      double reachesDivine = (3.0 / 9) * (2.0 / 6) + (2.0 / 9) * (3.0 / 7);
-      double withinLimit = 1 - Math.pow(1 - 1.0 / maxRoll, DivineRepeatEstimate.MAX_USES);
-      assertThat(compared.getValue())
-          .filteredOn(
-              route ->
-                  Integer.valueOf(0).equals(route.exaltFinishFrom())
-                      && route.steps().getLast().action().equals("DIVINE")
-                      && route.steps().stream().allMatch(step -> step.omens().isEmpty()))
-          .singleElement()
-          .satisfies(
-              route -> {
+    var found =
+        RecipeRoutePlanner.calculate(
+            simulator, start, List.of(card), matches, 100000, false, null, Set.of("a"), null);
+    assertThat(found.routes())
+        .allSatisfy(
+            route -> {
+              assertThat(route.fractureStrategy()).isNull();
+              assertThat(route.steps()).noneMatch(step -> step.action().equals("FRACTURING"));
+            });
+    double reachesDivine = (3.0 / 9) * (2.0 / 6) + (2.0 / 9) * (3.0 / 7);
+    double withinLimit = 1 - Math.pow(1 - 1.0 / maxRoll, DivineRepeatEstimate.MAX_USES);
+    assertThat(found.routes())
+        .filteredOn(
+            route ->
+                Integer.valueOf(0).equals(route.exaltFinishFrom())
+                    && route.steps().getLast().action().equals("DIVINE")
+                    && route.steps().stream().allMatch(step -> step.omens().isEmpty()))
+        .singleElement()
+        .satisfies(
+            route ->
                 assertThat(route.probability())
-                    .isCloseTo(reachesDivine * withinLimit, offset(1e-14));
-                assertThat(odds.getValue()).containsKey(route);
-                assertThat(odds.getValue().get(route).probability())
-                    .isCloseTo(reachesDivine, offset(1e-15));
-              });
-    }
+                    .isCloseTo(reachesDivine * withinLimit, offset(1e-14)));
   }
 
   @Test

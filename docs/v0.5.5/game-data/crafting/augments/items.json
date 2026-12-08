@@ -8371,6 +8371,10 @@
       }
     },
     "image": "/assets/augments/Soul_Core_of_Quipolatl.webp",
+    "limit": {
+      "count": 1,
+      "group": "Soul_Core_of_Quipolatl"
+    },
     "selectionEnabled": true,
     "kind": "Soul_Core",
     "sourceRef": "src2384"

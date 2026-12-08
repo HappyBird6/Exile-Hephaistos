@@ -126,7 +126,7 @@ export function verifyCurrencyResult(
     !sameObservations(next.observations, state.observations) ||
     !equivalent(next.desecrated ?? [], state.desecrated ?? []) ||
     (!isQualityInfuser(action) &&
-      !qualityTransitionMatches(state, v, action)) ||
+      !qualityTransitionMatches(state, v, action, definitions)) ||
     !infuserTransitionMatches(state, v, action, definitions) ||
     !sanctificationTransitionMatches(
       state,
@@ -717,6 +717,14 @@ export function verifyCurrencyResult(
       )
   }
   const previousLocks = state.explicits.filter((m) => m.fractured)
+  const fractureCandidates = state.explicits.filter(
+    (m) =>
+      !m.fractured &&
+      !state.desecrated?.some((slot) => slot.modifierId === m.modifierId),
+  )
+  const breachFracture = v.applied && action === 'ESSENCE_BREACH'
+  const breachAddition = v.events.find((event) => event.kind === 'ADD')
+
   if (
     locks.length > 1 ||
     (locks.length && next.rarity !== 'RARE') ||
@@ -734,7 +742,10 @@ export function verifyCurrencyResult(
       (locks.length !== 1 ||
         previousLocks.length !== 0 ||
         state.rarity !== 'RARE' ||
-        state.explicits.length < 4 ||
+        fractureCandidates.length < 4 ||
+        !fractureCandidates.some(
+          (m) => m.modifierId === locks[0]?.modifierId,
+        ) ||
         next.explicits.some(
           (m, i) =>
             m.modifierId !== state.explicits[i]?.modifierId ||
@@ -743,8 +754,14 @@ export function verifyCurrencyResult(
         v.events.length !== 1 ||
         v.events[0]?.kind !== 'FRACTURE' ||
         v.events[0]?.modifierId !== locks[0]?.modifierId ||
-        v.events[0]?.selectionProbability !== 1 / state.explicits.length)) ||
-    (action !== 'FRACTURING' && locks.length !== previousLocks.length)
+        v.events[0]?.selectionProbability !== 1 / fractureCandidates.length)) ||
+    (breachFracture &&
+      (previousLocks.length !== 0 ||
+        locks.length !== 1 ||
+        locks[0]?.modifierId !== breachAddition?.modifierId)) ||
+    (action !== 'FRACTURING' &&
+      !breachFracture &&
+      locks.length !== previousLocks.length)
   )
     throw new Error(
       'Could not verify the Fractured modifier. Your item is unchanged. Please retry.',

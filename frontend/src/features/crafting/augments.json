@@ -17391,7 +17391,11 @@
       "ja": ["スタック数: 1 / 10"],
       "es": ["Tamaño de la pila: 1 / 10"]
     },
-    "sourceUrl": "https://poe2db.tw/us/Soul_Core_of_Quipolatl"
+    "sourceUrl": "https://poe2db.tw/us/Soul_Core_of_Quipolatl",
+    "limit": {
+      "count": 1,
+      "group": "Soul_Core_of_Quipolatl"
+    }
   },
   {
     "id": "Soul_Core_of_Opiloti",

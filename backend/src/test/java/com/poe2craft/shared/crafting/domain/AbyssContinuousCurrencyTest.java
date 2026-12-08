@@ -4,6 +4,7 @@ import static org.assertj.core.api.Assertions.*;
 
 import com.poe2craft.shared.item.ItemCatalog;
 import com.poe2craft.shared.item.ItemState;
+import com.poe2craft.shared.item.ItemStateValidator;
 import com.poe2craft.shared.item.ManualRevealCatalog;
 import com.poe2craft.shared.item.ModifierDefinition;
 import com.poe2craft.shared.item.ModifierDefinition.AffixType;
@@ -59,9 +60,9 @@ class AbyssContinuousCurrencyTest {
         catalog);
   }
 
-  /** 미공개 훼손도 네 번째 칸으로 세지만, 실제 분열 수치·제작 표식은 보이는 세 후보 중 하나에만 고정된다. */
+  /** 미공개 훼손은 분열 자격이나 추첨에 포함하지 않는다. */
   @Test
-  void fractureCountsTheHiddenFourthSlotButOnlyDrawsTheThreeKnownModifiers() {
+  void fractureRequiresFourEligibleModifiersEvenWithAnOccupiedHiddenSlot() {
     var crafted = "amulet:prefix:essence-global-defences";
     var known = f.rare(82, "", crafted, "amulet:prefix:hale", "amulet:suffix:of-the-brute");
     known =
@@ -70,13 +71,25 @@ class AbyssContinuousCurrencyTest {
             known.explicits().stream()
                 .map(m -> m.modifierId().equals(crafted) ? m.asCrafted() : m)
                 .toList());
-    var state =
+    var insufficient =
         DesecrationCurrency.apply(
             known, "Ancient_Collarbone", AffixType.SUFFIX, null, Set.of(), catalog);
+    assertThat(f.simulator.fractureOutcomes(insufficient.storedItem())).isEmpty();
+    assertThat(
+            executor
+                .apply(insufficient, WorkbenchCurrency.FRACTURING, Set.of(), new Random(1))
+                .applied())
+        .isFalse();
+    var four = f.simulator.apply(known, CraftingAction.EXALTED, new Random(2)).state();
+    var side =
+        new ItemStateValidator(catalog).slots(four).remainingSuffixes() > 0
+            ? AffixType.SUFFIX
+            : AffixType.PREFIX;
+    var state =
+        DesecrationCurrency.apply(four, "Ancient_Collarbone", side, null, Set.of(), catalog);
     var item = state.storedItem();
     var outcomes = f.simulator.fractureOutcomes(item);
-    assertThat(f.simulator.fractureOutcomes(known)).isEmpty();
-    assertThat(outcomes).hasSize(3).doesNotHaveDuplicates();
+    assertThat(outcomes).hasSize(4).doesNotHaveDuplicates();
     var seen = new HashSet<ItemState>();
     for (int seed = 0; seed < 32; seed++) {
       var roll = seed * 104729L;
@@ -86,7 +99,7 @@ class AbyssContinuousCurrencyTest {
       var sample =
           f.simulator.apply(item, WorkbenchCurrency.FRACTURING, Set.of(), new Random(roll));
       assertThat(sample.state()).isEqualTo(after);
-      assertThat(sample.events().getFirst().selectionProbability()).isEqualTo(1.0 / 3);
+      assertThat(sample.events().getFirst().selectionProbability()).isEqualTo(1.0 / 4);
       assertThat(after.desecrated()).isEqualTo(item.desecrated());
       assertThat(after.explicits()).filteredOn(ModifierInstance::fractured).hasSize(1);
       assertThat(after.explicits())

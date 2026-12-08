@@ -50,6 +50,22 @@ class BreachEssenceTest {
     var before = fixture.rare(1, "", "amulet:prefix:hale");
     var result = simulator.apply(before, action, Set.of(), new Random(1));
     assertThat(result.applied()).isTrue();
+    assertThat(result.state().explicits())
+        .singleElement()
+        .satisfies(
+            modifier -> {
+              assertThat(modifier.fractured()).isTrue();
+              assertThat(modifier.crafted()).isTrue();
+            });
+    assertThat(result.qualityLimit().maximumQuality()).isEqualTo(40);
+    assertThat(result.state().catalystQuality()).isEqualTo(before.catalystQuality());
+    assertThat(
+            simulator
+                .apply(result.state(), WorkbenchCurrency.ANNULMENT, Set.of(), new Random(1))
+                .applied())
+        .isFalse();
+    assertThat(simulator.apply(result.state(), action, Set.of(), new Random(1)).applied())
+        .isFalse();
     assertThat(result.events().getLast().values())
         .containsExactly(entry("local_maximum_quality_+", 20L));
     assertThat(result.events().getLast().selectionProbability()).isEqualTo(1);
@@ -73,7 +89,7 @@ class BreachEssenceTest {
     var before =
         fixture.rare(
             72,
-            "amulet:prefix:hale",
+            "",
             "amulet:prefix:hale",
             "amulet:prefix:adept-s",
             "amulet:suffix:of-the-brute",
@@ -241,7 +257,7 @@ class BreachEssenceTest {
     assertThat(result.applied()).isFalse();
     assertThat(result.events()).isEmpty();
     assertThat(result.state()).isEqualTo(before);
-    assertThat(result.reason()).contains("Crafted modifier limit");
+    assertThat(result.reason()).containsIgnoringCase("fractured");
     assertThat(result.state().explicits()).contains(before.explicits().getLast());
     assertThat(result.remainingOmens())
         .containsExactlyInAnyOrder(

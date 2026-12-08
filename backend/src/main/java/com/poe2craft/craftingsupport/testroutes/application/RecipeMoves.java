@@ -4,6 +4,7 @@ import com.poe2craft.shared.crafting.domain.AbyssCraftingState;
 import com.poe2craft.shared.crafting.domain.AugmentSocketRules;
 import com.poe2craft.shared.crafting.domain.DesecrationCurrency;
 import com.poe2craft.shared.crafting.domain.QualityCurrencyRules;
+import com.poe2craft.shared.crafting.domain.QualityInfuserRules;
 import com.poe2craft.shared.crafting.domain.QualityLimitRules;
 import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
 import com.poe2craft.shared.crafting.domain.WorkbenchOmen;
@@ -1075,196 +1076,6 @@ final class RecipeMoves {
     return limit != null && limit.maximumQuality() >= 40;
   }
 
-  /** 품질 작업이 끝난 임시 상한을 소멸로 지우거나, 그 자리를 절사 카오스로 실제 추첨 가능한 목표로 교체한다. */
-  List<Choice> qualityCleanup(
-      ItemState item,
-      RouteCards.Card card,
-      Map<Integer, String> held,
-      boolean firstChaosAvailable,
-      boolean directCapRemoval) {
-    String cap = QualityLimitRules.BREACH_ID;
-    var workbench = simulator.forItem(item);
-    if (!qualityCapReady(item, workbench.catalog()) || held.containsValue(cap)) return List.of();
-    var slots = AbyssCraftingState.from(item, workbench.catalog());
-    var candidates = slots.removalCandidates(null);
-    var capSlot =
-        candidates.stream()
-            .filter(s -> s.modifier() != null && s.modifier().modifierId().equals(cap))
-            .findFirst();
-    if (capSlot.isEmpty()) return List.of();
-    var side = capSlot.get().side();
-    var result = new ArrayList<Choice>();
-    result.add(
-        new Choice(
-            0,
-            new Move(WorkbenchCurrency.ANNULMENT.name()),
-            true,
-            null,
-            Purpose.QUALITY_CAP_REMOVAL,
-            Set.of()));
-    if (directCapRemoval || candidates.stream().anyMatch(s -> s.side() != side)) {
-      var omen =
-          side == AffixType.PREFIX
-              ? WorkbenchOmen.SINISTRAL_ANNULMENT
-              : WorkbenchOmen.DEXTRAL_ANNULMENT;
-      result.add(
-          new Choice(
-              0,
-              new Move(WorkbenchCurrency.ANNULMENT, omen),
-              true,
-              null,
-              Purpose.QUALITY_CAP_REMOVAL,
-              Set.of()));
-    }
-    var targets =
-        card.options().stream()
-            .flatMap(option -> option.tiers().keySet().stream())
-            .collect(java.util.stream.Collectors.toSet());
-    var catalog = workbench.catalog();
-    int capLevel = catalog.find(cap).orElseThrow().requiredItemLevel();
-    var helpfulReveals = new HashSet<String>();
-    for (var slot : slots.slots()) {
-      if (slot.modifier() != null) continue;
-      boolean interferes =
-          WhittlingRecovery.OMEN_COMBINATIONS.stream()
-              .map(omens -> slots.chaosRemovalCandidates(omens, catalog))
-              .anyMatch(
-                  pool -> pool.contains(slot) && (capLevel > 1 || pool.contains(capSlot.get())));
-      if (!interferes) continue;
-      for (var id : slots.eligibleRevealIds(slot.id(), catalog))
-        if (!targets.contains(id) && catalog.find(id).orElseThrow().requiredItemLevel() > capLevel)
-          helpfulReveals.add(id);
-    }
-    if (!helpfulReveals.isEmpty())
-      result.add(
-          new Choice(
-              0,
-              new Move("REVEAL"),
-              true,
-              null,
-              Purpose.QUALITY_CLEANUP_REVEAL,
-              Set.copyOf(helpfulReveals)));
-    if (held.size() == card.options().size()) return result;
-    var hidden =
-        item.desecrated().stream().anyMatch(slot -> slot.modifierId() == null) ? slots : null;
-    var known = item.desecrated().isEmpty() ? item : slots.knownItem();
-    var lowFallbacks = new HashMap<Integer, Boolean>();
-    for (var omens : WhittlingRecovery.OMEN_COMBINATIONS) {
-      // 동률이면 상한을 제거한 분기만 준비 후보로 사용한다. 각 결과의 분모에는 마지막 숨은 슬롯도 그대로 남는다.
-      var candidatesAfterCap =
-          WhittlingRecovery.replacementPool(
-              workbench, known, hidden, WorkbenchCurrency.CHAOS, omens, cap);
-      if (candidatesAfterCap == null || candidatesAfterCap.isEmpty()) continue;
-      var pool = new HashSet<String>();
-      for (var candidate : candidatesAfterCap) if (candidate.weight() > 0) pool.add(candidate.id());
-      if (card.options().stream()
-          .filter(o -> !held.containsKey(o.number()))
-          .flatMap(o -> o.tiers().values().stream())
-          .flatMap(List::stream)
-          .anyMatch(source -> source.label().equals("C")))
-        result.add(
-            new Choice(
-                0,
-                new Move(WorkbenchCurrency.CHAOS.name(), omens, null),
-                true,
-                null,
-                Purpose.QUALITY_CAP_REMOVAL,
-                Set.of()));
-      for (var option : card.options()) {
-        if (held.containsKey(option.number())) continue;
-        var eligible = new HashSet<String>();
-        for (var tier : option.tiers().entrySet()) {
-          if (!pool.contains(tier.getKey()) || !whittlingTier(tier.getValue(), item, true))
-            continue;
-          if (whittlingTier(tier.getValue(), item, false)
-              || lowFallbacks.computeIfAbsent(
-                  option.number(),
-                  unused ->
-                      !hasEarlierLowRoute(item, known, option, card, held, firstChaosAvailable)))
-            eligible.add(tier.getKey());
-        }
-        if (!eligible.isEmpty())
-          result.add(
-              new Choice(
-                  option.number(),
-                  new Move(WorkbenchCurrency.CHAOS.name(), omens, null),
-                  false,
-                  null,
-                  Purpose.QUALITY_CAP_REMOVAL,
-                  Set.copyOf(eligible)));
-      }
-    }
-    return result;
-  }
-
-  /** 같은 L 목표가 1옵션 카오스, 실제 완벽 엑잘 추첨 또는 아직 쓸 수 있는 훼손으로 가능하면 상한 절사를 미룬다. */
-  private boolean hasEarlierLowRoute(
-      ItemState item,
-      ItemState known,
-      RouteCards.Option goal,
-      RouteCards.Card card,
-      Map<Integer, String> held,
-      boolean firstChaosAvailable) {
-    var workbench = simulator.forItem(known);
-    var drawTiers = new HashSet<String>();
-    goal.tiers()
-        .forEach(
-            (id, sources) -> {
-              if (whittlingTier(sources, item, true)) drawTiers.add(id);
-            });
-    if (firstChaosAvailable) {
-      var empty =
-          RecipeStateGroups.withAffixes(
-              known,
-              ItemState.Rarity.RARE,
-              known.explicits().stream().filter(m -> m.fractured()).toList());
-      if (workbench.pool(empty, WorkbenchCurrency.CHAOS, null).stream()
-          .anyMatch(d -> d.weight() > 0 && drawTiers.contains(d.id()))) return true;
-    }
-    if (item.desecrated().stream().anyMatch(slot -> slot.modifierId() == null)) {
-      var abyss = AbyssCraftingState.from(item, workbench.catalog());
-      return !Collections.disjoint(drawTiers, pendingReveal(item, card, true))
-          || workbench
-              .abyssPlan(abyss, WorkbenchCurrency.PERFECT_EXALTED, Set.of())
-              .branches()
-              .stream()
-              .flatMap(branch -> branch.candidates().stream())
-              .anyMatch(d -> d.weight() > 0 && drawTiers.contains(d.id()));
-    }
-    if (workbench.recipePlan(known, WorkbenchCurrency.PERFECT_EXALTED, Set.of()).branches().stream()
-        .flatMap(branch -> branch.candidates().stream())
-        .anyMatch(d -> d.weight() > 0 && drawTiers.contains(d.id()))) return true;
-    // 공개한 훼손 옵션이 남아 있으면 두 번째 뼈를 쓸 수 없다.
-    if (!item.desecrated().isEmpty()) return false;
-    var bones = new HashMap<String, Set<String>>();
-    goal.tiers()
-        .forEach(
-            (id, sources) -> {
-              for (var source : sources)
-                if (source.reveal())
-                  bones.computeIfAbsent(source.id(), key -> new HashSet<>()).add(id);
-            });
-    if (bones.isEmpty()) return false;
-    var protectedIds = new HashSet<String>();
-    // 임시 상한을 지우며 여는 뼈는 이 경로에서 허용한 제거 방법이 아니다.
-    protectedIds.add(QualityLimitRules.BREACH_ID);
-    for (var option : card.options()) {
-      var id = held.get(option.number());
-      if (id != null && low(option.tiers().get(id))) protectedIds.add(id);
-    }
-    return bones.entrySet().stream()
-        .anyMatch(
-            bone ->
-                !RecipeTransitions.reservableBoneTargets(
-                        item,
-                        bone.getKey(),
-                        workbench.catalog(),
-                        bone.getValue(),
-                        protectedIds,
-                        false)
-                    .isEmpty());
-  }
-
   List<Choice> equipmentQualityPreparation(ItemState item, int minimumQuality) {
     if (item.equipmentQuality() == null
         || !item.conditions().isEmpty()
@@ -1284,21 +1095,57 @@ final class RecipeMoves {
     return List.copyOf(installs);
   }
 
+  static boolean highQualityGoal(Integer minimumQuality) {
+    return Objects.equals(minimumQuality, 40)
+        || Objects.equals(minimumQuality, QualityLimitRules.HARD_CAP);
+  }
+
+  private List<Choice> qualityFiftyPreparation(
+      ItemState item, WorkbenchSimulator workbench, WorkbenchCurrency catalyst) {
+    int cap = QualityLimitRules.maximum(item);
+    var infusers =
+        List.of(
+            WorkbenchCurrency.VAAL_CATALYSING_INFUSER,
+            WorkbenchCurrency.VAAL_ARMOURERS_INFUSER,
+            WorkbenchCurrency.VAAL_BLACKSMITHS_INFUSER,
+            WorkbenchCurrency.VAAL_ARCANISTS_INFUSER);
+    if (cap >= 40 && cap < QualityLimitRules.HARD_CAP) {
+      for (var infuser : infusers) {
+        if (QualityInfuserRules.refusal(item, infuser, workbench.catalog()).isEmpty()
+            && QualityInfuserRules.current(item, infuser) >= 40
+            && (catalyst == null || item.catalystQuality().type() == catalyst.catalystType())) {
+          return List.of(new Choice(0, new Move(infuser.name()), true, null));
+        }
+      }
+    }
+    if (item.equipmentQuality() != null)
+      return equipmentQualityPreparation(
+          item, cap >= QualityLimitRules.HARD_CAP ? QualityLimitRules.HARD_CAP : 40);
+    if (catalyst != null && cap >= 40)
+      return List.of(new Choice(0, new Move(catalyst.name()), true, null));
+    return List.of();
+  }
+
   /** 실제 베이스·상한·제작 한도에서 균열 준비, 접두 획득, 품질 작업 중 다음 단계만 제공한다. */
   List<Choice> qualityPreparation(
       ItemState item,
       RouteCards.Card card,
       Map<Integer, String> held,
       Set<String> protectedIds,
+      int minimumQuality,
       WorkbenchCurrency catalyst) {
+    var workbench = simulator.forItem(item);
+    if (minimumQuality == QualityLimitRules.HARD_CAP) {
+      var immediate = qualityFiftyPreparation(item, workbench, catalyst);
+      if (!immediate.isEmpty() || item.equipmentQuality() != null) return immediate;
+    }
     if (item.equipmentQuality() != null
         || (QualityCurrencyRules.equipment(item.baseItemId())
             && SocketAugments.supports(item.baseItemId(), "Legacy_of_Serles_Grit")))
       return equipmentQualityPreparation(item, 40);
     if (!BaseRegistry.maximumQualityBreach(item.baseItemId()) || !item.conditions().isEmpty())
       return List.of();
-    var workbench = simulator.forItem(item);
-    if (qualityCapReady(item, workbench.catalog()))
+    if (minimumQuality == 40 && qualityCapReady(item, workbench.catalog()))
       return List.of(
           new Choice(0, new Move(catalyst == null ? QUALITY_WORK : catalyst.name()), true, null));
     if (item.rarity() != ItemState.Rarity.RARE) return rarityPreparation(0, item);

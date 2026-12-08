@@ -136,8 +136,8 @@ class QualityCapChangeTest {
   @Test
   void rejectsUnreachableQualityWithoutTreatingCurrentCapAsStoredCeiling() {
     assertThat(new ItemStateValidator(catalog).validate(state(List.of(), 40))).isEmpty();
-    assertThat(new ItemStateValidator(catalog).validate(state(List.of(), 41))).isNotEmpty();
-    assertThat(new ItemStateValidator(catalog).validate(state(List.of(), 100))).isNotEmpty();
+    assertThat(new ItemStateValidator(catalog).validate(state(List.of(), 50))).isEmpty();
+    assertThat(new ItemStateValidator(catalog).validate(state(List.of(), 51))).isNotEmpty();
   }
 
   @Test

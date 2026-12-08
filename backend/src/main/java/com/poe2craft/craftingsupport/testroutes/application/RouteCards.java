@@ -62,11 +62,6 @@ public final class RouteCards {
           .anyMatch(option -> option.tiers().containsKey(QualityLimitRules.BREACH_ID));
     }
 
-    /** 이 카드에서 품질 40을 위해 붙였다가 정리해야 하는 접두인지 판정한다. */
-    boolean temporaryQualityCap(Integer minimumQuality) {
-      return Objects.equals(minimumQuality, 40) && !requiresQualityCap();
-    }
-
     /** 에센스·소멸 등에서 제거되면 이 세션을 끝내는 L 목표 티어다. */
     Set<String> protectedTiers() {
       var ids = new HashSet<String>();

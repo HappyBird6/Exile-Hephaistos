@@ -267,7 +267,7 @@ public final class RecipeTransitions {
       var outcomes = workbench.fractureOutcomes(item, targetModifierIds, remainingOutcomes);
       if (outcomes.isEmpty()) return Law.empty(true);
       // 예산이 작아 목표 분기를 먼저 보더라도 확률 분모에는 모든 분열 후보가 남는다.
-      int candidates = item.explicits().size();
+      int candidates = workbench.fractureCandidates(item).size();
       var p = Fraction.of(1, candidates);
       var measured = outcomes.stream().map(state -> new Outcome(state, p, Set.of())).toList();
       return new Law(measured, measured.size() == candidates, Set.of());
@@ -342,7 +342,12 @@ public final class RecipeTransitions {
                 m ->
                     m == null
                         ? remaining.storedItem()
-                        : remaining.append(id, m, catalog).storedItem()));
+                        : remaining
+                            .append(
+                                id,
+                                crafted ? QualityLimitRules.replacement(currency, m) : m,
+                                catalog)
+                            .storedItem()));
       }
     } else {
       var plan = workbench.recipePlan(known, currency, omens);
@@ -364,7 +369,7 @@ public final class RecipeTransitions {
                   var next = remaining;
                   if (m != null) {
                     var mods = new ArrayList<>(remaining.explicits());
-                    mods.add(m);
+                    mods.add(crafted ? QualityLimitRules.replacement(currency, m) : m);
                     next = workbench.finishBasicCurrency(remaining, mods);
                   }
                   return abyss == null

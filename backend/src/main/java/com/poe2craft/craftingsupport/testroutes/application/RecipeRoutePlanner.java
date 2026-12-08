@@ -973,7 +973,6 @@ public final class RecipeRoutePlanner {
   private final Integer minimumQuality;
 
   /** 최대 품질 접두 자체가 목표가 아니면 품질 작업을 끝낸 뒤 그 접두까지 제거한다. */
-  private final boolean temporaryQualityCap;
 
   /** 지정 기폭제는 작업대의 실제 종류·품질을 바꾸고, 미지정 작업은 경로의 달성 단계로만 기록한다. */
   private final WorkbenchCurrency qualityCatalyst;
@@ -1076,7 +1075,6 @@ public final class RecipeRoutePlanner {
     this.fixedSteps = fixedSteps;
     this.presenceOnly = presenceOnly;
     this.minimumQuality = minimumQuality;
-    temporaryQualityCap = card.temporaryQualityCap(minimumQuality);
     this.qualityCatalyst = qualityCatalyst;
     this.simulator = simulator;
     slots = new ItemStateValidator(simulator.catalog());
@@ -1128,12 +1126,7 @@ public final class RecipeRoutePlanner {
                 .allMatch(RecipeRoutePlanner::requiresLow);
     stateGroups =
         new RecipeStateGroups(
-            simulator.catalog(),
-            card,
-            targets,
-            presenceOnly,
-            numericSourceStatIds,
-            temporaryQualityCap);
+            simulator.catalog(), card, targets, presenceOnly, numericSourceStatIds, false);
   }
 
   /** 모든 카드에 계산 기회를 나누고 완주 질량을 큰 순으로, 미확정 확률은 뒤에 둔다. */
@@ -1224,25 +1217,21 @@ public final class RecipeRoutePlanner {
       throw new IllegalArgumentException("Positive route outcome budget required");
     if (matchesGoal.test(start)
         && (requestedFracture == null || hasFracture(start, requestedFracture))
-        && (!Objects.equals(minimumQuality, 40) || qualityHeld(start, qualityCatalyst))) {
+        && (!RecipeMoves.highQualityGoal(minimumQuality)
+            || qualityHeld(start, minimumQuality, qualityCatalyst))) {
       var ids =
           start.explicits().stream()
               .map(m -> m.modifierId())
               .collect(java.util.stream.Collectors.toSet());
       for (int i = 0; i < cards.size(); i++)
-        if ((!cards.get(i).temporaryQualityCap(minimumQuality)
-                || !ids.contains(QualityLimitRules.BREACH_ID))
-            && cards.get(i).options().stream()
-                .allMatch(o -> !Collections.disjoint(ids, o.tiers().keySet())))
+        if (cards.get(i).options().stream()
+            .allMatch(o -> !Collections.disjoint(ids, o.tiers().keySet())))
           return new Result(
               List.of(new Route(i, List.of(), List.of(), 1.0, List.of())), true, List.of(), trace);
     }
     var routes = new ArrayList<Route>();
-    var withoutDivineLimit = new IdentityHashMap<Route, Chance>();
     var stateIndices = new LinkedHashMap<ItemState, Integer>();
     boolean complete = true;
-    boolean omittedAlternatives = false;
-    boolean comparisonComplete = true;
     int budget = outcomeBudget;
     var omenBudget = new OmenBudget(outcomeBudget);
     for (int i = 0; i < cards.size(); i++) {
@@ -1279,12 +1268,7 @@ public final class RecipeRoutePlanner {
         root.add(start, RevealTierMass.known(Fraction.ONE), null, search.stateGroups);
         search.explore(List.of(), root);
         routes.addAll(search.routes);
-        withoutDivineLimit.putAll(search.withoutDivineLimit);
         complete &= search.complete;
-        comparisonComplete &= search.ordinaryComplete;
-        // 분열의 모든 결과가 완주해도 그 결정을 내리는 이력에 먼저 도달해야 한다.
-        omittedAlternatives |=
-            RecipeProbabilityRange.compare(search.omittedFractureUpper, search.ordinaryLower) > 0;
         int used = allocation - search.remaining;
         budget -= used;
         share -= used;
@@ -1293,12 +1277,7 @@ public final class RecipeRoutePlanner {
     var states = List.copyOf(stateIndices.keySet());
     var selectedRoutes =
         requestedFracture == null
-            ? FractureStrategies.recommend(
-                start,
-                ExaltedDonors.prefer(simulator.catalog(), start, states, routes),
-                states,
-                comparisonComplete,
-                withoutDivineLimit)
+            ? ExaltedDonors.prefer(simulator.catalog(), start, states, routes)
             : routes;
     if (routes.size() != selectedRoutes.size()) {
       // 추천에서 제외된 분기의 예시 프레임은 전송하지 않는다.
@@ -1315,7 +1294,7 @@ public final class RecipeRoutePlanner {
             .thenComparingInt(Route::cardIndex)
             .thenComparingInt(Route::earlyExaltWork)
             .thenComparing(r -> r.steps().toString()));
-    return new Result(List.copyOf(routes), complete && !omittedAlternatives, states, trace);
+    return new Result(List.copyOf(routes), complete, states, trace);
   }
 
   /** 분열만 유지한 희귀 풀에서 첫 L 후보 중 하나라도 실제로 뽑을 수 있으면 카오스 준비와 그 우연 적중부터 계산한다. */
@@ -1665,8 +1644,7 @@ public final class RecipeRoutePlanner {
       if (!matches.test(item)
           || requestedFracture != null && !hasFracture(item, requestedFracture)
           || !qualityComplete(
-              item, card, quality, catalyst, abstractQualityDone(quality, catalyst, path)))
-        return false;
+              item, quality, catalyst, abstractQualityDone(quality, catalyst, path))) return false;
       var catalog = simulator.forItem(item).catalog();
       if (!card.options().stream()
           .allMatch(
@@ -1696,16 +1674,12 @@ public final class RecipeRoutePlanner {
         && path.stream().anyMatch(step -> step.action().equals(RecipeMoves.QUALITY_WORK));
   }
 
-  /** 실제 품질과 임시 상한 정리가 모두 끝나야 카드가 완주된다. */
+  /** 현재 품질 또는 관측된 품질 작업이 목표를 충족해야 완주한다. */
   private static boolean qualityComplete(
-      ItemState item,
-      RouteCards.Card card,
-      Integer quality,
-      WorkbenchCurrency catalyst,
-      boolean abstractQualityDone) {
-    return !Objects.equals(quality, 40)
-        || (abstractQualityDone || qualityHeld(item, catalyst))
-            && (!card.temporaryQualityCap(quality) || !QualityLimitRules.hasBreach(item));
+      ItemState item, Integer quality, WorkbenchCurrency catalyst, boolean abstractQualityDone) {
+    return !RecipeMoves.highQualityGoal(quality)
+        || abstractQualityDone
+        || qualityHeld(item, quality, catalyst);
   }
 
   record RecoveryResult(Route route, int used, boolean limited) {}
@@ -2259,7 +2233,6 @@ public final class RecipeRoutePlanner {
     var omenParents = new LinkedHashMap<Move, List<OmenParent>>();
     var equivalentDirections = new HashMap<Move, Integer>();
     int evaluatedParents = 0;
-    Boolean directCapRemoval = null;
     var divine = new DivineRepeatEstimate();
     boolean finalDivine =
         !current.awaitingFracture
@@ -2310,7 +2283,7 @@ public final class RecipeRoutePlanner {
     boolean hadChaos = path.stream().anyMatch(Step::repeatingChaos);
     boolean fracturedDuringRoute = path.stream().anyMatch(s -> s.fracturedModifierId() != null);
     afterFracture = fracturedDuringRoute;
-    boolean qualityWork = Objects.equals(minimumQuality, 40);
+    boolean qualityWork = RecipeMoves.highQualityGoal(minimumQuality);
     boolean abstractQualityDone = abstractQualityDone(minimumQuality, qualityCatalyst, path);
     var selectedTargets = new HashSet<String>();
     if (required != null) {
@@ -2372,9 +2345,10 @@ public final class RecipeRoutePlanner {
       if (essenceSlot != null && essenceSlot.disposable())
         before.values().removeIf(essenceSlot.modifierId()::equals);
       boolean needsQuality =
-          qualityWork && !abstractQualityDone && !qualityHeld(item, qualityCatalyst);
+          qualityWork
+              && !abstractQualityDone
+              && !qualityHeld(item, minimumQuality, qualityCatalyst);
       boolean capPresent = QualityLimitRules.hasBreach(item);
-      boolean needsCleanup = temporaryQualityCap && !needsQuality && capPresent;
       boolean needsEquipmentQuality =
           minimumQuality != null
               && item.equipmentQuality() != null
@@ -2386,7 +2360,7 @@ public final class RecipeRoutePlanner {
                   .anyMatch(
                       m -> !m.fractured() && m.modifierId().equals(QualityLimitRules.BREACH_ID));
       if (!current.awaitingFracture
-          && qualityComplete(item, card, minimumQuality, qualityCatalyst, abstractQualityDone)
+          && qualityComplete(item, minimumQuality, qualityCatalyst, abstractQualityDone)
           && before.size() == allowed.size()
           && matchesGoal.test(item)) {
         // 계획이 새로 연 슬롯을 끝까지 사용하지 않은 가지는 완주한 훼손 제작이 아니다.
@@ -2435,7 +2409,6 @@ public final class RecipeRoutePlanner {
                 .sum();
         if (draws == missing.size()
             && !needsQuality
-            && !needsCleanup
             && !needsEquipmentQuality
             && revealToRestore.isEmpty()
             && !current.awaitingFracture
@@ -2557,7 +2530,8 @@ public final class RecipeRoutePlanner {
         choices.addAll(moves.equipmentQualityPreparation(item, minimumQuality));
       if (needsQuality && (!seeking || capPresent || item.rarity() == ItemState.Rarity.RARE)) {
         var qualityChoices =
-            moves.qualityPreparation(item, card, before, protectedIds, qualityCatalyst);
+            moves.qualityPreparation(
+                item, card, before, protectedIds, minimumQuality, qualityCatalyst);
         // 실제 상한을 확보했을 때 작업한다. 확보 전에는 다른 목표를 먼저 얻을 수도 있다.
         if (capPresent) choices.clear();
         // 첫 카오스 준비에서 같은 엑잘을 쓰면 한 더미에서 두 후속 행동을 탐색한다.
@@ -2572,66 +2546,13 @@ public final class RecipeRoutePlanner {
                                     && c.move().equals(q.move())));
         choices.addAll(0, qualityAdditions);
       }
-      // 품질 작업이 끝나고 상한이 유일한 교체 슬롯이면 첫 카오스가 그 상한을 제거한다.
-      // 예전 고정 기록에서 소멸을 지정했다면 원래 정리 순서도 계속 재생한다.
-      boolean repeatCleansCap =
-          needsCleanup
-              && repeat
-              && choices.stream()
-                  .anyMatch(c -> c.move().action().equals("CHAOS") && c.move().omens().isEmpty())
-              && (required == null || required.repeatingChaos());
-      if (needsCleanup && !repeatCleansCap) {
-        boolean firstChaosAvailable =
-            !hadChaos
-                && !lowIds.isEmpty()
-                && canSeekChaos(card, item)
-                && (OneOptionPreparation.ready(item) || prefersFirstChaos(simulator, card, item));
-        if (directCapRemoval == null) {
-          var side =
-              simulator.catalog().find(QualityLimitRules.BREACH_ID).orElseThrow().affixType();
-          directCapRemoval =
-              fixedSteps == null
-                  && current.masses.values().stream()
-                      .map(m -> m.witness.state())
-                      .filter(QualityLimitRules::hasBreach)
-                      .anyMatch(
-                          state ->
-                              !AbyssCraftingState.from(state, simulator.catalog())
-                                  .removalCandidates(
-                                      side == AffixType.PREFIX
-                                          ? AffixType.SUFFIX
-                                          : AffixType.PREFIX)
-                                  .isEmpty());
-        }
-        var cleanup =
-            moves.qualityCleanup(item, card, before, firstChaosAvailable, directCapRemoval);
-        var cleanupMoves =
-            cleanup.stream()
-                .filter(c -> c.purpose() != Purpose.QUALITY_CLEANUP_REVEAL)
-                .map(Choice::move)
-                .collect(java.util.stream.Collectors.toSet());
-        // 같은 소멸 또는 절사를 일반 준비로도 평가하면 다른 옵션을 지운 결과까지 정리 성공에 합쳐진다.
-        choices.removeIf(c -> cleanupMoves.contains(c.move()));
-        if (directCapRemoval)
-          cleanup =
-              cleanup.stream()
-                  .filter(c -> !c.move().equals(new Move(WorkbenchCurrency.ANNULMENT.name())))
-                  .toList();
-        choices.addAll(0, cleanup);
-      }
-      if (!seeking
-          && !needsQuality
-          && before.size() + 1 == card.options().size()
-          && !(needsCleanup
-              && !hadChaos
-              && OneOptionPreparation.ready(item)
-              && canSeekChaos(card, item))) {
+      if (!seeking && !needsQuality && before.size() + 1 == card.options().size()) {
         var finalGoal =
             card.options().stream()
                 .filter(option -> !before.containsKey(option.number()))
                 .findFirst()
                 .orElseThrow();
-        var requiredRemoval = needsCleanup ? QualityLimitRules.BREACH_ID : remainingDonor(item);
+        var requiredRemoval = remainingDonor(item);
         var protectedFinal = whittlingProtected(before.values(), keepForRecovery);
         var finalChoices = moves.finalWhittling(item, finalGoal, protectedFinal, requiredRemoval);
         for (var candidate : finalChoices) {
@@ -2655,11 +2576,8 @@ public final class RecipeRoutePlanner {
             choices.add(new Choice(0, new Move(currency.name()), true, null));
         }
       }
-      if (!seeking
-          && !needsQuality
-          && !needsCleanup
-          && before.size() == allowed.size()
-          && !matchesGoal.test(item)) {
+      if (!seeking && !needsQuality && before.size() == allowed.size() && !matchesGoal.test(item)) {
+
         if (card.layout() != null
             && card.layout().minFreeSuffixes() != null
             && card.layout().minFreeSuffixes() > slots.slots(item).remainingSuffixes()) {
@@ -2677,7 +2595,6 @@ public final class RecipeRoutePlanner {
           choices.add(new Choice(0, new Move(WorkbenchCurrency.DIVINE.name()), true, null));
       }
       if (!needsQuality
-          && !needsCleanup
           && card.layout() != null
           && card.layout().active()
           && card.layout().violations(item, simulator.forItem(item).catalog()) > 0
@@ -2702,7 +2619,6 @@ public final class RecipeRoutePlanner {
           fixedSteps == null
               && (requestedFracture == null || fracturedDuringRoute)
               && !needsQuality
-              && !needsCleanup
               && (minimumQuality == null
                   || qualityWork
                   || (item.equipmentQuality() != null && !needsEquipmentQuality)
@@ -2717,14 +2633,13 @@ public final class RecipeRoutePlanner {
       if (onlyFinishing && before.size() + 1 == allowed.size() && !revealToRestore.isEmpty())
         choices.removeIf(c -> !c.move().action().equals("REVEAL"));
       // 새 권고는 단일 결정 상태에서 비교하고, 고정 재생은 지정 ID의 모든 실제 부모 질량을 합친다.
-      if ((!recovery || requestedFracture != null)
+      if (fixedSteps != null
           && !onlyFinishing
           && !seeking
           && !fracturedDuringRoute
           && (essenceSlot == null || !essenceSlot.disposable())
           && (before.size() >= 3 || requestedFracture != null)
-          && (revealToRestore.isEmpty()
-              || (!item.desecrated().isEmpty() && !needsQuality && !needsCleanup))
+          && (revealToRestore.isEmpty() || (!item.desecrated().isEmpty() && !needsQuality))
           && (required == null
               || required.fracturedModifierId() != null
               || replayFracturePreparation
@@ -2799,23 +2714,8 @@ public final class RecipeRoutePlanner {
       }
       if (seeking) choices.removeIf(c -> c.purpose() == Purpose.FILL_REPLACEMENT_SIDE);
       if (current.awaitingFracture) choices.removeIf(c -> c.purpose() != Purpose.FRACTURE);
-      if (!revealToRestore.isEmpty()) {
-        if (needsQuality && capPresent) {
-          choices.removeIf(
-              c ->
-                  !c.move()
-                      .action()
-                      .equals(
-                          qualityCatalyst == null
-                              ? RecipeMoves.QUALITY_WORK
-                              : qualityCatalyst.name()));
-        } else if (needsCleanup && !repeatCleansCap) {
-          choices.removeIf(
-              c ->
-                  c.purpose() != Purpose.QUALITY_CAP_REMOVAL
-                      && c.purpose() != Purpose.BONE
-                      && !c.move().action().equals("REVEAL"));
-        } else if (item.desecrated().isEmpty()) {
+      if (!revealToRestore.isEmpty() && !(needsQuality && capPresent)) {
+        if (item.desecrated().isEmpty()) {
           choices.removeIf(
               c ->
                   c.purpose() != Purpose.BONE
@@ -2890,8 +2790,7 @@ public final class RecipeRoutePlanner {
           }
           if (drawsByTarget.size() != missing.size()) {
             choices.removeIf(RecipeRoutePlanner::targetExalt);
-          } else if (!needsCleanup
-              && !needsQuality
+          } else if (!needsQuality
               && !needsEquipmentQuality
               && revealToRestore.isEmpty()
               && item.desecrated().stream().noneMatch(slot -> slot.modifierId() == null)) {
@@ -2930,7 +2829,7 @@ public final class RecipeRoutePlanner {
           omenParents,
           equivalentDirections,
           divine,
-          !needsQuality && !needsCleanup,
+          !needsQuality,
           fixedSteps == null || path.size() + 1 == fixedSteps.size(),
           selected,
           selectedTargets,
@@ -3133,7 +3032,22 @@ public final class RecipeRoutePlanner {
             Chance.measured(
                 nextStates.complete ? ratio(weight.exact(), live) : null,
                 eventBounds.given(liveBounds));
-        step = step.measured(chance, qualityCatalyst == null ? null : 40.0, null);
+        step =
+            step.measured(
+                chance,
+                qualityCatalyst == null
+                    ? null
+                    : (double)
+                        nextStates
+                            .masses
+                            .values()
+                            .iterator()
+                            .next()
+                            .witness
+                            .state()
+                            .catalystQuality()
+                            .amount(),
+                null);
       } else if (step.socketIndex() != null
           || !preparation.fillMaterials.isEmpty()
           || step.action().equals(WorkbenchCurrency.ESSENCE_BREACH.name())
@@ -3177,9 +3091,9 @@ public final class RecipeRoutePlanner {
         boolean done =
             abstractQualityDone
                 || step.action().equals(RecipeMoves.QUALITY_WORK)
-                || qualityHeld(nextItem, qualityCatalyst);
-        // 품질 도달 및 임시 접두 제거도 진행한 단계다. 동일 보유 수의 다른 제작이 예산을 먼저 소진하지 않도록 한다.
-        if (done) progress += temporaryQualityCap && !QualityLimitRules.hasBreach(nextItem) ? 2 : 1;
+                || qualityHeld(nextItem, minimumQuality, qualityCatalyst);
+        // 품질 작업도 진전으로 계산해 동일 보유 수의 제작에 앞서 검토한다.
+        if (done) progress++;
         else if (QualityLimitRules.hasBreach(nextItem)) progress++;
       }
       pending.add(new Pending(List.copyOf(next), child.getValue(), progress, nextSequence++));
@@ -4038,8 +3952,8 @@ public final class RecipeRoutePlanner {
         || next.sanctification() != null
         || !next.installedAugments().isEmpty()
         || (minimumQuality != null
-            && (!Objects.equals(minimumQuality, 40)
-                || !qualityHeld(next, qualityCatalyst)
+            && (!RecipeMoves.highQualityGoal(minimumQuality)
+                || !qualityHeld(next, minimumQuality, qualityCatalyst)
                 || QualityLimitRules.hasBreach(next)))) return original;
     var comparison = stateGroups.terminalKey(next);
     if (comparison == null) return original;
@@ -4644,7 +4558,7 @@ public final class RecipeRoutePlanner {
                   choice.eligibleTiers().contains(m.modifierId())
                       && !before.containsValue(m.modifierId()));
     }
-    if (Objects.equals(minimumQuality, 40)
+    if (RecipeMoves.highQualityGoal(minimumQuality)
         && removedCap
         && !(choice.move().omens().isEmpty()
             && RecipeMoves.baseMove(choice.move()).action().equals("CHAOS"))) return false;
@@ -4779,13 +4693,16 @@ public final class RecipeRoutePlanner {
   }
 
   /** 실제 시작·후속 아이템이 요청한 종류로 품질 40을 이미 달성했는지 판정한다. */
-  private static boolean qualityHeld(ItemState item, WorkbenchCurrency catalyst) {
+  private static boolean qualityHeld(
+      ItemState item, int minimumQuality, WorkbenchCurrency catalyst) {
     if (QualityCurrencyRules.equipment(item.baseItemId())
         && SocketAugments.supports(item.baseItemId(), "Legacy_of_Serles_Grit"))
-      return catalyst == null && item.equipmentQuality() != null && item.equipmentQuality() >= 40;
+      return catalyst == null
+          && item.equipmentQuality() != null
+          && item.equipmentQuality() >= minimumQuality;
     var quality = item.catalystQuality();
     return quality != null
-        && quality.amount() >= 40
+        && quality.amount() >= minimumQuality
         && (catalyst == null || catalyst.catalystType() == quality.type());
   }
 

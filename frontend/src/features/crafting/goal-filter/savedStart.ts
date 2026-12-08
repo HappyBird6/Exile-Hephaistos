@@ -70,7 +70,7 @@ export function loadStart(key = 'start') {
           if (
             qualityCatalyst !== undefined &&
             (!isOrdinaryCatalyst(qualityCatalyst) ||
-              request.goal.general.quality !== 40)
+              ![40, 50].includes(request.goal.general.quality ?? 0))
           )
             return false
           assertShape('createRequest', request)
@@ -105,8 +105,8 @@ export function restoredStart(key = 'start') {
               testQualityChoice:
                 stored.testQualityChoice !== undefined
                   ? stored.testQualityChoice
-                  : stored.searchRequest?.goal.general.quality === 40
-                    ? (stored.searchRequest.qualityCatalyst ?? '')
+                  : (stored.searchRequest?.goal.general.quality ?? 0) >= 40
+                    ? (stored.searchRequest?.qualityCatalyst ?? '')
                     : null,
             }
           : {}),
@@ -121,7 +121,7 @@ export function restoredStart(key = 'start') {
     (!isFlatRouteGoal(saved.searchRequest.goal) ||
       saved.searchRequest.start.item.baseItemId !== saved.item?.baseItemId ||
       saved.searchRequest.goal.general.baseItemId !== saved.item?.baseItemId ||
-      (saved.searchRequest.goal.general.quality === 40 &&
+      ((saved.searchRequest.goal.general.quality ?? 0) >= 40 &&
         baseIdForKey(saved.base) !== saved.item?.baseItemId))
   )
     return {

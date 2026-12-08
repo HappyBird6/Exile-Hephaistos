@@ -160,6 +160,17 @@ const searchPolicy = {
     'เซสชันย่อยแสดงทางเลือกที่ยืนยันว่าทำสำเร็จได้และมีขั้นถัดไปหรือผลต่างกัน',
   ],
 } as const
+const qualityPolicy = {
+  en: 'An item’s own maximum quality is its base cap plus bonuses, up to 50%.',
+  ko: '아이템 자체의 최대 품질은 기본 상한과 보너스를 합산해 계산하며, 합계가 50%를 넘더라도 실제 품질은 50%까지만 올릴 수 있습니다.',
+  'zh-CN': '物品自身的最大品质是基础上限与加成之和，最高为 50%。',
+  'zh-TW': '物品自身的最大品質是基礎上限與加成之和，最高為 50%。',
+  ja: 'アイテム自体の最大品質は基本上限とボーナスの合計で、50%が上限です。',
+  es: 'La calidad máxima propia del objeto suma el límite base y las bonificaciones, hasta el 50%.',
+  ru: 'Максимальное качество самого предмета равно базовому пределу с бонусами и ограничено 50%.',
+  th: 'คุณภาพสูงสุดของไอเทมคือเพดานพื้นฐานรวมกับโบนัส โดยเพิ่มได้ไม่เกิน 50%',
+} as const
+
 const symbols = ['●', '✕', '△', 'Ⅱ'] as const
 
 export function CraftingRules() {
@@ -173,6 +184,7 @@ export function CraftingRules() {
   const [query, setQuery] = useState('')
   const [tab, setTab] = useState<'search' | 'currency'>('search')
   const [currenciesHeading, ...policy] = searchPolicy[locale]
+  const policyLines = [...policy, qualityPolicy[locale]]
   const [selected, select] = useState<WorkbenchResource | null>(null)
   const [category, setCategory] = useState<(typeof materialTabs)[number]['id']>(
     materialTabs[0].id,
@@ -194,7 +206,7 @@ export function CraftingRules() {
     perfectExalt: routeRules.ordinaryWeightRule,
     previewExalt: routeRules.ordinaryWeightRule,
     chaos: routeRules.repeatRule,
-    fracture: routeRules.fractureRule,
+    fracture: lines[1],
     bone: priceMessages[locale].assumedReveal,
   } as const
   return (
@@ -250,7 +262,7 @@ export function CraftingRules() {
         </div>
         {tab === 'search' ? (
           <ol className="crafting-rules__policy">
-            {policy.map((rule) => (
+            {policyLines.map((rule) => (
               <li key={rule}>{rule}</li>
             ))}
           </ol>

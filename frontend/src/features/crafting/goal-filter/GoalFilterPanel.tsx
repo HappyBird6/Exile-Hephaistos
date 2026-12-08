@@ -442,6 +442,12 @@ export function GoalFilterPanel({
             quality={testQuality}
             allowed={allowQualityWork}
             locale={language}
+            target={goal.general.quality === 50 ? 50 : 40}
+            onTargetChange={(quality) =>
+              edit((g) => {
+                g.general.quality = quality
+              })
+            }
           />
         ) : (
           <label

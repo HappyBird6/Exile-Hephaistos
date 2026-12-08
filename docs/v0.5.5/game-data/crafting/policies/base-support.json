@@ -419,10 +419,10 @@
       "initialAugmentSockets": 1
     },
     "breach-ring": {
-      "baseCatalystQualityMaximum": 40
+      "maximumQualityBreach": true
     },
     "refined-breach-ring": {
-      "baseCatalystQualityMaximum": 45
+      "maximumQualityBreach": true
     }
   },
   "legacy": {

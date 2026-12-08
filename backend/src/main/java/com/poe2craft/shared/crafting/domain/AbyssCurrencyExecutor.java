@@ -158,11 +158,8 @@ public final class AbyssCurrencyExecutor {
       if (action.baseAction() == CraftingAction.EXALTED)
         return exaltTransition(state, action, omens, random, null).outcome();
       boolean hidden = hasHidden(state);
-      // 미공개 슬롯은 분열의 사용 조건에 필요하므로 실제 슬롯을 보존한 상태로 작업대에 전달한다.
-      if (hidden
-          && action == WorkbenchCurrency.FRACTURING
-          && state.offer() == null
-          && state.slots().stream().noneMatch(s -> s.desecrated() && s.modifier() != null))
+      // Preserve desecration metadata when selecting eligible modifiers for fracture.
+      if (action == WorkbenchCurrency.FRACTURING && state.offer() == null)
         return concreteTransition(state, action, omens, random, null).outcome();
       // The concrete sampler knows existing item values, quality, socket and omen rules.
       // Hidden slots are opaque and can only bypass it for operations that cannot change slots.
@@ -314,9 +311,8 @@ public final class AbyssCurrencyExecutor {
       RandomGenerator random,
       String selected) {
     var input =
-        hasHidden(state)
-                && (action == WorkbenchCurrency.FRACTURING
-                    || storedDoubleExalt(state, action, omens))
+        action == WorkbenchCurrency.FRACTURING
+                || hasHidden(state) && storedDoubleExalt(state, action, omens)
             ? state.storedItem()
             : state.knownItem();
     var result =

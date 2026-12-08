@@ -1,6 +1,5 @@
 package com.poe2craft.shared.crafting.domain;
 
-import com.poe2craft.shared.item.AugmentCraftingRules;
 import com.poe2craft.shared.item.BaseRegistry;
 import com.poe2craft.shared.item.ItemState;
 
@@ -88,7 +87,7 @@ public final class QualityCurrencyRules {
   }
 
   public static int maximum(ItemState state) {
-    return Math.max(ORDINARY_MAXIMUM, AugmentCraftingRules.maximumQuality(state));
+    return QualityLimitRules.maximum(state);
   }
 
   /** One simulator use reaches the equipped quality cap. Existing over-cap quality is preserved. */

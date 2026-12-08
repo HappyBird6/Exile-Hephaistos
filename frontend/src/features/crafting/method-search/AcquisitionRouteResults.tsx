@@ -83,7 +83,6 @@ import {
 import { fractureMessages } from './fractureMessages'
 import { RouteVersions } from './RouteVersions'
 import { acquisitionGroupKeys } from './acquisitionRouteGroups'
-import { AcquisitionRouteFilters } from './AcquisitionRouteFilters'
 import { graphStateMessages } from './graphStateMessages'
 import { planTitle } from './probabilityPresentation'
 
@@ -305,7 +304,6 @@ function RouteList({
     route: number
     step: number
   } | null>(null)
-  const [allowFracture, setAllowFracture] = useState(true)
   const changedIndices = Object.keys(choices).map(Number)
   const replays = useQueries({
     queries: changedIndices.map((index) =>
@@ -399,10 +397,7 @@ function RouteList({
     }
   })
   const eligible = rows.filter(
-    (row) =>
-      (!row.route.lucky || row.route.steps.at(-1)?.lucky) &&
-      (allowFracture ||
-        !row.route.steps.some((s) => s.action === 'FRACTURING')),
+    (row) => !row.route.lucky || row.route.steps.at(-1)?.lucky,
   )
 
   const groups = new Map<string | number, typeof rows>()
@@ -442,11 +437,7 @@ function RouteList({
             !(
               branch.continuation &&
               (branch.event.lucky || branch.continuation.route.lucky)
-            ) &&
-            (allowFracture ||
-              !branch.continuation?.route.steps.some(
-                (step) => step.action === 'FRACTURING',
-              )),
+            ),
         ),
       }))
       .filter((group) => group.branches.length)
@@ -504,12 +495,6 @@ function RouteList({
   const notice = !coverageComplete(result) && (
     <span role="status">{messages.partial}</span>
   )
-  const filters = (
-    <AcquisitionRouteFilters
-      fracture={allowFracture}
-      setFracture={setAllowFracture}
-    />
-  )
   const replay = branch?.terminal ? undefined : updated.get(selection)
   const base = result.routes[selection]
   const replayData = replay?.data
@@ -528,7 +513,6 @@ function RouteList({
         <SessionPlansLayout
           sectionRef={section}
           notice={notice}
-          filters={filters}
           detail={<p role="status">{copy.noFilteredRoutes}</p>}
         >
           {null}
@@ -924,7 +908,6 @@ function RouteList({
       <SessionPlansLayout
         sectionRef={section}
         notice={notice}
-        filters={filters}
         detail={
           needsSelection ? (
             <p role="status">{messages.unavailable}</p>

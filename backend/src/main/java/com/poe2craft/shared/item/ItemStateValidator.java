@@ -129,11 +129,8 @@ public final class ItemStateValidator {
           new Violation(
               Code.UNSUPPORTED_STATE, "", "Equipment quality requires ordinary equipment"));
     if (state.catalystQuality() != null) {
-      int cap =
-          BaseRegistry.baseCatalystQualityMaximum(state.baseItemId())
-              + (BaseRegistry.maximumQualityBreach(state.baseItemId()) ? 20 : 0);
       if (!CatalystQuality.supportedBase(state.baseItemId())
-          || state.catalystQuality().amount() > cap + (state.qualityInfused() ? 10 : 0))
+          || state.catalystQuality().amount() > ItemState.MAXIMUM_QUALITY)
         errors.add(
             new Violation(
                 Code.UNSUPPORTED_STATE,

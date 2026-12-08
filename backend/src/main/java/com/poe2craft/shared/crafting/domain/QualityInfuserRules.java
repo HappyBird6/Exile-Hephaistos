@@ -68,7 +68,8 @@ public final class QualityInfuserRules {
       return "The item's current quality is unknown.";
     var cap = QualityLimitRules.describe(state, catalog);
     if (cap == null) return "This item has no supported quality limit.";
-    if (current(state, action) >= cap.maximumQuality() + INCREASE)
+    if (current(state, action)
+        >= Math.min(QualityLimitRules.HARD_CAP, cap.maximumQuality() + INCREASE))
       return "This item has reached the infuser quality limit.";
     return "";
   }
@@ -85,7 +86,7 @@ public final class QualityInfuserRules {
     int amount =
         Math.min(
             current(state, action) + INCREASE,
-            QualityLimitRules.describe(state, catalog).maximumQuality() + INCREASE);
+            QualityLimitRules.maximum(state.withQualityInfused(true)));
     if (action != WorkbenchCurrency.VAAL_CATALYSING_INFUSER)
       return state.withEquipmentQuality(amount).withQualityInfused(true);
     return new ItemState(

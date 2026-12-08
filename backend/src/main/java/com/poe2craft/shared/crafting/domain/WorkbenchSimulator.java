@@ -531,6 +531,9 @@ public final class WorkbenchSimulator {
               : QualityCurrencyRules.refusal(state, action);
       return refusal.isEmpty() ? new Availability(action, true, "") : blocked(action, refusal);
     }
+    if (action == WorkbenchCurrency.ESSENCE_BREACH
+        && state.explicits().stream().anyMatch(ModifierInstance::fractured))
+      return blocked(action, "Cannot apply an Essence of the Breach to an already Fractured item.");
     if (!materials.replacementTargets(action).isEmpty()
         && state.explicits().stream().filter(m -> AugmentCraftingRules.crafted(m, catalog)).count()
             >= AugmentCraftingRules.craftedLimit(state))
@@ -696,14 +699,11 @@ public final class WorkbenchSimulator {
       return new Availability(action, true, "");
     }
     if (action == WorkbenchCurrency.FRACTURING) {
-      // 공개 전 슬롯도 자리를 차지하지만 명시 옵션 값이 없어 분열 추첨에는 들어가지 않는다.
-      long concealed = state.desecrated().stream().filter(s -> s.modifierId() == null).count();
-      if (state.rarity() != ItemState.Rarity.RARE || state.explicits().size() + concealed < 4)
+      if (state.rarity() != ItemState.Rarity.RARE || fractureCandidates(state).size() < 4)
         return blocked(
-            action, "Fracturing requires a Rare item with at least four explicit modifiers.");
+            action, "Fracturing requires four eligible explicit modifiers on a Rare item.");
       if (state.explicits().stream().anyMatch(ModifierInstance::fractured))
         return blocked(action, "Cannot fracture an already Fractured item.");
-      if (state.explicits().isEmpty()) return blocked(action, "No revealed explicit to fracture.");
       return new Availability(action, true, "");
     }
     if (action == WorkbenchCurrency.ALCHEMY) {
@@ -1234,6 +1234,18 @@ public final class WorkbenchSimulator {
    */
   public record ExaltChoice(String modifierId, double probability) {}
 
+  /** 훼손 슬롯은 공개 여부와 관계없이 분열의 자격과 추첨에서 제외한다. */
+  public List<ModifierInstance> fractureCandidates(ItemState state) {
+    var desecrated =
+        state.desecrated().stream()
+            .map(ItemState.DesecratedSlot::modifierId)
+            .filter(Objects::nonNull)
+            .collect(java.util.stream.Collectors.toSet());
+    return state.explicits().stream()
+        .filter(modifier -> !modifier.fractured() && !desecrated.contains(modifier.modifierId()))
+        .toList();
+  }
+
   /** 제작지원에서 공개 전에 가능한 분열 결과를 전부 반환한다. 각 실물 명시 옵션은 같은 확률로 한 번씩 들어간다. */
   public List<ItemState> fractureOutcomes(ItemState state) {
     return fractureOutcomes(state, Set.of(), state.explicits().size());
@@ -1243,13 +1255,15 @@ public final class WorkbenchSimulator {
   public List<ItemState> fractureOutcomes(ItemState state, Set<String> priorityIds, int limit) {
     if (limit <= 0
         || !state.conditions().isEmpty()
-        || state.desecrated().stream().anyMatch(slot -> slot.modifierId() != null)
         || !availability(state, WorkbenchCurrency.FRACTURING, Set.of()).available())
       return List.of();
     var outcomes = new ArrayList<ItemState>();
+    var eligible = fractureCandidates(state);
     for (boolean priority : priorityIds.isEmpty() ? List.of(false) : List.of(true, false)) {
       for (int i = 0; i < state.explicits().size(); i++) {
-        if (priorityIds.contains(state.explicits().get(i).modifierId()) != priority) continue;
+        var modifier = state.explicits().get(i);
+        if (!eligible.contains(modifier) || priorityIds.contains(modifier.modifierId()) != priority)
+          continue;
         var explicits = new ArrayList<>(state.explicits());
         fractureAt(explicits, i);
         var next = copy(state, state.rarity(), state.implicits(), explicits);
@@ -1262,7 +1276,7 @@ public final class WorkbenchSimulator {
 
   /** 지정한 옵션이 실제로 있을 때만 그 분열 결과를 만든다. */
   public List<ItemState> fractureOutcomes(ItemState state, String modifierId) {
-    if (state.explicits().stream().noneMatch(m -> m.modifierId().equals(modifierId)))
+    if (fractureCandidates(state).stream().noneMatch(m -> m.modifierId().equals(modifierId)))
       return List.of();
     return fractureOutcomes(state, Set.of(modifierId), 1);
   }
@@ -1682,7 +1696,8 @@ public final class WorkbenchSimulator {
                     : "Uniform among the sourced modifier outcomes; no published essence choice"
                         + " weights. Zero ordinary spawn weight is not an essence selection"
                         + " weight."));
-      var rolled = rolls.roll(definition, random, assumptions).asCrafted();
+      var rolled =
+          QualityLimitRules.replacement(action, rolls.roll(definition, random, assumptions));
       explicits.add(rolled);
       events.add(new Event("ADD", definition.id(), rolled.values(), 1.0 / targets.size()));
     } else if (!materials.essenceTargets(action).isEmpty()) {
@@ -1710,15 +1725,18 @@ public final class WorkbenchSimulator {
       explicits.add(rolled);
       events.add(new Event("ADD", definition.id(), rolled.values(), 1.0 / candidates.size()));
     } else if (action == WorkbenchCurrency.FRACTURING) {
-      var chosen = fractureAt(explicits, random.nextInt(explicits.size()));
+      var candidates = fractureCandidates(state);
+      var chosen =
+          fractureAt(
+              explicits, explicits.indexOf(candidates.get(random.nextInt(candidates.size()))));
       events.add(
-          new Event("FRACTURE", chosen.modifierId(), chosen.values(), 1.0 / explicits.size()));
+          new Event("FRACTURE", chosen.modifierId(), chosen.values(), 1.0 / candidates.size()));
       assumptions.add(
           new Assumption(
               "uniform-fracture-v1",
               "eligible explicit modifier instance",
-              explicits.size(),
-              explicits.stream().map(ModifierInstance::modifierId).toList(),
+              candidates.size(),
+              candidates.stream().map(ModifierInstance::modifierId).toList(),
               null,
               null,
               "https://poe2db.tw/us/Fractured_Modifiers",

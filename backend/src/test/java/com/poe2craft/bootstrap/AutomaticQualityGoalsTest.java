@@ -257,7 +257,7 @@ class AutomaticQualityGoalsTest {
     assertThat(text).doesNotContain("\"quality\"");
     assertThat(json.readValue(text, GoalFilter.class)).isEqualTo(old);
     var general = old.general();
-    for (int quality : List.of(0, 20, 21, 30, 40)) {
+    for (int quality : List.of(0, 20, 21, 30, 40, 50)) {
       var goal =
           new GoalFilter(
               old.version(),
@@ -277,7 +277,7 @@ class AutomaticQualityGoalsTest {
             old.version(),
             old.catalogVersion(),
             new GoalFilter.General(
-                general.baseItemId(), general.itemLevel(), general.rarities(), 41),
+                general.baseItemId(), general.itemLevel(), general.rarities(), 51),
             old.groups());
     assertThatThrownBy(
             () ->

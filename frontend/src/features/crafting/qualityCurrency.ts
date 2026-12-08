@@ -3,15 +3,10 @@ import { equivalent, sameRolls } from './sanctification/equivalence'
 import { sameObservations } from './itemObservations'
 import { maximumQuality } from './qualityLimit'
 import { equipmentQualityTarget } from './baseRegistry'
+import type { Definition } from './craftingApi'
 
 export const equipmentQualityPolicy =
   'user-selected-equipment-quality-maximum-v2'
-
-// Equipment currencies use the equipped cap; jewellery catalyst quality is separate.
-function equipmentQualityMaximum(state: ConcreteItem): number | null {
-  const maximum = maximumQuality(state, {})
-  return maximum
-}
 
 export function isEquipmentQualityAction(action: WorkbenchAction) {
   return (
@@ -24,6 +19,7 @@ export function isEquipmentQualityAction(action: WorkbenchAction) {
 export function equipmentQualityRefusal(
   state: ConcreteItem,
   action: WorkbenchAction,
+  definitions: Record<string, Definition> = {},
 ): string | null {
   if (!isEquipmentQualityAction(action)) return 'action'
   if (state.conditions.length) return 'condition'
@@ -35,7 +31,7 @@ export function equipmentQualityRefusal(
   )
     return 'class'
   if (state.equipmentQuality == null) return 'unknown'
-  const maximum = equipmentQualityMaximum(state)
+  const maximum = maximumQuality(state, definitions)
   if (maximum === null) return 'class'
   return state.equipmentQuality >= maximum ? 'maximum' : null
 }
@@ -44,13 +40,14 @@ export function qualityTransitionMatches(
   state: ConcreteItem,
   result: AppliedItem,
   action: WorkbenchAction,
+  definitions: Record<string, Definition> = {},
 ): boolean {
   const next = result.state
   if (!isEquipmentQualityAction(action) || !result.applied)
     return (next.equipmentQuality ?? null) === (state.equipmentQuality ?? null)
   return (
-    equipmentQualityRefusal(state, action) === null &&
-    next.equipmentQuality === equipmentQualityMaximum(state) &&
+    equipmentQualityRefusal(state, action, definitions) === null &&
+    next.equipmentQuality === maximumQuality(state, definitions) &&
     next.snapshotId === state.snapshotId &&
     next.baseItemId === state.baseItemId &&
     next.itemLevel === state.itemLevel &&

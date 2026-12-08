@@ -5,6 +5,7 @@ import type { GoalFilter } from './types'
 // null disables quality work; an empty choice leaves the catalyst unspecified.
 export type TestQualityEditor = {
   equipment?: boolean
+  allowFifty?: boolean
   choice: string | null
   change: (choice: string | null) => void
 }
@@ -52,7 +53,10 @@ export function flatEditorGoal(
 export function testRouteGoal(goal: GoalFilter, quality: boolean): GoalFilter {
   return {
     ...goal,
-    general: { ...goal.general, quality: quality ? 40 : null },
+    general: {
+      ...goal.general,
+      quality: quality ? (goal.general.quality === 50 ? 50 : 40) : null,
+    },
     // An inactive AND keeps the saved-request group shape when quality is the only goal.
     groups: goal.groups.map((group) =>
       (quality || hasLayoutGoal(goal.general.layout)) &&

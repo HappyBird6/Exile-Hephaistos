@@ -1384,8 +1384,7 @@ it('keeps the default tenth-group cutoff and ties without user thresholds', asyn
   })
   show()
   const list = await screen.findByRole('list', { name: 'Crafting methods' })
-  expect(screen.queryByRole('switch', { name: 'Chance routes' })).toBeNull()
-  expect(screen.getAllByRole('switch')).toHaveLength(1)
+  expect(screen.queryAllByRole('switch')).toHaveLength(0)
   expect(
     screen.queryByRole('spinbutton', { name: 'Minimum success chance (%)' }),
   ).toBeNull()

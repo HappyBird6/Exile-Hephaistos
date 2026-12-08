@@ -8,6 +8,7 @@ import com.poe2craft.craftingsupport.goal.domain.GoalCatalog;
 import com.poe2craft.craftingsupport.goal.domain.GoalFilter;
 import com.poe2craft.craftingsupport.goal.domain.GoalFilter.Status;
 import com.poe2craft.shared.crafting.application.CraftingOperations;
+import com.poe2craft.shared.crafting.domain.QualityLimitRules;
 import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
 import com.poe2craft.shared.item.BaseRegistry;
 import com.poe2craft.shared.item.ItemState;
@@ -115,6 +116,14 @@ public final class TestRouteService {
       WorkbenchCurrency qualityCatalyst,
       String fractureModifierId,
       Integer exaltFinishFrom) {
+    if (fractureModifierId != null
+        || steps.stream().anyMatch(step -> step.action().equals("FRACTURING")))
+      throw new GoalFilterService.InvalidGoal(
+          List.of(
+              GoalFilter.Issue.error(
+                  "UNSUPPORTED_FRACTURE_ROUTE",
+                  "/steps",
+                  "Set fractured modifiers on the starting item.")));
     // compile은 시작 아이템·목표·catalogVersion을 검증한 후 같은 필터 평가기를 재사용한다.
     var evaluate = goals.compileTestRouteEvaluation(item, goal);
     var minimumQuality = goal.general().quality();
@@ -130,7 +139,17 @@ public final class TestRouteService {
                       "Use AND for active target groups.")));
       }
     }
-    if (Integer.valueOf(40).equals(minimumQuality)) {
+    if (RecipeMoves.highQualityGoal(minimumQuality)) {
+      if (Integer.valueOf(QualityLimitRules.HARD_CAP).equals(minimumQuality)
+          && BaseRegistry.maximumQualityBreach(item.baseItemId())
+          && qualityCatalyst == null
+          && (item.catalystQuality() == null || item.catalystQuality().amount() < minimumQuality))
+        throw new GoalFilterService.InvalidGoal(
+            List.of(
+                GoalFilter.Issue.error(
+                    "QUALITY_CATALYST_REQUIRED",
+                    "/qualityCatalyst",
+                    "Select a catalyst for the quality 50 goal.")));
       if (!BaseRegistry.maximumQualityBreach(item.baseItemId())
           && (qualityCatalyst != null
               || !com.poe2craft.shared.item.SocketAugments.supports(
@@ -145,9 +164,9 @@ public final class TestRouteService {
       throw new GoalFilterService.InvalidGoal(
           List.of(
               GoalFilter.Issue.error(
-                  "QUALITY_40_REQUIRED",
+                  "QUALITY_GOAL_REQUIRED",
                   "/qualityCatalyst",
-                  "A selected catalyst requires the quality 40 goal.")));
+                  "A selected catalyst requires a supported quality goal.")));
     }
     var simulator = workbench.baseSimulator(item);
     var violations = new ItemStateValidator(simulator.forItem(item).catalog()).validate(item);

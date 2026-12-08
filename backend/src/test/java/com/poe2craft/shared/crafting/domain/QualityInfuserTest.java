@@ -123,6 +123,7 @@ class QualityInfuserTest {
         sim.apply(before, WorkbenchCurrency.VAAL_CATALYSING_INFUSER, Set.of(), new Random(1));
     assertThat(result.applied()).isTrue();
     assertThat(result.state().catalystQuality().amount()).isEqualTo(50);
+    assertThat(result.qualityLimit().maximumQuality()).isEqualTo(50);
     var sanctified =
         sim.apply(
                 result.state(),

@@ -200,7 +200,7 @@
       "id": "FRACTURING",
       "nameKo": "분열의 오브",
       "sourceUrl": "https://poe2db.tw/kr/Fracturing_Orb",
-      "effectKo": "명시 속성이 4개 이상인 희귀 아이템의 무작위 속성 1개를 분열시켜 고정한다.",
+      "effectKo": "훼손 옵션을 제외한 분열 가능 옵션이 4개 이상인 희귀 아이템에서 무작위 옵션 1개를 고정한다.",
       "decision": "EXCLUDED",
       "restrictionKo": "자동 탐색 제외. 수동 시뮬레이터 사용은 유지하되 미구현 여부는 별도 표시.",
       "condition": "NONE"
@@ -990,9 +990,9 @@
       "id": "ESSENCE_BREACH",
       "nameKo": "균열의 에센스",
       "sourceUrl": "https://poe2db.tw/kr/Essence_of_the_Breach",
-      "effectKo": "장신구: 최대 퀄리티 +20%",
+      "effectKo": "장신구: 최대 퀄리티 +20% 분열 접두 부여",
       "decision": "CONDITIONAL",
-      "restrictionKo": "균열 경로의 퀄리티 40 작업 단계 허용. 최대 퀄리티 +20 옵션 제거 전에 퀄리티 작업 경고. 달성 후 해당 옵션을 필요 옵션으로 평가하지 않되 즉시·강제 제거하지 않고 잔존만으로 완료를 막지 않음. 수동 변경 시 이후 재탐색. §16의 5항 참조.",
+      "restrictionKo": "기존 분열이 없는 지원 장신구에서 품질 작업을 준비한다. 분열 접두는 품질 작업 후에도 접두 슬롯을 차지한다.",
       "condition": "BREACH_QUALITY"
     },
     {

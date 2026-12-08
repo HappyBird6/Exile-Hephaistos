@@ -1,10 +1,11 @@
 package com.poe2craft.shared.crafting.domain;
 
+import com.poe2craft.shared.item.AugmentCraftingRules;
 import com.poe2craft.shared.item.BaseRegistry;
 import com.poe2craft.shared.item.ItemCatalog;
 import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ItemStateValidator;
-import com.poe2craft.shared.item.ModifierDefinition;
+import com.poe2craft.shared.item.ModifierInstance;
 
 /**
  * 출처로 검증된 품질 상한을 계산한다. 실제 품질과 표시 계산은 별도다.
@@ -37,6 +38,7 @@ import com.poe2craft.shared.item.ModifierDefinition;
  * </ul>
  */
 public final class QualityLimitRules {
+  public static final int HARD_CAP = ItemState.MAXIMUM_QUALITY;
   public static final String VERSION = "quality-limit-v1";
   public static final String BREACH_ID = "amulet:prefix:essence-maximum-quality";
   public static final String STAT_ID = "local_maximum_quality_+";
@@ -52,24 +54,23 @@ public final class QualityLimitRules {
     if (state == null || !new ItemStateValidator(catalog).validate(state).isEmpty())
       throw new IllegalArgumentException("Unsupported state for quality limit");
     if (!BaseRegistry.qualityLimit(state.baseItemId())) return null;
-    int baseMaximum = BaseRegistry.baseCatalystQualityMaximum(state.baseItemId());
-    int maximum =
-        Math.max(baseMaximum, com.poe2craft.shared.item.AugmentCraftingRules.maximumQuality(state));
-    for (var instance : state.explicits()) {
-      if (!instance.values().containsKey(STAT_ID)) continue;
-      var definition = catalog.find(instance.modifierId()).orElseThrow();
-      if (!BaseRegistry.maximumQualityBreach(state.baseItemId())
-          || !instance.modifierId().equals(BREACH_ID)
-          || !definition.familyIds().equals(java.util.Set.of("LocalMaximumQuality"))
-          || definition.affixType() != ModifierDefinition.AffixType.PREFIX
-          || definition.stats().size() != 1
-          || definition.stats().getFirst().min() != 20
-          || definition.stats().getFirst().max() != 20
-          || instance.values().get(STAT_ID) != 20L)
-        throw new IllegalArgumentException("Unreviewed maximum-quality modifier");
-      maximum = Math.max(maximum, baseMaximum + 20);
-    }
-    return new Limit(VERSION, maximum);
+    return new Limit(VERSION, maximum(state));
+  }
+
+  /** 카탈로그로 검증된 상태의 실제 품질 상한. 증강물의 절대 상한은 20을 뺀 보너스로 계산한다. */
+  public static int maximum(ItemState state) {
+    long cap = 20L + Math.max(0, AugmentCraftingRules.maximumQuality(state) - 20);
+    for (var modifier : state.implicits()) cap += modifier.values().getOrDefault(STAT_ID, 0L);
+    for (var modifier : state.explicits()) cap += modifier.values().getOrDefault(STAT_ID, 0L);
+    if (state.qualityInfused()) cap += QualityInfuserRules.INCREASE;
+    return (int) Math.clamp(cap, 0, HARD_CAP);
+  }
+
+  /** 균열의 에센스로 생성된 교체 옵션은 생성 시점부터 분열된다. */
+  public static ModifierInstance replacement(WorkbenchCurrency currency, ModifierInstance roll) {
+    return currency == WorkbenchCurrency.ESSENCE_BREACH
+        ? new ModifierInstance(roll.modifierId(), roll.values(), true, true)
+        : roll.asCrafted();
   }
 
   /**

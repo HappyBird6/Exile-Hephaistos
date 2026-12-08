@@ -152,6 +152,32 @@ it('offers equipment quality without a catalyst picker on a mace', () => {
   expect(button).toHaveAttribute('aria-pressed', 'false')
 })
 
+it('allows quality 50 for supported jewellery after choosing a catalyst', () => {
+  function JewelleryControl() {
+    const [choice, change] = useState<string | null>('')
+    const [target, setTarget] = useState<40 | 50>(40)
+    return (
+      <TestQualityControl
+        quality={{ allowFifty: true, choice, change }}
+        allowed
+        locale="en"
+        target={target}
+        onTargetChange={setTarget}
+      />
+    )
+  }
+  render(<JewelleryControl />)
+  expect(screen.getByRole('option', { name: '50%' })).toBeDisabled()
+  fireEvent.change(screen.getByRole('combobox', { name: 'Catalyst' }), {
+    target: { value: 'Flesh_Catalyst' },
+  })
+  expect(screen.getByRole('option', { name: '50%' })).toBeEnabled()
+  fireEvent.change(screen.getByRole('combobox', { name: 'Quality' }), {
+    target: { value: '50' },
+  })
+  expect(screen.getByRole('button', { name: 'Quality 50' })).toBeInTheDocument()
+})
+
 it('submits quality alone with an inactive AND group and restores unchecked draft rows before adding a stat', async () => {
   const goal = emptyGoal(fixtureContext, 'fixture')
   expect(testRouteGoal(goal, true)).toMatchObject({

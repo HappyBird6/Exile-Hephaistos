@@ -7,12 +7,12 @@ describe('crafting rule explanations', () => {
   const cases = [
     ['Exalted_Orb', 'Currency', 0, 'exalt'],
     ['Greater_Exalted_Orb', 'Currency', 2, 'previewExalt'],
-    ['Fracturing_Orb', 'Currency', 2, 'fracture'],
+    ['Fracturing_Orb', 'Currency', 1, 'fracture'],
     ['Artificers_Orb', 'Currency', 2, 'socket'],
     ['Omen_of_Dextral_Exaltation', 'Omen', 2, 'omen'],
     ['Omen_of_Dextral_Alchemy', 'Omen', 1, 'excluded'],
     ['Omen_of_Light', 'Omen', 1, 'excluded'],
-    ['Essence_of_the_Breach', 'Essence', 2, 'replacement'],
+    ['Essence_of_the_Breach', 'Essence', 2, 'breach'],
   ] as const
 
   it.each(cases)(

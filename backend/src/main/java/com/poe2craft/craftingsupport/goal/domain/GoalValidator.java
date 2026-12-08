@@ -1,6 +1,7 @@
 package com.poe2craft.craftingsupport.goal.domain;
 
 import com.poe2craft.craftingsupport.goal.domain.GoalFilter.*;
+import com.poe2craft.shared.item.ItemState;
 import java.math.BigDecimal;
 import java.util.*;
 
@@ -110,12 +111,13 @@ public final class GoalValidator {
                 "CONTEXT_BASE_MISMATCH",
                 "/goal/general/baseItemId",
                 "Goal and request base must match."));
-      if (general.quality() != null && (general.quality() < 0 || general.quality() > 40))
+      if (general.quality() != null
+          && (general.quality() < 0 || general.quality() > ItemState.MAXIMUM_QUALITY))
         issues.add(
             Issue.error(
                 "INVALID_QUALITY",
                 "/goal/general/quality",
-                "Minimum quality must be an integer from 0 to 40."));
+                "Minimum quality must be an integer from 0 to 50."));
       var layout = general.layout();
       if (layout != null
           && ((layout.minFreePrefixes() != null

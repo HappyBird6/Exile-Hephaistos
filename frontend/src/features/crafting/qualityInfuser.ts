@@ -1,6 +1,6 @@
 import type { AppliedItem, ConcreteItem, WorkbenchAction } from './workbenchApi'
 import type { Definition } from './craftingApi'
-import { maximumQuality } from './qualityLimit'
+import { maximumQuality, qualityHardCap } from './qualityLimit'
 import { sameItemState } from './crafting-state/itemIdentity'
 import { equipmentQualityTarget } from './baseRegistry'
 export const qualityInfuserPolicy = 'quality-infuser-once-plus-ten-v1'
@@ -37,10 +37,10 @@ export function infuserTransitionMatches(
     before.conditions.length ||
     current == null ||
     cap == null ||
-    current >= cap + 10
+    current >= Math.min(qualityHardCap, cap + 10)
   )
     return false
-  const amount = Math.min(current + 10, cap + 10)
+  const amount = Math.min(current + 10, cap + 10, qualityHardCap)
   const expected = {
     ...before,
     qualityInfused: true,

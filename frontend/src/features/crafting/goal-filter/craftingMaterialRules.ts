@@ -22,7 +22,6 @@ const conditional = {
   GREATER_CHAOS: 'previewChaos',
   DIVINE: 'divine',
   ANNULMENT: 'annul',
-  FRACTURING: 'fracture',
   ARMOURERS_SCRAP: 'quality',
   ARCANISTS_ETCHER: 'quality',
   BLACKSMITHS_WHETSTONE: 'quality',
@@ -50,6 +49,8 @@ type Meaning =
   | 'rune'
   | 'essenceAdd'
   | 'replacement'
+  | 'fracture'
+  | 'breach'
   | 'catalyst'
   | 'excluded'
   | 'hold'
@@ -75,6 +76,8 @@ export function craftingMaterialRule(resource: WorkbenchResource): {
       status: 2,
       meaning: conditional[action as keyof typeof conditional],
     }
+  if (action === 'FRACTURING') return { status: 1, meaning: 'fracture' }
+  if (action === 'ESSENCE_BREACH') return { status: 2, meaning: 'breach' }
   if (bone.has(id)) return { status: 2, meaning: 'bone' }
   if (isOrdinaryCatalyst(id)) return { status: 2, meaning: 'catalyst' }
   if (id === 'Artificers_Orb') return { status: 2, meaning: 'socket' }

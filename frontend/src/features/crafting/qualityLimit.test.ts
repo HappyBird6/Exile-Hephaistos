@@ -114,7 +114,7 @@ describe('source-reviewed quality maximum, not applied quality', () => {
     expect(
       maximumQuality(withBreach, {
         ...definitions,
-        [id]: { ...definition, stats: [{ id: stat, min: 20, max: 40 }] },
+        [id]: { ...definition, stats: [{ id: stat, min: 21, max: 40 }] },
       }),
     ).toBeNull()
     expect(
@@ -135,6 +135,30 @@ describe('source-reviewed quality maximum, not applied quality', () => {
         definitions,
       ),
     ).toBeNull()
+  })
+  it('adds the implicit and infuser bonuses before applying the hard cap', () => {
+    const ring = 'Metadata/Items/Rings/FourRingBreach'
+    const implicit = 'ring:implicit:maximum-quality'
+    const ringDefinitions = {
+      ...definitions,
+      [implicit]: {
+        ...definition,
+        id: implicit,
+        affixType: 'NONE' as const,
+      },
+    }
+    const infused = { ...withBreach, qualityInfused: true }
+    expect(maximumQuality(infused, definitions)).toBe(50)
+    expect(
+      maximumQuality(
+        {
+          ...infused,
+          baseItemId: ring,
+          implicits: [{ modifierId: implicit, values: { [stat]: 20 } }],
+        },
+        ringDefinitions,
+      ),
+    ).toBe(50)
   })
   it.each([
     null,

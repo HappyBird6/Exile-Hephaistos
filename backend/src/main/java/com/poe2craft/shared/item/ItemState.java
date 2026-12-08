@@ -139,6 +139,8 @@ public record ItemState(
     Sanctification sanctification,
     List<InstalledAugment> installedAugments,
     boolean qualityInfused) {
+  public static final int MAXIMUM_QUALITY = 50;
+
   public ItemState(
       String snapshotId,
       String baseItemId,

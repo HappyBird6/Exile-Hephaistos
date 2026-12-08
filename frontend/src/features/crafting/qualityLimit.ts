@@ -8,6 +8,7 @@ export type QualityLimit = {
   maximumQuality: number
 }
 export const maximumQualityModifierId = 'amulet:prefix:essence-maximum-quality'
+export const qualityHardCap = 50
 const stat = 'local_maximum_quality_+'
 
 // Source-reviewed cap only. This does not imply an applied quality amount or scaled stats.
@@ -17,28 +18,30 @@ export function maximumQuality(
 ): number | null {
   const policy = basePolicy(state.baseItemId)
   if (!policy?.qualityLimit) return null
-  const baseMaximum = policy.baseCatalystQualityMaximum ?? 20
-  let maximum = Math.max(baseMaximum, augmentQualityMaximum(state))
-  for (const instance of state.explicits) {
+  let maximum = augmentQualityMaximum(state) + (state.qualityInfused ? 10 : 0)
+  const counted = new Set<string>()
+  for (const instance of [...state.implicits, ...state.explicits]) {
     if (!Object.hasOwn(instance.values, stat)) continue
-    const d = definitions[instance.modifierId]
+    if (counted.has(instance.modifierId)) return null
     if (
-      basePolicy(state.baseItemId)?.maximumQualityBreach !== true ||
-      instance.modifierId !== maximumQualityModifierId ||
-      d?.affixType !== 'PREFIX' ||
-      d.familyIds.length !== 1 ||
-      d.familyIds[0] !== 'LocalMaximumQuality' ||
-      d.stats?.length !== 1 ||
-      d.stats[0]?.id !== stat ||
-      d.stats[0].min !== 20 ||
-      d.stats[0].max !== 20 ||
-      Object.keys(instance.values).length !== 1 ||
-      instance.values[stat] !== 20
+      instance.modifierId === maximumQualityModifierId &&
+      !policy.maximumQualityBreach
     )
       return null
-    maximum = Math.max(maximum, baseMaximum + 20)
+    counted.add(instance.modifierId)
+    const definition = definitions[instance.modifierId]
+    const range = definition?.stats?.find((entry) => entry.id === stat)
+    const value = instance.values[stat]!
+    if (
+      !range ||
+      !Number.isInteger(value) ||
+      value < range.min ||
+      value > range.max
+    )
+      return null
+    maximum += value
   }
-  return maximum
+  return Math.min(qualityHardCap, Math.max(0, maximum))
 }
 
 export function qualityLimitMatches(

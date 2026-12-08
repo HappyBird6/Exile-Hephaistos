@@ -1,3 +1,4 @@
+import { infuserSupportsBase } from '../qualityInfuser'
 import { CraftingRules } from './CraftingRules'
 import { augmentEffect } from '../socketAugments'
 import { supportLayoutMessages } from '../supportLayoutMessages'
@@ -205,11 +206,20 @@ export function CraftStart({
     },
     [editor],
   )
+  const qualityBase = draft.item?.baseItemId
+  const supportsEquipmentQuality = Boolean(
+    qualityBase && augmentEffect('Legacy_of_Serles_Grit', qualityBase),
+  )
+  const supportsQualityFifty = Boolean(
+    qualityBase &&
+    (supportsEquipmentQuality ||
+      (basePolicy(qualityBase)?.maximumQualityBreach &&
+        infuserSupportsBase('Vaal_Catalysing_Infuser', qualityBase))),
+  )
   const testQuality = useMemo(
     () => ({
-      equipment:
-        !!draft.item &&
-        !!augmentEffect('Legacy_of_Serles_Grit', draft.item.baseItemId),
+      equipment: supportsEquipmentQuality,
+      allowFifty: supportsQualityFifty,
       choice: draft.testQualityChoice,
       change: (choice: string | null) =>
         editor.setState({
@@ -219,7 +229,12 @@ export function CraftStart({
           searchIssue: false,
         }),
     }),
-    [draft.testQualityChoice, draft.item, editor],
+    [
+      draft.testQualityChoice,
+      supportsEquipmentQuality,
+      supportsQualityFifty,
+      editor,
+    ],
   )
   const request = useRef<AbortController | null>(null)
   const revision = useRef(0)
@@ -1127,7 +1142,7 @@ export function CraftStart({
                         activeOmens,
                       )
                       if (
-                        searchRequest.goal.general.quality === 40 &&
+                        (searchRequest.goal.general.quality ?? 0) >= 40 &&
                         draft.testQualityChoice
                       )
                         searchRequest.qualityCatalyst = draft.testQualityChoice

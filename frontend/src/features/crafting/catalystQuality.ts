@@ -13,7 +13,7 @@ const ringImplicitIds = Object.fromEntries(
 import { jewelEffect } from './basicJewel'
 import type { Definition } from './craftingApi'
 import type { ConcreteItem } from './workbenchApi'
-import { maximumQuality } from './qualityLimit'
+import { maximumQuality, qualityHardCap } from './qualityLimit'
 import { roundQualityRatio } from './qualityRoundingPolicy'
 
 export const catalystTypes = {
@@ -63,18 +63,10 @@ export function verifiedCatalystQuality(
 ): boolean {
   if (!qualityShape(state.catalystQuality)) return false
   if (state.catalystQuality == null) return true
-  const policy = basePolicy(state.baseItemId)
-  const cap = maximumQuality(state, definitions)
   return (
     catalystBase(state.baseItemId) &&
-    cap !== null &&
-    state.catalystQuality.amount <=
-      Math.max(
-        cap,
-        (policy?.baseCatalystQualityMaximum ?? 20) +
-          (policy?.maximumQualityBreach ? 20 : 0),
-      ) +
-        (state.qualityInfused ? 10 : 0)
+    maximumQuality(state, definitions) !== null &&
+    state.catalystQuality.amount <= qualityHardCap
   )
 }
 const integerStats = new Set([

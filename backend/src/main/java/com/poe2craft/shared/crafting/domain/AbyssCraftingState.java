@@ -490,7 +490,10 @@ public record AbyssCraftingState(ItemState item, List<Slot> slots, Offer offer) 
         catalog
             .find(modifier.modifierId())
             .orElseThrow(() -> new IllegalArgumentException("Unknown slot or modifier"));
-    if (definition.requiredItemLevel() > item.itemLevel() || modifier.fractured())
+    boolean generatedFracture =
+        modifier.crafted() && QualityLimitRules.BREACH_ID.equals(modifier.modifierId());
+    if (definition.requiredItemLevel() > item.itemLevel()
+        || (modifier.fractured() && !generatedFracture))
       throw new IllegalArgumentException("Unsupported generated modifier");
     var next = new ArrayList<>(slots);
     next.add(new Slot(slotId, definition.affixType(), modifier, false));

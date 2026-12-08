@@ -219,9 +219,7 @@ public final class RecipeBranchExamples {
     var points = new ArrayList<Point>();
     var currencies = new HashSet<String>();
     for (var currency : WorkbenchCurrency.values()) currencies.add(currency.name());
-    boolean qualityWork = Objects.equals(minimumQuality, 40);
-    var temporaryCaps =
-        cards.stream().map(card -> card.temporaryQualityCap(minimumQuality)).toList();
+    boolean qualityWork = RecipeMoves.highQualityGoal(minimumQuality);
     var protectedTiers = cards.stream().map(RouteCards.Card::protectedTiers).toList();
     var transitions = new HashMap<Integer, RecipeTransitions>();
     var numericTransitions =
@@ -315,9 +313,6 @@ public final class RecipeBranchExamples {
         if (!law.complete() && !partial) continue;
         var weights = new HashMap<ItemState, Fraction>();
         var examples = new LinkedHashMap<Observation, ItemState>();
-        boolean temporaryCap = temporaryCaps.get(route.cardIndex());
-        boolean temporaryCapPresent = temporaryCap && QualityLimitRules.hasBreach(before);
-        boolean protectCap = qualityWork && !temporaryCap;
         boolean whittling = step.omens().contains(WorkbenchOmen.WHITTLING.id());
         boolean replacementEssence = Step.replacementEssence(step.action());
         for (var outcome : law.outcomes()) {
@@ -336,13 +331,14 @@ public final class RecipeBranchExamples {
               acquired.add(target.number());
           }
           var hiddenLoss = RecipeMoves.HiddenSlotLoss.between(before, after);
-          boolean removedCap = temporaryCapPresent && !QualityLimitRules.hasBreach(after);
           var fractured =
-              after.explicits().stream()
-                  .filter(ModifierInstance::fractured)
-                  .map(ModifierInstance::modifierId)
-                  .findFirst()
-                  .orElse(null);
+              step.action().equals("FRACTURING")
+                  ? after.explicits().stream()
+                      .filter(ModifierInstance::fractured)
+                      .map(ModifierInstance::modifierId)
+                      .findFirst()
+                      .orElse(null)
+                  : null;
           // 보호 목표 손실은 다른 탐색 분기가 미확정이어도 현재 제작의 확정 실패다.
           boolean layoutCleanup =
               card.layout() != null
@@ -354,7 +350,7 @@ public final class RecipeBranchExamples {
           boolean blocked =
               !Collections.disjoint(
                       outcome.removedModifierIds(), protectedTiers.get(route.cardIndex()))
-                  || (protectCap
+                  || (qualityWork
                       && outcome.removedModifierIds().contains(QualityLimitRules.BREACH_ID))
                   || (!layoutCleanup
                       && hiddenLoss.blocks(whittling, !lost.isEmpty(), replacementEssence));
@@ -364,7 +360,7 @@ public final class RecipeBranchExamples {
                   lost,
                   fractured,
                   hiddenLoss != RecipeMoves.HiddenSlotLoss.NONE,
-                  removedCap,
+                  false,
                   blocked,
                   draw ? after : null,
                   remainingRevealConditions(after)),

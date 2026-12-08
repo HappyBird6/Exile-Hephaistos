@@ -6124,7 +6124,7 @@
     },
     {
       "path": "game-data/crafting/augments/items.json",
-      "sha256": "b78b46a6658481fd49471adb80b84bb8ab8b610e09469e2182412a9faf86d6ee"
+      "sha256": "e15e786f5c6d48d72e0ccb4f3ddf9fb6b8ebd5d728e18e9d8bfbb07ed8fd2a44"
     },
     {
       "path": "game-data/crafting/augments/rules.json",
@@ -6132,7 +6132,7 @@
     },
     {
       "path": "game-data/crafting/automatic-currency-policy-v1.json",
-      "sha256": "9b1de4e7a78d87567477799520d583023d8016049c955b4b69edc4410d52a83e"
+      "sha256": "ab980f53ff1e94326b92e68128087e59e8f014fafad6a8b443e0c148334b9049"
     },
     {
       "path": "game-data/crafting/essences/targets.json",
@@ -6196,7 +6196,7 @@
     },
     {
       "path": "game-data/crafting/policies/base-support.json",
-      "sha256": "40f4af78daf836c29f873a889e8238b6115c4cccfd919480dc52cd18abaa4ce0"
+      "sha256": "a40bc93c8d0f65dee8e580eace2f5fb86628f890502fb5d05c940b6a75ecf9f9"
     },
     {
       "path": "game-data/crafting/policies/catalog-compatibility.json",
@@ -6208,7 +6208,7 @@
     },
     {
       "path": "game-data/crafting/registry-v2.json",
-      "sha256": "87775f1d0a65c79abba4ffec322888b0444765c3fca4dd4a147750c37e90c832"
+      "sha256": "6e6815f7cf56c2c1c4cf40e3a0607b97753ffa41dbba126f395fc8591208ee57"
     },
     {
       "path": "game-data/crafting/reveal/held-options.json",
@@ -6220,7 +6220,7 @@
     },
     {
       "path": "game-data/crafting/ruleset-v1.json",
-      "sha256": "555c619d706c6babca0c2941e910fe6804a6103a7e9f793cb1c45a43f38cd66e"
+      "sha256": "4edd110255b7173009d8b18100435d05761aa37917f1bb87c78111a1e2f93d75"
     },
     {
       "path": "game-data/crafting/supported-base-sets-v1.json",
@@ -6530,7 +6530,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/augments.json",
-      "sha256": "2c08820fc6c3a715799391c3928f3f50d59e671d4603188751d9ed642e656587"
+      "sha256": "cfee56ddce6de021910edec9e67f654ef5146dcd679397c878dffca83802dc99"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/aureate-targe/catalog.json",
@@ -6602,7 +6602,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/base-policies.json",
-      "sha256": "57ca6d01a5932eb5b62f1fc3aab6bfa0ca4c2a6425b168e55f9ea1174e502930"
+      "sha256": "1569b887f3d7b2be4e46a5fba66134359ae374c73c00ac5ba98c5e063a8d7e05"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/bastion-sabatons/catalog.json",
@@ -9410,7 +9410,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/automatic-currency-policy-v1.json",
-      "sha256": "6d6914ff0da66f9a5f1c0c58412664522478b276289d8c9735814ac3e8d7ddf1"
+      "sha256": "cb36941c9dd755ccd88c65501107a8d7cbcee2a525c7d327e6a0313513b84b84"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/goalfilter/base-inventory-v5-readonly.json",
@@ -9458,11 +9458,11 @@
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/registry-v2.json",
-      "sha256": "3f996476ca72b8963f07b4fd77c28b5f0c73ecc399846e8f18381b40a77c3855"
+      "sha256": "85dc20d8603cc4862bd4e28aaa40fa5d4cdc0b1c0a046864ca1b04b0d84f8e50"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/ruleset-v1.json",
-      "sha256": "555c619d706c6babca0c2941e910fe6804a6103a7e9f793cb1c45a43f38cd66e"
+      "sha256": "4edd110255b7173009d8b18100435d05761aa37917f1bb87c78111a1e2f93d75"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/supported-base-sets-v1.json",

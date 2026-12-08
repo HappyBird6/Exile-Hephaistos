@@ -2,8 +2,10 @@ package com.poe2craft.shared.crafting.domain;
 
 import static org.assertj.core.api.Assertions.*;
 
+import com.fasterxml.jackson.databind.ObjectMapper;
 import com.poe2craft.shared.item.ItemCatalog;
 import com.poe2craft.shared.item.ItemState;
+import com.poe2craft.shared.item.ModifierDefinition;
 import com.poe2craft.shared.item.ModifierInstance;
 import com.poe2craft.shared.item.SolarAmulet;
 import com.poe2craft.shared.item.infrastructure.ItemCatalogLoader;
@@ -34,6 +36,46 @@ import org.junit.jupiter.api.Test;
 class QualityLimitTest {
   final ItemCatalog solar = ItemCatalogLoader.loadDefault();
   final WorkbenchSimulator simulator = new WorkbenchSimulator(solar, new CraftingEngine(solar));
+
+  @Test
+  void breachRingUsesItsCatalogImplicitAndCanStillReceiveABreachEssence() throws Exception {
+    var catalog = ItemCatalogLoader.loadTopBase("breach-ring");
+    var implicit = catalog.find(catalog.base().implicitModifierId()).orElseThrow();
+    var values = new HashMap<String, Long>();
+    implicit.stats().forEach(range -> values.put(range.id(), range.min()));
+    var donor =
+        catalog.modifiers().values().stream()
+            .filter(
+                definition ->
+                    definition.layer() == ModifierDefinition.Layer.EXPLICIT
+                        && definition.weight() > 0
+                        && definition.requiredItemLevel() <= 82
+                        && definition.stats().size() == 1)
+            .findFirst()
+            .orElseThrow();
+    var donorStat = donor.stats().getFirst();
+    var rare =
+        new ItemState(
+            catalog.metadata().snapshotId(),
+            catalog.base().id(),
+            82,
+            ItemState.Rarity.RARE,
+            List.of(new ModifierInstance(implicit.id(), values)),
+            List.of(new ModifierInstance(donor.id(), Map.of(donorStat.id(), donorStat.min()))),
+            Set.of());
+    var workbench = new WorkbenchSimulator(catalog, new CraftingEngine(catalog));
+    assertThat(QualityLimitRules.describe(rare, catalog).maximumQuality()).isEqualTo(40);
+    var result = workbench.apply(rare, WorkbenchCurrency.ESSENCE_BREACH, Set.of(), new Random(1));
+    assertThat(result.applied()).as(result.reason()).isTrue();
+    assertThat(result.qualityLimit().maximumQuality()).isEqualTo(50);
+    var mapper = new ObjectMapper();
+    var reloaded = mapper.readValue(mapper.writeValueAsBytes(result.state()), ItemState.class);
+    assertThat(QualityLimitRules.describe(reloaded, catalog).maximumQuality()).isEqualTo(50);
+    assertThat(reloaded.explicits())
+        .anyMatch(
+            modifier ->
+                modifier.fractured() && modifier.modifierId().equals(QualityLimitRules.BREACH_ID));
+  }
 
   @Test
   void defaultAndBreachCapsPreserveConcreteRollsAcrossCraftsAndRefusals() {
