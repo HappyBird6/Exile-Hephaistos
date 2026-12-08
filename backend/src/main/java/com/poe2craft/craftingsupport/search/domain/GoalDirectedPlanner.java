@@ -336,9 +336,9 @@ public final class GoalDirectedPlanner {
     // This deterministic, untyped work leaves the item and all affix laws unchanged.
     // Finish it while the cap exists, before branching into affix acquisitions. Crafts
     // retaining the cap commute with this work; removing the cap beforehand is unsupported.
-    if (kernel.qualityGoal() > 20
-        && progress.entries().getLast() != Status.MATCH
-        && AutomaticCraftingKernel.hasQualityCap(source))
+    boolean needsQuality40 =
+        kernel.qualityGoal() > 20 && progress.entries().getLast() != Status.MATCH;
+    if (needsQuality40 && kernel.canWorkQuality40(source))
       return inventory.stream()
           .filter(a -> a.purpose() == AutomaticCurrencyPolicy.Purpose.QUALITY_CHECKPOINT)
           .map(a -> new Choice(List.of(), List.of(a)))
@@ -373,6 +373,7 @@ public final class GoalDirectedPlanner {
               || AutomaticCraftingKernel.mutableAffixCount(source) != 0)) continue;
       if (action.purpose() == AutomaticCurrencyPolicy.Purpose.QUALITY_CHECKPOINT) {
         if (AutomaticCraftingKernel.hasQualityCap(source)
+            && kernel.canWorkQuality40(source)
             && (kernel.qualityGoal() == 0 || progress.entries().getLast() != Status.MATCH))
           result.add(new Choice(List.of(), List.of(action)));
         continue;
@@ -405,9 +406,7 @@ public final class GoalDirectedPlanner {
         prerequisites.add(action);
       } else if ((action.currency() == WorkbenchCurrency.ESSENCE_BREACH
               && action.purpose() != AutomaticCurrencyPolicy.Purpose.QUALITY_CHECKPOINT
-              && kernel.qualityGoal() > 20
-              && progress.entries().getLast() != Status.MATCH
-              && !AutomaticCraftingKernel.hasQualityCap(source))
+              && needsQuality40)
           || kernel.representatives(plan).stream().anyMatch(t -> advances(source, t))) {
         result.add(new Choice(List.of(), List.of(action)));
       }

@@ -32,7 +32,7 @@ import java.util.*;
  * <p>필드·상수:
  *
  * <ul>
- *   <li>{@code VERSION}: 버전; 초기값 {@code "automatic-finite-kernel-v11-fractured-breach"} ({@code
+ *   <li>{@code VERSION}: 버전; 초기값 {@code "automatic-finite-kernel-v12-quality-limit"} ({@code
  *       String}).
  *   <li>{@code policy}: 정책 ({@code AutomaticCurrencyPolicy}).
  *   <li>{@code catalog}: 이 인스턴스가 사용하는 검증된 카탈로그 ({@code ItemCatalog}).
@@ -162,7 +162,7 @@ import java.util.*;
  * </ul>
  */
 public final class AutomaticCraftingKernel {
-  public static final String VERSION = "automatic-finite-kernel-v11-fractured-breach";
+  public static final String VERSION = "automatic-finite-kernel-v12-quality-limit";
 
   /**
    * {@code AutomaticCraftingKernel}에서 사용하는 정체성의 불변 값이다.
@@ -525,6 +525,12 @@ public final class AutomaticCraftingKernel {
 
   public boolean baseQualitySupported(ItemState item) {
     return CatalystQuality.supportedBase(item.baseItemId());
+  }
+
+  /** 공통 상한으로 자동 제작의 품질 40 작업 자격을 판정한다. */
+  boolean canWorkQuality40(ItemState item) {
+    if (!baseQualitySupported(item) || QualityLimitRules.maximum(item) < 40) return false;
+    return QualityLimitRules.describe(item, catalog) != null;
   }
 
   public List<AbyssStrategyPlanner.Strategy> abyssStrategies(
@@ -933,12 +939,8 @@ public final class AutomaticCraftingKernel {
     if (execution.purpose() == AutomaticCurrencyPolicy.Purpose.QUALITY_CHECKPOINT) {
       if (execution.currency() != WorkbenchCurrency.ESSENCE_BREACH || !execution.omens().isEmpty())
         return new PrimitiveCursor(blocked(Status.POLICY_REJECTED, "INVALID_QUALITY_WORK"));
-      if (!hasQualityCap(state))
-        return new PrimitiveCursor(
-            blocked(Status.UNAVAILABLE, "QUALITY_40_REQUIRES_MAXIMUM_QUALITY_MODIFIER"));
-      var limit = QualityLimitRules.describe(state, catalog);
-      if (limit == null || limit.maximumQuality() < 40)
-        return new PrimitiveCursor(blocked(Status.UNSUPPORTED, "QUALITY_40_CAP_NOT_VERIFIED"));
+      if (!canWorkQuality40(state))
+        return new PrimitiveCursor(blocked(Status.UNAVAILABLE, "QUALITY_40_CAP_NOT_VERIFIED"));
       return new PrimitiveCursor(
           new Result(
               Status.COMPLETE,

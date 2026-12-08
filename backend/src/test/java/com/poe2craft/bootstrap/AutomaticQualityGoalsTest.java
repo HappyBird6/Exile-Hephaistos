@@ -4,6 +4,7 @@ import static org.assertj.core.api.Assertions.*;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.poe2craft.craftingsupport.goal.domain.GoalFilter;
+import com.poe2craft.craftingsupport.search.application.AutomaticKernelFactory;
 import com.poe2craft.craftingsupport.search.domain.AutomaticCraftingKernel;
 import com.poe2craft.craftingsupport.search.domain.AutomaticMethodExecution;
 import com.poe2craft.craftingsupport.search.domain.AutomaticMethodGraph;
@@ -169,6 +170,82 @@ class AutomaticQualityGoalsTest {
                       && AutomaticCraftingKernel.hasQualityCap(s.item()));
       assertThat(AutomaticMethodExecution.materialUses(execution.observation().cycleUses()))
           .containsOnlyKeys("WORK:QUALITY_40");
+    }
+  }
+
+  @Test
+  void breachRingWithAnExistingFractureReachesQuality40FromItsImplicit() {
+    var workbench = GoalDirectedPlannerScenariosTest.workbench;
+    var initial = workbench.initial("breach-ring", 82);
+    var base = initial.state();
+    var catalog =
+        workbench.reviewedCatalogs().stream()
+            .filter(candidate -> candidate.base().id().equals(base.baseItemId()))
+            .findFirst()
+            .orElseThrow();
+    var affix =
+        catalog.modifiers().values().stream()
+            .filter(
+                definition ->
+                    definition.layer() == ModifierDefinition.Layer.EXPLICIT
+                        && definition.weight() > 0
+                        && definition.requiredItemLevel() <= 82
+                        && definition.stats().size() == 1)
+            .findFirst()
+            .orElseThrow();
+    var range = affix.stats().getFirst();
+    var locked = new ModifierInstance(affix.id(), Map.of(range.id(), range.min()), true);
+    var ring =
+        new ItemState(
+            base.snapshotId(),
+            base.baseItemId(),
+            82,
+            ItemState.Rarity.RARE,
+            base.implicits(),
+            List.of(locked),
+            base.conditions(),
+            initial.augmentSockets());
+    assertThat(QualityLimitRules.describe(ring, catalog).maximumQuality()).isEqualTo(40);
+    var catalyst =
+        workbench.apply(ring, WorkbenchCurrency.CATALYST_REAVER, Set.of(), new Random(1));
+    assertThat(catalyst.applied()).isTrue();
+    assertThat(catalyst.state().catalystQuality().amount()).isEqualTo(40);
+    assertThat(catalyst.state().explicits()).containsExactly(locked);
+    var policy = GoalDirectedPlannerScenariosTest.policy;
+    var kernel = new AutomaticKernelFactory(workbench).create(ring, policy).withQualityGoal(40);
+    var essence =
+        new AutomaticCraftingAction(
+            WorkbenchCurrency.ESSENCE_BREACH, Set.of(), AutomaticCurrencyPolicy.Purpose.ORDINARY);
+    assertThat(kernel.expand(ring, essence, 100).outcomes()).isEmpty();
+
+    try (var graph =
+        new AutomaticMethodGraph(
+            ring,
+            policy,
+            kernel,
+            item -> new AutomaticMethodGraph.Progress(GoalFilter.Status.MATCH, List.of()),
+            CertifiedInterval.Precision.standard(),
+            64,
+            128,
+            20000,
+            5000)) {
+      fixture.exhaust(graph);
+      assertThat(graph.methods())
+          .singleElement()
+          .satisfies(
+              method -> {
+                assertThat(method.template().initial()).isEmpty();
+                assertThat(method.template().cycle())
+                    .extracting(AutomaticCraftingAction::purpose)
+                    .containsExactly(AutomaticCurrencyPolicy.Purpose.QUALITY_CHECKPOINT);
+              });
+      assertThat(graph.nodes())
+          .anySatisfy(
+              node -> {
+                assertThat(node.abstractQuality()).isEqualTo(40);
+                assertThat(node.progress().goal()).isEqualTo(GoalFilter.Status.MATCH);
+                assertThat(node.item()).isEqualTo(ring);
+              });
     }
   }
 

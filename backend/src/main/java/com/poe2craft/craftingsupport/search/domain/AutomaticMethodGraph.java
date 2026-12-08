@@ -1148,7 +1148,9 @@ public final class AutomaticMethodGraph implements AutoCloseable {
     boolean achieved = kernel.workedQuality(item, abstractQuality) >= kernel.qualityGoal();
     boolean supported =
         kernel.baseQualitySupported(item)
-            && (kernel.qualityGoal() <= 20 || BaseRegistry.maximumQualityBreach(item.baseItemId()));
+            && (kernel.qualityGoal() <= 20
+                || BaseRegistry.maximumQualityBreach(item.baseItemId())
+                || kernel.canWorkQuality40(item));
     var quality = achieved ? Status.MATCH : supported ? Status.NO_MATCH : Status.UNSUPPORTED;
     var entries = new ArrayList<>(raw.entries());
     entries.add(quality);
