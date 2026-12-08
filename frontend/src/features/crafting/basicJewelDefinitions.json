@@ -179,21 +179,6 @@
     ],
     "crafted": false
   },
-  "diamond:prefix:bleeding": {
-    "baseItemId": "Metadata/Items/Jewels/JewelDiamond",
-    "affixType": "PREFIX",
-    "familyIds": [
-      "BleedChanceIncrease"
-    ],
-    "stats": [
-      {
-        "id": "display_source_value",
-        "min": 3,
-        "max": 7
-      }
-    ],
-    "crafted": false
-  },
   "diamond:suffix:of-haemophilia": {
     "baseItemId": "Metadata/Items/Jewels/JewelDiamond",
     "affixType": "SUFFIX",
@@ -220,21 +205,6 @@
         "id": "display_source_value",
         "min": 5,
         "max": 10
-      }
-    ],
-    "crafted": false
-  },
-  "diamond:suffix:of-blinding": {
-    "baseItemId": "Metadata/Items/Jewels/JewelDiamond",
-    "affixType": "SUFFIX",
-    "familyIds": [
-      "BlindOnHit"
-    ],
-    "stats": [
-      {
-        "id": "display_source_value",
-        "min": 3,
-        "max": 7
       }
     ],
     "crafted": false
@@ -679,21 +649,6 @@
     "affixType": "SUFFIX",
     "familyIds": [
       "DamagingAilmentDuration"
-    ],
-    "stats": [
-      {
-        "id": "display_source_value",
-        "min": 5,
-        "max": 10
-      }
-    ],
-    "crafted": false
-  },
-  "diamond:suffix:of-dazing": {
-    "baseItemId": "Metadata/Items/Jewels/JewelDiamond",
-    "affixType": "SUFFIX",
-    "familyIds": [
-      "DazeBuildup"
     ],
     "stats": [
       {
@@ -1615,21 +1570,6 @@
         "id": "display_source_value",
         "min": 10,
         "max": 20
-      }
-    ],
-    "crafted": false
-  },
-  "diamond:suffix:of-poisoning": {
-    "baseItemId": "Metadata/Items/Jewels/JewelDiamond",
-    "affixType": "SUFFIX",
-    "familyIds": [
-      "PoisonChanceIncrease"
-    ],
-    "stats": [
-      {
-        "id": "display_source_value",
-        "min": 5,
-        "max": 10
       }
     ],
     "crafted": false
@@ -2609,21 +2549,6 @@
     ],
     "crafted": false
   },
-  "emerald:suffix:of-blinding": {
-    "baseItemId": "Metadata/Items/Jewels/JewelDex",
-    "affixType": "SUFFIX",
-    "familyIds": [
-      "BlindOnHit"
-    ],
-    "stats": [
-      {
-        "id": "display_source_value",
-        "min": 3,
-        "max": 7
-      }
-    ],
-    "crafted": false
-  },
   "emerald:prefix:slaying": {
     "baseItemId": "Metadata/Items/Jewels/JewelDex",
     "affixType": "PREFIX",
@@ -2824,21 +2749,6 @@
     "affixType": "SUFFIX",
     "familyIds": [
       "DamagingAilmentDuration"
-    ],
-    "stats": [
-      {
-        "id": "display_source_value",
-        "min": 5,
-        "max": 10
-      }
-    ],
-    "crafted": false
-  },
-  "emerald:suffix:of-dazing": {
-    "baseItemId": "Metadata/Items/Jewels/JewelDex",
-    "affixType": "SUFFIX",
-    "familyIds": [
-      "DazeBuildup"
     ],
     "stats": [
       {
@@ -3190,21 +3100,6 @@
         "id": "display_source_value",
         "min": 10,
         "max": 20
-      }
-    ],
-    "crafted": false
-  },
-  "emerald:suffix:of-poisoning": {
-    "baseItemId": "Metadata/Items/Jewels/JewelDex",
-    "affixType": "SUFFIX",
-    "familyIds": [
-      "PoisonChanceIncrease"
-    ],
-    "stats": [
-      {
-        "id": "display_source_value",
-        "min": 5,
-        "max": 10
       }
     ],
     "crafted": false
@@ -3881,21 +3776,6 @@
         "id": "display_source_value",
         "min": 5,
         "max": 15
-      }
-    ],
-    "crafted": false
-  },
-  "ruby:prefix:bleeding": {
-    "baseItemId": "Metadata/Items/Jewels/JewelStr",
-    "affixType": "PREFIX",
-    "familyIds": [
-      "BleedChanceIncrease"
-    ],
-    "stats": [
-      {
-        "id": "display_source_value",
-        "min": 3,
-        "max": 7
       }
     ],
     "crafted": false
@@ -6120,21 +6000,6 @@
     ],
     "crafted": false
   },
-  "time-lost-diamond:prefix:bleeding": {
-    "baseItemId": "Metadata/Items/Jewels/JewelRadiusDiamond",
-    "affixType": "PREFIX",
-    "familyIds": [
-      "BleedChanceIncrease"
-    ],
-    "stats": [
-      {
-        "id": "display_source_value",
-        "min": 1,
-        "max": 1
-      }
-    ],
-    "crafted": false
-  },
   "time-lost-diamond:suffix:of-haemophilia": {
     "baseItemId": "Metadata/Items/Jewels/JewelRadiusDiamond",
     "affixType": "SUFFIX",
@@ -6161,21 +6026,6 @@
         "id": "display_source_value",
         "min": 3,
         "max": 5
-      }
-    ],
-    "crafted": false
-  },
-  "time-lost-diamond:suffix:of-blinding": {
-    "baseItemId": "Metadata/Items/Jewels/JewelRadiusDiamond",
-    "affixType": "SUFFIX",
-    "familyIds": [
-      "BlindOnHit"
-    ],
-    "stats": [
-      {
-        "id": "display_source_value",
-        "min": 1,
-        "max": 1
       }
     ],
     "crafted": false
@@ -6611,21 +6461,6 @@
         "id": "display_source_value",
         "min": 3,
         "max": 5
-      }
-    ],
-    "crafted": false
-  },
-  "time-lost-diamond:suffix:of-dazing": {
-    "baseItemId": "Metadata/Items/Jewels/JewelRadiusDiamond",
-    "affixType": "SUFFIX",
-    "familyIds": [
-      "DazeBuildup"
-    ],
-    "stats": [
-      {
-        "id": "display_source_value",
-        "min": 1,
-        "max": 1
       }
     ],
     "crafted": false
@@ -7496,21 +7331,6 @@
         "id": "display_source_value",
         "min": 5,
         "max": 10
-      }
-    ],
-    "crafted": false
-  },
-  "time-lost-diamond:suffix:of-poisoning": {
-    "baseItemId": "Metadata/Items/Jewels/JewelRadiusDiamond",
-    "affixType": "SUFFIX",
-    "familyIds": [
-      "PoisonChanceIncrease"
-    ],
-    "stats": [
-      {
-        "id": "display_source_value",
-        "min": 1,
-        "max": 1
       }
     ],
     "crafted": false
@@ -8535,21 +8355,6 @@
     ],
     "crafted": false
   },
-  "time-lost-emerald:suffix:of-blinding": {
-    "baseItemId": "Metadata/Items/Jewels/JewelRadiusDex",
-    "affixType": "SUFFIX",
-    "familyIds": [
-      "BlindOnHit"
-    ],
-    "stats": [
-      {
-        "id": "display_source_value",
-        "min": 1,
-        "max": 1
-      }
-    ],
-    "crafted": false
-  },
   "time-lost-emerald:prefix:slaying": {
     "baseItemId": "Metadata/Items/Jewels/JewelRadiusDex",
     "affixType": "PREFIX",
@@ -8756,21 +8561,6 @@
         "id": "display_source_value",
         "min": 3,
         "max": 5
-      }
-    ],
-    "crafted": false
-  },
-  "time-lost-emerald:suffix:of-dazing": {
-    "baseItemId": "Metadata/Items/Jewels/JewelRadiusDex",
-    "affixType": "SUFFIX",
-    "familyIds": [
-      "DazeBuildup"
-    ],
-    "stats": [
-      {
-        "id": "display_source_value",
-        "min": 1,
-        "max": 1
       }
     ],
     "crafted": false
@@ -9101,21 +8891,6 @@
         "id": "display_source_value",
         "min": 5,
         "max": 10
-      }
-    ],
-    "crafted": false
-  },
-  "time-lost-emerald:suffix:of-poisoning": {
-    "baseItemId": "Metadata/Items/Jewels/JewelRadiusDex",
-    "affixType": "SUFFIX",
-    "familyIds": [
-      "PoisonChanceIncrease"
-    ],
-    "stats": [
-      {
-        "id": "display_source_value",
-        "min": 1,
-        "max": 1
       }
     ],
     "crafted": false
@@ -9836,21 +9611,6 @@
         "id": "display_source_value",
         "min": 1,
         "max": 2
-      }
-    ],
-    "crafted": false
-  },
-  "time-lost-ruby:prefix:bleeding": {
-    "baseItemId": "Metadata/Items/Jewels/JewelRadiusStr",
-    "affixType": "PREFIX",
-    "familyIds": [
-      "BleedChanceIncrease"
-    ],
-    "stats": [
-      {
-        "id": "display_source_value",
-        "min": 1,
-        "max": 1
       }
     ],
     "crafted": false

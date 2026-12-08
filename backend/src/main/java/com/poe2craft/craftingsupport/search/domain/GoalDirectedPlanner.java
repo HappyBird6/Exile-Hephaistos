@@ -338,7 +338,14 @@ public final class GoalDirectedPlanner {
     // retaining the cap commute with this work; removing the cap beforehand is unsupported.
     boolean needsQuality40 =
         kernel.qualityGoal() > 20 && progress.entries().getLast() != Status.MATCH;
-    if (needsQuality40 && kernel.canWorkQuality40(source))
+    if (needsQuality40 && kernel.qualityGoal() > 40) {
+      var methods = kernel.qualityCurrencySequences(source);
+      if (!methods.isEmpty())
+        return methods.stream()
+            .map(steps -> new Choice(steps.subList(0, steps.size() - 1), List.of(steps.getLast())))
+            .toList();
+    }
+    if (needsQuality40 && kernel.qualityGoal() <= 40 && kernel.canWorkQuality40(source))
       return inventory.stream()
           .filter(a -> a.purpose() == AutomaticCurrencyPolicy.Purpose.QUALITY_CHECKPOINT)
           .map(a -> new Choice(List.of(), List.of(a)))
@@ -374,6 +381,7 @@ public final class GoalDirectedPlanner {
       if (action.purpose() == AutomaticCurrencyPolicy.Purpose.QUALITY_CHECKPOINT) {
         if (AutomaticCraftingKernel.hasQualityCap(source)
             && kernel.canWorkQuality40(source)
+            && kernel.qualityGoal() <= 40
             && (kernel.qualityGoal() == 0 || progress.entries().getLast() != Status.MATCH))
           result.add(new Choice(List.of(), List.of(action)));
         continue;

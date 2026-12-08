@@ -284,29 +284,6 @@
         "tags": [],
         "sourceRef": "src0692"
       },
-      "diamond:prefix:bleeding": {
-        "layer": "EXPLICIT",
-        "affixType": "PREFIX",
-        "familyIds": [
-          "BleedChanceIncrease"
-        ],
-        "requiredItemLevel": 1,
-        "weight": 1,
-        "tier": 1,
-        "stats": [
-          {
-            "id": "display_source_value",
-            "min": 3,
-            "max": 7
-          }
-        ],
-        "tags": [
-          "bleed",
-          "physical",
-          "ailment"
-        ],
-        "sourceRef": "src0693"
-      },
       "diamond:prefix:bolting": {
         "layer": "EXPLICIT",
         "affixType": "PREFIX",
@@ -1809,27 +1786,6 @@
         ],
         "sourceRef": "src0761"
       },
-      "diamond:suffix:of-blinding": {
-        "layer": "EXPLICIT",
-        "affixType": "SUFFIX",
-        "familyIds": [
-          "BlindOnHit"
-        ],
-        "requiredItemLevel": 1,
-        "weight": 1,
-        "tier": 1,
-        "stats": [
-          {
-            "id": "display_source_value",
-            "min": 3,
-            "max": 7
-          }
-        ],
-        "tags": [
-          "attack"
-        ],
-        "sourceRef": "src0762"
-      },
       "diamond:suffix:of-chaining": {
         "layer": "EXPLICIT",
         "affixType": "SUFFIX",
@@ -1933,25 +1889,6 @@
           "curse"
         ],
         "sourceRef": "src0767"
-      },
-      "diamond:suffix:of-dazing": {
-        "layer": "EXPLICIT",
-        "affixType": "SUFFIX",
-        "familyIds": [
-          "DazeBuildup"
-        ],
-        "requiredItemLevel": 1,
-        "weight": 1,
-        "tier": 1,
-        "stats": [
-          {
-            "id": "display_source_value",
-            "min": 5,
-            "max": 10
-          }
-        ],
-        "tags": [],
-        "sourceRef": "src0768"
       },
       "diamond:suffix:of-deadliness": {
         "layer": "EXPLICIT",
@@ -2749,27 +2686,6 @@
         ],
         "tags": [],
         "sourceRef": "src0805"
-      },
-      "diamond:suffix:of-poisoning": {
-        "layer": "EXPLICIT",
-        "affixType": "SUFFIX",
-        "familyIds": [
-          "PoisonChanceIncrease"
-        ],
-        "requiredItemLevel": 1,
-        "weight": 1,
-        "tier": 1,
-        "stats": [
-          {
-            "id": "display_source_value",
-            "min": 5,
-            "max": 10
-          }
-        ],
-        "tags": [
-          "ailment"
-        ],
-        "sourceRef": "src0806"
       },
       "diamond:suffix:of-potency": {
         "layer": "EXPLICIT",
@@ -4292,27 +4208,6 @@
         ],
         "sourceRef": "src0761"
       },
-      "emerald:suffix:of-blinding": {
-        "layer": "EXPLICIT",
-        "affixType": "SUFFIX",
-        "familyIds": [
-          "BlindOnHit"
-        ],
-        "requiredItemLevel": 1,
-        "weight": 1,
-        "tier": 1,
-        "stats": [
-          {
-            "id": "display_source_value",
-            "min": 3,
-            "max": 7
-          }
-        ],
-        "tags": [
-          "attack"
-        ],
-        "sourceRef": "src0762"
-      },
       "emerald:suffix:of-chaining": {
         "layer": "EXPLICIT",
         "affixType": "SUFFIX",
@@ -4350,25 +4245,6 @@
         ],
         "tags": [],
         "sourceRef": "src0765"
-      },
-      "emerald:suffix:of-dazing": {
-        "layer": "EXPLICIT",
-        "affixType": "SUFFIX",
-        "familyIds": [
-          "DazeBuildup"
-        ],
-        "requiredItemLevel": 1,
-        "weight": 1,
-        "tier": 1,
-        "stats": [
-          {
-            "id": "display_source_value",
-            "min": 5,
-            "max": 10
-          }
-        ],
-        "tags": [],
-        "sourceRef": "src0768"
       },
       "emerald:suffix:of-deadliness": {
         "layer": "EXPLICIT",
@@ -4728,27 +4604,6 @@
         ],
         "tags": [],
         "sourceRef": "src0805"
-      },
-      "emerald:suffix:of-poisoning": {
-        "layer": "EXPLICIT",
-        "affixType": "SUFFIX",
-        "familyIds": [
-          "PoisonChanceIncrease"
-        ],
-        "requiredItemLevel": 1,
-        "weight": 1,
-        "tier": 1,
-        "stats": [
-          {
-            "id": "display_source_value",
-            "min": 5,
-            "max": 10
-          }
-        ],
-        "tags": [
-          "ailment"
-        ],
-        "sourceRef": "src0806"
       },
       "emerald:suffix:of-prolonging": {
         "layer": "EXPLICIT",
@@ -5266,29 +5121,6 @@
         ],
         "tags": [],
         "sourceRef": "src0692"
-      },
-      "ruby:prefix:bleeding": {
-        "layer": "EXPLICIT",
-        "affixType": "PREFIX",
-        "familyIds": [
-          "BleedChanceIncrease"
-        ],
-        "requiredItemLevel": 1,
-        "weight": 1,
-        "tier": 1,
-        "stats": [
-          {
-            "id": "display_source_value",
-            "min": 3,
-            "max": 7
-          }
-        ],
-        "tags": [
-          "bleed",
-          "physical",
-          "ailment"
-        ],
-        "sourceRef": "src0693"
       },
       "ruby:prefix:burning": {
         "layer": "EXPLICIT",
@@ -7738,30 +7570,6 @@
         ],
         "sourceRef": "src1727"
       },
-      "time-lost-diamond:prefix:bleeding": {
-        "layer": "EXPLICIT",
-        "affixType": "PREFIX",
-        "familyIds": [
-          "BleedChanceIncrease"
-        ],
-        "requiredItemLevel": 1,
-        "weight": 1,
-        "tier": 1,
-        "stats": [
-          {
-            "id": "display_source_value",
-            "min": 1,
-            "max": 1
-          }
-        ],
-        "tags": [
-          "bleed",
-          "physical",
-          "ailment",
-          "passive-radius-condition"
-        ],
-        "sourceRef": "src1728"
-      },
       "time-lost-diamond:prefix:bolting": {
         "layer": "EXPLICIT",
         "affixType": "PREFIX",
@@ -9382,28 +9190,6 @@
         ],
         "sourceRef": "src1798"
       },
-      "time-lost-diamond:suffix:of-blinding": {
-        "layer": "EXPLICIT",
-        "affixType": "SUFFIX",
-        "familyIds": [
-          "BlindOnHit"
-        ],
-        "requiredItemLevel": 1,
-        "weight": 1,
-        "tier": 1,
-        "stats": [
-          {
-            "id": "display_source_value",
-            "min": 1,
-            "max": 1
-          }
-        ],
-        "tags": [
-          "attack",
-          "passive-radius-condition"
-        ],
-        "sourceRef": "src1799"
-      },
       "time-lost-diamond:suffix:of-chaining": {
         "layer": "EXPLICIT",
         "affixType": "SUFFIX",
@@ -9491,27 +9277,6 @@
           "passive-radius-condition"
         ],
         "sourceRef": "src1803"
-      },
-      "time-lost-diamond:suffix:of-dazing": {
-        "layer": "EXPLICIT",
-        "affixType": "SUFFIX",
-        "familyIds": [
-          "DazeBuildup"
-        ],
-        "requiredItemLevel": 1,
-        "weight": 1,
-        "tier": 1,
-        "stats": [
-          {
-            "id": "display_source_value",
-            "min": 1,
-            "max": 1
-          }
-        ],
-        "tags": [
-          "passive-radius-condition"
-        ],
-        "sourceRef": "src1804"
       },
       "time-lost-diamond:suffix:of-deadliness": {
         "layer": "EXPLICIT",
@@ -10355,28 +10120,6 @@
           "passive-radius-condition"
         ],
         "sourceRef": "src1841"
-      },
-      "time-lost-diamond:suffix:of-poisoning": {
-        "layer": "EXPLICIT",
-        "affixType": "SUFFIX",
-        "familyIds": [
-          "PoisonChanceIncrease"
-        ],
-        "requiredItemLevel": 1,
-        "weight": 1,
-        "tier": 1,
-        "stats": [
-          {
-            "id": "display_source_value",
-            "min": 1,
-            "max": 1
-          }
-        ],
-        "tags": [
-          "ailment",
-          "passive-radius-condition"
-        ],
-        "sourceRef": "src1842"
       },
       "time-lost-diamond:suffix:of-potency-29b8b2c8": {
         "layer": "EXPLICIT",
@@ -11988,28 +11731,6 @@
         ],
         "sourceRef": "src1798"
       },
-      "time-lost-emerald:suffix:of-blinding": {
-        "layer": "EXPLICIT",
-        "affixType": "SUFFIX",
-        "familyIds": [
-          "BlindOnHit"
-        ],
-        "requiredItemLevel": 1,
-        "weight": 1,
-        "tier": 1,
-        "stats": [
-          {
-            "id": "display_source_value",
-            "min": 1,
-            "max": 1
-          }
-        ],
-        "tags": [
-          "attack",
-          "passive-radius-condition"
-        ],
-        "sourceRef": "src1799"
-      },
       "time-lost-emerald:suffix:of-chaining": {
         "layer": "EXPLICIT",
         "affixType": "SUFFIX",
@@ -12051,27 +11772,6 @@
           "passive-radius-condition"
         ],
         "sourceRef": "src1801"
-      },
-      "time-lost-emerald:suffix:of-dazing": {
-        "layer": "EXPLICIT",
-        "affixType": "SUFFIX",
-        "familyIds": [
-          "DazeBuildup"
-        ],
-        "requiredItemLevel": 1,
-        "weight": 1,
-        "tier": 1,
-        "stats": [
-          {
-            "id": "display_source_value",
-            "min": 1,
-            "max": 1
-          }
-        ],
-        "tags": [
-          "passive-radius-condition"
-        ],
-        "sourceRef": "src1804"
       },
       "time-lost-emerald:suffix:of-deadliness": {
         "layer": "EXPLICIT",
@@ -12453,28 +12153,6 @@
           "passive-radius-condition"
         ],
         "sourceRef": "src1841"
-      },
-      "time-lost-emerald:suffix:of-poisoning": {
-        "layer": "EXPLICIT",
-        "affixType": "SUFFIX",
-        "familyIds": [
-          "PoisonChanceIncrease"
-        ],
-        "requiredItemLevel": 1,
-        "weight": 1,
-        "tier": 1,
-        "stats": [
-          {
-            "id": "display_source_value",
-            "min": 1,
-            "max": 1
-          }
-        ],
-        "tags": [
-          "ailment",
-          "passive-radius-condition"
-        ],
-        "sourceRef": "src1842"
       },
       "time-lost-emerald:suffix:of-potency": {
         "layer": "EXPLICIT",
@@ -13036,30 +12714,6 @@
           "passive-radius-condition"
         ],
         "sourceRef": "src1727"
-      },
-      "time-lost-ruby:prefix:bleeding": {
-        "layer": "EXPLICIT",
-        "affixType": "PREFIX",
-        "familyIds": [
-          "BleedChanceIncrease"
-        ],
-        "requiredItemLevel": 1,
-        "weight": 1,
-        "tier": 1,
-        "stats": [
-          {
-            "id": "display_source_value",
-            "min": 1,
-            "max": 1
-          }
-        ],
-        "tags": [
-          "bleed",
-          "physical",
-          "ailment",
-          "passive-radius-condition"
-        ],
-        "sourceRef": "src1728"
       },
       "time-lost-ruby:prefix:burning": {
         "layer": "EXPLICIT",

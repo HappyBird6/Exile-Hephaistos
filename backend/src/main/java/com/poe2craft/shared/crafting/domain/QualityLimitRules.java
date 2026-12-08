@@ -5,7 +5,6 @@ import com.poe2craft.shared.item.BaseRegistry;
 import com.poe2craft.shared.item.ItemCatalog;
 import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ItemStateValidator;
-import com.poe2craft.shared.item.ModifierInstance;
 
 /**
  * 출처로 검증된 품질 상한을 계산한다. 실제 품질과 표시 계산은 별도다.
@@ -64,13 +63,6 @@ public final class QualityLimitRules {
     for (var modifier : state.explicits()) cap += modifier.values().getOrDefault(STAT_ID, 0L);
     if (state.qualityInfused()) cap += QualityInfuserRules.INCREASE;
     return (int) Math.clamp(cap, 0, HARD_CAP);
-  }
-
-  /** 균열의 에센스로 생성된 교체 옵션은 생성 시점부터 분열된다. */
-  public static ModifierInstance replacement(WorkbenchCurrency currency, ModifierInstance roll) {
-    return currency == WorkbenchCurrency.ESSENCE_BREACH
-        ? new ModifierInstance(roll.modifierId(), roll.values(), true, true)
-        : roll.asCrafted();
   }
 
   /**

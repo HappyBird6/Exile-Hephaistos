@@ -261,7 +261,7 @@ class SixAffixScenariosTest {
   }
 
   @Test
-  void productionRejectsUnsupportedAutomaticQualityGoalsBeforeCreatingAGraph() throws Exception {
+  void productionAcceptsQualityGoal50AndRejects51() throws Exception {
     var json = new ObjectMapper();
     try (var legacy =
             new MethodSearchService(workbench.reviewedCatalogs(), goals, "quality", json);
@@ -270,7 +270,7 @@ class SixAffixScenariosTest {
                 .automaticSearchService(workbench, goals, legacy, json, directory.toString())) {
       var item = root(5);
       var qualityGoal = f.goal(item, Map.of(LIFE, 1L));
-      for (int quality : List.of(41, 50)) {
+      for (int quality : List.of(50, 51)) {
         var goal =
             new GoalFilter(
                 qualityGoal.version(),
@@ -288,13 +288,14 @@ class SixAffixScenariosTest {
                 new BasicCurrencyState(item, legacy.provenance(item.baseItemId())),
                 goal,
                 List.of());
-        assertThatThrownBy(() -> service.create("quality", request))
-            .isInstanceOfSatisfying(
-                com.poe2craft.craftingsupport.search.application.PathSearchProtocol.Rejected.class,
-                error -> {
-                  assertThat(error.status()).isEqualTo(422);
-                  assertThat(error.code()).isEqualTo("UNSUPPORTED_AUTOMATIC_QUALITY_GOAL");
-                });
+        if (quality == 50) {
+          assertThat(service.create("quality", request).id()).isNotBlank();
+        } else {
+          assertThatThrownBy(() -> service.create("quality", request))
+              .isInstanceOf(
+                  com.poe2craft.craftingsupport.goal.application.GoalFilterService.InvalidGoal
+                      .class);
+        }
       }
     }
   }

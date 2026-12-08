@@ -24349,19 +24349,6 @@
       "template": "basic-jewel-b5199e03b790e8cb",
       "sourceCode": null
     },
-    "ruby:prefix:bleeding": {
-      "stats": [
-        {
-          "id": "display_source_value",
-          "min": 3,
-          "max": 7
-        }
-      ],
-      "englishText": "(3—7)% chance to inflict Bleeding on Hit",
-      "values": ["(3—7)"],
-      "template": "basic-jewel-6f2dcbe3358630d1",
-      "sourceCode": null
-    },
     "ruby:suffix:of-haemophilia": {
       "stats": [
         {
@@ -25246,19 +25233,6 @@
       "template": "basic-jewel-a52294c217d03dc3",
       "sourceCode": null
     },
-    "emerald:suffix:of-blinding": {
-      "stats": [
-        {
-          "id": "display_source_value",
-          "min": 3,
-          "max": 7
-        }
-      ],
-      "englishText": "(3—7)% chance to Blind Enemies on Hit with Attacks",
-      "values": ["(3—7)"],
-      "template": "basic-jewel-ebab8e994a604ca8",
-      "sourceCode": null
-    },
     "emerald:prefix:slaying": {
       "stats": [
         {
@@ -25439,19 +25413,6 @@
       "englishText": "(5—10)% increased Duration of Damaging Ailments on Enemies",
       "values": ["(5—10)"],
       "template": "basic-jewel-3ac35419caf0cb5b",
-      "sourceCode": null
-    },
-    "emerald:suffix:of-dazing": {
-      "stats": [
-        {
-          "id": "display_source_value",
-          "min": 5,
-          "max": 10
-        }
-      ],
-      "englishText": "(5—10)% chance to Daze on Hit",
-      "values": ["(5—10)"],
-      "template": "basic-jewel-8d60a0239a8c1540",
       "sourceCode": null
     },
     "emerald:suffix:of-diminishing": {
@@ -25751,19 +25712,6 @@
       "englishText": "(10—20)% increased Pin Buildup",
       "values": ["(10—20)"],
       "template": "basic-jewel-4ef2b6e4b0e6a617",
-      "sourceCode": null
-    },
-    "emerald:suffix:of-poisoning": {
-      "stats": [
-        {
-          "id": "display_source_value",
-          "min": 5,
-          "max": 10
-        }
-      ],
-      "englishText": "(5—10)% chance to Poison on Hit",
-      "values": ["(5—10)"],
-      "template": "basic-jewel-c25bd6b3e39bee14",
       "sourceCode": null
     },
     "emerald:prefix:venomous": {
@@ -26442,19 +26390,6 @@
       "template": "basic-jewel-13716bdf3bb8fdbd",
       "sourceCode": null
     },
-    "diamond:prefix:bleeding": {
-      "stats": [
-        {
-          "id": "display_source_value",
-          "min": 3,
-          "max": 7
-        }
-      ],
-      "englishText": "(3—7)% chance to inflict Bleeding on Hit",
-      "values": ["(3—7)"],
-      "template": "basic-jewel-303851ad1621ed88",
-      "sourceCode": null
-    },
     "diamond:suffix:of-haemophilia": {
       "stats": [
         {
@@ -26479,19 +26414,6 @@
       "englishText": "(5—10)% increased Blind Effect",
       "values": ["(5—10)"],
       "template": "basic-jewel-b66990ecefef0b20",
-      "sourceCode": null
-    },
-    "diamond:suffix:of-blinding": {
-      "stats": [
-        {
-          "id": "display_source_value",
-          "min": 3,
-          "max": 7
-        }
-      ],
-      "englishText": "(3—7)% chance to Blind Enemies on Hit with Attacks",
-      "values": ["(3—7)"],
-      "template": "basic-jewel-3f5330c97633df86",
       "sourceCode": null
     },
     "diamond:prefix:protecting": {
@@ -26882,19 +26804,6 @@
       "englishText": "(5—10)% increased Duration of Damaging Ailments on Enemies",
       "values": ["(5—10)"],
       "template": "basic-jewel-411ed2858e8e4625",
-      "sourceCode": null
-    },
-    "diamond:suffix:of-dazing": {
-      "stats": [
-        {
-          "id": "display_source_value",
-          "min": 5,
-          "max": 10
-        }
-      ],
-      "englishText": "(5—10)% chance to Daze on Hit",
-      "values": ["(5—10)"],
-      "template": "basic-jewel-bb33d77964071956",
       "sourceCode": null
     },
     "diamond:suffix:of-diminishing": {
@@ -27688,19 +27597,6 @@
       "englishText": "(10—20)% increased Pin Buildup",
       "values": ["(10—20)"],
       "template": "basic-jewel-38637570c236abd5",
-      "sourceCode": null
-    },
-    "diamond:suffix:of-poisoning": {
-      "stats": [
-        {
-          "id": "display_source_value",
-          "min": 5,
-          "max": 10
-        }
-      ],
-      "englishText": "(5—10)% chance to Poison on Hit",
-      "values": ["(5—10)"],
-      "template": "basic-jewel-5718eabee6567864",
       "sourceCode": null
     },
     "diamond:prefix:venomous": {
@@ -28613,19 +28509,6 @@
       "template": "time-lost-jewel-9685efd2afa3ca98",
       "sourceCode": null
     },
-    "time-lost-ruby:prefix:bleeding": {
-      "stats": [
-        {
-          "id": "display_source_value",
-          "min": 1,
-          "max": 1
-        }
-      ],
-      "englishText": "Small Passive Skills in Radius also grant 1% chance to inflict Bleeding on Hit",
-      "values": ["1"],
-      "template": "time-lost-jewel-e9ca1e009b1f60f1",
-      "sourceCode": null
-    },
     "time-lost-ruby:suffix:of-haemophilia": {
       "stats": [
         {
@@ -29536,19 +29419,6 @@
       "template": "time-lost-jewel-ddefa38e28967c55",
       "sourceCode": null
     },
-    "time-lost-emerald:suffix:of-blinding": {
-      "stats": [
-        {
-          "id": "display_source_value",
-          "min": 1,
-          "max": 1
-        }
-      ],
-      "englishText": "Small Passive Skills in Radius also grant 1% chance to Blind Enemies on Hit with Attacks",
-      "values": ["1"],
-      "template": "time-lost-jewel-48754e00e7436d67",
-      "sourceCode": null
-    },
     "time-lost-emerald:prefix:slaying": {
       "stats": [
         {
@@ -29729,19 +29599,6 @@
       "englishText": "Notable Passive Skills in Radius also grant (3—5)% increased Duration of Damaging Ailments on Enemies",
       "values": ["(3—5)"],
       "template": "time-lost-jewel-e5710eccae66ffea",
-      "sourceCode": null
-    },
-    "time-lost-emerald:suffix:of-dazing": {
-      "stats": [
-        {
-          "id": "display_source_value",
-          "min": 1,
-          "max": 1
-        }
-      ],
-      "englishText": "Small Passive Skills in Radius also grant 1% chance to Daze on Hit",
-      "values": ["1"],
-      "template": "time-lost-jewel-1696afe754ad3eb5",
       "sourceCode": null
     },
     "time-lost-emerald:suffix:of-diminishing": {
@@ -30028,19 +29885,6 @@
       "englishText": "Notable Passive Skills in Radius also grant (5—10)% increased Pin Buildup",
       "values": ["(5—10)"],
       "template": "time-lost-jewel-1dcdbbd786963e67",
-      "sourceCode": null
-    },
-    "time-lost-emerald:suffix:of-poisoning": {
-      "stats": [
-        {
-          "id": "display_source_value",
-          "min": 1,
-          "max": 1
-        }
-      ],
-      "englishText": "Small Passive Skills in Radius also grant 1% chance to Poison on Hit",
-      "values": ["1"],
-      "template": "time-lost-jewel-471704d99ab6ff2d",
       "sourceCode": null
     },
     "time-lost-emerald:prefix:venomous": {
@@ -31720,19 +31564,6 @@
       "template": "time-lost-jewel-6b6a3916265a53a7",
       "sourceCode": null
     },
-    "time-lost-diamond:prefix:bleeding": {
-      "stats": [
-        {
-          "id": "display_source_value",
-          "min": 1,
-          "max": 1
-        }
-      ],
-      "englishText": "Small Passive Skills in Radius also grant 1% chance to inflict Bleeding on Hit",
-      "values": ["1"],
-      "template": "time-lost-jewel-e67d5c0a590cf16e",
-      "sourceCode": null
-    },
     "time-lost-diamond:suffix:of-haemophilia": {
       "stats": [
         {
@@ -31757,19 +31588,6 @@
       "englishText": "Notable Passive Skills in Radius also grant (3—5)% increased Blind Effect",
       "values": ["(3—5)"],
       "template": "time-lost-jewel-b429a1270f73c98a",
-      "sourceCode": null
-    },
-    "time-lost-diamond:suffix:of-blinding": {
-      "stats": [
-        {
-          "id": "display_source_value",
-          "min": 1,
-          "max": 1
-        }
-      ],
-      "englishText": "Small Passive Skills in Radius also grant 1% chance to Blind Enemies on Hit with Attacks",
-      "values": ["1"],
-      "template": "time-lost-jewel-f114eeee15feb297",
       "sourceCode": null
     },
     "time-lost-diamond:prefix:protecting": {
@@ -32147,19 +31965,6 @@
       "englishText": "Notable Passive Skills in Radius also grant (3—5)% increased Duration of Damaging Ailments on Enemies",
       "values": ["(3—5)"],
       "template": "time-lost-jewel-8f0de8dc19b8e02a",
-      "sourceCode": null
-    },
-    "time-lost-diamond:suffix:of-dazing": {
-      "stats": [
-        {
-          "id": "display_source_value",
-          "min": 1,
-          "max": 1
-        }
-      ],
-      "englishText": "Small Passive Skills in Radius also grant 1% chance to Daze on Hit",
-      "values": ["1"],
-      "template": "time-lost-jewel-dd8eb6fca062008c",
       "sourceCode": null
     },
     "time-lost-diamond:suffix:of-diminishing": {
@@ -32914,19 +32719,6 @@
       "englishText": "Notable Passive Skills in Radius also grant (5—10)% increased Pin Buildup",
       "values": ["(5—10)"],
       "template": "time-lost-jewel-fafcf05d37df1993",
-      "sourceCode": null
-    },
-    "time-lost-diamond:suffix:of-poisoning": {
-      "stats": [
-        {
-          "id": "display_source_value",
-          "min": 1,
-          "max": 1
-        }
-      ],
-      "englishText": "Small Passive Skills in Radius also grant 1% chance to Poison on Hit",
-      "values": ["1"],
-      "template": "time-lost-jewel-d6211e6ca94cc847",
       "sourceCode": null
     },
     "time-lost-diamond:prefix:venomous": {
@@ -54631,25 +54423,6 @@
         }
       ]
     },
-    "equipment:suffix:alloy-flask-charges-per-second1": {
-      "stats": [
-        {
-          "id": "generate_x_charges_for_any_flask_per_minute",
-          "min": 45,
-          "max": 60
-        }
-      ],
-      "englishText": "Flasks gain (0.75—1) charges per Second",
-      "values": ["(0.75—1)"],
-      "template": "equipment.AlloyFlaskChargesPerSecond1",
-      "sourceCode": "AlloyFlaskChargesPerSecond1",
-      "valueStats": [
-        {
-          "id": "generate_x_charges_for_any_flask_per_minute",
-          "divisor": 60
-        }
-      ]
-    },
     "equipment:suffix:alloy-ballista-limit1": {
       "stats": [
         {
@@ -63869,10 +63642,6 @@
         "name": "Combat",
         "template": "{v0}% increased Attack Damage"
       },
-      "basic-jewel-6f2dcbe3358630d1": {
-        "name": "Bleeding",
-        "template": "{v0}% chance to inflict Bleeding on Hit"
-      },
       "basic-jewel-4a04e88740ed5356": {
         "name": "of Haemophilia",
         "template": "{v0}% increased Bleeding Duration"
@@ -64145,10 +63914,6 @@
         "name": "Stifling",
         "template": "{v0}% increased Blind Effect"
       },
-      "basic-jewel-ebab8e994a604ca8": {
-        "name": "of Blinding",
-        "template": "{v0}% chance to Blind Enemies on Hit with Attacks"
-      },
       "basic-jewel-126e1792426a0687": {
         "name": "Slaying",
         "template": "{v0}% increased Damage with Hits against Rare and Unique Enemies"
@@ -64204,10 +63969,6 @@
       "basic-jewel-3ac35419caf0cb5b": {
         "name": "of Suffusion",
         "template": "{v0}% increased Duration of Damaging Ailments on Enemies"
-      },
-      "basic-jewel-8d60a0239a8c1540": {
-        "name": "of Dazing",
-        "template": "{v0}% chance to Daze on Hit"
       },
       "basic-jewel-adf6cc85551fbb4d": {
         "name": "of Diminishing",
@@ -64300,10 +64061,6 @@
       "basic-jewel-4ef2b6e4b0e6a617": {
         "name": "of Pinning",
         "template": "{v0}% increased Pin Buildup"
-      },
-      "basic-jewel-c25bd6b3e39bee14": {
-        "name": "of Poisoning",
-        "template": "{v0}% chance to Poison on Hit"
       },
       "basic-jewel-91c460b12eb92f88": {
         "name": "Venomous",
@@ -64513,10 +64270,6 @@
         "name": "of Alacrity",
         "template": "{v0}% increased Attack Speed"
       },
-      "basic-jewel-303851ad1621ed88": {
-        "name": "Bleeding",
-        "template": "{v0}% chance to inflict Bleeding on Hit"
-      },
       "basic-jewel-00e16b30de815c62": {
         "name": "of Haemophilia",
         "template": "{v0}% increased Bleeding Duration"
@@ -64524,10 +64277,6 @@
       "basic-jewel-b66990ecefef0b20": {
         "name": "Stifling",
         "template": "{v0}% increased Blind Effect"
-      },
-      "basic-jewel-3f5330c97633df86": {
-        "name": "of Blinding",
-        "template": "{v0}% chance to Blind Enemies on Hit with Attacks"
       },
       "basic-jewel-64ee7687055b07c6": {
         "name": "Protecting",
@@ -64648,10 +64397,6 @@
       "basic-jewel-411ed2858e8e4625": {
         "name": "of Suffusion",
         "template": "{v0}% increased Duration of Damaging Ailments on Enemies"
-      },
-      "basic-jewel-bb33d77964071956": {
-        "name": "of Dazing",
-        "template": "{v0}% chance to Daze on Hit"
       },
       "basic-jewel-b508b581ceb8c70f": {
         "name": "of Diminishing",
@@ -64896,10 +64641,6 @@
       "basic-jewel-38637570c236abd5": {
         "name": "of Pinning",
         "template": "{v0}% increased Pin Buildup"
-      },
-      "basic-jewel-5718eabee6567864": {
-        "name": "of Poisoning",
-        "template": "{v0}% chance to Poison on Hit"
       },
       "basic-jewel-4de9336977c118fd": {
         "name": "Venomous",
@@ -65453,10 +65194,6 @@
         "name": "Combat",
         "template": "Small Passive Skills in Radius also grant {v0}% increased Attack Damage"
       },
-      "time-lost-jewel-e9ca1e009b1f60f1": {
-        "name": "Bleeding",
-        "template": "Small Passive Skills in Radius also grant {v0}% chance to inflict Bleeding on Hit"
-      },
       "time-lost-jewel-7cf10f76284f2d18": {
         "name": "of Haemophilia",
         "template": "Notable Passive Skills in Radius also grant {v0}% increased Bleeding Duration"
@@ -65737,10 +65474,6 @@
         "name": "Stifling",
         "template": "Notable Passive Skills in Radius also grant {v0}% increased Blind Effect"
       },
-      "time-lost-jewel-48754e00e7436d67": {
-        "name": "of Blinding",
-        "template": "Small Passive Skills in Radius also grant {v0}% chance to Blind Enemies on Hit with Attacks"
-      },
       "time-lost-jewel-161753cad5f731a8": {
         "name": "Slaying",
         "template": "Small Passive Skills in Radius also grant {v0}% increased Damage with Hits against Rare and Unique Enemies"
@@ -65796,10 +65529,6 @@
       "time-lost-jewel-e5710eccae66ffea": {
         "name": "of Suffusion",
         "template": "Notable Passive Skills in Radius also grant {v0}% increased Duration of Damaging Ailments on Enemies"
-      },
-      "time-lost-jewel-1696afe754ad3eb5": {
-        "name": "of Dazing",
-        "template": "Small Passive Skills in Radius also grant {v0}% chance to Daze on Hit"
       },
       "time-lost-jewel-01f607989c8f23ba": {
         "name": "of Diminishing",
@@ -65888,10 +65617,6 @@
       "time-lost-jewel-1dcdbbd786963e67": {
         "name": "of Pinning",
         "template": "Notable Passive Skills in Radius also grant {v0}% increased Pin Buildup"
-      },
-      "time-lost-jewel-471704d99ab6ff2d": {
-        "name": "of Poisoning",
-        "template": "Small Passive Skills in Radius also grant {v0}% chance to Poison on Hit"
       },
       "time-lost-jewel-b394fb52b274f975": {
         "name": "Venomous",
@@ -66409,10 +66134,6 @@
         "name": "of Alacrity",
         "template": "Notable Passive Skills in Radius also grant {v0}% increased Attack Speed"
       },
-      "time-lost-jewel-e67d5c0a590cf16e": {
-        "name": "Bleeding",
-        "template": "Small Passive Skills in Radius also grant {v0}% chance to inflict Bleeding on Hit"
-      },
       "time-lost-jewel-3d8ce8daae6afb3b": {
         "name": "of Haemophilia",
         "template": "Notable Passive Skills in Radius also grant {v0}% increased Bleeding Duration"
@@ -66420,10 +66141,6 @@
       "time-lost-jewel-b429a1270f73c98a": {
         "name": "Stifling",
         "template": "Notable Passive Skills in Radius also grant {v0}% increased Blind Effect"
-      },
-      "time-lost-jewel-f114eeee15feb297": {
-        "name": "of Blinding",
-        "template": "Small Passive Skills in Radius also grant {v0}% chance to Blind Enemies on Hit with Attacks"
       },
       "time-lost-jewel-06855a8fe3ed7b79": {
         "name": "Protecting",
@@ -66540,10 +66257,6 @@
       "time-lost-jewel-8f0de8dc19b8e02a": {
         "name": "of Suffusion",
         "template": "Notable Passive Skills in Radius also grant {v0}% increased Duration of Damaging Ailments on Enemies"
-      },
-      "time-lost-jewel-dd8eb6fca062008c": {
-        "name": "of Dazing",
-        "template": "Small Passive Skills in Radius also grant {v0}% chance to Daze on Hit"
       },
       "time-lost-jewel-b2daea87d8b10793": {
         "name": "of Diminishing",
@@ -66776,10 +66489,6 @@
       "time-lost-jewel-fafcf05d37df1993": {
         "name": "of Pinning",
         "template": "Notable Passive Skills in Radius also grant {v0}% increased Pin Buildup"
-      },
-      "time-lost-jewel-d6211e6ca94cc847": {
-        "name": "of Poisoning",
-        "template": "Small Passive Skills in Radius also grant {v0}% chance to Poison on Hit"
       },
       "time-lost-jewel-4cdee5f34937a0b9": {
         "name": "Venomous",
@@ -70944,10 +70653,6 @@
       "equipment.AlloyRecoverRunicWardOnCharmUse1": {
         "template": "Recover {v0} Runic Ward when a Charm is used",
         "name": "Verisium"
-      },
-      "equipment.AlloyFlaskChargesPerSecond1": {
-        "template": "Flasks gain {v0} charges per Second",
-        "name": "of the Stars"
       },
       "equipment.AlloyBallistaLimit1": {
         "template": "{v0} to maximum number of Summoned Ballista Totems",
@@ -75595,10 +75300,6 @@
         "name": "전투",
         "template": "공격 피해 {v0}% 증가"
       },
-      "basic-jewel-6f2dcbe3358630d1": {
-        "name": "출혈",
-        "template": "명중 시 {v0}%의 확률로 출혈 유발"
-      },
       "basic-jewel-4a04e88740ed5356": {
         "name": "- 혈우병",
         "template": "출혈 지속시간 {v0}% 증가"
@@ -75871,10 +75572,6 @@
         "name": "숨 막히는",
         "template": "실명 효과 {v0}% 증가"
       },
-      "basic-jewel-ebab8e994a604ca8": {
-        "name": "- 실명",
-        "template": "공격 명중 시 {v0}%의 확률로 적 실명 유발"
-      },
       "basic-jewel-126e1792426a0687": {
         "name": "처치",
         "template": "희귀 및 고유 적 명중 시 피해 {v0}% 증가"
@@ -75930,10 +75627,6 @@
       "basic-jewel-3ac35419caf0cb5b": {
         "name": "- 확산",
         "template": "적에게 적용되는 피해를 주는 상태 이상의 지속시간 {v0}% 증가"
-      },
-      "basic-jewel-8d60a0239a8c1540": {
-        "name": "- 혼미",
-        "template": "명중 시 {v0}% 확률로 혼미"
       },
       "basic-jewel-adf6cc85551fbb4d": {
         "name": "- 체감",
@@ -76026,10 +75719,6 @@
       "basic-jewel-4ef2b6e4b0e6a617": {
         "name": "- 고정",
         "template": "고정 축적 {v0}% 증가"
-      },
-      "basic-jewel-c25bd6b3e39bee14": {
-        "name": "- 중독",
-        "template": "명중 시 {v0}%의 확률로 중독 유발"
       },
       "basic-jewel-91c460b12eb92f88": {
         "name": "독성",
@@ -76239,10 +75928,6 @@
         "name": "- 기민성",
         "template": "공격 속도 {v0}% 증가"
       },
-      "basic-jewel-303851ad1621ed88": {
-        "name": "출혈",
-        "template": "명중 시 {v0}%의 확률로 출혈 유발"
-      },
       "basic-jewel-00e16b30de815c62": {
         "name": "- 혈우병",
         "template": "출혈 지속시간 {v0}% 증가"
@@ -76250,10 +75935,6 @@
       "basic-jewel-b66990ecefef0b20": {
         "name": "숨 막히는",
         "template": "실명 효과 {v0}% 증가"
-      },
-      "basic-jewel-3f5330c97633df86": {
-        "name": "- 실명",
-        "template": "공격 명중 시 {v0}%의 확률로 적 실명 유발"
       },
       "basic-jewel-64ee7687055b07c6": {
         "name": "보호하는",
@@ -76374,10 +76055,6 @@
       "basic-jewel-411ed2858e8e4625": {
         "name": "- 확산",
         "template": "적에게 적용되는 피해를 주는 상태 이상의 지속시간 {v0}% 증가"
-      },
-      "basic-jewel-bb33d77964071956": {
-        "name": "- 혼미",
-        "template": "명중 시 {v0}% 확률로 혼미"
       },
       "basic-jewel-b508b581ceb8c70f": {
         "name": "- 체감",
@@ -76622,10 +76299,6 @@
       "basic-jewel-38637570c236abd5": {
         "name": "- 고정",
         "template": "고정 축적 {v0}% 증가"
-      },
-      "basic-jewel-5718eabee6567864": {
-        "name": "- 중독",
-        "template": "명중 시 {v0}%의 확률로 중독 유발"
       },
       "basic-jewel-4de9336977c118fd": {
         "name": "독성",
@@ -77179,10 +76852,6 @@
         "name": "전투",
         "template": "반경 내 소형 패시브 스킬이 공격 피해 {v0}% 증가도 부여"
       },
-      "time-lost-jewel-e9ca1e009b1f60f1": {
-        "name": "출혈",
-        "template": "반경 내 소형 패시브 스킬이 명중 시 {v0}%의 확률로 출혈 유발도 부여"
-      },
       "time-lost-jewel-7cf10f76284f2d18": {
         "name": "- 혈우병",
         "template": "반경 내 주요 패시브 스킬이 출혈 지속시간 {v0}% 증가도 부여"
@@ -77463,10 +77132,6 @@
         "name": "숨 막히는",
         "template": "반경 내 주요 패시브 스킬이 실명 효과 {v0}% 증가도 부여"
       },
-      "time-lost-jewel-48754e00e7436d67": {
-        "name": "- 실명",
-        "template": "반경 내 소형 패시브 스킬이 공격 명중 시 {v0}%의 확률로 적 실명 유발도 부여"
-      },
       "time-lost-jewel-161753cad5f731a8": {
         "name": "처치",
         "template": "반경 내 소형 패시브 스킬이 희귀 및 고유 적 명중 시 피해 {v0}% 증가도 부여"
@@ -77522,10 +77187,6 @@
       "time-lost-jewel-e5710eccae66ffea": {
         "name": "- 확산",
         "template": "반경 내 주요 패시브 스킬이 적에게 적용되는 피해를 주는 상태 이상의 지속시간 {v0}% 증가도 부여"
-      },
-      "time-lost-jewel-1696afe754ad3eb5": {
-        "name": "- 혼미",
-        "template": "반경 내 소형 패시브 스킬이 명중 시 {v0}% 확률로 혼미도 부여"
       },
       "time-lost-jewel-01f607989c8f23ba": {
         "name": "- 체감",
@@ -77614,10 +77275,6 @@
       "time-lost-jewel-1dcdbbd786963e67": {
         "name": "- 고정",
         "template": "반경 내 주요 패시브 스킬이 고정 축적 {v0}% 증가도 부여"
-      },
-      "time-lost-jewel-471704d99ab6ff2d": {
-        "name": "- 중독",
-        "template": "반경 내 소형 패시브 스킬이 명중 시 {v0}%의 확률로 중독 유발도 부여"
       },
       "time-lost-jewel-b394fb52b274f975": {
         "name": "독성",
@@ -78135,10 +77792,6 @@
         "name": "- 기민성",
         "template": "반경 내 주요 패시브 스킬이 공격 속도 {v0}% 증가도 부여"
       },
-      "time-lost-jewel-e67d5c0a590cf16e": {
-        "name": "출혈",
-        "template": "반경 내 소형 패시브 스킬이 명중 시 {v0}%의 확률로 출혈 유발도 부여"
-      },
       "time-lost-jewel-3d8ce8daae6afb3b": {
         "name": "- 혈우병",
         "template": "반경 내 주요 패시브 스킬이 출혈 지속시간 {v0}% 증가도 부여"
@@ -78146,10 +77799,6 @@
       "time-lost-jewel-b429a1270f73c98a": {
         "name": "숨 막히는",
         "template": "반경 내 주요 패시브 스킬이 실명 효과 {v0}% 증가도 부여"
-      },
-      "time-lost-jewel-f114eeee15feb297": {
-        "name": "- 실명",
-        "template": "반경 내 소형 패시브 스킬이 공격 명중 시 {v0}%의 확률로 적 실명 유발도 부여"
       },
       "time-lost-jewel-06855a8fe3ed7b79": {
         "name": "보호하는",
@@ -78266,10 +77915,6 @@
       "time-lost-jewel-8f0de8dc19b8e02a": {
         "name": "- 확산",
         "template": "반경 내 주요 패시브 스킬이 적에게 적용되는 피해를 주는 상태 이상의 지속시간 {v0}% 증가도 부여"
-      },
-      "time-lost-jewel-dd8eb6fca062008c": {
-        "name": "- 혼미",
-        "template": "반경 내 소형 패시브 스킬이 명중 시 {v0}% 확률로 혼미도 부여"
       },
       "time-lost-jewel-b2daea87d8b10793": {
         "name": "- 체감",
@@ -78502,10 +78147,6 @@
       "time-lost-jewel-fafcf05d37df1993": {
         "name": "- 고정",
         "template": "반경 내 주요 패시브 스킬이 고정 축적 {v0}% 증가도 부여"
-      },
-      "time-lost-jewel-d6211e6ca94cc847": {
-        "name": "- 중독",
-        "template": "반경 내 소형 패시브 스킬이 명중 시 {v0}%의 확률로 중독 유발도 부여"
       },
       "time-lost-jewel-4cdee5f34937a0b9": {
         "name": "독성",
@@ -82670,10 +82311,6 @@
       "equipment.AlloyRecoverRunicWardOnCharmUse1": {
         "template": "호신부 사용 시 룬 수호 {v0}% 회복",
         "name": "베리시움"
-      },
-      "equipment.AlloyFlaskChargesPerSecond1": {
-        "template": "플라스크가 1초마다 충전 {v0} 획득",
-        "name": "- 별"
       },
       "equipment.AlloyBallistaLimit1": {
         "template": "소환 가능한 쇠뇌 토템 최대 개수 {v0}",
@@ -87321,10 +86958,6 @@
         "name": "战意的",
         "template": "攻击伤害提高 {v0}%"
       },
-      "basic-jewel-6f2dcbe3358630d1": {
-        "name": "流血的",
-        "template": "击中时有 {v0}% 的几率造成流血"
-      },
       "basic-jewel-4a04e88740ed5356": {
         "name": "出血之",
         "template": "流血持续时间提高 {v0}%"
@@ -87597,10 +87230,6 @@
         "name": "沉闷的",
         "template": "致盲效果提高 {v0}%"
       },
-      "basic-jewel-ebab8e994a604ca8": {
-        "name": "盲目之",
-        "template": "攻击击中有 {v0}% 的几率致盲敌人"
-      },
       "basic-jewel-126e1792426a0687": {
         "name": "灭除的",
         "template": "击中稀有和传奇敌人的伤害提高{v0}%"
@@ -87656,10 +87285,6 @@
       "basic-jewel-3ac35419caf0cb5b": {
         "name": "弥散之",
         "template": "敌人受到伤害性异常状态的持续时间提高 {v0}%"
-      },
-      "basic-jewel-8d60a0239a8c1540": {
-        "name": "恍神之",
-        "template": "击中时有 {v0}% 的几率使目标恍惚"
       },
       "basic-jewel-adf6cc85551fbb4d": {
         "name": "消减之",
@@ -87752,10 +87377,6 @@
       "basic-jewel-4ef2b6e4b0e6a617": {
         "name": "定身之",
         "template": "定身积蓄值提高 {v0}%"
-      },
-      "basic-jewel-c25bd6b3e39bee14": {
-        "name": "中毒之",
-        "template": "击中时有 {v0}% 的几率使目标中毒"
       },
       "basic-jewel-91c460b12eb92f88": {
         "name": "剧毒的",
@@ -87965,10 +87586,6 @@
         "name": "迅捷之",
         "template": "攻击速度提高 {v0}%"
       },
-      "basic-jewel-303851ad1621ed88": {
-        "name": "流血的",
-        "template": "击中时有 {v0}% 的几率造成流血"
-      },
       "basic-jewel-00e16b30de815c62": {
         "name": "出血之",
         "template": "流血持续时间提高 {v0}%"
@@ -87976,10 +87593,6 @@
       "basic-jewel-b66990ecefef0b20": {
         "name": "沉闷的",
         "template": "致盲效果提高 {v0}%"
-      },
-      "basic-jewel-3f5330c97633df86": {
-        "name": "盲目之",
-        "template": "攻击击中有 {v0}% 的几率致盲敌人"
       },
       "basic-jewel-64ee7687055b07c6": {
         "name": "庇护的",
@@ -88100,10 +87713,6 @@
       "basic-jewel-411ed2858e8e4625": {
         "name": "弥散之",
         "template": "敌人受到伤害性异常状态的持续时间提高 {v0}%"
-      },
-      "basic-jewel-bb33d77964071956": {
-        "name": "恍神之",
-        "template": "击中时有 {v0}% 的几率使目标恍惚"
       },
       "basic-jewel-b508b581ceb8c70f": {
         "name": "消减之",
@@ -88348,10 +87957,6 @@
       "basic-jewel-38637570c236abd5": {
         "name": "定身之",
         "template": "定身积蓄值提高 {v0}%"
-      },
-      "basic-jewel-5718eabee6567864": {
-        "name": "中毒之",
-        "template": "击中时有 {v0}% 的几率使目标中毒"
       },
       "basic-jewel-4de9336977c118fd": {
         "name": "剧毒的",
@@ -88905,10 +88510,6 @@
         "name": "战意的",
         "template": "范围内的小型天赋同时提供 攻击伤害提高 {v0}%"
       },
-      "time-lost-jewel-e9ca1e009b1f60f1": {
-        "name": "流血的",
-        "template": "范围内的小型天赋同时提供 击中时有 {v0}% 的几率造成流血"
-      },
       "time-lost-jewel-7cf10f76284f2d18": {
         "name": "出血之",
         "template": "范围内的核心天赋同时提供 流血持续时间提高 {v0}%"
@@ -89189,10 +88790,6 @@
         "name": "沉闷的",
         "template": "范围内的核心天赋同时提供 致盲效果提高 {v0}%"
       },
-      "time-lost-jewel-48754e00e7436d67": {
-        "name": "盲目之",
-        "template": "范围内的小型天赋同时提供 攻击击中有 {v0}% 的几率致盲敌人"
-      },
       "time-lost-jewel-161753cad5f731a8": {
         "name": "灭除的",
         "template": "范围内的小型天赋同时提供 击中稀有和传奇敌人的伤害提高{v0}%"
@@ -89248,10 +88845,6 @@
       "time-lost-jewel-e5710eccae66ffea": {
         "name": "弥散之",
         "template": "范围内的核心天赋同时提供 敌人受到伤害性异常状态的持续时间提高 {v0}%"
-      },
-      "time-lost-jewel-1696afe754ad3eb5": {
-        "name": "恍神之",
-        "template": "范围内的小型天赋同时提供 击中时有 {v0}% 的几率使目标恍惚"
       },
       "time-lost-jewel-01f607989c8f23ba": {
         "name": "消减之",
@@ -89340,10 +88933,6 @@
       "time-lost-jewel-1dcdbbd786963e67": {
         "name": "定身之",
         "template": "范围内的核心天赋同时提供 定身积蓄值提高 {v0}%"
-      },
-      "time-lost-jewel-471704d99ab6ff2d": {
-        "name": "中毒之",
-        "template": "范围内的小型天赋同时提供 击中时有 {v0}% 的几率使目标中毒"
       },
       "time-lost-jewel-b394fb52b274f975": {
         "name": "剧毒的",
@@ -89861,10 +89450,6 @@
         "name": "迅捷之",
         "template": "范围内的核心天赋同时提供 攻击速度提高 {v0}%"
       },
-      "time-lost-jewel-e67d5c0a590cf16e": {
-        "name": "流血的",
-        "template": "范围内的小型天赋同时提供 击中时有 {v0}% 的几率造成流血"
-      },
       "time-lost-jewel-3d8ce8daae6afb3b": {
         "name": "出血之",
         "template": "范围内的核心天赋同时提供 流血持续时间提高 {v0}%"
@@ -89872,10 +89457,6 @@
       "time-lost-jewel-b429a1270f73c98a": {
         "name": "沉闷的",
         "template": "范围内的核心天赋同时提供 致盲效果提高 {v0}%"
-      },
-      "time-lost-jewel-f114eeee15feb297": {
-        "name": "盲目之",
-        "template": "范围内的小型天赋同时提供 攻击击中有 {v0}% 的几率致盲敌人"
       },
       "time-lost-jewel-06855a8fe3ed7b79": {
         "name": "庇护的",
@@ -89992,10 +89573,6 @@
       "time-lost-jewel-8f0de8dc19b8e02a": {
         "name": "弥散之",
         "template": "范围内的核心天赋同时提供 敌人受到伤害性异常状态的持续时间提高 {v0}%"
-      },
-      "time-lost-jewel-dd8eb6fca062008c": {
-        "name": "恍神之",
-        "template": "范围内的小型天赋同时提供 击中时有 {v0}% 的几率使目标恍惚"
       },
       "time-lost-jewel-b2daea87d8b10793": {
         "name": "消减之",
@@ -90228,10 +89805,6 @@
       "time-lost-jewel-fafcf05d37df1993": {
         "name": "定身之",
         "template": "范围内的核心天赋同时提供 定身积蓄值提高 {v0}%"
-      },
-      "time-lost-jewel-d6211e6ca94cc847": {
-        "name": "中毒之",
-        "template": "范围内的小型天赋同时提供 击中时有 {v0}% 的几率使目标中毒"
       },
       "time-lost-jewel-4cdee5f34937a0b9": {
         "name": "剧毒的",
@@ -94396,10 +93969,6 @@
       "equipment.AlloyRecoverRunicWardOnCharmUse1": {
         "template": "使用咒符时，回复 {v0} 层符文结界",
         "name": "维金"
-      },
-      "equipment.AlloyFlaskChargesPerSecond1": {
-        "template": "药剂每秒获得 {v0} 次充能",
-        "name": "群星之"
       },
       "equipment.AlloyBallistaLimit1": {
         "template": "{v0} 召唤弩炮图腾数量上限",
@@ -99047,10 +98616,6 @@
         "name": "戰鬥的",
         "template": "增加{v0}%攻擊傷害"
       },
-      "basic-jewel-6f2dcbe3358630d1": {
-        "name": "流血的",
-        "template": "擊中時有{v0}%機率造成流血"
-      },
       "basic-jewel-4a04e88740ed5356": {
         "name": "血病之",
         "template": "增加{v0}%流血持續時間"
@@ -99323,10 +98888,6 @@
         "name": "窒息的",
         "template": "增加{v0}%致盲效果"
       },
-      "basic-jewel-ebab8e994a604ca8": {
-        "name": "盲目之",
-        "template": "攻擊擊中有{v0}%機率致盲敵人"
-      },
       "basic-jewel-126e1792426a0687": {
         "name": "屠殺的",
         "template": "擊中對稀有和傳奇增加{v0}%傷害"
@@ -99382,10 +98943,6 @@
       "basic-jewel-3ac35419caf0cb5b": {
         "name": "遍布之",
         "template": "增加{v0}%敵人身上的傷害型異常狀態持續時間"
-      },
-      "basic-jewel-8d60a0239a8c1540": {
-        "name": "暈眩之",
-        "template": "擊中時有{v0}%機率造成目眩"
       },
       "basic-jewel-adf6cc85551fbb4d": {
         "name": "遞減之",
@@ -99478,10 +99035,6 @@
       "basic-jewel-4ef2b6e4b0e6a617": {
         "name": "釘身之",
         "template": "增加{v0}%釘身累積"
-      },
-      "basic-jewel-c25bd6b3e39bee14": {
-        "name": "－毒",
-        "template": "擊中時有{v0}%機率造成中毒"
       },
       "basic-jewel-91c460b12eb92f88": {
         "name": "劇毒的",
@@ -99691,10 +99244,6 @@
         "name": "敏捷之",
         "template": "增加{v0}%攻擊速度"
       },
-      "basic-jewel-303851ad1621ed88": {
-        "name": "流血的",
-        "template": "擊中時有{v0}%機率造成流血"
-      },
       "basic-jewel-00e16b30de815c62": {
         "name": "血病之",
         "template": "增加{v0}%流血持續時間"
@@ -99702,10 +99251,6 @@
       "basic-jewel-b66990ecefef0b20": {
         "name": "窒息的",
         "template": "增加{v0}%致盲效果"
-      },
-      "basic-jewel-3f5330c97633df86": {
-        "name": "盲目之",
-        "template": "攻擊擊中有{v0}%機率致盲敵人"
       },
       "basic-jewel-64ee7687055b07c6": {
         "name": "保護的",
@@ -99826,10 +99371,6 @@
       "basic-jewel-411ed2858e8e4625": {
         "name": "遍布之",
         "template": "增加{v0}%敵人身上的傷害型異常狀態持續時間"
-      },
-      "basic-jewel-bb33d77964071956": {
-        "name": "暈眩之",
-        "template": "擊中時有{v0}%機率造成目眩"
       },
       "basic-jewel-b508b581ceb8c70f": {
         "name": "遞減之",
@@ -100074,10 +99615,6 @@
       "basic-jewel-38637570c236abd5": {
         "name": "釘身之",
         "template": "增加{v0}%釘身累積"
-      },
-      "basic-jewel-5718eabee6567864": {
-        "name": "－毒",
-        "template": "擊中時有{v0}%機率造成中毒"
       },
       "basic-jewel-4de9336977c118fd": {
         "name": "劇毒的",
@@ -100631,10 +100168,6 @@
         "name": "戰鬥的",
         "template": "範圍內小型天賦也會賦予 增加{v0}%攻擊傷害"
       },
-      "time-lost-jewel-e9ca1e009b1f60f1": {
-        "name": "流血的",
-        "template": "範圍內小型天賦也會賦予 擊中時有{v0}%機率造成流血"
-      },
       "time-lost-jewel-7cf10f76284f2d18": {
         "name": "血病之",
         "template": "範圍內核心天賦也會賦予 增加{v0}%流血持續時間"
@@ -100915,10 +100448,6 @@
         "name": "窒息的",
         "template": "範圍內核心天賦也會賦予 增加{v0}%致盲效果"
       },
-      "time-lost-jewel-48754e00e7436d67": {
-        "name": "盲目之",
-        "template": "範圍內小型天賦也會賦予 攻擊擊中有{v0}%機率致盲敵人"
-      },
       "time-lost-jewel-161753cad5f731a8": {
         "name": "屠殺的",
         "template": "範圍內小型天賦也會賦予 擊中對稀有和傳奇增加{v0}%傷害"
@@ -100974,10 +100503,6 @@
       "time-lost-jewel-e5710eccae66ffea": {
         "name": "遍布之",
         "template": "範圍內核心天賦也會賦予 增加{v0}%敵人身上的傷害型異常狀態持續時間"
-      },
-      "time-lost-jewel-1696afe754ad3eb5": {
-        "name": "暈眩之",
-        "template": "範圍內小型天賦也會賦予 擊中時有{v0}%機率造成目眩"
       },
       "time-lost-jewel-01f607989c8f23ba": {
         "name": "遞減之",
@@ -101066,10 +100591,6 @@
       "time-lost-jewel-1dcdbbd786963e67": {
         "name": "釘身之",
         "template": "範圍內核心天賦也會賦予 增加{v0}%釘身累積"
-      },
-      "time-lost-jewel-471704d99ab6ff2d": {
-        "name": "中毒之",
-        "template": "範圍內小型天賦也會賦予 擊中時有{v0}%機率造成中毒"
       },
       "time-lost-jewel-b394fb52b274f975": {
         "name": "劇毒的",
@@ -101587,10 +101108,6 @@
         "name": "輕快之",
         "template": "範圍內核心天賦也會賦予 增加{v0}%攻擊速度"
       },
-      "time-lost-jewel-e67d5c0a590cf16e": {
-        "name": "流血的",
-        "template": "範圍內小型天賦也會賦予 擊中時有{v0}%機率造成流血"
-      },
       "time-lost-jewel-3d8ce8daae6afb3b": {
         "name": "血病之",
         "template": "範圍內核心天賦也會賦予 增加{v0}%流血持續時間"
@@ -101598,10 +101115,6 @@
       "time-lost-jewel-b429a1270f73c98a": {
         "name": "窒息的",
         "template": "範圍內核心天賦也會賦予 增加{v0}%致盲效果"
-      },
-      "time-lost-jewel-f114eeee15feb297": {
-        "name": "盲目之",
-        "template": "範圍內小型天賦也會賦予 攻擊擊中有{v0}%機率致盲敵人"
       },
       "time-lost-jewel-06855a8fe3ed7b79": {
         "name": "保護的",
@@ -101718,10 +101231,6 @@
       "time-lost-jewel-8f0de8dc19b8e02a": {
         "name": "遍布之",
         "template": "範圍內核心天賦也會賦予 增加{v0}%敵人身上的傷害型異常狀態持續時間"
-      },
-      "time-lost-jewel-dd8eb6fca062008c": {
-        "name": "暈眩之",
-        "template": "範圍內小型天賦也會賦予 擊中時有{v0}%機率造成目眩"
       },
       "time-lost-jewel-b2daea87d8b10793": {
         "name": "遞減之",
@@ -101954,10 +101463,6 @@
       "time-lost-jewel-fafcf05d37df1993": {
         "name": "釘身之",
         "template": "範圍內核心天賦也會賦予 增加{v0}%釘身累積"
-      },
-      "time-lost-jewel-d6211e6ca94cc847": {
-        "name": "中毒之",
-        "template": "範圍內小型天賦也會賦予 擊中時有{v0}%機率造成中毒"
       },
       "time-lost-jewel-4cdee5f34937a0b9": {
         "name": "劇毒的",
@@ -106122,10 +105627,6 @@
       "equipment.AlloyRecoverRunicWardOnCharmUse1": {
         "template": "使用護符時恢復{v0}點符文保護",
         "name": "維里西姆"
-      },
-      "equipment.AlloyFlaskChargesPerSecond1": {
-        "template": "藥劑每秒獲得{v0}充能",
-        "name": "星辰之"
       },
       "equipment.AlloyBallistaLimit1": {
         "template": "召喚砲塔圖騰最大數量{v0}",
@@ -110773,10 +110274,6 @@
         "name": "戦闘する",
         "template": "アタックダメージが{v0}%増加する"
       },
-      "basic-jewel-6f2dcbe3358630d1": {
-        "name": "出血する",
-        "template": "ヒット時に{v0}%の確率で出血を付与する"
-      },
       "basic-jewel-4a04e88740ed5356": {
         "name": "血友病の",
         "template": "出血持続時間が{v0}%増加する"
@@ -111049,10 +110546,6 @@
         "name": "抑止する",
         "template": "盲目の効果が{v0}%増加する"
       },
-      "basic-jewel-ebab8e994a604ca8": {
-        "name": "盲目化の",
-        "template": "アタックによるヒット時に{v0}%の確率で敵を盲目にする"
-      },
       "basic-jewel-126e1792426a0687": {
         "name": "殺す",
         "template": "レアまたはユニークの敵に対するヒットダメージが{v0}%増加する"
@@ -111108,10 +110601,6 @@
       "basic-jewel-3ac35419caf0cb5b": {
         "name": "漲りの",
         "template": "敵に付与したダメージ性状態異常の持続時間が{v0}%増加する"
-      },
-      "basic-jewel-8d60a0239a8c1540": {
-        "name": "眩暈の",
-        "template": "ヒット時に{v0}%の確率で眩暈を付与する"
       },
       "basic-jewel-adf6cc85551fbb4d": {
         "name": "逓減の",
@@ -111204,10 +110693,6 @@
       "basic-jewel-4ef2b6e4b0e6a617": {
         "name": "足止め",
         "template": "足止め蓄積が{v0}%増加する"
-      },
-      "basic-jewel-c25bd6b3e39bee14": {
-        "name": "毒殺の",
-        "template": "ヒット時に{v0}%の確率で毒を付与する"
       },
       "basic-jewel-91c460b12eb92f88": {
         "name": "有毒な",
@@ -111417,10 +110902,6 @@
         "name": "敏速さの",
         "template": "アタックスピードが{v0}%増加する"
       },
-      "basic-jewel-303851ad1621ed88": {
-        "name": "出血する",
-        "template": "ヒット時に{v0}%の確率で出血を付与する"
-      },
       "basic-jewel-00e16b30de815c62": {
         "name": "血友病の",
         "template": "出血持続時間が{v0}%増加する"
@@ -111428,10 +110909,6 @@
       "basic-jewel-b66990ecefef0b20": {
         "name": "抑止する",
         "template": "盲目の効果が{v0}%増加する"
-      },
-      "basic-jewel-3f5330c97633df86": {
-        "name": "盲目化の",
-        "template": "アタックによるヒット時に{v0}%の確率で敵を盲目にする"
       },
       "basic-jewel-64ee7687055b07c6": {
         "name": "守護する",
@@ -111552,10 +111029,6 @@
       "basic-jewel-411ed2858e8e4625": {
         "name": "漲りの",
         "template": "敵に付与したダメージ性状態異常の持続時間が{v0}%増加する"
-      },
-      "basic-jewel-bb33d77964071956": {
-        "name": "眩暈の",
-        "template": "ヒット時に{v0}%の確率で眩暈を付与する"
       },
       "basic-jewel-b508b581ceb8c70f": {
         "name": "逓減の",
@@ -111800,10 +111273,6 @@
       "basic-jewel-38637570c236abd5": {
         "name": "足止め",
         "template": "足止め蓄積が{v0}%増加する"
-      },
-      "basic-jewel-5718eabee6567864": {
-        "name": "毒殺の",
-        "template": "ヒット時に{v0}%の確率で毒を付与する"
       },
       "basic-jewel-4de9336977c118fd": {
         "name": "有毒な",
@@ -112357,10 +111826,6 @@
         "name": "戦闘する",
         "template": "範囲内のスモールパッシブスキルはアタックダメージが{v0}%増加するも付与する"
       },
-      "time-lost-jewel-e9ca1e009b1f60f1": {
-        "name": "出血する",
-        "template": "範囲内のスモールパッシブスキルはヒット時に{v0}%の確率で出血を付与するも付与する"
-      },
       "time-lost-jewel-7cf10f76284f2d18": {
         "name": "血友病の",
         "template": "範囲内のノータブルパッシブスキルは出血持続時間が{v0}%増加するも付与する"
@@ -112641,10 +112106,6 @@
         "name": "抑止する",
         "template": "範囲内のノータブルパッシブスキルは盲目の効果が{v0}%増加するも付与する"
       },
-      "time-lost-jewel-48754e00e7436d67": {
-        "name": "盲目化の",
-        "template": "範囲内のスモールパッシブスキルはアタックによるヒット時に{v0}%の確率で敵を盲目にするも付与する"
-      },
       "time-lost-jewel-161753cad5f731a8": {
         "name": "殺す",
         "template": "範囲内のスモールパッシブスキルはレアまたはユニークの敵に対するヒットダメージが{v0}%増加するも付与する"
@@ -112700,10 +112161,6 @@
       "time-lost-jewel-e5710eccae66ffea": {
         "name": "漲りの",
         "template": "範囲内のノータブルパッシブスキルは敵に付与したダメージ性状態異常の持続時間が{v0}%増加するも付与する"
-      },
-      "time-lost-jewel-1696afe754ad3eb5": {
-        "name": "眩暈の",
-        "template": "範囲内のスモールパッシブスキルはヒット時に{v0}%の確率で眩暈を付与するも付与する"
       },
       "time-lost-jewel-01f607989c8f23ba": {
         "name": "逓減の",
@@ -112792,10 +112249,6 @@
       "time-lost-jewel-1dcdbbd786963e67": {
         "name": "足止め",
         "template": "範囲内のノータブルパッシブスキルは足止め蓄積が{v0}%増加するも付与する"
-      },
-      "time-lost-jewel-471704d99ab6ff2d": {
-        "name": "毒殺の",
-        "template": "範囲内のスモールパッシブスキルはヒット時に{v0}%の確率で毒を付与するも付与する"
       },
       "time-lost-jewel-b394fb52b274f975": {
         "name": "有毒な",
@@ -113313,10 +112766,6 @@
         "name": "敏速さの",
         "template": "範囲内のノータブルパッシブスキルはアタックスピードが{v0}%増加するも付与する"
       },
-      "time-lost-jewel-e67d5c0a590cf16e": {
-        "name": "出血する",
-        "template": "範囲内のスモールパッシブスキルはヒット時に{v0}%の確率で出血を付与するも付与する"
-      },
       "time-lost-jewel-3d8ce8daae6afb3b": {
         "name": "血友病の",
         "template": "範囲内のノータブルパッシブスキルは出血持続時間が{v0}%増加するも付与する"
@@ -113324,10 +112773,6 @@
       "time-lost-jewel-b429a1270f73c98a": {
         "name": "抑止する",
         "template": "範囲内のノータブルパッシブスキルは盲目の効果が{v0}%増加するも付与する"
-      },
-      "time-lost-jewel-f114eeee15feb297": {
-        "name": "盲目化の",
-        "template": "範囲内のスモールパッシブスキルはアタックによるヒット時に{v0}%の確率で敵を盲目にするも付与する"
       },
       "time-lost-jewel-06855a8fe3ed7b79": {
         "name": "守護する",
@@ -113444,10 +112889,6 @@
       "time-lost-jewel-8f0de8dc19b8e02a": {
         "name": "漲りの",
         "template": "範囲内のノータブルパッシブスキルは敵に付与したダメージ性状態異常の持続時間が{v0}%増加するも付与する"
-      },
-      "time-lost-jewel-dd8eb6fca062008c": {
-        "name": "眩暈の",
-        "template": "範囲内のスモールパッシブスキルはヒット時に{v0}%の確率で眩暈を付与するも付与する"
       },
       "time-lost-jewel-b2daea87d8b10793": {
         "name": "逓減の",
@@ -113680,10 +113121,6 @@
       "time-lost-jewel-fafcf05d37df1993": {
         "name": "足止め",
         "template": "範囲内のノータブルパッシブスキルは足止め蓄積が{v0}%増加するも付与する"
-      },
-      "time-lost-jewel-d6211e6ca94cc847": {
-        "name": "毒殺の",
-        "template": "範囲内のスモールパッシブスキルはヒット時に{v0}%の確率で毒を付与するも付与する"
       },
       "time-lost-jewel-4cdee5f34937a0b9": {
         "name": "有毒な",
@@ -117848,10 +117285,6 @@
       "equipment.AlloyRecoverRunicWardOnCharmUse1": {
         "template": "チャーム使用時に{v0}のルーンワードを回復する",
         "name": "ヴェリシウムの"
-      },
-      "equipment.AlloyFlaskChargesPerSecond1": {
-        "template": "フラスコは毎秒{v0}のチャージを獲得する",
-        "name": "星々の"
       },
       "equipment.AlloyBallistaLimit1": {
         "template": "バリスタトーテムの最大召喚数 {v0}",
@@ -122499,10 +121932,6 @@
         "name": "{combativo}{combativa}{combativos}{combativas}",
         "template": "Daño de ataques aumentado un {v0}%"
       },
-      "basic-jewel-6f2dcbe3358630d1": {
-        "name": "{sangrante}{sangrantes}",
-        "template": "{v0}% de probabilidad de aplicar sangrado al impactar"
-      },
       "basic-jewel-4a04e88740ed5356": {
         "name": "de hemofilia",
         "template": "Duración del sangrado aumentada un {v0}%"
@@ -122775,10 +122204,6 @@
         "name": "{sofocador}{sofocadora}{sofocadores}{sofocadoras}",
         "template": "Efecto de la ceguera aumentado un {v0}%"
       },
-      "basic-jewel-ebab8e994a604ca8": {
-        "name": "de Ceguera",
-        "template": "{v0}% de probabilidad de cegar a los enemigos al impactarlos con ataques"
-      },
       "basic-jewel-126e1792426a0687": {
         "name": "de asesinato",
         "template": "Daño con impactos aumentado un {v0}% contra los enemigos raros y únicos"
@@ -122834,10 +122259,6 @@
       "basic-jewel-3ac35419caf0cb5b": {
         "name": "de perfusión",
         "template": "Duración de los estados alterados en los enemigos aumentada un {v0}%"
-      },
-      "basic-jewel-8d60a0239a8c1540": {
-        "name": "de atontamiento",
-        "template": "{v0}% de probabilidad de desorientar al impactar"
       },
       "basic-jewel-adf6cc85551fbb4d": {
         "name": "de disminución",
@@ -122930,10 +122351,6 @@
       "basic-jewel-4ef2b6e4b0e6a617": {
         "name": "de retención",
         "template": "Acumulación de retención aumentada un {v0}%"
-      },
-      "basic-jewel-c25bd6b3e39bee14": {
-        "name": "de envenenamiento",
-        "template": "{v0}% de probabilidad de envenenar al impactar"
       },
       "basic-jewel-91c460b12eb92f88": {
         "name": "{venenoso}{venenosa}{venenosos}{venenosas}",
@@ -123143,10 +122560,6 @@
         "name": "de celeridad",
         "template": "Velocidad de ataque aumentada un {v0}%"
       },
-      "basic-jewel-303851ad1621ed88": {
-        "name": "{sangrante}{sangrantes}",
-        "template": "{v0}% de probabilidad de aplicar sangrado al impactar"
-      },
       "basic-jewel-00e16b30de815c62": {
         "name": "de hemofilia",
         "template": "Duración del sangrado aumentada un {v0}%"
@@ -123154,10 +122567,6 @@
       "basic-jewel-b66990ecefef0b20": {
         "name": "{sofocador}{sofocadora}{sofocadores}{sofocadoras}",
         "template": "Efecto de la ceguera aumentado un {v0}%"
-      },
-      "basic-jewel-3f5330c97633df86": {
-        "name": "de Ceguera",
-        "template": "{v0}% de probabilidad de cegar a los enemigos al impactarlos con ataques"
       },
       "basic-jewel-64ee7687055b07c6": {
         "name": "{protector}{protectora}{protectores}{protectoras}",
@@ -123278,10 +122687,6 @@
       "basic-jewel-411ed2858e8e4625": {
         "name": "de perfusión",
         "template": "Duración de los estados alterados en los enemigos aumentada un {v0}%"
-      },
-      "basic-jewel-bb33d77964071956": {
-        "name": "de atontamiento",
-        "template": "{v0}% de probabilidad de desorientar al impactar"
       },
       "basic-jewel-b508b581ceb8c70f": {
         "name": "de disminución",
@@ -123526,10 +122931,6 @@
       "basic-jewel-38637570c236abd5": {
         "name": "de retención",
         "template": "Acumulación de retención aumentada un {v0}%"
-      },
-      "basic-jewel-5718eabee6567864": {
-        "name": "de envenenamiento",
-        "template": "{v0}% de probabilidad de envenenar al impactar"
       },
       "basic-jewel-4de9336977c118fd": {
         "name": "{venenoso}{venenosa}{venenosos}{venenosas}",
@@ -124083,10 +123484,6 @@
         "name": "{combativo}{combativa}{combativos}{combativas}",
         "template": "Las habilidades pasivas pequeñas dentro del radio también otorgan Daño de ataques aumentado un {v0}%"
       },
-      "time-lost-jewel-e9ca1e009b1f60f1": {
-        "name": "{sangrante}{sangrantes}",
-        "template": "Las habilidades pasivas pequeñas dentro del radio también otorgan {v0}% de probabilidad de aplicar sangrado al impactar"
-      },
       "time-lost-jewel-7cf10f76284f2d18": {
         "name": "de hemofilia",
         "template": "Las habilidades pasivas notables dentro del radio también otorgan Duración del sangrado aumentada un {v0}%"
@@ -124367,10 +123764,6 @@
         "name": "{sofocador}{sofocadora}{sofocadores}{sofocadoras}",
         "template": "Las habilidades pasivas notables dentro del radio también otorgan Efecto de la ceguera aumentado un {v0}%"
       },
-      "time-lost-jewel-48754e00e7436d67": {
-        "name": "de Ceguera",
-        "template": "Las habilidades pasivas pequeñas dentro del radio también otorgan {v0}% de probabilidad de cegar a los enemigos al impactarlos con ataques"
-      },
       "time-lost-jewel-161753cad5f731a8": {
         "name": "de asesinato",
         "template": "Las habilidades pasivas pequeñas dentro del radio también otorgan Daño con impactos aumentado un {v0}% contra los enemigos raros y únicos"
@@ -124426,10 +123819,6 @@
       "time-lost-jewel-e5710eccae66ffea": {
         "name": "de perfusión",
         "template": "Las habilidades pasivas notables dentro del radio también otorgan Duración de los estados alterados en los enemigos aumentada un {v0}%"
-      },
-      "time-lost-jewel-1696afe754ad3eb5": {
-        "name": "de atontamiento",
-        "template": "Las habilidades pasivas pequeñas dentro del radio también otorgan {v0}% de probabilidad de desorientar al impactar"
       },
       "time-lost-jewel-01f607989c8f23ba": {
         "name": "de disminución",
@@ -124518,10 +123907,6 @@
       "time-lost-jewel-1dcdbbd786963e67": {
         "name": "de retención",
         "template": "Las habilidades pasivas notables dentro del radio también otorgan Acumulación de retención aumentada un {v0}%"
-      },
-      "time-lost-jewel-471704d99ab6ff2d": {
-        "name": "de envenenamiento",
-        "template": "Las habilidades pasivas pequeñas dentro del radio también otorgan {v0}% de probabilidad de envenenar al impactar"
       },
       "time-lost-jewel-b394fb52b274f975": {
         "name": "{venenoso}{venenosa}{venenosos}{venenosas}",
@@ -125039,10 +124424,6 @@
         "name": "de celeridad",
         "template": "Las habilidades pasivas notables dentro del radio también otorgan Velocidad de ataque aumentada un {v0}%"
       },
-      "time-lost-jewel-e67d5c0a590cf16e": {
-        "name": "{sangrante}{sangrantes}",
-        "template": "Las habilidades pasivas pequeñas dentro del radio también otorgan {v0}% de probabilidad de aplicar sangrado al impactar"
-      },
       "time-lost-jewel-3d8ce8daae6afb3b": {
         "name": "de hemofilia",
         "template": "Las habilidades pasivas notables dentro del radio también otorgan Duración del sangrado aumentada un {v0}%"
@@ -125050,10 +124431,6 @@
       "time-lost-jewel-b429a1270f73c98a": {
         "name": "{sofocador}{sofocadora}{sofocadores}{sofocadoras}",
         "template": "Las habilidades pasivas notables dentro del radio también otorgan Efecto de la ceguera aumentado un {v0}%"
-      },
-      "time-lost-jewel-f114eeee15feb297": {
-        "name": "de Ceguera",
-        "template": "Las habilidades pasivas pequeñas dentro del radio también otorgan {v0}% de probabilidad de cegar a los enemigos al impactarlos con ataques"
       },
       "time-lost-jewel-06855a8fe3ed7b79": {
         "name": "{protector}{protectora}{protectores}{protectoras}",
@@ -125170,10 +124547,6 @@
       "time-lost-jewel-8f0de8dc19b8e02a": {
         "name": "de perfusión",
         "template": "Las habilidades pasivas notables dentro del radio también otorgan Duración de los estados alterados en los enemigos aumentada un {v0}%"
-      },
-      "time-lost-jewel-dd8eb6fca062008c": {
-        "name": "de atontamiento",
-        "template": "Las habilidades pasivas pequeñas dentro del radio también otorgan {v0}% de probabilidad de desorientar al impactar"
       },
       "time-lost-jewel-b2daea87d8b10793": {
         "name": "de disminución",
@@ -125406,10 +124779,6 @@
       "time-lost-jewel-fafcf05d37df1993": {
         "name": "de retención",
         "template": "Las habilidades pasivas notables dentro del radio también otorgan Acumulación de retención aumentada un {v0}%"
-      },
-      "time-lost-jewel-d6211e6ca94cc847": {
-        "name": "de envenenamiento",
-        "template": "Las habilidades pasivas pequeñas dentro del radio también otorgan {v0}% de probabilidad de envenenar al impactar"
       },
       "time-lost-jewel-4cdee5f34937a0b9": {
         "name": "{venenoso}{venenosa}{venenosos}{venenosas}",
@@ -129574,10 +128943,6 @@
       "equipment.AlloyRecoverRunicWardOnCharmUse1": {
         "template": "Recuperas {v0} de barrera rúnica cuando se usa un vial",
         "name": "de verisium"
-      },
-      "equipment.AlloyFlaskChargesPerSecond1": {
-        "template": "Los frascos ganan {v0} cargas por segundo",
-        "name": "de las estrellas"
       },
       "equipment.AlloyBallistaLimit1": {
         "template": "{v0} a la cantidad máxima de tótems balista que puedes invocar",
@@ -134105,10 +133470,6 @@
         "template": "{v0}% увеличение урона от атак",
         "name": "{Боевой}{Боевой}{Боевое}{Боевое}{Боевое}{Боевое}"
       },
-      "basic-jewel-6f2dcbe3358630d1": {
-        "template": "{v0}% шанс наложить кровотечение при нанесении удара",
-        "name": "{Кровопускающий}{Кровопускающая}{Кровопускающее}{Кровопускающие}{Кровопускающие}{Кровопускающие}"
-      },
       "basic-jewel-4a04e88740ed5356": {
         "template": "{v0}% увеличение длительности кровотечения",
         "name": "кровопотери"
@@ -134373,10 +133734,6 @@
         "template": "{v0}% усиление эффекта ослепления",
         "name": "{Удушающий}{Удушающая}{Удушающее}{Удушающие}{Удушающие}{Удушающие}"
       },
-      "basic-jewel-ebab8e994a604ca8": {
-        "template": "{v0}% шанс ослепить врагов при нанесении удара атаками",
-        "name": "ослепления"
-      },
       "basic-jewel-126e1792426a0687": {
         "template": "{v0}% увеличение урона от ударов по редким и уникальным врагам",
         "name": "{Убийственный}{Убийственная}{Убийственное}{Убийственные}{Убийственные}{Убийственные}"
@@ -134432,10 +133789,6 @@
       "basic-jewel-3ac35419caf0cb5b": {
         "template": "{v0}% увеличение длительности наносящих урон состояний на врагах",
         "name": "пропитки"
-      },
-      "basic-jewel-8d60a0239a8c1540": {
-        "template": "{v0}% шанс наложения оцепенения при нанесении удара",
-        "name": "оцепенения"
       },
       "basic-jewel-adf6cc85551fbb4d": {
         "template": "Отрицательные эффекты на вас заканчиваются на {v0}% быстрее",
@@ -134524,10 +133877,6 @@
       "basic-jewel-4ef2b6e4b0e6a617": {
         "template": "{v0}% повышение скорости накопления шкалы пригвождения",
         "name": "пригвождения"
-      },
-      "basic-jewel-c25bd6b3e39bee14": {
-        "template": "{v0}% шанс отравить при нанесении удара",
-        "name": "отравления"
       },
       "basic-jewel-91c460b12eb92f88": {
         "template": "{v0}% увеличение силы накладываемого вами отравления",
@@ -134729,10 +134078,6 @@
         "template": "{v0}% повышение скорости атаки",
         "name": "живости"
       },
-      "basic-jewel-303851ad1621ed88": {
-        "template": "{v0}% шанс наложить кровотечение при нанесении удара",
-        "name": "{Кровопускающий}{Кровопускающая}{Кровопускающее}{Кровопускающие}{Кровопускающие}{Кровопускающие}"
-      },
       "basic-jewel-00e16b30de815c62": {
         "template": "{v0}% увеличение длительности кровотечения",
         "name": "кровопотери"
@@ -134740,10 +134085,6 @@
       "basic-jewel-b66990ecefef0b20": {
         "template": "{v0}% усиление эффекта ослепления",
         "name": "{Удушающий}{Удушающая}{Удушающее}{Удушающие}{Удушающие}{Удушающие}"
-      },
-      "basic-jewel-3f5330c97633df86": {
-        "template": "{v0}% шанс ослепить врагов при нанесении удара атаками",
-        "name": "ослепления"
       },
       "basic-jewel-64ee7687055b07c6": {
         "template": "{v0}% увеличение шанса блока",
@@ -134856,10 +134197,6 @@
       "basic-jewel-411ed2858e8e4625": {
         "template": "{v0}% увеличение длительности наносящих урон состояний на врагах",
         "name": "пропитки"
-      },
-      "basic-jewel-bb33d77964071956": {
-        "template": "{v0}% шанс наложения оцепенения при нанесении удара",
-        "name": "оцепенения"
       },
       "basic-jewel-b508b581ceb8c70f": {
         "template": "Отрицательные эффекты на вас заканчиваются на {v0}% быстрее",
@@ -135092,10 +134429,6 @@
       "basic-jewel-38637570c236abd5": {
         "template": "{v0}% повышение скорости накопления шкалы пригвождения",
         "name": "пригвождения"
-      },
-      "basic-jewel-5718eabee6567864": {
-        "template": "{v0}% шанс отравить при нанесении удара",
-        "name": "отравления"
       },
       "basic-jewel-4de9336977c118fd": {
         "template": "{v0}% увеличение силы накладываемого вами отравления",
@@ -135369,10 +134702,6 @@
         "template": "Малые пассивные умения в радиусе также дают: {v0}% увеличение урона от атак",
         "name": "{Боевой}{Боевой}{Боевое}{Боевое}{Боевое}{Боевое}"
       },
-      "time-lost-jewel-e9ca1e009b1f60f1": {
-        "template": "Малые пассивные умения в радиусе также дают: {v0}% шанс наложить кровотечение при нанесении удара",
-        "name": "{Кровопускающий}{Кровопускающая}{Кровопускающее}{Кровопускающие}{Кровопускающие}{Кровопускающие}"
-      },
       "time-lost-jewel-7cf10f76284f2d18": {
         "template": "Значимые пассивные умения в радиусе также дают: {v0}% увеличение длительности кровотечения",
         "name": "кровопотери"
@@ -135637,10 +134966,6 @@
         "template": "Значимые пассивные умения в радиусе также дают: {v0}% усиление эффекта ослепления",
         "name": "{Удушающий}{Удушающая}{Удушающее}{Удушающие}{Удушающие}{Удушающие}"
       },
-      "time-lost-jewel-48754e00e7436d67": {
-        "template": "Малые пассивные умения в радиусе также дают: {v0}% шанс ослепить врагов при нанесении удара атаками",
-        "name": "ослепления"
-      },
       "time-lost-jewel-161753cad5f731a8": {
         "template": "Малые пассивные умения в радиусе также дают: {v0}% увеличение урона от ударов по редким и уникальным врагам",
         "name": "{Убийственный}{Убийственная}{Убийственное}{Убийственные}{Убийственные}{Убийственные}"
@@ -135696,10 +135021,6 @@
       "time-lost-jewel-e5710eccae66ffea": {
         "template": "Значимые пассивные умения в радиусе также дают: {v0}% увеличение длительности наносящих урон состояний на врагах",
         "name": "пропитки"
-      },
-      "time-lost-jewel-1696afe754ad3eb5": {
-        "template": "Малые пассивные умения в радиусе также дают: {v0}% шанс наложения оцепенения при нанесении удара",
-        "name": "оцепенения"
       },
       "time-lost-jewel-01f607989c8f23ba": {
         "template": "Значимые пассивные умения в радиусе также дают: Отрицательные эффекты на вас заканчиваются на {v0}% быстрее",
@@ -135784,10 +135105,6 @@
       "time-lost-jewel-1dcdbbd786963e67": {
         "template": "Значимые пассивные умения в радиусе также дают: {v0}% повышение скорости накопления шкалы пригвождения",
         "name": "пригвождения"
-      },
-      "time-lost-jewel-471704d99ab6ff2d": {
-        "template": "Малые пассивные умения в радиусе также дают: {v0}% шанс отравить при нанесении удара",
-        "name": "отравления"
       },
       "time-lost-jewel-b394fb52b274f975": {
         "template": "Значимые пассивные умения в радиусе также дают: {v0}% увеличение силы накладываемого вами отравления",
@@ -136269,10 +135586,6 @@
         "template": "Значимые пассивные умения в радиусе также дают: {v0}% повышение скорости атаки",
         "name": "живости"
       },
-      "time-lost-jewel-e67d5c0a590cf16e": {
-        "template": "Малые пассивные умения в радиусе также дают: {v0}% шанс наложить кровотечение при нанесении удара",
-        "name": "{Кровопускающий}{Кровопускающая}{Кровопускающее}{Кровопускающие}{Кровопускающие}{Кровопускающие}"
-      },
       "time-lost-jewel-3d8ce8daae6afb3b": {
         "template": "Значимые пассивные умения в радиусе также дают: {v0}% увеличение длительности кровотечения",
         "name": "кровопотери"
@@ -136280,10 +135593,6 @@
       "time-lost-jewel-b429a1270f73c98a": {
         "template": "Значимые пассивные умения в радиусе также дают: {v0}% усиление эффекта ослепления",
         "name": "{Удушающий}{Удушающая}{Удушающее}{Удушающие}{Удушающие}{Удушающие}"
-      },
-      "time-lost-jewel-f114eeee15feb297": {
-        "template": "Малые пассивные умения в радиусе также дают: {v0}% шанс ослепить врагов при нанесении удара атаками",
-        "name": "ослепления"
       },
       "time-lost-jewel-06855a8fe3ed7b79": {
         "template": "Значимые пассивные умения в радиусе также дают: {v0}% увеличение шанса блока",
@@ -136392,10 +135701,6 @@
       "time-lost-jewel-8f0de8dc19b8e02a": {
         "template": "Значимые пассивные умения в радиусе также дают: {v0}% увеличение длительности наносящих урон состояний на врагах",
         "name": "пропитки"
-      },
-      "time-lost-jewel-dd8eb6fca062008c": {
-        "template": "Малые пассивные умения в радиусе также дают: {v0}% шанс наложения оцепенения при нанесении удара",
-        "name": "оцепенения"
       },
       "time-lost-jewel-b2daea87d8b10793": {
         "template": "Значимые пассивные умения в радиусе также дают: Отрицательные эффекты на вас заканчиваются на {v0}% быстрее",
@@ -136616,10 +135921,6 @@
       "time-lost-jewel-fafcf05d37df1993": {
         "template": "Значимые пассивные умения в радиусе также дают: {v0}% повышение скорости накопления шкалы пригвождения",
         "name": "пригвождения"
-      },
-      "time-lost-jewel-d6211e6ca94cc847": {
-        "template": "Малые пассивные умения в радиусе также дают: {v0}% шанс отравить при нанесении удара",
-        "name": "отравления"
       },
       "time-lost-jewel-4cdee5f34937a0b9": {
         "template": "Значимые пассивные умения в радиусе также дают: {v0}% увеличение силы накладываемого вами отравления",
@@ -141301,10 +140602,6 @@
         "template": "Восстанавливает {v0} рунического барьера при использовании оберега",
         "name": "<if:MS>{Веризиевый}<elif:FS>{Веризиевая}<elif:NS>{Веризиевое}<elif:MP>{Веризиевые}<elif:FP>{Веризиевые}<elif:NP>{Веризиевые}"
       },
-      "equipment.AlloyFlaskChargesPerSecond1": {
-        "template": "Флаконы получают зарядов в секунду: {v0}",
-        "name": "звёзд"
-      },
       "equipment.AlloyBallistaLimit1": {
         "template": "{v0} к максимальному количеству призванных тотемов-баллист",
         "name": "звёзд"
@@ -145871,10 +145168,6 @@
         "template": "เพิ่มความเสียหาย โจมตี {v0}%",
         "name": "Combat"
       },
-      "basic-jewel-6f2dcbe3358630d1": {
-        "template": "มีโอกาสสร้างสถานะ เลือดไหล {v0}% เมื่อปะทะ",
-        "name": "Bleeding"
-      },
       "basic-jewel-4a04e88740ed5356": {
         "template": "เพิ่มระยะเวลาของสถานะ เลือดไหล {v0}%",
         "name": "of Haemophilia"
@@ -146147,10 +145440,6 @@
         "template": "เพิ่มผลของสถานะ ตาบอด {v0}%",
         "name": "Stifling"
       },
-      "basic-jewel-ebab8e994a604ca8": {
-        "template": "มีโอกาสสร้างสถานะ ตาบอด ต่อศัตรู {v0}% เมื่อปะทะด้วยการโจมตี",
-        "name": "of Blinding"
-      },
       "basic-jewel-126e1792426a0687": {
         "template": "เพิ่มความเสียหาย ปะทะ {v0}% ต่อศัตรูแรร์และยูนิค",
         "name": "Slaying"
@@ -146206,10 +145495,6 @@
       "basic-jewel-3ac35419caf0cb5b": {
         "template": "เพิ่มระยะเวลาของ สถานะเจ็บป่วยมีความเสียหาย ต่อศัตรู {v0}%",
         "name": "of Suffusion"
-      },
-      "basic-jewel-8d60a0239a8c1540": {
-        "template": "มีโอกาสสร้างสถานะ งุนงง {v0}% เมื่อปะทะ",
-        "name": "of Dazing"
       },
       "basic-jewel-adf6cc85551fbb4d": {
         "template": "ดีบัฟ ต่อตัวคุณหมดเวลา เร็วขึ้น {v0}%",
@@ -146302,10 +145587,6 @@
       "basic-jewel-4ef2b6e4b0e6a617": {
         "template": "เพิ่มการสะสมค่าตรึง {v0}%",
         "name": "of Pinning"
-      },
-      "basic-jewel-c25bd6b3e39bee14": {
-        "template": "มีโอกาสสร้างสถานะ พิษ {v0}% เมื่อปะทะ",
-        "name": "of Poisoning"
       },
       "basic-jewel-91c460b12eb92f88": {
         "template": "เพิ่มจำนวนค่าของสถานะ พิษ ที่คุณสร้าง {v0}%",
@@ -146515,10 +145796,6 @@
         "template": "เพิ่มความเร็วในการโจมตี {v0}%",
         "name": "of Alacrity"
       },
-      "basic-jewel-303851ad1621ed88": {
-        "template": "มีโอกาสสร้างสถานะ เลือดไหล {v0}% เมื่อปะทะ",
-        "name": "Bleeding"
-      },
       "basic-jewel-00e16b30de815c62": {
         "template": "เพิ่มระยะเวลาของสถานะ เลือดไหล {v0}%",
         "name": "of Haemophilia"
@@ -146526,10 +145803,6 @@
       "basic-jewel-b66990ecefef0b20": {
         "template": "เพิ่มผลของสถานะ ตาบอด {v0}%",
         "name": "Stifling"
-      },
-      "basic-jewel-3f5330c97633df86": {
-        "template": "มีโอกาสสร้างสถานะ ตาบอด ต่อศัตรู {v0}% เมื่อปะทะด้วยการโจมตี",
-        "name": "of Blinding"
       },
       "basic-jewel-64ee7687055b07c6": {
         "template": "เพิ่มโอกาสบล็อค {v0}%",
@@ -146646,10 +145919,6 @@
       "basic-jewel-411ed2858e8e4625": {
         "template": "เพิ่มระยะเวลาของ สถานะเจ็บป่วยมีความเสียหาย ต่อศัตรู {v0}%",
         "name": "of Suffusion"
-      },
-      "basic-jewel-bb33d77964071956": {
-        "template": "มีโอกาสสร้างสถานะ งุนงง {v0}% เมื่อปะทะ",
-        "name": "of Dazing"
       },
       "basic-jewel-b508b581ceb8c70f": {
         "template": "ดีบัฟ ต่อตัวคุณหมดเวลา เร็วขึ้น {v0}%",
@@ -146894,10 +146163,6 @@
       "basic-jewel-38637570c236abd5": {
         "template": "เพิ่มการสะสมค่าตรึง {v0}%",
         "name": "of Pinning"
-      },
-      "basic-jewel-5718eabee6567864": {
-        "template": "มีโอกาสสร้างสถานะ พิษ {v0}% เมื่อปะทะ",
-        "name": "of Poisoning"
       },
       "basic-jewel-4de9336977c118fd": {
         "template": "เพิ่มจำนวนค่าของสถานะ พิษ ที่คุณสร้าง {v0}%",
@@ -147171,10 +146436,6 @@
         "template": "พาสซีฟเล็ก ในรัศมี มอบม็อด: เพิ่มความเสียหาย โจมตี {v0}%",
         "name": "Combat"
       },
-      "time-lost-jewel-e9ca1e009b1f60f1": {
-        "template": "พาสซีฟเล็ก ในรัศมี มอบม็อด: มีโอกาสสร้างสถานะ เลือดไหล {v0}% เมื่อปะทะ",
-        "name": "Bleeding"
-      },
       "time-lost-jewel-7cf10f76284f2d18": {
         "template": "พาสซีฟกลาง ในรัศมี มอบม็อด: เพิ่มระยะเวลาของสถานะ เลือดไหล {v0}%",
         "name": "of Haemophilia"
@@ -147447,10 +146708,6 @@
         "template": "พาสซีฟกลาง ในรัศมี มอบม็อด: เพิ่มผลของสถานะ ตาบอด {v0}%",
         "name": "Stifling"
       },
-      "time-lost-jewel-48754e00e7436d67": {
-        "template": "พาสซีฟเล็ก ในรัศมี มอบม็อด: มีโอกาสสร้างสถานะ ตาบอด ต่อศัตรู {v0}% เมื่อปะทะด้วยการโจมตี",
-        "name": "of Blinding"
-      },
       "time-lost-jewel-161753cad5f731a8": {
         "template": "พาสซีฟเล็ก ในรัศมี มอบม็อด: เพิ่มความเสียหาย ปะทะ {v0}% ต่อศัตรูแรร์และยูนิค",
         "name": "Slaying"
@@ -147506,10 +146763,6 @@
       "time-lost-jewel-e5710eccae66ffea": {
         "template": "พาสซีฟกลาง ในรัศมี มอบม็อด: เพิ่มระยะเวลาของ สถานะเจ็บป่วยมีความเสียหาย ต่อศัตรู {v0}%",
         "name": "of Suffusion"
-      },
-      "time-lost-jewel-1696afe754ad3eb5": {
-        "template": "พาสซีฟเล็ก ในรัศมี มอบม็อด: มีโอกาสสร้างสถานะ งุนงง {v0}% เมื่อปะทะ",
-        "name": "of Dazing"
       },
       "time-lost-jewel-01f607989c8f23ba": {
         "template": "พาสซีฟกลาง ในรัศมี มอบม็อด: ดีบัฟ ต่อตัวคุณหมดเวลา เร็วขึ้น {v0}%",
@@ -147598,10 +146851,6 @@
       "time-lost-jewel-1dcdbbd786963e67": {
         "template": "พาสซีฟกลาง ในรัศมี มอบม็อด: เพิ่มการสะสมค่าตรึง {v0}%",
         "name": "of Pinning"
-      },
-      "time-lost-jewel-471704d99ab6ff2d": {
-        "template": "พาสซีฟเล็ก ในรัศมี มอบม็อด: มีโอกาสสร้างสถานะ พิษ {v0}% เมื่อปะทะ",
-        "name": "of Poisoning"
       },
       "time-lost-jewel-b394fb52b274f975": {
         "template": "พาสซีฟกลาง ในรัศมี มอบม็อด: เพิ่มจำนวนค่าของสถานะ พิษ ที่คุณสร้าง {v0}%",
@@ -148099,10 +147348,6 @@
         "template": "พาสซีฟกลาง ในรัศมี มอบม็อด: เพิ่มความเร็วในการโจมตี {v0}%",
         "name": "of Alacrity"
       },
-      "time-lost-jewel-e67d5c0a590cf16e": {
-        "template": "พาสซีฟเล็ก ในรัศมี มอบม็อด: มีโอกาสสร้างสถานะ เลือดไหล {v0}% เมื่อปะทะ",
-        "name": "Bleeding"
-      },
       "time-lost-jewel-3d8ce8daae6afb3b": {
         "template": "พาสซีฟกลาง ในรัศมี มอบม็อด: เพิ่มระยะเวลาของสถานะ เลือดไหล {v0}%",
         "name": "of Haemophilia"
@@ -148110,10 +147355,6 @@
       "time-lost-jewel-b429a1270f73c98a": {
         "template": "พาสซีฟกลาง ในรัศมี มอบม็อด: เพิ่มผลของสถานะ ตาบอด {v0}%",
         "name": "Stifling"
-      },
-      "time-lost-jewel-f114eeee15feb297": {
-        "template": "พาสซีฟเล็ก ในรัศมี มอบม็อด: มีโอกาสสร้างสถานะ ตาบอด ต่อศัตรู {v0}% เมื่อปะทะด้วยการโจมตี",
-        "name": "of Blinding"
       },
       "time-lost-jewel-06855a8fe3ed7b79": {
         "template": "พาสซีฟกลาง ในรัศมี มอบม็อด: เพิ่มโอกาสบล็อค {v0}%",
@@ -148226,10 +147467,6 @@
       "time-lost-jewel-8f0de8dc19b8e02a": {
         "template": "พาสซีฟกลาง ในรัศมี มอบม็อด: เพิ่มระยะเวลาของ สถานะเจ็บป่วยมีความเสียหาย ต่อศัตรู {v0}%",
         "name": "of Suffusion"
-      },
-      "time-lost-jewel-dd8eb6fca062008c": {
-        "template": "พาสซีฟเล็ก ในรัศมี มอบม็อด: มีโอกาสสร้างสถานะ งุนงง {v0}% เมื่อปะทะ",
-        "name": "of Dazing"
       },
       "time-lost-jewel-b2daea87d8b10793": {
         "template": "พาสซีฟกลาง ในรัศมี มอบม็อด: ดีบัฟ ต่อตัวคุณหมดเวลา เร็วขึ้น {v0}%",
@@ -148462,10 +147699,6 @@
       "time-lost-jewel-fafcf05d37df1993": {
         "template": "พาสซีฟกลาง ในรัศมี มอบม็อด: เพิ่มการสะสมค่าตรึง {v0}%",
         "name": "of Pinning"
-      },
-      "time-lost-jewel-d6211e6ca94cc847": {
-        "template": "พาสซีฟเล็ก ในรัศมี มอบม็อด: มีโอกาสสร้างสถานะ พิษ {v0}% เมื่อปะทะ",
-        "name": "of Poisoning"
       },
       "time-lost-jewel-4cdee5f34937a0b9": {
         "template": "พาสซีฟกลาง ในรัศมี มอบม็อด: เพิ่มจำนวนค่าของสถานะ พิษ ที่คุณสร้าง {v0}%",
@@ -153026,10 +152259,6 @@
       "equipment.AlloyRecoverRunicWardOnCharmUse1": {
         "template": "เติมวอร์ดอักขระ {v0} เมื่อใช้ของขลัง",
         "name": "Verisium"
-      },
-      "equipment.AlloyFlaskChargesPerSecond1": {
-        "template": "ขวดยา ได้รับ {v0} ชาร์จต่อวินาที",
-        "name": "of the Stars"
       },
       "equipment.AlloyBallistaLimit1": {
         "template": "จำนวน โทเทมเครื่องยิงอัญเชิญ สูงสุด {v0} เสา",

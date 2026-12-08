@@ -4281,7 +4281,7 @@
     {
       "id": "m00ns",
       "sourceKey": "diamond:prefix:bleeding",
-      "retired": false
+      "retired": true
     },
     {
       "id": "m00nt",
@@ -4626,7 +4626,7 @@
     {
       "id": "m00pp",
       "sourceKey": "diamond:suffix:of-blinding",
-      "retired": false
+      "retired": true
     },
     {
       "id": "m00pq",
@@ -4656,7 +4656,7 @@
     {
       "id": "m00pv",
       "sourceKey": "diamond:suffix:of-dazing",
-      "retired": false
+      "retired": true
     },
     {
       "id": "m00pw",
@@ -4846,7 +4846,7 @@
     {
       "id": "m00qx",
       "sourceKey": "diamond:suffix:of-poisoning",
-      "retired": false
+      "retired": true
     },
     {
       "id": "m00qy",
@@ -5336,7 +5336,7 @@
     {
       "id": "m00tn",
       "sourceKey": "emerald:suffix:of-blinding",
-      "retired": false
+      "retired": true
     },
     {
       "id": "m00to",
@@ -5351,7 +5351,7 @@
     {
       "id": "m00tq",
       "sourceKey": "emerald:suffix:of-dazing",
-      "retired": false
+      "retired": true
     },
     {
       "id": "m00tr",
@@ -5441,7 +5441,7 @@
     {
       "id": "m00u8",
       "sourceKey": "emerald:suffix:of-poisoning",
-      "retired": false
+      "retired": true
     },
     {
       "id": "m00u9",
@@ -5651,7 +5651,7 @@
     {
       "id": "m00ve",
       "sourceKey": "equipment:suffix:alloy-flask-charges-per-second1",
-      "retired": false
+      "retired": true
     },
     {
       "id": "m00vf",
@@ -10591,7 +10591,7 @@
     {
       "id": "m01mu",
       "sourceKey": "ruby:prefix:bleeding",
-      "retired": false
+      "retired": true
     },
     {
       "id": "m01mv",
@@ -14791,7 +14791,7 @@
     {
       "id": "m02a6",
       "sourceKey": "time-lost-diamond:prefix:bleeding",
-      "retired": false
+      "retired": true
     },
     {
       "id": "m02a7",
@@ -15146,7 +15146,7 @@
     {
       "id": "m02c5",
       "sourceKey": "time-lost-diamond:suffix:of-blinding",
-      "retired": false
+      "retired": true
     },
     {
       "id": "m02c6",
@@ -15171,7 +15171,7 @@
     {
       "id": "m02ca",
       "sourceKey": "time-lost-diamond:suffix:of-dazing",
-      "retired": false
+      "retired": true
     },
     {
       "id": "m02cb",
@@ -15361,7 +15361,7 @@
     {
       "id": "m02dc",
       "sourceKey": "time-lost-diamond:suffix:of-poisoning",
-      "retired": false
+      "retired": true
     },
     {
       "id": "m02dd",
@@ -15796,7 +15796,7 @@
     {
       "id": "m02fr",
       "sourceKey": "time-lost-emerald:suffix:of-blinding",
-      "retired": false
+      "retired": true
     },
     {
       "id": "m02fs",
@@ -15811,7 +15811,7 @@
     {
       "id": "m02fu",
       "sourceKey": "time-lost-emerald:suffix:of-dazing",
-      "retired": false
+      "retired": true
     },
     {
       "id": "m02fv",
@@ -15901,7 +15901,7 @@
     {
       "id": "m02gc",
       "sourceKey": "time-lost-emerald:suffix:of-poisoning",
-      "retired": false
+      "retired": true
     },
     {
       "id": "m02gd",
@@ -16106,7 +16106,7 @@
     {
       "id": "m02hh",
       "sourceKey": "time-lost-ruby:prefix:bleeding",
-      "retired": false
+      "retired": true
     },
     {
       "id": "m02hi",

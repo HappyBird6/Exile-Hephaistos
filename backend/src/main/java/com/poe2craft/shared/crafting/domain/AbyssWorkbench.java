@@ -83,7 +83,7 @@ final class AbyssWorkbench {
     boolean addition = action.baseAction() == CraftingAction.EXALTED;
     boolean annulment = action == WorkbenchCurrency.ANNULMENT;
     boolean replacement = !materials.replacementTargets(action).isEmpty();
-    if (action == WorkbenchCurrency.ESSENCE_BREACH
+    if (action.fracturesReplacement()
         && state.knownItem().explicits().stream().anyMatch(ModifierInstance::fractured))
       return AbyssCraftingPlan.blocked("ALREADY_FRACTURED");
     if (replacement
@@ -236,7 +236,7 @@ final class AbyssWorkbench {
               .orElseThrow(() -> new IllegalArgumentException("Ineligible custom modifier"));
     var instance = rolls.roll(chosen, random, new ArrayList<>());
     if (!materials.replacementTargets(action).isEmpty())
-      instance = QualityLimitRules.replacement(action, instance);
+      instance = action.craftedReplacement(instance);
     String id = branch.removedSlotId();
     if (id == null) {
       int index = 0;

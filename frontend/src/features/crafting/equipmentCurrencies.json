@@ -761,26 +761,6 @@
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAlloyRecoverRunicWardOnCharmUse1"
     },
     {
-      "id": "equipment:suffix:alloy-flask-charges-per-second1",
-      "name": "of the Stars",
-      "layer": "EXPLICIT",
-      "affixType": "SUFFIX",
-      "familyIds": ["FlaskChargeGeneration"],
-      "requiredItemLevel": 45,
-      "weight": 0,
-      "tier": 1,
-      "text": "Flasks gain (0.75—1) charges per Second",
-      "stats": [
-        {
-          "id": "generate_x_charges_for_any_flask_per_minute",
-          "min": 45,
-          "max": 60
-        }
-      ],
-      "tags": [],
-      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAlloyFlaskChargesPerSecond1"
-    },
-    {
       "id": "equipment:suffix:alloy-ballista-limit1",
       "name": "of the Stars",
       "layer": "EXPLICIT",
@@ -1766,7 +1746,6 @@
       "PROTECTIVE_ALLOY": [
         "equipment:prefix:alloy-recover-runic-ward-on-charm-use1"
       ],
-      "SWIFT_ALLOY": ["equipment:suffix:alloy-flask-charges-per-second1"],
       "SOVEREIGN_ALLOY": ["equipment:prefix:alloy-effect-of-resistance-mods1"]
     },
     "Metadata/Items/Armours/Helmets/FourHelmetStr1": {
@@ -4754,7 +4733,6 @@
       "PROTECTIVE_ALLOY": [
         "equipment:prefix:alloy-recover-runic-ward-on-charm-use1"
       ],
-      "SWIFT_ALLOY": ["equipment:suffix:alloy-flask-charges-per-second1"],
       "SOVEREIGN_ALLOY": ["equipment:prefix:alloy-effect-of-resistance-mods1"]
     },
     "Metadata/Items/Belts/FourBelt3": {
@@ -4762,7 +4740,6 @@
       "PROTECTIVE_ALLOY": [
         "equipment:prefix:alloy-recover-runic-ward-on-charm-use1"
       ],
-      "SWIFT_ALLOY": ["equipment:suffix:alloy-flask-charges-per-second1"],
       "SOVEREIGN_ALLOY": ["equipment:prefix:alloy-effect-of-resistance-mods1"]
     },
     "Metadata/Items/Belts/FourBelt4": {
@@ -4770,7 +4747,6 @@
       "PROTECTIVE_ALLOY": [
         "equipment:prefix:alloy-recover-runic-ward-on-charm-use1"
       ],
-      "SWIFT_ALLOY": ["equipment:suffix:alloy-flask-charges-per-second1"],
       "SOVEREIGN_ALLOY": ["equipment:prefix:alloy-effect-of-resistance-mods1"]
     },
     "Metadata/Items/Belts/FourBelt5": {
@@ -4778,7 +4754,6 @@
       "PROTECTIVE_ALLOY": [
         "equipment:prefix:alloy-recover-runic-ward-on-charm-use1"
       ],
-      "SWIFT_ALLOY": ["equipment:suffix:alloy-flask-charges-per-second1"],
       "SOVEREIGN_ALLOY": ["equipment:prefix:alloy-effect-of-resistance-mods1"]
     },
     "Metadata/Items/Belts/FourBelt6": {
@@ -4786,7 +4761,6 @@
       "PROTECTIVE_ALLOY": [
         "equipment:prefix:alloy-recover-runic-ward-on-charm-use1"
       ],
-      "SWIFT_ALLOY": ["equipment:suffix:alloy-flask-charges-per-second1"],
       "SOVEREIGN_ALLOY": ["equipment:prefix:alloy-effect-of-resistance-mods1"]
     },
     "Metadata/Items/Belts/FourBelt7": {
@@ -4794,7 +4768,6 @@
       "PROTECTIVE_ALLOY": [
         "equipment:prefix:alloy-recover-runic-ward-on-charm-use1"
       ],
-      "SWIFT_ALLOY": ["equipment:suffix:alloy-flask-charges-per-second1"],
       "SOVEREIGN_ALLOY": ["equipment:prefix:alloy-effect-of-resistance-mods1"]
     },
     "Metadata/Items/Belts/FourBelt8": {
@@ -4802,7 +4775,6 @@
       "PROTECTIVE_ALLOY": [
         "equipment:prefix:alloy-recover-runic-ward-on-charm-use1"
       ],
-      "SWIFT_ALLOY": ["equipment:suffix:alloy-flask-charges-per-second1"],
       "SOVEREIGN_ALLOY": ["equipment:prefix:alloy-effect-of-resistance-mods1"]
     },
     "Metadata/Items/Belts/FourBelt9": {
@@ -4810,7 +4782,6 @@
       "PROTECTIVE_ALLOY": [
         "equipment:prefix:alloy-recover-runic-ward-on-charm-use1"
       ],
-      "SWIFT_ALLOY": ["equipment:suffix:alloy-flask-charges-per-second1"],
       "SOVEREIGN_ALLOY": ["equipment:prefix:alloy-effect-of-resistance-mods1"]
     },
     "Metadata/Items/Belts/FourBelt10": {
@@ -4818,7 +4789,6 @@
       "PROTECTIVE_ALLOY": [
         "equipment:prefix:alloy-recover-runic-ward-on-charm-use1"
       ],
-      "SWIFT_ALLOY": ["equipment:suffix:alloy-flask-charges-per-second1"],
       "SOVEREIGN_ALLOY": ["equipment:prefix:alloy-effect-of-resistance-mods1"]
     },
     "Metadata/Items/Belts/FourBelt11": {
@@ -4826,7 +4796,6 @@
       "PROTECTIVE_ALLOY": [
         "equipment:prefix:alloy-recover-runic-ward-on-charm-use1"
       ],
-      "SWIFT_ALLOY": ["equipment:suffix:alloy-flask-charges-per-second1"],
       "SOVEREIGN_ALLOY": ["equipment:prefix:alloy-effect-of-resistance-mods1"]
     },
     "Metadata/Items/Belts/FourBeltB2": {
@@ -4834,7 +4803,6 @@
       "PROTECTIVE_ALLOY": [
         "equipment:prefix:alloy-recover-runic-ward-on-charm-use1"
       ],
-      "SWIFT_ALLOY": ["equipment:suffix:alloy-flask-charges-per-second1"],
       "SOVEREIGN_ALLOY": ["equipment:prefix:alloy-effect-of-resistance-mods1"]
     },
     "Metadata/Items/Belts/FourBeltB3": {
@@ -4842,7 +4810,6 @@
       "PROTECTIVE_ALLOY": [
         "equipment:prefix:alloy-recover-runic-ward-on-charm-use1"
       ],
-      "SWIFT_ALLOY": ["equipment:suffix:alloy-flask-charges-per-second1"],
       "SOVEREIGN_ALLOY": ["equipment:prefix:alloy-effect-of-resistance-mods1"]
     },
     "Metadata/Items/Belts/FourBeltB4": {
@@ -4850,7 +4817,6 @@
       "PROTECTIVE_ALLOY": [
         "equipment:prefix:alloy-recover-runic-ward-on-charm-use1"
       ],
-      "SWIFT_ALLOY": ["equipment:suffix:alloy-flask-charges-per-second1"],
       "SOVEREIGN_ALLOY": ["equipment:prefix:alloy-effect-of-resistance-mods1"]
     },
     "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow7Endgame": {
@@ -7645,7 +7611,6 @@
       "PROTECTIVE_ALLOY": [
         "equipment:prefix:alloy-recover-runic-ward-on-charm-use1"
       ],
-      "SWIFT_ALLOY": ["equipment:suffix:alloy-flask-charges-per-second1"],
       "SOVEREIGN_ALLOY": ["equipment:prefix:alloy-effect-of-resistance-mods1"]
     },
     "Metadata/Items/Rings/FourRingB6": {

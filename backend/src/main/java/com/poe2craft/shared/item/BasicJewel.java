@@ -1,6 +1,7 @@
 package com.poe2craft.shared.item;
 
 import java.util.Collection;
+import java.util.List;
 import java.util.Set;
 
 /**
@@ -63,6 +64,15 @@ public final class BasicJewel {
 
   public static boolean supportedCrafting(String base) {
     return supported(base) || timeLost(base);
+  }
+
+  /** 분열을 부여하는 유실된 주얼 슬롯 확장 결과를 식별한다. */
+  public static boolean fracturedCapacity(String base, ModifierInstance modifier) {
+    return timeLost(base)
+        && modifier.crafted()
+        && (extra(List.of(modifier.modifierId()), ModifierDefinition.AffixType.PREFIX)
+                + extra(List.of(modifier.modifierId()), ModifierDefinition.AffixType.SUFFIX)
+            == 1);
   }
 
   public static int extra(Collection<String> ids, ModifierDefinition.AffixType side) {

@@ -40,7 +40,7 @@ export function loadStart(key = 'start') {
         v.abstractQuality !== undefined &&
         (!Number.isInteger(v.abstractQuality) ||
           v.abstractQuality < 0 ||
-          v.abstractQuality > 40)
+          v.abstractQuality > 50)
       )
         return false
       if (

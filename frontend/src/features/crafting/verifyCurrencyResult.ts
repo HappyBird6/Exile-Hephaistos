@@ -722,8 +722,10 @@ export function verifyCurrencyResult(
       !m.fractured &&
       !state.desecrated?.some((slot) => slot.modifierId === m.modifierId),
   )
-  const breachFracture = v.applied && action === 'ESSENCE_BREACH'
-  const breachAddition = v.events.find((event) => event.kind === 'ADD')
+  const fracturedReplacement =
+    v.applied &&
+    (action === 'ESSENCE_BREACH' || action === 'ANCIENT_POTENT_LIQUID_CONTEMPT')
+  const replacementAddition = v.events.find((event) => event.kind === 'ADD')
 
   if (
     locks.length > 1 ||
@@ -755,12 +757,12 @@ export function verifyCurrencyResult(
         v.events[0]?.kind !== 'FRACTURE' ||
         v.events[0]?.modifierId !== locks[0]?.modifierId ||
         v.events[0]?.selectionProbability !== 1 / fractureCandidates.length)) ||
-    (breachFracture &&
+    (fracturedReplacement &&
       (previousLocks.length !== 0 ||
         locks.length !== 1 ||
-        locks[0]?.modifierId !== breachAddition?.modifierId)) ||
+        locks[0]?.modifierId !== replacementAddition?.modifierId)) ||
     (action !== 'FRACTURING' &&
-      !breachFracture &&
+      !fracturedReplacement &&
       locks.length !== previousLocks.length)
   )
     throw new Error(

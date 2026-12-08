@@ -14,6 +14,7 @@ import com.poe2craft.shared.crafting.domain.AutomaticCraftingAction;
 import com.poe2craft.shared.crafting.domain.CoupledStatRollModel;
 import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
 import com.poe2craft.shared.crafting.domain.WorkbenchSimulator;
+import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ModifierInstance;
 import com.poe2craft.shared.probability.Fraction;
 import java.util.*;
@@ -216,8 +217,8 @@ final class SavedAutomaticResultReader {
             : Map.<Integer, Map<String, List<AutomaticMethodGraph.AttributeOption>>>of();
     for (int i = 0; i < graph.nodes().size(); i++) {
       var saved = graph.nodes().get(i);
-      int quality = saved.quality40() ? 40 : saved.abstractQuality();
-      if (quality < 0 || quality > 40)
+      int quality = Math.max(saved.quality40() ? 40 : 0, saved.abstractQuality());
+      if (quality < 0 || quality > ItemState.MAXIMUM_QUALITY)
         throw new PathSearchProtocol.Rejected(409, "RECALCULATION_REQUIRED");
       var raw = runtime.evaluate().apply(saved.item());
       if (qualityVersion)

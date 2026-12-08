@@ -173,9 +173,6 @@
         "PROTECTIVE_ALLOY": [
           "equipment:prefix:alloy-recover-runic-ward-on-charm-use1"
         ],
-        "SWIFT_ALLOY": [
-          "equipment:suffix:alloy-flask-charges-per-second1"
-        ],
         "SOVEREIGN_ALLOY": [
           "equipment:prefix:alloy-effect-of-resistance-mods1"
         ]

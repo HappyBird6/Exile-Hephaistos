@@ -7,9 +7,9 @@
     "rawSha256": "dcaf5e8e98cddd6ea66a9c55dac8b5c2e8ebab7e15a1a262f67d67e0e0df935d",
     "detailsSha256": "ba8472d52a4903e948677b9cf183e1805ef587b2a1bcffe26846f7fb04e16dec",
     "prefixCount": 38,
-    "suffixCount": 53,
+    "suffixCount": 50,
     "prefixWeight": 32,
-    "suffixWeight": 45
+    "suffixWeight": 42
   },
   "base": {
     "id": "Metadata/Items/Jewels/JewelRadiusDex",
@@ -376,31 +376,6 @@
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/69d60816099ac709dbb09a2b7dec0e677347d691ea8574724d4a2a7444682086"
     },
     {
-      "id": "time-lost-emerald:suffix:of-blinding",
-      "name": "of Blinding",
-      "layer": "EXPLICIT",
-      "affixType": "SUFFIX",
-      "familyIds": [
-        "BlindOnHit"
-      ],
-      "requiredItemLevel": 1,
-      "weight": 1,
-      "tier": 1,
-      "text": "Small Passive Skills in Radius also grant 1% chance to Blind Enemies on Hit with Attacks",
-      "stats": [
-        {
-          "id": "display_source_value",
-          "min": 1,
-          "max": 1
-        }
-      ],
-      "tags": [
-        "attack",
-        "passive-radius-condition"
-      ],
-      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/6b8eb2f1c9e6e5079ce2d09b17c6be0a361852a137498e5af512b7c6f0dd20c8"
-    },
-    {
       "id": "time-lost-emerald:prefix:slaying",
       "name": "Slaying",
       "layer": "EXPLICIT",
@@ -755,30 +730,6 @@
         "passive-radius-condition"
       ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/8e924a4e88e46e9873bd95d3ce0088d67c04edfe2b8f3c26c389a3880b0e4126"
-    },
-    {
-      "id": "time-lost-emerald:suffix:of-dazing",
-      "name": "of Dazing",
-      "layer": "EXPLICIT",
-      "affixType": "SUFFIX",
-      "familyIds": [
-        "DazeBuildup"
-      ],
-      "requiredItemLevel": 1,
-      "weight": 1,
-      "tier": 1,
-      "text": "Small Passive Skills in Radius also grant 1% chance to Daze on Hit",
-      "stats": [
-        {
-          "id": "display_source_value",
-          "min": 1,
-          "max": 1
-        }
-      ],
-      "tags": [
-        "passive-radius-condition"
-      ],
-      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/4046120262b78dc11a30a603a02a088b991b2a0047397de9f976fb4943c47f87"
     },
     {
       "id": "time-lost-emerald:suffix:of-diminishing",
@@ -1345,31 +1296,6 @@
         "passive-radius-condition"
       ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/93ed4cfa52188ab8a76e294ad9580ff8468e35941f295dc1523c56074f32b926"
-    },
-    {
-      "id": "time-lost-emerald:suffix:of-poisoning",
-      "name": "of Poisoning",
-      "layer": "EXPLICIT",
-      "affixType": "SUFFIX",
-      "familyIds": [
-        "PoisonChanceIncrease"
-      ],
-      "requiredItemLevel": 1,
-      "weight": 1,
-      "tier": 1,
-      "text": "Small Passive Skills in Radius also grant 1% chance to Poison on Hit",
-      "stats": [
-        {
-          "id": "display_source_value",
-          "min": 1,
-          "max": 1
-        }
-      ],
-      "tags": [
-        "ailment",
-        "passive-radius-condition"
-      ],
-      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/c03235b4ab9e157e9352a51a2751108fd2bd12f4675590f22ed3a6c85b4d44f2"
     },
     {
       "id": "time-lost-emerald:prefix:venomous",

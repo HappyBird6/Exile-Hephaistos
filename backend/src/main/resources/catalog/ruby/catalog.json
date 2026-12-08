@@ -6,9 +6,9 @@
     "weightPolicy": "USER_APPROVED_UNIFORM_CANDIDATES_NOT_GAME_WEIGHTS",
     "rawSha256": "c6eff1a9f30a4e44f39daa731a9d53a30e87b55c778f3ea28f1a1f587c600b7e",
     "detailsSha256": "3d2ba8ca8ee2e676ea8f7c4c7e29171cd8fdbe2ee41a1e76b28329be8dc7c2ee",
-    "prefixCount": 36,
+    "prefixCount": 35,
     "suffixCount": 29,
-    "prefixWeight": 29,
+    "prefixWeight": 28,
     "suffixWeight": 21
   },
   "base": {
@@ -137,32 +137,6 @@
         "attack"
       ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/f55f32c487bbc43f7b4844d9ed1f6d962fe6dc1e93ad56facb0a575dbb13ccf2"
-    },
-    {
-      "id": "ruby:prefix:bleeding",
-      "name": "Bleeding",
-      "layer": "EXPLICIT",
-      "affixType": "PREFIX",
-      "familyIds": [
-        "BleedChanceIncrease"
-      ],
-      "requiredItemLevel": 1,
-      "weight": 1,
-      "tier": 1,
-      "text": "(3—7)% chance to inflict Bleeding on Hit",
-      "stats": [
-        {
-          "id": "display_source_value",
-          "min": 3,
-          "max": 7
-        }
-      ],
-      "tags": [
-        "bleed",
-        "physical",
-        "ailment"
-      ],
-      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/5a519b6f60145612417f7790a45d951b37e444c9598c4164a3b096c74358f0a7"
     },
     {
       "id": "ruby:suffix:of-haemophilia",

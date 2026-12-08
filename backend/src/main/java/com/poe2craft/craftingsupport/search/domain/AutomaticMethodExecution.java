@@ -316,9 +316,9 @@ public final class AutomaticMethodExecution implements AutoCloseable {
       intermediate = intermediate == null ? List.of() : List.copyOf(intermediate);
       tiers = tiers == null ? Map.of() : Map.copyOf(tiers);
       retainedFromRoot = retainedFromRoot == null ? Set.of() : Set.copyOf(retainedFromRoot);
-      if (abstractQuality < 0 || abstractQuality > 40)
+      if (abstractQuality < 0 || abstractQuality > ItemState.MAXIMUM_QUALITY)
         throw new IllegalArgumentException("Invalid quality work amount");
-      if (quality40) abstractQuality = 40;
+      if (quality40) abstractQuality = Math.max(abstractQuality, 40);
     }
 
     public State(
@@ -684,6 +684,23 @@ public final class AutomaticMethodExecution implements AutoCloseable {
     if (law.status() == AutomaticCraftingKernel.Status.UNAVAILABLE)
       return new Kernel<>(List.of(), Fraction.ZERO, true);
     if (!law.reason().isEmpty()) unresolvedReasons.add(law.reason());
+    if (action.purpose() == AutomaticCurrencyPolicy.Purpose.QUALITY_CURRENCY
+        && law.status() == AutomaticCraftingKernel.Status.COMPLETE) {
+      var exact = law.outcomes().getFirst();
+      int amount =
+          action.currency().catalystType() == null ? 1 : exact.item().catalystQuality().amount();
+      var next =
+          new State(
+              exact.item(),
+              template.initial().contains(action),
+              state.quality40(),
+              state.abstractQuality(),
+              exact.tiers(),
+              state.retainedFromRoot(),
+              state.intermediate(),
+              null);
+      return new Kernel<>(List.of(new Outcome<>(next, Fraction.ONE)), Fraction.ZERO, false, amount);
+    }
     var outcomes = new LinkedHashMap<State, Fraction>();
     var terminalRepresentatives = new EnumMap<Exit, State>(Exit.class);
     var unresolved = law.unresolved().add(law.boundary());

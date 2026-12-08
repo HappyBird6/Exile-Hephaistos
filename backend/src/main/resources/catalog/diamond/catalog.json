@@ -6,10 +6,10 @@
     "weightPolicy": "USER_APPROVED_UNIFORM_CANDIDATES_NOT_GAME_WEIGHTS",
     "rawSha256": "ede747edd595fe7af3263b4d2b7079c112d3acc3d746946b1e2fae1d464a44bb",
     "detailsSha256": "85189426d7cdd761d89cfcd10b120ad15209baaf9fd3273b71adfe04903173ab",
-    "prefixCount": 72,
-    "suffixCount": 93,
-    "prefixWeight": 70,
-    "suffixWeight": 90
+    "prefixCount": 71,
+    "suffixCount": 90,
+    "prefixWeight": 69,
+    "suffixWeight": 87
   },
   "base": {
     "id": "Metadata/Items/Jewels/JewelDiamond",
@@ -312,32 +312,6 @@
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/f355f7904f80df126f41e2274df4cec0d6f531e1f082633f4fda0b5c03332d5f"
     },
     {
-      "id": "diamond:prefix:bleeding",
-      "name": "Bleeding",
-      "layer": "EXPLICIT",
-      "affixType": "PREFIX",
-      "familyIds": [
-        "BleedChanceIncrease"
-      ],
-      "requiredItemLevel": 1,
-      "weight": 1,
-      "tier": 1,
-      "text": "(3—7)% chance to inflict Bleeding on Hit",
-      "stats": [
-        {
-          "id": "display_source_value",
-          "min": 3,
-          "max": 7
-        }
-      ],
-      "tags": [
-        "bleed",
-        "physical",
-        "ailment"
-      ],
-      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/5a519b6f60145612417f7790a45d951b37e444c9598c4164a3b096c74358f0a7"
-    },
-    {
       "id": "diamond:suffix:of-haemophilia",
       "name": "of Haemophilia",
       "layer": "EXPLICIT",
@@ -385,30 +359,6 @@
       ],
       "tags": [],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/e59d825ef30717e73f6aa312bcd548a5b8b7b4b5ee920e124133e2f6d936969c"
-    },
-    {
-      "id": "diamond:suffix:of-blinding",
-      "name": "of Blinding",
-      "layer": "EXPLICIT",
-      "affixType": "SUFFIX",
-      "familyIds": [
-        "BlindOnHit"
-      ],
-      "requiredItemLevel": 1,
-      "weight": 1,
-      "tier": 1,
-      "text": "(3—7)% chance to Blind Enemies on Hit with Attacks",
-      "stats": [
-        {
-          "id": "display_source_value",
-          "min": 3,
-          "max": 7
-        }
-      ],
-      "tags": [
-        "attack"
-      ],
-      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/45824e4179147cd49124766275d475a64e143f029556f50e88126e99bfb09edd"
     },
     {
       "id": "diamond:prefix:protecting",
@@ -1156,28 +1106,6 @@
         "ailment"
       ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/19dd48f518875def003ef6479bdde13bd8925a3da5451f104d10446ce1a8aa1d"
-    },
-    {
-      "id": "diamond:suffix:of-dazing",
-      "name": "of Dazing",
-      "layer": "EXPLICIT",
-      "affixType": "SUFFIX",
-      "familyIds": [
-        "DazeBuildup"
-      ],
-      "requiredItemLevel": 1,
-      "weight": 1,
-      "tier": 1,
-      "text": "(5—10)% chance to Daze on Hit",
-      "stats": [
-        {
-          "id": "display_source_value",
-          "min": 5,
-          "max": 10
-        }
-      ],
-      "tags": [],
-      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/90d811c4e648e8f2196e87696f40f442677c9a465a4f290ca1cfd336630d90f7"
     },
     {
       "id": "diamond:suffix:of-diminishing",
@@ -2717,30 +2645,6 @@
       ],
       "tags": [],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/6362f54074edc2a353ef02fd086effe47cdaa35cbfaee2bd0f861b5f5850911b"
-    },
-    {
-      "id": "diamond:suffix:of-poisoning",
-      "name": "of Poisoning",
-      "layer": "EXPLICIT",
-      "affixType": "SUFFIX",
-      "familyIds": [
-        "PoisonChanceIncrease"
-      ],
-      "requiredItemLevel": 1,
-      "weight": 1,
-      "tier": 1,
-      "text": "(5—10)% chance to Poison on Hit",
-      "stats": [
-        {
-          "id": "display_source_value",
-          "min": 5,
-          "max": 10
-        }
-      ],
-      "tags": [
-        "ailment"
-      ],
-      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/f92c27cbfd3ab43c3c649e3fe608a1d88adefdc479f1eb449fc0ed5e9107c24f"
     },
     {
       "id": "diamond:prefix:venomous",

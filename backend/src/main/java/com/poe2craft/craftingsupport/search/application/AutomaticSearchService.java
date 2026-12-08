@@ -806,14 +806,24 @@ public final class AutomaticSearchService implements AutoCloseable {
   public synchronized View create(String owner, Input input) {
     if (input == null
         || input.abstractQuality() < 0
-        || input.abstractQuality() > 40
-        || input.abstractQuality40() != (input.abstractQuality() == 40))
+        || input.abstractQuality() > ItemState.MAXIMUM_QUALITY
+        || input.abstractQuality40() != (input.abstractQuality() >= 40))
       throw new Rejected(422, "INVALID_REQUEST");
     var request = input.request();
     if (request == null
         || request.clientRequestId() == null
         || request.clientRequestId().isBlank()
         || request.clientRequestId().length() > 256) throw new Rejected(422, "INVALID_REQUEST");
+    if (input.abstractQuality() > 40) {
+      var item = request.start() == null ? null : request.start().item();
+      int applied =
+          item == null
+              ? 0
+              : item.equipmentQuality() != null
+                  ? item.equipmentQuality()
+                  : item.catalystQuality() == null ? 0 : item.catalystQuality().amount();
+      if (input.abstractQuality() > applied) throw new Rejected(422, "INVALID_REQUEST");
+    }
     for (var id : repository.ids()) {
       var saved = admissionHeader(id);
       if (saved == null) continue;

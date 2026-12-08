@@ -110,12 +110,14 @@ public final class ItemStateValidator {
     }
     if (BasicJewel.supportedCrafting(state.baseItemId())
         && (state.augmentSockets() != null
-            || state.explicits().stream().anyMatch(ModifierInstance::fractured)))
+            || state.explicits().stream()
+                .anyMatch(
+                    m -> m.fractured() && !BasicJewel.fracturedCapacity(state.baseItemId(), m))))
       errors.add(
           new Violation(
               Code.UNSUPPORTED_STATE,
               "",
-              "Sapphire socket and fractured states remain unsupported"));
+              "Unsupported socket or fractured modifier on this Jewel"));
     if (BasicJewel.supportedCrafting(state.baseItemId())
         && state.explicits().stream().filter(m -> AugmentCraftingRules.crafted(m, catalog)).count()
             > 1)

@@ -146,6 +146,7 @@ public final class AutomaticCurrencyPolicy {
    *   <li>{@code GOAL_ACQUISITION}: ACQUISITION 구분값.
    *   <li>{@code TARGET_PREPARATION}: 준비 구분값.
    *   <li>{@code TEMPORARY_AFFIX_FOR_REMOVAL}: 제거 구분값.
+   *   <li>{@code QUALITY_CURRENCY}: 실제 기폭제 또는 주입기로 품질을 변경하는 단계.
    *   <li>{@code QUALITY_CHECKPOINT}: 체크포인트 구분값.
    *   <li>{@code LAST_RESORT_EXALTED}: 다른 획득 경로가 없을 때 목표 옵션 추가를 시도한다.
    *   <li>{@code REFILL_AFTER_ANNULMENT}: 소멸로 확보한 자리에 목표 옵션을 추가한다.
@@ -158,6 +159,7 @@ public final class AutomaticCurrencyPolicy {
     GOAL_ACQUISITION,
     TARGET_PREPARATION,
     TEMPORARY_AFFIX_FOR_REMOVAL,
+    QUALITY_CURRENCY,
     QUALITY_CHECKPOINT,
     QUALITY_BASE_CHECKPOINT,
     REFILL_AFTER_ANNULMENT,

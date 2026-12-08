@@ -9551,12 +9551,6 @@
           ],
           "level": 13
         },
-        "SWIFT_ALLOY": {
-          "ids": [
-            "equipment:suffix:alloy-flask-charges-per-second1"
-          ],
-          "level": 45
-        },
         "SOVEREIGN_ALLOY": {
           "ids": [
             "equipment:prefix:alloy-effect-of-resistance-mods1"
@@ -9731,16 +9725,6 @@
               "id": "ward_regeneration_rate_+%",
               "min": 15,
               "max": 20
-            }
-          ]
-        },
-        "equipment:suffix:alloy-flask-charges-per-second1": {
-          "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAlloyFlaskChargesPerSecond1",
-          "stats": [
-            {
-              "id": "generate_x_charges_for_any_flask_per_minute",
-              "min": 45,
-              "max": 60
             }
           ]
         },
@@ -14214,12 +14198,6 @@
           ],
           "level": 13
         },
-        "SWIFT_ALLOY": {
-          "ids": [
-            "equipment:suffix:alloy-flask-charges-per-second1"
-          ],
-          "level": 45
-        },
         "SOVEREIGN_ALLOY": {
           "ids": [
             "equipment:prefix:alloy-effect-of-resistance-mods1"
@@ -14384,16 +14362,6 @@
               "id": "ward_regeneration_rate_+%",
               "min": 15,
               "max": 20
-            }
-          ]
-        },
-        "equipment:suffix:alloy-flask-charges-per-second1": {
-          "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAlloyFlaskChargesPerSecond1",
-          "stats": [
-            {
-              "id": "generate_x_charges_for_any_flask_per_minute",
-              "min": 45,
-              "max": 60
             }
           ]
         },

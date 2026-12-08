@@ -123,26 +123,6 @@
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/f55f32c487bbc43f7b4844d9ed1f6d962fe6dc1e93ad56facb0a575dbb13ccf2"
     },
     {
-      "id": "ruby:prefix:bleeding",
-      "name": "Bleeding",
-      "layer": "EXPLICIT",
-      "affixType": "PREFIX",
-      "familyIds": ["BleedChanceIncrease"],
-      "requiredItemLevel": 1,
-      "weight": 1,
-      "tier": 1,
-      "text": "(3—7)% chance to inflict Bleeding on Hit",
-      "stats": [
-        {
-          "id": "display_source_value",
-          "min": 3,
-          "max": 7
-        }
-      ],
-      "tags": ["bleed", "physical", "ailment"],
-      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/5a519b6f60145612417f7790a45d951b37e444c9598c4164a3b096c74358f0a7"
-    },
-    {
       "id": "ruby:suffix:of-haemophilia",
       "name": "of Haemophilia",
       "layer": "EXPLICIT",

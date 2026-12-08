@@ -4,7 +4,12 @@ export function qualityWorkGoal(
   goal: GoalFilter,
   allowed: boolean,
 ): GoalFilter {
-  const quality = allowed && (goal.general.quality ?? 0) > 20 ? 40 : null
+  const quality =
+    allowed && (goal.general.quality ?? 0) > 20
+      ? goal.general.quality === 50
+        ? 50
+        : 40
+      : null
   return (quality === null && goal.general.quality == null) ||
     goal.general.quality === quality
     ? goal

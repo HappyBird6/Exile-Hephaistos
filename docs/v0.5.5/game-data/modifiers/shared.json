@@ -17150,25 +17150,6 @@
         ],
         "sourceRef": "src1971"
       },
-      "equipment:suffix:alloy-flask-charges-per-second1": {
-        "layer": "EXPLICIT",
-        "affixType": "SUFFIX",
-        "familyIds": [
-          "FlaskChargeGeneration"
-        ],
-        "requiredItemLevel": 45,
-        "weight": 0,
-        "tier": 1,
-        "stats": [
-          {
-            "id": "generate_x_charges_for_any_flask_per_minute",
-            "min": 45,
-            "max": 60
-          }
-        ],
-        "tags": [],
-        "sourceRef": "src1977"
-      },
       "equipment:suffix:alloy-lightning-damage-ignites1": {
         "layer": "EXPLICIT",
         "affixType": "SUFFIX",

@@ -450,24 +450,40 @@ export function GoalFilterPanel({
             }
           />
         ) : (
-          <label
-            className="quality-work-toggle"
-            title={supportLayoutMessages[language].qualityHelp}
-          >
-            <input
-              type="checkbox"
-              disabled={!allowQualityWork}
-              aria-label={supportLayoutMessages[language].qualityHelp}
-              checked={allowQualityWork && (goal.general.quality ?? 0) > 20}
-              onChange={(event) => {
-                onValidityChange('quality', false)
-                edit((g) => {
-                  g.general.quality = event.target.checked ? 40 : null
-                })
-              }}
-            />
-            <span>{supportLayoutMessages[language].quality}</span>
-          </label>
+          <>
+            <label
+              className="quality-work-toggle"
+              title={supportLayoutMessages[language].qualityHelp}
+            >
+              <input
+                type="checkbox"
+                disabled={!allowQualityWork}
+                aria-label={supportLayoutMessages[language].qualityHelp}
+                checked={allowQualityWork && (goal.general.quality ?? 0) > 20}
+                onChange={(event) => {
+                  onValidityChange('quality', false)
+                  edit((g) => {
+                    g.general.quality = event.target.checked ? 40 : null
+                  })
+                }}
+              />
+              <span>{supportLayoutMessages[language].quality}</span>
+            </label>
+            {allowQualityWork && (goal.general.quality ?? 0) > 20 && (
+              <select
+                aria-label={supportLayoutMessages[language].quality}
+                value={goal.general.quality === 50 ? 50 : 40}
+                onChange={(event) =>
+                  edit((g) => {
+                    g.general.quality = event.target.value === '50' ? 50 : 40
+                  })
+                }
+              >
+                <option value={40}>40%</option>
+                <option value={50}>50%</option>
+              </select>
+            )}
+          </>
         )}
       </header>
       <div className="goal-filter-layout">

@@ -2,6 +2,7 @@ package com.poe2craft.shared.crafting.domain;
 
 import static org.assertj.core.api.Assertions.*;
 
+import com.fasterxml.jackson.databind.ObjectMapper;
 import com.poe2craft.shared.item.BasicJewel;
 import com.poe2craft.shared.item.ItemCatalog;
 import com.poe2craft.shared.item.ItemState;
@@ -83,13 +84,13 @@ class AncientLiquidTest {
     var counts =
         Map.of(
             "time-lost-ruby",
-            53,
+            52,
             "time-lost-emerald",
-            77,
+            74,
             "time-lost-sapphire",
             60,
             "time-lost-diamond",
-            160);
+            156);
     for (var base : BASES) {
       var c = ItemCatalogLoader.loadBasicJewel(base);
       var sim = new WorkbenchSimulator(c, new CraftingEngine(c));
@@ -241,7 +242,9 @@ class AncientLiquidTest {
   }
 
   @Test
-  void bothContemptDirectionsOverflowAndReapplyRemainReachable() {
+  void bothAncientPotentContemptOutcomesAreFracturedAndTheirCapacitySurvivesReloading()
+      throws Exception {
+    var json = new ObjectMapper();
     for (var base : BASES) {
       var c = ItemCatalogLoader.loadBasicJewel(base);
       var sim = new WorkbenchSimulator(c, new CraftingEngine(c));
@@ -254,7 +257,22 @@ class AncientLiquidTest {
                 Set.of(),
                 new Random(seed * 104729L));
         assertThat(r.applied()).isTrue();
-        directions.add(r.events().get(1).modifierId());
+        var id = r.events().get(1).modifierId();
+        directions.add(id);
+        var saved = json.readValue(json.writeValueAsBytes(r.state()), ItemState.class);
+        var lock =
+            saved.explicits().stream()
+                .filter(m -> m.modifierId().equals(id))
+                .findFirst()
+                .orElseThrow();
+        assertThat(lock.fractured()).isTrue();
+        assertThat(lock.crafted()).isTrue();
+        var slots = new ItemStateValidator(c).slots(saved);
+        assertThat(id.endsWith("PrefixAllowed") ? slots.maxPrefixes() : slots.maxSuffixes())
+            .isEqualTo(3);
+        var annul = sim.apply(saved, WorkbenchCurrency.ANNULMENT, Set.of(), new Random(seed));
+        assertThat(annul.applied()).isTrue();
+        assertThat(annul.state().explicits()).contains(lock);
       }
       assertThat(directions).hasSize(2);
       for (var id : directions) {

@@ -35,13 +35,17 @@ it('connects the jewellery checkbox to cap work and retains preference across eq
   fireEvent.click(checkbox)
   expect(editor.getState().goal.general.quality).toBe(40)
   expect(qualityWorkGoal(editor.getState().goal, true).general.quality).toBe(40)
+  fireEvent.change(screen.getByRole('combobox', { name: 'Quality ↑' }), {
+    target: { value: '50' },
+  })
+  expect(qualityWorkGoal(editor.getState().goal, true).general.quality).toBe(50)
   mounted.rerender(panel(false))
   expect(checkbox).toBeDisabled()
   expect(checkbox).not.toBeChecked()
   expect(
     qualityWorkGoal(editor.getState().goal, false).general.quality,
   ).toBeNull()
-  expect(editor.getState().goal.general.quality).toBe(40)
+  expect(editor.getState().goal.general.quality).toBe(50)
   mounted.rerender(panel(true))
   expect(checkbox).toBeChecked()
   fireEvent.click(checkbox)

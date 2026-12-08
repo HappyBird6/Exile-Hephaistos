@@ -98,7 +98,15 @@ export function reviewedBasicJewel(state: ConcreteItem): boolean {
     if (
       !d ||
       d.baseItemId !== state.baseItemId ||
-      m.fractured ||
+      (m.fractured &&
+        !(
+          state.rarity === 'RARE' &&
+          !isBasicJewel(state.baseItemId) &&
+          m.crafted &&
+          /:crafted:CraftedJewelAdditional(Prefix|Suffix)Allowed$/.test(
+            m.modifierId,
+          )
+        )) ||
       Object.keys(m.values).length !== d.stats.length ||
       !d.stats.every(
         (r) =>

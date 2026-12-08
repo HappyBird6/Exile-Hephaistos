@@ -531,9 +531,9 @@ public final class WorkbenchSimulator {
               : QualityCurrencyRules.refusal(state, action);
       return refusal.isEmpty() ? new Availability(action, true, "") : blocked(action, refusal);
     }
-    if (action == WorkbenchCurrency.ESSENCE_BREACH
+    if (action.fracturesReplacement()
         && state.explicits().stream().anyMatch(ModifierInstance::fractured))
-      return blocked(action, "Cannot apply an Essence of the Breach to an already Fractured item.");
+      return blocked(action, "Cannot apply a fractured replacement to an already Fractured item.");
     if (!materials.replacementTargets(action).isEmpty()
         && state.explicits().stream().filter(m -> AugmentCraftingRules.crafted(m, catalog)).count()
             >= AugmentCraftingRules.craftedLimit(state))
@@ -1696,8 +1696,7 @@ public final class WorkbenchSimulator {
                     : "Uniform among the sourced modifier outcomes; no published essence choice"
                         + " weights. Zero ordinary spawn weight is not an essence selection"
                         + " weight."));
-      var rolled =
-          QualityLimitRules.replacement(action, rolls.roll(definition, random, assumptions));
+      var rolled = action.craftedReplacement(rolls.roll(definition, random, assumptions));
       explicits.add(rolled);
       events.add(new Event("ADD", definition.id(), rolled.values(), 1.0 / targets.size()));
     } else if (!materials.essenceTargets(action).isEmpty()) {

@@ -137,7 +137,7 @@ describe('verified modifier display templates', () => {
             id,
           ) && !id.startsWith('time-lost-'),
       ),
-    ).toHaveLength(2026)
+    ).toHaveLength(2025)
     expect(
       ids.filter(
         (id) =>
@@ -145,15 +145,15 @@ describe('verified modifier display templates', () => {
             id,
           ) && !id.startsWith('time-lost-'),
       ),
-      // Preserve the historical bindings plus 128 augment, 40 equipment-effect and one corrected Rawhide Belt binding.
-    ).toHaveLength(2097)
+      // Preserve the historical bindings plus 128 augment, 39 equipment-effect and one corrected Rawhide Belt binding.
+    ).toHaveLength(2096)
     expect(
       ids.filter(
         (id) =>
           !/^(ruby|emerald|sapphire|diamond):/.test(id) &&
           !id.startsWith('time-lost-'),
       ),
-    ).toHaveLength(2203)
+    ).toHaveLength(2202)
     expect(
       ids
         .filter(
@@ -188,10 +188,10 @@ describe('verified modifier display templates', () => {
     ])
     expect(
       ids.filter((id) => /^(ruby|emerald|sapphire|diamond):/.test(id)),
-    ).toHaveLength(392)
+    ).toHaveLength(384)
     expect(jewelIds).toHaveLength(73)
     const timeLostIds = ids.filter((id) => id.startsWith('time-lost-'))
-    expect(timeLostIds).toHaveLength(400)
+    expect(timeLostIds).toHaveLength(392)
     expect([...timeLostIds].sort()).toEqual(
       [timeLostRuby, timeLostEmerald, timeLostSapphire, timeLostDiamond]
         .flatMap((c) => c.modifiers.map((d) => d.id))

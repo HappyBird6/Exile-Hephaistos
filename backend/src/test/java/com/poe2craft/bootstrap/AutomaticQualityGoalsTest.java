@@ -250,6 +250,73 @@ class AutomaticQualityGoalsTest {
   }
 
   @Test
+  void qualityFiftyUsesTheRealCatalystAndInfuserAndSurvivesGraphRestore() throws Exception {
+    var workbench = GoalDirectedPlannerScenariosTest.workbench;
+    var start =
+        workbench.apply(root, WorkbenchCurrency.CATALYST_FLESH, Set.of(), new Random(1)).state();
+    assertThat(start.catalystQuality().amount()).isEqualTo(20);
+    var policy = GoalDirectedPlannerScenariosTest.policy;
+    var kernel = new AutomaticKernelFactory(workbench).create(start, policy).withQualityGoal(50);
+    java.util.function.Function<ItemState, AutomaticMethodGraph.Progress> evaluate =
+        item -> new AutomaticMethodGraph.Progress(GoalFilter.Status.MATCH, List.of());
+    try (var graph =
+        new AutomaticMethodGraph(
+            start,
+            policy,
+            kernel,
+            evaluate,
+            CertifiedInterval.Precision.standard(),
+            64,
+            128,
+            20000,
+            5000)) {
+      fixture.exhaust(graph);
+      assertThat(graph.complete()).isTrue();
+      assertThat(graph.nodes())
+          .anySatisfy(
+              node -> {
+                assertThat(node.progress().goal()).isEqualTo(GoalFilter.Status.MATCH);
+                assertThat(node.item().catalystQuality())
+                    .isEqualTo(new CatalystQuality(CatalystQuality.Type.FLESH, 50));
+                assertThat(node.item().qualityInfused()).isTrue();
+                assertThat(node.item().explicits())
+                    .contains(
+                        new ModifierInstance(
+                            QualityLimitRules.BREACH_ID,
+                            Map.of(QualityLimitRules.STAT_ID, 20L),
+                            true,
+                            true));
+              });
+      assertThat(graph.methods())
+          .anySatisfy(
+              method -> {
+                assertThat(method.template().initial())
+                    .extracting(AutomaticCraftingAction::currency)
+                    .containsExactly(WorkbenchCurrency.CATALYST_FLESH);
+                assertThat(method.template().cycle())
+                    .extracting(AutomaticCraftingAction::currency)
+                    .containsExactly(WorkbenchCurrency.VAAL_CATALYSING_INFUSER);
+                assertThat(method.points().get(1).initialUses().values())
+                    .singleElement()
+                    .satisfies(
+                        uses ->
+                            assertThat(
+                                    uses.contains(
+                                        com.poe2craft.shared.probability.Fraction.of(40, 1)))
+                                .isTrue());
+              });
+      var json = new ObjectMapper();
+      var checkpoint = graph.checkpoint("quality50");
+      var persisted = json.readValue(json.writeValueAsBytes(checkpoint), checkpoint.getClass());
+      try (var restored =
+          AutomaticMethodGraph.restore(persisted, "quality50", policy, kernel, evaluate)) {
+        assertThat(restored.nodes()).isEqualTo(graph.nodes());
+        assertThat(restored.methods()).isEqualTo(graph.methods());
+      }
+    }
+  }
+
+  @Test
   void alreadyKnownQuality40WithTheCapDoesNotInventAnotherQualityWorkCost() {
     var explicits = new ArrayList<>(root.explicits());
     explicits.add(

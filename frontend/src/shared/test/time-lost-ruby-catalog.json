@@ -223,26 +223,6 @@
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/2a2f63a0a3b78669c94caa8b999db2ba514f1b9c3e0ab26e9136a6153492595d"
     },
     {
-      "id": "time-lost-ruby:prefix:bleeding",
-      "name": "Bleeding",
-      "layer": "EXPLICIT",
-      "affixType": "PREFIX",
-      "familyIds": ["BleedChanceIncrease"],
-      "requiredItemLevel": 1,
-      "weight": 1,
-      "tier": 1,
-      "text": "Small Passive Skills in Radius also grant 1% chance to inflict Bleeding on Hit",
-      "stats": [
-        {
-          "id": "display_source_value",
-          "min": 1,
-          "max": 1
-        }
-      ],
-      "tags": ["bleed", "physical", "ailment", "passive-radius-condition"],
-      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/4956274a60a3d15235bdd50a9a3d49e8872f57e39c10139fe15688449886c1ba"
-    },
-    {
       "id": "time-lost-ruby:suffix:of-haemophilia",
       "name": "of Haemophilia",
       "layer": "EXPLICIT",

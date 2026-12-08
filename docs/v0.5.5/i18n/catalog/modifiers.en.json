@@ -2907,10 +2907,6 @@
     "name": "Blasting",
     "text": "(4—6)% increased Area of Effect"
   },
-  "diamond:prefix:bleeding": {
-    "name": "Bleeding",
-    "text": "(3—7)% chance to inflict Bleeding on Hit"
-  },
   "diamond:prefix:bolting": {
     "name": "Bolting",
     "text": "(6—16)% increased Damage with Crossbows"
@@ -3183,10 +3179,6 @@
     "name": "of Biding",
     "text": "(15—25)% increased Stun Threshold while Parrying"
   },
-  "diamond:suffix:of-blinding": {
-    "name": "of Blinding",
-    "text": "(3—7)% chance to Blind Enemies on Hit with Attacks"
-  },
   "diamond:suffix:of-chaining": {
     "name": "of Chaining",
     "text": "Projectiles have (3—5)% chance to Chain an additional time from terrain"
@@ -3206,10 +3198,6 @@
   "diamond:suffix:of-continuation": {
     "name": "of Continuation",
     "text": "(15—25)% increased Curse Duration"
-  },
-  "diamond:suffix:of-dazing": {
-    "name": "of Dazing",
-    "text": "(5—10)% chance to Daze on Hit"
   },
   "diamond:suffix:of-deadliness": {
     "name": "of Deadliness",
@@ -3358,10 +3346,6 @@
   "diamond:suffix:of-pinning": {
     "name": "of Pinning",
     "text": "(10—20)% increased Pin Buildup"
-  },
-  "diamond:suffix:of-poisoning": {
-    "name": "of Poisoning",
-    "text": "(5—10)% chance to Poison on Hit"
   },
   "diamond:suffix:of-potency": {
     "name": "of Potency",
@@ -3751,10 +3735,6 @@
     "name": "of Biding",
     "text": "(15—25)% increased Stun Threshold while Parrying"
   },
-  "emerald:suffix:of-blinding": {
-    "name": "of Blinding",
-    "text": "(3—7)% chance to Blind Enemies on Hit with Attacks"
-  },
   "emerald:suffix:of-chaining": {
     "name": "of Chaining",
     "text": "Projectiles have (3—5)% chance to Chain an additional time from terrain"
@@ -3762,10 +3742,6 @@
   "emerald:suffix:of-chronomancy": {
     "name": "of Chronomancy",
     "text": "(3—5)% increased Cooldown Recovery Rate"
-  },
-  "emerald:suffix:of-dazing": {
-    "name": "of Dazing",
-    "text": "(5—10)% chance to Daze on Hit"
   },
   "emerald:suffix:of-deadliness": {
     "name": "of Deadliness",
@@ -3834,10 +3810,6 @@
   "emerald:suffix:of-pinning": {
     "name": "of Pinning",
     "text": "(10—20)% increased Pin Buildup"
-  },
-  "emerald:suffix:of-poisoning": {
-    "name": "of Poisoning",
-    "text": "(5—10)% chance to Poison on Hit"
   },
   "emerald:suffix:of-prolonging": {
     "name": "of Prolonging",
@@ -6686,10 +6658,6 @@
   "ruby:prefix:blasting": {
     "name": "Blasting",
     "text": "(4—6)% increased Area of Effect"
-  },
-  "ruby:prefix:bleeding": {
-    "name": "Bleeding",
-    "text": "(3—7)% chance to inflict Bleeding on Hit"
   },
   "ruby:prefix:burning": {
     "name": "Burning",
@@ -10047,10 +10015,6 @@
     "name": "Blasting",
     "text": "Notable Passive Skills in Radius also grant (2—3)% increased Area of Effect"
   },
-  "time-lost-diamond:prefix:bleeding": {
-    "name": "Bleeding",
-    "text": "Small Passive Skills in Radius also grant 1% chance to inflict Bleeding on Hit"
-  },
   "time-lost-diamond:prefix:bolting": {
     "name": "Bolting",
     "text": "Small Passive Skills in Radius also grant (2—3)% increased Damage with Crossbows"
@@ -10331,10 +10295,6 @@
     "name": "of Biding",
     "text": "Notable Passive Skills in Radius also grant (8—12)% increased Stun Threshold while Parrying"
   },
-  "time-lost-diamond:suffix:of-blinding": {
-    "name": "of Blinding",
-    "text": "Small Passive Skills in Radius also grant 1% chance to Blind Enemies on Hit with Attacks"
-  },
   "time-lost-diamond:suffix:of-chaining": {
     "name": "of Chaining",
     "text": "Notable Passive Skills in Radius also grant Projectiles have (1—2)% chance to Chain an additional time from terrain"
@@ -10350,10 +10310,6 @@
   "time-lost-diamond:suffix:of-continuation": {
     "name": "of Continuation",
     "text": "Small Passive Skills in Radius also grant (2—4)% increased Curse Duration"
-  },
-  "time-lost-diamond:suffix:of-dazing": {
-    "name": "of Dazing",
-    "text": "Small Passive Skills in Radius also grant 1% chance to Daze on Hit"
   },
   "time-lost-diamond:suffix:of-deadliness": {
     "name": "of Deadliness",
@@ -10502,10 +10458,6 @@
   "time-lost-diamond:suffix:of-pinning": {
     "name": "of Pinning",
     "text": "Notable Passive Skills in Radius also grant (5—10)% increased Pin Buildup"
-  },
-  "time-lost-diamond:suffix:of-poisoning": {
-    "name": "of Poisoning",
-    "text": "Small Passive Skills in Radius also grant 1% chance to Poison on Hit"
   },
   "time-lost-diamond:suffix:of-potency-29b8b2c8": {
     "name": "of Potency",
@@ -10851,10 +10803,6 @@
     "name": "of Biding",
     "text": "Notable Passive Skills in Radius also grant (8—12)% increased Stun Threshold while Parrying"
   },
-  "time-lost-emerald:suffix:of-blinding": {
-    "name": "of Blinding",
-    "text": "Small Passive Skills in Radius also grant 1% chance to Blind Enemies on Hit with Attacks"
-  },
   "time-lost-emerald:suffix:of-chaining": {
     "name": "of Chaining",
     "text": "Notable Passive Skills in Radius also grant Projectiles have (1—2)% chance to Chain an additional time from terrain"
@@ -10862,10 +10810,6 @@
   "time-lost-emerald:suffix:of-chronomancy": {
     "name": "of Chronomancy",
     "text": "Notable Passive Skills in Radius also grant (1—3)% increased Cooldown Recovery Rate"
-  },
-  "time-lost-emerald:suffix:of-dazing": {
-    "name": "of Dazing",
-    "text": "Small Passive Skills in Radius also grant 1% chance to Daze on Hit"
   },
   "time-lost-emerald:suffix:of-deadliness": {
     "name": "of Deadliness",
@@ -10934,10 +10878,6 @@
   "time-lost-emerald:suffix:of-pinning": {
     "name": "of Pinning",
     "text": "Notable Passive Skills in Radius also grant (5—10)% increased Pin Buildup"
-  },
-  "time-lost-emerald:suffix:of-poisoning": {
-    "name": "of Poisoning",
-    "text": "Small Passive Skills in Radius also grant 1% chance to Poison on Hit"
   },
   "time-lost-emerald:suffix:of-potency": {
     "name": "of Potency",
@@ -11098,10 +11038,6 @@
   "time-lost-ruby:prefix:blasting": {
     "name": "Blasting",
     "text": "Notable Passive Skills in Radius also grant (2—3)% increased Area of Effect"
-  },
-  "time-lost-ruby:prefix:bleeding": {
-    "name": "Bleeding",
-    "text": "Small Passive Skills in Radius also grant 1% chance to inflict Bleeding on Hit"
   },
   "time-lost-ruby:prefix:burning": {
     "name": "Burning",
@@ -11954,10 +11890,6 @@
   "equipment:prefix:alloy-recover-runic-ward-on-charm-use1": {
     "name": "Verisium",
     "text": "Recover (32—45) Runic Ward when a Charm is used"
-  },
-  "equipment:suffix:alloy-flask-charges-per-second1": {
-    "name": "of the Stars",
-    "text": "Flasks gain (0.75—1) charges per Second"
   },
   "equipment:suffix:alloy-ballista-limit1": {
     "name": "of the Stars",

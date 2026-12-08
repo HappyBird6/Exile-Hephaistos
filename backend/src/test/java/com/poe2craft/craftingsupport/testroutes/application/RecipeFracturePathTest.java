@@ -19,9 +19,9 @@ class RecipeFracturePathTest {
   /** 세 공개 옵션을 가진 실제 목걸이와 적용 가능한 작업대다. */
   private final RecipeTransitionsTest fixture = new RecipeTransitionsTest();
 
-  /** 알려진 각 옵션을 고정하는 독립 재생은 그 결과의 1/3만 가지고 마지막 공개를 수행한다. */
+  /** 미공개 훼손 슬롯은 분열 자격 개수에 포함하지 않는다. */
   @Test
-  void replaysEachObservedFractureAndRejectsAnAbsentOption() {
+  void rejectsLegacyFixedFracturesWithOnlyThreeEligibleOptions() {
     String cold = "amulet:suffix:of-the-seal";
     var before =
         fixture.item(ItemState.Rarity.RARE, fixture.life, fixture.strength, fixture.defences);
@@ -64,28 +64,8 @@ class RecipeFracturePathTest {
               null,
               List.of(bone, observed, reveal),
               Set.of());
-      if (id.equals(cold)) {
-        assertThat(fixed.routes()).isEmpty();
-        continue;
-      }
-      assertThat(fixed.routes())
-          .singleElement()
-          .satisfies(
-              route -> {
-                assertThat(route.probability()).isEqualTo(1.0 / 3);
-                var step = route.steps().get(1);
-                assertThat(step.fracturedModifierId()).isEqualTo(id);
-                assertThat(step.chance().probability()).isEqualTo(1.0 / 3);
-                assertThat(step.reachChance().probability()).isEqualTo(1.0 / 3);
-                assertThat(route.fractureStrategy()).isNull();
-                var after = fixed.states().get(route.stateIndices().getLast());
-                assertThat(after.explicits())
-                    .filteredOn(ModifierInstance::fractured)
-                    .extracting(ModifierInstance::modifierId)
-                    .containsExactly(id);
-              });
+      assertThat(fixed.routes()).isEmpty();
     }
-    // 공개 한 번으로 이미 완주하는 경우 분열로 비용만 늘어나므로 추천하지 않는다.
     var result =
         RecipeRoutePlanner.calculate(
             fixture.workbench,
@@ -205,9 +185,9 @@ class RecipeFracturePathTest {
     }
   }
 
-  /** 같은 에센스 단계에서 서로 다른 더미가 제거되면 각자의 분열 분모를 임의의 예시 한 개로 정하지 않는다. */
+  /** 분열을 탐색하지 않아도 에센스 결과의 서로 다른 성공 확률과 예산 사용을 보존한다. */
   @Test
-  void excludesMixedFractureOnlyWhenItsReachCannotBeatAnOrdinaryCompletion() {
+  void completesOrdinaryRoutesWithoutConsideringFractureRecommendations() {
     String spirit = "amulet:prefix:countess";
     String cold = "amulet:suffix:of-the-seal";
     var before =
@@ -258,10 +238,9 @@ class RecipeFracturePathTest {
     assertThat(trace.budgetSkippedStates)
         .isPositive()
         .isEqualTo(trace.allocationExhaustedStates + trace.stageAllowanceSkippedStates);
-    // 검증된 무분열 경로가 100%이면 어떤 미확인 분열 결정도 추천 기준을 넘을 수 없다.
     assertThat(result.complete()).isTrue();
-    // 접미 두 개 중 힘을 보존한 실물만 완주한다. 부모 하나의 질량으로 분열 결정 전체를 상계할 수 없다.
-    var unresolved =
+    // 접미 두 개 중 힘을 보존한 실물만 완주한다.
+    var preservesStrength =
         RecipeRoutePlanner.calculate(
             fixture.workbench,
             before,
@@ -273,10 +252,13 @@ class RecipeFracturePathTest {
             100_000,
             true,
             null);
-    assertThat(unresolved.trace().budgetSkippedStates).isZero();
-    assertThat(unresolved.routes()).isNotEmpty();
-    assertThat(unresolved.routes().getFirst().probability()).isEqualTo(0.5);
-    assertThat(unresolved.complete()).isFalse();
+    assertThat(preservesStrength.trace().budgetSkippedStates).isZero();
+    assertThat(preservesStrength.routes()).isNotEmpty();
+    assertThat(preservesStrength.routes().getFirst().probability()).isEqualTo(0.5);
+    assertThat(preservesStrength.complete()).isTrue();
+    assertThat(preservesStrength.routes())
+        .allMatch(
+            route -> route.steps().stream().noneMatch(step -> step.action().equals("FRACTURING")));
     assertThat(result.routes())
         .anySatisfy(
             route -> {

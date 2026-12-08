@@ -1246,7 +1246,7 @@
     {
       "id": "x006x",
       "sourceKey": "basic-jewel-303851ad1621ed88",
-      "retired": false
+      "retired": true
     },
     {
       "id": "x006y",
@@ -1356,7 +1356,7 @@
     {
       "id": "x007j",
       "sourceKey": "basic-jewel-3f5330c97633df86",
-      "retired": false
+      "retired": true
     },
     {
       "id": "x007k",
@@ -1601,7 +1601,7 @@
     {
       "id": "x008w",
       "sourceKey": "basic-jewel-5718eabee6567864",
-      "retired": false
+      "retired": true
     },
     {
       "id": "x008x",
@@ -1821,7 +1821,7 @@
     {
       "id": "x00a4",
       "sourceKey": "basic-jewel-6f2dcbe3358630d1",
-      "retired": false
+      "retired": true
     },
     {
       "id": "x00a5",
@@ -2046,7 +2046,7 @@
     {
       "id": "x00bd",
       "sourceKey": "basic-jewel-8d60a0239a8c1540",
-      "retired": false
+      "retired": true
     },
     {
       "id": "x00be",
@@ -2361,7 +2361,7 @@
     {
       "id": "x00d4",
       "sourceKey": "basic-jewel-bb33d77964071956",
-      "retired": false
+      "retired": true
     },
     {
       "id": "x00d5",
@@ -2431,7 +2431,7 @@
     {
       "id": "x00di",
       "sourceKey": "basic-jewel-c25bd6b3e39bee14",
-      "retired": false
+      "retired": true
     },
     {
       "id": "x00dj",
@@ -2706,7 +2706,7 @@
     {
       "id": "x00f1",
       "sourceKey": "basic-jewel-ebab8e994a604ca8",
-      "retired": false
+      "retired": true
     },
     {
       "id": "x00f2",
@@ -3411,7 +3411,7 @@
     {
       "id": "x00iy",
       "sourceKey": "equipment.AlloyFlaskChargesPerSecond1",
-      "retired": false
+      "retired": true
     },
     {
       "id": "x00iz",
@@ -12046,7 +12046,7 @@
     {
       "id": "x01ux",
       "sourceKey": "time-lost-jewel-1696afe754ad3eb5",
-      "retired": false
+      "retired": true
     },
     {
       "id": "x01uy",
@@ -12416,7 +12416,7 @@
     {
       "id": "x01wz",
       "sourceKey": "time-lost-jewel-471704d99ab6ff2d",
-      "retired": false
+      "retired": true
     },
     {
       "id": "x01x0",
@@ -12436,7 +12436,7 @@
     {
       "id": "x01x3",
       "sourceKey": "time-lost-jewel-48754e00e7436d67",
-      "retired": false
+      "retired": true
     },
     {
       "id": "x01x4",
@@ -13506,7 +13506,7 @@
     {
       "id": "x0231",
       "sourceKey": "time-lost-jewel-d6211e6ca94cc847",
-      "retired": false
+      "retired": true
     },
     {
       "id": "x0232",
@@ -13596,7 +13596,7 @@
     {
       "id": "x023j",
       "sourceKey": "time-lost-jewel-dd8eb6fca062008c",
-      "retired": false
+      "retired": true
     },
     {
       "id": "x023k",
@@ -13676,7 +13676,7 @@
     {
       "id": "x023z",
       "sourceKey": "time-lost-jewel-e67d5c0a590cf16e",
-      "retired": false
+      "retired": true
     },
     {
       "id": "x0240",
@@ -13696,7 +13696,7 @@
     {
       "id": "x0243",
       "sourceKey": "time-lost-jewel-e9ca1e009b1f60f1",
-      "retired": false
+      "retired": true
     },
     {
       "id": "x0244",
@@ -13756,7 +13756,7 @@
     {
       "id": "x024f",
       "sourceKey": "time-lost-jewel-f114eeee15feb297",
-      "retired": false
+      "retired": true
     },
     {
       "id": "x024g",

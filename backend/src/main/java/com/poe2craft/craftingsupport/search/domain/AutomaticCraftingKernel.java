@@ -32,7 +32,7 @@ import java.util.*;
  * <p>필드·상수:
  *
  * <ul>
- *   <li>{@code VERSION}: 버전; 초기값 {@code "automatic-finite-kernel-v12-quality-limit"} ({@code
+ *   <li>{@code VERSION}: 버전; 초기값 {@code "automatic-finite-kernel-v13-quality-currencies"} ({@code
  *       String}).
  *   <li>{@code policy}: 정책 ({@code AutomaticCurrencyPolicy}).
  *   <li>{@code catalog}: 이 인스턴스가 사용하는 검증된 카탈로그 ({@code ItemCatalog}).
@@ -162,7 +162,7 @@ import java.util.*;
  * </ul>
  */
 public final class AutomaticCraftingKernel {
-  public static final String VERSION = "automatic-finite-kernel-v12-quality-limit";
+  public static final String VERSION = "automatic-finite-kernel-v13-quality-currencies";
 
   /**
    * {@code AutomaticCraftingKernel}에서 사용하는 정체성의 불변 값이다.
@@ -502,7 +502,7 @@ public final class AutomaticCraftingKernel {
 
   /** 자동 제작 그래프가 지원하는 품질 목표의 범위를 확인한다. */
   public static boolean supportsQualityGoal(int quality) {
-    return quality >= 0 && quality <= 40;
+    return quality >= 0 && quality <= QualityLimitRules.HARD_CAP;
   }
 
   public AutomaticCraftingKernel withQualityGoal(int quality) {
@@ -531,6 +531,52 @@ public final class AutomaticCraftingKernel {
   boolean canWorkQuality40(ItemState item) {
     if (!baseQualitySupported(item) || QualityLimitRules.maximum(item) < 40) return false;
     return QualityLimitRules.describe(item, catalog) != null;
+  }
+
+  /** 품질 상한 50을 목표로 하는 실제 기폭제·주입기 사용 순서를 구한다. */
+  List<List<AutomaticCraftingAction>> qualityCurrencySequences(ItemState item) {
+    if (qualityGoal <= 40 || !baseQualitySupported(item) || QualityLimitRules.maximum(item) < 40)
+      return List.of();
+    var infuser = qualityCurrency(WorkbenchCurrency.VAAL_CATALYSING_INFUSER);
+    var result = new ArrayList<List<AutomaticCraftingAction>>();
+    var existing = item.catalystQuality();
+    if (existing != null && existing.amount() >= 40) {
+      var used = executeQualityCurrency(item, infuser);
+      if (used.applied() && workedQuality(used.state(), 0) >= qualityGoal)
+        return List.of(List.of(infuser));
+    }
+    for (var material : WorkbenchCurrency.values()) {
+      if (material.catalystType() == null
+          || material.refinedCatalyst()
+          || (existing != null && existing.type() != material.catalystType())) continue;
+      var catalyst = qualityCurrency(material);
+      var preparation = executeQualityCurrency(item, catalyst);
+      if (!preparation.applied() || item.equals(preparation.state())) continue;
+      if (workedQuality(preparation.state(), 0) >= qualityGoal) {
+        result.add(List.of(catalyst));
+      } else {
+        var used = executeQualityCurrency(preparation.state(), infuser);
+        if (used.applied() && workedQuality(used.state(), 0) >= qualityGoal)
+          result.add(List.of(catalyst, infuser));
+      }
+    }
+    return List.copyOf(result);
+  }
+
+  private static AutomaticCraftingAction qualityCurrency(WorkbenchCurrency currency) {
+    return new AutomaticCraftingAction(
+        currency, Set.of(), AutomaticCurrencyPolicy.Purpose.QUALITY_CURRENCY);
+  }
+
+  private WorkbenchSimulator.Result executeQualityCurrency(
+      ItemState item, AutomaticCraftingAction action) {
+    return simulator.apply(
+        item,
+        action.currency(),
+        Set.of(),
+        () -> {
+          throw new IllegalStateException("Quality currency must be deterministic");
+        });
   }
 
   public List<AbyssStrategyPlanner.Strategy> abyssStrategies(
@@ -902,6 +948,25 @@ public final class AutomaticCraftingKernel {
               Fraction.ZERO,
               List.of()));
     }
+    if (execution.purpose() == AutomaticCurrencyPolicy.Purpose.QUALITY_CURRENCY) {
+      var currency = execution.currency();
+      if (qualityGoal <= 40
+          || !execution.omens().isEmpty()
+          || !(currency == WorkbenchCurrency.VAAL_CATALYSING_INFUSER
+              || currency.catalystType() != null && !currency.refinedCatalyst()))
+        return new PrimitiveCursor(blocked(Status.POLICY_REJECTED, "INVALID_QUALITY_WORK"));
+      var result = executeQualityCurrency(state, execution);
+      if (!result.applied() || state.equals(result.state()))
+        return new PrimitiveCursor(blocked(Status.UNAVAILABLE, result.reason()));
+      return new PrimitiveCursor(
+          new Result(
+              Status.COMPLETE,
+              "",
+              List.of(new Outcome(result.state(), Fraction.ONE, retainedTiers)),
+              Fraction.ZERO,
+              Fraction.ZERO,
+              result.assumptions()));
+    }
     if (execution.purpose() == AutomaticCurrencyPolicy.Purpose.QUALITY_BASE_CHECKPOINT) {
       if (execution.currency() != WorkbenchCurrency.ESSENCE_BREACH
           || !execution.omens().isEmpty()
@@ -1230,8 +1295,7 @@ public final class AutomaticCraftingKernel {
                                   var explicits = new ArrayList<>(branch.remaining().explicits());
                                   explicits.add(
                                       fracturedBreach
-                                          ? QualityLimitRules.replacement(
-                                              execution.currency(), cell.modifier())
+                                          ? execution.currency().craftedReplacement(cell.modifier())
                                           : cell.modifier());
                                   var tiers = new HashMap<>(keptTiers);
                                   tiers.remove(candidate.id());
@@ -1283,8 +1347,7 @@ public final class AutomaticCraftingKernel {
                                   new ModifierInstance(candidate.id(), Map.of(range.id(), start));
                               explicits.add(
                                   fracturedBreach
-                                      ? QualityLimitRules.replacement(
-                                          execution.currency(), rollResult)
+                                      ? execution.currency().craftedReplacement(rollResult)
                                       : rollResult);
                               var tiers = new HashMap<>(keptTiers);
                               tiers.remove(candidate.id());

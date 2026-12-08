@@ -186,9 +186,15 @@ public final class ExactMethodRunner<S, A> {
    *       IllegalArgumentException}.
    * </ul>
    */
-  public record Kernel<S>(List<Outcome<S>> outcomes, Fraction unresolved, boolean unavailable) {
+  public record Kernel<S>(
+      List<Outcome<S>> outcomes, Fraction unresolved, boolean unavailable, int materialAmount) {
+    public Kernel(List<Outcome<S>> outcomes, Fraction unresolved, boolean unavailable) {
+      this(outcomes, unresolved, unavailable, 1);
+    }
+
     public Kernel {
       outcomes = List.copyOf(outcomes);
+      if (materialAmount < 1) throw new IllegalArgumentException("Invalid material amount");
       probability(unresolved);
       var total = unresolved;
       for (var outcome : outcomes) total = total.add(outcome.probability());
@@ -536,7 +542,8 @@ public final class ExactMethodRunner<S, A> {
           group.mass = group.mass.add(mass);
           groupedInputs++;
         }
-        (initializing ? initialUses : cycleUses).merge(action, mass, Fraction::add);
+        (initializing ? initialUses : cycleUses)
+            .merge(action, mass.multiply(Fraction.of(kernel.materialAmount(), 1)), Fraction::add);
         // Keep source-conditioned unknown exits separate even when their known transitions share.
         absorb(Exit.UNRESOLVED, execution.state(), mass.multiply(kernel.unresolved()));
       }

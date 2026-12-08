@@ -858,7 +858,12 @@ public final class CertifiedMethodRunner<S, A> {
         if (pending.isEmpty()) finish();
         return;
       }
-      (initializing ? initialUses : cycleUses).merge(action, mass, CertifiedInterval::add);
+      (initializing ? initialUses : cycleUses)
+          .merge(
+              action,
+              mass.multiply(
+                  CertifiedInterval.enclose(Fraction.of(kernel.materialAmount(), 1), bits)),
+              CertifiedInterval::add);
       absorb(
           Exit.UNRESOLVED,
           execution.state(),

@@ -343,10 +343,7 @@ public final class RecipeTransitions {
                     m == null
                         ? remaining.storedItem()
                         : remaining
-                            .append(
-                                id,
-                                crafted ? QualityLimitRules.replacement(currency, m) : m,
-                                catalog)
+                            .append(id, crafted ? currency.craftedReplacement(m) : m, catalog)
                             .storedItem()));
       }
     } else {
@@ -369,7 +366,7 @@ public final class RecipeTransitions {
                   var next = remaining;
                   if (m != null) {
                     var mods = new ArrayList<>(remaining.explicits());
-                    mods.add(crafted ? QualityLimitRules.replacement(currency, m) : m);
+                    mods.add(crafted ? currency.craftedReplacement(m) : m);
                     next = workbench.finishBasicCurrency(remaining, mods);
                   }
                   return abyss == null

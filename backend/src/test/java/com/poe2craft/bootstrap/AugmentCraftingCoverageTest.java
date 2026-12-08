@@ -55,6 +55,10 @@ class AugmentCraftingCoverageTest {
   }
 
   private ItemState empty(ItemCatalog catalog) {
+    return empty(catalog, 2);
+  }
+
+  private ItemState empty(ItemCatalog catalog, Integer sockets) {
     return new ItemState(
             catalog.metadata().snapshotId(),
             catalog.base().id(),
@@ -65,8 +69,43 @@ class AugmentCraftingCoverageTest {
                 : List.of(),
             List.of(),
             Set.of(),
-            2)
+            sockets)
         .withEquipmentQuality(BaseRegistry.policy(catalog.base().id()).qualityLimit() ? 0 : null);
+  }
+
+  @Test
+  void swiftAlloyIsUnavailableOnBelts() {
+    var service = service();
+    var belts =
+        service.reviewedCatalogs().stream()
+            .filter(c -> BaseRegistry.itemClass(c.base().id()).equals("Belts"))
+            .toList();
+    assertThat(belts)
+        .isNotEmpty()
+        .allSatisfy(
+            c -> {
+              var state = empty(c, null);
+              assertThat(service.simulator(state).actions(state, Set.of()))
+                  .noneMatch(a -> a.action() == WorkbenchCurrency.SWIFT_ALLOY && a.available());
+            });
+  }
+
+  @Test
+  void quipolatlRejectsASecondInstallation() {
+    var service = service();
+    var id = "Soul_Core_of_Quipolatl";
+    var boots =
+        service.reviewedCatalogs().stream()
+            .filter(c -> SocketAugments.supports(c.base().id(), id))
+            .filter(
+                c -> Integer.valueOf(2).equals(BaseRegistry.socketExecutionMaximum(c.base().id())))
+            .findFirst()
+            .orElseThrow();
+    var first = SocketAugments.install(empty(boots), 0, id);
+    assertThat(first.installedAugments()).hasSize(1);
+    assertThatThrownBy(() -> SocketAugments.install(first, 1, id))
+        .isInstanceOf(IllegalArgumentException.class)
+        .hasMessageContaining("limit");
   }
 
   @Test

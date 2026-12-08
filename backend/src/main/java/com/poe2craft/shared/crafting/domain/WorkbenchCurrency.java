@@ -1,6 +1,7 @@
 package com.poe2craft.shared.crafting.domain;
 
 import com.poe2craft.shared.item.CatalystQuality;
+import com.poe2craft.shared.item.ModifierInstance;
 import java.util.List;
 
 /**
@@ -459,5 +460,17 @@ public enum WorkbenchCurrency {
     var source = definition().replacementSource();
     if (source == null) throw new IllegalArgumentException("Not a supported replacement essence");
     return source;
+  }
+
+  /** 해당 재료가 기존 설명대로 교체 옵션을 제작·분열 상태로 부여하는지 판정한다. */
+  public boolean fracturesReplacement() {
+    return this == ESSENCE_BREACH || this == ANCIENT_POTENT_LIQUID_CONTEMPT;
+  }
+
+  /** 작업대와 탐색에서 동일한 제작 표시 및 분열 상태를 부여한다. */
+  public ModifierInstance craftedReplacement(ModifierInstance roll) {
+    return fracturesReplacement()
+        ? new ModifierInstance(roll.modifierId(), roll.values(), true, true)
+        : roll.asCrafted();
   }
 }

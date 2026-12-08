@@ -103,8 +103,6 @@ public final class BundledSearchRuntimeFactory implements AutomaticRuntimeFactor
               new GoalFilter.Context(item.snapshotId(), item.baseItemId(), item.itemLevel()),
               request.goal());
           int quality = general.quality() == null ? 0 : general.quality();
-          if (!AutomaticCraftingKernel.supportsQualityGoal(quality))
-            throw new PathSearchProtocol.Rejected(422, "UNSUPPORTED_AUTOMATIC_QUALITY_GOAL");
           try {
             return new AutomaticSearchService.Runtime(
                 new AutomaticKernelFactory(workbench)
