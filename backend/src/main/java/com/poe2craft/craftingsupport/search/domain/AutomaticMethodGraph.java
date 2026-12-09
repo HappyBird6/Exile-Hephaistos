@@ -65,8 +65,6 @@ import java.util.function.Function;
  *       RareOutcomePolicy}.
  *   <li>{@code configureRareOutcomes(policy)}: configure·희귀·결과목록 처리에서 {@code methods.isEmpty}을(를)
  *       사용한다. 입력: {@code policy}(정책). 사용하는 예외: {@code IllegalStateException}.
- *   <li>{@code rareGroup(state)}: 희귀·그룹 처리에서 {@code kernel.behaviorKey}, {@code state.item}을(를)
- *       사용한다. 입력: {@code state}(상태). 반환: {@code Object}.
  *   <li>{@code sessionPoint(method, point)}: 세션·지점 처리에서 {@code rareOutcomePolicy.apply}, {@code
  *       state.item}을(를) 사용한다. 입력: {@code method}(제작방법), {@code point}(지점). 반환: {@code
  *       CertifiedMethodRunner.Observation<AutomaticMethodExecution.State,
@@ -675,43 +673,79 @@ public final class AutomaticMethodGraph implements AutoCloseable {
     revision++;
   }
 
-  private Object rareGroup(AutomaticMethodExecution.State state) {
-    return new ClassKey(
-        kernel.behaviorKey(state.item()),
-        state.quality40(),
-        state.abstractQuality(),
-        progress(state.item(), state.abstractQuality()),
-        false);
-  }
-
   private CertifiedMethodRunner.Observation<AutomaticMethodExecution.State, AutomaticCraftingAction>
       sessionPoint(
           Method method,
           CertifiedMethodRunner.Observation<AutomaticMethodExecution.State, AutomaticCraftingAction>
               point) {
-    // 마지막 엑잘 경로는 낮은 확률로 얻은 중간 목표도 다음 옵션까지 이어서 안내한다.
-    if (method.template.cycle().stream()
-        .anyMatch(
-            action -> action.purpose() == AutomaticCurrencyPolicy.Purpose.LAST_RESORT_EXALTED))
-      return point;
-    if (method.template.boundedChaos()
-        && point.exits().values().stream()
-            .anyMatch(
-                law -> law.keySet().stream().anyMatch(state -> state.expectedChaos() != null)))
-      return point;
-    return rareOutcomePolicy.apply(
-        point,
-        this::rareGroup,
-        state ->
-            progress(state.item(), state.abstractQuality()).goal() == Status.MATCH
-                && (!AutomaticCraftingKernel.hasQualityCap(state.item())
-                    || kernel.workedQuality(state.item(), state.abstractQuality()) >= 40),
-        !method.template.boundedChaos());
+    return sessionOutcomePoint(
+        rareOutcomePolicy, method.template, point, true, kernel, this::progress);
   }
 
   private boolean completeObservation(Method method, int horizon) {
     return method.execution.atBoundary()
         && (method.execution.absorbed() || method.execution.cycles() == horizon);
+  }
+
+  /** 실행과 저장 복원에서 같은 희귀 결과 정책으로 원시 관측을 공개 분기로 바꾼다. */
+  public static CertifiedMethodRunner.Observation<
+          AutomaticMethodExecution.State, AutomaticCraftingAction>
+      sessionOutcomePoint(
+          RareOutcomePolicy policy,
+          AutomaticMethodExecution.Template template,
+          CertifiedMethodRunner.Observation<AutomaticMethodExecution.State, AutomaticCraftingAction>
+              point,
+          boolean complete,
+          AutomaticCraftingKernel kernel,
+          java.util.function.BiFunction<ItemState, Integer, Progress> progress) {
+    if (!policy.enabled()) return point;
+    java.util.function.Predicate<AutomaticMethodExecution.State> goal =
+        state ->
+            progress.apply(state.item(), state.abstractQuality()).goal() == Status.MATCH
+                && (!AutomaticCraftingKernel.hasQualityCap(state.item())
+                    || kernel.workedQuality(state.item(), state.abstractQuality()) >= 40);
+    if (complete) {
+      // 마지막 엑잘과 첫 옵션의 무손실 카오스는 계산한 경로를 그대로 표시한다.
+      if (template.cycle().stream()
+              .anyMatch(
+                  action -> action.purpose() == AutomaticCurrencyPolicy.Purpose.LAST_RESORT_EXALTED)
+          || (template.boundedChaos()
+              && point.exits().values().stream()
+                  .anyMatch(
+                      law ->
+                          law.keySet().stream().anyMatch(state -> state.expectedChaos() != null))))
+        return point;
+      return policy.apply(
+          point,
+          state ->
+              new ClassKey(
+                  kernel.behaviorKey(state.item()),
+                  state.quality40(),
+                  state.abstractQuality(),
+                  progress.apply(state.item(), state.abstractQuality()),
+                  false),
+          goal,
+          !template.boundedChaos());
+    }
+    var exits =
+        new EnumMap<Exit, Map<AutomaticMethodExecution.State, CertifiedInterval>>(Exit.class);
+    for (var kind : Exit.values())
+      exits.put(kind, new LinkedHashMap<>(point.exits().getOrDefault(kind, Map.of())));
+    var active = new LinkedHashMap<>(point.active());
+    var laws =
+        template.boundedChaos()
+            ? List.of(exits.get(Exit.CHECKPOINT))
+            : List.of(exits.get(Exit.CHECKPOINT), active);
+    for (var law : laws) {
+      law.forEach(
+          (state, mass) ->
+              exits
+                  .get(goal.test(state) ? Exit.GOAL : Exit.UNRESOLVED)
+                  .merge(state, mass, CertifiedInterval::add));
+      law.clear();
+    }
+    return new CertifiedMethodRunner.Observation<>(
+        point.cycles(), exits, active, point.initialUses(), point.cycleUses(), point.mass());
   }
 
   /** A known checkpoint may still become REBASE when its whole conditional law is known. */
@@ -720,34 +754,15 @@ public final class AutomaticMethodGraph implements AutoCloseable {
     var owner = method.owner == null ? method : method.owner;
     var point = owner.points.get(horizon);
     if (point != null) return transport(method, point);
-    point = owner.execution.provisional(horizon);
-    if (completeObservation(owner, horizon)) return transport(method, sessionPoint(owner, point));
-    if (rareOutcomePolicy.enabled()) {
-      var exits =
-          new EnumMap<Exit, Map<AutomaticMethodExecution.State, CertifiedInterval>>(Exit.class);
-      for (var kind : Exit.values())
-        exits.put(kind, new LinkedHashMap<>(point.exits().getOrDefault(kind, Map.of())));
-      var active = new LinkedHashMap<>(point.active());
-      var laws = new ArrayList<Map<AutomaticMethodExecution.State, CertifiedInterval>>();
-      laws.add(exits.get(Exit.CHECKPOINT));
-      if (!owner.template.boundedChaos()) laws.add(active);
-      for (var law : laws)
-        for (var entry : new ArrayList<>(law.entrySet())) {
-          var state = entry.getKey();
-          boolean goal =
-              progress(state.item(), state.abstractQuality()).goal() == Status.MATCH
-                  && (!AutomaticCraftingKernel.hasQualityCap(state.item())
-                      || kernel.workedQuality(state.item(), state.abstractQuality()) >= 40);
-          law.remove(state);
-          exits
-              .get(goal ? Exit.GOAL : Exit.UNRESOLVED)
-              .merge(state, entry.getValue(), CertifiedInterval::add);
-        }
-      point =
-          new CertifiedMethodRunner.Observation<>(
-              point.cycles(), exits, active, point.initialUses(), point.cycleUses(), point.mass());
-    }
-    return transport(method, point);
+    return transport(
+        method,
+        sessionOutcomePoint(
+            rareOutcomePolicy,
+            owner.template,
+            owner.execution.provisional(horizon),
+            completeObservation(owner, horizon),
+            kernel,
+            this::progress));
   }
 
   private final AutomaticCraftingKernel kernel;

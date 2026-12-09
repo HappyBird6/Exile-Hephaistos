@@ -87,6 +87,7 @@ final class SavedAutomaticResultReader {
       throw new PathSearchProtocol.Rejected(409, "RECALCULATION_REQUIRED");
     var views = new ArrayList<AutomaticMethodGraph.MethodView>();
     var byId = new LinkedHashMap<String, AutomaticMethodGraph.MethodCursor>();
+    var completeForPolicy = new HashSet<String>();
     long retained = graph.nodes().size() + graph.executions().size();
     for (var saved : graph.executions()) {
       if (saved.source() < 0
@@ -137,10 +138,21 @@ final class SavedAutomaticResultReader {
       }
       var header = owner.execution().header();
       var completed = new HashSet<>(points.keySet());
+      if (completed.contains(100) || completeObservation(header, 100))
+        completeForPolicy.add(saved.id());
       if (jointVersion)
         for (int horizon : List.of(1, 100))
           if (!points.containsKey(horizon) && horizon >= header.cycles()) {
-            var point = provisional(owner.execution(), horizon);
+            var point =
+                AutomaticMethodGraph.sessionOutcomePoint(
+                    graph.rareOutcomePolicy(),
+                    template,
+                    provisional(owner.execution(), horizon),
+                    completeObservation(header, horizon),
+                    runtime.kernel(),
+                    (item, quality) ->
+                        AutomaticMethodGraph.qualityProgress(
+                            runtime.kernel(), item, quality, runtime.evaluate().apply(item)));
             if (saved.owner() != null) {
               var from = graph.nodes().get(owner.source());
               var to = graph.nodes().get(saved.source());
@@ -283,7 +295,7 @@ final class SavedAutomaticResultReader {
             .distinct()
             .sorted()
             .toList(),
-        candidates(graph, nodes, views),
+        candidates(graph, nodes, views, completeForPolicy),
         graph.rareOutcomePolicy());
   }
 
@@ -291,7 +303,8 @@ final class SavedAutomaticResultReader {
   private static List<AutomaticSearchService.PolicyCandidate> candidates(
       AutomaticMethodGraph.Checkpoint saved,
       List<AutomaticMethodGraph.NodeView> nodes,
-      List<AutomaticMethodGraph.MethodView> methods) {
+      List<AutomaticMethodGraph.MethodView> methods,
+      Set<String> completeForPolicy) {
     final int horizon = 100;
     var aliases = new HashMap<AutomaticMethodGraph.Identity, Integer>();
     var outgoing = new HashMap<Integer, List<AutomaticMethodGraph.MethodView>>();
@@ -316,10 +329,7 @@ final class SavedAutomaticResultReader {
               || status == Status.UNSUPPORTED;
       for (var method : outgoing.getOrDefault(node.id(), List.of())) {
         var point = method.points().get(horizon);
-        boolean complete =
-            method.completeObservations().contains(horizon)
-                || (method.completeObservations().contains(1)
-                    && method.executionMode().equals("SINGLE_PASS"));
+        boolean complete = completeForPolicy.contains(method.id());
         if (!complete || point == null) open = true;
         if (point == null) continue;
         actions.add(
@@ -356,6 +366,12 @@ final class SavedAutomaticResultReader {
     return AutomaticResultProjection.projectCandidates(
         new AutomaticPolicyCandidates(model, strategy, bits)
             .top(AutomaticPolicyCandidates.MAX_ALTERNATIVES));
+  }
+
+  /** 공개 시점에 전체 조건부 분포가 확보됐는지 저장 커서에서 판정한다. */
+  private static boolean completeObservation(
+      CertifiedMethodRunner.CursorHeader<AutomaticMethodExecution.State> header, int horizon) {
+    return header.atBoundary() && (header.cycles() == horizon || header.boundaryMass().zero());
   }
 
   /** Decode saved accumulators only. Neither selector nor transition may ever execute. */

@@ -4,12 +4,16 @@ import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
+import com.fasterxml.jackson.databind.node.ArrayNode;
+import com.fasterxml.jackson.databind.node.ObjectNode;
 import com.poe2craft.craftingsupport.search.application.AutomaticSearchService;
 import com.poe2craft.craftingsupport.search.application.MethodSearchService;
 import com.poe2craft.craftingsupport.search.infrastructure.AutomaticCurrencyPolicyLoader;
 import com.poe2craft.craftingsupport.search.infrastructure.BundledSearchRuntimeFactory;
 import com.poe2craft.craftingsupport.search.infrastructure.LocalAutomaticJobRepository;
+import com.poe2craft.shared.item.ModifierDefinition.AffixType;
 import com.poe2craft.shared.ruleset.RulesetManifestLoader;
+import java.math.BigInteger;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.time.Clock;
@@ -26,11 +30,13 @@ class PriorReleaseAutomaticResultTest {
   private final ObjectMapper json = new ObjectMapper();
 
   @ParameterizedTest
-  @ValueSource(strings = {"798d", "ec73"})
+  @ValueSource(strings = {"798d", "ec73", "ec73-partial"})
   void readsOriginalResultsWithoutResumingOrChangingTheSavedFile(String revision) throws Exception {
-    byte[] bytes = fixture("automatic-" + revision);
+    boolean partial = revision.equals("ec73-partial");
+    String source = partial ? "ec73" : revision;
+    byte[] bytes = partial ? partialRareJob() : fixture("automatic-" + source);
     var saved = json.readTree(bytes);
-    var expected = json.readTree(fixture("view-" + revision));
+    var expected = json.readTree(fixture("view-" + source));
     String id = saved.required("id").asText();
     var repository = new LocalAutomaticJobRepository(directory);
     repository.save(id, bytes);
@@ -53,21 +59,57 @@ class PriorReleaseAutomaticResultTest {
               json, repository, policy, factory::create, clock, factory::historical)) {
         var view = service.get("prior-release-test", id);
         assertThat(view.reason()).isEqualTo("LEGACY_READ_ONLY");
-        assertThat(view.complete()).isTrue();
+        assertThat(view.complete()).isEqualTo(!partial);
         assertThat(view.canResume()).isFalse();
         assertThat(view.operations())
             .isPositive()
             .isEqualTo(expected.required("operations").asLong());
-        var output = json.readTree(json.writeValueAsBytes(view));
-        assertThat(output.required("nodes")).isEqualTo(expected.required("nodes"));
-        assertThat(output.required("methods")).isEqualTo(expected.required("methods"));
-        // ec73에서 같은 저장 결과를 열었을 때 실제로 발급한 오버뷰 계획 ID다.
-        assertThat(view.candidates())
-            .extracting(AutomaticSearchService.PolicyCandidate::id)
-            .containsExactly(
-                "232230e9-ac8e-36e3-aa7b-4eeba99e6e7d",
-                "52b54475-a18d-3ec4-9d20-7a9631132108",
-                "65e7279c-10d0-3a08-a909-80f83c328928");
+        if (partial) {
+          var prefix =
+              view.methods().stream()
+                  .filter(
+                      method ->
+                          method.source() == 0
+                              && method.cycle().getFirst().side() == AffixType.PREFIX)
+                  .findFirst()
+                  .orElseThrow();
+          assertThat(prefix.points())
+              .anySatisfy(
+                  point -> {
+                    assertThat(point.cycles()).isEqualTo(100);
+                    assertThat(point.complete()).isFalse();
+                    assertThat(point.outcomes())
+                        .singleElement()
+                        .satisfies(
+                            outcome -> {
+                              assertThat(outcome.kind()).isEqualTo("UNRESOLVED");
+                              assertThat(outcome.target()).isNull();
+                            });
+                  });
+          assertThat(
+                  view.candidates().stream()
+                      .filter(
+                          candidate ->
+                              candidate.decisions().getFirst().method().equals(prefix.id())))
+              .singleElement()
+              .satisfies(
+                  candidate -> {
+                    // 동일한 미완료 커서를 ec73에서 조회했을 때 발급한 ID다.
+                    assertThat(candidate.id()).isEqualTo("38950ede-6954-388d-9747-ba077c3c211a");
+                    assertThat(candidate.decisions()).hasSize(1);
+                  });
+        } else {
+          var output = json.readTree(json.writeValueAsBytes(view));
+          assertThat(output.required("nodes")).isEqualTo(expected.required("nodes"));
+          assertThat(output.required("methods")).isEqualTo(expected.required("methods"));
+          // ec73에서 같은 저장 결과를 열었을 때 실제로 발급한 오버뷰 계획 ID다.
+          assertThat(view.candidates())
+              .extracting(AutomaticSearchService.PolicyCandidate::id)
+              .containsExactly(
+                  "232230e9-ac8e-36e3-aa7b-4eeba99e6e7d",
+                  "52b54475-a18d-3ec4-9d20-7a9631132108",
+                  "65e7279c-10d0-3a08-a909-80f83c328928");
+        }
         assertThat(view.candidates())
             .isNotEmpty()
             .allSatisfy(
@@ -90,6 +132,36 @@ class PriorReleaseAutomaticResultTest {
       }
     }
     assertThat(Files.readAllBytes(directory.resolve(id + ".json"))).containsExactly(bytes);
+  }
+
+  /** 기존 커서의 중간 결과 절반이 확정됐고 나머지는 다음 회차를 기다리는 저장 상태다. */
+  private byte[] partialRareJob() throws Exception {
+    var saved = (ObjectNode) json.readTree(fixture("automatic-ec73"));
+    saved.put("status", "PAUSED");
+    var graph = (ObjectNode) saved.required("graph");
+    ((ObjectNode) graph.required("rareOutcomePolicy")).put("enabled", true);
+    var method = (ObjectNode) graph.required("executions").get(1);
+    ((ArrayNode) graph.required("ready")).add(method.required("id").asText());
+    method.put("finished", false);
+    ((ArrayNode) method.required("points")).removeAll();
+    var execution = (ObjectNode) method.required("execution");
+    var header = (ObjectNode) execution.required("header");
+    var half =
+        json.createObjectNode()
+            .put("fractionalBits", 64)
+            .put("lowerUnits", BigInteger.ONE.shiftLeft(63))
+            .put("upperUnits", BigInteger.ONE.shiftLeft(63));
+    header.set("absorbedMass", half);
+    header.set("boundaryMass", half);
+    var rows = (ArrayNode) execution.required("rows");
+    var checkpoint = (ObjectNode) rows.get(0);
+    assertThat(checkpoint.required("exit").asText()).isEqualTo("CHECKPOINT");
+    checkpoint.set("mass", half);
+    var boundary = checkpoint.deepCopy();
+    boundary.put("kind", "BOUNDARY").putNull("exit");
+    ((ObjectNode) boundary.required("state")).set("item", execution.required("root"));
+    rows.add(boundary);
+    return json.writeValueAsBytes(saved);
   }
 
   /** 압축만 푼다. 저장 JSON의 시각, 정책 또는 그래프를 테스트에서 수정하지 않는다. */
