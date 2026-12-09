@@ -24,6 +24,9 @@ public final class PriorReleaseSearchCatalog {
       "reviewed-equipment-0.5.5-v21-ee26977899f4158a9a39f61c21e037bdaca15f5202b08b227c964e2a0281abe6";
   private static final String V10_EC73 =
       "reviewed-equipment-1.0-v1-56d9a8aed609909474ec07ce26bf87c94518f320565e0d0d8c99e6e8d4f9d802";
+  // 9a9ca574와 5277c40c가 같은 카탈로그와 규칙 식별자를 사용한다.
+  private static final String V10_9A9C =
+      "reviewed-equipment-1.0-v2-d5ad0dd9295431c31ecdc174d026e74cdd7d8adfdb03ab124a0fb6c336788068";
   private static final String V10_23DE =
       "reviewed-equipment-1.0-v2-8b0f4e857f53a28bbe4535d200caa610de83ba71f492aa3b14ff06a3b0d24fac";
 
@@ -40,6 +43,11 @@ public final class PriorReleaseSearchCatalog {
         load(V10_EC73, "ec73", "756d0e6b3c89c67c030ff8b6bb8b4a1f00988f4b622152631e92a01ad4b83798");
   }
 
+  private static final class Release9a9cArchive {
+    static final Archive VALUE =
+        load(V10_9A9C, "9a9c", "6b95db1bc60a481df66a2b4e7e28bb45c192a8a7931640009b64bd9d7b546a14");
+  }
+
   private static final class Release23deArchive {
     static final Archive VALUE =
         load(V10_23DE, "23de", "43f74faf2da2c960c3df66c2f20553525b1273cc4ba1dd0673fd8dbf404f55cf");
@@ -50,7 +58,10 @@ public final class PriorReleaseSearchCatalog {
     if (request == null || request.start() == null || request.start().provenance() == null)
       return false;
     var identity = request.start().provenance().rulesetIdentity();
-    return V055.equals(identity) || V10_EC73.equals(identity) || V10_23DE.equals(identity);
+    return V055.equals(identity)
+        || V10_EC73.equals(identity)
+        || V10_9A9C.equals(identity)
+        || V10_23DE.equals(identity);
   }
 
   /** 원본 출처, 베이스·스냅샷, 목표 판본을 확인한 뒤 당시의 표시 자료를 반환한다. */
@@ -60,6 +71,7 @@ public final class PriorReleaseSearchCatalog {
         switch (provenance.rulesetIdentity()) {
           case V055 -> V055Archive.VALUE;
           case V10_EC73 -> ReleaseEc73Archive.VALUE;
+          case V10_9A9C -> Release9a9cArchive.VALUE;
           case V10_23DE -> Release23deArchive.VALUE;
           default -> throw new IllegalArgumentException("Unarchived ruleset");
         };
