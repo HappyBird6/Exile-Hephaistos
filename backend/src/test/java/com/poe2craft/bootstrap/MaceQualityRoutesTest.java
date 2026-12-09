@@ -112,6 +112,25 @@ class MaceQualityRoutesTest {
       assertThat(last.installedAugments()).isEqualTo(installed.installedAugments());
       assertThat(goals.compile(last, goal).apply(last)).isEqualTo(GoalFilter.Status.MATCH);
     }
+    var qualityFiftyGoal =
+        new GoalFilter(
+            goal.version(),
+            goal.catalogVersion(),
+            new GoalFilter.General(
+                item.baseItemId(), goal.general().itemLevel(), List.of(item.rarity()), 50),
+            goal.groups());
+    var fromZero = service.calculate(installed.withEquipmentQuality(0), qualityFiftyGoal);
+    assertThat(fromZero.routes())
+        .singleElement()
+        .satisfies(
+            route -> {
+              assertThat(route.steps())
+                  .extracting(Step::action)
+                  .containsExactly("BLACKSMITHS_WHETSTONE", "VAAL_BLACKSMITHS_INFUSER");
+              var finalItem = fromZero.states().get(route.stateIndices().getLast());
+              assertThat(finalItem.equipmentQuality()).isEqualTo(50);
+              assertThat(finalItem.installedAugments()).isEqualTo(installed.installedAugments());
+            });
     assertThatThrownBy(
             () ->
                 service.calculate(item, goal, null, List.of(), WorkbenchCurrency.CATALYST_NECROTIC))

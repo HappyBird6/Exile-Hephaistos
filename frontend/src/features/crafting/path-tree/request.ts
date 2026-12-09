@@ -17,9 +17,9 @@ function buildRequest(
     ...m,
     fractured: m.fractured ?? false,
   })
-  // The planner represents an untouched item with no equipment quality field.
+  // The v1 path planner omits equipment quality. Support distinguishes zero from unknown.
   const startItem = { ...item }
-  if ('equipmentQuality' in startItem && startItem.equipmentQuality === 0)
+  if (contract === 'createRequest' && startItem.equipmentQuality === 0)
     delete startItem.equipmentQuality
   const request = structuredClone({
     version: 1,

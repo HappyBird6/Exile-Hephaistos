@@ -1278,7 +1278,7 @@ it('sends the chosen catalyst only with Quality 40 and clears the choice when sw
   )
 })
 
-it('posts the restored quality 50 hammer with its rune from the start button', async () => {
+it.each([0, 50])('posts a quality %i hammer with its rune', async (quality) => {
   const base = 'fortified-hammer'
   const implicits = [
     {
@@ -1309,8 +1309,8 @@ it('posts the restored quality 50 hammer with its rune from the start button', a
     explicits: [],
     rarity: 'RARE' as const,
     augmentSockets: 1,
-    equipmentQuality: 50,
-    qualityInfused: true,
+    equipmentQuality: quality,
+    qualityInfused: quality === 50,
     installedAugments: [{ slotIndex: 0, augmentId: 'Legacy_of_Serles_Grit' }],
   }
   const goal = testRouteGoal(emptyGoal(item, 'test-catalog'), true)
@@ -1381,8 +1381,8 @@ it('posts the restored quality 50 hammer with its rune from the start button', a
       expect.objectContaining({
         item: expect.objectContaining({
           baseItemId: item.baseItemId,
-          equipmentQuality: 50,
-          qualityInfused: true,
+          equipmentQuality: quality,
+          qualityInfused: quality === 50,
           installedAugments: item.installedAugments,
         }),
         goal: expect.objectContaining({
