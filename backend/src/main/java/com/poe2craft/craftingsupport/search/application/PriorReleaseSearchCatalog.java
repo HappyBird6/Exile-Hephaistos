@@ -22,8 +22,10 @@ import java.util.zip.GZIPInputStream;
 public final class PriorReleaseSearchCatalog {
   private static final String V055 =
       "reviewed-equipment-0.5.5-v21-ee26977899f4158a9a39f61c21e037bdaca15f5202b08b227c964e2a0281abe6";
-  private static final String V10 =
+  private static final String V10_EC73 =
       "reviewed-equipment-1.0-v1-56d9a8aed609909474ec07ce26bf87c94518f320565e0d0d8c99e6e8d4f9d802";
+  private static final String V10_23DE =
+      "reviewed-equipment-1.0-v2-8b0f4e857f53a28bbe4535d200caa610de83ba71f492aa3b14ff06a3b0d24fac";
 
   private PriorReleaseSearchCatalog() {}
 
@@ -33,9 +35,14 @@ public final class PriorReleaseSearchCatalog {
         load(V055, "798d", "f7ac6d5a8e2fb1f05e72f85d2421a0ee97bf2c4379ba372a479262dcdea6f8be");
   }
 
-  private static final class V10Archive {
+  private static final class ReleaseEc73Archive {
     static final Archive VALUE =
-        load(V10, "ec73", "756d0e6b3c89c67c030ff8b6bb8b4a1f00988f4b622152631e92a01ad4b83798");
+        load(V10_EC73, "ec73", "756d0e6b3c89c67c030ff8b6bb8b4a1f00988f4b622152631e92a01ad4b83798");
+  }
+
+  private static final class Release23deArchive {
+    static final Archive VALUE =
+        load(V10_23DE, "23de", "43f74faf2da2c960c3df66c2f20553525b1273cc4ba1dd0673fd8dbf404f55cf");
   }
 
   /** 저장 요청의 규칙 식별자가 실제로 보관한 배포본 중 하나인지 확인한다. */
@@ -43,7 +50,7 @@ public final class PriorReleaseSearchCatalog {
     if (request == null || request.start() == null || request.start().provenance() == null)
       return false;
     var identity = request.start().provenance().rulesetIdentity();
-    return V055.equals(identity) || V10.equals(identity);
+    return V055.equals(identity) || V10_EC73.equals(identity) || V10_23DE.equals(identity);
   }
 
   /** 원본 출처, 베이스·스냅샷, 목표 판본을 확인한 뒤 당시의 표시 자료를 반환한다. */
@@ -52,7 +59,8 @@ public final class PriorReleaseSearchCatalog {
     var archive =
         switch (provenance.rulesetIdentity()) {
           case V055 -> V055Archive.VALUE;
-          case V10 -> V10Archive.VALUE;
+          case V10_EC73 -> ReleaseEc73Archive.VALUE;
+          case V10_23DE -> Release23deArchive.VALUE;
           default -> throw new IllegalArgumentException("Unarchived ruleset");
         };
     var item = request.start().item();

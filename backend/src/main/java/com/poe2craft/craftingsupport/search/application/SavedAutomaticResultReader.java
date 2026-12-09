@@ -403,9 +403,15 @@ final class SavedAutomaticResultReader {
             LinkedHashMap::new)) {
       saved.rows().forEach(restore::accept);
       var runner = restore.finish();
-      if (runner.atBoundary() && runner.absorbed())
-        return runner.observation().atLaterAbsorbedBoundary(horizon);
-      if (runner.atBoundary() && runner.cycles() == horizon) return runner.observation();
+      if (runner.atBoundary()) {
+        boolean absorbed = runner.absorbed();
+        if (absorbed || runner.cycles() == horizon) {
+          var point =
+              AutomaticMethodExecution.withExpectedChaosUses(
+                  saved.template(), runner.observation());
+          return absorbed ? point.atLaterAbsorbedBoundary(horizon) : point;
+        }
+      }
       var point =
           runner.provisional(
               horizon,

@@ -1215,14 +1215,17 @@ public final class AutomaticMethodExecution implements AutoCloseable {
   }
 
   public CertifiedMethodRunner.Observation<State, AutomaticCraftingAction> observation() {
-    return withExpectedUses(runner.observation());
+    return withExpectedChaosUses(template, runner.observation());
   }
 
-  /** 첫 적중까지 반복한 경우, 한 번으로 축약한 전이에 누락된 기대 소모량을 복원한다. */
-  private CertifiedMethodRunner.Observation<State, AutomaticCraftingAction> withExpectedUses(
-      CertifiedMethodRunner.Observation<State, AutomaticCraftingAction> point) {
+  /** 실행기의 원본 관측에 첫 적중까지 카오스를 반복한 기대 소모량을 반영한다. */
+  public static CertifiedMethodRunner.Observation<State, AutomaticCraftingAction>
+      withExpectedChaosUses(
+          Template template,
+          CertifiedMethodRunner.Observation<State, AutomaticCraftingAction> point) {
     if (!template.boundedChaos()) return point;
-    var extra = CertifiedInterval.zero(precision.fractionalBits());
+    int fractionalBits = point.mass().fractionalBits();
+    var extra = CertifiedInterval.zero(fractionalBits);
     for (var law : point.exits().values())
       for (var row : law.entrySet()) {
         var mean = row.getKey().expectedChaos();
@@ -1231,8 +1234,7 @@ public final class AutomaticMethodExecution implements AutoCloseable {
             new Fraction(mean.numerator().subtract(mean.denominator()), mean.denominator());
         extra =
             extra.add(
-                row.getValue()
-                    .multiply(CertifiedInterval.enclose(afterFirst, precision.fractionalBits())));
+                row.getValue().multiply(CertifiedInterval.enclose(afterFirst, fractionalBits)));
       }
     if (extra.zero()) return point;
     var uses = new LinkedHashMap<>(point.cycleUses());
