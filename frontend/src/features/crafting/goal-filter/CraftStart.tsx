@@ -8,7 +8,7 @@ import { supportLayoutMessages } from '../supportLayoutMessages'
 import { resetMessages } from './resetMessages'
 import { currentPresetGoal, type PresetEditor } from './supportPresetStorage'
 import { accountScope } from '../../account/auth'
-import { restoredStart } from './savedStart'
+import { restoredStart, type SavedStart } from './savedStart'
 import { readSupport, saveSupport } from '../method-search/supportStorage'
 import { canonical } from '../path-tree/validation'
 import { workspaceMessages } from '../method-search/workspaceMessages'
@@ -67,6 +67,7 @@ type Draft = {
   text: string
   item: ConcreteItem | null
   rulesetIdentity: string | null
+  textEditSource: NonNullable<SavedStart['textEditSource']> | null
   card: ItemCardData | null
   issue: string
   levelEdited: boolean
@@ -80,6 +81,7 @@ type Draft = {
   searchRequest: CreateRequest | null
   searchIssue: boolean
 }
+const uncheckedTextIssue = 'Check the edited text before starting.'
 export function CraftStart({
   active,
   activeOmens = [],
@@ -109,28 +111,32 @@ export function CraftStart({
   const levels = levelMessages[locale]
   const pickerCopy = modifierPickerMessages[locale]
   const [editor] = useState(() =>
-    createStore<Draft>(() => ({
-      testQualityChoice: null,
-      abstractQuality40: false,
-      abstractQuality: 0,
-      base: 'solar',
-      text: '',
-      item: null,
-      rulesetIdentity: null,
-      card: null,
-      issue: '',
-      levelEdited: false,
-      started: false,
-      editing: true,
-      root: null,
-      rootItem: null,
-      rootDefinitions: null,
-      checking: false,
-      searchGoal: null,
-      searchRequest: null,
-      searchIssue: false,
-      ...restoredStart(storagePrefix + 'start'),
-    })),
+    createStore<Draft>(() => {
+      const restored = restoredStart(storagePrefix + 'start')
+      return {
+        testQualityChoice: null,
+        abstractQuality40: false,
+        abstractQuality: 0,
+        base: 'solar',
+        text: '',
+        item: null,
+        rulesetIdentity: null,
+        card: null,
+        levelEdited: false,
+        started: false,
+        editing: true,
+        root: null,
+        rootItem: null,
+        rootDefinitions: null,
+        checking: false,
+        searchGoal: null,
+        searchRequest: null,
+        searchIssue: false,
+        ...restored,
+        textEditSource: restored.textEditSource ?? null,
+        issue: restored.textEditSource ? uncheckedTextIssue : '',
+      }
+    }),
   )
   const [draftOwner] = useState(accountScope)
   const draft = useStore(editor)
@@ -153,6 +159,7 @@ export function CraftStart({
           text: d.text,
           item: d.item,
           rulesetIdentity: d.rulesetIdentity,
+          textEditSource: d.textEditSource,
           abstractQuality40: d.abstractQuality40,
           abstractQuality: d.abstractQuality,
           editing: d.editing,
@@ -187,6 +194,7 @@ export function CraftStart({
     editor.setState({
       searchRequest: null,
       searchIssue: false,
+      ...(value.item ? { textEditSource: null } : {}),
       ...(value.base !== undefined && value.base !== editor.getState().base
         ? { testQualityChoice: null, searchGoal: null }
         : {}),
@@ -241,10 +249,6 @@ export function CraftStart({
     ],
   )
   const request = useRef<AbortController | null>(null)
-  const textEditSource = useRef<{
-    item: ConcreteItem
-    rulesetIdentity: string
-  } | null>(null)
   const revision = useRef(0)
   const checking = draft.checking
   const setChecking = (checking: boolean) => editor.setState({ checking })
@@ -468,7 +472,6 @@ export function CraftStart({
 
   function resetStart() {
     if (!selected) return
-    textEditSource.current = null
     const item = {
       ...concreteInitial(selected.initial),
       itemLevel: draft.item?.itemLevel ?? selected.initial.state.itemLevel,
@@ -488,7 +491,6 @@ export function CraftStart({
   function selectBase(key: string) {
     const base = inventory.data?.bases.find((base) => base[0] === key)
     if (!base) return
-    textEditSource.current = null
     cancel()
     const cached = client.getQueryData(
       startInitialQuery(base[0], inventory.data!.generation).queryKey,
@@ -498,6 +500,7 @@ export function CraftStart({
       base: key,
       levelEdited: false,
       item,
+      textEditSource: null,
       rulesetIdentity: cached?.rulesetIdentity ?? null,
       text: cached && item ? startText(base, item, cached.modifiers) : '',
       card: cached && item ? startCard(base, item, cached.modifiers) : null,
@@ -506,7 +509,13 @@ export function CraftStart({
   }
   useEffect(() => {
     const d = editor.getState()
-    if (selected && d.base === selected.base[0] && !d.text && !d.item) {
+    if (
+      selected &&
+      d.base === selected.base[0] &&
+      !d.text &&
+      !d.item &&
+      !d.textEditSource
+    ) {
       const item = concreteInitial(selected.initial)
       editor.setState({
         item,
@@ -560,10 +569,9 @@ export function CraftStart({
     }
   }, [active, editor])
   async function checkText(text: string) {
-    const { item, rulesetIdentity } = editor.getState()
-    if (item && rulesetIdentity)
-      textEditSource.current = { item, rulesetIdentity }
-    const source = textEditSource.current
+    const { item, rulesetIdentity, textEditSource } = editor.getState()
+    const source =
+      item && rulesetIdentity ? { item, rulesetIdentity } : textEditSource
     cancel()
     const version = revision.current
     const controller = new AbortController()
@@ -589,10 +597,17 @@ export function CraftStart({
         : undefined
       if (controller.signal.aborted || version !== revision.current) return
       const parsedCard = toItemCard(parsed)
+      const protectedEdit =
+        source?.item.baseItemId === entry?.initial.state.baseItemId &&
+        Boolean(
+          source?.item.installedAugments?.length ||
+          source?.item.desecrated?.length,
+        )
       update({
-        card: parsedCard,
+        card: protectedEdit ? null : parsedCard,
         item: null,
         rulesetIdentity: null,
+        textEditSource: source,
         base: entry?.base[0] ?? '',
         issue: '',
       })
@@ -605,6 +620,8 @@ export function CraftStart({
         !startItemIssues(entry.initial, source.item).length
           ? source.item
           : undefined
+      if (protectedEdit && !before)
+        throw new Error(t('ruleset.request_changed'))
       if (
         before &&
         text === startText(entry.base, before, entry.initial.modifiers)
@@ -620,9 +637,7 @@ export function CraftStart({
           controller.signal,
           entry.initial.modifiers,
           entry.initial.rulesetIdentity,
-          before?.installedAugments?.length || before?.desecrated?.length
-            ? before
-            : undefined,
+          protectedEdit ? before : undefined,
         )
         if (controller.signal.aborted || version !== revision.current) return
         if (
@@ -648,12 +663,12 @@ export function CraftStart({
           rulesetIdentity: entry.initial.rulesetIdentity,
         })
       }
-      textEditSource.current = null
     } catch (error) {
       if (!controller.signal.aborted && version === revision.current)
         update({
           item: null,
           rulesetIdentity: null,
+          textEditSource: source,
           issue:
             error instanceof Error
               ? error.message
@@ -668,16 +683,18 @@ export function CraftStart({
   }
   function editText(text: string, importing = false) {
     cancel()
-    const { item, rulesetIdentity } = editor.getState()
-    if (importing) textEditSource.current = null
-    else if (item && rulesetIdentity)
-      textEditSource.current = { item, rulesetIdentity }
+    const { item, rulesetIdentity, textEditSource } = editor.getState()
     update({
       text,
       item: null,
       rulesetIdentity: null,
+      textEditSource: importing
+        ? null
+        : item && rulesetIdentity
+          ? { item, rulesetIdentity }
+          : textEditSource,
       card: null,
-      issue: 'Check the edited text before starting.',
+      issue: uncheckedTextIssue,
     })
   }
   function addModifier(id: string) {

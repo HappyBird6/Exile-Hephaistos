@@ -68,7 +68,9 @@ public final class ItemTextPreparation {
       boolean importingSanctified =
           parsed.flags().stream().anyMatch(line -> line.raw().equals("Sanctified"))
               && !before.conditions().contains(ItemState.Condition.SANCTIFIED);
-      if (importingSanctified) {
+      boolean importingDesecrated =
+          before.desecrated().isEmpty() && !mapped.state().desecrated().isEmpty();
+      if (importingSanctified || importingDesecrated) {
         mapped = mapper.map(parsed);
       } else {
         var merged = ItemTextEditor.merge(before, mapped, crafting.abyssCatalog(before));

@@ -1,6 +1,8 @@
 package com.poe2craft.shared.item;
 
 import java.util.List;
+import java.util.Map;
+import java.util.stream.Collectors;
 
 /**
  * 편집한 수치 원문을 적용하면서 복사 텍스트에 없는 기존 상태를 보존한다.
@@ -42,6 +44,9 @@ public final class ItemTextEditor {
             || before.rarity() != next.rarity()))
       return blocked(
           "Modifier edits cannot reconstruct desecrated slots or sanctification factors.");
+    if (!desecratedMarkers(before).equals(desecratedMarkers(next)))
+      return blocked(
+          "Desecrated slot markers are protected. Keep the original slot and direction.");
     var observed = next.observations();
     var previousObserved = before.observations();
     Integer expectedSockets =
@@ -107,5 +112,15 @@ public final class ItemTextEditor {
 
   private static SolarTextMapper.Result blocked(String message) {
     return new SolarTextMapper.Result(false, null, List.of(new SolarTextMapper.Issue(0, message)));
+  }
+
+  private record DesecratedMarker(ModifierDefinition.AffixType side, String modifierId) {}
+
+  private static Map<DesecratedMarker, Long> desecratedMarkers(ItemState state) {
+    return state.desecrated().stream()
+        .collect(
+            Collectors.groupingBy(
+                slot -> new DesecratedMarker(slot.side(), slot.modifierId()),
+                Collectors.counting()));
   }
 }

@@ -1,5 +1,5 @@
 import type { Definition, Initial } from '../craftingApi'
-import type { ConcreteItem } from '../workbenchApi'
+import type { ConcreteItem, DesecratedSlot } from '../workbenchApi'
 import { rolledText } from '../workbenchApi'
 import {
   isExplicitOption,
@@ -7,6 +7,10 @@ import {
   type ItemCardData,
 } from '../itemCardData'
 import { localizedModifierText } from '../localizedModifiers'
+import {
+  hasVerifiedClipboardValues,
+  modifierClipboardText,
+} from '../item-text/modifierClipboardText'
 import { grantedSkillLine } from '../itemObservations'
 import { augmentEffectText } from '../augmentEffects'
 import { bondedEnabled } from '../bonded'
@@ -274,10 +278,11 @@ export function startText(
   item: ConcreteItem,
   definitions: Initial['modifiers'],
 ) {
-  const card = startCard(base, item, definitions)
   const sockets = item.augmentSockets ?? item.observations?.socketCount
   const effects = augmentEffectText(item, bondedEnabled(), definitions)
   const skills = (item.observations?.grantedSkills ?? []).map(grantedSkillLine)
+  const slots = item.desecrated ?? []
+  const grouped = slots.some((slot) => slot.modifierId !== null)
   return [
     `Item Class: ${base[1]}`,
     `Rarity: ${item.rarity === 'NORMAL' ? 'Normal' : item.rarity === 'MAGIC' ? 'Magic' : 'Rare'}`,
@@ -294,27 +299,50 @@ export function startText(
     ...(effects.length ? ['--------', ...effects] : []),
     ...(skills.length ? ['--------', ...skills] : []),
     '--------',
-    ...card.modifiers
-      .filter((m) => m.kind === 'implicit')
-      .map((m) => `${m.text} (implicit)`),
+    ...item.implicits.map((m) => {
+      const definition = definitions[m.modifierId]
+      return `${definition ? rolledText(definition, m.values) : m.modifierId} (implicit)`
+    }),
     ...(item.implicits.length && item.explicits.length ? ['--------'] : []),
-    ...card.modifiers
-      .filter((m) => m.kind !== 'implicit' && !m.unrevealedDesecrated)
-      .flatMap((m) => {
-        const marker =
-          m.kind === 'desecrated'
-            ? ' (desecrated)'
-            : m.fractured
-              ? ' (fractured)'
-              : ''
-        return m.text.split('\n').map((line) => line + marker)
-      }),
-    ...(item.desecrated ?? [])
+    ...item.explicits.flatMap((m) => {
+      const definition = definitions[m.modifierId]
+      const slot = slots.find((s) => s.modifierId === m.modifierId)
+      const layer = slot
+        ? 'Desecrated'
+        : m.fractured
+          ? 'Fractured'
+          : m.crafted
+            ? 'Crafted'
+            : ''
+      const text = definition
+        ? grouped && hasVerifiedClipboardValues(definition)
+          ? modifierClipboardText(definition, m.values, true)
+          : rolledText(definition, m.values)
+        : m.modifierId
+      const header =
+        grouped &&
+        (definition?.affixType === 'PREFIX' ||
+          definition?.affixType === 'SUFFIX')
+          ? [
+              `{ ${layer ? `${layer} ` : ''}${definition.affixType === 'PREFIX' ? 'Prefix' : 'Suffix'} Modifier "${definition.name}"${definition.tier > 0 ? ` (Tier: ${definition.tier})` : ''}${slot ? slotConstraints(slot) : ''} }`,
+            ]
+          : []
+      const marker = layer ? ` (${layer.toLowerCase()})` : ''
+      return [...header, ...text.split('\n').map((line) => line + marker)]
+    }),
+    ...slots
       .filter((slot) => slot.modifierId === null)
       .map(
-        (slot) => `Desecrated ${slot.side === 'PREFIX' ? 'Prefix' : 'Suffix'}`,
+        (slot) =>
+          `Desecrated ${slot.side === 'PREFIX' ? 'Prefix' : 'Suffix'}${slotConstraints(slot)}`,
       ),
   ].join('\n')
+}
+function slotConstraints(slot: DesecratedSlot) {
+  const level = slot.minimumModifierLevel
+    ? ` (Minimum Modifier Level: ${slot.minimumModifierLevel})`
+    : ''
+  return level + (slot.revealPool ? ` (Reveal Pool: ${slot.revealPool})` : '')
 }
 /** Store a manually selected revealed effect in the same slot form as an imported item. */
 export function appendStartModifier(

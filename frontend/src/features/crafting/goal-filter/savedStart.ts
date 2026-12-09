@@ -13,12 +13,30 @@ export type SavedStart = {
   text: string
   item: ConcreteItem | null
   rulesetIdentity: string | null
+  textEditSource?: { item: ConcreteItem; rulesetIdentity: string } | null
   abstractQuality40: boolean
   abstractQuality?: number
   editing: boolean
   started: boolean
   levelEdited: boolean
   searchRequest: CreateRequest | null
+}
+function validateSavedItem(source: ConcreteItem) {
+  const { observations, ...item } = source
+  if (!qualityShape(item.catalystQuality) || !observationsShape(observations))
+    return false
+  const modifier = (m: ConcreteItem['explicits'][number]) => ({
+    ...m,
+    fractured: m.fractured ?? false,
+  })
+  assertShape('item', {
+    ...item,
+    implicits: item.implicits.map(modifier),
+    explicits: item.explicits.map(modifier),
+    augmentSockets: item.augmentSockets ?? null,
+    catalystQuality: item.catalystQuality ?? null,
+  })
+  return true
 }
 export function loadStart(key = 'start') {
   return readSupport<SavedStart>(key, (raw): raw is SavedStart => {
@@ -51,22 +69,17 @@ export function loadStart(key = 'start') {
         !isOrdinaryCatalyst(v.testQualityChoice)
       )
         return false
-      if (v.item !== null) {
-        if (!qualityShape(v.item.catalystQuality)) return false
-        const { observations, ...item } = v.item
-        if (!observationsShape(observations)) return false
-        const modifier = (m: ConcreteItem['explicits'][number]) => ({
-          ...m,
-          fractured: m.fractured ?? false,
-        })
-        assertShape('item', {
-          ...item,
-          implicits: v.item.implicits.map(modifier),
-          explicits: v.item.explicits.map(modifier),
-          augmentSockets: v.item.augmentSockets ?? null,
-          catalystQuality: v.item.catalystQuality ?? null,
-        })
-      }
+      if (v.item !== null && !validateSavedItem(v.item)) return false
+      const source = v.textEditSource
+      if (
+        source != null &&
+        (v.item !== null ||
+          v.rulesetIdentity !== null ||
+          typeof source.rulesetIdentity !== 'string' ||
+          !source.rulesetIdentity ||
+          !validateSavedItem(source.item))
+      )
+        return false
       if (v.searchRequest !== null) {
         if (key === 'support-test-start') {
           const { qualityCatalyst, ...request } = v.searchRequest
@@ -85,7 +98,7 @@ export function loadStart(key = 'start') {
     }
   })
 }
-export function restoredStart(key = 'start') {
+export function restoredStart(key = 'start'): Partial<SavedStart> {
   const stored = loadStart(key)
   if (!stored && key === 'support-test-start') {
     const legacy = loadStart('start')

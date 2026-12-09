@@ -328,3 +328,34 @@ it('keeps the slot and source when selecting an already revealed starting modifi
   expect(startItemIssues(initial, held)).toEqual([])
   expect(startItemIssues(initial, { ...held, explicits: [] })).not.toEqual([])
 })
+
+it('writes both Amanamu rolls under one desecrated prefix header', () => {
+  const id = 'reveal:AbyssModWandAmanamuPrefixHybridSpellAndMinionDamage'
+  const definition: Definition = {
+    ...initialFixture.modifiers.p!,
+    id,
+    name: "Amanamu's",
+    tier: 0,
+    text: '(55-64)% increased Spell Damage\nMinions deal (55-64)% increased Damage',
+    stats: [0, 1].map((index) => ({
+      id: `display_reveal_value_${index}`,
+      min: 55,
+      max: 64,
+    })),
+  }
+  const item: ConcreteItem = {
+    ...concreteInitial(equipment),
+    rarity: 'RARE',
+    explicits: [
+      {
+        modifierId: id,
+        values: { display_reveal_value_0: 56, display_reveal_value_1: 63 },
+      },
+    ],
+    desecrated: [{ id: 'amanamu', side: 'PREFIX', modifierId: id }],
+  }
+  const wand = startBases.find(([key]) => key === 'dueling')!
+  expect(startText(wand, item, { [id]: definition })).toContain(
+    `{ Desecrated Prefix Modifier "Amanamu's" }\n56% increased Spell Damage (desecrated)\nMinions deal 63% increased Damage (desecrated)`,
+  )
+})

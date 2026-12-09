@@ -601,6 +601,56 @@ class WorkbenchControllerTest {
     assertThat(state.required("desecrated")).isEqualTo(imported.required("desecrated"));
   }
 
+  @Test
+  void rechecksBothRollsOfOneDesecratedWandModifierAndProtectsHiddenSlotMarkers() throws Exception {
+    String wand =
+        """
+        Item Class: Wands
+        Rarity: Rare
+        Crafting Preview
+        Dueling Wand
+        --------
+        Item Level: 82
+        --------
+        { Desecrated Prefix Modifier "Amanamu's" (Minimum Modifier Level: 40) (Reveal Pool: AMANAMU) }
+        56% increased Spell Damage (desecrated)
+        Minions deal 63% increased Damage (desecrated)
+        --------
+        Desecrated Prefix
+        """;
+    var imported = successBody(workbenchPost("map-text", Map.of("text", wand))).required("state");
+    assertThat(imported.required("explicits").size()).isEqualTo(1);
+    assertThat(imported.at("/explicits/0/modifierId").asText())
+        .isEqualTo("reveal:AbyssModWandAmanamuPrefixHybridSpellAndMinionDamage");
+    assertThat(imported.at("/explicits/0/values/display_reveal_value_0").asInt()).isEqualTo(56);
+    assertThat(imported.at("/explicits/0/values/display_reveal_value_1").asInt()).isEqualTo(63);
+    var empty = (ObjectNode) imported.deepCopy();
+    empty.putArray("explicits");
+    empty.putArray("desecrated");
+    var replacement =
+        successBody(workbenchPost("prepare-text", Map.of("text", wand, "state", empty)));
+    assertThat(replacement.at("/mapping/state")).isEqualTo(imported);
+    String edited = wand.replace("Item Level: 82", "Item Level: 83");
+    var result = successBody(workbenchPost("edit-text", Map.of("text", edited, "state", imported)));
+    assertThat(result.required("issues").isEmpty()).isTrue();
+    var state = result.required("state");
+    assertThat(state.required("itemLevel").asInt()).isEqualTo(83);
+    assertThat(state.required("explicits")).isEqualTo(imported.required("explicits"));
+    assertThat(state.required("desecrated")).isEqualTo(imported.required("desecrated"));
+    for (String changed :
+        List.of(
+            edited.replace("\nDesecrated Prefix\n", "\nDesecrated Suffix\n"),
+            edited.replace("\nDesecrated Prefix\n", "\n"))) {
+      for (String endpoint : List.of("edit-text", "prepare-text")) {
+        var rejected =
+            successBody(workbenchPost(endpoint, Map.of("text", changed, "state", imported)));
+        if (endpoint.equals("prepare-text")) rejected = rejected.required("mapping");
+        assertThat(rejected.required("mapped").asBoolean()).isFalse();
+        assertThat(rejected.at("/issues/0/message").asText()).contains("Desecrated slot markers");
+      }
+    }
+  }
+
   @org.junit.jupiter.params.ParameterizedTest
   @org.junit.jupiter.params.provider.CsvSource({
     "stalking-belt,2,Soul_Core_of_Xopec",

@@ -230,7 +230,7 @@ afterEach(() => {
   vi.unstubAllGlobals()
   vi.clearAllMocks()
 })
-async function setup(activeOmens: string[] = []) {
+async function setup(activeOmens: string[] = [], verified = true) {
   const view = render(
     <QueryClientProvider
       client={
@@ -242,11 +242,11 @@ async function setup(activeOmens: string[] = []) {
       </CraftStart>
     </QueryClientProvider>,
   )
-  await waitFor(() =>
-    expect(
-      screen.getByRole('button', { name: 'Start Crafting' }),
-    ).toBeEnabled(),
-  )
+  await waitFor(() => {
+    const start = screen.getByRole('button', { name: 'Start Crafting' })
+    if (verified) expect(start).toBeEnabled()
+    else expect(start).toBeDisabled()
+  })
   return view
 }
 function chooseLifeGroup() {
@@ -660,7 +660,7 @@ describe('Craft Support starting screen', () => {
     ).toBeDisabled()
   })
 
-  it('preserves a wand’s rune slots and retired desecration through editing and rechecking', async () => {
+  it('preserves a wand’s rune slots and retired desecration when rechecking after a reload', async () => {
     const retired = 'reveal:AbyssModWandUlamanPrefixBleedMagnitude'
     const wand = {
       ...initialFixture,
@@ -769,6 +769,11 @@ describe('Craft Support starting screen', () => {
     )
 
     const edited = text.value.replace('Item Level: 83', 'Item Level: 84')
+    fireEvent.change(text, { target: { value: edited } })
+    view.unmount()
+    const reloaded = await setup([], false)
+    fireEvent.click(screen.getByRole('button', { name: 'Import item text' }))
+    expect(screen.getByLabelText('Starting item text')).toHaveValue(edited)
     const rechecked = { ...item, itemLevel: 84 }
     vi.mocked(parseItemText).mockResolvedValueOnce(
       parsed('Dueling Wand', 'Wands'),
@@ -778,7 +783,6 @@ describe('Craft Support starting screen', () => {
       state: rechecked,
       issues: [],
     })
-    fireEvent.change(text, { target: { value: edited } })
     fireEvent.click(screen.getByRole('button', { name: 'Check item text' }))
     await waitFor(() =>
       expect(mapSolarText).toHaveBeenLastCalledWith(
@@ -792,7 +796,7 @@ describe('Craft Support starting screen', () => {
     await waitFor(() =>
       expect(loadStart('support-test-start')?.item).toMatchObject(rechecked),
     )
-    view.unmount()
+    reloaded.unmount()
     await setup()
     const preview = within(
       screen.getByRole('region', { name: 'Starting item preview' }),
