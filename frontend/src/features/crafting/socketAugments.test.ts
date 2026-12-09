@@ -4,7 +4,6 @@ import {
   augmentEffect,
   augmentShape,
   installAugment,
-  selectableAugments,
   isSelectableAugment,
   canInstallAugment,
   unidentifiedRuneEffects,
@@ -27,6 +26,60 @@ const initial = {
   },
 }
 const state = { ...concreteInitial(initial), augmentSockets: 2 }
+it('installs a confirmed Rune without dropping an imported granted skill', async () => {
+  const imported = {
+    ...state,
+    baseItemId: 'Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand13',
+    augmentSockets: 1,
+    installedAugments: [],
+    observations: {
+      socketCount: null,
+      augmentEffects: [],
+      grantedSkills: [{ name: 'Spellslinger', level: null }],
+    },
+  }
+  const augmentId = 'Lesser_Storm_Rune'
+  const fetch = vi.fn().mockResolvedValue(
+    jsonResponse({
+      applied: true,
+      action: 'INSTALL_AUGMENT',
+      rulesetIdentity: initial.rulesetIdentity,
+      state: {
+        ...imported,
+        installedAugments: [{ slotIndex: 0, augmentId }],
+      },
+      events: [],
+      consumedOmens: [],
+    }),
+  )
+  vi.stubGlobal('fetch', fetch)
+  expect(canInstallAugment(imported, augmentId, 0)).toBe(true)
+  const result = await installAugment(
+    imported,
+    0,
+    augmentId,
+    initial.rulesetIdentity,
+    new AbortController().signal,
+  )
+  expect(result.state.observations).toEqual(imported.observations)
+  expect(result.state.installedAugments).toEqual([{ slotIndex: 0, augmentId }])
+  for (const unresolved of [
+    { ...imported.observations, socketCount: 1 },
+    {
+      ...imported.observations,
+      augmentEffects: ['An unidentified Rune effect'],
+    },
+  ]) {
+    expect(
+      canInstallAugment(
+        { ...imported, observations: unresolved },
+        augmentId,
+        0,
+      ),
+    ).toBe(false)
+  }
+})
+
 it('enforces ordinary limited Idols and shared Ancient limits for the actual replacement slot', async () => {
   const limited = {
     ...state,
@@ -149,16 +202,8 @@ it('rejects malformed, duplicate, unknown and excess installed slots without era
     supportsConcreteStateShape({ ...state, augmentSockets: undefined }),
   ).toBe(true)
 })
-it('limits reviewed four-tier families to Perfect while retaining Tempered, Soul Cores and old installed tiers', async () => {
-  expect(selectableAugments).toHaveLength(244)
-  expect(
-    selectableAugments.filter((a) => a.id.startsWith('Perfect_')),
-  ).toHaveLength(15)
-  for (const id of [
-    'Lesser_Desert_Rune',
-    'Desert_Rune',
-    'Greater_Desert_Rune',
-  ]) {
+it('preserves installed tiers and limits new 1.0 effects to verified equipment', async () => {
+  for (const id of ['Desert_Rune', 'Greater_Desert_Rune']) {
     expect(isSelectableAugment(id)).toBe(false)
     expect(
       augmentShape({
@@ -184,11 +229,21 @@ it('limits reviewed four-tier families to Perfect while retaining Tempered, Soul
     'Tempered_Rune',
     'Greater_Tempered_Rune',
     'Perfect_Desert_Rune',
+    'Lesser_Desert_Rune',
+    'Soul_Core_of_Xopec',
   ])
     expect(isSelectableAugment(id)).toBe(true)
-  expect(
-    selectableAugments.filter((a) => a.id.startsWith('Soul_Core_of_')),
-  ).toHaveLength(16)
+  const wand = {
+    ...state,
+    baseItemId: 'Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand13',
+  }
+  for (const element of ['Storm', 'Glacial'])
+    for (const tier of ['Lesser_', '', 'Greater_', 'Perfect_']) {
+      const id = `${tier}${element}_Rune`
+      expect(canInstallAugment(wand, id, 0)).toBe(true)
+      expect(canInstallAugment(state, id, 0)).toBe(false)
+    }
+  expect(isSelectableAugment('Soul_Core_of_Quipolatl')).toBe(false)
   expect(isSelectableAugment('Perfect_Tempered_Rune')).toBe(false)
 })
 it('accepts only the requested slot transition and rejects a forged unrelated change', async () => {

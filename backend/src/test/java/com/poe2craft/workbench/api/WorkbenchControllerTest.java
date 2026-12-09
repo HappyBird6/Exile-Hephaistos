@@ -436,6 +436,47 @@ class WorkbenchControllerTest {
     }
   }
 
+  @Test
+  void installsAConfirmedRuneOnAnImportedWandAndPreservesTheVerifiedSkill() throws Exception {
+    var mapping =
+        successBody(
+            workbenchPost(
+                "map-text",
+                Map.of(
+                    "text",
+                    """
+                Item Class: Wands
+                Rarity: Rare
+                Imported Wand
+                Dueling Wand
+                --------
+                Item Level: 82
+                Quality: +0%
+                --------
+                Sockets: S
+                --------
+                Grants Skill: Spellslinger
+                """)));
+    assertThat(mapping.required("mapped").asBoolean()).isTrue();
+    var state = (ObjectNode) mapping.required("state");
+    var request = Map.of("state", state, "slotIndex", 0, "augmentId", "Lesser_Storm_Rune");
+    var installed = successBody(workbenchPost("augments/install", request)).required("state");
+    assertThat(installed.required("observations")).isEqualTo(state.required("observations"));
+    assertThat(installed.required("observations").at("/grantedSkills/0/name").asText())
+        .isEqualTo("Spellslinger");
+    assertThat(installed.at("/installedAugments/0/augmentId").asText())
+        .isEqualTo("Lesser_Storm_Rune");
+    assertThat(installed.at("/installedAugments/0/slotIndex").asInt()).isZero();
+    assertThat(installed.required("equipmentQuality").asInt()).isZero();
+
+    var observations = (ObjectNode) state.required("observations");
+    observations.put("socketCount", 1);
+    workbenchPost("augments/install", request).andExpect(status().isUnprocessableEntity());
+    observations.putNull("socketCount");
+    observations.withArray("augmentEffects").add("An unidentified Rune effect");
+    workbenchPost("augments/install", request).andExpect(status().isUnprocessableEntity());
+  }
+
   @org.junit.jupiter.params.ParameterizedTest
   @org.junit.jupiter.params.provider.CsvSource({
     "stalking-belt,2,Soul_Core_of_Xopec",

@@ -7,6 +7,7 @@ import {
   type ItemCardData,
 } from '../itemCardData'
 import { localizedModifierText } from '../localizedModifiers'
+import { grantedSkillLine } from '../itemObservations'
 import { supportsConcreteStateShape } from '../workbenchStateShape'
 import {
   baseSlugs,
@@ -194,7 +195,10 @@ export function startCard(
     itemClass: base[1],
     rarity: item.rarity,
     itemLevel: item.itemLevel,
-    properties: [],
+    properties: (item.observations?.grantedSkills ?? []).map((skill) => ({
+      id: `granted-skill-${skill.name}`,
+      text: grantedSkillLine(skill),
+    })),
     requirements: [],
     flags: [],
     modifiers: [

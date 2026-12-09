@@ -158,7 +158,8 @@ public final class SocketAugments {
                                 .equals(BaseRegistry.augmentItemClass(state.baseItemId()))));
     if (!selectable)
       throw new IllegalArgumentException("Augment is unavailable for new installation");
-    if (!state.conditions().isEmpty() || state.observations() != null)
+    if (!state.conditions().isEmpty()
+        || (state.observations() != null && !state.observations().displayOnly()))
       throw new IllegalArgumentException(
           "Augment installation requires verified ordinary equipment");
     var previous =

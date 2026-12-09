@@ -7,6 +7,7 @@ import { socketIsBound, visibleAugmentText } from './augmentRules'
 import { augmentData as data } from '../../shared/i18n/localeData'
 import { augmentItemClass } from './baseRegistry'
 import { runeEffectPending } from './releaseGates'
+import { observationsAreDisplayOnly } from './itemObservations'
 import { releaseMessages } from './releaseMessages'
 import { getLocale, translate } from '../../shared/i18n/i18n'
 import type { ItemCardLine } from './itemCardData'
@@ -86,7 +87,7 @@ export function canInstallAugment(
     slot < (state.augmentSockets ?? 0) &&
     !socketIsBound(state, slot) &&
     !state.conditions.length &&
-    !state.observations &&
+    observationsAreDisplayOnly(state.observations) &&
     withinAugmentLimit(
       [
         ...(state.installedAugments ?? []).filter((a) => a.slotIndex !== slot),

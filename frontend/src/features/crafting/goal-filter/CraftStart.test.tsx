@@ -231,7 +231,7 @@ afterEach(() => {
   vi.clearAllMocks()
 })
 async function setup(activeOmens: string[] = []) {
-  render(
+  const view = render(
     <QueryClientProvider
       client={
         new QueryClient({ defaultOptions: { queries: { retry: false } } })
@@ -247,6 +247,7 @@ async function setup(activeOmens: string[] = []) {
       screen.getByRole('button', { name: 'Start Crafting' }),
     ).toBeEnabled(),
   )
+  return view
 }
 function chooseLifeGroup() {
   const picker = screen.getByRole('combobox', { name: 'Add modifier' })
@@ -659,7 +660,7 @@ describe('Craft Support starting screen', () => {
     ).toBeDisabled()
   })
 
-  it('maps and persists a wand paste including the rune, position and quality zero', async () => {
+  it('restores a wand paste with its rune effect, granted skill, and quality zero', async () => {
     const wand = {
       ...initialFixture,
       modifiers: {},
@@ -681,7 +682,7 @@ describe('Craft Support starting screen', () => {
         return jsonResponse(url.includes('base=dueling') ? wand : solar)
       }),
     )
-    await setup()
+    const view = await setup()
     const item = {
       ...concreteInitial(wand),
       rarity: 'RARE' as const,
@@ -732,6 +733,15 @@ describe('Craft Support starting screen', () => {
       equipmentQuality: 0,
     })
     expect(submitted.start.item).not.toHaveProperty('observations')
+    view.unmount()
+    await setup()
+    const preview = within(
+      screen.getByRole('region', { name: 'Starting item preview' }),
+    )
+    expect(preview.getByText('Grants Skill: Spellslinger')).toBeVisible()
+    expect(
+      preview.getByText('Gain 12% of Damage as Extra Lightning Damage'),
+    ).toBeVisible()
   })
   it('labels a plain pasted option only after successful catalog mapping', async () => {
     await setup()

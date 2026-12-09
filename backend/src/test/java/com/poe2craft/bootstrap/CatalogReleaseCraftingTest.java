@@ -102,18 +102,22 @@ class CatalogReleaseCraftingTest {
             .filter(c -> c.base().id().equals(initial.baseItemId()))
             .findFirst()
             .orElseThrow();
-    var modifier =
-        catalog.modifiers().values().stream()
-            .filter(
-                d ->
-                    d.weight() > 0
-                        && d.affixType() == AffixType.PREFIX
-                        && d.requiredItemLevel() <= 82
-                        && !d.familyIds().contains("IncreasedAccuracy"))
-            .findFirst()
-            .orElseThrow();
-    var values = new java.util.HashMap<String, Long>();
-    modifier.stats().forEach(stat -> values.put(stat.id(), stat.min()));
+    var prefixIds =
+        List.of("crude-bow:prefix:glinting", "crude-bow:prefix:heated", "crude-bow:prefix:frosted");
+    var suffixId = "stocky-mitts:suffix:of-the-brute";
+    var modifiers =
+        java.util.stream.Stream.concat(prefixIds.stream(), java.util.stream.Stream.of(suffixId))
+            .map(
+                id -> {
+                  var values = new java.util.HashMap<String, Long>();
+                  catalog
+                      .find(id)
+                      .orElseThrow()
+                      .stats()
+                      .forEach(stat -> values.put(stat.id(), stat.min()));
+                  return new ModifierInstance(id, values);
+                })
+            .toList();
     var item =
         new ItemState(
             initial.snapshotId(),
@@ -121,17 +125,24 @@ class CatalogReleaseCraftingTest {
             82,
             ItemState.Rarity.RARE,
             initial.implicits(),
-            List.of(new ModifierInstance(modifier.id(), values)),
+            modifiers,
             Set.of());
     var simulator = workbench.simulator(item);
     var result = simulator.apply(item, WorkbenchCurrency.CELESTIAL_ALLOY, Set.of(), new Random(1));
     assertThat(result.applied()).as(result.reason()).isTrue();
+    var removal = result.events().getFirst();
+    assertThat(prefixIds).contains(removal.modifierId());
+    assertThat(removal.selectionProbability()).isEqualTo(1.0 / 3);
+    assertThat(result.state().explicits()).contains(modifiers.getLast());
     assertThat(result.state().explicits())
+        .filteredOn(
+            option ->
+                option
+                    .modifierId()
+                    .equals("equipment:prefix:alloy-accuracy-critical-chance-hybrid1"))
         .singleElement()
         .satisfies(
             option -> {
-              assertThat(option.modifierId())
-                  .isEqualTo("equipment:prefix:alloy-accuracy-critical-chance-hybrid1");
               assertThat(option.values()).doesNotContainKey("local_attack_speed_+%");
               assertThat(option.values().get("local_critical_strike_chance")).isBetween(5L, 8L);
             });

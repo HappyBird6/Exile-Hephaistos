@@ -350,7 +350,8 @@ public final class ModifierReferenceService {
     var entries = new ArrayList<Entry>();
     var resolver = resolvers.computeIfAbsent(catalog, ModifierPoolResolver::new);
     for (var d : catalog.modifiers().values()) {
-      if (d.layer() != ModifierDefinition.Layer.EXPLICIT) continue;
+      if (d.layer() != ModifierDefinition.Layer.EXPLICIT || d.tags().contains("retired_1_0"))
+        continue;
       if ((d.weight() > 0 || d.tags().contains("augment_pool"))
           && !d.tags().contains("reveal_only")) {
         var reasons =

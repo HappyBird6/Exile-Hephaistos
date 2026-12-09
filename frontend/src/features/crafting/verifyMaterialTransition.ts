@@ -48,19 +48,28 @@ export function verifyMaterialTransition(
         : matching[0]?.id === 'Omen_of_Dextral_Crystallisation'
           ? 'SUFFIX'
           : null
-    const selectedTarget = definitions[v.events[1]?.modifierId ?? '']
-    const targetSide = selectedTarget?.affixType
+    let targetSide = definitions[v.events[1]?.modifierId ?? '']?.affixType
+    if (material?.kind === 'ALLOY') {
+      // The server restricts removals only when all alloy outcomes share a side.
+      const sides = new Set(
+        replacementTargets.map((id) => definitions[id]?.affixType),
+      )
+      targetSide = sides.size === 1 ? sides.values().next().value : undefined
+    }
     const capacity = baseAffixCapacity(
       state.baseItemId,
       'RARE',
       state.installedAugments,
     )
     const targetFull =
-      material?.kind === 'ESSENCE' &&
+      (material?.kind === 'ESSENCE' || material?.kind === 'ALLOY') &&
       (targetSide === 'PREFIX' || targetSide === 'SUFFIX') &&
       state.explicits.filter(
         (m) => definitions[m.modifierId]?.affixType === targetSide,
-      ).length >=
+      ).length +
+        (state.desecrated ?? []).filter(
+          (slot) => slot.modifierId === null && slot.side === targetSide,
+        ).length >=
         (targetSide === 'PREFIX' ? capacity.prefixes : capacity.suffixes)
     const candidates = state.explicits.filter(
       (m) =>

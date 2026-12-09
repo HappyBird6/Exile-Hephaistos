@@ -16,6 +16,7 @@ import {
 } from './sanctification/sanctification'
 import { catalystTypes } from './catalystQuality'
 import { modifierClipboardText } from './item-text/modifierClipboardText'
+import { grantedSkillLine } from './itemObservations'
 import type { ConcreteItem } from './workbenchApi'
 import type { Definition } from './craftingApi'
 
@@ -94,10 +95,7 @@ export function currentItemText(
     selectedBase.temporaryBaseOption.kind ===
       'SOURCE_FIRST_GRANTED_SKILL_EXAMPLE'
   const skills = recordedSkills?.length
-    ? recordedSkills.map(
-        (skill) =>
-          `Grants Skill: ${skill.level == null ? '' : `Level ${skill.level} `}${skill.name}`,
-      )
+    ? recordedSkills.map(grantedSkillLine)
     : exampleOnly
       ? []
       : [...new Set([...baseSkills, ...sourceSkills])]

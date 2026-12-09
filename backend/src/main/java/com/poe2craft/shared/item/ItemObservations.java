@@ -91,4 +91,9 @@ public record ItemObservations(
   public boolean needsAugmentResolution() {
     return !augmentEffects.isEmpty();
   }
+
+  /** 관측된 부여 스킬은 표시 데이터이며 홈 수나 증강 효과에 영향을 주지 않는다. */
+  public boolean displayOnly() {
+    return socketCount == null && !needsAugmentResolution() && augmentEffectScale == null;
+  }
 }

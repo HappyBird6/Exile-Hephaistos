@@ -462,6 +462,30 @@ class WorkbenchReferenceControllerTest {
   }
 
   @Test
+  void keepsRetiredWandModifierForStoredItemsButOmitsItFromBothReferenceModes() throws Exception {
+    var initial = crafting.initial("dueling", 82).state();
+    var item =
+        new ItemState(
+            initial.snapshotId(),
+            initial.baseItemId(),
+            initial.itemLevel(),
+            ItemState.Rarity.RARE,
+            initial.implicits(),
+            List.of(),
+            Set.of());
+    var current = crafting.abyssCatalog(item);
+    var retired = "reveal:AbyssModWandUlamanPrefixBleedMagnitude";
+    var damageOverTime = "reveal:AbyssModWandUlamanPrefixDamageOverTime";
+    assertThat(current.find(retired)).isPresent();
+    for (var dynamic : List.of(false, true)) {
+      var response = request("modifier-pools", Map.of("state", item, "dynamic", dynamic));
+      var entries = new ArrayList<String>();
+      response.required("entries").forEach(row -> entries.add(row.required("modifierId").asText()));
+      assertThat(entries).contains(damageOverTime).doesNotContain(retired);
+    }
+  }
+
+  @Test
   void perItemKeyIgnoresCosmeticsAndSnapshotButDetectsMechanicalChanges() {
     var original = crafting.abyssCatalog(rare());
     var simulator = crafting.simulator(rare());

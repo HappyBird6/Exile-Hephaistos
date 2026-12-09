@@ -44,6 +44,24 @@ export function observationsShape(
     new Set(v.grantedSkills.map((x) => x.name)).size === v.grantedSkills.length
   )
 }
+
+/** Observed skill labels do not change sockets or Augment effects. */
+export function observationsAreDisplayOnly(value: unknown): boolean {
+  return (
+    observationsShape(value) &&
+    (value == null ||
+      (value.socketCount === null &&
+        value.augmentEffects.length === 0 &&
+        value.augmentEffectScale == null))
+  )
+}
+
+export function grantedSkillLine(
+  skill: ItemObservations['grantedSkills'][number],
+) {
+  return `Grants Skill: ${skill.level == null ? '' : `Level ${skill.level} `}${skill.name}`
+}
+
 export function sameObservations(a: unknown, b: unknown): boolean {
   if (!observationsShape(a) || !observationsShape(b)) return false
   const canonical = (v: ItemObservations | null | undefined) =>
