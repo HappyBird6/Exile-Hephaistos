@@ -4,6 +4,7 @@ import type { GoalFilter } from '../goal-filter/types'
 import type { Provenance } from '../basic-paths/api'
 import type { CreateRequest, Item } from './types'
 import { validateRequest } from './validation'
+import { observationsShape } from '../itemObservations'
 
 /** Serialize existing optional ItemState defaults, without changing rolls or the goal AST. */
 function buildRequest(
@@ -21,6 +22,18 @@ function buildRequest(
   const startItem = { ...item }
   if (contract === 'createRequest' && startItem.equipmentQuality === 0)
     delete startItem.equipmentQuality
+  if (contract === 'craftingRequest' && 'observations' in startItem) {
+    const observed = startItem.observations
+    // Granted skill labels stay on the saved item and do not affect crafting.
+    if (
+      observationsShape(observed) &&
+      (observed == null ||
+        (observed.socketCount === null &&
+          observed.augmentEffects.length === 0 &&
+          observed.augmentEffectScale == null))
+    )
+      delete startItem.observations
+  }
   const request = structuredClone({
     version: 1,
     clientRequestId: crypto.randomUUID(),

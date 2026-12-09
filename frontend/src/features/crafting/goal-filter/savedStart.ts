@@ -6,6 +6,7 @@ import { hasActiveTotalGoal } from './types'
 import { qualityShape } from '../catalystQuality'
 import { baseIdForKey } from '../baseRegistry'
 import { isFlatRouteGoal, isOrdinaryCatalyst } from './testRouteGoal'
+import { observationsShape } from '../itemObservations'
 export type SavedStart = {
   testQualityChoice?: string | null
   base: string
@@ -52,12 +53,14 @@ export function loadStart(key = 'start') {
         return false
       if (v.item !== null) {
         if (!qualityShape(v.item.catalystQuality)) return false
+        const { observations, ...item } = v.item
+        if (!observationsShape(observations)) return false
         const modifier = (m: ConcreteItem['explicits'][number]) => ({
           ...m,
           fractured: m.fractured ?? false,
         })
         assertShape('item', {
-          ...v.item,
+          ...item,
           implicits: v.item.implicits.map(modifier),
           explicits: v.item.explicits.map(modifier),
           augmentSockets: v.item.augmentSockets ?? null,

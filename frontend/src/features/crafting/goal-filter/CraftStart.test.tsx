@@ -688,6 +688,11 @@ describe('Craft Support starting screen', () => {
       augmentSockets: 1,
       installedAugments: [{ slotIndex: 0, augmentId: 'Lesser_Storm_Rune' }],
       equipmentQuality: 0,
+      observations: {
+        socketCount: null,
+        augmentEffects: [],
+        grantedSkills: [{ name: 'Spellslinger', level: null }],
+      },
     }
     vi.mocked(parseItemText).mockResolvedValueOnce(
       parsed('Dueling Wand', 'Wands'),
@@ -713,8 +718,20 @@ describe('Craft Support starting screen', () => {
       expect(loadStart('support-test-start')?.item).toMatchObject({
         installedAugments: [{ slotIndex: 0, augmentId: 'Lesser_Storm_Rune' }],
         equipmentQuality: 0,
+        observations: item.observations,
       }),
     )
+    const request = requestFixture()
+    const submitted = createCraftingRequest(
+      item,
+      request.goal,
+      request.start.provenance,
+    )
+    expect(submitted.start.item).toMatchObject({
+      installedAugments: item.installedAugments,
+      equipmentQuality: 0,
+    })
+    expect(submitted.start.item).not.toHaveProperty('observations')
   })
   it('labels a plain pasted option only after successful catalog mapping', async () => {
     await setup()
