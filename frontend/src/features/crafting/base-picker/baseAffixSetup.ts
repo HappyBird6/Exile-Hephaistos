@@ -60,7 +60,12 @@ export function startingAffixOptions(
   const choices = new Map<string, StartingAffixOption>()
   for (const entry of reference.entries) {
     const definition = initial.modifiers[entry.modifierId]
-    if (!definition || definition.layer === 'IMPLICIT') continue
+    if (
+      !definition ||
+      definition.layer === 'IMPLICIT' ||
+      definition.tags?.includes('retired_1_0')
+    )
+      continue
     let sources: string[] = [],
       kind: StartingAffix['kind'] = 'ordinary'
     if (entry.kind === 'ordinary') {

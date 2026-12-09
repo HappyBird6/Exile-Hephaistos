@@ -17887,6 +17887,16 @@
       "id": "m02rd",
       "sourceKey": "toxic-quiver:implicit:poison-magnitude",
       "retired": false
+    },
+    {
+      "id": "m02re",
+      "sourceKey": "equipment:prefix:alloy-accuracy-critical-chance-hybrid1",
+      "retired": false
+    },
+    {
+      "id": "m02rf",
+      "sourceKey": "reveal:AbyssModWandUlamanPrefixDamageOverTime",
+      "retired": false
     }
   ]
 }

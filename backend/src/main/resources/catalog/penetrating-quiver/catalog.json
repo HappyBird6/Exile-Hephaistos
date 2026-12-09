@@ -8,7 +8,7 @@
     "detailsSha256": "e3db9089e122eaa63a5939f983735b761ef8d7c55420827f0657566dd5993010",
     "prefixCount": 47,
     "suffixCount": 45,
-    "prefixWeight": 26700,
+    "prefixWeight": 26100,
     "suffixWeight": 30250
   },
   "base": {
@@ -758,7 +758,7 @@
         "FireDamage"
       ],
       "requiredItemLevel": 75,
-      "weight": 200,
+      "weight": 0,
       "tier": 1,
       "text": "Adds (25—29) to (37—45) Fire damage to Attacks",
       "stats": [
@@ -777,7 +777,8 @@
         "damage",
         "elemental",
         "fire",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAddedFireDamage9"
     },
@@ -1046,7 +1047,7 @@
         "ColdDamage"
       ],
       "requiredItemLevel": 75,
-      "weight": 200,
+      "weight": 0,
       "tier": 1,
       "text": "Adds (21—24) to (32—37) Cold damage to Attacks",
       "stats": [
@@ -1065,7 +1066,8 @@
         "damage",
         "elemental",
         "cold",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAddedColdDamage9"
     },
@@ -1334,7 +1336,7 @@
         "LightningDamage"
       ],
       "requiredItemLevel": 75,
-      "weight": 200,
+      "weight": 0,
       "tier": 1,
       "text": "Adds (1—4) to (60—71) Lightning damage to Attacks",
       "stats": [
@@ -1353,7 +1355,8 @@
         "damage",
         "elemental",
         "lightning",
-        "attack"
+        "attack",
+        "retired_1_0"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAddedLightningDamage9"
     },

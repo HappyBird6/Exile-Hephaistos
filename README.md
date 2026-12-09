@@ -261,7 +261,7 @@ python docs/contracts/support-goal-filter-v1/verify_fixtures.py
 |---|---|
 | 등록 베이스 | 733 |
 | UI 언어 | en, ko, zh-CN, zh-TW, ja, es, ru, th (기본 ko) |
-| 증강물 | 등록 289 / 선택 219 |
+| 증강물 | 등록 289 / 선택 227 |
 | 화폐·징조 실행 정의 | 172 / 20 (보관함 표시 정책과 별개) |
 | 카오스 반복 | 기본 1000, 범위 1–1000 |
 | 반복 요청 본문 | 65536 UTF-8 bytes |

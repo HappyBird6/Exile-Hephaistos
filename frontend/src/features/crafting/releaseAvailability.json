@@ -75,6 +75,721 @@
       "element": "chaos"
     }
   ],
+  "confirmedRuneClasses": {
+    "Lesser_Glacial_Rune": [
+      "Wands",
+      "Staves"
+    ],
+    "Glacial_Rune": [
+      "Wands",
+      "Staves"
+    ],
+    "Greater_Glacial_Rune": [
+      "Wands",
+      "Staves"
+    ],
+    "Perfect_Glacial_Rune": [
+      "Wands",
+      "Staves"
+    ],
+    "Lesser_Storm_Rune": [
+      "Wands",
+      "Staves"
+    ],
+    "Storm_Rune": [
+      "Wands",
+      "Staves"
+    ],
+    "Greater_Storm_Rune": [
+      "Wands",
+      "Staves"
+    ],
+    "Perfect_Storm_Rune": [
+      "Wands",
+      "Staves"
+    ]
+  },
+  "pendingJewelModifiers": {
+    "ordinary": 16,
+    "timeLost": 14
+  },
+  "pendingModifierTiers": {
+    "byBase": {
+      "Metadata/Items/Armours/BodyArmours/FourBodyStr15": 0,
+      "Metadata/Items/Armours/BodyArmours/FourBodyInt7Cruel": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyInt8": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrDex8": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyDexInt5": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyDexInt8Endgame": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyInt2Cruel": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStr2Cruel": 0,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrInt2Cruel": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyInt4": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyInt8Cruel": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrDex1": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrInt3Cruel": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStr12": 0,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStr10": 0,
+      "Metadata/Items/Armours/BodyArmours/FourBodyDexInt9": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrInt7": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrDex4": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStr11": 0,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrInt4Endgame": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyDex10Endgame": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyDex9": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyInt3Cruel": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrDex2Endgame": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrDex6Endgame": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrInt6Endgame": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStr6Cruel": 0,
+      "Metadata/Items/Armours/BodyArmours/FourBodyInt9": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyDexInt3Cruel": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrDex5": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyDex13": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyDexInt6Endgame": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyInt10Endgame": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyInt2": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyInt6Endgame": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStr7": 0,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStr2": 0,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrInt9": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrDex10": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStr13": 0,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrDex6Cruel": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyDex12": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyDexInt5Cruel": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyInt13": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyDexInt6Cruel": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrInt6Cruel": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStr7Cruel": 0,
+      "Metadata/Items/Armours/BodyArmours/FourBodyDexInt1": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyInt3": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyDex3Cruel": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyInt11": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStr3": 0,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrInt5": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyDexInt4Cruel": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStr9": 0,
+      "Metadata/Items/Armours/BodyArmours/FourBodyInt6": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrDex7": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrDex9": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyDex6Cruel": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyDex1": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyDex8Cruel": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyInt5Cruel": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyDex14": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrInt3": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrDex4Cruel": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyDexInt3": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStr5": 0,
+      "Metadata/Items/Armours/BodyArmours/FourBodyDexInt10": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyInt10": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrInt4Cruel": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyDexInt2Cruel": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyDex2Cruel": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyDex3": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrInt2": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrInt1": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyInt12": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrInt5Cruel": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyDex2": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStr4": 0,
+      "Metadata/Items/Armours/BodyArmours/FourBodyDexInt4Endgame": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyDex5": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyDex5Cruel": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrDex1Cruel": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyInt6Cruel": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrDex2": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStr3Cruel": 0,
+      "Metadata/Items/Armours/BodyArmours/FourBodyDex7Cruel": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStr1": 0,
+      "Metadata/Items/Armours/BodyArmours/FourBodyInt8Endgame": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrInt6": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStr5Cruel": 0,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrDex6": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyDexInt6": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrDex2Cruel": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyDexInt7": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyDex7": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrInt8Endgame": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyDex8": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrInt4": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrDex4bEndgame": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrDex4aEndgame": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrDex4cEndgame": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyDex4": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyInt5": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrDex13": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyDexInt2Endgame": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyDex6Endgame": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyDex10": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStr6": 0,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStr8Cruel": 0,
+      "Metadata/Items/Armours/BodyArmours/FourBodyDex11": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyDex6": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyInt1": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrInt1Cruel": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrDex8Endgame": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrInt8": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyDexInt11": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrDex5Cruel": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStr8Endgame": 0,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStr8": 0,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrDex3": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrInt10": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyInt3Endgame": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyInt7": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrDex3Cruel": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStr10Endgame": 0,
+      "Metadata/Items/Armours/BodyArmours/FourBodyDexInt2": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyDexInt4": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrInt2Endgame": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyDex8Endgame": 1,
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrInt13": 1,
+      "Metadata/Items/Armours/Focii/FourFocus3": 2,
+      "Metadata/Items/Armours/Focii/FourFocus6Cruel": 2,
+      "Metadata/Items/Armours/Focii/FourFocus12": 2,
+      "Metadata/Items/Armours/Focii/FourFocus6": 2,
+      "Metadata/Items/Armours/Focii/FourFocus7Cruel": 2,
+      "Metadata/Items/Armours/Focii/FourFocus3Endgame": 2,
+      "Metadata/Items/Armours/Focii/FourFocus11": 2,
+      "Metadata/Items/Armours/Focii/FourFocus4": 2,
+      "Metadata/Items/Armours/Focii/FourFocus8Cruel": 2,
+      "Metadata/Items/Armours/Focii/FourFocus5Cruel": 2,
+      "Metadata/Items/Armours/Focii/FourFocus6Endgame": 2,
+      "Metadata/Items/Armours/Focii/FourFocus13": 2,
+      "Metadata/Items/Armours/Focii/FourFocus8": 2,
+      "Metadata/Items/Armours/Focii/FourFocus9": 2,
+      "Metadata/Items/Armours/Focii/FourFocus8Endgame": 2,
+      "Metadata/Items/Armours/Focii/FourFocus3Cruel": 2,
+      "Metadata/Items/Armours/Focii/FourFocus10Endgame": 2,
+      "Metadata/Items/Armours/Focii/FourFocus5": 2,
+      "Metadata/Items/Armours/Focii/FourFocus1": 2,
+      "Metadata/Items/Armours/Focii/FourFocus7": 2,
+      "Metadata/Items/Armours/Focii/FourFocus10": 2,
+      "Metadata/Items/Armours/Focii/FourFocus2": 2,
+      "Metadata/Items/Armours/Focii/FourFocus2Cruel": 2,
+      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff13": 3,
+      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique4": 3,
+      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique1": 3,
+      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff14": 3,
+      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique3": 3,
+      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff12": 3,
+      "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand7": 4,
+      "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand3": 4,
+      "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand2": 4,
+      "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand11": 4,
+      "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand13": 4,
+      "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand6": 4,
+      "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand8": 4,
+      "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand12": 4,
+      "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand4": 4,
+      "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand5": 4
+    },
+    "rows": [
+      [
+        {
+          "id": "rusted-cuirass:prefix:hale",
+          "name": "Hale",
+          "affixType": "PREFIX",
+          "tier": 13,
+          "stat": "base_maximum_life",
+          "min": null,
+          "max": null,
+          "weight": null
+        },
+        {
+          "id": "rusted-cuirass:prefix:healthy",
+          "name": "Healthy",
+          "affixType": "PREFIX",
+          "tier": 12,
+          "stat": "base_maximum_life",
+          "min": null,
+          "max": null,
+          "weight": null
+        },
+        {
+          "id": "rusted-cuirass:prefix:sanguine",
+          "name": "Sanguine",
+          "affixType": "PREFIX",
+          "tier": 11,
+          "stat": "base_maximum_life",
+          "min": null,
+          "max": null,
+          "weight": null
+        },
+        {
+          "id": "rusted-cuirass:prefix:stalwart",
+          "name": "Stalwart",
+          "affixType": "PREFIX",
+          "tier": 10,
+          "stat": "base_maximum_life",
+          "min": null,
+          "max": null,
+          "weight": null
+        },
+        {
+          "id": "rusted-cuirass:prefix:stout",
+          "name": "Stout",
+          "affixType": "PREFIX",
+          "tier": 9,
+          "stat": "base_maximum_life",
+          "min": null,
+          "max": null,
+          "weight": null
+        },
+        {
+          "id": "rusted-cuirass:prefix:robust",
+          "name": "Robust",
+          "affixType": "PREFIX",
+          "tier": 8,
+          "stat": "base_maximum_life",
+          "min": null,
+          "max": null,
+          "weight": null
+        },
+        {
+          "id": "rusted-cuirass:prefix:rotund",
+          "name": "Rotund",
+          "affixType": "PREFIX",
+          "tier": 7,
+          "stat": "base_maximum_life",
+          "min": null,
+          "max": null,
+          "weight": null
+        },
+        {
+          "id": "rusted-cuirass:prefix:virile",
+          "name": "Virile",
+          "affixType": "PREFIX",
+          "tier": 6,
+          "stat": "base_maximum_life",
+          "min": null,
+          "max": null,
+          "weight": null
+        },
+        {
+          "id": "rusted-cuirass:prefix:athlete-s",
+          "name": "Athlete's",
+          "affixType": "PREFIX",
+          "tier": 5,
+          "stat": "base_maximum_life",
+          "min": null,
+          "max": null,
+          "weight": null
+        },
+        {
+          "id": "rusted-cuirass:prefix:fecund",
+          "name": "Fecund",
+          "affixType": "PREFIX",
+          "tier": 4,
+          "stat": "base_maximum_life",
+          "min": null,
+          "max": null,
+          "weight": null
+        },
+        {
+          "id": "rusted-cuirass:prefix:vigorous",
+          "name": "Vigorous",
+          "affixType": "PREFIX",
+          "tier": 3,
+          "stat": "base_maximum_life",
+          "min": null,
+          "max": null,
+          "weight": null
+        },
+        {
+          "id": "rusted-cuirass:prefix:rapturous",
+          "name": "Rapturous",
+          "affixType": "PREFIX",
+          "tier": 2,
+          "stat": "base_maximum_life",
+          "min": null,
+          "max": null,
+          "weight": null
+        }
+      ],
+      [
+        {
+          "id": "stocky-mitts:prefix:hale",
+          "name": "Hale",
+          "affixType": "PREFIX",
+          "tier": 9,
+          "stat": "base_maximum_life",
+          "min": null,
+          "max": null,
+          "weight": null
+        },
+        {
+          "id": "stocky-mitts:prefix:healthy",
+          "name": "Healthy",
+          "affixType": "PREFIX",
+          "tier": 8,
+          "stat": "base_maximum_life",
+          "min": null,
+          "max": null,
+          "weight": null
+        },
+        {
+          "id": "stocky-mitts:prefix:sanguine",
+          "name": "Sanguine",
+          "affixType": "PREFIX",
+          "tier": 7,
+          "stat": "base_maximum_life",
+          "min": null,
+          "max": null,
+          "weight": null
+        },
+        {
+          "id": "stocky-mitts:prefix:stalwart",
+          "name": "Stalwart",
+          "affixType": "PREFIX",
+          "tier": 6,
+          "stat": "base_maximum_life",
+          "min": null,
+          "max": null,
+          "weight": null
+        },
+        {
+          "id": "stocky-mitts:prefix:stout",
+          "name": "Stout",
+          "affixType": "PREFIX",
+          "tier": 5,
+          "stat": "base_maximum_life",
+          "min": null,
+          "max": null,
+          "weight": null
+        },
+        {
+          "id": "stocky-mitts:prefix:robust",
+          "name": "Robust",
+          "affixType": "PREFIX",
+          "tier": 4,
+          "stat": "base_maximum_life",
+          "min": null,
+          "max": null,
+          "weight": null
+        },
+        {
+          "id": "stocky-mitts:prefix:rotund",
+          "name": "Rotund",
+          "affixType": "PREFIX",
+          "tier": 3,
+          "stat": "base_maximum_life",
+          "min": null,
+          "max": null,
+          "weight": null
+        },
+        {
+          "id": "stocky-mitts:prefix:virile",
+          "name": "Virile",
+          "affixType": "PREFIX",
+          "tier": 2,
+          "stat": "base_maximum_life",
+          "min": null,
+          "max": null,
+          "weight": null
+        },
+        {
+          "id": "stocky-mitts:prefix:athlete-s",
+          "name": "Athlete's",
+          "affixType": "PREFIX",
+          "tier": 1,
+          "stat": "base_maximum_life",
+          "min": null,
+          "max": null,
+          "weight": null
+        },
+        {
+          "id": "rusted-greathelm:prefix:fecund",
+          "name": "Fecund",
+          "affixType": "PREFIX",
+          "tier": 1,
+          "stat": "base_maximum_life",
+          "min": null,
+          "max": null,
+          "weight": null
+        },
+        {
+          "id": "rusted-cuirass:prefix:vigorous",
+          "name": "Vigorous",
+          "affixType": "PREFIX",
+          "tier": 3,
+          "stat": "base_maximum_life",
+          "min": null,
+          "max": null,
+          "weight": null
+        },
+        {
+          "id": "rusted-cuirass:prefix:rapturous",
+          "name": "Rapturous",
+          "affixType": "PREFIX",
+          "tier": 2,
+          "stat": "base_maximum_life",
+          "min": null,
+          "max": null,
+          "weight": null
+        }
+      ],
+      [
+        {
+          "id": "attuned-wand:prefix:apprentice-s",
+          "name": "Apprentice's",
+          "affixType": "PREFIX",
+          "tier": 6,
+          "stat": "spell_damage_+%",
+          "min": null,
+          "max": null,
+          "weight": null
+        },
+        {
+          "id": "attuned-wand:prefix:adept-s",
+          "name": "Adept's",
+          "affixType": "PREFIX",
+          "tier": 5,
+          "stat": "spell_damage_+%",
+          "min": null,
+          "max": null,
+          "weight": null
+        },
+        {
+          "id": "attuned-wand:prefix:scholar-s",
+          "name": "Scholar's",
+          "affixType": "PREFIX",
+          "tier": 4,
+          "stat": "spell_damage_+%",
+          "min": null,
+          "max": null,
+          "weight": null
+        },
+        {
+          "id": "attuned-wand:prefix:professor-s",
+          "name": "Professor's",
+          "affixType": "PREFIX",
+          "tier": 3,
+          "stat": "spell_damage_+%",
+          "min": null,
+          "max": null,
+          "weight": null
+        },
+        {
+          "id": "attuned-wand:prefix:occultist-s",
+          "name": "Occultist's",
+          "affixType": "PREFIX",
+          "tier": 2,
+          "stat": "spell_damage_+%",
+          "min": null,
+          "max": null,
+          "weight": null
+        },
+        {
+          "id": "attuned-wand:prefix:incanter-s",
+          "name": "Incanter's",
+          "affixType": "PREFIX",
+          "tier": 1,
+          "stat": "spell_damage_+%",
+          "min": null,
+          "max": null,
+          "weight": null
+        }
+      ],
+      [
+        {
+          "id": "staves:prefix:apprentice-s:SpellDamageOnTwoHandWeapon1",
+          "name": "Apprentice's",
+          "affixType": "PREFIX",
+          "tier": 8,
+          "stat": "spell_damage_+%",
+          "min": null,
+          "max": null,
+          "weight": null
+        },
+        {
+          "id": "staves:prefix:adept-s:SpellDamageOnTwoHandWeapon2",
+          "name": "Adept's",
+          "affixType": "PREFIX",
+          "tier": 7,
+          "stat": "spell_damage_+%",
+          "min": null,
+          "max": null,
+          "weight": null
+        },
+        {
+          "id": "staves:prefix:scholar-s:SpellDamageOnTwoHandWeapon3",
+          "name": "Scholar's",
+          "affixType": "PREFIX",
+          "tier": 6,
+          "stat": "spell_damage_+%",
+          "min": null,
+          "max": null,
+          "weight": null
+        },
+        {
+          "id": "staves:prefix:professor-s:SpellDamageOnTwoHandWeapon4",
+          "name": "Professor's",
+          "affixType": "PREFIX",
+          "tier": 5,
+          "stat": "spell_damage_+%",
+          "min": null,
+          "max": null,
+          "weight": null
+        },
+        {
+          "id": "staves:prefix:occultist-s:SpellDamageOnTwoHandWeapon5",
+          "name": "Occultist's",
+          "affixType": "PREFIX",
+          "tier": 4,
+          "stat": "spell_damage_+%",
+          "min": null,
+          "max": null,
+          "weight": null
+        },
+        {
+          "id": "staves:prefix:incanter-s:SpellDamageOnTwoHandWeapon6",
+          "name": "Incanter's",
+          "affixType": "PREFIX",
+          "tier": 3,
+          "stat": "spell_damage_+%",
+          "min": null,
+          "max": null,
+          "weight": null
+        },
+        {
+          "id": "staves:prefix:glyphic:SpellDamageOnTwoHandWeapon7",
+          "name": "Glyphic",
+          "affixType": "PREFIX",
+          "tier": 2,
+          "stat": "spell_damage_+%",
+          "min": null,
+          "max": null,
+          "weight": null
+        },
+        {
+          "id": "staves:prefix:runic:SpellDamageOnTwoHandWeapon8",
+          "name": "Runic",
+          "affixType": "PREFIX",
+          "tier": 1,
+          "stat": "spell_damage_+%",
+          "min": null,
+          "max": null,
+          "weight": null
+        }
+      ],
+      [
+        {
+          "id": "attuned-wand:prefix:apprentice-s",
+          "name": "Apprentice's",
+          "affixType": "PREFIX",
+          "tier": 8,
+          "stat": "spell_damage_+%",
+          "min": null,
+          "max": null,
+          "weight": null
+        },
+        {
+          "id": "attuned-wand:prefix:adept-s",
+          "name": "Adept's",
+          "affixType": "PREFIX",
+          "tier": 7,
+          "stat": "spell_damage_+%",
+          "min": null,
+          "max": null,
+          "weight": null
+        },
+        {
+          "id": "attuned-wand:prefix:scholar-s",
+          "name": "Scholar's",
+          "affixType": "PREFIX",
+          "tier": 6,
+          "stat": "spell_damage_+%",
+          "min": null,
+          "max": null,
+          "weight": null
+        },
+        {
+          "id": "attuned-wand:prefix:professor-s",
+          "name": "Professor's",
+          "affixType": "PREFIX",
+          "tier": 5,
+          "stat": "spell_damage_+%",
+          "min": null,
+          "max": null,
+          "weight": null
+        },
+        {
+          "id": "attuned-wand:prefix:occultist-s",
+          "name": "Occultist's",
+          "affixType": "PREFIX",
+          "tier": 4,
+          "stat": "spell_damage_+%",
+          "min": null,
+          "max": null,
+          "weight": null
+        },
+        {
+          "id": "attuned-wand:prefix:incanter-s",
+          "name": "Incanter's",
+          "affixType": "PREFIX",
+          "tier": 3,
+          "stat": "spell_damage_+%",
+          "min": null,
+          "max": null,
+          "weight": null
+        },
+        {
+          "id": "attuned-wand:prefix:glyphic",
+          "name": "Glyphic",
+          "affixType": "PREFIX",
+          "tier": 2,
+          "stat": "spell_damage_+%",
+          "min": null,
+          "max": null,
+          "weight": null
+        },
+        {
+          "id": "attuned-wand:prefix:runic",
+          "name": "Runic",
+          "affixType": "PREFIX",
+          "tier": 1,
+          "stat": "spell_damage_+%",
+          "min": null,
+          "max": null,
+          "weight": null
+        }
+      ]
+    ]
+  },
+  "pendingMaterials": [
+    {
+      "name": "Soul Core of Vizoma",
+      "needs": [
+        "id",
+        "socketableClasses",
+        "effects",
+        "priceIdentity"
+      ]
+    },
+    {
+      "name": "Aldur's Legacy Runes",
+      "count": 7,
+      "needs": [
+        "individualIds",
+        "socketableClasses",
+        "effects",
+        "priceIdentity"
+      ]
+    },
+    {
+      "name": "Conqueror treasury reforge material",
+      "needs": [
+        "id",
+        "targets",
+        "replacementPool",
+        "weights",
+        "priceIdentity"
+      ]
+    }
+  ],
   "baseChanges": [
     {
       "metadataId": "Metadata/Items/Belts/FourBelt2",
@@ -3462,5 +4177,316 @@
     "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand12",
     "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand4",
     "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand5"
-  ]
+  ],
+  "confirmedMaterialByBase": {
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow1": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow3Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow6Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow7Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow9Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow7Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow5Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow10Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow2Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace8Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace5Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace10Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace8Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace5Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace10Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff8Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff4Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff10Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear8Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear5Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear10Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman7Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman5Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman10Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow13": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow12": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow11": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8Cruel": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Cruel": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Cruel": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8Cruel": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow12": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow13": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Cruel": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Cruel": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff10": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman5": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman10": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow4": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow10": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow1": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow6": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow9": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff1": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff3": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff5": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff6": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff7": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff11": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff12": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff13": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff3Cruel": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff5Cruel": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff7Cruel": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff3Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff5Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff7Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman1": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman2": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman8": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman12": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman8Cruel": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman2Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman8Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace1": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace3": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace4": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace6": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace7": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace9": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace11": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace12": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace13": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace3Cruel": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace6Cruel": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace7Cruel": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace3Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace6Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace7Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace1": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace4": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace6": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace7": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace9": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace11": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace12": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace13": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace6Cruel": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace7Cruel": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace6Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace7Endgame": [
+      "CELESTIAL_ALLOY"
+    ]
+  }
 }

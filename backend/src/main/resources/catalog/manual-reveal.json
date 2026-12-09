@@ -969,66 +969,6 @@
       "sourceUrl": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/bb52d6b368307457eb9c54bb13f1829993d390b1/src/Data/ModVeiled.lua"
     },
     {
-      "id": "reveal:AbyssModJewelPrefixBleedChanceAndMagnitude",
-      "name": "Lightless",
-      "layer": "EXPLICIT",
-      "affixType": "PREFIX",
-      "familyIds": [
-        "HybridAbyssModJewelBleedChanceAndMagnitude"
-      ],
-      "requiredItemLevel": 1,
-      "weight": 0,
-      "tier": 0,
-      "text": "15% increased chance to inflict Bleeding\n(5-10)% increased Magnitude of Bleeding you inflict",
-      "stats": [
-        {
-          "id": "display_reveal_value_0",
-          "min": 5,
-          "max": 10
-        }
-      ],
-      "tags": [
-        "bleed",
-        "physical_damage",
-        "unveiled_mod",
-        "damage",
-        "physical",
-        "ailment",
-        "reveal_only",
-        "tier_unknown"
-      ],
-      "sourceUrl": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/bb52d6b368307457eb9c54bb13f1829993d390b1/src/Data/ModVeiled.lua"
-    },
-    {
-      "id": "reveal:AbyssModJewelPrefixPoisonChanceAndMagnitude",
-      "name": "Lightless",
-      "layer": "EXPLICIT",
-      "affixType": "PREFIX",
-      "familyIds": [
-        "HybridAbyssModJewelPoisonChanceAndMagnitude"
-      ],
-      "requiredItemLevel": 1,
-      "weight": 0,
-      "tier": 0,
-      "text": "15% increased chance to Poison\n(5-10)% increased Magnitude of Poison you inflict",
-      "stats": [
-        {
-          "id": "display_reveal_value_0",
-          "min": 5,
-          "max": 10
-        }
-      ],
-      "tags": [
-        "poison",
-        "unveiled_mod",
-        "damage",
-        "ailment",
-        "reveal_only",
-        "tier_unknown"
-      ],
-      "sourceUrl": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/bb52d6b368307457eb9c54bb13f1829993d390b1/src/Data/ModVeiled.lua"
-    },
-    {
       "id": "reveal:AbyssModJewelPrefixWarcryBuffEffectAndDamage",
       "name": "Lightless",
       "layer": "EXPLICIT",
@@ -1871,63 +1811,6 @@
       "sourceUrl": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/bb52d6b368307457eb9c54bb13f1829993d390b1/src/Data/ModVeiled.lua"
     },
     {
-      "id": "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "name": "of Ulaman",
-      "layer": "EXPLICIT",
-      "affixType": "SUFFIX",
-      "familyIds": [
-        "BleedChanceIncrease"
-      ],
-      "requiredItemLevel": 65,
-      "weight": 0,
-      "tier": 0,
-      "text": "(20-30)% increased chance to inflict Bleeding",
-      "stats": [
-        {
-          "id": "display_reveal_value_0",
-          "min": 20,
-          "max": 30
-        }
-      ],
-      "tags": [
-        "unveiled_mod",
-        "ulaman_mod",
-        "reveal_only",
-        "tier_unknown"
-      ],
-      "sourceUrl": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/bb52d6b368307457eb9c54bb13f1829993d390b1/src/Data/ModVeiled.lua"
-    },
-    {
-      "id": "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
-      "name": "of Ulaman",
-      "layer": "EXPLICIT",
-      "affixType": "SUFFIX",
-      "familyIds": [
-        "IncisionChance"
-      ],
-      "requiredItemLevel": 65,
-      "weight": 0,
-      "tier": 0,
-      "text": "(15-25)% chance for Attack Hits to apply Incision",
-      "stats": [
-        {
-          "id": "display_reveal_value_0",
-          "min": 15,
-          "max": 25
-        }
-      ],
-      "tags": [
-        "bleed",
-        "unveiled_mod",
-        "ulaman_mod",
-        "physical",
-        "ailment",
-        "reveal_only",
-        "tier_unknown"
-      ],
-      "sourceUrl": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/bb52d6b368307457eb9c54bb13f1829993d390b1/src/Data/ModVeiled.lua"
-    },
-    {
       "id": "reveal:AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed",
       "name": "of Ulaman",
       "layer": "EXPLICIT",
@@ -1979,33 +1862,6 @@
         "amanamu_mod",
         "caster",
         "curse",
-        "reveal_only",
-        "tier_unknown"
-      ],
-      "sourceUrl": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/bb52d6b368307457eb9c54bb13f1829993d390b1/src/Data/ModVeiled.lua"
-    },
-    {
-      "id": "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
-      "name": "of Amanamu",
-      "layer": "EXPLICIT",
-      "affixType": "SUFFIX",
-      "familyIds": [
-        "DazeBuildup"
-      ],
-      "requiredItemLevel": 65,
-      "weight": 0,
-      "tier": 0,
-      "text": "(10-20)% chance to Daze on Hit",
-      "stats": [
-        {
-          "id": "display_reveal_value_0",
-          "min": 10,
-          "max": 20
-        }
-      ],
-      "tags": [
-        "unveiled_mod",
-        "amanamu_mod",
         "reveal_only",
         "tier_unknown"
       ],
@@ -5029,37 +4885,33 @@
       "sourceUrl": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/bb52d6b368307457eb9c54bb13f1829993d390b1/src/Data/ModVeiled.lua"
     },
     {
-      "id": "reveal:AbyssModWandUlamanPrefixBleedMagnitude",
+      "id": "reveal:AbyssModWandUlamanPrefixDamageOverTime",
       "name": "Ulaman's",
       "layer": "EXPLICIT",
       "affixType": "PREFIX",
       "familyIds": [
-        "BleedDotMultiplier"
+        "DamageOverTime"
       ],
       "requiredItemLevel": 65,
       "weight": 0,
       "tier": 0,
-      "text": "(27-38)% increased Magnitude of Bleeding you inflict",
+      "text": "(74—89)% increased Damage over Time",
       "stats": [
         {
-          "id": "display_reveal_value_0",
-          "min": 27,
-          "max": 38
+          "id": "damage_over_time_+%",
+          "min": 74,
+          "max": 89
         }
       ],
       "tags": [
-        "bleed",
-        "physical_damage",
+        "damage",
+        "damage_over_time",
         "unveiled_mod",
         "ulaman_mod",
-        "damage",
-        "physical",
-        "attack",
-        "ailment",
         "reveal_only",
         "tier_unknown"
       ],
-      "sourceUrl": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/bb52d6b368307457eb9c54bb13f1829993d390b1/src/Data/ModVeiled.lua"
+      "sourceUrl": "https://pathofexile2.com/community/post/683"
     },
     {
       "id": "reveal:AbyssModWandUlamanSuffixArmourBreakAmount",
@@ -8096,9 +7948,7 @@
       "reveal:AbyssModArmourJewelleryKurgalSuffixDexterityAndIntelligence",
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
-      "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      "reveal:AbyssModGlovesUlamanSuffixPoisonChance"
     ],
     "Metadata/Items/Armours/Gloves/FourGlovesInt6Endgame": [
       "reveal:AbyssModArmourJewelleryUlamanSuffixLightningChaosResistance",
@@ -8110,10 +7960,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
       "reveal:AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit",
       "reveal:AbyssModGlovesKurgalSuffixCastSpeedWhileOnFullMana"
     ],
@@ -8127,10 +7974,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
       "reveal:AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit",
       "reveal:AbyssModGlovesKurgalSuffixCastSpeedWhileOnFullMana"
     ],
@@ -8144,9 +7988,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
       "reveal:AbyssModGlovesAmanamuSuffixCurseAreaOfEffect",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesAmanamuSuffixImmobilisationBuildUp"
     ],
     "Metadata/Items/Armours/Gloves/FourGlovesStrDex4Endgame": [
@@ -8159,9 +8001,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
       "reveal:AbyssModGlovesAmanamuSuffixCurseAreaOfEffect",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesAmanamuSuffixImmobilisationBuildUp"
     ],
     "Metadata/Items/Armours/Gloves/FourGlovesDexInt1Endgame": [
@@ -8174,11 +8014,8 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
       "reveal:AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed",
       "reveal:AbyssModGlovesAmanamuSuffixCurseAreaOfEffect",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesAmanamuSuffixImmobilisationBuildUp",
       "reveal:AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit",
       "reveal:AbyssModGlovesKurgalSuffixCastSpeedWhileOnFullMana"
@@ -9112,7 +8949,7 @@
     "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand2": [
       "reveal:AbyssModStaffKurgalSuffixCastSpeedWhileFullMana",
       "reveal:AbyssModWandUlamanPrefixDamageAsExtraPhysical",
-      "reveal:AbyssModWandUlamanPrefixBleedMagnitude",
+      "reveal:AbyssModWandUlamanPrefixDamageOverTime",
       "reveal:AbyssModWandUlamanSuffixArmourBreakAmount",
       "reveal:AbyssModWandUlamanSuffixBreakArmourSpellCrits",
       "reveal:AbyssModWandUlamanSuffixHinderedEnemiesTakeIncreasedPhysical",
@@ -9129,7 +8966,7 @@
     "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand4": [
       "reveal:AbyssModStaffKurgalSuffixCastSpeedWhileFullMana",
       "reveal:AbyssModWandUlamanPrefixDamageAsExtraPhysical",
-      "reveal:AbyssModWandUlamanPrefixBleedMagnitude",
+      "reveal:AbyssModWandUlamanPrefixDamageOverTime",
       "reveal:AbyssModWandUlamanSuffixArmourBreakAmount",
       "reveal:AbyssModWandUlamanSuffixBreakArmourSpellCrits",
       "reveal:AbyssModWandUlamanSuffixHinderedEnemiesTakeIncreasedPhysical",
@@ -9146,7 +8983,7 @@
     "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand5": [
       "reveal:AbyssModStaffKurgalSuffixCastSpeedWhileFullMana",
       "reveal:AbyssModWandUlamanPrefixDamageAsExtraPhysical",
-      "reveal:AbyssModWandUlamanPrefixBleedMagnitude",
+      "reveal:AbyssModWandUlamanPrefixDamageOverTime",
       "reveal:AbyssModWandUlamanSuffixArmourBreakAmount",
       "reveal:AbyssModWandUlamanSuffixBreakArmourSpellCrits",
       "reveal:AbyssModWandUlamanSuffixHinderedEnemiesTakeIncreasedPhysical",
@@ -9163,7 +9000,7 @@
     "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand6": [
       "reveal:AbyssModStaffKurgalSuffixCastSpeedWhileFullMana",
       "reveal:AbyssModWandUlamanPrefixDamageAsExtraPhysical",
-      "reveal:AbyssModWandUlamanPrefixBleedMagnitude",
+      "reveal:AbyssModWandUlamanPrefixDamageOverTime",
       "reveal:AbyssModWandUlamanSuffixArmourBreakAmount",
       "reveal:AbyssModWandUlamanSuffixBreakArmourSpellCrits",
       "reveal:AbyssModWandUlamanSuffixHinderedEnemiesTakeIncreasedPhysical",
@@ -9180,7 +9017,7 @@
     "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand7": [
       "reveal:AbyssModStaffKurgalSuffixCastSpeedWhileFullMana",
       "reveal:AbyssModWandUlamanPrefixDamageAsExtraPhysical",
-      "reveal:AbyssModWandUlamanPrefixBleedMagnitude",
+      "reveal:AbyssModWandUlamanPrefixDamageOverTime",
       "reveal:AbyssModWandUlamanSuffixArmourBreakAmount",
       "reveal:AbyssModWandUlamanSuffixBreakArmourSpellCrits",
       "reveal:AbyssModWandUlamanSuffixHinderedEnemiesTakeIncreasedPhysical",
@@ -9197,7 +9034,7 @@
     "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand8": [
       "reveal:AbyssModStaffKurgalSuffixCastSpeedWhileFullMana",
       "reveal:AbyssModWandUlamanPrefixDamageAsExtraPhysical",
-      "reveal:AbyssModWandUlamanPrefixBleedMagnitude",
+      "reveal:AbyssModWandUlamanPrefixDamageOverTime",
       "reveal:AbyssModWandUlamanSuffixArmourBreakAmount",
       "reveal:AbyssModWandUlamanSuffixBreakArmourSpellCrits",
       "reveal:AbyssModWandUlamanSuffixHinderedEnemiesTakeIncreasedPhysical",
@@ -9214,7 +9051,7 @@
     "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand11": [
       "reveal:AbyssModStaffKurgalSuffixCastSpeedWhileFullMana",
       "reveal:AbyssModWandUlamanPrefixDamageAsExtraPhysical",
-      "reveal:AbyssModWandUlamanPrefixBleedMagnitude",
+      "reveal:AbyssModWandUlamanPrefixDamageOverTime",
       "reveal:AbyssModWandUlamanSuffixArmourBreakAmount",
       "reveal:AbyssModWandUlamanSuffixBreakArmourSpellCrits",
       "reveal:AbyssModWandUlamanSuffixHinderedEnemiesTakeIncreasedPhysical",
@@ -9231,7 +9068,7 @@
     "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand12": [
       "reveal:AbyssModStaffKurgalSuffixCastSpeedWhileFullMana",
       "reveal:AbyssModWandUlamanPrefixDamageAsExtraPhysical",
-      "reveal:AbyssModWandUlamanPrefixBleedMagnitude",
+      "reveal:AbyssModWandUlamanPrefixDamageOverTime",
       "reveal:AbyssModWandUlamanSuffixArmourBreakAmount",
       "reveal:AbyssModWandUlamanSuffixBreakArmourSpellCrits",
       "reveal:AbyssModWandUlamanSuffixHinderedEnemiesTakeIncreasedPhysical",
@@ -9248,7 +9085,7 @@
     "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand13": [
       "reveal:AbyssModStaffKurgalSuffixCastSpeedWhileFullMana",
       "reveal:AbyssModWandUlamanPrefixDamageAsExtraPhysical",
-      "reveal:AbyssModWandUlamanPrefixBleedMagnitude",
+      "reveal:AbyssModWandUlamanPrefixDamageOverTime",
       "reveal:AbyssModWandUlamanSuffixArmourBreakAmount",
       "reveal:AbyssModWandUlamanSuffixBreakArmourSpellCrits",
       "reveal:AbyssModWandUlamanSuffixHinderedEnemiesTakeIncreasedPhysical",
@@ -10500,9 +10337,7 @@
       "reveal:AbyssModArmourJewelleryKurgalSuffixDexterityAndIntelligence",
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
-      "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      "reveal:AbyssModGlovesUlamanSuffixPoisonChance"
     ],
     "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow1": [
       "reveal:AbyssModGenWeaponUlamanPrefixLightningPenetration",
@@ -10526,7 +10361,7 @@
     "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand3": [
       "reveal:AbyssModStaffKurgalSuffixCastSpeedWhileFullMana",
       "reveal:AbyssModWandUlamanPrefixDamageAsExtraPhysical",
-      "reveal:AbyssModWandUlamanPrefixBleedMagnitude",
+      "reveal:AbyssModWandUlamanPrefixDamageOverTime",
       "reveal:AbyssModWandUlamanSuffixArmourBreakAmount",
       "reveal:AbyssModWandUlamanSuffixBreakArmourSpellCrits",
       "reveal:AbyssModWandUlamanSuffixHinderedEnemiesTakeIncreasedPhysical",
@@ -10680,8 +10515,6 @@
       "reveal:AbyssModJewelPrefixFireDamageAndPen",
       "reveal:AbyssModJewelPrefixLightningDamageAndPen",
       "reveal:AbyssModJewelPrefixColdDamageAndPen",
-      "reveal:AbyssModJewelPrefixBleedChanceAndMagnitude",
-      "reveal:AbyssModJewelPrefixPoisonChanceAndMagnitude",
       "reveal:AbyssModJewelPrefixWarcryBuffEffectAndDamage",
       "reveal:AbyssModJewelPrefixCompanionLifeAndDamage",
       "reveal:AbyssModJewelPrefixGlobalPhysicalDamageArmourBreak",
@@ -10714,8 +10547,6 @@
       "reveal:AbyssModJewelPrefixFireDamageAndPen",
       "reveal:AbyssModJewelPrefixLightningDamageAndPen",
       "reveal:AbyssModJewelPrefixColdDamageAndPen",
-      "reveal:AbyssModJewelPrefixBleedChanceAndMagnitude",
-      "reveal:AbyssModJewelPrefixPoisonChanceAndMagnitude",
       "reveal:AbyssModJewelPrefixWarcryBuffEffectAndDamage",
       "reveal:AbyssModJewelPrefixCompanionLifeAndDamage",
       "reveal:AbyssModJewelPrefixGlobalPhysicalDamageArmourBreak",
@@ -10748,8 +10579,6 @@
       "reveal:AbyssModJewelPrefixFireDamageAndPen",
       "reveal:AbyssModJewelPrefixLightningDamageAndPen",
       "reveal:AbyssModJewelPrefixColdDamageAndPen",
-      "reveal:AbyssModJewelPrefixBleedChanceAndMagnitude",
-      "reveal:AbyssModJewelPrefixPoisonChanceAndMagnitude",
       "reveal:AbyssModJewelPrefixWarcryBuffEffectAndDamage",
       "reveal:AbyssModJewelPrefixCompanionLifeAndDamage",
       "reveal:AbyssModJewelPrefixGlobalPhysicalDamageArmourBreak",
@@ -10782,8 +10611,6 @@
       "reveal:AbyssModJewelPrefixFireDamageAndPen",
       "reveal:AbyssModJewelPrefixLightningDamageAndPen",
       "reveal:AbyssModJewelPrefixColdDamageAndPen",
-      "reveal:AbyssModJewelPrefixBleedChanceAndMagnitude",
-      "reveal:AbyssModJewelPrefixPoisonChanceAndMagnitude",
       "reveal:AbyssModJewelPrefixWarcryBuffEffectAndDamage",
       "reveal:AbyssModJewelPrefixCompanionLifeAndDamage",
       "reveal:AbyssModJewelPrefixGlobalPhysicalDamageArmourBreak",
@@ -13230,9 +13057,7 @@
       "reveal:AbyssModArmourJewelleryKurgalSuffixDexterityAndIntelligence",
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
-      "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      "reveal:AbyssModGlovesUlamanSuffixPoisonChance"
     ],
     "Metadata/Items/Armours/Gloves/FourGlovesDex6": [
       "reveal:AbyssModArmourJewelleryUlamanSuffixLightningChaosResistance",
@@ -13244,9 +13069,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
       "reveal:AbyssModGlovesAmanamuSuffixCurseAreaOfEffect",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesAmanamuSuffixImmobilisationBuildUp"
     ],
     "Metadata/Items/Armours/Gloves/FourGlovesInt6": [
@@ -13259,10 +13082,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
       "reveal:AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit",
       "reveal:AbyssModGlovesKurgalSuffixCastSpeedWhileOnFullMana"
     ],
@@ -13276,9 +13096,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
       "reveal:AbyssModGlovesAmanamuSuffixCurseAreaOfEffect",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesAmanamuSuffixImmobilisationBuildUp"
     ],
     "Metadata/Items/Armours/Gloves/FourGlovesStrInt4": [
@@ -13291,10 +13109,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
       "reveal:AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit",
       "reveal:AbyssModGlovesKurgalSuffixCastSpeedWhileOnFullMana"
     ],
@@ -13308,11 +13123,8 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
       "reveal:AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed",
       "reveal:AbyssModGlovesAmanamuSuffixCurseAreaOfEffect",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesAmanamuSuffixImmobilisationBuildUp",
       "reveal:AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit",
       "reveal:AbyssModGlovesKurgalSuffixCastSpeedWhileOnFullMana"
@@ -13327,11 +13139,8 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
       "reveal:AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed",
       "reveal:AbyssModGlovesAmanamuSuffixCurseAreaOfEffect",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesAmanamuSuffixImmobilisationBuildUp",
       "reveal:AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit",
       "reveal:AbyssModGlovesKurgalSuffixCastSpeedWhileOnFullMana"
@@ -13346,11 +13155,8 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
       "reveal:AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed",
       "reveal:AbyssModGlovesAmanamuSuffixCurseAreaOfEffect",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesAmanamuSuffixImmobilisationBuildUp",
       "reveal:AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit",
       "reveal:AbyssModGlovesKurgalSuffixCastSpeedWhileOnFullMana"
@@ -13365,11 +13171,8 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
       "reveal:AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed",
       "reveal:AbyssModGlovesAmanamuSuffixCurseAreaOfEffect",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesAmanamuSuffixImmobilisationBuildUp",
       "reveal:AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit",
       "reveal:AbyssModGlovesKurgalSuffixCastSpeedWhileOnFullMana"
@@ -13384,11 +13187,8 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
       "reveal:AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed",
       "reveal:AbyssModGlovesAmanamuSuffixCurseAreaOfEffect",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesAmanamuSuffixImmobilisationBuildUp",
       "reveal:AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit",
       "reveal:AbyssModGlovesKurgalSuffixCastSpeedWhileOnFullMana"
@@ -13403,11 +13203,8 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
       "reveal:AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed",
       "reveal:AbyssModGlovesAmanamuSuffixCurseAreaOfEffect",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesAmanamuSuffixImmobilisationBuildUp",
       "reveal:AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit",
       "reveal:AbyssModGlovesKurgalSuffixCastSpeedWhileOnFullMana"
@@ -13422,11 +13219,8 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
       "reveal:AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed",
       "reveal:AbyssModGlovesAmanamuSuffixCurseAreaOfEffect",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesAmanamuSuffixImmobilisationBuildUp",
       "reveal:AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit",
       "reveal:AbyssModGlovesKurgalSuffixCastSpeedWhileOnFullMana"
@@ -16374,9 +16168,7 @@
       "reveal:AbyssModArmourJewelleryKurgalSuffixDexterityAndIntelligence",
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
-      "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      "reveal:AbyssModGlovesUlamanSuffixPoisonChance"
     ],
     "Metadata/Items/Armours/Gloves/FourGlovesStr3": [
       "reveal:AbyssModArmourJewelleryUlamanSuffixLightningChaosResistance",
@@ -16387,9 +16179,7 @@
       "reveal:AbyssModArmourJewelleryKurgalSuffixDexterityAndIntelligence",
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
-      "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      "reveal:AbyssModGlovesUlamanSuffixPoisonChance"
     ],
     "Metadata/Items/Armours/Gloves/FourGlovesStr4": [
       "reveal:AbyssModArmourJewelleryUlamanSuffixLightningChaosResistance",
@@ -16400,9 +16190,7 @@
       "reveal:AbyssModArmourJewelleryKurgalSuffixDexterityAndIntelligence",
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
-      "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      "reveal:AbyssModGlovesUlamanSuffixPoisonChance"
     ],
     "Metadata/Items/Armours/Gloves/FourGlovesStr5": [
       "reveal:AbyssModArmourJewelleryUlamanSuffixLightningChaosResistance",
@@ -16413,9 +16201,7 @@
       "reveal:AbyssModArmourJewelleryKurgalSuffixDexterityAndIntelligence",
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
-      "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      "reveal:AbyssModGlovesUlamanSuffixPoisonChance"
     ],
     "Metadata/Items/Armours/Gloves/FourGlovesStr7": [
       "reveal:AbyssModArmourJewelleryUlamanSuffixLightningChaosResistance",
@@ -16426,9 +16212,7 @@
       "reveal:AbyssModArmourJewelleryKurgalSuffixDexterityAndIntelligence",
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
-      "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      "reveal:AbyssModGlovesUlamanSuffixPoisonChance"
     ],
     "Metadata/Items/Armours/Gloves/FourGlovesStr8": [
       "reveal:AbyssModArmourJewelleryUlamanSuffixLightningChaosResistance",
@@ -16439,9 +16223,7 @@
       "reveal:AbyssModArmourJewelleryKurgalSuffixDexterityAndIntelligence",
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
-      "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      "reveal:AbyssModGlovesUlamanSuffixPoisonChance"
     ],
     "Metadata/Items/Armours/Gloves/FourGlovesDex1": [
       "reveal:AbyssModArmourJewelleryUlamanSuffixLightningChaosResistance",
@@ -16453,9 +16235,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
       "reveal:AbyssModGlovesAmanamuSuffixCurseAreaOfEffect",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesAmanamuSuffixImmobilisationBuildUp"
     ],
     "Metadata/Items/Armours/Gloves/FourGlovesDex2": [
@@ -16468,9 +16248,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
       "reveal:AbyssModGlovesAmanamuSuffixCurseAreaOfEffect",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesAmanamuSuffixImmobilisationBuildUp"
     ],
     "Metadata/Items/Armours/Gloves/FourGlovesDex3": [
@@ -16483,9 +16261,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
       "reveal:AbyssModGlovesAmanamuSuffixCurseAreaOfEffect",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesAmanamuSuffixImmobilisationBuildUp"
     ],
     "Metadata/Items/Armours/Gloves/FourGlovesDex4": [
@@ -16498,9 +16274,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
       "reveal:AbyssModGlovesAmanamuSuffixCurseAreaOfEffect",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesAmanamuSuffixImmobilisationBuildUp"
     ],
     "Metadata/Items/Armours/Gloves/FourGlovesDex5": [
@@ -16513,9 +16287,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
       "reveal:AbyssModGlovesAmanamuSuffixCurseAreaOfEffect",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesAmanamuSuffixImmobilisationBuildUp"
     ],
     "Metadata/Items/Armours/Gloves/FourGlovesDex7": [
@@ -16528,9 +16300,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
       "reveal:AbyssModGlovesAmanamuSuffixCurseAreaOfEffect",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesAmanamuSuffixImmobilisationBuildUp"
     ],
     "Metadata/Items/Armours/Gloves/FourGlovesDex8": [
@@ -16543,9 +16313,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
       "reveal:AbyssModGlovesAmanamuSuffixCurseAreaOfEffect",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesAmanamuSuffixImmobilisationBuildUp"
     ],
     "Metadata/Items/Armours/Gloves/FourGlovesInt1": [
@@ -16558,10 +16326,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
       "reveal:AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit",
       "reveal:AbyssModGlovesKurgalSuffixCastSpeedWhileOnFullMana"
     ],
@@ -16575,10 +16340,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
       "reveal:AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit",
       "reveal:AbyssModGlovesKurgalSuffixCastSpeedWhileOnFullMana"
     ],
@@ -16592,10 +16354,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
       "reveal:AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit",
       "reveal:AbyssModGlovesKurgalSuffixCastSpeedWhileOnFullMana"
     ],
@@ -16609,10 +16368,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
       "reveal:AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit",
       "reveal:AbyssModGlovesKurgalSuffixCastSpeedWhileOnFullMana"
     ],
@@ -16626,10 +16382,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
       "reveal:AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit",
       "reveal:AbyssModGlovesKurgalSuffixCastSpeedWhileOnFullMana"
     ],
@@ -16643,10 +16396,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
       "reveal:AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit",
       "reveal:AbyssModGlovesKurgalSuffixCastSpeedWhileOnFullMana"
     ],
@@ -16660,10 +16410,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
       "reveal:AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit",
       "reveal:AbyssModGlovesKurgalSuffixCastSpeedWhileOnFullMana"
     ],
@@ -16677,9 +16424,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
       "reveal:AbyssModGlovesAmanamuSuffixCurseAreaOfEffect",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesAmanamuSuffixImmobilisationBuildUp"
     ],
     "Metadata/Items/Armours/Gloves/FourGlovesStrDex2": [
@@ -16692,9 +16437,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
       "reveal:AbyssModGlovesAmanamuSuffixCurseAreaOfEffect",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesAmanamuSuffixImmobilisationBuildUp"
     ],
     "Metadata/Items/Armours/Gloves/FourGlovesStrDex3": [
@@ -16707,9 +16450,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
       "reveal:AbyssModGlovesAmanamuSuffixCurseAreaOfEffect",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesAmanamuSuffixImmobilisationBuildUp"
     ],
     "Metadata/Items/Armours/Gloves/FourGlovesStrDex5": [
@@ -16722,9 +16463,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
       "reveal:AbyssModGlovesAmanamuSuffixCurseAreaOfEffect",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesAmanamuSuffixImmobilisationBuildUp"
     ],
     "Metadata/Items/Armours/Gloves/FourGlovesStrDex6": [
@@ -16737,9 +16476,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
       "reveal:AbyssModGlovesAmanamuSuffixCurseAreaOfEffect",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesAmanamuSuffixImmobilisationBuildUp"
     ],
     "Metadata/Items/Armours/Gloves/FourGlovesStrInt1": [
@@ -16752,10 +16489,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
       "reveal:AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit",
       "reveal:AbyssModGlovesKurgalSuffixCastSpeedWhileOnFullMana"
     ],
@@ -16769,10 +16503,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
       "reveal:AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit",
       "reveal:AbyssModGlovesKurgalSuffixCastSpeedWhileOnFullMana"
     ],
@@ -16786,10 +16517,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
       "reveal:AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit",
       "reveal:AbyssModGlovesKurgalSuffixCastSpeedWhileOnFullMana"
     ],
@@ -16803,10 +16531,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
       "reveal:AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit",
       "reveal:AbyssModGlovesKurgalSuffixCastSpeedWhileOnFullMana"
     ],
@@ -16820,10 +16545,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
       "reveal:AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit",
       "reveal:AbyssModGlovesKurgalSuffixCastSpeedWhileOnFullMana"
     ],
@@ -16837,11 +16559,8 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
       "reveal:AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed",
       "reveal:AbyssModGlovesAmanamuSuffixCurseAreaOfEffect",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesAmanamuSuffixImmobilisationBuildUp",
       "reveal:AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit",
       "reveal:AbyssModGlovesKurgalSuffixCastSpeedWhileOnFullMana"
@@ -16856,11 +16575,8 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
       "reveal:AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed",
       "reveal:AbyssModGlovesAmanamuSuffixCurseAreaOfEffect",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesAmanamuSuffixImmobilisationBuildUp",
       "reveal:AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit",
       "reveal:AbyssModGlovesKurgalSuffixCastSpeedWhileOnFullMana"
@@ -16875,11 +16591,8 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
       "reveal:AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed",
       "reveal:AbyssModGlovesAmanamuSuffixCurseAreaOfEffect",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesAmanamuSuffixImmobilisationBuildUp",
       "reveal:AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit",
       "reveal:AbyssModGlovesKurgalSuffixCastSpeedWhileOnFullMana"
@@ -16894,11 +16607,8 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
       "reveal:AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed",
       "reveal:AbyssModGlovesAmanamuSuffixCurseAreaOfEffect",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesAmanamuSuffixImmobilisationBuildUp",
       "reveal:AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit",
       "reveal:AbyssModGlovesKurgalSuffixCastSpeedWhileOnFullMana"
@@ -16912,9 +16622,7 @@
       "reveal:AbyssModArmourJewelleryKurgalSuffixDexterityAndIntelligence",
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
-      "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      "reveal:AbyssModGlovesUlamanSuffixPoisonChance"
     ],
     "Metadata/Items/Armours/Gloves/FourGlovesStr3Cruel": [
       "reveal:AbyssModArmourJewelleryUlamanSuffixLightningChaosResistance",
@@ -16925,9 +16633,7 @@
       "reveal:AbyssModArmourJewelleryKurgalSuffixDexterityAndIntelligence",
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
-      "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      "reveal:AbyssModGlovesUlamanSuffixPoisonChance"
     ],
     "Metadata/Items/Armours/Gloves/FourGlovesStr4Cruel": [
       "reveal:AbyssModArmourJewelleryUlamanSuffixLightningChaosResistance",
@@ -16938,9 +16644,7 @@
       "reveal:AbyssModArmourJewelleryKurgalSuffixDexterityAndIntelligence",
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
-      "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      "reveal:AbyssModGlovesUlamanSuffixPoisonChance"
     ],
     "Metadata/Items/Armours/Gloves/FourGlovesStr5Cruel": [
       "reveal:AbyssModArmourJewelleryUlamanSuffixLightningChaosResistance",
@@ -16951,9 +16655,7 @@
       "reveal:AbyssModArmourJewelleryKurgalSuffixDexterityAndIntelligence",
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
-      "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      "reveal:AbyssModGlovesUlamanSuffixPoisonChance"
     ],
     "Metadata/Items/Armours/Gloves/FourGlovesDex2Cruel": [
       "reveal:AbyssModArmourJewelleryUlamanSuffixLightningChaosResistance",
@@ -16965,9 +16667,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
       "reveal:AbyssModGlovesAmanamuSuffixCurseAreaOfEffect",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesAmanamuSuffixImmobilisationBuildUp"
     ],
     "Metadata/Items/Armours/Gloves/FourGlovesDex3Cruel": [
@@ -16980,9 +16680,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
       "reveal:AbyssModGlovesAmanamuSuffixCurseAreaOfEffect",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesAmanamuSuffixImmobilisationBuildUp"
     ],
     "Metadata/Items/Armours/Gloves/FourGlovesDex4Cruel": [
@@ -16995,9 +16693,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
       "reveal:AbyssModGlovesAmanamuSuffixCurseAreaOfEffect",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesAmanamuSuffixImmobilisationBuildUp"
     ],
     "Metadata/Items/Armours/Gloves/FourGlovesDex5Cruel": [
@@ -17010,9 +16706,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
       "reveal:AbyssModGlovesAmanamuSuffixCurseAreaOfEffect",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesAmanamuSuffixImmobilisationBuildUp"
     ],
     "Metadata/Items/Armours/Gloves/FourGlovesInt2Cruel": [
@@ -17025,10 +16719,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
       "reveal:AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit",
       "reveal:AbyssModGlovesKurgalSuffixCastSpeedWhileOnFullMana"
     ],
@@ -17042,10 +16733,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
       "reveal:AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit",
       "reveal:AbyssModGlovesKurgalSuffixCastSpeedWhileOnFullMana"
     ],
@@ -17059,10 +16747,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
       "reveal:AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit",
       "reveal:AbyssModGlovesKurgalSuffixCastSpeedWhileOnFullMana"
     ],
@@ -17076,10 +16761,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
       "reveal:AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit",
       "reveal:AbyssModGlovesKurgalSuffixCastSpeedWhileOnFullMana"
     ],
@@ -17093,9 +16775,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
       "reveal:AbyssModGlovesAmanamuSuffixCurseAreaOfEffect",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesAmanamuSuffixImmobilisationBuildUp"
     ],
     "Metadata/Items/Armours/Gloves/FourGlovesStrDex2Cruel": [
@@ -17108,9 +16788,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
       "reveal:AbyssModGlovesAmanamuSuffixCurseAreaOfEffect",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesAmanamuSuffixImmobilisationBuildUp"
     ],
     "Metadata/Items/Armours/Gloves/FourGlovesStrDex3Cruel": [
@@ -17123,9 +16801,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
       "reveal:AbyssModGlovesAmanamuSuffixCurseAreaOfEffect",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesAmanamuSuffixImmobilisationBuildUp"
     ],
     "Metadata/Items/Armours/Gloves/FourGlovesStrInt1Cruel": [
@@ -17138,10 +16814,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
       "reveal:AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit",
       "reveal:AbyssModGlovesKurgalSuffixCastSpeedWhileOnFullMana"
     ],
@@ -17155,10 +16828,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
       "reveal:AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit",
       "reveal:AbyssModGlovesKurgalSuffixCastSpeedWhileOnFullMana"
     ],
@@ -17172,10 +16842,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
       "reveal:AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit",
       "reveal:AbyssModGlovesKurgalSuffixCastSpeedWhileOnFullMana"
     ],
@@ -17188,9 +16855,7 @@
       "reveal:AbyssModArmourJewelleryKurgalSuffixDexterityAndIntelligence",
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
-      "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      "reveal:AbyssModGlovesUlamanSuffixPoisonChance"
     ],
     "Metadata/Items/Armours/Gloves/FourGlovesStr4Endgame": [
       "reveal:AbyssModArmourJewelleryUlamanSuffixLightningChaosResistance",
@@ -17201,9 +16866,7 @@
       "reveal:AbyssModArmourJewelleryKurgalSuffixDexterityAndIntelligence",
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
-      "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      "reveal:AbyssModGlovesUlamanSuffixPoisonChance"
     ],
     "Metadata/Items/Armours/Gloves/FourGlovesStr5Endgame": [
       "reveal:AbyssModArmourJewelleryUlamanSuffixLightningChaosResistance",
@@ -17214,9 +16877,7 @@
       "reveal:AbyssModArmourJewelleryKurgalSuffixDexterityAndIntelligence",
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
-      "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      "reveal:AbyssModGlovesUlamanSuffixPoisonChance"
     ],
     "Metadata/Items/Armours/Gloves/FourGlovesDex2Endgame": [
       "reveal:AbyssModArmourJewelleryUlamanSuffixLightningChaosResistance",
@@ -17228,9 +16889,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
       "reveal:AbyssModGlovesAmanamuSuffixCurseAreaOfEffect",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesAmanamuSuffixImmobilisationBuildUp"
     ],
     "Metadata/Items/Armours/Gloves/FourGlovesDex4Endgame": [
@@ -17243,9 +16902,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
       "reveal:AbyssModGlovesAmanamuSuffixCurseAreaOfEffect",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesAmanamuSuffixImmobilisationBuildUp"
     ],
     "Metadata/Items/Armours/Gloves/FourGlovesDex5Endgame": [
@@ -17258,9 +16915,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
       "reveal:AbyssModGlovesAmanamuSuffixCurseAreaOfEffect",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesAmanamuSuffixImmobilisationBuildUp"
     ],
     "Metadata/Items/Armours/Gloves/FourGlovesInt2Endgame": [
@@ -17273,10 +16928,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
       "reveal:AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit",
       "reveal:AbyssModGlovesKurgalSuffixCastSpeedWhileOnFullMana"
     ],
@@ -17290,10 +16942,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
       "reveal:AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit",
       "reveal:AbyssModGlovesKurgalSuffixCastSpeedWhileOnFullMana"
     ],
@@ -17307,10 +16956,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
       "reveal:AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit",
       "reveal:AbyssModGlovesKurgalSuffixCastSpeedWhileOnFullMana"
     ],
@@ -17324,9 +16970,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
       "reveal:AbyssModGlovesAmanamuSuffixCurseAreaOfEffect",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesAmanamuSuffixImmobilisationBuildUp"
     ],
     "Metadata/Items/Armours/Gloves/FourGlovesStrDex2Endgame": [
@@ -17339,9 +16983,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
       "reveal:AbyssModGlovesAmanamuSuffixCurseAreaOfEffect",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesAmanamuSuffixImmobilisationBuildUp"
     ],
     "Metadata/Items/Armours/Gloves/FourGlovesStrDex3Endgame": [
@@ -17354,9 +16996,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
       "reveal:AbyssModGlovesAmanamuSuffixCurseAreaOfEffect",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesAmanamuSuffixImmobilisationBuildUp"
     ],
     "Metadata/Items/Armours/Gloves/FourGlovesStrInt1Endgame": [
@@ -17369,10 +17009,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
       "reveal:AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit",
       "reveal:AbyssModGlovesKurgalSuffixCastSpeedWhileOnFullMana"
     ],
@@ -17386,10 +17023,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
       "reveal:AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit",
       "reveal:AbyssModGlovesKurgalSuffixCastSpeedWhileOnFullMana"
     ],
@@ -17403,10 +17037,7 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
       "reveal:AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit",
       "reveal:AbyssModGlovesKurgalSuffixCastSpeedWhileOnFullMana"
     ],
@@ -17420,11 +17051,8 @@
       "reveal:AbyssModFourCatKurgalSuffixManaCostEfficiency",
       "reveal:AbyssModGlovesUlamanSuffixAilmentMagnitude",
       "reveal:AbyssModGlovesUlamanSuffixPoisonChance",
-      "reveal:AbyssModGlovesUlamanSuffixBleedChance",
-      "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
       "reveal:AbyssModGlovesUlamanSuffixFrenzyChargeConsumedSkillSpeed",
       "reveal:AbyssModGlovesAmanamuSuffixCurseAreaOfEffect",
-      "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
       "reveal:AbyssModGlovesAmanamuSuffixImmobilisationBuildUp",
       "reveal:AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit",
       "reveal:AbyssModGlovesKurgalSuffixCastSpeedWhileOnFullMana"
@@ -21335,6 +20963,631 @@
       "reveal:GenesisTreeRingMaximumInvocationEnergy",
       "reveal:GenesisTreeRingSpellImpaleEffect"
     ]
+  },
+  "retired": {
+    "definitions": [
+      {
+        "id": "reveal:AbyssModJewelPrefixBleedChanceAndMagnitude",
+        "name": "Lightless",
+        "layer": "EXPLICIT",
+        "affixType": "PREFIX",
+        "familyIds": [
+          "HybridAbyssModJewelBleedChanceAndMagnitude"
+        ],
+        "requiredItemLevel": 1,
+        "weight": 0,
+        "tier": 0,
+        "text": "15% increased chance to inflict Bleeding\n(5-10)% increased Magnitude of Bleeding you inflict",
+        "stats": [
+          {
+            "id": "display_reveal_value_0",
+            "min": 5,
+            "max": 10
+          }
+        ],
+        "tags": [
+          "bleed",
+          "physical_damage",
+          "unveiled_mod",
+          "damage",
+          "physical",
+          "ailment",
+          "reveal_only",
+          "tier_unknown",
+          "retired_1_0"
+        ],
+        "sourceUrl": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/bb52d6b368307457eb9c54bb13f1829993d390b1/src/Data/ModVeiled.lua"
+      },
+      {
+        "id": "reveal:AbyssModJewelPrefixPoisonChanceAndMagnitude",
+        "name": "Lightless",
+        "layer": "EXPLICIT",
+        "affixType": "PREFIX",
+        "familyIds": [
+          "HybridAbyssModJewelPoisonChanceAndMagnitude"
+        ],
+        "requiredItemLevel": 1,
+        "weight": 0,
+        "tier": 0,
+        "text": "15% increased chance to Poison\n(5-10)% increased Magnitude of Poison you inflict",
+        "stats": [
+          {
+            "id": "display_reveal_value_0",
+            "min": 5,
+            "max": 10
+          }
+        ],
+        "tags": [
+          "poison",
+          "unveiled_mod",
+          "damage",
+          "ailment",
+          "reveal_only",
+          "tier_unknown",
+          "retired_1_0"
+        ],
+        "sourceUrl": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/bb52d6b368307457eb9c54bb13f1829993d390b1/src/Data/ModVeiled.lua"
+      },
+      {
+        "id": "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "name": "of Ulaman",
+        "layer": "EXPLICIT",
+        "affixType": "SUFFIX",
+        "familyIds": [
+          "BleedChanceIncrease"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "(20-30)% increased chance to inflict Bleeding",
+        "stats": [
+          {
+            "id": "display_reveal_value_0",
+            "min": 20,
+            "max": 30
+          }
+        ],
+        "tags": [
+          "unveiled_mod",
+          "ulaman_mod",
+          "reveal_only",
+          "tier_unknown",
+          "retired_1_0"
+        ],
+        "sourceUrl": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/bb52d6b368307457eb9c54bb13f1829993d390b1/src/Data/ModVeiled.lua"
+      },
+      {
+        "id": "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
+        "name": "of Ulaman",
+        "layer": "EXPLICIT",
+        "affixType": "SUFFIX",
+        "familyIds": [
+          "IncisionChance"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "(15-25)% chance for Attack Hits to apply Incision",
+        "stats": [
+          {
+            "id": "display_reveal_value_0",
+            "min": 15,
+            "max": 25
+          }
+        ],
+        "tags": [
+          "bleed",
+          "unveiled_mod",
+          "ulaman_mod",
+          "physical",
+          "ailment",
+          "reveal_only",
+          "tier_unknown",
+          "retired_1_0"
+        ],
+        "sourceUrl": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/bb52d6b368307457eb9c54bb13f1829993d390b1/src/Data/ModVeiled.lua"
+      },
+      {
+        "id": "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
+        "name": "of Amanamu",
+        "layer": "EXPLICIT",
+        "affixType": "SUFFIX",
+        "familyIds": [
+          "DazeBuildup"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "(10-20)% chance to Daze on Hit",
+        "stats": [
+          {
+            "id": "display_reveal_value_0",
+            "min": 10,
+            "max": 20
+          }
+        ],
+        "tags": [
+          "unveiled_mod",
+          "amanamu_mod",
+          "reveal_only",
+          "tier_unknown",
+          "retired_1_0"
+        ],
+        "sourceUrl": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/bb52d6b368307457eb9c54bb13f1829993d390b1/src/Data/ModVeiled.lua"
+      },
+      {
+        "id": "reveal:AbyssModWandUlamanPrefixBleedMagnitude",
+        "name": "Ulaman's",
+        "layer": "EXPLICIT",
+        "affixType": "PREFIX",
+        "familyIds": [
+          "BleedDotMultiplier"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "(27-38)% increased Magnitude of Bleeding you inflict",
+        "stats": [
+          {
+            "id": "display_reveal_value_0",
+            "min": 27,
+            "max": 38
+          }
+        ],
+        "tags": [
+          "bleed",
+          "physical_damage",
+          "unveiled_mod",
+          "ulaman_mod",
+          "damage",
+          "physical",
+          "attack",
+          "ailment",
+          "reveal_only",
+          "tier_unknown",
+          "retired_1_0"
+        ],
+        "sourceUrl": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/bb52d6b368307457eb9c54bb13f1829993d390b1/src/Data/ModVeiled.lua"
+      }
+    ],
+    "bases": {
+      "Metadata/Items/Armours/Gloves/FourGlovesStr6Endgame": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesInt6Endgame": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesStrInt4Endgame": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesDex6Endgame": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesStrDex4Endgame": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesDexInt1Endgame": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand2": [
+        "reveal:AbyssModWandUlamanPrefixBleedMagnitude"
+      ],
+      "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand4": [
+        "reveal:AbyssModWandUlamanPrefixBleedMagnitude"
+      ],
+      "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand5": [
+        "reveal:AbyssModWandUlamanPrefixBleedMagnitude"
+      ],
+      "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand6": [
+        "reveal:AbyssModWandUlamanPrefixBleedMagnitude"
+      ],
+      "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand7": [
+        "reveal:AbyssModWandUlamanPrefixBleedMagnitude"
+      ],
+      "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand8": [
+        "reveal:AbyssModWandUlamanPrefixBleedMagnitude"
+      ],
+      "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand11": [
+        "reveal:AbyssModWandUlamanPrefixBleedMagnitude"
+      ],
+      "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand12": [
+        "reveal:AbyssModWandUlamanPrefixBleedMagnitude"
+      ],
+      "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand13": [
+        "reveal:AbyssModWandUlamanPrefixBleedMagnitude"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesStr1": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand3": [
+        "reveal:AbyssModWandUlamanPrefixBleedMagnitude"
+      ],
+      "Metadata/Items/Jewels/JewelStr": [
+        "reveal:AbyssModJewelPrefixBleedChanceAndMagnitude",
+        "reveal:AbyssModJewelPrefixPoisonChanceAndMagnitude"
+      ],
+      "Metadata/Items/Jewels/JewelDex": [
+        "reveal:AbyssModJewelPrefixBleedChanceAndMagnitude",
+        "reveal:AbyssModJewelPrefixPoisonChanceAndMagnitude"
+      ],
+      "Metadata/Items/Jewels/JewelInt": [
+        "reveal:AbyssModJewelPrefixBleedChanceAndMagnitude",
+        "reveal:AbyssModJewelPrefixPoisonChanceAndMagnitude"
+      ],
+      "Metadata/Items/Jewels/JewelDiamond": [
+        "reveal:AbyssModJewelPrefixBleedChanceAndMagnitude",
+        "reveal:AbyssModJewelPrefixPoisonChanceAndMagnitude"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesStr6": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesDex6": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesInt6": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesStrDex4": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesStrInt4": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesDexInt5": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesDexInt6": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesDexInt1Cruel": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesDexInt2Cruel": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesDexInt3Cruel": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesDexInt2Endgame": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesDexInt3Endgame": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesStr2": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesStr3": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesStr4": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesStr5": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesStr7": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesStr8": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesDex1": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesDex2": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesDex3": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesDex4": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesDex5": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesDex7": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesDex8": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesInt1": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesInt2": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesInt3": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesInt4": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesInt5": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesInt7": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesInt8": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesStrDex1": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesStrDex2": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesStrDex3": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesStrDex5": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesStrDex6": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesStrInt1": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesStrInt2": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesStrInt3": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesStrInt5": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesStrInt6": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesDexInt1": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesDexInt2": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesDexInt3": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesDexInt4": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesStr2Cruel": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesStr3Cruel": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesStr4Cruel": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesStr5Cruel": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesDex2Cruel": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesDex3Cruel": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesDex4Cruel": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesDex5Cruel": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesInt2Cruel": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesInt3Cruel": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesInt4Cruel": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesInt5Cruel": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesStrDex1Cruel": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesStrDex2Cruel": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesStrDex3Cruel": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesStrInt1Cruel": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesStrInt2Cruel": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesStrInt3Cruel": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesStr2Endgame": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesStr4Endgame": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesStr5Endgame": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesDex2Endgame": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesDex4Endgame": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesDex5Endgame": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesInt2Endgame": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesInt4Endgame": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesInt5Endgame": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesStrDex1Endgame": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesStrDex2Endgame": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesStrDex3Endgame": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesStrInt1Endgame": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesStrInt2Endgame": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesStrInt3Endgame": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ],
+      "Metadata/Items/Armours/Gloves/FourGlovesDexInt4Endgame": [
+        "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+        "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
+        "reveal:AbyssModGlovesAmanamuSuffixDazeChance"
+      ]
+    }
   },
   "held": {
     "definitions": [

@@ -11,6 +11,7 @@ import {
 import { recoveryMessages } from './recoveryMessages'
 import { hasImplicitGoal } from '../method-search/supportStorage'
 import { workspaceMessages } from '../method-search/workspaceMessages'
+import { pendingModifierOptions } from '../releaseGates'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { useStore } from 'zustand'
 import type { StoreApi } from 'zustand/vanilla'
@@ -417,6 +418,18 @@ export function GoalFilterPanel({
                 </button>
               </li>
             ))}
+            {pendingModifierOptions(context.baseItemId, search, language).map(
+              ({ id, label }) => (
+                <li
+                  key={id}
+                  role="option"
+                  aria-disabled="true"
+                  aria-selected="false"
+                >
+                  {label}
+                </li>
+              ),
+            )}
           </ul>
           {catalog.data && !stats.length && <p>{t.empty}</p>}
         </PickerPopover>

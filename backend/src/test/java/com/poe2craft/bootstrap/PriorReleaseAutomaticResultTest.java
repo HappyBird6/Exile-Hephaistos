@@ -33,7 +33,7 @@ class PriorReleaseAutomaticResultTest {
   private final ObjectMapper json = new ObjectMapper();
 
   @ParameterizedTest
-  @ValueSource(strings = {"798d", "ec73", "9a9c", "5277", "23de", "ec73-partial"})
+  @ValueSource(strings = {"798d", "ec73", "9a9c", "5277", "23de", "2412", "ec73-partial"})
   void readsOriginalResultsWithoutResumingOrChangingTheSavedFile(String revision) throws Exception {
     boolean partial = revision.equals("ec73-partial");
     String source = partial ? "ec73" : revision;
@@ -78,7 +78,10 @@ class PriorReleaseAutomaticResultTest {
       var output = json.readTree(json.writeValueAsBytes(view));
       assertThat(output.required("nodes")).isEqualTo(expected.required("nodes"));
       assertThat(output.required("methods")).isEqualTo(expected.required("methods"));
-      if (source.equals("23de") || source.equals("9a9c") || source.equals("5277")) {
+      if (source.equals("23de")
+          || source.equals("2412")
+          || source.equals("9a9c")
+          || source.equals("5277")) {
         assertThat(output.required("candidates")).isEqualTo(expected.required("candidates"));
       } else {
         // ec73에서 같은 저장 결과를 열었을 때 실제로 발급한 오버뷰 계획 ID다.

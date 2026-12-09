@@ -33,9 +33,9 @@ import java.util.regex.Pattern;
  *   <li>{@code multiplier(state, catalog)}: 배수 처리에서 {@code state.implicits}, {@code
  *       state.explicits}을(를) 사용한다. 입력: {@code state}(상태), {@code catalog}(카탈로그). 반환: {@code
  *       double}.
- *   <li>{@code runeMultiplier(installed, multiplier)}: 룬·배수 처리에서 {@code installed.stream}, {@code
- *       AugmentCraftingRules.effect}을(를) 사용한다. 입력: {@code installed}(장착된), {@code multiplier}(배수).
- *       반환: {@code double}.
+ *   <li>{@code runeMultiplier(base, installed, multiplier)}: 룬·배수 처리에서 {@code installed.stream},
+ *       {@code AugmentCraftingRules.effect}을(를) 사용한다. 입력: {@code installed}(장착된), {@code
+ *       multiplier}(배수). 반환: {@code double}.
  *   <li>{@code structural(id)}: 구조적 처리에서 {@code AugmentCraftingRules.effect}, {@code
  *       effect.craftedBonus}을(를) 사용한다. 입력: {@code id}(식별자). 반환: {@code boolean}.
  *   <li>{@code render(base, id, installed, multiplier, bonded)}: 계산 결과를 외부 응답 형태로 만든다. 입력: {@code
@@ -92,11 +92,11 @@ public final class SocketAugmentEffects {
   }
 
   public static double runeMultiplier(
-      List<ItemState.InstalledAugment> installed, double multiplier) {
+      String base, List<ItemState.InstalledAugment> installed, double multiplier) {
     var factor = BigDecimal.valueOf(multiplier);
     long bonus =
         installed.stream()
-            .filter(a -> !CatalogReleaseAvailability.runePending(a.augmentId()))
+            .filter(a -> !CatalogReleaseAvailability.runePending(base, a.augmentId()))
             .map(a -> AugmentCraftingRules.effect(a.augmentId()).runeEffectPercent())
             .mapToLong(percent -> BigDecimal.valueOf(percent).multiply(factor).longValue())
             .sum();
@@ -118,12 +118,12 @@ public final class SocketAugmentEffects {
       List<ItemState.InstalledAugment> installed,
       double multiplier,
       boolean bonded) {
-    if (CatalogReleaseAvailability.runePending(id)) return List.of();
+    if (CatalogReleaseAvailability.runePending(base, id)) return List.of();
     double amount = multiplier;
     if (SocketAugments.kind(id).equals("Rune"))
       amount =
           runeMultiplier(
-              installed.stream().filter(a -> !a.augmentId().equals(id)).toList(), multiplier);
+              base, installed.stream().filter(a -> !a.augmentId().equals(id)).toList(), multiplier);
     var result = new ArrayList<String>();
     var groups = bonded ? List.of("ordinary", "bonded") : List.of("ordinary");
     for (var group : groups)

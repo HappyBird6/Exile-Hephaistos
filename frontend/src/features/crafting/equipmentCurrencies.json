@@ -402,7 +402,7 @@
           "max": 8
         }
       ],
-      "tags": ["attack", "speed"],
+      "tags": ["attack", "speed", "retired_1_0"],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAlloyAccuracyAttackSpeedHybrid1"
     },
     {
@@ -1144,6 +1144,31 @@
       ],
       "tags": ["resource", "life", "elemental", "cold"],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FEssenceColdRecoupLife1"
+    },
+    {
+      "id": "equipment:prefix:alloy-accuracy-critical-chance-hybrid1",
+      "name": "Verisium",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": ["IncreasedAccuracy"],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 1,
+      "text": "+(327—427) to Accuracy Rating\n(5—8)% increased Critical Hit Chance",
+      "stats": [
+        {
+          "id": "accuracy_rating",
+          "min": 327,
+          "max": 427
+        },
+        {
+          "id": "local_critical_strike_chance",
+          "min": 5,
+          "max": 8
+        }
+      ],
+      "tags": ["attack", "critical"],
+      "sourceUrl": "https://pathofexile2.com/community/post/683"
     }
   ],
   "targets": {
@@ -1656,7 +1681,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -4597,7 +4622,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -4611,7 +4636,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -4625,7 +4650,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -4639,7 +4664,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -4653,7 +4678,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -4826,7 +4851,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -4840,7 +4865,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -4854,7 +4879,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -4868,7 +4893,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -4882,7 +4907,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -4896,7 +4921,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -4963,7 +4988,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -4977,7 +5002,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -4991,7 +5016,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -5005,7 +5030,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -5019,7 +5044,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -5033,7 +5058,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -5047,7 +5072,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -5061,7 +5086,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -5075,7 +5100,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -5089,7 +5114,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -5103,7 +5128,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -5117,7 +5142,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -5227,7 +5252,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -5243,7 +5268,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -5259,7 +5284,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -5476,7 +5501,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -5490,7 +5515,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -5504,7 +5529,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -5518,7 +5543,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -5532,7 +5557,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -5546,7 +5571,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -5560,7 +5585,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -5574,7 +5599,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -5588,7 +5613,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -5602,7 +5627,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -5616,7 +5641,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -5630,7 +5655,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -5644,7 +5669,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -5658,7 +5683,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -5920,7 +5945,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -5964,7 +5989,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -5980,7 +6005,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -6211,7 +6236,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -6225,7 +6250,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -6239,7 +6264,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -6253,7 +6278,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -6267,7 +6292,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -6371,7 +6396,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -6385,7 +6410,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -6399,7 +6424,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -6413,7 +6438,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -6427,7 +6452,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -6441,7 +6466,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -6647,7 +6672,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -6661,7 +6686,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -6675,7 +6700,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -6689,7 +6714,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -6703,7 +6728,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -6717,7 +6742,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -6731,7 +6756,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -6745,7 +6770,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -6759,7 +6784,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -6773,7 +6798,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -6787,7 +6812,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -6801,7 +6826,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -6815,7 +6840,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -6829,7 +6854,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -7123,7 +7148,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -7139,7 +7164,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -7155,7 +7180,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -7171,7 +7196,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -7187,7 +7212,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -7203,7 +7228,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -7219,7 +7244,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -7235,7 +7260,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -7249,7 +7274,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -7263,7 +7288,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -7277,7 +7302,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -7291,7 +7316,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -7305,7 +7330,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -7319,7 +7344,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -7333,7 +7358,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -7347,7 +7372,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -7361,7 +7386,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -7375,7 +7400,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -7389,7 +7414,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -7403,7 +7428,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -7417,7 +7442,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -7431,7 +7456,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -7445,7 +7470,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -7459,7 +7484,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -7473,7 +7498,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -7487,7 +7512,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -7501,7 +7526,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -7515,7 +7540,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -7529,7 +7554,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -7543,7 +7568,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -7557,7 +7582,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -7571,7 +7596,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -7585,7 +7610,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -7599,7 +7624,7 @@
         "equipment:suffix:alloy-effect-of-socketed-augments1"
       ],
       "CELESTIAL_ALLOY": [
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
       ],
       "TRANSCENDENT_ALLOY": [
         "equipment:suffix:alloy-attribute-increased-local-physical-damage-hybrid1"
@@ -7730,5 +7755,8 @@
     "Metadata/Items/Armours/Helmets/FourHelmetStr1": [
       "equipment-currency-9291759b39a44ba6fc0ebee5b6d74cba7d6d4264316c660d93f6c0b47e14579c"
     ]
+  },
+  "replacedEquipmentIds": {
+    "equipment:prefix:alloy-accuracy-critical-chance-hybrid1": "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
   }
 }

@@ -1,6 +1,7 @@
 package com.poe2craft.craftingsupport.goal.domain;
 
 import com.poe2craft.craftingsupport.goal.domain.GoalFilter.*;
+import com.poe2craft.shared.item.CatalogReleaseAvailability;
 import com.poe2craft.shared.item.ItemState;
 import java.math.BigDecimal;
 import java.util.*;
@@ -217,7 +218,18 @@ public final class GoalValidator {
                     row + "/weight",
                     "Weights are only allowed in weighted groups."));
           var stat = entry.statId() == null ? null : known.get(entry.statId());
-          if (stat == null)
+          if (stat == null
+              && enabledRow
+              && !historicalDisplay
+              && CatalogReleaseAvailability.modifierPending(
+                  context.baseItemId(),
+                  entry.statId() == null ? null : entry.statId().replaceFirst("^EXPLICIT/", "")))
+            issues.add(
+                Issue.error(
+                    "CATALOG_DATA_UNCONFIRMED",
+                    row + "/statId",
+                    CatalogReleaseAvailability.PENDING_DATA));
+          else if (stat == null)
             issues.add(
                 enabledRow
                     ? Issue.error("UNKNOWN_STAT", row + "/statId", "Unknown stat identity.")

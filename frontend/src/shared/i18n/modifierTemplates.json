@@ -67897,6 +67897,42 @@
       ],
       "template": "release.toxic-quiver:implicit:poison-magnitude",
       "sourceCode": null
+    },
+    "equipment:prefix:alloy-accuracy-critical-chance-hybrid1": {
+      "stats": [
+        {
+          "id": "accuracy_rating",
+          "min": 327,
+          "max": 427
+        },
+        {
+          "id": "local_critical_strike_chance",
+          "min": 5,
+          "max": 8
+        }
+      ],
+      "englishText": "+(327—427) to Accuracy Rating\n(5—8)% increased Critical Hit Chance",
+      "values": [
+        "(327—427)",
+        "(5—8)"
+      ],
+      "template": "release.equipment:prefix:alloy-accuracy-critical-chance-hybrid1",
+      "sourceCode": null
+    },
+    "reveal:AbyssModWandUlamanPrefixDamageOverTime": {
+      "stats": [
+        {
+          "id": "damage_over_time_+%",
+          "min": 74,
+          "max": 89
+        }
+      ],
+      "englishText": "(74—89)% increased Damage over Time",
+      "values": [
+        "(74—89)"
+      ],
+      "template": "release.reveal:AbyssModWandUlamanPrefixDamageOverTime",
+      "sourceCode": null
     }
   },
   "templates": {
@@ -79608,6 +79644,14 @@
       "release.toxic-quiver:implicit:poison-magnitude": {
         "name": "Poison Magnitude",
         "template": "{v0}% increased Magnitude of Poisons you Inflict"
+      },
+      "release.equipment:prefix:alloy-accuracy-critical-chance-hybrid1": {
+        "name": "Verisium",
+        "template": "+{v0} to Accuracy Rating\n{v1}% increased Critical Hit Chance"
+      },
+      "release.reveal:AbyssModWandUlamanPrefixDamageOverTime": {
+        "name": "Ulaman's",
+        "template": "{v0}% increased Damage over Time"
       }
     },
     "ko": {
@@ -91318,6 +91362,14 @@
       "release.toxic-quiver:implicit:poison-magnitude": {
         "name": "Poison Magnitude",
         "template": "유발하는 중독 강도 {v0}% 증가"
+      },
+      "release.equipment:prefix:alloy-accuracy-critical-chance-hybrid1": {
+        "name": "Verisium",
+        "template": "정확도 +{v0}\n치명타 확률 {v1}% 증가"
+      },
+      "release.reveal:AbyssModWandUlamanPrefixDamageOverTime": {
+        "name": "Ulaman's",
+        "template": "지속 피해 {v0}% 증가"
       }
     },
     "zh-CN": {
@@ -103028,6 +103080,14 @@
       "release.toxic-quiver:implicit:poison-magnitude": {
         "name": "Poison Magnitude",
         "template": "你施加的中毒幅度提高 {v0}%"
+      },
+      "release.equipment:prefix:alloy-accuracy-critical-chance-hybrid1": {
+        "name": "Verisium",
+        "template": "命中值 +{v0}\n暴击率提高 {v1}%"
+      },
+      "release.reveal:AbyssModWandUlamanPrefixDamageOverTime": {
+        "name": "Ulaman's",
+        "template": "持续伤害提高 {v0}%"
       }
     },
     "zh-TW": {
@@ -114738,6 +114798,14 @@
       "release.toxic-quiver:implicit:poison-magnitude": {
         "name": "Poison Magnitude",
         "template": "你造成的中毒強度增加 {v0}%"
+      },
+      "release.equipment:prefix:alloy-accuracy-critical-chance-hybrid1": {
+        "name": "Verisium",
+        "template": "+{v0} 命中值\n增加 {v1}% 暴擊率"
+      },
+      "release.reveal:AbyssModWandUlamanPrefixDamageOverTime": {
+        "name": "Ulaman's",
+        "template": "增加 {v0}% 持續傷害"
       }
     },
     "ja": {
@@ -126448,6 +126516,14 @@
       "release.toxic-quiver:implicit:poison-magnitude": {
         "name": "Poison Magnitude",
         "template": "付与する毒の強度が{v0}%増加する"
+      },
+      "release.equipment:prefix:alloy-accuracy-critical-chance-hybrid1": {
+        "name": "Verisium",
+        "template": "命中力 +{v0}\nクリティカルヒット率が{v1}%増加する"
+      },
+      "release.reveal:AbyssModWandUlamanPrefixDamageOverTime": {
+        "name": "Ulaman's",
+        "template": "継続ダメージが{v0}%増加する"
       }
     },
     "es": {
@@ -138158,6 +138234,14 @@
       "release.toxic-quiver:implicit:poison-magnitude": {
         "name": "Poison Magnitude",
         "template": "Magnitud de los venenos que infliges aumentada un {v0}%"
+      },
+      "release.equipment:prefix:alloy-accuracy-critical-chance-hybrid1": {
+        "name": "Verisium",
+        "template": "+{v0} a la precisión\nProbabilidad de impacto crítico aumentada un {v1}%"
+      },
+      "release.reveal:AbyssModWandUlamanPrefixDamageOverTime": {
+        "name": "Ulaman's",
+        "template": "Daño degenerativo aumentado un {v0}%"
       }
     },
     "ru": {
@@ -149868,6 +149952,14 @@
       "release.toxic-quiver:implicit:poison-magnitude": {
         "name": "Poison Magnitude",
         "template": "Увеличение силы накладываемого вами яда на {v0}%"
+      },
+      "release.equipment:prefix:alloy-accuracy-critical-chance-hybrid1": {
+        "name": "Verisium",
+        "template": "+{v0} к меткости\nУвеличение шанса критического удара на {v1}%"
+      },
+      "release.reveal:AbyssModWandUlamanPrefixDamageOverTime": {
+        "name": "Ulaman's",
+        "template": "Увеличение постепенного урона на {v0}%"
       }
     },
     "th": {
@@ -161578,6 +161670,14 @@
       "release.toxic-quiver:implicit:poison-magnitude": {
         "name": "Poison Magnitude",
         "template": "ขนาดของพิษที่คุณสร้างเพิ่มขึ้น {v0}%"
+      },
+      "release.equipment:prefix:alloy-accuracy-critical-chance-hybrid1": {
+        "name": "Verisium",
+        "template": "ค่าความแม่นยำ +{v0}\nเพิ่มโอกาสคริติคอล {v1}%"
+      },
+      "release.reveal:AbyssModWandUlamanPrefixDamageOverTime": {
+        "name": "Ulaman's",
+        "template": "เพิ่มความเสียหายต่อเนื่อง {v0}%"
       }
     }
   }

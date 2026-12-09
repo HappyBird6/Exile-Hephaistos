@@ -64,7 +64,8 @@ public final class EquipmentCurrencyCatalog {
   public record Document(
       List<ModifierDefinition> definitions,
       Map<String, Map<String, List<String>>> targets,
-      Map<String, List<String>> previousSnapshots) {}
+      Map<String, List<String>> previousSnapshots,
+      Map<String, String> replacedEquipmentIds) {}
 
   private static final Document DATA;
 
@@ -98,7 +99,10 @@ public final class EquipmentCurrencyCatalog {
                   .map(com.poe2craft.shared.item.infrastructure.ItemCatalogLoader::sharedDefinition)
                   .toList(),
               Collections.unmodifiableMap(targets),
-              Map.copyOf(previousSnapshots));
+              Map.copyOf(previousSnapshots),
+              parsed.replacedEquipmentIds() == null
+                  ? Map.of()
+                  : Map.copyOf(parsed.replacedEquipmentIds()));
       var definitions = new HashMap<String, ModifierDefinition>();
       for (var d : DATA.definitions()) {
         if (d.weight() != 0
@@ -134,22 +138,17 @@ public final class EquipmentCurrencyCatalog {
     targets(catalog.base().id()).values().forEach(ids::addAll);
     ids.removeAll(catalog.modifiers().keySet());
     if (ids.isEmpty()) return AugmentCraftingRules.enrich(catalog);
+    var previousIds = new LinkedHashSet<String>();
+    ids.forEach(id -> previousIds.add(DATA.replacedEquipmentIds().getOrDefault(id, id)));
+    var displayIds = new HashSet<>(ids);
+    displayIds.addAll(previousIds);
+    displayIds.removeAll(catalog.modifiers().keySet());
     var definitions = new ArrayList<>(catalog.modifiers().values());
-    DATA.definitions().stream().filter(d -> ids.contains(d.id())).forEach(definitions::add);
+    DATA.definitions().stream().filter(d -> displayIds.contains(d.id())).forEach(definitions::add);
     var old = catalog.metadata();
-    String digest;
-    try {
-      digest =
-          HexFormat.of()
-              .formatHex(
-                  MessageDigest.getInstance("SHA-256")
-                      .digest((old.snapshotId() + ids).getBytes(StandardCharsets.UTF_8)));
-    } catch (NoSuchAlgorithmException e) {
-      throw new IllegalStateException(e);
-    }
     var metadata =
         new ItemCatalog.Metadata(
-            "equipment-currency-" + digest,
+            equipmentSnapshot(old.snapshotId(), ids),
             old.retrievedAt(),
             old.sourceUrl(),
             old.weightPolicy(),
@@ -167,8 +166,22 @@ public final class EquipmentCurrencyCatalog {
             old.suffixWeight());
     var compatible = new ArrayList<>(catalog.compatibleSnapshotIds());
     compatible.add(old.snapshotId());
+    if (!ids.equals(previousIds)) compatible.add(equipmentSnapshot(old.snapshotId(), previousIds));
     compatible.addAll(DATA.previousSnapshots().getOrDefault(catalog.base().id(), List.of()));
     return AugmentCraftingRules.enrich(
         new ItemCatalog(metadata, catalog.base(), definitions, compatible));
+  }
+
+  /** 현재 화폐 결과 또는 교체 전 결과에 해당하는 스냅샷을 계산한다. */
+  private static String equipmentSnapshot(String baseSnapshot, Set<String> ids) {
+    try {
+      return "equipment-currency-"
+          + HexFormat.of()
+              .formatHex(
+                  MessageDigest.getInstance("SHA-256")
+                      .digest((baseSnapshot + ids).getBytes(StandardCharsets.UTF_8)));
+    } catch (NoSuchAlgorithmException e) {
+      throw new IllegalStateException(e);
+    }
   }
 }

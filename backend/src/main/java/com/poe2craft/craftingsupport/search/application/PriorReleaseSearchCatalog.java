@@ -20,6 +20,14 @@ import java.util.zip.GZIPInputStream;
 
 /** 이전 배포 시점의 카탈로그와 모델을 저장 결과 읽기에만 사용한다. */
 public final class PriorReleaseSearchCatalog {
+  private static final String V10_2412 =
+      "reviewed-equipment-1.0-v2-f1a29f4d0f5ec5f36bdfbc580b732ab93b91e3d7e9168bd801e162a31bba5aec";
+
+  private static final class Release2412Archive {
+    static final Archive VALUE =
+        load(V10_2412, "2412", "52fc305c11558692962b7cfd9109c5ce41e71c2db8b7265947b3bfc3cc93e276");
+  }
+
   private static final String V055 =
       "reviewed-equipment-0.5.5-v21-ee26977899f4158a9a39f61c21e037bdaca15f5202b08b227c964e2a0281abe6";
   private static final String V10_EC73 =
@@ -61,7 +69,8 @@ public final class PriorReleaseSearchCatalog {
     return V055.equals(identity)
         || V10_EC73.equals(identity)
         || V10_9A9C.equals(identity)
-        || V10_23DE.equals(identity);
+        || V10_23DE.equals(identity)
+        || V10_2412.equals(identity);
   }
 
   /** 원본 출처, 베이스·스냅샷, 목표 판본을 확인한 뒤 당시의 표시 자료를 반환한다. */
@@ -73,6 +82,7 @@ public final class PriorReleaseSearchCatalog {
           case V10_EC73 -> ReleaseEc73Archive.VALUE;
           case V10_9A9C -> Release9a9cArchive.VALUE;
           case V10_23DE -> Release23deArchive.VALUE;
+          case V10_2412 -> Release2412Archive.VALUE;
           default -> throw new IllegalArgumentException("Unarchived ruleset");
         };
     var item = request.start().item();

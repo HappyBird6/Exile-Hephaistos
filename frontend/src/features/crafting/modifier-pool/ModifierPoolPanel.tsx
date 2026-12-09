@@ -21,6 +21,8 @@ import { localizedAction } from '../localizedCrafting'
 import type { ModifierPoolMode } from './modifierPool'
 import { localizedModifierText } from '../localizedModifiers'
 import { modifierPoolSections, poolProbability } from './modifierPool'
+import release from '../releaseAvailability.json'
+import { releaseMessages } from '../releaseMessages'
 import { modifierPoolMessages } from './modifierPoolMessages'
 import './modifier-pool.css'
 
@@ -44,6 +46,8 @@ export function ModifierPoolPanel({
   const [query, setQuery] = useState('')
   const [mode, setMode] = useState<ModifierPoolMode>('dynamic')
   const state = item ?? (catalog ? concreteInitial(catalog) : undefined)
+  const ordinaryPending =
+    state != null && release.pendingPoolBaseIds.includes(state.baseItemId)
   const { ref, visible: inViewport } = useVisible<HTMLElement>()
   const identity = JSON.stringify(modifierPoolKey(catalog, state, mode))
   const [settled, setSettled] = useState(identity)
@@ -193,6 +197,11 @@ export function ModifierPoolPanel({
           )}
         </div>
       </header>
+      {ordinaryPending && (
+        <p className="modifier-pool__status" role="status">
+          {releaseMessages[locale].pool}
+        </p>
+      )}
       {pending || !catalog || reference.isError ? (
         <p className="modifier-pool__status" role="status">
           {pending ? text.loading : text.unavailable}
@@ -208,6 +217,7 @@ export function ModifierPoolPanel({
             {sides.map((side) => {
               const published =
                 side.kind === 'ordinary' &&
+                !ordinaryPending &&
                 [
                   'POE2DB_AS_PUBLISHED',
                   'POE2DB_WITH_MODELED_PLACEHOLDERS',

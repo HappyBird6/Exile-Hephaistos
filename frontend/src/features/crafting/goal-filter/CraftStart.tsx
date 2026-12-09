@@ -19,7 +19,8 @@ import { useQuery, useQueryClient } from '@tanstack/react-query'
 import { httpGoalFilterAdapter } from './api'
 import { createStore } from 'zustand/vanilla'
 import { useStore } from 'zustand'
-import { basePolicy, baseSlugs } from '../baseRegistry'
+import { augmentItemClass, basePolicy, baseSlugs } from '../baseRegistry'
+import { runeEffectPending } from '../releaseGates'
 import { startInventoryQuery, startInitialQuery } from './startCatalog'
 import type { Initial } from '../craftingApi'
 import { concreteInitial, mapSolarText } from '../workbenchApi'
@@ -706,8 +707,11 @@ export function CraftStart({
   const context = draft.item ?? selected?.initial.state
   const stateIssues =
     selected && draft.item ? startItemIssues(selected.initial, draft.item) : []
+  const startItemClass = draft.item
+    ? augmentItemClass(draft.item.baseItemId)
+    : ''
   const pendingRune = draft.item?.installedAugments?.some((augment) =>
-    release.pendingRuneIds.includes(augment.augmentId),
+    runeEffectPending(augment.augmentId, startItemClass),
   )
   const pendingPool =
     draft.item && release.pendingPoolBaseIds.includes(draft.item.baseItemId)
@@ -1043,6 +1047,7 @@ export function CraftStart({
                   <StartModifierPicker
                     key={draft.base + ':' + draft.rulesetIdentity}
                     definitions={levelConflict ? [] : availableModifiers}
+                    baseId={draft.item?.baseItemId ?? ''}
                     disabled={!currentRules || !draft.item}
                     placeholder={
                       selected && draft.item

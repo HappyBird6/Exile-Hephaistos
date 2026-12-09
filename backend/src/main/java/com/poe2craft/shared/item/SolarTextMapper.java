@@ -428,7 +428,8 @@ public final class SolarTextMapper {
                 / 100;
     var resolved =
         SocketAugmentText.resolve(catalog.base().id(), observedSockets, augmentEffects, multiplier);
-    double observedScale = SocketAugmentEffects.runeMultiplier(resolved.installed(), multiplier);
+    double observedScale =
+        SocketAugmentEffects.runeMultiplier(catalog.base().id(), resolved.installed(), multiplier);
     Integer maximumSockets = BaseRegistry.socketExecutionMaximum(catalog.base().id());
     if (observedSockets != null && maximumSockets != null && observedSockets <= maximumSockets)
       sockets = observedSockets;

@@ -6,7 +6,7 @@ import { observedAugmentEffects } from './augmentEffects'
 import { socketIsBound, visibleAugmentText } from './augmentRules'
 import { augmentData as data } from '../../shared/i18n/localeData'
 import { augmentItemClass } from './baseRegistry'
-import release from './releaseAvailability.json'
+import { runeEffectPending } from './releaseGates'
 import { releaseMessages } from './releaseMessages'
 import { getLocale, translate } from '../../shared/i18n/i18n'
 import type { ItemCardLine } from './itemCardData'
@@ -44,7 +44,7 @@ export function augmentEffect(id: string, base: string): string | undefined {
   const effects = a?.effects[augmentItemClass(base)]
   const text = effects?.[getLocale()] ?? effects?.en
   if (!text) return text
-  return release.pendingRuneIds.includes(id)
+  return runeEffectPending(id, augmentItemClass(base))
     ? releaseMessages[getLocale()].rune
     : visibleAugmentText(text)
 }
@@ -75,6 +75,7 @@ export function canInstallAugment(
     ).some((index) => canInstallAugment(state, id, index))
   return (
     isSelectableAugment(id) &&
+    !runeEffectPending(id, augmentItemClass(state.baseItemId)) &&
     (augments
       .find((a) => a.id === id)
       ?.selectionClasses?.includes(augmentItemClass(state.baseItemId)) ??

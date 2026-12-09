@@ -362,6 +362,16 @@
       "id": "t0020",
       "sourceKey": "held_only",
       "retired": false
+    },
+    {
+      "id": "t0021",
+      "sourceKey": "damage_over_time",
+      "retired": false
+    },
+    {
+      "id": "t0022",
+      "sourceKey": "retired_1_0",
+      "retired": false
     }
   ]
 }

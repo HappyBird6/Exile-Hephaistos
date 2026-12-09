@@ -1173,12 +1173,12 @@
         "es": "+10% a la resistencia al hielo"
       },
       "Wands": {
-        "en": "Gain 6% of Damage as Extra Cold Damage",
-        "ko": "피해의 6%를 추가 냉기 피해로 획득",
-        "zh-CN": "获得相当于伤害 6% 的额外冰霜伤害",
-        "zh-TW": "獲得等同於傷害6%的額外冰冷傷害",
-        "ja": "ダメージの6%を追加冷気ダメージとして獲得する",
-        "es": "Ganas el 6% del daño como daño de hielo extra"
+        "en": "Gain 12% of Damage as Extra Cold Damage",
+        "ko": "피해의 12%를 추가 냉기 피해로 획득",
+        "zh-CN": "获得相当于伤害 12% 的额外冰霜伤害",
+        "zh-TW": "獲得等同於傷害12%的額外冰冷傷害",
+        "ja": "ダメージの12%を追加冷気ダメージとして獲得する",
+        "es": "Ganas el 12% del daño como daño de hielo extra"
       },
       "Bows": {
         "en": "Adds 3 to 5 Cold Damage",
@@ -1229,11 +1229,11 @@
         "es": "Agrega de 3 a 5 de daño de hielo"
       },
       "Staves": {
-        "en": "Gain 6% of Damage as Extra Cold Damage",
-        "ko": "피해의 6%를 추가 냉기 피해로 획득",
-        "zh-CN": "获得相当于伤害 6% 的额外冰霜伤害",
-        "zh-TW": "獲得等同於傷害6%的額外冰冷傷害",
-        "ja": "ダメージの6%を追加冷気ダメージとして獲得する"
+        "en": "Gain 12% of Damage as Extra Cold Damage",
+        "ko": "피해의 12%를 추가 냉기 피해로 획득",
+        "zh-CN": "获得相当于伤害 12% 的额外冰霜伤害",
+        "zh-TW": "獲得等同於傷害12%的額外冰冷傷害",
+        "ja": "ダメージの12%を追加冷気ダメージとして獲得する"
       },
       "Talismans": {
         "en": "Adds 3 to 5 Cold Damage",
@@ -1382,7 +1382,7 @@
       }
     },
     "image": "/assets/augments/Lesser_Glacial_Rune.webp",
-    "selectionEnabled": false,
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": [
@@ -1404,7 +1404,11 @@
         "Tamaño de la pila: 1 / 10"
       ]
     },
-    "sourceUrl": "https://poe2db.tw/us/Lesser_Glacial_Rune"
+    "sourceUrl": "https://poe2db.tw/us/Lesser_Glacial_Rune",
+    "selectionClasses": [
+      "Wands",
+      "Staves"
+    ]
   },
   {
     "id": "Glacial_Rune",
@@ -1450,12 +1454,12 @@
         "es": "+14% a la resistencia al hielo"
       },
       "Wands": {
-        "en": "Gain 8% of Damage as Extra Cold Damage",
-        "ko": "피해의 8%를 추가 냉기 피해로 획득",
-        "zh-CN": "获得相当于伤害 8% 的额外冰霜伤害",
-        "zh-TW": "獲得等同於傷害8%的額外冰冷傷害",
-        "ja": "ダメージの8%を追加冷気ダメージとして獲得する",
-        "es": "Ganas el 8% del daño como daño de hielo extra"
+        "en": "Gain 14% of Damage as Extra Cold Damage",
+        "ko": "피해의 14%를 추가 냉기 피해로 획득",
+        "zh-CN": "获得相当于伤害 14% 的额外冰霜伤害",
+        "zh-TW": "獲得等同於傷害14%的額外冰冷傷害",
+        "ja": "ダメージの14%を追加冷気ダメージとして獲得する",
+        "es": "Ganas el 14% del daño como daño de hielo extra"
       },
       "Bows": {
         "en": "Adds 6 to 10 Cold Damage",
@@ -1506,11 +1510,11 @@
         "es": "Agrega de 6 a 10 de daño de hielo"
       },
       "Staves": {
-        "en": "Gain 8% of Damage as Extra Cold Damage",
-        "ko": "피해의 8%를 추가 냉기 피해로 획득",
-        "zh-CN": "获得相当于伤害 8% 的额外冰霜伤害",
-        "zh-TW": "獲得等同於傷害8%的額外冰冷傷害",
-        "ja": "ダメージの8%を追加冷気ダメージとして獲得する"
+        "en": "Gain 14% of Damage as Extra Cold Damage",
+        "ko": "피해의 14%를 추가 냉기 피해로 획득",
+        "zh-CN": "获得相当于伤害 14% 的额外冰霜伤害",
+        "zh-TW": "獲得等同於傷害14%的額外冰冷傷害",
+        "ja": "ダメージの14%を追加冷気ダメージとして獲得する"
       },
       "Talismans": {
         "en": "Adds 6 to 10 Cold Damage",
@@ -1659,7 +1663,7 @@
       }
     },
     "image": "/assets/augments/Glacial_Rune.webp",
-    "selectionEnabled": false,
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": [
@@ -1687,7 +1691,11 @@
         "Requiere:  Nivel 15"
       ]
     },
-    "sourceUrl": "https://poe2db.tw/us/Glacial_Rune"
+    "sourceUrl": "https://poe2db.tw/us/Glacial_Rune",
+    "selectionClasses": [
+      "Wands",
+      "Staves"
+    ]
   },
   {
     "id": "Greater_Glacial_Rune",
@@ -1733,12 +1741,12 @@
         "es": "+18% a la resistencia al hielo"
       },
       "Wands": {
-        "en": "Gain 10% of Damage as Extra Cold Damage",
-        "ko": "피해의 10%를 추가 냉기 피해로 획득",
-        "zh-CN": "获得相当于伤害 10% 的额外冰霜伤害",
-        "zh-TW": "獲得等同於傷害10%的額外冰冷傷害",
-        "ja": "ダメージの10%を追加冷気ダメージとして獲得する",
-        "es": "Ganas el 10% del daño como daño de hielo extra"
+        "en": "Gain 16% of Damage as Extra Cold Damage",
+        "ko": "피해의 16%를 추가 냉기 피해로 획득",
+        "zh-CN": "获得相当于伤害 16% 的额外冰霜伤害",
+        "zh-TW": "獲得等同於傷害16%的額外冰冷傷害",
+        "ja": "ダメージの16%を追加冷気ダメージとして獲得する",
+        "es": "Ganas el 16% del daño como daño de hielo extra"
       },
       "Bows": {
         "en": "Adds 9 to 15 Cold Damage",
@@ -1789,11 +1797,11 @@
         "es": "Agrega de 9 a 15 de daño de hielo"
       },
       "Staves": {
-        "en": "Gain 10% of Damage as Extra Cold Damage",
-        "ko": "피해의 10%를 추가 냉기 피해로 획득",
-        "zh-CN": "获得相当于伤害 10% 的额外冰霜伤害",
-        "zh-TW": "獲得等同於傷害10%的額外冰冷傷害",
-        "ja": "ダメージの10%を追加冷気ダメージとして獲得する"
+        "en": "Gain 16% of Damage as Extra Cold Damage",
+        "ko": "피해의 16%를 추가 냉기 피해로 획득",
+        "zh-CN": "获得相当于伤害 16% 的额外冰霜伤害",
+        "zh-TW": "獲得等同於傷害16%的額外冰冷傷害",
+        "ja": "ダメージの16%を追加冷気ダメージとして獲得する"
       },
       "Talismans": {
         "en": "Adds 9 to 15 Cold Damage",
@@ -1942,7 +1950,7 @@
       }
     },
     "image": "/assets/augments/Greater_Glacial_Rune.webp",
-    "selectionEnabled": false,
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": [
@@ -1970,7 +1978,11 @@
         "Requiere:  Nivel 30"
       ]
     },
-    "sourceUrl": "https://poe2db.tw/us/Greater_Glacial_Rune"
+    "sourceUrl": "https://poe2db.tw/us/Greater_Glacial_Rune",
+    "selectionClasses": [
+      "Wands",
+      "Staves"
+    ]
   },
   {
     "id": "Perfect_Glacial_Rune",
@@ -2016,12 +2028,12 @@
         "es": "+22% a la resistencia al hielo"
       },
       "Wands": {
-        "en": "Gain 12% of Damage as Extra Cold Damage",
-        "ko": "피해의 12%를 추가 냉기 피해로 획득",
-        "zh-CN": "获得相当于伤害 12% 的额外冰霜伤害",
-        "zh-TW": "獲得等同於傷害12%的額外冰冷傷害",
-        "ja": "ダメージの12%を追加冷気ダメージとして獲得する",
-        "es": "Ganas el 12% del daño como daño de hielo extra"
+        "en": "Gain 18% of Damage as Extra Cold Damage",
+        "ko": "피해의 18%를 추가 냉기 피해로 획득",
+        "zh-CN": "获得相当于伤害 18% 的额外冰霜伤害",
+        "zh-TW": "獲得等同於傷害18%的額外冰冷傷害",
+        "ja": "ダメージの18%を追加冷気ダメージとして獲得する",
+        "es": "Ganas el 18% del daño como daño de hielo extra"
       },
       "Bows": {
         "en": "Adds 16 to 20 Cold Damage",
@@ -2072,11 +2084,11 @@
         "es": "Agrega de 16 a 20 de daño de hielo"
       },
       "Staves": {
-        "en": "Gain 12% of Damage as Extra Cold Damage",
-        "ko": "피해의 12%를 추가 냉기 피해로 획득",
-        "zh-CN": "获得相当于伤害 12% 的额外冰霜伤害",
-        "zh-TW": "獲得等同於傷害12%的額外冰冷傷害",
-        "ja": "ダメージの12%を追加冷気ダメージとして獲得する"
+        "en": "Gain 18% of Damage as Extra Cold Damage",
+        "ko": "피해의 18%를 추가 냉기 피해로 획득",
+        "zh-CN": "获得相当于伤害 18% 的额外冰霜伤害",
+        "zh-TW": "獲得等同於傷害18%的額外冰冷傷害",
+        "ja": "ダメージの18%を追加冷気ダメージとして獲得する"
       },
       "Talismans": {
         "en": "Adds 16 to 20 Cold Damage",
@@ -2225,7 +2237,7 @@
       }
     },
     "image": "/assets/augments/Perfect_Glacial_Rune.webp",
-    "selectionEnabled": false,
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": [
@@ -2253,7 +2265,11 @@
         "Requiere:  Nivel 50"
       ]
     },
-    "sourceUrl": "https://poe2db.tw/us/Perfect_Glacial_Rune"
+    "sourceUrl": "https://poe2db.tw/us/Perfect_Glacial_Rune",
+    "selectionClasses": [
+      "Wands",
+      "Staves"
+    ]
   },
   {
     "id": "Lesser_Storm_Rune",
@@ -2299,12 +2315,12 @@
         "es": "+10% a la resistencia al rayo"
       },
       "Wands": {
-        "en": "Gain 6% of Damage as Extra Lightning Damage",
-        "ko": "피해의 6%를 추가 번개 피해로 획득",
-        "zh-CN": "获得相当于伤害 6% 的额外闪电伤害",
-        "zh-TW": "獲得等同於傷害6%的額外閃電傷害",
-        "ja": "ダメージの6%を追加雷ダメージとして獲得する",
-        "es": "Ganas el 6% del daño como daño de rayo extra"
+        "en": "Gain 12% of Damage as Extra Lightning Damage",
+        "ko": "피해의 12%를 추가 번개 피해로 획득",
+        "zh-CN": "获得相当于伤害 12% 的额外闪电伤害",
+        "zh-TW": "獲得等同於傷害12%的額外閃電傷害",
+        "ja": "ダメージの12%を追加雷ダメージとして獲得する",
+        "es": "Ganas el 12% del daño como daño de rayo extra"
       },
       "Bows": {
         "en": "Adds 1 to 10 Lightning Damage",
@@ -2355,11 +2371,11 @@
         "es": "Agrega de 1 a 10 de daño de rayo"
       },
       "Staves": {
-        "en": "Gain 6% of Damage as Extra Lightning Damage",
-        "ko": "피해의 6%를 추가 번개 피해로 획득",
-        "zh-CN": "获得相当于伤害 6% 的额外闪电伤害",
-        "zh-TW": "獲得等同於傷害6%的額外閃電傷害",
-        "ja": "ダメージの6%を追加雷ダメージとして獲得する"
+        "en": "Gain 12% of Damage as Extra Lightning Damage",
+        "ko": "피해의 12%를 추가 번개 피해로 획득",
+        "zh-CN": "获得相当于伤害 12% 的额外闪电伤害",
+        "zh-TW": "獲得等同於傷害12%的額外閃電傷害",
+        "ja": "ダメージの12%を追加雷ダメージとして獲得する"
       },
       "Talismans": {
         "en": "Adds 1 to 10 Lightning Damage",
@@ -2508,7 +2524,7 @@
       }
     },
     "image": "/assets/augments/Lesser_Storm_Rune.webp",
-    "selectionEnabled": false,
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": [
@@ -2530,7 +2546,11 @@
         "Tamaño de la pila: 1 / 10"
       ]
     },
-    "sourceUrl": "https://poe2db.tw/us/Lesser_Storm_Rune"
+    "sourceUrl": "https://poe2db.tw/us/Lesser_Storm_Rune",
+    "selectionClasses": [
+      "Wands",
+      "Staves"
+    ]
   },
   {
     "id": "Storm_Rune",
@@ -2576,12 +2596,12 @@
         "es": "+14% a la resistencia al rayo"
       },
       "Wands": {
-        "en": "Gain 8% of Damage as Extra Lightning Damage",
-        "ko": "피해의 8%를 추가 번개 피해로 획득",
-        "zh-CN": "获得相当于伤害 8% 的额外闪电伤害",
-        "zh-TW": "獲得等同於傷害8%的額外閃電傷害",
-        "ja": "ダメージの8%を追加雷ダメージとして獲得する",
-        "es": "Ganas el 8% del daño como daño de rayo extra"
+        "en": "Gain 14% of Damage as Extra Lightning Damage",
+        "ko": "피해의 14%를 추가 번개 피해로 획득",
+        "zh-CN": "获得相当于伤害 14% 的额外闪电伤害",
+        "zh-TW": "獲得等同於傷害14%的額外閃電傷害",
+        "ja": "ダメージの14%を追加雷ダメージとして獲得する",
+        "es": "Ganas el 14% del daño como daño de rayo extra"
       },
       "Bows": {
         "en": "Adds 1 to 20 Lightning Damage",
@@ -2632,11 +2652,11 @@
         "es": "Agrega de 1 a 20 de daño de rayo"
       },
       "Staves": {
-        "en": "Gain 8% of Damage as Extra Lightning Damage",
-        "ko": "피해의 8%를 추가 번개 피해로 획득",
-        "zh-CN": "获得相当于伤害 8% 的额外闪电伤害",
-        "zh-TW": "獲得等同於傷害8%的額外閃電傷害",
-        "ja": "ダメージの8%を追加雷ダメージとして獲得する"
+        "en": "Gain 14% of Damage as Extra Lightning Damage",
+        "ko": "피해의 14%를 추가 번개 피해로 획득",
+        "zh-CN": "获得相当于伤害 14% 的额外闪电伤害",
+        "zh-TW": "獲得等同於傷害14%的額外閃電傷害",
+        "ja": "ダメージの14%を追加雷ダメージとして獲得する"
       },
       "Talismans": {
         "en": "Adds 1 to 20 Lightning Damage",
@@ -2785,7 +2805,7 @@
       }
     },
     "image": "/assets/augments/Storm_Rune.webp",
-    "selectionEnabled": false,
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": [
@@ -2813,7 +2833,11 @@
         "Requiere:  Nivel 15"
       ]
     },
-    "sourceUrl": "https://poe2db.tw/us/Storm_Rune"
+    "sourceUrl": "https://poe2db.tw/us/Storm_Rune",
+    "selectionClasses": [
+      "Wands",
+      "Staves"
+    ]
   },
   {
     "id": "Greater_Storm_Rune",
@@ -2859,12 +2883,12 @@
         "es": "+18% a la resistencia al rayo"
       },
       "Wands": {
-        "en": "Gain 10% of Damage as Extra Lightning Damage",
-        "ko": "피해의 10%를 추가 번개 피해로 획득",
-        "zh-CN": "获得相当于伤害 10% 的额外闪电伤害",
-        "zh-TW": "獲得等同於傷害10%的額外閃電傷害",
-        "ja": "ダメージの10%を追加雷ダメージとして獲得する",
-        "es": "Ganas el 10% del daño como daño de rayo extra"
+        "en": "Gain 16% of Damage as Extra Lightning Damage",
+        "ko": "피해의 16%를 추가 번개 피해로 획득",
+        "zh-CN": "获得相当于伤害 16% 的额外闪电伤害",
+        "zh-TW": "獲得等同於傷害16%的額外閃電傷害",
+        "ja": "ダメージの16%を追加雷ダメージとして獲得する",
+        "es": "Ganas el 16% del daño como daño de rayo extra"
       },
       "Bows": {
         "en": "Adds 1 to 30 Lightning Damage",
@@ -2915,11 +2939,11 @@
         "es": "Agrega de 1 a 30 de daño de rayo"
       },
       "Staves": {
-        "en": "Gain 10% of Damage as Extra Lightning Damage",
-        "ko": "피해의 10%를 추가 번개 피해로 획득",
-        "zh-CN": "获得相当于伤害 10% 的额外闪电伤害",
-        "zh-TW": "獲得等同於傷害10%的額外閃電傷害",
-        "ja": "ダメージの10%を追加雷ダメージとして獲得する"
+        "en": "Gain 16% of Damage as Extra Lightning Damage",
+        "ko": "피해의 16%를 추가 번개 피해로 획득",
+        "zh-CN": "获得相当于伤害 16% 的额外闪电伤害",
+        "zh-TW": "獲得等同於傷害16%的額外閃電傷害",
+        "ja": "ダメージの16%を追加雷ダメージとして獲得する"
       },
       "Talismans": {
         "en": "Adds 1 to 30 Lightning Damage",
@@ -3068,7 +3092,7 @@
       }
     },
     "image": "/assets/augments/Greater_Storm_Rune.webp",
-    "selectionEnabled": false,
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": [
@@ -3096,7 +3120,11 @@
         "Requiere:  Nivel 30"
       ]
     },
-    "sourceUrl": "https://poe2db.tw/us/Greater_Storm_Rune"
+    "sourceUrl": "https://poe2db.tw/us/Greater_Storm_Rune",
+    "selectionClasses": [
+      "Wands",
+      "Staves"
+    ]
   },
   {
     "id": "Perfect_Storm_Rune",
@@ -3142,12 +3170,12 @@
         "es": "+22% a la resistencia al rayo"
       },
       "Wands": {
-        "en": "Gain 12% of Damage as Extra Lightning Damage",
-        "ko": "피해의 12%를 추가 번개 피해로 획득",
-        "zh-CN": "获得相当于伤害 12% 的额外闪电伤害",
-        "zh-TW": "獲得等同於傷害12%的額外閃電傷害",
-        "ja": "ダメージの12%を追加雷ダメージとして獲得する",
-        "es": "Ganas el 12% del daño como daño de rayo extra"
+        "en": "Gain 18% of Damage as Extra Lightning Damage",
+        "ko": "피해의 18%를 추가 번개 피해로 획득",
+        "zh-CN": "获得相当于伤害 18% 的额外闪电伤害",
+        "zh-TW": "獲得等同於傷害18%的額外閃電傷害",
+        "ja": "ダメージの18%を追加雷ダメージとして獲得する",
+        "es": "Ganas el 18% del daño como daño de rayo extra"
       },
       "Bows": {
         "en": "Adds 1 to 40 Lightning Damage",
@@ -3198,11 +3226,11 @@
         "es": "Agrega de 1 a 40 de daño de rayo"
       },
       "Staves": {
-        "en": "Gain 12% of Damage as Extra Lightning Damage",
-        "ko": "피해의 12%를 추가 번개 피해로 획득",
-        "zh-CN": "获得相当于伤害 12% 的额外闪电伤害",
-        "zh-TW": "獲得等同於傷害12%的額外閃電傷害",
-        "ja": "ダメージの12%を追加雷ダメージとして獲得する"
+        "en": "Gain 18% of Damage as Extra Lightning Damage",
+        "ko": "피해의 18%를 추가 번개 피해로 획득",
+        "zh-CN": "获得相当于伤害 18% 的额外闪电伤害",
+        "zh-TW": "獲得等同於傷害18%的額外閃電傷害",
+        "ja": "ダメージの18%を追加雷ダメージとして獲得する"
       },
       "Talismans": {
         "en": "Adds 1 to 40 Lightning Damage",
@@ -3351,7 +3379,7 @@
       }
     },
     "image": "/assets/augments/Perfect_Storm_Rune.webp",
-    "selectionEnabled": false,
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": [
@@ -3379,7 +3407,11 @@
         "Requiere:  Nivel 50"
       ]
     },
-    "sourceUrl": "https://poe2db.tw/us/Perfect_Storm_Rune"
+    "sourceUrl": "https://poe2db.tw/us/Perfect_Storm_Rune",
+    "selectionClasses": [
+      "Wands",
+      "Staves"
+    ]
   },
   {
     "id": "Lesser_Iron_Rune",

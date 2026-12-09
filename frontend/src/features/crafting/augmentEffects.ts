@@ -1,4 +1,4 @@
-import release from './releaseAvailability.json'
+import { runeEffectPending } from './releaseGates'
 import { decimalFraction } from './currency-prices/decimalAmount'
 import { modifierMagnitudeValues } from './modifierMagnitudes'
 import type { Definition } from './craftingApi'
@@ -112,7 +112,7 @@ export function installedAugmentEffects(
   const itemClass = augmentItemClass(state.baseItemId)
   const genericPercent = socketEffectPercent(state, definitions)
   return (state.installedAugments ?? []).flatMap((installed) => {
-    if (release.pendingRuneIds.includes(installed.augmentId)) return []
+    if (runeEffectPending(installed.augmentId, itemClass)) return []
     const entry = data.find((a) => a.id === installed.augmentId)
     if (!entry || !(itemClass in entry.effects)) return []
     const peerRuneEffect =
@@ -121,7 +121,7 @@ export function installedAugmentEffects(
             .filter(
               (a) =>
                 a.slotIndex !== installed.slotIndex &&
-                !release.pendingRuneIds.includes(a.augmentId),
+                !runeEffectPending(a.augmentId, itemClass),
             )
             .reduce(
               (sum, a) => sum + runeEffectPercent(a.augmentId, genericPercent),

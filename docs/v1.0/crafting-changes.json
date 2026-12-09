@@ -69,6 +69,78 @@
       ],
       "previous": 12,
       "current": 18
+    },
+    "Lesser_Glacial_Rune": {
+      "classes": [
+        "Wands",
+        "Staves"
+      ],
+      "previous": 6,
+      "current": 12,
+      "selectable": true
+    },
+    "Glacial_Rune": {
+      "classes": [
+        "Wands",
+        "Staves"
+      ],
+      "previous": 8,
+      "current": 14,
+      "selectable": true
+    },
+    "Greater_Glacial_Rune": {
+      "classes": [
+        "Wands",
+        "Staves"
+      ],
+      "previous": 10,
+      "current": 16,
+      "selectable": true
+    },
+    "Perfect_Glacial_Rune": {
+      "classes": [
+        "Wands",
+        "Staves"
+      ],
+      "previous": 12,
+      "current": 18,
+      "selectable": true
+    },
+    "Lesser_Storm_Rune": {
+      "classes": [
+        "Wands",
+        "Staves"
+      ],
+      "previous": 6,
+      "current": 12,
+      "selectable": true
+    },
+    "Storm_Rune": {
+      "classes": [
+        "Wands",
+        "Staves"
+      ],
+      "previous": 8,
+      "current": 14,
+      "selectable": true
+    },
+    "Greater_Storm_Rune": {
+      "classes": [
+        "Wands",
+        "Staves"
+      ],
+      "previous": 10,
+      "current": 16,
+      "selectable": true
+    },
+    "Perfect_Storm_Rune": {
+      "classes": [
+        "Wands",
+        "Staves"
+      ],
+      "previous": 12,
+      "current": 18,
+      "selectable": true
     }
   },
   "pendingRuneIds": [
@@ -443,5 +515,129 @@
         ]
       ]
     }
+  },
+  "replacedRevealModifiers": {
+    "reveal:AbyssModWandUlamanPrefixBleedMagnitude": {
+      "id": "reveal:AbyssModWandUlamanPrefixDamageOverTime",
+      "familyIds": [
+        "DamageOverTime"
+      ],
+      "stats": [
+        {
+          "id": "damage_over_time_+%",
+          "min": 74,
+          "max": 89
+        }
+      ],
+      "tags": [
+        "damage",
+        "damage_over_time",
+        "unveiled_mod",
+        "ulaman_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "templates": {
+        "en": "{v0}% increased Damage over Time",
+        "ko": "지속 피해 {v0}% 증가",
+        "zh-CN": "持续伤害提高 {v0}%",
+        "zh-TW": "增加 {v0}% 持續傷害",
+        "ja": "継続ダメージが{v0}%増加する",
+        "es": "Daño degenerativo aumentado un {v0}%",
+        "ru": "Увеличение постепенного урона на {v0}%",
+        "th": "เพิ่มความเสียหายต่อเนื่อง {v0}%"
+      }
+    }
+  },
+  "replacedAlloyModifiers": {
+    "equipment:prefix:alloy-accuracy-attack-speed-hybrid1": {
+      "action": "CELESTIAL_ALLOY",
+      "id": "equipment:prefix:alloy-accuracy-critical-chance-hybrid1",
+      "stats": [
+        {
+          "id": "accuracy_rating",
+          "min": 327,
+          "max": 427
+        },
+        {
+          "id": "local_critical_strike_chance",
+          "min": 5,
+          "max": 8
+        }
+      ],
+      "tags": [
+        "attack",
+        "critical"
+      ],
+      "templates": {
+        "en": "+{v0} to Accuracy Rating\n{v1}% increased Critical Hit Chance",
+        "ko": "정확도 +{v0}\n치명타 확률 {v1}% 증가",
+        "zh-CN": "命中值 +{v0}\n暴击率提高 {v1}%",
+        "zh-TW": "+{v0} 命中值\n增加 {v1}% 暴擊率",
+        "ja": "命中力 +{v0}\nクリティカルヒット率が{v1}%増加する",
+        "es": "+{v0} a la precisión\nProbabilidad de impacto crítico aumentada un {v1}%",
+        "ru": "+{v0} к меткости\nУвеличение шанса критического удара на {v1}%",
+        "th": "ค่าความแม่นยำ +{v0}\nเพิ่มโอกาสคริติคอล {v1}%"
+      }
+    }
+  },
+  "removedRevealModifierIds": [
+    "reveal:AbyssModJewelPrefixBleedChanceAndMagnitude",
+    "reveal:AbyssModGlovesUlamanSuffixBleedChance",
+    "reveal:AbyssModGlovesUlamanSuffixIncisionChance",
+    "reveal:AbyssModGlovesAmanamuSuffixDazeChance",
+    "reveal:AbyssModJewelPrefixPoisonChanceAndMagnitude"
+  ],
+  "pendingNamedStats": {
+    "wands": [
+      "spell_damage_+%"
+    ],
+    "staves": [
+      "spell_damage_+%"
+    ],
+    "foci": [
+      "spell_damage_+%"
+    ],
+    "body-armours": [
+      "base_maximum_life"
+    ]
+  },
+  "pendingMaterials": [
+    {
+      "name": "Soul Core of Vizoma",
+      "needs": [
+        "id",
+        "socketableClasses",
+        "effects",
+        "priceIdentity"
+      ]
+    },
+    {
+      "name": "Aldur's Legacy Runes",
+      "count": 7,
+      "needs": [
+        "individualIds",
+        "socketableClasses",
+        "effects",
+        "priceIdentity"
+      ]
+    },
+    {
+      "name": "Conqueror treasury reforge material",
+      "needs": [
+        "id",
+        "targets",
+        "replacementPool",
+        "weights",
+        "priceIdentity"
+      ]
+    }
+  ],
+  "retiredOrdinaryByFamily": {
+    "quivers": [
+      "stocky-mitts:prefix:cremating",
+      "stocky-mitts:prefix:entombing",
+      "stocky-mitts:prefix:electrocuting"
+    ]
   }
 }

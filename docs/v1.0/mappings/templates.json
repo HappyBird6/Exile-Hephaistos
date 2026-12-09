@@ -14722,6 +14722,16 @@
       "id": "x029s",
       "sourceKey": "release.toxic-quiver:implicit:poison-magnitude",
       "retired": false
+    },
+    {
+      "id": "x029t",
+      "sourceKey": "release.equipment:prefix:alloy-accuracy-critical-chance-hybrid1",
+      "retired": false
+    },
+    {
+      "id": "x029u",
+      "sourceKey": "release.reveal:AbyssModWandUlamanPrefixDamageOverTime",
+      "retired": false
     }
   ]
 }

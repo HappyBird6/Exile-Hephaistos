@@ -8161,7 +8161,7 @@
         },
         "CELESTIAL_ALLOY": {
           "ids": [
-            "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+            "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
           ],
           "level": 65
         },
@@ -8289,8 +8289,8 @@
             }
           ]
         },
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1": {
-          "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAlloyAccuracyAttackSpeedHybrid1",
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1": {
+          "sourceUrl": "https://pathofexile2.com/community/post/683",
           "stats": [
             {
               "id": "accuracy_rating",
@@ -8298,7 +8298,7 @@
               "max": 427
             },
             {
-              "id": "local_attack_speed_+%",
+              "id": "local_critical_strike_chance",
               "min": 5,
               "max": 8
             }
@@ -9767,7 +9767,7 @@
         },
         "CELESTIAL_ALLOY": {
           "ids": [
-            "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+            "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
           ],
           "level": 65
         },
@@ -9895,8 +9895,8 @@
             }
           ]
         },
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1": {
-          "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAlloyAccuracyAttackSpeedHybrid1",
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1": {
+          "sourceUrl": "https://pathofexile2.com/community/post/683",
           "stats": [
             {
               "id": "accuracy_rating",
@@ -9904,7 +9904,7 @@
               "max": 427
             },
             {
-              "id": "local_attack_speed_+%",
+              "id": "local_critical_strike_chance",
               "min": 5,
               "max": 8
             }
@@ -11332,7 +11332,7 @@
         },
         "CELESTIAL_ALLOY": {
           "ids": [
-            "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+            "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
           ],
           "level": 65
         },
@@ -11460,8 +11460,8 @@
             }
           ]
         },
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1": {
-          "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAlloyAccuracyAttackSpeedHybrid1",
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1": {
+          "sourceUrl": "https://pathofexile2.com/community/post/683",
           "stats": [
             {
               "id": "accuracy_rating",
@@ -11469,7 +11469,7 @@
               "max": 427
             },
             {
-              "id": "local_attack_speed_+%",
+              "id": "local_critical_strike_chance",
               "min": 5,
               "max": 8
             }
@@ -11694,7 +11694,7 @@
         },
         "CELESTIAL_ALLOY": {
           "ids": [
-            "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+            "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
           ],
           "level": 65
         },
@@ -11822,8 +11822,8 @@
             }
           ]
         },
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1": {
-          "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAlloyAccuracyAttackSpeedHybrid1",
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1": {
+          "sourceUrl": "https://pathofexile2.com/community/post/683",
           "stats": [
             {
               "id": "accuracy_rating",
@@ -11831,7 +11831,7 @@
               "max": 427
             },
             {
-              "id": "local_attack_speed_+%",
+              "id": "local_critical_strike_chance",
               "min": 5,
               "max": 8
             }
@@ -12059,7 +12059,7 @@
         },
         "CELESTIAL_ALLOY": {
           "ids": [
-            "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+            "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
           ],
           "level": 65
         },
@@ -12187,8 +12187,8 @@
             }
           ]
         },
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1": {
-          "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAlloyAccuracyAttackSpeedHybrid1",
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1": {
+          "sourceUrl": "https://pathofexile2.com/community/post/683",
           "stats": [
             {
               "id": "accuracy_rating",
@@ -12196,7 +12196,7 @@
               "max": 427
             },
             {
-              "id": "local_attack_speed_+%",
+              "id": "local_critical_strike_chance",
               "min": 5,
               "max": 8
             }
@@ -12424,7 +12424,7 @@
         },
         "CELESTIAL_ALLOY": {
           "ids": [
-            "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+            "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
           ],
           "level": 65
         },
@@ -12552,8 +12552,8 @@
             }
           ]
         },
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1": {
-          "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAlloyAccuracyAttackSpeedHybrid1",
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1": {
+          "sourceUrl": "https://pathofexile2.com/community/post/683",
           "stats": [
             {
               "id": "accuracy_rating",
@@ -12561,7 +12561,7 @@
               "max": 427
             },
             {
-              "id": "local_attack_speed_+%",
+              "id": "local_critical_strike_chance",
               "min": 5,
               "max": 8
             }
@@ -13047,7 +13047,7 @@
         },
         "CELESTIAL_ALLOY": {
           "ids": [
-            "equipment:prefix:alloy-accuracy-attack-speed-hybrid1"
+            "equipment:prefix:alloy-accuracy-critical-chance-hybrid1"
           ],
           "level": 65
         },
@@ -13175,8 +13175,8 @@
             }
           ]
         },
-        "equipment:prefix:alloy-accuracy-attack-speed-hybrid1": {
-          "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAlloyAccuracyAttackSpeedHybrid1",
+        "equipment:prefix:alloy-accuracy-critical-chance-hybrid1": {
+          "sourceUrl": "https://pathofexile2.com/community/post/683",
           "stats": [
             {
               "id": "accuracy_rating",
@@ -13184,7 +13184,7 @@
               "max": 427
             },
             {
-              "id": "local_attack_speed_+%",
+              "id": "local_critical_strike_chance",
               "min": 5,
               "max": 8
             }

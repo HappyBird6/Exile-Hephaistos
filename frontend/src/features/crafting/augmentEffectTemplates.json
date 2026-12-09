@@ -14915,49 +14915,49 @@
           "en": [
             {
               "template": "Gain {v0}% of Damage as Extra Lightning Damage",
-              "values": ["8"]
+              "values": ["14"]
             }
           ],
           "ko": [
             {
               "template": "피해의 {v0}%를 추가 번개 피해로 획득",
-              "values": ["8"]
+              "values": ["14"]
             }
           ],
           "zh-CN": [
             {
               "template": "获得相当于伤害 {v0}% 的额外闪电伤害",
-              "values": ["8"]
+              "values": ["14"]
             }
           ],
           "zh-TW": [
             {
               "template": "獲得等同於傷害{v0}%的額外閃電傷害",
-              "values": ["8"]
+              "values": ["14"]
             }
           ],
           "ja": [
             {
               "template": "ダメージの{v0}%を追加雷ダメージとして獲得する",
-              "values": ["8"]
+              "values": ["14"]
             }
           ],
           "es": [
             {
               "template": "Ganas el {v0}% del daño como daño de rayo extra",
-              "values": ["8"]
+              "values": ["14"]
             }
           ],
           "ru": [
             {
               "template": "Наносит {v0}% урона в виде дополнительного урона от молнии",
-              "values": ["8"]
+              "values": ["14"]
             }
           ],
           "th": [
             {
               "template": "นำความเสียหาย {v0}% ไปเสริมเป็น สายฟ้า",
-              "values": ["8"]
+              "values": ["14"]
             }
           ]
         }
@@ -15218,49 +15218,49 @@
           "en": [
             {
               "template": "Gain {v0}% of Damage as Extra Lightning Damage",
-              "values": ["6"]
+              "values": ["12"]
             }
           ],
           "ko": [
             {
               "template": "피해의 {v0}%를 추가 번개 피해로 획득",
-              "values": ["6"]
+              "values": ["12"]
             }
           ],
           "zh-CN": [
             {
               "template": "获得相当于伤害 {v0}% 的额外闪电伤害",
-              "values": ["6"]
+              "values": ["12"]
             }
           ],
           "zh-TW": [
             {
               "template": "獲得等同於傷害{v0}%的額外閃電傷害",
-              "values": ["6"]
+              "values": ["12"]
             }
           ],
           "ja": [
             {
               "template": "ダメージの{v0}%を追加雷ダメージとして獲得する",
-              "values": ["6"]
+              "values": ["12"]
             }
           ],
           "es": [
             {
               "template": "Ganas el {v0}% del daño como daño de rayo extra",
-              "values": ["6"]
+              "values": ["12"]
             }
           ],
           "ru": [
             {
               "template": "Наносит {v0}% урона в виде дополнительного урона от молнии",
-              "values": ["6"]
+              "values": ["12"]
             }
           ],
           "th": [
             {
               "template": "นำความเสียหาย {v0}% ไปเสริมเป็น สายฟ้า",
-              "values": ["6"]
+              "values": ["12"]
             }
           ]
         }
@@ -29638,49 +29638,49 @@
           "en": [
             {
               "template": "Gain {v0}% of Damage as Extra Cold Damage",
-              "values": ["12"]
+              "values": ["18"]
             }
           ],
           "ko": [
             {
               "template": "피해의 {v0}%를 추가 냉기 피해로 획득",
-              "values": ["12"]
+              "values": ["18"]
             }
           ],
           "zh-CN": [
             {
               "template": "获得相当于伤害 {v0}% 的额外冰霜伤害",
-              "values": ["12"]
+              "values": ["18"]
             }
           ],
           "zh-TW": [
             {
               "template": "獲得等同於傷害{v0}%的額外冰冷傷害",
-              "values": ["12"]
+              "values": ["18"]
             }
           ],
           "ja": [
             {
               "template": "ダメージの{v0}%を追加冷気ダメージとして獲得する",
-              "values": ["12"]
+              "values": ["18"]
             }
           ],
           "es": [
             {
               "template": "Ganas el {v0}% del daño como daño de hielo extra",
-              "values": ["12"]
+              "values": ["18"]
             }
           ],
           "ru": [
             {
               "template": "Наносит {v0}% урона в виде дополнительного урона от холода",
-              "values": ["12"]
+              "values": ["18"]
             }
           ],
           "th": [
             {
               "template": "นำความเสียหาย {v0}% ไปเสริมเป็น น้ำแข็ง",
-              "values": ["12"]
+              "values": ["18"]
             }
           ]
         }
@@ -32114,49 +32114,49 @@
           "en": [
             {
               "template": "Gain {v0}% of Damage as Extra Lightning Damage",
-              "values": ["12"]
+              "values": ["18"]
             }
           ],
           "ko": [
             {
               "template": "피해의 {v0}%를 추가 번개 피해로 획득",
-              "values": ["12"]
+              "values": ["18"]
             }
           ],
           "zh-CN": [
             {
               "template": "获得相当于伤害 {v0}% 的额外闪电伤害",
-              "values": ["12"]
+              "values": ["18"]
             }
           ],
           "zh-TW": [
             {
               "template": "獲得等同於傷害{v0}%的額外閃電傷害",
-              "values": ["12"]
+              "values": ["18"]
             }
           ],
           "ja": [
             {
               "template": "ダメージの{v0}%を追加雷ダメージとして獲得する",
-              "values": ["12"]
+              "values": ["18"]
             }
           ],
           "es": [
             {
               "template": "Ganas el {v0}% del daño como daño de rayo extra",
-              "values": ["12"]
+              "values": ["18"]
             }
           ],
           "ru": [
             {
               "template": "Наносит {v0}% урона в виде дополнительного урона от молнии",
-              "values": ["12"]
+              "values": ["18"]
             }
           ],
           "th": [
             {
               "template": "นำความเสียหาย {v0}% ไปเสริมเป็น สายฟ้า",
-              "values": ["12"]
+              "values": ["18"]
             }
           ]
         }
@@ -34034,49 +34034,49 @@
           "en": [
             {
               "template": "Gain {v0}% of Damage as Extra Lightning Damage",
-              "values": ["10"]
+              "values": ["16"]
             }
           ],
           "ko": [
             {
               "template": "피해의 {v0}%를 추가 번개 피해로 획득",
-              "values": ["10"]
+              "values": ["16"]
             }
           ],
           "zh-CN": [
             {
               "template": "获得相当于伤害 {v0}% 的额外闪电伤害",
-              "values": ["10"]
+              "values": ["16"]
             }
           ],
           "zh-TW": [
             {
               "template": "獲得等同於傷害{v0}%的額外閃電傷害",
-              "values": ["10"]
+              "values": ["16"]
             }
           ],
           "ja": [
             {
               "template": "ダメージの{v0}%を追加雷ダメージとして獲得する",
-              "values": ["10"]
+              "values": ["16"]
             }
           ],
           "es": [
             {
               "template": "Ganas el {v0}% del daño como daño de rayo extra",
-              "values": ["10"]
+              "values": ["16"]
             }
           ],
           "ru": [
             {
               "template": "Наносит {v0}% урона в виде дополнительного урона от молнии",
-              "values": ["10"]
+              "values": ["16"]
             }
           ],
           "th": [
             {
               "template": "นำความเสียหาย {v0}% ไปเสริมเป็น สายฟ้า",
-              "values": ["10"]
+              "values": ["16"]
             }
           ]
         }
@@ -36278,49 +36278,49 @@
           "en": [
             {
               "template": "Gain {v0}% of Damage as Extra Cold Damage",
-              "values": ["6"]
+              "values": ["12"]
             }
           ],
           "ko": [
             {
               "template": "피해의 {v0}%를 추가 냉기 피해로 획득",
-              "values": ["6"]
+              "values": ["12"]
             }
           ],
           "zh-CN": [
             {
               "template": "获得相当于伤害 {v0}% 的额外冰霜伤害",
-              "values": ["6"]
+              "values": ["12"]
             }
           ],
           "zh-TW": [
             {
               "template": "獲得等同於傷害{v0}%的額外冰冷傷害",
-              "values": ["6"]
+              "values": ["12"]
             }
           ],
           "ja": [
             {
               "template": "ダメージの{v0}%を追加冷気ダメージとして獲得する",
-              "values": ["6"]
+              "values": ["12"]
             }
           ],
           "es": [
             {
               "template": "Ganas el {v0}% del daño como daño de hielo extra",
-              "values": ["6"]
+              "values": ["12"]
             }
           ],
           "ru": [
             {
               "template": "Наносит {v0}% урона в виде дополнительного урона от холода",
-              "values": ["6"]
+              "values": ["12"]
             }
           ],
           "th": [
             {
               "template": "นำความเสียหาย {v0}% ไปเสริมเป็น น้ำแข็ง",
-              "values": ["6"]
+              "values": ["12"]
             }
           ]
         }
@@ -38047,49 +38047,49 @@
           "en": [
             {
               "template": "Gain {v0}% of Damage as Extra Cold Damage",
-              "values": ["10"]
+              "values": ["16"]
             }
           ],
           "ko": [
             {
               "template": "피해의 {v0}%를 추가 냉기 피해로 획득",
-              "values": ["10"]
+              "values": ["16"]
             }
           ],
           "zh-CN": [
             {
               "template": "获得相当于伤害 {v0}% 的额外冰霜伤害",
-              "values": ["10"]
+              "values": ["16"]
             }
           ],
           "zh-TW": [
             {
               "template": "獲得等同於傷害{v0}%的額外冰冷傷害",
-              "values": ["10"]
+              "values": ["16"]
             }
           ],
           "ja": [
             {
               "template": "ダメージの{v0}%を追加冷気ダメージとして獲得する",
-              "values": ["10"]
+              "values": ["16"]
             }
           ],
           "es": [
             {
               "template": "Ganas el {v0}% del daño como daño de hielo extra",
-              "values": ["10"]
+              "values": ["16"]
             }
           ],
           "ru": [
             {
               "template": "Наносит {v0}% урона в виде дополнительного урона от холода",
-              "values": ["10"]
+              "values": ["16"]
             }
           ],
           "th": [
             {
               "template": "นำความเสียหาย {v0}% ไปเสริมเป็น น้ำแข็ง",
-              "values": ["10"]
+              "values": ["16"]
             }
           ]
         }
@@ -39332,49 +39332,49 @@
           "en": [
             {
               "template": "Gain {v0}% of Damage as Extra Cold Damage",
-              "values": ["8"]
+              "values": ["14"]
             }
           ],
           "ko": [
             {
               "template": "피해의 {v0}%를 추가 냉기 피해로 획득",
-              "values": ["8"]
+              "values": ["14"]
             }
           ],
           "zh-CN": [
             {
               "template": "获得相当于伤害 {v0}% 的额外冰霜伤害",
-              "values": ["8"]
+              "values": ["14"]
             }
           ],
           "zh-TW": [
             {
               "template": "獲得等同於傷害{v0}%的額外冰冷傷害",
-              "values": ["8"]
+              "values": ["14"]
             }
           ],
           "ja": [
             {
               "template": "ダメージの{v0}%を追加冷気ダメージとして獲得する",
-              "values": ["8"]
+              "values": ["14"]
             }
           ],
           "es": [
             {
               "template": "Ganas el {v0}% del daño como daño de hielo extra",
-              "values": ["8"]
+              "values": ["14"]
             }
           ],
           "ru": [
             {
               "template": "Наносит {v0}% урона в виде дополнительного урона от холода",
-              "values": ["8"]
+              "values": ["14"]
             }
           ],
           "th": [
             {
               "template": "นำความเสียหาย {v0}% ไปเสริมเป็น น้ำแข็ง",
-              "values": ["8"]
+              "values": ["14"]
             }
           ]
         }

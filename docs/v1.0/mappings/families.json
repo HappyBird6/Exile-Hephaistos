@@ -2662,6 +2662,11 @@
       "id": "f00es",
       "sourceKey": "SunderFullyBrokenArmour",
       "retired": false
+    },
+    {
+      "id": "f00et",
+      "sourceKey": "DamageOverTime",
+      "retired": false
     }
   ]
 }

@@ -93,13 +93,15 @@ public final class GoalCatalogIndex {
     indexed.forEach(
         (baseId, catalog) -> {
           var byStat = new TreeMap<String, List<ModifierDefinition>>();
-          for (var modifier : catalog.modifiers().values())
+          for (var modifier : catalog.modifiers().values()) {
+            if (modifier.tags().contains("retired_1_0")) continue;
             for (var stat : modifier.stats())
               byStat
                   .computeIfAbsent(
                       id(modifier.layer().name(), modifier.goalSource(stat)),
                       key -> new ArrayList<>())
                   .add(modifier);
+          }
           byStat.replaceAll((key, rows) -> List.copyOf(rows));
           associations.put(baseId, Collections.unmodifiableMap(byStat));
         });

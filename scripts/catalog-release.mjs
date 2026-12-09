@@ -65,6 +65,8 @@ export function releaseModifiers(release, family, modifiers) {
     if (modifier.layer !== 'EXPLICIT') return [modifier]
     const [stat] = modifier.stats
     if (release.removedModifierIds.includes(modifier.id)) return []
+    if (release.retiredOrdinaryByFamily?.[family]?.includes(modifier.id))
+      return [{ ...modifier, weight: 0, tags: [...modifier.tags, 'retired_1_0'] }]
     const known = release.confirmedRanges[family]?.[stat.id]
     const range = release.jewelRanges[modifier.id] ??
       (modifier.weight > 0 && known && stat.min === known[0][0] && stat.max === known[0][1] ? known[1] : null)
@@ -87,6 +89,24 @@ export function releaseModifiers(release, family, modifiers) {
     if (stat.min > max) return []
     return [{ ...modifier, affixType: 'PREFIX', sourceUrl: release.source }]
   })
+}
+
+export function releaseReplacement(previous, change, sourceUrl) {
+  const { id, stats, tags, templates, familyIds = previous.familyIds } = change
+  assert.notEqual(id, previous.id)
+  const values = stats.map(({ min, max }) => {
+    assert(Number.isSafeInteger(min) && Number.isSafeInteger(max) && min <= max, id)
+    return min === max ? String(min) : `(${min}—${max})`
+  })
+  assert.equal(Object.keys(templates).length, 8, id)
+  for (const template of Object.values(templates))
+    assert.deepEqual([...template.matchAll(/\{v(\d+)\}/g)].map((m) => +m[1]).sort(), values.map((_, i) => i), id)
+  const text = templates.en.replace(/\{v(\d+)\}/g, (_, i) => values[i])
+  return {
+    definition: { ...previous, id, familyIds, text, stats, tags, sourceUrl },
+    templates,
+    values,
+  }
 }
 
 export function replaceRuneNumber(text, { previous, current }) {
@@ -121,7 +141,7 @@ export function releaseAugmentText(release, augments, templates) {
   for (const id of [...release.pendingRuneIds, ...release.retiredAugments]) {
     const augment = augments.find((row) => row.id === id)
     assert(augment, `Unknown augment: ${id}`)
-    augment.selectionEnabled = false
+    if (!release.runeNumbers[id]?.selectable) augment.selectionEnabled = false
   }
 }
 

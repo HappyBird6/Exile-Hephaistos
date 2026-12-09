@@ -197,6 +197,35 @@ test('shared reveal definitions drive both consumers and missing references fail
   assert.throws(() => gameDataOutputs(path.join(root, versionRoot)), /Unknown modifier reference/)
 })
 
+test('a confirmed tier leaves pending display without unblocking an unknown draw pool', t => {
+  const { root, load, write, baseRoot } = fixture(t)
+  const source = path.join(root, versionRoot)
+  const browser = 'frontend/src/features/crafting/releaseAvailability.json'
+  const server = 'backend/src/main/resources/catalog/dueling-wand/catalog.json'
+  const before = gameDataOutputs(source)
+  const base = before.get(server).value.base.id
+  const pending = ({ pendingModifierTiers: { rows, byBase } }) => rows[byBase[base]]
+  const unavailable = pending(before.get(browser).value)[0]
+  assert.deepEqual([unavailable.min, unavailable.max, unavailable.weight], [null, null, null])
+  assert(!before.get(server).value.modifiers.some(d => d.id === unavailable.id))
+  const { min, max } = gameDataOutputs(path.join(root, baseRoot))
+    .get(server).value.modifiers.find(d => d.id === unavailable.id).stats[0]
+  const releaseFile = `${versionRoot}/crafting-changes.json`
+  const release = load(releaseFile)
+  release.confirmedRanges.wands ??= {}
+  release.confirmedRanges.wands[unavailable.stat] = [[min, max], [min + 1, max + 1]]
+  write(releaseFile, release)
+  const after = gameDataOutputs(source)
+  const confirmed = after.get(server).value.modifiers.find(d => d.id === unavailable.id)
+  assert.deepEqual([confirmed.stats[0].min, confirmed.stats[0].max], [min + 1, max + 1])
+  assert(!pending(after.get(browser).value).some(d => d.id === confirmed.id))
+  assert(after.get(browser).value.pendingPoolBaseIds.includes(base))
+  assert.deepEqual(
+    after.get('frontend/src/shared/i18n/modifierTemplates.json').value.definitions[confirmed.id].stats,
+    confirmed.stats,
+  )
+})
+
 test('one base essence patch drives the server and the browser verification row', t => {
   const { root, load, write, baseRoot } = fixture(t)
   const source = `${versionRoot}/game-data/crafting/essences/targets.json`

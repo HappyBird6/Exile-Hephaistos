@@ -100,7 +100,8 @@ public final class DesecrationCurrency {
   /** 이 아이템 레벨·옵션 티어에서 공개 가능한 재료 ID다. inWeightedPool은 장착으로 열 수 있는 전용 풀을 포함한다. */
   public static List<String> sources(
       String base, int level, ModifierDefinition modifier, boolean inWeightedPool) {
-    if (modifier.requiredItemLevel() > level) return List.of();
+    if (modifier.requiredItemLevel() > level || modifier.tags().contains("retired_1_0"))
+      return List.of();
     return bones(base).stream()
         .filter(id -> !id.startsWith("Gnawed_") || level <= GNAWED_MAX_LEVEL)
         .filter(

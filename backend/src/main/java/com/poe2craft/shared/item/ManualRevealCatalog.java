@@ -36,23 +36,27 @@ public final class ManualRevealCatalog {
       var mapper = new ObjectMapper();
       var data = mapper.readTree(in);
       var definitions = new HashMap<String, ModifierDefinition>();
-      for (var node : data.path("definitions")) {
-        var d = mapper.treeToValue(node, ModifierDefinition.class);
-        if (d.weight() != 0 || !d.tags().contains("reveal_only"))
-          throw new IllegalArgumentException("Invalid manual reveal definition");
-        definitions.put(d.id(), d);
-      }
       var result = new HashMap<String, List<ModifierDefinition>>();
-      data.path("bases")
-          .fields()
-          .forEachRemaining(
-              entry -> {
-                var list = new ArrayList<ModifierDefinition>();
-                entry
-                    .getValue()
-                    .forEach(id -> list.add(Objects.requireNonNull(definitions.get(id.asText()))));
-                result.put(entry.getKey(), list);
-              });
+      for (var source : List.of(data, data.path("retired"))) {
+        for (var node : source.path("definitions")) {
+          var d = mapper.treeToValue(node, ModifierDefinition.class);
+          if (d.weight() != 0
+              || !d.tags().contains("reveal_only")
+              || definitions.putIfAbsent(d.id(), d) != null)
+            throw new IllegalArgumentException("Invalid manual reveal definition");
+        }
+        source
+            .path("bases")
+            .fields()
+            .forEachRemaining(
+                entry -> {
+                  var list = result.computeIfAbsent(entry.getKey(), ignored -> new ArrayList<>());
+                  entry
+                      .getValue()
+                      .forEach(
+                          id -> list.add(Objects.requireNonNull(definitions.get(id.asText()))));
+                });
+      }
       // Genesis tree modifiers can arrive on an item, but neither the workbench nor a reveal
       // produces them. Keep the additive inventory separate from the selectable reveal pool.
       var held = data.required("held");
@@ -92,7 +96,8 @@ public final class ManualRevealCatalog {
       Set.of(
           "reveal:AbyssModGlovesKurgalSuffixArcaneSurgeOnCriticalHit",
           "reveal:AbyssModCrossbowUlamanPrefixMaximumRangedAttackTotems",
-          "reveal:AbyssModBowSpearAmanamuSuffixChancePierceAdditionalTime");
+          "reveal:AbyssModBowSpearAmanamuSuffixChancePierceAdditionalTime",
+          "reveal:AbyssModWandUlamanPrefixDamageOverTime");
 
   public static ItemCatalog enrichGoals(ItemCatalog catalog) {
     return enrich(

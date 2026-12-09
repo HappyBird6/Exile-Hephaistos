@@ -1,6 +1,6 @@
 import { socketBound, visibleAugmentText } from './augmentRules'
 import { augments } from './socketAugments'
-import release from './releaseAvailability.json'
+import { runeEffectPending } from './releaseGates'
 import { releaseMessages } from './releaseMessages'
 import type { Locale } from '../../shared/i18n/i18n'
 import { uiText } from '../../shared/i18n/i18n'
@@ -37,14 +37,15 @@ export function augmentFeedbackLines(
 ): string[] | undefined {
   const entry = augments.find((a) => a.id === id)
   if (!entry) return undefined
-  if (release.pendingRuneIds.includes(id)) return [releaseMessages[locale].rune]
   const lines = groups.flatMap((classes, index) => {
     const effects = new Map<string, string[]>()
     for (const itemClass of classes) {
       const text =
         entry.effects[itemClass]?.[locale] ?? entry.effects[itemClass]?.en
       if (text) {
-        const visible = visibleAugmentText(text)
+        const visible = runeEffectPending(id, itemClass)
+          ? releaseMessages[locale].rune
+          : visibleAugmentText(text)
         effects.set(visible, [...(effects.get(visible) ?? []), itemClass])
       }
     }

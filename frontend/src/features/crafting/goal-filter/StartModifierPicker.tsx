@@ -7,14 +7,17 @@ import { modifierPickerMessages } from './modifierPickerMessages'
 import { PickerPopover } from './PickerPopover'
 import { PickerSearchInput } from './PickerSearchInput'
 import { craftStartMessages } from './craftStartMessages'
+import { pendingModifierOptions } from '../releaseGates'
 
 export function StartModifierPicker({
   definitions,
+  baseId = '',
   onAdd,
   placeholder,
   disabled = false,
 }: {
   definitions: Definition[]
+  baseId?: string
   onAdd: (id: string) => void
   placeholder?: string
   disabled?: boolean
@@ -39,6 +42,7 @@ export function StartModifierPicker({
     ),
   )
   const activeIndex = Math.min(active, Math.max(0, visible.length - 1))
+  const pending = pendingModifierOptions(baseId, query, locale)
   useEffect(() => {
     if (open)
       list.current?.children[activeIndex]?.scrollIntoView?.({
@@ -126,8 +130,18 @@ export function StartModifierPicker({
                 {group.label}
               </li>
             ))}
+            {pending.map(({ id, label }) => (
+              <li
+                key={id}
+                role="option"
+                aria-disabled="true"
+                aria-selected="false"
+              >
+                {label}
+              </li>
+            ))}
           </ul>
-          {!visible.length && (
+          {!visible.length && !pending.length && (
             <p role="status">{groups.length ? t.noMatch : t.empty}</p>
           )}
         </PickerPopover>

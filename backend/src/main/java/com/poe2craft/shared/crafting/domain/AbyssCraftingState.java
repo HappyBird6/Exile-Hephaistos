@@ -360,6 +360,7 @@ public record AbyssCraftingState(ItemState item, List<Slot> slots, Offer offer) 
       String slotId, List<ModifierInstance> candidates, ItemCatalog catalog) {
     requireMutable();
     validate(catalog);
+    candidates.forEach(candidate -> requireCurrentReveal(candidate, catalog));
     var result = new AbyssCraftingState(item, slots, new Offer(slotId, candidates));
     result.validate(catalog);
     return result;
@@ -415,6 +416,7 @@ public record AbyssCraftingState(ItemState item, List<Slot> slots, Offer offer) 
   public boolean permitsReservedTier(Slot slot, ModifierDefinition definition) {
     return slot.desecrated()
         && slot.modifier() == null
+        && !definition.tags().contains("retired_1_0")
         && revealEligible(slot, definition)
         && revealLevelAllows(slot, definition);
   }
@@ -443,6 +445,7 @@ public record AbyssCraftingState(ItemState item, List<Slot> slots, Offer offer) 
     if (slots.stream()
         .noneMatch(slot -> slot.id().equals(id) && slot.desecrated() && slot.modifier() == null))
       throw new IllegalArgumentException("Unrevealed slot required");
+    requireCurrentReveal(candidate, catalog);
     return selected(id, candidate, catalog);
   }
 
@@ -451,7 +454,19 @@ public record AbyssCraftingState(ItemState item, List<Slot> slots, Offer offer) 
     validate(catalog);
     if (offer == null || candidateIndex < 0 || candidateIndex >= 3)
       throw new IllegalArgumentException("Observed candidate required");
-    return selected(offer.slotId(), offer.candidates().get(candidateIndex), catalog);
+    var candidate = offer.candidates().get(candidateIndex);
+    requireCurrentReveal(candidate, catalog);
+    return selected(offer.slotId(), candidate, catalog);
+  }
+
+  /** 보관된 공개 결과를 읽을 때만 이전 옵션을 허용한다. */
+  private static void requireCurrentReveal(ModifierInstance option, ItemCatalog catalog) {
+    var definition =
+        catalog
+            .find(option.modifierId())
+            .orElseThrow(() -> new IllegalArgumentException("Unknown slot or modifier"));
+    if (definition.tags().contains("retired_1_0"))
+      throw new IllegalArgumentException("This modifier no longer rolls in 1.0");
   }
 
   private AbyssCraftingState selected(String id, ModifierInstance candidate, ItemCatalog catalog) {

@@ -1,6 +1,7 @@
 package com.poe2craft.bootstrap;
 
 import static org.assertj.core.api.Assertions.assertThat;
+import static org.assertj.core.api.Assertions.assertThatThrownBy;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.post;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.*;
 
@@ -12,9 +13,12 @@ import com.poe2craft.craftingsupport.goal.domain.GoalFilter;
 import com.poe2craft.craftingsupport.search.api.PathSearchController;
 import com.poe2craft.craftingsupport.search.api.PathSearchErrors;
 import com.poe2craft.craftingsupport.testroutes.application.TestRouteService;
+import com.poe2craft.shared.crafting.domain.AbyssCraftingState;
 import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
 import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ItemStateValidator;
+import com.poe2craft.shared.item.ManualRevealCatalog;
+import com.poe2craft.shared.item.ModifierDefinition.AffixType;
 import com.poe2craft.shared.item.ModifierInstance;
 import com.poe2craft.shared.item.SocketAugmentEffects;
 import com.poe2craft.shared.item.SocketAugments;
@@ -29,6 +33,112 @@ import org.springframework.test.web.servlet.setup.MockMvcBuilders;
 
 /** 같은 1.0 작업대 아이템을 제작지원 및 기존 탐색 요청 경계로 보내 검증한다. */
 class CatalogReleaseCraftingTest {
+  @Test
+  void allTenWandsRevealOnlyTheNewDamageOverTimeOptionAndKeepOldStoredRolls() {
+    var config = new CatalogConfiguration();
+    var solar = config.itemCatalog(config.workbenchDefinitions());
+    var workbench =
+        config.workbenchService(
+            solar, config.workbenchSimulator(solar, config.craftingEngine(solar)));
+    var old = "reveal:AbyssModWandUlamanPrefixBleedMagnitude";
+    var current = "reveal:AbyssModWandUlamanPrefixDamageOverTime";
+    var wands =
+        workbench.reviewedCatalogs().stream()
+            .filter(c -> c.base().id().contains("/Wands/"))
+            .map(ManualRevealCatalog::enrich)
+            .filter(c -> c.find(old).isPresent())
+            .toList();
+    assertThat(wands).hasSize(10);
+    for (var catalog : wands) {
+      var item =
+          new ItemState(
+              catalog.metadata().snapshotId(),
+              catalog.base().id(),
+              82,
+              ItemState.Rarity.RARE,
+              List.of(),
+              List.of(),
+              Set.of());
+      var abyss =
+          AbyssCraftingState.from(item, catalog).addUnrevealed("slot", AffixType.PREFIX, catalog);
+      assertThat(abyss.eligibleRevealIds("slot", catalog)).contains(current).doesNotContain(old);
+      for (long roll : List.of(73L, 74L, 89L, 90L)) {
+        var option = new ModifierInstance(current, Map.of("damage_over_time_+%", roll));
+        if (roll == 74 || roll == 89)
+          assertThat(abyss.selectDirect("slot", option, catalog).storedItem().explicits())
+              .containsExactly(option);
+        else
+          assertThatThrownBy(() -> abyss.selectDirect("slot", option, catalog))
+              .isInstanceOf(IllegalArgumentException.class);
+      }
+      var saved = new ModifierInstance(old, Map.of("display_reveal_value_0", 30L));
+      assertThatThrownBy(() -> abyss.selectDirect("slot", saved, catalog))
+          .hasMessageContaining("no longer rolls");
+      var stored =
+          new ItemState(
+                  item.snapshotId(),
+                  item.baseItemId(),
+                  82,
+                  item.rarity(),
+                  List.of(),
+                  List.of(saved),
+                  Set.of())
+              .withDesecrated(List.of(new ItemState.DesecratedSlot("slot", AffixType.PREFIX, old)));
+      assertThat(AbyssCraftingState.fromStoredItem(stored, catalog).storedItem().explicits())
+          .containsExactly(saved);
+    }
+  }
+
+  @Test
+  void appliesCelestialAlloyToMartialWeaponButDeclinesProbabilityCalculation() {
+    var config = new CatalogConfiguration();
+    var solar = config.itemCatalog(config.workbenchDefinitions());
+    var workbench =
+        config.workbenchService(
+            solar, config.workbenchSimulator(solar, config.craftingEngine(solar)));
+    var initial = workbench.initial("brigand-mace", 82).state();
+    var catalog =
+        workbench.reviewedCatalogs().stream()
+            .filter(c -> c.base().id().equals(initial.baseItemId()))
+            .findFirst()
+            .orElseThrow();
+    var modifier =
+        catalog.modifiers().values().stream()
+            .filter(
+                d ->
+                    d.weight() > 0
+                        && d.affixType() == AffixType.PREFIX
+                        && d.requiredItemLevel() <= 82
+                        && !d.familyIds().contains("IncreasedAccuracy"))
+            .findFirst()
+            .orElseThrow();
+    var values = new java.util.HashMap<String, Long>();
+    modifier.stats().forEach(stat -> values.put(stat.id(), stat.min()));
+    var item =
+        new ItemState(
+            initial.snapshotId(),
+            initial.baseItemId(),
+            82,
+            ItemState.Rarity.RARE,
+            initial.implicits(),
+            List.of(new ModifierInstance(modifier.id(), values)),
+            Set.of());
+    var simulator = workbench.simulator(item);
+    var result = simulator.apply(item, WorkbenchCurrency.CELESTIAL_ALLOY, Set.of(), new Random(1));
+    assertThat(result.applied()).as(result.reason()).isTrue();
+    assertThat(result.state().explicits())
+        .singleElement()
+        .satisfies(
+            option -> {
+              assertThat(option.modifierId())
+                  .isEqualTo("equipment:prefix:alloy-accuracy-critical-chance-hybrid1");
+              assertThat(option.values()).doesNotContainKey("local_attack_speed_+%");
+              assertThat(option.values().get("local_critical_strike_chance")).isBetween(5L, 8L);
+            });
+    assertThat(simulator.recipePlan(item, WorkbenchCurrency.CELESTIAL_ALLOY, Set.of()).reason())
+        .contains("Manual use available");
+  }
+
   @Test
   void blocksUnconfirmedBodyArmourDrawsAndInitializesTheHammerWithItsNewImplicit() {
     var config = new CatalogConfiguration();
@@ -135,11 +245,11 @@ class CatalogReleaseCraftingTest {
                 Set.of(),
                 1)
             .withEquipmentQuality(0);
-    var item = SocketAugments.install(base, 0, "Lesser_Desert_Rune");
+    var item = SocketAugments.install(base, 0, "Lesser_Storm_Rune");
     assertThat(
             SocketAugmentEffects.render(
-                item.baseItemId(), "Lesser_Desert_Rune", item.installedAugments(), 1, false))
-        .contains("Gain 12% of Damage as Extra Fire Damage");
+                item.baseItemId(), "Lesser_Storm_Rune", item.installedAugments(), 1, false))
+        .contains("Gain 12% of Damage as Extra Lightning Damage");
 
     var simulator = workbench.simulator(item);
     var exalt = simulator.apply(item, WorkbenchCurrency.EXALTED, Set.of(), new Random(1));
@@ -189,6 +299,42 @@ class CatalogReleaseCraftingTest {
           .andExpect(jsonPath("$.code").value("CATALOG_DATA_UNCONFIRMED"));
 
     var support = "/api/v1/crafting/support/goal-filters/routes";
+    var availability =
+        json.readTree(getClass().getResourceAsStream("/catalog/release-availability.json"));
+    var tiers = availability.required("pendingModifierTiers");
+    var pendingTier =
+        tiers
+            .required("rows")
+            .get(tiers.required("byBase").required(item.baseItemId()).asInt())
+            .get(0);
+    assertThat(pendingTier.required("min").isNull()).isTrue();
+    assertThat(pendingTier.required("max").isNull()).isTrue();
+    assertThat(pendingTier.required("weight").isNull()).isTrue();
+    var pendingGoal =
+        new GoalFilter(
+            1,
+            goal.catalogVersion(),
+            goal.general(),
+            List.of(
+                new GoalFilter.Group(
+                    "pending",
+                    GoalFilter.Type.AND,
+                    false,
+                    null,
+                    List.of(
+                        new GoalFilter.Entry(
+                            "pending",
+                            "EXPLICIT/" + pendingTier.required("id").asText(),
+                            "PERCENT",
+                            new GoalFilter.Range(java.math.BigDecimal.ONE, null),
+                            null,
+                            false)))));
+    mvc.perform(
+            post(support)
+                .contentType(MediaType.APPLICATION_JSON)
+                .content(json.writeValueAsString(Map.of("item", item, "goal", pendingGoal))))
+        .andExpect(status().isUnprocessableEntity())
+        .andExpect(jsonPath("$.issues[?(@.code == 'CATALOG_DATA_UNCONFIRMED')]").isNotEmpty());
     for (var start : List.of(base, item))
       mvc.perform(
               post(support)
@@ -201,8 +347,7 @@ class CatalogReleaseCraftingTest {
                       .isEqualTo(200))
           .andExpect(jsonPath("$.routes").isArray());
 
-    var pending =
-        item.withAugments(List.of(new ItemState.InstalledAugment(0, "Lesser_Storm_Rune")));
+    var pending = item.withAugments(List.of(new ItemState.InstalledAugment(0, "Lesser_Body_Rune")));
     mvc.perform(
             post(support)
                 .contentType(MediaType.APPLICATION_JSON)

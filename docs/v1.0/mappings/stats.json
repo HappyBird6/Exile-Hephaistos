@@ -1692,6 +1692,11 @@
       "id": "s009e",
       "sourceKey": "sunder_fully_broken_armour_on_hit_chance_%",
       "retired": false
+    },
+    {
+      "id": "s009f",
+      "sourceKey": "damage_over_time_+%",
+      "retired": false
     }
   ]
 }

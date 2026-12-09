@@ -20,6 +20,25 @@ const lowerLife = {
 }
 
 describe('starting modifier groups', () => {
+  it('shows pending 1.0 tiers in search and never selects them', () => {
+    const add = vi.fn()
+    render(
+      <StartModifierPicker
+        definitions={[]}
+        baseId="Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand2"
+        onAdd={add}
+      />,
+    )
+    const input = screen.getByRole('combobox', { name: 'Add modifier' })
+    fireEvent.change(input, { target: { value: 'spell damage' } })
+    const tier = screen.getAllByRole('option')[0]!
+    expect(tier).toHaveAttribute('aria-disabled', 'true')
+    expect(tier).toHaveTextContent(/T\d+ \(-\d+\).*1\.0 values unconfirmed/)
+    fireEvent.click(tier)
+    fireEvent.keyDown(input, { key: 'Enter' })
+    expect(add).not.toHaveBeenCalled()
+  })
+
   it('groups tiers by identity and keeps different effects, affixes and families separate', () => {
     const groups = groupStartModifiers([
       lowerLife,

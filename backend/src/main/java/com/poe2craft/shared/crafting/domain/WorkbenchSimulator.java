@@ -1018,6 +1018,14 @@ public final class WorkbenchSimulator {
   private AutomaticCraftingPlan currencyPlan(
       ItemState state, WorkbenchCurrency action, List<WorkbenchOmen> omens, boolean recipe) {
     validate(state);
+    if (action != null
+        && CatalogReleaseAvailability.materialProbabilityPending(state.baseItemId(), action.name()))
+      return new AutomaticCraftingPlan(
+          AutomaticCraftingPlan.Status.UNSUPPORTED,
+          "Manual use available · 1.0 roll probabilities unconfirmed",
+          List.of(),
+          false,
+          "");
     var release = releaseRefusal(state, action);
     if (!release.isEmpty())
       return new AutomaticCraftingPlan(

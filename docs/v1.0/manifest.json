@@ -11,14 +11,14 @@
     {
       "path": "mappings/modifiers.json",
       "domain": "modifiers",
-      "count": 3577,
-      "sha256": "2e8b9b7f476040f9adf3f16684548f8a0ff11cb391c8b81db8bd2bb7b4fd9064"
+      "count": 3579,
+      "sha256": "da30b1d260aae1cbe5a100772d37965984f03b6485285177d18f0b213670de7b"
     },
     {
       "path": "mappings/stats.json",
       "domain": "stats",
-      "count": 338,
-      "sha256": "dedabd4e23d90a7f0f3d05e517cae1c9083e80580897c0276b33da0aca1bc59e"
+      "count": 339,
+      "sha256": "4c1d007636a473770c075c63b7591acc7a91e354e344ba781bfb392aedcaa8c5"
     },
     {
       "path": "mappings/materials.json",
@@ -47,14 +47,14 @@
     {
       "path": "mappings/tags.json",
       "domain": "tags",
-      "count": 72,
-      "sha256": "155e665defcdf873152c60dae5b69a12fab04f8ebec435fc4ed05ecce617c0db"
+      "count": 74,
+      "sha256": "caf3c7d87e89c402af690b274f7838fe5e7fd806dae1b88a52f2bcca20a62dce"
     },
     {
       "path": "mappings/families.json",
       "domain": "families",
-      "count": 532,
-      "sha256": "46dbf3ec118a66e57c0b0e852f9641a153d62647185049d2ad538de69699473b"
+      "count": 533,
+      "sha256": "03c448abddad8b3297d1a2e4ae884746e358ef245ddeee189bb94fe85141cb56"
     },
     {
       "path": "mappings/pseudos.json",
@@ -77,8 +77,8 @@
     {
       "path": "mappings/templates.json",
       "domain": "templates",
-      "count": 2944,
-      "sha256": "f9a741ad8af7c2e28cbdf248f857581d25bd75a2f85113a08bbe01871818fb1a"
+      "count": 2946,
+      "sha256": "d832e0a36278c571a9630422a319f6c5fbeb847cd209e478070f516c0b6cac05"
     },
     {
       "path": "mappings/messages.json",
@@ -6382,11 +6382,11 @@
     },
     {
       "path": "crafting-changes.json",
-      "sha256": "58187045eb029dd7c4b7815153232d13f794607018425314021b1dde5cf49515"
+      "sha256": "24ccc6eb4ba04898f13101436e9f4b9f24ca9b56850a6814d2ea7ea4b72fca3a"
     },
     {
       "path": "ruleset-v1.json",
-      "sha256": "243e051eb5854e9b012c526dd3e1568723243f0ba329445530966773546c94d0"
+      "sha256": "130ed67d4d2da0ad79bff604abc951353d33ba660368f5fd8e22aadcf7b93865"
     }
   ],
   "generated": [
@@ -6536,11 +6536,11 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/augment-effect-templates.json",
-      "sha256": "8c0d2b7088dadd412a566e1680be5e937a5cae983a16b1e9f5bde352ab63d67b"
+      "sha256": "97909459b216aa6c667b0cea6306ef41e60e2940d55483bcd536bc22d17f354c"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/augments.json",
-      "sha256": "53b0183efad496533521dd3c2a62a74634859bc54e3b03af1f65a4aa244523ac"
+      "sha256": "e3f07a6ffd0ff1279f1d1cd3769cf7d587414c679a016df9d771adc47c02f824"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/aureate-targe/catalog.json",
@@ -6676,7 +6676,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/blunt-quiver/catalog.json",
-      "sha256": "99539fad716b73359791364100099e4e71e366c0399089dc218e99453e4f366e"
+      "sha256": "853b5c2b86e79e5316cc47d5469c53482751c3157d429d5cf9dcb769b6e7eb13"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/bold-sabatons/catalog.json",
@@ -6748,7 +6748,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/broadhead-quiver/catalog.json",
-      "sha256": "e2bcbd5b5cd0b46af3c93235c35b3cd68299cdb051f53e2c4ccc353ef453efe4"
+      "sha256": "a7080e512caf8a27a1ed4d0dcd178fa07e81600013fd29ee0518f08d1d164612"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/bronze-greaves/catalog.json",
@@ -7244,7 +7244,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/equipment-currencies.json",
-      "sha256": "de9b1ea6f7001eaf2e3e42b64a7fa0ba7beb3bb53ab3de7d9ada49cb76fde59f"
+      "sha256": "d660d9e61724864a3261eec5d404d4a56517b4aa6093a709d4c0ff05c93b77cf"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/esoteric-crossbow/catalog.json",
@@ -7336,7 +7336,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/fire-quiver/catalog.json",
-      "sha256": "589dec30ac8105a5f9b3eb6dc5de2329c5c9136a1d9bab87a23ca670ff7b28bc"
+      "sha256": "2ceec42a3e005b968b48e4e27b56613b66e625b9d624ef6449bff20ddeac79b5"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/firm-bracers/catalog.json",
@@ -7984,7 +7984,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/manual-reveal.json",
-      "sha256": "94fb16bfc54ca56dd94f40efbe4d747175e8eaa43ea3cf33bf4de3b4096bf80c"
+      "sha256": "051d7372c48bcdca470abe45c56a3b925846a3300b0a0b3f053212f6ae55efbc"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/marabout-garb/catalog.json",
@@ -8216,7 +8216,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/penetrating-quiver/catalog.json",
-      "sha256": "7bba06751750ccc7e4b31afb8c0a30a1aae4e650281883b781d2ba2a4d045ce2"
+      "sha256": "3ebcd24629ec705d4a06a72222a8401e1e80e2bad81a031361522e6be8e61b0c"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/penumbra-amulet/catalog.json",
@@ -8304,7 +8304,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/primed-quiver/catalog.json",
-      "sha256": "800621cd49bb149b59aa75d700b938f892a84f62468a9aad677b696d9b5fb99b"
+      "sha256": "a716ac6824edb974d95ad58ea571d50e9aa35c99fb94e604d38acdcb38bd5d8d"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/primordial-wand/catalog.json",
@@ -8388,7 +8388,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/release-availability.json",
-      "sha256": "c1166ef18c1fac5d2421c26beaafa5d6fbe1798b03c17496fac368dd3fa07da7"
+      "sha256": "991789e34925377ff1862091ba978ba96d3a5a77da65a74bd876b8f5ed4dff6b"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/rhoahide-coat/catalog.json",
@@ -8496,7 +8496,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/sacral-quiver/catalog.json",
-      "sha256": "8771f30c3d12a06f27df835f85bd3417de7f4268e855e5f476d8602921ad0c87"
+      "sha256": "adadaceaa6d7236018a9fd9611a58a9fc157edde067f90788641c15befeb6623"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/sacramental-robe/catalog.json",
@@ -8608,7 +8608,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/serrated-quiver/catalog.json",
-      "sha256": "e2ba14dd274797151dcfca0428a799a923a40adc5c1f8ccff367d18191a923b4"
+      "sha256": "09ede3e4f8eb7275eefacec193c8754a3a9086ff84a331f7f4ae8b904d810542"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/shabby-hood/catalog.json",
@@ -9104,7 +9104,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/toxic-quiver/catalog.json",
-      "sha256": "faed14f6f01b6a15cda55bd08a00e5c14641fd38337d3c72d07996a944a5d5e3"
+      "sha256": "d2d904bc018a5c494c98789ebe6cadb064d38e0fcf2bcd54b80c3039bf32adaa"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/trailblazer-armour/catalog.json",
@@ -9148,7 +9148,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/two-point-quiver/catalog.json",
-      "sha256": "42e67a97274830bebc08dd0c9c49bf325977f01b9e4c8ab16093982154d00623"
+      "sha256": "f39080c993afe8e9c9453793e7e062721fc92510f354ab2b891a9a07cc020e20"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/two-stone-fire-cold-ring/catalog.json",
@@ -9244,7 +9244,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/visceral-quiver/catalog.json",
-      "sha256": "600c564c1f8127b737b9706e1b1e2a460d6e44856c25807134c66af3d04b938d"
+      "sha256": "c3674b7c2330b7930011e4d78e901e21086e4a063dd08bc92b7f269db7affa8b"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/visored-helm/catalog.json",
@@ -9256,7 +9256,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/volant-quiver/catalog.json",
-      "sha256": "597ca27bc16942eacd37b3db06a7fcf2d47dce4fe20691a06e37478b1ae00950"
+      "sha256": "c6740a5ecf6c0b8c481249edc331cc188de26b45bfd2e6ba5bd0ce8a49dad191"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/volatile-wand/catalog.json",
@@ -9424,7 +9424,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/chaosrepeat/modifierTemplates.sha256",
-      "sha256": "c7a941417fba207e7f69c2db36b5871523386d3ddc30c20745585fe1b1d6f400"
+      "sha256": "1bbdbba1943e00b6841642e5a0066b217000aaba71b33b0dcc4a14b279efa17b"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/automatic-currency-policy-v1.json",
@@ -9480,7 +9480,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/ruleset-v1.json",
-      "sha256": "243e051eb5854e9b012c526dd3e1568723243f0ba329445530966773546c94d0"
+      "sha256": "130ed67d4d2da0ad79bff604abc951353d33ba660368f5fd8e22aadcf7b93865"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/supported-base-sets-v1.json",
@@ -9504,7 +9504,7 @@
     },
     {
       "runtimePath": "frontend/src/features/crafting/manualRevealDefinitions.json",
-      "sha256": "4b9514de659d1909d46fbe6f40af088d13b5ac8c6ba3c1199858aadb76bf6f4d"
+      "sha256": "b0aa15d01f7a2459f7e04e8d679c9145b5141afff2c69b1cb1a6237913a4f072"
     },
     {
       "runtimePath": "frontend/src/features/crafting/materialTargetClasses.json",
@@ -9516,11 +9516,11 @@
     },
     {
       "runtimePath": "frontend/src/features/crafting/materialVerification.json",
-      "sha256": "b264f874d3e092bc07500e03e37d8d4b90df71097a17aab948d16e9e3adf8886"
+      "sha256": "f0e1a4802132f7b4131a44174a81a9591c861ae37f88eeb79d9049e2b7622a81"
     },
     {
       "runtimePath": "frontend/src/features/crafting/releaseAvailability.json",
-      "sha256": "c1166ef18c1fac5d2421c26beaafa5d6fbe1798b03c17496fac368dd3fa07da7"
+      "sha256": "991789e34925377ff1862091ba978ba96d3a5a77da65a74bd876b8f5ed4dff6b"
     },
     {
       "runtimePath": "frontend/src/features/crafting/routeMaterialKinds.json",
@@ -9528,7 +9528,7 @@
     },
     {
       "runtimePath": "frontend/src/shared/i18n/augmentDisplay.json",
-      "sha256": "9b98d4644cbd5d2e757ef487e535e3cca7583d38d7d3f50a659fb2d1bee20c07"
+      "sha256": "09416e64cf4910c95396b8b16bbf0dc510776735ea610a07cdc6b472e8d7c39d"
     },
     {
       "runtimePath": "frontend/src/shared/i18n/baseDisplay.json",
@@ -9548,7 +9548,7 @@
     },
     {
       "runtimePath": "frontend/src/shared/i18n/modifierTemplates.json",
-      "sha256": "71a97fc62623153bfe5820e60d549a5d20a1b0e6a16b0bbd8e6941b9712d54d9"
+      "sha256": "1da7c11775aa853c1cfa1faaa973a829db98e82b74bbf2b4c1cd4be438c2c98f"
     }
   ]
 }

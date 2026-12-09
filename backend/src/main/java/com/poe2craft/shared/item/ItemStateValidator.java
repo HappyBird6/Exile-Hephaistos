@@ -211,7 +211,12 @@ public final class ItemStateValidator {
       var definition = catalog.find(id).orElse(null);
       if (definition == null) {
         errors.add(
-            new Violation(Code.UNKNOWN_MODIFIER, id, "Modifier is not in the Base snapshot"));
+            new Violation(
+                Code.UNKNOWN_MODIFIER,
+                id,
+                CatalogReleaseAvailability.modifierPending(catalog.base().id(), id)
+                    ? CatalogReleaseAvailability.PENDING_DATA
+                    : "Modifier is not in the Base snapshot"));
         continue;
       }
       if (definition.layer() != layer) {

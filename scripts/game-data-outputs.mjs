@@ -3,7 +3,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { isDeepStrictEqual } from 'node:util'
 import { catalogResolver, dataFiles, jsonBytes } from './catalog-data.mjs'
-import { catalogRelease, catalogSourceDirectory, releaseAugmentText, releaseBaseDisplay, releaseImplicit, releaseModifiers, releasePoolMetadata, replaceRuneNumber, validateReleaseFamilies } from './catalog-release.mjs'
+import { catalogRelease, catalogSourceDirectory, releaseAugmentText, releaseBaseDisplay, releaseImplicit, releaseModifiers, releasePoolMetadata, releaseReplacement, replaceRuneNumber, validateReleaseFamilies } from './catalog-release.mjs'
 import { buildCandidate } from './base-catalog-candidate.mjs'
 import { expandModifierData } from './modifier-data.mjs'
 
@@ -164,6 +164,7 @@ export function gameDataOutputs(versionDirectory) {
   const baseDisplayChanges = new Map()
   const implicitChanges = new Map()
   const implicitTemplates = new Map()
+  const replacementTemplates = new Map()
   const initials = raw('i18n/catalog/legacy-initial-text.json')
   const classes = read('game-data/catalog/classes.json')
   const support = read('game-data/crafting/policies/base-support.json')
@@ -300,6 +301,12 @@ export function gameDataOutputs(versionDirectory) {
     availability = {
       dataVersion: path.basename(versionDirectory).slice(1),
       baseVersion, source, pendingRuneIds, pendingCurrencyIds, fluxes,
+      confirmedRuneClasses: Object.fromEntries(Object.entries(release.runeNumbers)
+        .filter(([id, change]) => pendingRuneIds.includes(id) && change.selectable)
+        .map(([id, change]) => [id, change.classes])),
+      pendingJewelModifiers: release.pendingJewelModifiers,
+      pendingModifierTiers: { byBase: {}, rows: [] },
+      pendingMaterials: release.pendingMaterials ?? [],
       baseChanges,
       pendingBases: candidates.pending,
       pendingMaterialByBase: {},
@@ -309,6 +316,7 @@ export function gameDataOutputs(versionDirectory) {
     }
   }
   const rangeUpdates = new Map()
+  const pendingTierRows = new Map()
   const removedByPool = new Map()
   const poolModifiers = new Map()
   const jewelDefinitions = {}
@@ -352,7 +360,21 @@ export function gameDataOutputs(versionDirectory) {
           assert.deepEqual(rangeUpdates.get(modifier.id).stats, modifier.stats, modifier.id)
         rangeUpdates.set(modifier.id, modifier)
       }
-      const remaining = new Set(value.modifiers.map((modifier) => modifier.id))
+      const remaining = new Set(value.modifiers.filter(d => !d.tags.includes('retired_1_0')).map(d => d.id))
+      const namedStats = release.pendingNamedStats?.[catalogFamily(file)] ?? []
+      const pending = original.filter(d => !remaining.has(d.id) && d.weight > 0
+        && d.stats.length === 1 && namedStats.includes(d.stats[0].id))
+      if (pending.length) {
+        const rows = pending.map(({ id, name, affixType, tier, stats }) =>
+          ({ id, name, affixType, tier, stat: stats[0].id, min: null, max: null, weight: null }))
+        const key = JSON.stringify(rows)
+        const index = pendingTierRows.get(key) ?? availability.pendingModifierTiers.rows.length
+        if (!pendingTierRows.has(key)) {
+          pendingTierRows.set(key, index)
+          availability.pendingModifierTiers.rows.push(rows)
+        }
+        availability.pendingModifierTiers.byBase[value.base.id] = index
+      }
       removedByPool.set(path.basename(path.dirname(file)), new Set(original.filter(modifier => !remaining.has(modifier.id)).map(modifier => modifier.id)))
       releasePoolMetadata(value)
       if (relative.startsWith('jewels/') &&
@@ -432,6 +454,14 @@ export function gameDataOutputs(versionDirectory) {
   }
   const essenceBindings = bindings('game-data/crafting/essences/targets.json')
   const alloyBindings = bindings('game-data/crafting/alloys/targets.json')
+  const alloyReplacements = new Map()
+  const replacedEquipmentIds = {}
+  for (const [previous, change] of Object.entries(release?.replacedAlloyModifiers ?? {})) {
+    const replacement = releaseReplacement(resolve(previous), change, release.source)
+    alloyReplacements.set(previous, { action: change.action, ...replacement })
+    replacedEquipmentIds[replacement.definition.id] = previous
+    replacementTemplates.set(replacement.definition.id, replacement)
+  }
   if (availability) {
     for (const [base, key] of Object.entries(baseKeys)) {
       const pool = top[key]?.pool ?? path.basename(path.dirname(bases.get(base).file))
@@ -477,7 +507,11 @@ export function gameDataOutputs(versionDirectory) {
   for (const data of [essenceBindings, alloyBindings])
     for (const [id, row] of Object.entries(data))
       for (const [action, options] of Object.entries(row.additional ?? {})) {
-        const outcomes = refs(options)
+        const outcomes = refs(options).map((definition) => {
+          const replacement = alloyReplacements.get(definition.id)
+          if (data !== alloyBindings || replacement?.action !== action) return definition
+          return replacement.definition
+        })
         equipmentTargets[id] ??= {}
         equipmentTargets[id][action] = outcomes.map((d) => d.id)
         for (const d of outcomes) {
@@ -486,17 +520,24 @@ export function gameDataOutputs(versionDirectory) {
           equipmentDefinitions.set(d.id, d)
         }
       }
+  if (availability)
+    for (const [base, actions] of Object.entries(equipmentTargets))
+      for (const [action, ids] of Object.entries(actions))
+        if (availability.pendingCurrencyIds.includes(action) && ids.every(id => own(replacedEquipmentIds, id)))
+          (availability.confirmedMaterialByBase ??= {})[base] = [action]
   backend('catalog/equipment-currencies.json', {
-    definitions: refs([
+    definitions: [...refs([
       ...new Set([
         ...read('game-data/crafting/alloys/modifier-refs.json'),
         ...Object.values(essenceBindings).flatMap((row) =>
           Object.values(row.additional ?? {}).flat(),
         ),
       ]),
-    ]),
+    ]).map(d => alloyReplacements.has(d.id) ? { ...d, tags: [...d.tags, 'retired_1_0'] } : d),
+    ...[...alloyReplacements.values()].map(({ definition }) => definition)],
     targets: equipmentTargets,
     previousSnapshots: compatibility.previousEquipmentSnapshots,
+    ...(alloyReplacements.size ? { replacedEquipmentIds } : {}),
   })
   browser(
     'basicJewelLiquidTargets.json',
@@ -583,6 +624,31 @@ export function gameDataOutputs(versionDirectory) {
         ([id, row]) => [id, row.reveal.modifierRefs],
       ),
     ),
+  }
+  if (release) {
+    const replacements = release.replacedRevealModifiers ?? {}
+    const retired = new Set([...Object.keys(replacements), ...(release.removedRevealModifierIds ?? [])])
+    const definitions = reveal.definitions.filter(({ id }) => retired.has(id))
+    assert.equal(definitions.length, retired.size, 'Retired reveal IDs must match the source')
+    const bases = {}
+    for (const [base, ids] of Object.entries(reveal.bases)) {
+      const old = ids.filter(id => retired.has(id))
+      if (old.length) bases[base] = old
+      reveal.bases[base] = ids.flatMap(id => own(replacements, id)
+        ? [replacements[id].id]
+        : retired.has(id) ? [] : [id])
+    }
+    reveal.definitions = reveal.definitions.flatMap((definition) => {
+      const change = replacements[definition.id]
+      if (!change) return retired.has(definition.id) ? [] : [definition]
+      const replacement = releaseReplacement(definition, change, release.source)
+      replacementTemplates.set(change.id, replacement)
+      return [replacement.definition]
+    })
+    reveal.retired = {
+      definitions: definitions.map(d => ({ ...d, tags: [...d.tags, 'retired_1_0'] })),
+      bases,
+    }
   }
   assert(
     reveal.definitions.every(
@@ -849,7 +915,7 @@ export function gameDataOutputs(versionDirectory) {
         definition.stats = modifier.stats
         definition.values = [`(${min}—${max})`]
       }
-      for (const [id, { definition, templates, reuseTemplate, values }] of implicitTemplates) {
+      for (const [id, { definition, templates, reuseTemplate, values }] of [...implicitTemplates, ...replacementTemplates]) {
         const original = reuseTemplate ? value.definitions[reuseTemplate] : null
         assert(!reuseTemplate || original, id)
         assert(!value.definitions[id] || id === reuseTemplate, id)

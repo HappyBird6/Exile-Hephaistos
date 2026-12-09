@@ -30,13 +30,29 @@ it('keeps manual definitions identical to the sealed backend catalog with no sam
     ].sort(),
   )
   expect(Object.values(reveal.definitions)).toEqual(backend.definitions)
-  expect(backend.definitions).toHaveLength(277)
+  expect(backend.definitions).toHaveLength(272)
   for (const definition of backend.definitions) {
     expect(definition.weight).toBe(0)
     expect(definition.tier).toBe(0)
     expect(definition.tags).toContain('reveal_only')
     expect(definition.tags).toContain('tier_unknown')
   }
+})
+
+it('replaces the retired Bleeding prefix for all ten wands with 74–89% damage over time', () => {
+  const previous = 'reveal:AbyssModWandUlamanPrefixBleedMagnitude'
+  const current = 'reveal:AbyssModWandUlamanPrefixDamageOverTime'
+  const rows = Object.entries(reveal.bases).filter(([base]) =>
+    base.includes('/Wands/'),
+  )
+  expect(rows).toHaveLength(10)
+  for (const [, options] of rows) {
+    expect(options).toContain(current)
+    expect(options).not.toContain(previous)
+  }
+  expect(reveal.definitions[current].stats).toEqual([
+    { id: 'damage_over_time_+%', min: 74, max: 89 },
+  ])
 })
 
 it('renders every manual roll at min/middle/max including fractional source units without changing stored values', () => {

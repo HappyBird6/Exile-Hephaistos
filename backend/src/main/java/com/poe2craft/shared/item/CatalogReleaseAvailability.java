@@ -50,12 +50,22 @@ public final class CatalogReleaseAvailability {
 
   /** 해당 재료의 1.0 결과가 확인 대기 중이면 true를 반환한다. */
   public static boolean materialPending(String baseId, String actionId) {
-    return MATERIALS.contains(actionId)
-        || RELEASE
-            .path("pendingMaterialByBase")
-            .path(baseId)
+    return (MATERIALS.contains(actionId) && !contains("confirmedMaterialByBase", baseId, actionId))
+        || contains("pendingMaterialByBase", baseId, actionId);
+  }
+
+  /** 결과는 수동 적용할 수 있지만 확정된 추첨 근거를 기다리는 재료다. */
+  public static boolean materialProbabilityPending(String baseId, String actionId) {
+    return contains("confirmedMaterialByBase", baseId, actionId);
+  }
+
+  private static boolean contains(String field, String key, String value) {
+    return key != null
+        && RELEASE
+            .path(field)
+            .path(key)
             .valueStream()
-            .anyMatch(entry -> entry.asText().equals(actionId));
+            .anyMatch(entry -> entry.asText().equals(value));
   }
 
   /** 효과는 발표됐지만 대상·결과·가중치를 실행할 수 없는 플럭스인지 확인한다. */
@@ -66,13 +76,29 @@ public final class CatalogReleaseAvailability {
         .anyMatch(row -> row.path("id").asText().equals(actionId));
   }
 
+  /** 표시 전용 티어는 수치나 가중치가 확정될 때까지 입력에 사용할 수 없다. */
+  public static boolean modifierPending(String baseId, String modifierId) {
+    if (baseId == null || modifierId == null) return false;
+    var index = RELEASE.path("pendingModifierTiers");
+    int row = index.path("byBase").path(baseId).asInt(-1);
+    return row >= 0
+        && index
+            .path("rows")
+            .path(row)
+            .valueStream()
+            .anyMatch(tier -> tier.path("id").asText().equals(modifierId));
+  }
+
   /** 해당 룬의 1.0 효과가 확인 대기 중이면 true를 반환한다. */
-  public static boolean runePending(String augmentId) {
-    return augmentId != null && RUNES.contains(augmentId);
+  public static boolean runePending(String baseId, String augmentId) {
+    return augmentId != null
+        && RUNES.contains(augmentId)
+        && !contains("confirmedRuneClasses", augmentId, BaseRegistry.augmentItemClass(baseId));
   }
 
   /** 장착 룬의 ID와 위치를 그대로 두고 효과 확정 여부만 확인한다. */
   public static boolean hasPendingRune(ItemState item) {
-    return item.installedAugments().stream().anyMatch(a -> runePending(a.augmentId()));
+    return item.installedAugments().stream()
+        .anyMatch(a -> runePending(item.baseItemId(), a.augmentId()));
   }
 }
