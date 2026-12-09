@@ -29,6 +29,7 @@ import { createCraftingRequest } from '../path-tree/request'
 import { locales, setLocale } from '../../../shared/i18n/i18n'
 import { craftStartMessages } from './craftStartMessages'
 import { CraftStart } from './CraftStart'
+import { loadStart } from './savedStart'
 import { TestQualityControl } from './TestQualityControl'
 import { testRouteGoal, type TestQualityEditor } from './testRouteGoal'
 import { createPathSearchRequest, type CreateRequest } from '../path-tree'
@@ -645,12 +646,75 @@ describe('Craft Support starting screen', () => {
     ).toBeDisabled()
     expect(text).toHaveValue('unknown original')
     vi.mocked(parseItemText).mockResolvedValueOnce(parsed('Iron Ring', 'Rings'))
+    vi.mocked(mapSolarText).mockResolvedValueOnce({
+      mapped: false,
+      state: null,
+      issues: [{ lineNumber: 4, message: 'Unrecognized item modifier.' }],
+    })
     fireEvent.paste(text, { clipboardData: { getData: () => 'copied ring' } })
-    await screen.findByText(/Only Solar Amulet text/)
+    await screen.findByText(/Unrecognized item modifier/)
     expect(screen.getByLabelText('Starting item base')).toHaveValue('ring')
     expect(
       screen.getByRole('button', { name: 'Start Crafting' }),
     ).toBeDisabled()
+  })
+
+  it('maps and persists a wand paste including the rune, position and quality zero', async () => {
+    const wand = {
+      ...initialFixture,
+      modifiers: {},
+      state: {
+        ...initialFixture.state,
+        baseItemId: 'Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand13',
+        implicits: [],
+      },
+    }
+    vi.stubGlobal(
+      'fetch',
+      vi.fn(async (input: RequestInfo | URL) => {
+        const url = String(input)
+        if (url.includes('/registry'))
+          return jsonResponse({
+            workbenchBases: { solar: {}, dueling: {} },
+            entries: [],
+          })
+        return jsonResponse(url.includes('base=dueling') ? wand : solar)
+      }),
+    )
+    await setup()
+    const item = {
+      ...concreteInitial(wand),
+      rarity: 'RARE' as const,
+      augmentSockets: 1,
+      installedAugments: [{ slotIndex: 0, augmentId: 'Lesser_Storm_Rune' }],
+      equipmentQuality: 0,
+    }
+    vi.mocked(parseItemText).mockResolvedValueOnce(
+      parsed('Dueling Wand', 'Wands'),
+    )
+    vi.mocked(mapSolarText).mockResolvedValueOnce({
+      mapped: true,
+      state: item,
+      issues: [],
+    })
+    fireEvent.click(screen.getByRole('button', { name: 'Import item text' }))
+    fireEvent.paste(screen.getByLabelText('Starting item text'), {
+      clipboardData: { getData: () => 'verified wand copy' },
+    })
+    await waitFor(() =>
+      expect(mapSolarText).toHaveBeenCalledWith(
+        'verified wand copy',
+        expect.any(AbortSignal),
+        wand.modifiers,
+        wand.rulesetIdentity,
+      ),
+    )
+    await waitFor(() =>
+      expect(loadStart('support-test-start')?.item).toMatchObject({
+        installedAugments: [{ slotIndex: 0, augmentId: 'Lesser_Storm_Rune' }],
+        equipmentQuality: 0,
+      }),
+    )
   })
   it('labels a plain pasted option only after successful catalog mapping', async () => {
     await setup()

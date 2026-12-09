@@ -6,8 +6,6 @@ export const startInputMessages = {
     invalid: 'Check the item text. Your original text is preserved.',
     unchecked: 'Check the edited text before starting.',
     base: 'This item base is not supported.',
-    mapping:
-      'Only Solar Amulet text can currently be used for crafting. Your text is preserved.',
     range: 'Enter a whole number in this range:',
     large: 'Item text is too long. Your original text is preserved.',
   },
@@ -16,8 +14,6 @@ export const startInputMessages = {
     invalid: '아이템 텍스트를 확인하세요. 원문은 보존됩니다.',
     unchecked: '제작 전에 수정한 텍스트를 확인하세요.',
     base: '아직 지원하지 않는 아이템 베이스입니다.',
-    mapping:
-      '현재는 태양의 목걸이 텍스트만 제작에 사용할 수 있습니다. 원문은 보존됩니다.',
     range: '이 범위 안의 정수를 입력하세요:',
     large: '아이템 텍스트가 너무 깁니다. 원문은 보존됩니다.',
   },
@@ -44,8 +40,6 @@ export const startInputMessages = {
     invalid: 'アイテムテキストを確認してください。原文は保持されています。',
     unchecked: '開始前に編集したテキストを確認してください。',
     base: 'このアイテムベースは未対応です。',
-    mapping:
-      '現在クラフトに使用できるのはSolar Amuletのテキストのみです。原文は保持されています。',
     range: 'この範囲の整数を入力してください：',
     large: 'アイテムテキストが長すぎます。原文は保持されています。',
   },
@@ -54,8 +48,6 @@ export const startInputMessages = {
     invalid: 'Comprueba el texto del objeto. Se conservó el original.',
     unchecked: 'Comprueba el texto editado antes de empezar.',
     base: 'Esta base de objeto aún no es compatible.',
-    mapping:
-      'Por ahora solo se puede fabricar a partir de texto de Solar Amulet. Se conservó el original.',
     range: 'Introduce un entero en este rango:',
     large: 'El texto del objeto es demasiado largo. Se conservó el original.',
   },
@@ -65,8 +57,6 @@ export const startInputMessages = {
     invalid: 'Проверьте текст предмета. Исходный текст сохраняется.',
     unchecked: 'Перед началом работы проверьте отредактированный текст.',
     base: 'Эта база предметов не поддерживается.',
-    mapping:
-      'В настоящее время для создания можно использовать только текст Солнечного Амулета. Ваш текст сохраняется.',
     range: 'Введите целое число в этом диапазоне:',
     large: 'Текст предмета слишком длинный. Исходный текст сохраняется.',
   },
@@ -75,8 +65,6 @@ export const startInputMessages = {
     invalid: 'ตรวจสอบข้อความไอเทม ข้อความต้นฉบับของคุณจะถูกเก็บรักษาไว้',
     unchecked: 'ตรวจสอบข้อความที่แก้ไขก่อนเริ่ม',
     base: 'ไม่รองรับฐานรายการนี้',
-    mapping:
-      'ขณะนี้มีเพียงข้อความ Solar Amulet เท่านั้นที่สามารถนำมาใช้ในการคราฟต์ได้ ข้อความของคุณจะถูกเก็บรักษาไว้',
     range: 'ป้อนจำนวนเต็มในช่วงนี้:',
     large: 'ข้อความไอเทมยาวเกินไป ข้อความต้นฉบับของคุณจะถูกเก็บรักษาไว้',
   },
@@ -88,7 +76,6 @@ export function startInputIssue(issue: string, locale: Locale) {
   )
   if (range) return `${t.range} ${range[1]}–${range[2]}`
   if (issue.startsWith('Unknown or unsupported base.')) return t.base
-  if (issue.startsWith('Pasted-item catalog mapping')) return t.mapping
   if (issue.startsWith('Item text exceeds')) return t.large
   if (issue === 'Check the edited text before starting.') return t.unchecked
   if (/^[A-Z_]+$/.test(issue) || issue.startsWith('Item check failed.'))

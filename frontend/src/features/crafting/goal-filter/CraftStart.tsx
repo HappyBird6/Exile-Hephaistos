@@ -603,17 +603,6 @@ export function CraftStart({
           rulesetIdentity: editorIdentity,
           card: startCard(entry.base, editorItem, entry.initial.modifiers),
         })
-      } else if (entry.base[0] !== 'solar') {
-        const item = concreteInitial(entry.initial)
-        if (text !== startText(entry.base, item, entry.initial.modifiers))
-          throw new Error(
-            'Pasted-item catalog mapping currently supports Solar Amulet only. This text is preserved for display.',
-          )
-        update({
-          item,
-          rulesetIdentity: entry.initial.rulesetIdentity,
-          levelEdited: false,
-        })
       } else {
         const result = await mapSolarText(
           text,
@@ -632,7 +621,7 @@ export function CraftStart({
             result.issues
               .map((i) => `Line ${i.lineNumber}: ${i.message}`)
               .join(' ') ||
-              'The item could not be verified against the Solar catalog.',
+              'The item could not be verified against the selected base catalog.',
           )
         update({
           item: result.state,
