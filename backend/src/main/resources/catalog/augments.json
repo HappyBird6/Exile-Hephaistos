@@ -43,12 +43,12 @@
         "es": "+10% a la resistencia al fuego"
       },
       "Wands": {
-        "en": "Gain 6% of Damage as Extra Fire Damage",
-        "ko": "피해의 6%를 추가 화염 피해로 획득",
-        "zh-CN": "获得相当于伤害 6% 的额外火焰伤害",
-        "zh-TW": "獲得等同於傷害6%的額外火焰傷害",
-        "ja": "ダメージの6%を追加火ダメージとして獲得する",
-        "es": "Ganas el 6% del daño como daño de fuego extra"
+        "en": "Gain 12% of Damage as Extra Fire Damage",
+        "ko": "피해의 12%를 추가 화염 피해로 획득",
+        "zh-CN": "获得相当于伤害 12% 的额外火焰伤害",
+        "zh-TW": "獲得等同於傷害12%的額外火焰傷害",
+        "ja": "ダメージの12%を追加火ダメージとして獲得する",
+        "es": "Ganas el 12% del daño como daño de fuego extra"
       },
       "Bows": {
         "en": "Adds 4 to 6 Fire Damage",
@@ -99,11 +99,11 @@
         "es": "Agrega de 4 a 6 de daño de fuego"
       },
       "Staves": {
-        "en": "Gain 6% of Damage as Extra Fire Damage",
-        "ko": "피해의 6%를 추가 화염 피해로 획득",
-        "zh-CN": "获得相当于伤害 6% 的额外火焰伤害",
-        "zh-TW": "獲得等同於傷害6%的額外火焰傷害",
-        "ja": "ダメージの6%を追加火ダメージとして獲得する"
+        "en": "Gain 12% of Damage as Extra Fire Damage",
+        "ko": "피해의 12%를 추가 화염 피해로 획득",
+        "zh-CN": "获得相当于伤害 12% 的额外火焰伤害",
+        "zh-TW": "獲得等同於傷害12%的額外火焰傷害",
+        "ja": "ダメージの12%を追加火ダメージとして獲得する"
       },
       "Talismans": {
         "en": "Adds 4 to 6 Fire Damage",
@@ -252,7 +252,7 @@
       }
     },
     "image": "/assets/augments/Lesser_Desert_Rune.webp",
-    "selectionEnabled": false,
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": [
@@ -274,7 +274,11 @@
         "Tamaño de la pila: 1 / 10"
       ]
     },
-    "sourceUrl": "https://poe2db.tw/us/Lesser_Desert_Rune"
+    "sourceUrl": "https://poe2db.tw/us/Lesser_Desert_Rune",
+    "selectionClasses": [
+      "Wands",
+      "Staves"
+    ]
   },
   {
     "id": "Desert_Rune",
@@ -320,12 +324,12 @@
         "es": "+14% a la resistencia al fuego"
       },
       "Wands": {
-        "en": "Gain 8% of Damage as Extra Fire Damage",
-        "ko": "피해의 8%를 추가 화염 피해로 획득",
-        "zh-CN": "获得相当于伤害 8% 的额外火焰伤害",
-        "zh-TW": "獲得等同於傷害8%的額外火焰傷害",
-        "ja": "ダメージの8%を追加火ダメージとして獲得する",
-        "es": "Ganas el 8% del daño como daño de fuego extra"
+        "en": "Gain 14% of Damage as Extra Fire Damage",
+        "ko": "피해의 14%를 추가 화염 피해로 획득",
+        "zh-CN": "获得相当于伤害 14% 的额外火焰伤害",
+        "zh-TW": "獲得等同於傷害14%的額外火焰傷害",
+        "ja": "ダメージの14%を追加火ダメージとして獲得する",
+        "es": "Ganas el 14% del daño como daño de fuego extra"
       },
       "Bows": {
         "en": "Adds 7 to 11 Fire Damage",
@@ -376,11 +380,11 @@
         "es": "Agrega de 7 a 11 de daño de fuego"
       },
       "Staves": {
-        "en": "Gain 8% of Damage as Extra Fire Damage",
-        "ko": "피해의 8%를 추가 화염 피해로 획득",
-        "zh-CN": "获得相当于伤害 8% 的额外火焰伤害",
-        "zh-TW": "獲得等同於傷害8%的額外火焰傷害",
-        "ja": "ダメージの8%を追加火ダメージとして獲得する"
+        "en": "Gain 14% of Damage as Extra Fire Damage",
+        "ko": "피해의 14%를 추가 화염 피해로 획득",
+        "zh-CN": "获得相当于伤害 14% 的额外火焰伤害",
+        "zh-TW": "獲得等同於傷害14%的額外火焰傷害",
+        "ja": "ダメージの14%を追加火ダメージとして獲得する"
       },
       "Talismans": {
         "en": "Adds 7 to 11 Fire Damage",
@@ -603,12 +607,12 @@
         "es": "+18% a la resistencia al fuego"
       },
       "Wands": {
-        "en": "Gain 10% of Damage as Extra Fire Damage",
-        "ko": "피해의 10%를 추가 화염 피해로 획득",
-        "zh-CN": "获得相当于伤害 10% 的额外火焰伤害",
-        "zh-TW": "獲得等同於傷害10%的額外火焰傷害",
-        "ja": "ダメージの10%を追加火ダメージとして獲得する",
-        "es": "Ganas el 10% del daño como daño de fuego extra"
+        "en": "Gain 16% of Damage as Extra Fire Damage",
+        "ko": "피해의 16%를 추가 화염 피해로 획득",
+        "zh-CN": "获得相当于伤害 16% 的额外火焰伤害",
+        "zh-TW": "獲得等同於傷害16%的額外火焰傷害",
+        "ja": "ダメージの16%を追加火ダメージとして獲得する",
+        "es": "Ganas el 16% del daño como daño de fuego extra"
       },
       "Bows": {
         "en": "Adds 13 to 16 Fire Damage",
@@ -659,11 +663,11 @@
         "es": "Agrega de 13 a 16 de daño de fuego"
       },
       "Staves": {
-        "en": "Gain 10% of Damage as Extra Fire Damage",
-        "ko": "피해의 10%를 추가 화염 피해로 획득",
-        "zh-CN": "获得相当于伤害 10% 的额外火焰伤害",
-        "zh-TW": "獲得等同於傷害10%的額外火焰傷害",
-        "ja": "ダメージの10%を追加火ダメージとして獲得する"
+        "en": "Gain 16% of Damage as Extra Fire Damage",
+        "ko": "피해의 16%를 추가 화염 피해로 획득",
+        "zh-CN": "获得相当于伤害 16% 的额外火焰伤害",
+        "zh-TW": "獲得等同於傷害16%的額外火焰傷害",
+        "ja": "ダメージの16%を追加火ダメージとして獲得する"
       },
       "Talismans": {
         "en": "Adds 13 to 16 Fire Damage",
@@ -886,12 +890,12 @@
         "es": "+22% a la resistencia al fuego"
       },
       "Wands": {
-        "en": "Gain 12% of Damage as Extra Fire Damage",
-        "ko": "피해의 12%를 추가 화염 피해로 획득",
-        "zh-CN": "获得相当于伤害 12% 的额外火焰伤害",
-        "zh-TW": "獲得等同於傷害12%的額外火焰傷害",
-        "ja": "ダメージの12%を追加火ダメージとして獲得する",
-        "es": "Ganas el 12% del daño como daño de fuego extra"
+        "en": "Gain 18% of Damage as Extra Fire Damage",
+        "ko": "피해의 18%를 추가 화염 피해로 획득",
+        "zh-CN": "获得相当于伤害 18% 的额外火焰伤害",
+        "zh-TW": "獲得等同於傷害18%的額外火焰傷害",
+        "ja": "ダメージの18%を追加火ダメージとして獲得する",
+        "es": "Ganas el 18% del daño como daño de fuego extra"
       },
       "Bows": {
         "en": "Adds 17 to 20 Fire Damage",
@@ -942,11 +946,11 @@
         "es": "Agrega de 17 a 20 de daño de fuego"
       },
       "Staves": {
-        "en": "Gain 12% of Damage as Extra Fire Damage",
-        "ko": "피해의 12%를 추가 화염 피해로 획득",
-        "zh-CN": "获得相当于伤害 12% 的额外火焰伤害",
-        "zh-TW": "獲得等同於傷害12%的額外火焰傷害",
-        "ja": "ダメージの12%を追加火ダメージとして獲得する"
+        "en": "Gain 18% of Damage as Extra Fire Damage",
+        "ko": "피해의 18%를 추가 화염 피해로 획득",
+        "zh-CN": "获得相当于伤害 18% 的额外火焰伤害",
+        "zh-TW": "獲得等同於傷害18%的額外火焰傷害",
+        "ja": "ダメージの18%を追加火ダメージとして獲得する"
       },
       "Talismans": {
         "en": "Adds 17 to 20 Fire Damage",
@@ -2221,7 +2225,7 @@
       }
     },
     "image": "/assets/augments/Perfect_Glacial_Rune.webp",
-    "selectionEnabled": true,
+    "selectionEnabled": false,
     "kind": "Rune",
     "properties": {
       "en": [
@@ -3347,7 +3351,7 @@
       }
     },
     "image": "/assets/augments/Perfect_Storm_Rune.webp",
-    "selectionEnabled": true,
+    "selectionEnabled": false,
     "kind": "Rune",
     "properties": {
       "en": [
@@ -4473,7 +4477,7 @@
       }
     },
     "image": "/assets/augments/Perfect_Iron_Rune.webp",
-    "selectionEnabled": true,
+    "selectionEnabled": false,
     "kind": "Rune",
     "properties": {
       "en": [
@@ -5599,7 +5603,7 @@
       }
     },
     "image": "/assets/augments/Perfect_Body_Rune.webp",
-    "selectionEnabled": true,
+    "selectionEnabled": false,
     "kind": "Rune",
     "properties": {
       "en": [
@@ -6725,7 +6729,7 @@
       }
     },
     "image": "/assets/augments/Perfect_Mind_Rune.webp",
-    "selectionEnabled": true,
+    "selectionEnabled": false,
     "kind": "Rune",
     "properties": {
       "en": [
@@ -10103,7 +10107,7 @@
       }
     },
     "image": "/assets/augments/Perfect_Stone_Rune.webp",
-    "selectionEnabled": true,
+    "selectionEnabled": false,
     "kind": "Rune",
     "properties": {
       "en": [
@@ -11229,7 +11233,7 @@
       }
     },
     "image": "/assets/augments/Perfect_Vision_Rune.webp",
-    "selectionEnabled": true,
+    "selectionEnabled": false,
     "kind": "Rune",
     "properties": {
       "en": [
@@ -18545,7 +18549,7 @@
       }
     },
     "image": "/assets/augments/Soul_Core_of_Quipolatl.webp",
-    "selectionEnabled": true,
+    "selectionEnabled": false,
     "kind": "Soul_Core",
     "properties": {
       "en": [
@@ -24978,7 +24982,7 @@
       }
     },
     "image": "/assets/augments/Idol_of_Maxarius.webp",
-    "selectionEnabled": true,
+    "selectionEnabled": false,
     "kind": "Idol",
     "properties": {
       "en": [
@@ -25445,7 +25449,7 @@
       }
     },
     "image": "/assets/augments/Idol_of_Thruldana.webp",
-    "selectionEnabled": true,
+    "selectionEnabled": false,
     "kind": "Idol",
     "properties": {
       "en": [
@@ -29782,7 +29786,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Bristleboar.webp",
-    "selectionEnabled": true,
+    "selectionEnabled": false,
     "kind": "Rune",
     "properties": {
       "en": [
@@ -30627,7 +30631,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Edyrns_Tusks.webp",
-    "selectionEnabled": true,
+    "selectionEnabled": false,
     "kind": "Rune",
     "properties": {
       "en": [
@@ -30692,7 +30696,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Elevore.webp",
-    "selectionEnabled": true,
+    "selectionEnabled": false,
     "kind": "Rune",
     "properties": {
       "en": [
@@ -31082,7 +31086,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Hoghunt.webp",
-    "selectionEnabled": true,
+    "selectionEnabled": false,
     "kind": "Rune",
     "properties": {
       "en": [
@@ -31407,7 +31411,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Kingsguard.webp",
-    "selectionEnabled": true,
+    "selectionEnabled": false,
     "kind": "Rune",
     "properties": {
       "en": [
@@ -32057,7 +32061,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Spiteful_Floret.webp",
-    "selectionEnabled": true,
+    "selectionEnabled": false,
     "kind": "Rune",
     "properties": {
       "en": [
@@ -32252,7 +32256,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_The_Blood_Thorn.webp",
-    "selectionEnabled": true,
+    "selectionEnabled": false,
     "kind": "Rune",
     "properties": {
       "en": [
@@ -32447,7 +32451,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_The_Smiling_Knight.webp",
-    "selectionEnabled": true,
+    "selectionEnabled": false,
     "kind": "Rune",
     "properties": {
       "en": [
@@ -32512,7 +32516,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_The_Unleashed.webp",
-    "selectionEnabled": true,
+    "selectionEnabled": false,
     "kind": "Rune",
     "properties": {
       "en": [
@@ -32902,7 +32906,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Wanderlust.webp",
-    "selectionEnabled": true,
+    "selectionEnabled": false,
     "kind": "Rune",
     "properties": {
       "en": [
@@ -33989,7 +33993,7 @@
       }
     },
     "image": "/assets/augments/Rune_of_Acrobatics.webp",
-    "selectionEnabled": true,
+    "selectionEnabled": false,
     "kind": "Rune",
     "properties": {
       "en": [
@@ -35447,7 +35451,7 @@
       }
     },
     "image": "/assets/augments/Saqawals_Rune_of_the_Sky.webp",
-    "selectionEnabled": true,
+    "selectionEnabled": false,
     "kind": "Rune",
     "properties": {
       "en": [
@@ -37466,7 +37470,7 @@
       }
     },
     "image": "/assets/augments/Warding_Rune_of_Equinox.webp",
-    "selectionEnabled": true,
+    "selectionEnabled": false,
     "kind": "Rune",
     "properties": {
       "en": [
@@ -39473,7 +39477,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Runeseekers_Call.webp",
-    "selectionEnabled": true,
+    "selectionEnabled": false,
     "kind": "Rune",
     "properties": {
       "en": [
@@ -39538,7 +39542,7 @@
       }
     },
     "image": "/assets/augments/Fox_Idol.webp",
-    "selectionEnabled": true,
+    "selectionEnabled": false,
     "kind": "Idol",
     "properties": {
       "en": [
@@ -39997,7 +40001,7 @@
       }
     },
     "image": "/assets/augments/Thruds_Might.webp",
-    "selectionEnabled": true,
+    "selectionEnabled": false,
     "kind": "Rune",
     "properties": {
       "en": [

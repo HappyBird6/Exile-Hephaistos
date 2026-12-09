@@ -1,6 +1,7 @@
 import { idTransport } from './id-transport.mjs'
 import assert from 'node:assert/strict'
 import { dataFiles as files } from './catalog-data.mjs'
+import { catalogRelease, catalogSourceDirectory } from './catalog-release.mjs'
 import { gameDataOutputs } from './game-data-outputs.mjs'
 import fs from 'node:fs'
 import path from 'node:path'
@@ -137,7 +138,13 @@ export function synchronize(root, write = false) {
     bytes: Buffer.from(digest(template.bytes) + '\n'), value: null,
   })
   const runtimePaths = new Set(generated.keys())
-  const sourceFiles = ['game-data', 'i18n'].flatMap(folder => files(path.join(directory, folder)))
+  const release = catalogRelease(directory)
+  const source = catalogSourceDirectory(directory, release)
+  const sourceFiles = ['game-data', 'i18n'].flatMap(folder => files(path.join(source, folder)))
+  if (release) sourceFiles.push(
+    ...['base-catalog.json', 'crafting-changes.json', 'ruleset-v1.json'].map(file => path.join(directory, file)),
+    ...['game-data', 'i18n'].flatMap(folder => files(path.join(directory, folder))),
+  )
   const entries = sourceFiles.map(file => ({ path: path.relative(directory, file).replaceAll('\\', '/'), sha256: digest(fs.readFileSync(file)) })).sort((a, b) => a.path.localeCompare(b.path, 'en'))
   // Stable IDs are collected from the executable projections, independent of source layout.
   const resources = new Map([...generated].map(([file, { value }]) => [
@@ -162,7 +169,8 @@ export function synchronize(root, write = false) {
   for (const domain of Object.keys(domains)) {
     const relative = `mappings/${domain}.json`, file = path.join(directory, relative)
     assert(fs.existsSync(file) || !manifest.mappings?.some(row => row.path === relative), `Published mapping is missing: ${relative}; restore it, never reassign IDs`)
-    const value = allocate(fs.existsSync(file) ? read(file) : null, keys[domain], domain)
+    const previous = fs.existsSync(file) ? file : path.join(source, relative)
+    const value = allocate(fs.existsSync(previous) ? read(previous) : null, keys[domain], domain)
     const contents = json(value)
     outputs.push([file, contents])
     mappings.push({ path: relative, domain, count: value.entries.length, sha256: digest(contents) })

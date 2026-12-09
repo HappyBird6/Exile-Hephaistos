@@ -6,6 +6,8 @@ import { observedAugmentEffects } from './augmentEffects'
 import { socketIsBound, visibleAugmentText } from './augmentRules'
 import { augmentData as data } from '../../shared/i18n/localeData'
 import { augmentItemClass } from './baseRegistry'
+import release from './releaseAvailability.json'
+import { releaseMessages } from './releaseMessages'
 import { getLocale, translate } from '../../shared/i18n/i18n'
 import type { ItemCardLine } from './itemCardData'
 import { rulesetHeaders, verifyRulesetResponse } from './rulesetIdentity'
@@ -17,6 +19,7 @@ type Entry = {
   effects: Record<string, Record<string, string>>
   image: string
   selectionEnabled: boolean
+  selectionClasses?: string[]
   kind: string
   properties: Record<string, string[]>
   limit?: { count: number; group: string }
@@ -40,7 +43,10 @@ export function augmentEffect(id: string, base: string): string | undefined {
   const a = augments.find((a) => a.id === id)
   const effects = a?.effects[augmentItemClass(base)]
   const text = effects?.[getLocale()] ?? effects?.en
-  return text ? visibleAugmentText(text) : text
+  if (!text) return text
+  return release.pendingRuneIds.includes(id)
+    ? releaseMessages[getLocale()].rune
+    : visibleAugmentText(text)
 }
 export function withinAugmentLimit(
   installed: NonNullable<ConcreteItem['installedAugments']>,
@@ -69,6 +75,10 @@ export function canInstallAugment(
     ).some((index) => canInstallAugment(state, id, index))
   return (
     isSelectableAugment(id) &&
+    (augments
+      .find((a) => a.id === id)
+      ?.selectionClasses?.includes(augmentItemClass(state.baseItemId)) ??
+      true) &&
     Boolean(augmentEffect(id, state.baseItemId)) &&
     Number.isInteger(slot) &&
     slot >= 0 &&

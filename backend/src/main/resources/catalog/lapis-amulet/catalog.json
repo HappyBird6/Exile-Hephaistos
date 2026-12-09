@@ -6,10 +6,10 @@
     "weightPolicy": "POE2DB_WITH_MODELED_PLACEHOLDERS",
     "rawSha256": "945483629d385e81018be9d807b5262da8ac180b4d8d02db2e44a1bbc6133816",
     "detailsSha256": "1a3490c76ce0f460c88ce809c7f61e17ef78fe45bb6b1b7e8245fb44e750dd34",
-    "prefixCount": 84,
-    "suffixCount": 133,
-    "prefixWeight": 72200,
-    "suffixWeight": 98150
+    "prefixCount": 79,
+    "suffixCount": 128,
+    "prefixWeight": 67200,
+    "suffixWeight": 96900
   },
   "base": {
     "id": "Metadata/Items/Amulets/FourAmulet5",
@@ -45,58 +45,6 @@
         "attribute"
       ],
       "sourceUrl": "https://poe2db.tw/us/Lapis_Amulet"
-    },
-    {
-      "id": "amulet:prefix:adept-s",
-      "name": "Adept's",
-      "layer": "EXPLICIT",
-      "affixType": "PREFIX",
-      "familyIds": [
-        "SpellDamage"
-      ],
-      "requiredItemLevel": 16,
-      "weight": 1000,
-      "tier": 5,
-      "text": "(8—12)% increased Spell Damage",
-      "stats": [
-        {
-          "id": "spell_damage_+%",
-          "min": 8,
-          "max": 12
-        }
-      ],
-      "tags": [
-        "caster_damage",
-        "damage",
-        "caster"
-      ],
-      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/6443062ca0d6a21a37b0bbe2b2488e887943433cb18e0376104c11ca718225c7"
-    },
-    {
-      "id": "amulet:prefix:apprentice-s",
-      "name": "Apprentice's",
-      "layer": "EXPLICIT",
-      "affixType": "PREFIX",
-      "familyIds": [
-        "SpellDamage"
-      ],
-      "requiredItemLevel": 1,
-      "weight": 1000,
-      "tier": 6,
-      "text": "(3—7)% increased Spell Damage",
-      "stats": [
-        {
-          "id": "spell_damage_+%",
-          "min": 3,
-          "max": 7
-        }
-      ],
-      "tags": [
-        "caster_damage",
-        "damage",
-        "caster"
-      ],
-      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/6272c0dcbe7baeb92238481921e5630bd20373f16d4cd9f167230de9f5438401"
     },
     {
       "id": "amulet:prefix:aqua",
@@ -947,12 +895,12 @@
       "requiredItemLevel": 75,
       "weight": 1000,
       "tier": 1,
-      "text": "(27—30)% increased Spell Damage",
+      "text": "(39—45)% increased Spell Damage",
       "stats": [
         {
           "id": "spell_damage_+%",
-          "min": 27,
-          "max": 30
+          "min": 39,
+          "max": 45
         }
       ],
       "tags": [
@@ -960,7 +908,7 @@
         "damage",
         "caster"
       ],
-      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/9bc9ce9672e49e7b5cd6a45d35ed464b8324e2a8f704770373fe48f7cea395a8"
+      "sourceUrl": "https://pathofexile2.com/community/post/683"
     },
     {
       "id": "amulet:prefix:indomitable",
@@ -1206,32 +1154,6 @@
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/43b80e4db138f4e3b26489a5738aa8a2529f850ef24fcf7d15baa41e1f410043"
     },
     {
-      "id": "amulet:prefix:occultist-s",
-      "name": "Occultist's",
-      "layer": "EXPLICIT",
-      "affixType": "PREFIX",
-      "familyIds": [
-        "SpellDamage"
-      ],
-      "requiredItemLevel": 60,
-      "weight": 1000,
-      "tier": 2,
-      "text": "(23—26)% increased Spell Damage",
-      "stats": [
-        {
-          "id": "spell_damage_+%",
-          "min": 23,
-          "max": 26
-        }
-      ],
-      "tags": [
-        "caster_damage",
-        "damage",
-        "caster"
-      ],
-      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/c29f958e88662d679799a873aaead4919cf0a85ab48f747bd488c2a618317d03"
-    },
-    {
       "id": "amulet:prefix:opalescent",
       "name": "Opalescent",
       "layer": "EXPLICIT",
@@ -1354,32 +1276,6 @@
         "attack"
       ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/f3abcab60ec8a82575dfb303c75407d21ae0d5a4460a33c3c79f9135c012e9e7"
-    },
-    {
-      "id": "amulet:prefix:professor-s",
-      "name": "Professor's",
-      "layer": "EXPLICIT",
-      "affixType": "PREFIX",
-      "familyIds": [
-        "SpellDamage"
-      ],
-      "requiredItemLevel": 46,
-      "weight": 1000,
-      "tier": 3,
-      "text": "(18—22)% increased Spell Damage",
-      "stats": [
-        {
-          "id": "spell_damage_+%",
-          "min": 18,
-          "max": 22
-        }
-      ],
-      "tags": [
-        "caster_damage",
-        "damage",
-        "caster"
-      ],
-      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/c88f8372e444b0eb87e0353bcaa61e641a295111745f13710926b82007b97272"
     },
     {
       "id": "amulet:prefix:protective",
@@ -1628,32 +1524,6 @@
         "life"
       ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/436dd8d7a7bcc1bdfa78e9fba034f9ed8566831456e5894083e10e331e6c8c1a"
-    },
-    {
-      "id": "amulet:prefix:scholar-s",
-      "name": "Scholar's",
-      "layer": "EXPLICIT",
-      "affixType": "PREFIX",
-      "familyIds": [
-        "SpellDamage"
-      ],
-      "requiredItemLevel": 33,
-      "weight": 1000,
-      "tier": 4,
-      "text": "(13—17)% increased Spell Damage",
-      "stats": [
-        {
-          "id": "spell_damage_+%",
-          "min": 13,
-          "max": 17
-        }
-      ],
-      "tags": [
-        "caster_damage",
-        "damage",
-        "caster"
-      ],
-      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/37a60ad0633de0b95930d64aada668dcf3c3b6581b88de11d30273f6182b64d6"
     },
     {
       "id": "amulet:prefix:scintillating",
@@ -2529,32 +2399,6 @@
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/af5ccc11617109cc9923a429fd177ef8d6054bf2290f72b0a4c86ba4efb2b2e3"
     },
     {
-      "id": "amulet:suffix:of-expertise",
-      "name": "of Expertise",
-      "layer": "EXPLICIT",
-      "affixType": "SUFFIX",
-      "familyIds": [
-        "IncreasedCastSpeed"
-      ],
-      "requiredItemLevel": 35,
-      "weight": 250,
-      "tier": 4,
-      "text": "(16—18)% increased Cast Speed",
-      "stats": [
-        {
-          "id": "base_cast_speed_+%",
-          "min": 16,
-          "max": 18
-        }
-      ],
-      "tags": [
-        "caster_speed",
-        "caster",
-        "speed"
-      ],
-      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/f9cc8f99556243f02c9baa675a2194675f3e3424efa8f0c0a9136202b0911f42"
-    },
-    {
       "id": "amulet:suffix:of-expulsion",
       "name": "of Expulsion",
       "layer": "EXPLICIT",
@@ -2784,32 +2628,6 @@
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/3ff33ffa19325e001bef1f6b051a9c1a922272dc9f25f8f136174311aec6c123"
     },
     {
-      "id": "amulet:suffix:of-legerdemain",
-      "name": "of Legerdemain",
-      "layer": "EXPLICIT",
-      "affixType": "SUFFIX",
-      "familyIds": [
-        "IncreasedCastSpeed"
-      ],
-      "requiredItemLevel": 60,
-      "weight": 250,
-      "tier": 2,
-      "text": "(22—24)% increased Cast Speed",
-      "stats": [
-        {
-          "id": "base_cast_speed_+%",
-          "min": 22,
-          "max": 24
-        }
-      ],
-      "tags": [
-        "caster_speed",
-        "caster",
-        "speed"
-      ],
-      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/56cbcdff75a80460516122be1cb70f4e19a750f486a7d40e5b8cc3c042b322be"
-    },
-    {
       "id": "amulet:suffix:of-magma",
       "name": "of Magma",
       "layer": "EXPLICIT",
@@ -2887,32 +2705,6 @@
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/fe3b361b23e68b6577ed329fa56005eb7b52304f62e2d4d33cad2b9dd6735a10"
     },
     {
-      "id": "amulet:suffix:of-nimbleness",
-      "name": "of Nimbleness",
-      "layer": "EXPLICIT",
-      "affixType": "SUFFIX",
-      "familyIds": [
-        "IncreasedCastSpeed"
-      ],
-      "requiredItemLevel": 18,
-      "weight": 250,
-      "tier": 5,
-      "text": "(13—15)% increased Cast Speed",
-      "stats": [
-        {
-          "id": "base_cast_speed_+%",
-          "min": 13,
-          "max": 15
-        }
-      ],
-      "tags": [
-        "caster_speed",
-        "caster",
-        "speed"
-      ],
-      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/02d5526dc9d3ef201b2f7a321a6b6d617a95946041628e7c1fe91469367e716c"
-    },
-    {
       "id": "amulet:suffix:of-nirvana",
       "name": "of Nirvana",
       "layer": "EXPLICIT",
@@ -2972,12 +2764,12 @@
       "requiredItemLevel": 66,
       "weight": 250,
       "tier": 1,
-      "text": "(25—28)% increased Cast Speed",
+      "text": "(21—24)% increased Cast Speed",
       "stats": [
         {
           "id": "base_cast_speed_+%",
-          "min": 25,
-          "max": 28
+          "min": 21,
+          "max": 24
         }
       ],
       "tags": [
@@ -2985,7 +2777,7 @@
         "caster",
         "speed"
       ],
-      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/903c16db59a4f6510052ef8ed5dc3c648a855c9634a0174bf452cd9becff7bc6"
+      "sourceUrl": "https://pathofexile2.com/community/post/683"
     },
     {
       "id": "amulet:suffix:of-rage",
@@ -3191,32 +2983,6 @@
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/0ffc03d0fb27e50e6f92b28db1b7e64c1e7751b556a35c1ea7799d9bc560ab68"
     },
     {
-      "id": "amulet:suffix:of-sortilege",
-      "name": "of Sortilege",
-      "layer": "EXPLICIT",
-      "affixType": "SUFFIX",
-      "familyIds": [
-        "IncreasedCastSpeed"
-      ],
-      "requiredItemLevel": 51,
-      "weight": 250,
-      "tier": 3,
-      "text": "(19—21)% increased Cast Speed",
-      "stats": [
-        {
-          "id": "base_cast_speed_+%",
-          "min": 19,
-          "max": 21
-        }
-      ],
-      "tags": [
-        "caster_speed",
-        "caster",
-        "speed"
-      ],
-      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/a8caa30e06b7ef98060fd9da655d6f1bb0fc2168904f2d4ffbede7b2b7549fb7"
-    },
-    {
       "id": "amulet:suffix:of-stitching",
       "name": "of Stitching",
       "layer": "EXPLICIT",
@@ -3265,32 +3031,6 @@
         "life"
       ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/40860a76d011f0918266e5a06a56eff6efdf13fbfada3bb62337fdb37c1d7056"
-    },
-    {
-      "id": "amulet:suffix:of-talent",
-      "name": "of Talent",
-      "layer": "EXPLICIT",
-      "affixType": "SUFFIX",
-      "familyIds": [
-        "IncreasedCastSpeed"
-      ],
-      "requiredItemLevel": 1,
-      "weight": 250,
-      "tier": 6,
-      "text": "(9—12)% increased Cast Speed",
-      "stats": [
-        {
-          "id": "base_cast_speed_+%",
-          "min": 9,
-          "max": 12
-        }
-      ],
-      "tags": [
-        "caster_speed",
-        "caster",
-        "speed"
-      ],
-      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/701779b3951899b9d6d8d0636a59d2c5a9ab24cca1d4cd13a3a03917f50ebd36"
     },
     {
       "id": "amulet:suffix:of-the-archer",

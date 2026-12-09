@@ -51,6 +51,7 @@ public final class SealedResources {
           "catalog/equipment-currencies.json",
           "catalog/augment-crafting.json",
           "catalog/augment-effect-templates.json",
+          "catalog/release-availability.json",
           "catalog/crude-bow/catalog.json",
           "catalog/crude-bow/perfect-essences.catalog.json",
           "catalog/diamond/catalog.json",

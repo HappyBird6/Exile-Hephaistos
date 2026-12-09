@@ -90,9 +90,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -190,9 +187,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -293,9 +287,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -390,9 +381,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -490,9 +478,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -590,9 +575,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -2155,15 +2137,6 @@
       "GREATER_ESSENCE_HASTE": [
         "crude-bow:suffix:of-renown"
       ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
-      ],
       "LESSER_ESSENCE_INFINITE": [
         "crude-bow:suffix:of-the-lynx"
       ],
@@ -2254,15 +2227,6 @@
       ],
       "GREATER_ESSENCE_HASTE": [
         "crude-bow:suffix:of-renown"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ],
       "LESSER_ESSENCE_INFINITE": [
         "crude-bow:suffix:of-the-lynx"
@@ -2355,15 +2319,6 @@
       "GREATER_ESSENCE_HASTE": [
         "crude-bow:suffix:of-renown"
       ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
-      ],
       "LESSER_ESSENCE_INFINITE": [
         "crude-bow:suffix:of-the-lynx"
       ],
@@ -2455,15 +2410,6 @@
       "GREATER_ESSENCE_HASTE": [
         "crude-bow:suffix:of-renown"
       ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
-      ],
       "LESSER_ESSENCE_INFINITE": [
         "crude-bow:suffix:of-the-lynx"
       ],
@@ -2554,15 +2500,6 @@
       ],
       "GREATER_ESSENCE_HASTE": [
         "crude-bow:suffix:of-renown"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ],
       "LESSER_ESSENCE_INFINITE": [
         "crude-bow:suffix:of-the-lynx"
@@ -4097,15 +4034,6 @@
   },
   "bone": {
     "fixed": {
-      "LESSER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:adept-s"
-      ],
-      "ESSENCE_SORCERY": [
-        "attuned-wand:prefix:professor-s"
-      ],
-      "GREATER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:incanter-s"
-      ],
       "LESSER_ESSENCE_SEEKING": [
         "attuned-wand:suffix:of-havoc:spellcriticalstrikechance2"
       ],
@@ -4114,15 +4042,6 @@
       ],
       "GREATER_ESSENCE_SEEKING": [
         "attuned-wand:suffix:of-calamity"
-      ],
-      "LESSER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-nimbleness"
-      ],
-      "ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-expertise"
-      ],
-      "GREATER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-legerdemain"
       ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
@@ -4145,15 +4064,6 @@
   },
   "siphoning": {
     "fixed": {
-      "LESSER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:adept-s"
-      ],
-      "ESSENCE_SORCERY": [
-        "attuned-wand:prefix:professor-s"
-      ],
-      "GREATER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:incanter-s"
-      ],
       "LESSER_ESSENCE_SEEKING": [
         "attuned-wand:suffix:of-havoc:spellcriticalstrikechance2"
       ],
@@ -4162,15 +4072,6 @@
       ],
       "GREATER_ESSENCE_SEEKING": [
         "attuned-wand:suffix:of-calamity"
-      ],
-      "LESSER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-nimbleness"
-      ],
-      "ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-expertise"
-      ],
-      "GREATER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-legerdemain"
       ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
@@ -4193,15 +4094,6 @@
   },
   "volatile": {
     "fixed": {
-      "LESSER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:adept-s"
-      ],
-      "ESSENCE_SORCERY": [
-        "attuned-wand:prefix:professor-s"
-      ],
-      "GREATER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:incanter-s"
-      ],
       "LESSER_ESSENCE_SEEKING": [
         "attuned-wand:suffix:of-havoc:spellcriticalstrikechance2"
       ],
@@ -4210,15 +4102,6 @@
       ],
       "GREATER_ESSENCE_SEEKING": [
         "attuned-wand:suffix:of-calamity"
-      ],
-      "LESSER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-nimbleness"
-      ],
-      "ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-expertise"
-      ],
-      "GREATER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-legerdemain"
       ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
@@ -4241,15 +4124,6 @@
   },
   "galvanic": {
     "fixed": {
-      "LESSER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:adept-s"
-      ],
-      "ESSENCE_SORCERY": [
-        "attuned-wand:prefix:professor-s"
-      ],
-      "GREATER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:incanter-s"
-      ],
       "LESSER_ESSENCE_SEEKING": [
         "attuned-wand:suffix:of-havoc:spellcriticalstrikechance2"
       ],
@@ -4258,15 +4132,6 @@
       ],
       "GREATER_ESSENCE_SEEKING": [
         "attuned-wand:suffix:of-calamity"
-      ],
-      "LESSER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-nimbleness"
-      ],
-      "ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-expertise"
-      ],
-      "GREATER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-legerdemain"
       ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
@@ -4289,15 +4154,6 @@
   },
   "acrid": {
     "fixed": {
-      "LESSER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:adept-s"
-      ],
-      "ESSENCE_SORCERY": [
-        "attuned-wand:prefix:professor-s"
-      ],
-      "GREATER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:incanter-s"
-      ],
       "LESSER_ESSENCE_SEEKING": [
         "attuned-wand:suffix:of-havoc:spellcriticalstrikechance2"
       ],
@@ -4306,15 +4162,6 @@
       ],
       "GREATER_ESSENCE_SEEKING": [
         "attuned-wand:suffix:of-calamity"
-      ],
-      "LESSER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-nimbleness"
-      ],
-      "ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-expertise"
-      ],
-      "GREATER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-legerdemain"
       ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
@@ -4337,15 +4184,6 @@
   },
   "offering": {
     "fixed": {
-      "LESSER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:adept-s"
-      ],
-      "ESSENCE_SORCERY": [
-        "attuned-wand:prefix:professor-s"
-      ],
-      "GREATER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:incanter-s"
-      ],
       "LESSER_ESSENCE_SEEKING": [
         "attuned-wand:suffix:of-havoc:spellcriticalstrikechance2"
       ],
@@ -4354,15 +4192,6 @@
       ],
       "GREATER_ESSENCE_SEEKING": [
         "attuned-wand:suffix:of-calamity"
-      ],
-      "LESSER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-nimbleness"
-      ],
-      "ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-expertise"
-      ],
-      "GREATER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-legerdemain"
       ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
@@ -4385,15 +4214,6 @@
   },
   "critical": {
     "fixed": {
-      "LESSER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:adept-s"
-      ],
-      "ESSENCE_SORCERY": [
-        "attuned-wand:prefix:professor-s"
-      ],
-      "GREATER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:incanter-s"
-      ],
       "LESSER_ESSENCE_SEEKING": [
         "attuned-wand:suffix:of-havoc:spellcriticalstrikechance2"
       ],
@@ -4402,15 +4222,6 @@
       ],
       "GREATER_ESSENCE_SEEKING": [
         "attuned-wand:suffix:of-calamity"
-      ],
-      "LESSER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-nimbleness"
-      ],
-      "ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-expertise"
-      ],
-      "GREATER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-legerdemain"
       ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
@@ -4433,15 +4244,6 @@
   },
   "primordial": {
     "fixed": {
-      "LESSER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:adept-s"
-      ],
-      "ESSENCE_SORCERY": [
-        "attuned-wand:prefix:professor-s"
-      ],
-      "GREATER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:incanter-s"
-      ],
       "LESSER_ESSENCE_SEEKING": [
         "attuned-wand:suffix:of-havoc:spellcriticalstrikechance2"
       ],
@@ -4450,15 +4252,6 @@
       ],
       "GREATER_ESSENCE_SEEKING": [
         "attuned-wand:suffix:of-calamity"
-      ],
-      "LESSER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-nimbleness"
-      ],
-      "ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-expertise"
-      ],
-      "GREATER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-legerdemain"
       ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
@@ -4481,15 +4274,6 @@
   },
   "dueling": {
     "fixed": {
-      "LESSER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:adept-s"
-      ],
-      "ESSENCE_SORCERY": [
-        "attuned-wand:prefix:professor-s"
-      ],
-      "GREATER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:incanter-s"
-      ],
       "LESSER_ESSENCE_SEEKING": [
         "attuned-wand:suffix:of-havoc:spellcriticalstrikechance2"
       ],
@@ -4498,15 +4282,6 @@
       ],
       "GREATER_ESSENCE_SEEKING": [
         "attuned-wand:suffix:of-calamity"
-      ],
-      "LESSER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-nimbleness"
-      ],
-      "ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-expertise"
-      ],
-      "GREATER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-legerdemain"
       ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
@@ -5831,15 +5606,6 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath",
         "stocky-mitts:suffix:of-the-leopard"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -5934,15 +5700,6 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath",
         "stocky-mitts:suffix:of-the-leopard"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -6037,15 +5794,6 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath",
         "stocky-mitts:suffix:of-the-leopard"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -6140,15 +5888,6 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath",
         "stocky-mitts:suffix:of-the-leopard"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -6243,15 +5982,6 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath",
         "stocky-mitts:suffix:of-the-leopard"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -6346,15 +6076,6 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath",
         "stocky-mitts:suffix:of-the-leopard"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -6700,9 +6421,6 @@
       "LESSER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-the-lost"
       ],
-      "LESSER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:adept-s"
-      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
@@ -6712,9 +6430,6 @@
       "ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-banishment"
       ],
-      "ESSENCE_SORCERY": [
-        "attuned-wand:prefix:professor-s"
-      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
       ],
@@ -6723,9 +6438,6 @@
       ],
       "GREATER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-expulsion"
-      ],
-      "GREATER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:incanter-s"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -6765,15 +6477,6 @@
       ],
       "GREATER_ESSENCE_GROUNDING": [
         "stocky-mitts:suffix:of-the-maelstrom"
-      ],
-      "LESSER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-nimbleness"
-      ],
-      "ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-expertise"
-      ],
-      "GREATER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-legerdemain"
       ]
     },
     "replacements": {
@@ -6805,9 +6508,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "quiver:prefix:lacerating:DamageWithBows5"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -6830,9 +6530,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "quiver:prefix:lacerating:DamageWithBows5"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -6855,9 +6552,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "quiver:prefix:lacerating:DamageWithBows5"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -6880,9 +6574,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "quiver:prefix:lacerating:DamageWithBows5"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -6905,9 +6596,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "quiver:prefix:lacerating:DamageWithBows5"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -6930,9 +6618,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "quiver:prefix:lacerating:DamageWithBows5"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -6955,9 +6640,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "quiver:prefix:lacerating:DamageWithBows5"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -6980,9 +6662,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "quiver:prefix:lacerating:DamageWithBows5"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -7005,9 +6684,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "quiver:prefix:lacerating:DamageWithBows5"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -7030,9 +6706,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "quiver:prefix:lacerating:DamageWithBows5"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -7055,9 +6728,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "quiver:prefix:lacerating:DamageWithBows5"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -7128,15 +6798,6 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -7228,15 +6889,6 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -7328,15 +6980,6 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -7428,15 +7071,6 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -7528,15 +7162,6 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -7628,15 +7253,6 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -7731,15 +7347,6 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-leopard",
         "attuned-wand:suffix:of-the-sage"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -7834,15 +7441,6 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-leopard",
         "attuned-wand:suffix:of-the-sage"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -7937,15 +7535,6 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-leopard",
         "attuned-wand:suffix:of-the-sage"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -8040,15 +7629,6 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath",
         "stocky-mitts:suffix:of-the-leopard"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -8143,15 +7723,6 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath",
         "stocky-mitts:suffix:of-the-leopard"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -8246,15 +7817,6 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath",
         "stocky-mitts:suffix:of-the-leopard"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -8284,20 +7846,11 @@
   },
   "permafrost-staff": {
     "fixed": {
-      "LESSER_ESSENCE_SORCERY": [
-        "staves:prefix:adept-s:SpellDamageOnTwoHandWeapon2"
-      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
-      "ESSENCE_SORCERY": [
-        "staves:prefix:professor-s:SpellDamageOnTwoHandWeapon4"
-      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_SORCERY": [
-        "staves:prefix:incanter-s:SpellDamageOnTwoHandWeapon6"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -8310,15 +7863,6 @@
       ],
       "GREATER_ESSENCE_SEEKING": [
         "staves:suffix:of-calamity:SpellCriticalStrikeChanceTwoHand4"
-      ],
-      "LESSER_ESSENCE_ALACRITY": [
-        "staves:suffix:of-nimbleness:IncreasedCastSpeedTwoHand2"
-      ],
-      "ESSENCE_ALACRITY": [
-        "staves:suffix:of-expertise:IncreasedCastSpeedTwoHand3"
-      ],
-      "GREATER_ESSENCE_ALACRITY": [
-        "staves:suffix:of-legerdemain:IncreasedCastSpeedTwoHand5"
       ]
     },
     "replacements": {
@@ -8336,20 +7880,11 @@
   },
   "reflecting-staff": {
     "fixed": {
-      "LESSER_ESSENCE_SORCERY": [
-        "staves:prefix:adept-s:SpellDamageOnTwoHandWeapon2"
-      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
-      "ESSENCE_SORCERY": [
-        "staves:prefix:professor-s:SpellDamageOnTwoHandWeapon4"
-      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_SORCERY": [
-        "staves:prefix:incanter-s:SpellDamageOnTwoHandWeapon6"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -8362,15 +7897,6 @@
       ],
       "GREATER_ESSENCE_SEEKING": [
         "staves:suffix:of-calamity:SpellCriticalStrikeChanceTwoHand4"
-      ],
-      "LESSER_ESSENCE_ALACRITY": [
-        "staves:suffix:of-nimbleness:IncreasedCastSpeedTwoHand2"
-      ],
-      "ESSENCE_ALACRITY": [
-        "staves:suffix:of-expertise:IncreasedCastSpeedTwoHand3"
-      ],
-      "GREATER_ESSENCE_ALACRITY": [
-        "staves:suffix:of-legerdemain:IncreasedCastSpeedTwoHand5"
       ]
     },
     "replacements": {
@@ -8388,20 +7914,11 @@
   },
   "dark-staff": {
     "fixed": {
-      "LESSER_ESSENCE_SORCERY": [
-        "staves:prefix:adept-s:SpellDamageOnTwoHandWeapon2"
-      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
-      "ESSENCE_SORCERY": [
-        "staves:prefix:professor-s:SpellDamageOnTwoHandWeapon4"
-      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_SORCERY": [
-        "staves:prefix:incanter-s:SpellDamageOnTwoHandWeapon6"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -8414,15 +7931,6 @@
       ],
       "GREATER_ESSENCE_SEEKING": [
         "staves:suffix:of-calamity:SpellCriticalStrikeChanceTwoHand4"
-      ],
-      "LESSER_ESSENCE_ALACRITY": [
-        "staves:suffix:of-nimbleness:IncreasedCastSpeedTwoHand2"
-      ],
-      "ESSENCE_ALACRITY": [
-        "staves:suffix:of-expertise:IncreasedCastSpeedTwoHand3"
-      ],
-      "GREATER_ESSENCE_ALACRITY": [
-        "staves:suffix:of-legerdemain:IncreasedCastSpeedTwoHand5"
       ]
     },
     "replacements": {
@@ -8440,20 +7948,11 @@
   },
   "ravenous-staff": {
     "fixed": {
-      "LESSER_ESSENCE_SORCERY": [
-        "staves:prefix:adept-s:SpellDamageOnTwoHandWeapon2"
-      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
-      "ESSENCE_SORCERY": [
-        "staves:prefix:professor-s:SpellDamageOnTwoHandWeapon4"
-      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_SORCERY": [
-        "staves:prefix:incanter-s:SpellDamageOnTwoHandWeapon6"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -8466,15 +7965,6 @@
       ],
       "GREATER_ESSENCE_SEEKING": [
         "staves:suffix:of-calamity:SpellCriticalStrikeChanceTwoHand4"
-      ],
-      "LESSER_ESSENCE_ALACRITY": [
-        "staves:suffix:of-nimbleness:IncreasedCastSpeedTwoHand2"
-      ],
-      "ESSENCE_ALACRITY": [
-        "staves:suffix:of-expertise:IncreasedCastSpeedTwoHand3"
-      ],
-      "GREATER_ESSENCE_ALACRITY": [
-        "staves:suffix:of-legerdemain:IncreasedCastSpeedTwoHand5"
       ]
     },
     "replacements": {
@@ -8492,20 +7982,11 @@
   },
   "perching-staff": {
     "fixed": {
-      "LESSER_ESSENCE_SORCERY": [
-        "staves:prefix:adept-s:SpellDamageOnTwoHandWeapon2"
-      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
-      "ESSENCE_SORCERY": [
-        "staves:prefix:professor-s:SpellDamageOnTwoHandWeapon4"
-      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_SORCERY": [
-        "staves:prefix:incanter-s:SpellDamageOnTwoHandWeapon6"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -8518,15 +7999,6 @@
       ],
       "GREATER_ESSENCE_SEEKING": [
         "staves:suffix:of-calamity:SpellCriticalStrikeChanceTwoHand4"
-      ],
-      "LESSER_ESSENCE_ALACRITY": [
-        "staves:suffix:of-nimbleness:IncreasedCastSpeedTwoHand2"
-      ],
-      "ESSENCE_ALACRITY": [
-        "staves:suffix:of-expertise:IncreasedCastSpeedTwoHand3"
-      ],
-      "GREATER_ESSENCE_ALACRITY": [
-        "staves:suffix:of-legerdemain:IncreasedCastSpeedTwoHand5"
       ]
     },
     "replacements": {
@@ -8544,20 +8016,11 @@
   },
   "sanctified-staff": {
     "fixed": {
-      "LESSER_ESSENCE_SORCERY": [
-        "staves:prefix:adept-s:SpellDamageOnTwoHandWeapon2"
-      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
-      "ESSENCE_SORCERY": [
-        "staves:prefix:professor-s:SpellDamageOnTwoHandWeapon4"
-      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_SORCERY": [
-        "staves:prefix:incanter-s:SpellDamageOnTwoHandWeapon6"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -8570,15 +8033,6 @@
       ],
       "GREATER_ESSENCE_SEEKING": [
         "staves:suffix:of-calamity:SpellCriticalStrikeChanceTwoHand4"
-      ],
-      "LESSER_ESSENCE_ALACRITY": [
-        "staves:suffix:of-nimbleness:IncreasedCastSpeedTwoHand2"
-      ],
-      "ESSENCE_ALACRITY": [
-        "staves:suffix:of-expertise:IncreasedCastSpeedTwoHand3"
-      ],
-      "GREATER_ESSENCE_ALACRITY": [
-        "staves:suffix:of-legerdemain:IncreasedCastSpeedTwoHand5"
       ]
     },
     "replacements": {
@@ -13134,15 +12588,6 @@
       "GREATER_ESSENCE_HASTE": [
         "crude-bow:suffix:of-renown"
       ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
-      ],
       "LESSER_ESSENCE_INFINITE": [
         "crude-bow:suffix:of-the-lynx"
       ],
@@ -13233,15 +12678,6 @@
       ],
       "GREATER_ESSENCE_HASTE": [
         "crude-bow:suffix:of-renown"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ],
       "LESSER_ESSENCE_INFINITE": [
         "crude-bow:suffix:of-the-lynx"
@@ -13334,15 +12770,6 @@
       "GREATER_ESSENCE_HASTE": [
         "crude-bow:suffix:of-renown"
       ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
-      ],
       "LESSER_ESSENCE_INFINITE": [
         "crude-bow:suffix:of-the-lynx"
       ],
@@ -13433,15 +12860,6 @@
       ],
       "GREATER_ESSENCE_HASTE": [
         "crude-bow:suffix:of-renown"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ],
       "LESSER_ESSENCE_INFINITE": [
         "crude-bow:suffix:of-the-lynx"
@@ -13534,15 +12952,6 @@
       "GREATER_ESSENCE_HASTE": [
         "crude-bow:suffix:of-renown"
       ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
-      ],
       "LESSER_ESSENCE_INFINITE": [
         "crude-bow:suffix:of-the-lynx"
       ],
@@ -13633,15 +13042,6 @@
       ],
       "GREATER_ESSENCE_HASTE": [
         "crude-bow:suffix:of-renown"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ],
       "LESSER_ESSENCE_INFINITE": [
         "crude-bow:suffix:of-the-lynx"
@@ -13734,15 +13134,6 @@
       "GREATER_ESSENCE_HASTE": [
         "crude-bow:suffix:of-renown"
       ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
-      ],
       "LESSER_ESSENCE_INFINITE": [
         "crude-bow:suffix:of-the-lynx"
       ],
@@ -13833,15 +13224,6 @@
       ],
       "GREATER_ESSENCE_HASTE": [
         "crude-bow:suffix:of-renown"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ],
       "LESSER_ESSENCE_INFINITE": [
         "crude-bow:suffix:of-the-lynx"
@@ -13945,15 +13327,6 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath",
         "stocky-mitts:suffix:of-the-leopard"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -14048,15 +13421,6 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath",
         "stocky-mitts:suffix:of-the-leopard"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -14151,15 +13515,6 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath",
         "stocky-mitts:suffix:of-the-leopard"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -14254,15 +13609,6 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath",
         "stocky-mitts:suffix:of-the-leopard"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -14357,15 +13703,6 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath",
         "stocky-mitts:suffix:of-the-leopard"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -14460,15 +13797,6 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath",
         "stocky-mitts:suffix:of-the-leopard"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -19629,9 +18957,6 @@
       "LESSER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-the-lost"
       ],
-      "LESSER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:adept-s"
-      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
@@ -19641,9 +18966,6 @@
       "ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-banishment"
       ],
-      "ESSENCE_SORCERY": [
-        "attuned-wand:prefix:professor-s"
-      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
       ],
@@ -19652,9 +18974,6 @@
       ],
       "GREATER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-expulsion"
-      ],
-      "GREATER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:incanter-s"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -19694,15 +19013,6 @@
       ],
       "GREATER_ESSENCE_GROUNDING": [
         "stocky-mitts:suffix:of-the-maelstrom"
-      ],
-      "LESSER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-nimbleness"
-      ],
-      "ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-expertise"
-      ],
-      "GREATER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-legerdemain"
       ]
     },
     "replacements": {
@@ -19726,9 +19036,6 @@
       "LESSER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-the-lost"
       ],
-      "LESSER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:adept-s"
-      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
@@ -19738,9 +19045,6 @@
       "ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-banishment"
       ],
-      "ESSENCE_SORCERY": [
-        "attuned-wand:prefix:professor-s"
-      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
       ],
@@ -19749,9 +19053,6 @@
       ],
       "GREATER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-expulsion"
-      ],
-      "GREATER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:incanter-s"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -19791,15 +19092,6 @@
       ],
       "GREATER_ESSENCE_GROUNDING": [
         "stocky-mitts:suffix:of-the-maelstrom"
-      ],
-      "LESSER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-nimbleness"
-      ],
-      "ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-expertise"
-      ],
-      "GREATER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-legerdemain"
       ]
     },
     "replacements": {
@@ -19906,9 +19198,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -20003,9 +19292,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -20103,9 +19389,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -20203,9 +19486,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -20306,9 +19586,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -20406,9 +19683,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -20506,9 +19780,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -20606,9 +19877,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -20706,9 +19974,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -20806,9 +20071,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -20906,9 +20168,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -21006,9 +20265,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -21770,15 +21026,6 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-leopard",
         "attuned-wand:suffix:of-the-sage"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -32827,15 +32074,6 @@
       "GREATER_ESSENCE_HASTE": [
         "crude-bow:suffix:of-renown"
       ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
-      ],
       "LESSER_ESSENCE_INFINITE": [
         "crude-bow:suffix:of-the-lynx"
       ],
@@ -32926,15 +32164,6 @@
       ],
       "GREATER_ESSENCE_HASTE": [
         "crude-bow:suffix:of-renown"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ],
       "LESSER_ESSENCE_INFINITE": [
         "crude-bow:suffix:of-the-lynx"
@@ -33027,15 +32256,6 @@
       "GREATER_ESSENCE_HASTE": [
         "crude-bow:suffix:of-renown"
       ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
-      ],
       "LESSER_ESSENCE_INFINITE": [
         "crude-bow:suffix:of-the-lynx"
       ],
@@ -33127,15 +32347,6 @@
       "GREATER_ESSENCE_HASTE": [
         "crude-bow:suffix:of-renown"
       ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
-      ],
       "LESSER_ESSENCE_INFINITE": [
         "crude-bow:suffix:of-the-lynx"
       ],
@@ -33226,15 +32437,6 @@
       ],
       "GREATER_ESSENCE_HASTE": [
         "crude-bow:suffix:of-renown"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ],
       "LESSER_ESSENCE_INFINITE": [
         "crude-bow:suffix:of-the-lynx"
@@ -34706,15 +33908,6 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath",
         "stocky-mitts:suffix:of-the-leopard"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -34809,15 +34002,6 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath",
         "stocky-mitts:suffix:of-the-leopard"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -34912,15 +34096,6 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath",
         "stocky-mitts:suffix:of-the-leopard"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -35015,15 +34190,6 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath",
         "stocky-mitts:suffix:of-the-leopard"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -35118,15 +34284,6 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath",
         "stocky-mitts:suffix:of-the-leopard"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -35221,15 +34378,6 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath",
         "stocky-mitts:suffix:of-the-leopard"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -35265,9 +34413,6 @@
       "LESSER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-the-lost"
       ],
-      "LESSER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:adept-s"
-      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
@@ -35277,9 +34422,6 @@
       "ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-banishment"
       ],
-      "ESSENCE_SORCERY": [
-        "attuned-wand:prefix:professor-s"
-      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
       ],
@@ -35288,9 +34430,6 @@
       ],
       "GREATER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-expulsion"
-      ],
-      "GREATER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:incanter-s"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -35330,15 +34469,6 @@
       ],
       "GREATER_ESSENCE_GROUNDING": [
         "stocky-mitts:suffix:of-the-maelstrom"
-      ],
-      "LESSER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-nimbleness"
-      ],
-      "ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-expertise"
-      ],
-      "GREATER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-legerdemain"
       ]
     },
     "replacements": {
@@ -35362,9 +34492,6 @@
       "LESSER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-the-lost"
       ],
-      "LESSER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:adept-s"
-      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
@@ -35374,9 +34501,6 @@
       "ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-banishment"
       ],
-      "ESSENCE_SORCERY": [
-        "attuned-wand:prefix:professor-s"
-      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
       ],
@@ -35385,9 +34509,6 @@
       ],
       "GREATER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-expulsion"
-      ],
-      "GREATER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:incanter-s"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -35427,15 +34548,6 @@
       ],
       "GREATER_ESSENCE_GROUNDING": [
         "stocky-mitts:suffix:of-the-maelstrom"
-      ],
-      "LESSER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-nimbleness"
-      ],
-      "ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-expertise"
-      ],
-      "GREATER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-legerdemain"
       ]
     },
     "replacements": {
@@ -35459,9 +34571,6 @@
       "LESSER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-the-lost"
       ],
-      "LESSER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:adept-s"
-      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
@@ -35471,9 +34580,6 @@
       "ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-banishment"
       ],
-      "ESSENCE_SORCERY": [
-        "attuned-wand:prefix:professor-s"
-      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
       ],
@@ -35482,9 +34588,6 @@
       ],
       "GREATER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-expulsion"
-      ],
-      "GREATER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:incanter-s"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -35524,15 +34627,6 @@
       ],
       "GREATER_ESSENCE_GROUNDING": [
         "stocky-mitts:suffix:of-the-maelstrom"
-      ],
-      "LESSER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-nimbleness"
-      ],
-      "ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-expertise"
-      ],
-      "GREATER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-legerdemain"
       ]
     },
     "replacements": {
@@ -35556,9 +34650,6 @@
       "LESSER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-the-lost"
       ],
-      "LESSER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:adept-s"
-      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
@@ -35568,9 +34659,6 @@
       "ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-banishment"
       ],
-      "ESSENCE_SORCERY": [
-        "attuned-wand:prefix:professor-s"
-      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
       ],
@@ -35579,9 +34667,6 @@
       ],
       "GREATER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-expulsion"
-      ],
-      "GREATER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:incanter-s"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -35621,15 +34706,6 @@
       ],
       "GREATER_ESSENCE_GROUNDING": [
         "stocky-mitts:suffix:of-the-maelstrom"
-      ],
-      "LESSER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-nimbleness"
-      ],
-      "ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-expertise"
-      ],
-      "GREATER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-legerdemain"
       ]
     },
     "replacements": {
@@ -35653,9 +34729,6 @@
       "LESSER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-the-lost"
       ],
-      "LESSER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:adept-s"
-      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
@@ -35665,9 +34738,6 @@
       "ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-banishment"
       ],
-      "ESSENCE_SORCERY": [
-        "attuned-wand:prefix:professor-s"
-      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
       ],
@@ -35676,9 +34746,6 @@
       ],
       "GREATER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-expulsion"
-      ],
-      "GREATER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:incanter-s"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -35718,15 +34785,6 @@
       ],
       "GREATER_ESSENCE_GROUNDING": [
         "stocky-mitts:suffix:of-the-maelstrom"
-      ],
-      "LESSER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-nimbleness"
-      ],
-      "ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-expertise"
-      ],
-      "GREATER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-legerdemain"
       ]
     },
     "replacements": {
@@ -35750,9 +34808,6 @@
       "LESSER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-the-lost"
       ],
-      "LESSER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:adept-s"
-      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
@@ -35762,9 +34817,6 @@
       "ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-banishment"
       ],
-      "ESSENCE_SORCERY": [
-        "attuned-wand:prefix:professor-s"
-      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
       ],
@@ -35773,9 +34825,6 @@
       ],
       "GREATER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-expulsion"
-      ],
-      "GREATER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:incanter-s"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -35815,15 +34864,6 @@
       ],
       "GREATER_ESSENCE_GROUNDING": [
         "stocky-mitts:suffix:of-the-maelstrom"
-      ],
-      "LESSER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-nimbleness"
-      ],
-      "ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-expertise"
-      ],
-      "GREATER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-legerdemain"
       ]
     },
     "replacements": {
@@ -35847,9 +34887,6 @@
       "LESSER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-the-lost"
       ],
-      "LESSER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:adept-s"
-      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
@@ -35859,9 +34896,6 @@
       "ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-banishment"
       ],
-      "ESSENCE_SORCERY": [
-        "attuned-wand:prefix:professor-s"
-      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
       ],
@@ -35870,9 +34904,6 @@
       ],
       "GREATER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-expulsion"
-      ],
-      "GREATER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:incanter-s"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -35912,15 +34943,6 @@
       ],
       "GREATER_ESSENCE_GROUNDING": [
         "stocky-mitts:suffix:of-the-maelstrom"
-      ],
-      "LESSER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-nimbleness"
-      ],
-      "ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-expertise"
-      ],
-      "GREATER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-legerdemain"
       ]
     },
     "replacements": {
@@ -35944,9 +34966,6 @@
       "LESSER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-the-lost"
       ],
-      "LESSER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:adept-s"
-      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
@@ -35956,9 +34975,6 @@
       "ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-banishment"
       ],
-      "ESSENCE_SORCERY": [
-        "attuned-wand:prefix:professor-s"
-      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
       ],
@@ -35967,9 +34983,6 @@
       ],
       "GREATER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-expulsion"
-      ],
-      "GREATER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:incanter-s"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -36009,15 +35022,6 @@
       ],
       "GREATER_ESSENCE_GROUNDING": [
         "stocky-mitts:suffix:of-the-maelstrom"
-      ],
-      "LESSER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-nimbleness"
-      ],
-      "ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-expertise"
-      ],
-      "GREATER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-legerdemain"
       ]
     },
     "replacements": {
@@ -36041,9 +35045,6 @@
       "LESSER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-the-lost"
       ],
-      "LESSER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:adept-s"
-      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
@@ -36053,9 +35054,6 @@
       "ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-banishment"
       ],
-      "ESSENCE_SORCERY": [
-        "attuned-wand:prefix:professor-s"
-      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
       ],
@@ -36064,9 +35062,6 @@
       ],
       "GREATER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-expulsion"
-      ],
-      "GREATER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:incanter-s"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -36106,15 +35101,6 @@
       ],
       "GREATER_ESSENCE_GROUNDING": [
         "stocky-mitts:suffix:of-the-maelstrom"
-      ],
-      "LESSER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-nimbleness"
-      ],
-      "ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-expertise"
-      ],
-      "GREATER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-legerdemain"
       ]
     },
     "replacements": {
@@ -36138,9 +35124,6 @@
       "LESSER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-the-lost"
       ],
-      "LESSER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:adept-s"
-      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
@@ -36150,9 +35133,6 @@
       "ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-banishment"
       ],
-      "ESSENCE_SORCERY": [
-        "attuned-wand:prefix:professor-s"
-      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
       ],
@@ -36161,9 +35141,6 @@
       ],
       "GREATER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-expulsion"
-      ],
-      "GREATER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:incanter-s"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -36203,15 +35180,6 @@
       ],
       "GREATER_ESSENCE_GROUNDING": [
         "stocky-mitts:suffix:of-the-maelstrom"
-      ],
-      "LESSER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-nimbleness"
-      ],
-      "ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-expertise"
-      ],
-      "GREATER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-legerdemain"
       ]
     },
     "replacements": {
@@ -36235,9 +35203,6 @@
       "LESSER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-the-lost"
       ],
-      "LESSER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:adept-s"
-      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
@@ -36247,9 +35212,6 @@
       "ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-banishment"
       ],
-      "ESSENCE_SORCERY": [
-        "attuned-wand:prefix:professor-s"
-      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
       ],
@@ -36258,9 +35220,6 @@
       ],
       "GREATER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-expulsion"
-      ],
-      "GREATER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:incanter-s"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -36300,15 +35259,6 @@
       ],
       "GREATER_ESSENCE_GROUNDING": [
         "stocky-mitts:suffix:of-the-maelstrom"
-      ],
-      "LESSER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-nimbleness"
-      ],
-      "ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-expertise"
-      ],
-      "GREATER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-legerdemain"
       ]
     },
     "replacements": {
@@ -36332,9 +35282,6 @@
       "LESSER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-the-lost"
       ],
-      "LESSER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:adept-s"
-      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
@@ -36344,9 +35291,6 @@
       "ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-banishment"
       ],
-      "ESSENCE_SORCERY": [
-        "attuned-wand:prefix:professor-s"
-      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
       ],
@@ -36355,9 +35299,6 @@
       ],
       "GREATER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-expulsion"
-      ],
-      "GREATER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:incanter-s"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -36397,15 +35338,6 @@
       ],
       "GREATER_ESSENCE_GROUNDING": [
         "stocky-mitts:suffix:of-the-maelstrom"
-      ],
-      "LESSER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-nimbleness"
-      ],
-      "ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-expertise"
-      ],
-      "GREATER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-legerdemain"
       ]
     },
     "replacements": {
@@ -36429,9 +35361,6 @@
       "LESSER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-the-lost"
       ],
-      "LESSER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:adept-s"
-      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
@@ -36441,9 +35370,6 @@
       "ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-banishment"
       ],
-      "ESSENCE_SORCERY": [
-        "attuned-wand:prefix:professor-s"
-      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
       ],
@@ -36452,9 +35378,6 @@
       ],
       "GREATER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-expulsion"
-      ],
-      "GREATER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:incanter-s"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -36494,15 +35417,6 @@
       ],
       "GREATER_ESSENCE_GROUNDING": [
         "stocky-mitts:suffix:of-the-maelstrom"
-      ],
-      "LESSER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-nimbleness"
-      ],
-      "ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-expertise"
-      ],
-      "GREATER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-legerdemain"
       ]
     },
     "replacements": {
@@ -36526,9 +35440,6 @@
       "LESSER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-the-lost"
       ],
-      "LESSER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:adept-s"
-      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
@@ -36538,9 +35449,6 @@
       "ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-banishment"
       ],
-      "ESSENCE_SORCERY": [
-        "attuned-wand:prefix:professor-s"
-      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
       ],
@@ -36549,9 +35457,6 @@
       ],
       "GREATER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-expulsion"
-      ],
-      "GREATER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:incanter-s"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -36591,15 +35496,6 @@
       ],
       "GREATER_ESSENCE_GROUNDING": [
         "stocky-mitts:suffix:of-the-maelstrom"
-      ],
-      "LESSER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-nimbleness"
-      ],
-      "ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-expertise"
-      ],
-      "GREATER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-legerdemain"
       ]
     },
     "replacements": {
@@ -36623,9 +35519,6 @@
       "LESSER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-the-lost"
       ],
-      "LESSER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:adept-s"
-      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
@@ -36635,9 +35528,6 @@
       "ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-banishment"
       ],
-      "ESSENCE_SORCERY": [
-        "attuned-wand:prefix:professor-s"
-      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
       ],
@@ -36646,9 +35536,6 @@
       ],
       "GREATER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-expulsion"
-      ],
-      "GREATER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:incanter-s"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -36688,15 +35575,6 @@
       ],
       "GREATER_ESSENCE_GROUNDING": [
         "stocky-mitts:suffix:of-the-maelstrom"
-      ],
-      "LESSER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-nimbleness"
-      ],
-      "ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-expertise"
-      ],
-      "GREATER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-legerdemain"
       ]
     },
     "replacements": {
@@ -36720,9 +35598,6 @@
       "LESSER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-the-lost"
       ],
-      "LESSER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:adept-s"
-      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
@@ -36732,9 +35607,6 @@
       "ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-banishment"
       ],
-      "ESSENCE_SORCERY": [
-        "attuned-wand:prefix:professor-s"
-      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
       ],
@@ -36743,9 +35615,6 @@
       ],
       "GREATER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-expulsion"
-      ],
-      "GREATER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:incanter-s"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -36785,15 +35654,6 @@
       ],
       "GREATER_ESSENCE_GROUNDING": [
         "stocky-mitts:suffix:of-the-maelstrom"
-      ],
-      "LESSER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-nimbleness"
-      ],
-      "ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-expertise"
-      ],
-      "GREATER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-legerdemain"
       ]
     },
     "replacements": {
@@ -36817,9 +35677,6 @@
       "LESSER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-the-lost"
       ],
-      "LESSER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:adept-s"
-      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
@@ -36829,9 +35686,6 @@
       "ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-banishment"
       ],
-      "ESSENCE_SORCERY": [
-        "attuned-wand:prefix:professor-s"
-      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
       ],
@@ -36840,9 +35694,6 @@
       ],
       "GREATER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-expulsion"
-      ],
-      "GREATER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:incanter-s"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -36882,15 +35733,6 @@
       ],
       "GREATER_ESSENCE_GROUNDING": [
         "stocky-mitts:suffix:of-the-maelstrom"
-      ],
-      "LESSER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-nimbleness"
-      ],
-      "ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-expertise"
-      ],
-      "GREATER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-legerdemain"
       ]
     },
     "replacements": {
@@ -36914,9 +35756,6 @@
       "LESSER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-the-lost"
       ],
-      "LESSER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:adept-s"
-      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
@@ -36926,9 +35765,6 @@
       "ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-banishment"
       ],
-      "ESSENCE_SORCERY": [
-        "attuned-wand:prefix:professor-s"
-      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
       ],
@@ -36937,9 +35773,6 @@
       ],
       "GREATER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-expulsion"
-      ],
-      "GREATER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:incanter-s"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -36979,15 +35812,6 @@
       ],
       "GREATER_ESSENCE_GROUNDING": [
         "stocky-mitts:suffix:of-the-maelstrom"
-      ],
-      "LESSER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-nimbleness"
-      ],
-      "ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-expertise"
-      ],
-      "GREATER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-legerdemain"
       ]
     },
     "replacements": {
@@ -37011,9 +35835,6 @@
       "LESSER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-the-lost"
       ],
-      "LESSER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:adept-s"
-      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
@@ -37023,9 +35844,6 @@
       "ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-banishment"
       ],
-      "ESSENCE_SORCERY": [
-        "attuned-wand:prefix:professor-s"
-      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
       ],
@@ -37034,9 +35852,6 @@
       ],
       "GREATER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-expulsion"
-      ],
-      "GREATER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:incanter-s"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -37076,15 +35891,6 @@
       ],
       "GREATER_ESSENCE_GROUNDING": [
         "stocky-mitts:suffix:of-the-maelstrom"
-      ],
-      "LESSER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-nimbleness"
-      ],
-      "ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-expertise"
-      ],
-      "GREATER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-legerdemain"
       ]
     },
     "replacements": {
@@ -37108,9 +35914,6 @@
       "LESSER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-the-lost"
       ],
-      "LESSER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:adept-s"
-      ],
       "LESSER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-student"
       ],
@@ -37120,9 +35923,6 @@
       "ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-banishment"
       ],
-      "ESSENCE_SORCERY": [
-        "attuned-wand:prefix:professor-s"
-      ],
       "ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-augur"
       ],
@@ -37131,9 +35931,6 @@
       ],
       "GREATER_ESSENCE_RUIN": [
         "stocky-mitts:suffix:of-expulsion"
-      ],
-      "GREATER_ESSENCE_SORCERY": [
-        "attuned-wand:prefix:incanter-s"
       ],
       "GREATER_ESSENCE_INFINITE": [
         "attuned-wand:suffix:of-the-sage"
@@ -37173,15 +35970,6 @@
       ],
       "GREATER_ESSENCE_GROUNDING": [
         "stocky-mitts:suffix:of-the-maelstrom"
-      ],
-      "LESSER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-nimbleness"
-      ],
-      "ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-expertise"
-      ],
-      "GREATER_ESSENCE_ALACRITY": [
-        "attuned-wand:suffix:of-legerdemain"
       ]
     },
     "replacements": {
@@ -37288,9 +36076,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -37388,9 +36173,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -37488,9 +36270,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -37588,9 +36367,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -37688,9 +36464,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -37788,9 +36561,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -37885,9 +36655,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -37982,9 +36749,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -38079,9 +36843,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -38176,9 +36937,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -38273,9 +37031,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -38370,9 +37125,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -38467,9 +37219,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -38567,9 +37316,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -38667,9 +37413,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -38767,9 +37510,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -38867,9 +37607,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -38967,9 +37704,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -39067,9 +37801,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -39167,9 +37898,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -39267,9 +37995,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -39367,9 +38092,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -39467,9 +38189,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -39567,9 +38286,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -39667,9 +38383,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -39770,9 +38483,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -39873,9 +38583,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -39976,9 +38683,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -40079,9 +38783,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -40182,9 +38883,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -40282,9 +38980,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -40382,9 +39077,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -40482,9 +39174,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -40582,9 +39271,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -40682,9 +39368,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -40782,9 +39465,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -40882,9 +39562,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -40982,9 +39659,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -41079,9 +39753,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -41176,9 +39847,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -41273,9 +39941,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -41370,9 +40035,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -41470,9 +40132,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -41570,9 +40229,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -41670,9 +40326,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -41770,9 +40423,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -41870,9 +40520,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -41970,9 +40617,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -42070,9 +40714,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -42173,9 +40814,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -42276,9 +40914,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -42379,9 +41014,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -42479,9 +41111,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -42579,9 +41208,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -42679,9 +41305,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -42776,9 +41399,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -42873,9 +41493,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -42970,9 +41587,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -43070,9 +41684,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -43170,9 +41781,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -43270,9 +41878,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -43370,9 +41975,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -43470,9 +42072,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -43570,9 +42169,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -43673,9 +42269,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -43776,9 +42369,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -43879,9 +42469,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -43979,9 +42566,6 @@
       ]
     },
     "replacements": {
-      "ESSENCE_HYSTERIA": [
-        "stocky-mitts:suffix:of-fury"
-      ],
       "ESSENCE_ABYSS": [
         "stocky-mitts:prefix:essence-abyssal-mark",
         "stocky-mitts:suffix:essence-abyssal-mark"
@@ -51840,15 +50424,6 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-leopard",
         "attuned-wand:suffix:of-the-sage"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -51943,15 +50518,6 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-leopard",
         "attuned-wand:suffix:of-the-sage"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -52046,15 +50612,6 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-leopard",
         "attuned-wand:suffix:of-the-sage"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -52149,15 +50706,6 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-leopard",
         "attuned-wand:suffix:of-the-sage"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -52252,15 +50800,6 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-leopard",
         "attuned-wand:suffix:of-the-sage"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -52355,15 +50894,6 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-leopard",
         "attuned-wand:suffix:of-the-sage"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -52458,15 +50988,6 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-leopard",
         "attuned-wand:suffix:of-the-sage"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -52561,15 +51082,6 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-leopard",
         "attuned-wand:suffix:of-the-sage"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -52664,15 +51176,6 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-leopard",
         "attuned-wand:suffix:of-the-sage"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -52767,15 +51270,6 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-leopard",
         "attuned-wand:suffix:of-the-sage"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -52870,15 +51364,6 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-leopard",
         "attuned-wand:suffix:of-the-sage"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -52973,15 +51458,6 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-leopard",
         "attuned-wand:suffix:of-the-sage"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -53076,15 +51552,6 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-leopard",
         "attuned-wand:suffix:of-the-sage"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -53179,15 +51646,6 @@
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-leopard",
         "attuned-wand:suffix:of-the-sage"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -61550,15 +60008,6 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -61650,15 +60099,6 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -61750,15 +60190,6 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -61850,15 +60281,6 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -61950,15 +60372,6 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -62050,15 +60463,6 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -62150,15 +60554,6 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -62250,15 +60645,6 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -62350,15 +60736,6 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -62450,15 +60827,6 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -62550,15 +60918,6 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -62650,15 +61009,6 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -62750,15 +61100,6 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -62850,15 +61191,6 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -62950,15 +61282,6 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -63050,15 +61373,6 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -63150,15 +61464,6 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -63250,15 +61555,6 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -63350,15 +61646,6 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -63450,15 +61737,6 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -63550,15 +61828,6 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -63650,15 +61919,6 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -63750,15 +62010,6 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -63850,15 +62101,6 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -63950,15 +62192,6 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -64050,15 +62283,6 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {
@@ -64150,15 +62374,6 @@
       ],
       "GREATER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-goliath"
-      ],
-      "LESSER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-havoc"
-      ],
-      "ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-disaster"
-      ],
-      "GREATER_ESSENCE_SEEKING": [
-        "crude-bow:suffix:of-calamity"
       ]
     },
     "replacements": {

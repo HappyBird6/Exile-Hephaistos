@@ -6,6 +6,7 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { spawnSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
+import { releaseBaseDisplay, catalogSourceDirectory } from '../catalog-release.mjs'
 import { gameDataOutputs } from '../game-data-outputs.mjs'
 import { allocate, domains, synchronize, versionRoot } from '../versioned-game-data.mjs'
 
@@ -42,6 +43,9 @@ function fixture(t) {
   const root = fs.mkdtempSync(path.join(os.tmpdir(), 'versioned-data-'))
   t.after(() => fs.rmSync(root, { recursive: true, force: true }))
   fs.cpSync(path.join(repository, versionRoot), path.join(root, versionRoot), { recursive: true })
+  const baseRoot = path.relative(repository, catalogSourceDirectory(path.join(repository, versionRoot)))
+  if (baseRoot !== versionRoot)
+    fs.cpSync(path.join(repository, baseRoot), path.join(root, baseRoot), { recursive: true })
   const read = name => fs.readFileSync(path.join(root, name))
   const load = name => JSON.parse(read(name))
   const write = (name, value) => {
@@ -50,15 +54,15 @@ function fixture(t) {
     fs.writeFileSync(file, Buffer.isBuffer(value) || typeof value === 'string' ? value : JSON.stringify(value))
   }
   synchronize(root, true)
-  return { root, read, load, write }
+  return { root, read, load, write, baseRoot }
 }
 
 test('read-only checks reject drift and no-op generation leaves file watchers alone', t => {
-  const { root, read, write } = fixture(t)
+  const { root, read, write, baseRoot } = fixture(t)
   const mirror = 'backend/src/main/resources/catalog/top-bases.json'
   synchronize(root)
   const readonly = 'crafting/goalfilter/definitions-v5-readonly.json'
-  assert.deepEqual(read(`backend/src/main/resources/${readonly}`), read(`${versionRoot}/game-data/${readonly}`))
+  assert.deepEqual(read(`backend/src/main/resources/${readonly}`), read(`${baseRoot}/game-data/${readonly}`))
   const original = read(`${versionRoot}/manifest.json`)
   write(mirror, '{}')
   assert.throws(() => synchronize(root), /Data drift/)
@@ -71,11 +75,11 @@ test('read-only checks reject drift and no-op generation leaves file watchers al
 })
 
 test('translation changes preserve IDs and prose needs no generation', t => {
-  const { root, load, read, write } = fixture(t)
+  const { root, load, read, write, baseRoot } = fixture(t)
   const mapping = `${versionRoot}/mappings/bases.json`
   const initial = read(mapping)
   const texts = `${versionRoot}/i18n/catalog/bases.json`
-  const names = load(texts)
+  const names = load(`${baseRoot}/i18n/catalog/bases.json`)
   const id = load('backend/src/main/resources/catalog/top-bases.json').soldier.id
   names[id].name = 'Changed display name'
   write(texts, names)
@@ -123,13 +127,13 @@ test('removing a source requires explicit archival of its runtime output', t => 
 })
 
 test('one CLI command updates seals, stable IDs, both mirrors and public policy', t => {
-  const { root, load, write, read } = fixture(t)
+  const { root, load, write, read, baseRoot } = fixture(t)
   for (const file of [
     'README.md', 'backend/src/main/resources/contracts',
     'docs/contracts/workbench-definitions-v1.schema.json', 'docs/contracts/goal-definitions-v1.schema.json',
     'scripts/versioned-game-data.mjs', 'scripts/catalog-version.mjs', 'scripts/id-transport.mjs',
     'scripts/update-ruleset-manifest.mjs', 'scripts/catalog-data.mjs',
-    'scripts/game-data-outputs.mjs', 'scripts/modifier-data.mjs', 'scripts/sync-workbench-data.mjs',
+    'scripts/game-data-outputs.mjs', 'scripts/catalog-release.mjs', 'scripts/base-catalog-candidate.mjs', 'scripts/modifier-data.mjs', 'scripts/sync-workbench-data.mjs',
     'scripts/sync-public-contracts.mjs', 'scripts/public-contracts.mjs',
   ]) {
     fs.mkdirSync(path.dirname(path.join(root, file)), { recursive: true })
@@ -137,7 +141,7 @@ test('one CLI command updates seals, stable IDs, both mirrors and public policy'
   }
   for (const folder of ['frontend/src/shared/contracts', 'infra/docker']) fs.mkdirSync(path.join(root, folder), { recursive: true })
   const namesFile = `${versionRoot}/i18n/catalog/bases.json`
-  const names = load(namesFile)
+  const names = load(`${baseRoot}/i18n/catalog/bases.json`)
   names[load('backend/src/main/resources/catalog/top-bases.json').soldier.id].name = 'Workflow test base'
   write(namesFile, names)
   write(`${versionRoot}/game-data/crafting/workflow-test.json`, { modifiers: [{ id: 'workflow:test', affixType: 'PREFIX', stats: [] }] })
@@ -147,7 +151,7 @@ test('one CLI command updates seals, stable IDs, both mirrors and public policy'
   const templateMirror = 'frontend/src/shared/i18n/modifierTemplates.json'
   const checksum = 'backend/src/main/resources/chaosrepeat/modifierTemplates.sha256'
   const oldChecksum = read(checksum).toString().trim()
-  const templates = load(templateSource)
+  const templates = load(`${baseRoot}/i18n/modifierTemplates.json`)
   const template = Object.values(templates.templates.en)[0]
   template.name = 'Workflow test template'
   write(templateSource, templates)
@@ -179,9 +183,9 @@ test('one CLI command updates seals, stable IDs, both mirrors and public policy'
 })
 
 test('shared reveal definitions drive both consumers and missing references fail', t => {
-  const { root, load, write } = fixture(t)
+  const { root, load, write, baseRoot } = fixture(t)
   const source = `${versionRoot}/game-data/modifiers/reveal.json`
-  const registry = load(source)
+  const registry = load(source.replace(versionRoot, baseRoot))
   const id = Object.keys(registry.desecrated.definitions)[0]
   registry.desecrated.definitions[id].stats[0].max = 42
   write(source, registry)
@@ -194,9 +198,9 @@ test('shared reveal definitions drive both consumers and missing references fail
 })
 
 test('one base essence patch drives the server and the browser verification row', t => {
-  const { root, load, write } = fixture(t)
+  const { root, load, write, baseRoot } = fixture(t)
   const source = `${versionRoot}/game-data/crafting/essences/targets.json`
-  const bindings = load(source)
+  const bindings = load(source.replace(versionRoot, baseRoot))
   const base = 'Metadata/Items/Armours/Gloves/FourGlovesStr1'
   const fixed = bindings.groups[bindings.bases[base]].fixed
   const replacement = fixed.ESSENCE_BODY
@@ -214,16 +218,16 @@ test('one base essence patch drives the server and the browser verification row'
 })
 
 test('translated tooltip wording cannot change target eligibility; unknown probability stays explicit', t => {
-  const { root, load, write } = fixture(t)
+  const { root, load, write, baseRoot } = fixture(t)
   const texts = `${versionRoot}/i18n/materials/en.json`
-  const translated = load(texts)
+  const translated = load(texts.replace(versionRoot, baseRoot))
   for (const item of Object.values(translated)) if (item.lines) item.lines = ['번역된 설명']
   const targets = load('frontend/src/features/crafting/materialTargetClasses.json')
   write(texts, translated)
   const outputs = gameDataOutputs(path.join(root, versionRoot))
   assert.deepEqual(outputs.get('frontend/src/features/crafting/materialTargetClasses.json').value, targets)
   const source = `${versionRoot}/game-data/crafting/reveal/options.json`
-  const options = load(source)
+  const options = load(source.replace(versionRoot, baseRoot))
   options.selectionPolicy.probability = 0
   write(source, options)
   assert.throws(() => gameDataOutputs(path.join(root, versionRoot)), /no reviewed probability/)
@@ -237,19 +241,24 @@ test('unhandled files fail instead of becoming unused second sources', t => {
 
 test('every published essence base has the same guaranteed targets in the workbench material picker', () => {
   const load = file => JSON.parse(fs.readFileSync(path.join(repository, file), 'utf8'))
-  const crafting = versionRoot + '/game-data/crafting/'
+  const crafting = 'backend/src/main/resources/crafting/'
   const { entries } = load(crafting + 'registry-v2.json')
   const { sets } = load(crafting + 'supported-base-sets-v1.json')
   const { rows, byBase } = load('frontend/src/features/crafting/materialVerification.json')
+  const bases = load('backend/src/main/resources/catalog/top-bases.json')
+  const policies = load('backend/src/main/resources/catalog/base-policies.json')
+  const release = load('backend/src/main/resources/catalog/release-availability.json')
   for (const entry of entries.filter(entry => entry.category === 'ESSENCE' && entry.action)) {
-    const published = entry.supportedBases ?? sets[entry.supportedBaseSet]
+    const published = (entry.supportedBases ?? sets[entry.supportedBaseSet]).filter(key =>
+      !release.pendingMaterialByBase[bases[key]?.id ?? policies.legacy[key]?.id]?.includes(entry.action),
+    )
     const applicable = Object.keys(byBase).filter(base => rows[byBase[base]].targets[entry.action])
     assert.deepEqual(new Set(published), new Set(applicable), entry.id)
   }
 })
 
 test('a new compound tier enters only the catalog pools that reference it', t => {
-  const { root, load, write } = fixture(t)
+  const { root, load, write, baseRoot } = fixture(t)
   const source = `${versionRoot}/game-data/modifiers/bows.json`
   const textSource = `${versionRoot}/i18n/catalog/modifiers.en.json`
   const poolSource = `${versionRoot}/game-data/catalog/bows/modifier-pools.json`
@@ -257,9 +266,9 @@ test('a new compound tier enters only the catalog pools that reference it', t =>
   const bowCatalog = 'backend/src/main/resources/catalog/cavalry-bow/catalog.json'
   const amuletCatalog = 'backend/src/main/resources/catalog/solar-amulet/catalog.json'
   const oldIds = load(mappings).entries
-  const modifiers = load(source)
-  const names = load(textSource)
-  const pools = load(poolSource)
+  const modifiers = load(source.replace(versionRoot, baseRoot))
+  const names = load(textSource.replace(versionRoot, baseRoot))
+  const pools = load(poolSource.replace(versionRoot, baseRoot))
   const group = modifiers.normal.groups['crude-bow:prefix:LocalIncreasedPhysicalDamagePercentAndAccuracyRating']
   const example = group.tiers['crude-bow:prefix:squire-s']
   const id = 'fixture:compound-bow-tier'
@@ -330,6 +339,8 @@ test('expanded bases retain reviewed catalog and material behavior in both proje
     }
     return catalogs.get(pool)
   }
+  const release = load('backend/src/main/resources/catalog/release-availability.json')
+  const changes = new Map(release.baseChanges.map(row => [row.metadataId, row]))
   const tested = []
   for (const base of Object.values(server)) {
     const image = assets[base.id]
@@ -361,7 +372,12 @@ test('expanded bases retain reviewed catalog and material behavior in both proje
     assert.equal(sources.length, 8, base.key)
     for (const [locale, source] of Object.entries(proof.localized)) {
       assert.equal(source.fields.Type, base.id, `${base.key}/${locale}`)
-      assert.deepEqual(base.sourceProperties[locale], source.properties, `${base.key}/${locale}`)
+      const adjusted = releaseBaseDisplay(
+        { sourceProperties: { [locale]: source.properties } },
+        changes.get(base.id),
+        proof.localized.en.properties,
+      )
+      assert.deepEqual(base.sourceProperties[locale], adjusted.sourceProperties[locale], `${base.key}/${locale}`)
     }
     const differingTags = new Set(base.sourceTags).symmetricDifference(new Set(parent.sourceTags))
     assert.deepEqual([...differingTags].sort(), proof.livePool?.irrelevantBaseTags ?? [], base.key)
@@ -373,4 +389,64 @@ test('expanded bases retain reviewed catalog and material behavior in both proje
   }
   assert(tested.includes('strider-vest'))
   assert(tested.includes('rough-greaves'))
+})
+
+test('1.0 publishes matching availability, confirmed ranges and blocked Flux entries', () => {
+  const load = file => JSON.parse(fs.readFileSync(path.join(repository, file), 'utf8'))
+  const server = load('backend/src/main/resources/catalog/release-availability.json')
+  const browser = load('frontend/src/features/crafting/releaseAvailability.json')
+  assert.deepEqual(server, browser)
+  assert.equal(server.dataVersion, '1.0')
+  assert(server.pendingBases.some(row => row.metadataId === null))
+  const wand = load('backend/src/main/resources/catalog/attuned-wand/catalog.json')
+  const spellLevels = wand.modifiers.filter(row => row.stats[0]?.id === 'spell_skill_gem_level_+')
+  assert(spellLevels.every(row => row.affixType === 'PREFIX'))
+  assert.equal(Math.max(...spellLevels.map(row => row.stats[0].max)), 3)
+  assert(server.pendingPoolBaseIds.includes(wand.base.id))
+  assert(!wand.modifiers.some(row => row.stats[0]?.id === 'spell_damage_+%' && row.weight > 0))
+  const jewel = load('frontend/src/features/crafting/basicJewelDefinitions.json')
+  const bolting = jewel['time-lost-diamond:prefix:bolting'].stats[0]
+  assert.deepEqual([bolting.min, bolting.max], [1, 2])
+  assert.equal(jewel['time-lost-diamond:prefix:bleeding'], undefined)
+  const runes = load('frontend/src/features/crafting/augments.json')
+  const rune = runes.find(row => row.id === 'Lesser_Desert_Rune')
+  assert.equal(rune.effects.Wands.en, 'Gain 12% of Damage as Extra Fire Damage')
+  assert(rune.selectionEnabled)
+  const { entries } = load('backend/src/main/resources/crafting/registry-v2.json')
+  assert.equal(server.fluxes.length, 4)
+  for (const { id } of server.fluxes) {
+    const entry = entries.find(row => row.id === id)
+    assert.equal(entry.effectStatus, 'PENDING_RULE_VERIFICATION')
+    assert.match(entry.reason, /outcome weights unconfirmed/)
+  }
+})
+
+test('a reviewed base authored under 1.0 reaches the registry and both base pickers', t => {
+  const { root, load, write, baseRoot } = fixture(t)
+  const original = 'game-data/catalog/crossbows/bleak-crossbow'
+  const base = load(`${baseRoot}/${original}/base.json`)
+  const catalog = load(`${baseRoot}/${original}/catalog.json`)
+  const previousId = base.id
+  const id = 'Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FixtureReviewedBase'
+  const name = 'Fixture Reviewed Crossbow'
+  base.id = id
+  base.registration.key = 'fixture-reviewed-crossbow'
+  base.registration.slug = 'Fixture_Reviewed_Crossbow'
+  base.registration.order = 100000
+  delete base.registration.catalogPool
+  catalog.metadata.snapshotId += '-fixture'
+  const target = versionRoot + '/game-data/catalog/crossbows/fixture-reviewed-crossbow'
+  write(target + '/base.json', base)
+  write(target + '/catalog.json', catalog)
+  const names = load(`${baseRoot}/i18n/catalog/bases.json`)
+  names[id] = { ...names[previousId], name }
+  write(`${versionRoot}/i18n/catalog/bases.json`, names)
+
+  const outputs = gameDataOutputs(path.join(root, versionRoot))
+  const tops = outputs.get('backend/src/main/resources/catalog/top-bases.json').value
+  const registry = outputs.get('backend/src/main/resources/crafting/registry-v2.json').value
+  assert.equal(tops['fixture-reviewed-crossbow'].name, name)
+  assert.equal(tops['fixture-reviewed-crossbow'].id, id)
+  assert.equal(registry.workbenchBases['fixture-reviewed-crossbow'].baseItemId, id)
+  assert.equal(outputs.get('backend/src/main/resources/catalog/fixture-reviewed-crossbow/catalog.json').value.base.id, id)
 })

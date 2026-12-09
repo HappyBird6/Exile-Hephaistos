@@ -1,6 +1,5 @@
 import { startBases } from './startItem'
 import hammerCatalog from '../../../../../backend/src/main/resources/catalog/fortified-hammer/catalog.json'
-import { loadAcquisitionRoutes } from '../method-search/acquisitionRouteApi'
 import { startInventoryQuery, startInitialQuery } from './startCatalog'
 import { loadProvenance } from '../basic-paths/api'
 import { cleanup } from '@testing-library/react'
@@ -1278,123 +1277,150 @@ it('sends the chosen catalyst only with Quality 40 and clears the choice when sw
   )
 })
 
-it.each([0, 50])('posts a quality %i hammer with its rune', async (quality) => {
-  const base = 'fortified-hammer'
-  const implicits = [
-    {
-      modifierId: hammerCatalog.base.implicitModifierId,
-      values: { 'local_weapon_daze_chance_%': 40 },
-      fractured: false,
-    },
-  ]
-  const hammer = {
-    ...solar,
-    metadata: hammerCatalog.metadata,
-    modifiers: Object.fromEntries(
-      hammerCatalog.modifiers.map((modifier) => [modifier.id, modifier]),
-    ),
-    state: {
-      ...solar.state,
-      snapshotId: hammerCatalog.metadata.snapshotId,
-      baseItemId: hammerCatalog.base.id,
+it.each([
+  { quality: 0, rune: false },
+  { quality: 0, rune: true },
+  { quality: 50, rune: true },
+])(
+  'posts a quality $quality hammer with rune equipped: $rune',
+  async ({ quality, rune }) => {
+    const base = 'fortified-hammer'
+    const implicits = [
+      {
+        modifierId: hammerCatalog.base.implicitModifierId,
+        values: { 'local_weapon_daze_chance_%': 40 },
+        fractured: false,
+      },
+    ]
+    const hammer = {
+      ...solar,
+      metadata: hammerCatalog.metadata,
+      modifiers: Object.fromEntries(
+        hammerCatalog.modifiers.map((modifier) => [modifier.id, modifier]),
+      ),
+      state: {
+        ...solar.state,
+        snapshotId: hammerCatalog.metadata.snapshotId,
+        baseItemId: hammerCatalog.base.id,
+        implicits,
+      },
+    }
+    const fixture = requestFixture()
+    const item: CreateRequest['start']['item'] = {
+      ...fixture.start.item,
+      snapshotId: hammer.state.snapshotId,
+      baseItemId: hammer.state.baseItemId,
       implicits,
-    },
-  }
-  const fixture = requestFixture()
-  const item: CreateRequest['start']['item'] = {
-    ...fixture.start.item,
-    snapshotId: hammer.state.snapshotId,
-    baseItemId: hammer.state.baseItemId,
-    implicits,
-    explicits: [],
-    rarity: 'RARE' as const,
-    augmentSockets: 1,
-    equipmentQuality: quality,
-    qualityInfused: quality === 50,
-    installedAugments: [{ slotIndex: 0, augmentId: 'Legacy_of_Serles_Grit' }],
-  }
-  const goal = testRouteGoal(emptyGoal(item, 'test-catalog'), true)
-  goal.general.quality = 50
-  const request = createCraftingRequest(item, goal, {
-    ...fixture.start.provenance,
-    rulesetIdentity: solar.rulesetIdentity,
-  })
-  saveSupport('support-test-start', {
-    base,
-    text: 'Fortified Hammer',
-    item,
-    rulesetIdentity: solar.rulesetIdentity,
-    abstractQuality40: false,
-    editing: true,
-    started: false,
-    levelEdited: false,
-    testQualityChoice: '',
-    searchRequest: request,
-  })
+      explicits: [],
+      rarity: 'RARE' as const,
+      augmentSockets: 1,
+      equipmentQuality: quality,
+      qualityInfused: quality === 50,
+      installedAugments: rune
+        ? [{ slotIndex: 0, augmentId: 'Legacy_of_Serles_Grit' }]
+        : [],
+    }
+    const goal = testRouteGoal(emptyGoal(item, 'test-catalog'), true)
+    goal.general.quality = 50
+    const request = createCraftingRequest(item, goal, {
+      ...fixture.start.provenance,
+      rulesetIdentity: solar.rulesetIdentity,
+    })
+    saveSupport('support-test-start', {
+      base,
+      text: 'Fortified Hammer',
+      item,
+      rulesetIdentity: solar.rulesetIdentity,
+      abstractQuality40: false,
+      editing: true,
+      started: false,
+      levelEdited: false,
+      testQualityChoice: '',
+      searchRequest: request,
+    })
 
-  const posted = vi.fn()
-  vi.stubGlobal(
-    'fetch',
-    vi.fn(async (input: RequestInfo | URL, init?: RequestInit) => {
-      const url = String(input)
-      if (url.includes('/registry'))
-        return jsonResponse({ workbenchBases: { [base]: {} }, entries: [] })
-      if (url.endsWith('/goal-filters/routes')) {
-        posted(init?.method, JSON.parse(String(init?.body)))
-        return new Response(
-          JSON.stringify({ routes: [], cards: [], complete: true }),
-          {
-            headers: {
-              'Content-Type': 'application/json',
-              'X-Crafting-Ruleset': solar.rulesetIdentity,
+    const posted = vi.fn()
+    vi.stubGlobal(
+      'fetch',
+      vi.fn(async (input: RequestInfo | URL, init?: RequestInit) => {
+        const url = String(input)
+        if (url.includes('/registry'))
+          return jsonResponse({ workbenchBases: { [base]: {} }, entries: [] })
+        if (url.endsWith('/goal-filters/routes')) {
+          posted(init?.method, JSON.parse(String(init?.body)))
+          return new Response(
+            JSON.stringify({
+              routes: [],
+              cards: [],
+              states: [],
+              complete: true,
+            }),
+            {
+              headers: {
+                'Content-Type': 'application/json',
+                'X-Crafting-Ruleset': solar.rulesetIdentity,
+              },
             },
-          },
-        )
-      }
-      return jsonResponse(hammer)
-    }),
-  )
-  function Results({ request }: { request: CreateRequest }) {
-    useEffect(() => {
-      const controller = new AbortController()
-      void loadAcquisitionRoutes(request, controller.signal).catch(() => {})
-      return () => controller.abort()
-    }, [request])
-    return null
-  }
-  render(
-    <QueryClientProvider
-      client={
-        new QueryClient({ defaultOptions: { queries: { retry: false } } })
-      }
-    >
-      <CraftStart active results={Results} />
-    </QueryClientProvider>,
-  )
-
-  const start = await screen.findByRole('button', { name: 'Start Crafting' })
-  await waitFor(() => expect(start).toBeEnabled())
-  fireEvent.click(start)
-  await waitFor(() =>
-    expect(posted).toHaveBeenCalledWith(
-      'POST',
-      expect.objectContaining({
-        item: expect.objectContaining({
-          baseItemId: item.baseItemId,
-          equipmentQuality: quality,
-          qualityInfused: quality === 50,
-          installedAugments: item.installedAugments,
-        }),
-        goal: expect.objectContaining({
-          general: expect.objectContaining({ quality: 50 }),
-        }),
+          )
+        }
+        return jsonResponse(hammer)
       }),
-    ),
-  )
-  expect(() =>
-    createPathSearchRequest(item, request.goal, request.start.provenance),
-  ).toThrow()
-})
+    )
+    const { AcquisitionRouteResults: Results } = await vi.importActual<
+      typeof import('../method-search/AcquisitionRouteResults')
+    >('../method-search/AcquisitionRouteResults')
+    const openStart = () =>
+      render(
+        <QueryClientProvider
+          client={
+            new QueryClient({ defaultOptions: { queries: { retry: false } } })
+          }
+        >
+          <CraftStart active results={Results} />
+        </QueryClientProvider>,
+      )
+    const opened = openStart()
+    await waitFor(() =>
+      expect(
+        screen.getByRole('button', { name: 'Start Crafting' }),
+      ).toBeEnabled(),
+    )
+    if (rune) {
+      fireEvent(window, new Event('pagehide'))
+      opened.unmount()
+      openStart()
+    }
+
+    const start = await screen.findByRole('button', { name: 'Start Crafting' })
+    await waitFor(() => expect(start).toBeEnabled())
+    if (rune) {
+      expect(
+        screen.getAllByText(/Maximum Quality is 40%/i).length,
+      ).toBeGreaterThan(0)
+    }
+    fireEvent.click(start)
+    await waitFor(() =>
+      expect(posted).toHaveBeenCalledWith(
+        'POST',
+        expect.objectContaining({
+          item: expect.objectContaining({
+            baseItemId: item.baseItemId,
+            equipmentQuality: quality,
+            qualityInfused: quality === 50,
+            installedAugments: item.installedAugments,
+          }),
+          goal: expect.objectContaining({
+            general: expect.objectContaining({ quality: 50 }),
+          }),
+        }),
+      ),
+    )
+    if (rune)
+      expect(() =>
+        createPathSearchRequest(item, request.goal, request.start.provenance),
+      ).toThrow()
+  },
+)
 
 it('keeps the restored quality route through an unfinished catalog snapshot and invalidates it on explicit edit', async () => {
   restoringSnapshot.pending = true

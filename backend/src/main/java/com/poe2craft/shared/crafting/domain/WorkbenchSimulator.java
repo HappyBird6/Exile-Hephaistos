@@ -3,6 +3,7 @@ package com.poe2craft.shared.crafting.domain;
 import com.poe2craft.shared.item.AugmentCraftingRules;
 import com.poe2craft.shared.item.BaseRegistry;
 import com.poe2craft.shared.item.BasicJewel;
+import com.poe2craft.shared.item.CatalogReleaseAvailability;
 import com.poe2craft.shared.item.CatalystQuality;
 import com.poe2craft.shared.item.EquipmentCurrencyCatalog;
 import com.poe2craft.shared.item.ItemCatalog;
@@ -482,10 +483,11 @@ public final class WorkbenchSimulator {
             a ->
                 (a != WorkbenchCurrency.ARTIFICER
                         || BaseRegistry.socketExecutionMaximum(state.baseItemId()) != null)
-                    && java.util.stream.Stream.concat(
-                            materials.essenceTargets(a).stream(),
-                            materials.replacementTargets(a).stream())
-                        .allMatch(id -> catalog.find(id).isPresent()))
+                    && (CatalogReleaseAvailability.materialPending(state.baseItemId(), a.name())
+                        || java.util.stream.Stream.concat(
+                                materials.essenceTargets(a).stream(),
+                                materials.replacementTargets(a).stream())
+                            .allMatch(id -> catalog.find(id).isPresent())))
         .map(
             a -> {
               if (concealed == null || a.baseAction() != CraftingAction.CHAOS)
@@ -510,8 +512,25 @@ public final class WorkbenchSimulator {
         .collect(java.util.stream.Collectors.toCollection(TreeSet::new));
   }
 
+  /** 일반 풀 전체 또는 재료 결과를 알 수 없으면 선택과 추첨을 같은 이유로 막는다. */
+  private String releaseRefusal(ItemState state, WorkbenchCurrency action) {
+    if (action == null) return "";
+    if (CatalogReleaseAvailability.hasPendingRune(state))
+      return CatalogReleaseAvailability.PENDING_RUNE;
+    if (CatalogReleaseAvailability.materialPending(state.baseItemId(), action.name()))
+      return CatalogReleaseAvailability.PENDING_DATA;
+    var basic = action.baseAction();
+    if (CatalogReleaseAvailability.poolPending(state.baseItemId())
+        && (action == WorkbenchCurrency.ALCHEMY
+            || (basic != null && basic != CraftingAction.ANNULMENT)))
+      return CatalogReleaseAvailability.PENDING_DATA;
+    return "";
+  }
+
   private Availability availability(
       ItemState state, WorkbenchCurrency action, List<WorkbenchOmen> omens) {
+    var release = releaseRefusal(state, action);
+    if (!release.isEmpty()) return blocked(action, release);
     if (state.conditions().contains(ItemState.Condition.SANCTIFIED))
       return blocked(action, "No supported modification is available for this Sanctified item.");
     boolean quality = QualityCurrencyRules.isQualityOrInfuser(action);
@@ -869,6 +888,7 @@ public final class WorkbenchSimulator {
 
   public List<ModifierDefinition> pool(
       ItemState state, WorkbenchCurrency currency, WorkbenchOmen omen) {
+    if (!releaseRefusal(state, currency).isEmpty()) return List.of();
     return additionRules.pool(StateBucket.forModifierEligibility(state), currency, omen);
   }
 
@@ -998,6 +1018,10 @@ public final class WorkbenchSimulator {
   private AutomaticCraftingPlan currencyPlan(
       ItemState state, WorkbenchCurrency action, List<WorkbenchOmen> omens, boolean recipe) {
     validate(state);
+    var release = releaseRefusal(state, action);
+    if (!release.isEmpty())
+      return new AutomaticCraftingPlan(
+          AutomaticCraftingPlan.Status.UNSUPPORTED, release, List.of(), false, "");
     if (action == WorkbenchCurrency.ANNULMENT) {
       var availability = availability(state, action, omens);
       if (!availability.available() || !WorkbenchOmens.matching(action, omens).containsAll(omens))
@@ -1347,6 +1371,7 @@ public final class WorkbenchSimulator {
 
   public List<ModifierDefinition> exaltSequencePool(
       ItemState original, ItemState current, WorkbenchCurrency currency, Set<WorkbenchOmen> omens) {
+    if (!releaseRefusal(original, currency).isEmpty()) return List.of();
     var matched = List.copyOf(new TreeSet<>(omens));
     return exaltPool(original, current, currency, matched, matched);
   }
@@ -2167,7 +2192,10 @@ public final class WorkbenchSimulator {
 
   public AbyssCraftingPlan abyssPlan(
       AbyssCraftingState state, WorkbenchCurrency action, Set<String> omens) {
-    return abyss.abyssPlan(state, action, omens);
+    var release = releaseRefusal(state.item(), action);
+    return release.isEmpty()
+        ? abyss.abyssPlan(state, action, omens)
+        : AbyssCraftingPlan.blocked(release);
   }
 
   public AbyssCraftingState applyAbyss(
@@ -2175,13 +2203,18 @@ public final class WorkbenchSimulator {
       WorkbenchCurrency action,
       Set<String> omens,
       RandomGenerator random) {
+    var release = releaseRefusal(state.item(), action);
+    if (!release.isEmpty()) throw new IllegalArgumentException(release);
     return abyss.applyAbyss(state, action, omens, random);
   }
 
   /** 단일·반복 카오스에서 이미 발동 조건을 확인한 징조에 대해 슬롯별 실제 후보를 구한다. */
   AbyssCraftingPlan abyssChaosPlan(
       AbyssCraftingState state, WorkbenchCurrency action, Set<WorkbenchOmen> omens) {
-    return abyss.chaosPlan(state, action, omens);
+    var release = releaseRefusal(state.item(), action);
+    return release.isEmpty()
+        ? abyss.chaosPlan(state, action, omens)
+        : AbyssCraftingPlan.blocked(release);
   }
 
   /** 같은 실행에서 방금 계산한 훼손 계획을 그대로 사용하여 제거·추가·수치 추첨을 한 번 수행한다. */
@@ -2199,6 +2232,8 @@ public final class WorkbenchSimulator {
       Set<String> omens,
       RandomGenerator random,
       String modifierId) {
+    var release = releaseRefusal(state.item(), action);
+    if (!release.isEmpty()) throw new IllegalArgumentException(release);
     return abyss.applyCustomExalt(state, action, omens, random, modifierId);
   }
 }

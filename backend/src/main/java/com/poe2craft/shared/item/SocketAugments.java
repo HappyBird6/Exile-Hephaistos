@@ -143,7 +143,19 @@ public final class SocketAugments {
     if (!BaseRegistry.supportsAugmentSocketCount(state.baseItemId(), state.augmentSockets()))
       throw new IllegalArgumentException("Unsupported concrete item state");
     var selected = BY_ID.get(id);
-    boolean selectable = selected != null && selected.path("selectionEnabled").asBoolean(false);
+    if (CatalogReleaseAvailability.runePending(id))
+      throw new IllegalArgumentException(CatalogReleaseAvailability.PENDING_RUNE);
+    boolean selectable =
+        selected != null
+            && selected.path("selectionEnabled").asBoolean(false)
+            && (!selected.has("selectionClasses")
+                || java.util.stream.StreamSupport.stream(
+                        selected.path("selectionClasses").spliterator(), false)
+                    .anyMatch(
+                        itemClass ->
+                            itemClass
+                                .asText()
+                                .equals(BaseRegistry.augmentItemClass(state.baseItemId()))));
     if (!selectable)
       throw new IllegalArgumentException("Augment is unavailable for new installation");
     if (!state.conditions().isEmpty() || state.observations() != null)

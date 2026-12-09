@@ -9,6 +9,7 @@ COPY scripts/ /scripts/
 COPY backend/src/main/ /backend/src/main/
 COPY docs/legacy/evidence/ /docs/legacy/evidence/
 COPY docs/v0.5.5/ /docs/v0.5.5/
+COPY docs/v1.0/ /docs/v1.0/
 COPY README.md /README.md
 RUN ln -s /app /frontend
 CMD ["sh", "-c", "npm run lint && npm run typecheck && npm run format:check && npm run test -- --run && npm run build"]

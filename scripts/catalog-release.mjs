@@ -1,0 +1,136 @@
+import assert from 'node:assert/strict'
+import fs from 'node:fs'
+import path from 'node:path'
+
+const read = (file) => JSON.parse(fs.readFileSync(file, 'utf8'))
+
+export function catalogRelease(directory) {
+  const file = path.join(directory, 'crafting-changes.json')
+  if (!fs.existsSync(file)) return null
+  return read(file)
+}
+
+export function catalogSourceDirectory(directory, release = catalogRelease(directory)) {
+  if (!release) return directory
+  assert.match(release.baseVersion, /^\d+(\.\d+)+$/)
+  return path.resolve(directory, '..', 'v' + release.baseVersion)
+}
+
+export function releaseModifiers(release, family, modifiers) {
+  const limits = release.spellGemLimits[family]
+  return modifiers.flatMap((modifier) => {
+    if (modifier.layer !== 'EXPLICIT') return [modifier]
+    const [stat] = modifier.stats
+    if (release.removedModifierIds.includes(modifier.id)) return []
+    const known = release.confirmedRanges[family]?.[stat.id]
+    const range = release.jewelRanges[modifier.id] ??
+      (modifier.weight > 0 && known && stat.min === known[0][0] && stat.max === known[0][1] ? known[1] : null)
+    if (range) {
+      assert.equal(modifier.stats.length, 1, modifier.id)
+      return [{
+        ...modifier,
+        text: modifier.text.replace(/\(\d+—\d+\)/, `(${range.join('—')})`),
+        stats: [{ ...stat, min: range[0], max: range[1] }],
+        sourceUrl: release.source,
+      }]
+    }
+    // The release changes most Jewel ranges without enumerating which old values survive.
+    if (family === 'jewels' && modifier.weight > 0) return []
+    if (modifier.weight > 0 && modifier.stats.some(({ id }) => release.pendingOrdinaryStats[family]?.includes(id))) return []
+    if (!limits || modifier.affixType !== 'SUFFIX' || modifier.weight === 0 ||
+        !stat.id.endsWith('spell_skill_gem_level_+')) return [modifier]
+    const max = stat.id === 'spell_skill_gem_level_+' ? limits.all : limits.specific
+    if (max === undefined) return [modifier]
+    if (stat.min > max) return []
+    return [{ ...modifier, affixType: 'PREFIX', sourceUrl: release.source }]
+  })
+}
+
+export function replaceRuneNumber(text, { previous, current }) {
+  const pattern = new RegExp(`(?<!\\d)${previous}(?!\\d)`)
+  assert.match(text, pattern)
+  return text.replace(pattern, String(current))
+}
+
+export function releaseAugmentText(release, augments, templates) {
+  for (const [id, change] of Object.entries(release.runeNumbers)) {
+    const augment = augments.find((row) => row.id === id)
+    assert(augment, `Unknown augment: ${id}`)
+    for (const itemClass of change.classes) {
+      for (const [locale, text] of Object.entries(augment.effects[itemClass])) {
+        augment.effects[itemClass][locale] = replaceRuneNumber(text, change)
+      }
+    }
+    for (const row of templates[id].ordinary.filter((row) =>
+      row.classes.some((itemClass) => change.classes.includes(itemClass)))) {
+      assert(row.classes.every((itemClass) => change.classes.includes(itemClass)))
+      for (const effects of Object.values(row.locales)) {
+        const [effect] = effects
+        assert.deepEqual(effect.values, [String(change.previous)])
+        effect.values = [String(change.current)]
+      }
+    }
+    if (change.selectable) {
+      augment.selectionEnabled = true
+      augment.selectionClasses = change.classes
+    }
+  }
+  for (const id of [...release.pendingRuneIds, ...release.retiredAugments]) {
+    const augment = augments.find((row) => row.id === id)
+    assert(augment, `Unknown augment: ${id}`)
+    augment.selectionEnabled = false
+  }
+}
+
+export function releasePoolMetadata(document) {
+  for (const [side, key] of [['PREFIX', 'prefix'], ['SUFFIX', 'suffix']]) {
+    const options = document.modifiers.filter((modifier) => modifier.affixType === side)
+    document.metadata[key + 'Count'] = options.length
+    document.metadata[key + 'Weight'] = options.reduce((total, modifier) => total + modifier.weight, 0)
+  }
+}
+
+// The patch describes some weapon damage adjustments without giving their new range.
+// Match translated property rows by the canonical order; omit a row if its value is unknown.
+export function releaseBaseDisplay(display, change, canonical) {
+  if (!change) return display
+  const next = { ...display }
+  if (change.name) next.name = change.name
+  if (change.requiredLevel !== undefined) {
+    next.requiredLevel = change.requiredLevel
+    if (next.requirements) next.requirements = Object.fromEntries(
+      Object.entries(next.requirements).map(([locale, requirement]) => [
+        locale, requirement.replace(/\d+/, String(change.requiredLevel)),
+      ]),
+    )
+  }
+  const fields = [
+    ['Attacks per Second:', 'attacksPerSecond', change.attacksPerSecond],
+    ['Critical Hit Chance:', 'criticalHitChance', change.criticalHitChance],
+    ['Reload Time:', 'reloadTime', change.reloadSeconds],
+    ['Physical Damage:', 'physicalDamage', change.baseDamage],
+    ['Fire Damage:', 'fireDamage', change.fireDamage],
+  ].filter(([, , value]) => value !== undefined)
+  if (!fields.length) return next
+  const patches = new Map()
+  for (const [label, key, value] of fields) {
+    if (value === null) delete next[key]
+    else next[key] = value
+    const index = canonical?.findIndex((line) => line.startsWith(label)) ?? -1
+    if (index >= 0) patches.set(index, value)
+  }
+  if (!next.sourceProperties) return next
+  next.sourceProperties = Object.fromEntries(
+    Object.entries(next.sourceProperties).map(([locale, lines]) => [
+      locale,
+      !canonical || lines.length !== canonical.length ? [] : lines.flatMap((line, index) => {
+        if (!patches.has(index)) return [line]
+        const value = patches.get(index)
+        if (value === null) return []
+        return [line.replace(/\d+(?:[.,]\d+)?(?:\s*[-–—]\s*\d+)?/, typeof value === 'number'
+          ? String(value) : `${value.min}-${value.max}`)]
+      }),
+    ]),
+  )
+  return next
+}

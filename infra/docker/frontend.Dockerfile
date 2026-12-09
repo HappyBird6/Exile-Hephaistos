@@ -10,6 +10,7 @@ COPY backend/src/main/ /workspace/backend/src/main/
 COPY docs/legacy/evidence/ /workspace/docs/legacy/evidence/
 COPY README.md /workspace/README.md
 COPY docs/v0.5.5/ /workspace/docs/v0.5.5/
+COPY docs/v1.0/ /workspace/docs/v1.0/
 ARG VITE_CRAFT_SUPPORT_ENABLED=true
 ENV VITE_CRAFT_SUPPORT_ENABLED=$VITE_CRAFT_SUPPORT_ENABLED
 # Public assets may arrive with restrictive workspace permissions; Nginx runs as UID 101.

@@ -1,0 +1,130 @@
+package com.poe2craft.bootstrap;
+
+import static org.assertj.core.api.Assertions.assertThat;
+import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.post;
+import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.*;
+
+import com.fasterxml.jackson.databind.ObjectMapper;
+import com.poe2craft.configuration.BackendSettings;
+import com.poe2craft.craftingsupport.goal.api.GoalFilterErrors;
+import com.poe2craft.craftingsupport.goal.api.TestRouteController;
+import com.poe2craft.craftingsupport.goal.domain.GoalFilter;
+import com.poe2craft.craftingsupport.search.api.PathSearchController;
+import com.poe2craft.craftingsupport.search.api.PathSearchErrors;
+import com.poe2craft.craftingsupport.testroutes.application.TestRouteService;
+import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
+import com.poe2craft.shared.item.ItemState;
+import com.poe2craft.shared.item.SocketAugmentEffects;
+import com.poe2craft.shared.item.SocketAugments;
+import com.poe2craft.workbench.api.WorkbenchController;
+import java.util.List;
+import java.util.Map;
+import java.util.Random;
+import java.util.Set;
+import org.junit.jupiter.api.Test;
+import org.springframework.http.MediaType;
+import org.springframework.test.web.servlet.setup.MockMvcBuilders;
+
+/** 같은 1.0 작업대 아이템을 제작지원 및 기존 탐색 요청 경계로 보내 검증한다. */
+class CatalogReleaseCraftingTest {
+  @Test
+  void knownRuneCanStartSupportWhilePendingEffectsAndLegacySearchAreRejected() throws Exception {
+    var config = new CatalogConfiguration();
+    var solar = config.itemCatalog(config.workbenchDefinitions());
+    var workbench =
+        config.workbenchService(
+            solar, config.workbenchSimulator(solar, config.craftingEngine(solar)));
+    var initial = workbench.initial("wand", 82).state();
+    var base =
+        new ItemState(
+                initial.snapshotId(),
+                initial.baseItemId(),
+                82,
+                ItemState.Rarity.RARE,
+                initial.implicits(),
+                List.of(),
+                Set.of(),
+                1)
+            .withEquipmentQuality(0);
+    var item = SocketAugments.install(base, 0, "Lesser_Desert_Rune");
+    assertThat(
+            SocketAugmentEffects.render(
+                item.baseItemId(), "Lesser_Desert_Rune", item.installedAugments(), 1, false))
+        .contains("Gain 12% of Damage as Extra Fire Damage");
+
+    var simulator = workbench.simulator(item);
+    var exalt = simulator.apply(item, WorkbenchCurrency.EXALTED, Set.of(), new Random(1));
+    assertThat(exalt.applied()).isFalse();
+    assertThat(exalt.reason()).contains("1.0 values unconfirmed");
+    assertThat(exalt.state()).isEqualTo(item);
+    assertThat(simulator.recipePlan(item, WorkbenchCurrency.EXALTED, Set.of()).branches())
+        .isEmpty();
+    assertThat(
+            simulator
+                .apply(item, WorkbenchCurrency.ARCANISTS_ETCHER, Set.of(), new Random(1))
+                .applied())
+        .isTrue();
+
+    var json = new ObjectMapper();
+    var goals = new CraftingSupportConfiguration().goalFilterService(workbench);
+    var context = new GoalFilter.Context(item.snapshotId(), item.baseItemId(), item.itemLevel());
+    var goal =
+        new GoalFilter(
+            1,
+            goals.catalog(context).catalogVersion(),
+            new GoalFilter.General(
+                item.baseItemId(), new GoalFilter.Range(null, null), List.of(item.rarity()), 20),
+            List.of(new GoalFilter.Group("start", GoalFilter.Type.AND, true, null, List.of())));
+    var routes = new TestRouteService(workbench, goals, BackendSettings.defaults().testRoutes());
+    var mvc =
+        MockMvcBuilders.standaloneSetup(
+                new TestRouteController(routes, json),
+                new PathSearchController(null, json),
+                new WorkbenchController(workbench, null, null, json))
+            .setControllerAdvice(new GoalFilterErrors(), new PathSearchErrors())
+            .build();
+    var apply = "/api/v1/crafting/workbench/apply";
+    mvc.perform(
+            post(apply)
+                .contentType(MediaType.APPLICATION_JSON)
+                .content(json.writeValueAsString(Map.of("state", item, "action", "EXALTED"))))
+        .andExpect(status().isOk())
+        .andExpect(jsonPath("$.applied").value(false))
+        .andExpect(jsonPath("$.reason").value("Unavailable · 1.0 values unconfirmed"));
+    for (var flux : List.of("CHILLING_FLUX", "BLAZING_FLUX", "CRACKLING_FLUX", "VOID_FLUX"))
+      mvc.perform(
+              post(apply)
+                  .contentType(MediaType.APPLICATION_JSON)
+                  .content(json.writeValueAsString(Map.of("state", item, "action", flux))))
+          .andExpect(status().isUnprocessableEntity())
+          .andExpect(jsonPath("$.code").value("CATALOG_DATA_UNCONFIRMED"));
+
+    var support = "/api/v1/crafting/support/goal-filters/routes";
+    for (var start : List.of(base, item))
+      mvc.perform(
+              post(support)
+                  .contentType(MediaType.APPLICATION_JSON)
+                  .content(json.writeValueAsString(Map.of("item", start, "goal", goal))))
+          .andExpect(
+              result ->
+                  assertThat(result.getResponse().getStatus())
+                      .as(result.getResponse().getContentAsString())
+                      .isEqualTo(200))
+          .andExpect(jsonPath("$.routes").isArray());
+
+    var pending =
+        item.withAugments(List.of(new ItemState.InstalledAugment(0, "Lesser_Storm_Rune")));
+    mvc.perform(
+            post(support)
+                .contentType(MediaType.APPLICATION_JSON)
+                .content(json.writeValueAsString(Map.of("item", pending, "goal", goal))))
+        .andExpect(status().isUnprocessableEntity())
+        .andExpect(jsonPath("$.issues[0].code").value("RUNE_EFFECT_UNCONFIRMED"));
+    mvc.perform(
+            post("/api/v1/crafting/path-searches")
+                .contentType(MediaType.APPLICATION_JSON)
+                .content(
+                    json.writeValueAsString(Map.of("start", Map.of("item", item), "goal", goal))))
+        .andExpect(status().isUnprocessableEntity());
+  }
+}

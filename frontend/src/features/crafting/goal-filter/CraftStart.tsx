@@ -1,6 +1,9 @@
+import release from '../releaseAvailability.json'
+import { releaseMessages } from '../releaseMessages'
 import { infuserSupportsBase } from '../qualityInfuser'
 import { CraftingRules } from './CraftingRules'
 import { augmentEffect } from '../socketAugments'
+import { installedAugmentEffects } from '../augmentEffects'
 import { supportLayoutMessages } from '../supportLayoutMessages'
 import { resetMessages } from './resetMessages'
 import { currentPresetGoal, type PresetEditor } from './supportPresetStorage'
@@ -703,6 +706,11 @@ export function CraftStart({
   const context = draft.item ?? selected?.initial.state
   const stateIssues =
     selected && draft.item ? startItemIssues(selected.initial, draft.item) : []
+  const pendingRune = draft.item?.installedAugments?.some((augment) =>
+    release.pendingRuneIds.includes(augment.augmentId),
+  )
+  const pendingPool =
+    draft.item && release.pendingPoolBaseIds.includes(draft.item.baseItemId)
   const availableModifiers =
     selected && draft.item
       ? eligibleStartModifiers(selected.initial, draft.item)
@@ -718,20 +726,35 @@ export function CraftStart({
         card.itemClass === 'Amulets'
           ? uiText('Amulet', locale)
           : card.itemClass,
-      modifiers: card.modifiers.map((line) => {
-        const modifier =
-          item &&
-          [...item.implicits, ...item.explicits].find(
-            (m) => m.modifierId === line.id,
-          )
-        const definition = definitions?.[line.id]
-        return modifier && definition
-          ? {
-              ...line,
-              text: localizedModifierText(definition, modifier.values, locale),
-            }
-          : line
-      }),
+      modifiers: [
+        ...card.modifiers.map((line) => {
+          const modifier =
+            item &&
+            [...item.implicits, ...item.explicits].find(
+              (m) => m.modifierId === line.id,
+            )
+          const definition = definitions?.[line.id]
+          return modifier && definition
+            ? {
+                ...line,
+                text: localizedModifierText(
+                  definition,
+                  modifier.values,
+                  locale,
+                ),
+              }
+            : line
+        }),
+        ...(!item || card.modifiers.some((line) => line.kind === 'rune')
+          ? []
+          : installedAugmentEffects(item, locale, false, definitions ?? {}).map(
+              (effect) => ({
+                id: `socket-${effect.slot}-${effect.bonded}`,
+                kind: 'rune' as const,
+                text: effect.text,
+              }),
+            )),
+      ],
     }
   }
   const reloadControl = (
@@ -1128,6 +1151,7 @@ export function CraftStart({
                     checking ||
                     Boolean(draft.issue) ||
                     Boolean(stateIssues.length) ||
+                    pendingRune ||
                     !draft.searchGoal?.ready ||
                     !currentProvenance ||
                     levelConflict
@@ -1164,6 +1188,12 @@ export function CraftStart({
                 >
                   {copy.start}
                 </button>
+                {pendingRune && (
+                  <p role="alert">{releaseMessages[locale].rune}</p>
+                )}
+                {pendingPool && (
+                  <p role="status">{releaseMessages[locale].pool}</p>
+                )}
                 {draft.searchIssue && (
                   <p role="alert">{pathTreeMessages[locale].unsupported}</p>
                 )}

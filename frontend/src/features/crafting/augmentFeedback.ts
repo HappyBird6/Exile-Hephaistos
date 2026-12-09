@@ -1,5 +1,7 @@
 import { socketBound, visibleAugmentText } from './augmentRules'
 import { augments } from './socketAugments'
+import release from './releaseAvailability.json'
+import { releaseMessages } from './releaseMessages'
 import type { Locale } from '../../shared/i18n/i18n'
 import { uiText } from '../../shared/i18n/i18n'
 
@@ -35,6 +37,7 @@ export function augmentFeedbackLines(
 ): string[] | undefined {
   const entry = augments.find((a) => a.id === id)
   if (!entry) return undefined
+  if (release.pendingRuneIds.includes(id)) return [releaseMessages[locale].rune]
   const lines = groups.flatMap((classes, index) => {
     const effects = new Map<string, string[]>()
     for (const itemClass of classes) {

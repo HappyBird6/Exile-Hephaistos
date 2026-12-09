@@ -1,3 +1,5 @@
+import { catalogRelease, releaseBaseDisplay, replaceRuneNumber } from './catalog-release.mjs'
+import { versionRoot } from './catalog-version.mjs'
 import { localeCodes } from "./public-contracts.mjs";
 // Completeness is based on active catalog identities, not matching UI key counts.
 import fs from "./evidence-files.cjs";
@@ -38,6 +40,12 @@ function currentBaseEvidence(baseId) {
   );
   return JSON.parse(fs.readFileSync(path, "utf8")).localized;
 }
+const release = catalogRelease(versionRoot)
+const changes = release ? new Map(JSON.parse(fs.readFileSync(
+  'backend/src/main/resources/catalog/release-availability.json', 'utf8',
+)).baseChanges.map(row => [row.metadataId, row])) : new Map()
+const requirement = (text, change) => change?.requiredLevel !== undefined
+  ? text.replace(/\d+/, String(change.requiredLevel)) : text
 const augmentDisplay = JSON.parse(
   fs.readFileSync("frontend/src/shared/i18n/augmentDisplay.json", "utf8"),
 );
@@ -120,6 +128,7 @@ for (const [baseKey, base] of Object.entries(
     ),
   ),
 )) {
+  const change = changes.get(base.id)
   const currentEvidence = baseImages[base.id]?.source?.endsWith("/base-source.json")
     ? currentBaseEvidence(base.id)
     : null;
@@ -132,8 +141,9 @@ for (const [baseKey, base] of Object.entries(
     if (currentEvidence) {
       const source = currentEvidence[l];
       assert.equal(source.fields.Type, base.id, `${l}:source base identity:${base.id}`);
-      assert.deepEqual(base.sourceProperties[l], source.properties, `${l}:source properties:${base.id}`);
-      assert.equal(base.requirements[l], source.requirements, `${l}:source requirements:${base.id}`);
+      const display = releaseBaseDisplay({ sourceProperties: { [l]: source.properties } }, change, currentEvidence.en.properties)
+      assert.deepEqual(base.sourceProperties[l], display.sourceProperties[l], `${l}:source properties:${base.id}`);
+      assert.equal(base.requirements[l], requirement(source.requirements, change), `${l}:source requirements:${base.id}`);
       if (source.requirements === "") {
         assert.equal(base.requiredLevel, 0, `${l}:source has no character requirement:${base.id}`);
         for (const attribute of ["strength", "dexterity", "intelligence"])
@@ -149,9 +159,12 @@ for (const [baseKey, base] of Object.entries(
       const display = baseDisplay[baseKey]?.[l] ?? {
         requirements: base.requirements[l],
       };
-      if (current)
-        assert.deepEqual(base.sourceProperties[l], current.properties,
+      if (current) {
+        const source = currentBaseEvidence(base.id)
+        const adjusted = releaseBaseDisplay({ sourceProperties: { [l]: current.properties } }, change, source.en.properties)
+        assert.deepEqual(base.sourceProperties[l], adjusted.sourceProperties[l],
           `${l}:source properties:${base.id}`);
+      }
       assert.equal(
         source.baseId,
         base.id,
@@ -159,7 +172,7 @@ for (const [baseKey, base] of Object.entries(
       );
       assert.equal(
         display.requirements,
-        source.requirements,
+        requirement(source.requirements, change),
         `${l}:source requirements:${base.id}`,
       );
       assert.equal(
@@ -380,11 +393,14 @@ for (const entry of JSON.parse(
     );
     for (const [equipment, text] of Object.entries(display.effects)) {
       assert(text, `${locale}:augment effect:${entry.id}:${equipment}`);
+      const patch = release?.runeNumbers[entry.id]
+      const revert = (line) => patch?.classes.includes(equipment)
+        ? replaceRuneNumber(line, { previous: patch.current, current: patch.previous }) : line
       const source = addedSources.augmentEffects.find(
         (source) =>
           source.locale === locale &&
-          source.englishText === entry.effects[equipment].en &&
-          source.localizedText === text,
+          source.englishText === revert(entry.effects[equipment].en) &&
+          source.localizedText === revert(text),
       );
       assert(
         source,

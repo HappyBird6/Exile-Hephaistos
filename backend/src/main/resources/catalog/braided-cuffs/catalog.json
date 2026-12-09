@@ -7,9 +7,9 @@
     "rawSha256": "adcffc62663165d5d9b6a3fd17235d6452c8b11160ac3a5095201d68835979e2",
     "detailsSha256": "e110bf2602b83c23d5e298f9e9668aedb8cdcf1bbf40d05f414443789826c9bc",
     "prefixCount": 81,
-    "suffixCount": 111,
+    "suffixCount": 106,
     "prefixWeight": 60700,
-    "suffixWeight": 82500
+    "suffixWeight": 78750
   },
   "base": {
     "id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt1Cruel",
@@ -4776,131 +4776,6 @@
         "attack"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FIncreasedAccuracy9"
-    },
-    {
-      "id": "stocky-mitts:suffix:of-ire",
-      "name": "of Ire",
-      "layer": "EXPLICIT",
-      "affixType": "SUFFIX",
-      "familyIds": [
-        "CriticalStrikeMultiplier"
-      ],
-      "requiredItemLevel": 8,
-      "weight": 1000,
-      "tier": 5,
-      "text": "(10—14)% increased Critical Damage Bonus",
-      "stats": [
-        {
-          "id": "base_critical_strike_multiplier_+",
-          "min": 10,
-          "max": 14
-        }
-      ],
-      "tags": [
-        "damage",
-        "critical"
-      ],
-      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/b4204948fbc53e8566e386263f003b199e5e7b4be71d8854c535b8786a0ab57b"
-    },
-    {
-      "id": "stocky-mitts:suffix:of-anger",
-      "name": "of Anger",
-      "layer": "EXPLICIT",
-      "affixType": "SUFFIX",
-      "familyIds": [
-        "CriticalStrikeMultiplier"
-      ],
-      "requiredItemLevel": 21,
-      "weight": 1000,
-      "tier": 4,
-      "text": "(15—19)% increased Critical Damage Bonus",
-      "stats": [
-        {
-          "id": "base_critical_strike_multiplier_+",
-          "min": 15,
-          "max": 19
-        }
-      ],
-      "tags": [
-        "damage",
-        "critical"
-      ],
-      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/0d9e7c364863d0160202b4afe7cf8152bd46a8dc7129a0607a0b3e17c3e48891"
-    },
-    {
-      "id": "stocky-mitts:suffix:of-rage",
-      "name": "of Rage",
-      "layer": "EXPLICIT",
-      "affixType": "SUFFIX",
-      "familyIds": [
-        "CriticalStrikeMultiplier"
-      ],
-      "requiredItemLevel": 31,
-      "weight": 1000,
-      "tier": 3,
-      "text": "(20—24)% increased Critical Damage Bonus",
-      "stats": [
-        {
-          "id": "base_critical_strike_multiplier_+",
-          "min": 20,
-          "max": 24
-        }
-      ],
-      "tags": [
-        "damage",
-        "critical"
-      ],
-      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/08aff6ce8cf222e56afe73998c6ebe37d41b11657de3a5d34904ced97fdf72cc"
-    },
-    {
-      "id": "stocky-mitts:suffix:of-fury",
-      "name": "of Fury",
-      "layer": "EXPLICIT",
-      "affixType": "SUFFIX",
-      "familyIds": [
-        "CriticalStrikeMultiplier"
-      ],
-      "requiredItemLevel": 45,
-      "weight": 500,
-      "tier": 2,
-      "text": "(25—29)% increased Critical Damage Bonus",
-      "stats": [
-        {
-          "id": "base_critical_strike_multiplier_+",
-          "min": 25,
-          "max": 29
-        }
-      ],
-      "tags": [
-        "damage",
-        "critical"
-      ],
-      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/60c3288f8110a53a1b097c75abf8f51651814038acd0073682a2d6fa78e76c26"
-    },
-    {
-      "id": "stocky-mitts:suffix:of-ferocity",
-      "name": "of Ferocity",
-      "layer": "EXPLICIT",
-      "affixType": "SUFFIX",
-      "familyIds": [
-        "CriticalStrikeMultiplier"
-      ],
-      "requiredItemLevel": 59,
-      "weight": 250,
-      "tier": 1,
-      "text": "(30—34)% increased Critical Damage Bonus",
-      "stats": [
-        {
-          "id": "base_critical_strike_multiplier_+",
-          "min": 30,
-          "max": 34
-        }
-      ],
-      "tags": [
-        "damage",
-        "critical"
-      ],
-      "sourceUrl": "https://cdn.poe2db.tw/cache2/us/Poe_Data_Mods_hover/7394e1a33ef5e1e9a622eb241319ff824dbf48f803cee9521bbd6bc0d0bdad15"
     },
     {
       "id": "stocky-mitts:suffix:of-plunder",

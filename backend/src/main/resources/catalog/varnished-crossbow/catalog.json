@@ -7,9 +7,9 @@
     "rawSha256": "0fdfd3720354ea286672c365df1b78432aca2170c3c81712b4d8e4d82e8425bf",
     "detailsSha256": "21fb3e293cf3fe5bdbd0052031b5dd114a3c04450fc0ce26ef3ed5452b4717ff",
     "prefixCount": 76,
-    "suffixCount": 78,
+    "suffixCount": 72,
     "prefixWeight": 44755,
-    "suffixWeight": 52125
+    "suffixWeight": 48250
   },
   "base": {
     "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4",
@@ -3355,156 +3355,6 @@
         "attack"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalIncreasedAccuracy10"
-    },
-    {
-      "id": "crude-bow:suffix:of-menace",
-      "name": "of Menace",
-      "layer": "EXPLICIT",
-      "affixType": "SUFFIX",
-      "familyIds": [
-        "CriticalStrikeChanceIncrease"
-      ],
-      "requiredItemLevel": 1,
-      "weight": 1000,
-      "tier": 6,
-      "text": "+(1.01—1.5)% to Critical Hit Chance",
-      "stats": [
-        {
-          "id": "local_critical_strike_chance",
-          "min": 101,
-          "max": 150
-        }
-      ],
-      "tags": [
-        "attack",
-        "critical"
-      ],
-      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalCriticalStrikeChance1"
-    },
-    {
-      "id": "crude-bow:suffix:of-havoc",
-      "name": "of Havoc",
-      "layer": "EXPLICIT",
-      "affixType": "SUFFIX",
-      "familyIds": [
-        "CriticalStrikeChanceIncrease"
-      ],
-      "requiredItemLevel": 20,
-      "weight": 1000,
-      "tier": 5,
-      "text": "+(1.51—2.1)% to Critical Hit Chance",
-      "stats": [
-        {
-          "id": "local_critical_strike_chance",
-          "min": 151,
-          "max": 210
-        }
-      ],
-      "tags": [
-        "attack",
-        "critical"
-      ],
-      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalCriticalStrikeChance2"
-    },
-    {
-      "id": "crude-bow:suffix:of-disaster",
-      "name": "of Disaster",
-      "layer": "EXPLICIT",
-      "affixType": "SUFFIX",
-      "familyIds": [
-        "CriticalStrikeChanceIncrease"
-      ],
-      "requiredItemLevel": 30,
-      "weight": 1000,
-      "tier": 4,
-      "text": "+(2.11—2.7)% to Critical Hit Chance",
-      "stats": [
-        {
-          "id": "local_critical_strike_chance",
-          "min": 211,
-          "max": 270
-        }
-      ],
-      "tags": [
-        "attack",
-        "critical"
-      ],
-      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalCriticalStrikeChance3"
-    },
-    {
-      "id": "crude-bow:suffix:of-calamity",
-      "name": "of Calamity",
-      "layer": "EXPLICIT",
-      "affixType": "SUFFIX",
-      "familyIds": [
-        "CriticalStrikeChanceIncrease"
-      ],
-      "requiredItemLevel": 44,
-      "weight": 500,
-      "tier": 3,
-      "text": "+(3.11—3.8)% to Critical Hit Chance",
-      "stats": [
-        {
-          "id": "local_critical_strike_chance",
-          "min": 311,
-          "max": 380
-        }
-      ],
-      "tags": [
-        "attack",
-        "critical"
-      ],
-      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalCriticalStrikeChance4"
-    },
-    {
-      "id": "crude-bow:suffix:of-ruin",
-      "name": "of Ruin",
-      "layer": "EXPLICIT",
-      "affixType": "SUFFIX",
-      "familyIds": [
-        "CriticalStrikeChanceIncrease"
-      ],
-      "requiredItemLevel": 59,
-      "weight": 250,
-      "tier": 2,
-      "text": "+(3.81—4.4)% to Critical Hit Chance",
-      "stats": [
-        {
-          "id": "local_critical_strike_chance",
-          "min": 381,
-          "max": 440
-        }
-      ],
-      "tags": [
-        "attack",
-        "critical"
-      ],
-      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalCriticalStrikeChance5"
-    },
-    {
-      "id": "crude-bow:suffix:of-unmaking",
-      "name": "of Unmaking",
-      "layer": "EXPLICIT",
-      "affixType": "SUFFIX",
-      "familyIds": [
-        "CriticalStrikeChanceIncrease"
-      ],
-      "requiredItemLevel": 73,
-      "weight": 125,
-      "tier": 1,
-      "text": "+(4.41—5)% to Critical Hit Chance",
-      "stats": [
-        {
-          "id": "local_critical_strike_chance",
-          "min": 441,
-          "max": 500
-        }
-      ],
-      "tags": [
-        "attack",
-        "critical"
-      ],
-      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalCriticalStrikeChance6"
     },
     {
       "id": "crude-bow:suffix:of-ire",

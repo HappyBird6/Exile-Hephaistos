@@ -43,12 +43,12 @@
         "es": "+10% a la resistencia al fuego"
       },
       "Wands": {
-        "en": "Gain 6% of Damage as Extra Fire Damage",
-        "ko": "피해의 6%를 추가 화염 피해로 획득",
-        "zh-CN": "获得相当于伤害 6% 的额外火焰伤害",
-        "zh-TW": "獲得等同於傷害6%的額外火焰傷害",
-        "ja": "ダメージの6%を追加火ダメージとして獲得する",
-        "es": "Ganas el 6% del daño como daño de fuego extra"
+        "en": "Gain 12% of Damage as Extra Fire Damage",
+        "ko": "피해의 12%를 추가 화염 피해로 획득",
+        "zh-CN": "获得相当于伤害 12% 的额外火焰伤害",
+        "zh-TW": "獲得等同於傷害12%的額外火焰傷害",
+        "ja": "ダメージの12%を追加火ダメージとして獲得する",
+        "es": "Ganas el 12% del daño como daño de fuego extra"
       },
       "Bows": {
         "en": "Adds 4 to 6 Fire Damage",
@@ -99,11 +99,11 @@
         "es": "Agrega de 4 a 6 de daño de fuego"
       },
       "Staves": {
-        "en": "Gain 6% of Damage as Extra Fire Damage",
-        "ko": "피해의 6%를 추가 화염 피해로 획득",
-        "zh-CN": "获得相当于伤害 6% 的额外火焰伤害",
-        "zh-TW": "獲得等同於傷害6%的額外火焰傷害",
-        "ja": "ダメージの6%を追加火ダメージとして獲得する"
+        "en": "Gain 12% of Damage as Extra Fire Damage",
+        "ko": "피해의 12%를 추가 화염 피해로 획득",
+        "zh-CN": "获得相当于伤害 12% 的额外火焰伤害",
+        "zh-TW": "獲得等同於傷害12%的額外火焰傷害",
+        "ja": "ダメージの12%を追加火ダメージとして獲得する"
       },
       "Talismans": {
         "en": "Adds 4 to 6 Fire Damage",
@@ -252,7 +252,7 @@
       }
     },
     "image": "/assets/augments/Lesser_Desert_Rune.webp",
-    "selectionEnabled": false,
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10"],
@@ -262,7 +262,8 @@
       "ja": ["スタック数: 1 / 10"],
       "es": ["Tamaño de la pila: 1 / 10"]
     },
-    "sourceUrl": "https://poe2db.tw/us/Lesser_Desert_Rune"
+    "sourceUrl": "https://poe2db.tw/us/Lesser_Desert_Rune",
+    "selectionClasses": ["Wands", "Staves"]
   },
   {
     "id": "Desert_Rune",
@@ -308,12 +309,12 @@
         "es": "+14% a la resistencia al fuego"
       },
       "Wands": {
-        "en": "Gain 8% of Damage as Extra Fire Damage",
-        "ko": "피해의 8%를 추가 화염 피해로 획득",
-        "zh-CN": "获得相当于伤害 8% 的额外火焰伤害",
-        "zh-TW": "獲得等同於傷害8%的額外火焰傷害",
-        "ja": "ダメージの8%を追加火ダメージとして獲得する",
-        "es": "Ganas el 8% del daño como daño de fuego extra"
+        "en": "Gain 14% of Damage as Extra Fire Damage",
+        "ko": "피해의 14%를 추가 화염 피해로 획득",
+        "zh-CN": "获得相当于伤害 14% 的额外火焰伤害",
+        "zh-TW": "獲得等同於傷害14%的額外火焰傷害",
+        "ja": "ダメージの14%を追加火ダメージとして獲得する",
+        "es": "Ganas el 14% del daño como daño de fuego extra"
       },
       "Bows": {
         "en": "Adds 7 to 11 Fire Damage",
@@ -364,11 +365,11 @@
         "es": "Agrega de 7 a 11 de daño de fuego"
       },
       "Staves": {
-        "en": "Gain 8% of Damage as Extra Fire Damage",
-        "ko": "피해의 8%를 추가 화염 피해로 획득",
-        "zh-CN": "获得相当于伤害 8% 的额外火焰伤害",
-        "zh-TW": "獲得等同於傷害8%的額外火焰傷害",
-        "ja": "ダメージの8%を追加火ダメージとして獲得する"
+        "en": "Gain 14% of Damage as Extra Fire Damage",
+        "ko": "피해의 14%를 추가 화염 피해로 획득",
+        "zh-CN": "获得相当于伤害 14% 的额外火焰伤害",
+        "zh-TW": "獲得等同於傷害14%的額外火焰傷害",
+        "ja": "ダメージの14%を追加火ダメージとして獲得する"
       },
       "Talismans": {
         "en": "Adds 7 to 11 Fire Damage",
@@ -573,12 +574,12 @@
         "es": "+18% a la resistencia al fuego"
       },
       "Wands": {
-        "en": "Gain 10% of Damage as Extra Fire Damage",
-        "ko": "피해의 10%를 추가 화염 피해로 획득",
-        "zh-CN": "获得相当于伤害 10% 的额外火焰伤害",
-        "zh-TW": "獲得等同於傷害10%的額外火焰傷害",
-        "ja": "ダメージの10%を追加火ダメージとして獲得する",
-        "es": "Ganas el 10% del daño como daño de fuego extra"
+        "en": "Gain 16% of Damage as Extra Fire Damage",
+        "ko": "피해의 16%를 추가 화염 피해로 획득",
+        "zh-CN": "获得相当于伤害 16% 的额外火焰伤害",
+        "zh-TW": "獲得等同於傷害16%的額外火焰傷害",
+        "ja": "ダメージの16%を追加火ダメージとして獲得する",
+        "es": "Ganas el 16% del daño como daño de fuego extra"
       },
       "Bows": {
         "en": "Adds 13 to 16 Fire Damage",
@@ -629,11 +630,11 @@
         "es": "Agrega de 13 a 16 de daño de fuego"
       },
       "Staves": {
-        "en": "Gain 10% of Damage as Extra Fire Damage",
-        "ko": "피해의 10%를 추가 화염 피해로 획득",
-        "zh-CN": "获得相当于伤害 10% 的额外火焰伤害",
-        "zh-TW": "獲得等同於傷害10%的額外火焰傷害",
-        "ja": "ダメージの10%を追加火ダメージとして獲得する"
+        "en": "Gain 16% of Damage as Extra Fire Damage",
+        "ko": "피해의 16%를 추가 화염 피해로 획득",
+        "zh-CN": "获得相当于伤害 16% 的额外火焰伤害",
+        "zh-TW": "獲得等同於傷害16%的額外火焰傷害",
+        "ja": "ダメージの16%を追加火ダメージとして獲得する"
       },
       "Talismans": {
         "en": "Adds 13 to 16 Fire Damage",
@@ -838,12 +839,12 @@
         "es": "+22% a la resistencia al fuego"
       },
       "Wands": {
-        "en": "Gain 12% of Damage as Extra Fire Damage",
-        "ko": "피해의 12%를 추가 화염 피해로 획득",
-        "zh-CN": "获得相当于伤害 12% 的额外火焰伤害",
-        "zh-TW": "獲得等同於傷害12%的額外火焰傷害",
-        "ja": "ダメージの12%を追加火ダメージとして獲得する",
-        "es": "Ganas el 12% del daño como daño de fuego extra"
+        "en": "Gain 18% of Damage as Extra Fire Damage",
+        "ko": "피해의 18%를 추가 화염 피해로 획득",
+        "zh-CN": "获得相当于伤害 18% 的额外火焰伤害",
+        "zh-TW": "獲得等同於傷害18%的額外火焰傷害",
+        "ja": "ダメージの18%を追加火ダメージとして獲得する",
+        "es": "Ganas el 18% del daño como daño de fuego extra"
       },
       "Bows": {
         "en": "Adds 17 to 20 Fire Damage",
@@ -894,11 +895,11 @@
         "es": "Agrega de 17 a 20 de daño de fuego"
       },
       "Staves": {
-        "en": "Gain 12% of Damage as Extra Fire Damage",
-        "ko": "피해의 12%를 추가 화염 피해로 획득",
-        "zh-CN": "获得相当于伤害 12% 的额外火焰伤害",
-        "zh-TW": "獲得等同於傷害12%的額外火焰傷害",
-        "ja": "ダメージの12%を追加火ダメージとして獲得する"
+        "en": "Gain 18% of Damage as Extra Fire Damage",
+        "ko": "피해의 18%를 추가 화염 피해로 획득",
+        "zh-CN": "获得相当于伤害 18% 的额外火焰伤害",
+        "zh-TW": "獲得等同於傷害18%的額外火焰傷害",
+        "ja": "ダメージの18%を追加火ダメージとして獲得する"
       },
       "Talismans": {
         "en": "Adds 17 to 20 Fire Damage",
@@ -2107,7 +2108,7 @@
       }
     },
     "image": "/assets/augments/Perfect_Glacial_Rune.webp",
-    "selectionEnabled": true,
+    "selectionEnabled": false,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Requires:  Level 50"],
@@ -3167,7 +3168,7 @@
       }
     },
     "image": "/assets/augments/Perfect_Storm_Rune.webp",
-    "selectionEnabled": true,
+    "selectionEnabled": false,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Requires:  Level 50"],
@@ -4227,7 +4228,7 @@
       }
     },
     "image": "/assets/augments/Perfect_Iron_Rune.webp",
-    "selectionEnabled": true,
+    "selectionEnabled": false,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Requires:  Level 50"],
@@ -5287,7 +5288,7 @@
       }
     },
     "image": "/assets/augments/Perfect_Body_Rune.webp",
-    "selectionEnabled": true,
+    "selectionEnabled": false,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Requires:  Level 50"],
@@ -6347,7 +6348,7 @@
       }
     },
     "image": "/assets/augments/Perfect_Mind_Rune.webp",
-    "selectionEnabled": true,
+    "selectionEnabled": false,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Requires:  Level 50"],
@@ -9527,7 +9528,7 @@
       }
     },
     "image": "/assets/augments/Perfect_Stone_Rune.webp",
-    "selectionEnabled": true,
+    "selectionEnabled": false,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Requires:  Level 50"],
@@ -10587,7 +10588,7 @@
       }
     },
     "image": "/assets/augments/Perfect_Vision_Rune.webp",
-    "selectionEnabled": true,
+    "selectionEnabled": false,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Requires:  Level 50"],
@@ -11214,12 +11215,12 @@
       "ja": ["スタック数: 1 / 10", "個数制限: 1"],
       "es": ["Tamaño de la pila: 1 / 10", "Limitado a: 1"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Soul_Core_of_Puhuarte",
     "limit": {
       "count": 1,
       "group": "Soul_Core_of_Puhuarte"
     },
-    "legacyLimitExempt": true,
-    "sourceUrl": "https://poe2db.tw/us/Soul_Core_of_Puhuarte"
+    "legacyLimitExempt": true
   },
   {
     "id": "Soul_Core_of_Azcapa",
@@ -17071,12 +17072,12 @@
       "ja": ["スタック数: 1 / 10", "個数制限: 1"],
       "es": ["Tamaño de la pila: 1 / 10", "Limitado a: 1"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Soul_Core_of_Xopec",
     "limit": {
       "count": 1,
       "group": "Soul_Core_of_Xopec"
     },
-    "legacyLimitExempt": true,
-    "sourceUrl": "https://poe2db.tw/us/Soul_Core_of_Xopec"
+    "legacyLimitExempt": true
   },
   {
     "id": "Soul_Core_of_Topotante",
@@ -17231,12 +17232,12 @@
       "ja": ["スタック数: 1 / 10", "個数制限: 1"],
       "es": ["Tamaño de la pila: 1 / 10", "Limitado a: 1"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Soul_Core_of_Topotante",
     "limit": {
       "count": 1,
       "group": "Soul_Core_of_Topotante"
     },
-    "legacyLimitExempt": true,
-    "sourceUrl": "https://poe2db.tw/us/Soul_Core_of_Topotante"
+    "legacyLimitExempt": true
   },
   {
     "id": "Soul_Core_of_Quipolatl",
@@ -17381,7 +17382,7 @@
       }
     },
     "image": "/assets/augments/Soul_Core_of_Quipolatl.webp",
-    "selectionEnabled": true,
+    "selectionEnabled": false,
     "kind": "Soul_Core",
     "properties": {
       "en": ["Stack Size: 1 / 10"],
@@ -17550,12 +17551,12 @@
       "ja": ["スタック数: 1 / 10", "個数制限: 1"],
       "es": ["Tamaño de la pila: 1 / 10", "Limitado a: 1"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Soul_Core_of_Opiloti",
     "limit": {
       "count": 1,
       "group": "Soul_Core_of_Opiloti"
     },
-    "legacyLimitExempt": true,
-    "sourceUrl": "https://poe2db.tw/us/Soul_Core_of_Opiloti"
+    "legacyLimitExempt": true
   },
   {
     "id": "Soul_Core_of_Zalatl",
@@ -17710,12 +17711,12 @@
       "ja": ["スタック数: 1 / 10", "個数制限: 1"],
       "es": ["Tamaño de la pila: 1 / 10", "Limitado a: 1"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Soul_Core_of_Zalatl",
     "limit": {
       "count": 1,
       "group": "Soul_Core_of_Zalatl"
     },
-    "legacyLimitExempt": true,
-    "sourceUrl": "https://poe2db.tw/us/Soul_Core_of_Zalatl"
+    "legacyLimitExempt": true
   },
   {
     "id": "Soul_Core_of_Tzamoto",
@@ -17870,12 +17871,12 @@
       "ja": ["スタック数: 1 / 10", "個数制限: 1"],
       "es": ["Tamaño de la pila: 1 / 10", "Limitado a: 1"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Soul_Core_of_Tzamoto",
     "limit": {
       "count": 1,
       "group": "Soul_Core_of_Tzamoto"
     },
-    "legacyLimitExempt": true,
-    "sourceUrl": "https://poe2db.tw/us/Soul_Core_of_Tzamoto"
+    "legacyLimitExempt": true
   },
   {
     "id": "Soul_Core_of_Jiquani",
@@ -18030,12 +18031,12 @@
       "ja": ["スタック数: 1 / 10", "個数制限: 1"],
       "es": ["Tamaño de la pila: 1 / 10", "Limitado a: 1"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Soul_Core_of_Jiquani",
     "limit": {
       "count": 1,
       "group": "Soul_Core_of_Jiquani"
     },
-    "legacyLimitExempt": true,
-    "sourceUrl": "https://poe2db.tw/us/Soul_Core_of_Jiquani"
+    "legacyLimitExempt": true
   },
   {
     "id": "Soul_Core_of_Ticaba",
@@ -18222,12 +18223,12 @@
       "ja": ["スタック数: 1 / 10", "個数制限: 1"],
       "es": ["Tamaño de la pila: 1 / 10", "Limitado a: 1"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Soul_Core_of_Ticaba",
     "limit": {
       "count": 1,
       "group": "Soul_Core_of_Ticaba"
     },
-    "legacyLimitExempt": true,
-    "sourceUrl": "https://poe2db.tw/us/Soul_Core_of_Ticaba"
+    "legacyLimitExempt": true
   },
   {
     "id": "Soul_Core_of_Vizoma",
@@ -18384,12 +18385,12 @@
       "ja": ["スタック数: 1 / 10", "個数制限: 1"],
       "es": ["Tamaño de la pila: 1 / 10", "Limitado a: 1"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Soul_Core_of_Vizoma",
     "limit": {
       "count": 1,
       "group": "Soul_Core_of_Vizoma"
     },
-    "legacyLimitExempt": true,
-    "sourceUrl": "https://poe2db.tw/us/Soul_Core_of_Vizoma"
+    "legacyLimitExempt": true
   },
   {
     "id": "Amanamus_Gaze",
@@ -18454,6 +18455,7 @@
       }
     },
     "image": "/assets/augments/Amanamus_Gaze.webp",
+    "selectionEnabled": true,
     "kind": "Abyssal_Eye",
     "properties": {
       "en": ["Limited to: 1 Ancient Augment", "Requires:  Level 60"],
@@ -18463,12 +18465,11 @@
       "ja": ["個数制限: 古代のオーグメント 1個", "装備条件： レベル 60"],
       "es": ["Limitado a: 1 mejora antigua", "Requiere:  Nivel 60"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Amanamus_Gaze",
     "limit": {
       "count": 1,
       "group": "Ancient Augment"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Amanamus_Gaze",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Ancient_Rune_of_Animosity",
@@ -18501,6 +18502,7 @@
       }
     },
     "image": "/assets/augments/Ancient_Rune_of_Animosity.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 30"],
@@ -18514,12 +18516,11 @@
         "Requiere:  Nivel 30"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Ancient_Rune_of_Animosity",
     "limit": {
       "count": 1,
       "group": "Ancient_Rune_of_Animosity"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Ancient_Rune_of_Animosity",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Ancient_Rune_of_Control",
@@ -18552,6 +18553,7 @@
       }
     },
     "image": "/assets/augments/Ancient_Rune_of_Control.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 30"],
@@ -18565,12 +18567,11 @@
         "Requiere:  Nivel 30"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Ancient_Rune_of_Control",
     "limit": {
       "count": 1,
       "group": "Ancient_Rune_of_Control"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Ancient_Rune_of_Control",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Ancient_Rune_of_Decay",
@@ -18603,6 +18604,7 @@
       }
     },
     "image": "/assets/augments/Ancient_Rune_of_Decay.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 30"],
@@ -18616,12 +18618,11 @@
         "Requiere:  Nivel 30"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Ancient_Rune_of_Decay",
     "limit": {
       "count": 1,
       "group": "Ancient_Rune_of_Decay"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Ancient_Rune_of_Decay",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Ancient_Rune_of_Detonation",
@@ -18654,6 +18655,7 @@
       }
     },
     "image": "/assets/augments/Ancient_Rune_of_Detonation.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 30"],
@@ -18667,12 +18669,11 @@
         "Requiere:  Nivel 30"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Ancient_Rune_of_Detonation",
     "limit": {
       "count": 1,
       "group": "Ancient_Rune_of_Detonation"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Ancient_Rune_of_Detonation",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Ancient_Rune_of_Discovery",
@@ -18705,6 +18706,7 @@
       }
     },
     "image": "/assets/augments/Ancient_Rune_of_Discovery.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 30"],
@@ -18718,12 +18720,11 @@
         "Requiere:  Nivel 30"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Ancient_Rune_of_Discovery",
     "limit": {
       "count": 1,
       "group": "Ancient_Rune_of_Discovery"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Ancient_Rune_of_Discovery",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Ancient_Rune_of_Dueling",
@@ -18756,6 +18757,7 @@
       }
     },
     "image": "/assets/augments/Ancient_Rune_of_Dueling.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 30"],
@@ -18769,12 +18771,11 @@
         "Requiere:  Nivel 30"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Ancient_Rune_of_Dueling",
     "limit": {
       "count": 1,
       "group": "Ancient_Rune_of_Dueling"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Ancient_Rune_of_Dueling",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Ancient_Rune_of_Prowess",
@@ -18807,6 +18808,7 @@
       }
     },
     "image": "/assets/augments/Ancient_Rune_of_Prowess.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 30"],
@@ -18820,12 +18822,11 @@
         "Requiere:  Nivel 30"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Ancient_Rune_of_Prowess",
     "limit": {
       "count": 1,
       "group": "Ancient_Rune_of_Prowess"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Ancient_Rune_of_Prowess",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Ancient_Rune_of_Retaliation",
@@ -18858,6 +18859,7 @@
       }
     },
     "image": "/assets/augments/Ancient_Rune_of_Retaliation.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 30"],
@@ -18871,12 +18873,11 @@
         "Requiere:  Nivel 30"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Ancient_Rune_of_Retaliation",
     "limit": {
       "count": 1,
       "group": "Ancient_Rune_of_Retaliation"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Ancient_Rune_of_Retaliation",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Ancient_Rune_of_Shattering",
@@ -18909,6 +18910,7 @@
       }
     },
     "image": "/assets/augments/Ancient_Rune_of_Shattering.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 30"],
@@ -18922,12 +18924,11 @@
         "Requiere:  Nivel 30"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Ancient_Rune_of_Shattering",
     "limit": {
       "count": 1,
       "group": "Ancient_Rune_of_Shattering"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Ancient_Rune_of_Shattering",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Ancient_Rune_of_Splinters",
@@ -18960,6 +18961,7 @@
       }
     },
     "image": "/assets/augments/Ancient_Rune_of_Splinters.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 30"],
@@ -18973,12 +18975,11 @@
         "Requiere:  Nivel 30"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Ancient_Rune_of_Splinters",
     "limit": {
       "count": 1,
       "group": "Ancient_Rune_of_Splinters"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Ancient_Rune_of_Splinters",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Ancient_Rune_of_the_Titan",
@@ -19011,6 +19012,7 @@
       }
     },
     "image": "/assets/augments/Ancient_Rune_of_the_Titan.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 30"],
@@ -19024,12 +19026,11 @@
         "Requiere:  Nivel 30"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Ancient_Rune_of_the_Titan",
     "limit": {
       "count": 1,
       "group": "Ancient_Rune_of_the_Titan"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Ancient_Rune_of_the_Titan",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Atmohuas_Soul_Core_of_Retreat",
@@ -19062,6 +19063,7 @@
       }
     },
     "image": "/assets/augments/Atmohuas_Soul_Core_of_Retreat.webp",
+    "selectionEnabled": true,
     "kind": "Soul_Core",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -19075,12 +19077,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Atmohuas_Soul_Core_of_Retreat",
     "limit": {
       "count": 1,
       "group": "Atmohuas_Soul_Core_of_Retreat"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Atmohuas_Soul_Core_of_Retreat",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Bear_Idol",
@@ -19113,6 +19114,7 @@
       }
     },
     "image": "/assets/augments/Bear_Idol.webp",
+    "selectionEnabled": true,
     "kind": "Idol",
     "properties": {
       "en": ["Stack Size: 1 / 10"],
@@ -19122,8 +19124,7 @@
       "ja": ["スタック数: 1 / 10"],
       "es": ["Tamaño de la pila: 1 / 10"]
     },
-    "sourceUrl": "https://poe2db.tw/us/Bear_Idol",
-    "selectionEnabled": true
+    "sourceUrl": "https://poe2db.tw/us/Bear_Idol"
   },
   {
     "id": "Boar_Idol",
@@ -19156,6 +19157,7 @@
       }
     },
     "image": "/assets/augments/Boar_Idol.webp",
+    "selectionEnabled": true,
     "kind": "Idol",
     "properties": {
       "en": ["Stack Size: 1 / 10"],
@@ -19165,8 +19167,7 @@
       "ja": ["スタック数: 1 / 10"],
       "es": ["Tamaño de la pila: 1 / 10"]
     },
-    "sourceUrl": "https://poe2db.tw/us/Boar_Idol",
-    "selectionEnabled": true
+    "sourceUrl": "https://poe2db.tw/us/Boar_Idol"
   },
   {
     "id": "Carved_Cunning",
@@ -19231,6 +19232,7 @@
       }
     },
     "image": "/assets/augments/Carved_Cunning.webp",
+    "selectionEnabled": true,
     "kind": "Idol",
     "properties": {
       "en": ["Limited to: 1 Ancient Augment", "Requires:  Level 60"],
@@ -19240,12 +19242,11 @@
       "ja": ["個数制限: 古代のオーグメント 1個", "装備条件： レベル 60"],
       "es": ["Limitado a: 1 mejora antigua", "Requiere:  Nivel 60"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Carved_Cunning",
     "limit": {
       "count": 1,
       "group": "Ancient Augment"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Carved_Cunning",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Carved_Majesty",
@@ -19310,6 +19311,7 @@
       }
     },
     "image": "/assets/augments/Carved_Majesty.webp",
+    "selectionEnabled": true,
     "kind": "Idol",
     "properties": {
       "en": ["Limited to: 1 Ancient Augment", "Requires:  Level 60"],
@@ -19319,12 +19321,11 @@
       "ja": ["個数制限: 古代のオーグメント 1個", "装備条件： レベル 60"],
       "es": ["Limitado a: 1 mejora antigua", "Requiere:  Nivel 60"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Carved_Majesty",
     "limit": {
       "count": 1,
       "group": "Ancient Augment"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Carved_Majesty",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Carved_Mischief",
@@ -19389,6 +19390,7 @@
       }
     },
     "image": "/assets/augments/Carved_Mischief.webp",
+    "selectionEnabled": true,
     "kind": "Idol",
     "properties": {
       "en": ["Limited to: 1 Ancient Augment", "Requires:  Level 60"],
@@ -19398,12 +19400,11 @@
       "ja": ["個数制限: 古代のオーグメント 1個", "装備条件： レベル 60"],
       "es": ["Limitado a: 1 mejora antigua", "Requiere:  Nivel 60"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Carved_Mischief",
     "limit": {
       "count": 1,
       "group": "Ancient Augment"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Carved_Mischief",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Carved_Tenacity",
@@ -19468,6 +19469,7 @@
       }
     },
     "image": "/assets/augments/Carved_Tenacity.webp",
+    "selectionEnabled": true,
     "kind": "Idol",
     "properties": {
       "en": ["Limited to: 1 Ancient Augment", "Requires:  Level 60"],
@@ -19477,12 +19479,11 @@
       "ja": ["個数制限: 古代のオーグメント 1個", "装備条件： レベル 60"],
       "es": ["Limitado a: 1 mejora antigua", "Requiere:  Nivel 60"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Carved_Tenacity",
     "limit": {
       "count": 1,
       "group": "Ancient Augment"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Carved_Tenacity",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Cat_Idol",
@@ -19515,6 +19516,7 @@
       }
     },
     "image": "/assets/augments/Cat_Idol.webp",
+    "selectionEnabled": true,
     "kind": "Idol",
     "properties": {
       "en": ["Stack Size: 1 / 10"],
@@ -19524,8 +19526,7 @@
       "ja": ["スタック数: 1 / 10"],
       "es": ["Tamaño de la pila: 1 / 10"]
     },
-    "sourceUrl": "https://poe2db.tw/us/Cat_Idol",
-    "selectionEnabled": true
+    "sourceUrl": "https://poe2db.tw/us/Cat_Idol"
   },
   {
     "id": "Cholotls_Soul_Core_of_War",
@@ -19558,6 +19559,7 @@
       }
     },
     "image": "/assets/augments/Cholotls_Soul_Core_of_War.webp",
+    "selectionEnabled": true,
     "kind": "Soul_Core",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -19571,12 +19573,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Cholotls_Soul_Core_of_War",
     "limit": {
       "count": 1,
       "group": "Cholotls_Soul_Core_of_War"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Cholotls_Soul_Core_of_War",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Citaqualotls_Soul_Core_of_Foulness",
@@ -19705,6 +19706,7 @@
       }
     },
     "image": "/assets/augments/Citaqualotls_Soul_Core_of_Foulness.webp",
+    "selectionEnabled": true,
     "kind": "Soul_Core",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -19718,12 +19720,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Citaqualotls_Soul_Core_of_Foulness",
     "limit": {
       "count": 1,
       "group": "Citaqualotls_Soul_Core_of_Foulness"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Citaqualotls_Soul_Core_of_Foulness",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Citaqualotls_Thesis",
@@ -19788,6 +19789,7 @@
       }
     },
     "image": "/assets/augments/Citaqualotls_Thesis.webp",
+    "selectionEnabled": true,
     "kind": "Soul_Core",
     "properties": {
       "en": ["Limited to: 1 Ancient Augment", "Requires:  Level 60"],
@@ -19797,12 +19799,11 @@
       "ja": ["個数制限: 古代のオーグメント 1個", "装備条件： レベル 60"],
       "es": ["Limitado a: 1 mejora antigua", "Requiere:  Nivel 60"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Citaqualotls_Thesis",
     "limit": {
       "count": 1,
       "group": "Ancient Augment"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Citaqualotls_Thesis",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Countess_Seskes_Rune_of_Archery",
@@ -19835,6 +19836,7 @@
       }
     },
     "image": "/assets/augments/Countess_Seskes_Rune_of_Archery.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -19848,12 +19850,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Countess_Seskes_Rune_of_Archery",
     "limit": {
       "count": 1,
       "group": "Countess_Seskes_Rune_of_Archery"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Countess_Seskes_Rune_of_Archery",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Courtesan_Mannans_Rune_of_Cruelty",
@@ -19886,6 +19887,7 @@
       }
     },
     "image": "/assets/augments/Courtesan_Mannans_Rune_of_Cruelty.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -19899,12 +19901,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Courtesan_Mannans_Rune_of_Cruelty",
     "limit": {
       "count": 1,
       "group": "Courtesan_Mannans_Rune_of_Cruelty"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Courtesan_Mannans_Rune_of_Cruelty",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Craiceanns_Rune_of_Recovery",
@@ -19937,6 +19938,7 @@
       }
     },
     "image": "/assets/augments/Craiceanns_Rune_of_Recovery.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -19950,12 +19952,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Craiceanns_Rune_of_Recovery",
     "limit": {
       "count": 1,
       "group": "Craiceanns_Rune_of_Recovery"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Craiceanns_Rune_of_Recovery",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Craiceanns_Rune_of_Warding",
@@ -19988,6 +19989,7 @@
       }
     },
     "image": "/assets/augments/Craiceanns_Rune_of_Warding.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -20001,12 +20003,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Craiceanns_Rune_of_Warding",
     "limit": {
       "count": 1,
       "group": "Craiceanns_Rune_of_Warding"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Craiceanns_Rune_of_Warding",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Emergent_Instinct",
@@ -20071,6 +20072,7 @@
       }
     },
     "image": "/assets/augments/Emergent_Instinct.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Ancient Augment", "Requires:  Level 60"],
@@ -20080,12 +20082,11 @@
       "ja": ["個数制限: 古代のオーグメント 1個", "装備条件： レベル 60"],
       "es": ["Limitado a: 1 mejora antigua", "Requiere:  Nivel 60"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Emergent_Instinct",
     "limit": {
       "count": 1,
       "group": "Ancient Augment"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Emergent_Instinct",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Emergent_Possibility",
@@ -20150,6 +20151,7 @@
       }
     },
     "image": "/assets/augments/Emergent_Possibility.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Ancient Augment", "Requires:  Level 60"],
@@ -20159,12 +20161,11 @@
       "ja": ["個数制限: 古代のオーグメント 1個", "装備条件： レベル 60"],
       "es": ["Limitado a: 1 mejora antigua", "Requiere:  Nivel 60"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Emergent_Possibility",
     "limit": {
       "count": 1,
       "group": "Ancient Augment"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Emergent_Possibility",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Emergent_Protection",
@@ -20229,6 +20230,7 @@
       }
     },
     "image": "/assets/augments/Emergent_Protection.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Ancient Augment", "Requires:  Level 60"],
@@ -20238,12 +20240,11 @@
       "ja": ["個数制限: 古代のオーグメント 1個", "装備条件： レベル 60"],
       "es": ["Limitado a: 1 mejora antigua", "Requiere:  Nivel 60"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Emergent_Protection",
     "limit": {
       "count": 1,
       "group": "Ancient Augment"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Emergent_Protection",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Emergent_Vigour",
@@ -20308,6 +20309,7 @@
       }
     },
     "image": "/assets/augments/Emergent_Vigour.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Ancient Augment", "Requires:  Level 60"],
@@ -20317,12 +20319,11 @@
       "ja": ["個数制限: 古代のオーグメント 1個", "装備条件： レベル 60"],
       "es": ["Limitado a: 1 mejora antigua", "Requiere:  Nivel 60"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Emergent_Vigour",
     "limit": {
       "count": 1,
       "group": "Ancient Augment"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Emergent_Vigour",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Estazuntis_Soul_Core_of_Convalescence",
@@ -20371,6 +20372,7 @@
       }
     },
     "image": "/assets/augments/Estazuntis_Soul_Core_of_Convalescence.webp",
+    "selectionEnabled": true,
     "kind": "Soul_Core",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -20384,12 +20386,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Estazuntis_Soul_Core_of_Convalescence",
     "limit": {
       "count": 1,
       "group": "Estazuntis_Soul_Core_of_Convalescence"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Estazuntis_Soul_Core_of_Convalescence",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Farruls_Rune_of_Grace",
@@ -20422,6 +20423,7 @@
       }
     },
     "image": "/assets/augments/Farruls_Rune_of_Grace.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -20435,12 +20437,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Farruls_Rune_of_Grace",
     "limit": {
       "count": 1,
       "group": "Farruls_Rune_of_Grace"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Farruls_Rune_of_Grace",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Farruls_Rune_of_the_Chase",
@@ -20473,6 +20474,7 @@
       }
     },
     "image": "/assets/augments/Farruls_Rune_of_the_Chase.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -20486,12 +20488,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Farruls_Rune_of_the_Chase",
     "limit": {
       "count": 1,
       "group": "Farruls_Rune_of_the_Chase"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Farruls_Rune_of_the_Chase",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Farruls_Rune_of_the_Hunt",
@@ -20620,6 +20621,7 @@
       }
     },
     "image": "/assets/augments/Farruls_Rune_of_the_Hunt.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -20633,12 +20635,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Farruls_Rune_of_the_Hunt",
     "limit": {
       "count": 1,
       "group": "Farruls_Rune_of_the_Hunt"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Farruls_Rune_of_the_Hunt",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Fenumus_Rune_of_Agony",
@@ -20799,6 +20800,7 @@
       }
     },
     "image": "/assets/augments/Fenumus_Rune_of_Agony.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -20812,12 +20814,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Fenumus_Rune_of_Agony",
     "limit": {
       "count": 1,
       "group": "Fenumus_Rune_of_Agony"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Fenumus_Rune_of_Agony",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Fenumus_Rune_of_Draining",
@@ -20850,6 +20851,7 @@
       }
     },
     "image": "/assets/augments/Fenumus_Rune_of_Draining.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -20863,12 +20865,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Fenumus_Rune_of_Draining",
     "limit": {
       "count": 1,
       "group": "Fenumus_Rune_of_Draining"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Fenumus_Rune_of_Draining",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Fenumus_Rune_of_Spinning",
@@ -20901,6 +20902,7 @@
       }
     },
     "image": "/assets/augments/Fenumus_Rune_of_Spinning.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -20914,12 +20916,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Fenumus_Rune_of_Spinning",
     "limit": {
       "count": 1,
       "group": "Fenumus_Rune_of_Spinning"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Fenumus_Rune_of_Spinning",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Greater_Rune_of_Alacrity",
@@ -21144,6 +21145,7 @@
       }
     },
     "image": "/assets/augments/Greater_Rune_of_Alacrity.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10"],
@@ -21153,8 +21155,7 @@
       "ja": ["スタック数: 1 / 10"],
       "es": ["Tamaño de la pila: 1 / 10"]
     },
-    "sourceUrl": "https://poe2db.tw/us/Greater_Rune_of_Alacrity",
-    "selectionEnabled": true
+    "sourceUrl": "https://poe2db.tw/us/Greater_Rune_of_Alacrity"
   },
   {
     "id": "Greater_Rune_of_Leadership",
@@ -21379,6 +21380,7 @@
       }
     },
     "image": "/assets/augments/Greater_Rune_of_Leadership.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10"],
@@ -21388,8 +21390,7 @@
       "ja": ["スタック数: 1 / 10"],
       "es": ["Tamaño de la pila: 1 / 10"]
     },
-    "sourceUrl": "https://poe2db.tw/us/Greater_Rune_of_Leadership",
-    "selectionEnabled": true
+    "sourceUrl": "https://poe2db.tw/us/Greater_Rune_of_Leadership"
   },
   {
     "id": "Greater_Rune_of_Nobility",
@@ -21614,6 +21615,7 @@
       }
     },
     "image": "/assets/augments/Greater_Rune_of_Nobility.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10"],
@@ -21623,8 +21625,7 @@
       "ja": ["スタック数: 1 / 10"],
       "es": ["Tamaño de la pila: 1 / 10"]
     },
-    "sourceUrl": "https://poe2db.tw/us/Greater_Rune_of_Nobility",
-    "selectionEnabled": true
+    "sourceUrl": "https://poe2db.tw/us/Greater_Rune_of_Nobility"
   },
   {
     "id": "Greater_Rune_of_Tithing",
@@ -21849,6 +21850,7 @@
       }
     },
     "image": "/assets/augments/Greater_Rune_of_Tithing.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10"],
@@ -21858,8 +21860,7 @@
       "ja": ["スタック数: 1 / 10"],
       "es": ["Tamaño de la pila: 1 / 10"]
     },
-    "sourceUrl": "https://poe2db.tw/us/Greater_Rune_of_Tithing",
-    "selectionEnabled": true
+    "sourceUrl": "https://poe2db.tw/us/Greater_Rune_of_Tithing"
   },
   {
     "id": "Guatelitzis_Soul_Core_of_Endurance",
@@ -22020,6 +22021,7 @@
       }
     },
     "image": "/assets/augments/Guatelitzis_Soul_Core_of_Endurance.webp",
+    "selectionEnabled": true,
     "kind": "Soul_Core",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -22033,12 +22035,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Guatelitzis_Soul_Core_of_Endurance",
     "limit": {
       "count": 1,
       "group": "Guatelitzis_Soul_Core_of_Endurance"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Guatelitzis_Soul_Core_of_Endurance",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Guatelitzis_Thesis",
@@ -22103,6 +22104,7 @@
       }
     },
     "image": "/assets/augments/Guatelitzis_Thesis.webp",
+    "selectionEnabled": true,
     "kind": "Soul_Core",
     "properties": {
       "en": ["Limited to: 1 Ancient Augment", "Requires:  Level 60"],
@@ -22112,12 +22114,11 @@
       "ja": ["個数制限: 古代のオーグメント 1個", "装備条件： レベル 60"],
       "es": ["Limitado a: 1 mejora antigua", "Requiere:  Nivel 60"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Guatelitzis_Thesis",
     "limit": {
       "count": 1,
       "group": "Ancient Augment"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Guatelitzis_Thesis",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Hawk_Idol",
@@ -22150,6 +22151,7 @@
       }
     },
     "image": "/assets/augments/Hawk_Idol.webp",
+    "selectionEnabled": true,
     "kind": "Idol",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -22163,12 +22165,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Hawk_Idol",
     "limit": {
       "count": 1,
       "group": "Hawk_Idol"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Hawk_Idol",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Hayoxis_Soul_Core_of_Heatproofing",
@@ -22201,6 +22202,7 @@
       }
     },
     "image": "/assets/augments/Hayoxis_Soul_Core_of_Heatproofing.webp",
+    "selectionEnabled": true,
     "kind": "Soul_Core",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -22214,12 +22216,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Hayoxis_Soul_Core_of_Heatproofing",
     "limit": {
       "count": 1,
       "group": "Hayoxis_Soul_Core_of_Heatproofing"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Hayoxis_Soul_Core_of_Heatproofing",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Hedgewitch_Assandras_Rune_of_Wisdom",
@@ -22268,6 +22269,7 @@
       }
     },
     "image": "/assets/augments/Hedgewitch_Assandras_Rune_of_Wisdom.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -22281,12 +22283,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Hedgewitch_Assandras_Rune_of_Wisdom",
     "limit": {
       "count": 1,
       "group": "Hedgewitch_Assandras_Rune_of_Wisdom"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Hedgewitch_Assandras_Rune_of_Wisdom",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Idol_of_Alira",
@@ -22319,6 +22320,7 @@
       }
     },
     "image": "/assets/augments/Idol_of_Alira.webp",
+    "selectionEnabled": true,
     "kind": "Idol",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -22332,12 +22334,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Idol_of_Alira",
     "limit": {
       "count": 1,
       "group": "Idol_of_Alira"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Idol_of_Alira",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Idol_of_Eeshta",
@@ -22370,6 +22371,7 @@
       }
     },
     "image": "/assets/augments/Idol_of_Eeshta.webp",
+    "selectionEnabled": true,
     "kind": "Idol",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -22383,12 +22385,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Idol_of_Eeshta",
     "limit": {
       "count": 1,
       "group": "Idol_of_Eeshta"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Idol_of_Eeshta",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Idol_of_Egrin",
@@ -22421,6 +22422,7 @@
       }
     },
     "image": "/assets/augments/Idol_of_Egrin.webp",
+    "selectionEnabled": true,
     "kind": "Idol",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -22434,12 +22436,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Idol_of_Egrin",
     "limit": {
       "count": 1,
       "group": "Idol_of_Egrin"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Idol_of_Egrin",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Idol_of_Eramir",
@@ -22472,6 +22473,7 @@
       }
     },
     "image": "/assets/augments/Idol_of_Eramir.webp",
+    "selectionEnabled": true,
     "kind": "Idol",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -22485,12 +22487,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Idol_of_Eramir",
     "limit": {
       "count": 1,
       "group": "Idol_of_Eramir"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Idol_of_Eramir",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Idol_of_Greust",
@@ -22539,6 +22540,7 @@
       }
     },
     "image": "/assets/augments/Idol_of_Greust.webp",
+    "selectionEnabled": true,
     "kind": "Idol",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -22552,12 +22554,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Idol_of_Greust",
     "limit": {
       "count": 1,
       "group": "Idol_of_Greust"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Idol_of_Greust",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Idol_of_Grold",
@@ -22590,6 +22591,7 @@
       }
     },
     "image": "/assets/augments/Idol_of_Grold.webp",
+    "selectionEnabled": true,
     "kind": "Idol",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -22603,12 +22605,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Idol_of_Grold",
     "limit": {
       "count": 1,
       "group": "Idol_of_Grold"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Idol_of_Grold",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Idol_of_Kraityn",
@@ -22641,6 +22642,7 @@
       }
     },
     "image": "/assets/augments/Idol_of_Kraityn.webp",
+    "selectionEnabled": true,
     "kind": "Idol",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -22654,12 +22656,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Idol_of_Kraityn",
     "limit": {
       "count": 1,
       "group": "Idol_of_Kraityn"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Idol_of_Kraityn",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Idol_of_Maxarius",
@@ -22692,6 +22693,7 @@
       }
     },
     "image": "/assets/augments/Idol_of_Maxarius.webp",
+    "selectionEnabled": false,
     "kind": "Idol",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -22705,12 +22707,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Idol_of_Maxarius",
     "limit": {
       "count": 1,
       "group": "Idol_of_Maxarius"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Idol_of_Maxarius",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Idol_of_Oak",
@@ -22743,6 +22744,7 @@
       }
     },
     "image": "/assets/augments/Idol_of_Oak.webp",
+    "selectionEnabled": true,
     "kind": "Idol",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -22756,12 +22758,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Idol_of_Oak",
     "limit": {
       "count": 1,
       "group": "Idol_of_Oak"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Idol_of_Oak",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Idol_of_Ralakesh",
@@ -22794,6 +22795,7 @@
       }
     },
     "image": "/assets/augments/Idol_of_Ralakesh.webp",
+    "selectionEnabled": true,
     "kind": "Idol",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -22807,12 +22809,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Idol_of_Ralakesh",
     "limit": {
       "count": 1,
       "group": "Idol_of_Ralakesh"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Idol_of_Ralakesh",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Idol_of_Silk",
@@ -22861,6 +22862,7 @@
       }
     },
     "image": "/assets/augments/Idol_of_Silk.webp",
+    "selectionEnabled": true,
     "kind": "Idol",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -22874,12 +22876,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Idol_of_Silk",
     "limit": {
       "count": 1,
       "group": "Idol_of_Silk"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Idol_of_Silk",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Idol_of_Sirrius",
@@ -22912,6 +22913,7 @@
       }
     },
     "image": "/assets/augments/Idol_of_Sirrius.webp",
+    "selectionEnabled": true,
     "kind": "Idol",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -22925,12 +22927,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Idol_of_Sirrius",
     "limit": {
       "count": 1,
       "group": "Idol_of_Sirrius"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Idol_of_Sirrius",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Idol_of_Thruldana",
@@ -23059,6 +23060,7 @@
       }
     },
     "image": "/assets/augments/Idol_of_Thruldana.webp",
+    "selectionEnabled": false,
     "kind": "Idol",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -23072,12 +23074,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Idol_of_Thruldana",
     "limit": {
       "count": 1,
       "group": "Idol_of_Thruldana"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Idol_of_Thruldana",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Idol_of_Yeena",
@@ -23110,6 +23111,7 @@
       }
     },
     "image": "/assets/augments/Idol_of_Yeena.webp",
+    "selectionEnabled": true,
     "kind": "Idol",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -23123,12 +23125,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Idol_of_Yeena",
     "limit": {
       "count": 1,
       "group": "Idol_of_Yeena"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Idol_of_Yeena",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Idol_of_the_Martyr",
@@ -23289,6 +23290,7 @@
       }
     },
     "image": "/assets/augments/Idol_of_the_Martyr.webp",
+    "selectionEnabled": true,
     "kind": "Idol",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -23302,12 +23304,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Idol_of_the_Martyr",
     "limit": {
       "count": 1,
       "group": "Idol_of_the_Martyr"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Idol_of_the_Martyr",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Idol_of_the_Pharisee",
@@ -23468,6 +23469,7 @@
       }
     },
     "image": "/assets/augments/Idol_of_the_Pharisee.webp",
+    "selectionEnabled": true,
     "kind": "Idol",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -23481,12 +23483,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Idol_of_the_Pharisee",
     "limit": {
       "count": 1,
       "group": "Idol_of_the_Pharisee"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Idol_of_the_Pharisee",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Idol_of_the_Sycophant",
@@ -23647,6 +23648,7 @@
       }
     },
     "image": "/assets/augments/Idol_of_the_Sycophant.webp",
+    "selectionEnabled": true,
     "kind": "Idol",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -23660,12 +23662,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Idol_of_the_Sycophant",
     "limit": {
       "count": 1,
       "group": "Idol_of_the_Sycophant"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Idol_of_the_Sycophant",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Jiquanis_Soul_Core_of_Abundance",
@@ -23826,6 +23827,7 @@
       }
     },
     "image": "/assets/augments/Jiquanis_Soul_Core_of_Abundance.webp",
+    "selectionEnabled": true,
     "kind": "Soul_Core",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -23839,12 +23841,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Jiquanis_Soul_Core_of_Abundance",
     "limit": {
       "count": 1,
       "group": "Jiquanis_Soul_Core_of_Abundance"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Jiquanis_Soul_Core_of_Abundance",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Jiquanis_Soul_Core_of_Automation",
@@ -24005,6 +24006,7 @@
       }
     },
     "image": "/assets/augments/Jiquanis_Soul_Core_of_Automation.webp",
+    "selectionEnabled": true,
     "kind": "Soul_Core",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -24018,12 +24020,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Jiquanis_Soul_Core_of_Automation",
     "limit": {
       "count": 1,
       "group": "Jiquanis_Soul_Core_of_Automation"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Jiquanis_Soul_Core_of_Automation",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Jiquanis_Soul_Core_of_Malediction",
@@ -24184,6 +24185,7 @@
       }
     },
     "image": "/assets/augments/Jiquanis_Soul_Core_of_Malediction.webp",
+    "selectionEnabled": true,
     "kind": "Soul_Core",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -24197,12 +24199,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Jiquanis_Soul_Core_of_Malediction",
     "limit": {
       "count": 1,
       "group": "Jiquanis_Soul_Core_of_Malediction"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Jiquanis_Soul_Core_of_Malediction",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Jiquanis_Soul_Core_of_Munitions",
@@ -24363,6 +24364,7 @@
       }
     },
     "image": "/assets/augments/Jiquanis_Soul_Core_of_Munitions.webp",
+    "selectionEnabled": true,
     "kind": "Soul_Core",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -24376,12 +24378,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Jiquanis_Soul_Core_of_Munitions",
     "limit": {
       "count": 1,
       "group": "Jiquanis_Soul_Core_of_Munitions"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Jiquanis_Soul_Core_of_Munitions",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Jiquanis_Soul_Core_of_Quaking",
@@ -24542,6 +24543,7 @@
       }
     },
     "image": "/assets/augments/Jiquanis_Soul_Core_of_Quaking.webp",
+    "selectionEnabled": true,
     "kind": "Soul_Core",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -24555,12 +24557,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Jiquanis_Soul_Core_of_Quaking",
     "limit": {
       "count": 1,
       "group": "Jiquanis_Soul_Core_of_Quaking"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Jiquanis_Soul_Core_of_Quaking",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Jiquanis_Soul_Core_of_Radiance",
@@ -24721,6 +24722,7 @@
       }
     },
     "image": "/assets/augments/Jiquanis_Soul_Core_of_Radiance.webp",
+    "selectionEnabled": true,
     "kind": "Soul_Core",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -24734,12 +24736,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Jiquanis_Soul_Core_of_Radiance",
     "limit": {
       "count": 1,
       "group": "Jiquanis_Soul_Core_of_Radiance"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Jiquanis_Soul_Core_of_Radiance",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Jiquanis_Soul_Core_of_Rallying",
@@ -24900,6 +24901,7 @@
       }
     },
     "image": "/assets/augments/Jiquanis_Soul_Core_of_Rallying.webp",
+    "selectionEnabled": true,
     "kind": "Soul_Core",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -24913,12 +24915,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Jiquanis_Soul_Core_of_Rallying",
     "limit": {
       "count": 1,
       "group": "Jiquanis_Soul_Core_of_Rallying"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Jiquanis_Soul_Core_of_Rallying",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Jiquanis_Soul_Core_of_Rippling",
@@ -25079,6 +25080,7 @@
       }
     },
     "image": "/assets/augments/Jiquanis_Soul_Core_of_Rippling.webp",
+    "selectionEnabled": true,
     "kind": "Soul_Core",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -25092,12 +25094,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Jiquanis_Soul_Core_of_Rippling",
     "limit": {
       "count": 1,
       "group": "Jiquanis_Soul_Core_of_Rippling"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Jiquanis_Soul_Core_of_Rippling",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Jiquanis_Soul_Core_of_Severing",
@@ -25258,6 +25259,7 @@
       }
     },
     "image": "/assets/augments/Jiquanis_Soul_Core_of_Severing.webp",
+    "selectionEnabled": true,
     "kind": "Soul_Core",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -25271,12 +25273,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Jiquanis_Soul_Core_of_Severing",
     "limit": {
       "count": 1,
       "group": "Jiquanis_Soul_Core_of_Severing"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Jiquanis_Soul_Core_of_Severing",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Jiquanis_Soul_Core_of_Snares",
@@ -25437,6 +25438,7 @@
       }
     },
     "image": "/assets/augments/Jiquanis_Soul_Core_of_Snares.webp",
+    "selectionEnabled": true,
     "kind": "Soul_Core",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -25450,12 +25452,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Jiquanis_Soul_Core_of_Snares",
     "limit": {
       "count": 1,
       "group": "Jiquanis_Soul_Core_of_Snares"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Jiquanis_Soul_Core_of_Snares",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Jiquanis_Soul_Core_of_Squalls",
@@ -25616,6 +25617,7 @@
       }
     },
     "image": "/assets/augments/Jiquanis_Soul_Core_of_Squalls.webp",
+    "selectionEnabled": true,
     "kind": "Soul_Core",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -25629,12 +25631,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Jiquanis_Soul_Core_of_Squalls",
     "limit": {
       "count": 1,
       "group": "Jiquanis_Soul_Core_of_Squalls"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Jiquanis_Soul_Core_of_Squalls",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Jiquanis_Soul_Core_of_Targeting",
@@ -25795,6 +25796,7 @@
       }
     },
     "image": "/assets/augments/Jiquanis_Soul_Core_of_Targeting.webp",
+    "selectionEnabled": true,
     "kind": "Soul_Core",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -25808,12 +25810,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Jiquanis_Soul_Core_of_Targeting",
     "limit": {
       "count": 1,
       "group": "Jiquanis_Soul_Core_of_Targeting"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Jiquanis_Soul_Core_of_Targeting",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Jiquanis_Soul_Core_of_Thundering",
@@ -25974,6 +25975,7 @@
       }
     },
     "image": "/assets/augments/Jiquanis_Soul_Core_of_Thundering.webp",
+    "selectionEnabled": true,
     "kind": "Soul_Core",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -25987,12 +25989,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Jiquanis_Soul_Core_of_Thundering",
     "limit": {
       "count": 1,
       "group": "Jiquanis_Soul_Core_of_Thundering"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Jiquanis_Soul_Core_of_Thundering",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Jiquanis_Thesis",
@@ -26057,6 +26058,7 @@
       }
     },
     "image": "/assets/augments/Jiquanis_Thesis.webp",
+    "selectionEnabled": true,
     "kind": "Soul_Core",
     "properties": {
       "en": ["Limited to: 1 Ancient Augment", "Requires:  Level 60"],
@@ -26066,12 +26068,11 @@
       "ja": ["個数制限: 古代のオーグメント 1個", "装備条件： レベル 60"],
       "es": ["Limitado a: 1 mejora antigua", "Requiere:  Nivel 60"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Jiquanis_Thesis",
     "limit": {
       "count": 1,
       "group": "Ancient Augment"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Jiquanis_Thesis",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Kurgals_Gaze",
@@ -26136,6 +26137,7 @@
       }
     },
     "image": "/assets/augments/Kurgals_Gaze.webp",
+    "selectionEnabled": true,
     "kind": "Abyssal_Eye",
     "properties": {
       "en": ["Limited to: 1 Ancient Augment", "Requires:  Level 60"],
@@ -26145,12 +26147,11 @@
       "ja": ["個数制限: 古代のオーグメント 1個", "装備条件： レベル 60"],
       "es": ["Limitado a: 1 mejora antigua", "Requiere:  Nivel 60"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Kurgals_Gaze",
     "limit": {
       "count": 1,
       "group": "Ancient Augment"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Kurgals_Gaze",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Lady_Hestras_Rune_of_Winter",
@@ -26279,6 +26280,7 @@
       }
     },
     "image": "/assets/augments/Lady_Hestras_Rune_of_Winter.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -26292,12 +26294,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Lady_Hestras_Rune_of_Winter",
     "limit": {
       "count": 1,
       "group": "Lady_Hestras_Rune_of_Winter"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Lady_Hestras_Rune_of_Winter",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_A_Worthy_Foe",
@@ -26330,6 +26331,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_A_Worthy_Foe.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -26339,12 +26341,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_A_Worthy_Foe",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_A_Worthy_Foe",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Adonias_Ego",
@@ -26377,6 +26378,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Adonias_Ego.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -26386,12 +26388,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Adonias_Ego",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Adonias_Ego",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Alkem_Eira",
@@ -26424,6 +26425,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Alkem_Eira.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -26433,12 +26435,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Alkem_Eira",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Alkem_Eira",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Amor_Mandragora",
@@ -26471,6 +26472,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Amor_Mandragora.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -26480,12 +26482,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Amor_Mandragora",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Amor_Mandragora",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Ashrend",
@@ -26518,6 +26519,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Ashrend.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -26527,12 +26529,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Ashrend",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Ashrend",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Blackbraid",
@@ -26565,6 +26566,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Blackbraid.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -26574,12 +26576,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Blackbraid",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Blackbraid",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Brain_Rattler",
@@ -26612,6 +26613,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Brain_Rattler.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -26621,12 +26623,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Brain_Rattler",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Brain_Rattler",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Bramblejack",
@@ -26659,6 +26660,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Bramblejack.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -26668,12 +26670,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Bramblejack",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Bramblejack",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Briarpatch",
@@ -26706,6 +26707,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Briarpatch.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -26715,12 +26717,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Briarpatch",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Briarpatch",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Briskwrap",
@@ -26753,6 +26754,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Briskwrap.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -26762,12 +26764,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Briskwrap",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Briskwrap",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Bristleboar",
@@ -26800,6 +26801,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Bristleboar.webp",
+    "selectionEnabled": false,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -26809,12 +26811,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Bristleboar",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Bristleboar",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Brynhands_Mark",
@@ -26847,6 +26848,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Brynhands_Mark.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -26856,12 +26858,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Brynhands_Mark",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Brynhands_Mark",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Bushwhack",
@@ -26894,6 +26895,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Bushwhack.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -26903,12 +26905,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Bushwhack",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Bushwhack",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Candlemaker",
@@ -26941,6 +26942,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Candlemaker.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -26950,12 +26952,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Candlemaker",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Candlemaker",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Chernobogs_Pillar",
@@ -26988,6 +26989,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Chernobogs_Pillar.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -26997,12 +26999,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Chernobogs_Pillar",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Chernobogs_Pillar",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Crown_of_Thorns",
@@ -27035,6 +27036,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Crown_of_Thorns.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -27044,12 +27046,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Crown_of_Thorns",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Crown_of_Thorns",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Cursecarver",
@@ -27082,6 +27083,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Cursecarver.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -27091,12 +27093,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Cursecarver",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Cursecarver",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Deathblow",
@@ -27129,6 +27130,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Deathblow.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -27138,12 +27140,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Deathblow",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Deathblow",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Deidbell",
@@ -27176,6 +27177,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Deidbell.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -27185,12 +27187,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Deidbell",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Deidbell",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Dionadair",
@@ -27223,6 +27224,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Dionadair.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -27232,12 +27234,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Dionadair",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Dionadair",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Duality",
@@ -27270,6 +27271,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Duality.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -27279,12 +27281,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Duality",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Duality",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Dunkelhalt",
@@ -27317,6 +27318,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Dunkelhalt.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -27326,12 +27328,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Dunkelhalt",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Dunkelhalt",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Dusk_Vigil",
@@ -27364,6 +27365,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Dusk_Vigil.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -27373,12 +27375,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Dusk_Vigil",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Dusk_Vigil",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Edyrns_Tusks",
@@ -27411,6 +27412,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Edyrns_Tusks.webp",
+    "selectionEnabled": false,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -27420,12 +27422,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Edyrns_Tusks",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Edyrns_Tusks",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Elevore",
@@ -27458,6 +27459,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Elevore.webp",
+    "selectionEnabled": false,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -27467,12 +27469,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Elevore",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Elevore",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Erians_Cobble",
@@ -27505,6 +27506,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Erians_Cobble.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -27514,12 +27516,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Erians_Cobble",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Erians_Cobble",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Ezomyte_Peak",
@@ -27552,6 +27553,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Ezomyte_Peak.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -27561,12 +27563,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Ezomyte_Peak",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Ezomyte_Peak",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Facebreaker",
@@ -27599,6 +27600,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Facebreaker.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -27608,12 +27610,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Facebreaker",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Facebreaker",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Foxshade",
@@ -27646,6 +27647,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Foxshade.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -27655,12 +27657,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Foxshade",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Foxshade",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Greymake",
@@ -27693,6 +27694,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Greymake.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -27702,12 +27704,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Greymake",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Greymake",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Hoghunt",
@@ -27740,6 +27741,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Hoghunt.webp",
+    "selectionEnabled": false,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -27749,12 +27751,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Hoghunt",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Hoghunt",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Horns_of_Bynden",
@@ -27787,6 +27788,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Horns_of_Bynden.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -27796,12 +27798,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Horns_of_Bynden",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Horns_of_Bynden",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Hrimnors_Hymn",
@@ -27834,6 +27835,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Hrimnors_Hymn.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -27843,12 +27845,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Hrimnors_Hymn",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Hrimnors_Hymn",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Ironbound",
@@ -27881,6 +27882,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Ironbound.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -27890,12 +27892,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Ironbound",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Ironbound",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Keeper_of_the_Arc",
@@ -27928,6 +27929,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Keeper_of_the_Arc.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -27937,12 +27939,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Keeper_of_the_Arc",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Keeper_of_the_Arc",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Kingsguard",
@@ -27975,6 +27976,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Kingsguard.webp",
+    "selectionEnabled": false,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -27984,12 +27986,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Kingsguard",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Kingsguard",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Legionstride",
@@ -28022,6 +28023,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Legionstride.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -28031,12 +28033,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Legionstride",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Legionstride",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Lifesprig",
@@ -28069,6 +28070,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Lifesprig.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -28078,12 +28080,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Lifesprig",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Lifesprig",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Mj%C3%B6lner",
@@ -28116,6 +28117,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Mj_C3_B6lner.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -28125,12 +28127,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Mj%C3%B6lner",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Mj%C3%B6lner",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Northpaw",
@@ -28163,6 +28164,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Northpaw.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -28172,12 +28174,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Northpaw",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Northpaw",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Oaksworn",
@@ -28210,6 +28211,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Oaksworn.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -28219,12 +28221,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Oaksworn",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Oaksworn",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Oberns_Bastion",
@@ -28257,6 +28258,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Oberns_Bastion.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -28266,12 +28268,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Oberns_Bastion",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Oberns_Bastion",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Olrovasara",
@@ -28304,6 +28305,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Olrovasara.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -28313,12 +28315,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Olrovasara",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Olrovasara",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Quill_Rain",
@@ -28351,6 +28352,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Quill_Rain.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -28360,12 +28362,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Quill_Rain",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Quill_Rain",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Rondel_de_Ezo",
@@ -28398,6 +28399,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Rondel_de_Ezo.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -28407,12 +28409,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Rondel_de_Ezo",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Rondel_de_Ezo",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Spiteful_Floret",
@@ -28445,6 +28446,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Spiteful_Floret.webp",
+    "selectionEnabled": false,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -28454,12 +28456,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Spiteful_Floret",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Spiteful_Floret",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Starkonjas_Head",
@@ -28492,6 +28493,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Starkonjas_Head.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -28501,12 +28503,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Starkonjas_Head",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Starkonjas_Head",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Svalinn",
@@ -28539,6 +28540,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Svalinn.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -28548,12 +28550,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Svalinn",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Svalinn",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_The_Blood_Thorn",
@@ -28586,6 +28587,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_The_Blood_Thorn.webp",
+    "selectionEnabled": false,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -28595,12 +28597,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_The_Blood_Thorn",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_The_Blood_Thorn",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_The_Knight-errant",
@@ -28633,6 +28634,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_The_Knight-errant.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -28642,12 +28644,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_The_Knight-errant",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_The_Knight-errant",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_The_Sentry",
@@ -28680,6 +28681,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_The_Sentry.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -28689,12 +28691,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_The_Sentry",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_The_Sentry",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_The_Smiling_Knight",
@@ -28727,6 +28728,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_The_Smiling_Knight.webp",
+    "selectionEnabled": false,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -28736,12 +28738,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_The_Smiling_Knight",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_The_Smiling_Knight",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_The_Unleashed",
@@ -28774,6 +28775,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_The_Unleashed.webp",
+    "selectionEnabled": false,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -28783,12 +28785,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_The_Unleashed",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_The_Unleashed",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_The_Vile_Knight",
@@ -28821,6 +28822,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_The_Vile_Knight.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -28830,12 +28832,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_The_Vile_Knight",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_The_Vile_Knight",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Trampletoe",
@@ -28868,6 +28869,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Trampletoe.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -28877,12 +28879,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Trampletoe",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Trampletoe",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Trenchtimbre",
@@ -28915,6 +28916,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Trenchtimbre.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -28924,12 +28926,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Trenchtimbre",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Trenchtimbre",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Twisted_Empyrean",
@@ -28962,6 +28963,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Twisted_Empyrean.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -28971,12 +28973,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Twisted_Empyrean",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Twisted_Empyrean",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Tyrannys_Grip",
@@ -29009,6 +29010,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Tyrannys_Grip.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -29018,12 +29020,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Tyrannys_Grip",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Tyrannys_Grip",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Wanderlust",
@@ -29056,6 +29057,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Wanderlust.webp",
+    "selectionEnabled": false,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -29065,12 +29067,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Wanderlust",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Wanderlust",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Wings_of_Caelyn",
@@ -29103,6 +29104,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Wings_of_Caelyn.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -29112,12 +29114,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Wings_of_Caelyn",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Wings_of_Caelyn",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Legacy_of_Wulfsbane",
@@ -29150,6 +29151,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Wulfsbane.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -29159,12 +29161,11 @@
       "ja": ["個数制限: アルダーの遺産 1個", "装備条件： レベル 65"],
       "es": ["Limitado a: 1 Legado de Aldur", "Requiere:  Nivel 65"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Wulfsbane",
     "limit": {
       "count": 1,
       "group": "Aldur's Legacy"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Legacy_of_Wulfsbane",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Opilotis_Soul_Core_of_Assault",
@@ -29325,6 +29326,7 @@
       }
     },
     "image": "/assets/augments/Opilotis_Soul_Core_of_Assault.webp",
+    "selectionEnabled": true,
     "kind": "Soul_Core",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -29338,12 +29340,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Opilotis_Soul_Core_of_Assault",
     "limit": {
       "count": 1,
       "group": "Opilotis_Soul_Core_of_Assault"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Opilotis_Soul_Core_of_Assault",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Ox_Idol",
@@ -29392,6 +29393,7 @@
       }
     },
     "image": "/assets/augments/Ox_Idol.webp",
+    "selectionEnabled": true,
     "kind": "Idol",
     "properties": {
       "en": ["Stack Size: 1 / 10"],
@@ -29401,8 +29403,7 @@
       "ja": ["スタック数: 1 / 10"],
       "es": ["Tamaño de la pila: 1 / 10"]
     },
-    "sourceUrl": "https://poe2db.tw/us/Ox_Idol",
-    "selectionEnabled": true
+    "sourceUrl": "https://poe2db.tw/us/Ox_Idol"
   },
   {
     "id": "Panther_Idol",
@@ -29435,6 +29436,7 @@
       }
     },
     "image": "/assets/augments/Panther_Idol.webp",
+    "selectionEnabled": true,
     "kind": "Idol",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -29448,12 +29450,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Panther_Idol",
     "limit": {
       "count": 1,
       "group": "Panther_Idol"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Panther_Idol",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Primate_Idol",
@@ -29486,6 +29487,7 @@
       }
     },
     "image": "/assets/augments/Primate_Idol.webp",
+    "selectionEnabled": true,
     "kind": "Idol",
     "properties": {
       "en": ["Stack Size: 1 / 10"],
@@ -29495,8 +29497,7 @@
       "ja": ["スタック数: 1 / 10"],
       "es": ["Tamaño de la pila: 1 / 10"]
     },
-    "sourceUrl": "https://poe2db.tw/us/Primate_Idol",
-    "selectionEnabled": true
+    "sourceUrl": "https://poe2db.tw/us/Primate_Idol"
   },
   {
     "id": "Quipolatls_Soul_Core_of_Flow",
@@ -29529,6 +29530,7 @@
       }
     },
     "image": "/assets/augments/Quipolatls_Soul_Core_of_Flow.webp",
+    "selectionEnabled": true,
     "kind": "Soul_Core",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -29542,12 +29544,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Quipolatls_Soul_Core_of_Flow",
     "limit": {
       "count": 1,
       "group": "Quipolatls_Soul_Core_of_Flow"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Quipolatls_Soul_Core_of_Flow",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Quipolatls_Thesis",
@@ -29612,6 +29613,7 @@
       }
     },
     "image": "/assets/augments/Quipolatls_Thesis.webp",
+    "selectionEnabled": true,
     "kind": "Soul_Core",
     "properties": {
       "en": ["Limited to: 1 Ancient Augment", "Requires:  Level 60"],
@@ -29621,12 +29623,11 @@
       "ja": ["個数制限: 古代のオーグメント 1個", "装備条件： レベル 60"],
       "es": ["Limitado a: 1 mejora antigua", "Requiere:  Nivel 60"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Quipolatls_Thesis",
     "limit": {
       "count": 1,
       "group": "Ancient Augment"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Quipolatls_Thesis",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Rabbit_Idol",
@@ -29659,6 +29660,7 @@
       }
     },
     "image": "/assets/augments/Rabbit_Idol.webp",
+    "selectionEnabled": true,
     "kind": "Idol",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1"],
@@ -29668,12 +29670,11 @@
       "ja": ["スタック数: 1 / 10", "個数制限: 1"],
       "es": ["Tamaño de la pila: 1 / 10", "Limitado a: 1"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Rabbit_Idol",
     "limit": {
       "count": 1,
       "group": "Rabbit_Idol"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Rabbit_Idol",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Rune_of_Accumulation",
@@ -29754,6 +29755,7 @@
       }
     },
     "image": "/assets/augments/Rune_of_Accumulation.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 15"],
@@ -29767,12 +29769,11 @@
         "Requiere:  Nivel 15"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Rune_of_Accumulation",
     "limit": {
       "count": 1,
       "group": "Rune_of_Accumulation"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Rune_of_Accumulation",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Rune_of_Acrobatics",
@@ -29949,6 +29950,7 @@
       }
     },
     "image": "/assets/augments/Rune_of_Acrobatics.webp",
+    "selectionEnabled": false,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 15"],
@@ -29962,12 +29964,11 @@
         "Requiere:  Nivel 15"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Rune_of_Acrobatics",
     "limit": {
       "count": 1,
       "group": "Rune_of_Acrobatics"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Rune_of_Acrobatics",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Rune_of_Confrontation",
@@ -30016,6 +30017,7 @@
       }
     },
     "image": "/assets/augments/Rune_of_Confrontation.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 15"],
@@ -30029,12 +30031,11 @@
         "Requiere:  Nivel 15"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Rune_of_Confrontation",
     "limit": {
       "count": 1,
       "group": "Rune_of_Confrontation"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Rune_of_Confrontation",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Rune_of_Consistency",
@@ -30099,6 +30100,7 @@
       }
     },
     "image": "/assets/augments/Rune_of_Consistency.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 15"],
@@ -30112,12 +30114,11 @@
         "Requiere:  Nivel 15"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Rune_of_Consistency",
     "limit": {
       "count": 1,
       "group": "Rune_of_Consistency"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Rune_of_Consistency",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Rune_of_Culmination",
@@ -30182,6 +30183,7 @@
       }
     },
     "image": "/assets/augments/Rune_of_Culmination.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 15"],
@@ -30195,12 +30197,11 @@
         "Requiere:  Nivel 15"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Rune_of_Culmination",
     "limit": {
       "count": 1,
       "group": "Rune_of_Culmination"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Rune_of_Culmination",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Rune_of_Foundations",
@@ -30233,6 +30234,7 @@
       }
     },
     "image": "/assets/augments/Rune_of_Foundations.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 15"],
@@ -30246,12 +30248,11 @@
         "Requiere:  Nivel 15"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Rune_of_Foundations",
     "limit": {
       "count": 1,
       "group": "Rune_of_Foundations"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Rune_of_Foundations",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Rune_of_Reach",
@@ -30316,6 +30317,7 @@
       }
     },
     "image": "/assets/augments/Rune_of_Reach.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 15"],
@@ -30329,12 +30331,11 @@
         "Requiere:  Nivel 15"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Rune_of_Reach",
     "limit": {
       "count": 1,
       "group": "Rune_of_Reach"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Rune_of_Reach",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Rune_of_Renown",
@@ -30399,6 +30400,7 @@
       }
     },
     "image": "/assets/augments/Rune_of_Renown.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 15"],
@@ -30412,12 +30414,11 @@
         "Requiere:  Nivel 15"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Rune_of_Renown",
     "limit": {
       "count": 1,
       "group": "Rune_of_Renown"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Rune_of_Renown",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Rune_of_Vital_Flame",
@@ -30482,6 +30483,7 @@
       }
     },
     "image": "/assets/augments/Rune_of_Vital_Flame.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 15"],
@@ -30495,12 +30497,11 @@
         "Requiere:  Nivel 15"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Rune_of_Vital_Flame",
     "limit": {
       "count": 1,
       "group": "Rune_of_Vital_Flame"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Rune_of_Vital_Flame",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Rune_of_Vitality",
@@ -30693,6 +30694,7 @@
       }
     },
     "image": "/assets/augments/Rune_of_Vitality.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 15"],
@@ -30706,12 +30708,11 @@
         "Requiere:  Nivel 15"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Rune_of_Vitality",
     "limit": {
       "count": 1,
       "group": "Rune_of_Vitality"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Rune_of_Vitality",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Rune_of_the_Blossom",
@@ -30744,6 +30745,7 @@
       }
     },
     "image": "/assets/augments/Rune_of_the_Blossom.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 15"],
@@ -30757,12 +30759,11 @@
         "Requiere:  Nivel 15"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Rune_of_the_Blossom",
     "limit": {
       "count": 1,
       "group": "Rune_of_the_Blossom"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Rune_of_the_Blossom",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Rune_of_the_Hunt",
@@ -30795,6 +30796,7 @@
       }
     },
     "image": "/assets/augments/Rune_of_the_Hunt.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 15"],
@@ -30808,12 +30810,11 @@
         "Requiere:  Nivel 15"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Rune_of_the_Hunt",
     "limit": {
       "count": 1,
       "group": "Rune_of_the_Hunt"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Rune_of_the_Hunt",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Rune_of_the_Prism",
@@ -30846,6 +30847,7 @@
       }
     },
     "image": "/assets/augments/Rune_of_the_Prism.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 15"],
@@ -30859,12 +30861,11 @@
         "Requiere:  Nivel 15"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Rune_of_the_Prism",
     "limit": {
       "count": 1,
       "group": "Rune_of_the_Prism"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Rune_of_the_Prism",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Saqawals_Rune_of_Erosion",
@@ -30897,6 +30898,7 @@
       }
     },
     "image": "/assets/augments/Saqawals_Rune_of_Erosion.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -30910,12 +30912,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Saqawals_Rune_of_Erosion",
     "limit": {
       "count": 1,
       "group": "Saqawals_Rune_of_Erosion"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Saqawals_Rune_of_Erosion",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Saqawals_Rune_of_Memory",
@@ -30948,6 +30949,7 @@
       }
     },
     "image": "/assets/augments/Saqawals_Rune_of_Memory.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -30961,12 +30963,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Saqawals_Rune_of_Memory",
     "limit": {
       "count": 1,
       "group": "Saqawals_Rune_of_Memory"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Saqawals_Rune_of_Memory",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Saqawals_Rune_of_the_Sky",
@@ -31127,6 +31128,7 @@
       }
     },
     "image": "/assets/augments/Saqawals_Rune_of_the_Sky.webp",
+    "selectionEnabled": false,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -31140,12 +31142,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Saqawals_Rune_of_the_Sky",
     "limit": {
       "count": 1,
       "group": "Saqawals_Rune_of_the_Sky"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Saqawals_Rune_of_the_Sky",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Snake_Idol",
@@ -31178,6 +31179,7 @@
       }
     },
     "image": "/assets/augments/Snake_Idol.webp",
+    "selectionEnabled": true,
     "kind": "Idol",
     "properties": {
       "en": ["Stack Size: 1 / 10"],
@@ -31187,8 +31189,7 @@
       "ja": ["スタック数: 1 / 10"],
       "es": ["Tamaño de la pila: 1 / 10"]
     },
-    "sourceUrl": "https://poe2db.tw/us/Snake_Idol",
-    "selectionEnabled": true
+    "sourceUrl": "https://poe2db.tw/us/Snake_Idol"
   },
   {
     "id": "Stag_Idol",
@@ -31221,6 +31222,7 @@
       }
     },
     "image": "/assets/augments/Stag_Idol.webp",
+    "selectionEnabled": true,
     "kind": "Idol",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1"],
@@ -31230,12 +31232,11 @@
       "ja": ["スタック数: 1 / 10", "個数制限: 1"],
       "es": ["Tamaño de la pila: 1 / 10", "Limitado a: 1"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Stag_Idol",
     "limit": {
       "count": 1,
       "group": "Stag_Idol"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Stag_Idol",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Stoat_Idol",
@@ -31268,6 +31269,7 @@
       }
     },
     "image": "/assets/augments/Stoat_Idol.webp",
+    "selectionEnabled": true,
     "kind": "Idol",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -31281,12 +31283,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Stoat_Idol",
     "limit": {
       "count": 1,
       "group": "Stoat_Idol"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Stoat_Idol",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Tacatis_Soul_Core_of_Affliction",
@@ -31319,6 +31320,7 @@
       }
     },
     "image": "/assets/augments/Tacatis_Soul_Core_of_Affliction.webp",
+    "selectionEnabled": true,
     "kind": "Soul_Core",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -31332,12 +31334,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Tacatis_Soul_Core_of_Affliction",
     "limit": {
       "count": 1,
       "group": "Tacatis_Soul_Core_of_Affliction"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Tacatis_Soul_Core_of_Affliction",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Tecrods_Gaze",
@@ -31402,6 +31403,7 @@
       }
     },
     "image": "/assets/augments/Tecrods_Gaze.webp",
+    "selectionEnabled": true,
     "kind": "Abyssal_Eye",
     "properties": {
       "en": ["Limited to: 1 Ancient Augment", "Requires:  Level 60"],
@@ -31411,12 +31413,11 @@
       "ja": ["個数制限: 古代のオーグメント 1個", "装備条件： レベル 60"],
       "es": ["Limitado a: 1 mejora antigua", "Requiere:  Nivel 60"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Tecrods_Gaze",
     "limit": {
       "count": 1,
       "group": "Ancient Augment"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Tecrods_Gaze",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Thane_Girts_Rune_of_Wildness",
@@ -31465,6 +31466,7 @@
       }
     },
     "image": "/assets/augments/Thane_Girts_Rune_of_Wildness.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -31478,12 +31480,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Thane_Girts_Rune_of_Wildness",
     "limit": {
       "count": 1,
       "group": "Thane_Girts_Rune_of_Wildness"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Thane_Girts_Rune_of_Wildness",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Thane_Grannells_Rune_of_Mastery",
@@ -31516,6 +31517,7 @@
       }
     },
     "image": "/assets/augments/Thane_Grannells_Rune_of_Mastery.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -31529,12 +31531,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Thane_Grannells_Rune_of_Mastery",
     "limit": {
       "count": 1,
       "group": "Thane_Grannells_Rune_of_Mastery"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Thane_Grannells_Rune_of_Mastery",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Thane_Lelds_Rune_of_Spring",
@@ -31663,6 +31664,7 @@
       }
     },
     "image": "/assets/augments/Thane_Lelds_Rune_of_Spring.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -31676,12 +31678,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Thane_Lelds_Rune_of_Spring",
     "limit": {
       "count": 1,
       "group": "Thane_Lelds_Rune_of_Spring"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Thane_Lelds_Rune_of_Spring",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Thane_Myrks_Rune_of_Summer",
@@ -31810,6 +31811,7 @@
       }
     },
     "image": "/assets/augments/Thane_Myrks_Rune_of_Summer.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -31823,12 +31825,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Thane_Myrks_Rune_of_Summer",
     "limit": {
       "count": 1,
       "group": "Thane_Myrks_Rune_of_Summer"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Thane_Myrks_Rune_of_Summer",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "The_Greatwolfs_Rune_of_Claws",
@@ -31861,6 +31862,7 @@
       }
     },
     "image": "/assets/augments/The_Greatwolfs_Rune_of_Claws.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -31874,12 +31876,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/The_Greatwolfs_Rune_of_Claws",
     "limit": {
       "count": 1,
       "group": "The_Greatwolfs_Rune_of_Claws"
-    },
-    "sourceUrl": "https://poe2db.tw/us/The_Greatwolfs_Rune_of_Claws",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "The_Greatwolfs_Rune_of_Willpower",
@@ -31912,6 +31913,7 @@
       }
     },
     "image": "/assets/augments/The_Greatwolfs_Rune_of_Willpower.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -31925,12 +31927,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/The_Greatwolfs_Rune_of_Willpower",
     "limit": {
       "count": 1,
       "group": "The_Greatwolfs_Rune_of_Willpower"
-    },
-    "sourceUrl": "https://poe2db.tw/us/The_Greatwolfs_Rune_of_Willpower",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Topotantes_Soul_Core_of_Dampening",
@@ -31963,6 +31964,7 @@
       }
     },
     "image": "/assets/augments/Topotantes_Soul_Core_of_Dampening.webp",
+    "selectionEnabled": true,
     "kind": "Soul_Core",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -31976,12 +31978,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Topotantes_Soul_Core_of_Dampening",
     "limit": {
       "count": 1,
       "group": "Topotantes_Soul_Core_of_Dampening"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Topotantes_Soul_Core_of_Dampening",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Tzamotos_Soul_Core_of_Ferocity",
@@ -32014,6 +32015,7 @@
       }
     },
     "image": "/assets/augments/Tzamotos_Soul_Core_of_Ferocity.webp",
+    "selectionEnabled": true,
     "kind": "Soul_Core",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -32027,12 +32029,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Tzamotos_Soul_Core_of_Ferocity",
     "limit": {
       "count": 1,
       "group": "Tzamotos_Soul_Core_of_Ferocity"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Tzamotos_Soul_Core_of_Ferocity",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Ulamans_Gaze",
@@ -32097,6 +32098,7 @@
       }
     },
     "image": "/assets/augments/Ulamans_Gaze.webp",
+    "selectionEnabled": true,
     "kind": "Abyssal_Eye",
     "properties": {
       "en": ["Limited to: 1 Ancient Augment", "Requires:  Level 60"],
@@ -32106,12 +32108,11 @@
       "ja": ["個数制限: 古代のオーグメント 1個", "装備条件： レベル 60"],
       "es": ["Limitado a: 1 mejora antigua", "Requiere:  Nivel 60"]
     },
+    "sourceUrl": "https://poe2db.tw/us/Ulamans_Gaze",
     "limit": {
       "count": 1,
       "group": "Ancient Augment"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Ulamans_Gaze",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Uromotis_Soul_Core_of_Attenuation",
@@ -32144,6 +32145,7 @@
       }
     },
     "image": "/assets/augments/Uromotis_Soul_Core_of_Attenuation.webp",
+    "selectionEnabled": true,
     "kind": "Soul_Core",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -32157,12 +32159,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Uromotis_Soul_Core_of_Attenuation",
     "limit": {
       "count": 1,
       "group": "Uromotis_Soul_Core_of_Attenuation"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Uromotis_Soul_Core_of_Attenuation",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Warding_Rune_of_Annihilation",
@@ -32291,6 +32292,7 @@
       }
     },
     "image": "/assets/augments/Warding_Rune_of_Annihilation.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 30"],
@@ -32304,12 +32306,11 @@
         "Requiere:  Nivel 30"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Warding_Rune_of_Annihilation",
     "limit": {
       "count": 1,
       "group": "Warding_Rune_of_Annihilation"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Warding_Rune_of_Annihilation",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Warding_Rune_of_Armature",
@@ -32438,6 +32439,7 @@
       }
     },
     "image": "/assets/augments/Warding_Rune_of_Armature.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 45"],
@@ -32451,12 +32453,11 @@
         "Requiere:  Nivel 45"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Warding_Rune_of_Armature",
     "limit": {
       "count": 1,
       "group": "Warding_Rune_of_Armature"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Warding_Rune_of_Armature",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Warding_Rune_of_Courage",
@@ -32489,6 +32490,7 @@
       }
     },
     "image": "/assets/augments/Warding_Rune_of_Courage.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Requires:  Level 15"],
@@ -32498,8 +32500,7 @@
       "ja": ["スタック数: 1 / 10", "装備条件： レベル 15"],
       "es": ["Tamaño de la pila: 1 / 10", "Requiere:  Nivel 15"]
     },
-    "sourceUrl": "https://poe2db.tw/us/Warding_Rune_of_Courage",
-    "selectionEnabled": true
+    "sourceUrl": "https://poe2db.tw/us/Warding_Rune_of_Courage"
   },
   {
     "id": "Warding_Rune_of_Desperation",
@@ -32548,6 +32549,7 @@
       }
     },
     "image": "/assets/augments/Warding_Rune_of_Desperation.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Requires:  Level 15"],
@@ -32557,8 +32559,7 @@
       "ja": ["スタック数: 1 / 10", "装備条件： レベル 15"],
       "es": ["Tamaño de la pila: 1 / 10", "Requiere:  Nivel 15"]
     },
-    "sourceUrl": "https://poe2db.tw/us/Warding_Rune_of_Desperation",
-    "selectionEnabled": true
+    "sourceUrl": "https://poe2db.tw/us/Warding_Rune_of_Desperation"
   },
   {
     "id": "Warding_Rune_of_Disintegration",
@@ -32687,6 +32688,7 @@
       }
     },
     "image": "/assets/augments/Warding_Rune_of_Disintegration.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Requires:  Level 15"],
@@ -32696,8 +32698,7 @@
       "ja": ["スタック数: 1 / 10", "装備条件： レベル 15"],
       "es": ["Tamaño de la pila: 1 / 10", "Requiere:  Nivel 15"]
     },
-    "sourceUrl": "https://poe2db.tw/us/Warding_Rune_of_Disintegration",
-    "selectionEnabled": true
+    "sourceUrl": "https://poe2db.tw/us/Warding_Rune_of_Disintegration"
   },
   {
     "id": "Warding_Rune_of_Equinox",
@@ -32746,6 +32747,7 @@
       }
     },
     "image": "/assets/augments/Warding_Rune_of_Equinox.webp",
+    "selectionEnabled": false,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 45"],
@@ -32759,12 +32761,11 @@
         "Requiere:  Nivel 45"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Warding_Rune_of_Equinox",
     "limit": {
       "count": 1,
       "group": "Warding_Rune_of_Equinox"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Warding_Rune_of_Equinox",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Warding_Rune_of_Glancing",
@@ -32797,6 +32798,7 @@
       }
     },
     "image": "/assets/augments/Warding_Rune_of_Glancing.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Requires:  Level 30"],
@@ -32806,8 +32808,7 @@
       "ja": ["スタック数: 1 / 10", "装備条件： レベル 30"],
       "es": ["Tamaño de la pila: 1 / 10", "Requiere:  Nivel 30"]
     },
-    "sourceUrl": "https://poe2db.tw/us/Warding_Rune_of_Glancing",
-    "selectionEnabled": true
+    "sourceUrl": "https://poe2db.tw/us/Warding_Rune_of_Glancing"
   },
   {
     "id": "Warding_Rune_of_Heart",
@@ -32840,6 +32841,7 @@
       }
     },
     "image": "/assets/augments/Warding_Rune_of_Heart.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 30"],
@@ -32853,12 +32855,11 @@
         "Requiere:  Nivel 30"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Warding_Rune_of_Heart",
     "limit": {
       "count": 1,
       "group": "Warding_Rune_of_Heart"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Warding_Rune_of_Heart",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Warding_Rune_of_Hollowing",
@@ -32907,6 +32908,7 @@
       }
     },
     "image": "/assets/augments/Warding_Rune_of_Hollowing.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 45"],
@@ -32920,12 +32922,11 @@
         "Requiere:  Nivel 45"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Warding_Rune_of_Hollowing",
     "limit": {
       "count": 1,
       "group": "Warding_Rune_of_Hollowing"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Warding_Rune_of_Hollowing",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Warding_Rune_of_Nourishment",
@@ -33038,6 +33039,7 @@
       }
     },
     "image": "/assets/augments/Warding_Rune_of_Nourishment.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 15"],
@@ -33051,12 +33053,11 @@
         "Requiere:  Nivel 15"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Warding_Rune_of_Nourishment",
     "limit": {
       "count": 1,
       "group": "Warding_Rune_of_Nourishment"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Warding_Rune_of_Nourishment",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Warding_Rune_of_Obsession",
@@ -33089,6 +33090,7 @@
       }
     },
     "image": "/assets/augments/Warding_Rune_of_Obsession.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 45"],
@@ -33102,12 +33104,11 @@
         "Requiere:  Nivel 45"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Warding_Rune_of_Obsession",
     "limit": {
       "count": 1,
       "group": "Warding_Rune_of_Obsession"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Warding_Rune_of_Obsession",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Warding_Rune_of_Protection",
@@ -33220,6 +33221,7 @@
       }
     },
     "image": "/assets/augments/Warding_Rune_of_Protection.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 15"],
@@ -33233,12 +33235,11 @@
         "Requiere:  Nivel 15"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Warding_Rune_of_Protection",
     "limit": {
       "count": 1,
       "group": "Warding_Rune_of_Protection"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Warding_Rune_of_Protection",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Warding_Rune_of_Reinforcement",
@@ -33351,6 +33352,7 @@
       }
     },
     "image": "/assets/augments/Warding_Rune_of_Reinforcement.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Requires:  Level 15"],
@@ -33360,8 +33362,7 @@
       "ja": ["スタック数: 1 / 10", "装備条件： レベル 15"],
       "es": ["Tamaño de la pila: 1 / 10", "Requiere:  Nivel 15"]
     },
-    "sourceUrl": "https://poe2db.tw/us/Warding_Rune_of_Reinforcement",
-    "selectionEnabled": true
+    "sourceUrl": "https://poe2db.tw/us/Warding_Rune_of_Reinforcement"
   },
   {
     "id": "Warding_Rune_of_Stability",
@@ -33410,6 +33411,7 @@
       }
     },
     "image": "/assets/augments/Warding_Rune_of_Stability.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Requires:  Level 30"],
@@ -33419,8 +33421,7 @@
       "ja": ["スタック数: 1 / 10", "装備条件： レベル 30"],
       "es": ["Tamaño de la pila: 1 / 10", "Requiere:  Nivel 30"]
     },
-    "sourceUrl": "https://poe2db.tw/us/Warding_Rune_of_Stability",
-    "selectionEnabled": true
+    "sourceUrl": "https://poe2db.tw/us/Warding_Rune_of_Stability"
   },
   {
     "id": "Warding_Rune_of_Symbiosis",
@@ -33453,6 +33454,7 @@
       }
     },
     "image": "/assets/augments/Warding_Rune_of_Symbiosis.webp",
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 30"],
@@ -33466,12 +33468,11 @@
         "Requiere:  Nivel 30"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Warding_Rune_of_Symbiosis",
     "limit": {
       "count": 1,
       "group": "Warding_Rune_of_Symbiosis"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Warding_Rune_of_Symbiosis",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Wolf_Idol",
@@ -33504,6 +33505,7 @@
       }
     },
     "image": "/assets/augments/Wolf_Idol.webp",
+    "selectionEnabled": true,
     "kind": "Idol",
     "properties": {
       "en": ["Stack Size: 1 / 10"],
@@ -33513,8 +33515,7 @@
       "ja": ["スタック数: 1 / 10"],
       "es": ["Tamaño de la pila: 1 / 10"]
     },
-    "sourceUrl": "https://poe2db.tw/us/Wolf_Idol",
-    "selectionEnabled": true
+    "sourceUrl": "https://poe2db.tw/us/Wolf_Idol"
   },
   {
     "id": "Xipocados_Soul_Core_of_Dominion",
@@ -33563,6 +33564,7 @@
       }
     },
     "image": "/assets/augments/Xipocados_Soul_Core_of_Dominion.webp",
+    "selectionEnabled": true,
     "kind": "Soul_Core",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -33576,12 +33578,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Xipocados_Soul_Core_of_Dominion",
     "limit": {
       "count": 1,
       "group": "Xipocados_Soul_Core_of_Dominion"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Xipocados_Soul_Core_of_Dominion",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Xopecs_Soul_Core_of_Power",
@@ -33742,6 +33743,7 @@
       }
     },
     "image": "/assets/augments/Xopecs_Soul_Core_of_Power.webp",
+    "selectionEnabled": true,
     "kind": "Soul_Core",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -33755,12 +33757,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Xopecs_Soul_Core_of_Power",
     "limit": {
       "count": 1,
       "group": "Xopecs_Soul_Core_of_Power"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Xopecs_Soul_Core_of_Power",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Zalatls_Soul_Core_of_Insulation",
@@ -33793,6 +33794,7 @@
       }
     },
     "image": "/assets/augments/Zalatls_Soul_Core_of_Insulation.webp",
+    "selectionEnabled": true,
     "kind": "Soul_Core",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1", "Requires:  Level 50"],
@@ -33806,12 +33808,11 @@
         "Requiere:  Nivel 50"
       ]
     },
+    "sourceUrl": "https://poe2db.tw/us/Zalatls_Soul_Core_of_Insulation",
     "limit": {
       "count": 1,
       "group": "Zalatls_Soul_Core_of_Insulation"
-    },
-    "sourceUrl": "https://poe2db.tw/us/Zalatls_Soul_Core_of_Insulation",
-    "selectionEnabled": true
+    }
   },
   {
     "id": "Astrids_Creativity",
@@ -34433,7 +34434,7 @@
       }
     },
     "image": "/assets/augments/Legacy_of_Runeseekers_Call.webp",
-    "selectionEnabled": true,
+    "selectionEnabled": false,
     "kind": "Rune",
     "properties": {
       "en": ["Limited to: 1 Aldur's Legacy", "Requires:  Level 65"],
@@ -34480,7 +34481,7 @@
       }
     },
     "image": "/assets/augments/Fox_Idol.webp",
-    "selectionEnabled": true,
+    "selectionEnabled": false,
     "kind": "Idol",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1"],
@@ -34847,7 +34848,7 @@
       }
     },
     "image": "/assets/augments/Thruds_Might.webp",
-    "selectionEnabled": true,
+    "selectionEnabled": false,
     "kind": "Rune",
     "properties": {
       "en": ["Stack Size: 1 / 10", "Limited to: 1"],

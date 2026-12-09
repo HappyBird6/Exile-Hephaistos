@@ -1,6 +1,7 @@
 package com.poe2craft.shared.crafting.domain;
 
 import com.poe2craft.shared.item.BasicJewel;
+import com.poe2craft.shared.item.CatalogReleaseAvailability;
 import com.poe2craft.shared.item.ItemCatalog;
 import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ItemStateValidator;
@@ -125,6 +126,9 @@ public final class CraftingEngine {
   }
 
   private Availability availability(StateBucket state, CraftingAction action) {
+    if (action != CraftingAction.ANNULMENT
+        && CatalogReleaseAvailability.poolPending(state.baseItemId()))
+      return new Availability(action, false, CatalogReleaseAvailability.PENDING_DATA);
     boolean rarity =
         switch (action) {
           case TRANSMUTATION -> state.rarity() == ItemState.Rarity.NORMAL;

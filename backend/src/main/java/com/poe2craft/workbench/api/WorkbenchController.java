@@ -7,8 +7,10 @@ import com.poe2craft.shared.crafting.domain.AbyssCraftingPlan;
 import com.poe2craft.shared.crafting.domain.AbyssCraftingState;
 import com.poe2craft.shared.crafting.domain.AbyssCurrencyExecutor;
 import com.poe2craft.shared.crafting.domain.AbyssProbabilityComparison;
+import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
 import com.poe2craft.shared.crafting.domain.WorkbenchSimulator;
 import com.poe2craft.shared.crafting.infrastructure.CraftingRegistryLoader;
+import com.poe2craft.shared.item.CatalogReleaseAvailability;
 import com.poe2craft.shared.item.SolarTextMapper;
 import com.poe2craft.shared.item.text.ItemTextService;
 import com.poe2craft.workbench.api.dto.AbyssRequest;
@@ -25,6 +27,8 @@ import com.poe2craft.workbench.application.WorkbenchItemService;
 import com.poe2craft.workbench.application.WorkbenchStateReader;
 import java.security.SecureRandom;
 import java.util.List;
+import org.springframework.http.HttpStatus;
+import org.springframework.http.ProblemDetail;
 import org.springframework.web.bind.annotation.*;
 
 /**
@@ -78,8 +82,19 @@ public final class WorkbenchController {
   }
 
   @PostMapping("/apply")
-  public WorkbenchSimulator.Result apply(@RequestBody ApplyRequest request) {
-    return items.apply(request.state(), request.action(), request.activeOmens());
+  public Object apply(@RequestBody ApplyRequest request) {
+    if (request.action() == null || !request.action().isTextual())
+      throw new IllegalArgumentException("Currency identity required");
+    var action = request.action().textValue();
+    if (CatalogReleaseAvailability.fluxPending(action)) {
+      var detail =
+          ProblemDetail.forStatusAndDetail(
+              HttpStatus.UNPROCESSABLE_ENTITY,
+              "Unavailable · 1.0 eligible targets and outcome weights unconfirmed.");
+      detail.setProperty("code", "CATALOG_DATA_UNCONFIRMED");
+      return detail;
+    }
+    return items.apply(request.state(), WorkbenchCurrency.valueOf(action), request.activeOmens());
   }
 
   @PostMapping("/actions")

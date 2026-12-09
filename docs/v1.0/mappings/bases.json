@@ -1,0 +1,7337 @@
+{
+  "schemaVersion": 1,
+  "domain": "bases",
+  "prefix": "b",
+  "entries": [
+    {
+      "id": "b0001",
+      "sourceKey": "absent-amulet",
+      "retired": false
+    },
+    {
+      "id": "b0002",
+      "sourceKey": "abyssal-cuirass",
+      "retired": false
+    },
+    {
+      "id": "b0003",
+      "sourceKey": "acrid",
+      "retired": false
+    },
+    {
+      "id": "b0004",
+      "sourceKey": "adherent",
+      "retired": false
+    },
+    {
+      "id": "b0005",
+      "sourceKey": "aegis-quarterstaff",
+      "retired": false
+    },
+    {
+      "id": "b0006",
+      "sourceKey": "akoyan-club",
+      "retired": false
+    },
+    {
+      "id": "b0007",
+      "sourceKey": "akoyan-spear",
+      "retired": false
+    },
+    {
+      "id": "b0008",
+      "sourceKey": "amber",
+      "retired": false
+    },
+    {
+      "id": "b0009",
+      "sourceKey": "amethyst",
+      "retired": false
+    },
+    {
+      "id": "b000a",
+      "sourceKey": "ancestral",
+      "retired": false
+    },
+    {
+      "id": "b000b",
+      "sourceKey": "austere-garb",
+      "retired": false
+    },
+    {
+      "id": "b000c",
+      "sourceKey": "azure",
+      "retired": false
+    },
+    {
+      "id": "b000d",
+      "sourceKey": "belt",
+      "retired": false
+    },
+    {
+      "id": "b000e",
+      "sourceKey": "biostatic-ring",
+      "retired": false
+    },
+    {
+      "id": "b000f",
+      "sourceKey": "blacksteel-boots",
+      "retired": false
+    },
+    {
+      "id": "b000g",
+      "sourceKey": "blacksteel-crest-shield",
+      "retired": false
+    },
+    {
+      "id": "b000h",
+      "sourceKey": "blacksteel-gloves",
+      "retired": false
+    },
+    {
+      "id": "b000i",
+      "sourceKey": "bloodstone",
+      "retired": false
+    },
+    {
+      "id": "b000j",
+      "sourceKey": "blunt-quiver",
+      "retired": false
+    },
+    {
+      "id": "b000k",
+      "sourceKey": "body",
+      "retired": false
+    },
+    {
+      "id": "b000l",
+      "sourceKey": "bolting-quarterstaff",
+      "retired": false
+    },
+    {
+      "id": "b000m",
+      "sourceKey": "bone",
+      "retired": false
+    },
+    {
+      "id": "b000n",
+      "sourceKey": "bow",
+      "retired": false
+    },
+    {
+      "id": "b000o",
+      "sourceKey": "broadhead-quiver",
+      "retired": false
+    },
+    {
+      "id": "b000p",
+      "sourceKey": "clasped",
+      "retired": false
+    },
+    {
+      "id": "b000q",
+      "sourceKey": "conjurer-mantle",
+      "retired": false
+    },
+    {
+      "id": "b000r",
+      "sourceKey": "corona-amulet",
+      "retired": false
+    },
+    {
+      "id": "b000s",
+      "sourceKey": "corsair-coat",
+      "retired": false
+    },
+    {
+      "id": "b000t",
+      "sourceKey": "crimson",
+      "retired": false
+    },
+    {
+      "id": "b000u",
+      "sourceKey": "critical",
+      "retired": false
+    },
+    {
+      "id": "b000v",
+      "sourceKey": "cryptic",
+      "retired": false
+    },
+    {
+      "id": "b000w",
+      "sourceKey": "daggerfoot",
+      "retired": false
+    },
+    {
+      "id": "b000x",
+      "sourceKey": "dark-staff",
+      "retired": false
+    },
+    {
+      "id": "b000y",
+      "sourceKey": "dastard-armour",
+      "retired": false
+    },
+    {
+      "id": "b000z",
+      "sourceKey": "death-mail",
+      "retired": false
+    },
+    {
+      "id": "b0010",
+      "sourceKey": "death-mantle",
+      "retired": false
+    },
+    {
+      "id": "b0011",
+      "sourceKey": "desert-buckler",
+      "retired": false
+    },
+    {
+      "id": "b0012",
+      "sourceKey": "desolate-crossbow",
+      "retired": false
+    },
+    {
+      "id": "b0013",
+      "sourceKey": "diamond",
+      "retired": false
+    },
+    {
+      "id": "b0014",
+      "sourceKey": "distorted-amulet",
+      "retired": false
+    },
+    {
+      "id": "b0015",
+      "sourceKey": "double-belt",
+      "retired": false
+    },
+    {
+      "id": "b0016",
+      "sourceKey": "drakeskin",
+      "retired": false
+    },
+    {
+      "id": "b0017",
+      "sourceKey": "dreaming-quarterstaff",
+      "retired": false
+    },
+    {
+      "id": "b0018",
+      "sourceKey": "dueling",
+      "retired": false
+    },
+    {
+      "id": "b0019",
+      "sourceKey": "dusk-amulet",
+      "retired": false
+    },
+    {
+      "id": "b001a",
+      "sourceKey": "dusk-ring",
+      "retired": false
+    },
+    {
+      "id": "b001b",
+      "sourceKey": "elegant-crossbow",
+      "retired": false
+    },
+    {
+      "id": "b001c",
+      "sourceKey": "emerald",
+      "retired": false
+    },
+    {
+      "id": "b001d",
+      "sourceKey": "emerald-ring",
+      "retired": false
+    },
+    {
+      "id": "b001e",
+      "sourceKey": "engraved-crossbow",
+      "retired": false
+    },
+    {
+      "id": "b001f",
+      "sourceKey": "faithful",
+      "retired": false
+    },
+    {
+      "id": "b001g",
+      "sourceKey": "falconers-jacket",
+      "retired": false
+    },
+    {
+      "id": "b001h",
+      "sourceKey": "fanatic",
+      "retired": false
+    },
+    {
+      "id": "b001i",
+      "sourceKey": "fanatic-greathammer",
+      "retired": false
+    },
+    {
+      "id": "b001j",
+      "sourceKey": "feathered-raiment",
+      "retired": false
+    },
+    {
+      "id": "b001k",
+      "sourceKey": "fine-belt",
+      "retired": false
+    },
+    {
+      "id": "b001l",
+      "sourceKey": "fire-quiver",
+      "retired": false
+    },
+    {
+      "id": "b001m",
+      "sourceKey": "flexed-crossbow",
+      "retired": false
+    },
+    {
+      "id": "b001n",
+      "sourceKey": "flowing-raiment",
+      "retired": false
+    },
+    {
+      "id": "b001o",
+      "sourceKey": "flying-spear",
+      "retired": false
+    },
+    {
+      "id": "b001p",
+      "sourceKey": "forking-belt",
+      "retired": false
+    },
+    {
+      "id": "b001q",
+      "sourceKey": "fortified-hammer",
+      "retired": false
+    },
+    {
+      "id": "b001r",
+      "sourceKey": "freebooter",
+      "retired": false
+    },
+    {
+      "id": "b001s",
+      "sourceKey": "fungal-talisman",
+      "retired": false
+    },
+    {
+      "id": "b001t",
+      "sourceKey": "galvanic",
+      "retired": false
+    },
+    {
+      "id": "b001u",
+      "sourceKey": "gemini",
+      "retired": false
+    },
+    {
+      "id": "b001v",
+      "sourceKey": "gemini-crossbow",
+      "retired": false
+    },
+    {
+      "id": "b001w",
+      "sourceKey": "gladiatorial",
+      "retired": false
+    },
+    {
+      "id": "b001x",
+      "sourceKey": "gloam-amulet",
+      "retired": false
+    },
+    {
+      "id": "b001y",
+      "sourceKey": "gloam-ring",
+      "retired": false
+    },
+    {
+      "id": "b001z",
+      "sourceKey": "gold-amulet",
+      "retired": false
+    },
+    {
+      "id": "b0020",
+      "sourceKey": "gold-ring",
+      "retired": false
+    },
+    {
+      "id": "b0021",
+      "sourceKey": "golden-targe",
+      "retired": false
+    },
+    {
+      "id": "b0022",
+      "sourceKey": "grand-spear",
+      "retired": false
+    },
+    {
+      "id": "b0023",
+      "sourceKey": "grinning",
+      "retired": false
+    },
+    {
+      "id": "b0024",
+      "sourceKey": "guardian",
+      "retired": false
+    },
+    {
+      "id": "b0025",
+      "sourceKey": "hallowed",
+      "retired": false
+    },
+    {
+      "id": "b0026",
+      "sourceKey": "heavy-belt",
+      "retired": false
+    },
+    {
+      "id": "b0027",
+      "sourceKey": "helmet",
+      "retired": false
+    },
+    {
+      "id": "b0028",
+      "sourceKey": "imperial",
+      "retired": false
+    },
+    {
+      "id": "b0029",
+      "sourceKey": "invoking-belt",
+      "retired": false
+    },
+    {
+      "id": "b002a",
+      "sourceKey": "jade-amulet",
+      "retired": false
+    },
+    {
+      "id": "b002b",
+      "sourceKey": "jade-talisman",
+      "retired": false
+    },
+    {
+      "id": "b002c",
+      "sourceKey": "kinetic",
+      "retired": false
+    },
+    {
+      "id": "b002d",
+      "sourceKey": "lament-amulet",
+      "retired": false
+    },
+    {
+      "id": "b002e",
+      "sourceKey": "lapis-amulet",
+      "retired": false
+    },
+    {
+      "id": "b002f",
+      "sourceKey": "lazuli-ring",
+      "retired": false
+    },
+    {
+      "id": "b002g",
+      "sourceKey": "linen-belt",
+      "retired": false
+    },
+    {
+      "id": "b002h",
+      "sourceKey": "long-belt",
+      "retired": false
+    },
+    {
+      "id": "b002i",
+      "sourceKey": "lunar",
+      "retired": false
+    },
+    {
+      "id": "b002j",
+      "sourceKey": "mail-belt",
+      "retired": false
+    },
+    {
+      "id": "b002k",
+      "sourceKey": "mail-coat",
+      "retired": false
+    },
+    {
+      "id": "b002l",
+      "sourceKey": "maji-talisman",
+      "retired": false
+    },
+    {
+      "id": "b002m",
+      "sourceKey": "massive",
+      "retired": false
+    },
+    {
+      "id": "b002n",
+      "sourceKey": "mnemonic",
+      "retired": false
+    },
+    {
+      "id": "b002o",
+      "sourceKey": "obliterator",
+      "retired": false
+    },
+    {
+      "id": "b002p",
+      "sourceKey": "offering",
+      "retired": false
+    },
+    {
+      "id": "b002q",
+      "sourceKey": "omen",
+      "retired": false
+    },
+    {
+      "id": "b002r",
+      "sourceKey": "oneiric-ring",
+      "retired": false
+    },
+    {
+      "id": "b002s",
+      "sourceKey": "ornate-belt",
+      "retired": false
+    },
+    {
+      "id": "b002t",
+      "sourceKey": "pearl",
+      "retired": false
+    },
+    {
+      "id": "b002u",
+      "sourceKey": "pearlescent",
+      "retired": false
+    },
+    {
+      "id": "b002v",
+      "sourceKey": "penetrating-quiver",
+      "retired": false
+    },
+    {
+      "id": "b002w",
+      "sourceKey": "penumbra-amulet",
+      "retired": false
+    },
+    {
+      "id": "b002x",
+      "sourceKey": "penumbra-ring",
+      "retired": false
+    },
+    {
+      "id": "b002y",
+      "sourceKey": "perching-staff",
+      "retired": false
+    },
+    {
+      "id": "b002z",
+      "sourceKey": "permafrost-staff",
+      "retired": false
+    },
+    {
+      "id": "b0030",
+      "sourceKey": "plate-belt",
+      "retired": false
+    },
+    {
+      "id": "b0031",
+      "sourceKey": "polished",
+      "retired": false
+    },
+    {
+      "id": "b0032",
+      "sourceKey": "portent-amulet",
+      "retired": false
+    },
+    {
+      "id": "b0033",
+      "sourceKey": "primed-quiver",
+      "retired": false
+    },
+    {
+      "id": "b0034",
+      "sourceKey": "primordial",
+      "retired": false
+    },
+    {
+      "id": "b0035",
+      "sourceKey": "prismatic",
+      "retired": false
+    },
+    {
+      "id": "b0036",
+      "sourceKey": "rambler-jacket",
+      "retired": false
+    },
+    {
+      "id": "b0037",
+      "sourceKey": "ravenous-staff",
+      "retired": false
+    },
+    {
+      "id": "b0038",
+      "sourceKey": "reflecting-staff",
+      "retired": false
+    },
+    {
+      "id": "b0039",
+      "sourceKey": "ring",
+      "retired": false
+    },
+    {
+      "id": "b003a",
+      "sourceKey": "ruby",
+      "retired": false
+    },
+    {
+      "id": "b003b",
+      "sourceKey": "ruby-ring",
+      "retired": false
+    },
+    {
+      "id": "b003c",
+      "sourceKey": "ruination-maul",
+      "retired": false
+    },
+    {
+      "id": "b003d",
+      "sourceKey": "sacral-quiver",
+      "retired": false
+    },
+    {
+      "id": "b003e",
+      "sourceKey": "sacramental-robe",
+      "retired": false
+    },
+    {
+      "id": "b003f",
+      "sourceKey": "sanctified-staff",
+      "retired": false
+    },
+    {
+      "id": "b003g",
+      "sourceKey": "sapphire",
+      "retired": false
+    },
+    {
+      "id": "b003h",
+      "sourceKey": "sapphire-ring",
+      "retired": false
+    },
+    {
+      "id": "b003i",
+      "sourceKey": "sceptre",
+      "retired": false
+    },
+    {
+      "id": "b003j",
+      "sourceKey": "seastorm-mantle",
+      "retired": false
+    },
+    {
+      "id": "b003k",
+      "sourceKey": "sekhema",
+      "retired": false
+    },
+    {
+      "id": "b003l",
+      "sourceKey": "serrated-quiver",
+      "retired": false
+    },
+    {
+      "id": "b003m",
+      "sourceKey": "shrine-fire",
+      "retired": false
+    },
+    {
+      "id": "b003n",
+      "sourceKey": "shrine-ice",
+      "retired": false
+    },
+    {
+      "id": "b003o",
+      "sourceKey": "shrine-lightning",
+      "retired": false
+    },
+    {
+      "id": "b003p",
+      "sourceKey": "shrouded-mail-cold",
+      "retired": false
+    },
+    {
+      "id": "b003q",
+      "sourceKey": "shrouded-mail-fire",
+      "retired": false
+    },
+    {
+      "id": "b003r",
+      "sourceKey": "shrouded-mail-lightning",
+      "retired": false
+    },
+    {
+      "id": "b003s",
+      "sourceKey": "siege-crossbow",
+      "retired": false
+    },
+    {
+      "id": "b003t",
+      "sourceKey": "sinew-belt",
+      "retired": false
+    },
+    {
+      "id": "b003u",
+      "sourceKey": "siphoning",
+      "retired": false
+    },
+    {
+      "id": "b003v",
+      "sourceKey": "sirenscale",
+      "retired": false
+    },
+    {
+      "id": "b003w",
+      "sourceKey": "sleek",
+      "retired": false
+    },
+    {
+      "id": "b003x",
+      "sourceKey": "slipstrike",
+      "retired": false
+    },
+    {
+      "id": "b003y",
+      "sourceKey": "solar",
+      "retired": false
+    },
+    {
+      "id": "b003z",
+      "sourceKey": "soldier",
+      "retired": false
+    },
+    {
+      "id": "b0040",
+      "sourceKey": "stellar",
+      "retired": false
+    },
+    {
+      "id": "b0041",
+      "sourceKey": "stocky",
+      "retired": false
+    },
+    {
+      "id": "b0042",
+      "sourceKey": "stoic",
+      "retired": false
+    },
+    {
+      "id": "b0043",
+      "sourceKey": "strife-pick",
+      "retired": false
+    },
+    {
+      "id": "b0044",
+      "sourceKey": "tasalian",
+      "retired": false
+    },
+    {
+      "id": "b0045",
+      "sourceKey": "tasalian-focus",
+      "retired": false
+    },
+    {
+      "id": "b0046",
+      "sourceKey": "tawhoan-greatclub",
+      "retired": false
+    },
+    {
+      "id": "b0047",
+      "sourceKey": "tawhoan-tower-shield",
+      "retired": false
+    },
+    {
+      "id": "b0048",
+      "sourceKey": "tenebrous-amulet",
+      "retired": false
+    },
+    {
+      "id": "b0049",
+      "sourceKey": "tenebrous-ring",
+      "retired": false
+    },
+    {
+      "id": "b004a",
+      "sourceKey": "thane-mail",
+      "retired": false
+    },
+    {
+      "id": "b004b",
+      "sourceKey": "time-lost-diamond",
+      "retired": false
+    },
+    {
+      "id": "b004c",
+      "sourceKey": "time-lost-emerald",
+      "retired": false
+    },
+    {
+      "id": "b004d",
+      "sourceKey": "time-lost-ruby",
+      "retired": false
+    },
+    {
+      "id": "b004e",
+      "sourceKey": "time-lost-sapphire",
+      "retired": false
+    },
+    {
+      "id": "b004f",
+      "sourceKey": "topaz-ring",
+      "retired": false
+    },
+    {
+      "id": "b004g",
+      "sourceKey": "toxic-quiver",
+      "retired": false
+    },
+    {
+      "id": "b004h",
+      "sourceKey": "twisted-amulet",
+      "retired": false
+    },
+    {
+      "id": "b004i",
+      "sourceKey": "two-point-quiver",
+      "retired": false
+    },
+    {
+      "id": "b004j",
+      "sourceKey": "two-stone-fire-cold",
+      "retired": false
+    },
+    {
+      "id": "b004k",
+      "sourceKey": "unset-ring",
+      "retired": false
+    },
+    {
+      "id": "b004l",
+      "sourceKey": "utility-belt",
+      "retired": false
+    },
+    {
+      "id": "b004m",
+      "sourceKey": "utzaal-cuirass",
+      "retired": false
+    },
+    {
+      "id": "b004n",
+      "sourceKey": "vile",
+      "retired": false
+    },
+    {
+      "id": "b004o",
+      "sourceKey": "visceral-quiver",
+      "retired": false
+    },
+    {
+      "id": "b004p",
+      "sourceKey": "vitalic",
+      "retired": false
+    },
+    {
+      "id": "b004q",
+      "sourceKey": "volant-quiver",
+      "retired": false
+    },
+    {
+      "id": "b004r",
+      "sourceKey": "volatile",
+      "retired": false
+    },
+    {
+      "id": "b004s",
+      "sourceKey": "wand",
+      "retired": false
+    },
+    {
+      "id": "b004t",
+      "sourceKey": "war-wraps",
+      "retired": false
+    },
+    {
+      "id": "b004u",
+      "sourceKey": "warlord-cuirass",
+      "retired": false
+    },
+    {
+      "id": "b004v",
+      "sourceKey": "warmonger",
+      "retired": false
+    },
+    {
+      "id": "b004w",
+      "sourceKey": "wide-belt",
+      "retired": false
+    },
+    {
+      "id": "b004x",
+      "sourceKey": "wolfskin",
+      "retired": false
+    },
+    {
+      "id": "b004y",
+      "sourceKey": "wrath",
+      "retired": false
+    },
+    {
+      "id": "b004z",
+      "sourceKey": "wyrmscale-coat",
+      "retired": false
+    },
+    {
+      "id": "b0050",
+      "sourceKey": "Metadata/Items/Amulets/FourAmulet1",
+      "retired": false
+    },
+    {
+      "id": "b0051",
+      "sourceKey": "Metadata/Items/Amulets/FourAmulet10",
+      "retired": false
+    },
+    {
+      "id": "b0052",
+      "sourceKey": "Metadata/Items/Amulets/FourAmulet11",
+      "retired": false
+    },
+    {
+      "id": "b0053",
+      "sourceKey": "Metadata/Items/Amulets/FourAmulet2",
+      "retired": false
+    },
+    {
+      "id": "b0054",
+      "sourceKey": "Metadata/Items/Amulets/FourAmulet3",
+      "retired": false
+    },
+    {
+      "id": "b0055",
+      "sourceKey": "Metadata/Items/Amulets/FourAmulet4",
+      "retired": false
+    },
+    {
+      "id": "b0056",
+      "sourceKey": "Metadata/Items/Amulets/FourAmulet5",
+      "retired": false
+    },
+    {
+      "id": "b0057",
+      "sourceKey": "Metadata/Items/Amulets/FourAmulet6",
+      "retired": false
+    },
+    {
+      "id": "b0058",
+      "sourceKey": "Metadata/Items/Amulets/FourAmulet7",
+      "retired": false
+    },
+    {
+      "id": "b0059",
+      "sourceKey": "Metadata/Items/Amulets/FourAmulet8",
+      "retired": false
+    },
+    {
+      "id": "b005a",
+      "sourceKey": "Metadata/Items/Amulets/FourAmulet9",
+      "retired": false
+    },
+    {
+      "id": "b005b",
+      "sourceKey": "Metadata/Items/Amulets/FourAmuletB1a",
+      "retired": false
+    },
+    {
+      "id": "b005c",
+      "sourceKey": "Metadata/Items/Amulets/FourAmuletB1b",
+      "retired": false
+    },
+    {
+      "id": "b005d",
+      "sourceKey": "Metadata/Items/Amulets/FourAmuletB1c",
+      "retired": false
+    },
+    {
+      "id": "b005e",
+      "sourceKey": "Metadata/Items/Amulets/FourAmuletB2",
+      "retired": false
+    },
+    {
+      "id": "b005f",
+      "sourceKey": "Metadata/Items/Amulets/FourAmuletDelirium1",
+      "retired": false
+    },
+    {
+      "id": "b005g",
+      "sourceKey": "Metadata/Items/Amulets/FourAmuletDelirium2",
+      "retired": false
+    },
+    {
+      "id": "b005h",
+      "sourceKey": "Metadata/Items/Amulets/FourAmuletLake1",
+      "retired": false
+    },
+    {
+      "id": "b005i",
+      "sourceKey": "Metadata/Items/Amulets/FourAmuletLake2",
+      "retired": false
+    },
+    {
+      "id": "b005j",
+      "sourceKey": "Metadata/Items/Amulets/FourAmuletLake3",
+      "retired": false
+    },
+    {
+      "id": "b005k",
+      "sourceKey": "Metadata/Items/Amulets/FourAmuletLake4",
+      "retired": false
+    },
+    {
+      "id": "b005l",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyDex10Endgame",
+      "retired": false
+    },
+    {
+      "id": "b005m",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyDex14",
+      "retired": false
+    },
+    {
+      "id": "b005n",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyDex6Endgame",
+      "retired": false
+    },
+    {
+      "id": "b005o",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyDex8Endgame",
+      "retired": false
+    },
+    {
+      "id": "b005p",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt2Endgame",
+      "retired": false
+    },
+    {
+      "id": "b005q",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt4Endgame",
+      "retired": false
+    },
+    {
+      "id": "b005r",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt6Endgame",
+      "retired": false
+    },
+    {
+      "id": "b005s",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt8Endgame",
+      "retired": false
+    },
+    {
+      "id": "b005t",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyInt10Endgame",
+      "retired": false
+    },
+    {
+      "id": "b005u",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyInt3Endgame",
+      "retired": false
+    },
+    {
+      "id": "b005v",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyInt6Endgame",
+      "retired": false
+    },
+    {
+      "id": "b005w",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyInt8Endgame",
+      "retired": false
+    },
+    {
+      "id": "b005x",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStr1",
+      "retired": false
+    },
+    {
+      "id": "b005y",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStr10Endgame",
+      "retired": false
+    },
+    {
+      "id": "b005z",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStr15",
+      "retired": false
+    },
+    {
+      "id": "b0060",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStr3Endgame",
+      "retired": false
+    },
+    {
+      "id": "b0061",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStr8Endgame",
+      "retired": false
+    },
+    {
+      "id": "b0062",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex2Endgame",
+      "retired": false
+    },
+    {
+      "id": "b0063",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex4aEndgame",
+      "retired": false
+    },
+    {
+      "id": "b0064",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex4bEndgame",
+      "retired": false
+    },
+    {
+      "id": "b0065",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex4cEndgame",
+      "retired": false
+    },
+    {
+      "id": "b0066",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex6Endgame",
+      "retired": false
+    },
+    {
+      "id": "b0067",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex8Endgame",
+      "retired": false
+    },
+    {
+      "id": "b0068",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt2Endgame",
+      "retired": false
+    },
+    {
+      "id": "b0069",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt4Endgame",
+      "retired": false
+    },
+    {
+      "id": "b006a",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt6Endgame",
+      "retired": false
+    },
+    {
+      "id": "b006b",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt8Endgame",
+      "retired": false
+    },
+    {
+      "id": "b006c",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsDex6Endgame",
+      "retired": false
+    },
+    {
+      "id": "b006d",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsDexInt4Endgame",
+      "retired": false
+    },
+    {
+      "id": "b006e",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsInt6Endgame",
+      "retired": false
+    },
+    {
+      "id": "b006f",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsStr6Endgame",
+      "retired": false
+    },
+    {
+      "id": "b006g",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsStrDex4Endgame",
+      "retired": false
+    },
+    {
+      "id": "b006h",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsStrInt1Endgame",
+      "retired": false
+    },
+    {
+      "id": "b006i",
+      "sourceKey": "Metadata/Items/Armours/Focii/FourFocus10Endgame",
+      "retired": false
+    },
+    {
+      "id": "b006j",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesDex6Endgame",
+      "retired": false
+    },
+    {
+      "id": "b006k",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesDexInt1Endgame",
+      "retired": false
+    },
+    {
+      "id": "b006l",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesInt6Endgame",
+      "retired": false
+    },
+    {
+      "id": "b006m",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesStr1",
+      "retired": false
+    },
+    {
+      "id": "b006n",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesStr6Endgame",
+      "retired": false
+    },
+    {
+      "id": "b006o",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesStrDex4Endgame",
+      "retired": false
+    },
+    {
+      "id": "b006p",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesStrInt4Endgame",
+      "retired": false
+    },
+    {
+      "id": "b006q",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetDex7Endgame",
+      "retired": false
+    },
+    {
+      "id": "b006r",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetDexInt6Endgame",
+      "retired": false
+    },
+    {
+      "id": "b006s",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetInt8Endgame",
+      "retired": false
+    },
+    {
+      "id": "b006t",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStr1",
+      "retired": false
+    },
+    {
+      "id": "b006u",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStr7Endgame",
+      "retired": false
+    },
+    {
+      "id": "b006v",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStrDex6Endgame",
+      "retired": false
+    },
+    {
+      "id": "b006w",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStrInt6Endgame",
+      "retired": false
+    },
+    {
+      "id": "b006x",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldDex9Endgame",
+      "retired": false
+    },
+    {
+      "id": "b006y",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStr10Endgame",
+      "retired": false
+    },
+    {
+      "id": "b006z",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStrDex10Endgame",
+      "retired": false
+    },
+    {
+      "id": "b0070",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStrInt7Endgame",
+      "retired": false
+    },
+    {
+      "id": "b0071",
+      "sourceKey": "Metadata/Items/Belts/FourBelt1",
+      "retired": false
+    },
+    {
+      "id": "b0072",
+      "sourceKey": "Metadata/Items/Belts/FourBelt10",
+      "retired": false
+    },
+    {
+      "id": "b0073",
+      "sourceKey": "Metadata/Items/Belts/FourBelt11",
+      "retired": false
+    },
+    {
+      "id": "b0074",
+      "sourceKey": "Metadata/Items/Belts/FourBelt2",
+      "retired": false
+    },
+    {
+      "id": "b0075",
+      "sourceKey": "Metadata/Items/Belts/FourBelt3",
+      "retired": false
+    },
+    {
+      "id": "b0076",
+      "sourceKey": "Metadata/Items/Belts/FourBelt4",
+      "retired": false
+    },
+    {
+      "id": "b0077",
+      "sourceKey": "Metadata/Items/Belts/FourBelt5",
+      "retired": false
+    },
+    {
+      "id": "b0078",
+      "sourceKey": "Metadata/Items/Belts/FourBelt6",
+      "retired": false
+    },
+    {
+      "id": "b0079",
+      "sourceKey": "Metadata/Items/Belts/FourBelt7",
+      "retired": false
+    },
+    {
+      "id": "b007a",
+      "sourceKey": "Metadata/Items/Belts/FourBelt8",
+      "retired": false
+    },
+    {
+      "id": "b007b",
+      "sourceKey": "Metadata/Items/Belts/FourBelt9",
+      "retired": false
+    },
+    {
+      "id": "b007c",
+      "sourceKey": "Metadata/Items/Belts/FourBeltB2",
+      "retired": false
+    },
+    {
+      "id": "b007d",
+      "sourceKey": "Metadata/Items/Belts/FourBeltB3",
+      "retired": false
+    },
+    {
+      "id": "b007e",
+      "sourceKey": "Metadata/Items/Belts/FourBeltB4",
+      "retired": false
+    },
+    {
+      "id": "b007f",
+      "sourceKey": "Metadata/Items/Jewels/JewelDex",
+      "retired": false
+    },
+    {
+      "id": "b007g",
+      "sourceKey": "Metadata/Items/Jewels/JewelDiamond",
+      "retired": false
+    },
+    {
+      "id": "b007h",
+      "sourceKey": "Metadata/Items/Jewels/JewelInt",
+      "retired": false
+    },
+    {
+      "id": "b007i",
+      "sourceKey": "Metadata/Items/Jewels/JewelRadiusDex",
+      "retired": false
+    },
+    {
+      "id": "b007j",
+      "sourceKey": "Metadata/Items/Jewels/JewelRadiusDiamond",
+      "retired": false
+    },
+    {
+      "id": "b007k",
+      "sourceKey": "Metadata/Items/Jewels/JewelRadiusInt",
+      "retired": false
+    },
+    {
+      "id": "b007l",
+      "sourceKey": "Metadata/Items/Jewels/JewelRadiusStr",
+      "retired": false
+    },
+    {
+      "id": "b007m",
+      "sourceKey": "Metadata/Items/Jewels/JewelStr",
+      "retired": false
+    },
+    {
+      "id": "b007n",
+      "sourceKey": "Metadata/Items/Quivers/FourQuiver1",
+      "retired": false
+    },
+    {
+      "id": "b007o",
+      "sourceKey": "Metadata/Items/Quivers/FourQuiver10",
+      "retired": false
+    },
+    {
+      "id": "b007p",
+      "sourceKey": "Metadata/Items/Quivers/FourQuiver11",
+      "retired": false
+    },
+    {
+      "id": "b007q",
+      "sourceKey": "Metadata/Items/Quivers/FourQuiver2",
+      "retired": false
+    },
+    {
+      "id": "b007r",
+      "sourceKey": "Metadata/Items/Quivers/FourQuiver3",
+      "retired": false
+    },
+    {
+      "id": "b007s",
+      "sourceKey": "Metadata/Items/Quivers/FourQuiver4",
+      "retired": false
+    },
+    {
+      "id": "b007t",
+      "sourceKey": "Metadata/Items/Quivers/FourQuiver5",
+      "retired": false
+    },
+    {
+      "id": "b007u",
+      "sourceKey": "Metadata/Items/Quivers/FourQuiver6",
+      "retired": false
+    },
+    {
+      "id": "b007v",
+      "sourceKey": "Metadata/Items/Quivers/FourQuiver7",
+      "retired": false
+    },
+    {
+      "id": "b007w",
+      "sourceKey": "Metadata/Items/Quivers/FourQuiver8",
+      "retired": false
+    },
+    {
+      "id": "b007x",
+      "sourceKey": "Metadata/Items/Quivers/FourQuiver9",
+      "retired": false
+    },
+    {
+      "id": "b007y",
+      "sourceKey": "Metadata/Items/Rings/FourRing1",
+      "retired": false
+    },
+    {
+      "id": "b007z",
+      "sourceKey": "Metadata/Items/Rings/FourRing10",
+      "retired": false
+    },
+    {
+      "id": "b0080",
+      "sourceKey": "Metadata/Items/Rings/FourRing11",
+      "retired": false
+    },
+    {
+      "id": "b0081",
+      "sourceKey": "Metadata/Items/Rings/FourRing13a",
+      "retired": false
+    },
+    {
+      "id": "b0082",
+      "sourceKey": "Metadata/Items/Rings/FourRing2",
+      "retired": false
+    },
+    {
+      "id": "b0083",
+      "sourceKey": "Metadata/Items/Rings/FourRing3",
+      "retired": false
+    },
+    {
+      "id": "b0084",
+      "sourceKey": "Metadata/Items/Rings/FourRing4",
+      "retired": false
+    },
+    {
+      "id": "b0085",
+      "sourceKey": "Metadata/Items/Rings/FourRing5",
+      "retired": false
+    },
+    {
+      "id": "b0086",
+      "sourceKey": "Metadata/Items/Rings/FourRing6",
+      "retired": false
+    },
+    {
+      "id": "b0087",
+      "sourceKey": "Metadata/Items/Rings/FourRing7",
+      "retired": false
+    },
+    {
+      "id": "b0088",
+      "sourceKey": "Metadata/Items/Rings/FourRing8",
+      "retired": false
+    },
+    {
+      "id": "b0089",
+      "sourceKey": "Metadata/Items/Rings/FourRing9",
+      "retired": false
+    },
+    {
+      "id": "b008a",
+      "sourceKey": "Metadata/Items/Rings/FourRingB1",
+      "retired": false
+    },
+    {
+      "id": "b008b",
+      "sourceKey": "Metadata/Items/Rings/FourRingB2",
+      "retired": false
+    },
+    {
+      "id": "b008c",
+      "sourceKey": "Metadata/Items/Rings/FourRingB3",
+      "retired": false
+    },
+    {
+      "id": "b008d",
+      "sourceKey": "Metadata/Items/Rings/FourRingB4",
+      "retired": false
+    },
+    {
+      "id": "b008e",
+      "sourceKey": "Metadata/Items/Rings/FourRingB5",
+      "retired": false
+    },
+    {
+      "id": "b008f",
+      "sourceKey": "Metadata/Items/Rings/FourRingLake1",
+      "retired": false
+    },
+    {
+      "id": "b008g",
+      "sourceKey": "Metadata/Items/Rings/FourRingLake2",
+      "retired": false
+    },
+    {
+      "id": "b008h",
+      "sourceKey": "Metadata/Items/Rings/FourRingLake3",
+      "retired": false
+    },
+    {
+      "id": "b008i",
+      "sourceKey": "Metadata/Items/Rings/FourRingLake4",
+      "retired": false
+    },
+    {
+      "id": "b008j",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace10Endgame",
+      "retired": false
+    },
+    {
+      "id": "b008k",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace5Endgame",
+      "retired": false
+    },
+    {
+      "id": "b008l",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace8Endgame",
+      "retired": false
+    },
+    {
+      "id": "b008m",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear10Endgame",
+      "retired": false
+    },
+    {
+      "id": "b008n",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear5Endgame",
+      "retired": false
+    },
+    {
+      "id": "b008o",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear8Endgame",
+      "retired": false
+    },
+    {
+      "id": "b008p",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre1",
+      "retired": false
+    },
+    {
+      "id": "b008q",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre10",
+      "retired": false
+    },
+    {
+      "id": "b008r",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre13",
+      "retired": false
+    },
+    {
+      "id": "b008s",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre2",
+      "retired": false
+    },
+    {
+      "id": "b008t",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre4",
+      "retired": false
+    },
+    {
+      "id": "b008u",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre6a",
+      "retired": false
+    },
+    {
+      "id": "b008v",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre6b",
+      "retired": false
+    },
+    {
+      "id": "b008w",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre6c",
+      "retired": false
+    },
+    {
+      "id": "b008x",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre8",
+      "retired": false
+    },
+    {
+      "id": "b008y",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand11",
+      "retired": false
+    },
+    {
+      "id": "b008z",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand12",
+      "retired": false
+    },
+    {
+      "id": "b0090",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand13",
+      "retired": false
+    },
+    {
+      "id": "b0091",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand2",
+      "retired": false
+    },
+    {
+      "id": "b0092",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand3",
+      "retired": false
+    },
+    {
+      "id": "b0093",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand4",
+      "retired": false
+    },
+    {
+      "id": "b0094",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand5",
+      "retired": false
+    },
+    {
+      "id": "b0095",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand6",
+      "retired": false
+    },
+    {
+      "id": "b0096",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand7",
+      "retired": false
+    },
+    {
+      "id": "b0097",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand8",
+      "retired": false
+    },
+    {
+      "id": "b0098",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow1",
+      "retired": false
+    },
+    {
+      "id": "b0099",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow3Endgame",
+      "retired": false
+    },
+    {
+      "id": "b009a",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow6Endgame",
+      "retired": false
+    },
+    {
+      "id": "b009b",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow7Endgame",
+      "retired": false
+    },
+    {
+      "id": "b009c",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8Endgame",
+      "retired": false
+    },
+    {
+      "id": "b009d",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow9Endgame",
+      "retired": false
+    },
+    {
+      "id": "b009e",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow10Endgame",
+      "retired": false
+    },
+    {
+      "id": "b009f",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow2Endgame",
+      "retired": false
+    },
+    {
+      "id": "b009g",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Endgame",
+      "retired": false
+    },
+    {
+      "id": "b009h",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow5Endgame",
+      "retired": false
+    },
+    {
+      "id": "b009i",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow7Endgame",
+      "retired": false
+    },
+    {
+      "id": "b009j",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8Endgame",
+      "retired": false
+    },
+    {
+      "id": "b009k",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff10Endgame",
+      "retired": false
+    },
+    {
+      "id": "b009l",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff4Endgame",
+      "retired": false
+    },
+    {
+      "id": "b009m",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff8Endgame",
+      "retired": false
+    },
+    {
+      "id": "b009n",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff12",
+      "retired": false
+    },
+    {
+      "id": "b009o",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff13",
+      "retired": false
+    },
+    {
+      "id": "b009p",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff14",
+      "retired": false
+    },
+    {
+      "id": "b009q",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique1",
+      "retired": false
+    },
+    {
+      "id": "b009r",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique3",
+      "retired": false
+    },
+    {
+      "id": "b009s",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique4",
+      "retired": false
+    },
+    {
+      "id": "b009t",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman10Endgame",
+      "retired": false
+    },
+    {
+      "id": "b009u",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman5Endgame",
+      "retired": false
+    },
+    {
+      "id": "b009v",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman7Endgame",
+      "retired": false
+    },
+    {
+      "id": "b009w",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace10Endgame",
+      "retired": false
+    },
+    {
+      "id": "b009x",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace5Endgame",
+      "retired": false
+    },
+    {
+      "id": "b009y",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace8Endgame",
+      "retired": false
+    },
+    {
+      "id": "b009z",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow13",
+      "retired": false
+    },
+    {
+      "id": "b00a0",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00a1",
+      "sourceKey": "cavalry-bow",
+      "retired": false
+    },
+    {
+      "id": "b00a2",
+      "sourceKey": "heavy-bow",
+      "retired": false
+    },
+    {
+      "id": "b00a3",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow11",
+      "retired": false
+    },
+    {
+      "id": "b00a4",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow12",
+      "retired": false
+    },
+    {
+      "id": "b00a5",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00a6",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00a7",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00a8",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00a9",
+      "sourceKey": "double-limb-bow",
+      "retired": false
+    },
+    {
+      "id": "b00aa",
+      "sourceKey": "greatbow",
+      "retired": false
+    },
+    {
+      "id": "b00ab",
+      "sourceKey": "ironwood-shortbow",
+      "retired": false
+    },
+    {
+      "id": "b00ac",
+      "sourceKey": "militant-bow",
+      "retired": false
+    },
+    {
+      "id": "b00ad",
+      "sourceKey": "rider-bow",
+      "retired": false
+    },
+    {
+      "id": "b00ae",
+      "sourceKey": "snakewood-shortbow",
+      "retired": false
+    },
+    {
+      "id": "b00af",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow12",
+      "retired": false
+    },
+    {
+      "id": "b00ag",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow13",
+      "retired": false
+    },
+    {
+      "id": "b00ah",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00ai",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00aj",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00ak",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00al",
+      "sourceKey": "bleak-crossbow",
+      "retired": false
+    },
+    {
+      "id": "b00am",
+      "sourceKey": "dedalian-crossbow",
+      "retired": false
+    },
+    {
+      "id": "b00an",
+      "sourceKey": "esoteric-crossbow",
+      "retired": false
+    },
+    {
+      "id": "b00ao",
+      "sourceKey": "painted-crossbow",
+      "retired": false
+    },
+    {
+      "id": "b00ap",
+      "sourceKey": "robust-crossbow",
+      "retired": false
+    },
+    {
+      "id": "b00aq",
+      "sourceKey": "stout-crossbow",
+      "retired": false
+    },
+    {
+      "id": "b00ar",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyDex11",
+      "retired": false
+    },
+    {
+      "id": "b00as",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyDex12",
+      "retired": false
+    },
+    {
+      "id": "b00at",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyDex13",
+      "retired": false
+    },
+    {
+      "id": "b00au",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyDex2Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00av",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyDex3Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00aw",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyDex5Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00ax",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyDex6Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00ay",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyDex7Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00az",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyDex8Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00b0",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt10",
+      "retired": false
+    },
+    {
+      "id": "b00b1",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt11",
+      "retired": false
+    },
+    {
+      "id": "b00b2",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt2Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00b3",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt3Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00b4",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt4Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00b5",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt5Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00b6",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt6Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00b7",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt9",
+      "retired": false
+    },
+    {
+      "id": "b00b8",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyInt11",
+      "retired": false
+    },
+    {
+      "id": "b00b9",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyInt12",
+      "retired": false
+    },
+    {
+      "id": "b00ba",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyInt13",
+      "retired": false
+    },
+    {
+      "id": "b00bb",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyInt2Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00bc",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyInt3Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00bd",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyInt5Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00be",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyInt6Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00bf",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyInt7Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00bg",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyInt8Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00bh",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex10",
+      "retired": false
+    },
+    {
+      "id": "b00bi",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex13",
+      "retired": false
+    },
+    {
+      "id": "b00bj",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex1Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00bk",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex2Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00bl",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex3Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00bm",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex4Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00bn",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex5Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00bo",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex6Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00bp",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex9",
+      "retired": false
+    },
+    {
+      "id": "b00bq",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt10",
+      "retired": false
+    },
+    {
+      "id": "b00br",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt13",
+      "retired": false
+    },
+    {
+      "id": "b00bs",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt1Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00bt",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt2Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00bu",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt3Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00bv",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt4Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00bw",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt5Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00bx",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt6Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00by",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt9",
+      "retired": false
+    },
+    {
+      "id": "b00bz",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsDex6",
+      "retired": false
+    },
+    {
+      "id": "b00c0",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsDexInt4",
+      "retired": false
+    },
+    {
+      "id": "b00c1",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsInt6",
+      "retired": false
+    },
+    {
+      "id": "b00c2",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsStr6",
+      "retired": false
+    },
+    {
+      "id": "b00c3",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsStrDex4",
+      "retired": false
+    },
+    {
+      "id": "b00c4",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsStrInt1Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00c5",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsStrInt2Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00c6",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsStrInt2Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00c7",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsStrInt3Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00c8",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsStrInt3Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00c9",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsStrInt5",
+      "retired": false
+    },
+    {
+      "id": "b00ca",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsStrInt6",
+      "retired": false
+    },
+    {
+      "id": "b00cb",
+      "sourceKey": "Metadata/Items/Armours/Focii/FourFocus10",
+      "retired": false
+    },
+    {
+      "id": "b00cc",
+      "sourceKey": "Metadata/Items/Armours/Focii/FourFocus9",
+      "retired": false
+    },
+    {
+      "id": "b00cd",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesDex6",
+      "retired": false
+    },
+    {
+      "id": "b00ce",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesDexInt1Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00cf",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesDexInt2Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00cg",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesDexInt2Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00ch",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesDexInt3Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00ci",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesDexInt3Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00cj",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesDexInt5",
+      "retired": false
+    },
+    {
+      "id": "b00ck",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesDexInt6",
+      "retired": false
+    },
+    {
+      "id": "b00cl",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesInt6",
+      "retired": false
+    },
+    {
+      "id": "b00cm",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesStr6",
+      "retired": false
+    },
+    {
+      "id": "b00cn",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesStrDex4",
+      "retired": false
+    },
+    {
+      "id": "b00co",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesStrInt4",
+      "retired": false
+    },
+    {
+      "id": "b00cp",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetDex7",
+      "retired": false
+    },
+    {
+      "id": "b00cq",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetDex8",
+      "retired": false
+    },
+    {
+      "id": "b00cr",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetDexInt6",
+      "retired": false
+    },
+    {
+      "id": "b00cs",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetInt7",
+      "retired": false
+    },
+    {
+      "id": "b00ct",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetInt8",
+      "retired": false
+    },
+    {
+      "id": "b00cu",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStrDex6",
+      "retired": false
+    },
+    {
+      "id": "b00cv",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStrInt6",
+      "retired": false
+    },
+    {
+      "id": "b00cw",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldDex10",
+      "retired": false
+    },
+    {
+      "id": "b00cx",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldDex9",
+      "retired": false
+    },
+    {
+      "id": "b00cy",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStr10",
+      "retired": false
+    },
+    {
+      "id": "b00cz",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStr9",
+      "retired": false
+    },
+    {
+      "id": "b00d0",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStrDex10",
+      "retired": false
+    },
+    {
+      "id": "b00d1",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStrDex9",
+      "retired": false
+    },
+    {
+      "id": "b00d2",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStrInt7",
+      "retired": false
+    },
+    {
+      "id": "b00d3",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStrInt8",
+      "retired": false
+    },
+    {
+      "id": "b00d4",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff10",
+      "retired": false
+    },
+    {
+      "id": "b00d5",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman10",
+      "retired": false
+    },
+    {
+      "id": "b00d6",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman5",
+      "retired": false
+    },
+    {
+      "id": "b00d7",
+      "sourceKey": "adherent-leggings",
+      "retired": false
+    },
+    {
+      "id": "b00d8",
+      "sourceKey": "adherents-raiment",
+      "retired": false
+    },
+    {
+      "id": "b00d9",
+      "sourceKey": "adorned-wraps",
+      "retired": false
+    },
+    {
+      "id": "b00da",
+      "sourceKey": "ancestor-tower-shield",
+      "retired": false
+    },
+    {
+      "id": "b00db",
+      "sourceKey": "apostle-leggings",
+      "retired": false
+    },
+    {
+      "id": "b00dc",
+      "sourceKey": "aureate-targe",
+      "retired": false
+    },
+    {
+      "id": "b00dd",
+      "sourceKey": "avian-robe",
+      "retired": false
+    },
+    {
+      "id": "b00de",
+      "sourceKey": "bandage-wraps",
+      "retired": false
+    },
+    {
+      "id": "b00df",
+      "sourceKey": "bearskin-mantle",
+      "retired": false
+    },
+    {
+      "id": "b00dg",
+      "sourceKey": "bound-leggings",
+      "retired": false
+    },
+    {
+      "id": "b00dh",
+      "sourceKey": "cambric-wraps",
+      "retired": false
+    },
+    {
+      "id": "b00di",
+      "sourceKey": "ceremonial-robe",
+      "retired": false
+    },
+    {
+      "id": "b00dj",
+      "sourceKey": "chain-vestments",
+      "retired": false
+    },
+    {
+      "id": "b00dk",
+      "sourceKey": "clandestine-jacket",
+      "retired": false
+    },
+    {
+      "id": "b00dl",
+      "sourceKey": "closed-helm",
+      "retired": false
+    },
+    {
+      "id": "b00dm",
+      "sourceKey": "corsair-cap",
+      "retired": false
+    },
+    {
+      "id": "b00dn",
+      "sourceKey": "covered-sabatons",
+      "retired": false
+    },
+    {
+      "id": "b00do",
+      "sourceKey": "crucible-tower-shield",
+      "retired": false
+    },
+    {
+      "id": "b00dp",
+      "sourceKey": "cursespeakers-robe",
+      "retired": false
+    },
+    {
+      "id": "b00dq",
+      "sourceKey": "detailed-mitts",
+      "retired": false
+    },
+    {
+      "id": "b00dr",
+      "sourceKey": "elegant-wraps",
+      "retired": false
+    },
+    {
+      "id": "b00ds",
+      "sourceKey": "evangelist-garb",
+      "retired": false
+    },
+    {
+      "id": "b00dt",
+      "sourceKey": "exquisite-vest",
+      "retired": false
+    },
+    {
+      "id": "b00du",
+      "sourceKey": "fine-bracers",
+      "retired": false
+    },
+    {
+      "id": "b00dv",
+      "sourceKey": "flared-boots",
+      "retired": false
+    },
+    {
+      "id": "b00dw",
+      "sourceKey": "flax-sandals",
+      "retired": false
+    },
+    {
+      "id": "b00dx",
+      "sourceKey": "frenzied-talisman",
+      "retired": false
+    },
+    {
+      "id": "b00dy",
+      "sourceKey": "furtive-wraps",
+      "retired": false
+    },
+    {
+      "id": "b00dz",
+      "sourceKey": "gilded-vestments",
+      "retired": false
+    },
+    {
+      "id": "b00e0",
+      "sourceKey": "gilt-leggings",
+      "retired": false
+    },
+    {
+      "id": "b00e1",
+      "sourceKey": "gladiator-armour",
+      "retired": false
+    },
+    {
+      "id": "b00e2",
+      "sourceKey": "golden-mail",
+      "retired": false
+    },
+    {
+      "id": "b00e3",
+      "sourceKey": "hardleather-coat",
+      "retired": false
+    },
+    {
+      "id": "b00e4",
+      "sourceKey": "hatungo-garb",
+      "retired": false
+    },
+    {
+      "id": "b00e5",
+      "sourceKey": "havoc-raiment",
+      "retired": false
+    },
+    {
+      "id": "b00e6",
+      "sourceKey": "hawkers-jacket",
+      "retired": false
+    },
+    {
+      "id": "b00e7",
+      "sourceKey": "heartcarver-mantle",
+      "retired": false
+    },
+    {
+      "id": "b00e8",
+      "sourceKey": "hunting-coat",
+      "retired": false
+    },
+    {
+      "id": "b00e9",
+      "sourceKey": "imperial-robe",
+      "retired": false
+    },
+    {
+      "id": "b00ea",
+      "sourceKey": "itinerant-jacket",
+      "retired": false
+    },
+    {
+      "id": "b00eb",
+      "sourceKey": "jade-tiara",
+      "retired": false
+    },
+    {
+      "id": "b00ec",
+      "sourceKey": "kalguuran-cuffs",
+      "retired": false
+    },
+    {
+      "id": "b00ed",
+      "sourceKey": "lamellar-mail",
+      "retired": false
+    },
+    {
+      "id": "b00ee",
+      "sourceKey": "laminate-buckler",
+      "retired": false
+    },
+    {
+      "id": "b00ef",
+      "sourceKey": "layered-vest",
+      "retired": false
+    },
+    {
+      "id": "b00eg",
+      "sourceKey": "leatherbound-hood",
+      "retired": false
+    },
+    {
+      "id": "b00eh",
+      "sourceKey": "lizardscale-coat",
+      "retired": false
+    },
+    {
+      "id": "b00ei",
+      "sourceKey": "lumbering-talisman",
+      "retired": false
+    },
+    {
+      "id": "b00ej",
+      "sourceKey": "luxurious-robe",
+      "retired": false
+    },
+    {
+      "id": "b00ek",
+      "sourceKey": "mantled-mail",
+      "retired": false
+    },
+    {
+      "id": "b00el",
+      "sourceKey": "monastic-garb",
+      "retired": false
+    },
+    {
+      "id": "b00em",
+      "sourceKey": "mosaic-targe",
+      "retired": false
+    },
+    {
+      "id": "b00en",
+      "sourceKey": "occultist-mantle",
+      "retired": false
+    },
+    {
+      "id": "b00eo",
+      "sourceKey": "oiled-jacket",
+      "retired": false
+    },
+    {
+      "id": "b00ep",
+      "sourceKey": "patchwork-vest",
+      "retired": false
+    },
+    {
+      "id": "b00eq",
+      "sourceKey": "pauascale-gloves",
+      "retired": false
+    },
+    {
+      "id": "b00er",
+      "sourceKey": "pearl-buckler",
+      "retired": false
+    },
+    {
+      "id": "b00es",
+      "sourceKey": "pious-leggings",
+      "retired": false
+    },
+    {
+      "id": "b00et",
+      "sourceKey": "plate-gauntlets",
+      "retired": false
+    },
+    {
+      "id": "b00eu",
+      "sourceKey": "plated-raiment",
+      "retired": false
+    },
+    {
+      "id": "b00ev",
+      "sourceKey": "plated-vestments",
+      "retired": false
+    },
+    {
+      "id": "b00ew",
+      "sourceKey": "reefsteel-greaves",
+      "retired": false
+    },
+    {
+      "id": "b00ex",
+      "sourceKey": "riding-coat",
+      "retired": false
+    },
+    {
+      "id": "b00ey",
+      "sourceKey": "ring-mail",
+      "retired": false
+    },
+    {
+      "id": "b00ez",
+      "sourceKey": "river-raiment",
+      "retired": false
+    },
+    {
+      "id": "b00f0",
+      "sourceKey": "runed-focus",
+      "retired": false
+    },
+    {
+      "id": "b00f1",
+      "sourceKey": "runner-vest",
+      "retired": false
+    },
+    {
+      "id": "b00f2",
+      "sourceKey": "scoundrel-armour",
+      "retired": false
+    },
+    {
+      "id": "b00f3",
+      "sourceKey": "seer-crest-shield",
+      "retired": false
+    },
+    {
+      "id": "b00f4",
+      "sourceKey": "shamanistic-leggings",
+      "retired": false
+    },
+    {
+      "id": "b00f5",
+      "sourceKey": "slayer-armour",
+      "retired": false
+    },
+    {
+      "id": "b00f6",
+      "sourceKey": "smooth-quarterstaff",
+      "retired": false
+    },
+    {
+      "id": "b00f7",
+      "sourceKey": "solid-mask",
+      "retired": false
+    },
+    {
+      "id": "b00f8",
+      "sourceKey": "spiritbone-crown",
+      "retired": false
+    },
+    {
+      "id": "b00f9",
+      "sourceKey": "steelpoint-shoes",
+      "retired": false
+    },
+    {
+      "id": "b00fa",
+      "sourceKey": "strider-vest",
+      "retired": false
+    },
+    {
+      "id": "b00fb",
+      "sourceKey": "templar-vestments",
+      "retired": false
+    },
+    {
+      "id": "b00fc",
+      "sourceKey": "torment-jacket",
+      "retired": false
+    },
+    {
+      "id": "b00fd",
+      "sourceKey": "trailblazer-armour",
+      "retired": false
+    },
+    {
+      "id": "b00fe",
+      "sourceKey": "utility-wraps",
+      "retired": false
+    },
+    {
+      "id": "b00ff",
+      "sourceKey": "vaal-wraps",
+      "retired": false
+    },
+    {
+      "id": "b00fg",
+      "sourceKey": "venerated-mantle",
+      "retired": false
+    },
+    {
+      "id": "b00fh",
+      "sourceKey": "vermeil-circlet",
+      "retired": false
+    },
+    {
+      "id": "b00fi",
+      "sourceKey": "wanderer-armour",
+      "retired": false
+    },
+    {
+      "id": "b00fj",
+      "sourceKey": "warlock-leggings",
+      "retired": false
+    },
+    {
+      "id": "b00fk",
+      "sourceKey": "wayward-crest-shield",
+      "retired": false
+    },
+    {
+      "id": "b00fl",
+      "sourceKey": "whorl-focus",
+      "retired": false
+    },
+    {
+      "id": "b00fm",
+      "sourceKey": "zenith-vestments",
+      "retired": false
+    },
+    {
+      "id": "b00fn",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyDex1",
+      "retired": false
+    },
+    {
+      "id": "b00fo",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyDex10",
+      "retired": false
+    },
+    {
+      "id": "b00fp",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyDex2",
+      "retired": false
+    },
+    {
+      "id": "b00fq",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyDex3",
+      "retired": false
+    },
+    {
+      "id": "b00fr",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyDex4",
+      "retired": false
+    },
+    {
+      "id": "b00fs",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyDex5",
+      "retired": false
+    },
+    {
+      "id": "b00ft",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyDex6",
+      "retired": false
+    },
+    {
+      "id": "b00fu",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyDex7",
+      "retired": false
+    },
+    {
+      "id": "b00fv",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyDex8",
+      "retired": false
+    },
+    {
+      "id": "b00fw",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyDex9",
+      "retired": false
+    },
+    {
+      "id": "b00fx",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt1",
+      "retired": false
+    },
+    {
+      "id": "b00fy",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt2",
+      "retired": false
+    },
+    {
+      "id": "b00fz",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt3",
+      "retired": false
+    },
+    {
+      "id": "b00g0",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt4",
+      "retired": false
+    },
+    {
+      "id": "b00g1",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt5",
+      "retired": false
+    },
+    {
+      "id": "b00g2",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt6",
+      "retired": false
+    },
+    {
+      "id": "b00g3",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt7",
+      "retired": false
+    },
+    {
+      "id": "b00g4",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyInt1",
+      "retired": false
+    },
+    {
+      "id": "b00g5",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyInt10",
+      "retired": false
+    },
+    {
+      "id": "b00g6",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyInt2",
+      "retired": false
+    },
+    {
+      "id": "b00g7",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyInt3",
+      "retired": false
+    },
+    {
+      "id": "b00g8",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyInt4",
+      "retired": false
+    },
+    {
+      "id": "b00g9",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyInt5",
+      "retired": false
+    },
+    {
+      "id": "b00ga",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyInt6",
+      "retired": false
+    },
+    {
+      "id": "b00gb",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyInt7",
+      "retired": false
+    },
+    {
+      "id": "b00gc",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyInt8",
+      "retired": false
+    },
+    {
+      "id": "b00gd",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyInt9",
+      "retired": false
+    },
+    {
+      "id": "b00ge",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex1",
+      "retired": false
+    },
+    {
+      "id": "b00gf",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex2",
+      "retired": false
+    },
+    {
+      "id": "b00gg",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex3",
+      "retired": false
+    },
+    {
+      "id": "b00gh",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex4",
+      "retired": false
+    },
+    {
+      "id": "b00gi",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex5",
+      "retired": false
+    },
+    {
+      "id": "b00gj",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex6",
+      "retired": false
+    },
+    {
+      "id": "b00gk",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex7",
+      "retired": false
+    },
+    {
+      "id": "b00gl",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex8",
+      "retired": false
+    },
+    {
+      "id": "b00gm",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt1",
+      "retired": false
+    },
+    {
+      "id": "b00gn",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt2",
+      "retired": false
+    },
+    {
+      "id": "b00go",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt3",
+      "retired": false
+    },
+    {
+      "id": "b00gp",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt4",
+      "retired": false
+    },
+    {
+      "id": "b00gq",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt5",
+      "retired": false
+    },
+    {
+      "id": "b00gr",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt6",
+      "retired": false
+    },
+    {
+      "id": "b00gs",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt7",
+      "retired": false
+    },
+    {
+      "id": "b00gt",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt8",
+      "retired": false
+    },
+    {
+      "id": "b00gu",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsDex1",
+      "retired": false
+    },
+    {
+      "id": "b00gv",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsDex2",
+      "retired": false
+    },
+    {
+      "id": "b00gw",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsDex2Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00gx",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsDex2Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00gy",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsDex3",
+      "retired": false
+    },
+    {
+      "id": "b00gz",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsDex3Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00h0",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsDex4",
+      "retired": false
+    },
+    {
+      "id": "b00h1",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsDex4Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00h2",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsDex4Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00h3",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsDex5",
+      "retired": false
+    },
+    {
+      "id": "b00h4",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsDex5Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00h5",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsDex5Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00h6",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsDex7",
+      "retired": false
+    },
+    {
+      "id": "b00h7",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsDex8",
+      "retired": false
+    },
+    {
+      "id": "b00h8",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsDexInt1",
+      "retired": false
+    },
+    {
+      "id": "b00h9",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsDexInt1Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00ha",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsDexInt1Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00hb",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsDexInt2",
+      "retired": false
+    },
+    {
+      "id": "b00hc",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsDexInt2Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00hd",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsDexInt2Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00he",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsDexInt3",
+      "retired": false
+    },
+    {
+      "id": "b00hf",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsDexInt3Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00hg",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsDexInt3Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00hh",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsDexInt5",
+      "retired": false
+    },
+    {
+      "id": "b00hi",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsDexInt6",
+      "retired": false
+    },
+    {
+      "id": "b00hj",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsInt1",
+      "retired": false
+    },
+    {
+      "id": "b00hk",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsInt2",
+      "retired": false
+    },
+    {
+      "id": "b00hl",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsInt2Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00hm",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsInt2Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00hn",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsInt3",
+      "retired": false
+    },
+    {
+      "id": "b00ho",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsInt3Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00hp",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsInt4",
+      "retired": false
+    },
+    {
+      "id": "b00hq",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsInt4Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00hr",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsInt4Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00hs",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsInt5",
+      "retired": false
+    },
+    {
+      "id": "b00ht",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsInt5Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00hu",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsInt5Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00hv",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsInt7",
+      "retired": false
+    },
+    {
+      "id": "b00hw",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsInt8",
+      "retired": false
+    },
+    {
+      "id": "b00hx",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsStr1",
+      "retired": false
+    },
+    {
+      "id": "b00hy",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsStr2",
+      "retired": false
+    },
+    {
+      "id": "b00hz",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsStr2Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00i0",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsStr2Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00i1",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsStr3",
+      "retired": false
+    },
+    {
+      "id": "b00i2",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsStr3Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00i3",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsStr4",
+      "retired": false
+    },
+    {
+      "id": "b00i4",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsStr4Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00i5",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsStr4Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00i6",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsStr5",
+      "retired": false
+    },
+    {
+      "id": "b00i7",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsStr5Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00i8",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsStr5Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00i9",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsStr7",
+      "retired": false
+    },
+    {
+      "id": "b00ia",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsStr8",
+      "retired": false
+    },
+    {
+      "id": "b00ib",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsStrDex1",
+      "retired": false
+    },
+    {
+      "id": "b00ic",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsStrDex1Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00id",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsStrDex1Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00ie",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsStrDex2",
+      "retired": false
+    },
+    {
+      "id": "b00if",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsStrDex2Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00ig",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsStrDex2Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00ih",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsStrDex3",
+      "retired": false
+    },
+    {
+      "id": "b00ii",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsStrDex3Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00ij",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsStrDex3Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00ik",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsStrDex5",
+      "retired": false
+    },
+    {
+      "id": "b00il",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsStrDex6",
+      "retired": false
+    },
+    {
+      "id": "b00im",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsStrInt1",
+      "retired": false
+    },
+    {
+      "id": "b00in",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsStrInt2",
+      "retired": false
+    },
+    {
+      "id": "b00io",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsStrInt3",
+      "retired": false
+    },
+    {
+      "id": "b00ip",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsStrInt4",
+      "retired": false
+    },
+    {
+      "id": "b00iq",
+      "sourceKey": "Metadata/Items/Armours/Boots/FourBootsStrInt4Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00ir",
+      "sourceKey": "Metadata/Items/Armours/Focii/FourFocus1",
+      "retired": false
+    },
+    {
+      "id": "b00is",
+      "sourceKey": "Metadata/Items/Armours/Focii/FourFocus11",
+      "retired": false
+    },
+    {
+      "id": "b00it",
+      "sourceKey": "Metadata/Items/Armours/Focii/FourFocus12",
+      "retired": false
+    },
+    {
+      "id": "b00iu",
+      "sourceKey": "Metadata/Items/Armours/Focii/FourFocus13",
+      "retired": false
+    },
+    {
+      "id": "b00iv",
+      "sourceKey": "Metadata/Items/Armours/Focii/FourFocus2",
+      "retired": false
+    },
+    {
+      "id": "b00iw",
+      "sourceKey": "Metadata/Items/Armours/Focii/FourFocus2Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00ix",
+      "sourceKey": "Metadata/Items/Armours/Focii/FourFocus3",
+      "retired": false
+    },
+    {
+      "id": "b00iy",
+      "sourceKey": "Metadata/Items/Armours/Focii/FourFocus3Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00iz",
+      "sourceKey": "Metadata/Items/Armours/Focii/FourFocus3Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00j0",
+      "sourceKey": "Metadata/Items/Armours/Focii/FourFocus4",
+      "retired": false
+    },
+    {
+      "id": "b00j1",
+      "sourceKey": "Metadata/Items/Armours/Focii/FourFocus5",
+      "retired": false
+    },
+    {
+      "id": "b00j2",
+      "sourceKey": "Metadata/Items/Armours/Focii/FourFocus5Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00j3",
+      "sourceKey": "Metadata/Items/Armours/Focii/FourFocus6",
+      "retired": false
+    },
+    {
+      "id": "b00j4",
+      "sourceKey": "Metadata/Items/Armours/Focii/FourFocus6Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00j5",
+      "sourceKey": "Metadata/Items/Armours/Focii/FourFocus6Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00j6",
+      "sourceKey": "Metadata/Items/Armours/Focii/FourFocus7",
+      "retired": false
+    },
+    {
+      "id": "b00j7",
+      "sourceKey": "Metadata/Items/Armours/Focii/FourFocus7Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00j8",
+      "sourceKey": "Metadata/Items/Armours/Focii/FourFocus8",
+      "retired": false
+    },
+    {
+      "id": "b00j9",
+      "sourceKey": "Metadata/Items/Armours/Focii/FourFocus8Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00ja",
+      "sourceKey": "Metadata/Items/Armours/Focii/FourFocus8Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00jb",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesDex1",
+      "retired": false
+    },
+    {
+      "id": "b00jc",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesDex2",
+      "retired": false
+    },
+    {
+      "id": "b00jd",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesDex2Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00je",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesDex2Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00jf",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesDex3",
+      "retired": false
+    },
+    {
+      "id": "b00jg",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesDex3Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00jh",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesDex4",
+      "retired": false
+    },
+    {
+      "id": "b00ji",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesDex4Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00jj",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesDex4Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00jk",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesDex5",
+      "retired": false
+    },
+    {
+      "id": "b00jl",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesDex5Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00jm",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesDex5Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00jn",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesDex7",
+      "retired": false
+    },
+    {
+      "id": "b00jo",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesDex8",
+      "retired": false
+    },
+    {
+      "id": "b00jp",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesDexInt1",
+      "retired": false
+    },
+    {
+      "id": "b00jq",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesDexInt2",
+      "retired": false
+    },
+    {
+      "id": "b00jr",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesDexInt3",
+      "retired": false
+    },
+    {
+      "id": "b00js",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesDexInt4",
+      "retired": false
+    },
+    {
+      "id": "b00jt",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesDexInt4Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00ju",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesInt1",
+      "retired": false
+    },
+    {
+      "id": "b00jv",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesInt2",
+      "retired": false
+    },
+    {
+      "id": "b00jw",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesInt2Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00jx",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesInt2Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00jy",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesInt3",
+      "retired": false
+    },
+    {
+      "id": "b00jz",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesInt3Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00k0",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesInt4",
+      "retired": false
+    },
+    {
+      "id": "b00k1",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesInt4Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00k2",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesInt4Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00k3",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesInt5",
+      "retired": false
+    },
+    {
+      "id": "b00k4",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesInt5Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00k5",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesInt5Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00k6",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesInt7",
+      "retired": false
+    },
+    {
+      "id": "b00k7",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesInt8",
+      "retired": false
+    },
+    {
+      "id": "b00k8",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesStr2",
+      "retired": false
+    },
+    {
+      "id": "b00k9",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesStr2Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00ka",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesStr2Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00kb",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesStr3",
+      "retired": false
+    },
+    {
+      "id": "b00kc",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesStr3Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00kd",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesStr4",
+      "retired": false
+    },
+    {
+      "id": "b00ke",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesStr4Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00kf",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesStr4Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00kg",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesStr5",
+      "retired": false
+    },
+    {
+      "id": "b00kh",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesStr5Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00ki",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesStr5Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00kj",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesStr7",
+      "retired": false
+    },
+    {
+      "id": "b00kk",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesStr8",
+      "retired": false
+    },
+    {
+      "id": "b00kl",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesStrDex1",
+      "retired": false
+    },
+    {
+      "id": "b00km",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesStrDex1Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00kn",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesStrDex1Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00ko",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesStrDex2",
+      "retired": false
+    },
+    {
+      "id": "b00kp",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesStrDex2Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00kq",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesStrDex2Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00kr",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesStrDex3",
+      "retired": false
+    },
+    {
+      "id": "b00ks",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesStrDex3Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00kt",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesStrDex3Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00ku",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesStrDex5",
+      "retired": false
+    },
+    {
+      "id": "b00kv",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesStrDex6",
+      "retired": false
+    },
+    {
+      "id": "b00kw",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesStrInt1",
+      "retired": false
+    },
+    {
+      "id": "b00kx",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesStrInt1Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00ky",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesStrInt1Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00kz",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesStrInt2",
+      "retired": false
+    },
+    {
+      "id": "b00l0",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesStrInt2Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00l1",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesStrInt2Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00l2",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesStrInt3",
+      "retired": false
+    },
+    {
+      "id": "b00l3",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesStrInt3Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00l4",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesStrInt3Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00l5",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesStrInt5",
+      "retired": false
+    },
+    {
+      "id": "b00l6",
+      "sourceKey": "Metadata/Items/Armours/Gloves/FourGlovesStrInt6",
+      "retired": false
+    },
+    {
+      "id": "b00l7",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetDex1",
+      "retired": false
+    },
+    {
+      "id": "b00l8",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetDex10",
+      "retired": false
+    },
+    {
+      "id": "b00l9",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetDex11",
+      "retired": false
+    },
+    {
+      "id": "b00la",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetDex1Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00lb",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetDex2",
+      "retired": false
+    },
+    {
+      "id": "b00lc",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetDex2Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00ld",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetDex2Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00le",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetDex3",
+      "retired": false
+    },
+    {
+      "id": "b00lf",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetDex3Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00lg",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetDex4",
+      "retired": false
+    },
+    {
+      "id": "b00lh",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetDex4Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00li",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetDex4Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00lj",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetDex5",
+      "retired": false
+    },
+    {
+      "id": "b00lk",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetDex5Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00ll",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetDex5Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00lm",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetDex6",
+      "retired": false
+    },
+    {
+      "id": "b00ln",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetDex9",
+      "retired": false
+    },
+    {
+      "id": "b00lo",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetDexInt1",
+      "retired": false
+    },
+    {
+      "id": "b00lp",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetDexInt1Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00lq",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetDexInt2",
+      "retired": false
+    },
+    {
+      "id": "b00lr",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetDexInt2Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00ls",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetDexInt2Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00lt",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetDexInt3",
+      "retired": false
+    },
+    {
+      "id": "b00lu",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetDexInt3Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00lv",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetDexInt4",
+      "retired": false
+    },
+    {
+      "id": "b00lw",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetDexInt4Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00lx",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetDexInt4Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00ly",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetDexInt5",
+      "retired": false
+    },
+    {
+      "id": "b00lz",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetDexInt5Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00m0",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetDexInt5Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00m1",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetDexInt7",
+      "retired": false
+    },
+    {
+      "id": "b00m2",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetDexInt8",
+      "retired": false
+    },
+    {
+      "id": "b00m3",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetInt1",
+      "retired": false
+    },
+    {
+      "id": "b00m4",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetInt10",
+      "retired": false
+    },
+    {
+      "id": "b00m5",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetInt11",
+      "retired": false
+    },
+    {
+      "id": "b00m6",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetInt1Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00m7",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetInt2",
+      "retired": false
+    },
+    {
+      "id": "b00m8",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetInt2Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00m9",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetInt2Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00ma",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetInt3",
+      "retired": false
+    },
+    {
+      "id": "b00mb",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetInt3Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00mc",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetInt4",
+      "retired": false
+    },
+    {
+      "id": "b00md",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetInt4Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00me",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetInt4Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00mf",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetInt5",
+      "retired": false
+    },
+    {
+      "id": "b00mg",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetInt5Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00mh",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetInt5Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00mi",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetInt6",
+      "retired": false
+    },
+    {
+      "id": "b00mj",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetInt9",
+      "retired": false
+    },
+    {
+      "id": "b00mk",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStrDex1",
+      "retired": false
+    },
+    {
+      "id": "b00ml",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStrDex1Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00mm",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStrDex2",
+      "retired": false
+    },
+    {
+      "id": "b00mn",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStrDex2Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00mo",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStrDex2Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00mp",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStrDex3",
+      "retired": false
+    },
+    {
+      "id": "b00mq",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStrDex3Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00mr",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStrDex4",
+      "retired": false
+    },
+    {
+      "id": "b00ms",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStrDex4Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00mt",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStrDex4Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00mu",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStrDex5",
+      "retired": false
+    },
+    {
+      "id": "b00mv",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStrDex5Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00mw",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStrDex5Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00mx",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStrDex7",
+      "retired": false
+    },
+    {
+      "id": "b00my",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStrDex8",
+      "retired": false
+    },
+    {
+      "id": "b00mz",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStrInt1",
+      "retired": false
+    },
+    {
+      "id": "b00n0",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStrInt1Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00n1",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStrInt2",
+      "retired": false
+    },
+    {
+      "id": "b00n2",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStrInt2Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00n3",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStrInt2Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00n4",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStrInt3",
+      "retired": false
+    },
+    {
+      "id": "b00n5",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStrInt3Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00n6",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStrInt4",
+      "retired": false
+    },
+    {
+      "id": "b00n7",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStrInt4Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00n8",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStrInt4Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00n9",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStrInt5",
+      "retired": false
+    },
+    {
+      "id": "b00na",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStrInt5Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00nb",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStrInt5Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00nc",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStrInt7",
+      "retired": false
+    },
+    {
+      "id": "b00nd",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStrInt8",
+      "retired": false
+    },
+    {
+      "id": "b00ne",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldDex1",
+      "retired": false
+    },
+    {
+      "id": "b00nf",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldDex12",
+      "retired": false
+    },
+    {
+      "id": "b00ng",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldDex13",
+      "retired": false
+    },
+    {
+      "id": "b00nh",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldDex2",
+      "retired": false
+    },
+    {
+      "id": "b00ni",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldDex2Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00nj",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldDex3",
+      "retired": false
+    },
+    {
+      "id": "b00nk",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldDex3Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00nl",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldDex4",
+      "retired": false
+    },
+    {
+      "id": "b00nm",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldDex5",
+      "retired": false
+    },
+    {
+      "id": "b00nn",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldDex5Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00no",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldDex6",
+      "retired": false
+    },
+    {
+      "id": "b00np",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldDex6Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00nq",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldDex6Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00nr",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldDex7",
+      "retired": false
+    },
+    {
+      "id": "b00ns",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldDex7Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00nt",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldDex8",
+      "retired": false
+    },
+    {
+      "id": "b00nu",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldDex8Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00nv",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldDex8Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00nw",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStr1",
+      "retired": false
+    },
+    {
+      "id": "b00nx",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStr11",
+      "retired": false
+    },
+    {
+      "id": "b00ny",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStr12",
+      "retired": false
+    },
+    {
+      "id": "b00nz",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStr13",
+      "retired": false
+    },
+    {
+      "id": "b00o0",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStr2",
+      "retired": false
+    },
+    {
+      "id": "b00o1",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStr2Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00o2",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStr3",
+      "retired": false
+    },
+    {
+      "id": "b00o3",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStr3Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00o4",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStr3Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00o5",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStr4",
+      "retired": false
+    },
+    {
+      "id": "b00o6",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStr5",
+      "retired": false
+    },
+    {
+      "id": "b00o7",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStr5Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00o8",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStr6",
+      "retired": false
+    },
+    {
+      "id": "b00o9",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStr6Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00oa",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStr6Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00ob",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStr7",
+      "retired": false
+    },
+    {
+      "id": "b00oc",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStr7Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00od",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStr8",
+      "retired": false
+    },
+    {
+      "id": "b00oe",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStr8Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00of",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStr8Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00og",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStrDex1",
+      "retired": false
+    },
+    {
+      "id": "b00oh",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStrDex11",
+      "retired": false
+    },
+    {
+      "id": "b00oi",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStrDex1Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00oj",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStrDex2",
+      "retired": false
+    },
+    {
+      "id": "b00ok",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStrDex2Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00ol",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStrDex2Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00om",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStrDex3",
+      "retired": false
+    },
+    {
+      "id": "b00on",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStrDex3Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00oo",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStrDex4",
+      "retired": false
+    },
+    {
+      "id": "b00op",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStrDex4Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00oq",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStrDex4Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00or",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStrDex5",
+      "retired": false
+    },
+    {
+      "id": "b00os",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStrDex5Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00ot",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStrDex6",
+      "retired": false
+    },
+    {
+      "id": "b00ou",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStrDex6Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00ov",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStrDex6Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00ow",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStrDex7",
+      "retired": false
+    },
+    {
+      "id": "b00ox",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStrDex8",
+      "retired": false
+    },
+    {
+      "id": "b00oy",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStrInt1",
+      "retired": false
+    },
+    {
+      "id": "b00oz",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStrInt10",
+      "retired": false
+    },
+    {
+      "id": "b00p0",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStrInt11",
+      "retired": false
+    },
+    {
+      "id": "b00p1",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStrInt1Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00p2",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStrInt2",
+      "retired": false
+    },
+    {
+      "id": "b00p3",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStrInt2Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00p4",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStrInt2Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00p5",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStrInt3",
+      "retired": false
+    },
+    {
+      "id": "b00p6",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStrInt3Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00p7",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStrInt4",
+      "retired": false
+    },
+    {
+      "id": "b00p8",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStrInt4Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00p9",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStrInt4Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00pa",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStrInt5",
+      "retired": false
+    },
+    {
+      "id": "b00pb",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStrInt5Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00pc",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStrInt6",
+      "retired": false
+    },
+    {
+      "id": "b00pd",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStrInt6Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00pe",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStrInt6Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00pf",
+      "sourceKey": "Metadata/Items/Armours/Shields/FourShieldStrInt9",
+      "retired": false
+    },
+    {
+      "id": "b00pg",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow10",
+      "retired": false
+    },
+    {
+      "id": "b00ph",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2",
+      "retired": false
+    },
+    {
+      "id": "b00pi",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow4",
+      "retired": false
+    },
+    {
+      "id": "b00pj",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5",
+      "retired": false
+    },
+    {
+      "id": "b00pk",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8",
+      "retired": false
+    },
+    {
+      "id": "b00pl",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow1",
+      "retired": false
+    },
+    {
+      "id": "b00pm",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3",
+      "retired": false
+    },
+    {
+      "id": "b00pn",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4",
+      "retired": false
+    },
+    {
+      "id": "b00po",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow6",
+      "retired": false
+    },
+    {
+      "id": "b00pp",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8",
+      "retired": false
+    },
+    {
+      "id": "b00pq",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow9",
+      "retired": false
+    },
+    {
+      "id": "b00pr",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff1",
+      "retired": false
+    },
+    {
+      "id": "b00ps",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff11",
+      "retired": false
+    },
+    {
+      "id": "b00pt",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff12",
+      "retired": false
+    },
+    {
+      "id": "b00pu",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff13",
+      "retired": false
+    },
+    {
+      "id": "b00pv",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff3",
+      "retired": false
+    },
+    {
+      "id": "b00pw",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff3Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00px",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff3Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00py",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff5",
+      "retired": false
+    },
+    {
+      "id": "b00pz",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff5Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00q0",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff5Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00q1",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff6",
+      "retired": false
+    },
+    {
+      "id": "b00q2",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff7",
+      "retired": false
+    },
+    {
+      "id": "b00q3",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff7Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00q4",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff7Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00q5",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman1",
+      "retired": false
+    },
+    {
+      "id": "b00q6",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman12",
+      "retired": false
+    },
+    {
+      "id": "b00q7",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman2",
+      "retired": false
+    },
+    {
+      "id": "b00q8",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman2Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00q9",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman8",
+      "retired": false
+    },
+    {
+      "id": "b00qa",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman8Cruel",
+      "retired": false
+    },
+    {
+      "id": "b00qb",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman8Endgame",
+      "retired": false
+    },
+    {
+      "id": "b00qc",
+      "sourceKey": "adorned-gloves",
+      "retired": false
+    },
+    {
+      "id": "b00qd",
+      "sourceKey": "aegis-buckler",
+      "retired": false
+    },
+    {
+      "id": "b00qe",
+      "sourceKey": "aged-cuffs",
+      "retired": false
+    },
+    {
+      "id": "b00qf",
+      "sourceKey": "aged-tower-shield",
+      "retired": false
+    },
+    {
+      "id": "b00qg",
+      "sourceKey": "alloy-crossbow",
+      "retired": false
+    },
+    {
+      "id": "b00qh",
+      "sourceKey": "altar-robe",
+      "retired": false
+    },
+    {
+      "id": "b00qi",
+      "sourceKey": "ancestral-mail",
+      "retired": false
+    },
+    {
+      "id": "b00qj",
+      "sourceKey": "anchorite-garb",
+      "retired": false
+    },
+    {
+      "id": "b00qk",
+      "sourceKey": "ancient-buckler",
+      "retired": false
+    },
+    {
+      "id": "b00ql",
+      "sourceKey": "ancient-cuffs",
+      "retired": false
+    },
+    {
+      "id": "b00qm",
+      "sourceKey": "ancient-mitts",
+      "retired": false
+    },
+    {
+      "id": "b00qn",
+      "sourceKey": "anima-quarterstaff",
+      "retired": false
+    },
+    {
+      "id": "b00qo",
+      "sourceKey": "antler-focus",
+      "retired": false
+    },
+    {
+      "id": "b00qp",
+      "sourceKey": "archon-crown",
+      "retired": false
+    },
+    {
+      "id": "b00qq",
+      "sourceKey": "armoured-cap",
+      "retired": false
+    },
+    {
+      "id": "b00qr",
+      "sourceKey": "array-buckler",
+      "retired": false
+    },
+    {
+      "id": "b00qs",
+      "sourceKey": "arrayed-focus",
+      "retired": false
+    },
+    {
+      "id": "b00qt",
+      "sourceKey": "attuned-focus",
+      "retired": false
+    },
+    {
+      "id": "b00qu",
+      "sourceKey": "avian-mask",
+      "retired": false
+    },
+    {
+      "id": "b00qv",
+      "sourceKey": "avian-targe",
+      "retired": false
+    },
+    {
+      "id": "b00qw",
+      "sourceKey": "avian-tiara",
+      "retired": false
+    },
+    {
+      "id": "b00qx",
+      "sourceKey": "bandit-mask",
+      "retired": false
+    },
+    {
+      "id": "b00qy",
+      "sourceKey": "bangled-sandals",
+      "retired": false
+    },
+    {
+      "id": "b00qz",
+      "sourceKey": "barbarous-quarterstaff",
+      "retired": false
+    },
+    {
+      "id": "b00r0",
+      "sourceKey": "barbed-bracers",
+      "retired": false
+    },
+    {
+      "id": "b00r1",
+      "sourceKey": "baroque-gloves",
+      "retired": false
+    },
+    {
+      "id": "b00r2",
+      "sourceKey": "baroque-targe",
+      "retired": false
+    },
+    {
+      "id": "b00r3",
+      "sourceKey": "barricade-tower-shield",
+      "retired": false
+    },
+    {
+      "id": "b00r4",
+      "sourceKey": "bastion-sabatons",
+      "retired": false
+    },
+    {
+      "id": "b00r5",
+      "sourceKey": "beaded-circlet",
+      "retired": false
+    },
+    {
+      "id": "b00r6",
+      "sourceKey": "blackfire-crossbow",
+      "retired": false
+    },
+    {
+      "id": "b00r7",
+      "sourceKey": "blacksteel-tower-shield",
+      "retired": false
+    },
+    {
+      "id": "b00r8",
+      "sourceKey": "bladed-quarterstaff",
+      "retired": false
+    },
+    {
+      "id": "b00r9",
+      "sourceKey": "bladed-shoes",
+      "retired": false
+    },
+    {
+      "id": "b00ra",
+      "sourceKey": "bladeguard-buckler",
+      "retired": false
+    },
+    {
+      "id": "b00rb",
+      "sourceKey": "blazon-crest-shield",
+      "retired": false
+    },
+    {
+      "id": "b00rc",
+      "sourceKey": "bold-sabatons",
+      "retired": false
+    },
+    {
+      "id": "b00rd",
+      "sourceKey": "bolstered-mitts",
+      "retired": false
+    },
+    {
+      "id": "b00re",
+      "sourceKey": "bone-raiment",
+      "retired": false
+    },
+    {
+      "id": "b00rf",
+      "sourceKey": "bound-boots",
+      "retired": false
+    },
+    {
+      "id": "b00rg",
+      "sourceKey": "bound-bracers",
+      "retired": false
+    },
+    {
+      "id": "b00rh",
+      "sourceKey": "bound-cuffs",
+      "retired": false
+    },
+    {
+      "id": "b00ri",
+      "sourceKey": "bound-sandals",
+      "retired": false
+    },
+    {
+      "id": "b00rj",
+      "sourceKey": "braced-sabatons",
+      "retired": false
+    },
+    {
+      "id": "b00rk",
+      "sourceKey": "braced-tower-shield",
+      "retired": false
+    },
+    {
+      "id": "b00rl",
+      "sourceKey": "braided-cuffs",
+      "retired": false
+    },
+    {
+      "id": "b00rm",
+      "sourceKey": "brigand-mask",
+      "retired": false
+    },
+    {
+      "id": "b00rn",
+      "sourceKey": "brimmed-helm",
+      "retired": false
+    },
+    {
+      "id": "b00ro",
+      "sourceKey": "bronze-greaves",
+      "retired": false
+    },
+    {
+      "id": "b00rp",
+      "sourceKey": "buckled-wraps",
+      "retired": false
+    },
+    {
+      "id": "b00rq",
+      "sourceKey": "bulwark-greaves",
+      "retired": false
+    },
+    {
+      "id": "b00rr",
+      "sourceKey": "bulwark-tower-shield",
+      "retired": false
+    },
+    {
+      "id": "b00rs",
+      "sourceKey": "burnished-gauntlets",
+      "retired": false
+    },
+    {
+      "id": "b00rt",
+      "sourceKey": "cabalist-helm",
+      "retired": false
+    },
+    {
+      "id": "b00ru",
+      "sourceKey": "captain-gauntlets",
+      "retired": false
+    },
+    {
+      "id": "b00rv",
+      "sourceKey": "carved-greaves",
+      "retired": false
+    },
+    {
+      "id": "b00rw",
+      "sourceKey": "carved-targe",
+      "retired": false
+    },
+    {
+      "id": "b00rx",
+      "sourceKey": "cassis-helm",
+      "retired": false
+    },
+    {
+      "id": "b00ry",
+      "sourceKey": "cavalry-boots",
+      "retired": false
+    },
+    {
+      "id": "b00rz",
+      "sourceKey": "chain-mail",
+      "retired": false
+    },
+    {
+      "id": "b00s0",
+      "sourceKey": "chain-tiara",
+      "retired": false
+    },
+    {
+      "id": "b00s1",
+      "sourceKey": "champion-helm",
+      "retired": false
+    },
+    {
+      "id": "b00s2",
+      "sourceKey": "changeling-talisman",
+      "retired": false
+    },
+    {
+      "id": "b00s3",
+      "sourceKey": "charmed-shoes",
+      "retired": false
+    },
+    {
+      "id": "b00s4",
+      "sourceKey": "chiseled-targe",
+      "retired": false
+    },
+    {
+      "id": "b00s5",
+      "sourceKey": "cinched-boots",
+      "retired": false
+    },
+    {
+      "id": "b00s6",
+      "sourceKey": "cleric-vestments",
+      "retired": false
+    },
+    {
+      "id": "b00s7",
+      "sourceKey": "cloaked-mail",
+      "retired": false
+    },
+    {
+      "id": "b00s8",
+      "sourceKey": "coiled-buckler",
+      "retired": false
+    },
+    {
+      "id": "b00s9",
+      "sourceKey": "commander-gauntlets",
+      "retired": false
+    },
+    {
+      "id": "b00sa",
+      "sourceKey": "composite-bow",
+      "retired": false
+    },
+    {
+      "id": "b00sb",
+      "sourceKey": "construct-crossbow",
+      "retired": false
+    },
+    {
+      "id": "b00sc",
+      "sourceKey": "corsair-vest",
+      "retired": false
+    },
+    {
+      "id": "b00sd",
+      "sourceKey": "covert-hood",
+      "retired": false
+    },
+    {
+      "id": "b00se",
+      "sourceKey": "cowled-helm",
+      "retired": false
+    },
+    {
+      "id": "b00sf",
+      "sourceKey": "crescent-quarterstaff",
+      "retired": false
+    },
+    {
+      "id": "b00sg",
+      "sourceKey": "crescent-targe",
+      "retired": false
+    },
+    {
+      "id": "b00sh",
+      "sourceKey": "cruel-talisman",
+      "retired": false
+    },
+    {
+      "id": "b00si",
+      "sourceKey": "cryptic-helm",
+      "retired": false
+    },
+    {
+      "id": "b00sj",
+      "sourceKey": "cryptic-leggings",
+      "retired": false
+    },
+    {
+      "id": "b00sk",
+      "sourceKey": "crystal-focus",
+      "retired": false
+    },
+    {
+      "id": "b00sl",
+      "sourceKey": "cultist-crown",
+      "retired": false
+    },
+    {
+      "id": "b00sm",
+      "sourceKey": "cultist-focus",
+      "retired": false
+    },
+    {
+      "id": "b00sn",
+      "sourceKey": "cultist-gauntlets",
+      "retired": false
+    },
+    {
+      "id": "b00so",
+      "sourceKey": "cultist-tower-shield",
+      "retired": false
+    },
+    {
+      "id": "b00sp",
+      "sourceKey": "death-mask",
+      "retired": false
+    },
+    {
+      "id": "b00sq",
+      "sourceKey": "decorated-helm",
+      "retired": false
+    },
+    {
+      "id": "b00sr",
+      "sourceKey": "deerstalker-hood",
+      "retired": false
+    },
+    {
+      "id": "b00ss",
+      "sourceKey": "defiant-tower-shield",
+      "retired": false
+    },
+    {
+      "id": "b00st",
+      "sourceKey": "deified-crest-shield",
+      "retired": false
+    },
+    {
+      "id": "b00su",
+      "sourceKey": "dekharan-crest-shield",
+      "retired": false
+    },
+    {
+      "id": "b00sv",
+      "sourceKey": "descry-crest-shield",
+      "retired": false
+    },
+    {
+      "id": "b00sw",
+      "sourceKey": "desert-cap",
+      "retired": false
+    },
+    {
+      "id": "b00sx",
+      "sourceKey": "desert-circlet",
+      "retired": false
+    },
+    {
+      "id": "b00sy",
+      "sourceKey": "divine-crown",
+      "retired": false
+    },
+    {
+      "id": "b00sz",
+      "sourceKey": "domed-helm",
+      "retired": false
+    },
+    {
+      "id": "b00t0",
+      "sourceKey": "doubled-gauntlets",
+      "retired": false
+    },
+    {
+      "id": "b00t1",
+      "sourceKey": "dragonscale-boots",
+      "retired": false
+    },
+    {
+      "id": "b00t2",
+      "sourceKey": "druidic-circlet",
+      "retired": false
+    },
+    {
+      "id": "b00t3",
+      "sourceKey": "druidic-crown",
+      "retired": false
+    },
+    {
+      "id": "b00t4",
+      "sourceKey": "druidic-focus",
+      "retired": false
+    },
+    {
+      "id": "b00t5",
+      "sourceKey": "dunerunner-sandals",
+      "retired": false
+    },
+    {
+      "id": "b00t6",
+      "sourceKey": "edged-buckler",
+      "retired": false
+    },
+    {
+      "id": "b00t7",
+      "sourceKey": "effigial-tower-shield",
+      "retired": false
+    },
+    {
+      "id": "b00t8",
+      "sourceKey": "elaborate-sandals",
+      "retired": false
+    },
+    {
+      "id": "b00t9",
+      "sourceKey": "elegant-focus",
+      "retired": false
+    },
+    {
+      "id": "b00ta",
+      "sourceKey": "elegant-greaves",
+      "retired": false
+    },
+    {
+      "id": "b00tb",
+      "sourceKey": "elegant-mitts",
+      "retired": false
+    },
+    {
+      "id": "b00tc",
+      "sourceKey": "elegant-slippers",
+      "retired": false
+    },
+    {
+      "id": "b00td",
+      "sourceKey": "elementalist-robe",
+      "retired": false
+    },
+    {
+      "id": "b00te",
+      "sourceKey": "embellished-gloves",
+      "retired": false
+    },
+    {
+      "id": "b00tf",
+      "sourceKey": "emblem-crest-shield",
+      "retired": false
+    },
+    {
+      "id": "b00tg",
+      "sourceKey": "embossed-boots",
+      "retired": false
+    },
+    {
+      "id": "b00th",
+      "sourceKey": "embroidered-boots",
+      "retired": false
+    },
+    {
+      "id": "b00ti",
+      "sourceKey": "embroidered-gloves",
+      "retired": false
+    },
+    {
+      "id": "b00tj",
+      "sourceKey": "empyreal-crest-shield",
+      "retired": false
+    },
+    {
+      "id": "b00tk",
+      "sourceKey": "engraved-bracers",
+      "retired": false
+    },
+    {
+      "id": "b00tl",
+      "sourceKey": "engraved-crest-shield",
+      "retired": false
+    },
+    {
+      "id": "b00tm",
+      "sourceKey": "engraved-focus",
+      "retired": false
+    },
+    {
+      "id": "b00tn",
+      "sourceKey": "engraved-helm",
+      "retired": false
+    },
+    {
+      "id": "b00to",
+      "sourceKey": "explorer-armour",
+      "retired": false
+    },
+    {
+      "id": "b00tp",
+      "sourceKey": "face-mask",
+      "retired": false
+    },
+    {
+      "id": "b00tq",
+      "sourceKey": "faridun-mask",
+      "retired": false
+    },
+    {
+      "id": "b00tr",
+      "sourceKey": "feathered-mitts",
+      "retired": false
+    },
+    {
+      "id": "b00ts",
+      "sourceKey": "feathered-robe",
+      "retired": false
+    },
+    {
+      "id": "b00tt",
+      "sourceKey": "feathered-sandals",
+      "retired": false
+    },
+    {
+      "id": "b00tu",
+      "sourceKey": "feathered-targe",
+      "retired": false
+    },
+    {
+      "id": "b00tv",
+      "sourceKey": "feathered-tiara",
+      "retired": false
+    },
+    {
+      "id": "b00tw",
+      "sourceKey": "felt-cap",
+      "retired": false
+    },
+    {
+      "id": "b00tx",
+      "sourceKey": "firm-bracers",
+      "retired": false
+    },
+    {
+      "id": "b00ty",
+      "sourceKey": "flexile-sabatons",
+      "retired": false
+    },
+    {
+      "id": "b00tz",
+      "sourceKey": "forest-crown",
+      "retired": false
+    },
+    {
+      "id": "b00u0",
+      "sourceKey": "fortress-sabatons",
+      "retired": false
+    },
+    {
+      "id": "b00u1",
+      "sourceKey": "fortress-tower-shield",
+      "retired": false
+    },
+    {
+      "id": "b00u2",
+      "sourceKey": "frayed-shoes",
+      "retired": false
+    },
+    {
+      "id": "b00u3",
+      "sourceKey": "fur-lined-targe",
+      "retired": false
+    },
+    {
+      "id": "b00u4",
+      "sourceKey": "gallant-helm",
+      "retired": false
+    },
+    {
+      "id": "b00u5",
+      "sourceKey": "gauze-wraps",
+      "retired": false
+    },
+    {
+      "id": "b00u6",
+      "sourceKey": "gleaming-cuffs",
+      "retired": false
+    },
+    {
+      "id": "b00u7",
+      "sourceKey": "glowering-crest-shield",
+      "retired": false
+    },
+    {
+      "id": "b00u8",
+      "sourceKey": "gold-circlet",
+      "retired": false
+    },
+    {
+      "id": "b00u9",
+      "sourceKey": "gold-gloves",
+      "retired": false
+    },
+    {
+      "id": "b00ua",
+      "sourceKey": "goldcast-cuffs",
+      "retired": false
+    },
+    {
+      "id": "b00ub",
+      "sourceKey": "goldwork-sabatons",
+      "retired": false
+    },
+    {
+      "id": "b00uc",
+      "sourceKey": "goldworked-tower-shield",
+      "retired": false
+    },
+    {
+      "id": "b00ud",
+      "sourceKey": "gothic-quarterstaff",
+      "retired": false
+    },
+    {
+      "id": "b00ue",
+      "sourceKey": "graceful-quarterstaff",
+      "retired": false
+    },
+    {
+      "id": "b00uf",
+      "sourceKey": "grand-bracers",
+      "retired": false
+    },
+    {
+      "id": "b00ug",
+      "sourceKey": "grand-mitts",
+      "retired": false
+    },
+    {
+      "id": "b00uh",
+      "sourceKey": "grand-targe",
+      "retired": false
+    },
+    {
+      "id": "b00ui",
+      "sourceKey": "grim-gloves",
+      "retired": false
+    },
+    {
+      "id": "b00uj",
+      "sourceKey": "guarded-helm",
+      "retired": false
+    },
+    {
+      "id": "b00uk",
+      "sourceKey": "gutspike-buckler",
+      "retired": false
+    },
+    {
+      "id": "b00ul",
+      "sourceKey": "hallowed-crown",
+      "retired": false
+    },
+    {
+      "id": "b00um",
+      "sourceKey": "hallowed-focus",
+      "retired": false
+    },
+    {
+      "id": "b00un",
+      "sourceKey": "hardened-bracers",
+      "retired": false
+    },
+    {
+      "id": "b00uo",
+      "sourceKey": "hardwood-targe",
+      "retired": false
+    },
+    {
+      "id": "b00up",
+      "sourceKey": "heavy-crown",
+      "retired": false
+    },
+    {
+      "id": "b00uq",
+      "sourceKey": "heirloom-cuffs",
+      "retired": false
+    },
+    {
+      "id": "b00ur",
+      "sourceKey": "heraldric-tower-shield",
+      "retired": false
+    },
+    {
+      "id": "b00us",
+      "sourceKey": "hermit-garb",
+      "retired": false
+    },
+    {
+      "id": "b00ut",
+      "sourceKey": "hewn-mask",
+      "retired": false
+    },
+    {
+      "id": "b00uu",
+      "sourceKey": "hexers-robe",
+      "retired": false
+    },
+    {
+      "id": "b00uv",
+      "sourceKey": "hooded-mask",
+      "retired": false
+    },
+    {
+      "id": "b00uw",
+      "sourceKey": "horned-crown",
+      "retired": false
+    },
+    {
+      "id": "b00ux",
+      "sourceKey": "hunter-hood",
+      "retired": false
+    },
+    {
+      "id": "b00uy",
+      "sourceKey": "hunting-bracers",
+      "retired": false
+    },
+    {
+      "id": "b00uz",
+      "sourceKey": "hunting-shoes",
+      "retired": false
+    },
+    {
+      "id": "b00v0",
+      "sourceKey": "inquisitor-crown",
+      "retired": false
+    },
+    {
+      "id": "b00v1",
+      "sourceKey": "intricate-crest-shield",
+      "retired": false
+    },
+    {
+      "id": "b00v2",
+      "sourceKey": "intricate-gloves",
+      "retired": false
+    },
+    {
+      "id": "b00v3",
+      "sourceKey": "iron-buckler",
+      "retired": false
+    },
+    {
+      "id": "b00v4",
+      "sourceKey": "iron-crown",
+      "retired": false
+    },
+    {
+      "id": "b00v5",
+      "sourceKey": "iron-greaves",
+      "retired": false
+    },
+    {
+      "id": "b00v6",
+      "sourceKey": "ironclad-vestments",
+      "retired": false
+    },
+    {
+      "id": "b00v7",
+      "sourceKey": "ironmail-gauntlets",
+      "retired": false
+    },
+    {
+      "id": "b00v8",
+      "sourceKey": "ironwood-targe",
+      "retired": false
+    },
+    {
+      "id": "b00v9",
+      "sourceKey": "jewelled-gloves",
+      "retired": false
+    },
+    {
+      "id": "b00va",
+      "sourceKey": "jingling-buckler",
+      "retired": false
+    },
+    {
+      "id": "b00vb",
+      "sourceKey": "jingling-crest-shield",
+      "retired": false
+    },
+    {
+      "id": "b00vc",
+      "sourceKey": "jingling-focus",
+      "retired": false
+    },
+    {
+      "id": "b00vd",
+      "sourceKey": "jungle-tiara",
+      "retired": false
+    },
+    {
+      "id": "b00ve",
+      "sourceKey": "kamasan-tiara",
+      "retired": false
+    },
+    {
+      "id": "b00vf",
+      "sourceKey": "keth-raiment",
+      "retired": false
+    },
+    {
+      "id": "b00vg",
+      "sourceKey": "knight-armour",
+      "retired": false
+    },
+    {
+      "id": "b00vh",
+      "sourceKey": "knightly-mitts",
+      "retired": false
+    },
+    {
+      "id": "b00vi",
+      "sourceKey": "lace-hood",
+      "retired": false
+    },
+    {
+      "id": "b00vj",
+      "sourceKey": "laced-boots",
+      "retired": false
+    },
+    {
+      "id": "b00vk",
+      "sourceKey": "laced-sandals",
+      "retired": false
+    },
+    {
+      "id": "b00vl",
+      "sourceKey": "lattice-sandals",
+      "retired": false
+    },
+    {
+      "id": "b00vm",
+      "sourceKey": "lavish-crown",
+      "retired": false
+    },
+    {
+      "id": "b00vn",
+      "sourceKey": "layered-gauntlets",
+      "retired": false
+    },
+    {
+      "id": "b00vo",
+      "sourceKey": "leather-buckler",
+      "retired": false
+    },
+    {
+      "id": "b00vp",
+      "sourceKey": "leather-vest",
+      "retired": false
+    },
+    {
+      "id": "b00vq",
+      "sourceKey": "leatherplate-boots",
+      "retired": false
+    },
+    {
+      "id": "b00vr",
+      "sourceKey": "leyline-focus",
+      "retired": false
+    },
+    {
+      "id": "b00vs",
+      "sourceKey": "linen-wraps",
+      "retired": false
+    },
+    {
+      "id": "b00vt",
+      "sourceKey": "lionheart-greaves",
+      "retired": false
+    },
+    {
+      "id": "b00vu",
+      "sourceKey": "lizardscale-boots",
+      "retired": false
+    },
+    {
+      "id": "b00vv",
+      "sourceKey": "lunar-quarterstaff",
+      "retired": false
+    },
+    {
+      "id": "b00vw",
+      "sourceKey": "luxurious-slippers",
+      "retired": false
+    },
+    {
+      "id": "b00vx",
+      "sourceKey": "magus-focus",
+      "retired": false
+    },
+    {
+      "id": "b00vy",
+      "sourceKey": "magus-tiara",
+      "retired": false
+    },
+    {
+      "id": "b00vz",
+      "sourceKey": "mail-sabatons",
+      "retired": false
+    },
+    {
+      "id": "b00w0",
+      "sourceKey": "mail-vestments",
+      "retired": false
+    },
+    {
+      "id": "b00w1",
+      "sourceKey": "mailed-crown",
+      "retired": false
+    },
+    {
+      "id": "b00w2",
+      "sourceKey": "makeshift-crossbow",
+      "retired": false
+    },
+    {
+      "id": "b00w3",
+      "sourceKey": "mammoth-targe",
+      "retired": false
+    },
+    {
+      "id": "b00w4",
+      "sourceKey": "marabout-garb",
+      "retired": false
+    },
+    {
+      "id": "b00w5",
+      "sourceKey": "martyr-crown",
+      "retired": false
+    },
+    {
+      "id": "b00w6",
+      "sourceKey": "mercenary-targe",
+      "retired": false
+    },
+    {
+      "id": "b00w7",
+      "sourceKey": "metalworked-tower-shield",
+      "retired": false
+    },
+    {
+      "id": "b00w8",
+      "sourceKey": "monument-greaves",
+      "retired": false
+    },
+    {
+      "id": "b00w9",
+      "sourceKey": "moulded-mitts",
+      "retired": false
+    },
+    {
+      "id": "b00wa",
+      "sourceKey": "mystic-raiment",
+      "retired": false
+    },
+    {
+      "id": "b00wb",
+      "sourceKey": "narrow-hood",
+      "retired": false
+    },
+    {
+      "id": "b00wc",
+      "sourceKey": "nettle-talisman",
+      "retired": false
+    },
+    {
+      "id": "b00wd",
+      "sourceKey": "noble-circlet",
+      "retired": false
+    },
+    {
+      "id": "b00we",
+      "sourceKey": "noble-sabatons",
+      "retired": false
+    },
+    {
+      "id": "b00wf",
+      "sourceKey": "noble-tower-shield",
+      "retired": false
+    },
+    {
+      "id": "b00wg",
+      "sourceKey": "oak-buckler",
+      "retired": false
+    },
+    {
+      "id": "b00wh",
+      "sourceKey": "oak-mask",
+      "retired": false
+    },
+    {
+      "id": "b00wi",
+      "sourceKey": "omen-crest-shield",
+      "retired": false
+    },
+    {
+      "id": "b00wj",
+      "sourceKey": "ominous-gloves",
+      "retired": false
+    },
+    {
+      "id": "b00wk",
+      "sourceKey": "opulent-gloves",
+      "retired": false
+    },
+    {
+      "id": "b00wl",
+      "sourceKey": "ornate-cuffs",
+      "retired": false
+    },
+    {
+      "id": "b00wm",
+      "sourceKey": "ornate-gauntlets",
+      "retired": false
+    },
+    {
+      "id": "b00wn",
+      "sourceKey": "ornate-greaves",
+      "retired": false
+    },
+    {
+      "id": "b00wo",
+      "sourceKey": "ornate-mitts",
+      "retired": false
+    },
+    {
+      "id": "b00wp",
+      "sourceKey": "padded-leggings",
+      "retired": false
+    },
+    {
+      "id": "b00wq",
+      "sourceKey": "painted-buckler",
+      "retired": false
+    },
+    {
+      "id": "b00wr",
+      "sourceKey": "painted-crest-shield",
+      "retired": false
+    },
+    {
+      "id": "b00ws",
+      "sourceKey": "painted-tower-shield",
+      "retired": false
+    },
+    {
+      "id": "b00wt",
+      "sourceKey": "pariah-mask",
+      "retired": false
+    },
+    {
+      "id": "b00wu",
+      "sourceKey": "pathfinder-coat",
+      "retired": false
+    },
+    {
+      "id": "b00wv",
+      "sourceKey": "pelage-targe",
+      "retired": false
+    },
+    {
+      "id": "b00ww",
+      "sourceKey": "pelt-leggings",
+      "retired": false
+    },
+    {
+      "id": "b00wx",
+      "sourceKey": "pelt-mantle",
+      "retired": false
+    },
+    {
+      "id": "b00wy",
+      "sourceKey": "phalanx-tower-shield",
+      "retired": false
+    },
+    {
+      "id": "b00wz",
+      "sourceKey": "pilgrim-vestments",
+      "retired": false
+    },
+    {
+      "id": "b00x0",
+      "sourceKey": "plated-buckler",
+      "retired": false
+    },
+    {
+      "id": "b00x1",
+      "sourceKey": "plated-greaves",
+      "retired": false
+    },
+    {
+      "id": "b00x2",
+      "sourceKey": "plated-mitts",
+      "retired": false
+    },
+    {
+      "id": "b00x3",
+      "sourceKey": "plumed-focus",
+      "retired": false
+    },
+    {
+      "id": "b00x4",
+      "sourceKey": "polished-targe",
+      "retired": false
+    },
+    {
+      "id": "b00x5",
+      "sourceKey": "quartered-crest-shield",
+      "retired": false
+    },
+    {
+      "id": "b00x6",
+      "sourceKey": "quickslip-shoes",
+      "retired": false
+    },
+    {
+      "id": "b00x7",
+      "sourceKey": "quilted-vest",
+      "retired": false
+    },
+    {
+      "id": "b00x8",
+      "sourceKey": "rampart-tower-shield",
+      "retired": false
+    },
+    {
+      "id": "b00x9",
+      "sourceKey": "rawhide-boots",
+      "retired": false
+    },
+    {
+      "id": "b00xa",
+      "sourceKey": "razor-quarterstaff",
+      "retired": false
+    },
+    {
+      "id": "b00xb",
+      "sourceKey": "recurve-bow",
+      "retired": false
+    },
+    {
+      "id": "b00xc",
+      "sourceKey": "refined-bracers",
+      "retired": false
+    },
+    {
+      "id": "b00xd",
+      "sourceKey": "rhoahide-coat",
+      "retired": false
+    },
+    {
+      "id": "b00xe",
+      "sourceKey": "ridged-buckler",
+      "retired": false
+    },
+    {
+      "id": "b00xf",
+      "sourceKey": "righteous-cuffs",
+      "retired": false
+    },
+    {
+      "id": "b00xg",
+      "sourceKey": "ringed-buckler",
+      "retired": false
+    },
+    {
+      "id": "b00xh",
+      "sourceKey": "ringmail-gauntlets",
+      "retired": false
+    },
+    {
+      "id": "b00xi",
+      "sourceKey": "riveted-mitts",
+      "retired": false
+    },
+    {
+      "id": "b00xj",
+      "sourceKey": "rogue-armour",
+      "retired": false
+    },
+    {
+      "id": "b00xk",
+      "sourceKey": "rope-cuffs",
+      "retired": false
+    },
+    {
+      "id": "b00xl",
+      "sourceKey": "rotted-hood",
+      "retired": false
+    },
+    {
+      "id": "b00xm",
+      "sourceKey": "rough-greaves",
+      "retired": false
+    },
+    {
+      "id": "b00xn",
+      "sourceKey": "royal-tower-shield",
+      "retired": false
+    },
+    {
+      "id": "b00xo",
+      "sourceKey": "sacred-focus",
+      "retired": false
+    },
+    {
+      "id": "b00xp",
+      "sourceKey": "sacrificial-mantle",
+      "retired": false
+    },
+    {
+      "id": "b00xq",
+      "sourceKey": "saintly-crown",
+      "retired": false
+    },
+    {
+      "id": "b00xr",
+      "sourceKey": "sandsworn-sandals",
+      "retired": false
+    },
+    {
+      "id": "b00xs",
+      "sourceKey": "sandsworn-tiara",
+      "retired": false
+    },
+    {
+      "id": "b00xt",
+      "sourceKey": "scale-mail",
+      "retired": false
+    },
+    {
+      "id": "b00xu",
+      "sourceKey": "scalpers-jacket",
+      "retired": false
+    },
+    {
+      "id": "b00xv",
+      "sourceKey": "scoundrel-jacket",
+      "retired": false
+    },
+    {
+      "id": "b00xw",
+      "sourceKey": "scouts-vest",
+      "retired": false
+    },
+    {
+      "id": "b00xx",
+      "sourceKey": "sectarian-crest-shield",
+      "retired": false
+    },
+    {
+      "id": "b00xy",
+      "sourceKey": "sectioned-bracers",
+      "retired": false
+    },
+    {
+      "id": "b00xz",
+      "sourceKey": "secured-leggings",
+      "retired": false
+    },
+    {
+      "id": "b00y0",
+      "sourceKey": "secured-wraps",
+      "retired": false
+    },
+    {
+      "id": "b00y1",
+      "sourceKey": "sekheman-crest-shield",
+      "retired": false
+    },
+    {
+      "id": "b00y2",
+      "sourceKey": "serpentscale-boots",
+      "retired": false
+    },
+    {
+      "id": "b00y3",
+      "sourceKey": "serpentscale-coat",
+      "retired": false
+    },
+    {
+      "id": "b00y4",
+      "sourceKey": "shabby-hood",
+      "retired": false
+    },
+    {
+      "id": "b00y5",
+      "sourceKey": "shaded-mask",
+      "retired": false
+    },
+    {
+      "id": "b00y6",
+      "sourceKey": "shaman-mantle",
+      "retired": false
+    },
+    {
+      "id": "b00y7",
+      "sourceKey": "shielded-helm",
+      "retired": false
+    },
+    {
+      "id": "b00y8",
+      "sourceKey": "shortbow",
+      "retired": false
+    },
+    {
+      "id": "b00y9",
+      "sourceKey": "shrouded-vest",
+      "retired": false
+    },
+    {
+      "id": "b00ya",
+      "sourceKey": "sigil-crest-shield",
+      "retired": false
+    },
+    {
+      "id": "b00yb",
+      "sourceKey": "signet-cuffs",
+      "retired": false
+    },
+    {
+      "id": "b00yc",
+      "sourceKey": "silk-robe",
+      "retired": false
+    },
+    {
+      "id": "b00yd",
+      "sourceKey": "silk-slippers",
+      "retired": false
+    },
+    {
+      "id": "b00ye",
+      "sourceKey": "silverbuckled-shoes",
+      "retired": false
+    },
+    {
+      "id": "b00yf",
+      "sourceKey": "sinister-quarterstaff",
+      "retired": false
+    },
+    {
+      "id": "b00yg",
+      "sourceKey": "skulking-mask",
+      "retired": false
+    },
+    {
+      "id": "b00yh",
+      "sourceKey": "skycrown-tiara",
+      "retired": false
+    },
+    {
+      "id": "b00yi",
+      "sourceKey": "sleek-boots",
+      "retired": false
+    },
+    {
+      "id": "b00yj",
+      "sourceKey": "slicing-quarterstaff",
+      "retired": false
+    },
+    {
+      "id": "b00yk",
+      "sourceKey": "smuggler-coat",
+      "retired": false
+    },
+    {
+      "id": "b00yl",
+      "sourceKey": "soaring-mask",
+      "retired": false
+    },
+    {
+      "id": "b00ym",
+      "sourceKey": "soaring-targe",
+      "retired": false
+    },
+    {
+      "id": "b00yn",
+      "sourceKey": "soldier-helm",
+      "retired": false
+    },
+    {
+      "id": "b00yo",
+      "sourceKey": "soldiering-sabatons",
+      "retired": false
+    },
+    {
+      "id": "b00yp",
+      "sourceKey": "sombre-gloves",
+      "retired": false
+    },
+    {
+      "id": "b00yq",
+      "sourceKey": "sorcerous-tiara",
+      "retired": false
+    },
+    {
+      "id": "b00yr",
+      "sourceKey": "spiked-bracers",
+      "retired": false
+    },
+    {
+      "id": "b00ys",
+      "sourceKey": "spiked-buckler",
+      "retired": false
+    },
+    {
+      "id": "b00yt",
+      "sourceKey": "spikeward-buckler",
+      "retired": false
+    },
+    {
+      "id": "b00yu",
+      "sourceKey": "spined-bracers",
+      "retired": false
+    },
+    {
+      "id": "b00yv",
+      "sourceKey": "spiny-talisman",
+      "retired": false
+    },
+    {
+      "id": "b00yw",
+      "sourceKey": "spiral-wraps",
+      "retired": false
+    },
+    {
+      "id": "b00yx",
+      "sourceKey": "splintered-tower-shield",
+      "retired": false
+    },
+    {
+      "id": "b00yy",
+      "sourceKey": "stacked-sabatons",
+      "retired": false
+    },
+    {
+      "id": "b00yz",
+      "sourceKey": "staghorn-focus",
+      "retired": false
+    },
+    {
+      "id": "b00z0",
+      "sourceKey": "stalking-bracers",
+      "retired": false
+    },
+    {
+      "id": "b00z1",
+      "sourceKey": "steelmail-gauntlets",
+      "retired": false
+    },
+    {
+      "id": "b00z2",
+      "sourceKey": "steelpoint-quarterstaff",
+      "retired": false
+    },
+    {
+      "id": "b00z3",
+      "sourceKey": "steeltoe-boots",
+      "retired": false
+    },
+    {
+      "id": "b00z4",
+      "sourceKey": "stitched-gloves",
+      "retired": false
+    },
+    {
+      "id": "b00z5",
+      "sourceKey": "stoic-crest-shield",
+      "retired": false
+    },
+    {
+      "id": "b00z6",
+      "sourceKey": "stone-greaves",
+      "retired": false
+    },
+    {
+      "id": "b00z7",
+      "sourceKey": "stone-targe",
+      "retired": false
+    },
+    {
+      "id": "b00z8",
+      "sourceKey": "stone-tower-shield",
+      "retired": false
+    },
+    {
+      "id": "b00z9",
+      "sourceKey": "stratified-targe",
+      "retired": false
+    },
+    {
+      "id": "b00za",
+      "sourceKey": "straw-sandals",
+      "retired": false
+    },
+    {
+      "id": "b00zb",
+      "sourceKey": "studded-boots",
+      "retired": false
+    },
+    {
+      "id": "b00zc",
+      "sourceKey": "studded-sandals",
+      "retired": false
+    },
+    {
+      "id": "b00zd",
+      "sourceKey": "studded-targe",
+      "retired": false
+    },
+    {
+      "id": "b00ze",
+      "sourceKey": "studded-vest",
+      "retired": false
+    },
+    {
+      "id": "b00zf",
+      "sourceKey": "sturdy-crossbow",
+      "retired": false
+    },
+    {
+      "id": "b00zg",
+      "sourceKey": "suede-bracers",
+      "retired": false
+    },
+    {
+      "id": "b00zh",
+      "sourceKey": "swathed-cap",
+      "retired": false
+    },
+    {
+      "id": "b00zi",
+      "sourceKey": "swift-bracers",
+      "retired": false
+    },
+    {
+      "id": "b00zj",
+      "sourceKey": "tattered-robe",
+      "retired": false
+    },
+    {
+      "id": "b00zk",
+      "sourceKey": "tempered-mitts",
+      "retired": false
+    },
+    {
+      "id": "b00zl",
+      "sourceKey": "threaded-shoes",
+      "retired": false
+    },
+    {
+      "id": "b00zm",
+      "sourceKey": "tideseer-mantle",
+      "retired": false
+    },
+    {
+      "id": "b00zn",
+      "sourceKey": "titan-mitts",
+      "retired": false
+    },
+    {
+      "id": "b00zo",
+      "sourceKey": "tonal-focus",
+      "retired": false
+    },
+    {
+      "id": "b00zp",
+      "sourceKey": "torn-gloves",
+      "retired": false
+    },
+    {
+      "id": "b00zq",
+      "sourceKey": "totemic-greaves",
+      "retired": false
+    },
+    {
+      "id": "b00zr",
+      "sourceKey": "trapper-hood",
+      "retired": false
+    },
+    {
+      "id": "b00zs",
+      "sourceKey": "treerunner-shoes",
+      "retired": false
+    },
+    {
+      "id": "b00zt",
+      "sourceKey": "tribal-bow",
+      "retired": false
+    },
+    {
+      "id": "b00zu",
+      "sourceKey": "tribal-mask",
+      "retired": false
+    },
+    {
+      "id": "b00zv",
+      "sourceKey": "trimmed-greaves",
+      "retired": false
+    },
+    {
+      "id": "b00zw",
+      "sourceKey": "twig-circlet",
+      "retired": false
+    },
+    {
+      "id": "b00zx",
+      "sourceKey": "twig-focus",
+      "retired": false
+    },
+    {
+      "id": "b00zy",
+      "sourceKey": "twilight-tiara",
+      "retired": false
+    },
+    {
+      "id": "b00zz",
+      "sourceKey": "vaal-crest-shield",
+      "retired": false
+    },
+    {
+      "id": "b0100",
+      "sourceKey": "vaal-gloves",
+      "retired": false
+    },
+    {
+      "id": "b0101",
+      "sourceKey": "vaal-greaves",
+      "retired": false
+    },
+    {
+      "id": "b0102",
+      "sourceKey": "vaal-mitts",
+      "retired": false
+    },
+    {
+      "id": "b0103",
+      "sourceKey": "vaal-tower-shield",
+      "retired": false
+    },
+    {
+      "id": "b0104",
+      "sourceKey": "vagabond-armour",
+      "retired": false
+    },
+    {
+      "id": "b0105",
+      "sourceKey": "varnished-crossbow",
+      "retired": false
+    },
+    {
+      "id": "b0106",
+      "sourceKey": "veiled-mask",
+      "retired": false
+    },
+    {
+      "id": "b0107",
+      "sourceKey": "velour-shoes",
+      "retired": false
+    },
+    {
+      "id": "b0108",
+      "sourceKey": "velvet-cap",
+      "retired": false
+    },
+    {
+      "id": "b0109",
+      "sourceKey": "veteran-sabatons",
+      "retired": false
+    },
+    {
+      "id": "b010a",
+      "sourceKey": "vicious-talisman",
+      "retired": false
+    },
+    {
+      "id": "b010b",
+      "sourceKey": "viper-cap",
+      "retired": false
+    },
+    {
+      "id": "b010c",
+      "sourceKey": "visored-helm",
+      "retired": false
+    },
+    {
+      "id": "b010d",
+      "sourceKey": "voodoo-focus",
+      "retired": false
+    },
+    {
+      "id": "b010e",
+      "sourceKey": "votive-raiment",
+      "retired": false
+    },
+    {
+      "id": "b010f",
+      "sourceKey": "wanderer-shoes",
+      "retired": false
+    },
+    {
+      "id": "b010g",
+      "sourceKey": "warded-helm",
+      "retired": false
+    },
+    {
+      "id": "b010h",
+      "sourceKey": "waxed-jacket",
+      "retired": false
+    },
+    {
+      "id": "b010i",
+      "sourceKey": "waxing-quarterstaff",
+      "retired": false
+    },
+    {
+      "id": "b010j",
+      "sourceKey": "wayfarer-jacket",
+      "retired": false
+    },
+    {
+      "id": "b010k",
+      "sourceKey": "wayfarer-shoes",
+      "retired": false
+    },
+    {
+      "id": "b010l",
+      "sourceKey": "weaver-leggings",
+      "retired": false
+    },
+    {
+      "id": "b010m",
+      "sourceKey": "wicker-tiara",
+      "retired": false
+    },
+    {
+      "id": "b010n",
+      "sourceKey": "wildwood-talisman",
+      "retired": false
+    },
+    {
+      "id": "b010o",
+      "sourceKey": "wingbeat-talisman",
+      "retired": false
+    },
+    {
+      "id": "b010p",
+      "sourceKey": "wooden-buckler",
+      "retired": false
+    },
+    {
+      "id": "b010q",
+      "sourceKey": "wool-cap",
+      "retired": false
+    },
+    {
+      "id": "b010r",
+      "sourceKey": "woven-cap",
+      "retired": false
+    },
+    {
+      "id": "b010s",
+      "sourceKey": "woven-focus",
+      "retired": false
+    },
+    {
+      "id": "b010t",
+      "sourceKey": "wrapped-cap",
+      "retired": false
+    },
+    {
+      "id": "b010u",
+      "sourceKey": "wrapped-quarterstaff",
+      "retired": false
+    },
+    {
+      "id": "b010v",
+      "sourceKey": "wrapped-sandals",
+      "retired": false
+    },
+    {
+      "id": "b010w",
+      "sourceKey": "wreath-focus",
+      "retired": false
+    },
+    {
+      "id": "b010x",
+      "sourceKey": "wyrm-quarterstaff",
+      "retired": false
+    },
+    {
+      "id": "b010y",
+      "sourceKey": "zealot-bow",
+      "retired": false
+    },
+    {
+      "id": "b010z",
+      "sourceKey": "zealot-crown",
+      "retired": false
+    },
+    {
+      "id": "b0110",
+      "sourceKey": "zealot-gauntlets",
+      "retired": false
+    },
+    {
+      "id": "b0111",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStr10",
+      "retired": false
+    },
+    {
+      "id": "b0112",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStr11",
+      "retired": false
+    },
+    {
+      "id": "b0113",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStr12",
+      "retired": false
+    },
+    {
+      "id": "b0114",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStr13",
+      "retired": false
+    },
+    {
+      "id": "b0115",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStr2",
+      "retired": false
+    },
+    {
+      "id": "b0116",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStr2Cruel",
+      "retired": false
+    },
+    {
+      "id": "b0117",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStr3",
+      "retired": false
+    },
+    {
+      "id": "b0118",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStr3Cruel",
+      "retired": false
+    },
+    {
+      "id": "b0119",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStr4",
+      "retired": false
+    },
+    {
+      "id": "b011a",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStr5",
+      "retired": false
+    },
+    {
+      "id": "b011b",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStr5Cruel",
+      "retired": false
+    },
+    {
+      "id": "b011c",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStr6",
+      "retired": false
+    },
+    {
+      "id": "b011d",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStr6Cruel",
+      "retired": false
+    },
+    {
+      "id": "b011e",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStr7",
+      "retired": false
+    },
+    {
+      "id": "b011f",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStr7Cruel",
+      "retired": false
+    },
+    {
+      "id": "b011g",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStr8",
+      "retired": false
+    },
+    {
+      "id": "b011h",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStr8Cruel",
+      "retired": false
+    },
+    {
+      "id": "b011i",
+      "sourceKey": "Metadata/Items/Armours/BodyArmours/FourBodyStr9",
+      "retired": false
+    },
+    {
+      "id": "b011j",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStr10",
+      "retired": false
+    },
+    {
+      "id": "b011k",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStr11",
+      "retired": false
+    },
+    {
+      "id": "b011l",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStr1Cruel",
+      "retired": false
+    },
+    {
+      "id": "b011m",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStr2",
+      "retired": false
+    },
+    {
+      "id": "b011n",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStr2Cruel",
+      "retired": false
+    },
+    {
+      "id": "b011o",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStr2Endgame",
+      "retired": false
+    },
+    {
+      "id": "b011p",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStr3",
+      "retired": false
+    },
+    {
+      "id": "b011q",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStr3Cruel",
+      "retired": false
+    },
+    {
+      "id": "b011r",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStr4",
+      "retired": false
+    },
+    {
+      "id": "b011s",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStr4Cruel",
+      "retired": false
+    },
+    {
+      "id": "b011t",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStr4Endgame",
+      "retired": false
+    },
+    {
+      "id": "b011u",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStr5",
+      "retired": false
+    },
+    {
+      "id": "b011v",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStr5Cruel",
+      "retired": false
+    },
+    {
+      "id": "b011w",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStr5Endgame",
+      "retired": false
+    },
+    {
+      "id": "b011x",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStr6",
+      "retired": false
+    },
+    {
+      "id": "b011y",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStr7",
+      "retired": false
+    },
+    {
+      "id": "b011z",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStr8",
+      "retired": false
+    },
+    {
+      "id": "b0120",
+      "sourceKey": "Metadata/Items/Armours/Helmets/FourHelmetStr9",
+      "retired": false
+    },
+    {
+      "id": "b0121",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace1",
+      "retired": false
+    },
+    {
+      "id": "b0122",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace11",
+      "retired": false
+    },
+    {
+      "id": "b0123",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace12",
+      "retired": false
+    },
+    {
+      "id": "b0124",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace13",
+      "retired": false
+    },
+    {
+      "id": "b0125",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace3",
+      "retired": false
+    },
+    {
+      "id": "b0126",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace3Cruel",
+      "retired": false
+    },
+    {
+      "id": "b0127",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace3Endgame",
+      "retired": false
+    },
+    {
+      "id": "b0128",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace4",
+      "retired": false
+    },
+    {
+      "id": "b0129",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace6",
+      "retired": false
+    },
+    {
+      "id": "b012a",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace6Cruel",
+      "retired": false
+    },
+    {
+      "id": "b012b",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace6Endgame",
+      "retired": false
+    },
+    {
+      "id": "b012c",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace7",
+      "retired": false
+    },
+    {
+      "id": "b012d",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace7Cruel",
+      "retired": false
+    },
+    {
+      "id": "b012e",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace7Endgame",
+      "retired": false
+    },
+    {
+      "id": "b012f",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace9",
+      "retired": false
+    },
+    {
+      "id": "b012g",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace1",
+      "retired": false
+    },
+    {
+      "id": "b012h",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace11",
+      "retired": false
+    },
+    {
+      "id": "b012i",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace12",
+      "retired": false
+    },
+    {
+      "id": "b012j",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace13",
+      "retired": false
+    },
+    {
+      "id": "b012k",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace4",
+      "retired": false
+    },
+    {
+      "id": "b012l",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace6",
+      "retired": false
+    },
+    {
+      "id": "b012m",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace6Cruel",
+      "retired": false
+    },
+    {
+      "id": "b012n",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace6Endgame",
+      "retired": false
+    },
+    {
+      "id": "b012o",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace7",
+      "retired": false
+    },
+    {
+      "id": "b012p",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace7Cruel",
+      "retired": false
+    },
+    {
+      "id": "b012q",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace7Endgame",
+      "retired": false
+    },
+    {
+      "id": "b012r",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace9",
+      "retired": false
+    },
+    {
+      "id": "b012s",
+      "sourceKey": "bandit-mace",
+      "retired": false
+    },
+    {
+      "id": "b012t",
+      "sourceKey": "barbarian-plate",
+      "retired": false
+    },
+    {
+      "id": "b012u",
+      "sourceKey": "brigand-mace",
+      "retired": false
+    },
+    {
+      "id": "b012v",
+      "sourceKey": "champion-cuirass",
+      "retired": false
+    },
+    {
+      "id": "b012w",
+      "sourceKey": "chieftain-cuirass",
+      "retired": false
+    },
+    {
+      "id": "b012x",
+      "sourceKey": "colosseum-plate",
+      "retired": false
+    },
+    {
+      "id": "b012y",
+      "sourceKey": "commander-greathelm",
+      "retired": false
+    },
+    {
+      "id": "b012z",
+      "sourceKey": "corroded-greathelm",
+      "retired": false
+    },
+    {
+      "id": "b0130",
+      "sourceKey": "crown-mace",
+      "retired": false
+    },
+    {
+      "id": "b0131",
+      "sourceKey": "elegant-greathelm",
+      "retired": false
+    },
+    {
+      "id": "b0132",
+      "sourceKey": "elegant-plate",
+      "retired": false
+    },
+    {
+      "id": "b0133",
+      "sourceKey": "elite-greathelm",
+      "retired": false
+    },
+    {
+      "id": "b0134",
+      "sourceKey": "execratus-hammer",
+      "retired": false
+    },
+    {
+      "id": "b0135",
+      "sourceKey": "felled-greatclub",
+      "retired": false
+    },
+    {
+      "id": "b0136",
+      "sourceKey": "fierce-greathelm",
+      "retired": false
+    },
+    {
+      "id": "b0137",
+      "sourceKey": "flanged-mace",
+      "retired": false
+    },
+    {
+      "id": "b0138",
+      "sourceKey": "flared-mace",
+      "retired": false
+    },
+    {
+      "id": "b0139",
+      "sourceKey": "full-plate",
+      "retired": false
+    },
+    {
+      "id": "b013a",
+      "sourceKey": "fur-plate",
+      "retired": false
+    },
+    {
+      "id": "b013b",
+      "sourceKey": "giant-maul",
+      "retired": false
+    },
+    {
+      "id": "b013c",
+      "sourceKey": "glorious-plate",
+      "retired": false
+    },
+    {
+      "id": "b013d",
+      "sourceKey": "goliath-greathelm",
+      "retired": false
+    },
+    {
+      "id": "b013e",
+      "sourceKey": "greatmace",
+      "retired": false
+    },
+    {
+      "id": "b013f",
+      "sourceKey": "guardian-greathelm",
+      "retired": false
+    },
+    {
+      "id": "b013g",
+      "sourceKey": "heavy-greathammer",
+      "retired": false
+    },
+    {
+      "id": "b013h",
+      "sourceKey": "heavy-plate",
+      "retired": false
+    },
+    {
+      "id": "b013i",
+      "sourceKey": "homeguard-greathelm",
+      "retired": false
+    },
+    {
+      "id": "b013j",
+      "sourceKey": "iron-cuirass",
+      "retired": false
+    },
+    {
+      "id": "b013k",
+      "sourceKey": "juggernaut-plate",
+      "retired": false
+    },
+    {
+      "id": "b013l",
+      "sourceKey": "leaden-greathammer",
+      "retired": false
+    },
+    {
+      "id": "b013m",
+      "sourceKey": "lumen-mace",
+      "retired": false
+    },
+    {
+      "id": "b013n",
+      "sourceKey": "maraketh-cuirass",
+      "retired": false
+    },
+    {
+      "id": "b013o",
+      "sourceKey": "marauding-mace",
+      "retired": false
+    },
+    {
+      "id": "b013p",
+      "sourceKey": "marching-mace",
+      "retired": false
+    },
+    {
+      "id": "b013q",
+      "sourceKey": "masked-greathelm",
+      "retired": false
+    },
+    {
+      "id": "b013r",
+      "sourceKey": "massive-greathammer",
+      "retired": false
+    },
+    {
+      "id": "b013s",
+      "sourceKey": "mercenary-greathelm",
+      "retired": false
+    },
+    {
+      "id": "b013t",
+      "sourceKey": "morning-star",
+      "retired": false
+    },
+    {
+      "id": "b013u",
+      "sourceKey": "noble-greathelm",
+      "retired": false
+    },
+    {
+      "id": "b013v",
+      "sourceKey": "paragon-greathelm",
+      "retired": false
+    },
+    {
+      "id": "b013w",
+      "sourceKey": "plated-mace",
+      "retired": false
+    },
+    {
+      "id": "b013x",
+      "sourceKey": "pointed-maul",
+      "retired": false
+    },
+    {
+      "id": "b013y",
+      "sourceKey": "precise-greathammer",
+      "retired": false
+    },
+    {
+      "id": "b013z",
+      "sourceKey": "raider-plate",
+      "retired": false
+    },
+    {
+      "id": "b0140",
+      "sourceKey": "rugged-cuirass",
+      "retired": false
+    },
+    {
+      "id": "b0141",
+      "sourceKey": "sacred-maul",
+      "retired": false
+    },
+    {
+      "id": "b0142",
+      "sourceKey": "sandsworn-cuirass",
+      "retired": false
+    },
+    {
+      "id": "b0143",
+      "sourceKey": "sentinel-greathelm",
+      "retired": false
+    },
+    {
+      "id": "b0144",
+      "sourceKey": "slim-mace",
+      "retired": false
+    },
+    {
+      "id": "b0145",
+      "sourceKey": "soldier-greathelm",
+      "retired": false
+    },
+    {
+      "id": "b0146",
+      "sourceKey": "solemn-maul",
+      "retired": false
+    },
+    {
+      "id": "b0147",
+      "sourceKey": "spiked-club",
+      "retired": false
+    },
+    {
+      "id": "b0148",
+      "sourceKey": "spired-greathelm",
+      "retired": false
+    },
+    {
+      "id": "b0149",
+      "sourceKey": "steel-plate",
+      "retired": false
+    },
+    {
+      "id": "b014a",
+      "sourceKey": "stone-cuirass",
+      "retired": false
+    },
+    {
+      "id": "b014b",
+      "sourceKey": "studded-greatclub",
+      "retired": false
+    },
+    {
+      "id": "b014c",
+      "sourceKey": "temple-maul",
+      "retired": false
+    },
+    {
+      "id": "b014d",
+      "sourceKey": "torment-club",
+      "retired": false
+    },
+    {
+      "id": "b014e",
+      "sourceKey": "vaal-cuirass",
+      "retired": false
+    },
+    {
+      "id": "b014f",
+      "sourceKey": "warmonger-greathelm",
+      "retired": false
+    },
+    {
+      "id": "b014g",
+      "sourceKey": "warrior-greathelm",
+      "retired": false
+    },
+    {
+      "id": "b014h",
+      "sourceKey": "wooden-club",
+      "retired": false
+    },
+    {
+      "id": "b014i",
+      "sourceKey": "wrapped-greathelm",
+      "retired": false
+    },
+    {
+      "id": "b014j",
+      "sourceKey": "Metadata/Items/Belts/FourBeltB1",
+      "retired": false
+    },
+    {
+      "id": "b014k",
+      "sourceKey": "Metadata/Items/Rings/FourRingB6",
+      "retired": false
+    },
+    {
+      "id": "b014l",
+      "sourceKey": "Metadata/Items/Rings/FourRingBreach",
+      "retired": false
+    },
+    {
+      "id": "b014m",
+      "sourceKey": "Metadata/Items/Rings/FourRingBreach2",
+      "retired": false
+    },
+    {
+      "id": "b014n",
+      "sourceKey": "breach-ring",
+      "retired": false
+    },
+    {
+      "id": "b014o",
+      "sourceKey": "grasping-ring",
+      "retired": false
+    },
+    {
+      "id": "b014p",
+      "sourceKey": "refined-breach-ring",
+      "retired": false
+    },
+    {
+      "id": "b014q",
+      "sourceKey": "stalking-belt",
+      "retired": false
+    }
+  ]
+}

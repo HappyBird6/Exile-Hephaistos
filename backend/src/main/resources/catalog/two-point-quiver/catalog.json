@@ -6,9 +6,9 @@
     "weightPolicy": "POE2DB_WITH_MODELED_PLACEHOLDERS",
     "rawSha256": "c1cceb8e6e15bf113fd13fe215d3b42f95386c0c700aec305d9758cb16551729",
     "detailsSha256": "80b0fb3c1e4599545b94117224bc95eb9c4c05ce2edbf9dce684047a1e5f8afc",
-    "prefixCount": 57,
+    "prefixCount": 47,
     "suffixCount": 45,
-    "prefixWeight": 33700,
+    "prefixWeight": 26700,
     "suffixWeight": 30250
   },
   "base": {
@@ -2119,19 +2119,19 @@
       "requiredItemLevel": 72,
       "weight": 125,
       "tier": 1,
-      "text": "(35—38)% increased Critical Hit Chance for Attacks",
+      "text": "(35—40)% increased Critical Hit Chance for Attacks",
       "stats": [
         {
           "id": "attack_critical_strike_chance_+%",
           "min": 35,
-          "max": 38
+          "max": 40
         }
       ],
       "tags": [
         "attack",
         "critical"
       ],
-      "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FAttackCriticalStrikeChance6"
+      "sourceUrl": "https://pathofexile2.com/community/post/683"
     },
     {
       "id": "quiver:suffix:of-ire:AttackCriticalStrikeMultiplier1",
@@ -2448,102 +2448,6 @@
       "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FAdditionalArrowChanceQuiver2"
     },
     {
-      "id": "quiver:prefix:darting:ProjectileSpeed1",
-      "name": "Darting",
-      "layer": "EXPLICIT",
-      "affixType": "PREFIX",
-      "familyIds": [
-        "ProjectileSpeed"
-      ],
-      "requiredItemLevel": 14,
-      "weight": 1000,
-      "tier": 5,
-      "text": "(10—17)% increased Projectile Speed",
-      "stats": [
-        {
-          "id": "base_projectile_speed_+%",
-          "min": 10,
-          "max": 17
-        }
-      ],
-      "tags": [
-        "speed"
-      ],
-      "sourceUrl": "https://poe2db.tw/kr/hover?s=Data%5CMods%2FProjectileSpeed1"
-    },
-    {
-      "id": "quiver:prefix:brisk:ProjectileSpeed2",
-      "name": "Brisk",
-      "layer": "EXPLICIT",
-      "affixType": "PREFIX",
-      "familyIds": [
-        "ProjectileSpeed"
-      ],
-      "requiredItemLevel": 27,
-      "weight": 1000,
-      "tier": 4,
-      "text": "(18—25)% increased Projectile Speed",
-      "stats": [
-        {
-          "id": "base_projectile_speed_+%",
-          "min": 18,
-          "max": 25
-        }
-      ],
-      "tags": [
-        "speed"
-      ],
-      "sourceUrl": "https://poe2db.tw/tw/hover?s=Data%5CMods%2FProjectileSpeed2"
-    },
-    {
-      "id": "quiver:prefix:quick:ProjectileSpeed3",
-      "name": "Quick",
-      "layer": "EXPLICIT",
-      "affixType": "PREFIX",
-      "familyIds": [
-        "ProjectileSpeed"
-      ],
-      "requiredItemLevel": 41,
-      "weight": 1000,
-      "tier": 3,
-      "text": "(26—33)% increased Projectile Speed",
-      "stats": [
-        {
-          "id": "base_projectile_speed_+%",
-          "min": 26,
-          "max": 33
-        }
-      ],
-      "tags": [
-        "speed"
-      ],
-      "sourceUrl": "https://poe2db.tw/kr/hover?s=Data%5CMods%2FProjectileSpeed3"
-    },
-    {
-      "id": "quiver:prefix:rapid:ProjectileSpeed4",
-      "name": "Rapid",
-      "layer": "EXPLICIT",
-      "affixType": "PREFIX",
-      "familyIds": [
-        "ProjectileSpeed"
-      ],
-      "requiredItemLevel": 55,
-      "weight": 1000,
-      "tier": 2,
-      "text": "(34—41)% increased Projectile Speed",
-      "stats": [
-        {
-          "id": "base_projectile_speed_+%",
-          "min": 34,
-          "max": 41
-        }
-      ],
-      "tags": [
-        "speed"
-      ],
-      "sourceUrl": "https://poe2db.tw/jp/hover?s=Data%5CMods%2FProjectileSpeed4"
-    },
-    {
       "id": "quiver:prefix:nimble:ProjectileSpeed5",
       "name": "Nimble",
       "layer": "EXPLICIT",
@@ -2554,162 +2458,18 @@
       "requiredItemLevel": 82,
       "weight": 1000,
       "tier": 1,
-      "text": "(42—46)% increased Projectile Speed",
+      "text": "(36—40)% increased Projectile Speed",
       "stats": [
         {
           "id": "base_projectile_speed_+%",
-          "min": 42,
-          "max": 46
+          "min": 36,
+          "max": 40
         }
       ],
       "tags": [
         "speed"
       ],
-      "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FProjectileSpeed5"
-    },
-    {
-      "id": "quiver:prefix:acute:DamageWithBows1",
-      "name": "Acute",
-      "layer": "EXPLICIT",
-      "affixType": "PREFIX",
-      "familyIds": [
-        "DamageWithWeaponTypeSkill"
-      ],
-      "requiredItemLevel": 1,
-      "weight": 500,
-      "tier": 6,
-      "text": "(11—20)% increased Damage with Bow Skills",
-      "stats": [
-        {
-          "id": "damage_+%_with_bow_skills",
-          "min": 11,
-          "max": 20
-        }
-      ],
-      "tags": [
-        "damage"
-      ],
-      "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FDamageWithBows1"
-    },
-    {
-      "id": "quiver:prefix:trenchant:DamageWithBows2",
-      "name": "Trenchant",
-      "layer": "EXPLICIT",
-      "affixType": "PREFIX",
-      "familyIds": [
-        "DamageWithWeaponTypeSkill"
-      ],
-      "requiredItemLevel": 16,
-      "weight": 500,
-      "tier": 5,
-      "text": "(21—30)% increased Damage with Bow Skills",
-      "stats": [
-        {
-          "id": "damage_+%_with_bow_skills",
-          "min": 21,
-          "max": 30
-        }
-      ],
-      "tags": [
-        "damage"
-      ],
-      "sourceUrl": "https://poe2db.tw/kr/hover?s=Data%5CMods%2FDamageWithBows2"
-    },
-    {
-      "id": "quiver:prefix:perforating:DamageWithBows3",
-      "name": "Perforating",
-      "layer": "EXPLICIT",
-      "affixType": "PREFIX",
-      "familyIds": [
-        "DamageWithWeaponTypeSkill"
-      ],
-      "requiredItemLevel": 33,
-      "weight": 500,
-      "tier": 4,
-      "text": "(31—36)% increased Damage with Bow Skills",
-      "stats": [
-        {
-          "id": "damage_+%_with_bow_skills",
-          "min": 31,
-          "max": 36
-        }
-      ],
-      "tags": [
-        "damage"
-      ],
-      "sourceUrl": "https://poe2db.tw/jp/hover?s=Data%5CMods%2FDamageWithBows3"
-    },
-    {
-      "id": "quiver:prefix:incisive:DamageWithBows4",
-      "name": "Incisive",
-      "layer": "EXPLICIT",
-      "affixType": "PREFIX",
-      "familyIds": [
-        "DamageWithWeaponTypeSkill"
-      ],
-      "requiredItemLevel": 46,
-      "weight": 500,
-      "tier": 3,
-      "text": "(37—42)% increased Damage with Bow Skills",
-      "stats": [
-        {
-          "id": "damage_+%_with_bow_skills",
-          "min": 37,
-          "max": 42
-        }
-      ],
-      "tags": [
-        "damage"
-      ],
-      "sourceUrl": "https://poe2db.tw/kr/hover?s=Data%5CMods%2FDamageWithBows4"
-    },
-    {
-      "id": "quiver:prefix:lacerating:DamageWithBows5",
-      "name": "Lacerating",
-      "layer": "EXPLICIT",
-      "affixType": "PREFIX",
-      "familyIds": [
-        "DamageWithWeaponTypeSkill"
-      ],
-      "requiredItemLevel": 60,
-      "weight": 500,
-      "tier": 2,
-      "text": "(43—50)% increased Damage with Bow Skills",
-      "stats": [
-        {
-          "id": "damage_+%_with_bow_skills",
-          "min": 43,
-          "max": 50
-        }
-      ],
-      "tags": [
-        "damage"
-      ],
-      "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FDamageWithBows5"
-    },
-    {
-      "id": "quiver:prefix:impaling:DamageWithBows6",
-      "name": "Impaling",
-      "layer": "EXPLICIT",
-      "affixType": "PREFIX",
-      "familyIds": [
-        "DamageWithWeaponTypeSkill"
-      ],
-      "requiredItemLevel": 81,
-      "weight": 500,
-      "tier": 1,
-      "text": "(51—59)% increased Damage with Bow Skills",
-      "stats": [
-        {
-          "id": "damage_+%_with_bow_skills",
-          "min": 51,
-          "max": 59
-        }
-      ],
-      "tags": [
-        "damage"
-      ],
-      "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FDamageWithBows6"
+      "sourceUrl": "https://pathofexile2.com/community/post/683"
     },
     {
       "id": "stocky-mitts:prefix:essence-abyssal-mark",

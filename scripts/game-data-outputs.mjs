@@ -3,6 +3,8 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { isDeepStrictEqual } from 'node:util'
 import { catalogResolver, dataFiles, jsonBytes } from './catalog-data.mjs'
+import { catalogRelease, catalogSourceDirectory, releaseAugmentText, releaseBaseDisplay, releaseModifiers, releasePoolMetadata, replaceRuneNumber } from './catalog-release.mjs'
+import { buildCandidate } from './base-catalog-candidate.mjs'
 import { expandModifierData } from './modifier-data.mjs'
 
 const own = (value, key) => Object.hasOwn(value, key)
@@ -54,12 +56,22 @@ const policyFields = [
 ]
 
 // Concrete compatibility projections. Files under docs are the only editable source.
-export function gameDataOutputs(directory) {
+export function gameDataOutputs(versionDirectory) {
+  const release = catalogRelease(versionDirectory)
+  const directory = catalogSourceDirectory(versionDirectory, release)
   const outputs = new Map()
   const consumed = new Set()
+  // Keep logical paths stable so an override can replace an inherited source or add a new one.
+  const override = (file) => path.join(versionDirectory, path.relative(directory, file))
+  const sourceFile = (file) => release && fs.existsSync(override(file)) ? override(file) : file
+  const allFiles = (folder) => [...new Set([
+    ...dataFiles(folder),
+    ...(release ? dataFiles(override(folder)).map(file =>
+      path.join(directory, path.relative(versionDirectory, file))) : []),
+  ])].sort()
   const document = (file) => {
     consumed.add(file)
-    return JSON.parse(fs.readFileSync(file, 'utf8'))
+    return JSON.parse(fs.readFileSync(sourceFile(file), 'utf8'))
   }
   const raw = (relative) => document(path.join(directory, relative))
   const sources = raw('game-data/sources.json')
@@ -70,8 +82,10 @@ export function gameDataOutputs(directory) {
     'assets',
     'sources.json',
   ])
-  for (const entry of fs.readdirSync(path.join(directory, 'game-data')))
+  for (const file of allFiles(path.join(directory, 'game-data'))) {
+    const entry = path.relative(path.join(directory, 'game-data'), file).split(path.sep)[0]
     assert(knownRoots.has(entry), `Unknown game-data directory: ${entry}`)
+  }
   const hydrate = (value) => {
     if (Array.isArray(value)) return value.map(hydrate)
     if (!value || typeof value !== 'object') return value
@@ -95,7 +109,7 @@ export function gameDataOutputs(directory) {
 
   const text = raw('i18n/catalog/modifiers.en.json')
   const registry = { definitions: {}, variants: {} }
-  for (const file of dataFiles(path.join(directory, 'game-data/modifiers'))) {
+  for (const file of allFiles(path.join(directory, 'game-data/modifiers'))) {
     const data = hydrate(expandModifierData(document(file)))
     for (const [id, definition] of Object.entries(data.definitions)) {
       assert(
@@ -140,6 +154,13 @@ export function gameDataOutputs(directory) {
   }
 
   const names = raw('i18n/catalog/bases.json')
+  const candidates = release && buildCandidate(
+    JSON.parse(fs.readFileSync(path.join(directory, 'i18n/catalog/bases.json'), 'utf8')),
+    JSON.parse(fs.readFileSync(path.join(versionDirectory, 'base-catalog.json'), 'utf8')),
+  )
+  const baseChanges = candidates?.bases.filter((row) => row.status !== 'baseline') ?? []
+  const changeById = new Map(baseChanges.map((row) => [row.metadataId, row]))
+  const baseDisplayChanges = new Map()
   const initials = raw('i18n/catalog/legacy-initial-text.json')
   const classes = read('game-data/catalog/classes.json')
   const support = read('game-data/crafting/policies/base-support.json')
@@ -149,16 +170,19 @@ export function gameDataOutputs(directory) {
   const bases = new Map(),
     registrations = [],
     legacy = []
-  for (const file of dataFiles(catalogRoot).filter((file) =>
+  for (const file of allFiles(catalogRoot).filter((file) =>
     file.endsWith('/base.json'),
   )) {
     const { registration, legacy: old, ...identity } = hydrate(document(file))
     assert(!bases.has(identity.id), `Duplicate base: ${identity.id}`)
     assert(own(names, identity.id), `Missing base text: ${identity.id}`)
-    const display = names[identity.id]
+    const original = names[identity.id]
+    const change = changeById.get(identity.id)
+    const display = releaseBaseDisplay(original, change, original.sourceProperties?.en)
     const base = ordered({ ...identity, name: display.name }, baseFields)
     bases.set(identity.id, { file, base })
     if (registration) {
+      if (change) baseDisplayChanges.set(registration.key, { change, source: original.sourceProperties?.en })
       const { order, catalogPool, ...entry } = registration
       assert(Number.isInteger(order), `Missing base order: ${identity.id}`)
       assert(own(classes, entry.family), `Unknown item class: ${entry.family}`)
@@ -251,9 +275,25 @@ export function gameDataOutputs(directory) {
 
   const craftingRegistry = raw('game-data/crafting/registry-v2.json')
   const fallback = craftingRegistry.ordinaryWeightFallback
+  let availability
+  if (release) {
+    const { baseVersion, source, pendingRuneIds, pendingCurrencyIds, fluxes } = release
+    availability = {
+      dataVersion: path.basename(versionDirectory).slice(1),
+      baseVersion, source, pendingRuneIds, pendingCurrencyIds, fluxes,
+      baseChanges,
+      pendingBases: candidates.pending,
+      pendingMaterialByBase: {},
+      pendingPoolBaseIds: [...bases].filter(([, { file }]) =>
+        release.pendingOrdinaryPools.includes(path.relative(catalogRoot, file).split(path.sep)[0]),
+      ).map(([id]) => id),
+    }
+  }
+  const rangeUpdates = new Map()
+  const removedByPool = new Map()
   const poolModifiers = new Map()
   const jewelDefinitions = {}
-  for (const file of dataFiles(catalogRoot)) {
+  for (const file of allFiles(catalogRoot)) {
     const relative = path.relative(catalogRoot, file).replaceAll('\\', '/')
     if (
       relative === 'classes.json' ||
@@ -282,6 +322,24 @@ export function gameDataOutputs(directory) {
       }
     }
     value = expand(relative, value)
+    if (release && value.base) {
+      const original = value.modifiers
+      value.modifiers = releaseModifiers(release, relative.split('/')[0], original)
+      const previous = new Map(original.map((modifier) => [modifier.id, modifier]))
+      for (const modifier of value.modifiers) {
+        const before = previous.get(modifier.id)
+        if (modifier.text === before.text) continue
+        if (rangeUpdates.has(modifier.id))
+          assert.deepEqual(rangeUpdates.get(modifier.id).stats, modifier.stats, modifier.id)
+        rangeUpdates.set(modifier.id, modifier)
+      }
+      const remaining = new Set(value.modifiers.map((modifier) => modifier.id))
+      removedByPool.set(path.basename(path.dirname(file)), new Set(original.filter(modifier => !remaining.has(modifier.id)).map(modifier => modifier.id)))
+      releasePoolMetadata(value)
+      if (relative.startsWith('jewels/') &&
+          release.pendingOrdinaryPools.includes('jewels'))
+        value.metadata.weightPolicy = 'PENDING_1_0_POOL'
+    }
     // Estimate only natural roll weights in the published pool. Leave source modifiers,
     // uniform jewel pools and separately projected special results intact.
     if (value.base && value.metadata.weightPolicy === fallback.sourcePolicy) {
@@ -342,6 +400,25 @@ export function gameDataOutputs(directory) {
   }
   const essenceBindings = bindings('game-data/crafting/essences/targets.json')
   const alloyBindings = bindings('game-data/crafting/alloys/targets.json')
+  if (availability) {
+    for (const [base, key] of Object.entries(baseKeys)) {
+      const pool = top[key]?.pool ?? path.basename(path.dirname(bases.get(base).file))
+      const removed = removedByPool.get(pool)
+      if (!removed?.size) continue
+      const materials = [essenceBindings[base], alloyBindings[base]].flatMap(
+        row => Object.values(row ?? {}).flatMap(table => Object.entries(table)),
+      )
+      const unavailable = materials.filter(([, ids]) => ids.some(id => removed.has(id))).map(([action]) => action)
+      if (!unavailable.length) continue
+      availability.pendingMaterialByBase[base] = [...new Set(unavailable)]
+      for (const bindings of [essenceBindings, alloyBindings]) {
+        if (!bindings[base]) continue
+        bindings[base] = Object.fromEntries(Object.entries(bindings[base]).map(([kind, table]) => [
+          kind, Object.fromEntries(Object.entries(table).filter(([action]) => !unavailable.includes(action))),
+        ]))
+      }
+    }
+  }
   const essences = Object.fromEntries(
     Object.entries(essenceBindings)
       .filter(
@@ -417,11 +494,10 @@ export function gameDataOutputs(directory) {
       ])
     },
   )
+  const augmentTemplates = raw('i18n/augments/effect-templates.json')
+  if (release) releaseAugmentText(release, augments, augmentTemplates)
   backend('catalog/augments.json', augments)
-  backend(
-    'catalog/augment-effect-templates.json',
-    raw('i18n/augments/effect-templates.json'),
-  )
+  backend('catalog/augment-effect-templates.json', augmentTemplates)
   const { modifierRefs, ...augmentRules } = read(
     'game-data/crafting/augments/rules.json',
   )
@@ -530,19 +606,36 @@ export function gameDataOutputs(directory) {
     'reveal',
     'materials',
   ])
-  for (const file of dataFiles(path.join(directory, 'game-data/crafting'))) {
+  for (const file of allFiles(path.join(directory, 'game-data/crafting'))) {
     const relative = path
       .relative(path.join(directory, 'game-data/crafting'), file)
       .replaceAll('\\', '/')
     if (sourceOnly.has(relative.split('/')[0])) continue
-    const value = read('game-data/crafting/' + relative)
+    const value = relative === 'ruleset-v1.json' && release
+      ? JSON.parse(fs.readFileSync(path.join(versionDirectory, 'ruleset-v1.json'), 'utf8'))
+      : read('game-data/crafting/' + relative)
+    if (relative === 'ruleset-v1.json' && release) consumed.add(file)
     if (relative === 'workbench-definitions-v1.json') {
       assert.deepEqual(
         Object.keys(materialPolicies.actions).sort(),
         value.currencies.map((c) => c.id).sort(),
         'Material policies must cover registered actions',
       )
+      const removed = new Set([...removedByPool.values()].flatMap((ids) => [...ids]))
+      const activeIds = new Set([...poolModifiers.values()].flatMap((modifiers) => [...modifiers.keys()]))
       for (const currency of value.currencies) {
+        const missing = (ids) => release && ids.some(id =>
+          removed.has(id) && !activeIds.has(id) && !equipmentDefinitions.has(id),
+        )
+        if (missing(currency.essenceModifierIds)) {
+          currency.essenceModifierIds = []
+          currency.fixedModifierId = null
+          currency.essenceChoiceSource = null
+        }
+        if (missing(currency.replacementModifiers)) {
+          currency.replacementModifiers = []
+          currency.replacementEssenceSource = null
+        }
         const profile = materialPolicies.actions[currency.id]
         assert(
           own(materialPolicies.profiles, profile),
@@ -653,8 +746,34 @@ export function gameDataOutputs(directory) {
         )
         entry.name = materialText[entry.id].name
       }
+    if (relative === 'registry-v2.json' && release) {
+      for (const [key, base] of Object.entries(top)) {
+        const registered = value.workbenchBases[key]
+        if (registered && changeById.has(base.id)) {
+          if (registered.weaponProperties)
+            registered.weaponProperties = base.sourceProperties?.en ?? []
+          if (registered.requiredCharacterLevel !== undefined)
+            registered.requiredCharacterLevel = base.requiredLevel
+        } else if (!registered && !fs.existsSync(bases.get(base.id).file)) {
+          value.workbenchBases[key] = {
+            baseItemId: base.id,
+            source: base.sourceUrl,
+            numericModelStatus: 'UNVERIFIED',
+          }
+        }
+      }
+      for (const { id, name } of release.fluxes) {
+        value.entries.push({ id, name, category: 'CURRENCY', sourceUrl: release.source,
+          registrationStatus: 'REGISTERED', effectStatus: 'PENDING_RULE_VERIFICATION',
+          solarStatus: 'NOT_VALIDATED', action: null,
+          reason: 'Unavailable · 1.0 eligible targets and outcome weights unconfirmed.',
+          serviceScope: 'DEFERRED' })
+        value.serviceScope.registered++
+        value.serviceScope.deferred++
+      }
+    }
     // Historical readonly resources retain their original bytes and digests.
-    const sourceBytes = fs.readFileSync(file)
+    const sourceBytes = fs.readFileSync(sourceFile(file))
     emit(
       'backend/src/main/resources/crafting/' + relative,
       value,
@@ -663,18 +782,51 @@ export function gameDataOutputs(directory) {
         : jsonBytes(value),
     )
   }
-  for (const file of dataFiles(path.join(directory, 'i18n'))) {
+  if (availability) {
+    backend('catalog/release-availability.json', availability)
+    browser('releaseAvailability.json', availability)
+  }
+  for (const file of allFiles(path.join(directory, 'i18n'))) {
     const relative = path
       .relative(path.join(directory, 'i18n'), file)
       .replaceAll('\\', '/')
     if (['catalog', 'augments', 'materials'].includes(relative.split('/')[0]))
       continue
     consumed.add(file)
-    const bytes = fs.readFileSync(file)
-    emit('frontend/src/shared/i18n/' + relative, JSON.parse(bytes), bytes)
+    const bytes = fs.readFileSync(sourceFile(file))
+    const value = JSON.parse(bytes)
+    if (release && relative === 'baseDisplay.json') {
+      for (const [key, { change, source }] of baseDisplayChanges) {
+        if (!value[key]) continue
+        for (const row of Object.values(value[key])) {
+          const adjusted = releaseBaseDisplay({ sourceProperties: { row: row.sourceProperties } }, change, source)
+          row.sourceProperties = adjusted.sourceProperties.row
+          if (row.requirements && change.requiredLevel !== undefined)
+            row.requirements = row.requirements.replace(/\d+/, String(change.requiredLevel))
+        }
+      }
+      emit('frontend/src/shared/i18n/' + relative, value)
+    } else if (release && relative === 'modifierTemplates.json') {
+      for (const [id, modifier] of rangeUpdates) {
+        const definition = value.definitions[id]
+        assert(definition && definition.values.length === 1 && modifier.stats.length === 1, id)
+        const [{ min, max }] = modifier.stats
+        definition.englishText = modifier.text
+        definition.stats = modifier.stats
+        definition.values = [`(${min}—${max})`]
+      }
+      emit('frontend/src/shared/i18n/' + relative, value)
+    } else if (release && relative === 'augmentDisplay.json') {
+      for (const [id, change] of Object.entries(release.runeNumbers))
+        for (const row of Object.values(value[id] ?? {}))
+          for (const itemClass of change.classes)
+            if (row.effects[itemClass])
+              row.effects[itemClass] = replaceRuneNumber(row.effects[itemClass], change)
+      emit('frontend/src/shared/i18n/' + relative, value)
+    } else emit('frontend/src/shared/i18n/' + relative, value, bytes)
   }
   for (const folder of ['game-data', 'i18n']) {
-    for (const file of dataFiles(path.join(directory, folder)))
+    for (const file of allFiles(path.join(directory, folder)))
       assert(
         consumed.has(file),
         `Source has no generation rule: ${path.relative(directory, file)}`,

@@ -1,0 +1,2378 @@
+{
+  "dataVersion": "1.0",
+  "baseVersion": "0.5.5",
+  "source": "https://pathofexile2.com/community/post/683",
+  "pendingRuneIds": [
+    "Legacy_of_Bristleboar",
+    "Legacy_of_The_Unleashed",
+    "Legacy_of_Wanderlust",
+    "Legacy_of_Hoghunt",
+    "Legacy_of_Runeseekers_Call",
+    "Legacy_of_The_Smiling_Knight",
+    "Legacy_of_Edyrns_Tusks",
+    "Legacy_of_The_Blood_Thorn",
+    "Legacy_of_Elevore",
+    "Legacy_of_Spiteful_Floret",
+    "Rune_of_Acrobatics",
+    "Thruds_Might",
+    "Warding_Rune_of_Equinox",
+    "Lesser_Body_Rune",
+    "Body_Rune",
+    "Greater_Body_Rune",
+    "Perfect_Body_Rune",
+    "Lesser_Glacial_Rune",
+    "Glacial_Rune",
+    "Greater_Glacial_Rune",
+    "Perfect_Glacial_Rune",
+    "Lesser_Iron_Rune",
+    "Iron_Rune",
+    "Greater_Iron_Rune",
+    "Perfect_Iron_Rune",
+    "Lesser_Mind_Rune",
+    "Mind_Rune",
+    "Greater_Mind_Rune",
+    "Perfect_Mind_Rune",
+    "Lesser_Stone_Rune",
+    "Stone_Rune",
+    "Greater_Stone_Rune",
+    "Perfect_Stone_Rune",
+    "Lesser_Storm_Rune",
+    "Storm_Rune",
+    "Greater_Storm_Rune",
+    "Perfect_Storm_Rune",
+    "Saqawals_Rune_of_the_Sky",
+    "Soul_Core_of_Quipolatl",
+    "Fox_Idol",
+    "Idol_of_Thruldana",
+    "Idol_of_Maxarius"
+  ],
+  "pendingCurrencyIds": [
+    "CELESTIAL_ALLOY",
+    "ANCIENT_LIQUID_DESPAIR",
+    "CONCENTRATED_LIQUID_FEAR",
+    "ANCIENT_CONCENTRATED_LIQUID_FEAR",
+    "ANCIENT_POTENT_LIQUID_MELANCHOLY"
+  ],
+  "fluxes": [
+    {
+      "id": "CHILLING_FLUX",
+      "name": "Chilling Flux",
+      "element": "cold"
+    },
+    {
+      "id": "BLAZING_FLUX",
+      "name": "Blazing Flux",
+      "element": "fire"
+    },
+    {
+      "id": "CRACKLING_FLUX",
+      "name": "Crackling Flux",
+      "element": "lightning"
+    },
+    {
+      "id": "VOID_FLUX",
+      "name": "Void Flux",
+      "element": "chaos"
+    }
+  ],
+  "baseChanges": [
+    {
+      "metadataId": "Metadata/Items/Belts/FourBelt2",
+      "name": "Linen Belt",
+      "status": "changed",
+      "implicitText": "30-40% increased Mana recovery from Flasks"
+    },
+    {
+      "metadataId": "Metadata/Items/Belts/FourBelt1",
+      "name": "Rawhide Belt",
+      "status": "changed",
+      "implicitText": "30-40% increased Life recovery from Flasks"
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8Endgame",
+      "name": "Desolate Crossbow",
+      "status": "changed",
+      "attacksPerSecond": 1.55,
+      "reloadSeconds": 1,
+      "implicitText": "Loads an additional Bolt",
+      "baseDamage": null
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow10Endgame",
+      "name": "Elegant Crossbow",
+      "status": "changed",
+      "attacksPerSecond": 1.55,
+      "criticalHitChance": 8.5,
+      "implicitText": "Bolts Pierce an additional target",
+      "baseDamage": null
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Endgame",
+      "name": "Engraved Crossbow",
+      "status": "changed",
+      "reloadSeconds": 0.6
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow5Endgame",
+      "name": "Gemini Crossbow",
+      "status": "changed",
+      "attacksPerSecond": 1.55,
+      "reloadSeconds": 1.1,
+      "implicitText": "Rain Skills fire an additional Projectile",
+      "baseDamage": null
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow7Endgame",
+      "name": "Siege Crossbow",
+      "status": "changed",
+      "attacksPerSecond": 1.55,
+      "baseDamage": null
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace10Endgame",
+      "name": "Akoyan Club",
+      "status": "changed",
+      "attacksPerSecond": 1.4,
+      "implicitText": "Generate 1 Glory when you kill an enemy",
+      "baseDamage": null
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace8Endgame",
+      "name": "Fortified Hammer",
+      "status": "changed",
+      "attacksPerSecond": 1.3,
+      "implicitText": "25% chance for Slam Skills to create Jagged Ground",
+      "baseDamage": null
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace5Endgame",
+      "name": "Strife Pick",
+      "status": "changed",
+      "attacksPerSecond": 1.4,
+      "baseDamage": null
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff8Endgame",
+      "name": "Aegis Quarterstaff",
+      "status": "changed",
+      "attacksPerSecond": 1.3,
+      "baseDamage": null
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff4Endgame",
+      "name": "Bolting Quarterstaff",
+      "status": "changed",
+      "attacksPerSecond": 1.35,
+      "baseDamage": null
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff10Endgame",
+      "name": "Dreaming Quarterstaff",
+      "status": "changed",
+      "attacksPerSecond": 1.4,
+      "baseDamage": null
+    },
+    {
+      "metadataId": "Metadata/Items/Quivers/FourQuiver6",
+      "name": "Toxic Quiver",
+      "status": "changed",
+      "implicitText": "15-25% increased Magnitude of Poisons you Inflict"
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear10Endgame",
+      "name": "Akoyan Spear",
+      "status": "changed",
+      "attacksPerSecond": 1.55,
+      "criticalHitChance": 7.5,
+      "baseDamage": null
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear5Endgame",
+      "name": "Flying Spear",
+      "status": "changed",
+      "attacksPerSecond": 1.55,
+      "baseDamage": null
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff12",
+      "name": "Sanctified Staff",
+      "status": "changed",
+      "requiredLevel": 58
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand13",
+      "name": "Dueling Wand",
+      "status": "changed",
+      "requiredLevel": 61
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow13",
+      "name": "Heavy Bow",
+      "status": "changed",
+      "requiredLevel": 61
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8Cruel",
+      "name": "Bleak Crossbow",
+      "status": "changed",
+      "attacksPerSecond": 1.55,
+      "reloadSeconds": 1,
+      "implicitText": "Loads an additional Bolt",
+      "baseDamage": null
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Cruel",
+      "name": "Painted Crossbow",
+      "status": "changed",
+      "reloadSeconds": 0.6
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Cruel",
+      "name": "Robust Crossbow",
+      "status": "changed",
+      "attacksPerSecond": 1.45,
+      "baseDamage": null
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Endgame",
+      "name": "Stout Crossbow",
+      "status": "changed",
+      "attacksPerSecond": 1.45,
+      "baseDamage": null
+    },
+    {
+      "metadataId": "Metadata/Items/Armours/BodyArmours/FourBodyDex13",
+      "name": "Exquisite Vest",
+      "status": "changed",
+      "requiredLevel": 61
+    },
+    {
+      "metadataId": "Metadata/Items/Armours/BodyArmours/FourBodyInt13",
+      "name": "Havoc Raiment",
+      "status": "changed",
+      "requiredLevel": 61
+    },
+    {
+      "metadataId": "Metadata/Items/Armours/Gloves/FourGlovesDexInt6",
+      "name": "Utility Wraps",
+      "status": "changed",
+      "requiredLevel": 61
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff10",
+      "name": "Smooth Quarterstaff",
+      "status": "changed",
+      "attacksPerSecond": 1.4,
+      "baseDamage": null
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3",
+      "name": "Sturdy Crossbow",
+      "status": "changed",
+      "attacksPerSecond": 1.45,
+      "baseDamage": null
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4",
+      "name": "Varnished Crossbow",
+      "status": "changed",
+      "reloadSeconds": 0.6
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow6",
+      "name": "Alloy Crossbow",
+      "status": "changed",
+      "attacksPerSecond": 1.65,
+      "baseDamage": null
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8",
+      "name": "Construct Crossbow",
+      "status": "changed",
+      "attacksPerSecond": 1.55,
+      "implicitText": "Loads an additional Bolt",
+      "baseDamage": null
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow9",
+      "name": "Blackfire Crossbow",
+      "status": "changed",
+      "attacksPerSecond": 1.5,
+      "implicitText": "30-40% increased Ignite Magnitude",
+      "fireDamage": {
+        "min": 6,
+        "max": 36
+      },
+      "baseDamage": null
+    },
+    {
+      "metadataId": "Metadata/Items/Armours/Gloves/FourGlovesDex8",
+      "name": "Engraved Bracers",
+      "status": "changed",
+      "requiredLevel": 61
+    },
+    {
+      "metadataId": "Metadata/Items/Armours/Gloves/FourGlovesStrDex6",
+      "name": "Ornate Gauntlets",
+      "status": "changed",
+      "requiredLevel": 61
+    },
+    {
+      "metadataId": "Metadata/Items/Armours/Helmets/FourHelmetInt11",
+      "name": "Magus Tiara",
+      "status": "changed",
+      "requiredLevel": 61
+    },
+    {
+      "metadataId": "Metadata/Items/Armours/Helmets/FourHelmetDexInt8",
+      "name": "Death Mask",
+      "status": "changed",
+      "requiredLevel": 61
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff3",
+      "name": "Gothic Quarterstaff",
+      "status": "changed",
+      "attacksPerSecond": 1.3,
+      "criticalHitChance": 13,
+      "baseDamage": null
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff5",
+      "name": "Crescent Quarterstaff",
+      "status": "changed",
+      "attacksPerSecond": 1.4,
+      "baseDamage": null
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff6",
+      "name": "Steelpoint Quarterstaff",
+      "status": "changed",
+      "attacksPerSecond": 1.35,
+      "baseDamage": null
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff7",
+      "name": "Slicing Quarterstaff",
+      "status": "changed",
+      "attacksPerSecond": 1.35,
+      "baseDamage": null
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff13",
+      "name": "Wyrm Quarterstaff",
+      "status": "changed",
+      "requiredLevel": 61
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff3Cruel",
+      "name": "Barbarous Quarterstaff",
+      "status": "changed",
+      "attacksPerSecond": 1.3,
+      "criticalHitChance": 13,
+      "baseDamage": null
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff5Cruel",
+      "name": "Waxing Quarterstaff",
+      "status": "changed",
+      "attacksPerSecond": 1.4,
+      "baseDamage": null
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff7Cruel",
+      "name": "Bladed Quarterstaff",
+      "status": "changed",
+      "attacksPerSecond": 1.35,
+      "baseDamage": null
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff3Endgame",
+      "name": "Sinister Quarterstaff",
+      "status": "changed",
+      "attacksPerSecond": 1.3,
+      "criticalHitChance": 13,
+      "baseDamage": null
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff5Endgame",
+      "name": "Lunar Quarterstaff",
+      "status": "changed",
+      "attacksPerSecond": 1.4,
+      "baseDamage": null
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff7Endgame",
+      "name": "Razor Quarterstaff",
+      "status": "changed",
+      "attacksPerSecond": 1.35,
+      "baseDamage": null
+    },
+    {
+      "metadataId": "Metadata/Items/Armours/Shields/FourShieldStr13",
+      "name": "Blacksteel Tower Shield",
+      "status": "changed",
+      "requiredLevel": 61
+    },
+    {
+      "metadataId": "Metadata/Items/Armours/Shields/FourShieldStrDex7",
+      "name": "Stratified Targe",
+      "status": "changed",
+      "requiredLevel": 45
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace3",
+      "name": "Slim Mace",
+      "status": "changed",
+      "attacksPerSecond": 1.45,
+      "baseDamage": null
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace4",
+      "name": "Spiked Club",
+      "status": "changed",
+      "attacksPerSecond": 1.4,
+      "implicitText": "25% increased Melee Strike Range with this weapon",
+      "baseDamage": null
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace6",
+      "name": "Plated Mace",
+      "status": "changed",
+      "attacksPerSecond": 1.35,
+      "implicitText": "20-25% chance for Empowered Slams to cause an Aftershock",
+      "baseDamage": null
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace7",
+      "name": "Brigand Mace",
+      "status": "changed",
+      "attacksPerSecond": 1.4,
+      "implicitText": "Hits Break 15-25 Armour",
+      "baseDamage": null
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace9",
+      "name": "Morning Star",
+      "status": "changed",
+      "attacksPerSecond": 1.35,
+      "implicitText": "15-20% chance to Sunder Fully Broken Armour on Hit",
+      "baseDamage": null
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace12",
+      "name": "Execratus Hammer",
+      "status": "changed",
+      "requiredLevel": 57
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace13",
+      "name": "Torment Club",
+      "status": "changed",
+      "requiredLevel": 61
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace3Cruel",
+      "name": "Flared Mace",
+      "status": "changed",
+      "attacksPerSecond": 1.45,
+      "baseDamage": null
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace6Cruel",
+      "name": "Marching Mace",
+      "status": "changed",
+      "attacksPerSecond": 1.35,
+      "implicitText": "20-25% chance for Empowered Slams to cause an Aftershock",
+      "baseDamage": null
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace7Cruel",
+      "name": "Bandit Mace",
+      "status": "changed",
+      "attacksPerSecond": 1.4,
+      "baseDamage": null
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace3Endgame",
+      "name": "Flanged Mace",
+      "status": "changed",
+      "attacksPerSecond": 1.45,
+      "baseDamage": null
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace6Endgame",
+      "name": "Crown Mace",
+      "status": "changed",
+      "attacksPerSecond": 1.35,
+      "implicitText": "20-25% chance for Empowered Slams to cause an Aftershock",
+      "baseDamage": null
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace7Endgame",
+      "name": "Marauding Mace",
+      "status": "changed",
+      "attacksPerSecond": 1.4,
+      "implicitText": "Hits Break 150-250 Armour",
+      "baseDamage": null
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace1",
+      "name": "Felled Greatclub",
+      "status": "changed",
+      "attacksPerSecond": 1.2,
+      "baseDamage": null
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace4",
+      "name": "Studded Greatclub",
+      "status": "changed",
+      "attacksPerSecond": 1.15,
+      "baseDamage": null
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace13",
+      "name": "Giant Maul",
+      "status": "changed",
+      "requiredLevel": 61,
+      "attacksPerSecond": 1,
+      "baseDamage": null
+    }
+  ],
+  "pendingBases": [
+    {
+      "previousName": "Anvil Maul",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.1,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Arcing Quarterstaff",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.35,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Barrier Quarterstaff",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.3,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Battle Pick",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.4,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Blacksmith Maul",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.1,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Bombard Crossbow",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.55,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Calescent Hammer",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.4,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Cannonade Crossbow",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.55,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Conqueror Plate",
+      "metadataId": null,
+      "status": "unmatched",
+      "requiredLevel": 67
+    },
+    {
+      "previousName": "Construct Hammer",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.3,
+      "implicitText": "25% chance for Slam Skills to create Jagged Ground",
+      "baseDamage": null
+    },
+    {
+      "previousName": "Corvus Mantle",
+      "metadataId": null,
+      "status": "unmatched",
+      "requiredLevel": 67
+    },
+    {
+      "previousName": "Crackling Quarterstaff",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.35,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Crossblade Spear",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.55,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Dyad Crossbow",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.55,
+      "reloadSeconds": 0.8,
+      "implicitText": "Rain Skills fire an additional Projectile",
+      "baseDamage": null
+    },
+    {
+      "previousName": "Enlightened Robe",
+      "metadataId": null,
+      "status": "unmatched",
+      "requiredLevel": 67
+    },
+    {
+      "previousName": "Forge Maul",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.1,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Guardian Quarterstaff",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.3,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Hefty Quarterstaff",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.25,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Helix Spear",
+      "metadataId": null,
+      "status": "unmatched",
+      "requiredLevel": 61
+    },
+    {
+      "previousName": "Heroic Armour",
+      "metadataId": null,
+      "status": "unmatched",
+      "requiredLevel": 61
+    },
+    {
+      "previousName": "Ironwood Greathammer",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.05,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Jade Club",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.4,
+      "implicitText": "Generate 1 Glory when you kill an enemy",
+      "baseDamage": null
+    },
+    {
+      "previousName": "Long Quarterstaff",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.35,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Molten Hammer",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.4,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Oak Greathammer",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.05,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Paralysing Staff",
+      "metadataId": null,
+      "status": "unmatched",
+      "requiredLevel": 54
+    },
+    {
+      "previousName": "Piercing Crossbow",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.55,
+      "criticalHitChance": 8.5,
+      "implicitText": "Bolts Pierce an additional target",
+      "baseDamage": null
+    },
+    {
+      "previousName": "Revered Vestments",
+      "metadataId": null,
+      "status": "unmatched",
+      "requiredLevel": 61
+    },
+    {
+      "previousName": "Runeforged Bombard Crossbow",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.6,
+      "reloadSeconds": 0.65,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Runeforged Crescent Quarterstaff",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.4,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Runeforged Dyad Crossbow",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.55,
+      "reloadSeconds": 0.8,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Runeforged Felled Greatclub",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.2,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Runeforged Forge Maul",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.1,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Runeforged Gothic Quarterstaff",
+      "metadataId": null,
+      "status": "unmatched",
+      "criticalHitChance": 13
+    },
+    {
+      "previousName": "Runeforged Long Quarterstaff",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.35,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Runeforged Marching Mace",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.35,
+      "implicitText": "20-25% chance for Empowered Slams to cause an Aftershock",
+      "baseDamage": null
+    },
+    {
+      "previousName": "Runeforged Morning Star",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.35,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Runeforged Oak Greathammer",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.05,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Runeforged Slim Mace",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.45,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Runeforged Spiked Club",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.4,
+      "implicitText": "25% increased Melee Strike Range with this weapon",
+      "baseDamage": null
+    },
+    {
+      "previousName": "Runeforged Studded Greatclub",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.15,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Runeforged Sturdy Crossbow",
+      "metadataId": null,
+      "status": "unmatched",
+      "criticalHitChance": 5
+    },
+    {
+      "previousName": "Runeforged War Spear",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.55,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Runeforged Warpick",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.4,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Runeforged Winged Spear",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.6,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Runemastered Dyad Crossbow",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.55,
+      "criticalHitChance": 10,
+      "reloadSeconds": 0.5,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Runemastered Felled Greatclub",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.2,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Runemastered Gothic Quarterstaff",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.5,
+      "criticalHitChance": 13,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Runemastered Oak Greathammer",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.05,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Runemastered Studded Greatclub",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.15,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Seaglass Spear",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.55,
+      "criticalHitChance": 7.5,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Skullcrusher Quarterstaff",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.25,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Smithing Hammer",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.4,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Soaring Spear",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.6,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Striking Quarterstaff",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.35,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Structured Hammer",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.3,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Swift Spear",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.55,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Sword Spear",
+      "metadataId": null,
+      "status": "unmatched",
+      "name": "Bladed Spear",
+      "itemClass": "Spears"
+    },
+    {
+      "previousName": "Tense Crossbow",
+      "metadataId": null,
+      "status": "unmatched",
+      "requiredLevel": 5
+    },
+    {
+      "previousName": "Trarthan Cannon Crossbow",
+      "metadataId": null,
+      "status": "unmatched",
+      "additionalImplicitText": "15-25% increased Cooldown Recovery Rate for Grenade Skills"
+    },
+    {
+      "previousName": "Twin Crossbow",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.55,
+      "reloadSeconds": 0.8,
+      "implicitText": "Rain Skills fire an additional Projectile",
+      "baseDamage": null
+    },
+    {
+      "previousName": "Voltfang Talisman",
+      "metadataId": null,
+      "status": "unmatched",
+      "requiredLevel": 45
+    },
+    {
+      "previousName": "War Spear",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.55,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Warpick",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.4,
+      "baseDamage": null
+    },
+    {
+      "previousName": "Winged Spear",
+      "metadataId": null,
+      "status": "unmatched",
+      "attacksPerSecond": 1.6,
+      "baseDamage": null
+    },
+    {
+      "key": "rending-staff",
+      "metadataId": null,
+      "status": "added",
+      "name": "Rending Staff",
+      "itemClass": "Staves",
+      "grantedSkill": "Soul Rend",
+      "requiredLevel": null,
+      "implicitModifiers": null,
+      "baseStats": null,
+      "image": null,
+      "translations": null,
+      "modifierPool": null
+    }
+  ],
+  "pendingMaterialByBase": {
+    "Metadata/Items/Armours/Gloves/FourGlovesStr6Endgame": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesInt6Endgame": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt4Endgame": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesDex6Endgame": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex4Endgame": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt1Endgame": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8Endgame": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow3Endgame": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow6Endgame": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow7Endgame": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow9Endgame": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand2": [
+      "LESSER_ESSENCE_SORCERY",
+      "ESSENCE_SORCERY",
+      "GREATER_ESSENCE_SORCERY",
+      "LESSER_ESSENCE_ALACRITY",
+      "ESSENCE_ALACRITY",
+      "GREATER_ESSENCE_ALACRITY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand4": [
+      "LESSER_ESSENCE_SORCERY",
+      "ESSENCE_SORCERY",
+      "GREATER_ESSENCE_SORCERY",
+      "LESSER_ESSENCE_ALACRITY",
+      "ESSENCE_ALACRITY",
+      "GREATER_ESSENCE_ALACRITY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand5": [
+      "LESSER_ESSENCE_SORCERY",
+      "ESSENCE_SORCERY",
+      "GREATER_ESSENCE_SORCERY",
+      "LESSER_ESSENCE_ALACRITY",
+      "ESSENCE_ALACRITY",
+      "GREATER_ESSENCE_ALACRITY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand6": [
+      "LESSER_ESSENCE_SORCERY",
+      "ESSENCE_SORCERY",
+      "GREATER_ESSENCE_SORCERY",
+      "LESSER_ESSENCE_ALACRITY",
+      "ESSENCE_ALACRITY",
+      "GREATER_ESSENCE_ALACRITY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand7": [
+      "LESSER_ESSENCE_SORCERY",
+      "ESSENCE_SORCERY",
+      "GREATER_ESSENCE_SORCERY",
+      "LESSER_ESSENCE_ALACRITY",
+      "ESSENCE_ALACRITY",
+      "GREATER_ESSENCE_ALACRITY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand8": [
+      "LESSER_ESSENCE_SORCERY",
+      "ESSENCE_SORCERY",
+      "GREATER_ESSENCE_SORCERY",
+      "LESSER_ESSENCE_ALACRITY",
+      "ESSENCE_ALACRITY",
+      "GREATER_ESSENCE_ALACRITY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand11": [
+      "LESSER_ESSENCE_SORCERY",
+      "ESSENCE_SORCERY",
+      "GREATER_ESSENCE_SORCERY",
+      "LESSER_ESSENCE_ALACRITY",
+      "ESSENCE_ALACRITY",
+      "GREATER_ESSENCE_ALACRITY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand12": [
+      "LESSER_ESSENCE_SORCERY",
+      "ESSENCE_SORCERY",
+      "GREATER_ESSENCE_SORCERY",
+      "LESSER_ESSENCE_ALACRITY",
+      "ESSENCE_ALACRITY",
+      "GREATER_ESSENCE_ALACRITY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand13": [
+      "LESSER_ESSENCE_SORCERY",
+      "ESSENCE_SORCERY",
+      "GREATER_ESSENCE_SORCERY",
+      "LESSER_ESSENCE_ALACRITY",
+      "ESSENCE_ALACRITY",
+      "GREATER_ESSENCE_ALACRITY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow7Endgame": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow5Endgame": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow10Endgame": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow2Endgame": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8Endgame": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Endgame": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Armours/Focii/FourFocus10Endgame": [
+      "LESSER_ESSENCE_SORCERY",
+      "ESSENCE_SORCERY",
+      "GREATER_ESSENCE_SORCERY",
+      "LESSER_ESSENCE_ALACRITY",
+      "ESSENCE_ALACRITY",
+      "GREATER_ESSENCE_ALACRITY"
+    ],
+    "Metadata/Items/Quivers/FourQuiver11": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Quivers/FourQuiver10": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Quivers/FourQuiver9": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Quivers/FourQuiver8": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Quivers/FourQuiver7": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Quivers/FourQuiver6": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Quivers/FourQuiver5": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Quivers/FourQuiver4": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Quivers/FourQuiver3": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Quivers/FourQuiver2": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Quivers/FourQuiver1": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace8Endgame": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace5Endgame": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace10Endgame": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace8Endgame": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace5Endgame": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace10Endgame": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff8Endgame": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff4Endgame": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff10Endgame": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear8Endgame": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear5Endgame": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear10Endgame": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique1": [
+      "LESSER_ESSENCE_SORCERY",
+      "ESSENCE_SORCERY",
+      "GREATER_ESSENCE_SORCERY",
+      "LESSER_ESSENCE_ALACRITY",
+      "ESSENCE_ALACRITY",
+      "GREATER_ESSENCE_ALACRITY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique3": [
+      "LESSER_ESSENCE_SORCERY",
+      "ESSENCE_SORCERY",
+      "GREATER_ESSENCE_SORCERY",
+      "LESSER_ESSENCE_ALACRITY",
+      "ESSENCE_ALACRITY",
+      "GREATER_ESSENCE_ALACRITY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff13": [
+      "LESSER_ESSENCE_SORCERY",
+      "ESSENCE_SORCERY",
+      "GREATER_ESSENCE_SORCERY",
+      "LESSER_ESSENCE_ALACRITY",
+      "ESSENCE_ALACRITY",
+      "GREATER_ESSENCE_ALACRITY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff14": [
+      "LESSER_ESSENCE_SORCERY",
+      "ESSENCE_SORCERY",
+      "GREATER_ESSENCE_SORCERY",
+      "LESSER_ESSENCE_ALACRITY",
+      "ESSENCE_ALACRITY",
+      "GREATER_ESSENCE_ALACRITY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique4": [
+      "LESSER_ESSENCE_SORCERY",
+      "ESSENCE_SORCERY",
+      "GREATER_ESSENCE_SORCERY",
+      "LESSER_ESSENCE_ALACRITY",
+      "ESSENCE_ALACRITY",
+      "GREATER_ESSENCE_ALACRITY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff12": [
+      "LESSER_ESSENCE_SORCERY",
+      "ESSENCE_SORCERY",
+      "GREATER_ESSENCE_SORCERY",
+      "LESSER_ESSENCE_ALACRITY",
+      "ESSENCE_ALACRITY",
+      "GREATER_ESSENCE_ALACRITY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Endgame": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow13": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow12": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow11": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Endgame": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8Cruel": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Cruel": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Cruel": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8Cruel": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow12": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow13": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Cruel": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Cruel": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Endgame": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Armours/Focii/FourFocus9": [
+      "LESSER_ESSENCE_SORCERY",
+      "ESSENCE_SORCERY",
+      "GREATER_ESSENCE_SORCERY",
+      "LESSER_ESSENCE_ALACRITY",
+      "ESSENCE_ALACRITY",
+      "GREATER_ESSENCE_ALACRITY"
+    ],
+    "Metadata/Items/Armours/Focii/FourFocus10": [
+      "LESSER_ESSENCE_SORCERY",
+      "ESSENCE_SORCERY",
+      "GREATER_ESSENCE_SORCERY",
+      "LESSER_ESSENCE_ALACRITY",
+      "ESSENCE_ALACRITY",
+      "GREATER_ESSENCE_ALACRITY"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesStr6": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesDex6": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesInt6": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex4": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt4": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt5": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt6": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt1Cruel": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt2Cruel": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt3Cruel": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt2Endgame": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt3Endgame": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff10": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow4": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow10": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow1": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow6": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow9": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Armours/Focii/FourFocus1": [
+      "LESSER_ESSENCE_SORCERY",
+      "ESSENCE_SORCERY",
+      "GREATER_ESSENCE_SORCERY",
+      "LESSER_ESSENCE_ALACRITY",
+      "ESSENCE_ALACRITY",
+      "GREATER_ESSENCE_ALACRITY"
+    ],
+    "Metadata/Items/Armours/Focii/FourFocus2": [
+      "LESSER_ESSENCE_SORCERY",
+      "ESSENCE_SORCERY",
+      "GREATER_ESSENCE_SORCERY",
+      "LESSER_ESSENCE_ALACRITY",
+      "ESSENCE_ALACRITY",
+      "GREATER_ESSENCE_ALACRITY"
+    ],
+    "Metadata/Items/Armours/Focii/FourFocus3": [
+      "LESSER_ESSENCE_SORCERY",
+      "ESSENCE_SORCERY",
+      "GREATER_ESSENCE_SORCERY",
+      "LESSER_ESSENCE_ALACRITY",
+      "ESSENCE_ALACRITY",
+      "GREATER_ESSENCE_ALACRITY"
+    ],
+    "Metadata/Items/Armours/Focii/FourFocus4": [
+      "LESSER_ESSENCE_SORCERY",
+      "ESSENCE_SORCERY",
+      "GREATER_ESSENCE_SORCERY",
+      "LESSER_ESSENCE_ALACRITY",
+      "ESSENCE_ALACRITY",
+      "GREATER_ESSENCE_ALACRITY"
+    ],
+    "Metadata/Items/Armours/Focii/FourFocus5": [
+      "LESSER_ESSENCE_SORCERY",
+      "ESSENCE_SORCERY",
+      "GREATER_ESSENCE_SORCERY",
+      "LESSER_ESSENCE_ALACRITY",
+      "ESSENCE_ALACRITY",
+      "GREATER_ESSENCE_ALACRITY"
+    ],
+    "Metadata/Items/Armours/Focii/FourFocus6": [
+      "LESSER_ESSENCE_SORCERY",
+      "ESSENCE_SORCERY",
+      "GREATER_ESSENCE_SORCERY",
+      "LESSER_ESSENCE_ALACRITY",
+      "ESSENCE_ALACRITY",
+      "GREATER_ESSENCE_ALACRITY"
+    ],
+    "Metadata/Items/Armours/Focii/FourFocus7": [
+      "LESSER_ESSENCE_SORCERY",
+      "ESSENCE_SORCERY",
+      "GREATER_ESSENCE_SORCERY",
+      "LESSER_ESSENCE_ALACRITY",
+      "ESSENCE_ALACRITY",
+      "GREATER_ESSENCE_ALACRITY"
+    ],
+    "Metadata/Items/Armours/Focii/FourFocus8": [
+      "LESSER_ESSENCE_SORCERY",
+      "ESSENCE_SORCERY",
+      "GREATER_ESSENCE_SORCERY",
+      "LESSER_ESSENCE_ALACRITY",
+      "ESSENCE_ALACRITY",
+      "GREATER_ESSENCE_ALACRITY"
+    ],
+    "Metadata/Items/Armours/Focii/FourFocus11": [
+      "LESSER_ESSENCE_SORCERY",
+      "ESSENCE_SORCERY",
+      "GREATER_ESSENCE_SORCERY",
+      "LESSER_ESSENCE_ALACRITY",
+      "ESSENCE_ALACRITY",
+      "GREATER_ESSENCE_ALACRITY"
+    ],
+    "Metadata/Items/Armours/Focii/FourFocus12": [
+      "LESSER_ESSENCE_SORCERY",
+      "ESSENCE_SORCERY",
+      "GREATER_ESSENCE_SORCERY",
+      "LESSER_ESSENCE_ALACRITY",
+      "ESSENCE_ALACRITY",
+      "GREATER_ESSENCE_ALACRITY"
+    ],
+    "Metadata/Items/Armours/Focii/FourFocus13": [
+      "LESSER_ESSENCE_SORCERY",
+      "ESSENCE_SORCERY",
+      "GREATER_ESSENCE_SORCERY",
+      "LESSER_ESSENCE_ALACRITY",
+      "ESSENCE_ALACRITY",
+      "GREATER_ESSENCE_ALACRITY"
+    ],
+    "Metadata/Items/Armours/Focii/FourFocus2Cruel": [
+      "LESSER_ESSENCE_SORCERY",
+      "ESSENCE_SORCERY",
+      "GREATER_ESSENCE_SORCERY",
+      "LESSER_ESSENCE_ALACRITY",
+      "ESSENCE_ALACRITY",
+      "GREATER_ESSENCE_ALACRITY"
+    ],
+    "Metadata/Items/Armours/Focii/FourFocus3Cruel": [
+      "LESSER_ESSENCE_SORCERY",
+      "ESSENCE_SORCERY",
+      "GREATER_ESSENCE_SORCERY",
+      "LESSER_ESSENCE_ALACRITY",
+      "ESSENCE_ALACRITY",
+      "GREATER_ESSENCE_ALACRITY"
+    ],
+    "Metadata/Items/Armours/Focii/FourFocus5Cruel": [
+      "LESSER_ESSENCE_SORCERY",
+      "ESSENCE_SORCERY",
+      "GREATER_ESSENCE_SORCERY",
+      "LESSER_ESSENCE_ALACRITY",
+      "ESSENCE_ALACRITY",
+      "GREATER_ESSENCE_ALACRITY"
+    ],
+    "Metadata/Items/Armours/Focii/FourFocus6Cruel": [
+      "LESSER_ESSENCE_SORCERY",
+      "ESSENCE_SORCERY",
+      "GREATER_ESSENCE_SORCERY",
+      "LESSER_ESSENCE_ALACRITY",
+      "ESSENCE_ALACRITY",
+      "GREATER_ESSENCE_ALACRITY"
+    ],
+    "Metadata/Items/Armours/Focii/FourFocus7Cruel": [
+      "LESSER_ESSENCE_SORCERY",
+      "ESSENCE_SORCERY",
+      "GREATER_ESSENCE_SORCERY",
+      "LESSER_ESSENCE_ALACRITY",
+      "ESSENCE_ALACRITY",
+      "GREATER_ESSENCE_ALACRITY"
+    ],
+    "Metadata/Items/Armours/Focii/FourFocus8Cruel": [
+      "LESSER_ESSENCE_SORCERY",
+      "ESSENCE_SORCERY",
+      "GREATER_ESSENCE_SORCERY",
+      "LESSER_ESSENCE_ALACRITY",
+      "ESSENCE_ALACRITY",
+      "GREATER_ESSENCE_ALACRITY"
+    ],
+    "Metadata/Items/Armours/Focii/FourFocus3Endgame": [
+      "LESSER_ESSENCE_SORCERY",
+      "ESSENCE_SORCERY",
+      "GREATER_ESSENCE_SORCERY",
+      "LESSER_ESSENCE_ALACRITY",
+      "ESSENCE_ALACRITY",
+      "GREATER_ESSENCE_ALACRITY"
+    ],
+    "Metadata/Items/Armours/Focii/FourFocus6Endgame": [
+      "LESSER_ESSENCE_SORCERY",
+      "ESSENCE_SORCERY",
+      "GREATER_ESSENCE_SORCERY",
+      "LESSER_ESSENCE_ALACRITY",
+      "ESSENCE_ALACRITY",
+      "GREATER_ESSENCE_ALACRITY"
+    ],
+    "Metadata/Items/Armours/Focii/FourFocus8Endgame": [
+      "LESSER_ESSENCE_SORCERY",
+      "ESSENCE_SORCERY",
+      "GREATER_ESSENCE_SORCERY",
+      "LESSER_ESSENCE_ALACRITY",
+      "ESSENCE_ALACRITY",
+      "GREATER_ESSENCE_ALACRITY"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesStr2": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesStr3": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesStr4": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesStr5": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesStr7": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesStr8": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesDex1": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesDex2": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesDex3": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesDex4": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesDex5": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesDex7": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesDex8": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesInt1": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesInt2": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesInt3": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesInt4": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesInt5": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesInt7": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesInt8": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex1": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex2": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex3": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex5": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex6": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt1": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt2": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt3": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt5": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt6": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt1": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt2": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt3": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt4": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesStr2Cruel": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesStr3Cruel": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesStr4Cruel": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesStr5Cruel": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesDex2Cruel": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesDex3Cruel": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesDex4Cruel": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesDex5Cruel": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesInt2Cruel": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesInt3Cruel": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesInt4Cruel": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesInt5Cruel": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex1Cruel": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex2Cruel": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex3Cruel": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt1Cruel": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt2Cruel": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt3Cruel": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesStr2Endgame": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesStr4Endgame": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesStr5Endgame": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesDex2Endgame": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesDex4Endgame": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesDex5Endgame": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesInt2Endgame": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesInt4Endgame": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesInt5Endgame": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex1Endgame": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex2Endgame": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex3Endgame": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt1Endgame": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt2Endgame": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt3Endgame": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt4Endgame": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff1": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff3": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff5": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff6": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff7": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff11": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff12": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff13": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff3Cruel": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff5Cruel": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff7Cruel": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff3Endgame": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff5Endgame": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff7Endgame": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace1": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace3": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace4": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace6": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace7": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace9": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace11": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace12": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace13": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace3Cruel": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace6Cruel": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace7Cruel": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace3Endgame": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace6Endgame": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace7Endgame": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace1": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace4": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace6": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace7": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace9": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace11": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace12": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace13": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace6Cruel": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace7Cruel": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace6Endgame": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace7Endgame": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Armours/Gloves/FourGlovesStr1": [
+      "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow1": [
+      "LESSER_ESSENCE_SEEKING",
+      "ESSENCE_SEEKING",
+      "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand3": [
+      "LESSER_ESSENCE_SORCERY",
+      "ESSENCE_SORCERY",
+      "GREATER_ESSENCE_SORCERY",
+      "LESSER_ESSENCE_ALACRITY",
+      "ESSENCE_ALACRITY",
+      "GREATER_ESSENCE_ALACRITY"
+    ]
+  },
+  "pendingPoolBaseIds": [
+    "Metadata/Items/Amulets/FourAmuletB1c",
+    "Metadata/Items/Amulets/FourAmulet3",
+    "Metadata/Items/Amulets/FourAmulet2",
+    "Metadata/Items/Amulets/FourAmulet7",
+    "Metadata/Items/Amulets/FourAmuletB2",
+    "Metadata/Items/Amulets/FourAmulet1",
+    "Metadata/Items/Amulets/FourAmuletDelirium2",
+    "Metadata/Items/Amulets/FourAmuletLake1",
+    "Metadata/Items/Amulets/FourAmuletLake2",
+    "Metadata/Items/Amulets/FourAmulet10",
+    "Metadata/Items/Amulets/FourAmulet4",
+    "Metadata/Items/Amulets/FourAmuletB1a",
+    "Metadata/Items/Amulets/FourAmulet5",
+    "Metadata/Items/Amulets/FourAmulet6",
+    "Metadata/Items/Amulets/FourAmulet11",
+    "Metadata/Items/Amulets/FourAmuletLake3",
+    "Metadata/Items/Amulets/FourAmuletB1b",
+    "Metadata/Items/Amulets/FourAmulet9",
+    "Metadata/Items/Amulets/FourAmulet8",
+    "Metadata/Items/Amulets/FourAmuletLake4",
+    "Metadata/Items/Amulets/FourAmuletDelirium1",
+    "Metadata/Items/Belts/FourBelt8",
+    "Metadata/Items/Belts/FourBelt11",
+    "Metadata/Items/Belts/FourBeltB4",
+    "Metadata/Items/Belts/FourBelt9",
+    "Metadata/Items/Belts/FourBeltB2",
+    "Metadata/Items/Belts/FourBelt2",
+    "Metadata/Items/Belts/FourBelt4",
+    "Metadata/Items/Belts/FourBelt7",
+    "Metadata/Items/Belts/FourBelt6",
+    "Metadata/Items/Belts/FourBelt5",
+    "Metadata/Items/Belts/FourBelt1",
+    "Metadata/Items/Belts/FourBeltB3",
+    "Metadata/Items/Belts/FourBeltB1",
+    "Metadata/Items/Belts/FourBelt10",
+    "Metadata/Items/Belts/FourBelt3",
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Endgame",
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5",
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow1",
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow12",
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow7Endgame",
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow6Endgame",
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow11",
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow3Endgame",
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow13",
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Endgame",
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8Cruel",
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow9Endgame",
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow4",
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Cruel",
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2",
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Cruel",
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow10",
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8Endgame",
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8",
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow6",
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow9",
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8Cruel",
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8",
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow12",
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8Endgame",
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow10Endgame",
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Endgame",
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow13",
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow2Endgame",
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow5Endgame",
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow1",
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Cruel",
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Cruel",
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow7Endgame",
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Endgame",
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3",
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4",
+    "Metadata/Items/Armours/Focii/FourFocus3",
+    "Metadata/Items/Armours/Focii/FourFocus6Cruel",
+    "Metadata/Items/Armours/Focii/FourFocus12",
+    "Metadata/Items/Armours/Focii/FourFocus6",
+    "Metadata/Items/Armours/Focii/FourFocus7Cruel",
+    "Metadata/Items/Armours/Focii/FourFocus3Endgame",
+    "Metadata/Items/Armours/Focii/FourFocus11",
+    "Metadata/Items/Armours/Focii/FourFocus4",
+    "Metadata/Items/Armours/Focii/FourFocus8Cruel",
+    "Metadata/Items/Armours/Focii/FourFocus5Cruel",
+    "Metadata/Items/Armours/Focii/FourFocus6Endgame",
+    "Metadata/Items/Armours/Focii/FourFocus13",
+    "Metadata/Items/Armours/Focii/FourFocus8",
+    "Metadata/Items/Armours/Focii/FourFocus9",
+    "Metadata/Items/Armours/Focii/FourFocus8Endgame",
+    "Metadata/Items/Armours/Focii/FourFocus3Cruel",
+    "Metadata/Items/Armours/Focii/FourFocus10Endgame",
+    "Metadata/Items/Armours/Focii/FourFocus5",
+    "Metadata/Items/Armours/Focii/FourFocus1",
+    "Metadata/Items/Armours/Focii/FourFocus7",
+    "Metadata/Items/Armours/Focii/FourFocus10",
+    "Metadata/Items/Armours/Focii/FourFocus2",
+    "Metadata/Items/Armours/Focii/FourFocus2Cruel",
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt4Endgame",
+    "Metadata/Items/Armours/Gloves/FourGlovesInt8",
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt3Cruel",
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt2",
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt2Endgame",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr4Cruel",
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt1Cruel",
+    "Metadata/Items/Armours/Gloves/FourGlovesDex5Endgame",
+    "Metadata/Items/Armours/Gloves/FourGlovesInt4Cruel",
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex4Endgame",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr4",
+    "Metadata/Items/Armours/Gloves/FourGlovesDex3",
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt1Endgame",
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt1Cruel",
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt4",
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex5",
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt2Cruel",
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex2Cruel",
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex2Endgame",
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex3Endgame",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr6",
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex3",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr3Cruel",
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt2Endgame",
+    "Metadata/Items/Armours/Gloves/FourGlovesInt3Cruel",
+    "Metadata/Items/Armours/Gloves/FourGlovesInt7",
+    "Metadata/Items/Armours/Gloves/FourGlovesDex8",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr5Cruel",
+    "Metadata/Items/Armours/Gloves/FourGlovesDex6",
+    "Metadata/Items/Armours/Gloves/FourGlovesDex2",
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt5",
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt1",
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt3Endgame",
+    "Metadata/Items/Armours/Gloves/FourGlovesInt5Cruel",
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt3",
+    "Metadata/Items/Armours/Gloves/FourGlovesDex4Endgame",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr8",
+    "Metadata/Items/Armours/Gloves/FourGlovesInt2Endgame",
+    "Metadata/Items/Armours/Gloves/FourGlovesDex7",
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt2Cruel",
+    "Metadata/Items/Armours/Gloves/FourGlovesDex2Cruel",
+    "Metadata/Items/Armours/Gloves/FourGlovesInt5",
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex1Cruel",
+    "Metadata/Items/Armours/Gloves/FourGlovesInt4",
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt4",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr2Endgame",
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex2",
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt2",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr6Endgame",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr5",
+    "Metadata/Items/Armours/Gloves/FourGlovesInt2Cruel",
+    "Metadata/Items/Armours/Gloves/FourGlovesInt4Endgame",
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt3Cruel",
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex6",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr4Endgame",
+    "Metadata/Items/Armours/Gloves/FourGlovesInt6",
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex4",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr2Cruel",
+    "Metadata/Items/Armours/Gloves/FourGlovesDex6Endgame",
+    "Metadata/Items/Armours/Gloves/FourGlovesDex4Cruel",
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt5",
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex1",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr2",
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt1",
+    "Metadata/Items/Armours/Gloves/FourGlovesDex4",
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt4Endgame",
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt6",
+    "Metadata/Items/Armours/Gloves/FourGlovesInt6Endgame",
+    "Metadata/Items/Armours/Gloves/FourGlovesInt2",
+    "Metadata/Items/Armours/Gloves/FourGlovesDex5Cruel",
+    "Metadata/Items/Armours/Gloves/FourGlovesDex5",
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt3",
+    "Metadata/Items/Armours/Gloves/FourGlovesDex2Endgame",
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex1Endgame",
+    "Metadata/Items/Armours/Gloves/FourGlovesInt3",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr1",
+    "Metadata/Items/Armours/Gloves/FourGlovesDex1",
+    "Metadata/Items/Armours/Gloves/FourGlovesDex3Cruel",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr3",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr7",
+    "Metadata/Items/Armours/Gloves/FourGlovesInt1",
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt6",
+    "Metadata/Items/Armours/Gloves/FourGlovesInt5Endgame",
+    "Metadata/Items/Armours/Gloves/FourGlovesStr5Endgame",
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt3Endgame",
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt1Endgame",
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex3Cruel",
+    "Metadata/Items/Jewels/JewelDiamond",
+    "Metadata/Items/Jewels/JewelDex",
+    "Metadata/Items/Jewels/JewelStr",
+    "Metadata/Items/Jewels/JewelInt",
+    "Metadata/Items/Jewels/JewelRadiusDiamond",
+    "Metadata/Items/Jewels/JewelRadiusDex",
+    "Metadata/Items/Jewels/JewelRadiusStr",
+    "Metadata/Items/Jewels/JewelRadiusInt",
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace10Endgame",
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace7Cruel",
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace7",
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace6Endgame",
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace12",
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace3Endgame",
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace3Cruel",
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace8Endgame",
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace11",
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace7Endgame",
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace6Cruel",
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace9",
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace6",
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace3",
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace4",
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace5Endgame",
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace13",
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace1",
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff8Endgame",
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff11",
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff3Cruel",
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff7Cruel",
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff4Endgame",
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff5",
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff10Endgame",
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff3",
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff12",
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff5Endgame",
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff7Endgame",
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff3Endgame",
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff7",
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff10",
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff6",
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff5Cruel",
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff1",
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff13",
+    "Metadata/Items/Quivers/FourQuiver5",
+    "Metadata/Items/Quivers/FourQuiver1",
+    "Metadata/Items/Quivers/FourQuiver2",
+    "Metadata/Items/Quivers/FourQuiver9",
+    "Metadata/Items/Quivers/FourQuiver8",
+    "Metadata/Items/Quivers/FourQuiver3",
+    "Metadata/Items/Quivers/FourQuiver7",
+    "Metadata/Items/Quivers/FourQuiver6",
+    "Metadata/Items/Quivers/FourQuiver4",
+    "Metadata/Items/Quivers/FourQuiver11",
+    "Metadata/Items/Quivers/FourQuiver10",
+    "Metadata/Items/Rings/FourRing6",
+    "Metadata/Items/Rings/FourRingB1",
+    "Metadata/Items/Rings/FourRingBreach",
+    "Metadata/Items/Rings/FourRingLake1",
+    "Metadata/Items/Rings/FourRing7",
+    "Metadata/Items/Rings/FourRingLake2",
+    "Metadata/Items/Rings/FourRing10",
+    "Metadata/Items/Rings/FourRingB6",
+    "Metadata/Items/Rings/FourRing1",
+    "Metadata/Items/Rings/FourRingB4",
+    "Metadata/Items/Rings/FourRing2",
+    "Metadata/Items/Rings/FourRingB3",
+    "Metadata/Items/Rings/FourRingB5",
+    "Metadata/Items/Rings/FourRing8",
+    "Metadata/Items/Rings/FourRingLake3",
+    "Metadata/Items/Rings/FourRing9",
+    "Metadata/Items/Rings/FourRingBreach2",
+    "Metadata/Items/Rings/FourRing3",
+    "Metadata/Items/Rings/FourRing4",
+    "Metadata/Items/Rings/FourRingLake4",
+    "Metadata/Items/Rings/FourRing5",
+    "Metadata/Items/Rings/FourRing13a",
+    "Metadata/Items/Rings/FourRing11",
+    "Metadata/Items/Rings/FourRingB2",
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear10Endgame",
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear5Endgame",
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear8Endgame",
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff13",
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique4",
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique1",
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff14",
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique3",
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff12",
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace5Endgame",
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace1",
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace13",
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace11",
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace7Cruel",
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace7",
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace7Endgame",
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace9",
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace12",
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace8Endgame",
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace6Endgame",
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace6Cruel",
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace4",
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace10Endgame",
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace6",
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand7",
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand3",
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand2",
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand11",
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand13",
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand6",
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand8",
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand12",
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand4",
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand5"
+  ]
+}

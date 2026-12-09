@@ -205,6 +205,7 @@ public final class ItemCatalog {
           || prefixWeight < 0
           || suffixWeight < 0
           || (!weightPolicy.equals("STARTING_ITEM_ONLY_NO_GENERATION")
+              && !weightPolicy.equals("PENDING_1_0_POOL")
               && (prefixCount < 1 || suffixCount < 1 || prefixWeight < 1 || suffixWeight < 1))
           || (weightPolicy.equals("STARTING_ITEM_ONLY_NO_GENERATION")
               && (prefixWeight != 0 || suffixWeight != 0))) {

@@ -1445,12 +1445,6 @@
     },
     {
       "targets": {
-        "ESSENCE_HYSTERIA": {
-          "ids": [
-            "stocky-mitts:suffix:of-fury"
-          ],
-          "level": 45
-        },
         "ESSENCE_HORROR": {
           "ids": [
             "stocky-mitts:suffix:essence-socketed-augment-effect"
@@ -1816,12 +1810,6 @@
     },
     {
       "targets": {
-        "ESSENCE_HYSTERIA": {
-          "ids": [
-            "stocky-mitts:suffix:of-fury"
-          ],
-          "level": 45
-        },
         "ESSENCE_HORROR": {
           "ids": [
             "stocky-mitts:suffix:essence-socketed-augment-effect"
@@ -2187,12 +2175,6 @@
     },
     {
       "targets": {
-        "ESSENCE_HYSTERIA": {
-          "ids": [
-            "stocky-mitts:suffix:of-fury"
-          ],
-          "level": 45
-        },
         "ESSENCE_HORROR": {
           "ids": [
             "stocky-mitts:suffix:essence-socketed-augment-effect"
@@ -2561,12 +2543,6 @@
     },
     {
       "targets": {
-        "ESSENCE_HYSTERIA": {
-          "ids": [
-            "stocky-mitts:suffix:of-fury"
-          ],
-          "level": 45
-        },
         "ESSENCE_HORROR": {
           "ids": [
             "stocky-mitts:suffix:essence-socketed-augment-effect"
@@ -2929,12 +2905,6 @@
     },
     {
       "targets": {
-        "ESSENCE_HYSTERIA": {
-          "ids": [
-            "stocky-mitts:suffix:of-fury"
-          ],
-          "level": 45
-        },
         "ESSENCE_HORROR": {
           "ids": [
             "stocky-mitts:suffix:essence-socketed-augment-effect"
@@ -3300,12 +3270,6 @@
     },
     {
       "targets": {
-        "ESSENCE_HYSTERIA": {
-          "ids": [
-            "stocky-mitts:suffix:of-fury"
-          ],
-          "level": 45
-        },
         "ESSENCE_HORROR": {
           "ids": [
             "stocky-mitts:suffix:essence-socketed-augment-effect"
@@ -8218,24 +8182,6 @@
           ],
           "level": 30
         },
-        "LESSER_ESSENCE_SEEKING": {
-          "ids": [
-            "crude-bow:suffix:of-havoc"
-          ],
-          "level": 20
-        },
-        "ESSENCE_SEEKING": {
-          "ids": [
-            "crude-bow:suffix:of-disaster"
-          ],
-          "level": 30
-        },
-        "GREATER_ESSENCE_SEEKING": {
-          "ids": [
-            "crude-bow:suffix:of-calamity"
-          ],
-          "level": 44
-        },
         "PERFECT_ESSENCE_ABRASION": {
           "ids": [
             "crude-bow:prefix:essence-extra-physical-damage"
@@ -9318,42 +9264,6 @@
           ],
           "level": 1
         },
-        "LESSER_ESSENCE_SORCERY": {
-          "ids": [
-            "attuned-wand:prefix:adept-s"
-          ],
-          "level": 8
-        },
-        "ESSENCE_SORCERY": {
-          "ids": [
-            "attuned-wand:prefix:professor-s"
-          ],
-          "level": 33
-        },
-        "GREATER_ESSENCE_SORCERY": {
-          "ids": [
-            "attuned-wand:prefix:incanter-s"
-          ],
-          "level": 60
-        },
-        "LESSER_ESSENCE_ALACRITY": {
-          "ids": [
-            "attuned-wand:suffix:of-nimbleness"
-          ],
-          "level": 15
-        },
-        "ESSENCE_ALACRITY": {
-          "ids": [
-            "attuned-wand:suffix:of-expertise"
-          ],
-          "level": 30
-        },
-        "GREATER_ESSENCE_ALACRITY": {
-          "ids": [
-            "attuned-wand:suffix:of-legerdemain"
-          ],
-          "level": 60
-        },
         "LESSER_ESSENCE_INFINITE": {
           "ids": [
             "attuned-wand:suffix:of-the-student"
@@ -9874,24 +9784,6 @@
             "crude-bow:suffix:of-renown"
           ],
           "level": 30
-        },
-        "LESSER_ESSENCE_SEEKING": {
-          "ids": [
-            "crude-bow:suffix:of-havoc"
-          ],
-          "level": 20
-        },
-        "ESSENCE_SEEKING": {
-          "ids": [
-            "crude-bow:suffix:of-disaster"
-          ],
-          "level": 30
-        },
-        "GREATER_ESSENCE_SEEKING": {
-          "ids": [
-            "crude-bow:suffix:of-calamity"
-          ],
-          "level": 44
         },
         "PERFECT_ESSENCE_ABRASION": {
           "ids": [
@@ -11073,42 +10965,6 @@
           ],
           "level": 1
         },
-        "LESSER_ESSENCE_SORCERY": {
-          "ids": [
-            "attuned-wand:prefix:adept-s"
-          ],
-          "level": 8
-        },
-        "ESSENCE_SORCERY": {
-          "ids": [
-            "attuned-wand:prefix:professor-s"
-          ],
-          "level": 33
-        },
-        "GREATER_ESSENCE_SORCERY": {
-          "ids": [
-            "attuned-wand:prefix:incanter-s"
-          ],
-          "level": 60
-        },
-        "LESSER_ESSENCE_ALACRITY": {
-          "ids": [
-            "attuned-wand:suffix:of-nimbleness"
-          ],
-          "level": 15
-        },
-        "ESSENCE_ALACRITY": {
-          "ids": [
-            "attuned-wand:suffix:of-expertise"
-          ],
-          "level": 30
-        },
-        "GREATER_ESSENCE_ALACRITY": {
-          "ids": [
-            "attuned-wand:suffix:of-legerdemain"
-          ],
-          "level": 60
-        },
         "LESSER_ESSENCE_ENHANCEMENT": {
           "ids": [
             "sirenscale-gloves:prefix:strong-willed"
@@ -11321,12 +11177,6 @@
     },
     {
       "targets": {
-        "ESSENCE_HYSTERIA": {
-          "ids": [
-            "quiver:prefix:lacerating:DamageWithBows5"
-          ],
-          "level": 60
-        },
         "MYSTIC_ALLOY": {
           "ids": [
             "equipment:suffix:alloy-chance-to-chain1"
@@ -11502,24 +11352,6 @@
             "one-hand-maces:suffix:of-infamy:LocalIncreasedAttackSpeed7"
           ],
           "level": 60
-        },
-        "LESSER_ESSENCE_SEEKING": {
-          "ids": [
-            "crude-bow:suffix:of-havoc"
-          ],
-          "level": 20
-        },
-        "ESSENCE_SEEKING": {
-          "ids": [
-            "crude-bow:suffix:of-disaster"
-          ],
-          "level": 30
-        },
-        "GREATER_ESSENCE_SEEKING": {
-          "ids": [
-            "crude-bow:suffix:of-calamity"
-          ],
-          "level": 44
         },
         "PERFECT_ESSENCE_ABRASION": {
           "ids": [
@@ -11883,24 +11715,6 @@
           ],
           "level": 60
         },
-        "LESSER_ESSENCE_SEEKING": {
-          "ids": [
-            "crude-bow:suffix:of-havoc"
-          ],
-          "level": 20
-        },
-        "ESSENCE_SEEKING": {
-          "ids": [
-            "crude-bow:suffix:of-disaster"
-          ],
-          "level": 30
-        },
-        "GREATER_ESSENCE_SEEKING": {
-          "ids": [
-            "crude-bow:suffix:of-calamity"
-          ],
-          "level": 44
-        },
         "PERFECT_ESSENCE_ABRASION": {
           "ids": [
             "crossbow:prefix:essence:EssenceDamageasExtraPhysical2H"
@@ -12262,24 +12076,6 @@
             "one-hand-maces:suffix:of-infamy:LocalIncreasedAttackSpeed7"
           ],
           "level": 60
-        },
-        "LESSER_ESSENCE_SEEKING": {
-          "ids": [
-            "crude-bow:suffix:of-havoc"
-          ],
-          "level": 20
-        },
-        "ESSENCE_SEEKING": {
-          "ids": [
-            "crude-bow:suffix:of-disaster"
-          ],
-          "level": 30
-        },
-        "GREATER_ESSENCE_SEEKING": {
-          "ids": [
-            "crude-bow:suffix:of-calamity"
-          ],
-          "level": 44
         },
         "PERFECT_ESSENCE_ABRASION": {
           "ids": [
@@ -12646,24 +12442,6 @@
           ],
           "level": 60
         },
-        "LESSER_ESSENCE_SEEKING": {
-          "ids": [
-            "crude-bow:suffix:of-havoc"
-          ],
-          "level": 20
-        },
-        "ESSENCE_SEEKING": {
-          "ids": [
-            "crude-bow:suffix:of-disaster"
-          ],
-          "level": 30
-        },
-        "GREATER_ESSENCE_SEEKING": {
-          "ids": [
-            "crude-bow:suffix:of-calamity"
-          ],
-          "level": 44
-        },
         "PERFECT_ESSENCE_ABRASION": {
           "ids": [
             "crude-bow:prefix:essence-extra-physical-damage"
@@ -12987,42 +12765,6 @@
             "stocky-mitts:suffix:essence-abyssal-mark"
           ],
           "level": 1
-        },
-        "LESSER_ESSENCE_SORCERY": {
-          "ids": [
-            "staves:prefix:adept-s:SpellDamageOnTwoHandWeapon2"
-          ],
-          "level": 8
-        },
-        "ESSENCE_SORCERY": {
-          "ids": [
-            "staves:prefix:professor-s:SpellDamageOnTwoHandWeapon4"
-          ],
-          "level": 33
-        },
-        "GREATER_ESSENCE_SORCERY": {
-          "ids": [
-            "staves:prefix:incanter-s:SpellDamageOnTwoHandWeapon6"
-          ],
-          "level": 60
-        },
-        "LESSER_ESSENCE_ALACRITY": {
-          "ids": [
-            "staves:suffix:of-nimbleness:IncreasedCastSpeedTwoHand2"
-          ],
-          "level": 15
-        },
-        "ESSENCE_ALACRITY": {
-          "ids": [
-            "staves:suffix:of-expertise:IncreasedCastSpeedTwoHand3"
-          ],
-          "level": 30
-        },
-        "GREATER_ESSENCE_ALACRITY": {
-          "ids": [
-            "staves:suffix:of-legerdemain:IncreasedCastSpeedTwoHand5"
-          ],
-          "level": 60
         },
         "LESSER_ESSENCE_INFINITE": {
           "ids": [

@@ -20,7 +20,8 @@ import {
   workbenchActionNames,
   type WorkbenchAction,
 } from '../currencyDefinitions'
-import { isRulesetMismatch } from '../goal-filter/api'
+import { GoalFilterApiError, isRulesetMismatch } from '../goal-filter/api'
+import { releaseMessages } from '../releaseMessages'
 import { craftStartMessages } from '../goal-filter/craftStartMessages'
 import { localizedAction } from '../localizedCrafting'
 import { localizedModifierText } from '../localizedModifiers'
@@ -133,6 +134,13 @@ export function AcquisitionRouteResults({
   const keys = useRouteKeys(query.data)
   if (query.isError) {
     const changed = isRulesetMismatch(query.error)
+    if (
+      query.error instanceof GoalFilterApiError &&
+      query.error.issues.some(
+        (issue) => issue.code === 'RUNE_EFFECT_UNCONFIRMED',
+      )
+    )
+      return <p role="alert">{releaseMessages[locale].rune}</p>
     return (
       <p role="alert">
         {changed ? messages.changed : messages.error}{' '}

@@ -3471,49 +3471,49 @@
           "en": [
             {
               "template": "Gain {v0}% of Damage as Extra Fire Damage",
-              "values": ["8"]
+              "values": ["14"]
             }
           ],
           "ko": [
             {
               "template": "피해의 {v0}%를 추가 화염 피해로 획득",
-              "values": ["8"]
+              "values": ["14"]
             }
           ],
           "zh-CN": [
             {
               "template": "获得相当于伤害 {v0}% 的额外火焰伤害",
-              "values": ["8"]
+              "values": ["14"]
             }
           ],
           "zh-TW": [
             {
               "template": "獲得等同於傷害{v0}%的額外火焰傷害",
-              "values": ["8"]
+              "values": ["14"]
             }
           ],
           "ja": [
             {
               "template": "ダメージの{v0}%を追加火ダメージとして獲得する",
-              "values": ["8"]
+              "values": ["14"]
             }
           ],
           "es": [
             {
               "template": "Ganas el {v0}% del daño como daño de fuego extra",
-              "values": ["8"]
+              "values": ["14"]
             }
           ],
           "ru": [
             {
               "template": "Наносит {v0}% урона в виде дополнительного урона от огня",
-              "values": ["8"]
+              "values": ["14"]
             }
           ],
           "th": [
             {
               "template": "นำความเสียหาย {v0}% ไปเสริมเป็น ไฟ",
-              "values": ["8"]
+              "values": ["14"]
             }
           ]
         }
@@ -5621,49 +5621,49 @@
           "en": [
             {
               "template": "Gain {v0}% of Damage as Extra Fire Damage",
-              "values": ["10"]
+              "values": ["16"]
             }
           ],
           "ko": [
             {
               "template": "피해의 {v0}%를 추가 화염 피해로 획득",
-              "values": ["10"]
+              "values": ["16"]
             }
           ],
           "zh-CN": [
             {
               "template": "获得相当于伤害 {v0}% 的额外火焰伤害",
-              "values": ["10"]
+              "values": ["16"]
             }
           ],
           "zh-TW": [
             {
               "template": "獲得等同於傷害{v0}%的額外火焰傷害",
-              "values": ["10"]
+              "values": ["16"]
             }
           ],
           "ja": [
             {
               "template": "ダメージの{v0}%を追加火ダメージとして獲得する",
-              "values": ["10"]
+              "values": ["16"]
             }
           ],
           "es": [
             {
               "template": "Ganas el {v0}% del daño como daño de fuego extra",
-              "values": ["10"]
+              "values": ["16"]
             }
           ],
           "ru": [
             {
               "template": "Наносит {v0}% урона в виде дополнительного урона от огня",
-              "values": ["10"]
+              "values": ["16"]
             }
           ],
           "th": [
             {
               "template": "นำความเสียหาย {v0}% ไปเสริมเป็น ไฟ",
-              "values": ["10"]
+              "values": ["16"]
             }
           ]
         }
@@ -11530,49 +11530,49 @@
           "en": [
             {
               "template": "Gain {v0}% of Damage as Extra Fire Damage",
-              "values": ["6"]
+              "values": ["12"]
             }
           ],
           "ko": [
             {
               "template": "피해의 {v0}%를 추가 화염 피해로 획득",
-              "values": ["6"]
+              "values": ["12"]
             }
           ],
           "zh-CN": [
             {
               "template": "获得相当于伤害 {v0}% 的额外火焰伤害",
-              "values": ["6"]
+              "values": ["12"]
             }
           ],
           "zh-TW": [
             {
               "template": "獲得等同於傷害{v0}%的額外火焰傷害",
-              "values": ["6"]
+              "values": ["12"]
             }
           ],
           "ja": [
             {
               "template": "ダメージの{v0}%を追加火ダメージとして獲得する",
-              "values": ["6"]
+              "values": ["12"]
             }
           ],
           "es": [
             {
               "template": "Ganas el {v0}% del daño como daño de fuego extra",
-              "values": ["6"]
+              "values": ["12"]
             }
           ],
           "ru": [
             {
               "template": "Наносит {v0}% урона в виде дополнительного урона от огня",
-              "values": ["6"]
+              "values": ["12"]
             }
           ],
           "th": [
             {
               "template": "นำความเสียหาย {v0}% ไปเสริมเป็น ไฟ",
-              "values": ["6"]
+              "values": ["12"]
             }
           ]
         }
@@ -25926,49 +25926,49 @@
           "en": [
             {
               "template": "Gain {v0}% of Damage as Extra Fire Damage",
-              "values": ["12"]
+              "values": ["18"]
             }
           ],
           "ko": [
             {
               "template": "피해의 {v0}%를 추가 화염 피해로 획득",
-              "values": ["12"]
+              "values": ["18"]
             }
           ],
           "zh-CN": [
             {
               "template": "获得相当于伤害 {v0}% 的额外火焰伤害",
-              "values": ["12"]
+              "values": ["18"]
             }
           ],
           "zh-TW": [
             {
               "template": "獲得等同於傷害{v0}%的額外火焰傷害",
-              "values": ["12"]
+              "values": ["18"]
             }
           ],
           "ja": [
             {
               "template": "ダメージの{v0}%を追加火ダメージとして獲得する",
-              "values": ["12"]
+              "values": ["18"]
             }
           ],
           "es": [
             {
               "template": "Ganas el {v0}% del daño como daño de fuego extra",
-              "values": ["12"]
+              "values": ["18"]
             }
           ],
           "ru": [
             {
               "template": "Наносит {v0}% урона в виде дополнительного урона от огня",
-              "values": ["12"]
+              "values": ["18"]
             }
           ],
           "th": [
             {
               "template": "นำความเสียหาย {v0}% ไปเสริมเป็น ไฟ",
-              "values": ["12"]
+              "values": ["18"]
             }
           ]
         }

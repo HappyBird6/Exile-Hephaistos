@@ -1,6 +1,6 @@
 # Exile-Hephaistos
 
-PoE2 아이템 텍스트 파싱, 검토된 카탈로그 기반 Workbench와 최대 6옵션 자동 탐색을 제공하는 로컬 작업대입니다. 게임 데이터와 규칙은 [v0.5.5](docs/v0.5.5/), 개발·관리 원칙은 [AGENTS.md](AGENTS.md)를 확인하세요.
+PoE2 아이템 텍스트 파싱, 검토된 카탈로그 기반 Workbench와 최대 6옵션 자동 탐색을 제공하는 로컬 작업대입니다. 활성 카탈로그는 [v1.0](docs/v1.0/), 기존 규칙 설명은 [게임 규칙](docs/v0.5.5/game-rule/), 개발·관리 원칙은 [AGENTS.md](AGENTS.md)를 확인하세요.
 
 등록 베이스와 지원 UI 언어는 [자동 생성된 현행 요약](#현행-데이터-요약)을 따릅니다. 등록 수가 모든 화폐·목표의 계산 완료를 보장하지는 않습니다. 확률은 출처 스냅샷과 명시된 모델 가정에 따릅니다.
 
@@ -136,7 +136,7 @@ v0.5.5가 게임 JSON·번역의 편집 원본이고 backend/frontend 경로는 
 | 베이스 정체성·옵션 목록 | `game-data/catalog/<종류>/<베이스>/base.json`, `catalog.json`, 종류별 `modifier-pools.json` |
 | 옵션 수치·가중치 | `game-data/modifiers/<종류>.json` (공유 옵션은 shared) |
 | 화폐·증강물·대상·지원 정책 | `game-data/crafting/`의 해당 분류 JSON |
-| 게임 이름·툴팁·옵션 표시·UI 문구 | `docs/v0.5.5/i18n/`의 해당 JSON |
+| 게임 이름·툴팁·옵션 표시·UI 문구 | 활성 버전의 `i18n/`에 둘 JSON |
 | 베이스 이미지·출처 | `game-data/assets/base-images.json`, `game-data/sources.json` |
 | 게임 규칙 설명 | `docs/v0.5.5/game-rule/`의 해당 MD |
 | API 형식·공유 검증 사례 | `docs/contracts/`의 해당 schema·fixture |
@@ -148,6 +148,8 @@ v0.5.5가 게임 JSON·번역의 편집 원본이고 backend/frontend 경로는 
 이전에 검토한 LLM 레시피 후보 생성안은 설계 자료로 보관합니다. [설계 논의](docs/llm/README.md) · [이전 후보 생성 규칙안](docs/llm/recipe-candidate-rules.md)
 
 ### 갱신과 검증
+
+현재 카탈로그는 `docs/v1.0/base-catalog.json`과 `crafting-changes.json`의 공개 확인 사항을 반영합니다. 신규 또는 변경 원본은 `docs/v1.0/game-data/`와 `i18n/`에 두며, 버전별 덮어쓰기가 없는 구조와 기존 ID는 0.5.5 원본에서 이어받습니다. 카탈로그 비교에서 풀의 분모를 확정할 수 없는 제작은 작업대와 제작지원에서 차단됩니다. [공식 1.0 패치 노트](https://pathofexile2.com/community/post/683)
 
 JSON을 수정한 뒤 저장소 루트에서 **한 명령**으로 갱신합니다. engine/ledger/ruleset의 의미가 바뀌면 버전과 호환 정책을 먼저 검토합니다.
 
@@ -259,7 +261,7 @@ python docs/contracts/support-goal-filter-v1/verify_fixtures.py
 |---|---|
 | 등록 베이스 | 733 |
 | UI 언어 | en, ko, zh-CN, zh-TW, ja, es, ru, th (기본 ko) |
-| 증강물 | 등록 289 / 선택 244 |
+| 증강물 | 등록 289 / 선택 219 |
 | 화폐·징조 실행 정의 | 172 / 20 (보관함 표시 정책과 별개) |
 | 카오스 반복 | 기본 1000, 범위 1–1000 |
 | 반복 요청 본문 | 65536 UTF-8 bytes |

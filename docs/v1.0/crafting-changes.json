@@ -1,0 +1,447 @@
+{
+  "baseVersion": "0.5.5",
+  "source": "https://pathofexile2.com/community/post/683",
+  "spellGemLimits": {
+    "wands": {
+      "all": 3,
+      "specific": 4
+    },
+    "staves": {
+      "all": 4,
+      "specific": 5
+    },
+    "foci": {
+      "all": 1
+    }
+  },
+  "jewelRanges": {
+    "time-lost-diamond:prefix:bolting": [
+      1,
+      2
+    ],
+    "time-lost-emerald:prefix:bolting": [
+      1,
+      2
+    ],
+    "time-lost-diamond:prefix:perforating": [
+      1,
+      2
+    ],
+    "time-lost-emerald:prefix:perforating": [
+      1,
+      2
+    ]
+  },
+  "pendingJewelModifiers": {
+    "ordinary": 16,
+    "timeLost": 14
+  },
+  "runeNumbers": {
+    "Lesser_Desert_Rune": {
+      "classes": [
+        "Wands",
+        "Staves"
+      ],
+      "previous": 6,
+      "current": 12,
+      "selectable": true
+    },
+    "Desert_Rune": {
+      "classes": [
+        "Wands",
+        "Staves"
+      ],
+      "previous": 8,
+      "current": 14
+    },
+    "Greater_Desert_Rune": {
+      "classes": [
+        "Wands",
+        "Staves"
+      ],
+      "previous": 10,
+      "current": 16
+    },
+    "Perfect_Desert_Rune": {
+      "classes": [
+        "Wands",
+        "Staves"
+      ],
+      "previous": 12,
+      "current": 18
+    }
+  },
+  "pendingRuneIds": [
+    "Legacy_of_Bristleboar",
+    "Legacy_of_The_Unleashed",
+    "Legacy_of_Wanderlust",
+    "Legacy_of_Hoghunt",
+    "Legacy_of_Runeseekers_Call",
+    "Legacy_of_The_Smiling_Knight",
+    "Legacy_of_Edyrns_Tusks",
+    "Legacy_of_The_Blood_Thorn",
+    "Legacy_of_Elevore",
+    "Legacy_of_Spiteful_Floret",
+    "Rune_of_Acrobatics",
+    "Thruds_Might",
+    "Warding_Rune_of_Equinox",
+    "Lesser_Body_Rune",
+    "Body_Rune",
+    "Greater_Body_Rune",
+    "Perfect_Body_Rune",
+    "Lesser_Glacial_Rune",
+    "Glacial_Rune",
+    "Greater_Glacial_Rune",
+    "Perfect_Glacial_Rune",
+    "Lesser_Iron_Rune",
+    "Iron_Rune",
+    "Greater_Iron_Rune",
+    "Perfect_Iron_Rune",
+    "Lesser_Mind_Rune",
+    "Mind_Rune",
+    "Greater_Mind_Rune",
+    "Perfect_Mind_Rune",
+    "Lesser_Stone_Rune",
+    "Stone_Rune",
+    "Greater_Stone_Rune",
+    "Perfect_Stone_Rune",
+    "Lesser_Storm_Rune",
+    "Storm_Rune",
+    "Greater_Storm_Rune",
+    "Perfect_Storm_Rune",
+    "Saqawals_Rune_of_the_Sky",
+    "Soul_Core_of_Quipolatl",
+    "Fox_Idol",
+    "Idol_of_Thruldana",
+    "Idol_of_Maxarius"
+  ],
+  "retiredAugments": [
+    "Legacy_of_Kingsguard",
+    "Lesser_Vision_Rune",
+    "Vision_Rune",
+    "Greater_Vision_Rune",
+    "Perfect_Vision_Rune"
+  ],
+  "pendingOrdinaryPools": [
+    "wands",
+    "staves",
+    "foci",
+    "jewels",
+    "gloves",
+    "belts",
+    "amulets",
+    "rings",
+    "quivers",
+    "body",
+    "bows",
+    "crossbows",
+    "one-hand-maces",
+    "two-hand-maces",
+    "quarterstaves",
+    "spears"
+  ],
+  "pendingCurrencyIds": [
+    "CELESTIAL_ALLOY",
+    "ANCIENT_LIQUID_DESPAIR",
+    "CONCENTRATED_LIQUID_FEAR",
+    "ANCIENT_CONCENTRATED_LIQUID_FEAR",
+    "ANCIENT_POTENT_LIQUID_MELANCHOLY"
+  ],
+  "fluxes": [
+    {
+      "id": "CHILLING_FLUX",
+      "name": "Chilling Flux",
+      "element": "cold"
+    },
+    {
+      "id": "BLAZING_FLUX",
+      "name": "Blazing Flux",
+      "element": "fire"
+    },
+    {
+      "id": "CRACKLING_FLUX",
+      "name": "Crackling Flux",
+      "element": "lightning"
+    },
+    {
+      "id": "VOID_FLUX",
+      "name": "Void Flux",
+      "element": "chaos"
+    }
+  ],
+  "pendingOrdinaryStats": {
+    "wands": [
+      "spell_damage_+%",
+      "fire_damage_+%",
+      "cold_damage_+%",
+      "lightning_damage_+%",
+      "chaos_damage_+%",
+      "spell_physical_damage_+%",
+      "base_cast_speed_+%"
+    ],
+    "foci": [
+      "spell_damage_+%",
+      "fire_damage_+%",
+      "cold_damage_+%",
+      "lightning_damage_+%",
+      "chaos_damage_+%",
+      "spell_physical_damage_+%",
+      "base_cast_speed_+%"
+    ],
+    "staves": [
+      "spell_damage_+%",
+      "fire_damage_+%",
+      "cold_damage_+%",
+      "lightning_damage_+%",
+      "chaos_damage_+%",
+      "spell_physical_damage_+%",
+      "base_cast_speed_+%"
+    ],
+    "amulets": [
+      "spell_damage_+%",
+      "base_cast_speed_+%"
+    ],
+    "rings": [
+      "fire_damage_+%",
+      "cold_damage_+%",
+      "lightning_damage_+%",
+      "chaos_damage_+%",
+      "base_cast_speed_+%"
+    ],
+    "quivers": [
+      "base_projectile_speed_+%",
+      "damage_+%_with_bow_skills"
+    ],
+    "body": [
+      "base_maximum_life"
+    ],
+    "gloves": [
+      "attack_critical_strike_multiplier_+",
+      "base_critical_strike_multiplier_+"
+    ],
+    "bows": [
+      "local_critical_strike_chance"
+    ],
+    "crossbows": [
+      "local_critical_strike_chance"
+    ],
+    "one-hand-maces": [
+      "local_critical_strike_chance"
+    ],
+    "two-hand-maces": [
+      "local_critical_strike_chance"
+    ],
+    "quarterstaves": [
+      "local_critical_strike_chance"
+    ],
+    "spears": [
+      "local_critical_strike_chance"
+    ]
+  },
+  "removedModifierIds": [
+    "diamond:prefix:incise",
+    "diamond:suffix:of-annihilating",
+    "diamond:suffix:of-annihilation",
+    "diamond:suffix:of-deadliness",
+    "diamond:suffix:of-demolishing",
+    "diamond:suffix:of-hunting",
+    "diamond:suffix:of-marshalling",
+    "diamond:suffix:of-nocking",
+    "diamond:suffix:of-rapidity",
+    "diamond:suffix:of-sequencing",
+    "diamond:suffix:of-spearing",
+    "diamond:suffix:of-unmaking",
+    "emerald:suffix:of-deadliness",
+    "emerald:suffix:of-demolishing",
+    "emerald:suffix:of-hunting",
+    "emerald:suffix:of-nocking",
+    "emerald:suffix:of-rapidity",
+    "emerald:suffix:of-sequencing",
+    "emerald:suffix:of-spearing",
+    "ruby:prefix:incise",
+    "sapphire:suffix:of-annihilating",
+    "sapphire:suffix:of-annihilation",
+    "sapphire:suffix:of-marshalling",
+    "sapphire:suffix:of-unmaking",
+    "time-lost-diamond:prefix:incise",
+    "time-lost-diamond:suffix:of-annihilating",
+    "time-lost-diamond:suffix:of-annihilation",
+    "time-lost-diamond:suffix:of-deadliness",
+    "time-lost-diamond:suffix:of-demolishing",
+    "time-lost-diamond:suffix:of-hunting",
+    "time-lost-diamond:suffix:of-marshalling",
+    "time-lost-diamond:suffix:of-nocking",
+    "time-lost-diamond:suffix:of-rapidity",
+    "time-lost-diamond:suffix:of-sequencing",
+    "time-lost-diamond:suffix:of-spearing",
+    "time-lost-diamond:suffix:of-unmaking",
+    "time-lost-emerald:suffix:of-deadliness",
+    "time-lost-emerald:suffix:of-demolishing",
+    "time-lost-emerald:suffix:of-hunting",
+    "time-lost-emerald:suffix:of-nocking",
+    "time-lost-emerald:suffix:of-rapidity",
+    "time-lost-emerald:suffix:of-sequencing",
+    "time-lost-emerald:suffix:of-spearing",
+    "time-lost-ruby:prefix:incise",
+    "time-lost-sapphire:suffix:of-annihilating",
+    "time-lost-sapphire:suffix:of-annihilation",
+    "time-lost-sapphire:suffix:of-marshalling",
+    "time-lost-sapphire:suffix:of-unmaking"
+  ],
+  "confirmedRanges": {
+    "amulets": {
+      "spell_damage_+%": [
+        [
+          27,
+          30
+        ],
+        [
+          39,
+          45
+        ]
+      ],
+      "base_cast_speed_+%": [
+        [
+          25,
+          28
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    "rings": {
+      "fire_damage_+%": [
+        [
+          27,
+          30
+        ],
+        [
+          35,
+          40
+        ]
+      ],
+      "cold_damage_+%": [
+        [
+          27,
+          30
+        ],
+        [
+          35,
+          40
+        ]
+      ],
+      "lightning_damage_+%": [
+        [
+          27,
+          30
+        ],
+        [
+          35,
+          40
+        ]
+      ],
+      "chaos_damage_+%": [
+        [
+          27,
+          30
+        ],
+        [
+          35,
+          40
+        ]
+      ],
+      "base_cast_speed_+%": [
+        [
+          25,
+          28
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    "wands": {
+      "base_cast_speed_+%": [
+        [
+          33,
+          35
+        ],
+        [
+          28,
+          30
+        ]
+      ]
+    },
+    "foci": {
+      "base_cast_speed_+%": [
+        [
+          33,
+          35
+        ],
+        [
+          28,
+          30
+        ]
+      ]
+    },
+    "staves": {
+      "base_cast_speed_+%": [
+        [
+          50,
+          52
+        ],
+        [
+          43,
+          48
+        ]
+      ]
+    },
+    "body": {
+      "base_maximum_life": [
+        [
+          200,
+          214
+        ],
+        [
+          225,
+          250
+        ]
+      ]
+    },
+    "quivers": {
+      "base_projectile_speed_+%": [
+        [
+          42,
+          46
+        ],
+        [
+          36,
+          40
+        ]
+      ],
+      "damage_+%_with_bow_skills": [
+        [
+          51,
+          58
+        ],
+        [
+          41,
+          45
+        ]
+      ],
+      "attack_critical_strike_chance_+%": [
+        [
+          35,
+          38
+        ],
+        [
+          35,
+          40
+        ]
+      ]
+    }
+  }
+}

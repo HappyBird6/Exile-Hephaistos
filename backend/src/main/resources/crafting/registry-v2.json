@@ -5067,6 +5067,54 @@
       "serviceScope": "DEFERRED",
       "serviceScopeReason": "Deferred by explicit user scope instruction on 2026-10-04; retained code/catalog is not service availability.",
       "name": "Orb of Extraction"
+    },
+    {
+      "id": "CHILLING_FLUX",
+      "name": "Chilling Flux",
+      "category": "CURRENCY",
+      "sourceUrl": "https://pathofexile2.com/community/post/683",
+      "registrationStatus": "REGISTERED",
+      "effectStatus": "PENDING_RULE_VERIFICATION",
+      "solarStatus": "NOT_VALIDATED",
+      "action": null,
+      "reason": "Unavailable · 1.0 eligible targets and outcome weights unconfirmed.",
+      "serviceScope": "DEFERRED"
+    },
+    {
+      "id": "BLAZING_FLUX",
+      "name": "Blazing Flux",
+      "category": "CURRENCY",
+      "sourceUrl": "https://pathofexile2.com/community/post/683",
+      "registrationStatus": "REGISTERED",
+      "effectStatus": "PENDING_RULE_VERIFICATION",
+      "solarStatus": "NOT_VALIDATED",
+      "action": null,
+      "reason": "Unavailable · 1.0 eligible targets and outcome weights unconfirmed.",
+      "serviceScope": "DEFERRED"
+    },
+    {
+      "id": "CRACKLING_FLUX",
+      "name": "Crackling Flux",
+      "category": "CURRENCY",
+      "sourceUrl": "https://pathofexile2.com/community/post/683",
+      "registrationStatus": "REGISTERED",
+      "effectStatus": "PENDING_RULE_VERIFICATION",
+      "solarStatus": "NOT_VALIDATED",
+      "action": null,
+      "reason": "Unavailable · 1.0 eligible targets and outcome weights unconfirmed.",
+      "serviceScope": "DEFERRED"
+    },
+    {
+      "id": "VOID_FLUX",
+      "name": "Void Flux",
+      "category": "CURRENCY",
+      "sourceUrl": "https://pathofexile2.com/community/post/683",
+      "registrationStatus": "REGISTERED",
+      "effectStatus": "PENDING_RULE_VERIFICATION",
+      "solarStatus": "NOT_VALIDATED",
+      "action": null,
+      "reason": "Unavailable · 1.0 eligible targets and outcome weights unconfirmed.",
+      "serviceScope": "DEFERRED"
     }
   ],
   "assumptionLedger": [
@@ -6432,7 +6480,7 @@
       "source": "https://poe2db.tw/us/Dueling_Wand",
       "baseItemId": "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand13",
       "sourceSha256": "a514c92f4bdf3469568fdf7165b9b06e8b5a86e66479b81d70bebebc1684ba56",
-      "requiredCharacterLevel": 65
+      "requiredCharacterLevel": 61
     },
     "stoic": {
       "ruleVersion": "sceptre-workbench-essence-v1",
@@ -6781,9 +6829,8 @@
       "implicit": "siege-crossbow:implicit:base",
       "weaponProperties": [
         "Crossbows",
-        "Physical Damage: 29-115",
         "Critical Hit Chance: 5%",
-        "Attacks per Second: 1.65",
+        "Attacks per Second: 1.55",
         "Reload Time: 0.75"
       ],
       "requiredCharacterLevel": 79,
@@ -6803,9 +6850,8 @@
       "implicit": "gemini-crossbow:implicit:base",
       "weaponProperties": [
         "Crossbows",
-        "Physical Damage: 28-112",
         "Critical Hit Chance: 5%",
-        "Attacks per Second: 1.6",
+        "Attacks per Second: 1.55",
         "Reload Time: 1.1"
       ],
       "requiredCharacterLevel": 78,
@@ -6825,9 +6871,8 @@
       "implicit": "elegant-crossbow:implicit:base",
       "weaponProperties": [
         "Crossbows",
-        "Physical Damage: 31-123",
-        "Critical Hit Chance: 5%",
-        "Attacks per Second: 1.65",
+        "Critical Hit Chance: 8.5%",
+        "Attacks per Second: 1.55",
         "Reload Time: 0.85"
       ],
       "requiredCharacterLevel": 78,
@@ -6869,10 +6914,9 @@
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
         "Crossbows",
-        "Physical Damage: 33-132",
         "Critical Hit Chance: 5%",
-        "Attacks per Second: 1.6",
-        "Reload Time: 0.8"
+        "Attacks per Second: 1.55",
+        "Reload Time: 1"
       ],
       "requiredCharacterLevel": 77,
       "requiredStrength": 89,
@@ -6894,7 +6938,7 @@
         "Physical Damage: 31-124",
         "Critical Hit Chance: 5%",
         "Attacks per Second: 1.6",
-        "Reload Time: 0.8"
+        "Reload Time: 0.6"
       ],
       "requiredCharacterLevel": 72,
       "requiredStrength": 82,
@@ -7219,9 +7263,8 @@
       "implicit": "fortified-hammer:implicit:base",
       "weaponProperties": [
         "One Hand Maces",
-        "Physical Damage: 60-73",
         "Critical Hit Chance: 5%",
-        "Attacks per Second: 1.4",
+        "Attacks per Second: 1.3",
         "Weapon Range: 1.3"
       ],
       "requiredCharacterLevel": 79,
@@ -7241,9 +7284,8 @@
       "implicit": "strife-pick:implicit:base",
       "weaponProperties": [
         "One Hand Maces",
-        "Physical Damage: 49-66",
         "Critical Hit Chance: 7%",
-        "Attacks per Second: 1.45",
+        "Attacks per Second: 1.4",
         "Weapon Range: 1.3"
       ],
       "requiredCharacterLevel": 78,
@@ -7263,9 +7305,8 @@
       "implicit": "akoyan-club:implicit:base",
       "weaponProperties": [
         "One Hand Maces",
-        "Physical Damage: 46-76",
         "Critical Hit Chance: 5%",
-        "Attacks per Second: 1.45",
+        "Attacks per Second: 1.4",
         "Weapon Range: 1.3"
       ],
       "requiredCharacterLevel": 78,
@@ -7351,9 +7392,8 @@
       "implicit": "aegis-quarterstaff:implicit:base",
       "weaponProperties": [
         "Quarterstaves",
-        "Physical Damage: 58-97",
         "Critical Hit Chance: 10%",
-        "Attacks per Second: 1.4",
+        "Attacks per Second: 1.3",
         "Weapon Range: 1.4"
       ],
       "requiredCharacterLevel": 79,
@@ -7374,9 +7414,8 @@
       "implicit": "bolting-quarterstaff:implicit:base",
       "weaponProperties": [
         "Quarterstaves",
-        "Physical Damage: 24-97",
         "Critical Hit Chance: 10%",
-        "Attacks per Second: 1.4",
+        "Attacks per Second: 1.35",
         "Weapon Range: 1.4"
       ],
       "requiredCharacterLevel": 78,
@@ -7397,9 +7436,8 @@
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
         "Quarterstaves",
-        "Physical Damage: 99-133",
         "Critical Hit Chance: 0%",
-        "Attacks per Second: 1.5",
+        "Attacks per Second: 1.4",
         "Weapon Range: 1.4"
       ],
       "requiredCharacterLevel": 78,
@@ -7443,9 +7481,8 @@
       "implicit": "flying-spear:implicit:base",
       "weaponProperties": [
         "Spears",
-        "Physical Damage: 46-77",
         "Critical Hit Chance: 5%",
-        "Attacks per Second: 1.6",
+        "Attacks per Second: 1.55",
         "Weapon Range: 1.5"
       ],
       "requiredCharacterLevel": 78,
@@ -7466,9 +7503,8 @@
       "implicit": "akoyan-spear:implicit:base",
       "weaponProperties": [
         "Spears",
-        "Physical Damage: 39-72",
-        "Critical Hit Chance: 7%",
-        "Attacks per Second: 1.6",
+        "Critical Hit Chance: 7.5%",
+        "Attacks per Second: 1.55",
         "Weapon Range: 1.5"
       ],
       "requiredCharacterLevel": 78,
@@ -7591,7 +7627,7 @@
         "Staves",
         "Grants Skill: Consecrate"
       ],
-      "requiredCharacterLevel": 56,
+      "requiredCharacterLevel": 58,
       "requiredStrength": 0,
       "requiredDexterity": 0,
       "requiredIntelligence": 99,
@@ -8965,7 +9001,7 @@
       "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow13",
       "sourceSha256": "56aeb99ca363717d36f1249240e9bad089c4fcbc6fd975ae8535d6b26816981b",
       "implicit": "NONE_IN_REVIEWED_BASE",
-      "requiredCharacterLevel": 65,
+      "requiredCharacterLevel": 61,
       "requiredDexterity": 114,
       "weaponProperties": [
         "Physical Damage: 45-75",
@@ -9094,11 +9130,9 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_CROSSBOW_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
-        "Crossbows",
-        "Physical Damage: 27-109",
         "Critical Hit Chance: 5%",
-        "Attacks per Second: 1.6",
-        "Reload Time: 0.8"
+        "Attacks per Second: 1.55",
+        "Reload Time: 1"
       ],
       "requiredCharacterLevel": 62,
       "requiredStrength": 60,
@@ -9160,11 +9194,10 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_CROSSBOW_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
-        "Crossbows",
         "Physical Damage: 23-92",
         "Critical Hit Chance: 5%",
         "Attacks per Second: 1.6",
-        "Reload Time: 0.8"
+        "Reload Time: 0.6"
       ],
       "requiredCharacterLevel": 51,
       "requiredStrength": 50,
@@ -9182,10 +9215,8 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_CROSSBOW_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
-        "Crossbows",
-        "Physical Damage: 22-89",
         "Critical Hit Chance: 5%",
-        "Attacks per Second: 1.55",
+        "Attacks per Second: 1.45",
         "Reload Time: 0.75"
       ],
       "requiredCharacterLevel": 48,
@@ -9204,10 +9235,8 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_CROSSBOW_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
-        "Crossbows",
-        "Physical Damage: 30-119",
         "Critical Hit Chance: 5%",
-        "Attacks per Second: 1.55",
+        "Attacks per Second: 1.45",
         "Reload Time: 0.75"
       ],
       "requiredCharacterLevel": 67,
@@ -9264,7 +9293,7 @@
       "baseItemId": "Metadata/Items/Armours/BodyArmours/FourBodyDex13",
       "sourceSha256": "bdd060f68203ebdf5327fc61454bc87d7f1cd7a74e66545d182261bed099e7ba",
       "baseArmour": 0,
-      "requiredCharacterLevel": 65,
+      "requiredCharacterLevel": 61,
       "requiredStrength": 0,
       "qualityMaximum": 20,
       "implicit": "NONE_IN_REVIEWED_BASE",
@@ -9324,7 +9353,7 @@
       "baseItemId": "Metadata/Items/Armours/BodyArmours/FourBodyInt13",
       "sourceSha256": "cb83ba3e8341c40557624bb77f912353b6e941403c56318658eb41aa9b1d8bef",
       "baseArmour": 0,
-      "requiredCharacterLevel": 65,
+      "requiredCharacterLevel": 61,
       "requiredStrength": 0,
       "qualityMaximum": 20,
       "implicit": "NONE_IN_REVIEWED_BASE",
@@ -10539,7 +10568,7 @@
       "sourceSha256": "d43f82b8f2d7156dde5008df7f974640b0180eff223a39cd9a92d8fdad3b2ec4",
       "baseArmour": 0,
       "baseEnergyShield": 25,
-      "requiredCharacterLevel": 65,
+      "requiredCharacterLevel": 61,
       "requiredStrength": 0,
       "requiredIntelligence": 44,
       "qualityMaximum": 20,
@@ -10849,10 +10878,8 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_QUARTERSTAFF_SPEAR_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
-        "Quarterstaves",
-        "Physical Damage: 59-79",
         "Critical Hit Chance: 0%",
-        "Attacks per Second: 1.5",
+        "Attacks per Second: 1.4",
         "Weapon Range: 1.4"
       ],
       "requiredCharacterLevel": 49,
@@ -13789,10 +13816,8 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_CROSSBOW_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
-        "Crossbows",
-        "Physical Damage: 11-26",
         "Critical Hit Chance: 5%",
-        "Attacks per Second: 1.55",
+        "Attacks per Second: 1.45",
         "Reload Time: 0.75"
       ],
       "requiredCharacterLevel": 10,
@@ -13811,11 +13836,10 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_CROSSBOW_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
-        "Crossbows",
         "Physical Damage: 12-36",
         "Critical Hit Chance: 5%",
         "Attacks per Second: 1.6",
-        "Reload Time: 0.8"
+        "Reload Time: 0.6"
       ],
       "requiredCharacterLevel": 16,
       "requiredStrength": 19,
@@ -13833,10 +13857,8 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_CROSSBOW_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
-        "Crossbows",
-        "Physical Damage: 12-50",
         "Critical Hit Chance: 5%",
-        "Attacks per Second: 1.7",
+        "Attacks per Second: 1.65",
         "Reload Time: 0.7"
       ],
       "requiredCharacterLevel": 26,
@@ -13855,10 +13877,8 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_CROSSBOW_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
-        "Crossbows",
-        "Physical Damage: 18-72",
         "Critical Hit Chance: 5%",
-        "Attacks per Second: 1.6",
+        "Attacks per Second: 1.55",
         "Reload Time: 0.8"
       ],
       "requiredCharacterLevel": 38,
@@ -13877,10 +13897,8 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_CROSSBOW_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
-        "Crossbows",
-        "Physical Damage: 20-80",
         "Critical Hit Chance: 7%",
-        "Attacks per Second: 1.6",
+        "Attacks per Second: 1.5",
         "Reload Time: 0.85"
       ],
       "requiredCharacterLevel": 45,
@@ -14506,7 +14524,7 @@
       "sourceSha256": "c6ab13a368179068c80fe4fbb891c233c5e80ab6a51504bb0dc800fd85cefa73",
       "baseArmour": 0,
       "baseEnergyShield": 0,
-      "requiredCharacterLevel": 65,
+      "requiredCharacterLevel": 61,
       "requiredStrength": 0,
       "requiredIntelligence": 0,
       "qualityMaximum": 20,
@@ -14732,7 +14750,7 @@
       "sourceSha256": "498eb735a6631839dbb2719fc6e0a9b8e86d135286120744754e9c64c2a670e3",
       "baseArmour": 89,
       "baseEnergyShield": 0,
-      "requiredCharacterLevel": 65,
+      "requiredCharacterLevel": 61,
       "requiredStrength": 44,
       "requiredIntelligence": 0,
       "qualityMaximum": 20,
@@ -16031,7 +16049,7 @@
       ],
       "baseItemId": "Metadata/Items/Armours/Helmets/FourHelmetInt11",
       "sourceSha256": "6098588e77fec32ba523756dd7cf6886778bec63300aaf0d875bf02e09faffc2",
-      "requiredCharacterLevel": 65,
+      "requiredCharacterLevel": 61,
       "requiredStrength": 0,
       "weightPolicy": "UNVERIFIED_GAME_WEIGHTS_EXPLICIT_UNIFORM_ELIGIBLE_CANDIDATES",
       "baseEvasion": 0,
@@ -16598,7 +16616,7 @@
       ],
       "baseItemId": "Metadata/Items/Armours/Helmets/FourHelmetDexInt8",
       "sourceSha256": "aeb96fc7e4d38066c33b08ee61d340ab65a05c6e5697d803284dcd13908d4deb",
-      "requiredCharacterLevel": 65,
+      "requiredCharacterLevel": 61,
       "requiredStrength": 0,
       "weightPolicy": "UNVERIFIED_GAME_WEIGHTS_EXPLICIT_UNIFORM_ELIGIBLE_CANDIDATES",
       "baseEvasion": 163,
@@ -17719,10 +17737,8 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_QUARTERSTAFF_SPEAR_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
-        "Quarterstaves",
-        "Physical Damage: 16-26",
-        "Critical Hit Chance: 12%",
-        "Attacks per Second: 1.4",
+        "Critical Hit Chance: 13%",
+        "Attacks per Second: 1.3",
         "Weapon Range: 1.4"
       ],
       "requiredCharacterLevel": 11,
@@ -17742,10 +17758,8 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_QUARTERSTAFF_SPEAR_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
-        "Quarterstaves",
-        "Physical Damage: 19-39",
         "Critical Hit Chance: 10%",
-        "Attacks per Second: 1.5",
+        "Attacks per Second: 1.4",
         "Weapon Range: 1.4"
       ],
       "requiredCharacterLevel": 20,
@@ -17765,10 +17779,8 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_QUARTERSTAFF_SPEAR_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
-        "Quarterstaves",
-        "Physical Damage: 28-51",
         "Critical Hit Chance: 10%",
-        "Attacks per Second: 1.4",
+        "Attacks per Second: 1.35",
         "Weapon Range: 1.4"
       ],
       "requiredCharacterLevel": 28,
@@ -17788,10 +17800,8 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_QUARTERSTAFF_SPEAR_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
-        "Quarterstaves",
-        "Physical Damage: 29-60",
         "Critical Hit Chance: 10%",
-        "Attacks per Second: 1.4",
+        "Attacks per Second: 1.35",
         "Weapon Range: 1.4"
       ],
       "requiredCharacterLevel": 33,
@@ -17857,13 +17867,12 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_QUARTERSTAFF_SPEAR_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
-        "Quarterstaves",
         "Physical Damage: 57-94",
         "Critical Hit Chance: 10%",
         "Attacks per Second: 1.4",
         "Weapon Range: 1.4"
       ],
-      "requiredCharacterLevel": 65,
+      "requiredCharacterLevel": 61,
       "requiredStrength": 0,
       "requiredDexterity": 89,
       "requiredIntelligence": 36,
@@ -17880,10 +17889,8 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_QUARTERSTAFF_SPEAR_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
-        "Quarterstaves",
-        "Physical Damage: 42-71",
-        "Critical Hit Chance: 12%",
-        "Attacks per Second: 1.4",
+        "Critical Hit Chance: 13%",
+        "Attacks per Second: 1.3",
         "Weapon Range: 1.4"
       ],
       "requiredCharacterLevel": 48,
@@ -17903,10 +17910,8 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_QUARTERSTAFF_SPEAR_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
-        "Quarterstaves",
-        "Physical Damage: 39-82",
         "Critical Hit Chance: 10%",
-        "Attacks per Second: 1.5",
+        "Attacks per Second: 1.4",
         "Weapon Range: 1.4"
       ],
       "requiredCharacterLevel": 54,
@@ -17926,10 +17931,8 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_QUARTERSTAFF_SPEAR_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
-        "Quarterstaves",
-        "Physical Damage: 45-94",
         "Critical Hit Chance: 10%",
-        "Attacks per Second: 1.4",
+        "Attacks per Second: 1.35",
         "Weapon Range: 1.4"
       ],
       "requiredCharacterLevel": 59,
@@ -17949,10 +17952,8 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_QUARTERSTAFF_SPEAR_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
-        "Quarterstaves",
-        "Physical Damage: 55-91",
-        "Critical Hit Chance: 12%",
-        "Attacks per Second: 1.4",
+        "Critical Hit Chance: 13%",
+        "Attacks per Second: 1.3",
         "Weapon Range: 1.4"
       ],
       "requiredCharacterLevel": 67,
@@ -17972,10 +17973,8 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_QUARTERSTAFF_SPEAR_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
-        "Quarterstaves",
-        "Physical Damage: 50-103",
         "Critical Hit Chance: 10%",
-        "Attacks per Second: 1.5",
+        "Attacks per Second: 1.4",
         "Weapon Range: 1.4"
       ],
       "requiredCharacterLevel": 72,
@@ -17995,10 +17994,8 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_QUARTERSTAFF_SPEAR_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
-        "Quarterstaves",
-        "Physical Damage: 65-108",
         "Critical Hit Chance: 10%",
-        "Attacks per Second: 1.4",
+        "Attacks per Second: 1.35",
         "Weapon Range: 1.4"
       ],
       "requiredCharacterLevel": 77,
@@ -18243,7 +18240,7 @@
         "Base Movement Speed: -0.03",
         "Grants Skill: Raise Shield"
       ],
-      "requiredCharacterLevel": 65,
+      "requiredCharacterLevel": 61,
       "requiredStrength": 91,
       "requiredDexterity": 0,
       "requiredIntelligence": 0,
@@ -18404,7 +18401,7 @@
         "Base Movement Speed: -0.015",
         "Grants Skill: Raise Shield"
       ],
-      "requiredCharacterLevel": 46,
+      "requiredCharacterLevel": 45,
       "requiredStrength": 37,
       "requiredDexterity": 37,
       "requiredIntelligence": 0,
@@ -20135,10 +20132,8 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_MACE_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
-        "One Hand Maces",
-        "Physical Damage: 11-17",
         "Critical Hit Chance: 5%",
-        "Attacks per Second: 1.55",
+        "Attacks per Second: 1.45",
         "Weapon Range: 1.3"
       ],
       "requiredCharacterLevel": 10,
@@ -20157,10 +20152,8 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_MACE_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
-        "One Hand Maces",
-        "Physical Damage: 15-24",
         "Critical Hit Chance: 5%",
-        "Attacks per Second: 1.45",
+        "Attacks per Second: 1.4",
         "Weapon Range: 1.3"
       ],
       "requiredCharacterLevel": 16,
@@ -20179,10 +20172,8 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_MACE_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
-        "One Hand Maces",
-        "Physical Damage: 18-38",
         "Critical Hit Chance: 5%",
-        "Attacks per Second: 1.4",
+        "Attacks per Second: 1.35",
         "Weapon Range: 1.3"
       ],
       "requiredCharacterLevel": 26,
@@ -20201,10 +20192,8 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_MACE_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
-        "One Hand Maces",
-        "Physical Damage: 28-38",
         "Critical Hit Chance: 5%",
-        "Attacks per Second: 1.45",
+        "Attacks per Second: 1.4",
         "Weapon Range: 1.3"
       ],
       "requiredCharacterLevel": 33,
@@ -20223,10 +20212,8 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_MACE_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
-        "One Hand Maces",
-        "Physical Damage: 33-49",
         "Critical Hit Chance: 6.5%",
-        "Attacks per Second: 1.45",
+        "Attacks per Second: 1.35",
         "Weapon Range: 1.3"
       ],
       "requiredCharacterLevel": 45,
@@ -20267,13 +20254,12 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_MACE_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
-        "One Hand Maces",
         "Physical Damage: 40-60",
         "Critical Hit Chance: 5%",
         "Attacks per Second: 1.45",
         "Weapon Range: 1.3"
       ],
-      "requiredCharacterLevel": 55,
+      "requiredCharacterLevel": 57,
       "requiredStrength": 97,
       "requiredDexterity": 0,
       "augmentSockets": null,
@@ -20289,13 +20275,12 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_MACE_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
-        "One Hand Maces",
         "Physical Damage: 44-73",
         "Critical Hit Chance: 5%",
         "Attacks per Second: 1.45",
         "Weapon Range: 1.3"
       ],
-      "requiredCharacterLevel": 65,
+      "requiredCharacterLevel": 61,
       "requiredStrength": 114,
       "requiredDexterity": 0,
       "augmentSockets": null,
@@ -20311,10 +20296,8 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_MACE_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
-        "One Hand Maces",
-        "Physical Damage: 33-50",
         "Critical Hit Chance: 5%",
-        "Attacks per Second: 1.55",
+        "Attacks per Second: 1.45",
         "Weapon Range: 1.3"
       ],
       "requiredCharacterLevel": 48,
@@ -20333,10 +20316,8 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_MACE_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
-        "One Hand Maces",
-        "Physical Damage: 33-69",
         "Critical Hit Chance: 5%",
-        "Attacks per Second: 1.4",
+        "Attacks per Second: 1.35",
         "Weapon Range: 1.3"
       ],
       "requiredCharacterLevel": 54,
@@ -20355,10 +20336,8 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_MACE_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
-        "One Hand Maces",
-        "Physical Damage: 45-61",
         "Critical Hit Chance: 5%",
-        "Attacks per Second: 1.45",
+        "Attacks per Second: 1.4",
         "Weapon Range: 1.3"
       ],
       "requiredCharacterLevel": 59,
@@ -20377,10 +20356,8 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_MACE_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
-        "One Hand Maces",
-        "Physical Damage: 45-67",
         "Critical Hit Chance: 5%",
-        "Attacks per Second: 1.55",
+        "Attacks per Second: 1.45",
         "Weapon Range: 1.3"
       ],
       "requiredCharacterLevel": 67,
@@ -20399,10 +20376,8 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_MACE_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
-        "One Hand Maces",
-        "Physical Damage: 43-89",
         "Critical Hit Chance: 5%",
-        "Attacks per Second: 1.4",
+        "Attacks per Second: 1.35",
         "Weapon Range: 1.3"
       ],
       "requiredCharacterLevel": 72,
@@ -20421,10 +20396,8 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_MACE_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
-        "One Hand Maces",
-        "Physical Damage: 51-84",
         "Critical Hit Chance: 5%",
-        "Attacks per Second: 1.45",
+        "Attacks per Second: 1.4",
         "Weapon Range: 1.3"
       ],
       "requiredCharacterLevel": 77,
@@ -20443,10 +20416,8 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_MACE_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
-        "Two Hand Maces",
-        "Physical Damage: 13-18",
         "Critical Hit Chance: 5%",
-        "Attacks per Second: 1.1",
+        "Attacks per Second: 1.2",
         "Weapon Range: 1.5"
       ],
       "requiredCharacterLevel": 0,
@@ -20465,10 +20436,8 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_MACE_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
-        "Two Hand Maces",
-        "Physical Damage: 32-48",
         "Critical Hit Chance: 5%",
-        "Attacks per Second: 1.1",
+        "Attacks per Second: 1.15",
         "Weapon Range: 1.5"
       ],
       "requiredCharacterLevel": 16,
@@ -20597,13 +20566,11 @@
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_MACE_IMPLICIT",
       "implicit": "NONE_IN_REVIEWED_BASE",
       "weaponProperties": [
-        "Two Hand Maces",
-        "Physical Damage: 96-144",
         "Critical Hit Chance: 5%",
-        "Attacks per Second: 1.1",
+        "Attacks per Second: 1",
         "Weapon Range: 1.5"
       ],
-      "requiredCharacterLevel": 65,
+      "requiredCharacterLevel": 61,
       "requiredStrength": 114,
       "requiredDexterity": 0,
       "augmentSockets": null,
@@ -20805,13 +20772,13 @@
   },
   "serviceScope": {
     "date": "2026-11-26",
-    "registered": 220,
+    "registered": 224,
     "active": 178,
     "implementedActive": 178,
     "defaultImplemented": 171,
     "optInLegacyImplemented": 7,
     "pending": 0,
-    "deferred": 42,
+    "deferred": 46,
     "previousDeferred": 65,
     "newDeferred": 11,
     "catalystService": "VERIFIED_RESTRICTED_BASE_APPLICATION",

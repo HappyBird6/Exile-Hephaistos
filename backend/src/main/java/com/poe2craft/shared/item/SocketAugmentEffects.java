@@ -96,6 +96,7 @@ public final class SocketAugmentEffects {
     var factor = BigDecimal.valueOf(multiplier);
     long bonus =
         installed.stream()
+            .filter(a -> !CatalogReleaseAvailability.runePending(a.augmentId()))
             .map(a -> AugmentCraftingRules.effect(a.augmentId()).runeEffectPercent())
             .mapToLong(percent -> BigDecimal.valueOf(percent).multiply(factor).longValue())
             .sum();
@@ -117,6 +118,7 @@ public final class SocketAugmentEffects {
       List<ItemState.InstalledAugment> installed,
       double multiplier,
       boolean bonded) {
+    if (CatalogReleaseAvailability.runePending(id)) return List.of();
     double amount = multiplier;
     if (SocketAugments.kind(id).equals("Rune"))
       amount =
