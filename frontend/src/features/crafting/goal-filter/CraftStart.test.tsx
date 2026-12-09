@@ -1,4 +1,6 @@
 import { startBases } from './startItem'
+import hammerCatalog from '../../../../../backend/src/main/resources/catalog/fortified-hammer/catalog.json'
+import { loadAcquisitionRoutes } from '../method-search/acquisitionRouteApi'
 import { startInventoryQuery, startInitialQuery } from './startCatalog'
 import { loadProvenance } from '../basic-paths/api'
 import { cleanup } from '@testing-library/react'
@@ -24,6 +26,7 @@ import { createItemPresentation } from '../path-tree/presentation'
 import { AcquisitionRouteResults as MethodSearch } from '../method-search/AcquisitionRouteResults'
 import { ItemCard } from '../ItemCard'
 import { requestFixture } from '../path-tree/fixtures.test-support'
+import { createCraftingRequest } from '../path-tree/request'
 import { locales, setLocale } from '../../../shared/i18n/i18n'
 import { craftStartMessages } from './craftStartMessages'
 import { CraftStart } from './CraftStart'
@@ -1273,6 +1276,124 @@ it('sends the chosen catalyst only with Quality 40 and clears the choice when sw
   expect(receive.mock.lastCall![0].request).not.toHaveProperty(
     'qualityCatalyst',
   )
+})
+
+it('posts the restored quality 50 hammer with its rune from the start button', async () => {
+  const base = 'fortified-hammer'
+  const implicits = [
+    {
+      modifierId: hammerCatalog.base.implicitModifierId,
+      values: { 'local_weapon_daze_chance_%': 40 },
+      fractured: false,
+    },
+  ]
+  const hammer = {
+    ...solar,
+    metadata: hammerCatalog.metadata,
+    modifiers: Object.fromEntries(
+      hammerCatalog.modifiers.map((modifier) => [modifier.id, modifier]),
+    ),
+    state: {
+      ...solar.state,
+      snapshotId: hammerCatalog.metadata.snapshotId,
+      baseItemId: hammerCatalog.base.id,
+      implicits,
+    },
+  }
+  const fixture = requestFixture()
+  const item: CreateRequest['start']['item'] = {
+    ...fixture.start.item,
+    snapshotId: hammer.state.snapshotId,
+    baseItemId: hammer.state.baseItemId,
+    implicits,
+    explicits: [],
+    rarity: 'RARE' as const,
+    augmentSockets: 1,
+    equipmentQuality: 50,
+    qualityInfused: true,
+    installedAugments: [{ slotIndex: 0, augmentId: 'Legacy_of_Serles_Grit' }],
+  }
+  const goal = testRouteGoal(emptyGoal(item, 'test-catalog'), true)
+  goal.general.quality = 50
+  const request = createCraftingRequest(item, goal, {
+    ...fixture.start.provenance,
+    rulesetIdentity: solar.rulesetIdentity,
+  })
+  saveSupport('support-test-start', {
+    base,
+    text: 'Fortified Hammer',
+    item,
+    rulesetIdentity: solar.rulesetIdentity,
+    abstractQuality40: false,
+    editing: true,
+    started: false,
+    levelEdited: false,
+    testQualityChoice: '',
+    searchRequest: request,
+  })
+
+  const posted = vi.fn()
+  vi.stubGlobal(
+    'fetch',
+    vi.fn(async (input: RequestInfo | URL, init?: RequestInit) => {
+      const url = String(input)
+      if (url.includes('/registry'))
+        return jsonResponse({ workbenchBases: { [base]: {} }, entries: [] })
+      if (url.endsWith('/goal-filters/routes')) {
+        posted(init?.method, JSON.parse(String(init?.body)))
+        return new Response(
+          JSON.stringify({ routes: [], cards: [], complete: true }),
+          {
+            headers: {
+              'Content-Type': 'application/json',
+              'X-Crafting-Ruleset': solar.rulesetIdentity,
+            },
+          },
+        )
+      }
+      return jsonResponse(hammer)
+    }),
+  )
+  function Results({ request }: { request: CreateRequest }) {
+    useEffect(() => {
+      const controller = new AbortController()
+      void loadAcquisitionRoutes(request, controller.signal).catch(() => {})
+      return () => controller.abort()
+    }, [request])
+    return null
+  }
+  render(
+    <QueryClientProvider
+      client={
+        new QueryClient({ defaultOptions: { queries: { retry: false } } })
+      }
+    >
+      <CraftStart active results={Results} />
+    </QueryClientProvider>,
+  )
+
+  const start = await screen.findByRole('button', { name: 'Start Crafting' })
+  await waitFor(() => expect(start).toBeEnabled())
+  fireEvent.click(start)
+  await waitFor(() =>
+    expect(posted).toHaveBeenCalledWith(
+      'POST',
+      expect.objectContaining({
+        item: expect.objectContaining({
+          baseItemId: item.baseItemId,
+          equipmentQuality: 50,
+          qualityInfused: true,
+          installedAugments: item.installedAugments,
+        }),
+        goal: expect.objectContaining({
+          general: expect.objectContaining({ quality: 50 }),
+        }),
+      }),
+    ),
+  )
+  expect(() =>
+    createPathSearchRequest(item, request.goal, request.start.provenance),
+  ).toThrow()
 })
 
 it('keeps the restored quality route through an unfinished catalog snapshot and invalidates it on explicit edit', async () => {

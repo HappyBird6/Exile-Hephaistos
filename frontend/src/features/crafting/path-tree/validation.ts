@@ -140,8 +140,11 @@ export function percent(value: Fraction): string {
   const tail = (scaled % 100000n).toString().padStart(5, '0').replace(/0+$/, '')
   return `≈${scaled / 100000n}${tail ? '.' + tail : ''}%`
 }
-export function validateRequest(request: CreateRequest) {
-  assertShape('createRequest', request)
+export function validateRequest(
+  request: CreateRequest,
+  contract: 'createRequest' | 'craftingRequest' = 'createRequest',
+) {
+  assertShape(contract, request)
   if (request.observations.some((n) => BigInt(n) > 9223372036854775807n))
     invalid()
 }

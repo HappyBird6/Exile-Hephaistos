@@ -29,7 +29,7 @@ import type { ItemCardData } from '../itemCardData'
 import { toItemCard } from '../itemCardData'
 import { ConnectedGoalFilter } from './ConnectedGoalFilter'
 import type { SearchGoalSnapshot } from './ConnectedGoalFilter'
-import { createPathSearchRequest } from '../path-tree'
+import { createCraftingRequest } from '../path-tree/request'
 import type { CreateRequest } from '../path-tree'
 import { loadProvenance } from '../basic-paths/api'
 import { pathTreeMessages } from '../path-tree/messages'
@@ -1135,7 +1135,7 @@ export function CraftStart({
                   onClick={() => {
                     let searchRequest: CreateRequest
                     try {
-                      searchRequest = createPathSearchRequest(
+                      searchRequest = createCraftingRequest(
                         draft.item!,
                         draft.searchGoal!.goal,
                         provenance.data!,

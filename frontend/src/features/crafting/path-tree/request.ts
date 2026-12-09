@@ -6,11 +6,12 @@ import type { CreateRequest, Item } from './types'
 import { validateRequest } from './validation'
 
 /** Serialize existing optional ItemState defaults, without changing rolls or the goal AST. */
-export function createPathSearchRequest(
+function buildRequest(
   item: ConcreteItem | Item,
   goal: GoalFilter,
   provenance: Provenance,
-  activeOmens: string[] = [],
+  activeOmens: string[],
+  contract: 'createRequest' | 'craftingRequest',
 ): CreateRequest {
   const modifier = (m: ConcreteItem['explicits'][number]) => ({
     ...m,
@@ -37,6 +38,26 @@ export function createPathSearchRequest(
     activeOmens,
     observations: ['100', '300', '500'],
   }) as CreateRequest
-  validateRequest(request)
+  validateRequest(request, contract)
   return request
+}
+
+/** Build a creation request for the v1 path-search endpoint. */
+export function createPathSearchRequest(
+  item: ConcreteItem | Item,
+  goal: GoalFilter,
+  provenance: Provenance,
+  activeOmens: string[] = [],
+): CreateRequest {
+  return buildRequest(item, goal, provenance, activeOmens, 'createRequest')
+}
+
+/** Build a support request from the complete workbench item state. */
+export function createCraftingRequest(
+  item: ConcreteItem | Item,
+  goal: GoalFilter,
+  provenance: Provenance,
+  activeOmens: string[] = [],
+): CreateRequest {
+  return buildRequest(item, goal, provenance, activeOmens, 'craftingRequest')
 }
