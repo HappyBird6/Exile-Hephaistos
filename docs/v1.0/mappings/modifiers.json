@@ -17812,6 +17812,81 @@
       "id": "m02qy",
       "sourceKey": "fortified-hammer:implicit:slam-jagged-ground",
       "retired": false
+    },
+    {
+      "id": "m02qz",
+      "sourceKey": "akoyan-club:implicit:kill-glory",
+      "retired": false
+    },
+    {
+      "id": "m02r0",
+      "sourceKey": "blackfire-crossbow:implicit:ignite-magnitude",
+      "retired": false
+    },
+    {
+      "id": "m02r1",
+      "sourceKey": "bleak-crossbow:implicit:extra-bolt",
+      "retired": false
+    },
+    {
+      "id": "m02r2",
+      "sourceKey": "brigand-mace:implicit:break-armour",
+      "retired": false
+    },
+    {
+      "id": "m02r3",
+      "sourceKey": "construct-crossbow:implicit:extra-bolt",
+      "retired": false
+    },
+    {
+      "id": "m02r4",
+      "sourceKey": "crown-mace:implicit:empowered-aftershock",
+      "retired": false
+    },
+    {
+      "id": "m02r5",
+      "sourceKey": "desolate-crossbow:implicit:extra-bolt",
+      "retired": false
+    },
+    {
+      "id": "m02r6",
+      "sourceKey": "elegant-crossbow:implicit:extra-pierce",
+      "retired": false
+    },
+    {
+      "id": "m02r7",
+      "sourceKey": "gemini-crossbow:implicit:rain-projectile",
+      "retired": false
+    },
+    {
+      "id": "m02r8",
+      "sourceKey": "marauding-mace:implicit:break-armour",
+      "retired": false
+    },
+    {
+      "id": "m02r9",
+      "sourceKey": "marching-mace:implicit:empowered-aftershock",
+      "retired": false
+    },
+    {
+      "id": "m02ra",
+      "sourceKey": "morning-star:implicit:sunder-armour",
+      "retired": false
+    },
+    {
+      "id": "m02rb",
+      "sourceKey": "plated-mace:implicit:empowered-aftershock",
+      "retired": false
+    },
+    {
+      "id": "m02rc",
+      "sourceKey": "spiked-club:implicit:strike-range",
+      "retired": false
+    },
+    {
+      "id": "m02rd",
+      "sourceKey": "toxic-quiver:implicit:poison-magnitude",
+      "retired": false
     }
   ]
 }

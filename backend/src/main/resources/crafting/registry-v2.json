@@ -6564,7 +6564,8 @@
       ],
       "baseItemId": "Metadata/Items/Belts/FourBelt2",
       "sourceSha256": "1f5834b2d03510ab99fd5c936ca6ae8a1404fdbfa83345a18ca5652e652ba9ff",
-      "requiredCharacterLevel": 0
+      "requiredCharacterLevel": 0,
+      "implicit": "linen-belt:implicit:base"
     },
     "wide-belt": {
       "ruleVersion": "belt-workbench-perfect-essence-v1",
@@ -6847,7 +6848,7 @@
       "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow5Endgame",
       "sourceSha256": "54c6da52c1cbdbf2ddc15ab490c89e8c4253de4c216e7f37c6f7f5ba6e833b4b",
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_CROSSBOW_IMPLICIT",
-      "implicit": "gemini-crossbow:implicit:base",
+      "implicit": "gemini-crossbow:implicit:rain-projectile",
       "weaponProperties": [
         "Crossbows",
         "Critical Hit Chance: 5%",
@@ -6868,7 +6869,7 @@
       "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow10Endgame",
       "sourceSha256": "1e5348b7a28fb5b30a0f6487a3b5985ef8f1e9b3fa10b5d764d5d41a6783f5e7",
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_CROSSBOW_IMPLICIT",
-      "implicit": "elegant-crossbow:implicit:base",
+      "implicit": "elegant-crossbow:implicit:extra-pierce",
       "weaponProperties": [
         "Crossbows",
         "Critical Hit Chance: 8.5%",
@@ -6911,7 +6912,7 @@
       "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8Endgame",
       "sourceSha256": "48b7c0895494a5c57552c4bed46d05833c888db464dd15c2d4ca7da9385596fa",
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_CROSSBOW_IMPLICIT",
-      "implicit": "NONE_IN_REVIEWED_BASE",
+      "implicit": "desolate-crossbow:implicit:extra-bolt",
       "weaponProperties": [
         "Crossbows",
         "Critical Hit Chance: 5%",
@@ -7152,7 +7153,7 @@
       "baseItemId": "Metadata/Items/Quivers/FourQuiver6",
       "sourceSha256": "cf5eb38813326a813e5f374923abdb0097e94bf25ef9ca0a70d5e392b21c4684",
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_QUIVER_IMPLICIT",
-      "implicit": "toxic-quiver:implicit:base",
+      "implicit": "toxic-quiver:implicit:poison-magnitude",
       "sourceProperties": [
         "Can only be equipped if you are wielding a Bow."
       ],
@@ -7302,7 +7303,7 @@
       "baseItemId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace10Endgame",
       "sourceSha256": "c14246a0e6f2caf954b1b9b2e347f01f534515dc2dbf7f21e0fcfc31ae339cad",
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_MACE_IMPLICIT",
-      "implicit": "akoyan-club:implicit:base",
+      "implicit": "akoyan-club:implicit:kill-glory",
       "weaponProperties": [
         "One Hand Maces",
         "Critical Hit Chance: 5%",
@@ -9128,7 +9129,7 @@
       "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8Cruel",
       "sourceSha256": "2bfbd19ed37c57642db485a23acbfeaff0468260e24e3d0c2d90b9b10210eb05",
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_CROSSBOW_IMPLICIT",
-      "implicit": "NONE_IN_REVIEWED_BASE",
+      "implicit": "bleak-crossbow:implicit:extra-bolt",
       "weaponProperties": [
         "Critical Hit Chance: 5%",
         "Attacks per Second: 1.55",
@@ -13875,7 +13876,7 @@
       "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8",
       "sourceSha256": "b5b70052cfe9fb04232ae217c4918ee29c8556fa79d165bcbd3a83e17811b4fd",
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_CROSSBOW_IMPLICIT",
-      "implicit": "NONE_IN_REVIEWED_BASE",
+      "implicit": "construct-crossbow:implicit:extra-bolt",
       "weaponProperties": [
         "Critical Hit Chance: 5%",
         "Attacks per Second: 1.55",
@@ -13895,7 +13896,7 @@
       "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow9",
       "sourceSha256": "0dd4835feea1b3f4dc8f5715b7617c75c737ce4ab9cfba3a7734dfb4eb4a7535",
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_CROSSBOW_IMPLICIT",
-      "implicit": "NONE_IN_REVIEWED_BASE",
+      "implicit": "blackfire-crossbow:implicit:ignite-magnitude",
       "weaponProperties": [
         "Critical Hit Chance: 7%",
         "Attacks per Second: 1.5",
@@ -20150,7 +20151,7 @@
       "baseItemId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace4",
       "sourceSha256": "12db7c4c2193e3e6275b2d885bebef1ba6733e6b1bdf1e8a0295030dafd30f2d",
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_MACE_IMPLICIT",
-      "implicit": "NONE_IN_REVIEWED_BASE",
+      "implicit": "spiked-club:implicit:strike-range",
       "weaponProperties": [
         "Critical Hit Chance: 5%",
         "Attacks per Second: 1.4",
@@ -20170,7 +20171,7 @@
       "baseItemId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace6",
       "sourceSha256": "567b697d93983d14b1f08a4911d105bc4e53b46b2a9ece9fd82aaeda6377962e",
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_MACE_IMPLICIT",
-      "implicit": "NONE_IN_REVIEWED_BASE",
+      "implicit": "plated-mace:implicit:empowered-aftershock",
       "weaponProperties": [
         "Critical Hit Chance: 5%",
         "Attacks per Second: 1.35",
@@ -20190,7 +20191,7 @@
       "baseItemId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace7",
       "sourceSha256": "60c59f1925a879abbb2e73f4000b0b07104d80f141272a7f62dcf85666abbed6",
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_MACE_IMPLICIT",
-      "implicit": "NONE_IN_REVIEWED_BASE",
+      "implicit": "brigand-mace:implicit:break-armour",
       "weaponProperties": [
         "Critical Hit Chance: 5%",
         "Attacks per Second: 1.4",
@@ -20210,7 +20211,7 @@
       "baseItemId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace9",
       "sourceSha256": "d683988b001ad19df53a1184878cc2397d49aeb0817fae89a5fbe0876f8fe664",
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_MACE_IMPLICIT",
-      "implicit": "NONE_IN_REVIEWED_BASE",
+      "implicit": "morning-star:implicit:sunder-armour",
       "weaponProperties": [
         "Critical Hit Chance: 6.5%",
         "Attacks per Second: 1.35",
@@ -20314,7 +20315,7 @@
       "baseItemId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace6Cruel",
       "sourceSha256": "fe1c14b3edae4553e8964d00bb55d264654d51df65b789add0a3f94ddbda199f",
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_MACE_IMPLICIT",
-      "implicit": "NONE_IN_REVIEWED_BASE",
+      "implicit": "marching-mace:implicit:empowered-aftershock",
       "weaponProperties": [
         "Critical Hit Chance: 5%",
         "Attacks per Second: 1.35",
@@ -20374,7 +20375,7 @@
       "baseItemId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace6Endgame",
       "sourceSha256": "b68b7aa156c04a8c72e745fe6d38dbe26837137f657ca9d714bd64fbde17d9ad",
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_MACE_IMPLICIT",
-      "implicit": "NONE_IN_REVIEWED_BASE",
+      "implicit": "crown-mace:implicit:empowered-aftershock",
       "weaponProperties": [
         "Critical Hit Chance: 5%",
         "Attacks per Second: 1.35",
@@ -20394,7 +20395,7 @@
       "baseItemId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace7Endgame",
       "sourceSha256": "060fd2f548e5e6e0c43e400a67d8d977c4b0ebf0bb324a7b27a323872edf6730",
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_MACE_IMPLICIT",
-      "implicit": "NONE_IN_REVIEWED_BASE",
+      "implicit": "marauding-mace:implicit:break-armour",
       "weaponProperties": [
         "Critical Hit Chance: 5%",
         "Attacks per Second: 1.4",

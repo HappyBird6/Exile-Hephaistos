@@ -111,7 +111,7 @@
     {
       "id": "f000m",
       "sourceKey": "AlwaysHits",
-      "retired": false
+      "retired": true
     },
     {
       "id": "f000n",
@@ -421,7 +421,7 @@
     {
       "id": "f002c",
       "sourceKey": "ChanceToPoisonWithAttacks",
-      "retired": false
+      "retired": true
     },
     {
       "id": "f002d",
@@ -2611,6 +2611,56 @@
     {
       "id": "f00ei",
       "sourceKey": "SlamJaggedGround",
+      "retired": false
+    },
+    {
+      "id": "f00ej",
+      "sourceKey": "AdditionalBoltPierce",
+      "retired": false
+    },
+    {
+      "id": "f00ek",
+      "sourceKey": "AdditionalCrossbowBolt",
+      "retired": false
+    },
+    {
+      "id": "f00el",
+      "sourceKey": "AdditionalRainProjectile",
+      "retired": false
+    },
+    {
+      "id": "f00em",
+      "sourceKey": "ArmourBreakOnHit",
+      "retired": false
+    },
+    {
+      "id": "f00en",
+      "sourceKey": "EmpoweredSlamAftershock",
+      "retired": false
+    },
+    {
+      "id": "f00eo",
+      "sourceKey": "GloryOnKill",
+      "retired": false
+    },
+    {
+      "id": "f00ep",
+      "sourceKey": "IgniteMagnitude",
+      "retired": false
+    },
+    {
+      "id": "f00eq",
+      "sourceKey": "InflictedPoisonMagnitude",
+      "retired": false
+    },
+    {
+      "id": "f00er",
+      "sourceKey": "LocalMeleeStrikeRange",
+      "retired": false
+    },
+    {
+      "id": "f00es",
+      "sourceKey": "SunderFullyBrokenArmour",
       "retired": false
     }
   ]

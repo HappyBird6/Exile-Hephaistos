@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "snapshotId": "poe2db-rawhide-belt-implicit-v1-d26333b87a17",
+    "snapshotId": "poe2db-rawhide-belt-implicit-v1-d26333b87a17-1.0-implicit",
     "retrievedAt": "2026-10-03T16:47:38.798Z",
     "sourceUrl": "https://poe2db.tw/us/Belts",
     "weightPolicy": "POE2DB_AS_PUBLISHED",
@@ -33,12 +33,12 @@
       "requiredItemLevel": 1,
       "weight": 0,
       "tier": 0,
-      "text": "(20—30)% increased Life Recovery from Flasks",
+      "text": "30-40% increased Life recovery from Flasks",
       "stats": [
         {
           "id": "flask_life_to_recover_+%",
-          "min": 20,
-          "max": 30
+          "min": 30,
+          "max": 40
         }
       ],
       "tags": [
@@ -46,7 +46,7 @@
         "resource",
         "life"
       ],
-      "sourceUrl": "https://poe2db.tw/us/Rawhide_Belt"
+      "sourceUrl": "https://pathofexile2.com/community/post/683"
     },
     {
       "id": "rawhide-belt:suffix:of-the-brute",

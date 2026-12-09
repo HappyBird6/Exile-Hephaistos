@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "identity": "game-ids-v1-6c51998fb45b927c3614c7085ab520220b3705858f2bc4511737f6e0d7878276",
+  "identity": "game-ids-v1-227e903a0a8adc39841ae4799ab7208b1c9678b01e481b129508fdb24db8640c",
   "domains": {
     "actions": {
       "c0001": "ADAPTIVE_ALLOY",
@@ -2457,7 +2457,17 @@
       "f00ef": "RemnantGrantEffectTwiceChance",
       "f00eg": "SpellDamageDuringManaFlaskEffect",
       "f00eh": "SpellManaCostEfficiency",
-      "f00ei": "SlamJaggedGround"
+      "f00ei": "SlamJaggedGround",
+      "f00ej": "AdditionalBoltPierce",
+      "f00ek": "AdditionalCrossbowBolt",
+      "f00el": "AdditionalRainProjectile",
+      "f00em": "ArmourBreakOnHit",
+      "f00en": "EmpoweredSlamAftershock",
+      "f00eo": "GloryOnKill",
+      "f00ep": "IgniteMagnitude",
+      "f00eq": "InflictedPoisonMagnitude",
+      "f00er": "LocalMeleeStrikeRange",
+      "f00es": "SunderFullyBrokenArmour"
     },
     "itemClasses": {
       "k0001": "Amulet",
@@ -6055,7 +6065,22 @@
       "m02qv": "grasping-ring:implicit:base",
       "m02qw": "refined-breach-ring:implicit:base",
       "m02qx": "stalking-belt:implicit:base",
-      "m02qy": "fortified-hammer:implicit:slam-jagged-ground"
+      "m02qy": "fortified-hammer:implicit:slam-jagged-ground",
+      "m02qz": "akoyan-club:implicit:kill-glory",
+      "m02r0": "blackfire-crossbow:implicit:ignite-magnitude",
+      "m02r1": "bleak-crossbow:implicit:extra-bolt",
+      "m02r2": "brigand-mace:implicit:break-armour",
+      "m02r3": "construct-crossbow:implicit:extra-bolt",
+      "m02r4": "crown-mace:implicit:empowered-aftershock",
+      "m02r5": "desolate-crossbow:implicit:extra-bolt",
+      "m02r6": "elegant-crossbow:implicit:extra-pierce",
+      "m02r7": "gemini-crossbow:implicit:rain-projectile",
+      "m02r8": "marauding-mace:implicit:break-armour",
+      "m02r9": "marching-mace:implicit:empowered-aftershock",
+      "m02ra": "morning-star:implicit:sunder-armour",
+      "m02rb": "plated-mace:implicit:empowered-aftershock",
+      "m02rc": "spiked-club:implicit:strike-range",
+      "m02rd": "toxic-quiver:implicit:poison-magnitude"
     },
     "pseudos": {
       "p0001": "total_cold_resistance",
@@ -6394,7 +6419,16 @@
       "s0092": "spell_damage_+%_during_mana_flask_effect",
       "s0093": "local_item_benefit_socketable_as_if_boots",
       "s0094": "local_item_benefit_socketable_as_if_gloves",
-      "s0095": "slam_skill_jagged_ground_chance_%"
+      "s0095": "slam_skill_jagged_ground_chance_%",
+      "s0096": "additional_targets_pierced_by_bolts",
+      "s0097": "empowered_slam_aftershock_chance_%",
+      "s0098": "flat_armour_break_on_hit",
+      "s0099": "glory_generated_on_kill",
+      "s009a": "ignite_magnitude_+%",
+      "s009b": "inflicted_poison_magnitude_+%",
+      "s009c": "local_melee_strike_range_+%",
+      "s009d": "rain_skill_number_of_additional_projectiles",
+      "s009e": "sunder_fully_broken_armour_on_hit_chance_%"
     },
     "tags": {
       "t0001": "ailment",

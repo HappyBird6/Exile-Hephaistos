@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "snapshotId": "poe2db-linen-belt-20261005-9094b703e7848a94",
+    "snapshotId": "poe2db-linen-belt-20261005-9094b703e7848a94-1.0-implicit",
     "retrievedAt": "2026-10-05T01:23:04.759Z",
     "sourceUrl": "https://poe2db.tw/us/Belts",
     "weightPolicy": "POE2DB_AS_PUBLISHED",
@@ -33,12 +33,12 @@
       "requiredItemLevel": 1,
       "weight": 0,
       "tier": 0,
-      "text": "(20—30)% increased Mana Recovery from Flasks",
+      "text": "30-40% increased Mana recovery from Flasks",
       "stats": [
         {
           "id": "flask_mana_to_recover_+%",
-          "min": 20,
-          "max": 30
+          "min": 30,
+          "max": 40
         }
       ],
       "tags": [
@@ -46,7 +46,7 @@
         "resource",
         "mana"
       ],
-      "sourceUrl": "https://poe2db.tw/us/Linen_Belt"
+      "sourceUrl": "https://pathofexile2.com/community/post/683"
     },
     {
       "id": "rawhide-belt:suffix:of-the-brute",

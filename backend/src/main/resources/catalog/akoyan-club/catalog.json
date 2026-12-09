@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "snapshotId": "poe2db-akoyan-club-20261005-71011757f892a615",
+    "snapshotId": "poe2db-akoyan-club-20261005-71011757f892a615-1.0-implicit",
     "retrievedAt": "2026-10-05T07:00:15.461Z",
     "sourceUrl": "https://poe2db.tw/us/One_Hand_Maces",
     "weightPolicy": "POE2DB_AS_PUBLISHED",
@@ -15,7 +15,7 @@
     "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace10Endgame",
     "name": "Akoyan Club",
     "sourceUrl": "https://poe2db.tw/us/Akoyan_Club",
-    "implicitModifierId": "akoyan-club:implicit:base",
+    "implicitModifierId": "akoyan-club:implicit:kill-glory",
     "magicPrefixes": 1,
     "magicSuffixes": 1,
     "rarePrefixes": 3,
@@ -4094,28 +4094,26 @@
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FEssenceAbyssSuffix"
     },
     {
-      "id": "akoyan-club:implicit:base",
-      "name": "Akoyan Club",
+      "id": "akoyan-club:implicit:kill-glory",
+      "name": "Glory on Kill",
       "layer": "IMPLICIT",
       "affixType": "NONE",
       "familyIds": [
-        "AlwaysHits"
+        "GloryOnKill"
       ],
       "requiredItemLevel": 1,
       "weight": 0,
       "tier": 0,
-      "text": "Always Hits",
+      "text": "Generate 1 Glory when you kill an enemy",
       "stats": [
         {
-          "id": "local_always_hit",
+          "id": "glory_generated_on_kill",
           "min": 1,
           "max": 1
         }
       ],
-      "tags": [
-        "attack"
-      ],
-      "sourceUrl": "https://poe2db.tw/us/Akoyan_Club"
+      "tags": [],
+      "sourceUrl": "https://pathofexile2.com/community/post/683"
     }
   ]
 }

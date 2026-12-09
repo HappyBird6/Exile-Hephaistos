@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "snapshotId": "poe2db-toxic-quiver-20261005-8584bb369c4385db",
+    "snapshotId": "poe2db-toxic-quiver-20261005-8584bb369c4385db-1.0-implicit",
     "retrievedAt": "2026-10-05T05:29:13.159Z",
     "sourceUrl": "https://poe2db.tw/us/Quivers",
     "weightPolicy": "POE2DB_WITH_MODELED_PLACEHOLDERS",
@@ -15,7 +15,7 @@
     "id": "Metadata/Items/Quivers/FourQuiver6",
     "name": "Toxic Quiver",
     "sourceUrl": "https://poe2db.tw/us/Toxic_Quiver",
-    "implicitModifierId": "toxic-quiver:implicit:base",
+    "implicitModifierId": "toxic-quiver:implicit:poison-magnitude",
     "magicPrefixes": 1,
     "magicSuffixes": 1,
     "rarePrefixes": 3,
@@ -2516,30 +2516,26 @@
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FEssenceAbyssSuffix"
     },
     {
-      "id": "toxic-quiver:implicit:base",
-      "name": "Toxic Quiver",
+      "id": "toxic-quiver:implicit:poison-magnitude",
+      "name": "Poison Magnitude",
       "layer": "IMPLICIT",
       "affixType": "NONE",
       "familyIds": [
-        "ChanceToPoisonWithAttacks"
+        "InflictedPoisonMagnitude"
       ],
       "requiredItemLevel": 1,
       "weight": 0,
       "tier": 0,
-      "text": "(20—30)% chance to Poison on Hit with Attacks",
+      "text": "15-25% increased Magnitude of Poisons you Inflict",
       "stats": [
         {
-          "id": "chance_to_poison_on_hit_with_attacks_%",
-          "min": 20,
-          "max": 30
+          "id": "inflicted_poison_magnitude_+%",
+          "min": 15,
+          "max": 25
         }
       ],
-      "tags": [
-        "chaos",
-        "attack",
-        "ailment"
-      ],
-      "sourceUrl": "https://poe2db.tw/us/Toxic_Quiver"
+      "tags": [],
+      "sourceUrl": "https://pathofexile2.com/community/post/683"
     }
   ]
 }

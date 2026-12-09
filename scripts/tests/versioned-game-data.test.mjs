@@ -294,7 +294,7 @@ test('a new compound tier enters only the catalog pools that reference it', t =>
   for (const { sourceKey, id: stableId } of oldIds) assert.equal(newEntries.get(sourceKey), stableId)
 })
 
-test('reviewed plain crossbows reach both pickers and use the validated crossbow pool', () => {
+test('reviewed crossbows reach both pickers and use the validated ordinary pool', () => {
   const load = file => JSON.parse(fs.readFileSync(path.join(repository, file), 'utf8'))
   const server = load('backend/src/main/resources/catalog/top-bases.json')
   const browser = load('frontend/src/features/crafting/topBases.json')
@@ -313,8 +313,9 @@ test('reviewed plain crossbows reach both pickers and use the validated crossbow
     assert.equal(server[key].id, id)
     assert.deepEqual(browser[key], server[key])
     assert.equal(catalog(key).base.id, id)
-    assert.equal(catalog(key).base.implicitModifierId, '')
-    assert.deepEqual(catalog(key).modifiers, parent.modifiers)
+    const child = catalog(key)
+    assert.equal(child.base.implicitModifierId, key === 'bleak-crossbow' ? 'bleak-crossbow:implicit:extra-bolt' : '')
+    assert.deepEqual(child.modifiers.filter(mod => mod.layer !== 'IMPLICIT'), parent.modifiers)
     assert.deepEqual(augments.pools[id], augments.pools[parent.base.id])
     assert.equal(verification.byBase[key], verification.byBase['engraved-crossbow'])
     assert.equal(assets[id].sourceSha256, source.localized.en.sha256)
@@ -356,7 +357,12 @@ test('expanded bases retain reviewed catalog and material behavior in both proje
     assert.equal(registry.workbenchBases[base.key].baseItemId, base.id, base.key)
     assert.equal(newCatalog.base.id, base.id, base.key)
     assert.notEqual(newCatalog.metadata.snapshotId, parentCatalog.metadata.snapshotId, base.key)
-    if (proof.withoutParentImplicit) {
+    const implicit = changes.get(base.id)?.implicitDefinition
+    if (implicit) {
+      assert.equal(newCatalog.base.implicitModifierId, implicit.id, base.key)
+      assert.deepEqual(newCatalog.modifiers.filter(mod => mod.layer !== 'IMPLICIT'),
+        parentCatalog.modifiers.filter(mod => mod.layer !== 'IMPLICIT'), base.key)
+    } else if (proof.withoutParentImplicit) {
       assert.equal(newCatalog.base.implicitModifierId, '', base.key)
       assert(sources.every(source => !source.fixedTraits?.length), base.key)
       assert.deepEqual(newCatalog.modifiers, parentCatalog.modifiers.filter(modifier => modifier.layer !== 'IMPLICIT'), base.key)
@@ -486,4 +492,30 @@ test('1.0 hammer carries the published implicit through server and browser proje
   assert.deepEqual(top.implicitStats, implicit.stats)
   assert.deepEqual(definition.stats, implicit.stats)
   assert.equal(definition.englishText, implicit.text)
+})
+
+test('every linked 1.0 fixed modifier reaches the workbench and its localized picker', () => {
+  const load = file => JSON.parse(fs.readFileSync(path.join(repository, file), 'utf8'))
+  const release = load('backend/src/main/resources/catalog/release-availability.json')
+  const bases = load('frontend/src/features/crafting/topBases.json')
+  const i18n = load('frontend/src/shared/i18n/modifierTemplates.json')
+  const byId = new Map(Object.values(bases).map(base => [base.id, base]))
+  for (const change of release.baseChanges.filter(row => row.implicitText)) {
+    const base = byId.get(change.metadataId)
+    const legacyRawhide = change.metadataId === 'Metadata/Items/Belts/FourBelt1'
+    assert(base || legacyRawhide, change.name)
+    const catalog = load(`backend/src/main/resources/catalog/${base?.pool ?? 'rawhide-belt'}/catalog.json`)
+    const implicits = catalog.modifiers.filter(mod => mod.layer === 'IMPLICIT')
+    assert.deepEqual(implicits.map(mod => mod.id), [catalog.base.implicitModifierId])
+    const [implicit] = implicits
+    assert.equal(implicit.text, change.implicitText)
+    const binding = i18n.definitions[implicit.id]
+    assert.deepEqual(binding.stats, implicit.stats)
+    if (base) {
+      assert.equal(base.implicitModifierId, implicit.id)
+      assert.deepEqual(base.implicitStats, implicit.stats)
+    }
+    for (const locale of Object.keys(i18n.templates))
+      assert.ok(i18n.templates[locale][binding.template]?.template, `${change.name} ${locale}`)
+  }
 })

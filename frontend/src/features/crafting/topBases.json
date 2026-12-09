@@ -2230,18 +2230,12 @@
     "implicitStats": [
       {
         "id": "flask_mana_to_recover_+%",
-        "min": 20,
-        "max": 30
+        "min": 30,
+        "max": 40
       }
     ],
-    "implicitLocalities": [
-      {
-        "id": "flask_mana_to_recover_+%",
-        "min": 20,
-        "max": 30,
-        "locality": "Global"
-      }
-    ],
+    "implicitLocalities": [],
+    "implicitText": "30-40% increased Mana recovery from Flasks",
     "requirements": {
       "en": "",
       "ko": "",
@@ -2972,27 +2966,21 @@
     "dexterity": 89,
     "requiredLevel": 78,
     "maximumQuality": 20,
-    "implicitModifierId": "gemini-crossbow:implicit:base",
+    "implicitModifierId": "gemini-crossbow:implicit:rain-projectile",
     "implicitStats": [
       {
-        "id": "base_number_of_crossbow_bolts",
+        "id": "rain_skill_number_of_additional_projectiles",
         "min": 1,
         "max": 1
       }
     ],
-    "implicitLocalities": [
-      {
-        "id": "base_number_of_crossbow_bolts",
-        "min": 1,
-        "max": 1,
-        "locality": "Global"
-      }
-    ],
+    "implicitLocalities": [],
     "physicalDamage": "28-112",
     "criticalHitChance": 5,
     "attacksPerSecond": 1.55,
     "reloadTime": 1.1,
     "ordinarySocketMaximum": 2,
+    "implicitText": "Rain Skills fire an additional Projectile",
     "requirements": {
       "en": "Requires:  Level 78, 89 Str, 89 Dex",
       "ko": "요구 사항:  레벨 78, 89 힘, 89 민첩",
@@ -3057,27 +3045,21 @@
     "dexterity": 89,
     "requiredLevel": 78,
     "maximumQuality": 20,
-    "implicitModifierId": "elegant-crossbow:implicit:base",
+    "implicitModifierId": "elegant-crossbow:implicit:extra-pierce",
     "implicitStats": [
       {
-        "id": "base_chance_to_pierce_%",
-        "min": 20,
-        "max": 30
+        "id": "additional_targets_pierced_by_bolts",
+        "min": 1,
+        "max": 1
       }
     ],
-    "implicitLocalities": [
-      {
-        "id": "base_chance_to_pierce_%",
-        "min": 20,
-        "max": 30,
-        "locality": "Global"
-      }
-    ],
+    "implicitLocalities": [],
     "physicalDamage": "31-123",
     "criticalHitChance": 8.5,
     "attacksPerSecond": 1.55,
     "reloadTime": 0.85,
     "ordinarySocketMaximum": 2,
+    "implicitText": "Bolts Pierce an additional target",
     "requirements": {
       "en": "Requires:  Level 78, 89 Str, 89 Dex",
       "ko": "요구 사항:  레벨 78, 89 힘, 89 민첩",
@@ -3236,14 +3218,21 @@
     "dexterity": 89,
     "requiredLevel": 77,
     "maximumQuality": 20,
-    "implicitModifierId": "",
-    "implicitStats": [],
+    "implicitModifierId": "desolate-crossbow:implicit:extra-bolt",
+    "implicitStats": [
+      {
+        "id": "base_number_of_crossbow_bolts",
+        "min": 1,
+        "max": 1
+      }
+    ],
     "implicitLocalities": [],
     "physicalDamage": "33-132",
     "criticalHitChance": 5,
     "attacksPerSecond": 1.55,
     "reloadTime": 1,
     "ordinarySocketMaximum": 2,
+    "implicitText": "Loads an additional Bolt",
     "requirements": {
       "en": "Requires:  Level 77, 89 Str, 89 Dex",
       "ko": "요구 사항:  레벨 77, 89 힘, 89 민첩",
@@ -4012,24 +4001,18 @@
     "dexterity": 0,
     "requiredLevel": 39,
     "maximumQuality": null,
-    "implicitModifierId": "toxic-quiver:implicit:base",
+    "implicitModifierId": "toxic-quiver:implicit:poison-magnitude",
     "implicitStats": [
       {
-        "id": "chance_to_poison_on_hit_with_attacks_%",
-        "min": 20,
-        "max": 30
+        "id": "inflicted_poison_magnitude_+%",
+        "min": 15,
+        "max": 25
       }
     ],
-    "implicitLocalities": [
-      {
-        "id": "chance_to_poison_on_hit_with_attacks_%",
-        "min": 20,
-        "max": 30,
-        "locality": "Global"
-      }
-    ],
+    "implicitLocalities": [],
     "classId": 20,
     "ordinarySocketMaximum": 0,
+    "implicitText": "15-25% increased Magnitude of Poisons you Inflict",
     "requirements": {
       "en": "Requires:  Level 39",
       "ko": "요구 사항:  레벨 39",
@@ -4349,6 +4332,7 @@
     "weaponRange": 1.3,
     "ordinarySocketMaximum": 1,
     "classId": 12,
+    "implicitText": "25% chance for Slam Skills to create Jagged Ground",
     "requirements": {
       "en": "Requires:  Level 79, 163 Str",
       "ko": "요구 사항:  레벨 79, 163 힘",
@@ -4481,28 +4465,22 @@
     "dexterity": 0,
     "requiredLevel": 78,
     "maximumQuality": 20,
-    "implicitModifierId": "akoyan-club:implicit:base",
+    "implicitModifierId": "akoyan-club:implicit:kill-glory",
     "implicitStats": [
       {
-        "id": "local_always_hit",
+        "id": "glory_generated_on_kill",
         "min": 1,
         "max": 1
       }
     ],
-    "implicitLocalities": [
-      {
-        "id": "local_always_hit",
-        "min": 1,
-        "max": 1,
-        "locality": "Local"
-      }
-    ],
+    "implicitLocalities": [],
     "physicalDamage": "46-76",
     "criticalHitChance": 5,
     "attacksPerSecond": 1.4,
     "weaponRange": 1.3,
     "ordinarySocketMaximum": 1,
     "classId": 12,
+    "implicitText": "Generate 1 Glory when you kill an enemy",
     "requirements": {
       "en": "Requires:  Level 78, 163 Str",
       "ko": "요구 사항:  레벨 78, 163 힘",
@@ -8904,14 +8882,21 @@
     "dexterity": 60,
     "requiredLevel": 62,
     "maximumQuality": 20,
-    "implicitModifierId": "",
-    "implicitStats": [],
+    "implicitModifierId": "bleak-crossbow:implicit:extra-bolt",
+    "implicitStats": [
+      {
+        "id": "base_number_of_crossbow_bolts",
+        "min": 1,
+        "max": 1
+      }
+    ],
     "implicitLocalities": [],
     "physicalDamage": "27-109",
     "criticalHitChance": 5,
     "attacksPerSecond": 1.55,
     "reloadTime": 1,
     "ordinarySocketMaximum": 2,
+    "implicitText": "Loads an additional Bolt",
     "requirements": {
       "en": "Requires:  Level 62, 60 Str, 60 Dex",
       "ko": "요구 사항:  레벨 62, 60 힘, 60 민첩",
@@ -20124,8 +20109,14 @@
     "dexterity": 39,
     "requiredLevel": 38,
     "maximumQuality": 20,
-    "implicitModifierId": "",
-    "implicitStats": [],
+    "implicitModifierId": "construct-crossbow:implicit:extra-bolt",
+    "implicitStats": [
+      {
+        "id": "base_number_of_crossbow_bolts",
+        "min": 1,
+        "max": 1
+      }
+    ],
     "implicitLocalities": [],
     "ordinarySocketMaximum": 2,
     "armour": 0,
@@ -20134,6 +20125,7 @@
     "attacksPerSecond": 1.55,
     "reloadTime": 0.8,
     "intelligence": 0,
+    "implicitText": "Loads an additional Bolt",
     "requirements": {
       "en": "Requires:  Level 38, 39 Str, 39 Dex",
       "ko": "요구 사항:  레벨 38, 39 힘, 39 민첩",
@@ -20200,8 +20192,14 @@
     "dexterity": 45,
     "requiredLevel": 45,
     "maximumQuality": 20,
-    "implicitModifierId": "",
-    "implicitStats": [],
+    "implicitModifierId": "blackfire-crossbow:implicit:ignite-magnitude",
+    "implicitStats": [
+      {
+        "id": "ignite_magnitude_+%",
+        "min": 30,
+        "max": 40
+      }
+    ],
     "implicitLocalities": [],
     "ordinarySocketMaximum": 2,
     "armour": 0,
@@ -20210,6 +20208,7 @@
     "attacksPerSecond": 1.5,
     "reloadTime": 0.85,
     "intelligence": 0,
+    "implicitText": "30-40% increased Ignite Magnitude",
     "requirements": {
       "en": "Requires:  Level 45, 45 Str, 45 Dex",
       "ko": "요구 사항:  레벨 45, 45 힘, 45 민첩",
@@ -34403,8 +34402,14 @@
     "dexterity": 0,
     "requiredLevel": 16,
     "maximumQuality": 20,
-    "implicitModifierId": "",
-    "implicitStats": [],
+    "implicitModifierId": "spiked-club:implicit:strike-range",
+    "implicitStats": [
+      {
+        "id": "local_melee_strike_range_+%",
+        "min": 25,
+        "max": 25
+      }
+    ],
     "implicitLocalities": [],
     "ordinarySocketMaximum": 1,
     "classId": 12,
@@ -34414,6 +34419,7 @@
     "attacksPerSecond": 1.4,
     "weaponRange": 1.3,
     "intelligence": 0,
+    "implicitText": "25% increased Melee Strike Range with this weapon",
     "requirements": {
       "en": "Requires:  Level 16, 31 Str",
       "ko": "요구 사항:  레벨 16, 31 힘",
@@ -34475,8 +34481,14 @@
     "dexterity": 0,
     "requiredLevel": 26,
     "maximumQuality": 20,
-    "implicitModifierId": "",
-    "implicitStats": [],
+    "implicitModifierId": "plated-mace:implicit:empowered-aftershock",
+    "implicitStats": [
+      {
+        "id": "empowered_slam_aftershock_chance_%",
+        "min": 20,
+        "max": 25
+      }
+    ],
     "implicitLocalities": [],
     "ordinarySocketMaximum": 1,
     "classId": 12,
@@ -34486,6 +34498,7 @@
     "attacksPerSecond": 1.35,
     "weaponRange": 1.3,
     "intelligence": 0,
+    "implicitText": "20-25% chance for Empowered Slams to cause an Aftershock",
     "requirements": {
       "en": "Requires:  Level 26, 48 Str",
       "ko": "요구 사항:  레벨 26, 48 힘",
@@ -34547,8 +34560,14 @@
     "dexterity": 0,
     "requiredLevel": 33,
     "maximumQuality": 20,
-    "implicitModifierId": "",
-    "implicitStats": [],
+    "implicitModifierId": "brigand-mace:implicit:break-armour",
+    "implicitStats": [
+      {
+        "id": "flat_armour_break_on_hit",
+        "min": 15,
+        "max": 25
+      }
+    ],
     "implicitLocalities": [],
     "ordinarySocketMaximum": 1,
     "classId": 12,
@@ -34558,6 +34577,7 @@
     "attacksPerSecond": 1.4,
     "weaponRange": 1.3,
     "intelligence": 0,
+    "implicitText": "Hits Break 15-25 Armour",
     "requirements": {
       "en": "Requires:  Level 33, 60 Str",
       "ko": "요구 사항:  레벨 33, 60 힘",
@@ -34619,8 +34639,14 @@
     "dexterity": 0,
     "requiredLevel": 45,
     "maximumQuality": 20,
-    "implicitModifierId": "",
-    "implicitStats": [],
+    "implicitModifierId": "morning-star:implicit:sunder-armour",
+    "implicitStats": [
+      {
+        "id": "sunder_fully_broken_armour_on_hit_chance_%",
+        "min": 15,
+        "max": 20
+      }
+    ],
     "implicitLocalities": [],
     "ordinarySocketMaximum": 1,
     "classId": 12,
@@ -34630,6 +34656,7 @@
     "attacksPerSecond": 1.35,
     "weaponRange": 1.3,
     "intelligence": 0,
+    "implicitText": "15-20% chance to Sunder Fully Broken Armour on Hit",
     "requirements": {
       "en": "Requires:  Level 45, 80 Str",
       "ko": "요구 사항:  레벨 45, 80 힘",
@@ -35013,8 +35040,14 @@
     "dexterity": 0,
     "requiredLevel": 54,
     "maximumQuality": 20,
-    "implicitModifierId": "",
-    "implicitStats": [],
+    "implicitModifierId": "marching-mace:implicit:empowered-aftershock",
+    "implicitStats": [
+      {
+        "id": "empowered_slam_aftershock_chance_%",
+        "min": 20,
+        "max": 25
+      }
+    ],
     "implicitLocalities": [],
     "ordinarySocketMaximum": 1,
     "classId": 12,
@@ -35024,6 +35057,7 @@
     "attacksPerSecond": 1.35,
     "weaponRange": 1.3,
     "intelligence": 0,
+    "implicitText": "20-25% chance for Empowered Slams to cause an Aftershock",
     "requirements": {
       "en": "Requires:  Level 54, 96 Str",
       "ko": "요구 사항:  레벨 54, 96 힘",
@@ -35211,8 +35245,14 @@
     "dexterity": 0,
     "requiredLevel": 72,
     "maximumQuality": 20,
-    "implicitModifierId": "",
-    "implicitStats": [],
+    "implicitModifierId": "crown-mace:implicit:empowered-aftershock",
+    "implicitStats": [
+      {
+        "id": "empowered_slam_aftershock_chance_%",
+        "min": 20,
+        "max": 25
+      }
+    ],
     "implicitLocalities": [],
     "ordinarySocketMaximum": 1,
     "classId": 12,
@@ -35222,6 +35262,7 @@
     "attacksPerSecond": 1.35,
     "weaponRange": 1.3,
     "intelligence": 0,
+    "implicitText": "20-25% chance for Empowered Slams to cause an Aftershock",
     "requirements": {
       "en": "Requires:  Level 72, 149 Str",
       "ko": "요구 사항:  레벨 72, 149 힘",
@@ -35277,8 +35318,14 @@
     "dexterity": 0,
     "requiredLevel": 77,
     "maximumQuality": 20,
-    "implicitModifierId": "",
-    "implicitStats": [],
+    "implicitModifierId": "marauding-mace:implicit:break-armour",
+    "implicitStats": [
+      {
+        "id": "flat_armour_break_on_hit",
+        "min": 150,
+        "max": 250
+      }
+    ],
     "implicitLocalities": [],
     "ordinarySocketMaximum": 1,
     "classId": 12,
@@ -35288,6 +35335,7 @@
     "attacksPerSecond": 1.4,
     "weaponRange": 1.3,
     "intelligence": 0,
+    "implicitText": "Hits Break 150-250 Armour",
     "requirements": {
       "en": "Requires:  Level 77, 163 Str",
       "ko": "요구 사항:  레벨 77, 163 힘",

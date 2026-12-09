@@ -124,11 +124,11 @@ describe('verified modifier display templates', () => {
       'pearlescent:implicit:allresistances',
       'stellar:implicit:allattributes',
     ])
-    expect(ids.filter((id) => /^(quiver|.+-quiver):/.test(id))).toHaveLength(41)
+    expect(ids.filter((id) => /^(quiver|.+-quiver):/.test(id))).toHaveLength(42)
     const jewelIds = ids.filter((id) => id.startsWith('sapphire:'))
     const crossbowIds = ids.filter((id) => /^(crossbow|.+-crossbow):/.test(id))
-    // Source-backed additions: 62 ordinary, 5 special and 4 implicit bindings.
-    expect(crossbowIds).toHaveLength(71)
+    // Source-backed additions: 62 ordinary, 5 special, 4 inherited and 6 new 1.0 implicit bindings.
+    expect(crossbowIds).toHaveLength(77)
     expect(ids.filter((id) => id.startsWith('offhand:'))).toHaveLength(31)
     expect(
       ids.filter(
@@ -137,7 +137,7 @@ describe('verified modifier display templates', () => {
             id,
           ) && !id.startsWith('time-lost-'),
       ),
-    ).toHaveLength(2025)
+    ).toHaveLength(2036)
     expect(
       ids.filter(
         (id) =>
@@ -145,15 +145,15 @@ describe('verified modifier display templates', () => {
             id,
           ) && !id.startsWith('time-lost-'),
       ),
-      // Preserve the historical bindings plus 128 augment, 39 equipment-effect and one corrected Rawhide Belt binding.
-    ).toHaveLength(2096)
+      // Includes the existing bindings and the confirmed 1.0 fixed modifiers.
+    ).toHaveLength(2113)
     expect(
       ids.filter(
         (id) =>
           !/^(ruby|emerald|sapphire|diamond):/.test(id) &&
           !id.startsWith('time-lost-'),
       ),
-    ).toHaveLength(2202)
+    ).toHaveLength(2222)
     expect(
       ids
         .filter(

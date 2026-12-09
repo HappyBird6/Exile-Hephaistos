@@ -14662,6 +14662,66 @@
       "id": "x029g",
       "sourceKey": "release.fortified-hammer:implicit:slam-jagged-ground",
       "retired": false
+    },
+    {
+      "id": "x029h",
+      "sourceKey": "release.akoyan-club:implicit:kill-glory",
+      "retired": false
+    },
+    {
+      "id": "x029i",
+      "sourceKey": "release.blackfire-crossbow:implicit:ignite-magnitude",
+      "retired": false
+    },
+    {
+      "id": "x029j",
+      "sourceKey": "release.brigand-mace:implicit:break-armour",
+      "retired": false
+    },
+    {
+      "id": "x029k",
+      "sourceKey": "release.crown-mace:implicit:empowered-aftershock",
+      "retired": false
+    },
+    {
+      "id": "x029l",
+      "sourceKey": "release.elegant-crossbow:implicit:extra-pierce",
+      "retired": false
+    },
+    {
+      "id": "x029m",
+      "sourceKey": "release.gemini-crossbow:implicit:rain-projectile",
+      "retired": false
+    },
+    {
+      "id": "x029n",
+      "sourceKey": "release.marauding-mace:implicit:break-armour",
+      "retired": false
+    },
+    {
+      "id": "x029o",
+      "sourceKey": "release.marching-mace:implicit:empowered-aftershock",
+      "retired": false
+    },
+    {
+      "id": "x029p",
+      "sourceKey": "release.morning-star:implicit:sunder-armour",
+      "retired": false
+    },
+    {
+      "id": "x029q",
+      "sourceKey": "release.plated-mace:implicit:empowered-aftershock",
+      "retired": false
+    },
+    {
+      "id": "x029r",
+      "sourceKey": "release.spiked-club:implicit:strike-range",
+      "retired": false
+    },
+    {
+      "id": "x029s",
+      "sourceKey": "release.toxic-quiver:implicit:poison-magnitude",
+      "retired": false
     }
   ]
 }

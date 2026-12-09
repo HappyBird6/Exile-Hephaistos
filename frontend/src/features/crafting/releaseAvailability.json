@@ -80,13 +80,35 @@
       "metadataId": "Metadata/Items/Belts/FourBelt2",
       "name": "Linen Belt",
       "status": "changed",
-      "implicitText": "30-40% increased Mana recovery from Flasks"
+      "implicitText": "30-40% increased Mana recovery from Flasks",
+      "implicitDefinition": {
+        "id": "linen-belt:implicit:base",
+        "name": "Mana Recovery from Flasks",
+        "familyId": "BeltFlaskRecovery",
+        "stat": "flask_mana_to_recover_+%",
+        "range": [
+          30,
+          40
+        ],
+        "reuseTemplate": "linen-belt:implicit:base"
+      }
     },
     {
       "metadataId": "Metadata/Items/Belts/FourBelt1",
       "name": "Rawhide Belt",
       "status": "changed",
-      "implicitText": "30-40% increased Life recovery from Flasks"
+      "implicitText": "30-40% increased Life recovery from Flasks",
+      "implicitDefinition": {
+        "id": "rawhide-belt:implicit:base",
+        "name": "Life Recovery from Flasks",
+        "familyId": "BeltFlaskRecovery",
+        "stat": "flask_life_to_recover_+%",
+        "range": [
+          30,
+          40
+        ],
+        "reuseTemplate": "rawhide-belt:implicit:base"
+      }
     },
     {
       "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8Endgame",
@@ -95,7 +117,16 @@
       "attacksPerSecond": 1.55,
       "reloadSeconds": 1,
       "implicitText": "Loads an additional Bolt",
-      "baseDamage": null
+      "baseDamage": null,
+      "implicitDefinition": {
+        "id": "desolate-crossbow:implicit:extra-bolt",
+        "name": "Additional Bolt",
+        "familyId": "AdditionalCrossbowBolt",
+        "stat": "base_number_of_crossbow_bolts",
+        "value": 1,
+        "hideValue": true,
+        "reuseTemplate": "gemini-crossbow:implicit:base"
+      }
     },
     {
       "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow10Endgame",
@@ -104,7 +135,25 @@
       "attacksPerSecond": 1.55,
       "criticalHitChance": 8.5,
       "implicitText": "Bolts Pierce an additional target",
-      "baseDamage": null
+      "baseDamage": null,
+      "implicitDefinition": {
+        "id": "elegant-crossbow:implicit:extra-pierce",
+        "name": "Additional Bolt Pierce",
+        "familyId": "AdditionalBoltPierce",
+        "stat": "additional_targets_pierced_by_bolts",
+        "value": 1,
+        "hideValue": true,
+        "templates": {
+          "en": "Bolts Pierce an additional target",
+          "ko": "볼트가 대상 하나를 추가로 관통",
+          "zh-CN": "弩箭额外穿透一个目标",
+          "zh-TW": "弩箭額外穿透一個目標",
+          "ja": "ボルトが対象を追加で1体貫通する",
+          "es": "Los virotes perforan a un objetivo adicional",
+          "ru": "Болты пронзают одну дополнительную цель",
+          "th": "ลูกดอกทะลุเป้าเพิ่มอีกหนึ่งเป้า"
+        }
+      }
     },
     {
       "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Endgame",
@@ -119,7 +168,25 @@
       "attacksPerSecond": 1.55,
       "reloadSeconds": 1.1,
       "implicitText": "Rain Skills fire an additional Projectile",
-      "baseDamage": null
+      "baseDamage": null,
+      "implicitDefinition": {
+        "id": "gemini-crossbow:implicit:rain-projectile",
+        "name": "Additional Rain Projectile",
+        "familyId": "AdditionalRainProjectile",
+        "stat": "rain_skill_number_of_additional_projectiles",
+        "value": 1,
+        "hideValue": true,
+        "templates": {
+          "en": "Rain Skills fire an additional Projectile",
+          "ko": "비 스킬이 투사체 하나를 추가로 발사",
+          "zh-CN": "箭雨技能额外发射一个投射物",
+          "zh-TW": "箭雨技能額外發射一個投射物",
+          "ja": "雨スキルが投射物を追加で1個放つ",
+          "es": "Las habilidades de lluvia disparan un proyectil adicional",
+          "ru": "Умения дождя выпускают один дополнительный снаряд",
+          "th": "สกิลฝนยิงโพรเจกไทล์เพิ่มอีกหนึ่งลูก"
+        }
+      }
     },
     {
       "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow7Endgame",
@@ -134,7 +201,24 @@
       "status": "changed",
       "attacksPerSecond": 1.4,
       "implicitText": "Generate 1 Glory when you kill an enemy",
-      "baseDamage": null
+      "baseDamage": null,
+      "implicitDefinition": {
+        "id": "akoyan-club:implicit:kill-glory",
+        "name": "Glory on Kill",
+        "familyId": "GloryOnKill",
+        "stat": "glory_generated_on_kill",
+        "value": 1,
+        "templates": {
+          "en": "Generate {v0} Glory when you kill an enemy",
+          "ko": "적을 처치하면 영광 {v0} 생성",
+          "zh-CN": "击杀敌人时生成 {v0} 点荣耀",
+          "zh-TW": "擊殺敵人時產生 {v0} 點榮耀",
+          "ja": "敵を倒した時に栄光を{v0}生成する",
+          "es": "Generas {v0} de gloria al matar a un enemigo",
+          "ru": "При убийстве врага вы получаете {v0} славы",
+          "th": "สร้างเกียรติยศ {v0} เมื่อสังหารศัตรู"
+        }
+      }
     },
     {
       "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace8Endgame",
@@ -193,7 +277,27 @@
       "metadataId": "Metadata/Items/Quivers/FourQuiver6",
       "name": "Toxic Quiver",
       "status": "changed",
-      "implicitText": "15-25% increased Magnitude of Poisons you Inflict"
+      "implicitText": "15-25% increased Magnitude of Poisons you Inflict",
+      "implicitDefinition": {
+        "id": "toxic-quiver:implicit:poison-magnitude",
+        "name": "Poison Magnitude",
+        "familyId": "InflictedPoisonMagnitude",
+        "stat": "inflicted_poison_magnitude_+%",
+        "range": [
+          15,
+          25
+        ],
+        "templates": {
+          "en": "{v0}% increased Magnitude of Poisons you Inflict",
+          "ko": "유발하는 중독 강도 {v0}% 증가",
+          "zh-CN": "你施加的中毒幅度提高 {v0}%",
+          "zh-TW": "你造成的中毒強度增加 {v0}%",
+          "ja": "付与する毒の強度が{v0}%増加する",
+          "es": "Magnitud de los venenos que infliges aumentada un {v0}%",
+          "ru": "Увеличение силы накладываемого вами яда на {v0}%",
+          "th": "ขนาดของพิษที่คุณสร้างเพิ่มขึ้น {v0}%"
+        }
+      }
     },
     {
       "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear10Endgame",
@@ -235,7 +339,16 @@
       "attacksPerSecond": 1.55,
       "reloadSeconds": 1,
       "implicitText": "Loads an additional Bolt",
-      "baseDamage": null
+      "baseDamage": null,
+      "implicitDefinition": {
+        "id": "bleak-crossbow:implicit:extra-bolt",
+        "name": "Additional Bolt",
+        "familyId": "AdditionalCrossbowBolt",
+        "stat": "base_number_of_crossbow_bolts",
+        "value": 1,
+        "hideValue": true,
+        "reuseTemplate": "gemini-crossbow:implicit:base"
+      }
     },
     {
       "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Cruel",
@@ -308,7 +421,16 @@
       "status": "changed",
       "attacksPerSecond": 1.55,
       "implicitText": "Loads an additional Bolt",
-      "baseDamage": null
+      "baseDamage": null,
+      "implicitDefinition": {
+        "id": "construct-crossbow:implicit:extra-bolt",
+        "name": "Additional Bolt",
+        "familyId": "AdditionalCrossbowBolt",
+        "stat": "base_number_of_crossbow_bolts",
+        "value": 1,
+        "hideValue": true,
+        "reuseTemplate": "gemini-crossbow:implicit:base"
+      }
     },
     {
       "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow9",
@@ -320,7 +442,27 @@
         "min": 6,
         "max": 36
       },
-      "baseDamage": null
+      "baseDamage": null,
+      "implicitDefinition": {
+        "id": "blackfire-crossbow:implicit:ignite-magnitude",
+        "name": "Ignite Magnitude",
+        "familyId": "IgniteMagnitude",
+        "stat": "ignite_magnitude_+%",
+        "range": [
+          30,
+          40
+        ],
+        "templates": {
+          "en": "{v0}% increased Ignite Magnitude",
+          "ko": "점화 강도 {v0}% 증가",
+          "zh-CN": "点燃幅度提高 {v0}%",
+          "zh-TW": "點燃強度增加 {v0}%",
+          "ja": "発火の強度が{v0}%増加する",
+          "es": "Magnitud de ignición aumentada un {v0}%",
+          "ru": "Увеличение силы поджога на {v0}%",
+          "th": "ขนาดการลุกไหม้เพิ่มขึ้น {v0}%"
+        }
+      }
     },
     {
       "metadataId": "Metadata/Items/Armours/Gloves/FourGlovesDex8",
@@ -450,7 +592,24 @@
       "status": "changed",
       "attacksPerSecond": 1.4,
       "implicitText": "25% increased Melee Strike Range with this weapon",
-      "baseDamage": null
+      "baseDamage": null,
+      "implicitDefinition": {
+        "id": "spiked-club:implicit:strike-range",
+        "name": "Melee Strike Range",
+        "familyId": "LocalMeleeStrikeRange",
+        "stat": "local_melee_strike_range_+%",
+        "value": 25,
+        "templates": {
+          "en": "{v0}% increased Melee Strike Range with this weapon",
+          "ko": "이 무기의 근접 타격 범위 {v0}% 증가",
+          "zh-CN": "此武器的近战打击范围提高 {v0}%",
+          "zh-TW": "此武器的近戰打擊範圍增加 {v0}%",
+          "ja": "この武器による近接ストライクの範囲が{v0}%増加する",
+          "es": "Alcance de los golpes cuerpo a cuerpo con esta arma aumentado un {v0}%",
+          "ru": "Увеличение дальности ударов в ближнем бою этим оружием на {v0}%",
+          "th": "ระยะการฟาดประชิดด้วยอาวุธนี้เพิ่มขึ้น {v0}%"
+        }
+      }
     },
     {
       "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace6",
@@ -458,7 +617,27 @@
       "status": "changed",
       "attacksPerSecond": 1.35,
       "implicitText": "20-25% chance for Empowered Slams to cause an Aftershock",
-      "baseDamage": null
+      "baseDamage": null,
+      "implicitDefinition": {
+        "id": "plated-mace:implicit:empowered-aftershock",
+        "name": "Empowered Slam Aftershock",
+        "familyId": "EmpoweredSlamAftershock",
+        "stat": "empowered_slam_aftershock_chance_%",
+        "range": [
+          20,
+          25
+        ],
+        "templates": {
+          "en": "{v0}% chance for Empowered Slams to cause an Aftershock",
+          "ko": "강화된 강타가 {v0}% 확률로 여진 유발",
+          "zh-CN": "强化猛击有 {v0}% 的几率引发余震",
+          "zh-TW": "強化重擊有 {v0}% 機率引發餘震",
+          "ja": "強化されたスラムが{v0}%の確率で余震を起こす",
+          "es": "Los embates potenciados tienen un {v0}% de probabilidad de causar una réplica",
+          "ru": "Усиленные удары с вероятностью {v0}% вызывают повторный удар",
+          "th": "การทุบที่เสริมพลังมีโอกาส {v0}% ที่จะก่ออาฟเตอร์ช็อก"
+        }
+      }
     },
     {
       "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace7",
@@ -466,7 +645,27 @@
       "status": "changed",
       "attacksPerSecond": 1.4,
       "implicitText": "Hits Break 15-25 Armour",
-      "baseDamage": null
+      "baseDamage": null,
+      "implicitDefinition": {
+        "id": "brigand-mace:implicit:break-armour",
+        "name": "Armour Break",
+        "familyId": "ArmourBreakOnHit",
+        "stat": "flat_armour_break_on_hit",
+        "range": [
+          15,
+          25
+        ],
+        "templates": {
+          "en": "Hits Break {v0} Armour",
+          "ko": "명중 시 방어도 {v0} 파괴",
+          "zh-CN": "击中摧毁 {v0} 点护甲",
+          "zh-TW": "擊中破壞 {v0} 點護甲",
+          "ja": "ヒットがアーマーを{v0}破壊する",
+          "es": "Los golpes rompen {v0} de armadura",
+          "ru": "Удары разрушают {v0} брони",
+          "th": "การปะทะทำลายเกราะ {v0}"
+        }
+      }
     },
     {
       "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace9",
@@ -474,7 +673,27 @@
       "status": "changed",
       "attacksPerSecond": 1.35,
       "implicitText": "15-20% chance to Sunder Fully Broken Armour on Hit",
-      "baseDamage": null
+      "baseDamage": null,
+      "implicitDefinition": {
+        "id": "morning-star:implicit:sunder-armour",
+        "name": "Sunder Fully Broken Armour",
+        "familyId": "SunderFullyBrokenArmour",
+        "stat": "sunder_fully_broken_armour_on_hit_chance_%",
+        "range": [
+          15,
+          20
+        ],
+        "templates": {
+          "en": "{v0}% chance to Sunder Fully Broken Armour on Hit",
+          "ko": "명중 시 {v0}% 확률로 완전히 파괴된 방어도 분쇄",
+          "zh-CN": "击中时有 {v0}% 的几率粉碎完全破坏的护甲",
+          "zh-TW": "擊中時有 {v0}% 機率粉碎完全破壞的護甲",
+          "ja": "ヒット時に{v0}%の確率で完全に破壊されたアーマーを粉砕する",
+          "es": "{v0}% de probabilidad de hender la armadura totalmente rota al golpear",
+          "ru": "{v0}% шанс расколоть полностью разрушенную броню при ударе",
+          "th": "มีโอกาส {v0}% ที่จะบดขยี้เกราะที่แตกสมบูรณ์เมื่อปะทะ"
+        }
+      }
     },
     {
       "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace12",
@@ -501,7 +720,27 @@
       "status": "changed",
       "attacksPerSecond": 1.35,
       "implicitText": "20-25% chance for Empowered Slams to cause an Aftershock",
-      "baseDamage": null
+      "baseDamage": null,
+      "implicitDefinition": {
+        "id": "marching-mace:implicit:empowered-aftershock",
+        "name": "Empowered Slam Aftershock",
+        "familyId": "EmpoweredSlamAftershock",
+        "stat": "empowered_slam_aftershock_chance_%",
+        "range": [
+          20,
+          25
+        ],
+        "templates": {
+          "en": "{v0}% chance for Empowered Slams to cause an Aftershock",
+          "ko": "강화된 강타가 {v0}% 확률로 여진 유발",
+          "zh-CN": "强化猛击有 {v0}% 的几率引发余震",
+          "zh-TW": "強化重擊有 {v0}% 機率引發餘震",
+          "ja": "強化されたスラムが{v0}%の確率で余震を起こす",
+          "es": "Los embates potenciados tienen un {v0}% de probabilidad de causar una réplica",
+          "ru": "Усиленные удары с вероятностью {v0}% вызывают повторный удар",
+          "th": "การทุบที่เสริมพลังมีโอกาส {v0}% ที่จะก่ออาฟเตอร์ช็อก"
+        }
+      }
     },
     {
       "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace7Cruel",
@@ -523,7 +762,27 @@
       "status": "changed",
       "attacksPerSecond": 1.35,
       "implicitText": "20-25% chance for Empowered Slams to cause an Aftershock",
-      "baseDamage": null
+      "baseDamage": null,
+      "implicitDefinition": {
+        "id": "crown-mace:implicit:empowered-aftershock",
+        "name": "Empowered Slam Aftershock",
+        "familyId": "EmpoweredSlamAftershock",
+        "stat": "empowered_slam_aftershock_chance_%",
+        "range": [
+          20,
+          25
+        ],
+        "templates": {
+          "en": "{v0}% chance for Empowered Slams to cause an Aftershock",
+          "ko": "강화된 강타가 {v0}% 확률로 여진 유발",
+          "zh-CN": "强化猛击有 {v0}% 的几率引发余震",
+          "zh-TW": "強化重擊有 {v0}% 機率引發餘震",
+          "ja": "強化されたスラムが{v0}%の確率で余震を起こす",
+          "es": "Los embates potenciados tienen un {v0}% de probabilidad de causar una réplica",
+          "ru": "Усиленные удары с вероятностью {v0}% вызывают повторный удар",
+          "th": "การทุบที่เสริมพลังมีโอกาส {v0}% ที่จะก่ออาฟเตอร์ช็อก"
+        }
+      }
     },
     {
       "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace7Endgame",
@@ -531,7 +790,27 @@
       "status": "changed",
       "attacksPerSecond": 1.4,
       "implicitText": "Hits Break 150-250 Armour",
-      "baseDamage": null
+      "baseDamage": null,
+      "implicitDefinition": {
+        "id": "marauding-mace:implicit:break-armour",
+        "name": "Armour Break",
+        "familyId": "ArmourBreakOnHit",
+        "stat": "flat_armour_break_on_hit",
+        "range": [
+          150,
+          250
+        ],
+        "templates": {
+          "en": "Hits Break {v0} Armour",
+          "ko": "명중 시 방어도 {v0} 파괴",
+          "zh-CN": "击中摧毁 {v0} 点护甲",
+          "zh-TW": "擊中破壞 {v0} 點護甲",
+          "ja": "ヒットがアーマーを{v0}破壊する",
+          "es": "Los golpes rompen {v0} de armadura",
+          "ru": "Удары разрушают {v0} брони",
+          "th": "การปะทะทำลายเกราะ {v0}"
+        }
+      }
     },
     {
       "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace1",

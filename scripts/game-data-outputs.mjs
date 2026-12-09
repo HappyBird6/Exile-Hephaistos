@@ -184,8 +184,8 @@ export function gameDataOutputs(versionDirectory) {
     const display = releaseBaseDisplay(original, change, original.sourceProperties?.en)
     const base = ordered({ ...identity, name: display.name }, baseFields)
     const implicit = releaseImplicit(change, release?.source)
+    assert(!change?.implicitText || implicit, `Missing 1.0 implicit definition: ${identity.id}`)
     if (implicit) {
-      assert(base.implicitModifierId, `Missing previous implicit: ${identity.id}`)
       const { definition } = implicit
       assert(!implicitTemplates.has(definition.id), definition.id)
       implicitChanges.set(identity.id, { ...implicit, previous: base.implicitModifierId })
@@ -208,7 +208,7 @@ export function gameDataOutputs(versionDirectory) {
         entry.implicitModifierId = base.implicitModifierId
         entry.implicitStats = implicit.definition.stats
         entry.implicitLocalities = []
-        if (entry.implicitText !== undefined) entry.implicitText = implicit.definition.text
+        entry.implicitText = implicit.definition.text
       }
       const { name, ...localized } = display
       registrations.push({
@@ -361,8 +361,15 @@ export function gameDataOutputs(versionDirectory) {
     }
     const implicit = implicitChanges.get(value.base?.id)
     if (implicit) {
-      assert.equal(value.modifiers.filter((m) => m.id === implicit.previous && m.layer === 'IMPLICIT').length, 1)
-      value.modifiers = value.modifiers.map((m) => m.id === implicit.previous ? implicit.definition : m)
+      if (implicit.previous) {
+        assert.equal(value.modifiers.filter((m) => m.id === implicit.previous && m.layer === 'IMPLICIT').length, 1)
+        value.modifiers = value.modifiers.map((m) => m.id !== implicit.previous ? m
+          : m.id === implicit.definition.id
+            ? { ...m, text: implicit.definition.text, stats: implicit.definition.stats, sourceUrl: implicit.definition.sourceUrl }
+            : implicit.definition)
+      } else {
+        value.modifiers.unshift(implicit.definition)
+      }
       value.metadata.snapshotId += '-1.0-implicit'
     }
     // Estimate only natural roll weights in the published pool. Leave source modifiers,
@@ -775,7 +782,7 @@ export function gameDataOutputs(versionDirectory) {
       for (const [key, base] of Object.entries(top)) {
         const registered = value.workbenchBases[key]
         if (registered && changeById.has(base.id)) {
-          if (implicitChanges.has(base.id) && registered.implicit)
+          if (implicitChanges.has(base.id))
             registered.implicit = base.implicitModifierId
           if (registered.weaponProperties)
             registered.weaponProperties = base.sourceProperties?.en ?? []
@@ -842,15 +849,18 @@ export function gameDataOutputs(versionDirectory) {
         definition.stats = modifier.stats
         definition.values = [`(${min}—${max})`]
       }
-      for (const [id, { definition, templates, value: roll }] of implicitTemplates) {
-        assert(!value.definitions[id], id)
-        const template = `release.${id}`
+      for (const [id, { definition, templates, reuseTemplate, values }] of implicitTemplates) {
+        const original = reuseTemplate ? value.definitions[reuseTemplate] : null
+        assert(!reuseTemplate || original, id)
+        assert(!value.definitions[id] || id === reuseTemplate, id)
+        const template = original?.template ?? `release.${id}`
         value.definitions[id] = {
-          stats: definition.stats, englishText: definition.text, values: [String(roll)],
-          template, sourceCode: null,
+          ...original, stats: definition.stats, englishText: definition.text, values,
+          template, sourceCode: original?.sourceCode ?? null,
         }
-        for (const [locale, text] of Object.entries(templates))
-          value.templates[locale][template] = { name: definition.name, template: text }
+        if (!reuseTemplate)
+          for (const [locale, text] of Object.entries(templates))
+            value.templates[locale][template] = { name: definition.name, template: text }
       }
       emit('frontend/src/shared/i18n/' + relative, value)
     } else if (release && relative === 'augmentDisplay.json') {

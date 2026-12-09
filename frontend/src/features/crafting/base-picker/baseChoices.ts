@@ -96,6 +96,7 @@ export function basePreview(
       {
         solar: 'solar-amulet:implicit:spirit',
         ring: 'iron-ring:implicit:added-physical-damage-to-attacks',
+        belt: 'rawhide-belt:implicit:base',
       } as Record<string, string>
     )[choice.key]
   const binding = implicitId ? bindings[implicitId] : undefined

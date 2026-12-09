@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "snapshotId": "poe2db-marching-mace-20261204-fe1c14b3edae4553",
+    "snapshotId": "poe2db-marching-mace-20261204-fe1c14b3edae4553-1.0-implicit",
     "retrievedAt": "2026-10-05T07:00:13.884Z",
     "sourceUrl": "https://poe2db.tw/us/One_Hand_Maces",
     "weightPolicy": "POE2DB_AS_PUBLISHED",
@@ -15,13 +15,35 @@
     "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace6Cruel",
     "name": "Marching Mace",
     "sourceUrl": "https://poe2db.tw/us/Marching_Mace",
-    "implicitModifierId": "",
+    "implicitModifierId": "marching-mace:implicit:empowered-aftershock",
     "magicPrefixes": 1,
     "magicSuffixes": 1,
     "rarePrefixes": 3,
     "rareSuffixes": 3
   },
   "modifiers": [
+    {
+      "id": "marching-mace:implicit:empowered-aftershock",
+      "name": "Empowered Slam Aftershock",
+      "layer": "IMPLICIT",
+      "affixType": "NONE",
+      "familyIds": [
+        "EmpoweredSlamAftershock"
+      ],
+      "requiredItemLevel": 1,
+      "weight": 0,
+      "tier": 0,
+      "text": "20-25% chance for Empowered Slams to cause an Aftershock",
+      "stats": [
+        {
+          "id": "empowered_slam_aftershock_chance_%",
+          "min": 20,
+          "max": 25
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://pathofexile2.com/community/post/683"
+    },
     {
       "id": "stocky-mitts:suffix:of-the-brute",
       "name": "of the Brute",

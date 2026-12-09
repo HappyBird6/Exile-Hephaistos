@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "snapshotId": "poe2db-elegant-crossbow-20261005-68fb4cc06e8c3f8f",
+    "snapshotId": "poe2db-elegant-crossbow-20261005-68fb4cc06e8c3f8f-1.0-implicit",
     "retrievedAt": "2026-10-05T02:34:22.109Z",
     "sourceUrl": "https://poe2db.tw/us/Crossbows",
     "weightPolicy": "POE2DB_WITH_MODELED_PLACEHOLDERS",
@@ -15,7 +15,7 @@
     "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow10Endgame",
     "name": "Elegant Crossbow",
     "sourceUrl": "https://poe2db.tw/us/Elegant_Crossbow",
-    "implicitModifierId": "elegant-crossbow:implicit:base",
+    "implicitModifierId": "elegant-crossbow:implicit:extra-pierce",
     "magicPrefixes": 1,
     "magicSuffixes": 1,
     "rarePrefixes": 3,
@@ -4011,26 +4011,26 @@
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FEssenceAbyssSuffix"
     },
     {
-      "id": "elegant-crossbow:implicit:base",
-      "name": "Elegant Crossbow",
+      "id": "elegant-crossbow:implicit:extra-pierce",
+      "name": "Additional Bolt Pierce",
       "layer": "IMPLICIT",
       "affixType": "NONE",
       "familyIds": [
-        "ChanceToPierce"
+        "AdditionalBoltPierce"
       ],
       "requiredItemLevel": 1,
       "weight": 0,
       "tier": 0,
-      "text": "(20—30)% chance to Pierce an Enemy",
+      "text": "Bolts Pierce an additional target",
       "stats": [
         {
-          "id": "base_chance_to_pierce_%",
-          "min": 20,
-          "max": 30
+          "id": "additional_targets_pierced_by_bolts",
+          "min": 1,
+          "max": 1
         }
       ],
       "tags": [],
-      "sourceUrl": "https://poe2db.tw/us/Elegant_Crossbow"
+      "sourceUrl": "https://pathofexile2.com/community/post/683"
     }
   ]
 }

@@ -265,3 +265,16 @@ it('uses the visible phone viewport and keeps confirmation outside scrolling con
     vi.unstubAllGlobals()
   }
 })
+
+it('previews the published Rawhide Belt implicit in the base picker', () => {
+  const belt = workbenchBaseChoices('en').find(
+    (choice) => choice.key === 'belt',
+  )!
+  expect(basePreview(belt, 82, 'en').modifiers).toEqual([
+    {
+      id: 'implicit',
+      text: '(30—40)% increased Life Recovery from Flasks',
+      kind: 'implicit',
+    },
+  ])
+})

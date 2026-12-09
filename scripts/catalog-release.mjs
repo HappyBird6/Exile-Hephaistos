@@ -29,19 +29,26 @@ export function validateReleaseFamilies(release, families) {
 
 export function releaseImplicit(change, sourceUrl) {
   if (!change?.implicitDefinition) return null
-  const { id, name, familyId, stat, value, templates } = change.implicitDefinition
-  assert(Number.isSafeInteger(value) && value > 0, id)
-  assert.equal(templates.en.replace('{v0}', String(value)), change.implicitText)
-  for (const locale of ['en', 'ko', 'zh-CN', 'zh-TW', 'ja', 'es', 'ru', 'th'])
-    assert.equal(templates[locale]?.match(/\{v0\}/g)?.length, 1, `${id}:${locale}`)
+  const { id, name, familyId, stat, value, range, templates, reuseTemplate, hideValue } = change.implicitDefinition
+  const [min, max] = range ?? [value, value]
+  assert(Number.isSafeInteger(min) && Number.isSafeInteger(max) && min > 0 && max >= min, id)
+  const values = hideValue ? [] : [min === max ? String(min) : `(${min}—${max})`]
+  if (!reuseTemplate) {
+    assert.equal(templates.en.replace('{v0}', min === max ? String(min) : `${min}-${max}`), change.implicitText)
+    for (const locale of ['en', 'ko', 'zh-CN', 'zh-TW', 'ja', 'es', 'ru', 'th']) {
+      assert.equal(typeof templates[locale], 'string', `${id}:${locale}`)
+      assert.equal(templates[locale].match(/\{v0\}/g)?.length ?? 0, values.length, `${id}:${locale}`)
+    }
+  }
   return {
     definition: {
       id, name, layer: 'IMPLICIT', affixType: 'NONE', familyIds: [familyId],
       requiredItemLevel: 1, weight: 0, tier: 0, text: change.implicitText,
-      stats: [{ id: stat, min: value, max: value }], tags: [], sourceUrl,
+      stats: [{ id: stat, min, max }], tags: [], sourceUrl,
     },
     templates,
-    value,
+    reuseTemplate,
+    values,
   }
 }
 

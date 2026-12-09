@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "snapshotId": "poe2db-marauding-mace-20261204-060fd2f548e5e6e0",
+    "snapshotId": "poe2db-marauding-mace-20261204-060fd2f548e5e6e0-1.0-implicit",
     "retrievedAt": "2026-10-05T07:00:13.884Z",
     "sourceUrl": "https://poe2db.tw/us/One_Hand_Maces",
     "weightPolicy": "POE2DB_AS_PUBLISHED",
@@ -15,13 +15,35 @@
     "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace7Endgame",
     "name": "Marauding Mace",
     "sourceUrl": "https://poe2db.tw/us/Marauding_Mace",
-    "implicitModifierId": "",
+    "implicitModifierId": "marauding-mace:implicit:break-armour",
     "magicPrefixes": 1,
     "magicSuffixes": 1,
     "rarePrefixes": 3,
     "rareSuffixes": 3
   },
   "modifiers": [
+    {
+      "id": "marauding-mace:implicit:break-armour",
+      "name": "Armour Break",
+      "layer": "IMPLICIT",
+      "affixType": "NONE",
+      "familyIds": [
+        "ArmourBreakOnHit"
+      ],
+      "requiredItemLevel": 1,
+      "weight": 0,
+      "tier": 0,
+      "text": "Hits Break 150-250 Armour",
+      "stats": [
+        {
+          "id": "flat_armour_break_on_hit",
+          "min": 150,
+          "max": 250
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://pathofexile2.com/community/post/683"
+    },
     {
       "id": "stocky-mitts:suffix:of-the-brute",
       "name": "of the Brute",

@@ -1647,6 +1647,51 @@
       "id": "s0095",
       "sourceKey": "slam_skill_jagged_ground_chance_%",
       "retired": false
+    },
+    {
+      "id": "s0096",
+      "sourceKey": "additional_targets_pierced_by_bolts",
+      "retired": false
+    },
+    {
+      "id": "s0097",
+      "sourceKey": "empowered_slam_aftershock_chance_%",
+      "retired": false
+    },
+    {
+      "id": "s0098",
+      "sourceKey": "flat_armour_break_on_hit",
+      "retired": false
+    },
+    {
+      "id": "s0099",
+      "sourceKey": "glory_generated_on_kill",
+      "retired": false
+    },
+    {
+      "id": "s009a",
+      "sourceKey": "ignite_magnitude_+%",
+      "retired": false
+    },
+    {
+      "id": "s009b",
+      "sourceKey": "inflicted_poison_magnitude_+%",
+      "retired": false
+    },
+    {
+      "id": "s009c",
+      "sourceKey": "local_melee_strike_range_+%",
+      "retired": false
+    },
+    {
+      "id": "s009d",
+      "sourceKey": "rain_skill_number_of_additional_projectiles",
+      "retired": false
+    },
+    {
+      "id": "s009e",
+      "sourceKey": "sunder_fully_broken_armour_on_hit_chance_%",
+      "retired": false
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "snapshotId": "poe2db-gemini-crossbow-20261005-35d103c96e87d196",
+    "snapshotId": "poe2db-gemini-crossbow-20261005-35d103c96e87d196-1.0-implicit",
     "retrievedAt": "2026-10-05T02:34:21.470Z",
     "sourceUrl": "https://poe2db.tw/us/Crossbows",
     "weightPolicy": "POE2DB_WITH_MODELED_PLACEHOLDERS",
@@ -15,7 +15,7 @@
     "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow5Endgame",
     "name": "Gemini Crossbow",
     "sourceUrl": "https://poe2db.tw/us/Gemini_Crossbow",
-    "implicitModifierId": "gemini-crossbow:implicit:base",
+    "implicitModifierId": "gemini-crossbow:implicit:rain-projectile",
     "magicPrefixes": 1,
     "magicSuffixes": 1,
     "rarePrefixes": 3,
@@ -4011,26 +4011,26 @@
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FEssenceAbyssSuffix"
     },
     {
-      "id": "gemini-crossbow:implicit:base",
-      "name": "Gemini Crossbow",
+      "id": "gemini-crossbow:implicit:rain-projectile",
+      "name": "Additional Rain Projectile",
       "layer": "IMPLICIT",
       "affixType": "NONE",
       "familyIds": [
-        "AdditionalAmmo"
+        "AdditionalRainProjectile"
       ],
       "requiredItemLevel": 1,
       "weight": 0,
       "tier": 0,
-      "text": "Loads an additional bolt",
+      "text": "Rain Skills fire an additional Projectile",
       "stats": [
         {
-          "id": "base_number_of_crossbow_bolts",
+          "id": "rain_skill_number_of_additional_projectiles",
           "min": 1,
           "max": 1
         }
       ],
       "tags": [],
-      "sourceUrl": "https://poe2db.tw/us/Gemini_Crossbow"
+      "sourceUrl": "https://pathofexile2.com/community/post/683"
     }
   ]
 }

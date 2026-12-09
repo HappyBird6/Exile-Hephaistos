@@ -46275,13 +46275,13 @@
       "stats": [
         {
           "id": "flask_mana_to_recover_+%",
-          "min": 20,
-          "max": 30
+          "min": 30,
+          "max": 40
         }
       ],
-      "englishText": "(20—30)% increased Mana Recovery from Flasks",
+      "englishText": "30-40% increased Mana recovery from Flasks",
       "values": [
-        "(20—30)"
+        "(30—40)"
       ],
       "template": "belts.linen-belt.implicit",
       "sourceCode": null,
@@ -61555,13 +61555,13 @@
       "stats": [
         {
           "id": "flask_life_to_recover_+%",
-          "min": 20,
-          "max": 30
+          "min": 30,
+          "max": 40
         }
       ],
-      "englishText": "(20—30)% increased Life Recovery from Flasks",
+      "englishText": "30-40% increased Life recovery from Flasks",
       "values": [
-        "(20—30)"
+        "(30—40)"
       ],
       "template": "equipment.rawhide-implicit",
       "sourceCode": "https://poe2db.tw/us/Rawhide_Belt",
@@ -67668,6 +67668,131 @@
       "template": "base-audit.refined-breach-ring.implicit",
       "sourceCode": "https://poe2db.tw/us/Refined_Breach_Ring"
     },
+    "blackfire-crossbow:implicit:ignite-magnitude": {
+      "stats": [
+        {
+          "id": "ignite_magnitude_+%",
+          "min": 30,
+          "max": 40
+        }
+      ],
+      "englishText": "30-40% increased Ignite Magnitude",
+      "values": [
+        "(30—40)"
+      ],
+      "template": "release.blackfire-crossbow:implicit:ignite-magnitude",
+      "sourceCode": null
+    },
+    "bleak-crossbow:implicit:extra-bolt": {
+      "stats": [
+        {
+          "id": "base_number_of_crossbow_bolts",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "englishText": "Loads an additional Bolt",
+      "values": [],
+      "template": "crossbows.gemini-crossbow.implicit",
+      "sourceCode": null
+    },
+    "construct-crossbow:implicit:extra-bolt": {
+      "stats": [
+        {
+          "id": "base_number_of_crossbow_bolts",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "englishText": "Loads an additional Bolt",
+      "values": [],
+      "template": "crossbows.gemini-crossbow.implicit",
+      "sourceCode": null
+    },
+    "desolate-crossbow:implicit:extra-bolt": {
+      "stats": [
+        {
+          "id": "base_number_of_crossbow_bolts",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "englishText": "Loads an additional Bolt",
+      "values": [],
+      "template": "crossbows.gemini-crossbow.implicit",
+      "sourceCode": null
+    },
+    "elegant-crossbow:implicit:extra-pierce": {
+      "stats": [
+        {
+          "id": "additional_targets_pierced_by_bolts",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "englishText": "Bolts Pierce an additional target",
+      "values": [],
+      "template": "release.elegant-crossbow:implicit:extra-pierce",
+      "sourceCode": null
+    },
+    "gemini-crossbow:implicit:rain-projectile": {
+      "stats": [
+        {
+          "id": "rain_skill_number_of_additional_projectiles",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "englishText": "Rain Skills fire an additional Projectile",
+      "values": [],
+      "template": "release.gemini-crossbow:implicit:rain-projectile",
+      "sourceCode": null
+    },
+    "akoyan-club:implicit:kill-glory": {
+      "stats": [
+        {
+          "id": "glory_generated_on_kill",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "englishText": "Generate 1 Glory when you kill an enemy",
+      "values": [
+        "1"
+      ],
+      "template": "release.akoyan-club:implicit:kill-glory",
+      "sourceCode": null
+    },
+    "brigand-mace:implicit:break-armour": {
+      "stats": [
+        {
+          "id": "flat_armour_break_on_hit",
+          "min": 15,
+          "max": 25
+        }
+      ],
+      "englishText": "Hits Break 15-25 Armour",
+      "values": [
+        "(15—25)"
+      ],
+      "template": "release.brigand-mace:implicit:break-armour",
+      "sourceCode": null
+    },
+    "crown-mace:implicit:empowered-aftershock": {
+      "stats": [
+        {
+          "id": "empowered_slam_aftershock_chance_%",
+          "min": 20,
+          "max": 25
+        }
+      ],
+      "englishText": "20-25% chance for Empowered Slams to cause an Aftershock",
+      "values": [
+        "(20—25)"
+      ],
+      "template": "release.crown-mace:implicit:empowered-aftershock",
+      "sourceCode": null
+    },
     "fortified-hammer:implicit:slam-jagged-ground": {
       "stats": [
         {
@@ -67681,6 +67806,96 @@
         "25"
       ],
       "template": "release.fortified-hammer:implicit:slam-jagged-ground",
+      "sourceCode": null
+    },
+    "marauding-mace:implicit:break-armour": {
+      "stats": [
+        {
+          "id": "flat_armour_break_on_hit",
+          "min": 150,
+          "max": 250
+        }
+      ],
+      "englishText": "Hits Break 150-250 Armour",
+      "values": [
+        "(150—250)"
+      ],
+      "template": "release.marauding-mace:implicit:break-armour",
+      "sourceCode": null
+    },
+    "marching-mace:implicit:empowered-aftershock": {
+      "stats": [
+        {
+          "id": "empowered_slam_aftershock_chance_%",
+          "min": 20,
+          "max": 25
+        }
+      ],
+      "englishText": "20-25% chance for Empowered Slams to cause an Aftershock",
+      "values": [
+        "(20—25)"
+      ],
+      "template": "release.marching-mace:implicit:empowered-aftershock",
+      "sourceCode": null
+    },
+    "morning-star:implicit:sunder-armour": {
+      "stats": [
+        {
+          "id": "sunder_fully_broken_armour_on_hit_chance_%",
+          "min": 15,
+          "max": 20
+        }
+      ],
+      "englishText": "15-20% chance to Sunder Fully Broken Armour on Hit",
+      "values": [
+        "(15—20)"
+      ],
+      "template": "release.morning-star:implicit:sunder-armour",
+      "sourceCode": null
+    },
+    "plated-mace:implicit:empowered-aftershock": {
+      "stats": [
+        {
+          "id": "empowered_slam_aftershock_chance_%",
+          "min": 20,
+          "max": 25
+        }
+      ],
+      "englishText": "20-25% chance for Empowered Slams to cause an Aftershock",
+      "values": [
+        "(20—25)"
+      ],
+      "template": "release.plated-mace:implicit:empowered-aftershock",
+      "sourceCode": null
+    },
+    "spiked-club:implicit:strike-range": {
+      "stats": [
+        {
+          "id": "local_melee_strike_range_+%",
+          "min": 25,
+          "max": 25
+        }
+      ],
+      "englishText": "25% increased Melee Strike Range with this weapon",
+      "values": [
+        "25"
+      ],
+      "template": "release.spiked-club:implicit:strike-range",
+      "sourceCode": null
+    },
+    "toxic-quiver:implicit:poison-magnitude": {
+      "stats": [
+        {
+          "id": "inflicted_poison_magnitude_+%",
+          "min": 15,
+          "max": 25
+        }
+      ],
+      "englishText": "15-25% increased Magnitude of Poisons you Inflict",
+      "values": [
+        "(15—25)"
+      ],
+      "template": "release.toxic-quiver:implicit:poison-magnitude",
       "sourceCode": null
     }
   },
@@ -79342,9 +79557,57 @@
         "name": "Refined Breach Ring",
         "template": "+25% to Maximum Quality"
       },
+      "release.blackfire-crossbow:implicit:ignite-magnitude": {
+        "name": "Ignite Magnitude",
+        "template": "{v0}% increased Ignite Magnitude"
+      },
+      "release.elegant-crossbow:implicit:extra-pierce": {
+        "name": "Additional Bolt Pierce",
+        "template": "Bolts Pierce an additional target"
+      },
+      "release.gemini-crossbow:implicit:rain-projectile": {
+        "name": "Additional Rain Projectile",
+        "template": "Rain Skills fire an additional Projectile"
+      },
+      "release.akoyan-club:implicit:kill-glory": {
+        "name": "Glory on Kill",
+        "template": "Generate {v0} Glory when you kill an enemy"
+      },
+      "release.brigand-mace:implicit:break-armour": {
+        "name": "Armour Break",
+        "template": "Hits Break {v0} Armour"
+      },
+      "release.crown-mace:implicit:empowered-aftershock": {
+        "name": "Empowered Slam Aftershock",
+        "template": "{v0}% chance for Empowered Slams to cause an Aftershock"
+      },
       "release.fortified-hammer:implicit:slam-jagged-ground": {
         "name": "Jagged Ground",
         "template": "{v0}% chance for Slam Skills to create Jagged Ground"
+      },
+      "release.marauding-mace:implicit:break-armour": {
+        "name": "Armour Break",
+        "template": "Hits Break {v0} Armour"
+      },
+      "release.marching-mace:implicit:empowered-aftershock": {
+        "name": "Empowered Slam Aftershock",
+        "template": "{v0}% chance for Empowered Slams to cause an Aftershock"
+      },
+      "release.morning-star:implicit:sunder-armour": {
+        "name": "Sunder Fully Broken Armour",
+        "template": "{v0}% chance to Sunder Fully Broken Armour on Hit"
+      },
+      "release.plated-mace:implicit:empowered-aftershock": {
+        "name": "Empowered Slam Aftershock",
+        "template": "{v0}% chance for Empowered Slams to cause an Aftershock"
+      },
+      "release.spiked-club:implicit:strike-range": {
+        "name": "Melee Strike Range",
+        "template": "{v0}% increased Melee Strike Range with this weapon"
+      },
+      "release.toxic-quiver:implicit:poison-magnitude": {
+        "name": "Poison Magnitude",
+        "template": "{v0}% increased Magnitude of Poisons you Inflict"
       }
     },
     "ko": {
@@ -91004,9 +91267,57 @@
         "name": "제련된 균열 반지",
         "template": "최대 퀄리티 +25%"
       },
+      "release.blackfire-crossbow:implicit:ignite-magnitude": {
+        "name": "Ignite Magnitude",
+        "template": "점화 강도 {v0}% 증가"
+      },
+      "release.elegant-crossbow:implicit:extra-pierce": {
+        "name": "Additional Bolt Pierce",
+        "template": "볼트가 대상 하나를 추가로 관통"
+      },
+      "release.gemini-crossbow:implicit:rain-projectile": {
+        "name": "Additional Rain Projectile",
+        "template": "비 스킬이 투사체 하나를 추가로 발사"
+      },
+      "release.akoyan-club:implicit:kill-glory": {
+        "name": "Glory on Kill",
+        "template": "적을 처치하면 영광 {v0} 생성"
+      },
+      "release.brigand-mace:implicit:break-armour": {
+        "name": "Armour Break",
+        "template": "명중 시 방어도 {v0} 파괴"
+      },
+      "release.crown-mace:implicit:empowered-aftershock": {
+        "name": "Empowered Slam Aftershock",
+        "template": "강화된 강타가 {v0}% 확률로 여진 유발"
+      },
       "release.fortified-hammer:implicit:slam-jagged-ground": {
         "name": "Jagged Ground",
         "template": "강타 스킬이 {v0}% 확률로 들쭉날쭉한 지면 생성"
+      },
+      "release.marauding-mace:implicit:break-armour": {
+        "name": "Armour Break",
+        "template": "명중 시 방어도 {v0} 파괴"
+      },
+      "release.marching-mace:implicit:empowered-aftershock": {
+        "name": "Empowered Slam Aftershock",
+        "template": "강화된 강타가 {v0}% 확률로 여진 유발"
+      },
+      "release.morning-star:implicit:sunder-armour": {
+        "name": "Sunder Fully Broken Armour",
+        "template": "명중 시 {v0}% 확률로 완전히 파괴된 방어도 분쇄"
+      },
+      "release.plated-mace:implicit:empowered-aftershock": {
+        "name": "Empowered Slam Aftershock",
+        "template": "강화된 강타가 {v0}% 확률로 여진 유발"
+      },
+      "release.spiked-club:implicit:strike-range": {
+        "name": "Melee Strike Range",
+        "template": "이 무기의 근접 타격 범위 {v0}% 증가"
+      },
+      "release.toxic-quiver:implicit:poison-magnitude": {
+        "name": "Poison Magnitude",
+        "template": "유발하는 중독 강도 {v0}% 증가"
       }
     },
     "zh-CN": {
@@ -102666,9 +102977,57 @@
         "name": "精炼裂隙戒指",
         "template": "品质上限 +25%"
       },
+      "release.blackfire-crossbow:implicit:ignite-magnitude": {
+        "name": "Ignite Magnitude",
+        "template": "点燃幅度提高 {v0}%"
+      },
+      "release.elegant-crossbow:implicit:extra-pierce": {
+        "name": "Additional Bolt Pierce",
+        "template": "弩箭额外穿透一个目标"
+      },
+      "release.gemini-crossbow:implicit:rain-projectile": {
+        "name": "Additional Rain Projectile",
+        "template": "箭雨技能额外发射一个投射物"
+      },
+      "release.akoyan-club:implicit:kill-glory": {
+        "name": "Glory on Kill",
+        "template": "击杀敌人时生成 {v0} 点荣耀"
+      },
+      "release.brigand-mace:implicit:break-armour": {
+        "name": "Armour Break",
+        "template": "击中摧毁 {v0} 点护甲"
+      },
+      "release.crown-mace:implicit:empowered-aftershock": {
+        "name": "Empowered Slam Aftershock",
+        "template": "强化猛击有 {v0}% 的几率引发余震"
+      },
       "release.fortified-hammer:implicit:slam-jagged-ground": {
         "name": "Jagged Ground",
         "template": "猛击技能有 {v0}% 的几率产生锯齿地面"
+      },
+      "release.marauding-mace:implicit:break-armour": {
+        "name": "Armour Break",
+        "template": "击中摧毁 {v0} 点护甲"
+      },
+      "release.marching-mace:implicit:empowered-aftershock": {
+        "name": "Empowered Slam Aftershock",
+        "template": "强化猛击有 {v0}% 的几率引发余震"
+      },
+      "release.morning-star:implicit:sunder-armour": {
+        "name": "Sunder Fully Broken Armour",
+        "template": "击中时有 {v0}% 的几率粉碎完全破坏的护甲"
+      },
+      "release.plated-mace:implicit:empowered-aftershock": {
+        "name": "Empowered Slam Aftershock",
+        "template": "强化猛击有 {v0}% 的几率引发余震"
+      },
+      "release.spiked-club:implicit:strike-range": {
+        "name": "Melee Strike Range",
+        "template": "此武器的近战打击范围提高 {v0}%"
+      },
+      "release.toxic-quiver:implicit:poison-magnitude": {
+        "name": "Poison Magnitude",
+        "template": "你施加的中毒幅度提高 {v0}%"
       }
     },
     "zh-TW": {
@@ -114328,9 +114687,57 @@
         "name": "精製裂痕戒指",
         "template": "+25%最大品質"
       },
+      "release.blackfire-crossbow:implicit:ignite-magnitude": {
+        "name": "Ignite Magnitude",
+        "template": "點燃強度增加 {v0}%"
+      },
+      "release.elegant-crossbow:implicit:extra-pierce": {
+        "name": "Additional Bolt Pierce",
+        "template": "弩箭額外穿透一個目標"
+      },
+      "release.gemini-crossbow:implicit:rain-projectile": {
+        "name": "Additional Rain Projectile",
+        "template": "箭雨技能額外發射一個投射物"
+      },
+      "release.akoyan-club:implicit:kill-glory": {
+        "name": "Glory on Kill",
+        "template": "擊殺敵人時產生 {v0} 點榮耀"
+      },
+      "release.brigand-mace:implicit:break-armour": {
+        "name": "Armour Break",
+        "template": "擊中破壞 {v0} 點護甲"
+      },
+      "release.crown-mace:implicit:empowered-aftershock": {
+        "name": "Empowered Slam Aftershock",
+        "template": "強化重擊有 {v0}% 機率引發餘震"
+      },
       "release.fortified-hammer:implicit:slam-jagged-ground": {
         "name": "Jagged Ground",
         "template": "重擊技能有 {v0}% 機率產生鋸齒地面"
+      },
+      "release.marauding-mace:implicit:break-armour": {
+        "name": "Armour Break",
+        "template": "擊中破壞 {v0} 點護甲"
+      },
+      "release.marching-mace:implicit:empowered-aftershock": {
+        "name": "Empowered Slam Aftershock",
+        "template": "強化重擊有 {v0}% 機率引發餘震"
+      },
+      "release.morning-star:implicit:sunder-armour": {
+        "name": "Sunder Fully Broken Armour",
+        "template": "擊中時有 {v0}% 機率粉碎完全破壞的護甲"
+      },
+      "release.plated-mace:implicit:empowered-aftershock": {
+        "name": "Empowered Slam Aftershock",
+        "template": "強化重擊有 {v0}% 機率引發餘震"
+      },
+      "release.spiked-club:implicit:strike-range": {
+        "name": "Melee Strike Range",
+        "template": "此武器的近戰打擊範圍增加 {v0}%"
+      },
+      "release.toxic-quiver:implicit:poison-magnitude": {
+        "name": "Poison Magnitude",
+        "template": "你造成的中毒強度增加 {v0}%"
       }
     },
     "ja": {
@@ -125990,9 +126397,57 @@
         "name": "洗練されたブリーチリング",
         "template": "品質の最大値 +25%"
       },
+      "release.blackfire-crossbow:implicit:ignite-magnitude": {
+        "name": "Ignite Magnitude",
+        "template": "発火の強度が{v0}%増加する"
+      },
+      "release.elegant-crossbow:implicit:extra-pierce": {
+        "name": "Additional Bolt Pierce",
+        "template": "ボルトが対象を追加で1体貫通する"
+      },
+      "release.gemini-crossbow:implicit:rain-projectile": {
+        "name": "Additional Rain Projectile",
+        "template": "雨スキルが投射物を追加で1個放つ"
+      },
+      "release.akoyan-club:implicit:kill-glory": {
+        "name": "Glory on Kill",
+        "template": "敵を倒した時に栄光を{v0}生成する"
+      },
+      "release.brigand-mace:implicit:break-armour": {
+        "name": "Armour Break",
+        "template": "ヒットがアーマーを{v0}破壊する"
+      },
+      "release.crown-mace:implicit:empowered-aftershock": {
+        "name": "Empowered Slam Aftershock",
+        "template": "強化されたスラムが{v0}%の確率で余震を起こす"
+      },
       "release.fortified-hammer:implicit:slam-jagged-ground": {
         "name": "Jagged Ground",
         "template": "叩きつけスキルが{v0}%の確率でギザギザの地面を生成する"
+      },
+      "release.marauding-mace:implicit:break-armour": {
+        "name": "Armour Break",
+        "template": "ヒットがアーマーを{v0}破壊する"
+      },
+      "release.marching-mace:implicit:empowered-aftershock": {
+        "name": "Empowered Slam Aftershock",
+        "template": "強化されたスラムが{v0}%の確率で余震を起こす"
+      },
+      "release.morning-star:implicit:sunder-armour": {
+        "name": "Sunder Fully Broken Armour",
+        "template": "ヒット時に{v0}%の確率で完全に破壊されたアーマーを粉砕する"
+      },
+      "release.plated-mace:implicit:empowered-aftershock": {
+        "name": "Empowered Slam Aftershock",
+        "template": "強化されたスラムが{v0}%の確率で余震を起こす"
+      },
+      "release.spiked-club:implicit:strike-range": {
+        "name": "Melee Strike Range",
+        "template": "この武器による近接ストライクの範囲が{v0}%増加する"
+      },
+      "release.toxic-quiver:implicit:poison-magnitude": {
+        "name": "Poison Magnitude",
+        "template": "付与する毒の強度が{v0}%増加する"
       }
     },
     "es": {
@@ -137652,9 +138107,57 @@
         "name": "Anillo de fisura refinado",
         "template": "+25% a la calidad máxima"
       },
+      "release.blackfire-crossbow:implicit:ignite-magnitude": {
+        "name": "Ignite Magnitude",
+        "template": "Magnitud de ignición aumentada un {v0}%"
+      },
+      "release.elegant-crossbow:implicit:extra-pierce": {
+        "name": "Additional Bolt Pierce",
+        "template": "Los virotes perforan a un objetivo adicional"
+      },
+      "release.gemini-crossbow:implicit:rain-projectile": {
+        "name": "Additional Rain Projectile",
+        "template": "Las habilidades de lluvia disparan un proyectil adicional"
+      },
+      "release.akoyan-club:implicit:kill-glory": {
+        "name": "Glory on Kill",
+        "template": "Generas {v0} de gloria al matar a un enemigo"
+      },
+      "release.brigand-mace:implicit:break-armour": {
+        "name": "Armour Break",
+        "template": "Los golpes rompen {v0} de armadura"
+      },
+      "release.crown-mace:implicit:empowered-aftershock": {
+        "name": "Empowered Slam Aftershock",
+        "template": "Los embates potenciados tienen un {v0}% de probabilidad de causar una réplica"
+      },
       "release.fortified-hammer:implicit:slam-jagged-ground": {
         "name": "Jagged Ground",
         "template": "Las habilidades de embate tienen un {v0}% de probabilidad de crear suelo irregular"
+      },
+      "release.marauding-mace:implicit:break-armour": {
+        "name": "Armour Break",
+        "template": "Los golpes rompen {v0} de armadura"
+      },
+      "release.marching-mace:implicit:empowered-aftershock": {
+        "name": "Empowered Slam Aftershock",
+        "template": "Los embates potenciados tienen un {v0}% de probabilidad de causar una réplica"
+      },
+      "release.morning-star:implicit:sunder-armour": {
+        "name": "Sunder Fully Broken Armour",
+        "template": "{v0}% de probabilidad de hender la armadura totalmente rota al golpear"
+      },
+      "release.plated-mace:implicit:empowered-aftershock": {
+        "name": "Empowered Slam Aftershock",
+        "template": "Los embates potenciados tienen un {v0}% de probabilidad de causar una réplica"
+      },
+      "release.spiked-club:implicit:strike-range": {
+        "name": "Melee Strike Range",
+        "template": "Alcance de los golpes cuerpo a cuerpo con esta arma aumentado un {v0}%"
+      },
+      "release.toxic-quiver:implicit:poison-magnitude": {
+        "name": "Poison Magnitude",
+        "template": "Magnitud de los venenos que infliges aumentada un {v0}%"
       }
     },
     "ru": {
@@ -149314,9 +149817,57 @@
         "name": "Очищенное кольцо Разлома",
         "template": "+25% к максимальному качеству"
       },
+      "release.blackfire-crossbow:implicit:ignite-magnitude": {
+        "name": "Ignite Magnitude",
+        "template": "Увеличение силы поджога на {v0}%"
+      },
+      "release.elegant-crossbow:implicit:extra-pierce": {
+        "name": "Additional Bolt Pierce",
+        "template": "Болты пронзают одну дополнительную цель"
+      },
+      "release.gemini-crossbow:implicit:rain-projectile": {
+        "name": "Additional Rain Projectile",
+        "template": "Умения дождя выпускают один дополнительный снаряд"
+      },
+      "release.akoyan-club:implicit:kill-glory": {
+        "name": "Glory on Kill",
+        "template": "При убийстве врага вы получаете {v0} славы"
+      },
+      "release.brigand-mace:implicit:break-armour": {
+        "name": "Armour Break",
+        "template": "Удары разрушают {v0} брони"
+      },
+      "release.crown-mace:implicit:empowered-aftershock": {
+        "name": "Empowered Slam Aftershock",
+        "template": "Усиленные удары с вероятностью {v0}% вызывают повторный удар"
+      },
       "release.fortified-hammer:implicit:slam-jagged-ground": {
         "name": "Jagged Ground",
         "template": "Умения удара с вероятностью {v0}% создают зубчатую землю"
+      },
+      "release.marauding-mace:implicit:break-armour": {
+        "name": "Armour Break",
+        "template": "Удары разрушают {v0} брони"
+      },
+      "release.marching-mace:implicit:empowered-aftershock": {
+        "name": "Empowered Slam Aftershock",
+        "template": "Усиленные удары с вероятностью {v0}% вызывают повторный удар"
+      },
+      "release.morning-star:implicit:sunder-armour": {
+        "name": "Sunder Fully Broken Armour",
+        "template": "{v0}% шанс расколоть полностью разрушенную броню при ударе"
+      },
+      "release.plated-mace:implicit:empowered-aftershock": {
+        "name": "Empowered Slam Aftershock",
+        "template": "Усиленные удары с вероятностью {v0}% вызывают повторный удар"
+      },
+      "release.spiked-club:implicit:strike-range": {
+        "name": "Melee Strike Range",
+        "template": "Увеличение дальности ударов в ближнем бою этим оружием на {v0}%"
+      },
+      "release.toxic-quiver:implicit:poison-magnitude": {
+        "name": "Poison Magnitude",
+        "template": "Увеличение силы накладываемого вами яда на {v0}%"
       }
     },
     "th": {
@@ -160976,9 +161527,57 @@
         "name": "Refined Breach Ring",
         "template": "ค่าคุณภาพสูงสุด +25%"
       },
+      "release.blackfire-crossbow:implicit:ignite-magnitude": {
+        "name": "Ignite Magnitude",
+        "template": "ขนาดการลุกไหม้เพิ่มขึ้น {v0}%"
+      },
+      "release.elegant-crossbow:implicit:extra-pierce": {
+        "name": "Additional Bolt Pierce",
+        "template": "ลูกดอกทะลุเป้าเพิ่มอีกหนึ่งเป้า"
+      },
+      "release.gemini-crossbow:implicit:rain-projectile": {
+        "name": "Additional Rain Projectile",
+        "template": "สกิลฝนยิงโพรเจกไทล์เพิ่มอีกหนึ่งลูก"
+      },
+      "release.akoyan-club:implicit:kill-glory": {
+        "name": "Glory on Kill",
+        "template": "สร้างเกียรติยศ {v0} เมื่อสังหารศัตรู"
+      },
+      "release.brigand-mace:implicit:break-armour": {
+        "name": "Armour Break",
+        "template": "การปะทะทำลายเกราะ {v0}"
+      },
+      "release.crown-mace:implicit:empowered-aftershock": {
+        "name": "Empowered Slam Aftershock",
+        "template": "การทุบที่เสริมพลังมีโอกาส {v0}% ที่จะก่ออาฟเตอร์ช็อก"
+      },
       "release.fortified-hammer:implicit:slam-jagged-ground": {
         "name": "Jagged Ground",
         "template": "สกิลทุบมีโอกาส {v0}% ที่จะสร้างพื้นขรุขระ"
+      },
+      "release.marauding-mace:implicit:break-armour": {
+        "name": "Armour Break",
+        "template": "การปะทะทำลายเกราะ {v0}"
+      },
+      "release.marching-mace:implicit:empowered-aftershock": {
+        "name": "Empowered Slam Aftershock",
+        "template": "การทุบที่เสริมพลังมีโอกาส {v0}% ที่จะก่ออาฟเตอร์ช็อก"
+      },
+      "release.morning-star:implicit:sunder-armour": {
+        "name": "Sunder Fully Broken Armour",
+        "template": "มีโอกาส {v0}% ที่จะบดขยี้เกราะที่แตกสมบูรณ์เมื่อปะทะ"
+      },
+      "release.plated-mace:implicit:empowered-aftershock": {
+        "name": "Empowered Slam Aftershock",
+        "template": "การทุบที่เสริมพลังมีโอกาส {v0}% ที่จะก่ออาฟเตอร์ช็อก"
+      },
+      "release.spiked-club:implicit:strike-range": {
+        "name": "Melee Strike Range",
+        "template": "ระยะการฟาดประชิดด้วยอาวุธนี้เพิ่มขึ้น {v0}%"
+      },
+      "release.toxic-quiver:implicit:poison-magnitude": {
+        "name": "Poison Magnitude",
+        "template": "ขนาดของพิษที่คุณสร้างเพิ่มขึ้น {v0}%"
       }
     }
   }

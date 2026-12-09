@@ -14,6 +14,8 @@ import com.poe2craft.craftingsupport.search.api.PathSearchErrors;
 import com.poe2craft.craftingsupport.testroutes.application.TestRouteService;
 import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
 import com.poe2craft.shared.item.ItemState;
+import com.poe2craft.shared.item.ItemStateValidator;
+import com.poe2craft.shared.item.ModifierInstance;
 import com.poe2craft.shared.item.SocketAugmentEffects;
 import com.poe2craft.shared.item.SocketAugments;
 import com.poe2craft.workbench.api.WorkbenchController;
@@ -62,6 +64,56 @@ class CatalogReleaseCraftingTest {
               assertThat(hammer.modifiers().get(implicit.modifierId()).text())
                   .isEqualTo("25% chance for Slam Skills to create Jagged Ground");
             });
+  }
+
+  /** 원본의 고정 옵션과 굴림 범위를 실제 작업대의 초기화와 검증에 적용한다. */
+  @Test
+  void initializesUpdatedAndNewImplicitsAndValidatesTheirReleaseRanges() {
+    var config = new CatalogConfiguration();
+    var solar = config.itemCatalog(config.workbenchDefinitions());
+    var workbench =
+        config.workbenchService(
+            solar, config.workbenchSimulator(solar, config.craftingEngine(solar)));
+
+    var bucket = workbench.initial("belt", 82).state();
+    var belt =
+        new ItemState(
+            bucket.snapshotId(),
+            bucket.baseItemId(),
+            bucket.itemLevel(),
+            bucket.rarity(),
+            bucket.implicits(),
+            List.of(),
+            Set.of());
+    var implicit = belt.implicits().getFirst();
+    var validator =
+        new ItemStateValidator(
+            workbench.reviewedCatalogs().stream()
+                .filter(c -> c.base().id().equals(belt.baseItemId()))
+                .findFirst()
+                .orElseThrow());
+    assertThat(implicit.values()).containsExactlyEntriesOf(Map.of("flask_life_to_recover_+%", 40L));
+    assertThat(validator.validate(belt)).isEmpty();
+    for (long roll : List.of(20L, 30L, 41L)) {
+      var item =
+          new ItemState(
+              belt.snapshotId(),
+              belt.baseItemId(),
+              belt.itemLevel(),
+              belt.rarity(),
+              List.of(
+                  new ModifierInstance(
+                      implicit.modifierId(), Map.of("flask_life_to_recover_+%", roll))),
+              belt.explicits(),
+              belt.conditions());
+      assertThat(validator.validate(item).isEmpty()).as("roll %d", roll).isEqualTo(roll == 30);
+    }
+    assertThat(workbench.initial("brigand-mace", 82).state().implicits())
+        .singleElement()
+        .satisfies(
+            option ->
+                assertThat(option.values())
+                    .containsExactlyEntriesOf(Map.of("flat_armour_break_on_hit", 25L)));
   }
 
   @Test
