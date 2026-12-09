@@ -33,7 +33,7 @@
       "requiredItemLevel": 1,
       "weight": 0,
       "tier": 0,
-      "text": "Hits Break 150-250 Armour",
+      "text": "Hits Break (150—250) Armour",
       "stats": [
         {
           "id": "flat_armour_break_on_hit",

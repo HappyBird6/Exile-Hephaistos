@@ -33,7 +33,7 @@
       "requiredItemLevel": 1,
       "weight": 0,
       "tier": 0,
-      "text": "30-40% increased Mana recovery from Flasks",
+      "text": "(30—40)% increased Mana recovery from Flasks",
       "stats": [
         {
           "id": "flask_mana_to_recover_+%",

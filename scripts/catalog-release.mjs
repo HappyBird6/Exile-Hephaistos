@@ -40,10 +40,17 @@ export function releaseImplicit(change, sourceUrl) {
       assert.equal(templates[locale].match(/\{v0\}/g)?.length ?? 0, values.length, `${id}:${locale}`)
     }
   }
+  let text = change.implicitText
+  if (min !== max) {
+    assert(!hideValue, id)
+    const sourceRange = `${min}-${max}`
+    assert.equal(text.split(sourceRange).length, 2, id)
+    text = text.replace(sourceRange, values[0])
+  }
   return {
     definition: {
       id, name, layer: 'IMPLICIT', affixType: 'NONE', familyIds: [familyId],
-      requiredItemLevel: 1, weight: 0, tier: 0, text: change.implicitText,
+      requiredItemLevel: 1, weight: 0, tier: 0, text,
       stats: [{ id: stat, min, max }], tags: [], sourceUrl,
     },
     templates,

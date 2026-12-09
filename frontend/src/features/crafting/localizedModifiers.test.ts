@@ -31,6 +31,15 @@ function definition(id: keyof typeof catalog.definitions): Definition {
 }
 
 describe('verified modifier display templates', () => {
+  it('renders a copied Brigand Mace roll as an effect on the item card', () => {
+    const implicit = definition('brigand-mace:implicit:break-armour')
+    const values = { flat_armour_break_on_hit: 20 }
+    expect(rolledText(implicit, values)).toBe('Hits Break 20 Armour')
+    expect(localizedModifierText(implicit, values, 'en')).toBe(
+      'Hits Break 20 Armour',
+    )
+  })
+
   it.each(locales)(
     'covers every manual reveal without an English fallback in %s',
     (locale) => {

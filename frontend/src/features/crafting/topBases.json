@@ -2235,7 +2235,7 @@
       }
     ],
     "implicitLocalities": [],
-    "implicitText": "30-40% increased Mana recovery from Flasks",
+    "implicitText": "(30—40)% increased Mana recovery from Flasks",
     "requirements": {
       "en": "",
       "ko": "",
@@ -4012,7 +4012,7 @@
     "implicitLocalities": [],
     "classId": 20,
     "ordinarySocketMaximum": 0,
-    "implicitText": "15-25% increased Magnitude of Poisons you Inflict",
+    "implicitText": "(15—25)% increased Magnitude of Poisons you Inflict",
     "requirements": {
       "en": "Requires:  Level 39",
       "ko": "요구 사항:  레벨 39",
@@ -20208,7 +20208,7 @@
     "attacksPerSecond": 1.5,
     "reloadTime": 0.85,
     "intelligence": 0,
-    "implicitText": "30-40% increased Ignite Magnitude",
+    "implicitText": "(30—40)% increased Ignite Magnitude",
     "requirements": {
       "en": "Requires:  Level 45, 45 Str, 45 Dex",
       "ko": "요구 사항:  레벨 45, 45 힘, 45 민첩",
@@ -34498,7 +34498,7 @@
     "attacksPerSecond": 1.35,
     "weaponRange": 1.3,
     "intelligence": 0,
-    "implicitText": "20-25% chance for Empowered Slams to cause an Aftershock",
+    "implicitText": "(20—25)% chance for Empowered Slams to cause an Aftershock",
     "requirements": {
       "en": "Requires:  Level 26, 48 Str",
       "ko": "요구 사항:  레벨 26, 48 힘",
@@ -34577,7 +34577,7 @@
     "attacksPerSecond": 1.4,
     "weaponRange": 1.3,
     "intelligence": 0,
-    "implicitText": "Hits Break 15-25 Armour",
+    "implicitText": "Hits Break (15—25) Armour",
     "requirements": {
       "en": "Requires:  Level 33, 60 Str",
       "ko": "요구 사항:  레벨 33, 60 힘",
@@ -34656,7 +34656,7 @@
     "attacksPerSecond": 1.35,
     "weaponRange": 1.3,
     "intelligence": 0,
-    "implicitText": "15-20% chance to Sunder Fully Broken Armour on Hit",
+    "implicitText": "(15—20)% chance to Sunder Fully Broken Armour on Hit",
     "requirements": {
       "en": "Requires:  Level 45, 80 Str",
       "ko": "요구 사항:  레벨 45, 80 힘",
@@ -35057,7 +35057,7 @@
     "attacksPerSecond": 1.35,
     "weaponRange": 1.3,
     "intelligence": 0,
-    "implicitText": "20-25% chance for Empowered Slams to cause an Aftershock",
+    "implicitText": "(20—25)% chance for Empowered Slams to cause an Aftershock",
     "requirements": {
       "en": "Requires:  Level 54, 96 Str",
       "ko": "요구 사항:  레벨 54, 96 힘",
@@ -35262,7 +35262,7 @@
     "attacksPerSecond": 1.35,
     "weaponRange": 1.3,
     "intelligence": 0,
-    "implicitText": "20-25% chance for Empowered Slams to cause an Aftershock",
+    "implicitText": "(20—25)% chance for Empowered Slams to cause an Aftershock",
     "requirements": {
       "en": "Requires:  Level 72, 149 Str",
       "ko": "요구 사항:  레벨 72, 149 힘",
@@ -35335,7 +35335,7 @@
     "attacksPerSecond": 1.4,
     "weaponRange": 1.3,
     "intelligence": 0,
-    "implicitText": "Hits Break 150-250 Armour",
+    "implicitText": "Hits Break (150—250) Armour",
     "requirements": {
       "en": "Requires:  Level 77, 163 Str",
       "ko": "요구 사항:  레벨 77, 163 힘",

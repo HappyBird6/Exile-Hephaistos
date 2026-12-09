@@ -33,7 +33,7 @@
       "requiredItemLevel": 1,
       "weight": 0,
       "tier": 0,
-      "text": "20-25% chance for Empowered Slams to cause an Aftershock",
+      "text": "(20—25)% chance for Empowered Slams to cause an Aftershock",
       "stats": [
         {
           "id": "empowered_slam_aftershock_chance_%",

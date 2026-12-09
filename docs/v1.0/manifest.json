@@ -6386,7 +6386,7 @@
     },
     {
       "path": "ruleset-v1.json",
-      "sha256": "38341432e3aeeae8b33ff992eb25209b9b51c07c07807f63ed7ce4016e94347f"
+      "sha256": "243e051eb5854e9b012c526dd3e1568723243f0ba329445530966773546c94d0"
     }
   ],
   "generated": [
@@ -6632,7 +6632,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/blackfire-crossbow/catalog.json",
-      "sha256": "97486df7d0a00fa42dd0ab47c2aa2208d25688429ae153cdb2166078b7f30c06"
+      "sha256": "268e1fc97e11658c6293fa3f91ca06c4b16477dc6cc462769a6f0dbcf89fe002"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/blacksteel-crest-shield/catalog.json",
@@ -6736,7 +6736,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/brigand-mace/catalog.json",
-      "sha256": "55824bf7a2ad47bca320e5634fef59497b76e7cb2b3cb2e44f50e67467dcd782"
+      "sha256": "cbb10a3de1a98cdf6d0fb488b60c529c5aa90341e7f2601cadf3e3ffa38f7a94"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/brigand-mask/catalog.json",
@@ -6944,7 +6944,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/crown-mace/catalog.json",
-      "sha256": "99cb401bb5e0d14dc3fe82cb5fd674a888d113fc62ba20fc05fb4b3edbeb2ac3"
+      "sha256": "9ca73ab63498b398d4499cf50c94aeb6966f72480107210aebbec6d815d58cda"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/crucible-tower-shield/catalog.json",
@@ -7892,7 +7892,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/linen-belt/catalog.json",
-      "sha256": "aaebc555b992d4c5fb484ef00fbfebf354b47337d6b7fec42f39a09a2a71d7db"
+      "sha256": "637b0eefa7c52ac056eae3cecaf549a52b1399defc52b89ce6a92622ab7b5d16"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/linen-wraps/catalog.json",
@@ -7996,11 +7996,11 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/marauding-mace/catalog.json",
-      "sha256": "0a9b1fe074f8ed15499e71f23c2fd2a0eca790f4daa7a9135ed66d50c1cf99a0"
+      "sha256": "978f8b92087df4082e92de9acbe8cb0fd5ddb94abfd2c9b72dff76fa317355bd"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/marching-mace/catalog.json",
-      "sha256": "f6386798d9e2fbdd9d5bb8bea25985e65c5f05998be835ff0b97d8ecba6afeb8"
+      "sha256": "12f0cd4397b380b86dba1ece754d586cdb2ed2d0a8220b2076b142707acfc55b"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/martyr-crown/catalog.json",
@@ -8048,7 +8048,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/morning-star/catalog.json",
-      "sha256": "2920224b810eec41cb7a6cfa743c259be182b22518c8ea1a9fa63dcddf1e3b53"
+      "sha256": "ab1dceef872f520752ea1788c120507f6a2dc6ba6e9a8ba1a5af4db2ebc94a7a"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/mosaic-targe/catalog.json",
@@ -8264,7 +8264,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/plated-mace/catalog.json",
-      "sha256": "7e38fb47268f17d2b9d52ad18f08503011d4375322de016e537879bbbff94090"
+      "sha256": "e00a8b5eec4d6dd1bfc8c17a28018d274e699b5c2cb422334eee64d8486bcbfa"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/plated-mitts/catalog.json",
@@ -8352,7 +8352,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/rawhide-belt/catalog.json",
-      "sha256": "db8dc9a7c48d5daf5e7dc3cdb33a60abd9010b4bece8a1296827dc59044b279d"
+      "sha256": "31da222b1e571f3a4e5e86e1a83e7418663ba5de905632889f9b656679fc2222"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/rawhide-belt/perfect-essences.catalog.json",
@@ -9080,7 +9080,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/top-bases.json",
-      "sha256": "d393a5b7253c86472a7b470c3c67ed7ae46b0c92189c8f66381006768bae3db2"
+      "sha256": "67666cf1ec5a6af1b14997118c0fcbcacecd94de94ae4e9478f53c74265905a3"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/topaz-ring/catalog.json",
@@ -9104,7 +9104,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/toxic-quiver/catalog.json",
-      "sha256": "a530e5f8ce1342da8dacb81278862790cf37f93afeb43acdf8964733f9af533e"
+      "sha256": "faed14f6f01b6a15cda55bd08a00e5c14641fd38337d3c72d07996a944a5d5e3"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/trailblazer-armour/catalog.json",
@@ -9424,7 +9424,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/chaosrepeat/modifierTemplates.sha256",
-      "sha256": "e5de62dc7e3593f97dc42bfc4f02d4ae530493e6d7b3700cdb6ba0571ffec082"
+      "sha256": "c7a941417fba207e7f69c2db36b5871523386d3ddc30c20745585fe1b1d6f400"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/automatic-currency-policy-v1.json",
@@ -9480,7 +9480,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/ruleset-v1.json",
-      "sha256": "38341432e3aeeae8b33ff992eb25209b9b51c07c07807f63ed7ce4016e94347f"
+      "sha256": "243e051eb5854e9b012c526dd3e1568723243f0ba329445530966773546c94d0"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/supported-base-sets-v1.json",
@@ -9548,7 +9548,7 @@
     },
     {
       "runtimePath": "frontend/src/shared/i18n/modifierTemplates.json",
-      "sha256": "c83180d5910f9ad7a75a9eff7562087aa112c5e0f85c7bb296ec9df168f4f515"
+      "sha256": "71a97fc62623153bfe5820e60d549a5d20a1b0e6a16b0bbd8e6941b9712d54d9"
     }
   ]
 }

@@ -2526,7 +2526,7 @@
       "requiredItemLevel": 1,
       "weight": 0,
       "tier": 0,
-      "text": "15-25% increased Magnitude of Poisons you Inflict",
+      "text": "(15—25)% increased Magnitude of Poisons you Inflict",
       "stats": [
         {
           "id": "inflicted_poison_magnitude_+%",

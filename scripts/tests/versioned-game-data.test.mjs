@@ -508,7 +508,10 @@ test('every linked 1.0 fixed modifier reaches the workbench and its localized pi
     const implicits = catalog.modifiers.filter(mod => mod.layer === 'IMPLICIT')
     assert.deepEqual(implicits.map(mod => mod.id), [catalog.base.implicitModifierId])
     const [implicit] = implicits
-    assert.equal(implicit.text, change.implicitText)
+    const [{ min, max }] = implicit.stats
+    assert.equal(implicit.text, min === max
+      ? change.implicitText
+      : change.implicitText.replace(`${min}-${max}`, `(${min}—${max})`))
     const binding = i18n.definitions[implicit.id]
     assert.deepEqual(binding.stats, implicit.stats)
     if (base) {

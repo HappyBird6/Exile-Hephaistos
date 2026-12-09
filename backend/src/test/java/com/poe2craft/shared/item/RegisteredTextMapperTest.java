@@ -6,6 +6,7 @@ import com.poe2craft.shared.crafting.domain.AbyssCraftingState;
 import com.poe2craft.shared.item.infrastructure.ItemCatalogLoader;
 import com.poe2craft.shared.item.text.ItemTextService;
 import java.util.List;
+import java.util.Map;
 import org.junit.jupiter.api.Test;
 
 /**
@@ -48,6 +49,22 @@ import org.junit.jupiter.api.Test;
  */
 class RegisteredTextMapperTest {
   private final ItemTextService parser = new ItemTextService();
+
+  /** 공개 범위 안의 실제 수치만 고정 옵션으로 가져온다. */
+  @Test
+  void mapsOneHandMaceImplicitRollFromClipboard() {
+    var catalog = ItemCatalogLoader.loadTopBase("brigand-mace");
+    var mapper = new SolarTextMapper(catalog);
+    String source =
+        "Item Class: One Hand Maces\nRarity: Normal\nBrigand Mace\n--------\nItem Level: 82\n--------\nHits Break %d Armour (implicit)";
+    var mapped = mapper.map(parser.parseText(source.formatted(20)));
+    assertThat(mapped.issues()).isEmpty();
+    assertThat(mapped.state().implicits())
+        .containsExactly(
+            new ModifierInstance(
+                "brigand-mace:implicit:break-armour", Map.of("flat_armour_break_on_hit", 20L)));
+    assertThat(mapper.map(parser.parseText(source.formatted(26))).state()).isNull();
+  }
 
   @Test
   void legacySkillObservationsUseBundledProofAndRetainUnknownLevel() {

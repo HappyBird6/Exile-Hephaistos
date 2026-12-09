@@ -33,7 +33,7 @@
       "requiredItemLevel": 1,
       "weight": 0,
       "tier": 0,
-      "text": "15-20% chance to Sunder Fully Broken Armour on Hit",
+      "text": "(15—20)% chance to Sunder Fully Broken Armour on Hit",
       "stats": [
         {
           "id": "sunder_fully_broken_armour_on_hit_chance_%",

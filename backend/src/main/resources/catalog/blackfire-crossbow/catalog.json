@@ -33,7 +33,7 @@
       "requiredItemLevel": 1,
       "weight": 0,
       "tier": 0,
-      "text": "30-40% increased Ignite Magnitude",
+      "text": "(30—40)% increased Ignite Magnitude",
       "stats": [
         {
           "id": "ignite_magnitude_+%",
