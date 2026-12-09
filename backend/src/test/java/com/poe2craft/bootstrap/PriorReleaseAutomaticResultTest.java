@@ -61,6 +61,23 @@ class PriorReleaseAutomaticResultTest {
         var output = json.readTree(json.writeValueAsBytes(view));
         assertThat(output.required("nodes")).isEqualTo(expected.required("nodes"));
         assertThat(output.required("methods")).isEqualTo(expected.required("methods"));
+        // ec73에서 같은 저장 결과를 열었을 때 실제로 발급한 오버뷰 계획 ID다.
+        assertThat(view.candidates())
+            .extracting(AutomaticSearchService.PolicyCandidate::id)
+            .containsExactly(
+                "232230e9-ac8e-36e3-aa7b-4eeba99e6e7d",
+                "52b54475-a18d-3ec4-9d20-7a9631132108",
+                "65e7279c-10d0-3a08-a909-80f83c328928");
+        assertThat(view.candidates())
+            .isNotEmpty()
+            .allSatisfy(
+                candidate -> {
+                  assertThat(candidate.decisions()).isNotEmpty();
+                  assertThat(candidate.decisions().getFirst().node()).isZero();
+                  assertThat(view.methods())
+                      .anyMatch(
+                          method -> method.id().equals(candidate.decisions().getFirst().method()));
+                });
         assertThatThrownBy(
                 () ->
                     service.control(

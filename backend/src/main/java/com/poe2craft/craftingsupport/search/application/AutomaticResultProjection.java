@@ -192,7 +192,13 @@ final class AutomaticResultProjection {
   static List<PolicyCandidate> evaluate(AutomaticMethodGraph graph) {
     graph.refineStrategy(graph.strategy(100), 16);
     graph.updatePriorities();
-    return graph.policyCandidates(AutomaticPolicyCandidates.MAX_ALTERNATIVES).stream()
+    return projectCandidates(graph.policyCandidates(AutomaticPolicyCandidates.MAX_ALTERNATIVES));
+  }
+
+  /** 정책 ID, 결정, 확률과 사용량을 공개 응답으로 변환한다. */
+  static List<PolicyCandidate> projectCandidates(
+      List<AutomaticPolicyCandidates.Candidate> candidates) {
+    return candidates.stream()
         .map(
             c -> {
               var uses = new LinkedHashMap<String, ExpectedUse>();

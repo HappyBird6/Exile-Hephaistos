@@ -2064,43 +2064,29 @@ public final class AutomaticMethodGraph implements AutoCloseable {
         boolean complete = owner.points.containsKey(cycles) || completeObservation(owner, cycles);
         if (!complete) open = true;
         var point = evaluationPoint(method, cycles);
-        var outcomes = new LinkedHashMap<Integer, CertifiedInterval>();
-        for (var mass : encode(point).outcomes()) {
-          int target;
-          if (mass.exit() == Exit.REBASE) target = AutomaticPolicyCandidates.REBASE;
-          else if (mass.exit() == Exit.UNRESOLVED) target = AutomaticPolicyCandidates.UNRESOLVED;
-          else if (mass.exit() == Exit.LOSS
-              || mass.exit() == Exit.DEAD
-              || (mass.exit() == null && method.template.boundedChaos()))
-            target = AutomaticPolicyCandidates.FAILURE;
-          else {
-            var state = mass.state();
-            var node =
-                nodes.get(
-                    new Identity(
-                        state.item(), state.quality40(), state.abstractQuality(), state.tiers()));
-            if (node == null) target = AutomaticPolicyCandidates.UNRESOLVED;
-            else if (node.discovered
-                && node.outgoing.isEmpty()
-                && node.progress.goal() == Status.NO_MATCH
-                && node.item.desecrated().stream().anyMatch(slot -> slot.modifierId() == null))
-              // 수동 드러내기는 이 자동 세션의 종료점이다. 관측 후 새 세션으로 이어간다.
-              target = AutomaticPolicyCandidates.REBASE;
-            else target = node.id;
-          }
-          outcomes.merge(target, mass.probability(), CertifiedInterval::add);
-        }
-        outcomes.replaceAll((target, mass) -> mass.probability());
-        var uses = new LinkedHashMap<>(AutomaticMethodExecution.materialUses(point.initialUses()));
-        AutomaticMethodExecution.materialUses(point.cycleUses())
-            .forEach((material, amount) -> uses.merge(material, amount, CertifiedInterval::add));
         choices.add(
-            new AutomaticPolicyCandidates.Action(
+            policyAction(
                 method.id,
-                outcomes,
-                uses,
+                method.template,
+                point,
                 complete,
-                List.of(method.template.initial(), method.template.cycle()).toString()));
+                state -> {
+                  var node =
+                      nodes.get(
+                          new Identity(
+                              state.item(),
+                              state.quality40(),
+                              state.abstractQuality(),
+                              state.tiers()));
+                  if (node == null) return AutomaticPolicyCandidates.UNRESOLVED;
+                  if (node.discovered
+                      && node.outgoing.isEmpty()
+                      && node.progress.goal() == Status.NO_MATCH
+                      && node.item.desecrated().stream()
+                          .anyMatch(slot -> slot.modifierId() == null))
+                    return AutomaticPolicyCandidates.REBASE;
+                  return node.id;
+                }));
       }
       graph.put(
           source.id,
@@ -2110,8 +2096,41 @@ public final class AutomaticMethodGraph implements AutoCloseable {
     return Map.copyOf(graph);
   }
 
+  /** 같은 관측 확률과 화폐 사용량을 실시간 및 저장 결과의 정책 선택으로 변환한다. */
+  public static AutomaticPolicyCandidates.Action policyAction(
+      String id,
+      AutomaticMethodExecution.Template template,
+      CertifiedMethodRunner.Observation<AutomaticMethodExecution.State, AutomaticCraftingAction>
+          point,
+      boolean complete,
+      Function<AutomaticMethodExecution.State, Integer> resolve) {
+    var outcomes = new LinkedHashMap<Integer, CertifiedInterval>();
+    for (var mass : encode(point).outcomes()) {
+      int target;
+      if (mass.exit() == Exit.REBASE) target = AutomaticPolicyCandidates.REBASE;
+      else if (mass.exit() == Exit.UNRESOLVED) target = AutomaticPolicyCandidates.UNRESOLVED;
+      else if (mass.exit() == Exit.LOSS
+          || mass.exit() == Exit.DEAD
+          || (mass.exit() == null && template.boundedChaos()))
+        target = AutomaticPolicyCandidates.FAILURE;
+      else target = resolve.apply(mass.state());
+      outcomes.merge(target, mass.probability(), CertifiedInterval::add);
+    }
+    outcomes.replaceAll((target, mass) -> mass.probability());
+    var uses = new LinkedHashMap<>(AutomaticMethodExecution.materialUses(point.initialUses()));
+    AutomaticMethodExecution.materialUses(point.cycleUses())
+        .forEach((material, amount) -> uses.merge(material, amount, CertifiedInterval::add));
+    return new AutomaticPolicyCandidates.Action(
+        id, outcomes, uses, complete, List.of(template.initial(), template.cycle()).toString());
+  }
+
   private CertifiedOutcomeStrategy<Integer> buildStrategy(int cycles) {
-    int bits = precision.fractionalBits();
+    return policyStrategy(policyModel(cycles), precision.fractionalBits());
+  }
+
+  /** 계산과 저장 결과에 같은 정책 평가기를 사용한다. */
+  public static CertifiedOutcomeStrategy<Integer> policyStrategy(
+      Map<Integer, AutomaticPolicyCandidates.State> model, int bits) {
     var graph = new LinkedHashMap<Integer, CertifiedOutcomeStrategy.State<Integer>>();
     graph.put(
         AutomaticPolicyCandidates.FAILURE,
@@ -2122,22 +2141,20 @@ public final class AutomaticMethodGraph implements AutoCloseable {
     graph.put(
         AutomaticPolicyCandidates.GOAL,
         new CertifiedOutcomeStrategy.State<>(true, false, List.of()));
-    policyModel(cycles)
-        .forEach(
-            (id, state) -> {
-              var choices = new ArrayList<CertifiedOutcomeStrategy.Choice<Integer>>();
-              for (var action : state.actions()) {
-                var outcomes = new LinkedHashMap<>(action.outcomes());
-                var unknown = outcomes.remove(AutomaticPolicyCandidates.UNRESOLVED);
-                choices.add(
-                    new CertifiedOutcomeStrategy.Choice<>(
-                        action.id(),
-                        outcomes,
-                        unknown == null ? CertifiedInterval.zero(bits) : unknown));
-              }
-              graph.put(
-                  id, new CertifiedOutcomeStrategy.State<>(state.goal(), state.open(), choices));
-            });
+    model.forEach(
+        (id, state) -> {
+          var choices = new ArrayList<CertifiedOutcomeStrategy.Choice<Integer>>();
+          for (var action : state.actions()) {
+            var outcomes = new LinkedHashMap<>(action.outcomes());
+            var unknown = outcomes.remove(AutomaticPolicyCandidates.UNRESOLVED);
+            choices.add(
+                new CertifiedOutcomeStrategy.Choice<>(
+                    action.id(),
+                    outcomes,
+                    unknown == null ? CertifiedInterval.zero(bits) : unknown));
+          }
+          graph.put(id, new CertifiedOutcomeStrategy.State<>(state.goal(), state.open(), choices));
+        });
     return new CertifiedOutcomeStrategy<>(graph, bits);
   }
 

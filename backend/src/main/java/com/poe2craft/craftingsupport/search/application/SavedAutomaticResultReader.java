@@ -4,6 +4,7 @@ import com.poe2craft.craftingsupport.goal.domain.GoalFilter.Status;
 import com.poe2craft.craftingsupport.search.domain.AutomaticCraftingKernel;
 import com.poe2craft.craftingsupport.search.domain.AutomaticMethodExecution;
 import com.poe2craft.craftingsupport.search.domain.AutomaticMethodGraph;
+import com.poe2craft.craftingsupport.search.domain.AutomaticPolicyCandidates;
 import com.poe2craft.craftingsupport.search.domain.CertifiedInterval;
 import com.poe2craft.craftingsupport.search.domain.CertifiedMethodRunner;
 import com.poe2craft.craftingsupport.search.domain.ExactMethodRunner;
@@ -282,8 +283,79 @@ final class SavedAutomaticResultReader {
             .distinct()
             .sorted()
             .toList(),
-        List.of(),
+        candidates(graph, nodes, views),
         graph.rareOutcomePolicy());
+  }
+
+  /** 저장된 관측을 정책 모델로 복원한다. 작업을 재개하거나 화폐 전이를 실행하지 않는다. */
+  private static List<AutomaticSearchService.PolicyCandidate> candidates(
+      AutomaticMethodGraph.Checkpoint saved,
+      List<AutomaticMethodGraph.NodeView> nodes,
+      List<AutomaticMethodGraph.MethodView> methods) {
+    final int horizon = 100;
+    var aliases = new HashMap<AutomaticMethodGraph.Identity, Integer>();
+    var outgoing = new HashMap<Integer, List<AutomaticMethodGraph.MethodView>>();
+    for (var method : methods)
+      outgoing.computeIfAbsent(method.source(), ignored -> new ArrayList<>()).add(method);
+    for (var node : nodes) {
+      var row = saved.nodes().get(node.id());
+      if (node.id() != 0)
+        aliases.put(
+            new AutomaticMethodGraph.Identity(
+                row.item(), row.quality40(), node.abstractQuality(), row.tiers()),
+            node.id());
+      for (var alias : row.members()) aliases.put(alias, node.id());
+    }
+    var model = new LinkedHashMap<Integer, AutomaticPolicyCandidates.State>();
+    for (var node : nodes) {
+      var actions = new ArrayList<AutomaticPolicyCandidates.Action>();
+      var status = node.progress().goal();
+      boolean open =
+          !saved.nodes().get(node.id()).discovered()
+              || status == Status.UNKNOWN
+              || status == Status.UNSUPPORTED;
+      for (var method : outgoing.getOrDefault(node.id(), List.of())) {
+        var point = method.points().get(horizon);
+        boolean complete =
+            method.completeObservations().contains(horizon)
+                || (method.completeObservations().contains(1)
+                    && method.executionMode().equals("SINGLE_PASS"));
+        if (!complete || point == null) open = true;
+        if (point == null) continue;
+        actions.add(
+            AutomaticMethodGraph.policyAction(
+                method.id(),
+                method.template(),
+                point,
+                complete,
+                state -> {
+                  var target =
+                      aliases.get(
+                          new AutomaticMethodGraph.Identity(
+                              state.item(),
+                              state.quality40(),
+                              state.abstractQuality(),
+                              state.tiers()));
+                  if (target == null) return AutomaticPolicyCandidates.UNRESOLVED;
+                  var next = nodes.get(target);
+                  if (saved.nodes().get(target).discovered()
+                      && !outgoing.containsKey(target)
+                      && next.progress().goal() == Status.NO_MATCH
+                      && next.item().desecrated().stream()
+                          .anyMatch(slot -> slot.modifierId() == null))
+                    return AutomaticPolicyCandidates.REBASE;
+                  return target;
+                }));
+      }
+      model.put(
+          node.id(), new AutomaticPolicyCandidates.State(status == Status.MATCH, open, actions));
+    }
+    int bits = saved.precision().fractionalBits();
+    var strategy = AutomaticMethodGraph.policyStrategy(model, bits);
+    for (int i = 0; i < 16; i++) strategy.refine();
+    return AutomaticResultProjection.projectCandidates(
+        new AutomaticPolicyCandidates(model, strategy, bits)
+            .top(AutomaticPolicyCandidates.MAX_ALTERNATIVES));
   }
 
   /** Decode saved accumulators only. Neither selector nor transition may ever execute. */
