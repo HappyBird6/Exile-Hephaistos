@@ -36,6 +36,24 @@ describe('frozen path-search contract consumer', () => {
       else expect(verify).not.toThrow()
     })
   }
+  it('accepts the rune and infusion state on a quality 50 search item', () => {
+    const item = {
+      ...requestFixture().start.item,
+      augmentSockets: 1,
+      equipmentQuality: 50,
+      qualityInfused: true,
+      installedAugments: [{ slotIndex: 0, augmentId: 'Legacy_of_Serles_Grit' }],
+    }
+    expect(() => assertShape('item', item)).not.toThrow()
+    expect(() =>
+      assertShape('item', {
+        ...item,
+        installedAugments: [
+          { slotIndex: -1, augmentId: 'Legacy_of_Serles_Grit' },
+        ],
+      }),
+    ).toThrow()
+  })
   it('formats enormous exact fractions without rounding up to success', () => {
     const d = 10n ** 500n
     expect(percent({ numerator: String(d - 1n), denominator: String(d) })).toBe(

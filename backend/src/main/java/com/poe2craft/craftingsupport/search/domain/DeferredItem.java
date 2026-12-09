@@ -228,6 +228,7 @@ public record DeferredItem(
                 item().conditions(),
                 item().augmentSockets(),
                 item().catalystQuality())
+            .withAugments(item().installedAugments())
             .withEquipmentQuality(item().equipmentQuality())
             .withQualityInfused(item().qualityInfused()),
         provenance());

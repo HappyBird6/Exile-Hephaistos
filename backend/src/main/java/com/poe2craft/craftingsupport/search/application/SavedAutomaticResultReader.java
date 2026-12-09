@@ -35,10 +35,6 @@ import java.util.*;
  *       horizon}(계산기간). 반환: {@code
  *       CertifiedMethodRunner.Observation<AutomaticMethodExecution.State,
  *       AutomaticCraftingAction>}. 사용하는 예외: {@code IllegalStateException}.
- *   <li>{@code usageBounds(spent, actions, repetitions, bits)}: 사용량·경계값 처리에서 {@code
- *       actions.forEach}, {@code counts.merge}을(를) 사용한다. 입력: {@code spent}(spent), {@code
- *       actions}(행동목록), {@code repetitions}(repetitions), {@code bits}(비트수). 반환: {@code Map<A,
- *       CertifiedInterval>}.
  *   <li>{@code transportedTiers(from, to, state)}: transported·티어목록 처리에서 {@code state.tiers},
  *       {@code from.item}을(를) 사용한다. 입력: {@code from}(원본), {@code to}(대상), {@code state}(상태). 반환:
  *       {@code Map<String, TierCell>}.
@@ -338,34 +334,18 @@ final class SavedAutomaticResultReader {
           horizon,
           point.exits(),
           point.active(),
-          usageBounds(
+          AutomaticMethodExecution.usageBounds(
               point.initialUses(),
               saved.template().initial(),
               1,
               saved.precision().fractionalBits()),
-          usageBounds(
+          AutomaticMethodExecution.usageBounds(
               point.cycleUses(),
               saved.template().cycle(),
               horizon,
               saved.precision().fractionalBits()),
           point.mass());
     }
-  }
-
-  private static <A> Map<A, CertifiedInterval> usageBounds(
-      Map<A, CertifiedInterval> spent, List<A> actions, int repetitions, int bits) {
-    var counts = new LinkedHashMap<A, Long>();
-    actions.forEach(a -> counts.merge(a, (long) repetitions, Long::sum));
-    var result = new LinkedHashMap<A, CertifiedInterval>();
-    counts.forEach(
-        (action, count) ->
-            result.put(
-                action,
-                new CertifiedInterval(
-                    bits,
-                    spent.getOrDefault(action, CertifiedInterval.zero(bits)).lowerUnits(),
-                    java.math.BigInteger.valueOf(count).shiftLeft(bits))));
-    return result;
   }
 
   private static Map<String, TierCell> transportedTiers(

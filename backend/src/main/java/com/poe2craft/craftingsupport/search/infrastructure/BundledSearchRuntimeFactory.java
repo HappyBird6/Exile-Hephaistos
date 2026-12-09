@@ -19,6 +19,7 @@ import com.poe2craft.shared.crafting.domain.AutomaticCurrencyPolicy;
 import com.poe2craft.shared.crafting.domain.BasicCurrencyState;
 import com.poe2craft.shared.crafting.domain.CraftingEngine;
 import com.poe2craft.shared.crafting.domain.WorkbenchSimulator;
+import com.poe2craft.shared.item.AugmentCraftingRules;
 import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ItemStateValidator;
 import com.poe2craft.shared.item.ManualRevealCatalog;
@@ -95,7 +96,8 @@ public final class BundledSearchRuntimeFactory implements AutomaticRuntimeFactor
                   .filter(c -> c.base().id().equals(item.baseItemId()))
                   .findFirst()
                   .orElseThrow();
-          if (!new ItemStateValidator(catalog).validate(item).isEmpty()
+          if (AugmentCraftingRules.affectsSampling(item)
+              || !new ItemStateValidator(catalog).validate(item).isEmpty()
               || item.explicits().size() > AutomaticCurrencyPolicy.MAXIMUM_EXPLORED_EXPLICITS)
             throw new PathSearchProtocol.Rejected(422, "INVALID_ITEM");
           var general = request.goal().general();

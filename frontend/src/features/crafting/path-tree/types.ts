@@ -18,6 +18,7 @@ export type Item = {
   augmentSockets: number | null
   catalystQuality: { type: string; amount: number } | null
   equipmentQuality?: number | null
+  installedAugments?: Array<{ slotIndex: number; augmentId: string }>
   qualityInfused?: boolean
   desecrated?: Array<{
     id: string

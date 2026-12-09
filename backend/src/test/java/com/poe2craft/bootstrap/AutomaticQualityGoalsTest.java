@@ -3,15 +3,23 @@ package com.poe2craft.bootstrap;
 import static org.assertj.core.api.Assertions.*;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
+import com.fasterxml.jackson.databind.node.ObjectNode;
 import com.poe2craft.craftingsupport.goal.domain.GoalFilter;
 import com.poe2craft.craftingsupport.search.application.AutomaticKernelFactory;
+import com.poe2craft.craftingsupport.search.application.AutomaticSearchInputReader;
+import com.poe2craft.craftingsupport.search.application.AutomaticSearchService;
+import com.poe2craft.craftingsupport.search.application.MethodSearchProtocol;
+import com.poe2craft.craftingsupport.search.application.MethodSearchService;
 import com.poe2craft.craftingsupport.search.domain.AutomaticCraftingKernel;
 import com.poe2craft.craftingsupport.search.domain.AutomaticMethodExecution;
 import com.poe2craft.craftingsupport.search.domain.AutomaticMethodGraph;
 import com.poe2craft.craftingsupport.search.domain.CertifiedInterval;
+import com.poe2craft.craftingsupport.search.domain.CertifiedMethodRunner.CursorKind;
 import com.poe2craft.craftingsupport.search.domain.ExactMethodRunner.Exit;
+import com.poe2craft.craftingsupport.search.infrastructure.LocalAutomaticJobRepository;
 import com.poe2craft.shared.crafting.domain.AutomaticCraftingAction;
 import com.poe2craft.shared.crafting.domain.AutomaticCurrencyPolicy;
+import com.poe2craft.shared.crafting.domain.BasicCurrencyState;
 import com.poe2craft.shared.crafting.domain.QualityLimitRules;
 import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
 import com.poe2craft.shared.crafting.domain.WorkbenchOmen;
@@ -19,8 +27,12 @@ import com.poe2craft.shared.item.CatalystQuality;
 import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ModifierDefinition;
 import com.poe2craft.shared.item.ModifierInstance;
+import com.poe2craft.shared.item.SocketAugments;
+import java.nio.file.Path;
+import java.time.Clock;
 import java.util.*;
 import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.io.TempDir;
 
 /**
  * 자동·품질·목표목록 동작을 고정 입력·기대 결과로 검증한다. 각 테스트가 공유하는 준비 값과 시나리오는 아래와 같다.
@@ -249,9 +261,10 @@ class AutomaticQualityGoalsTest {
     }
   }
 
-  /** 시작 장비의 실제 품질을 별도 작업 없이 목표에 반영한다. */
+  /** 실제 작업대의 룬과 품질을 자동 요청에서 복원해 시작 노드에 반영한다. */
   @Test
-  void appliedEquipmentQualitySatisfiesTheGoalWithoutAbstractWork() {
+  void appliedEquipmentQualitySatisfiesTheGoalWithoutAbstractWork(@TempDir Path directory)
+      throws Exception {
     var workbench = GoalDirectedPlannerScenariosTest.workbench;
     var base = workbench.initial("fortified-hammer", 82).state();
     var equipment =
@@ -263,24 +276,59 @@ class AutomaticQualityGoalsTest {
                 base.implicits(),
                 List.of(),
                 base.conditions(),
-                null)
-            .withEquipmentQuality(50);
-    var policy = GoalDirectedPlannerScenariosTest.policy;
-    var kernel =
-        new AutomaticKernelFactory(workbench).create(equipment, policy).withQualityGoal(50);
-    try (var graph =
-        new AutomaticMethodGraph(
-            equipment,
-            policy,
-            kernel,
-            item -> new AutomaticMethodGraph.Progress(GoalFilter.Status.MATCH, List.of()),
-            CertifiedInterval.Precision.standard(),
-            64,
-            128,
-            20000,
-            5000)) {
-      assertThat(graph.nodes().getFirst().progress().goal()).isEqualTo(GoalFilter.Status.MATCH);
-      assertThat(graph.methods()).isEmpty();
+                1)
+            .withEquipmentQuality(0);
+    var installed = SocketAugments.install(equipment, 0, "Legacy_of_Serles_Grit");
+    var polished =
+        workbench.apply(
+            installed, WorkbenchCurrency.BLACKSMITHS_WHETSTONE, Set.of(), new Random(1));
+    assertThat(polished.applied()).isTrue();
+    assertThat(polished.state().equipmentQuality()).isEqualTo(40);
+    var infused =
+        workbench.apply(
+            polished.state(), WorkbenchCurrency.VAAL_BLACKSMITHS_INFUSER, Set.of(), new Random(1));
+    assertThat(infused.applied()).isTrue();
+    var start = infused.state();
+    assertThat(start.equipmentQuality()).isEqualTo(50);
+    assertThat(start.qualityInfused()).isTrue();
+
+    var config = new CraftingSupportConfiguration();
+    var goals = config.goalFilterService(workbench);
+    var context = new GoalFilter.Context(start.snapshotId(), start.baseItemId(), start.itemLevel());
+    var goal =
+        new GoalFilter(
+            1,
+            goals.catalog(context).catalogVersion(),
+            new GoalFilter.General(
+                start.baseItemId(), new GoalFilter.Range(null, null), List.of(start.rarity()), 50),
+            List.of(new GoalFilter.Group("quality", GoalFilter.Type.AND, true, null, List.of())));
+    var json = new ObjectMapper().findAndRegisterModules();
+    try (var legacy =
+            new MethodSearchService(workbench.reviewedCatalogs(), goals, "quality", json);
+        var service =
+            config.automaticSearchService(workbench, goals, legacy, json, directory.toString())) {
+      var request =
+          new MethodSearchProtocol.Create(
+              2,
+              "equipment-quality-50",
+              new BasicCurrencyState(start, legacy.provenance(start.baseItemId())),
+              goal,
+              List.of());
+      var reader = new AutomaticSearchInputReader(json);
+      var input =
+          reader.read(
+              json.writeValueAsString(new AutomaticSearchService.Input(request, false)),
+              AutomaticSearchService.Input.class);
+      assertThat(input.request().start().item()).isEqualTo(start);
+      var result = service.create("quality", input);
+      assertThat(result.nodes())
+          .singleElement()
+          .satisfies(
+              node -> {
+                assertThat(node.item()).isEqualTo(start);
+                assertThat(node.progress().goal()).isEqualTo(GoalFilter.Status.MATCH);
+              });
+      assertThat(result.methods()).isEmpty();
     }
   }
 
@@ -333,7 +381,8 @@ class AutomaticQualityGoalsTest {
   }
 
   @Test
-  void qualityFiftyUsesTheRealCatalystAndInfuserAndSurvivesGraphRestore() throws Exception {
+  void qualityFiftyUsesTheRealCatalystAndInfuserAndSurvivesGraphRestore(@TempDir Path directory)
+      throws Exception {
     var workbench = GoalDirectedPlannerScenariosTest.workbench;
     var start =
         workbench.apply(root, WorkbenchCurrency.CATALYST_FLESH, Set.of(), new Random(1)).state();
@@ -353,6 +402,86 @@ class AutomaticQualityGoalsTest {
             128,
             20000,
             5000)) {
+      var json = new ObjectMapper().findAndRegisterModules();
+      var goal = fixture.goal(start, Map.of(GoalDirectedPlannerScenariosTest.LIFE, 1L));
+      String objective = json.writeValueAsString(goal);
+      AutomaticMethodGraph.Checkpoint partial = null;
+      for (int step = 0; step < 1000 && partial == null && !graph.finished(); step++) {
+        graph.step();
+        var saved = graph.checkpoint(objective);
+        if (saved.executions().stream()
+            .filter(m -> m.execution() != null)
+            .anyMatch(
+                m ->
+                    m.execution().rows().stream()
+                            .anyMatch(
+                                row ->
+                                    row.kind() == CursorKind.INITIAL_USE
+                                        && row.action().currency()
+                                            == WorkbenchCurrency.CATALYST_FLESH)
+                        && m.execution().rows().stream()
+                            .noneMatch(row -> row.kind() == CursorKind.CYCLE_USE))) partial = saved;
+      }
+      assertThat(partial).isNotNull();
+      graph.publishProgress();
+      assertThat(
+              graph.methods().stream()
+                  .flatMap(method -> method.points().values().stream())
+                  .flatMap(point -> point.initialUses().entrySet().stream())
+                  .filter(use -> use.getKey().currency() == WorkbenchCurrency.CATALYST_FLESH)
+                  .map(Map.Entry::getValue))
+          .anySatisfy(
+              uses -> {
+                assertThat(uses.lower())
+                    .isEqualTo(com.poe2craft.shared.probability.Fraction.of(40, 1));
+                assertThat(uses.upper())
+                    .isEqualTo(com.poe2craft.shared.probability.Fraction.of(50, 1));
+              });
+      var config = new CraftingSupportConfiguration();
+      var repository = new LocalAutomaticJobRepository(directory);
+      var runtime = new AutomaticSearchService.Runtime(kernel, evaluate, objective);
+      try (var legacy =
+              new MethodSearchService(
+                  workbench.reviewedCatalogs(),
+                  config.goalFilterService(workbench),
+                  "quality",
+                  json);
+          var service =
+              new AutomaticSearchService(
+                  json, repository, policy, request -> runtime, Clock.systemUTC())) {
+        var request =
+            new MethodSearchProtocol.Create(
+                2,
+                "partial-quality-50",
+                new BasicCurrencyState(start, legacy.provenance(start.baseItemId())),
+                goal,
+                List.of());
+        String id = service.create("quality", request).id();
+        var path = directory.resolve(id + ".json");
+        var disk = (ObjectNode) json.readTree(path.toFile());
+        disk.set(
+            "graph",
+            json.readTree(
+                json.writeValueAsString(partial)
+                    .replace(
+                        AutomaticCraftingKernel.VERSION,
+                        "automatic-finite-kernel-v13-quality-currencies")));
+        json.writeValue(path.toFile(), disk);
+        var readOnly = service.get("quality", id);
+        assertThat(readOnly.canResume()).isFalse();
+        assertThat(
+                readOnly.methods().stream()
+                    .flatMap(method -> method.points().stream())
+                    .filter(point -> !point.complete())
+                    .map(point -> point.initialUses().get("CATALYST_FLESH"))
+                    .filter(Objects::nonNull))
+            .anySatisfy(
+                uses -> {
+                  assertThat(uses.lower().numerator()).isEqualTo("40");
+                  assertThat(uses.lower().denominator()).isEqualTo("1");
+                  assertThat(uses.upper().numerator()).isEqualTo("50");
+                });
+      }
       fixture.exhaust(graph);
       assertThat(graph.complete()).isTrue();
       assertThat(graph.nodes())
@@ -388,7 +517,6 @@ class AutomaticQualityGoalsTest {
                                         com.poe2craft.shared.probability.Fraction.of(40, 1)))
                                 .isTrue());
               });
-      var json = new ObjectMapper();
       var checkpoint = graph.checkpoint("quality50");
       var persisted = json.readValue(json.writeValueAsBytes(checkpoint), checkpoint.getClass());
       try (var restored =

@@ -1264,28 +1264,36 @@ public final class AutomaticMethodExecution implements AutoCloseable {
         horizon,
         point.exits(),
         point.active(),
-        usageBounds(point.initialUses(), template.initial(), 1),
-        usageBounds(point.cycleUses(), template.cycle(), horizon),
+        usageBounds(point.initialUses(), template.initial(), 1, precision.fractionalBits()),
+        usageBounds(point.cycleUses(), template.cycle(), horizon, precision.fractionalBits()),
         point.mass());
   }
 
-  private Map<AutomaticCraftingAction, CertifiedInterval> usageBounds(
+  /** 아직 진행 중인 현행·저장 경로의 재료 사용량 하한과 최대 사용량을 합친다. */
+  public static Map<AutomaticCraftingAction, CertifiedInterval> usageBounds(
       Map<AutomaticCraftingAction, CertifiedInterval> spent,
       List<AutomaticCraftingAction> actions,
-      int repetitions) {
+      int repetitions,
+      int bits) {
     var counts = new LinkedHashMap<AutomaticCraftingAction, Long>();
-    actions.forEach(a -> counts.merge(a, (long) repetitions, Long::sum));
+    for (var action : actions) {
+      int maximumPerUse =
+          action.purpose() == AutomaticCurrencyPolicy.Purpose.QUALITY_CURRENCY
+                  && action.currency().catalystType() != null
+              ? ItemState.MAXIMUM_QUALITY
+              : 1;
+      counts.merge(action, (long) repetitions * maximumPerUse, Long::sum);
+    }
     var result = new LinkedHashMap<AutomaticCraftingAction, CertifiedInterval>();
     counts.forEach(
-        (action, count) ->
-            result.put(
-                action,
-                new CertifiedInterval(
-                    precision.fractionalBits(),
-                    spent
-                        .getOrDefault(action, CertifiedInterval.zero(precision.fractionalBits()))
-                        .lowerUnits(),
-                    java.math.BigInteger.valueOf(count).shiftLeft(precision.fractionalBits()))));
+        (action, count) -> {
+          var observed = spent.getOrDefault(action, CertifiedInterval.zero(bits));
+          var maximum = java.math.BigInteger.valueOf(count).shiftLeft(bits);
+          result.put(
+              action,
+              new CertifiedInterval(
+                  bits, observed.lowerUnits(), maximum.max(observed.upperUnits())));
+        });
     return result;
   }
 

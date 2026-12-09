@@ -100,8 +100,8 @@ public final class SearchInputReader {
         if (!object.has("desecrated")) object.putArray("desecrated");
         if (object.hasNonNull("installedAugments")
             && (!object.path("installedAugments").isArray()
-                || !object.path("installedAugments").isEmpty()))
-          throw new IllegalArgumentException("Installed Augments require the manual workbench");
+                || (!automatic && !object.path("installedAugments").isEmpty())))
+          throw new IllegalArgumentException("Invalid installed Augments for this search");
         if (!object.has("installedAugments")) object.putArray("installedAugments");
         var quality = object.path("equipmentQuality");
         if (automatic
