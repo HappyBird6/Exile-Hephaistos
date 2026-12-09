@@ -74,6 +74,10 @@ public final class SolarTextMapper {
   }
 
   public Result map(ItemModels.Item item) {
+    return map(item, null);
+  }
+
+  public Result map(ItemModels.Item item, ItemState before) {
     String name = item.displayBase() == null ? item.displayName() : item.displayBase();
     var candidates = catalogs.stream().filter(c -> c.base().name().equals(name)).toList();
     if (candidates.size() > 1) {
@@ -90,16 +94,17 @@ public final class SolarTextMapper {
                 .toList();
     }
     if (candidates.size() > 1) {
-      var resolved = candidates.stream().map(c -> map(item, c)).filter(Result::mapped).toList();
+      var resolved =
+          candidates.stream().map(c -> map(item, c, before)).filter(Result::mapped).toList();
       if (resolved.size() == 1) return resolved.getFirst();
     }
     if (candidates.size() != 1)
       return new Result(
           false, null, List.of(new Issue(0, "An exact, unambiguous registered base is required.")));
-    return map(item, candidates.getFirst());
+    return map(item, candidates.getFirst(), before);
   }
 
-  private Result map(ItemModels.Item item, ItemCatalog catalog) {
+  private Result map(ItemModels.Item item, ItemCatalog catalog, ItemState before) {
     var issues = new ArrayList<Issue>();
     String expectedClass = BaseRegistry.itemClass(catalog.base().id());
     if (expectedClass == null
@@ -426,8 +431,20 @@ public final class SolarTextMapper {
                             explicits, catalog.find(modifier.modifierId()).orElseThrow())
                         .doubleValue())
                 / 100;
+    // Clipboard totals can match multiple rune combinations and cannot identify empty slots.
     var resolved =
-        SocketAugmentText.resolve(catalog.base().id(), observedSockets, augmentEffects, multiplier);
+        before != null
+                && !before.installedAugments().isEmpty()
+                && before.baseItemId().equals(catalog.base().id())
+                && before.snapshotId().equals(catalog.metadata().snapshotId())
+                && java.util.Objects.equals(before.augmentSockets(), observedSockets)
+                && SocketAugmentText.sameEffects(
+                    SocketAugmentText.effects(before, catalog), augmentEffects)
+            ? new SocketAugmentText.Resolution(
+                before.installedAugments(),
+                before.observations() == null ? List.of() : before.observations().augmentEffects())
+            : SocketAugmentText.resolve(
+                catalog.base().id(), observedSockets, augmentEffects, multiplier);
     double observedScale =
         SocketAugmentEffects.runeMultiplier(catalog.base().id(), resolved.installed(), multiplier);
     Integer maximumSockets = BaseRegistry.socketExecutionMaximum(catalog.base().id());

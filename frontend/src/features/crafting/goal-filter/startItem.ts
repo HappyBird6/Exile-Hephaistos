@@ -300,7 +300,20 @@ export function startText(
     ...(item.implicits.length && item.explicits.length ? ['--------'] : []),
     ...card.modifiers
       .filter((m) => m.kind !== 'implicit' && !m.unrevealedDesecrated)
-      .map((m) => m.text + (m.fractured ? ' (fractured)' : '')),
+      .flatMap((m) => {
+        const marker =
+          m.kind === 'desecrated'
+            ? ' (desecrated)'
+            : m.fractured
+              ? ' (fractured)'
+              : ''
+        return m.text.split('\n').map((line) => line + marker)
+      }),
+    ...(item.desecrated ?? [])
+      .filter((slot) => slot.modifierId === null)
+      .map(
+        (slot) => `Desecrated ${slot.side === 'PREFIX' ? 'Prefix' : 'Suffix'}`,
+      ),
   ].join('\n')
 }
 /** Store a manually selected revealed effect in the same slot form as an imported item. */

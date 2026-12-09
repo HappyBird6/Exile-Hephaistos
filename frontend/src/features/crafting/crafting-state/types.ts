@@ -1,11 +1,7 @@
-import type { ConcreteItem } from '../workbenchApi'
+import type { ConcreteItem, DesecratedSlot } from '../workbenchApi'
 
 export type Modifier = ConcreteItem['explicits'][number]
-export type Slot = {
-  revealPool?: string | null
-  minimumModifierLevel?: 40 | null
-  id: string
-  side: 'PREFIX' | 'SUFFIX'
+export type Slot = Omit<DesecratedSlot, 'modifierId'> & {
   modifier: Modifier | null
   desecrated: boolean
 }

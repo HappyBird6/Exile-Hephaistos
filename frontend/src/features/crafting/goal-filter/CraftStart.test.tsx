@@ -660,10 +660,21 @@ describe('Craft Support starting screen', () => {
     ).toBeDisabled()
   })
 
-  it('preserves a wand rune, granted skill, and quality zero through editing and rechecking', async () => {
+  it('preserves a wand’s rune slots and retired desecration through editing and rechecking', async () => {
+    const retired = 'reveal:AbyssModWandUlamanPrefixBleedMagnitude'
     const wand = {
       ...initialFixture,
-      modifiers: {},
+      modifiers: {
+        [retired]: {
+          ...initialFixture.modifiers.p!,
+          id: retired,
+          name: "Ulaman's",
+          text: '(27-38)% increased Magnitude of Bleeding you inflict',
+          requiredItemLevel: 65,
+          stats: [{ id: 'display_reveal_value_0', min: 27, max: 38 }],
+          tags: ['reveal_only', 'retired_1_0'],
+        },
+      },
       state: {
         ...initialFixture.state,
         baseItemId: 'Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand13',
@@ -686,8 +697,23 @@ describe('Craft Support starting screen', () => {
     const item = {
       ...concreteInitial(wand),
       rarity: 'RARE' as const,
-      augmentSockets: 1,
-      installedAugments: [{ slotIndex: 0, augmentId: 'Lesser_Storm_Rune' }],
+      augmentSockets: 2,
+      installedAugments: [
+        { slotIndex: 0, augmentId: 'Perfect_Storm_Rune' },
+        { slotIndex: 1, augmentId: 'Lesser_Storm_Rune' },
+      ],
+      explicits: [
+        { modifierId: retired, values: { display_reveal_value_0: 30 } },
+      ],
+      desecrated: [
+        {
+          id: 'clipboard-10',
+          side: 'PREFIX' as const,
+          modifierId: retired,
+          minimumModifierLevel: 40 as const,
+          revealPool: 'ULAMAN' as const,
+        },
+      ],
       equipmentQuality: 0,
       observations: {
         socketCount: null,
@@ -713,11 +739,13 @@ describe('Craft Support starting screen', () => {
         expect.any(AbortSignal),
         wand.modifiers,
         wand.rulesetIdentity,
+        undefined,
       ),
     )
     await waitFor(() =>
       expect(loadStart('support-test-start')?.item).toMatchObject({
-        installedAugments: [{ slotIndex: 0, augmentId: 'Lesser_Storm_Rune' }],
+        installedAugments: item.installedAugments,
+        desecrated: item.desecrated,
         equipmentQuality: 0,
         observations: item.observations,
       }),
@@ -731,11 +759,14 @@ describe('Craft Support starting screen', () => {
       screen.getByLabelText<HTMLTextAreaElement>('Starting item text')
     expect(text.value).toContain('Item Level: 83')
     expect(text.value).toContain('Quality: +0%')
-    expect(text.value).toContain('Sockets: S')
+    expect(text.value).toContain('Sockets: S S')
     expect(text.value).toContain(
       'Gain 12% of Damage as Extra Lightning Damage (rune)',
     )
     expect(text.value).toContain('Grants Skill: Spellslinger')
+    expect(text.value).toContain(
+      '30% increased Magnitude of Bleeding you inflict (desecrated)',
+    )
 
     const edited = text.value.replace('Item Level: 83', 'Item Level: 84')
     const rechecked = { ...item, itemLevel: 84 }
@@ -755,6 +786,7 @@ describe('Craft Support starting screen', () => {
         expect.any(AbortSignal),
         wand.modifiers,
         wand.rulesetIdentity,
+        { ...item, itemLevel: 83 },
       ),
     )
     await waitFor(() =>
@@ -773,8 +805,10 @@ describe('Craft Support starting screen', () => {
     const submitted = vi.mocked(MethodSearch).mock.lastCall?.[0].request
     expect(submitted?.start.item).toMatchObject({
       itemLevel: 84,
-      augmentSockets: 1,
-      installedAugments: [{ slotIndex: 0, augmentId: 'Lesser_Storm_Rune' }],
+      augmentSockets: 2,
+      installedAugments: item.installedAugments,
+      desecrated: item.desecrated,
+      explicits: item.explicits,
       equipmentQuality: 0,
     })
     expect(submitted?.start.item).not.toHaveProperty('observations')

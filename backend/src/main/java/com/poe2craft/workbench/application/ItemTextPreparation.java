@@ -5,10 +5,9 @@ import com.poe2craft.shared.item.*;
 import com.poe2craft.shared.item.text.*;
 
 /**
- * 가져오기·편집에서 한 번의 텍스트 분석과 매핑 결과를 공유한다.
+ * 가져오기·편집에서 텍스트 분석과 매핑 경로를 공유한다.
  *
- * <p>기존 계약: One parse/mapping operation shared by imports and edits. No mutation of the supplied
- * checkpoint.
+ * <p>기존 계약: Imports and edits share the parsed text without mutating the supplied checkpoint.
  *
  * <p>map은 텍스트를 카탈로그 옵션과 연결하고 edit은 기존 아이템에 편집 결과를 병합한다.
  *
@@ -62,14 +61,16 @@ public final class ItemTextPreparation {
 
   public Prepared prepare(String text, ItemState before) {
     var parsed = parser.parseText(text);
-    var mapped = mapper.map(parsed);
+    var mapped = mapper.map(parsed, before);
     if (mapped.mapped()
         && before != null
         && before.baseItemId().equals(mapped.state().baseItemId())) {
       boolean importingSanctified =
           parsed.flags().stream().anyMatch(line -> line.raw().equals("Sanctified"))
               && !before.conditions().contains(ItemState.Condition.SANCTIFIED);
-      if (!importingSanctified) {
+      if (importingSanctified) {
+        mapped = mapper.map(parsed);
+      } else {
         var merged = ItemTextEditor.merge(before, mapped, crafting.abyssCatalog(before));
         // These existing edit restrictions mean a complete replacement, preserving the old film.
         boolean replacement =
@@ -83,7 +84,7 @@ public final class ItemTextPreparation {
                                     .message()
                                     .contains("catalyst quality and special conditions")
                                 || issue.message().contains("Modifier edits cannot reconstruct"));
-        if (!replacement) mapped = merged;
+        mapped = replacement ? mapper.map(parsed) : merged;
       }
     }
     return new Prepared(
@@ -102,6 +103,6 @@ public final class ItemTextPreparation {
             .filter(c -> c.base().id().equals(before.baseItemId()))
             .findFirst()
             .orElseThrow();
-    return ItemTextEditor.merge(before, map(text), catalog);
+    return ItemTextEditor.merge(before, mapper.map(parser.parseText(text), before), catalog);
   }
 }

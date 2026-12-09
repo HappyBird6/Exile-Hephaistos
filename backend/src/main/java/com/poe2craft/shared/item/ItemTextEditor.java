@@ -63,7 +63,10 @@ public final class ItemTextEditor {
                         skill.level() == null
                             && BaseRegistry.recognizesGrantedSkill(
                                 before.baseItemId(), "Grants Skill: " + skill.name()));
-    if (!java.util.Objects.equals(expectedSockets, nextSockets)
+    boolean sameSockets =
+        java.util.Objects.equals(expectedSockets, nextSockets)
+            || (Integer.valueOf(0).equals(expectedSockets) && nextSockets == null);
+    if (!sameSockets
         || (!(before.installedAugments().isEmpty()
                 && SocketAugmentText.effects(next, catalog).isEmpty()
                 && previousObserved != null)

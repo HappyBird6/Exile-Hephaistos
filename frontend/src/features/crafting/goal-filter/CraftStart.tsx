@@ -241,6 +241,10 @@ export function CraftStart({
     ],
   )
   const request = useRef<AbortController | null>(null)
+  const textEditSource = useRef<{
+    item: ConcreteItem
+    rulesetIdentity: string
+  } | null>(null)
   const revision = useRef(0)
   const checking = draft.checking
   const setChecking = (checking: boolean) => editor.setState({ checking })
@@ -464,6 +468,7 @@ export function CraftStart({
 
   function resetStart() {
     if (!selected) return
+    textEditSource.current = null
     const item = {
       ...concreteInitial(selected.initial),
       itemLevel: draft.item?.itemLevel ?? selected.initial.state.itemLevel,
@@ -483,6 +488,7 @@ export function CraftStart({
   function selectBase(key: string) {
     const base = inventory.data?.bases.find((base) => base[0] === key)
     if (!base) return
+    textEditSource.current = null
     cancel()
     const cached = client.getQueryData(
       startInitialQuery(base[0], inventory.data!.generation).queryKey,
@@ -554,8 +560,10 @@ export function CraftStart({
     }
   }, [active, editor])
   async function checkText(text: string) {
-    const editorItem = editor.getState().item
-    const editorIdentity = editor.getState().rulesetIdentity
+    const { item, rulesetIdentity } = editor.getState()
+    if (item && rulesetIdentity)
+      textEditSource.current = { item, rulesetIdentity }
+    const source = textEditSource.current
     cancel()
     const version = revision.current
     const controller = new AbortController()
@@ -592,16 +600,19 @@ export function CraftStart({
         throw new Error(
           'Unknown or unsupported base. Select a supported base or keep editing this text.',
         )
+      const before =
+        source?.rulesetIdentity === entry.initial.rulesetIdentity &&
+        !startItemIssues(entry.initial, source.item).length
+          ? source.item
+          : undefined
       if (
-        editorItem &&
-        editorIdentity === entry.initial.rulesetIdentity &&
-        !startItemIssues(entry.initial, editorItem).length &&
-        text === startText(entry.base, editorItem, entry.initial.modifiers)
+        before &&
+        text === startText(entry.base, before, entry.initial.modifiers)
       ) {
         update({
-          item: editorItem,
-          rulesetIdentity: editorIdentity,
-          card: startCard(entry.base, editorItem, entry.initial.modifiers),
+          item: before,
+          rulesetIdentity: entry.initial.rulesetIdentity,
+          card: startCard(entry.base, before, entry.initial.modifiers),
         })
       } else {
         const result = await mapSolarText(
@@ -609,6 +620,9 @@ export function CraftStart({
           controller.signal,
           entry.initial.modifiers,
           entry.initial.rulesetIdentity,
+          before?.installedAugments?.length || before?.desecrated?.length
+            ? before
+            : undefined,
         )
         if (controller.signal.aborted || version !== revision.current) return
         if (
@@ -634,6 +648,7 @@ export function CraftStart({
           rulesetIdentity: entry.initial.rulesetIdentity,
         })
       }
+      textEditSource.current = null
     } catch (error) {
       if (!controller.signal.aborted && version === revision.current)
         update({
@@ -651,8 +666,12 @@ export function CraftStart({
       }
     }
   }
-  function editText(text: string) {
+  function editText(text: string, importing = false) {
     cancel()
+    const { item, rulesetIdentity } = editor.getState()
+    if (importing) textEditSource.current = null
+    else if (item && rulesetIdentity)
+      textEditSource.current = { item, rulesetIdentity }
     update({
       text,
       item: null,
@@ -1007,7 +1026,7 @@ export function CraftStart({
                         const text = e.clipboardData.getData('text')
                         if (text) {
                           e.preventDefault()
-                          editText(text)
+                          editText(text, true)
                           void checkText(text)
                         }
                       }}

@@ -13,6 +13,7 @@ import type { CatalystQuality } from './catalystQuality'
 import type { QualityLimit } from './qualityLimit'
 import type { Bucket, Definition, Initial } from './craftingApi'
 import type { WorkbenchAction } from './currencyDefinitions'
+import type { Item } from './path-tree/types'
 import { verifyCurrencyResult } from './verifyCurrencyResult'
 export {
   catalystActionType,
@@ -27,13 +28,7 @@ export {
 } from './currencyDefinitions'
 export type { CatalystAction, WorkbenchAction } from './currencyDefinitions'
 
-export interface DesecratedSlot {
-  revealPool?: string | null
-  minimumModifierLevel?: 40 | null
-  id: string
-  side: 'PREFIX' | 'SUFFIX'
-  modifierId: string | null
-}
+export type DesecratedSlot = NonNullable<Item['desecrated']>[number]
 export interface ConcreteItem extends Omit<Bucket, 'modifierIds'> {
   installedAugments?: { slotIndex: number; augmentId: string }[]
   sanctification?: Sanctification | null

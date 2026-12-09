@@ -215,6 +215,18 @@
                     "type": "null"
                   }
                 ]
+              },
+              "minimumModifierLevel": {
+                "enum": [40, null]
+              },
+              "revealPool": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "pattern": "^(ALTERED|AMANAMU|KURGAL|ULAMAN)$"
+                  },
+                  { "type": "null" }
+                ]
               }
             }
           }

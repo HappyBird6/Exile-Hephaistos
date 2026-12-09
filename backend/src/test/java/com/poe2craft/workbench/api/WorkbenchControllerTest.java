@@ -514,6 +514,93 @@ class WorkbenchControllerTest {
     assertThat(state.at("/observations/grantedSkills/0/name").asText()).isEqualTo("Spellslinger");
   }
 
+  @Test
+  void keepsKnownRuneIdsAndSlotsWhenEditedTextOnlyIdentifiesTheEffects() throws Exception {
+    String wand =
+        """
+        Item Class: Wands
+        Rarity: Rare
+        Imported Wand
+        Dueling Wand
+        --------
+        Item Level: 82
+        Quality: +0%
+        --------
+        Sockets: S S
+        --------
+        Grants Skill: Spellslinger
+        --------
+        """;
+    var imported = successBody(workbenchPost("map-text", Map.of("text", wand))).required("state");
+    String edited = wand.replace("Item Level: 82", "Item Level: 83");
+    String totalEffect = "Gain 30% of Damage as Extra Lightning Damage (rune)";
+    var ambiguous = successBody(workbenchPost("map-text", Map.of("text", edited + totalEffect)));
+    assertThat(ambiguous.at("/state/installedAugments").isEmpty()).isTrue();
+    assertThat(ambiguous.at("/state/observations/augmentEffects/0").asText())
+        .isEqualTo(totalEffect);
+    for (var augments :
+        List.of(
+            List.of(
+                new ItemState.InstalledAugment(0, "Perfect_Storm_Rune"),
+                new ItemState.InstalledAugment(1, "Lesser_Storm_Rune")),
+            List.of(
+                new ItemState.InstalledAugment(0, "Storm_Rune"),
+                new ItemState.InstalledAugment(1, "Greater_Storm_Rune")),
+            List.of(new ItemState.InstalledAugment(1, "Lesser_Storm_Rune")))) {
+      var before = imported.deepCopy();
+      ((ObjectNode) before).set("installedAugments", mapper.valueToTree(augments));
+      String effect = augments.size() == 1 ? totalEffect.replace("30%", "12%") : totalEffect;
+      var body = Map.of("text", edited + effect, "state", before);
+      var result = successBody(workbenchPost("edit-text", body));
+      assertThat(result.required("issues").isEmpty()).isTrue();
+      var state = result.required("state");
+      assertThat(state.required("itemLevel").asInt()).isEqualTo(83);
+      assertThat(state.required("equipmentQuality").asInt()).isZero();
+      assertThat(state.required("installedAugments"))
+          .isEqualTo(before.required("installedAugments"));
+      assertThat(state.required("observations")).isEqualTo(before.required("observations"));
+      assertThat(successBody(workbenchPost("prepare-text", body)).required("mapping"))
+          .isEqualTo(result);
+      workbenchPost("edit-text", Map.of("text", edited, "state", before))
+          .andExpect(status().isOk())
+          .andExpect(jsonPath("$.mapped").value(false))
+          .andExpect(
+              jsonPath("$.issues[0].message")
+                  .value(org.hamcrest.Matchers.containsString("Socket and Rune lines")));
+    }
+  }
+
+  @Test
+  void importsRetiredWandBleedAndKeepsItsRollAndRevealSlotWhenEditingLevel() throws Exception {
+    String wand =
+        """
+        Item Class: Wands
+        Rarity: Rare
+        Imported Wand
+        Dueling Wand
+        --------
+        Item Level: 82
+        Quality: +0%
+        --------
+        { Desecrated Prefix Modifier "Ulaman's" (Minimum Modifier Level: 40) (Reveal Pool: ULAMAN) }
+        30% increased Magnitude of Bleeding you inflict (desecrated)
+        """;
+    var imported = successBody(workbenchPost("map-text", Map.of("text", wand))).required("state");
+    String retired = "reveal:AbyssModWandUlamanPrefixBleedMagnitude";
+    assertThat(imported.at("/explicits/0/modifierId").asText()).isEqualTo(retired);
+    assertThat(imported.at("/explicits/0/values/display_reveal_value_0").asInt()).isEqualTo(30);
+    assertThat(imported.at("/desecrated/0/minimumModifierLevel").asInt()).isEqualTo(40);
+    assertThat(imported.at("/desecrated/0/revealPool").asText()).isEqualTo("ULAMAN");
+    String edited =
+        wand.replace("Item Level: 82", "Item Level: 83").replaceAll("(?m)^\\{.*}\\n", "");
+    var result = successBody(workbenchPost("edit-text", Map.of("text", edited, "state", imported)));
+    assertThat(result.required("issues").isEmpty()).isTrue();
+    var state = result.required("state");
+    assertThat(state.required("itemLevel").asInt()).isEqualTo(83);
+    assertThat(state.required("explicits")).isEqualTo(imported.required("explicits"));
+    assertThat(state.required("desecrated")).isEqualTo(imported.required("desecrated"));
+  }
+
   @org.junit.jupiter.params.ParameterizedTest
   @org.junit.jupiter.params.provider.CsvSource({
     "stalking-belt,2,Soul_Core_of_Xopec",

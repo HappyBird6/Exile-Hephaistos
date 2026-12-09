@@ -24,6 +24,8 @@ export type Item = {
     id: string
     side: 'PREFIX' | 'SUFFIX'
     modifierId: string | null
+    minimumModifierLevel?: 40 | null
+    revealPool?: string | null
   }>
 }
 export type TransitionProvenance = {
