@@ -12,6 +12,7 @@ type Schema = {
   const?: unknown
   enum?: unknown[]
   anyOf?: Schema[]
+  allOf?: Schema[]
   type?: string
   required?: string[]
   properties?: Record<string, Schema>
@@ -52,6 +53,7 @@ export function canonical(value: unknown): string {
   return JSON.stringify(value)
 }
 function matches(s: Schema, value: unknown): boolean {
+  if (s.allOf && !s.allOf.every((part) => matches(part, value))) return false
   if (s.$ref) return matches(definitions[s.$ref.split('/').at(-1)!]!, value)
   if ('const' in s) return value === s.const
   if (s.enum) return s.enum.includes(value)

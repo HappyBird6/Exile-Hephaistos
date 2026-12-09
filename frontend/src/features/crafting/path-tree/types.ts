@@ -71,16 +71,15 @@ export type Goal = {
   }
   groups: Array<Group>
 }
-export type CreateRequest = {
-  /** Selected support-test material. An unspecified quality operation omits the material. */
-  qualityCatalyst?: string
+export type CreateRequest = CraftingRequest
+export type CraftingRequest = {
   version: 1
   clientRequestId: string
   start: Start
   goal: Goal
   activeOmens: Array<never>
   observations: Array<string>
-}
+} & { /** Selected support-test material. */ qualityCatalyst?: string }
 export type Capabilities = {
   evaluation: 'SUPPORTED' | 'UNKNOWN' | 'UNSUPPORTED'
   search: 'SUPPORTED' | 'UNKNOWN' | 'UNSUPPORTED'

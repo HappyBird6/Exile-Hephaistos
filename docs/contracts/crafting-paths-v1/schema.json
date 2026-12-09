@@ -531,6 +531,31 @@
     },
     "createRequest": {
       "type": "object",
+      "allOf": [
+        { "$ref": "#/definitions/craftingRequest" },
+        {
+          "type": "object",
+          "properties": {
+            "start": {
+              "type": "object",
+              "properties": {
+                "item": {
+                  "type": "object",
+                  "properties": {
+                    "installedAugments": {
+                      "type": "array",
+                      "maxItems": 0
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "craftingRequest": {
+      "type": "object",
       "additionalProperties": false,
       "required": [
         "version",

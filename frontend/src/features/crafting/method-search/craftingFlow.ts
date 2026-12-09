@@ -298,7 +298,7 @@ export function validFlow(
       !isRareOutcomePolicy(v.rareOutcomePolicy)
     )
       return false
-    assertShape('createRequest', v.request)
+    assertShape('craftingRequest', v.request)
     const concrete = (item: ConcreteItem) =>
       assertShape('item', {
         ...item,

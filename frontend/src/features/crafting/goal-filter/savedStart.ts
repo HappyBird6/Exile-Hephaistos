@@ -73,8 +73,8 @@ export function loadStart(key = 'start') {
               ![40, 50].includes(request.goal.general.quality ?? 0))
           )
             return false
-          assertShape('createRequest', request)
-        } else assertShape('createRequest', v.searchRequest)
+          assertShape('craftingRequest', request)
+        } else assertShape('craftingRequest', v.searchRequest)
       }
       return true
     } catch {

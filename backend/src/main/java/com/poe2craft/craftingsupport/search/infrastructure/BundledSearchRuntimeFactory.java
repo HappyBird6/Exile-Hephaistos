@@ -97,6 +97,7 @@ public final class BundledSearchRuntimeFactory implements AutomaticRuntimeFactor
                   .findFirst()
                   .orElseThrow();
           if (AugmentCraftingRules.affectsSampling(item)
+              || AugmentCraftingRules.craftedLimit(item) != AugmentCraftingRules.baseCraftedLimit()
               || !new ItemStateValidator(catalog).validate(item).isEmpty()
               || item.explicits().size() > AutomaticCurrencyPolicy.MAXIMUM_EXPLORED_EXPLICITS)
             throw new PathSearchProtocol.Rejected(422, "INVALID_ITEM");

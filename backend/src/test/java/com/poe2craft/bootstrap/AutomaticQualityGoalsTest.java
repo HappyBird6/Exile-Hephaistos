@@ -10,6 +10,7 @@ import com.poe2craft.craftingsupport.search.application.AutomaticSearchInputRead
 import com.poe2craft.craftingsupport.search.application.AutomaticSearchService;
 import com.poe2craft.craftingsupport.search.application.MethodSearchProtocol;
 import com.poe2craft.craftingsupport.search.application.MethodSearchService;
+import com.poe2craft.craftingsupport.search.application.PathSearchProtocol;
 import com.poe2craft.craftingsupport.search.domain.AutomaticCraftingKernel;
 import com.poe2craft.craftingsupport.search.domain.AutomaticMethodExecution;
 import com.poe2craft.craftingsupport.search.domain.AutomaticMethodGraph;
@@ -329,6 +330,22 @@ class AutomaticQualityGoalsTest {
                 assertThat(node.progress().goal()).isEqualTo(GoalFilter.Status.MATCH);
               });
       assertThat(result.methods()).isEmpty();
+
+      var astrid = SocketAugments.install(equipment, 0, "Astrids_Creativity");
+      var astridRequest =
+          new MethodSearchProtocol.Create(
+              2,
+              "equipment-extra-crafted-affix",
+              new BasicCurrencyState(astrid, legacy.provenance(astrid.baseItemId())),
+              goal,
+              List.of());
+      var astridInput =
+          reader.read(
+              json.writeValueAsString(new AutomaticSearchService.Input(astridRequest, false)),
+              AutomaticSearchService.Input.class);
+      assertThatThrownBy(() -> service.create("quality", astridInput))
+          .isInstanceOf(PathSearchProtocol.Rejected.class)
+          .hasMessage("INVALID_ITEM");
     }
   }
 

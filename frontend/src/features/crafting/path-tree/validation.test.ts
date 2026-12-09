@@ -54,6 +54,16 @@ describe('frozen path-search contract consumer', () => {
       }),
     ).toThrow()
   })
+  it('rejects equipped augments only in the v1 creation request', () => {
+    const request = requestFixture()
+    request.start.item.installedAugments = [
+      { slotIndex: 0, augmentId: 'Legacy_of_Serles_Grit' },
+    ]
+    expect(() => assertShape('craftingRequest', request)).not.toThrow()
+    expect(() => validateRequest(request)).toThrow()
+    request.start.item.installedAugments = []
+    expect(() => validateRequest(request)).not.toThrow()
+  })
   it('formats enormous exact fractions without rounding up to success', () => {
     const d = 10n ** 500n
     expect(percent({ numerator: String(d - 1n), denominator: String(d) })).toBe(
