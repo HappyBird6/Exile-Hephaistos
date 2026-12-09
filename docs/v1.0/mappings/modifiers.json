@@ -17807,6 +17807,11 @@
       "id": "m02qx",
       "sourceKey": "stalking-belt:implicit:base",
       "retired": false
+    },
+    {
+      "id": "m02qy",
+      "sourceKey": "fortified-hammer:implicit:slam-jagged-ground",
+      "retired": false
     }
   ]
 }

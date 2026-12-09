@@ -12,6 +12,7 @@ import com.poe2craft.craftingsupport.search.application.AutomaticKernelFactory;
 import com.poe2craft.craftingsupport.search.application.AutomaticSearchService;
 import com.poe2craft.craftingsupport.search.application.MethodSearchProtocol;
 import com.poe2craft.craftingsupport.search.application.PathSearchProtocol;
+import com.poe2craft.craftingsupport.search.application.PriorReleaseSearchCatalog;
 import com.poe2craft.craftingsupport.search.domain.AutomaticCraftingKernel;
 import com.poe2craft.craftingsupport.search.domain.AutomaticMethodGraph;
 import com.poe2craft.shared.crafting.application.CraftingOperations;
@@ -133,6 +134,7 @@ public final class BundledSearchRuntimeFactory implements AutomaticRuntimeFactor
       MethodSearchProtocol.Create request) {
 
     var item = request.start().item();
+    if (PriorReleaseSearchCatalog.supports(request)) return priorReleaseRuntime(request);
     if (ArchivedSearchCatalog.supports(item.snapshotId(), request.goal().catalogVersion()))
       return archivedRuntime(request);
     var context = new GoalFilter.Context(item.snapshotId(), item.baseItemId(), item.itemLevel());
@@ -205,6 +207,29 @@ public final class BundledSearchRuntimeFactory implements AutomaticRuntimeFactor
           runtime.minimumExplicitModifiers());
     } catch (java.io.IOException error) {
       throw new IllegalArgumentException("Cannot read historical objective", error);
+    }
+  }
+
+  /** 배포 당시 목표와 옵션으로 읽기 전용 구간과 진행 상태를 만든다. */
+  private AutomaticSearchService.Runtime priorReleaseRuntime(MethodSearchProtocol.Create request) {
+    var display = PriorReleaseSearchCatalog.open(request);
+    var item = request.start().item();
+    var goal = request.goal();
+    var service = display.goals();
+    service.validate(
+        new GoalFilter.Context(item.snapshotId(), item.baseItemId(), item.itemLevel()), goal);
+    try {
+      var objective = json.writeValueAsString(goal);
+      var kernel =
+          AutomaticCraftingKernel.forSavedDisplay(
+              policy,
+              display.catalog(),
+              service.rollPartition(item, goal),
+              display.model(),
+              goal.general().quality() == null ? 0 : goal.general().quality());
+      return new AutomaticSearchService.Runtime(kernel, progress(service, item, goal), objective);
+    } catch (java.io.IOException invalid) {
+      throw new IllegalArgumentException("Cannot read prior release objective", invalid);
     }
   }
 

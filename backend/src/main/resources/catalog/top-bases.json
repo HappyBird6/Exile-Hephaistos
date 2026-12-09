@@ -5346,22 +5346,15 @@
     "dexterity": 0,
     "requiredLevel": 79,
     "maximumQuality": 20,
-    "implicitModifierId": "fortified-hammer:implicit:base",
+    "implicitModifierId": "fortified-hammer:implicit:slam-jagged-ground",
     "implicitStats": [
       {
-        "id": "local_weapon_daze_chance_%",
-        "min": 40,
-        "max": 40
+        "id": "slam_skill_jagged_ground_chance_%",
+        "min": 25,
+        "max": 25
       }
     ],
-    "implicitLocalities": [
-      {
-        "id": "local_weapon_daze_chance_%",
-        "min": 40,
-        "max": 40,
-        "locality": "Local"
-      }
-    ],
+    "implicitLocalities": [],
     "physicalDamage": "60-73",
     "criticalHitChance": 5,
     "attacksPerSecond": 1.3,

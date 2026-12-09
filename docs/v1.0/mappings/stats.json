@@ -1642,6 +1642,11 @@
       "id": "s0094",
       "sourceKey": "local_item_benefit_socketable_as_if_gloves",
       "retired": false
+    },
+    {
+      "id": "s0095",
+      "sourceKey": "slam_skill_jagged_ground_chance_%",
+      "retired": false
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "snapshotId": "poe2db-fortified-hammer-20261005-7ff76b6e33b92596",
+    "snapshotId": "poe2db-fortified-hammer-20261005-7ff76b6e33b92596-1.0-implicit",
     "retrievedAt": "2026-10-05T07:00:13.426Z",
     "sourceUrl": "https://poe2db.tw/us/One_Hand_Maces",
     "weightPolicy": "POE2DB_AS_PUBLISHED",
@@ -15,7 +15,7 @@
     "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace8Endgame",
     "name": "Fortified Hammer",
     "sourceUrl": "https://poe2db.tw/us/Fortified_Hammer",
-    "implicitModifierId": "fortified-hammer:implicit:base",
+    "implicitModifierId": "fortified-hammer:implicit:slam-jagged-ground",
     "magicPrefixes": 1,
     "magicSuffixes": 1,
     "rarePrefixes": 3,
@@ -4094,26 +4094,26 @@
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FEssenceAbyssSuffix"
     },
     {
-      "id": "fortified-hammer:implicit:base",
-      "name": "Fortified Hammer",
+      "id": "fortified-hammer:implicit:slam-jagged-ground",
+      "name": "Jagged Ground",
       "layer": "IMPLICIT",
       "affixType": "NONE",
       "familyIds": [
-        "DazeBuildup"
+        "SlamJaggedGround"
       ],
       "requiredItemLevel": 1,
       "weight": 0,
       "tier": 0,
-      "text": "40% chance to Daze on Hit",
+      "text": "25% chance for Slam Skills to create Jagged Ground",
       "stats": [
         {
-          "id": "local_weapon_daze_chance_%",
-          "min": 40,
-          "max": 40
+          "id": "slam_skill_jagged_ground_chance_%",
+          "min": 25,
+          "max": 25
         }
       ],
       "tags": [],
-      "sourceUrl": "https://poe2db.tw/us/Fortified_Hammer"
+      "sourceUrl": "https://pathofexile2.com/community/post/683"
     }
   ]
 }

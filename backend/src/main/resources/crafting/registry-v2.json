@@ -7260,7 +7260,7 @@
       "baseItemId": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace8Endgame",
       "sourceSha256": "83bd5d4566393979c7ec4630ae257d3a24c048fdf95a28caad4b61dc60e3b5dc",
       "projection": "EXPLICIT_AFFIX_WITH_SOURCE_MACE_IMPLICIT",
-      "implicit": "fortified-hammer:implicit:base",
+      "implicit": "fortified-hammer:implicit:slam-jagged-ground",
       "weaponProperties": [
         "One Hand Maces",
         "Critical Hit Chance: 5%",

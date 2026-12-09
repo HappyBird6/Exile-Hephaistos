@@ -73,8 +73,10 @@ final class SavedAutomaticResultReader {
       currentModel = HistoricalWorkbenchModel.forBase(currentModel, baseId);
     }
     if (!graph.identity().catalogDigest().equals(runtime.kernel().identity().catalogDigest())
-        || !HistoricalWorkbenchModel.matchesReadOnly(
-            savedModel, currentModel, graph.identity().catalogDigest())
+        || !(PriorReleaseSearchCatalog.supports(disk.request())
+            ? Objects.equals(savedModel, currentModel)
+            : HistoricalWorkbenchModel.matchesReadOnly(
+                savedModel, currentModel, graph.identity().catalogDigest()))
         || !LegacyAutomaticResultReader.sameGoal(graph.objective(), runtime.objective()))
       throw new PathSearchProtocol.Rejected(409, "RECALCULATION_REQUIRED");
     if (!AutomaticSearchService.VERSION.equals(disk.version())

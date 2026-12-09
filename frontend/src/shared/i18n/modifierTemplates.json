@@ -13354,13 +13354,13 @@
       "stats": [
         {
           "id": "base_maximum_life",
-          "min": 200,
-          "max": 214
+          "min": 225,
+          "max": 250
         }
       ],
-      "englishText": "+(200—214) to maximum Life",
+      "englishText": "+(225—250) to maximum Life",
       "values": [
-        "+(200—214)"
+        "(225—250)"
       ],
       "template": "modifier.0685e6cc23ac30ca",
       "sourceCode": "IncreasedLife13"
@@ -67667,6 +67667,21 @@
       "values": [],
       "template": "base-audit.refined-breach-ring.implicit",
       "sourceCode": "https://poe2db.tw/us/Refined_Breach_Ring"
+    },
+    "fortified-hammer:implicit:slam-jagged-ground": {
+      "stats": [
+        {
+          "id": "slam_skill_jagged_ground_chance_%",
+          "min": 25,
+          "max": 25
+        }
+      ],
+      "englishText": "25% chance for Slam Skills to create Jagged Ground",
+      "values": [
+        "25"
+      ],
+      "template": "release.fortified-hammer:implicit:slam-jagged-ground",
+      "sourceCode": null
     }
   },
   "templates": {
@@ -79326,6 +79341,10 @@
       "base-audit.refined-breach-ring.implicit": {
         "name": "Refined Breach Ring",
         "template": "+25% to Maximum Quality"
+      },
+      "release.fortified-hammer:implicit:slam-jagged-ground": {
+        "name": "Jagged Ground",
+        "template": "{v0}% chance for Slam Skills to create Jagged Ground"
       }
     },
     "ko": {
@@ -90984,6 +91003,10 @@
       "base-audit.refined-breach-ring.implicit": {
         "name": "제련된 균열 반지",
         "template": "최대 퀄리티 +25%"
+      },
+      "release.fortified-hammer:implicit:slam-jagged-ground": {
+        "name": "Jagged Ground",
+        "template": "강타 스킬이 {v0}% 확률로 들쭉날쭉한 지면 생성"
       }
     },
     "zh-CN": {
@@ -102642,6 +102665,10 @@
       "base-audit.refined-breach-ring.implicit": {
         "name": "精炼裂隙戒指",
         "template": "品质上限 +25%"
+      },
+      "release.fortified-hammer:implicit:slam-jagged-ground": {
+        "name": "Jagged Ground",
+        "template": "猛击技能有 {v0}% 的几率产生锯齿地面"
       }
     },
     "zh-TW": {
@@ -114300,6 +114327,10 @@
       "base-audit.refined-breach-ring.implicit": {
         "name": "精製裂痕戒指",
         "template": "+25%最大品質"
+      },
+      "release.fortified-hammer:implicit:slam-jagged-ground": {
+        "name": "Jagged Ground",
+        "template": "重擊技能有 {v0}% 機率產生鋸齒地面"
       }
     },
     "ja": {
@@ -125958,6 +125989,10 @@
       "base-audit.refined-breach-ring.implicit": {
         "name": "洗練されたブリーチリング",
         "template": "品質の最大値 +25%"
+      },
+      "release.fortified-hammer:implicit:slam-jagged-ground": {
+        "name": "Jagged Ground",
+        "template": "叩きつけスキルが{v0}%の確率でギザギザの地面を生成する"
       }
     },
     "es": {
@@ -137616,6 +137651,10 @@
       "base-audit.refined-breach-ring.implicit": {
         "name": "Anillo de fisura refinado",
         "template": "+25% a la calidad máxima"
+      },
+      "release.fortified-hammer:implicit:slam-jagged-ground": {
+        "name": "Jagged Ground",
+        "template": "Las habilidades de embate tienen un {v0}% de probabilidad de crear suelo irregular"
       }
     },
     "ru": {
@@ -149274,6 +149313,10 @@
       "base-audit.refined-breach-ring.implicit": {
         "name": "Очищенное кольцо Разлома",
         "template": "+25% к максимальному качеству"
+      },
+      "release.fortified-hammer:implicit:slam-jagged-ground": {
+        "name": "Jagged Ground",
+        "template": "Умения удара с вероятностью {v0}% создают зубчатую землю"
       }
     },
     "th": {
@@ -160932,6 +160975,10 @@
       "base-audit.refined-breach-ring.implicit": {
         "name": "Refined Breach Ring",
         "template": "ค่าคุณภาพสูงสุด +25%"
+      },
+      "release.fortified-hammer:implicit:slam-jagged-ground": {
+        "name": "Jagged Ground",
+        "template": "สกิลทุบมีโอกาส {v0}% ที่จะสร้างพื้นขรุขระ"
       }
     }
   }

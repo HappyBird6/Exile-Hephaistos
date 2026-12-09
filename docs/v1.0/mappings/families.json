@@ -2607,6 +2607,11 @@
       "id": "f00eh",
       "sourceKey": "SpellManaCostEfficiency",
       "retired": false
+    },
+    {
+      "id": "f00ei",
+      "sourceKey": "SlamJaggedGround",
+      "retired": false
     }
   ]
 }

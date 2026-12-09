@@ -28,6 +28,43 @@ import org.springframework.test.web.servlet.setup.MockMvcBuilders;
 /** 같은 1.0 작업대 아이템을 제작지원 및 기존 탐색 요청 경계로 보내 검증한다. */
 class CatalogReleaseCraftingTest {
   @Test
+  void blocksUnconfirmedBodyArmourDrawsAndInitializesTheHammerWithItsNewImplicit() {
+    var config = new CatalogConfiguration();
+    var solar = config.itemCatalog(config.workbenchDefinitions());
+    var workbench =
+        config.workbenchService(
+            solar, config.workbenchSimulator(solar, config.craftingEngine(solar)));
+    var initial = workbench.initial("abyssal-cuirass", 82).state();
+    var armour =
+        new ItemState(
+            initial.snapshotId(),
+            initial.baseItemId(),
+            82,
+            ItemState.Rarity.RARE,
+            initial.implicits(),
+            List.of(),
+            Set.of());
+    var simulator = workbench.simulator(armour);
+    var result = simulator.apply(armour, WorkbenchCurrency.EXALTED, Set.of(), new Random(1));
+    assertThat(result.applied()).isFalse();
+    assertThat(result.reason()).contains("1.0 values unconfirmed");
+    assertThat(result.state()).isEqualTo(armour);
+    assertThat(simulator.recipePlan(armour, WorkbenchCurrency.EXALTED, Set.of()).branches())
+        .isEmpty();
+
+    var hammer = workbench.initial("fortified-hammer", 82);
+    assertThat(hammer.state().implicits())
+        .singleElement()
+        .satisfies(
+            implicit -> {
+              assertThat(implicit.values())
+                  .containsExactlyEntriesOf(Map.of("slam_skill_jagged_ground_chance_%", 25L));
+              assertThat(hammer.modifiers().get(implicit.modifierId()).text())
+                  .isEqualTo("25% chance for Slam Skills to create Jagged Ground");
+            });
+  }
+
+  @Test
   void knownRuneCanStartSupportWhilePendingEffectsAndLegacySearchAreRejected() throws Exception {
     var config = new CatalogConfiguration();
     var solar = config.itemCatalog(config.workbenchDefinitions());

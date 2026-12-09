@@ -291,6 +291,23 @@
       "previousName": "Fortified Hammer",
       "attacksPerSecond": 1.3,
       "implicitText": "25% chance for Slam Skills to create Jagged Ground",
+      "implicitDefinition": {
+        "id": "fortified-hammer:implicit:slam-jagged-ground",
+        "name": "Jagged Ground",
+        "familyId": "SlamJaggedGround",
+        "stat": "slam_skill_jagged_ground_chance_%",
+        "value": 25,
+        "templates": {
+          "en": "{v0}% chance for Slam Skills to create Jagged Ground",
+          "ko": "강타 스킬이 {v0}% 확률로 들쭉날쭉한 지면 생성",
+          "zh-CN": "猛击技能有 {v0}% 的几率产生锯齿地面",
+          "zh-TW": "重擊技能有 {v0}% 機率產生鋸齒地面",
+          "ja": "叩きつけスキルが{v0}%の確率でギザギザの地面を生成する",
+          "es": "Las habilidades de embate tienen un {v0}% de probabilidad de crear suelo irregular",
+          "ru": "Умения удара с вероятностью {v0}% создают зубчатую землю",
+          "th": "สกิลทุบมีโอกาส {v0}% ที่จะสร้างพื้นขรุขระ"
+        }
+      },
       "baseDamage": null
     },
     {

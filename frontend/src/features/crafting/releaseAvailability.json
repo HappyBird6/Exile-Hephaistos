@@ -142,6 +142,23 @@
       "status": "changed",
       "attacksPerSecond": 1.3,
       "implicitText": "25% chance for Slam Skills to create Jagged Ground",
+      "implicitDefinition": {
+        "id": "fortified-hammer:implicit:slam-jagged-ground",
+        "name": "Jagged Ground",
+        "familyId": "SlamJaggedGround",
+        "stat": "slam_skill_jagged_ground_chance_%",
+        "value": 25,
+        "templates": {
+          "en": "{v0}% chance for Slam Skills to create Jagged Ground",
+          "ko": "강타 스킬이 {v0}% 확률로 들쭉날쭉한 지면 생성",
+          "zh-CN": "猛击技能有 {v0}% 的几率产生锯齿地面",
+          "zh-TW": "重擊技能有 {v0}% 機率產生鋸齒地面",
+          "ja": "叩きつけスキルが{v0}%の確率でギザギザの地面を生成する",
+          "es": "Las habilidades de embate tienen un {v0}% de probabilidad de crear suelo irregular",
+          "ru": "Умения удара с вероятностью {v0}% создают зубчатую землю",
+          "th": "สกิลทุบมีโอกาส {v0}% ที่จะสร้างพื้นขรุขระ"
+        }
+      },
       "baseDamage": null
     },
     {
@@ -1015,6 +1032,11 @@
     }
   ],
   "pendingMaterialByBase": {
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr3Endgame": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
     "Metadata/Items/Armours/Gloves/FourGlovesStr6Endgame": [
       "ESSENCE_HYSTERIA"
     ],
@@ -1032,6 +1054,31 @@
     ],
     "Metadata/Items/Armours/Gloves/FourGlovesDexInt1Endgame": [
       "ESSENCE_HYSTERIA"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyDex6Endgame": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrDex6Endgame": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyDexInt2Endgame": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyInt3Endgame": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrInt2Endgame": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
     ],
     "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8Endgame": [
       "LESSER_ESSENCE_SEEKING",
@@ -1309,6 +1356,106 @@
       "ESSENCE_ALACRITY",
       "GREATER_ESSENCE_ALACRITY"
     ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr8Endgame": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr15": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr10Endgame": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyDex14": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyDex8Endgame": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyDex10Endgame": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyInt6Endgame": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyInt8Endgame": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyInt10Endgame": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrDex2Endgame": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrDex4aEndgame": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrDex4bEndgame": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrDex4cEndgame": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrDex8Endgame": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrInt6Endgame": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrInt4Endgame": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrInt8Endgame": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyDexInt4Endgame": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyDexInt6Endgame": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyDexInt8Endgame": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
     "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Endgame": [
       "LESSER_ESSENCE_SEEKING",
       "ESSENCE_SEEKING",
@@ -1379,6 +1526,226 @@
       "ESSENCE_SEEKING",
       "GREATER_ESSENCE_SEEKING"
     ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyDex11": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyDex12": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyDex13": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyInt11": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyInt12": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyInt13": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrDex9": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrDex10": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrDex13": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrInt9": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrInt10": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrInt13": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyDexInt9": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyDexInt10": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyDexInt11": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyDex2Cruel": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyDex3Cruel": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyDex5Cruel": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyDex6Cruel": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyDex7Cruel": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyDex8Cruel": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyInt2Cruel": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyInt3Cruel": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyInt5Cruel": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyInt6Cruel": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyInt7Cruel": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyInt8Cruel": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrDex1Cruel": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrDex2Cruel": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrDex3Cruel": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrDex4Cruel": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrDex5Cruel": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrDex6Cruel": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrInt1Cruel": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrInt2Cruel": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrInt3Cruel": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrInt4Cruel": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrInt5Cruel": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrInt6Cruel": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyDexInt2Cruel": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyDexInt3Cruel": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyDexInt4Cruel": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyDexInt5Cruel": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyDexInt6Cruel": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
     "Metadata/Items/Armours/Focii/FourFocus9": [
       "LESSER_ESSENCE_SORCERY",
       "ESSENCE_SORCERY",
@@ -1435,6 +1802,221 @@
       "LESSER_ESSENCE_SEEKING",
       "ESSENCE_SEEKING",
       "GREATER_ESSENCE_SEEKING"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyDex1": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyDex2": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyDex3": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyDex4": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyDex5": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyDex6": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyDex7": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyDex8": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyDex9": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyDex10": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyInt1": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyInt2": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyInt3": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyInt4": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyInt5": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyInt6": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyInt7": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyInt8": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyInt9": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyInt10": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrDex1": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrDex2": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrDex3": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrDex4": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrDex5": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrDex6": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrDex7": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrDex8": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrInt1": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrInt2": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrInt3": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrInt4": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrInt5": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrInt6": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrInt7": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrInt8": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyDexInt1": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyDexInt2": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyDexInt3": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyDexInt4": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyDexInt5": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyDexInt6": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyDexInt7": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
     ],
     "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2": [
       "LESSER_ESSENCE_SEEKING",
@@ -1925,6 +2507,96 @@
       "ESSENCE_SEEKING",
       "GREATER_ESSENCE_SEEKING"
     ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr2": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr3": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr4": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr5": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr6": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr7": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr8": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr9": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr10": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr11": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr12": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr13": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr2Cruel": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr3Cruel": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr5Cruel": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr6Cruel": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr7Cruel": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr8Cruel": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
+    ],
     "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace1": [
       "LESSER_ESSENCE_SEEKING",
       "ESSENCE_SEEKING",
@@ -2075,6 +2747,11 @@
       "LESSER_ESSENCE_ALACRITY",
       "ESSENCE_ALACRITY",
       "GREATER_ESSENCE_ALACRITY"
+    ],
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr1": [
+      "LESSER_ESSENCE_BODY",
+      "ESSENCE_BODY",
+      "GREATER_ESSENCE_BODY"
     ]
   },
   "pendingPoolBaseIds": [
@@ -2114,6 +2791,138 @@
     "Metadata/Items/Belts/FourBeltB1",
     "Metadata/Items/Belts/FourBelt10",
     "Metadata/Items/Belts/FourBelt3",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr15",
+    "Metadata/Items/Armours/BodyArmours/FourBodyInt7Cruel",
+    "Metadata/Items/Armours/BodyArmours/FourBodyInt8",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrDex8",
+    "Metadata/Items/Armours/BodyArmours/FourBodyDexInt5",
+    "Metadata/Items/Armours/BodyArmours/FourBodyDexInt8Endgame",
+    "Metadata/Items/Armours/BodyArmours/FourBodyInt2Cruel",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr2Cruel",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrInt2Cruel",
+    "Metadata/Items/Armours/BodyArmours/FourBodyInt4",
+    "Metadata/Items/Armours/BodyArmours/FourBodyInt8Cruel",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrDex1",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrInt3Cruel",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr12",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr10",
+    "Metadata/Items/Armours/BodyArmours/FourBodyDexInt9",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrInt7",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrDex4",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr11",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrInt4Endgame",
+    "Metadata/Items/Armours/BodyArmours/FourBodyDex10Endgame",
+    "Metadata/Items/Armours/BodyArmours/FourBodyDex9",
+    "Metadata/Items/Armours/BodyArmours/FourBodyInt3Cruel",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrDex2Endgame",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrDex6Endgame",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrInt6Endgame",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr6Cruel",
+    "Metadata/Items/Armours/BodyArmours/FourBodyInt9",
+    "Metadata/Items/Armours/BodyArmours/FourBodyDexInt3Cruel",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrDex5",
+    "Metadata/Items/Armours/BodyArmours/FourBodyDex13",
+    "Metadata/Items/Armours/BodyArmours/FourBodyDexInt6Endgame",
+    "Metadata/Items/Armours/BodyArmours/FourBodyInt10Endgame",
+    "Metadata/Items/Armours/BodyArmours/FourBodyInt2",
+    "Metadata/Items/Armours/BodyArmours/FourBodyInt6Endgame",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr7",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr2",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrInt9",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrDex10",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr13",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrDex6Cruel",
+    "Metadata/Items/Armours/BodyArmours/FourBodyDex12",
+    "Metadata/Items/Armours/BodyArmours/FourBodyDexInt5Cruel",
+    "Metadata/Items/Armours/BodyArmours/FourBodyInt13",
+    "Metadata/Items/Armours/BodyArmours/FourBodyDexInt6Cruel",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrInt6Cruel",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr7Cruel",
+    "Metadata/Items/Armours/BodyArmours/FourBodyDexInt1",
+    "Metadata/Items/Armours/BodyArmours/FourBodyInt3",
+    "Metadata/Items/Armours/BodyArmours/FourBodyDex3Cruel",
+    "Metadata/Items/Armours/BodyArmours/FourBodyInt11",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr3",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrInt5",
+    "Metadata/Items/Armours/BodyArmours/FourBodyDexInt4Cruel",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr9",
+    "Metadata/Items/Armours/BodyArmours/FourBodyInt6",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrDex7",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrDex9",
+    "Metadata/Items/Armours/BodyArmours/FourBodyDex6Cruel",
+    "Metadata/Items/Armours/BodyArmours/FourBodyDex1",
+    "Metadata/Items/Armours/BodyArmours/FourBodyDex8Cruel",
+    "Metadata/Items/Armours/BodyArmours/FourBodyInt5Cruel",
+    "Metadata/Items/Armours/BodyArmours/FourBodyDex14",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrInt3",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrDex4Cruel",
+    "Metadata/Items/Armours/BodyArmours/FourBodyDexInt3",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr5",
+    "Metadata/Items/Armours/BodyArmours/FourBodyDexInt10",
+    "Metadata/Items/Armours/BodyArmours/FourBodyInt10",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrInt4Cruel",
+    "Metadata/Items/Armours/BodyArmours/FourBodyDexInt2Cruel",
+    "Metadata/Items/Armours/BodyArmours/FourBodyDex2Cruel",
+    "Metadata/Items/Armours/BodyArmours/FourBodyDex3",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrInt2",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrInt1",
+    "Metadata/Items/Armours/BodyArmours/FourBodyInt12",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrInt5Cruel",
+    "Metadata/Items/Armours/BodyArmours/FourBodyDex2",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr4",
+    "Metadata/Items/Armours/BodyArmours/FourBodyDexInt4Endgame",
+    "Metadata/Items/Armours/BodyArmours/FourBodyDex5",
+    "Metadata/Items/Armours/BodyArmours/FourBodyDex5Cruel",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrDex1Cruel",
+    "Metadata/Items/Armours/BodyArmours/FourBodyInt6Cruel",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrDex2",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr3Cruel",
+    "Metadata/Items/Armours/BodyArmours/FourBodyDex7Cruel",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr1",
+    "Metadata/Items/Armours/BodyArmours/FourBodyInt8Endgame",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrInt6",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr5Cruel",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrDex6",
+    "Metadata/Items/Armours/BodyArmours/FourBodyDexInt6",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrDex2Cruel",
+    "Metadata/Items/Armours/BodyArmours/FourBodyDexInt7",
+    "Metadata/Items/Armours/BodyArmours/FourBodyDex7",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrInt8Endgame",
+    "Metadata/Items/Armours/BodyArmours/FourBodyDex8",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrInt4",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrDex4bEndgame",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrDex4aEndgame",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrDex4cEndgame",
+    "Metadata/Items/Armours/BodyArmours/FourBodyDex4",
+    "Metadata/Items/Armours/BodyArmours/FourBodyInt5",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrDex13",
+    "Metadata/Items/Armours/BodyArmours/FourBodyDexInt2Endgame",
+    "Metadata/Items/Armours/BodyArmours/FourBodyDex6Endgame",
+    "Metadata/Items/Armours/BodyArmours/FourBodyDex10",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr3Endgame",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr6",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr8Cruel",
+    "Metadata/Items/Armours/BodyArmours/FourBodyDex11",
+    "Metadata/Items/Armours/BodyArmours/FourBodyDex6",
+    "Metadata/Items/Armours/BodyArmours/FourBodyInt1",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrInt1Cruel",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrDex8Endgame",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrInt8",
+    "Metadata/Items/Armours/BodyArmours/FourBodyDexInt11",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrDex5Cruel",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr8Endgame",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr8",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrDex3",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrInt10",
+    "Metadata/Items/Armours/BodyArmours/FourBodyInt3Endgame",
+    "Metadata/Items/Armours/BodyArmours/FourBodyInt7",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrDex3Cruel",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStr10Endgame",
+    "Metadata/Items/Armours/BodyArmours/FourBodyDexInt2",
+    "Metadata/Items/Armours/BodyArmours/FourBodyDexInt4",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrInt2Endgame",
+    "Metadata/Items/Armours/BodyArmours/FourBodyDex8Endgame",
+    "Metadata/Items/Armours/BodyArmours/FourBodyStrInt13",
     "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Endgame",
     "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5",
     "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow1",

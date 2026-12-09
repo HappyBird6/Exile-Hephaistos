@@ -14657,6 +14657,11 @@
       "id": "x029f",
       "sourceKey": "base-audit.stalking-belt.implicit",
       "retired": false
+    },
+    {
+      "id": "x029g",
+      "sourceKey": "release.fortified-hammer:implicit:slam-jagged-ground",
+      "retired": false
     }
   ]
 }

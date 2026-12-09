@@ -965,24 +965,6 @@
           ],
           "level": 54
         },
-        "LESSER_ESSENCE_BODY": {
-          "ids": [
-            "rusted-cuirass:prefix:sanguine"
-          ],
-          "level": 16
-        },
-        "ESSENCE_BODY": {
-          "ids": [
-            "rusted-cuirass:prefix:rotund"
-          ],
-          "level": 46
-        },
-        "GREATER_ESSENCE_BODY": {
-          "ids": [
-            "rusted-cuirass:prefix:virile"
-          ],
-          "level": 54
-        },
         "LESSER_ESSENCE_RUIN": {
           "ids": [
             "rusted-cuirass:suffix:of-the-lost"
@@ -4560,24 +4542,6 @@
           ],
           "level": 54
         },
-        "LESSER_ESSENCE_BODY": {
-          "ids": [
-            "stocky-mitts:prefix:sanguine"
-          ],
-          "level": 16
-        },
-        "ESSENCE_BODY": {
-          "ids": [
-            "stocky-mitts:prefix:rotund"
-          ],
-          "level": 46
-        },
-        "GREATER_ESSENCE_BODY": {
-          "ids": [
-            "stocky-mitts:prefix:virile"
-          ],
-          "level": 54
-        },
         "LESSER_ESSENCE_RUIN": {
           "ids": [
             "stocky-mitts:suffix:of-the-lost"
@@ -4819,24 +4783,6 @@
         "GREATER_ESSENCE_ENHANCEMENT": {
           "ids": [
             "blacksteel-gauntlets:prefix:duelist-s"
-          ],
-          "level": 54
-        },
-        "LESSER_ESSENCE_BODY": {
-          "ids": [
-            "stocky-mitts:prefix:sanguine"
-          ],
-          "level": 16
-        },
-        "ESSENCE_BODY": {
-          "ids": [
-            "stocky-mitts:prefix:rotund"
-          ],
-          "level": 46
-        },
-        "GREATER_ESSENCE_BODY": {
-          "ids": [
-            "stocky-mitts:prefix:virile"
           ],
           "level": 54
         },
@@ -5087,24 +5033,6 @@
           ],
           "level": 54
         },
-        "LESSER_ESSENCE_BODY": {
-          "ids": [
-            "stocky-mitts:prefix:sanguine"
-          ],
-          "level": 16
-        },
-        "ESSENCE_BODY": {
-          "ids": [
-            "stocky-mitts:prefix:rotund"
-          ],
-          "level": 46
-        },
-        "GREATER_ESSENCE_BODY": {
-          "ids": [
-            "stocky-mitts:prefix:virile"
-          ],
-          "level": 54
-        },
         "LESSER_ESSENCE_RUIN": {
           "ids": [
             "stocky-mitts:suffix:of-the-lost"
@@ -5352,24 +5280,6 @@
           ],
           "level": 54
         },
-        "LESSER_ESSENCE_BODY": {
-          "ids": [
-            "stocky-mitts:prefix:sanguine"
-          ],
-          "level": 16
-        },
-        "ESSENCE_BODY": {
-          "ids": [
-            "stocky-mitts:prefix:rotund"
-          ],
-          "level": 46
-        },
-        "GREATER_ESSENCE_BODY": {
-          "ids": [
-            "stocky-mitts:prefix:virile"
-          ],
-          "level": 54
-        },
         "LESSER_ESSENCE_RUIN": {
           "ids": [
             "stocky-mitts:suffix:of-the-lost"
@@ -5611,24 +5521,6 @@
         "GREATER_ESSENCE_ENHANCEMENT": {
           "ids": [
             "adherent-cuffs:prefix:inculcated"
-          ],
-          "level": 54
-        },
-        "LESSER_ESSENCE_BODY": {
-          "ids": [
-            "stocky-mitts:prefix:sanguine"
-          ],
-          "level": 16
-        },
-        "ESSENCE_BODY": {
-          "ids": [
-            "stocky-mitts:prefix:rotund"
-          ],
-          "level": 46
-        },
-        "GREATER_ESSENCE_BODY": {
-          "ids": [
-            "stocky-mitts:prefix:virile"
           ],
           "level": 54
         },

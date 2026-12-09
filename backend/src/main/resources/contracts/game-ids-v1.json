@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "identity": "game-ids-v1-326cce7d3eeb62a7ba8339ed7450c520f12c4531b900a4277883103db5d05d72",
+  "identity": "game-ids-v1-6c51998fb45b927c3614c7085ab520220b3705858f2bc4511737f6e0d7878276",
   "domains": {
     "actions": {
       "c0001": "ADAPTIVE_ALLOY",
@@ -2456,7 +2456,8 @@
       "f00ee": "MinionReviveSpeed",
       "f00ef": "RemnantGrantEffectTwiceChance",
       "f00eg": "SpellDamageDuringManaFlaskEffect",
-      "f00eh": "SpellManaCostEfficiency"
+      "f00eh": "SpellManaCostEfficiency",
+      "f00ei": "SlamJaggedGround"
     },
     "itemClasses": {
       "k0001": "Amulet",
@@ -6053,7 +6054,8 @@
       "m02qu": "breach-ring:implicit:base",
       "m02qv": "grasping-ring:implicit:base",
       "m02qw": "refined-breach-ring:implicit:base",
-      "m02qx": "stalking-belt:implicit:base"
+      "m02qx": "stalking-belt:implicit:base",
+      "m02qy": "fortified-hammer:implicit:slam-jagged-ground"
     },
     "pseudos": {
       "p0001": "total_cold_resistance",
@@ -6391,7 +6393,8 @@
       "s0091": "reveal:AbyssModRadiusJewelPrefixRegeneratePercentLifePerSecond",
       "s0092": "spell_damage_+%_during_mana_flask_effect",
       "s0093": "local_item_benefit_socketable_as_if_boots",
-      "s0094": "local_item_benefit_socketable_as_if_gloves"
+      "s0094": "local_item_benefit_socketable_as_if_gloves",
+      "s0095": "slam_skill_jagged_ground_chance_%"
     },
     "tags": {
       "t0001": "ailment",

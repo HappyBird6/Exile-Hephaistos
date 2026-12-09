@@ -1,0 +1,137 @@
+package com.poe2craft.craftingsupport.search.application;
+
+import com.poe2craft.craftingsupport.goal.application.GoalFilterService;
+import com.poe2craft.craftingsupport.goal.domain.GoalCatalogIndex;
+import com.poe2craft.craftingsupport.goal.domain.GoalDefinitions;
+import com.poe2craft.shared.crafting.domain.BasicCurrencyState;
+import com.poe2craft.shared.crafting.domain.QualityCapChangePolicy;
+import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
+import com.poe2craft.shared.crafting.domain.WorkbenchDefinitions;
+import com.poe2craft.shared.crafting.domain.WorkbenchSimulator;
+import com.poe2craft.shared.item.ItemCatalog;
+import com.poe2craft.shared.item.ModifierDefinition;
+import com.poe2craft.shared.json.BundledJson;
+import com.poe2craft.shared.ruleset.SealedResources;
+import java.io.IOException;
+import java.util.Arrays;
+import java.util.List;
+import java.util.Map;
+import java.util.zip.GZIPInputStream;
+
+/** 이전 배포 시점의 카탈로그와 모델을 저장 결과 읽기에만 사용한다. */
+public final class PriorReleaseSearchCatalog {
+  private static final String V055 =
+      "reviewed-equipment-0.5.5-v21-ee26977899f4158a9a39f61c21e037bdaca15f5202b08b227c964e2a0281abe6";
+  private static final String V10 =
+      "reviewed-equipment-1.0-v1-56d9a8aed609909474ec07ce26bf87c94518f320565e0d0d8c99e6e8d4f9d802";
+
+  private PriorReleaseSearchCatalog() {}
+
+  /** 최초 조회 시 해당 배포본의 자료만 읽고 무결성을 검사한다. */
+  private static final class V055Archive {
+    static final Archive VALUE =
+        load(V055, "798d", "f7ac6d5a8e2fb1f05e72f85d2421a0ee97bf2c4379ba372a479262dcdea6f8be");
+  }
+
+  private static final class V10Archive {
+    static final Archive VALUE =
+        load(V10, "ec73", "756d0e6b3c89c67c030ff8b6bb8b4a1f00988f4b622152631e92a01ad4b83798");
+  }
+
+  /** 저장 요청의 규칙 식별자가 실제로 보관한 배포본 중 하나인지 확인한다. */
+  public static boolean supports(MethodSearchProtocol.Create request) {
+    if (request == null || request.start() == null || request.start().provenance() == null)
+      return false;
+    var identity = request.start().provenance().rulesetIdentity();
+    return V055.equals(identity) || V10.equals(identity);
+  }
+
+  /** 원본 출처, 베이스·스냅샷, 목표 판본을 확인한 뒤 당시의 표시 자료를 반환한다. */
+  public static Display open(MethodSearchProtocol.Create request) {
+    var provenance = request.start().provenance();
+    var archive =
+        switch (provenance.rulesetIdentity()) {
+          case V055 -> V055Archive.VALUE;
+          case V10 -> V10Archive.VALUE;
+          default -> throw new IllegalArgumentException("Unarchived ruleset");
+        };
+    var item = request.start().item();
+    var entry = archive.source().execution().get(item.baseItemId());
+    if (entry == null
+        || !entry.provenance().equals(provenance)
+        || !entry.catalog().metadata().snapshotId().equals(item.snapshotId())
+        || !archive.source().goalVersion().equals(request.goal().catalogVersion()))
+      throw new IllegalArgumentException("Archived catalog identity differs");
+    var source = archive.source();
+    return new Display(
+        entry.catalog().expand(source.modifiers()),
+        source.models().get(entry.model()).expand(source.workbenchDefinitions()),
+        archive.goals());
+  }
+
+  /** 배포본의 봉인과 목표 카탈로그 서명을 확인한다. */
+  private static Archive load(String ruleset, String revision, String digest) {
+    try (var input =
+        new GZIPInputStream(
+            SealedResources.openArchive(
+                "search-history/catalog-release-" + revision + ".json.gz", digest))) {
+      var source = BundledJson.mapper().readValue(input, Document.class);
+      var goals =
+          new GoalCatalogIndex(
+              source.goalBases().stream().map(base -> base.expand(source.modifiers())).toList(),
+              source.definitions(),
+              ruleset);
+      if (!ruleset.equals(source.ruleset()) || !goals.version().equals(source.goalVersion()))
+        throw new IllegalArgumentException("Archived goal catalog signature differs");
+      return new Archive(source, new GoalFilterService(goals).forHistoricalDisplay());
+    } catch (IOException error) {
+      throw new IllegalStateException("Cannot read prior release catalog", error);
+    }
+  }
+
+  /** 저장 경로를 표시할 당시 옵션, 모델 식별자와 목표 필터다. */
+  public record Display(
+      ItemCatalog catalog, WorkbenchSimulator.AutomaticIdentity model, GoalFilterService goals) {}
+
+  private record Archive(Document source, GoalFilterService goals) {}
+
+  private record Document(
+      String ruleset,
+      String goalVersion,
+      GoalDefinitions definitions,
+      List<Base> goalBases,
+      List<ModifierDefinition> modifiers,
+      Map<String, Entry> execution,
+      List<Model> models,
+      WorkbenchDefinitions.Document workbenchDefinitions) {}
+
+  private record Entry(Base catalog, int model, BasicCurrencyState.Provenance provenance) {}
+
+  private record Base(
+      ItemCatalog.Metadata metadata,
+      ItemCatalog.BaseItem base,
+      int[] modifierIndices,
+      List<String> compatibleSnapshotIds) {
+    /** 공통 옵션을 원래 순서대로 펼쳐 저장 당시의 카탈로그를 재현한다. */
+    ItemCatalog expand(List<ModifierDefinition> modifiers) {
+      return new ItemCatalog(
+          metadata,
+          base,
+          Arrays.stream(modifierIndices).mapToObj(modifiers::get).toList(),
+          compatibleSnapshotIds);
+    }
+  }
+
+  private record Model(
+      String ruleVersion,
+      String ledgerVersion,
+      Map<WorkbenchCurrency, List<String>> fixedTargets,
+      Map<WorkbenchCurrency, List<String>> replacementTargets,
+      QualityCapChangePolicy qualityPolicy) {
+    /** 공통 화폐 정의를 합쳐 저장 모델을 비교할 원본 식별자를 재현한다. */
+    WorkbenchSimulator.AutomaticIdentity expand(WorkbenchDefinitions.Document definitions) {
+      return new WorkbenchSimulator.AutomaticIdentity(
+          ruleVersion, ledgerVersion, definitions, fixedTargets, replacementTargets, qualityPolicy);
+    }
+  }
+}

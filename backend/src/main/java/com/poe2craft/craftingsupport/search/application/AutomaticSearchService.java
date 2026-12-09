@@ -728,7 +728,9 @@ public final class AutomaticSearchService implements AutoCloseable {
   }
 
   private Job restore(Disk disk) {
-    if (!VERSION.equals(disk.version()) || disk.request().goal().usesRetiredTotal())
+    if (!VERSION.equals(disk.version())
+        || disk.request().goal().usesRetiredTotal()
+        || PriorReleaseSearchCatalog.supports(disk.request()))
       throw new Rejected(409, "RECALCULATION_REQUIRED");
     var job = new Job();
     job.id = disk.id();
@@ -887,7 +889,11 @@ public final class AutomaticSearchService implements AutoCloseable {
         repository.ids().stream()
             .map(this::admissionHeader)
             .filter(java.util.Objects::nonNull)
-            .filter(d -> d.expires() >= clock.millis() && d.status().equals("READY"))
+            .filter(
+                d ->
+                    d.expires() >= clock.millis()
+                        && d.status().equals("READY")
+                        && !PriorReleaseSearchCatalog.supports(d.request()))
             .count();
     if (active >= settings.maxActive()) throw new Rejected(429, "JOB_CAPACITY");
   }
@@ -899,7 +905,8 @@ public final class AutomaticSearchService implements AutoCloseable {
     if (!saved.owner().equals(ownerKey(owner)) || saved.expires() < clock.millis())
       throw new Rejected(404, "JOB_NOT_FOUND");
     if ((AutomaticMethodGraph.VERSION.equals(saved.graph().version())
-            && saved.request().goal().usesRetiredTotal())
+            && (saved.request().goal().usesRetiredTotal()
+                || PriorReleaseSearchCatalog.supports(saved.request())))
         || "goal-directed-milestone-graph-v14-amulet-evaluation".equals(saved.graph().version())
         || "goal-directed-milestone-graph-v13-initial-chaos-stage".equals(saved.graph().version())
         || "goal-directed-milestone-graph-v12-joint-attribute-laws".equals(saved.graph().version())
@@ -932,7 +939,9 @@ public final class AutomaticSearchService implements AutoCloseable {
       try {
         return SavedAutomaticResultReader.read(saved, historicalFactory.apply(saved.request()));
       } catch (RuntimeException error) {
-        throw new Rejected(409, "RECALCULATION_REQUIRED");
+        var rejected = new Rejected(409, "RECALCULATION_REQUIRED");
+        rejected.initCause(error);
+        throw rejected;
       }
     if (LegacyAutomaticResultReader.VERSION.equals(saved.graph().version())) {
       try {

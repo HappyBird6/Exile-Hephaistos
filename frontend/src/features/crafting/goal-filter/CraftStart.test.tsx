@@ -1288,7 +1288,7 @@ it.each([
     const implicits = [
       {
         modifierId: hammerCatalog.base.implicitModifierId,
-        values: { 'local_weapon_daze_chance_%': 40 },
+        values: { 'slam_skill_jagged_ground_chance_%': 25 },
         fractured: false,
       },
     ]
@@ -1393,6 +1393,10 @@ it.each([
 
     const start = await screen.findByRole('button', { name: 'Start Crafting' })
     await waitFor(() => expect(start).toBeEnabled())
+    expect(
+      screen.getByText('25% chance for Slam Skills to create Jagged Ground'),
+    ).toBeVisible()
+    expect(screen.queryByText(/chance to Daze on Hit/i)).not.toBeInTheDocument()
     if (rune) {
       expect(
         screen.getAllByText(/Maximum Quality is 40%/i).length,

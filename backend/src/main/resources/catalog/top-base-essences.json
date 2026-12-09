@@ -877,9 +877,6 @@
   },
   "slipstrike": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:ghost-s"
       ],
@@ -889,9 +886,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:wraith-s"
       ],
@@ -900,9 +894,6 @@
       ],
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:phantasm-s"
@@ -962,9 +953,6 @@
   },
   "death-mail": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:brawler-s"
       ],
@@ -975,9 +963,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:gladiator-s"
       ],
@@ -987,9 +972,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:duelist-s"
@@ -1050,9 +1032,6 @@
   },
   "sleek": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:ethereal"
       ],
@@ -1063,9 +1042,6 @@
         "stocky-mitts:suffix:of-the-lynx",
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:ephemeral"
       ],
@@ -1075,9 +1051,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-falcon",
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:evanescent"
@@ -1138,9 +1111,6 @@
   },
   "vile": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:strong-willed"
       ],
@@ -1150,9 +1120,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:fearless"
       ],
@@ -1161,9 +1128,6 @@
       ],
       "ESSENCE_INFINITE": [
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:dauntless"
@@ -1223,9 +1187,6 @@
   },
   "wolfskin": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:ingrained"
       ],
@@ -1236,9 +1197,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:infused"
       ],
@@ -1248,9 +1206,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:inculcated"
@@ -10249,9 +10204,6 @@
   },
   "utzaal-cuirass": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "rusted-cuirass:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:layered"
       ],
@@ -10261,9 +10213,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "rusted-cuirass:suffix:of-the-wrestler"
       ],
-      "ESSENCE_BODY": [
-        "rusted-cuirass:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:buttressed"
       ],
@@ -10272,9 +10221,6 @@
       ],
       "ESSENCE_INFINITE": [
         "rusted-cuirass:suffix:of-the-lion"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "rusted-cuirass:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:thickened"
@@ -10330,9 +10276,6 @@
   },
   "abyssal-cuirass": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "rusted-cuirass:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:layered"
       ],
@@ -10342,9 +10285,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "rusted-cuirass:suffix:of-the-wrestler"
       ],
-      "ESSENCE_BODY": [
-        "rusted-cuirass:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:buttressed"
       ],
@@ -10353,9 +10293,6 @@
       ],
       "ESSENCE_INFINITE": [
         "rusted-cuirass:suffix:of-the-lion"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "rusted-cuirass:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:thickened"
@@ -10411,9 +10348,6 @@
   },
   "warlord-cuirass": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "rusted-cuirass:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:layered"
       ],
@@ -10423,9 +10357,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "rusted-cuirass:suffix:of-the-wrestler"
       ],
-      "ESSENCE_BODY": [
-        "rusted-cuirass:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:buttressed"
       ],
@@ -10434,9 +10365,6 @@
       ],
       "ESSENCE_INFINITE": [
         "rusted-cuirass:suffix:of-the-lion"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "rusted-cuirass:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:thickened"
@@ -10492,9 +10420,6 @@
   },
   "mail-coat": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:ghost-s"
       ],
@@ -10504,9 +10429,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:wraith-s"
       ],
@@ -10515,9 +10437,6 @@
       ],
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:phantasm-s"
@@ -10577,9 +10496,6 @@
   },
   "wyrmscale-coat": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:ghost-s"
       ],
@@ -10589,9 +10505,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:wraith-s"
       ],
@@ -10600,9 +10513,6 @@
       ],
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:phantasm-s"
@@ -10662,9 +10572,6 @@
   },
   "corsair-coat": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:ghost-s"
       ],
@@ -10674,9 +10581,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:wraith-s"
       ],
@@ -10685,9 +10589,6 @@
       ],
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:phantasm-s"
@@ -10747,9 +10648,6 @@
   },
   "flowing-raiment": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:strong-willed"
       ],
@@ -10759,9 +10657,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:fearless"
       ],
@@ -10770,9 +10665,6 @@
       ],
       "ESSENCE_INFINITE": [
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:dauntless"
@@ -10832,9 +10724,6 @@
   },
   "sacramental-robe": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:strong-willed"
       ],
@@ -10844,9 +10733,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:fearless"
       ],
@@ -10855,9 +10741,6 @@
       ],
       "ESSENCE_INFINITE": [
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:dauntless"
@@ -10917,9 +10800,6 @@
   },
   "feathered-raiment": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:strong-willed"
       ],
@@ -10929,9 +10809,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:fearless"
       ],
@@ -10940,9 +10817,6 @@
       ],
       "ESSENCE_INFINITE": [
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:dauntless"
@@ -11002,9 +10876,6 @@
   },
   "dastard-armour": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:brawler-s"
       ],
@@ -11015,9 +10886,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:gladiator-s"
       ],
@@ -11027,9 +10895,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:duelist-s"
@@ -11090,9 +10955,6 @@
   },
   "shrouded-mail-fire": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:brawler-s"
       ],
@@ -11103,9 +10965,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:gladiator-s"
       ],
@@ -11115,9 +10974,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:duelist-s"
@@ -11178,9 +11034,6 @@
   },
   "shrouded-mail-cold": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:brawler-s"
       ],
@@ -11191,9 +11044,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:gladiator-s"
       ],
@@ -11203,9 +11053,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:duelist-s"
@@ -11266,9 +11113,6 @@
   },
   "shrouded-mail-lightning": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:brawler-s"
       ],
@@ -11279,9 +11123,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:gladiator-s"
       ],
@@ -11291,9 +11132,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:duelist-s"
@@ -11354,9 +11192,6 @@
   },
   "thane-mail": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:brawler-s"
       ],
@@ -11367,9 +11202,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:gladiator-s"
       ],
@@ -11379,9 +11211,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:duelist-s"
@@ -11442,9 +11271,6 @@
   },
   "death-mantle": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:ingrained"
       ],
@@ -11455,9 +11281,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:infused"
       ],
@@ -11467,9 +11290,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:inculcated"
@@ -11530,9 +11350,6 @@
   },
   "conjurer-mantle": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:ingrained"
       ],
@@ -11543,9 +11360,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:infused"
       ],
@@ -11555,9 +11369,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:inculcated"
@@ -11618,9 +11429,6 @@
   },
   "seastorm-mantle": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:ingrained"
       ],
@@ -11631,9 +11439,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:infused"
       ],
@@ -11643,9 +11448,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:inculcated"
@@ -11706,9 +11508,6 @@
   },
   "rambler-jacket": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:ethereal"
       ],
@@ -11719,9 +11518,6 @@
         "stocky-mitts:suffix:of-the-lynx",
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:ephemeral"
       ],
@@ -11731,9 +11527,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-falcon",
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:evanescent"
@@ -11794,9 +11587,6 @@
   },
   "falconers-jacket": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:ethereal"
       ],
@@ -11807,9 +11597,6 @@
         "stocky-mitts:suffix:of-the-lynx",
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:ephemeral"
       ],
@@ -11819,9 +11606,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-falcon",
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:evanescent"
@@ -11882,9 +11666,6 @@
   },
   "austere-garb": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:ethereal"
       ],
@@ -11895,9 +11676,6 @@
         "stocky-mitts:suffix:of-the-lynx",
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:ephemeral"
       ],
@@ -11907,9 +11685,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-falcon",
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:evanescent"
@@ -13826,9 +13601,6 @@
   },
   "strider-vest": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:ghost-s"
       ],
@@ -13838,9 +13610,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:wraith-s"
       ],
@@ -13849,9 +13618,6 @@
       ],
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:phantasm-s"
@@ -13911,9 +13677,6 @@
   },
   "hardleather-coat": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:ghost-s"
       ],
@@ -13923,9 +13686,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:wraith-s"
       ],
@@ -13934,9 +13694,6 @@
       ],
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:phantasm-s"
@@ -13996,9 +13753,6 @@
   },
   "exquisite-vest": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:ghost-s"
       ],
@@ -14008,9 +13762,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:wraith-s"
       ],
@@ -14019,9 +13770,6 @@
       ],
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:phantasm-s"
@@ -14081,9 +13829,6 @@
   },
   "imperial-robe": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:strong-willed"
       ],
@@ -14093,9 +13838,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:fearless"
       ],
@@ -14104,9 +13846,6 @@
       ],
       "ESSENCE_INFINITE": [
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:dauntless"
@@ -14166,9 +13905,6 @@
   },
   "plated-raiment": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:strong-willed"
       ],
@@ -14178,9 +13914,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:fearless"
       ],
@@ -14189,9 +13922,6 @@
       ],
       "ESSENCE_INFINITE": [
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:dauntless"
@@ -14251,9 +13981,6 @@
   },
   "havoc-raiment": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:strong-willed"
       ],
@@ -14263,9 +13990,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:fearless"
       ],
@@ -14274,9 +13998,6 @@
       ],
       "ESSENCE_INFINITE": [
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:dauntless"
@@ -14336,9 +14057,6 @@
   },
   "lamellar-mail": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:brawler-s"
       ],
@@ -14349,9 +14067,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:gladiator-s"
       ],
@@ -14361,9 +14076,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:duelist-s"
@@ -14424,9 +14136,6 @@
   },
   "gladiator-armour": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:brawler-s"
       ],
@@ -14437,9 +14146,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:gladiator-s"
       ],
@@ -14449,9 +14155,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:duelist-s"
@@ -14512,9 +14215,6 @@
   },
   "slayer-armour": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:brawler-s"
       ],
@@ -14525,9 +14225,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:gladiator-s"
       ],
@@ -14537,9 +14234,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:duelist-s"
@@ -14600,9 +14294,6 @@
   },
   "gilded-vestments": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:ingrained"
       ],
@@ -14613,9 +14304,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:infused"
       ],
@@ -14625,9 +14313,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:inculcated"
@@ -14688,9 +14373,6 @@
   },
   "venerated-mantle": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:ingrained"
       ],
@@ -14701,9 +14383,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:infused"
       ],
@@ -14713,9 +14392,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:inculcated"
@@ -14776,9 +14452,6 @@
   },
   "zenith-vestments": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:ingrained"
       ],
@@ -14789,9 +14462,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:infused"
       ],
@@ -14801,9 +14471,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:inculcated"
@@ -14864,9 +14531,6 @@
   },
   "clandestine-jacket": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:ethereal"
       ],
@@ -14877,9 +14541,6 @@
         "stocky-mitts:suffix:of-the-lynx",
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:ephemeral"
       ],
@@ -14889,9 +14550,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-falcon",
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:evanescent"
@@ -14952,9 +14610,6 @@
   },
   "monastic-garb": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:ethereal"
       ],
@@ -14965,9 +14620,6 @@
         "stocky-mitts:suffix:of-the-lynx",
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:ephemeral"
       ],
@@ -14977,9 +14629,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-falcon",
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:evanescent"
@@ -15040,9 +14689,6 @@
   },
   "torment-jacket": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:ethereal"
       ],
@@ -15053,9 +14699,6 @@
         "stocky-mitts:suffix:of-the-lynx",
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:ephemeral"
       ],
@@ -15065,9 +14708,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-falcon",
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:evanescent"
@@ -15128,9 +14768,6 @@
   },
   "patchwork-vest": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:ghost-s"
       ],
@@ -15140,9 +14777,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:wraith-s"
       ],
@@ -15151,9 +14785,6 @@
       ],
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:phantasm-s"
@@ -15213,9 +14844,6 @@
   },
   "hunting-coat": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:ghost-s"
       ],
@@ -15225,9 +14853,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:wraith-s"
       ],
@@ -15236,9 +14861,6 @@
       ],
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:phantasm-s"
@@ -15298,9 +14920,6 @@
   },
   "riding-coat": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:ghost-s"
       ],
@@ -15310,9 +14929,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:wraith-s"
       ],
@@ -15321,9 +14937,6 @@
       ],
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:phantasm-s"
@@ -15383,9 +14996,6 @@
   },
   "layered-vest": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:ghost-s"
       ],
@@ -15395,9 +15005,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:wraith-s"
       ],
@@ -15406,9 +15013,6 @@
       ],
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:phantasm-s"
@@ -15468,9 +15072,6 @@
   },
   "runner-vest": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:ghost-s"
       ],
@@ -15480,9 +15081,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:wraith-s"
       ],
@@ -15491,9 +15089,6 @@
       ],
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:phantasm-s"
@@ -15553,9 +15148,6 @@
   },
   "lizardscale-coat": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:ghost-s"
       ],
@@ -15565,9 +15157,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:wraith-s"
       ],
@@ -15576,9 +15165,6 @@
       ],
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:phantasm-s"
@@ -15638,9 +15224,6 @@
   },
   "avian-robe": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:strong-willed"
       ],
@@ -15650,9 +15233,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:fearless"
       ],
@@ -15661,9 +15241,6 @@
       ],
       "ESSENCE_INFINITE": [
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:dauntless"
@@ -15723,9 +15300,6 @@
   },
   "cursespeakers-robe": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:strong-willed"
       ],
@@ -15735,9 +15309,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:fearless"
       ],
@@ -15746,9 +15317,6 @@
       ],
       "ESSENCE_INFINITE": [
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:dauntless"
@@ -15808,9 +15376,6 @@
   },
   "luxurious-robe": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:strong-willed"
       ],
@@ -15820,9 +15385,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:fearless"
       ],
@@ -15831,9 +15393,6 @@
       ],
       "ESSENCE_INFINITE": [
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:dauntless"
@@ -15893,9 +15452,6 @@
   },
   "river-raiment": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:strong-willed"
       ],
@@ -15905,9 +15461,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:fearless"
       ],
@@ -15916,9 +15469,6 @@
       ],
       "ESSENCE_INFINITE": [
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:dauntless"
@@ -15978,9 +15528,6 @@
   },
   "adherents-raiment": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:strong-willed"
       ],
@@ -15990,9 +15537,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:fearless"
       ],
@@ -16001,9 +15545,6 @@
       ],
       "ESSENCE_INFINITE": [
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:dauntless"
@@ -16063,9 +15604,6 @@
   },
   "ceremonial-robe": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:strong-willed"
       ],
@@ -16075,9 +15613,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:fearless"
       ],
@@ -16086,9 +15621,6 @@
       ],
       "ESSENCE_INFINITE": [
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:dauntless"
@@ -16148,9 +15680,6 @@
   },
   "ring-mail": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:brawler-s"
       ],
@@ -16161,9 +15690,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:gladiator-s"
       ],
@@ -16173,9 +15699,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:duelist-s"
@@ -16236,9 +15759,6 @@
   },
   "scoundrel-armour": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:brawler-s"
       ],
@@ -16249,9 +15769,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:gladiator-s"
       ],
@@ -16261,9 +15778,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:duelist-s"
@@ -16324,9 +15838,6 @@
   },
   "wanderer-armour": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:brawler-s"
       ],
@@ -16337,9 +15848,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:gladiator-s"
       ],
@@ -16349,9 +15857,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:duelist-s"
@@ -16412,9 +15917,6 @@
   },
   "mantled-mail": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:brawler-s"
       ],
@@ -16425,9 +15927,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:gladiator-s"
       ],
@@ -16437,9 +15936,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:duelist-s"
@@ -16500,9 +15996,6 @@
   },
   "trailblazer-armour": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:brawler-s"
       ],
@@ -16513,9 +16006,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:gladiator-s"
       ],
@@ -16525,9 +16015,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:duelist-s"
@@ -16588,9 +16075,6 @@
   },
   "golden-mail": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:brawler-s"
       ],
@@ -16601,9 +16085,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:gladiator-s"
       ],
@@ -16613,9 +16094,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:duelist-s"
@@ -16676,9 +16154,6 @@
   },
   "templar-vestments": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:ingrained"
       ],
@@ -16689,9 +16164,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:infused"
       ],
@@ -16701,9 +16173,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:inculcated"
@@ -16764,9 +16233,6 @@
   },
   "bearskin-mantle": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:ingrained"
       ],
@@ -16777,9 +16243,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:infused"
       ],
@@ -16789,9 +16252,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:inculcated"
@@ -16852,9 +16312,6 @@
   },
   "chain-vestments": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:ingrained"
       ],
@@ -16865,9 +16322,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:infused"
       ],
@@ -16877,9 +16331,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:inculcated"
@@ -16940,9 +16391,6 @@
   },
   "occultist-mantle": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:ingrained"
       ],
@@ -16953,9 +16401,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:infused"
       ],
@@ -16965,9 +16410,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:inculcated"
@@ -17028,9 +16470,6 @@
   },
   "plated-vestments": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:ingrained"
       ],
@@ -17041,9 +16480,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:infused"
       ],
@@ -17053,9 +16489,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:inculcated"
@@ -17116,9 +16549,6 @@
   },
   "heartcarver-mantle": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:ingrained"
       ],
@@ -17129,9 +16559,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:infused"
       ],
@@ -17141,9 +16568,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:inculcated"
@@ -17204,9 +16628,6 @@
   },
   "oiled-jacket": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:ethereal"
       ],
@@ -17217,9 +16638,6 @@
         "stocky-mitts:suffix:of-the-lynx",
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:ephemeral"
       ],
@@ -17229,9 +16647,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-falcon",
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:evanescent"
@@ -17292,9 +16707,6 @@
   },
   "evangelist-garb": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:ethereal"
       ],
@@ -17305,9 +16717,6 @@
         "stocky-mitts:suffix:of-the-lynx",
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:ephemeral"
       ],
@@ -17317,9 +16726,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-falcon",
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:evanescent"
@@ -17380,9 +16786,6 @@
   },
   "itinerant-jacket": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:ethereal"
       ],
@@ -17393,9 +16796,6 @@
         "stocky-mitts:suffix:of-the-lynx",
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:ephemeral"
       ],
@@ -17405,9 +16805,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-falcon",
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:evanescent"
@@ -17468,9 +16865,6 @@
   },
   "hatungo-garb": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:ethereal"
       ],
@@ -17481,9 +16875,6 @@
         "stocky-mitts:suffix:of-the-lynx",
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:ephemeral"
       ],
@@ -17493,9 +16884,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-falcon",
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:evanescent"
@@ -17556,9 +16944,6 @@
   },
   "hawkers-jacket": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:ethereal"
       ],
@@ -17569,9 +16954,6 @@
         "stocky-mitts:suffix:of-the-lynx",
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:ephemeral"
       ],
@@ -17581,9 +16963,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-falcon",
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:evanescent"
@@ -21729,9 +21108,6 @@
   },
   "leather-vest": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:ghost-s"
       ],
@@ -21741,9 +21117,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:wraith-s"
       ],
@@ -21752,9 +21125,6 @@
       ],
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:phantasm-s"
@@ -21814,9 +21184,6 @@
   },
   "quilted-vest": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:ghost-s"
       ],
@@ -21826,9 +21193,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:wraith-s"
       ],
@@ -21837,9 +21201,6 @@
       ],
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:phantasm-s"
@@ -21899,9 +21260,6 @@
   },
   "pathfinder-coat": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:ghost-s"
       ],
@@ -21911,9 +21269,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:wraith-s"
       ],
@@ -21922,9 +21277,6 @@
       ],
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:phantasm-s"
@@ -21984,9 +21336,6 @@
   },
   "shrouded-vest": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:ghost-s"
       ],
@@ -21996,9 +21345,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:wraith-s"
       ],
@@ -22007,9 +21353,6 @@
       ],
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:phantasm-s"
@@ -22069,9 +21412,6 @@
   },
   "rhoahide-coat": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:ghost-s"
       ],
@@ -22081,9 +21421,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:wraith-s"
       ],
@@ -22092,9 +21429,6 @@
       ],
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:phantasm-s"
@@ -22154,9 +21488,6 @@
   },
   "studded-vest": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:ghost-s"
       ],
@@ -22166,9 +21497,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:wraith-s"
       ],
@@ -22177,9 +21505,6 @@
       ],
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:phantasm-s"
@@ -22239,9 +21564,6 @@
   },
   "scouts-vest": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:ghost-s"
       ],
@@ -22251,9 +21573,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:wraith-s"
       ],
@@ -22262,9 +21581,6 @@
       ],
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:phantasm-s"
@@ -22324,9 +21640,6 @@
   },
   "serpentscale-coat": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:ghost-s"
       ],
@@ -22336,9 +21649,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:wraith-s"
       ],
@@ -22347,9 +21657,6 @@
       ],
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:phantasm-s"
@@ -22409,9 +21716,6 @@
   },
   "corsair-vest": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:ghost-s"
       ],
@@ -22421,9 +21725,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:wraith-s"
       ],
@@ -22432,9 +21733,6 @@
       ],
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:phantasm-s"
@@ -22494,9 +21792,6 @@
   },
   "smuggler-coat": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:ghost-s"
       ],
@@ -22506,9 +21801,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:wraith-s"
       ],
@@ -22517,9 +21809,6 @@
       ],
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "polished-bracers:prefix:phantasm-s"
@@ -22579,9 +21868,6 @@
   },
   "tattered-robe": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:strong-willed"
       ],
@@ -22591,9 +21877,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:fearless"
       ],
@@ -22602,9 +21885,6 @@
       ],
       "ESSENCE_INFINITE": [
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:dauntless"
@@ -22664,9 +21944,6 @@
   },
   "feathered-robe": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:strong-willed"
       ],
@@ -22676,9 +21953,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:fearless"
       ],
@@ -22687,9 +21961,6 @@
       ],
       "ESSENCE_INFINITE": [
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:dauntless"
@@ -22749,9 +22020,6 @@
   },
   "hexers-robe": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:strong-willed"
       ],
@@ -22761,9 +22029,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:fearless"
       ],
@@ -22772,9 +22037,6 @@
       ],
       "ESSENCE_INFINITE": [
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:dauntless"
@@ -22834,9 +22096,6 @@
   },
   "bone-raiment": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:strong-willed"
       ],
@@ -22846,9 +22105,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:fearless"
       ],
@@ -22857,9 +22113,6 @@
       ],
       "ESSENCE_INFINITE": [
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:dauntless"
@@ -22919,9 +22172,6 @@
   },
   "silk-robe": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:strong-willed"
       ],
@@ -22931,9 +22181,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:fearless"
       ],
@@ -22942,9 +22189,6 @@
       ],
       "ESSENCE_INFINITE": [
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:dauntless"
@@ -23004,9 +22248,6 @@
   },
   "keth-raiment": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:strong-willed"
       ],
@@ -23016,9 +22257,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:fearless"
       ],
@@ -23027,9 +22265,6 @@
       ],
       "ESSENCE_INFINITE": [
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:dauntless"
@@ -23089,9 +22324,6 @@
   },
   "votive-raiment": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:strong-willed"
       ],
@@ -23101,9 +22333,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:fearless"
       ],
@@ -23112,9 +22341,6 @@
       ],
       "ESSENCE_INFINITE": [
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:dauntless"
@@ -23174,9 +22400,6 @@
   },
   "altar-robe": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:strong-willed"
       ],
@@ -23186,9 +22409,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:fearless"
       ],
@@ -23197,9 +22417,6 @@
       ],
       "ESSENCE_INFINITE": [
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:dauntless"
@@ -23259,9 +22476,6 @@
   },
   "elementalist-robe": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:strong-willed"
       ],
@@ -23271,9 +22485,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:fearless"
       ],
@@ -23282,9 +22493,6 @@
       ],
       "ESSENCE_INFINITE": [
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:dauntless"
@@ -23344,9 +22552,6 @@
   },
   "mystic-raiment": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:strong-willed"
       ],
@@ -23356,9 +22561,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:fearless"
       ],
@@ -23367,9 +22569,6 @@
       ],
       "ESSENCE_INFINITE": [
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "sirenscale-gloves:prefix:dauntless"
@@ -23429,9 +22628,6 @@
   },
   "chain-mail": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:brawler-s"
       ],
@@ -23442,9 +22638,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:gladiator-s"
       ],
@@ -23454,9 +22647,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:duelist-s"
@@ -23517,9 +22707,6 @@
   },
   "rogue-armour": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:brawler-s"
       ],
@@ -23530,9 +22717,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:gladiator-s"
       ],
@@ -23542,9 +22726,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:duelist-s"
@@ -23605,9 +22786,6 @@
   },
   "vagabond-armour": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:brawler-s"
       ],
@@ -23618,9 +22796,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:gladiator-s"
       ],
@@ -23630,9 +22805,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:duelist-s"
@@ -23693,9 +22865,6 @@
   },
   "cloaked-mail": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:brawler-s"
       ],
@@ -23706,9 +22875,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:gladiator-s"
       ],
@@ -23718,9 +22884,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:duelist-s"
@@ -23781,9 +22944,6 @@
   },
   "explorer-armour": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:brawler-s"
       ],
@@ -23794,9 +22954,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:gladiator-s"
       ],
@@ -23806,9 +22963,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:duelist-s"
@@ -23869,9 +23023,6 @@
   },
   "scale-mail": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:brawler-s"
       ],
@@ -23882,9 +23033,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:gladiator-s"
       ],
@@ -23894,9 +23042,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:duelist-s"
@@ -23957,9 +23102,6 @@
   },
   "knight-armour": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:brawler-s"
       ],
@@ -23970,9 +23112,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:gladiator-s"
       ],
@@ -23982,9 +23121,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:duelist-s"
@@ -24045,9 +23181,6 @@
   },
   "ancestral-mail": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:brawler-s"
       ],
@@ -24058,9 +23191,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:gladiator-s"
       ],
@@ -24070,9 +23200,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "blacksteel-gauntlets:prefix:duelist-s"
@@ -24133,9 +23260,6 @@
   },
   "pilgrim-vestments": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:ingrained"
       ],
@@ -24146,9 +23270,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:infused"
       ],
@@ -24158,9 +23279,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:inculcated"
@@ -24221,9 +23339,6 @@
   },
   "pelt-mantle": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:ingrained"
       ],
@@ -24234,9 +23349,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:infused"
       ],
@@ -24246,9 +23358,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:inculcated"
@@ -24309,9 +23418,6 @@
   },
   "mail-vestments": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:ingrained"
       ],
@@ -24322,9 +23428,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:infused"
       ],
@@ -24334,9 +23437,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:inculcated"
@@ -24397,9 +23497,6 @@
   },
   "shaman-mantle": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:ingrained"
       ],
@@ -24410,9 +23507,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:infused"
       ],
@@ -24422,9 +23516,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:inculcated"
@@ -24485,9 +23576,6 @@
   },
   "ironclad-vestments": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:ingrained"
       ],
@@ -24498,9 +23586,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:infused"
       ],
@@ -24510,9 +23595,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:inculcated"
@@ -24573,9 +23655,6 @@
   },
   "sacrificial-mantle": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:ingrained"
       ],
@@ -24586,9 +23665,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:infused"
       ],
@@ -24598,9 +23674,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:inculcated"
@@ -24661,9 +23734,6 @@
   },
   "cleric-vestments": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:ingrained"
       ],
@@ -24674,9 +23744,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:infused"
       ],
@@ -24686,9 +23753,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:inculcated"
@@ -24749,9 +23813,6 @@
   },
   "tideseer-mantle": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:ingrained"
       ],
@@ -24762,9 +23823,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:infused"
       ],
@@ -24774,9 +23832,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "adherent-cuffs:prefix:inculcated"
@@ -24837,9 +23892,6 @@
   },
   "hermit-garb": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:ethereal"
       ],
@@ -24850,9 +23902,6 @@
         "stocky-mitts:suffix:of-the-lynx",
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:ephemeral"
       ],
@@ -24862,9 +23911,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-falcon",
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:evanescent"
@@ -24925,9 +23971,6 @@
   },
   "waxed-jacket": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:ethereal"
       ],
@@ -24938,9 +23981,6 @@
         "stocky-mitts:suffix:of-the-lynx",
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:ephemeral"
       ],
@@ -24950,9 +23990,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-falcon",
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:evanescent"
@@ -25013,9 +24050,6 @@
   },
   "marabout-garb": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:ethereal"
       ],
@@ -25026,9 +24060,6 @@
         "stocky-mitts:suffix:of-the-lynx",
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:ephemeral"
       ],
@@ -25038,9 +24069,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-falcon",
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:evanescent"
@@ -25101,9 +24129,6 @@
   },
   "wayfarer-jacket": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:ethereal"
       ],
@@ -25114,9 +24139,6 @@
         "stocky-mitts:suffix:of-the-lynx",
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:ephemeral"
       ],
@@ -25126,9 +24148,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-falcon",
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:evanescent"
@@ -25189,9 +24208,6 @@
   },
   "anchorite-garb": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:ethereal"
       ],
@@ -25202,9 +24218,6 @@
         "stocky-mitts:suffix:of-the-lynx",
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:ephemeral"
       ],
@@ -25214,9 +24227,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-falcon",
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:evanescent"
@@ -25277,9 +24287,6 @@
   },
   "scalpers-jacket": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:ethereal"
       ],
@@ -25290,9 +24297,6 @@
         "stocky-mitts:suffix:of-the-lynx",
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:ephemeral"
       ],
@@ -25302,9 +24306,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-falcon",
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:evanescent"
@@ -25365,9 +24366,6 @@
   },
   "scoundrel-jacket": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:ethereal"
       ],
@@ -25378,9 +24376,6 @@
         "stocky-mitts:suffix:of-the-lynx",
         "amulet:suffix:of-the-student"
       ],
-      "ESSENCE_BODY": [
-        "stocky-mitts:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:ephemeral"
       ],
@@ -25390,9 +24385,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-falcon",
         "amulet:suffix:of-the-augur"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "stocky-mitts:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "war-wraps:prefix:evanescent"
@@ -56760,9 +55752,6 @@
   },
   "fur-plate": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "rusted-cuirass:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:layered"
       ],
@@ -56772,9 +55761,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "rusted-cuirass:suffix:of-the-wrestler"
       ],
-      "ESSENCE_BODY": [
-        "rusted-cuirass:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:buttressed"
       ],
@@ -56783,9 +55769,6 @@
       ],
       "ESSENCE_INFINITE": [
         "rusted-cuirass:suffix:of-the-lion"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "rusted-cuirass:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:thickened"
@@ -56841,9 +55824,6 @@
   },
   "iron-cuirass": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "rusted-cuirass:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:layered"
       ],
@@ -56853,9 +55833,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "rusted-cuirass:suffix:of-the-wrestler"
       ],
-      "ESSENCE_BODY": [
-        "rusted-cuirass:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:buttressed"
       ],
@@ -56864,9 +55841,6 @@
       ],
       "ESSENCE_INFINITE": [
         "rusted-cuirass:suffix:of-the-lion"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "rusted-cuirass:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:thickened"
@@ -56922,9 +55896,6 @@
   },
   "raider-plate": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "rusted-cuirass:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:layered"
       ],
@@ -56934,9 +55905,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "rusted-cuirass:suffix:of-the-wrestler"
       ],
-      "ESSENCE_BODY": [
-        "rusted-cuirass:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:buttressed"
       ],
@@ -56945,9 +55913,6 @@
       ],
       "ESSENCE_INFINITE": [
         "rusted-cuirass:suffix:of-the-lion"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "rusted-cuirass:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:thickened"
@@ -57003,9 +55968,6 @@
   },
   "maraketh-cuirass": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "rusted-cuirass:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:layered"
       ],
@@ -57015,9 +55977,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "rusted-cuirass:suffix:of-the-wrestler"
       ],
-      "ESSENCE_BODY": [
-        "rusted-cuirass:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:buttressed"
       ],
@@ -57026,9 +55985,6 @@
       ],
       "ESSENCE_INFINITE": [
         "rusted-cuirass:suffix:of-the-lion"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "rusted-cuirass:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:thickened"
@@ -57084,9 +56040,6 @@
   },
   "steel-plate": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "rusted-cuirass:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:layered"
       ],
@@ -57096,9 +56049,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "rusted-cuirass:suffix:of-the-wrestler"
       ],
-      "ESSENCE_BODY": [
-        "rusted-cuirass:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:buttressed"
       ],
@@ -57107,9 +56057,6 @@
       ],
       "ESSENCE_INFINITE": [
         "rusted-cuirass:suffix:of-the-lion"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "rusted-cuirass:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:thickened"
@@ -57165,9 +56112,6 @@
   },
   "full-plate": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "rusted-cuirass:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:layered"
       ],
@@ -57177,9 +56121,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "rusted-cuirass:suffix:of-the-wrestler"
       ],
-      "ESSENCE_BODY": [
-        "rusted-cuirass:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:buttressed"
       ],
@@ -57188,9 +56129,6 @@
       ],
       "ESSENCE_INFINITE": [
         "rusted-cuirass:suffix:of-the-lion"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "rusted-cuirass:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:thickened"
@@ -57246,9 +56184,6 @@
   },
   "vaal-cuirass": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "rusted-cuirass:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:layered"
       ],
@@ -57258,9 +56193,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "rusted-cuirass:suffix:of-the-wrestler"
       ],
-      "ESSENCE_BODY": [
-        "rusted-cuirass:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:buttressed"
       ],
@@ -57269,9 +56201,6 @@
       ],
       "ESSENCE_INFINITE": [
         "rusted-cuirass:suffix:of-the-lion"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "rusted-cuirass:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:thickened"
@@ -57327,9 +56256,6 @@
   },
   "juggernaut-plate": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "rusted-cuirass:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:layered"
       ],
@@ -57339,9 +56265,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "rusted-cuirass:suffix:of-the-wrestler"
       ],
-      "ESSENCE_BODY": [
-        "rusted-cuirass:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:buttressed"
       ],
@@ -57350,9 +56273,6 @@
       ],
       "ESSENCE_INFINITE": [
         "rusted-cuirass:suffix:of-the-lion"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "rusted-cuirass:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:thickened"
@@ -57408,9 +56328,6 @@
   },
   "chieftain-cuirass": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "rusted-cuirass:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:layered"
       ],
@@ -57420,9 +56337,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "rusted-cuirass:suffix:of-the-wrestler"
       ],
-      "ESSENCE_BODY": [
-        "rusted-cuirass:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:buttressed"
       ],
@@ -57431,9 +56345,6 @@
       ],
       "ESSENCE_INFINITE": [
         "rusted-cuirass:suffix:of-the-lion"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "rusted-cuirass:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:thickened"
@@ -57489,9 +56400,6 @@
   },
   "colosseum-plate": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "rusted-cuirass:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:layered"
       ],
@@ -57501,9 +56409,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "rusted-cuirass:suffix:of-the-wrestler"
       ],
-      "ESSENCE_BODY": [
-        "rusted-cuirass:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:buttressed"
       ],
@@ -57512,9 +56417,6 @@
       ],
       "ESSENCE_INFINITE": [
         "rusted-cuirass:suffix:of-the-lion"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "rusted-cuirass:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:thickened"
@@ -57570,9 +56472,6 @@
   },
   "champion-cuirass": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "rusted-cuirass:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:layered"
       ],
@@ -57582,9 +56481,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "rusted-cuirass:suffix:of-the-wrestler"
       ],
-      "ESSENCE_BODY": [
-        "rusted-cuirass:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:buttressed"
       ],
@@ -57593,9 +56489,6 @@
       ],
       "ESSENCE_INFINITE": [
         "rusted-cuirass:suffix:of-the-lion"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "rusted-cuirass:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:thickened"
@@ -57651,9 +56544,6 @@
   },
   "glorious-plate": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "rusted-cuirass:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:layered"
       ],
@@ -57663,9 +56553,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "rusted-cuirass:suffix:of-the-wrestler"
       ],
-      "ESSENCE_BODY": [
-        "rusted-cuirass:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:buttressed"
       ],
@@ -57674,9 +56561,6 @@
       ],
       "ESSENCE_INFINITE": [
         "rusted-cuirass:suffix:of-the-lion"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "rusted-cuirass:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:thickened"
@@ -57732,9 +56616,6 @@
   },
   "barbarian-plate": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "rusted-cuirass:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:layered"
       ],
@@ -57744,9 +56625,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "rusted-cuirass:suffix:of-the-wrestler"
       ],
-      "ESSENCE_BODY": [
-        "rusted-cuirass:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:buttressed"
       ],
@@ -57755,9 +56633,6 @@
       ],
       "ESSENCE_INFINITE": [
         "rusted-cuirass:suffix:of-the-lion"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "rusted-cuirass:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:thickened"
@@ -57813,9 +56688,6 @@
   },
   "rugged-cuirass": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "rusted-cuirass:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:layered"
       ],
@@ -57825,9 +56697,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "rusted-cuirass:suffix:of-the-wrestler"
       ],
-      "ESSENCE_BODY": [
-        "rusted-cuirass:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:buttressed"
       ],
@@ -57836,9 +56705,6 @@
       ],
       "ESSENCE_INFINITE": [
         "rusted-cuirass:suffix:of-the-lion"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "rusted-cuirass:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:thickened"
@@ -57894,9 +56760,6 @@
   },
   "sandsworn-cuirass": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "rusted-cuirass:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:layered"
       ],
@@ -57906,9 +56769,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "rusted-cuirass:suffix:of-the-wrestler"
       ],
-      "ESSENCE_BODY": [
-        "rusted-cuirass:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:buttressed"
       ],
@@ -57917,9 +56777,6 @@
       ],
       "ESSENCE_INFINITE": [
         "rusted-cuirass:suffix:of-the-lion"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "rusted-cuirass:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:thickened"
@@ -57975,9 +56832,6 @@
   },
   "elegant-plate": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "rusted-cuirass:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:layered"
       ],
@@ -57987,9 +56841,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "rusted-cuirass:suffix:of-the-wrestler"
       ],
-      "ESSENCE_BODY": [
-        "rusted-cuirass:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:buttressed"
       ],
@@ -57998,9 +56849,6 @@
       ],
       "ESSENCE_INFINITE": [
         "rusted-cuirass:suffix:of-the-lion"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "rusted-cuirass:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:thickened"
@@ -58056,9 +56904,6 @@
   },
   "heavy-plate": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "rusted-cuirass:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:layered"
       ],
@@ -58068,9 +56913,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "rusted-cuirass:suffix:of-the-wrestler"
       ],
-      "ESSENCE_BODY": [
-        "rusted-cuirass:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:buttressed"
       ],
@@ -58079,9 +56921,6 @@
       ],
       "ESSENCE_INFINITE": [
         "rusted-cuirass:suffix:of-the-lion"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "rusted-cuirass:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:thickened"
@@ -58137,9 +56976,6 @@
   },
   "stone-cuirass": {
     "fixed": {
-      "LESSER_ESSENCE_BODY": [
-        "rusted-cuirass:prefix:sanguine"
-      ],
       "LESSER_ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:layered"
       ],
@@ -58149,9 +56985,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "rusted-cuirass:suffix:of-the-wrestler"
       ],
-      "ESSENCE_BODY": [
-        "rusted-cuirass:prefix:rotund"
-      ],
       "ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:buttressed"
       ],
@@ -58160,9 +56993,6 @@
       ],
       "ESSENCE_INFINITE": [
         "rusted-cuirass:suffix:of-the-lion"
-      ],
-      "GREATER_ESSENCE_BODY": [
-        "rusted-cuirass:prefix:virile"
       ],
       "GREATER_ESSENCE_ENHANCEMENT": [
         "rusted-cuirass:prefix:thickened"

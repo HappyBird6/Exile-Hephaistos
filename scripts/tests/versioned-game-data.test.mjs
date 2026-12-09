@@ -450,3 +450,40 @@ test('a reviewed base authored under 1.0 reaches the registry and both base pick
   assert.equal(registry.workbenchBases['fixture-reviewed-crossbow'].baseItemId, id)
   assert.equal(outputs.get('backend/src/main/resources/catalog/fixture-reviewed-crossbow/catalog.json').value.base.id, id)
 })
+
+test('1.0 body armour has the confirmed life range and cannot draw from its incomplete pool', () => {
+  const load = file => JSON.parse(fs.readFileSync(path.join(repository, file), 'utf8'))
+  const armour = load('backend/src/main/resources/catalog/abyssal-cuirass/catalog.json')
+  const availability = load('frontend/src/features/crafting/releaseAvailability.json')
+  assert(availability.pendingPoolBaseIds.includes(armour.base.id))
+  const life = armour.modifiers.flatMap(modifier =>
+    modifier.layer === 'EXPLICIT' && modifier.weight > 0
+      ? modifier.stats.filter(stat => stat.id === 'base_maximum_life') : [],
+  )
+  assert(life.some(stat => stat.min === 225 && stat.max === 250))
+  assert(!life.some(stat => stat.min === 200 && stat.max === 214))
+})
+
+test('bad 1.0 equipment family names fail generation before data is written', t => {
+  const { root, load, write } = fixture(t)
+  const source = `${versionRoot}/crafting-changes.json`
+  const release = load(source)
+  release.pendingOrdinaryPools.push('body-armour-typo')
+  write(source, release)
+  assert.throws(() => synchronize(root, true), /no registered bases: body-armour-typo/)
+})
+
+test('1.0 hammer carries the published implicit through server and browser projections', () => {
+  const load = file => JSON.parse(fs.readFileSync(path.join(repository, file), 'utf8'))
+  const hammer = load('backend/src/main/resources/catalog/fortified-hammer/catalog.json')
+  const implicit = hammer.modifiers.find(m => m.id === hammer.base.implicitModifierId)
+  const top = load('frontend/src/features/crafting/topBases.json')['fortified-hammer']
+  const definition = load('frontend/src/shared/i18n/modifierTemplates.json').definitions[implicit.id]
+  assert.equal(implicit.text, '25% chance for Slam Skills to create Jagged Ground')
+  assert.equal(implicit.weight, 0)
+  assert(!hammer.modifiers.some(m => m.id === 'fortified-hammer:implicit:base'))
+  assert.equal(top.implicitModifierId, implicit.id)
+  assert.deepEqual(top.implicitStats, implicit.stats)
+  assert.deepEqual(definition.stats, implicit.stats)
+  assert.equal(definition.englishText, implicit.text)
+})

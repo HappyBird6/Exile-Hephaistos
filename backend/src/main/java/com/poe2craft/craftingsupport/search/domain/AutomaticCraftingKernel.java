@@ -839,6 +839,28 @@ public final class AutomaticCraftingKernel {
     this(policy, catalog, simulator, family, RollPartition.exact(), "exact");
   }
 
+  /** 이전 배포본에서 저장한 수치 구간을 표시한다. 제작 전이를 실행할 작업대가 없다. */
+  public static AutomaticCraftingKernel forSavedDisplay(
+      AutomaticCurrencyPolicy policy,
+      ItemCatalog catalog,
+      RollPartition partition,
+      WorkbenchSimulator.AutomaticIdentity archivedModel,
+      int qualityGoal) {
+    if (!supportsQualityGoal(qualityGoal))
+      throw new IllegalArgumentException("Invalid quality goal");
+    var result =
+        new AutomaticCraftingKernel(
+            policy,
+            catalog,
+            null,
+            "archived",
+            partition,
+            "archived",
+            Objects.requireNonNull(archivedModel));
+    result.qualityGoal = qualityGoal;
+    return result;
+  }
+
   private AutomaticCraftingKernel(
       AutomaticCurrencyPolicy policy,
       ItemCatalog catalog,
@@ -846,12 +868,31 @@ public final class AutomaticCraftingKernel {
       String family,
       RollPartition partition,
       String partitionIdentity) {
+    this(
+        policy,
+        catalog,
+        Objects.requireNonNull(simulator),
+        family,
+        partition,
+        partitionIdentity,
+        simulator.automaticIdentity());
+  }
+
+  /** 활성 제작과 저장 결과 표시에 필요한 공통 카탈로그·구간·모델을 구성한다. */
+  private AutomaticCraftingKernel(
+      AutomaticCurrencyPolicy policy,
+      ItemCatalog catalog,
+      WorkbenchSimulator simulator,
+      String family,
+      RollPartition partition,
+      String partitionIdentity,
+      WorkbenchSimulator.AutomaticIdentity model) {
     this.policy = Objects.requireNonNull(policy);
     tierGroupingSafe =
         AutomaticCraftingAction.candidates(policy).stream()
             .noneMatch(a -> a.omens().contains(WorkbenchOmen.WHITTLING));
     this.catalog = Objects.requireNonNull(catalog);
-    this.simulator = Objects.requireNonNull(simulator);
+    this.simulator = simulator;
     this.family = Objects.requireNonNull(family);
     this.partition = Objects.requireNonNull(partition);
     identity =
@@ -861,7 +902,7 @@ public final class AutomaticCraftingKernel {
             BasicCurrencyState.catalogDigest(catalog),
             family,
             partitionIdentity,
-            simulator.automaticIdentity());
+            model);
   }
 
   public Result expand(ItemState state, AutomaticCraftingAction execution, long outcomeBudget) {
@@ -920,6 +961,7 @@ public final class AutomaticCraftingKernel {
       long budget,
       boolean deferred,
       boolean lineage) {
+    if (simulator == null) throw new IllegalStateException("Archived transitions cannot execute");
     long start = System.nanoTime();
     try {
       return prepareCursor(state, tiers, action, budget, deferred, lineage);

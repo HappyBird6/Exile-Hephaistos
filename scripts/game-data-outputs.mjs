@@ -3,7 +3,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { isDeepStrictEqual } from 'node:util'
 import { catalogResolver, dataFiles, jsonBytes } from './catalog-data.mjs'
-import { catalogRelease, catalogSourceDirectory, releaseAugmentText, releaseBaseDisplay, releaseModifiers, releasePoolMetadata, replaceRuneNumber } from './catalog-release.mjs'
+import { catalogRelease, catalogSourceDirectory, releaseAugmentText, releaseBaseDisplay, releaseImplicit, releaseModifiers, releasePoolMetadata, replaceRuneNumber, validateReleaseFamilies } from './catalog-release.mjs'
 import { buildCandidate } from './base-catalog-candidate.mjs'
 import { expandModifierData } from './modifier-data.mjs'
 
@@ -133,6 +133,7 @@ export function gameDataOutputs(versionDirectory) {
     }
   }
   const catalogRoot = path.join(directory, 'game-data/catalog')
+  const catalogFamily = (file) => path.relative(catalogRoot, file).split(path.sep)[0]
   const expand = catalogResolver(catalogRoot, registry, (file) =>
     hydrate(document(file)),
   )
@@ -161,6 +162,8 @@ export function gameDataOutputs(versionDirectory) {
   const baseChanges = candidates?.bases.filter((row) => row.status !== 'baseline') ?? []
   const changeById = new Map(baseChanges.map((row) => [row.metadataId, row]))
   const baseDisplayChanges = new Map()
+  const implicitChanges = new Map()
+  const implicitTemplates = new Map()
   const initials = raw('i18n/catalog/legacy-initial-text.json')
   const classes = read('game-data/catalog/classes.json')
   const support = read('game-data/crafting/policies/base-support.json')
@@ -180,6 +183,15 @@ export function gameDataOutputs(versionDirectory) {
     const change = changeById.get(identity.id)
     const display = releaseBaseDisplay(original, change, original.sourceProperties?.en)
     const base = ordered({ ...identity, name: display.name }, baseFields)
+    const implicit = releaseImplicit(change, release?.source)
+    if (implicit) {
+      assert(base.implicitModifierId, `Missing previous implicit: ${identity.id}`)
+      const { definition } = implicit
+      assert(!implicitTemplates.has(definition.id), definition.id)
+      implicitChanges.set(identity.id, { ...implicit, previous: base.implicitModifierId })
+      implicitTemplates.set(definition.id, implicit)
+      base.implicitModifierId = definition.id
+    }
     bases.set(identity.id, { file, base })
     if (registration) {
       if (change) baseDisplayChanges.set(registration.key, { change, source: original.sourceProperties?.en })
@@ -192,6 +204,12 @@ export function gameDataOutputs(versionDirectory) {
         entry.affixLimits = Object.fromEntries(
           baseFields.slice(4).map((key) => [key, base[key]]),
         )
+      if (implicit) {
+        entry.implicitModifierId = base.implicitModifierId
+        entry.implicitStats = implicit.definition.stats
+        entry.implicitLocalities = []
+        if (entry.implicitText !== undefined) entry.implicitText = implicit.definition.text
+      }
       const { name, ...localized } = display
       registrations.push({
         order,
@@ -277,6 +295,7 @@ export function gameDataOutputs(versionDirectory) {
   const fallback = craftingRegistry.ordinaryWeightFallback
   let availability
   if (release) {
+    validateReleaseFamilies(release, [...bases.values()].map(({ file }) => catalogFamily(file)))
     const { baseVersion, source, pendingRuneIds, pendingCurrencyIds, fluxes } = release
     availability = {
       dataVersion: path.basename(versionDirectory).slice(1),
@@ -285,7 +304,7 @@ export function gameDataOutputs(versionDirectory) {
       pendingBases: candidates.pending,
       pendingMaterialByBase: {},
       pendingPoolBaseIds: [...bases].filter(([, { file }]) =>
-        release.pendingOrdinaryPools.includes(path.relative(catalogRoot, file).split(path.sep)[0]),
+        release.pendingOrdinaryPools.includes(catalogFamily(file)),
       ).map(([id]) => id),
     }
   }
@@ -324,7 +343,7 @@ export function gameDataOutputs(versionDirectory) {
     value = expand(relative, value)
     if (release && value.base) {
       const original = value.modifiers
-      value.modifiers = releaseModifiers(release, relative.split('/')[0], original)
+      value.modifiers = releaseModifiers(release, catalogFamily(file), original)
       const previous = new Map(original.map((modifier) => [modifier.id, modifier]))
       for (const modifier of value.modifiers) {
         const before = previous.get(modifier.id)
@@ -339,6 +358,12 @@ export function gameDataOutputs(versionDirectory) {
       if (relative.startsWith('jewels/') &&
           release.pendingOrdinaryPools.includes('jewels'))
         value.metadata.weightPolicy = 'PENDING_1_0_POOL'
+    }
+    const implicit = implicitChanges.get(value.base?.id)
+    if (implicit) {
+      assert.equal(value.modifiers.filter((m) => m.id === implicit.previous && m.layer === 'IMPLICIT').length, 1)
+      value.modifiers = value.modifiers.map((m) => m.id === implicit.previous ? implicit.definition : m)
+      value.metadata.snapshotId += '-1.0-implicit'
     }
     // Estimate only natural roll weights in the published pool. Leave source modifiers,
     // uniform jewel pools and separately projected special results intact.
@@ -750,6 +775,8 @@ export function gameDataOutputs(versionDirectory) {
       for (const [key, base] of Object.entries(top)) {
         const registered = value.workbenchBases[key]
         if (registered && changeById.has(base.id)) {
+          if (implicitChanges.has(base.id) && registered.implicit)
+            registered.implicit = base.implicitModifierId
           if (registered.weaponProperties)
             registered.weaponProperties = base.sourceProperties?.en ?? []
           if (registered.requiredCharacterLevel !== undefined)
@@ -814,6 +841,16 @@ export function gameDataOutputs(versionDirectory) {
         definition.englishText = modifier.text
         definition.stats = modifier.stats
         definition.values = [`(${min}—${max})`]
+      }
+      for (const [id, { definition, templates, value: roll }] of implicitTemplates) {
+        assert(!value.definitions[id], id)
+        const template = `release.${id}`
+        value.definitions[id] = {
+          stats: definition.stats, englishText: definition.text, values: [String(roll)],
+          template, sourceCode: null,
+        }
+        for (const [locale, text] of Object.entries(templates))
+          value.templates[locale][template] = { name: definition.name, template: text }
       }
       emit('frontend/src/shared/i18n/' + relative, value)
     } else if (release && relative === 'augmentDisplay.json') {

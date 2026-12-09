@@ -16,6 +16,35 @@ export function catalogSourceDirectory(directory, release = catalogRelease(direc
   return path.resolve(directory, '..', 'v' + release.baseVersion)
 }
 
+export function validateReleaseFamilies(release, families) {
+  const registered = new Set(families)
+  for (const family of [
+    ...release.pendingOrdinaryPools,
+    ...Object.keys(release.pendingOrdinaryStats),
+    ...Object.keys(release.confirmedRanges),
+    ...Object.keys(release.spellGemLimits),
+  ])
+    assert(registered.has(family), `1.0 catalog family has no registered bases: ${family}`)
+}
+
+export function releaseImplicit(change, sourceUrl) {
+  if (!change?.implicitDefinition) return null
+  const { id, name, familyId, stat, value, templates } = change.implicitDefinition
+  assert(Number.isSafeInteger(value) && value > 0, id)
+  assert.equal(templates.en.replace('{v0}', String(value)), change.implicitText)
+  for (const locale of ['en', 'ko', 'zh-CN', 'zh-TW', 'ja', 'es', 'ru', 'th'])
+    assert.equal(templates[locale]?.match(/\{v0\}/g)?.length, 1, `${id}:${locale}`)
+  return {
+    definition: {
+      id, name, layer: 'IMPLICIT', affixType: 'NONE', familyIds: [familyId],
+      requiredItemLevel: 1, weight: 0, tier: 0, text: change.implicitText,
+      stats: [{ id: stat, min: value, max: value }], tags: [], sourceUrl,
+    },
+    templates,
+    value,
+  }
+}
+
 export function releaseModifiers(release, family, modifiers) {
   const limits = release.spellGemLimits[family]
   return modifiers.flatMap((modifier) => {

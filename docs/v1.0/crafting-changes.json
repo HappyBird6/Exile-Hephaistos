@@ -132,7 +132,7 @@
     "amulets",
     "rings",
     "quivers",
-    "body",
+    "body-armours",
     "bows",
     "crossbows",
     "one-hand-maces",
@@ -212,7 +212,7 @@
       "base_projectile_speed_+%",
       "damage_+%_with_bow_skills"
     ],
-    "body": [
+    "body-armours": [
       "base_maximum_life"
     ],
     "gloves": [
@@ -399,7 +399,7 @@
         ]
       ]
     },
-    "body": {
+    "body-armours": {
       "base_maximum_life": [
         [
           200,
