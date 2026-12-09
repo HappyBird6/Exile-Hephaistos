@@ -269,6 +269,32 @@ it('accepts one Rare explicit lock, preserves its slot/family, card and copy mar
   ).toBe(true)
 })
 
+it('excludes retired options from new choices and displays them on existing items', () => {
+  const retired: Definition = {
+    ...initialFixture.modifiers.p!,
+    requiredItemLevel: 65,
+    tags: ['retired_1_0'],
+  }
+  const initial = {
+    ...equipment,
+    modifiers: { ...equipment.modifiers, [retired.id]: retired },
+  }
+  const item: ConcreteItem = {
+    ...concreteInitial(initial),
+    rarity: 'RARE',
+    itemLevel: 65,
+  }
+  const choices = eligibleStartModifiers(initial, item)
+  expect(choices).toContain(initial.modifiers.s)
+  expect(choices).not.toContain(retired)
+
+  const existing = appendStartModifier(item, retired)
+  expect(startItemIssues(initial, existing)).toEqual([])
+  expect(
+    startCard(startBases[0]!, existing, initial.modifiers).modifiers,
+  ).toContainEqual(expect.objectContaining({ id: retired.id }))
+})
+
 it('keeps the slot and source when selecting an already revealed starting modifier', () => {
   const definition: Definition = {
     ...Object.values(initialFixture.modifiers).find(

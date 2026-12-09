@@ -477,6 +477,43 @@ class WorkbenchControllerTest {
     workbenchPost("augments/install", request).andExpect(status().isUnprocessableEntity());
   }
 
+  @Test
+  void mapsAnEditedStartingWandWithItsRuneAndExplicitZeroQuality() throws Exception {
+    var mapping =
+        successBody(
+            workbenchPost(
+                "map-text",
+                Map.of(
+                    "text",
+                    """
+                Item Class: Wands
+                Rarity: Rare
+                Crafting Preview
+                Dueling Wand
+                --------
+                Item Level: 84
+                Quality: +0%
+                --------
+                Sockets: S
+                --------
+                Gain 12% of Damage as Extra Lightning Damage (rune)
+                --------
+                Grants Skill: Spellslinger
+                --------
+                """)));
+    assertThat(mapping.required("mapped").asBoolean()).isTrue();
+    var state = mapping.required("state");
+    assertThat(state.required("itemLevel").asInt()).isEqualTo(84);
+    assertThat(state.required("augmentSockets").asInt()).isEqualTo(1);
+    assertThat(state.required("equipmentQuality").isIntegralNumber()).isTrue();
+    assertThat(state.required("equipmentQuality").asInt()).isZero();
+    var installed = state.required("installedAugments");
+    assertThat(installed.size()).isEqualTo(1);
+    assertThat(installed.at("/0/augmentId").asText()).isEqualTo("Lesser_Storm_Rune");
+    assertThat(installed.required(0).required("slotIndex").asInt()).isZero();
+    assertThat(state.at("/observations/grantedSkills/0/name").asText()).isEqualTo("Spellslinger");
+  }
+
   @org.junit.jupiter.params.ParameterizedTest
   @org.junit.jupiter.params.provider.CsvSource({
     "stalking-belt,2,Soul_Core_of_Xopec",

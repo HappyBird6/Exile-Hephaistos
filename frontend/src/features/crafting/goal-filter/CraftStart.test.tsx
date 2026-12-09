@@ -660,7 +660,7 @@ describe('Craft Support starting screen', () => {
     ).toBeDisabled()
   })
 
-  it('restores a wand paste with its rune effect, granted skill, and quality zero', async () => {
+  it('preserves a wand rune, granted skill, and quality zero through editing and rechecking', async () => {
     const wand = {
       ...initialFixture,
       modifiers: {},
@@ -722,17 +722,44 @@ describe('Craft Support starting screen', () => {
         observations: item.observations,
       }),
     )
-    const request = requestFixture()
-    const submitted = createCraftingRequest(
-      item,
-      request.goal,
-      request.start.provenance,
-    )
-    expect(submitted.start.item).toMatchObject({
-      installedAugments: item.installedAugments,
-      equipmentQuality: 0,
+    fireEvent.click(screen.getByRole('button', { name: 'Close' }))
+    fireEvent.change(screen.getByRole('spinbutton', { name: 'Item level' }), {
+      target: { value: '83' },
     })
-    expect(submitted.start.item).not.toHaveProperty('observations')
+    fireEvent.click(screen.getByRole('button', { name: 'Import item text' }))
+    const text =
+      screen.getByLabelText<HTMLTextAreaElement>('Starting item text')
+    expect(text.value).toContain('Item Level: 83')
+    expect(text.value).toContain('Quality: +0%')
+    expect(text.value).toContain('Sockets: S')
+    expect(text.value).toContain(
+      'Gain 12% of Damage as Extra Lightning Damage (rune)',
+    )
+    expect(text.value).toContain('Grants Skill: Spellslinger')
+
+    const edited = text.value.replace('Item Level: 83', 'Item Level: 84')
+    const rechecked = { ...item, itemLevel: 84 }
+    vi.mocked(parseItemText).mockResolvedValueOnce(
+      parsed('Dueling Wand', 'Wands'),
+    )
+    vi.mocked(mapSolarText).mockResolvedValueOnce({
+      mapped: true,
+      state: rechecked,
+      issues: [],
+    })
+    fireEvent.change(text, { target: { value: edited } })
+    fireEvent.click(screen.getByRole('button', { name: 'Check item text' }))
+    await waitFor(() =>
+      expect(mapSolarText).toHaveBeenLastCalledWith(
+        edited,
+        expect.any(AbortSignal),
+        wand.modifiers,
+        wand.rulesetIdentity,
+      ),
+    )
+    await waitFor(() =>
+      expect(loadStart('support-test-start')?.item).toMatchObject(rechecked),
+    )
     view.unmount()
     await setup()
     const preview = within(
@@ -742,6 +769,15 @@ describe('Craft Support starting screen', () => {
     expect(
       preview.getByText('Gain 12% of Damage as Extra Lightning Damage'),
     ).toBeVisible()
+    fireEvent.click(screen.getByRole('button', { name: 'Start Crafting' }))
+    const submitted = vi.mocked(MethodSearch).mock.lastCall?.[0].request
+    expect(submitted?.start.item).toMatchObject({
+      itemLevel: 84,
+      augmentSockets: 1,
+      installedAugments: [{ slotIndex: 0, augmentId: 'Lesser_Storm_Rune' }],
+      equipmentQuality: 0,
+    })
+    expect(submitted?.start.item).not.toHaveProperty('observations')
   })
   it('labels a plain pasted option only after successful catalog mapping', async () => {
     await setup()

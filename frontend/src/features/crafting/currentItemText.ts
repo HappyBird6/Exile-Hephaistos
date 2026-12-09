@@ -3,10 +3,7 @@ import {
   modifierMagnitudeValues,
 } from './modifierMagnitudes'
 import { isCraftedModifier } from './augmentRules'
-import {
-  installedAugmentEffects,
-  observedAugmentEffects,
-} from './augmentEffects'
+import { augmentEffectText } from './augmentEffects'
 import { bondedEnabled } from './bonded'
 import { defenceDisplay } from './defenceDisplay'
 import bases from './topBases.json'
@@ -65,15 +62,7 @@ export function currentItemText(
     )
     .filter((line) => !line.includes('Unknown'))
   if (computed.length) lines.push('--------', ...computed)
-  const effects = installedAugmentEffects(
-    state,
-    'en',
-    bondedEnabled(),
-    definitions,
-  ).flatMap((effect) =>
-    effect.english.split('\n').map((line) => `${line} (rune)`),
-  )
-  effects.push(...observedAugmentEffects(state, bondedEnabled(), definitions))
+  const effects = augmentEffectText(state, bondedEnabled(), definitions)
   if (effects.length) lines.push('--------', ...effects)
   const recordedSkills = state.observations?.grantedSkills
   const selectedBase = Object.values(bases).find(

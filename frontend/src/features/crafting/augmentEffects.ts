@@ -184,6 +184,19 @@ export function installedAugmentEffects(
   })
 }
 
+export function augmentEffectText(
+  state: ConcreteItem,
+  bonded: boolean,
+  definitions: Record<string, Definition>,
+): string[] {
+  return [
+    ...installedAugmentEffects(state, 'en', bonded, definitions).flatMap(
+      (effect) => effect.english.split('\n').map((line) => `${line} (rune)`),
+    ),
+    ...observedAugmentEffects(state, bonded, definitions),
+  ]
+}
+
 /** Unidentified copied effects are treated as Rune effects, anchored at their imported strength. */
 export function observedAugmentEffects(
   state: ConcreteItem,

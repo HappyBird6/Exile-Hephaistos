@@ -8,6 +8,8 @@ import {
 } from '../itemCardData'
 import { localizedModifierText } from '../localizedModifiers'
 import { grantedSkillLine } from '../itemObservations'
+import { augmentEffectText } from '../augmentEffects'
+import { bondedEnabled } from '../bonded'
 import { supportsConcreteStateShape } from '../workbenchStateShape'
 import {
   baseSlugs,
@@ -273,6 +275,9 @@ export function startText(
   definitions: Initial['modifiers'],
 ) {
   const card = startCard(base, item, definitions)
+  const sockets = item.augmentSockets ?? item.observations?.socketCount
+  const effects = augmentEffectText(item, bondedEnabled(), definitions)
+  const skills = (item.observations?.grantedSkills ?? []).map(grantedSkillLine)
   return [
     `Item Class: ${base[1]}`,
     `Rarity: ${item.rarity === 'NORMAL' ? 'Normal' : item.rarity === 'MAGIC' ? 'Magic' : 'Rare'}`,
@@ -280,6 +285,14 @@ export function startText(
     base[2],
     '--------',
     `Item Level: ${item.itemLevel}`,
+    ...(item.equipmentQuality != null
+      ? [`Quality: +${item.equipmentQuality}%`]
+      : []),
+    ...(sockets
+      ? ['--------', `Sockets: ${Array(sockets).fill('S').join(' ')}`]
+      : []),
+    ...(effects.length ? ['--------', ...effects] : []),
+    ...(skills.length ? ['--------', ...skills] : []),
     '--------',
     ...card.modifiers
       .filter((m) => m.kind === 'implicit')
@@ -340,6 +353,7 @@ export function eligibleStartModifiers(
     (m) =>
       (m.affixType === 'PREFIX' || m.affixType === 'SUFFIX') &&
       m.stats?.length &&
+      !m.tags?.includes('retired_1_0') &&
       (!m.layer || m.layer === 'EXPLICIT') &&
       (m.requiredItemLevel ?? 1) <= item.itemLevel &&
       item.explicits.filter(
