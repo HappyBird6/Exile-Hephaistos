@@ -116,6 +116,31 @@ export function replaceRuneNumber(text, { previous, current }) {
 }
 
 export function releaseAugmentText(release, augments, templates) {
+  const replacements = new Map()
+  for (const [id, classes] of Object.entries(release.runeEffectText ?? {})) {
+    const augment = augments.find((row) => row.id === id)
+    assert(augment, `Unknown augment: ${id}`)
+    const changes = []
+    for (const [itemClass, translations] of Object.entries(classes)) {
+      const row = templates[id].ordinary.find((row) => row.classes.includes(itemClass))
+      assert.deepEqual(row?.classes, [itemClass], `${id}:${itemClass}`)
+      assert.deepEqual(Object.keys(translations).sort(), Object.keys(row.locales).sort(), id)
+      for (const [locale, current] of Object.entries(translations)) {
+        const effects = augment.effects[itemClass]
+        const previous = effects[locale] ?? row.locales[locale].map(
+          ({ template, values }) => template.replace(/\{v(\d+)\}/g, (_, i) => values[i]),
+        ).join('\n')
+        changes.push({ itemClass, locale, previous, current })
+        if (Object.hasOwn(effects, locale)) {
+          effects[locale] = current
+          augment.sources[itemClass][locale] = release.source
+        }
+        // Spend thresholds are part of the sentence, outside the scalable effect values.
+        row.locales[locale] = [{ template: current, values: [] }]
+      }
+    }
+    replacements.set(id, changes)
+  }
   for (const [id, change] of Object.entries(release.runeNumbers)) {
     const augment = augments.find((row) => row.id === id)
     assert(augment, `Unknown augment: ${id}`)
@@ -143,6 +168,7 @@ export function releaseAugmentText(release, augments, templates) {
     assert(augment, `Unknown augment: ${id}`)
     if (!release.runeNumbers[id]?.selectable) augment.selectionEnabled = false
   }
+  return replacements
 }
 
 export function releasePoolMetadata(document) {

@@ -31554,22 +31554,22 @@
     },
     "effects": {
       "Wands": {
-        "en": "+2 to Level of all Spell Skills",
-        "ko": "모든 주문 스킬 레벨 +2",
-        "zh-CN": "所有法术技能等级 +2",
-        "zh-TW": "全部法術技能等級+2",
-        "ja": "全てのスペルスキルのレベル +2",
-        "es": "+2 al nivel de todas las habilidades de hechizos"
+        "en": "After spending 200 Mana your next plant skill will be Overgrown",
+        "ko": "마나 200 소모 후 다음 식물 스킬이 과성장함",
+        "zh-CN": "消耗 200 点魔力后，你的下一个植物技能会过度生长",
+        "zh-TW": "消耗 200 點魔力後，你的下一個植物技能會過度生長",
+        "ja": "マナを200消費した後、次の植物スキルは過成長する",
+        "es": "Después de gastar 200 de maná, tu siguiente habilidad de planta tendrá sobrecrecimiento"
       }
     },
     "sources": {
       "Wands": {
-        "en": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.us.html",
-        "ko": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.kr.html",
-        "zh-CN": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.cn.html",
-        "zh-TW": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.tw.html",
-        "ja": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.jp.html",
-        "es": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.sp.html"
+        "en": "https://pathofexile2.com/community/post/683",
+        "ko": "https://pathofexile2.com/community/post/683",
+        "zh-CN": "https://pathofexile2.com/community/post/683",
+        "zh-TW": "https://pathofexile2.com/community/post/683",
+        "ja": "https://pathofexile2.com/community/post/683",
+        "es": "https://pathofexile2.com/community/post/683"
       }
     },
     "image": "/assets/augments/Legacy_of_Lifesprig.webp",

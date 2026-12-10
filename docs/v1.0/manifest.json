@@ -6382,11 +6382,11 @@
     },
     {
       "path": "crafting-changes.json",
-      "sha256": "24ccc6eb4ba04898f13101436e9f4b9f24ca9b56850a6814d2ea7ea4b72fca3a"
+      "sha256": "2a26838a69decc368ab98e90838395bc532a13460a81abb5d3b2c2b7063b5419"
     },
     {
       "path": "ruleset-v1.json",
-      "sha256": "130ed67d4d2da0ad79bff604abc951353d33ba660368f5fd8e22aadcf7b93865"
+      "sha256": "632654f75d4150f41cf794f525a95d949011c850a05fe88fae1294e2caafe8fb"
     }
   ],
   "generated": [
@@ -6536,11 +6536,11 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/augment-effect-templates.json",
-      "sha256": "97909459b216aa6c667b0cea6306ef41e60e2940d55483bcd536bc22d17f354c"
+      "sha256": "974684ee6cef1bad281fe51671668dbdd4c3f7570d8df121df97650f557aeb88"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/augments.json",
-      "sha256": "e3f07a6ffd0ff1279f1d1cd3769cf7d587414c679a016df9d771adc47c02f824"
+      "sha256": "114b441427331196e3fa08d81bcf491dcb2038e70a7b3e6348caffeedd297502"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/aureate-targe/catalog.json",
@@ -9480,7 +9480,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/ruleset-v1.json",
-      "sha256": "130ed67d4d2da0ad79bff604abc951353d33ba660368f5fd8e22aadcf7b93865"
+      "sha256": "632654f75d4150f41cf794f525a95d949011c850a05fe88fae1294e2caafe8fb"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/supported-base-sets-v1.json",
@@ -9512,7 +9512,7 @@
     },
     {
       "runtimePath": "frontend/src/features/crafting/materialTooltips.json",
-      "sha256": "a93d655ad7fa7ff93b6d8c87acc4034cc0b2c645cee696ef07d76e23c97f012f"
+      "sha256": "0a353cb5d9d2e2bf5a2bfbd5b4f42c66aaf10e92c2f4c406578a2e114f94d051"
     },
     {
       "runtimePath": "frontend/src/features/crafting/materialVerification.json",
@@ -9528,7 +9528,7 @@
     },
     {
       "runtimePath": "frontend/src/shared/i18n/augmentDisplay.json",
-      "sha256": "09416e64cf4910c95396b8b16bbf0dc510776735ea610a07cdc6b472e8d7c39d"
+      "sha256": "3351539111476f3d36a609279192c871ff5b97b17814a4e8b9d474b89c45b5f3"
     },
     {
       "runtimePath": "frontend/src/shared/i18n/baseDisplay.json",
@@ -9536,7 +9536,7 @@
     },
     {
       "runtimePath": "frontend/src/shared/i18n/gameTerms.json",
-      "sha256": "9db580334fff80e768e3a04da305a8a49a9f2ed039e57f70767a8ba29a2b52db"
+      "sha256": "7494ac64dcd1f1116c477409f1259e035b8fdb61ef78772a3f2130e0c23a1e4f"
     },
     {
       "runtimePath": "frontend/src/shared/i18n/itemClassNames.json",

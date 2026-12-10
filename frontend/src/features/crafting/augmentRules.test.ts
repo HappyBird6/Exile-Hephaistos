@@ -9,6 +9,9 @@ import { equipmentQualityRefusal } from './qualityCurrency'
 import { effectiveDefinitions } from './augmentRules'
 import bases from './topBases.json'
 import rules from './augmentCrafting.json'
+import tooltips from './materialTooltips.json'
+import { augmentData, terms } from '../../shared/i18n/localeData'
+import { locales } from '../../shared/i18n/i18n'
 import type { ConcreteItem } from './workbenchApi'
 import type { Definition } from './craftingApi'
 function item(itemClass: string, ids: string[] = []): ConcreteItem {
@@ -30,6 +33,30 @@ function item(itemClass: string, ids: string[] = []): ConcreteItem {
     })),
   }
 }
+it('renders the Lifesprig Overgrowth effect consistently across the wand and material displays', () => {
+  const id = 'Legacy_of_Lifesprig'
+  const state = {
+    ...item('Wands', [id]),
+    explicits: [
+      { modifierId: 'boost', values: { 'local_socketed_items_effect_+%': 30 } },
+    ],
+  }
+  const english =
+    'After spending 200 Mana your next plant skill will be Overgrown'
+  const augment = augmentData.find((entry) => entry.id === id)!
+  for (const locale of locales) {
+    const [effect] = installedAugmentEffects(state, locale)
+    const tooltip = augment.effects.Wands as Record<string, string>
+    expect(effect?.english).toBe(english)
+    expect(effect?.text).toBe(tooltip[locale])
+    expect(effect?.text).toContain('200')
+    expect(
+      (terms[locale] as Record<string, { lines: string[] }>)[id]?.lines[0],
+    ).toContain(tooltip[locale]!)
+  }
+  expect(tooltips[id].lines).toEqual([`Wands: ${english}`])
+})
+
 it('boosts other socketed Runes, preserves provider strength, and anchors unidentified effects', () => {
   const state = item('Wands', [
     'Legacy_of_Runeseekers_Call',

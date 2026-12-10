@@ -11,6 +11,7 @@ import org.junit.jupiter.api.Test;
  * <p>필드·상수:
  *
  * <ul>
+ *   <li>{@code resolvesLifesprigByItsCurrentOvergrowthEffect()}: 마법봉의 과성장 효과와 고정 마나 기준을 확인한다.
  *   <li>{@code wand}: 마법봉; 초기값 {@code "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand2"}
  *       ({@code String}).
  * </ul>
@@ -30,6 +31,22 @@ import org.junit.jupiter.api.Test;
  */
 class AugmentClipboardRulesTest {
   private final String wand = "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand2";
+
+  @Test
+  void resolvesLifesprigByItsCurrentOvergrowthEffect() {
+    String id = "Legacy_of_Lifesprig";
+    String effect = "After spending 200 Mana your next plant skill will be Overgrown";
+    var resolved = SocketAugmentText.resolve(wand, 2, List.of(effect + " (rune)"));
+    assertThat(resolved.installed()).containsExactly(new ItemState.InstalledAugment(0, id));
+    assertThat(resolved.unidentified()).isEmpty();
+    assertThat(SocketAugmentEffects.render(wand, id, resolved.installed(), 1.3, false))
+        .containsExactly(effect);
+    assertThat(
+            SocketAugmentText.resolve(wand, 2, List.of("+2 to Level of all Spell Skills (rune)"))
+                .installed())
+        .extracting(ItemState.InstalledAugment::augmentId)
+        .doesNotContain(id);
+  }
 
   @Test
   void reconstructsRuneEffectProviderBeforeInvertingItsBoostedCompanion() {

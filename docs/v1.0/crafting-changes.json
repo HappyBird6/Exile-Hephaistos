@@ -143,6 +143,20 @@
       "selectable": true
     }
   },
+  "runeEffectText": {
+    "Legacy_of_Lifesprig": {
+      "Wands": {
+        "en": "After spending 200 Mana your next plant skill will be Overgrown",
+        "ko": "마나 200 소모 후 다음 식물 스킬이 과성장함",
+        "zh-CN": "消耗 200 点魔力后，你的下一个植物技能会过度生长",
+        "zh-TW": "消耗 200 點魔力後，你的下一個植物技能會過度生長",
+        "ja": "マナを200消費した後、次の植物スキルは過成長する",
+        "es": "Después de gastar 200 de maná, tu siguiente habilidad de planta tendrá sobrecrecimiento",
+        "ru": "После расходования 200 маны ваше следующее умение растений вызовет разрастание",
+        "th": "หลังจากใช้มานา 200 หน่วย สกิลพืชครั้งถัดไปของคุณจะเติบโตเกินขนาด"
+      }
+    }
+  },
   "pendingRuneIds": [
     "Legacy_of_Bristleboar",
     "Legacy_of_The_Unleashed",

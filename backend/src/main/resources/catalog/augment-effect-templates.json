@@ -32722,66 +32722,50 @@
         "locales": {
           "en": [
             {
-              "template": "{v0} to Level of all Spell Skills",
-              "values": [
-                "+2"
-              ]
+              "template": "After spending 200 Mana your next plant skill will be Overgrown",
+              "values": []
             }
           ],
           "ko": [
             {
-              "template": "모든 주문 스킬 레벨 {v0}",
-              "values": [
-                "+2"
-              ]
+              "template": "마나 200 소모 후 다음 식물 스킬이 과성장함",
+              "values": []
             }
           ],
           "zh-CN": [
             {
-              "template": "所有法术技能等级 {v0}",
-              "values": [
-                "+2"
-              ]
+              "template": "消耗 200 点魔力后，你的下一个植物技能会过度生长",
+              "values": []
             }
           ],
           "zh-TW": [
             {
-              "template": "全部法術技能等級{v0}",
-              "values": [
-                "+2"
-              ]
+              "template": "消耗 200 點魔力後，你的下一個植物技能會過度生長",
+              "values": []
             }
           ],
           "ja": [
             {
-              "template": "全てのスペルスキルのレベル {v0}",
-              "values": [
-                "+2"
-              ]
+              "template": "マナを200消費した後、次の植物スキルは過成長する",
+              "values": []
             }
           ],
           "es": [
             {
-              "template": "{v0} al nivel de todas las habilidades de hechizos",
-              "values": [
-                "+2"
-              ]
+              "template": "Después de gastar 200 de maná, tu siguiente habilidad de planta tendrá sobrecrecimiento",
+              "values": []
             }
           ],
           "ru": [
             {
-              "template": "{v0} к уровню всех камней умений чар",
-              "values": [
-                "+2"
-              ]
+              "template": "После расходования 200 маны ваше следующее умение растений вызовет разрастание",
+              "values": []
             }
           ],
           "th": [
             {
-              "template": "เลเวลของ สกิลเวท ทุกสกิล {v0}",
-              "values": [
-                "+2"
-              ]
+              "template": "หลังจากใช้มานา 200 หน่วย สกิลพืชครั้งถัดไปของคุณจะเติบโตเกินขนาด",
+              "values": []
             }
           ]
         }

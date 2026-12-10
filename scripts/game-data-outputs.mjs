@@ -568,7 +568,17 @@ export function gameDataOutputs(versionDirectory) {
     },
   )
   const augmentTemplates = raw('i18n/augments/effect-templates.json')
-  if (release) releaseAugmentText(release, augments, augmentTemplates)
+  const augmentEffectReplacements = release
+    ? releaseAugmentText(release, augments, augmentTemplates)
+    : new Map()
+  const replaceAugmentDescription = (description, { previous, current }) => {
+    const index = description.lines.findIndex(line => line.endsWith(`: ${previous}`))
+    assert(index >= 0, `Missing augment description: ${description.name}`)
+    const line = description.lines[index]
+    description.lines[index] = line.slice(0, -previous.length) + current
+    description.sourceUrl = release.source
+    return [line, description.lines[index]]
+  }
   backend('catalog/augments.json', augments)
   backend('catalog/augment-effect-templates.json', augmentTemplates)
   const { modifierRefs, ...augmentRules } = read(
@@ -680,7 +690,10 @@ export function gameDataOutputs(versionDirectory) {
             own(materialText, id) && Array.isArray(materialText[id].lines),
             `Missing material text: ${id}`,
           )
-          return [id, { ...materialText[id], ...facts }]
+          const tooltip = { ...materialText[id], ...facts }
+          for (const change of augmentEffectReplacements.get(id) ?? [])
+            if (change.locale === 'en') replaceAugmentDescription(tooltip, change)
+          return [id, tooltip]
         },
       ),
     ),
@@ -935,7 +948,27 @@ export function gameDataOutputs(versionDirectory) {
           for (const itemClass of change.classes)
             if (row.effects[itemClass])
               row.effects[itemClass] = replaceRuneNumber(row.effects[itemClass], change)
+      for (const [id, changes] of augmentEffectReplacements)
+        for (const { itemClass, locale, current } of changes)
+          if (value[id]?.[locale]?.effects?.[itemClass])
+            value[id][locale].effects[itemClass] = current
       emit('frontend/src/shared/i18n/' + relative, value)
+    } else if (augmentEffectReplacements.size && relative === 'gameTerms.json') {
+      let projected = bytes.toString('utf8')
+      for (const [id, changes] of augmentEffectReplacements)
+        for (const change of changes) {
+          const term = value[change.locale][id]
+          const previousUrl = term.sourceUrl
+          const lineChange = replaceAugmentDescription(term, change)
+          for (const [previous, current] of [lineChange, [previousUrl, term.sourceUrl]]) {
+            const token = JSON.stringify(previous)
+            assert.equal(projected.split(token).length, 2, `${id}:${change.locale}:${previous}`)
+            projected = projected.replace(token, () => JSON.stringify(current))
+          }
+        }
+      // Preserve the inherited display formatting while changing only the reviewed entries.
+      assert.deepEqual(JSON.parse(projected), value)
+      emit('frontend/src/shared/i18n/' + relative, value, Buffer.from(projected))
     } else emit('frontend/src/shared/i18n/' + relative, value, bytes)
   }
   for (const folder of ['game-data', 'i18n']) {

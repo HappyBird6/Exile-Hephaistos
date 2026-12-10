@@ -393,6 +393,12 @@ for (const entry of JSON.parse(
     );
     for (const [equipment, text] of Object.entries(display.effects)) {
       assert(text, `${locale}:augment effect:${entry.id}:${equipment}`);
+      const replacement = release?.runeEffectText?.[entry.id]?.[equipment];
+      if (replacement) {
+        assert.equal(entry.effects[equipment].en, replacement.en);
+        assert.equal(text, replacement[locale], `${locale}:current augment effect:${entry.id}:${equipment}`);
+        continue;
+      }
       const patch = release?.runeNumbers[entry.id]
       const revert = (line) => patch?.classes.includes(equipment)
         ? replaceRuneNumber(line, { previous: patch.current, current: patch.previous }) : line

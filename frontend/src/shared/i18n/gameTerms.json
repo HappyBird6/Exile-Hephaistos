@@ -5837,8 +5837,8 @@
     },
     "Legacy_of_Lifesprig": {
       "name": "Legacy of Lifesprig",
-      "lines": ["Wands: +2 to Level of all Spell Skills"],
-      "sourceUrl": "https://poe2db.tw/us/Legacy_of_Lifesprig",
+      "lines": ["Wands: After spending 200 Mana your next plant skill will be Overgrown"],
+      "sourceUrl": "https://pathofexile2.com/community/post/683",
       "itemKey": "Legacy_of_Lifesprig"
     },
     "Legacy_of_Mj%C3%B6lner": {
@@ -15647,8 +15647,8 @@
     },
     "Legacy_of_Lifesprig": {
       "name": "생명의 가지의 유산",
-      "lines": ["마법봉: 모든 주문 스킬 레벨 +2"],
-      "sourceUrl": "https://poe2db.tw/kr/Legacy_of_Lifesprig",
+      "lines": ["마법봉: 마나 200 소모 후 다음 식물 스킬이 과성장함"],
+      "sourceUrl": "https://pathofexile2.com/community/post/683",
       "itemKey": "Legacy_of_Lifesprig"
     },
     "Legacy_of_Mj%C3%B6lner": {
@@ -25287,8 +25287,8 @@
     },
     "Legacy_of_Lifesprig": {
       "name": "生机之记之遗产",
-      "lines": ["法杖: 所有法术技能等级 +2"],
-      "sourceUrl": "https://poe2db.tw/cn/Legacy_of_Lifesprig",
+      "lines": ["法杖: 消耗 200 点魔力后，你的下一个植物技能会过度生长"],
+      "sourceUrl": "https://pathofexile2.com/community/post/683",
       "itemKey": "Legacy_of_Lifesprig"
     },
     "Legacy_of_Mj%C3%B6lner": {
@@ -34873,8 +34873,8 @@
     },
     "Legacy_of_Lifesprig": {
       "name": "傳承．生機之記",
-      "lines": ["法杖: 全部法術技能等級+2"],
-      "sourceUrl": "https://poe2db.tw/tw/Legacy_of_Lifesprig",
+      "lines": ["法杖: 消耗 200 點魔力後，你的下一個植物技能會過度生長"],
+      "sourceUrl": "https://pathofexile2.com/community/post/683",
       "itemKey": "Legacy_of_Lifesprig"
     },
     "Legacy_of_Mj%C3%B6lner": {
@@ -44631,8 +44631,8 @@
     },
     "Legacy_of_Lifesprig": {
       "name": "ライフスプリグの遺産",
-      "lines": ["ワンド: 全てのスペルスキルのレベル +2"],
-      "sourceUrl": "https://poe2db.tw/jp/Legacy_of_Lifesprig",
+      "lines": ["ワンド: マナを200消費した後、次の植物スキルは過成長する"],
+      "sourceUrl": "https://pathofexile2.com/community/post/683",
       "itemKey": "Legacy_of_Lifesprig"
     },
     "Legacy_of_Mj%C3%B6lner": {
@@ -54429,8 +54429,8 @@
     },
     "Legacy_of_Lifesprig": {
       "name": "Legado de Ramito de vida",
-      "lines": ["Varitas: +2 al nivel de todas las habilidades de hechizos"],
-      "sourceUrl": "https://poe2db.tw/sp/Legacy_of_Lifesprig",
+      "lines": ["Varitas: Después de gastar 200 de maná, tu siguiente habilidad de planta tendrá sobrecrecimiento"],
+      "sourceUrl": "https://pathofexile2.com/community/post/683",
       "itemKey": "Legacy_of_Lifesprig"
     },
     "Legacy_of_Mj%C3%B6lner": {
@@ -63438,9 +63438,9 @@
     },
     "Legacy_of_Lifesprig": {
       "name": "Наследие Живого побега",
-      "lines": ["Жезлы: +2 к уровню всех камней умений чар"],
+      "lines": ["Жезлы: После расходования 200 маны ваше следующее умение растений вызовет разрастание"],
       "itemKey": "Legacy_of_Lifesprig",
-      "sourceUrl": "https://poe2db.tw/ru/Legacy_of_Lifesprig"
+      "sourceUrl": "https://pathofexile2.com/community/post/683"
     },
     "Legacy_of_Mj%C3%B6lner": {
       "name": "Наследие Мьёльнира",
@@ -72381,9 +72381,9 @@
     },
     "Legacy_of_Lifesprig": {
       "name": "มรดกแห่ง Lifesprig",
-      "lines": ["ไม้กายสิทธิ์: เลเวลของ สกิลเวท ทุกสกิล +2"],
+      "lines": ["ไม้กายสิทธิ์: หลังจากใช้มานา 200 หน่วย สกิลพืชครั้งถัดไปของคุณจะเติบโตเกินขนาด"],
       "itemKey": "Legacy_of_Lifesprig",
-      "sourceUrl": "https://poe2db.tw/th/Legacy_of_Lifesprig"
+      "sourceUrl": "https://pathofexile2.com/community/post/683"
     },
     "Legacy_of_Mj%C3%B6lner": {
       "name": "มรดกแห่ง Mjölner",
