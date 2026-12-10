@@ -276,7 +276,18 @@
 }
 .craft-start .craft-start-actions {
   display: flex;
+  flex-wrap: wrap;
   gap: 8px;
+}
+.craft-start-rune-review dt {
+  font-weight: 600;
+}
+.craft-start-rune-review dt:not(:first-child) {
+  margin-top: 8px;
+}
+.craft-start-rune-review dd {
+  margin: 2px 0 0;
+  overflow-wrap: anywhere;
 }
 .craft-start .craft-start-primary {
   width: 100%;

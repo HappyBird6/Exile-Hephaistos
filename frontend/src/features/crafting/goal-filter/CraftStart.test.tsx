@@ -1277,9 +1277,14 @@ it('rejects a mixed ruleset bootstrap without relabeling the old item', async ()
   )
 })
 
-it.each([true, false])(
+it.each([
+  { compatible: true, switchTabs: false, runePatch: false },
+  { compatible: false, switchTabs: false, runePatch: false },
+  { compatible: true, switchTabs: true, runePatch: false },
+  { compatible: true, switchTabs: false, runePatch: true },
+])(
   'refreshes an unverified saved draft only when its original item is compatible (%s)',
-  async (compatible) => {
+  async ({ compatible, switchTabs, runePatch }) => {
     const current = {
       ...initialFixture,
       rulesetIdentity: 'current-rules',
@@ -1302,7 +1307,12 @@ it.each([true, false])(
       ...concreteInitial(current),
       rarity: 'RARE' as const,
       augmentSockets: 2,
-      installedAugments: [{ slotIndex: 1, augmentId: 'Lesser_Storm_Rune' }],
+      installedAugments: [
+        {
+          slotIndex: 1,
+          augmentId: runePatch ? 'Lesser_Desert_Rune' : 'Lesser_Storm_Rune',
+        },
+      ],
       equipmentQuality: 0,
       desecrated: [slot],
     }
@@ -1310,7 +1320,11 @@ it.each([true, false])(
       item: { ...rebased, snapshotId: 'previous-wand' },
       rulesetIdentity: 'previous-rules',
     }
-    const text = 'Edited text that must stay exactly as entered'
+    const oldEffect = 'Gain 6% of Damage as Extra Fire Damage (rune)'
+    const currentEffect = oldEffect.replace('6%', '12%')
+    const text = runePatch
+      ? `Item Class: Wands\nRarity: Rare\nEdited Wand\nDueling Wand\n--------\nItem Level: 84\n${oldEffect}\nGrants Skill: Spellslinger\nDesecrated Prefix (Minimum Modifier Level: 40) (Reveal Pool: ULAMAN)`
+      : 'Edited text that must stay exactly as entered'
     saveSupport('support-test-start', {
       base: 'dueling',
       text,
@@ -1324,6 +1338,8 @@ it.each([true, false])(
       searchRequest: null,
     })
     const check = vi.fn()
+    let firstResponse: (() => void) | undefined
+    let firstSignal: AbortSignal | null | undefined
     vi.mocked(loadProvenance).mockResolvedValue({
       ...requestFixture().start.provenance,
       rulesetIdentity: current.rulesetIdentity,
@@ -1353,6 +1369,12 @@ it.each([true, false])(
           new Headers(init?.headers).get('X-Crafting-Ruleset'),
           JSON.parse(String(init?.body)),
         )
+        if (switchTabs && check.mock.calls.length === 1) {
+          firstSignal = init?.signal
+          await new Promise<void>((resolve) => {
+            firstResponse = resolve
+          })
+        }
         return reply({
           compatible,
           sameRules: false,
@@ -1370,11 +1392,22 @@ it.each([true, false])(
         })
       }),
     )
-    await setup([], false)
-    fireEvent.click(screen.getByRole('button', { name: 'Import item text' }))
-    const dialog = within(
-      screen.getByRole('dialog', { name: 'Import item text' }),
+    const client = new QueryClient({
+      defaultOptions: { queries: { retry: false } },
+    })
+    const screenAt = (active: boolean) => (
+      <QueryClientProvider client={client}>
+        <CraftStart active={active} />
+      </QueryClientProvider>
     )
+    const view = render(screenAt(true))
+    async function openEditor() {
+      fireEvent.click(screen.getByRole('button', { name: 'Import item text' }))
+      return within(
+        await screen.findByRole('dialog', { name: 'Import item text' }),
+      )
+    }
+    let dialog = await openEditor()
     const refresh = await dialog.findByRole('button', { name: reloadLabel })
     await waitFor(() => expect(refresh).toBeEnabled())
     fireEvent.click(refresh)
@@ -1383,6 +1416,21 @@ it.each([true, false])(
         state: oldSource.item,
       }),
     )
+    if (switchTabs) {
+      expect(refresh).toBeDisabled()
+      view.rerender(screenAt(false))
+      expect(firstSignal?.aborted).toBe(true)
+      view.rerender(screenAt(true))
+      dialog = await openEditor()
+      const retry = dialog.getByRole('button', { name: reloadLabel })
+      expect(retry).toBeEnabled()
+      expect(
+        dialog.getByRole('button', { name: 'Check item text' }),
+      ).toBeEnabled()
+      await act(async () => firstResponse?.())
+      expect(loadStart('support-test-start')?.textEditSource).toEqual(oldSource)
+      fireEvent.click(retry)
+    }
     if (!compatible) {
       await waitFor(() => expect(refresh).toBeEnabled())
       expect(loadStart('support-test-start')?.textEditSource).toEqual(oldSource)
@@ -1402,6 +1450,19 @@ it.each([true, false])(
       }),
     )
     expect(dialog.getByLabelText('Starting item text')).toHaveValue(text)
+    const submitted = runePatch ? text.replace(oldEffect, currentEffect) : text
+    if (runePatch) {
+      expect(dialog.getByText(oldEffect)).toBeVisible()
+      expect(dialog.getByText(currentEffect)).toBeVisible()
+      view.unmount()
+      render(screenAt(true))
+      dialog = await openEditor()
+      expect(dialog.getByLabelText('Starting item text')).toHaveValue(text)
+      fireEvent.click(
+        await dialog.findByRole('button', { name: 'Use current rune effects' }),
+      )
+      expect(dialog.getByLabelText('Starting item text')).toHaveValue(submitted)
+    }
     vi.mocked(parseItemText).mockResolvedValueOnce(
       parsed('Dueling Wand', 'Wands'),
     )
@@ -1413,7 +1474,7 @@ it.each([true, false])(
     fireEvent.click(dialog.getByRole('button', { name: 'Check item text' }))
     await waitFor(() =>
       expect(mapSolarText).toHaveBeenCalledWith(
-        text,
+        submitted,
         expect.any(AbortSignal),
         current.modifiers,
         current.rulesetIdentity,

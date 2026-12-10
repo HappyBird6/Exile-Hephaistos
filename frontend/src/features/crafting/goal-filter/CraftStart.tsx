@@ -3,7 +3,8 @@ import { releaseMessages } from '../releaseMessages'
 import { infuserSupportsBase } from '../qualityInfuser'
 import { CraftingRules } from './CraftingRules'
 import { augmentEffect } from '../socketAugments'
-import { installedAugmentEffects } from '../augmentEffects'
+import { augmentEffectText, installedAugmentEffects } from '../augmentEffects'
+import { bondedEnabled } from '../bonded'
 import { supportLayoutMessages } from '../supportLayoutMessages'
 import { resetMessages } from './resetMessages'
 import { currentPresetGoal, type PresetEditor } from './supportPresetStorage'
@@ -45,7 +46,8 @@ import { loadProvenance } from '../basic-paths/api'
 import { pathTreeMessages } from '../path-tree/messages'
 import { StartModifierPicker } from './StartModifierPicker'
 import { craftStartMessages } from './craftStartMessages'
-import { startInputIssue } from './startInputMessages'
+import { startInputIssue, startInputMessages } from './startInputMessages'
+import { reviewRuneText } from './reviewRuneText'
 import { setupMessages } from './setupMessages'
 import { modifierPickerMessages } from './modifierPickerMessages'
 import { groupStartModifiers } from './modifierGroups'
@@ -113,6 +115,7 @@ export function CraftStart({
   const [reloadingCatalog, setReloadingCatalog] = useState(false)
   const [reloadFailed, setReloadFailed] = useState(false)
   const copy = craftStartMessages[locale]
+  const inputCopy = startInputMessages[locale]
   const setup = setupMessages[locale]
   const levels = levelMessages[locale]
   const pickerCopy = modifierPickerMessages[locale]
@@ -303,6 +306,17 @@ export function CraftStart({
         selected?.initial.state.snapshotId ||
       draft.textEditSource.item.baseItemId !==
         selected?.initial.state.baseItemId)
+  const runeTextReview =
+    draft.textEditSource?.reviewRuneText && selected && !textEditNeedsRefresh
+      ? reviewRuneText(
+          draft.text,
+          augmentEffectText(
+            draft.textEditSource.item,
+            bondedEnabled(),
+            selected.initial.modifiers,
+          ),
+        )
+      : null
   const provenance = useQuery({
     queryKey: ['craftStart', 'provenance', draft.rulesetIdentity, draft.base],
     enabled: active && currentRules,
@@ -325,13 +339,13 @@ export function CraftStart({
     )
       editor.setState({ searchRequest: null, searchIssue: true, editing: true })
   }, [selected, omenIdentity, editor])
-  function cancel() {
+  const cancel = useCallback(() => {
     setReloadingCatalog(false)
     revision.current++
     request.current?.abort()
     request.current = null
-    setChecking(false)
-  }
+    editor.setState({ checking: false })
+  }, [editor])
   function invalidateCalculation() {
     cancel()
     update({
@@ -354,6 +368,7 @@ export function CraftStart({
     setReloadFailed(false)
     try {
       const fresh = await inventory.refetch()
+      if (version !== revision.current) return
       if (fresh.isError || !fresh.data?.bases.length)
         throw new Error('Inventory unavailable')
       const base = fresh.data.bases.find(([key]) =>
@@ -368,6 +383,7 @@ export function CraftStart({
           startInitialQuery(base[0], fresh.data.generation),
         ),
       }
+      if (version !== revision.current) return
       if (!original.item && !source && original.text)
         throw new Error(
           'Existing text requires review before restoring its item',
@@ -390,6 +406,7 @@ export function CraftStart({
         staleTime: 0,
         retry: false,
       })
+      if (version !== revision.current) return
       const proof = await client.fetchQuery({
         queryKey: [
           'craftStart',
@@ -431,6 +448,12 @@ export function CraftStart({
           textEditSource: {
             item: restored.state,
             rulesetIdentity: entry.initial.rulesetIdentity,
+            ...(source.reviewRuneText ||
+            (restored.state.installedAugments?.length &&
+              (source.rulesetIdentity !== entry.initial.rulesetIdentity ||
+                source.item.snapshotId !== restored.state.snapshotId))
+              ? { reviewRuneText: true }
+              : {}),
           },
           card: null,
           issue: uncheckedTextIssue,
@@ -619,12 +642,10 @@ export function CraftStart({
   )
   useEffect(() => {
     if (!active) {
-      revision.current++
-      request.current?.abort()
-      request.current = null
-      editor.setState({ checking: false })
+      cancel()
+      dialog.current?.close()
     }
-  }, [active, editor])
+  }, [active, cancel])
   async function checkText(text: string) {
     const { item, rulesetIdentity, textEditSource } = editor.getState()
     const source =
@@ -702,13 +723,23 @@ export function CraftStart({
           !result.state ||
           result.state.baseItemId !== entry.initial.state.baseItemId ||
           result.state.snapshotId !== entry.initial.state.snapshotId
-        )
+        ) {
+          if (protectedEdit && before?.installedAugments?.length) {
+            editor.setState({
+              textEditSource: {
+                item: before,
+                rulesetIdentity: entry.initial.rulesetIdentity,
+                reviewRuneText: true,
+              },
+            })
+          }
           throw new Error(
             result.issues
               .map((i) => `Line ${i.lineNumber}: ${i.message}`)
               .join(' ') ||
               'The item could not be verified against the selected base catalog.',
           )
+        }
         update({
           item: result.state,
           card: mappedStartCard(
@@ -725,7 +756,7 @@ export function CraftStart({
         update({
           item: null,
           rulesetIdentity: null,
-          textEditSource: source,
+          textEditSource: editor.getState().textEditSource ?? source,
           issue:
             error instanceof Error
               ? error.message
@@ -846,7 +877,7 @@ export function CraftStart({
   const reloadControl = (
     <button
       type="button"
-      disabled={reloadingCatalog || inventory.isFetching || initial.isFetching}
+      disabled={reloadingCatalog}
       onClick={() => void reloadCatalog()}
     >
       {supportLayoutMessages[locale].reload}
@@ -1083,6 +1114,9 @@ export function CraftStart({
                 <dialog
                   ref={dialog}
                   aria-label={copy.import}
+                  onClose={(event) => {
+                    if (!event.currentTarget.open) setImportOpen(false)
+                  }}
                   onKeyDown={(event) => {
                     if (event.key === 'Escape') event.stopPropagation()
                   }}
@@ -1123,11 +1157,40 @@ export function CraftStart({
                     {(textEditNeedsRefresh || reloadFailed) && reloadControl}
                     <button onClick={closeImport}>{copy.close}</button>
                   </div>
+                  {runeTextReview && (
+                    <div className="craft-start-rune-review">
+                      <p role="status">{inputCopy.reviewRuneEffects}</p>
+                      <dl>
+                        <dt>{inputCopy.draftRuneEffects}</dt>
+                        {runeTextReview.previous.map((effect, index) => (
+                          <dd lang="en" key={index}>
+                            {effect}
+                          </dd>
+                        ))}
+                        <dt>{inputCopy.currentRuneEffects}</dt>
+                        {runeTextReview.current.map((effect, index) => (
+                          <dd lang="en" key={index}>
+                            {effect}
+                          </dd>
+                        ))}
+                      </dl>
+                      <button
+                        type="button"
+                        disabled={reloadingCatalog || checking}
+                        onClick={() => editText(runeTextReview.text)}
+                      >
+                        {inputCopy.applyRuneEffects}
+                      </button>
+                    </div>
+                  )}
                   {draft.issue && (
                     <p role="alert">{startInputIssue(draft.issue, locale)}</p>
                   )}
                   {reloadFailed && <p role="alert">{copy.loadError}</p>}
                 </dialog>
+                {runeTextReview && !importOpen && (
+                  <p role="status">{inputCopy.reviewRuneEffects}</p>
+                )}
                 {draft.issue && !importOpen && (
                   <p role="alert">{startInputIssue(draft.issue, locale)}</p>
                 )}

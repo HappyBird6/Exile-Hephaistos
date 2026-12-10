@@ -13,7 +13,11 @@ export type SavedStart = {
   text: string
   item: ConcreteItem | null
   rulesetIdentity: string | null
-  textEditSource?: { item: ConcreteItem; rulesetIdentity: string } | null
+  textEditSource?: {
+    item: ConcreteItem
+    rulesetIdentity: string
+    reviewRuneText?: true
+  } | null
   abstractQuality40: boolean
   abstractQuality?: number
   editing: boolean
@@ -77,6 +81,8 @@ export function loadStart(key = 'start') {
           v.rulesetIdentity !== null ||
           typeof source.rulesetIdentity !== 'string' ||
           !source.rulesetIdentity ||
+          (source.reviewRuneText !== undefined &&
+            source.reviewRuneText !== true) ||
           !validateSavedItem(source.item))
       )
         return false
