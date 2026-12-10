@@ -1305,6 +1305,8 @@ it.each([
       minimumModifierLevel: 40 as const,
       revealPool: 'ULAMAN',
     }
+    const runeHeader = '{ Rune Modifier }'
+    const unidentified = '4% increased Damage while stationary'
     const rebased = {
       ...concreteInitial(current),
       rarity: 'RARE' as const,
@@ -1318,6 +1320,15 @@ it.each([
           augmentId: runePatch ? 'Lesser_Desert_Rune' : 'Lesser_Storm_Rune',
         },
       ],
+      ...(runePatch
+        ? {
+            observations: {
+              socketCount: null,
+              augmentEffects: [`${runeHeader}\n${unidentified}`],
+              grantedSkills: [],
+            },
+          }
+        : {}),
       equipmentQuality: 0,
       desecrated: [slot],
     }
@@ -1327,9 +1338,8 @@ it.each([
     }
     const oldEffect = 'Gain 6% of Damage as Extra Fire Damage'
     const currentEffect = oldEffect.replace('6%', '12%')
-    const runeHeader = '{ Rune Modifier }'
     const text = runePatch
-      ? `Item Class: Wands\nRarity: Rare\nEdited Wand\nDueling Wand\n--------\nItem Level: 84\n--------\nSockets: S S\n--------\n${runeHeader}\n+15 to Strength\n${oldEffect}\n--------\nGrants Skill: Spellslinger\nDesecrated Prefix (Minimum Modifier Level: 40) (Reveal Pool: ULAMAN)`
+      ? `Item Class: Wands\nRarity: Rare\nEdited Wand\nDueling Wand\n--------\nItem Level: 84\n--------\nSockets: S S\n--------\n${runeHeader}\n+15 to Strength\n${unidentified}\n${oldEffect}\n--------\nGrants Skill: Spellslinger\nDesecrated Prefix (Minimum Modifier Level: 40) (Reveal Pool: ULAMAN)`
       : 'Edited text that must stay exactly as entered'
     if (runePatch) {
       setBonded(true)
@@ -1339,7 +1349,7 @@ it.each([
         return {
           ...parsed('Dueling Wand', 'Wands'),
           text: { originalText: input, lines: [] },
-          modifiers: [header + 1, header + 2].map((index) => ({
+          modifiers: [header + 1, header + 2, header + 3].map((index) => ({
             text: rawLines[index]!,
             type: 'RUNE',
             source: {
@@ -1490,6 +1500,7 @@ it.each([
     if (runePatch) {
       expect(await dialog.findByText(oldEffect)).toBeVisible()
       expect(dialog.getByText(`${currentEffect} (rune)`)).toBeVisible()
+      expect(dialog.queryByText(unidentified)).not.toBeInTheDocument()
       expect(
         dialog.queryByText('+100 to Armour (rune)'),
       ).not.toBeInTheDocument()

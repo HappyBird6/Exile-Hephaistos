@@ -3,7 +3,7 @@ import { releaseMessages } from '../releaseMessages'
 import { infuserSupportsBase } from '../qualityInfuser'
 import { CraftingRules } from './CraftingRules'
 import { augmentEffect } from '../socketAugments'
-import { augmentEffectText, installedAugmentEffects } from '../augmentEffects'
+import { installedAugmentEffects } from '../augmentEffects'
 import { supportLayoutMessages } from '../supportLayoutMessages'
 import { resetMessages } from './resetMessages'
 import { currentPresetGoal, type PresetEditor } from './supportPresetStorage'
@@ -331,11 +331,13 @@ export function CraftStart({
     parsedRuneDraft?.text.originalText === draft.text
       ? reviewRuneText(
           parsedRuneDraft,
-          augmentEffectText(
+          installedAugmentEffects(
             draft.textEditSource.item,
+            'en',
             false,
             selected.initial.modifiers,
-          ),
+          ).map(({ english }) => english),
+          draft.textEditSource.item.observations?.augmentEffects ?? [],
         )
       : null
   const provenance = useQuery({

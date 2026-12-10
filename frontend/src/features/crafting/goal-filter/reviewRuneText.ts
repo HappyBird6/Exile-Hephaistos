@@ -3,14 +3,15 @@ import type { Item } from '../itemModels'
 const runeMarker = /\s*\(rune\)\s*$/
 const withoutMarker = (line: string) => line.replace(runeMarker, '')
 
-/** Replace only the effect rows identified by the item parser. Retain the original line endings. */
+/** Refresh installed Rune rows without changing unidentified effects or original line endings. */
 export function reviewRuneText(
   parsed: Pick<Item, 'text' | 'modifiers'>,
-  renderedEffects: string[],
+  installedEffects: string[],
+  observedEffects: string[],
 ) {
-  const current = renderedEffects
+  const current = installedEffects
     .flatMap((line) => line.split(/\r\n|\n|\r/))
-    .filter((line) => runeMarker.test(line))
+    .map((line) => `${line} (rune)`)
   const lines = parsed.text.originalText.split(/(\r\n|\n|\r)/)
   const effects = parsed.modifiers
     .filter((modifier) => modifier.type === 'RUNE')
@@ -23,6 +24,28 @@ export function reviewRuneText(
 
   const normalize = (row: string) =>
     withoutMarker(row).trim().replace(/\s+/g, ' ')
+  for (const observation of observedEffects) {
+    // Rune name properties are parsed separately and can never be replacement targets.
+    if (observation.trimStart().startsWith('Rune:')) continue
+    const rows = observation.split(/\r\n|\n|\r/)
+    const observedRow = rows.at(-1)!
+    const header = rows.slice(0, -1).join('\n')
+    // Prefer the exact saved text when several rows have the same effect.
+    const exact = effects.findIndex(
+      ({ metadata, source }) =>
+        (metadata?.raw ?? '') === header && source.raw === observedRow,
+    )
+    const match =
+      exact < 0
+        ? effects.findIndex(
+            ({ source }) => normalize(source.raw) === normalize(observedRow),
+          )
+        : exact
+    // Without a match it is unsafe to treat the remaining rows as installed effects.
+    if (match < 0) return null
+    effects.splice(match, 1)
+  }
+  if (!effects.length) return null
   const previous = effects.map(({ source }) => source.raw.trim())
   const remaining = current.slice()
   const changed: typeof effects = []

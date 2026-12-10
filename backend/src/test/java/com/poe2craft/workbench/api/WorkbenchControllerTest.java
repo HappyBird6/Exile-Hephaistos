@@ -610,6 +610,47 @@ class WorkbenchControllerTest {
   }
 
   @Test
+  void rechecksInstalledRuneAndUnidentifiedEffectUnderTheSameHeader() throws Exception {
+    String unidentified = "4% increased Damage while stationary";
+    String mace =
+        """
+        Item Class: One Hand Maces
+        Rarity: Rare
+        Imported Mace
+        Fortified Hammer
+        --------
+        Item Level: 82
+        --------
+        Sockets: S S
+        --------
+        25% chance for Slam Skills to create Jagged Ground (implicit)
+        --------
+        { Rune Modifier }
+        Maximum Quality is 40%
+        """
+            + unidentified;
+    var state = successBody(workbenchPost("map-text", Map.of("text", mace))).required("state");
+    assertThat(state.at("/installedAugments/0/augmentId").asText())
+        .isEqualTo("Legacy_of_Serles_Grit");
+    assertThat(state.at("/observations/augmentEffects/0").asText())
+        .isEqualTo("{ Rune Modifier }\n" + unidentified);
+
+    String updated = mace.replace("Item Level: 82", "Item Level: 84");
+    var result = successBody(workbenchPost("edit-text", Map.of("text", updated, "state", state)));
+    assertThat(result.at("/state/itemLevel").asInt()).isEqualTo(84);
+    assertThat(result.at("/state/installedAugments"))
+        .isEqualTo(state.required("installedAugments"));
+    assertThat(result.at("/state/observations")).isEqualTo(state.required("observations"));
+
+    for (String unverified :
+        List.of(updated.replace("40%", "39%"), updated.replace(unidentified, ""))) {
+      workbenchPost("edit-text", Map.of("text", unverified, "state", state))
+          .andExpect(status().isOk())
+          .andExpect(jsonPath("$.mapped").value(false));
+    }
+  }
+
+  @Test
   void importsRetiredWandBleedAndKeepsItsRollAndRevealSlotWhenEditingLevel() throws Exception {
     String wand =
         """
