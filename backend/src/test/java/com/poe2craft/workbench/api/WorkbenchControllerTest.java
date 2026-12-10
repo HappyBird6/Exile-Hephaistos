@@ -571,6 +571,45 @@ class WorkbenchControllerTest {
   }
 
   @Test
+  void rechecksRuneHeaderEffectsAgainstActualInstalledRunes() throws Exception {
+    String wand =
+        """
+        Item Class: Wands
+        Rarity: Rare
+        Imported Wand
+        Dueling Wand
+        --------
+        Item Level: 82
+        --------
+        Sockets: S S
+        """;
+    var state = successBody(workbenchPost("map-text", Map.of("text", wand))).required("state");
+    int slot = 0;
+    for (String augment : List.of("Perfect_Robust_Rune", "Lesser_Desert_Rune")) {
+      state =
+          successBody(
+                  workbenchPost(
+                      "augments/install",
+                      Map.of("state", state, "slotIndex", slot++, "augmentId", augment)))
+              .required("state");
+    }
+    String updated =
+        wand.replace("Item Level: 82", "Item Level: 84")
+            + "--------\n{ Rune Modifier }\n+15 to Strength\nGain 12% of Damage as Extra Fire Damage\n";
+    var result = successBody(workbenchPost("edit-text", Map.of("text", updated, "state", state)));
+    assertThat(result.required("issues").isEmpty()).isTrue();
+    assertThat(result.at("/state/itemLevel").asInt()).isEqualTo(84);
+    assertThat(result.at("/state/installedAugments"))
+        .isEqualTo(state.required("installedAugments"));
+
+    for (String unverified : List.of(updated.replace("12%", "6%"), updated + "+100 to Armour\n")) {
+      workbenchPost("edit-text", Map.of("text", unverified, "state", state))
+          .andExpect(status().isOk())
+          .andExpect(jsonPath("$.mapped").value(false));
+    }
+  }
+
+  @Test
   void importsRetiredWandBleedAndKeepsItsRollAndRevealSlotWhenEditingLevel() throws Exception {
     String wand =
         """

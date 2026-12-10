@@ -4,7 +4,6 @@ import { infuserSupportsBase } from '../qualityInfuser'
 import { CraftingRules } from './CraftingRules'
 import { augmentEffect } from '../socketAugments'
 import { augmentEffectText, installedAugmentEffects } from '../augmentEffects'
-import { bondedEnabled } from '../bonded'
 import { supportLayoutMessages } from '../supportLayoutMessages'
 import { resetMessages } from './resetMessages'
 import { currentPresetGoal, type PresetEditor } from './supportPresetStorage'
@@ -35,6 +34,7 @@ import { checkSessionCompatibility } from '../workbenchReferenceApi'
 import { qualityShape } from '../catalystQuality'
 import { supportsConcreteStateShape } from '../workbenchStateShape'
 import { parseItemText, maxItemTextBytes } from '../itemTextApi'
+import { useDebouncedValue } from '../../../shared/useDebouncedValue'
 import { ItemCard } from '../ItemCard'
 import type { ItemCardData } from '../itemCardData'
 import { toItemCard } from '../itemCardData'
@@ -90,6 +90,7 @@ type Draft = {
   searchIssue: boolean
 }
 const uncheckedTextIssue = 'Check the edited text before starting.'
+const runeDraftKey = (text: string) => ['craftStart', 'rune-draft', text]
 export function CraftStart({
   active,
   activeOmens = [],
@@ -306,13 +307,33 @@ export function CraftStart({
         selected?.initial.state.snapshotId ||
       draft.textEditSource.item.baseItemId !==
         selected?.initial.state.baseItemId)
+  const settledText = useDebouncedValue(draft.text, 250)
+  const { data: parsedRuneDraft } = useQuery({
+    queryKey: runeDraftKey(settledText),
+    queryFn: ({ signal }) => parseItemText(settledText, signal),
+    enabled:
+      active &&
+      !checking &&
+      !!draft.textEditSource?.reviewRuneText &&
+      !!selected &&
+      !textEditNeedsRefresh &&
+      settledText === draft.text &&
+      !!settledText.trim() &&
+      new TextEncoder().encode(settledText).length <= maxItemTextBytes,
+    retry: false,
+    staleTime: Infinity,
+    gcTime: 0,
+  })
   const runeTextReview =
-    draft.textEditSource?.reviewRuneText && selected && !textEditNeedsRefresh
+    draft.textEditSource?.reviewRuneText &&
+    selected &&
+    !textEditNeedsRefresh &&
+    parsedRuneDraft?.text.originalText === draft.text
       ? reviewRuneText(
-          draft.text,
+          parsedRuneDraft,
           augmentEffectText(
             draft.textEditSource.item,
-            bondedEnabled(),
+            false,
             selected.initial.modifiers,
           ),
         )
@@ -658,8 +679,13 @@ export function CraftStart({
     try {
       if (new TextEncoder().encode(text).length > maxItemTextBytes)
         throw new Error('Item text exceeds 16 KiB. Your text is preserved.')
-      const parsed = await parseItemText(text, controller.signal)
+      const parsed =
+        parsedRuneDraft?.text.originalText === text
+          ? parsedRuneDraft
+          : await parseItemText(text, controller.signal)
       if (controller.signal.aborted || version !== revision.current) return
+      if (source?.item.installedAugments?.length)
+        client.setQueryData(runeDraftKey(text), parsed)
       const base = inventory.data?.bases.find(
         (base) =>
           base[2] === (parsed.displayBase ?? parsed.displayName) &&

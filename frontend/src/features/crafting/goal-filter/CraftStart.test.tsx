@@ -40,6 +40,7 @@ import {
 import { concreteInitial } from '../workbenchApi'
 import { parseItemText } from '../itemTextApi'
 import { mapSolarText } from '../workbenchApi'
+import { setBonded } from '../bonded'
 import type { Item } from '../itemModels'
 
 const restoringSnapshot = vi.hoisted(() => ({ pending: false }))
@@ -227,6 +228,7 @@ beforeEach(() => {
 })
 afterEach(() => {
   restoringSnapshot.pending = false
+  localStorage.removeItem('hephaistos.workbench.bonded.v1')
   vi.unstubAllGlobals()
   vi.clearAllMocks()
 })
@@ -1308,6 +1310,9 @@ it.each([
       rarity: 'RARE' as const,
       augmentSockets: 2,
       installedAugments: [
+        ...(runePatch
+          ? [{ slotIndex: 0, augmentId: 'Perfect_Robust_Rune' }]
+          : []),
         {
           slotIndex: 1,
           augmentId: runePatch ? 'Lesser_Desert_Rune' : 'Lesser_Storm_Rune',
@@ -1320,11 +1325,42 @@ it.each([
       item: { ...rebased, snapshotId: 'previous-wand' },
       rulesetIdentity: 'previous-rules',
     }
-    const oldEffect = 'Gain 6% of Damage as Extra Fire Damage (rune)'
+    const oldEffect = 'Gain 6% of Damage as Extra Fire Damage'
     const currentEffect = oldEffect.replace('6%', '12%')
+    const runeHeader = '{ Rune Modifier }'
     const text = runePatch
-      ? `Item Class: Wands\nRarity: Rare\nEdited Wand\nDueling Wand\n--------\nItem Level: 84\n${oldEffect}\nGrants Skill: Spellslinger\nDesecrated Prefix (Minimum Modifier Level: 40) (Reveal Pool: ULAMAN)`
+      ? `Item Class: Wands\nRarity: Rare\nEdited Wand\nDueling Wand\n--------\nItem Level: 84\n--------\nSockets: S S\n--------\n${runeHeader}\n+15 to Strength\n${oldEffect}\n--------\nGrants Skill: Spellslinger\nDesecrated Prefix (Minimum Modifier Level: 40) (Reveal Pool: ULAMAN)`
       : 'Edited text that must stay exactly as entered'
+    if (runePatch) {
+      setBonded(true)
+      vi.mocked(parseItemText).mockImplementation(async (input) => {
+        const rawLines = input.split('\n')
+        const header = rawLines.indexOf(runeHeader)
+        return {
+          ...parsed('Dueling Wand', 'Wands'),
+          text: { originalText: input, lines: [] },
+          modifiers: [header + 1, header + 2].map((index) => ({
+            text: rawLines[index]!,
+            type: 'RUNE',
+            source: {
+              number: index + 1,
+              raw: rawLines[index]!,
+              kind: 'CONTENT',
+              section: 3,
+            },
+            metadata: {
+              number: header + 1,
+              raw: runeHeader,
+              kind: 'CONTENT',
+              section: 3,
+            },
+            affix: null,
+            tier: null,
+            affixName: null,
+          })),
+        }
+      })
+    }
     saveSupport('support-test-start', {
       base: 'dueling',
       text,
@@ -1452,8 +1488,11 @@ it.each([
     expect(dialog.getByLabelText('Starting item text')).toHaveValue(text)
     const submitted = runePatch ? text.replace(oldEffect, currentEffect) : text
     if (runePatch) {
-      expect(dialog.getByText(oldEffect)).toBeVisible()
-      expect(dialog.getByText(currentEffect)).toBeVisible()
+      expect(await dialog.findByText(oldEffect)).toBeVisible()
+      expect(dialog.getByText(`${currentEffect} (rune)`)).toBeVisible()
+      expect(
+        dialog.queryByText('+100 to Armour (rune)'),
+      ).not.toBeInTheDocument()
       view.unmount()
       render(screenAt(true))
       dialog = await openEditor()
@@ -1463,9 +1502,10 @@ it.each([
       )
       expect(dialog.getByLabelText('Starting item text')).toHaveValue(submitted)
     }
-    vi.mocked(parseItemText).mockResolvedValueOnce(
-      parsed('Dueling Wand', 'Wands'),
-    )
+    if (!runePatch)
+      vi.mocked(parseItemText).mockResolvedValueOnce(
+        parsed('Dueling Wand', 'Wands'),
+      )
     vi.mocked(mapSolarText).mockResolvedValueOnce({
       mapped: true,
       state: { ...rebased, itemLevel: 84 },

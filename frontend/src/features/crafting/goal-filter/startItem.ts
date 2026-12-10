@@ -14,7 +14,6 @@ import {
 } from '../item-text/modifierClipboardText'
 import { grantedSkillLine } from '../itemObservations'
 import { augmentEffectText } from '../augmentEffects'
-import { bondedEnabled } from '../bonded'
 import { supportsConcreteStateShape } from '../workbenchStateShape'
 import {
   baseSlugs,
@@ -280,7 +279,7 @@ export function startText(
   definitions: Initial['modifiers'],
 ) {
   const sockets = item.augmentSockets ?? item.observations?.socketCount
-  const effects = augmentEffectText(item, bondedEnabled(), definitions)
+  const effects = augmentEffectText(item, false, definitions)
   const skills = (item.observations?.grantedSkills ?? []).map(grantedSkillLine)
   const slots = item.desecrated ?? []
   const grouped = slots.some((slot) => slot.modifierId !== null)
