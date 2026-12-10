@@ -12,17 +12,21 @@ import {
   sanctifiedValues,
 } from './sanctification/sanctification'
 import { catalystTypes } from './catalystQuality'
-import { modifierClipboardText } from './item-text/modifierClipboardText'
+import {
+  desecratedSlotConstraints,
+  modifierClipboardText,
+} from './item-text/modifierClipboardText'
 import { grantedSkillLine } from './itemObservations'
 import type { ConcreteItem } from './workbenchApi'
 import type { Definition } from './craftingApi'
 
-// Game clipboard sentences; hidden history stays in the session, never in a private text payload.
+// Game clipboard syntax by default. The editor can also show constraints on hidden slots.
 export function currentItemText(
   state: ConcreteItem,
   definitions: Record<string, Definition>,
   base: string,
   itemClass: string,
+  includeSlotConstraints = false,
 ): string {
   const desecrated = state.desecrated ?? []
   const lines = [
@@ -175,7 +179,9 @@ export function currentItemText(
   const hidden = desecrated.filter((slot) => slot.modifierId === null)
   if (hidden.length) lines.push('--------')
   for (const slot of hidden)
-    lines.push(`Desecrated ${slot.side === 'PREFIX' ? 'Prefix' : 'Suffix'}`)
+    lines.push(
+      `Desecrated ${slot.side === 'PREFIX' ? 'Prefix' : 'Suffix'}${includeSlotConstraints ? desecratedSlotConstraints(slot) : ''}`,
+    )
   if (state.conditions.length)
     lines.push(
       '--------',

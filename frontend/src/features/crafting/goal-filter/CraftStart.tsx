@@ -19,12 +19,18 @@ import { useQuery, useQueryClient } from '@tanstack/react-query'
 import { httpGoalFilterAdapter } from './api'
 import { createStore } from 'zustand/vanilla'
 import { useStore } from 'zustand'
-import { augmentItemClass, basePolicy, baseSlugs } from '../baseRegistry'
+import {
+  augmentItemClass,
+  baseIdForKey,
+  basePolicy,
+  baseSlugs,
+} from '../baseRegistry'
 import { runeEffectPending } from '../releaseGates'
 import { startInventoryQuery, startInitialQuery } from './startCatalog'
 import type { Initial } from '../craftingApi'
 import { concreteInitial, mapSolarText } from '../workbenchApi'
 import type { ConcreteItem } from '../workbenchApi'
+import { checkSessionCompatibility } from '../workbenchReferenceApi'
 import { qualityShape } from '../catalystQuality'
 import { supportsConcreteStateShape } from '../workbenchStateShape'
 import { parseItemText, maxItemTextBytes } from '../itemTextApi'
@@ -288,6 +294,15 @@ export function CraftStart({
     !initial.isError &&
     !!draft.rulesetIdentity &&
     draft.rulesetIdentity === selected?.initial.rulesetIdentity
+  const textEditNeedsRefresh =
+    !!draft.textEditSource &&
+    !!inventory.data &&
+    (draft.textEditSource.rulesetIdentity !==
+      selected?.initial.rulesetIdentity ||
+      draft.textEditSource.item.snapshotId !==
+        selected?.initial.state.snapshotId ||
+      draft.textEditSource.item.baseItemId !==
+        selected?.initial.state.baseItemId)
   const provenance = useQuery({
     queryKey: ['craftStart', 'provenance', draft.rulesetIdentity, draft.base],
     enabled: active && currentRules,
@@ -332,13 +347,20 @@ export function CraftStart({
     cancel()
     const version = revision.current
     const original = editor.getState()
+    const source = original.textEditSource
+    const controller = new AbortController()
+    request.current = controller
     setReloadingCatalog(true)
     setReloadFailed(false)
     try {
       const fresh = await inventory.refetch()
       if (fresh.isError || !fresh.data?.bases.length)
         throw new Error('Inventory unavailable')
-      const base = fresh.data.bases.find((base) => base[0] === original.base)
+      const base = fresh.data.bases.find(([key]) =>
+        source
+          ? baseIdForKey(key) === source.item.baseItemId
+          : key === original.base,
+      )
       if (!base) throw new Error('Selected base is no longer available')
       const entry = {
         base,
@@ -346,13 +368,16 @@ export function CraftStart({
           startInitialQuery(base[0], fresh.data.generation),
         ),
       }
-      if (!original.item && original.text)
+      if (!original.item && !source && original.text)
         throw new Error(
           'Existing text requires review before restoring its item',
         )
       const item = {
         ...concreteInitial(entry.initial),
-        itemLevel: original.item?.itemLevel ?? entry.initial.state.itemLevel,
+        itemLevel:
+          original.item?.itemLevel ??
+          source?.item.itemLevel ??
+          entry.initial.state.itemLevel,
       }
       const context = {
         snapshotId: item.snapshotId,
@@ -384,6 +409,37 @@ export function CraftStart({
       )
         throw new Error('Rules changed during recovery')
       if (version !== revision.current) return
+      if (source) {
+        const restored = await checkSessionCompatibility(
+          entry.initial,
+          source.item,
+          undefined,
+          undefined,
+          controller.signal,
+        )
+        if (version !== revision.current) return
+        if (
+          !restored.compatible ||
+          !restored.state ||
+          startItemIssues(entry.initial, restored.state).length
+        )
+          throw new Error(
+            'Existing input needs explicit review against the refreshed catalog',
+          )
+        update({
+          base: entry.base[0],
+          textEditSource: {
+            item: restored.state,
+            rulesetIdentity: entry.initial.rulesetIdentity,
+          },
+          card: null,
+          issue: uncheckedTextIssue,
+          started: false,
+          editing: true,
+        })
+        persist()
+        return
+      }
       if (
         original.item &&
         (original.base !== entry.base[0] ||
@@ -411,6 +467,7 @@ export function CraftStart({
     } catch {
       if (version === revision.current) setReloadFailed(true)
     } finally {
+      if (request.current === controller) request.current = null
       if (version === revision.current) setReloadingCatalog(false)
     }
   }
@@ -825,7 +882,9 @@ export function CraftStart({
             {draft.item && !currentRules && !initial.isFetching && (
               <p role="alert">{t('ruleset.request_changed')}</p>
             )}
-            {reloadFailed && <p role="alert">{copy.loadError}</p>}
+            {reloadFailed && !importOpen && (
+              <p role="alert">{copy.loadError}</p>
+            )}
             {reloadingCatalog && <p role="status">{copy.loading}</p>}
             {inventory.isError && (
               <p role="alert">
@@ -875,7 +934,7 @@ export function CraftStart({
                     {supportLayoutMessages[locale].reset}
                   </button>
                 </header>
-                {(reloadFailed ||
+                {((!importOpen && (reloadFailed || textEditNeedsRefresh)) ||
                   (draft.item && !currentRules) ||
                   (provenance.data && !currentProvenance) ||
                   (draft.searchGoal &&
@@ -1052,17 +1111,22 @@ export function CraftStart({
                   <div className="craft-start-actions">
                     <button
                       disabled={
-                        checking || !draft.text.trim() || !inventory.data
+                        checking ||
+                        reloadingCatalog ||
+                        !draft.text.trim() ||
+                        !inventory.data
                       }
                       onClick={() => void checkText(draft.text)}
                     >
                       {checking ? copy.checking : copy.check}
                     </button>
+                    {(textEditNeedsRefresh || reloadFailed) && reloadControl}
                     <button onClick={closeImport}>{copy.close}</button>
                   </div>
                   {draft.issue && (
                     <p role="alert">{startInputIssue(draft.issue, locale)}</p>
                   )}
+                  {reloadFailed && <p role="alert">{copy.loadError}</p>}
                 </dialog>
                 {draft.issue && !importOpen && (
                   <p role="alert">{startInputIssue(draft.issue, locale)}</p>

@@ -1277,6 +1277,158 @@ it('rejects a mixed ruleset bootstrap without relabeling the old item', async ()
   )
 })
 
+it.each([true, false])(
+  'refreshes an unverified saved draft only when its original item is compatible (%s)',
+  async (compatible) => {
+    const current = {
+      ...initialFixture,
+      rulesetIdentity: 'current-rules',
+      metadata: { ...initialFixture.metadata, snapshotId: 'current-wand' },
+      state: {
+        ...initialFixture.state,
+        snapshotId: 'current-wand',
+        baseItemId: 'Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand13',
+        implicits: [],
+      },
+    }
+    const slot = {
+      id: 'original-slot',
+      side: 'PREFIX' as const,
+      modifierId: null,
+      minimumModifierLevel: 40 as const,
+      revealPool: 'ULAMAN',
+    }
+    const rebased = {
+      ...concreteInitial(current),
+      rarity: 'RARE' as const,
+      augmentSockets: 2,
+      installedAugments: [{ slotIndex: 1, augmentId: 'Lesser_Storm_Rune' }],
+      equipmentQuality: 0,
+      desecrated: [slot],
+    }
+    const oldSource = {
+      item: { ...rebased, snapshotId: 'previous-wand' },
+      rulesetIdentity: 'previous-rules',
+    }
+    const text = 'Edited text that must stay exactly as entered'
+    saveSupport('support-test-start', {
+      base: 'dueling',
+      text,
+      item: null,
+      rulesetIdentity: null,
+      textEditSource: oldSource,
+      abstractQuality40: false,
+      editing: true,
+      started: false,
+      levelEdited: false,
+      searchRequest: null,
+    })
+    const check = vi.fn()
+    vi.mocked(loadProvenance).mockResolvedValue({
+      ...requestFixture().start.provenance,
+      rulesetIdentity: current.rulesetIdentity,
+    })
+    const reply = (body: unknown) => {
+      const response = jsonResponse(body)
+      response.headers.set('X-Crafting-Ruleset', current.rulesetIdentity)
+      return response
+    }
+    vi.stubGlobal(
+      'fetch',
+      vi.fn(async (input: RequestInfo | URL, init?: RequestInit) => {
+        const url = String(input)
+        if (url.includes('/registry'))
+          return reply({ workbenchBases: { dueling: {} }, entries: [] })
+        if (url.includes('/catalog?'))
+          return reply({
+            catalogVersion: 'test-catalog',
+            context: {
+              snapshotId: rebased.snapshotId,
+              baseItemId: rebased.baseItemId,
+              itemLevel: rebased.itemLevel,
+            },
+          })
+        if (!url.endsWith('/session-compatibility')) return reply(current)
+        check(
+          new Headers(init?.headers).get('X-Crafting-Ruleset'),
+          JSON.parse(String(init?.body)),
+        )
+        return reply({
+          compatible,
+          sameRules: false,
+          compatibilityId: compatible ? 'wand-rules' : null,
+          baseCompatibilityId: compatible ? 'wand-rules' : null,
+          state: compatible ? rebased : null,
+          reasons: compatible ? [] : ['INVALID_STATE'],
+          abyss: compatible
+            ? {
+                item: { ...rebased, desecrated: [] },
+                slots: [{ ...slot, modifier: null, desecrated: true }],
+                offer: null,
+              }
+            : null,
+        })
+      }),
+    )
+    await setup([], false)
+    fireEvent.click(screen.getByRole('button', { name: 'Import item text' }))
+    const dialog = within(
+      screen.getByRole('dialog', { name: 'Import item text' }),
+    )
+    const refresh = await dialog.findByRole('button', { name: reloadLabel })
+    await waitFor(() => expect(refresh).toBeEnabled())
+    fireEvent.click(refresh)
+    await waitFor(() =>
+      expect(check).toHaveBeenCalledWith(current.rulesetIdentity, {
+        state: oldSource.item,
+      }),
+    )
+    if (!compatible) {
+      await waitFor(() => expect(refresh).toBeEnabled())
+      expect(loadStart('support-test-start')?.textEditSource).toEqual(oldSource)
+      expect(dialog.getByLabelText('Starting item text')).toHaveValue(text)
+      expect(mapSolarText).not.toHaveBeenCalled()
+      return
+    }
+    await waitFor(() =>
+      expect(loadStart('support-test-start')).toMatchObject({
+        text,
+        item: null,
+        rulesetIdentity: null,
+        textEditSource: {
+          item: rebased,
+          rulesetIdentity: current.rulesetIdentity,
+        },
+      }),
+    )
+    expect(dialog.getByLabelText('Starting item text')).toHaveValue(text)
+    vi.mocked(parseItemText).mockResolvedValueOnce(
+      parsed('Dueling Wand', 'Wands'),
+    )
+    vi.mocked(mapSolarText).mockResolvedValueOnce({
+      mapped: true,
+      state: { ...rebased, itemLevel: 84 },
+      issues: [],
+    })
+    fireEvent.click(dialog.getByRole('button', { name: 'Check item text' }))
+    await waitFor(() =>
+      expect(mapSolarText).toHaveBeenCalledWith(
+        text,
+        expect.any(AbortSignal),
+        current.modifiers,
+        current.rulesetIdentity,
+        rebased,
+      ),
+    )
+    await waitFor(() =>
+      expect(loadStart('support-test-start')?.item).toMatchObject({
+        ...rebased,
+        itemLevel: 84,
+      }),
+    )
+  },
+)
+
 it('allows exactly one explicit fracture and prevents rarity loss until it is switched off', async () => {
   await setup()
   const rarity = screen.getByLabelText('Starting rarity')

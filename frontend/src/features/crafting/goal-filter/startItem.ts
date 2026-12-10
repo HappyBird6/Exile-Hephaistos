@@ -1,5 +1,5 @@
 import type { Definition, Initial } from '../craftingApi'
-import type { ConcreteItem, DesecratedSlot } from '../workbenchApi'
+import type { ConcreteItem } from '../workbenchApi'
 import { rolledText } from '../workbenchApi'
 import {
   isExplicitOption,
@@ -8,6 +8,7 @@ import {
 } from '../itemCardData'
 import { localizedModifierText } from '../localizedModifiers'
 import {
+  desecratedSlotConstraints,
   hasVerifiedClipboardValues,
   modifierClipboardText,
 } from '../item-text/modifierClipboardText'
@@ -324,7 +325,7 @@ export function startText(
         (definition?.affixType === 'PREFIX' ||
           definition?.affixType === 'SUFFIX')
           ? [
-              `{ ${layer ? `${layer} ` : ''}${definition.affixType === 'PREFIX' ? 'Prefix' : 'Suffix'} Modifier "${definition.name}"${definition.tier > 0 ? ` (Tier: ${definition.tier})` : ''}${slot ? slotConstraints(slot) : ''} }`,
+              `{ ${layer ? `${layer} ` : ''}${definition.affixType === 'PREFIX' ? 'Prefix' : 'Suffix'} Modifier "${definition.name}"${definition.tier > 0 ? ` (Tier: ${definition.tier})` : ''}${slot ? desecratedSlotConstraints(slot) : ''} }`,
             ]
           : []
       const marker = layer ? ` (${layer.toLowerCase()})` : ''
@@ -334,15 +335,9 @@ export function startText(
       .filter((slot) => slot.modifierId === null)
       .map(
         (slot) =>
-          `Desecrated ${slot.side === 'PREFIX' ? 'Prefix' : 'Suffix'}${slotConstraints(slot)}`,
+          `Desecrated ${slot.side === 'PREFIX' ? 'Prefix' : 'Suffix'}${desecratedSlotConstraints(slot)}`,
       ),
   ].join('\n')
-}
-function slotConstraints(slot: DesecratedSlot) {
-  const level = slot.minimumModifierLevel
-    ? ` (Minimum Modifier Level: ${slot.minimumModifierLevel})`
-    : ''
-  return level + (slot.revealPool ? ` (Reveal Pool: ${slot.revealPool})` : '')
 }
 /** Store a manually selected revealed effect in the same slot form as an imported item. */
 export function appendStartModifier(

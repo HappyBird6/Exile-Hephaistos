@@ -1874,6 +1874,7 @@ function ReadyCraftingPage({
           result.catalog.modifiers,
           baseTexts[result.base]!.split('\n').at(-1)!,
           baseClass(result.base),
+          true,
         ),
       )
       setSelected(null)
@@ -1984,6 +1985,7 @@ function ReadyCraftingPage({
           initial.data.modifiers,
           baseName,
           baseClass(catalogBase),
+          true,
         )
       : null
   const textContext = JSON.stringify([

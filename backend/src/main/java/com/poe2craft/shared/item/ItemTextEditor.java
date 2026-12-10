@@ -46,7 +46,7 @@ public final class ItemTextEditor {
           "Modifier edits cannot reconstruct desecrated slots or sanctification factors.");
     if (!desecratedMarkers(before).equals(desecratedMarkers(next)))
       return blocked(
-          "Desecrated slot markers are protected. Keep the original slot and direction.");
+          "Desecrated slot markers are protected. Keep the original slot, direction, minimum modifier level and reveal pool.");
     var observed = next.observations();
     var previousObserved = before.observations();
     Integer expectedSockets =
@@ -114,13 +114,23 @@ public final class ItemTextEditor {
     return new SolarTextMapper.Result(false, null, List.of(new SolarTextMapper.Issue(0, message)));
   }
 
-  private record DesecratedMarker(ModifierDefinition.AffixType side, String modifierId) {}
+  private record DesecratedMarker(
+      ModifierDefinition.AffixType side,
+      String modifierId,
+      Integer minimumModifierLevel,
+      String revealPool) {}
 
   private static Map<DesecratedMarker, Long> desecratedMarkers(ItemState state) {
     return state.desecrated().stream()
         .collect(
             Collectors.groupingBy(
-                slot -> new DesecratedMarker(slot.side(), slot.modifierId()),
+                // Only hidden slots use these constraints for future draws. Revealed markers in
+                // game clipboard text may omit the constraints the slot had before revealing.
+                slot ->
+                    slot.modifierId() == null
+                        ? new DesecratedMarker(
+                            slot.side(), null, slot.minimumModifierLevel(), slot.revealPool())
+                        : new DesecratedMarker(slot.side(), slot.modifierId(), null, null),
                 Collectors.counting()));
   }
 }

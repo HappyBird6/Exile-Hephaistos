@@ -1,5 +1,6 @@
 import { modifierTemplates as display } from '../../../shared/i18n/localeData'
 import type { Definition } from '../craftingApi'
+import type { DesecratedSlot } from '../workbenchApi'
 
 type Binding = {
   englishText: string
@@ -21,6 +22,13 @@ export const visibleClipboardText = (text: string) =>
     )
     .join('\n')
 const range = /\((-?\d+(?:\.\d+)?)\s*[—–-]\s*(-?\d+(?:\.\d+)?)\)/g
+
+export function desecratedSlotConstraints(slot: DesecratedSlot) {
+  const level = slot.minimumModifierLevel
+    ? ` (Minimum Modifier Level: ${slot.minimumModifierLevel})`
+    : ''
+  return level + (slot.revealPool ? ` (Reveal Pool: ${slot.revealPool})` : '')
+}
 
 export function hasVerifiedClipboardValues(definition: Definition): boolean {
   const binding = bindings[definition.id]

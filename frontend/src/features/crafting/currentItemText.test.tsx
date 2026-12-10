@@ -205,6 +205,17 @@ it('exports game desecration markers without adding private reveal constraints',
   expect(text).not.toContain('+6(5-8) to Strength (desecrated)')
   expect(text).toContain('Desecrated Suffix')
   expect(text).not.toMatch(/Minimum Modifier Level|Reveal Pool/)
+  expect(
+    currentItemText(
+      state,
+      initialFixture.modifiers,
+      'Solar Amulet',
+      'Amulets',
+      true,
+    ),
+  ).toContain(
+    'Desecrated Suffix (Minimum Modifier Level: 40) (Reveal Pool: ULAMAN)',
+  )
   expect(text).toMatch(/Corrupted$/)
   expect(JSON.stringify(state)).toBe(before)
 })

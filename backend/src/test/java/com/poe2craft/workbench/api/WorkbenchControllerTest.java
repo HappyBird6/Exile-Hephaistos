@@ -616,7 +616,7 @@ class WorkbenchControllerTest {
         56% increased Spell Damage (desecrated)
         Minions deal 63% increased Damage (desecrated)
         --------
-        Desecrated Prefix
+        Desecrated Prefix (Minimum Modifier Level: 40) (Reveal Pool: ULAMAN)
         """;
     var imported = successBody(workbenchPost("map-text", Map.of("text", wand))).required("state");
     assertThat(imported.required("explicits").size()).isEqualTo(1);
@@ -639,8 +639,12 @@ class WorkbenchControllerTest {
     assertThat(state.required("desecrated")).isEqualTo(imported.required("desecrated"));
     for (String changed :
         List.of(
-            edited.replace("\nDesecrated Prefix\n", "\nDesecrated Suffix\n"),
-            edited.replace("\nDesecrated Prefix\n", "\n"))) {
+            edited.replace("\nDesecrated Prefix (", "\nDesecrated Suffix ("),
+            edited.replaceAll("(?m)^Desecrated Prefix .*\\n", ""),
+            edited.replace("(Reveal Pool: ULAMAN)", "(Reveal Pool: AMANAMU)"),
+            edited.replace(" (Reveal Pool: ULAMAN)", ""),
+            edited.replace(
+                "Desecrated Prefix (Minimum Modifier Level: 40)", "Desecrated Prefix"))) {
       for (String endpoint : List.of("edit-text", "prepare-text")) {
         var rejected =
             successBody(workbenchPost(endpoint, Map.of("text", changed, "state", imported)));
@@ -649,6 +653,13 @@ class WorkbenchControllerTest {
         assertThat(rejected.at("/issues/0/message").asText()).contains("Desecrated slot markers");
       }
     }
+    var unsupportedLevel =
+        edited.replace(
+            "Desecrated Prefix (Minimum Modifier Level: 40)",
+            "Desecrated Prefix (Minimum Modifier Level: 41)");
+    workbenchPost("edit-text", Map.of("text", unsupportedLevel, "state", imported))
+        .andExpect(status().isOk())
+        .andExpect(jsonPath("$.mapped").value(false));
   }
 
   @org.junit.jupiter.params.ParameterizedTest
