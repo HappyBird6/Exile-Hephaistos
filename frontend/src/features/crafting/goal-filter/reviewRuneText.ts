@@ -7,7 +7,7 @@ const withoutMarker = (line: string) => line.replace(runeMarker, '')
 export function reviewRuneText(
   parsed: Pick<Item, 'text' | 'modifiers'>,
   installedEffects: string[],
-  observedEffects: string[],
+  observedEffects: { original: string; rendered: string }[],
 ) {
   const current = installedEffects
     .flatMap((line) => line.split(/\r\n|\n|\r/))
@@ -24,21 +24,27 @@ export function reviewRuneText(
 
   const normalize = (row: string) =>
     withoutMarker(row).trim().replace(/\s+/g, ' ')
-  for (const observation of observedEffects) {
+  for (const { original, rendered } of observedEffects) {
     // Rune name properties are parsed separately and can never be replacement targets.
-    if (observation.trimStart().startsWith('Rune:')) continue
-    const rows = observation.split(/\r\n|\n|\r/)
-    const observedRow = rows.at(-1)!
-    const header = rows.slice(0, -1).join('\n')
-    // Prefer the exact saved text when several rows have the same effect.
-    const exact = effects.findIndex(
-      ({ metadata, source }) =>
-        (metadata?.raw ?? '') === header && source.raw === observedRow,
+    if (original.trimStart().startsWith('Rune:')) continue
+    const candidates = [original, rendered].map((text) => {
+      const rows = text.split(/\r\n|\n|\r/)
+      const raw = rows.pop()!
+      return { raw, header: rows.join('\n'), normalized: normalize(raw) }
+    })
+    // Prefer exact text, including its header, over a difference in display formatting.
+    const exact = effects.findIndex(({ metadata, source }) =>
+      candidates.some(
+        ({ raw, header }) =>
+          (metadata?.raw ?? '') === header && source.raw === raw,
+      ),
     )
     const match =
       exact < 0
-        ? effects.findIndex(
-            ({ source }) => normalize(source.raw) === normalize(observedRow),
+        ? effects.findIndex(({ source }) =>
+            candidates.some(
+              ({ normalized }) => normalize(source.raw) === normalized,
+            ),
           )
         : exact
     // Without a match it is unsafe to treat the remaining rows as installed effects.

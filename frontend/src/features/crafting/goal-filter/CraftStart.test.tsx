@@ -1287,6 +1287,8 @@ it.each([
 ])(
   'refreshes an unverified saved draft only when its original item is compatible (%s)',
   async ({ compatible, switchTabs, runePatch }) => {
+    const augmentStrength = 'augment-strength'
+    const augmentStrengthStat = 'local_socketed_items_effect_+%'
     const current = {
       ...initialFixture,
       rulesetIdentity: 'current-rules',
@@ -1297,6 +1299,15 @@ it.each([
         baseItemId: 'Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand13',
         implicits: [],
       },
+      modifiers: {
+        ...initialFixture.modifiers,
+        [augmentStrength]: {
+          ...initialFixture.modifiers.s!,
+          id: augmentStrength,
+          text: '30% increased effect of Socketed Augment Items',
+          stats: [{ id: augmentStrengthStat, min: 30, max: 30 }],
+        },
+      },
     }
     const slot = {
       id: 'original-slot',
@@ -1306,7 +1317,8 @@ it.each([
       revealPool: 'ULAMAN',
     }
     const runeHeader = '{ Rune Modifier }'
-    const unidentified = '4% increased Damage while stationary'
+    const originalUnidentified = '4% increased Damage while stationary'
+    const unidentified = '5% increased Damage while stationary'
     const rebased = {
       ...concreteInitial(current),
       rarity: 'RARE' as const,
@@ -1324,9 +1336,15 @@ it.each([
         ? {
             observations: {
               socketCount: null,
-              augmentEffects: [`${runeHeader}\n${unidentified}`],
+              augmentEffects: [`${runeHeader}\n${originalUnidentified}`],
               grantedSkills: [],
             },
+            explicits: [
+              {
+                modifierId: augmentStrength,
+                values: { [augmentStrengthStat]: 30 },
+              },
+            ],
           }
         : {}),
       equipmentQuality: 0,
@@ -1336,10 +1354,10 @@ it.each([
       item: { ...rebased, snapshotId: 'previous-wand' },
       rulesetIdentity: 'previous-rules',
     }
-    const oldEffect = 'Gain 6% of Damage as Extra Fire Damage'
-    const currentEffect = oldEffect.replace('6%', '12%')
+    const oldEffect = 'Gain 7% of Damage as Extra Fire Damage'
+    const currentEffect = oldEffect.replace('7%', '15%')
     const text = runePatch
-      ? `Item Class: Wands\nRarity: Rare\nEdited Wand\nDueling Wand\n--------\nItem Level: 84\n--------\nSockets: S S\n--------\n${runeHeader}\n+15 to Strength\n${unidentified}\n${oldEffect}\n--------\nGrants Skill: Spellslinger\nDesecrated Prefix (Minimum Modifier Level: 40) (Reveal Pool: ULAMAN)`
+      ? `Item Class: Wands\nRarity: Rare\nEdited Wand\nDueling Wand\n--------\nItem Level: 84\n--------\nSockets: S S\n--------\n${runeHeader}\n+19 to Strength\n${unidentified}\n${oldEffect}\n--------\nGrants Skill: Spellslinger\nDesecrated Prefix (Minimum Modifier Level: 40) (Reveal Pool: ULAMAN)`
       : 'Edited text that must stay exactly as entered'
     if (runePatch) {
       setBonded(true)
@@ -1428,13 +1446,14 @@ it.each([
           baseCompatibilityId: compatible ? 'wand-rules' : null,
           state: compatible ? rebased : null,
           reasons: compatible ? [] : ['INVALID_STATE'],
-          abyss: compatible
-            ? {
-                item: { ...rebased, desecrated: [] },
-                slots: [{ ...slot, modifier: null, desecrated: true }],
-                offer: null,
-              }
-            : null,
+          abyss:
+            compatible && !runePatch
+              ? {
+                  item: { ...rebased, desecrated: [] },
+                  slots: [{ ...slot, modifier: null, desecrated: true }],
+                  offer: null,
+                }
+              : null,
         })
       }),
     )

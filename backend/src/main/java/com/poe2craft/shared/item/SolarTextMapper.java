@@ -432,21 +432,32 @@ public final class SolarTextMapper {
                         .doubleValue())
                 / 100;
     // Clipboard totals can match multiple rune combinations and cannot identify empty slots.
-    var resolved =
+    boolean reuseExistingAugments =
         before != null
-                && !before.installedAugments().isEmpty()
-                && before.baseItemId().equals(catalog.base().id())
-                && before.snapshotId().equals(catalog.metadata().snapshotId())
-                && java.util.Objects.equals(before.augmentSockets(), observedSockets)
-                && SocketAugmentText.sameEffects(
-                    SocketAugmentText.effects(before, catalog), augmentEffects)
+            && !before.installedAugments().isEmpty()
+            && before.baseItemId().equals(catalog.base().id())
+            && before.snapshotId().equals(catalog.metadata().snapshotId())
+            && java.util.Objects.equals(before.augmentSockets(), observedSockets)
+            && SocketAugmentText.sameEffects(
+                SocketAugmentText.effects(before, catalog), augmentEffects);
+    var resolved =
+        reuseExistingAugments
             ? new SocketAugmentText.Resolution(
                 before.installedAugments(),
                 before.observations() == null ? List.of() : before.observations().augmentEffects())
             : SocketAugmentText.resolve(
                 catalog.base().id(), observedSockets, augmentEffects, multiplier);
-    double observedScale =
-        SocketAugmentEffects.runeMultiplier(catalog.base().id(), resolved.installed(), multiplier);
+    Double observedScale = null;
+    if (!resolved.unidentified().isEmpty()) {
+      // Reused observation text still represents its original strength.
+      if (reuseExistingAugments) observedScale = before.observations().augmentEffectScale();
+      else {
+        double scale =
+            SocketAugmentEffects.runeMultiplier(
+                catalog.base().id(), resolved.installed(), multiplier);
+        if (scale != 1) observedScale = scale;
+      }
+    }
     Integer maximumSockets = BaseRegistry.socketExecutionMaximum(catalog.base().id());
     if (observedSockets != null && maximumSockets != null && observedSockets <= maximumSockets)
       sockets = observedSockets;
@@ -455,10 +466,7 @@ public final class SolarTextMapper {
         unresolvedSocketCount == null && resolved.unidentified().isEmpty() && skills.isEmpty()
             ? null
             : new ItemObservations(
-                unresolvedSocketCount,
-                resolved.unidentified(),
-                skills,
-                !resolved.unidentified().isEmpty() && observedScale != 1 ? observedScale : null);
+                unresolvedSocketCount, resolved.unidentified(), skills, observedScale);
     var state =
         new ItemState(
                 catalog.metadata().snapshotId(),

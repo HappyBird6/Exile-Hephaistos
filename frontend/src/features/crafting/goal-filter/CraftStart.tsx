@@ -3,7 +3,10 @@ import { releaseMessages } from '../releaseMessages'
 import { infuserSupportsBase } from '../qualityInfuser'
 import { CraftingRules } from './CraftingRules'
 import { augmentEffect } from '../socketAugments'
-import { installedAugmentEffects } from '../augmentEffects'
+import {
+  installedAugmentEffects,
+  observedAugmentEffectRows,
+} from '../augmentEffects'
 import { supportLayoutMessages } from '../supportLayoutMessages'
 import { resetMessages } from './resetMessages'
 import { currentPresetGoal, type PresetEditor } from './supportPresetStorage'
@@ -337,7 +340,10 @@ export function CraftStart({
             false,
             selected.initial.modifiers,
           ).map(({ english }) => english),
-          draft.textEditSource.item.observations?.augmentEffects ?? [],
+          observedAugmentEffectRows(
+            draft.textEditSource.item,
+            selected.initial.modifiers,
+          ),
         )
       : null
   const provenance = useQuery({

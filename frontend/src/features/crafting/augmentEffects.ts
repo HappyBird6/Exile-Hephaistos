@@ -197,12 +197,11 @@ export function augmentEffectText(
   ]
 }
 
-/** Unidentified copied effects are treated as Rune effects, anchored at their imported strength. */
-export function observedAugmentEffects(
+/** Keep the copied text paired with its value at the item's current Rune effect strength. */
+export function observedAugmentEffectRows(
   state: ConcreteItem,
-  bonded = false,
-  definitions: Record<string, Definition> = {},
-): string[] {
+  definitions: Record<string, Definition>,
+) {
   const genericPercent = socketEffectPercent(state, definitions)
   const amount =
     (genericPercent +
@@ -212,12 +211,25 @@ export function observedAugmentEffects(
       )) /
     100
   const anchor = state.observations?.augmentEffectScale ?? 1
-  const effects = (state.observations?.augmentEffects ?? []).map((text) =>
-    amount === anchor
-      ? text
-      : text.replace(/-?\d+(?:\.\d+)?/g, (n) =>
-          scaledAugmentNumber(n, amount, anchor),
-        ),
+  return (state.observations?.augmentEffects ?? []).map((original) => ({
+    original,
+    rendered:
+      amount === anchor
+        ? original
+        : original.replace(/-?\d+(?:\.\d+)?/g, (n) =>
+            scaledAugmentNumber(n, amount, anchor),
+          ),
+  }))
+}
+
+/** Unidentified copied effects are treated as Rune effects, anchored at their imported strength. */
+export function observedAugmentEffects(
+  state: ConcreteItem,
+  bonded = false,
+  definitions: Record<string, Definition> = {},
+): string[] {
+  const effects = observedAugmentEffectRows(state, definitions).map(
+    ({ rendered }) => rendered,
   )
   const renderedBonded = installedAugmentEffects(
     state,

@@ -26,8 +26,9 @@ it('replaces only parsed effect rows and retains the draft’s mixed line ending
     modifiers: [runeRow(4, 'Old Rune (rune)'), runeRow(6, 'Other Rune (rune)')],
   }
   const current = ['New Rune']
+  const named = 'Rune: An observed augment'
   expect(
-    reviewRuneText(parsed, current, ['Rune: An observed augment']),
+    reviewRuneText(parsed, current, [{ original: named, rendered: named }]),
   ).toEqual({
     previous: ['Old Rune (rune)', 'Other Rune (rune)'],
     current: ['New Rune (rune)'],
@@ -80,29 +81,43 @@ it('keeps unchanged effects in place when the catalog lists a different order', 
   ).toBe('{ Rune Modifier }\n+15 to Strength\n12% Extra Fire')
 })
 
-it('retains unidentified effects and their original formatting under a shared Rune header', () => {
-  const header = {
-    raw: '{ Rune Modifier }',
-    number: 1,
-    kind: 'CONTENT' as const,
-    section: 1,
-  }
-  const observed = '  4% increased Damage while stationary '
-  const parsed = {
-    text: {
-      originalText: `${header.raw}\r\n${observed}\n+14 to Strength`,
-      lines: [],
-    },
-    modifiers: [
-      runeRow(2, observed, header),
-      runeRow(3, '+14 to Strength', header),
-    ],
-  }
-  expect(
-    reviewRuneText(parsed, ['+15 to Strength'], [`${header.raw}\n${observed}`]),
-  ).toEqual({
-    previous: ['+14 to Strength'],
-    current: ['+15 to Strength (rune)'],
-    text: `${header.raw}\r\n${observed}\n+15 to Strength`,
-  })
-})
+it.each([4, 5])(
+  'retains the %i%% unidentified effect and its original formatting under a shared Rune header',
+  (amount) => {
+    const header = {
+      raw: '{ Rune Modifier }',
+      number: 1,
+      kind: 'CONTENT' as const,
+      section: 1,
+    }
+    const line = (value: number) =>
+      `  ${value}% increased Damage while stationary `
+    const observed = line(amount)
+    const parsed = {
+      text: {
+        originalText: `${header.raw}\r\n${observed}\n+14 to Strength`,
+        lines: [],
+      },
+      modifiers: [
+        runeRow(2, observed, header),
+        runeRow(3, '+14 to Strength', header),
+      ],
+    }
+    expect(
+      reviewRuneText(
+        parsed,
+        ['+15 to Strength'],
+        [
+          {
+            original: `${header.raw}\n${line(4)}`,
+            rendered: `${header.raw}\n${line(5)}`,
+          },
+        ],
+      ),
+    ).toEqual({
+      previous: ['+14 to Strength'],
+      current: ['+15 to Strength (rune)'],
+      text: `${header.raw}\r\n${observed}\n+15 to Strength`,
+    })
+  },
+)

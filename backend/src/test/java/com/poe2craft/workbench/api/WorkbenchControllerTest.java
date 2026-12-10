@@ -651,6 +651,52 @@ class WorkbenchControllerTest {
   }
 
   @Test
+  void rechecksScaledUnidentifiedEffectsWithoutChangingTheirImportedStrength() throws Exception {
+    String gloves =
+        """
+        Item Class: Gloves
+        Rarity: Rare
+        Imported Gloves
+        Stocky Mitts
+        --------
+        Item Level: 82
+        --------
+        Sockets: S S
+        --------
+        { Rune Modifier }
+        Can have 1 additional Crafted Modifiers
+        4% increased Damage while stationary
+        """;
+    var original = successBody(workbenchPost("map-text", Map.of("text", gloves))).required("state");
+    assertThat(original.at("/installedAugments/0/augmentId").asText())
+        .isEqualTo("Astrids_Creativity");
+    String scaledText =
+        gloves.replace("4% increased Damage", "6% increased Damage")
+            + "--------\n60% increased effect of Socketed Augment Items";
+    var scaled =
+        (ObjectNode)
+            successBody(workbenchPost("map-text", Map.of("text", scaledText))).required("state");
+    scaled.set("observations", original.required("observations"));
+
+    String edited = scaledText.replace("Item Level: 82", "Item Level: 83");
+    var result = successBody(workbenchPost("edit-text", Map.of("text", edited, "state", scaled)));
+    assertThat(result.at("/state/itemLevel").asInt()).isEqualTo(83);
+    assertThat(result.at("/state/observations")).isEqualTo(original.required("observations"));
+    assertThat(result.at("/state/installedAugments"))
+        .isEqualTo(original.required("installedAugments"));
+
+    workbenchPost(
+            "edit-text",
+            Map.of(
+                "text",
+                edited.replace("6% increased Damage", "4% increased Damage"),
+                "state",
+                scaled))
+        .andExpect(status().isOk())
+        .andExpect(jsonPath("$.mapped").value(false));
+  }
+
+  @Test
   void importsRetiredWandBleedAndKeepsItsRollAndRevealSlotWhenEditingLevel() throws Exception {
     String wand =
         """
