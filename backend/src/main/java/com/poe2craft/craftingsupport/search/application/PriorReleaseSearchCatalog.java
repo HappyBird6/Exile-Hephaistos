@@ -20,6 +20,10 @@ import java.util.zip.GZIPInputStream;
 
 /** 이전 배포 시점의 카탈로그와 모델을 저장 결과 읽기에만 사용한다. */
 public final class PriorReleaseSearchCatalog {
+  // bd7f5fad와 3b59b9a5는 생명의 가지의 유산 변경 이전의 공통 규칙을 사용한다.
+  private static final String V10_BD7F =
+      "reviewed-equipment-1.0-v3-339dee8a08ef3a793ea43a80757229221f8db642e3cb476893260df351bb4e0a";
+
   private static final String V10_2412 =
       "reviewed-equipment-1.0-v2-f1a29f4d0f5ec5f36bdfbc580b732ab93b91e3d7e9168bd801e162a31bba5aec";
 
@@ -61,6 +65,12 @@ public final class PriorReleaseSearchCatalog {
         load(V10_23DE, "23de", "43f74faf2da2c960c3df66c2f20553525b1273cc4ba1dd0673fd8dbf404f55cf");
   }
 
+  /** 구버전 요청이 들어올 때만 bd7f5fad에서 보관한 규칙과 카탈로그를 읽는다. */
+  private static final class ReleaseBd7fArchive {
+    static final Archive VALUE =
+        load(V10_BD7F, "bd7f", "0094909f3b73d48122d040529c6b6232e400dae7164f0f1b938f1be1e6836277");
+  }
+
   /** 저장 요청의 규칙 식별자가 실제로 보관한 배포본 중 하나인지 확인한다. */
   public static boolean supports(MethodSearchProtocol.Create request) {
     if (request == null || request.start() == null || request.start().provenance() == null)
@@ -70,7 +80,8 @@ public final class PriorReleaseSearchCatalog {
         || V10_EC73.equals(identity)
         || V10_9A9C.equals(identity)
         || V10_23DE.equals(identity)
-        || V10_2412.equals(identity);
+        || V10_2412.equals(identity)
+        || V10_BD7F.equals(identity);
   }
 
   /** 원본 출처, 베이스·스냅샷, 목표 판본을 확인한 뒤 당시의 표시 자료를 반환한다. */
@@ -83,6 +94,7 @@ public final class PriorReleaseSearchCatalog {
           case V10_9A9C -> Release9a9cArchive.VALUE;
           case V10_23DE -> Release23deArchive.VALUE;
           case V10_2412 -> Release2412Archive.VALUE;
+          case V10_BD7F -> ReleaseBd7fArchive.VALUE;
           default -> throw new IllegalArgumentException("Unarchived ruleset");
         };
     var item = request.start().item();

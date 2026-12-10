@@ -33,7 +33,7 @@ class PriorReleaseAutomaticResultTest {
   private final ObjectMapper json = new ObjectMapper();
 
   @ParameterizedTest
-  @ValueSource(strings = {"798d", "ec73", "9a9c", "5277", "23de", "2412", "ec73-partial"})
+  @ValueSource(strings = {"798d", "ec73", "9a9c", "5277", "23de", "2412", "bd7f", "ec73-partial"})
   void readsOriginalResultsWithoutResumingOrChangingTheSavedFile(String revision) throws Exception {
     boolean partial = revision.equals("ec73-partial");
     String source = partial ? "ec73" : revision;
@@ -80,6 +80,7 @@ class PriorReleaseAutomaticResultTest {
       assertThat(output.required("methods")).isEqualTo(expected.required("methods"));
       if (source.equals("23de")
           || source.equals("2412")
+          || source.equals("bd7f")
           || source.equals("9a9c")
           || source.equals("5277")) {
         assertThat(output.required("candidates")).isEqualTo(expected.required("candidates"));

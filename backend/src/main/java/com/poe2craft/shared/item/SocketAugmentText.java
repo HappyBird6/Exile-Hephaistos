@@ -18,9 +18,9 @@ import java.util.regex.Pattern;
  * unidentified에 남긴다. search는 후보 순서를 고정한 역추적으로 chosen/solutions를 갱신하되 재귀 복귀 때 chosen을 복원한다. fits는
  * 수치별 포함 여부, add는 같은 차원 수치 합(차원 불일치 예외), effect는 단순 문장 파싱, normalize는 표시 장식·공백·대소문자를 정규화한다.
  *
- * <p>sameEffects는 fingerprint의 구조별 합계를 비교한다. fingerprint는 해석 불가 문장도 opaque 키로 보존한다. effects의 두
- * 오버로드는 상태와 선택적 카탈로그로 증강물 배율·우상 결합·미해석 관측 효과를 렌더링한다. affectsCrafting은 문장이 제작 구조를 바꾸거나 알려지지 않은 효과인지
- * 보수적으로 판정한다. 모든 공개 메서드는 입력 상태·공유 JSON을 수정하지 않는다.
+ * <p>sameEffects는 fingerprint의 구조별 합계와 고정 발동 문구의 등장 횟수를 비교한다. fingerprint는 해석 불가 문장도 opaque 키로
+ * 보존한다. effects의 두 오버로드는 상태와 선택적 카탈로그로 증강물 배율·우상 결합·미해석 관측 효과를 렌더링한다. affectsCrafting은 문장이 제작 구조를
+ * 바꾸거나 알려지지 않은 효과인지 보수적으로 판정한다. 모든 공개 메서드는 입력 상태·공유 JSON을 수정하지 않는다.
  *
  * <p>필드·상수:
  *
@@ -278,6 +278,9 @@ public final class SocketAugmentText {
 
   private static Effect effect(String source) {
     String text = normalize(source);
+    // Spend thresholds are conditions, so only identical lines contribute to this count.
+    if (text.startsWith("after spending "))
+      return new Effect("trigger:" + text, List.of(BigDecimal.ONE));
     if (COMPLEX.matcher(text).find()) return null;
     var numbers = NUMBER.matcher(text);
     var amounts = new ArrayList<BigDecimal>();

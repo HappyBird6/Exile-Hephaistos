@@ -697,6 +697,51 @@ class WorkbenchControllerTest {
   }
 
   @Test
+  void importsAndRechecksLifesprigManaThresholdWithoutAddingSeparateLines() throws Exception {
+    String threshold = "After spending 200 Mana your next plant skill will be Overgrown";
+    String halfThreshold = threshold.replace("200", "100");
+    String text =
+        """
+        Item Class: Wands
+        Rarity: Rare
+        Imported Wand
+        Dueling Wand
+        --------
+        Item Level: 82
+        --------
+        Sockets: S S
+        --------
+        { Rune Modifier }
+        """
+            + threshold;
+    var known = successBody(workbenchPost("map-text", Map.of("text", text))).required("state");
+    assertThat(known.at("/installedAugments/0/augmentId").asText())
+        .isEqualTo("Legacy_of_Lifesprig");
+
+    String edited = text.replace("Item Level: 82", "Item Level: 83");
+    var validated = successBody(workbenchPost("edit-text", Map.of("text", edited, "state", known)));
+    assertThat(validated.at("/state/installedAugments"))
+        .isEqualTo(known.required("installedAugments"));
+    assertThat(validated.at("/state/itemLevel").asInt()).isEqualTo(83);
+
+    String split = edited.replace(threshold, halfThreshold + "\n" + halfThreshold);
+    var unresolved =
+        successBody(workbenchPost("map-text", Map.of("text", split))).required("state");
+    assertThat(unresolved.path("installedAugments").isEmpty()).isTrue();
+    var observations = unresolved.at("/observations/augmentEffects");
+    assertThat(observations)
+        .hasSize(2)
+        .allSatisfy(
+            line -> assertThat(line.asText()).isEqualTo("{ Rune Modifier }\n" + halfThreshold));
+    workbenchPost("edit-text", Map.of("text", split, "state", known))
+        .andExpect(status().isOk())
+        .andExpect(jsonPath("$.mapped").value(false))
+        .andExpect(
+            jsonPath("$.issues[0].message")
+                .value(org.hamcrest.Matchers.containsString("Socket and Rune lines")));
+  }
+
+  @Test
   void importsRetiredWandBleedAndKeepsItsRollAndRevealSlotWhenEditingLevel() throws Exception {
     String wand =
         """
