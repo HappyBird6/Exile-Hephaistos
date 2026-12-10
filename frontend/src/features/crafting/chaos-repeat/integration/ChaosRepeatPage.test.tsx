@@ -15,12 +15,8 @@ import {
   fixtureFetch,
   initialFixture,
 } from '../../../../shared/test/craftingFixtures'
-import {
-  currencyButton,
-  outerMaterialTab,
-} from '../../../../shared/test/workbenchQueries'
+import { currencyButton } from '../../../../shared/test/workbenchQueries'
 import { setLocale } from '../../../../shared/i18n/i18n'
-import { chaosRepeatControlMessages } from '../controls'
 
 let client: QueryClient
 let fetchMock: ReturnType<typeof vi.fn<typeof fixtureFetch>>
@@ -47,15 +43,12 @@ function show() {
     </QueryClientProvider>,
   )
 }
-const controls = () => screen.getByRole('group', { name: 'Chaos repeat mode' })
-const toggle = () =>
-  within(controls()).getByRole('button', { name: /1000 x.*Use/ })
+const controls = () => screen.getByRole('dialog', { name: 'Chaos repeat mode' })
+const toggle = () => screen.getByRole('button', { name: 'Chaos Orb x1000' })
 const slot = () =>
   screen.getByRole('button', {
     name: 'Use selected currency on the central item',
   })
-const shared = () =>
-  document.querySelector<HTMLElement>('.workbench-feedback-tooltip')!
 const craftingCalls = () =>
   fetchMock.mock.calls.filter(
     ([url]) =>
@@ -63,64 +56,51 @@ const craftingCalls = () =>
       !String(url).includes('/modifier-pools'),
   )
 
-it('edits the pattern and toggles mode without using currency or exposing a count editor', () => {
+it('opens from the item, cancels without applying and restores item focus', async () => {
   show()
   const before = localStorage.getItem(historyStorageKey)
-  fireEvent.change(screen.getByRole('textbox', { name: 'Pattern' }), {
-    target: { value: '^.+Life$' },
-  })
-  expect(within(controls()).getAllByRole('textbox')).toHaveLength(1)
-  expect(toggle()).toHaveAttribute('aria-pressed', 'false')
-  expect(toggle()).toHaveTextContent('1000 x')
+  expect(toggle()).toHaveTextContent('x1000')
   fireEvent.click(toggle())
   expect(toggle()).toHaveAttribute('aria-pressed', 'true')
-  fireEvent.click(toggle())
-  expect(toggle()).toHaveAttribute('aria-pressed', 'false')
+  expect(screen.queryByRole('dialog')).toBeNull()
+  const item = slot()
+  act(() => item.focus())
+  fireEvent.click(item)
+  expect(within(controls()).getByRole('combobox')).toHaveDisplayValue(
+    'Chaos Orb',
+  )
+  expect(within(controls()).getByRole('button', { name: 'Use' })).toBeDisabled()
+  fireEvent.change(
+    within(controls()).getByRole('textbox', { name: 'Pattern' }),
+    {
+      target: { value: '^.+Life$' },
+    },
+  )
+  fireEvent.click(within(controls()).getByRole('button', { name: 'Cancel' }))
+  await waitFor(() => expect(item).toHaveFocus())
+  expect(screen.queryByRole('dialog')).toBeNull()
   expect(localStorage.getItem(historyStorageKey)).toBe(before)
   expect(craftingCalls()).toHaveLength(0)
 })
 
-it('keeps the central item on its existing single-application path', async () => {
+it('replaces the repeat selection and sends ordinary Chaos through single crafting', async () => {
   show()
   fireEvent.click(toggle())
-  fireEvent.contextMenu(currencyButton('Orb of Transmutation'))
+  fireEvent.click(currencyButton('Chaos Orb'))
+  expect(toggle()).toHaveAttribute('aria-pressed', 'false')
   fireEvent.click(slot())
-  await waitFor(() =>
-    expect(localStorage.getItem(historyStorageKey)).toContain('TRANSMUTATION'),
-  )
-  expect(craftingCalls()).toHaveLength(1)
+  await waitFor(() => expect(craftingCalls()).toHaveLength(1))
   expect(String(craftingCalls()[0]![0])).toMatch(/\/workbench\/apply$/)
-  expect(toggle()).toHaveAttribute('aria-pressed', 'true')
+  expect(screen.queryByRole('dialog')).toBeNull()
 })
 
-it('adds the repeat hint to the same selected Chaos description and retains its source anchor', () => {
+it('shows the reveal modal without a confirm action when the item has no hidden options', () => {
   show()
-  const chaos = currencyButton('Greater Chaos Orb')
-  fireEvent.contextMenu(chaos)
-  fireEvent.focusIn(screen.getByRole('textbox', { name: 'Pattern' }))
-  expect(shared()).toHaveTextContent('Greater Chaos Orb')
-  expect(shared()).toHaveTextContent(chaosRepeatControlMessages.en.hint)
-  expect(chaos).toHaveAttribute('aria-describedby', 'material-description')
-  const link = within(shared()).getByRole('link', { name: 'PoE2DB' })
-  act(() => link.focus())
-  fireEvent.keyDown(link, { key: 'Escape' })
-  expect(shared()).toBeNull()
-  expect(chaos).toHaveAttribute('aria-pressed', 'false')
-  expect(chaos).toHaveFocus()
-})
-
-it('preserves an actually held other material when repeat controls show their hint', () => {
-  show()
-  fireEvent.click(outerMaterialTab('Essence'))
-  const essence = currencyButton('Greater Essence of the Body')
-  fireEvent.click(essence)
-  fireEvent.pointerEnter(controls())
-  fireEvent.click(toggle())
-  expect(essence).toHaveClass('is-held')
-  expect(shared()).toHaveTextContent('Greater Essence of the Body')
-  expect(shared()).not.toHaveTextContent(chaosRepeatControlMessages.en.hint)
-  expect(
-    shared().querySelector('.material-description__name'),
-  ).not.toHaveTextContent('Chaos')
+  fireEvent.click(screen.getByRole('button', { name: 'Desecrated Reveal' }))
+  fireEvent.click(slot())
+  const dialog = screen.getByRole('dialog', { name: 'Desecrated Reveal' })
+  expect(dialog).toHaveTextContent('There are no modifiers to reveal.')
+  expect(within(dialog).getAllByRole('button')).toHaveLength(1)
+  fireEvent.click(within(dialog).getByRole('button', { name: 'Cancel' }))
   expect(craftingCalls()).toHaveLength(0)
 })

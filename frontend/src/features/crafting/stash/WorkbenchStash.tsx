@@ -1,4 +1,3 @@
-import { isTouchActivation } from '../../../shared/touchInput'
 import { socketText } from '../socketAugments'
 import { useState } from 'react'
 import { useI18n } from '../../../shared/i18n/i18n'
@@ -69,10 +68,16 @@ export function WorkbenchStash({
     )
     return resource ? [resource] : []
   })
-  const pointer = (event: { clientX: number; clientY: number }) => ({
-    x: event.clientX,
-    y: event.clientY,
-  })
+  const pointer = ({
+    clientX,
+    clientY,
+  }: {
+    clientX: number
+    clientY: number
+  }) =>
+    Number.isFinite(clientX) && Number.isFinite(clientY)
+      ? { x: clientX, y: clientY }
+      : undefined
   function resourceButton(resource: WorkbenchResource) {
     return (
       <button
@@ -87,12 +92,12 @@ export function WorkbenchStash({
         }
         data-material-tooltip={resource.id}
         disabled={disabled}
-        draggable={!disabled}
+        draggable={!disabled && resource.category === 'Augments'}
         onClick={(event) => {
           const position = event.detail === 0 ? undefined : pointer(event)
-          if (isTouchActivation(event) || resource.category === 'Augments')
-            onSelect(resource, position)
-          else onPickUp(resource, position)
+          if (resource.category === 'Omen' && onActivateOmen)
+            onActivateOmen(resource, position)
+          else onSelect(resource, position)
         }}
         onContextMenu={(event) => {
           event.preventDefault()
@@ -102,6 +107,10 @@ export function WorkbenchStash({
           else onSelect(resource, pointer(event))
         }}
         onDragStart={(event) => {
+          if (disabled || resource.category !== 'Augments') {
+            event.preventDefault()
+            return
+          }
           event.dataTransfer.setData(stashDragType, resource.id)
           event.dataTransfer.effectAllowed = 'copy'
           onPickUp(resource, pointer(event))

@@ -21,13 +21,13 @@ import {
   startFilm,
 } from '../../workbenchHistory'
 import {
-  openWorkbenchPanel,
   currencyButton,
+  openWorkbenchPanel,
   outerMaterialTab,
 } from '../../../../shared/test/workbenchQueries'
 import { fixtureFetch } from '../../../../shared/test/craftingFixtures'
 import { locales, setLocale } from '../../../../shared/i18n/i18n'
-import { chaosRepeatControlMessages } from '../controls'
+import { chaosRepeatCurrencyIds } from '../controls'
 import type { ChaosRepeatCurrencyId } from '../controls'
 import type { ChaosRepeatRequest } from '../api'
 import {
@@ -124,24 +124,26 @@ function show() {
 }
 const slot = () => document.querySelector<HTMLButtonElement>('.item-slot')!
 const controlRegion = () =>
-  document.querySelector<HTMLElement>('.chaos-repeat-controls')!
+  document.querySelector<HTMLDialogElement>('dialog.custom-exalt-dialog[open]')!
 const stored = () => new LocalFilmRepository(localStorage).load()
 const notation = () =>
   document.querySelector<HTMLElement>('.wb-session-notation')!
-const shared = () =>
-  document.querySelector<HTMLElement>('.workbench-feedback-tooltip')!
+const repeatSlot = () =>
+  document.querySelector<HTMLButtonElement>(
+    '.workbench-special-slots button:nth-child(2)',
+  )!
 function configure(id: ChaosRepeatCurrencyId = 'Chaos_Orb') {
-  const toggle = controlRegion().querySelector<HTMLButtonElement>('button')!
-  if (toggle.getAttribute('aria-pressed') === 'false') fireEvent.click(toggle)
+  fireEvent.click(repeatSlot())
+  fireEvent.click(slot())
+  fireEvent.change(controlRegion().querySelector('select')!, {
+    target: { value: String(chaosRepeatCurrencyIds.indexOf(id)) },
+  })
   fireEvent.change(controlRegion().querySelector('input')!, {
     target: { value: '.' },
   })
-  fireEvent.contextMenu(
-    document.querySelector(
-      `.currency-catalog [data-material-tooltip="${id}"]`,
-    )!,
-  )
 }
+const submitRepeat = () =>
+  fireEvent.click(controlRegion().querySelector('button[type="submit"]')!)
 async function finished(uses = 3) {
   await waitFor(() =>
     expect(currentFrame(stored())?.chaosRepeat?.uses).toBe(uses),
@@ -168,7 +170,7 @@ it.each([
         ).toBeEnabled(),
       )
     configure(id)
-    fireEvent.click(slot())
+    submitRepeat()
     await finished()
     expect(requests).toHaveLength(1)
     expect(requests[0]).toMatchObject({
@@ -209,14 +211,14 @@ it.each(locales)(
     act(() => setLocale(locale))
     show()
     configure()
-    fireEvent.click(slot())
+    submitRepeat()
     await finished(1)
     expect(requests).toHaveLength(1)
     expect(requests[0]!.locale).toBe(locale)
     expect(
       document.querySelector('.workbench-feedback-panel'),
     ).toHaveTextContent(chaosRepeatResultMessage(locale, 'match', 1))
-    expect(document.querySelector('.chaos-repeat-controls__spinner')).toBeNull()
+    expect(controlRegion()).toBeNull()
   },
 )
 
@@ -246,7 +248,7 @@ it.each([
       ).toBeEnabled(),
     )
     configure(id)
-    fireEvent.click(slot())
+    submitRepeat()
     await finished()
     expect(requests).toHaveLength(1)
     expect(requests[0]).toMatchObject({
@@ -303,7 +305,7 @@ it.each(['LIMIT', 'INAPPLICABLE', 'ERROR'] as const)(
       ).toBeEnabled(),
     )
     configure('Perfect_Chaos_Orb')
-    fireEvent.click(slot())
+    submitRepeat()
     await finished(uses)
     expect(requests[0]!.activeOmens).toEqual(['Omen_of_Sinistral_Erasure'])
     expect(useItemDraft.getState().activeOmens).toEqual([
@@ -364,7 +366,7 @@ it.each([
       ).toBeEnabled(),
     )
     configure('Greater_Chaos_Orb')
-    fireEvent.click(slot())
+    submitRepeat()
     const resultKind =
       kind === 'no-use' || kind === 'zero-error'
         ? 'noUse'
@@ -402,7 +404,7 @@ it('rejects a late Abyss result when only the dormant part of the captured omen 
     ).toBeEnabled(),
   )
   configure()
-  fireEvent.click(slot())
+  submitRepeat()
   await waitFor(() => expect(requests).toHaveLength(1))
   expect(requests[0]!.activeOmens).toEqual(['Omen_of_Sinistral_Erasure'])
   const newer = ['Omen_of_Sinistral_Erasure', 'Omen_of_Dextral_Necromancy']
@@ -432,7 +434,7 @@ it('retains unknown omen IDs for rejection instead of silently filtering them wi
     ).toBeEnabled(),
   )
   configure()
-  fireEvent.click(slot())
+  submitRepeat()
   await waitFor(() =>
     expect(
       document.querySelector('.workbench-feedback-panel'),
@@ -448,7 +450,7 @@ it('treats the limit as a normal final result with the exact confirmed count', a
     batchResponse({ ...positive(request, body, 1000), termination: 'LIMIT' })
   show()
   configure('Chaos_Orb')
-  fireEvent.click(slot())
+  submitRepeat()
   await finished(1000)
   expect(document.querySelector('.workbench-feedback-panel')).toHaveAttribute(
     'role',
@@ -480,7 +482,7 @@ it.each(['INAPPLICABLE', 'ERROR'] as const)(
     }
     show()
     configure()
-    fireEvent.click(slot())
+    submitRepeat()
     await finished(2)
     expect(currentFilm(stored())!.frames).toHaveLength(2)
     expect(document.querySelector('.workbench-feedback-panel')).toHaveAttribute(
@@ -525,7 +527,7 @@ it.each(['INAPPLICABLE', 'ERROR'] as const)(
     const before = localStorage.getItem(historyStorageKey)
     show()
     configure()
-    fireEvent.click(slot())
+    submitRepeat()
     await waitFor(() =>
       expect(
         document.querySelector('.workbench-feedback-panel'),
@@ -555,7 +557,7 @@ it.each(['network', 'damaged', 'rejected'] as const)(
     const before = localStorage.getItem(historyStorageKey)
     show()
     configure()
-    fireEvent.click(slot())
+    submitRepeat()
     const message = chaosRepeatResultMessage(
       'en',
       kind === 'network'
@@ -579,10 +581,31 @@ it.each(['network', 'damaged', 'rejected'] as const)(
   },
 )
 
+it('shows server regex validation beside the input without recording a step', async () => {
+  reply = () => batchResponse({ code: 'INVALID_REPEAT_PATTERN' }, 422)
+  const before = localStorage.getItem(historyStorageKey)
+  show()
+  configure()
+  const dialog = controlRegion()
+  const input = within(dialog).getByRole('textbox', { name: 'Pattern' })
+  fireEvent.change(input, { target: { value: '(' } })
+  submitRepeat()
+  expect(await within(dialog).findByRole('alert')).toHaveTextContent(
+    'Enter a valid, supported regular expression.',
+  )
+  expect(input).toHaveAttribute('aria-invalid', 'true')
+  expect(localStorage.getItem(historyStorageKey)).toBe(before)
+  expect(requests).toHaveLength(1)
+  fireEvent.change(within(dialog).getByRole('combobox'), {
+    target: { value: '1' },
+  })
+  expect(input).toHaveAttribute('aria-invalid', 'false')
+})
+
 it('undoes the whole batch and preserves the original future when branching from its before state', async () => {
   show()
   configure()
-  fireEvent.click(slot())
+  submitRepeat()
   await finished()
   const original = structuredClone(currentFilm(stored())!)
   fireEvent.click(
@@ -592,7 +615,7 @@ it('undoes the whole batch and preserves the original future when branching from
   expect(currentFilm(stored())!.frames).toHaveLength(2)
   await waitFor(() => expect(slot()).toBeEnabled())
   configure('Perfect_Chaos_Orb')
-  fireEvent.click(slot())
+  submitRepeat()
   await waitFor(() => expect(stored().films).toHaveLength(2))
   expect(stored().films.find((film) => film.id === original.id)).toEqual(
     original,
@@ -605,7 +628,7 @@ it('undoes the whole batch and preserves the original future when branching from
   expect(within(notation()).getAllByRole('listitem')).toHaveLength(1)
 })
 
-it('locks mutations synchronously, retains the selected tooltip and animates only during the request', async () => {
+it('locks the dialog and crafting controls during a repeat, even for duplicate submits', async () => {
   let complete!: (response: Response) => void
   let captured!: { request: ChaosRepeatRequest; body: string }
   reply = (request, body) => {
@@ -615,54 +638,30 @@ it('locks mutations synchronously, retains the selected tooltip and animates onl
     })
   }
   show()
-  await openWorkbenchPanel(screen.getByRole('button', { name: 'Select base' }))
-  const level = await screen.findByRole('spinbutton', { name: 'Item level' })
   configure()
   const before = localStorage.getItem(historyStorageKey)
-  const omens = [...useItemDraft.getState().activeOmens]
-  const chaos = currencyButton('Chaos Orb')
-  const target = slot()
+  const form = controlRegion().querySelector('form')!
   act(() => {
-    target.dispatchEvent(new MouseEvent('click', { bubbles: true }))
-    target.dispatchEvent(new MouseEvent('click', { bubbles: true }))
+    form.dispatchEvent(new Event('submit', { bubbles: true, cancelable: true }))
+    form.dispatchEvent(new Event('submit', { bubbles: true, cancelable: true }))
   })
   await waitFor(() => expect(requests).toHaveLength(1))
   expect(controlRegion()).toHaveAttribute('aria-busy', 'true')
+  expect(controlRegion().querySelector('input')).toBeDisabled()
+  expect(controlRegion().querySelector('select')).toBeDisabled()
   expect(
-    document.querySelector('.chaos-repeat-controls__spinner'),
-  ).toBeInTheDocument()
-  for (const name of [
-    'Edit item',
-    'New craft',
-    'Select base',
-    'Language: English',
-  ])
-    for (const button of screen.getAllByRole('button', { name }))
-      expect(button).toBeDisabled()
-  expect(screen.getByRole('tab', { name: 'History' })).toBeDisabled()
-  expect(level).toBeDisabled()
-  expect(outerMaterialTab('Essence')).toBeDisabled()
-  expect(
-    screen.getByRole('button', { name: 'Favorite slot 1: empty' }),
+    within(controlRegion()).getByRole('button', { name: 'Cancel' }),
   ).toBeDisabled()
-  fireEvent.change(level, { target: { value: '40' } })
-  expect(level).toHaveValue(82)
-  fireEvent.contextMenu(currencyButton('Divine Orb'))
-  fireEvent.click(outerMaterialTab('Essence'))
-  fireEvent.keyDown(outerMaterialTab('Currency'), { key: 'ArrowRight' })
-  fireEvent.keyDown(document, { key: 'Escape' })
-  const link = within(shared()).getByRole('link', { name: 'PoE2DB' })
-  act(() => link.focus())
-  fireEvent.keyDown(link, { key: 'Escape' })
-  expect(link).toHaveFocus()
-  expect(chaos).toHaveAttribute('aria-pressed', 'true')
-  expect(shared()).toHaveTextContent(chaosRepeatControlMessages.en.hint)
+  expect(screen.getByRole('tab', { name: 'History' })).toBeDisabled()
+  expect(repeatSlot()).toBeDisabled()
+  expect(slot()).toBeDisabled()
+  expect(outerMaterialTab('Essence')).toBeDisabled()
+  fireEvent(controlRegion(), new Event('cancel', { cancelable: true }))
+  expect(controlRegion()).toBeVisible()
   expect(localStorage.getItem(historyStorageKey)).toBe(before)
-  expect(useItemDraft.getState().activeOmens).toEqual(omens)
-  expect(requests).toHaveLength(1)
   complete(batchResponse(positive(captured.request, captured.body)))
   await finished()
-  expect(document.querySelector('.chaos-repeat-controls__spinner')).toBeNull()
+  expect(controlRegion()).toBeNull()
 })
 
 it.each(['unmount', 'base', 'locale', 'catalog', 'omens', 'history'] as const)(
@@ -678,7 +677,7 @@ it.each(['unmount', 'base', 'locale', 'catalog', 'omens', 'history'] as const)(
     }
     const mounted = show()
     configure()
-    fireEvent.click(slot())
+    submitRepeat()
     await waitFor(() => expect(requests).toHaveLength(1))
     const before = localStorage.getItem(historyStorageKey)
     if (change === 'unmount') mounted.unmount()
@@ -716,10 +715,7 @@ it.each(['unmount', 'base', 'locale', 'catalog', 'omens', 'history'] as const)(
     })
     expect(localStorage.getItem(historyStorageKey)).toBe(before)
     expect(useItemDraft.getState().activeOmens).toEqual(activeOmens)
-    if (change !== 'unmount')
-      expect(
-        document.querySelector('.chaos-repeat-controls__spinner'),
-      ).toBeNull()
+    if (change !== 'unmount') expect(controlRegion()).toBeNull()
   },
 )
 
@@ -737,20 +733,14 @@ it('blocks Abyss manual selection during a batch while retaining the complete be
   const reveal = await screen.findByRole('button', {
     name: 'Desecrated Reveal',
   })
-  await waitFor(() => expect(reveal).toBeEnabled())
-  fireEvent.click(reveal)
-  const candidate = screen.getByRole('combobox', { name: 'Choose modifier' })
-  await within(candidate).findByRole('option', { name: /Strength/ })
-  fireEvent.change(candidate, { target: { value: 's' } })
   configure()
   const before = localStorage.getItem(historyStorageKey)
-  fireEvent.click(slot())
+  submitRepeat()
   await waitFor(() => expect(requests).toHaveLength(1))
   expect(reveal).toBeDisabled()
-  expect(candidate).toBeDisabled()
-  const apply = screen.getByRole('button', { name: 'Reveal' })
-  expect(apply).toBeDisabled()
-  fireEvent.click(apply)
+  fireEvent.click(reveal)
+  fireEvent.click(slot())
+  expect(screen.queryByRole('dialog', { name: 'Desecrated Reveal' })).toBeNull()
   expect(paths.some((path) => path.endsWith('/abyss/select'))).toBe(false)
   expect(localStorage.getItem(historyStorageKey)).toBe(before)
   complete(batchResponse(positive(captured.request, captured.body)))
@@ -768,14 +758,18 @@ it('locks the saved-session editor and rejects forced submit while a batch is pe
     })
   }
   show()
-  fireEvent.click(screen.getByRole('tab', { name: 'History' }))
+  await openWorkbenchPanel(screen.getByRole('tab', { name: 'History' }))
+  const session = await screen.findByRole('button', {
+    name: /^Select session:/,
+  })
+  fireEvent.click(session)
   fireEvent.click(await screen.findByRole('button', { name: /^Rename:/ }))
   const title = screen.getByRole('textbox', { name: 'Session title' })
   title.textContent = 'Uncommitted title'
   fireEvent.click(screen.getByRole('tab', { name: 'Crafting Workbench' }))
   configure()
   const before = localStorage.getItem(historyStorageKey)
-  fireEvent.click(slot())
+  submitRepeat()
   await waitFor(() => expect(requests).toHaveLength(1))
   expect(title).toHaveAttribute('contenteditable', 'false')
   expect(title).toHaveAttribute('aria-disabled', 'true')
@@ -807,12 +801,14 @@ it('blocks a same-event Chaos request while Abyss selection owns the mutation, t
   })
   await waitFor(() => expect(reveal).toBeEnabled())
   fireEvent.click(reveal)
-  const candidate = screen.getByRole('combobox', { name: 'Choose modifier' })
+  fireEvent.click(slot())
+  const candidate = await screen.findByRole('combobox', {
+    name: 'Choose modifier',
+  })
   await within(candidate).findByRole('option', { name: /Strength/ })
   fireEvent.change(candidate, { target: { value: 's' } })
-  configure()
   const manualButton = screen.getByRole('button', {
-    name: 'Reveal',
+    name: 'Apply chosen modifier',
   })
   const target = slot()
   act(() => {
@@ -841,7 +837,8 @@ it('blocks a same-event Chaos request while Abyss selection owns the mutation, t
     expect(currentFrame(stored())!.action).toBe('DESECRATION_REVEAL'),
   )
   await waitFor(() => expect(slot()).toBeEnabled())
-  fireEvent.click(slot())
+  configure()
+  submitRepeat()
   await finished()
   expect(requests).toHaveLength(1)
   expect(currentFilm(stored())!.frames).toHaveLength(3)
@@ -856,11 +853,11 @@ it('does not publish the same successful requestId twice', async () => {
   )
   show()
   configure()
-  fireEvent.click(slot())
+  submitRepeat()
   await finished()
   const before = localStorage.getItem(historyStorageKey)
   configure()
-  fireEvent.click(slot())
+  submitRepeat()
   await waitFor(() => expect(requests).toHaveLength(2))
   await waitFor(() => expect(slot()).toBeEnabled())
   expect(localStorage.getItem(historyStorageKey)).toBe(before)

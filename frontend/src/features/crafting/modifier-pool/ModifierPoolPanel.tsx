@@ -43,6 +43,7 @@ export function ModifierPoolPanel({
   const text = modifierPoolMessages[locale]
   const titleId = useId()
   const reasonsText = referenceMessages[locale]
+  const [affix, setAffix] = useState<'PREFIX' | 'SUFFIX'>('PREFIX')
   const [query, setQuery] = useState('')
   const [mode, setMode] = useState<ModifierPoolMode>('dynamic')
   const state = item ?? (catalog ? concreteInitial(catalog) : undefined)
@@ -144,6 +145,7 @@ export function ModifierPoolPanel({
   const needle = useDeferredValue(
     query.normalize('NFC').trim().toLocaleLowerCase(locale),
   )
+  const visibleSides = sides.filter((side) => side.affix === affix)
   const source = catalog?.metadata.sourceUrl
   const sourceUrl =
     source && /^https:\/\/poe2db\.tw\//.test(source) ? source : null
@@ -160,6 +162,22 @@ export function ModifierPoolPanel({
           </div>
         </div>
         <div className="modifier-pool__tools">
+          <div
+            className="modifier-pool__mode"
+            role="group"
+            aria-labelledby={titleId}
+          >
+            {(['PREFIX', 'SUFFIX'] as const).map((side) => (
+              <button
+                type="button"
+                key={side}
+                aria-pressed={side === affix}
+                onClick={() => setAffix(side)}
+              >
+                {side === 'PREFIX' ? text.prefix : text.suffix}
+              </button>
+            ))}
+          </div>
           <div
             className="modifier-pool__mode"
             role="group"
@@ -214,7 +232,7 @@ export function ModifierPoolPanel({
       ) : (
         <>
           <div className="modifier-pool__columns">
-            {sides.map((side) => {
+            {visibleSides.map((side) => {
               const published =
                 side.kind === 'ordinary' &&
                 !ordinaryPending &&
@@ -232,7 +250,7 @@ export function ModifierPoolPanel({
               )
               return (
                 <Fragment key={`${side.kind}:${side.affix}`}>
-                  {side.kind !== 'ordinary' && side.affix === 'PREFIX' && (
+                  {side.kind !== 'ordinary' && (
                     <div className="modifier-pool__category">
                       <h3>{category}</h3>
                       {side.kind === 'essence' && <p>{text.essenceNote}</p>}

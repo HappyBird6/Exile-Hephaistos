@@ -1,5 +1,5 @@
 /* Saved checkpoints remain readable; only the execution target is replaced. */
-.item-placement .item-slot--preserved {
+.bench-item-top .item-slot--preserved {
   display: flex;
   flex-direction: column;
   padding: 0;

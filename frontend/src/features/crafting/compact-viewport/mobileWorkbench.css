@@ -39,80 +39,8 @@
   .craft-page select {
     font-size: 16px;
   }
-  .craft-page .stash-board {
-    grid-template-columns: minmax(0, 1fr);
-  }
   .craft-page .stash-canvas {
     padding: 10px;
-  }
-  .craft-page .stash-canvas__content {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-  }
-  .craft-page .stash-canvas__content::after {
-    display: none;
-  }
-  /* Only the currency/item plane keeps game-like coordinates. The material
-     library and controls below it no longer compete for its width. */
-  .craft-page .stash-canvas__upper {
-    flex: none;
-    width: min(100%, 620px);
-    margin-inline: auto;
-    aspect-ratio: 620 / 550;
-  }
-  .craft-page .currency-catalog .currency-slot {
-    left: calc(var(--currency-x) / 620 * 100%) !important;
-    width: calc(74 / 620 * 100%);
-    min-width: 40px;
-    min-height: 40px;
-  }
-  .craft-page .item-placement {
-    left: calc(371 / 620 * 100%);
-    width: calc(193 / 620 * 100%);
-  }
-  .craft-page .custom-exalt-toggle.currency-slot {
-    left: calc(288 / 620 * 100%);
-    width: calc(64 / 620 * 100%);
-    min-width: 40px;
-    min-height: 40px;
-  }
-  .craft-page .workbench-item-controls {
-    order: -1;
-    min-height: 0;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-template-rows: auto;
-    gap: 8px;
-  }
-  .craft-page .workbench-item-controls > .item-input-toggle {
-    min-height: 44px;
-    padding: 8px;
-    font-size: 15px !important;
-  }
-  .craft-page .chaos-repeat-integration {
-    width: 100%;
-    margin: 0;
-    padding: 0;
-  }
-  .craft-page .chaos-repeat-controls {
-    flex-wrap: wrap;
-    gap: 8px;
-  }
-  .craft-page .chaos-repeat-controls button {
-    min-height: 44px;
-  }
-  .craft-page .workbench-stash__favorites {
-    grid-template-columns: repeat(5, minmax(0, 1fr));
-    gap: 8px;
-  }
-  .craft-page .workbench-stash__favorite {
-    min-height: 44px;
-  }
-  .craft-page .workbench-stash-column {
-    contain: none;
-    margin: 0;
-    gap: 12px;
-    order: 2;
   }
   .craft-page .workbench-stash-frame {
     display: flex;
@@ -162,20 +90,7 @@
   .craft-page .workbench-feedback-tooltip {
     max-height: 340px;
   }
-  .craft-page .bench-lower {
-    padding: 12px;
-  }
-  .craft-page .bench-item-card {
-    width: 100%;
-  }
-  .craft-page .bench-item-card .item-card {
-    font-size: 16px;
-  }
-  .craft-page .wb-session-notation {
-    min-height: 300px;
-  }
-  .craft-page .workbench-film-controls button,
-  .craft-page .bonded-toggle {
+  .craft-page .workbench-film-controls button {
     min-width: 44px;
     min-height: 44px;
   }
@@ -238,7 +153,7 @@
     border-top: 1px solid #aa915b;
     box-shadow: 0 -4px 18px #0008;
   }
-  .mobile-craft-action img {
+  .mobile-craft-action :is(img, svg) {
     width: 40px;
     height: 40px;
     object-fit: contain;
@@ -261,17 +176,7 @@
     padding-bottom: calc(100px + env(safe-area-inset-bottom));
   }
 }
-@media (min-width: 360px) and (max-width: 1200px) {
-  .craft-page .currency-catalog .currency-slot,
-  .craft-page .custom-exalt-toggle.currency-slot {
-    min-width: 44px;
-    min-height: 44px;
-  }
-}
 @media (max-width: 1200px) {
-  .craft-page .custom-exalt-toggle.currency-slot {
-    left: calc(283 / 620 * 100%);
-  }
   .craft-page .currency-ticker__refresh {
     min-width: 44px;
     min-height: 44px;
@@ -333,41 +238,6 @@
   .craft-page .wb-session-import__file,
   .craft-page .wb-history-workspace .wb-session-card button {
     min-height: 44px;
-  }
-}
-
-@media (max-width: 1200px) {
-  .craft-page .workbench-stash-column,
-  .craft-page .workbench-item-controls,
-  .craft-page .workbench-stash__favorites,
-  .craft-page .chaos-repeat-integration,
-  .craft-page .bench-lower {
-    width: min(100%, 620px);
-    margin-inline: auto;
-  }
-}
-@media (min-width: 600px) and (max-width: 1200px) {
-  .craft-page .workbench-item-controls {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
-  .craft-page .workbench-stash__favorites {
-    grid-template-columns: repeat(10, minmax(0, 1fr));
-    grid-template-rows: auto;
-    aspect-ratio: auto;
-  }
-}
-/* A 44px custom toggle cannot fit between the item and the third currency
-   column on narrow phones. Reserve a separate target below that plane. */
-@media (max-width: 1200px) {
-  .craft-page .stash-canvas__upper {
-    margin-bottom: 56px;
-  }
-  .craft-page .custom-exalt-toggle.currency-slot {
-    left: auto;
-    right: 4px;
-    top: calc(100% + 6px);
-    width: 44px;
-    height: 44px;
   }
 }
 

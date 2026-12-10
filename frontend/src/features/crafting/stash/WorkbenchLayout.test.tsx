@@ -56,7 +56,9 @@ async function show() {
       <CraftingPage />
     </QueryClientProvider>,
   )
-  await act(async () => {})
+  await waitFor(() =>
+    expect(document.querySelector('.workbench-stash__nav')).toBeVisible(),
+  )
   return mounted
 }
 const compact = (value: string) => value.replace(/\s/g, '')
@@ -67,8 +69,8 @@ function ruleStyle(selector: string) {
   return rules.reverse().find((rule) => rule.selectorText === selector)!.style
 }
 
-describe('single canvas category selector and favorites inside the coordinate plane', () => {
-  it('retains the size-containment and internal overflow contract across real large catalogs, filtering and tab changes', async () => {
+describe('workbench layout and material selector', () => {
+  it('retains the internal overflow contract across real large catalogs, filtering and tab changes', async () => {
     await show()
     const stash = document.querySelector('.workbench-stash-column')!
     const list = stash.querySelector('.workbench-stash__resources')!
@@ -103,8 +105,6 @@ describe('single canvas category selector and favorites inside the coordinate pl
         ]),
       }
     }
-    expect(getComputedStyle(stash).getPropertyValue('contain')).toBe('size')
-    expect(getComputedStyle(stash).alignSelf).toBe('stretch')
     expect(getComputedStyle(list).overflowY).toBe('auto')
     expect(list).toHaveClass('wb-scrollbar')
     const baseline = contract()
@@ -133,9 +133,7 @@ describe('single canvas category selector and favorites inside the coordinate pl
       getComputedStyle(document.querySelector('.workbench-feedback-region')!)
         .flex,
     ).toBe('1 1 0%')
-    expect(canvas.querySelectorAll('.workbench-stash__favorite')).toHaveLength(
-      10,
-    )
+    expect(canvas.querySelector('.workbench-stash__favorites')).toBeNull()
   })
   it('shares stash scroll styling with the actual base, History and Favorites scroll surfaces', async () => {
     await show()
@@ -358,83 +356,20 @@ describe('single canvas category selector and favorites inside the coordinate pl
       expect(within(right).queryByRole('button', { name })).toBeNull()
   })
 
-  it('picks across categories, drags into the coordinate plane and preserves Omen activation', async () => {
+  it('keeps the options, item and session record in their own workbench regions', async () => {
     await show()
-    const right = document.querySelector<HTMLElement>('.workbench-stash')!
-    const selector = screen.getByRole('tablist', {
-      name: 'Material stash tabs',
-    })
-    const favorites = screen.getByRole('group', {
-      name: 'Shared material favorites',
-    })
-    const slots = within(favorites).getAllByRole('button')
-    fireEvent.click(within(selector).getByRole('tab', { name: 'Alloy' }))
-    const data = new Map<string, string>()
-    const dataTransfer = {
-      setData: (type: string, value: string) => data.set(type, value),
-      getData: (type: string) => data.get(type) ?? '',
-      effectAllowed: '',
-      dropEffect: '',
-    }
-    fireEvent.dragStart(
-      within(right).getByRole('button', { name: 'Runic Alloy' }),
-      { dataTransfer },
+    const stash = document.querySelector('.workbench-stash')!
+    const record = document.querySelector<HTMLElement>('.wb-session-notation')!
+    const panel = document.querySelector('.modifier-pool')!
+    expect(stash.closest('.workbench-stash-column')).toContainElement(record)
+    expect(document.querySelector('.bench-item')).toContainElement(
+      document.querySelector<HTMLElement>('.item-slot'),
     )
-    fireEvent.click(within(selector).getByRole('tab', { name: 'Essence' }))
-    expect(fireEvent.dragOver(slots[9]!, { dataTransfer })).toBe(false)
-    fireEvent.drop(slots[9]!, { dataTransfer })
-    expect(slots[9]).toHaveAccessibleName('Favorite slot 10: Runic Alloy')
-    fireEvent.click(within(selector).getByRole('tab', { name: 'Omen' }))
-    const omen = within(right).getByRole('button', {
-      name: 'Omen of Whittling',
-    })
-    fireEvent.contextMenu(omen)
-    expect(useItemDraft.getState().activeOmens).toContain('Omen_of_Whittling')
-    fireEvent.contextMenu(omen)
-    expect(useItemDraft.getState().activeOmens).not.toContain(
-      'Omen_of_Whittling',
-    )
-    fireEvent.click(omen)
-    fireEvent.click(slots[0]!)
-    fireEvent.contextMenu(slots[0]!)
-    expect(useItemDraft.getState().activeOmens).toContain('Omen_of_Whittling')
-    expect(slots[0]).toHaveClass('is-active-omen')
-  })
-
-  it('mounts all ten favorite slots directly inside the unchanged coordinate plane', async () => {
-    await show()
-    const favorites = screen.getByRole('group', {
-      name: 'Shared material favorites',
-    })
-    const content = document.querySelector<HTMLElement>(
-      '.stash-canvas__content',
-    )!
-    const right = document.querySelector<HTMLElement>('.workbench-stash')!
-    expect(favorites.parentElement).toBe(content)
-    expect(document.querySelector('.workbench-favorites-region')).toBeNull()
-    expect(right).not.toContainElement(favorites)
-    expect(within(favorites).getAllByRole('button')).toHaveLength(10)
-    expect(compact(getComputedStyle(favorites).gridTemplateColumns)).toBe(
-      'repeat(5,minmax(0,1fr))',
-    )
-    expect(compact(getComputedStyle(favorites).gridTemplateRows)).toBe(
-      'repeat(2,auto)',
-    )
-    expect(getComputedStyle(favorites).position).toBe('relative')
+    expect(panel.parentElement).toHaveClass('bench-lower')
+    expect(document.querySelector('.bench-lower')).not.toContainElement(record)
     expect(
-      compact(
-        getComputedStyle(content.querySelector('.stash-canvas__upper')!)
-          .aspectRatio,
-      ),
-    ).toBe('935/550')
-    expect(getComputedStyle(right.parentElement!).position).toBe('relative')
-    expect(right.parentElement).toHaveClass('workbench-stash-frame')
-    expect(right.parentElement?.parentElement).toHaveClass(
-      'workbench-stash-column',
-    )
-    expect(
-      getComputedStyle(document.querySelector('.stash-viewport')!).overflowX,
-    ).toBe('clip')
+      document.querySelectorAll('.workbench-special-slots button'),
+    ).toHaveLength(3)
   })
 
   it.each(locales)(
@@ -443,7 +378,6 @@ describe('single canvas category selector and favorites inside the coordinate pl
       setLocale(locale)
       await show()
       const stash = document.querySelector('.workbench-stash-column')!
-      expect(getComputedStyle(stash).getPropertyValue('contain')).toBe('size')
       expect(
         within(stash as HTMLElement).getByRole('searchbox'),
       ).toHaveAccessibleName(
@@ -456,7 +390,7 @@ describe('single canvas category selector and favorites inside the coordinate pl
       const controls = document.querySelector<HTMLElement>(
         '.workbench-item-controls',
       )!
-      expect(controls.parentElement).toHaveClass('stash-canvas__content')
+      expect(controls.parentElement).toHaveClass('workbench-left-controls')
       expect([...controls.children].map((node) => node.textContent)).toEqual([
         translate('ui.select_base', {}, locale),
         translate('ui.edit_item', {}, locale),
@@ -482,12 +416,12 @@ describe('single canvas category selector and favorites inside the coordinate pl
         ] as const)
           expect(style[property]).toBe(editStyle[property])
       }
-      expect(compact(getComputedStyle(controls).gridTemplateRows)).toBe(
-        'repeat(4,minmax(0,1fr))',
+      expect(compact(getComputedStyle(controls).gridTemplateColumns)).toBe(
+        'repeat(2,minmax(0,1fr))',
       )
       expect(document.querySelector('.workbench-session-entry')).toBeNull()
       expect(
-        document.querySelector('.bench-lower')?.firstElementChild,
+        document.querySelector('.bench-item-top__navigation')?.lastElementChild,
       ).toHaveClass('workbench-film-toolbar')
       expect(
         document.querySelector('.workbench-film-toolbar'),
@@ -562,53 +496,5 @@ describe('single canvas category selector and favorites inside the coordinate pl
     await waitFor(() =>
       expect(document.querySelector('.wb-history-nav')).toBeVisible(),
     )
-  })
-
-  it('keeps the canvas height independent of the right column while preserving the lower controls track', async () => {
-    await show()
-    const viewport = document.querySelector('.stash-viewport')!
-    const content = document.querySelector('.stash-canvas__content')!
-    const favorites = document.querySelector('.workbench-stash__favorites')!
-    const controls = document.querySelector('.workbench-item-controls')!
-    const stash = document.querySelector('.workbench-stash-column')!
-    expect(getComputedStyle(viewport).alignSelf).toBe('start')
-    expect(getComputedStyle(viewport).display).toBe('flex')
-    expect(getComputedStyle(content).display).toBe('grid')
-    expect(getComputedStyle(favorites).gridRow).toBe('3')
-    expect(getComputedStyle(controls).gridRow).toBe('3')
-    expect(getComputedStyle(stash).gridRow).toBe('1 / 4')
-    expect(getComputedStyle(favorites).gridColumn).toBe('2')
-    expect(getComputedStyle(controls).gridColumn).toBe('4')
-    expect(getComputedStyle(stash).gridColumn).toBe('6')
-    expect(
-      compact(
-        ruleStyle('.stash-viewport .stash-canvas').getPropertyValue(
-          'padding-bottom',
-        ),
-      ),
-    ).toBe('24px')
-    expect(
-      compact(
-        ruleStyle(
-          '.workbench-item-controls > .item-input-toggle',
-        ).getPropertyValue('overflow-wrap'),
-      ),
-    ).toBe('anywhere')
-    const narrow = [...styles.sheet!.cssRules].find(
-      (rule) =>
-        rule.type === CSSRule.MEDIA_RULE &&
-        (rule as CSSMediaRule).conditionText === '(max-width: 1200px)' &&
-        [...(rule as CSSMediaRule).cssRules].some(
-          (child) =>
-            (child as CSSStyleRule).selectorText === '.workbench-item-controls',
-        ),
-    ) as CSSMediaRule
-    expect(
-      (narrow.cssRules[0] as CSSStyleRule).style.getPropertyValue('min-height'),
-    ).toBe('208px')
-    expect(
-      getComputedStyle(document.querySelector('.workbench-feedback-region')!)
-        .flex,
-    ).toBe('1 1 0%')
   })
 })

@@ -40,7 +40,6 @@ import {
 import { concreteInitial } from '../workbenchApi'
 import { parseItemText } from '../itemTextApi'
 import { mapSolarText } from '../workbenchApi'
-import { setBonded } from '../bonded'
 import type { Item } from '../itemModels'
 
 const restoringSnapshot = vi.hoisted(() => ({ pending: false }))
@@ -1360,7 +1359,7 @@ it.each([
       ? `Item Class: Wands\nRarity: Rare\nEdited Wand\nDueling Wand\n--------\nItem Level: 84\n--------\nSockets: S S\n--------\n${runeHeader}\n+19 to Strength\n${unidentified}\n${oldEffect}\n--------\nGrants Skill: Spellslinger\nDesecrated Prefix (Minimum Modifier Level: 40) (Reveal Pool: ULAMAN)`
       : 'Edited text that must stay exactly as entered'
     if (runePatch) {
-      setBonded(true)
+      localStorage.setItem('hephaistos.workbench.bonded.v1', 'false')
       vi.mocked(parseItemText).mockImplementation(async (input) => {
         const rawLines = input.split('\n')
         const header = rawLines.indexOf(runeHeader)

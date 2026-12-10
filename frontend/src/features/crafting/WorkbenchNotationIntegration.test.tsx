@@ -50,7 +50,7 @@ function useCurrency(name: string) {
     }),
   )
 }
-it('places notation below the card and feedback below the stash and prioritizes the selected currency until Escape', async () => {
+it('places notation below the stash with cost and feedback and prioritizes the selected currency until Escape', async () => {
   show()
   useCurrency('Orb of Transmutation')
   const icon = await within(notation()).findByRole('img', {
@@ -72,14 +72,13 @@ it('places notation below the card and feedback below the stash and prioritizes 
   )
   const panel = document.querySelector('.workbench-feedback-panel')!
   expect(panel.parentElement).toHaveClass('workbench-feedback-region')
-  expect(notation().previousElementSibling).toHaveClass('crafting-cost-line')
-  expect(notation().previousElementSibling?.previousElementSibling).toHaveClass(
-    'bench-item-card',
+  expect(notation().previousElementSibling).toHaveClass('workbench-stash-frame')
+  expect(notation()).toContainElement(
+    document.querySelector<HTMLElement>(
+      '.wb-session-notation .crafting-cost-line',
+    ),
   )
-  expect(notation().nextElementSibling).toBeNull()
-  expect(panel.parentElement?.previousElementSibling).toHaveClass(
-    'workbench-stash-frame',
-  )
+  expect(notation().nextElementSibling).toBe(panel.parentElement)
   expect(panel.parentElement?.nextElementSibling).toBeNull()
   expect(localStorage.getItem(historyStorageKey)).toBe(before)
   expect(within(notation()).getAllByRole('listitem')).toHaveLength(1)

@@ -41,7 +41,7 @@ function catalog(level: number, jewel = false): Initial {
     },
   }
 }
-it('places the reference panel after the whole work area, follows base/level and hides mismatched imported data', () => {
+it('places the reference panel in the right work area, follows base/level and hides mismatched imported data', () => {
   useItemDraft.getState().setBase()
   const client = new QueryClient({
     defaultOptions: { queries: { retry: false } },
@@ -80,9 +80,9 @@ it('places the reference panel after the whole work area, follows base/level and
   let panel = screen.getByRole('region', {
     name: 'Modifier weights & probabilities',
   })
-  expect(panel.previousElementSibling).toHaveClass('stash-panel')
-  expect(panel.previousElementSibling).toContainElement(
-    document.querySelector('.bench-lower'),
+  expect(panel.parentElement).toHaveClass('bench-lower')
+  expect(panel.parentElement?.previousElementSibling).toHaveClass(
+    'stash-viewport',
   )
   expect(within(panel).getByText('Item level 82')).toBeVisible()
   expect(
@@ -118,9 +118,9 @@ it('places the reference panel after the whole work area, follows base/level and
   panel = screen.getByRole('region', {
     name: 'Modifier weights & probabilities',
   })
-  expect(within(panel).getByRole('status')).toHaveTextContent(
-    'Modifier data is unavailable for this item.',
-  )
+  expect(
+    within(panel).getByText('Modifier data is unavailable for this item.'),
+  ).toBeVisible()
   expect(panel.querySelector('details')).toBeNull()
   mounted.unmount()
   client.clear()

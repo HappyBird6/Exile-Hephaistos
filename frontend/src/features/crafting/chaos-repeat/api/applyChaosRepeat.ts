@@ -112,13 +112,23 @@ export async function applyChaosRepeat(
   } catch {
     return { kind: 'invalid-response', requestId }
   }
-  if (response.status >= 400 && response.status < 500)
+  if (response.status >= 400 && response.status < 500) {
+    const problem =
+      response.status === 422 ? await response.json().catch(() => null) : null
+    const patternError = [
+      'INVALID_REPEAT_PATTERN',
+      'PATTERN_LENGTH',
+      'PATTERN_DEPTH',
+      'PATTERN_COMPLEXITY',
+    ].includes(problem?.code)
     return {
       kind: 'rejected',
       requestId,
       source: 'server',
       status: response.status,
+      ...(patternError ? { patternError: true } : {}),
     }
+  }
   let raw: unknown
   try {
     raw = await response.json()

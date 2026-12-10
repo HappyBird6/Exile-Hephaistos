@@ -12,7 +12,7 @@ export type StashPointer = { x: number; y: number }
 
 export type WorkbenchStashProps = {
   resources: readonly WorkbenchResource[]
-  /** Undefined until an actual base/item is selected; favorites retain their entries. */
+  /** Undefined until an actual base/item is selected. */
   baseItemId?: string | undefined
   baseMaterialActions?: readonly string[] | undefined
   excludedIds?: readonly string[] | ReadonlySet<string>
@@ -32,25 +32,4 @@ export type WorkbenchStashProps = {
   onActivateOmen?: (resource: WorkbenchResource, pointer?: StashPointer) => void
   onSelect: (resource: WorkbenchResource, pointer?: StashPointer) => void
   onPickUp: (resource: WorkbenchResource, pointer?: StashPointer) => void
-}
-
-export type WorkbenchFavoritesProps = Pick<
-  WorkbenchStashProps,
-  | 'excludedIds'
-  | 'selectedId'
-  | 'activeOmenIds'
-  | 'held'
-  | 'disabled'
-  | 'onActivateOmen'
-> & {
-  /** Mount directly in stash-canvas__content; no separate favorite region. */
-  /** Zero-based slots; caller owns storage and preserves any retained entries. */
-  favorites: readonly (WorkbenchResource | null)[]
-  /** Empty slots also activate, allowing the caller to cancel use selection. */
-  onFavoriteActivate: (
-    index: number,
-    resource: WorkbenchResource | null,
-    pointer?: StashPointer,
-  ) => void
-  onFavoritePlace: (index: number, resource: WorkbenchResource) => void
 }

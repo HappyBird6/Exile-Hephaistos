@@ -4,7 +4,7 @@ import {
 } from './modifierMagnitudes'
 import { isCraftedModifier } from './augmentRules'
 import { augmentEffectText } from './augmentEffects'
-import { bondedEnabled } from './bonded'
+import { bondedDisplay } from './bonded'
 import { defenceDisplay } from './defenceDisplay'
 import bases from './topBases.json'
 import {
@@ -60,13 +60,13 @@ export function currentItemText(
   const sockets = state.augmentSockets ?? state.observations?.socketCount
   if (sockets)
     lines.push('--------', `Sockets: ${Array(sockets).fill('S').join(' ')}`)
-  const computed = defenceDisplay(state, definitions, 'en', bondedEnabled())
+  const computed = defenceDisplay(state, definitions, 'en', bondedDisplay)
     .properties.map((line) =>
       line.text.replaceAll('–', '-').replace(/,(?=\d{3}(?:\D|$))/g, ''),
     )
     .filter((line) => !line.includes('Unknown'))
   if (computed.length) lines.push('--------', ...computed)
-  const effects = augmentEffectText(state, bondedEnabled(), definitions)
+  const effects = augmentEffectText(state, bondedDisplay, definitions)
   if (effects.length) lines.push('--------', ...effects)
   const recordedSkills = state.observations?.grantedSkills
   const selectedBase = Object.values(bases).find(

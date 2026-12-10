@@ -55,17 +55,10 @@ const useCurrency = (name: string) => {
     }),
   )
 }
-function favoriteOmen(name: string, slot: number) {
+function activateOmen(name: string) {
   fireEvent.click(outerMaterialTab('Omen'))
-  fireEvent.click(currencyButton(name))
-  fireEvent.click(
-    screen.getByRole('button', { name: `Favorite slot ${slot}: empty` }),
-  )
-  const button = screen.getByRole('button', {
-    name: `Favorite slot ${slot}: ${name}`,
-  })
+  const button = currencyButton(name)
   fireEvent.contextMenu(button)
-  fireEvent.click(outerMaterialTab('Currency'))
   return button
 }
 describe('Workbench extensions', () => {
@@ -100,11 +93,11 @@ describe('Workbench extensions', () => {
     const fetch = vi.fn(fixtureFetch)
     vi.stubGlobal('fetch', fetch)
     show()
-    const whittling = favoriteOmen('Omen of Whittling', 1)
+    const whittling = activateOmen('Omen of Whittling')
     expect(
       screen.getByRole('article').querySelectorAll('[data-removal-candidate]'),
     ).toHaveLength(1)
-    const sinistral = favoriteOmen('Omen of Sinistral Erasure', 2)
+    const sinistral = activateOmen('Omen of Sinistral Erasure')
     expect(whittling).toHaveClass('is-active-omen')
     expect(sinistral).toHaveClass('is-active-omen')
     expect(
@@ -283,7 +276,7 @@ describe('Workbench extensions', () => {
         expect(row.querySelector('.abyss-unrevealed-rune')).not.toBeNull()
     })
   })
-  it('prevents unverified matching omen combinations and removes activation when the last favorite is replaced', async () => {
+  it('prevents unverified matching omen combinations and allows deactivation in the stash', async () => {
     vi.stubGlobal('fetch', fixtureFetch)
     show()
     await waitFor(() =>
@@ -291,8 +284,8 @@ describe('Workbench extensions', () => {
         client.getQueryData(['crafting', 'initial', 'solar', 82, 'manual']),
       ).toBeDefined(),
     )
-    const sinistral = favoriteOmen('Omen of Sinistral Exaltation', 1)
-    const dextral = favoriteOmen('Omen of Dextral Exaltation', 2)
+    const sinistral = activateOmen('Omen of Sinistral Exaltation')
+    const dextral = activateOmen('Omen of Dextral Exaltation')
     expect(sinistral).toHaveClass('is-active-omen')
     expect(dextral).not.toHaveClass('is-active-omen')
     expect(
@@ -301,8 +294,6 @@ describe('Workbench extensions', () => {
     fireEvent.contextMenu(sinistral)
     fireEvent.contextMenu(dextral)
     expect(dextral).toHaveClass('is-active-omen')
-    fireEvent.click(outerMaterialTab('Omen'))
-    fireEvent.click(screen.getByRole('button', { name: 'Omen of the Blessed' }))
     fireEvent.click(dextral)
     expect(useItemDraft.getState().activeOmens).toEqual([])
     expect(
@@ -398,8 +389,8 @@ describe('Workbench extensions', () => {
         } satisfies AppliedItem,
       ),
     )
-    const exaltation = favoriteOmen('Omen of Sinistral Exaltation', 1)
-    const blessed = favoriteOmen('Omen of the Blessed', 2)
+    const exaltation = activateOmen('Omen of Sinistral Exaltation')
+    const blessed = activateOmen('Omen of the Blessed')
     useCurrency('Exalted Orb')
     await waitFor(() =>
       expect(exaltation).toHaveAttribute('aria-pressed', 'false'),
@@ -508,7 +499,7 @@ describe('Workbench extensions', () => {
         expect(saved.films.at(-1)?.frames[0]?.state.equipmentQuality).toBe(20)
         expect(screen.getByRole('article')).toHaveTextContent('Quality: +20%')
       }
-      const whittling = favoriteOmen('Omen of Whittling', 1)
+      const whittling = activateOmen('Omen of Whittling')
       expect(whittling).toHaveClass('is-active-omen')
     },
   )

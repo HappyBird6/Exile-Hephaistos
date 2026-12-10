@@ -4,7 +4,7 @@ import { itemCardMessages } from '../itemCardMessages'
 import { acquisitionPreview, hasUnspecifiedQuality } from '../workbenchHistory'
 import { useHistoryInitial } from './useHistoryInitial'
 import { lastCurrencyAffectedOptions } from '../lastCurrencyAffectedOptions'
-import { useBonded, bondedLabel } from '../bonded'
+import { bondedDisplay, bondedLabel } from '../bonded'
 import { installedAugmentEffects } from '../augmentEffects'
 import { unidentifiedRuneEffects } from '../socketAugments'
 import { stateModifierAffix, type ItemCardLine } from '../itemCardData'
@@ -25,14 +25,21 @@ import { defenceDisplay } from '../defenceDisplay'
 import { historyMessages } from './messages'
 import { sessionCatalystProperty } from '../localizedCrafting'
 
-export function HistoryCard({ film, frame }: { film: Film; frame: Frame }) {
+export function HistoryCard({
+  film,
+  frame,
+  showArtwork = true,
+}: {
+  film: Film
+  frame: Frame
+  showArtwork?: boolean
+}) {
   const { locale, name, t } = useI18n()
   const text = historyMessages[locale]
   const state = frame.state
   const frameIndex = film.frames.indexOf(frame)
   const plannedQuality = hasUnspecifiedQuality(film, frameIndex)
   const { base, initial } = useHistoryInitial(state)
-  const bonded = useBonded()
   const supported = supportsConcreteStateShape(state)
   const valid =
     supported &&
@@ -45,7 +52,7 @@ export function HistoryCard({ film, frame }: { film: Film; frame: Frame }) {
   const definitions = initial.data?.modifiers
   const defences =
     valid && definitions
-      ? defenceDisplay(state, definitions, locale, bonded)
+      ? defenceDisplay(state, definitions, locale, bondedDisplay)
       : { properties: [], replacedSourceIndexes: new Set<number>() }
   if (!supported)
     return (
@@ -59,6 +66,7 @@ export function HistoryCard({ film, frame }: { film: Film; frame: Frame }) {
       <ItemCard
         baseItemId={state.baseItemId}
         artwork={
+          showArtwork &&
           (state.augmentSockets ?? 0) > 0 && (
             <div className="item-card__socket-art">
               <BaseImage
@@ -129,13 +137,16 @@ export function HistoryCard({ film, frame }: { film: Film; frame: Frame }) {
                   },
                 ]
               : []),
-            ...installedAugmentEffects(state, locale, bonded, definitions).map(
-              (a) => ({
-                id: `augment-${a.slot}-${a.bonded ? 'bonded' : 'ordinary'}`,
-                text: `${a.bonded ? bondedLabel[locale] : augmentName(a.id)}: ${a.text}`,
-                kind: 'rune' as const,
-              }),
-            ),
+            ...installedAugmentEffects(
+              state,
+              locale,
+              bondedDisplay,
+              definitions,
+            ).map((a) => ({
+              id: `augment-${a.slot}-${a.bonded ? 'bonded' : 'ordinary'}`,
+              text: `${a.bonded ? bondedLabel[locale] : augmentName(a.id)}: ${a.text}`,
+              kind: 'rune' as const,
+            })),
           ],
           requirements:
             valid && base

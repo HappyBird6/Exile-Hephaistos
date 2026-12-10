@@ -606,8 +606,7 @@
   }
 }
 
-/* Shared bench coordinates use a 935 × 550 upper area. Currency and favorites
-   share 74px slots and identical 90px/100px column/row steps. */
+/* Fixed currencies use the original 935 × 550 reference plane. */
 .workbench-layout {
   display: block;
   max-width: 1100px;
@@ -622,8 +621,7 @@
   aspect-ratio: 935 / 550;
   background: none;
 }
-.currency-catalog,
-.favorite-slots {
+.currency-catalog {
   display: contents;
 }
 .currency-slot {
@@ -729,18 +727,6 @@
   background: #2c3425;
   border-color: #b49d62;
 }
-.favorite-empty {
-  color: #7b714d;
-  font-size: 20px;
-  line-height: 1;
-  opacity: 0.6;
-}
-.favorite-slots.is-placing .favorite-slot {
-  border-color: #ae9965;
-}
-.favorite-slot:hover .favorite-empty {
-  opacity: 1;
-}
 .bench-lower {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -762,10 +748,6 @@
 .bench-lower {
   display: block;
   padding: 24px 16px;
-}
-.favorite-slot.is-active-omen {
-  border: 2px solid #e34b4b;
-  box-shadow: 0 0 8px #e34b4b80;
 }
 .workbench-film-controls {
   display: flex;

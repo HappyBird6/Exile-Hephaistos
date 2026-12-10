@@ -406,12 +406,12 @@
     {
       "id": "u0029",
       "sourceKey": "material.empty",
-      "retired": false
+      "retired": true
     },
     {
       "id": "u002a",
       "sourceKey": "material.favorite",
-      "retired": false
+      "retired": true
     },
     {
       "id": "u002b",
@@ -421,12 +421,12 @@
     {
       "id": "u002c",
       "sourceKey": "material.picked",
-      "retired": false
+      "retired": true
     },
     {
       "id": "u002d",
       "sourceKey": "material.registered",
-      "retired": false
+      "retired": true
     },
     {
       "id": "u002e",
@@ -646,7 +646,7 @@
     {
       "id": "u003l",
       "sourceKey": "notice.omen_favorite",
-      "retired": false
+      "retired": true
     },
     {
       "id": "u003m",
@@ -2236,7 +2236,7 @@
     {
       "id": "u00cf",
       "sourceKey": "ui.shared_material_favorites",
-      "retired": false
+      "retired": true
     },
     {
       "id": "u00cg",

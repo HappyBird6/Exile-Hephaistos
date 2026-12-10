@@ -48,7 +48,7 @@ export function RecordedSockets({ item }: { item: ConcreteItem }) {
   )
 }
 
-// Sibling buttons overlay the item art; they never nest inside the item button.
+// Socket buttons are independent of the currency application target.
 export function SocketAugmentSlots({
   item,
   augmentId,

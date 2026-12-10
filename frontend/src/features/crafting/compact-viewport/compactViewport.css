@@ -1,33 +1,241 @@
-/* Keep the original desktop composition and scale it as a unit. */
 .craft-page--workbench {
-  width: min(100vw, 1800px);
-  max-width: 1800px;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1880px;
   min-width: 0;
   margin-inline: auto;
-  zoom: 0.75;
+  padding-inline: clamp(12px, 1.3vw, 28px);
   font-size: 16px;
 }
 .craft-page--workbench .stash-board {
-  /* Original 340px card column, enlarged by the requested relative 10%. */
-  grid-template-columns: minmax(0, 1fr) minmax(280px, 374px);
+  grid-template-columns: minmax(0, 1fr) clamp(330px, 28%, 520px);
+  align-items: stretch;
 }
 .stash-viewport {
   display: flex;
   flex-direction: column;
   overflow-x: clip;
-  align-self: start;
 }
 .stash-viewport .stash-canvas {
   min-width: 0;
   aspect-ratio: auto;
-  flex: 1 0 auto;
-  display: flex;
-  padding-bottom: 24px;
+  container-type: inline-size;
+}
+.stash-canvas__content {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 254fr) minmax(0, 274fr) minmax(0, 280fr);
+  column-gap: 3cqi;
+  align-items: start;
+  padding: 0 3.1cqi 16px;
+}
+.stash-canvas__upper {
+  position: absolute;
+  inset: 0 0 auto;
+  aspect-ratio: 935 / 550;
+  pointer-events: none;
+}
+.stash-canvas__upper .currency-slot {
+  pointer-events: auto;
 }
 .stash-canvas__content .currency-slot {
   box-sizing: border-box;
   height: auto;
   aspect-ratio: 1;
+}
+.workbench-left-controls {
+  grid-column: 1;
+  margin-top: calc(532 / 935 * 100cqi);
+  min-width: 0;
+}
+.workbench-special-slots,
+.workbench-item-controls {
+  display: grid;
+  gap: 8px;
+}
+.workbench-special-slots {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 6.3%;
+}
+.workbench-special-slots .currency-slot {
+  position: relative;
+  width: 100%;
+  border: 2px ridge #c3a568;
+}
+.workbench-special-slots .currency-slot svg {
+  width: 65%;
+  height: auto;
+  color: #e5c57d;
+}
+.workbench-special-slots b {
+  position: absolute;
+  bottom: 1px;
+  left: 3px;
+  color: #ff5950;
+  font-size: clamp(11px, 1.2vw, 16px);
+  text-shadow:
+    0 1px 2px #000,
+    1px 0 2px #000;
+}
+.workbench-item-controls {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-top: 10px;
+}
+.workbench-item-controls > .item-input-toggle {
+  min-height: 44px;
+  min-width: 0;
+  padding: 6px;
+  font-size: 15px !important;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.workbench-item-controls > .item-input-toggle:focus-visible {
+  outline: 2px solid #d4c399;
+  outline-offset: -2px;
+}
+.bench-item {
+  grid-column: 2;
+  min-width: 0;
+  margin-top: calc(240 / 935 * 100cqi);
+}
+.bench-item-top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  margin-bottom: 8px;
+}
+.bench-item-top > .item-slot {
+  width: clamp(64px, 32%, 118px);
+  min-width: 0;
+  height: auto;
+  aspect-ratio: 1;
+  padding: 3px;
+  border-color: #c3a568;
+}
+.bench-item-top > button.item-slot {
+  position: relative;
+}
+.bench-item-top .wb-item-slot-art {
+  position: absolute;
+  inset: 6px;
+  width: auto;
+  height: auto;
+}
+.bench-item-top > .item-slot.is-ready {
+  box-shadow:
+    0 0 10px #e7ba6666,
+    inset 0 0 20px #000;
+}
+.bench-item-top > .item-slot.is-augment-ready {
+  outline: 2px solid #70d6c8;
+  outline-offset: 2px;
+}
+.bench-item-top > .item-slot--preserved {
+  width: 100%;
+  aspect-ratio: auto;
+}
+.bench-item-top:has(.item-slot--preserved) {
+  flex-wrap: wrap;
+}
+.bench-item-top__navigation {
+  flex: 1;
+  min-width: 0;
+}
+.bench-item-top__navigation .wb-sockets {
+  position: static;
+  flex-direction: row;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+}
+.bench-item-top__navigation .wb-socket {
+  width: clamp(28px, 3vw, 44px);
+  height: auto;
+  aspect-ratio: 1;
+}
+.bench-item-top__navigation .workbench-film-toolbar {
+  min-height: 0;
+}
+.bench-item-top__navigation .workbench-film-controls button {
+  padding-inline: 8px;
+}
+.bench-item-card {
+  max-height: clamp(290px, 42vh, 560px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  overflow-wrap: anywhere;
+}
+.bench-item-card .item-card {
+  max-width: none;
+  font-size: 16px;
+}
+.workbench-stash-column {
+  grid-column: 3;
+  min-width: 0;
+  margin-top: calc(40 / 935 * 100cqi);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.workbench-stash-column .workbench-stash-frame {
+  margin-inline-start: 26px;
+}
+.workbench-stash-column .wb-session-notation {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+.workbench-stash-column .wb-session-notation__steps {
+  flex: none;
+  max-height: min(12rem, 26vh);
+  overscroll-behavior: contain;
+}
+.workbench-stash-column .crafting-cost-line {
+  margin: 0;
+}
+.craft-page--workbench .bench-lower {
+  min-width: 0;
+  min-height: 0;
+  contain: size;
+  padding: 0;
+  border-top: 0;
+}
+.bench-lower > .modifier-pool {
+  border: 0;
+  margin: 0;
+  max-height: 100%;
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+}
+.bench-lower .modifier-pool__header {
+  padding: 12px;
+  gap: 10px;
+}
+.bench-lower .modifier-pool__tools {
+  width: 100%;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.bench-lower .modifier-pool__search {
+  flex: 1 0 100%;
+  width: 100%;
+}
+.bench-lower .modifier-pool__columns {
+  grid-template-columns: minmax(0, 1fr);
+  padding-inline: 8px;
+  gap: 12px;
+}
+.bench-lower .modifier-pool__labels,
+.bench-lower .modifier-pool__group summary {
+  grid-template-columns: minmax(0, 1fr) minmax(64px, 23%) minmax(68px, 25%);
+  overflow-wrap: anywhere;
+  gap: 6px;
+  padding-inline: 8px;
+}
+.bench-lower .modifier-pool__weight,
+.bench-lower .modifier-pool__chance {
+  font-size: 14px;
 }
 .workbench-feedback-region .workbench-feedback-panel {
   width: 100%;
@@ -41,31 +249,6 @@
   font-size: 16px;
   margin: 0;
 }
-.craft-page--workbench .bench-item-card .item-card {
-  font-size: 17.33px;
-}
-.craft-page--workbench .item-card__header {
-  font-size: 24.93px;
-}
-.craft-page--workbench .item-card__modifier-detail > span,
-.craft-page--workbench .item-card__affix {
-  font-size: 14.67px;
-}
-/* Preserve the original viewport breakpoint, rather than stacking at 1114px
-   of already-reduced content width. On phones use the available width. */
-@media (max-width: 1000px) {
-  .craft-page--workbench {
-    width: auto;
-  }
-  .craft-page--workbench .stash-board {
-    grid-template-columns: minmax(0, 1fr);
-  }
-  .craft-page--workbench .bench-item-card {
-    width: min(100%, 374px);
-    margin-inline: auto;
-  }
-}
-
 /* Feedback occupies the space below the four-row material stash. */
 .workbench-feedback-region {
   box-sizing: border-box;
@@ -81,70 +264,47 @@
   .workbench-feedback-panel {
   max-height: 50%;
 }
-.workbench-item-controls {
-  position: relative;
-  grid-column: 4;
-  grid-row: 3;
-  align-self: stretch;
-  display: grid;
-  grid-template-rows: repeat(4, minmax(0, 1fr));
-  row-gap: 10px;
-  min-width: 0;
-}
-.workbench-item-controls > .item-input-toggle {
-  font-size: clamp(18px, 1.3vw, 20px) !important;
-  box-sizing: border-box;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 100%;
-  height: 100%;
-  min-width: 0;
-  min-height: 0;
-  margin: 0;
-  padding: 0 calc(4 / 140 * 100%);
-  gap: calc(4 / 140 * 100%);
-  white-space: normal;
-  overflow-wrap: anywhere;
-  text-align: center;
-  line-height: 1.2;
-}
-.workbench-item-controls input {
-  flex: 0 0 auto;
-  width: max(12%, 12px);
-  min-width: 0;
-  margin: 0;
-}
-.workbench-item-controls > .item-input-toggle:focus-visible,
-.workbench-item-controls > .item-input-toggle:focus-within {
-  outline: 2px solid #d4c399;
-  outline-offset: -2px;
-}
 
 @media (max-width: 1200px) {
-  .workbench-item-controls {
-    /* The shared lower track grows; favorite slots retain their square shape. */
-    min-height: 208px;
+  .craft-page--workbench .stash-board {
+    grid-template-columns: minmax(0, 1fr);
   }
-}
-
-.craft-page--workbench .bench-lower {
-  align-self: stretch;
-  display: flex;
-  flex-direction: column;
-}
-.craft-page--workbench .bench-item-card {
-  flex: none;
-}
-
-@media (max-width: 600px) {
+  .stash-canvas__content {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+    width: min(100%, 620px);
+    margin-inline: auto;
+    padding: 0;
+  }
+  .stash-canvas__upper {
+    position: relative;
+    aspect-ratio: 620 / 525;
+  }
+  .stash-canvas__upper .currency-slot {
+    left: calc(var(--currency-x) / 620 * 100%) !important;
+    width: calc(74 / 620 * 100%);
+  }
+  .workbench-left-controls {
+    margin: 0 0 0 calc(29 / 620 * 100%);
+    width: max(42%, 156px);
+  }
+  .bench-item,
   .workbench-stash-column {
-    /* Let the shared grid reserve room for both the catalog and readable feedback. */
-    contain: layout;
+    margin-top: 0;
   }
-  .workbench-feedback-region {
-    flex: 0 0 320px;
-    min-height: 320px;
-    max-height: 320px;
+  .workbench-stash-column .workbench-stash-frame {
+    margin-inline-start: 0;
+  }
+  .workbench-stash-column .wb-session-notation__steps {
+    max-height: 12rem;
+  }
+  .craft-page--workbench .bench-lower {
+    contain: none;
+    border-width: 1px 0 0;
+    border-style: solid;
+    border-color: #494737;
+    padding: 0;
   }
 }

@@ -66,6 +66,7 @@ export type ChaosRepeatResult =
       kind: 'rejected'
       requestId: string
       source: 'client' | 'server'
+      patternError?: true
       status?: number
     }
   | {

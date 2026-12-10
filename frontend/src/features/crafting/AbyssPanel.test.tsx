@@ -472,7 +472,7 @@ it('direct selection lists eligible options, sends one chosen modifier and hides
   client.clear()
 })
 
-it('uses a compact reveal row, commits only on success and closes the picker without mutation on Escape', async () => {
+it('lists compact reveal candidates and keeps the historical checkpoint immutable', async () => {
   const hidden: AbyssState = {
     ...empty,
     slots: [{ id: 'hidden', side: 'PREFIX', modifier: null, desecrated: true }],
@@ -514,31 +514,16 @@ it('uses a compact reveal row, commits only on success and closes the picker wit
       />
     </QueryClientProvider>,
   )
-  const trigger = await screen.findByRole('button', {
-    name: 'Desecrated Reveal',
-  })
-  await waitFor(() => expect(trigger).toBeEnabled())
-  expect(trigger.closest('.abyss-reveal-bar')).toHaveTextContent(
-    /^DesecratedReveal$/,
-  )
-  fireEvent.click(trigger)
-  expect(
-    await screen.findByRole('dialog', { name: 'Desecrated Reveal' }),
-  ).toBeVisible()
-  fireEvent.keyDown(document, { key: 'Escape' })
-  expect(screen.queryByRole('dialog')).toBeNull()
-  expect(trigger).toHaveFocus()
   expect(
     onTransition.mock.calls.filter(
       ([, event]) => event.operation !== 'restore',
     ),
   ).toHaveLength(0)
-  fireEvent.click(trigger)
   await screen.findByRole('option', { name: /maximum Life/ })
   fireEvent.change(screen.getByRole('combobox', { name: 'Choose modifier' }), {
     target: { value: 'life' },
   })
-  fireEvent.click(screen.getByRole('button', { name: 'Reveal' }))
+  fireEvent.click(screen.getByRole('button', { name: 'Apply chosen modifier' }))
   await waitFor(() =>
     expect(onTransition).toHaveBeenCalledWith(
       expect.objectContaining({
@@ -576,13 +561,8 @@ it('uses a compact reveal row, commits only on success and closes the picker wit
       />
     </QueryClientProvider>,
   )
-  const restoredTrigger = await screen.findByRole('button', {
-    name: 'Desecrated Reveal',
-  })
-  await waitFor(() => expect(restoredTrigger).toBeEnabled())
-  fireEvent.click(restoredTrigger)
   expect(
-    await screen.findByRole('dialog', { name: 'Desecrated Reveal' }),
+    await screen.findByRole('option', { name: /maximum Life/ }),
   ).toBeVisible()
   rewound.unmount()
   client.clear()

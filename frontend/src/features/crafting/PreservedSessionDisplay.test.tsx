@@ -96,7 +96,7 @@ async function show(compatible = true) {
 }
 it('shows preserved options and currency history, puts continuation in the image slot and follows the selected step', async () => {
   const { saved, request } = await show()
-  const slot = document.querySelector<HTMLElement>('.item-placement')!
+  const slot = document.querySelector<HTMLElement>('.bench-item-top')!
   const card = document.querySelector<HTMLElement>('.bench-item-card')!
   const button = await within(slot).findByRole('button', {
     name: 'Continue in a new session',
@@ -163,7 +163,7 @@ it('keeps the original session intact when explicitly continuing the displayed c
 it('still shows options when the server rejects continuation', async () => {
   const { saved } = await show(false)
   await within(
-    document.querySelector<HTMLElement>('.item-placement')!,
+    document.querySelector<HTMLElement>('.bench-item-top')!,
   ).findByText('A saved modifier is not present in the current catalog.')
   expect(
     screen.queryByRole('button', { name: 'Continue in a new session' }),

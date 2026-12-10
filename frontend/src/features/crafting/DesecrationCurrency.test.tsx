@@ -223,16 +223,6 @@ it.each(['', 'Omen_of_Sinistral_Necromancy', 'Omen_of_Dextral_Necromancy'])(
           screen.getByRole('button', { name: omen.replaceAll('_', ' ') }),
         )
       })
-      await act(async () => {
-        fireEvent.click(
-          screen.getByRole('button', { name: 'Favorite slot 1: empty' }),
-        )
-      })
-      fireEvent.contextMenu(
-        screen.getByRole('button', {
-          name: `Favorite slot 1: ${omen.replaceAll('_', ' ')}`,
-        }),
-      )
       expect(useItemDraft.getState().activeOmens).toEqual([omen])
       await act(async () => {
         fireEvent.click(outerMaterialTab('Currency'))

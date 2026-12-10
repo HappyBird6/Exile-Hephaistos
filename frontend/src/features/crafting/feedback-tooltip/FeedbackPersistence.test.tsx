@@ -45,8 +45,6 @@ async function show() {
 }
 const shared = () =>
   document.querySelector<HTMLElement>('.workbench-feedback-tooltip')
-const favorite = () =>
-  screen.getByRole('button', { name: 'Favorite slot 1: empty' })
 
 it('retains the last valid description after hover/focus leave and replaces it with another valid target', async () => {
   vi.useFakeTimers()
@@ -93,12 +91,12 @@ it('clears captured UI text on locale change while keeping the picked material i
   expect(chaos).toHaveAttribute('aria-describedby', 'material-description')
 })
 
-it('pins the actual left-click held material across other hover and tabs, then releases it on favorite placement', async () => {
+it('pins a left-click stash selection across other hover and tabs until it is replaced', async () => {
   await show()
   fireEvent.click(outerMaterialTab('Essence'))
   const essence = currencyButton('Greater Essence of the Body')
   fireEvent.click(essence)
-  expect(essence).toHaveClass('is-held')
+  expect(essence).toHaveClass('is-selected')
   expect(shared()).toHaveTextContent('Greater Essence of the Body')
   fireEvent.pointerOver(currencyButton('Chaos Orb'))
   expect(shared()).toHaveTextContent('Greater Essence of the Body')
@@ -106,14 +104,7 @@ it('pins the actual left-click held material across other hover and tabs, then r
   fireEvent.pointerDown(currencyButton('Divine Orb'), { pointerType: 'touch' })
   fireEvent.focusIn(screen.getByRole('tab', { name: 'History' }))
   expect(shared()).toHaveTextContent('Greater Essence of the Body')
-  fireEvent.click(favorite())
-  expect(
-    screen.getByRole('button', {
-      name: 'Favorite slot 1: Greater Essence of the Body',
-    }),
-  ).toBeVisible()
-  expect(shared()).toBeNull()
-  fireEvent.focusIn(currencyButton('Divine Orb'))
+  fireEvent.click(currencyButton('Divine Orb'))
   expect(shared()).toHaveTextContent('Divine Orb')
 })
 
@@ -133,36 +124,6 @@ it('pins right-click use selection and lets Escape from its source link cancel t
   expect(shared()).toBeNull()
   fireEvent.focusIn(currencyButton('Divine Orb'))
   expect(shared()).toHaveTextContent('Divine Orb')
-})
-
-it('keeps the actual favorite trigger for aria and focus when the same material has multiple slots', async () => {
-  await show()
-  fireEvent.click(outerMaterialTab('Essence'))
-  const essence = currencyButton('Greater Essence of the Body')
-  for (const index of [1, 2]) {
-    fireEvent.click(essence)
-    fireEvent.click(
-      screen.getByRole('button', { name: `Favorite slot ${index}: empty` }),
-    )
-  }
-  const first = screen.getByRole('button', {
-    name: 'Favorite slot 1: Greater Essence of the Body',
-  })
-  const second = screen.getByRole('button', {
-    name: 'Favorite slot 2: Greater Essence of the Body',
-  })
-  fireEvent.contextMenu(second)
-  expect(second).toHaveAttribute('aria-describedby', 'material-description')
-  expect(first).not.toHaveAttribute('aria-describedby')
-  fireEvent.pointerOver(first)
-  expect(second).toHaveAttribute('aria-describedby', 'material-description')
-  expect(first).not.toHaveAttribute('aria-describedby')
-  const link = within(shared()!).getByRole('link', { name: 'PoE2DB' })
-  act(() => link.focus())
-  fireEvent.keyDown(link, { key: 'Escape' })
-  expect(second).toHaveFocus()
-  expect(second).not.toHaveAttribute('aria-describedby')
-  expect(second).toHaveAttribute('aria-pressed', 'false')
 })
 
 it('keeps failure alerts and active omens while the selected description overrides other hover', async () => {

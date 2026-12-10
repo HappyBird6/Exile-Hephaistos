@@ -41,6 +41,7 @@ export type SessionNotationProps = {
   showOverview?: boolean
   terminalLabel?: import('react').ReactNode
   overviewHref?: string
+  costSummary?: ReactNode
 }
 
 function ResourceIcon({
@@ -118,6 +119,7 @@ export function SessionNotation({
   showOverview = true,
   terminalLabel,
   overviewHref,
+  costSummary,
 }: SessionNotationProps) {
   const { locale, name } = useI18n()
   const text = sessionNotationMessages[locale]
@@ -142,6 +144,7 @@ export function SessionNotation({
           </AppLink>
         )}
       </div>
+      {costSummary}
       {steps.length === 0 ? (
         <p className="wb-session-notation__empty">{text.empty}</p>
       ) : (

@@ -14,7 +14,6 @@ import {
   initialFixture,
   jsonResponse,
 } from '../../../shared/test/craftingFixtures'
-import { currencyButton } from '../../../shared/test/workbenchQueries'
 import { CraftingPage } from '../CraftingPage'
 import { useItemDraft } from '../draft'
 import { concreteInitial } from '../workbenchApi'
@@ -40,7 +39,11 @@ it.each(['while choosing', 'just before applying', 'while applying'])(
       ['crafting', 'initial', 'solar', 82, 'manual'],
       initialFixture,
     )
-    const pending: { signal: AbortSignal; finish: () => void }[] = []
+    const pending: {
+      action: string
+      signal: AbortSignal
+      finish: () => void
+    }[] = []
     const fetch = vi.fn((...args: Parameters<typeof fixtureFetch>) => {
       if (String(args[0]).endsWith('/custom-exalt/choices'))
         return Promise.resolve(
@@ -49,7 +52,9 @@ it.each(['while choosing', 'just before applying', 'while applying'])(
       if (String(args[0]).endsWith('/custom-exalt/apply'))
         return new Promise<Response>((resolve) => {
           const state = history.films[0]!.frames[0]!.state
+          const { action } = JSON.parse(String(args[1]!.body))
           pending.push({
+            action,
             signal: args[1]!.signal!,
             finish: () =>
               resolve(
@@ -59,7 +64,7 @@ it.each(['while choosing', 'just before applying', 'while applying'])(
                       ...state,
                       explicits: [{ modifierId: 'p', values: { life: 15 } }],
                     },
-                    action: 'EXALTED',
+                    action,
                     snapshotId: state.snapshotId,
                     applied: true,
                     ruleVersion: 'test',
@@ -88,7 +93,6 @@ it.each(['while choosing', 'just before applying', 'while applying'])(
       fireEvent.click(
         await screen.findByRole('button', { name: 'Custom Exalted Orb' }),
       )
-      fireEvent.contextMenu(currencyButton('Exalted Orb'))
       const item = screen.getByRole('button', {
         name: 'Use selected currency on the central item',
       })
@@ -96,7 +100,9 @@ it.each(['while choosing', 'just before applying', 'while applying'])(
       const dialog = await screen.findByRole('dialog', {
         name: 'Custom Exalted Orb',
       })
-      const select = within(dialog).getByRole('combobox')
+      const select = within(dialog).getByRole('combobox', {
+        name: 'Choose modifier',
+      })
       await waitFor(() => expect(select).toBeEnabled())
       fireEvent.change(select, { target: { value: 'p' } })
       const apply = within(dialog).getByRole('button', { name: 'Apply' })
@@ -132,13 +138,28 @@ it.each(['while choosing', 'just before applying', 'while applying'])(
       ).toBeNull()
       if (timing === 'while applying') {
         const nextDialog = screen.getByRole('dialog')
-        const select = within(nextDialog).getByRole('combobox')
+        const grade = within(nextDialog).getByRole('combobox', {
+          name: 'Currency grade',
+        })
+        expect(grade).toHaveDisplayValue('Exalted Orb')
+        fireEvent.change(grade, { target: { value: '2' } })
+        const select = within(nextDialog).getByRole('combobox', {
+          name: 'Choose modifier',
+        })
         await waitFor(() => expect(select).toBeEnabled())
         fireEvent.change(select, { target: { value: 'p' } })
         fireEvent.click(
           within(nextDialog).getByRole('button', { name: 'Apply' }),
         )
         await waitFor(() => expect(pending).toHaveLength(2))
+        expect(pending[1]!.action).toBe('PERFECT_EXALTED')
+        expect(
+          fetch.mock.calls.some(
+            ([url, init]) =>
+              String(url).endsWith('/custom-exalt/choices') &&
+              JSON.parse(String(init?.body)).action === 'PERFECT_EXALTED',
+          ),
+        ).toBe(true)
         await act(async () => pending[0]!.finish())
         expect(item).toBeDisabled()
         expect(pending[1]!.signal.aborted).toBe(false)

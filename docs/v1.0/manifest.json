@@ -84,7 +84,7 @@
       "path": "mappings/messages.json",
       "domain": "messages",
       "count": 505,
-      "sha256": "f497e89faaf914ede2a221c73e573a723d4bcb17f1fe9655341f98f0b8537d4a"
+      "sha256": "187e0460c7ad46450e01556af22ce9553e419496fdd28b329ab5b4f9a9f512f5"
     }
   ],
   "resources": [
@@ -6370,7 +6370,7 @@
     },
     {
       "path": "../v0.5.5/i18n/messages.json",
-      "sha256": "b7c283c4dea187a8db7687fcc7ba07c92131a85ebe5771eaeb834f9a86df997f"
+      "sha256": "8586296f524b37bff7a7e0d5e32dee459972f0e0d16b45f47dee8046697ffa36"
     },
     {
       "path": "../v0.5.5/i18n/modifierTemplates.json",
@@ -9544,7 +9544,7 @@
     },
     {
       "runtimePath": "frontend/src/shared/i18n/messages.json",
-      "sha256": "b7c283c4dea187a8db7687fcc7ba07c92131a85ebe5771eaeb834f9a86df997f"
+      "sha256": "8586296f524b37bff7a7e0d5e32dee459972f0e0d16b45f47dee8046697ffa36"
     },
     {
       "runtimePath": "frontend/src/shared/i18n/modifierTemplates.json",

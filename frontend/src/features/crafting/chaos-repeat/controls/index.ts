@@ -1,4 +1,3 @@
-export { ChaosRepeatControls } from './ChaosRepeatControls'
 export { chaosRepeatControlMessages } from './messages'
 export {
   chaosRepeatCurrencyIds,
@@ -6,8 +5,4 @@ export {
   chaosRepeatMaximumUsesLimit,
 } from './types'
 export { parseChaosRepeatMaximumUses } from './maximumUses'
-export type {
-  ChaosRepeatControlErrors,
-  ChaosRepeatControlsProps,
-  ChaosRepeatCurrencyId,
-} from './types'
+export type { ChaosRepeatCurrencyId } from './types'

@@ -1,4 +1,4 @@
-import { useLayoutEffect, useRef, useState } from 'react'
+import { useState } from 'react'
 import { useQuery } from '@tanstack/react-query'
 import type { Initial } from '../craftingApi'
 import { useI18n } from '../../../shared/i18n/i18n'
@@ -6,80 +6,83 @@ import { localizedModifierText } from '../localizedModifiers'
 import { modifierPoolMessages } from '../modifier-pool/modifierPoolMessages'
 import { customExaltChoices } from './api'
 import type { CustomExaltContext } from './api'
-import { customExaltMessages, chanceText, currencyRank } from './messages'
+import {
+  customExaltMessages,
+  chanceText,
+  exaltedActions,
+  type ExaltedAction,
+} from './messages'
+import { CraftActionDialog } from '../item-slot/CraftActionDialog'
+import { CurrencyGradeSelect } from '../item-slot/CurrencyGradeSelect'
 import '../custom-exalt/custom-exalt.css'
+const exaltCurrencyIds = [
+  'Exalted_Orb',
+  'Greater_Exalted_Orb',
+  'Perfect_Exalted_Orb',
+] as const
+
 export function CustomExaltDialog({
   context,
   initial,
   busy,
   error,
   onApply,
+  onGradeChange,
   onClose,
 }: {
   context: CustomExaltContext
   initial: Initial
   busy: boolean
   error: string
-  onApply: (modifierId: string) => void
+  onApply: (modifierId: string, action: ExaltedAction) => void
+  onGradeChange: () => void
   onClose: () => void
 }) {
   const { locale, t } = useI18n(),
     text = customExaltMessages[locale]
-  const dialog = useRef<HTMLDialogElement>(null),
-    [selected, setSelected] = useState('')
+  const [rank, setRank] = useState(0)
+  const [selected, setSelected] = useState('')
+  const action = exaltedActions[rank]!
+  const rankedContext = { ...context, action }
   const choices = useQuery({
-    queryKey: ['crafting', 'custom-exalt', initial.rulesetIdentity, context],
-    queryFn: ({ signal }) => customExaltChoices(context, initial, signal),
+    queryKey: [
+      'crafting',
+      'custom-exalt',
+      initial.rulesetIdentity,
+      rankedContext,
+    ],
+    queryFn: ({ signal }) => customExaltChoices(rankedContext, initial, signal),
     retry: false,
   })
-  useLayoutEffect(() => {
-    const d = dialog.current!
-    const opener = document.activeElement
-    d.showModal()
-    return () => {
-      d.close()
-      // Expiring an in-flight choice unlocks its opener in the same React commit.
-      queueMicrotask(() => {
-        if (
-          opener instanceof HTMLElement &&
-          opener.isConnected &&
-          document.activeElement === document.body
-        )
-          opener.focus()
-      })
-    }
-  }, [])
   const choice = choices.data?.find((c) => c.modifierId === selected)
   return (
-    <dialog
-      ref={dialog}
-      className="custom-exalt-dialog"
-      aria-label={text.title}
-      onCancel={(e) => {
-        e.preventDefault()
-        if (!busy) onClose()
-      }}
-    >
+    <CraftActionDialog label={text.title} busy={busy} onClose={onClose}>
       <form
         onSubmit={(e) => {
           e.preventDefault()
-          if (choice && !busy) onApply(choice.modifierId)
+          if (choice && !busy) onApply(choice.modifierId, action)
         }}
       >
         <h2>
-          <span className="wb-session-notation__rank">
-            {currencyRank(context.action)}
-          </span>
           <span className="custom-currency-art">
             <img src="/assets/currency/CurrencyAddModToRare.webp" alt="" />
             <b aria-hidden="true">C</b>
           </span>
           {text.title}
         </h2>
+        <CurrencyGradeSelect
+          ids={exaltCurrencyIds}
+          rank={rank}
+          disabled={busy}
+          onChange={(rank) => {
+            setRank(rank)
+            setSelected('')
+            onGradeChange()
+          }}
+        />
         <label>
           {text.choose}
           <select
-            autoFocus
             aria-label={text.choose}
             disabled={busy || !choices.data?.length}
             value={selected}
@@ -135,6 +138,6 @@ export function CustomExaltDialog({
           </button>
         </div>
       </form>
-    </dialog>
+    </CraftActionDialog>
   )
 }

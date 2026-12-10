@@ -1,18 +1,3 @@
-.workbench-stash-column {
-  position: relative;
-  grid-column: 6;
-  grid-row: 1 / 4;
-  align-self: stretch;
-  /* Catalog and feedback share the space beside the fixed currency plane. */
-  contain: size;
-  /* 40 of the original 935-wide upper plane, resolved from this 257-wide track. */
-  margin-top: calc(40 / 257 * 100%);
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  min-width: 0;
-  min-height: 0;
-}
 .workbench-stash {
   box-sizing: border-box;
   flex: none;
@@ -86,23 +71,17 @@
   line-height: 1.2;
   overflow-wrap: anywhere;
 }
-.workbench-stash__image,
-.workbench-stash__favorites .workbench-stash__favorite {
+.workbench-stash__image {
   display: grid;
   place-items: center;
   box-sizing: border-box;
   min-width: 0;
-  aspect-ratio: 1;
+  width: 100%;
+  height: 100%;
   border: 2px ridge #78623e;
   background: linear-gradient(140deg, #060b21, #090b17);
 }
-.workbench-stash__image {
-  width: 100%;
-  height: 100%;
-  aspect-ratio: auto;
-}
-.workbench-stash img,
-.workbench-stash__favorites img {
+.workbench-stash img {
   width: 100%;
   height: 100%;
   min-height: 0;
@@ -115,94 +94,25 @@
   font-size: 11px;
   color: #b9bea9;
 }
-.workbench-stash__favorites {
-  position: relative;
-  width: 100%;
-  min-width: 0;
-  grid-column: 2;
-  grid-row: 3;
-  align-self: stretch;
-  display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  grid-template-rows: repeat(2, auto);
-  align-content: space-between;
-  column-gap: calc(16 / 434 * 100%);
-  row-gap: calc(26 / 174 * 100%);
-  aspect-ratio: 434 / 174;
-  margin: 0;
-}
-.workbench-stash__favorites .workbench-stash__favorite {
-  width: 100%;
-  height: auto;
-  align-self: start;
-  min-height: 0;
-  border-width: 3px;
-  padding: 2px;
-  overflow: hidden;
-  color: #9f8a53;
-  font-size: 20px;
-}
 .workbench-stash__resource:hover,
 .workbench-stash__resource.is-held,
-.workbench-stash__resource.is-selected,
-.workbench-stash__favorite:hover,
-.workbench-stash__favorite.is-selected,
-.workbench-stash__favorites.is-placing .workbench-stash__favorite {
+.workbench-stash__resource.is-selected {
   border-color: #e5c57d;
   background: #283223;
 }
-.workbench-stash__resource.is-active-omen,
-.workbench-stash__favorite.is-active-omen {
+.workbench-stash__resource.is-active-omen {
   border-color: #e34b4b;
   box-shadow: 0 0 6px #e34b4b80;
 }
-.workbench-stash [aria-disabled='true'],
-.workbench-stash__favorites [aria-disabled='true'] {
-  opacity: 0.45;
-}
 .workbench-stash button:focus-visible,
-.workbench-stash input:focus-visible,
-.workbench-stash__favorites button:focus-visible {
+.workbench-stash input:focus-visible {
   outline: 2px solid #edce87;
   outline-offset: -2px;
 }
-
 .workbench-stash__resources .essence-row {
   display: contents;
 }
-.workbench-stash__favorites .currency-name-fallback {
-  font-size: 11px;
-}
 
-/* One stretched canvas: fixed upper plane, elastic gap, shared lower track.
-   Original x coordinates: 29 / 434 / 23 / 140 / 23 / 257 / 29 = 935. */
-.stash-canvas__content {
-  position: relative;
-  width: 100%;
-  flex: 1;
-  display: grid;
-  grid-template-columns:
-    minmax(0, 29fr) minmax(0, 434fr) minmax(0, 23fr)
-    minmax(0, 140fr) minmax(0, 23fr) minmax(0, 257fr) minmax(0, 29fr);
-  grid-template-rows: auto minmax(min-content, 1fr) auto;
-  min-width: 0;
-}
-.stash-canvas__upper {
-  position: relative;
-  grid-column: 1 / -1;
-  grid-row: 1;
-  align-self: start;
-  width: 100%;
-  aspect-ratio: 935 / 550;
-}
-.stash-canvas__content::after {
-  content: '';
-  grid-column: 1 / -1;
-  grid-row: 2;
-  width: 100%;
-  aspect-ratio: 935 / 20;
-  margin-bottom: 0;
-}
 /* Preserve the original outer allocation and clearance beside the currency cells. */
 .workbench-stash-frame {
   --stash-nav-size: 55px;

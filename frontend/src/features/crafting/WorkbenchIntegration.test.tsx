@@ -17,6 +17,7 @@ import {
   jsonResponse,
 } from '../../shared/test/craftingFixtures'
 import { concreteInitial, type ConcreteItem } from './workbenchApi'
+import { stashDragType } from './stash/stashDragType'
 import type { Definition } from './craftingApi'
 import { abyssFromConcrete } from './crafting-state/craftingState'
 import hammer from '../../../../backend/src/main/resources/catalog/fortified-hammer/catalog.json'
@@ -47,7 +48,7 @@ async function show() {
   )
   return mounted
 }
-it('uses one selector for right content and registers a material in ten bottom favorites', async () => {
+it('uses one selector for right content and selects a material directly in the stash', async () => {
   await show()
   const inner = within(
     document.querySelector('.workbench-stash') as HTMLElement,
@@ -78,19 +79,9 @@ it('uses one selector for right content and registers a material in ten bottom f
       inner.getByRole('button', { name: 'Greater Essence of the Body' }),
     )
   })
-  const favorites = screen.getByRole('group', {
-    name: 'Shared material favorites',
-  })
-  expect(document.querySelector('.stash-canvas__content')).toContainElement(
-    favorites,
-  )
-  expect(within(favorites).getAllByRole('button')).toHaveLength(10)
-  await act(async () => {
-    fireEvent.click(within(favorites).getAllByRole('button')[0]!)
-  })
-  expect(within(favorites).getAllByRole('button')[0]).toHaveAccessibleName(
-    'Favorite slot 1: Greater Essence of the Body',
-  )
+  expect(
+    inner.getByRole('button', { name: 'Greater Essence of the Body' }),
+  ).toHaveAttribute('aria-pressed', 'true')
   expect(
     document.querySelector(
       '.currency-catalog [data-material-tooltip="Preserved_Rib"]',
@@ -196,9 +187,10 @@ it('keeps item controls in the simulation and exposes a separate History tab', a
   expect(screen.queryByRole('checkbox', { name: 'Show tooltips' })).toBeNull()
   expect(document.querySelector('.workbench-favorites-region')).toBeNull()
   const plane = canvas.querySelector('.stash-canvas__content')!
-  expect(plane).toContainElement(
-    document.querySelector('.workbench-stash__favorites'),
-  )
+  expect(plane.querySelector('.workbench-stash__favorites')).toBeNull()
+  expect(
+    plane.querySelectorAll('.workbench-special-slots button'),
+  ).toHaveLength(3)
   const controls = plane.querySelector('.workbench-item-controls')!
   for (const name of ['Select base', 'Edit item', 'New craft'])
     expect(controls).toContainElement(screen.getByRole('button', { name }))
@@ -214,7 +206,9 @@ it('keeps item controls in the simulation and exposes a separate History tab', a
     document.querySelector('.bench-item-card .workbench-film-controls'),
   ).toBeNull()
   expect(document.querySelector('.workbench-session-entry')).toBeNull()
-  expect(buttons.nextElementSibling).toHaveClass('bench-item-card')
+  expect(buttons.closest('.bench-item-top')?.nextElementSibling).toHaveClass(
+    'bench-item-card',
+  )
   expect(
     screen.getByRole('tab', { name: 'Crafting Workbench' }),
   ).toHaveAttribute('aria-selected', 'true')
@@ -231,6 +225,109 @@ it('keeps item controls in the simulation and exposes a separate History tab', a
     document.querySelectorAll('.workbench-film-controls__arrow'),
   ).toHaveLength(2)
 })
+it('synchronizes 0, 1 and 3 socket stages and installs a dragged Augment in the last slot', async () => {
+  const initial = {
+    ...initialFixture,
+    state: {
+      ...initialFixture.state,
+      baseItemId: 'Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow1',
+      implicits: [],
+    },
+  }
+  client.setQueryData(['crafting', 'initial', 'bow', 82, 'manual'], initial)
+  const item = concreteInitial(initial)
+  const history = startFilm(
+    emptyFilms(),
+    item,
+    'sockets',
+    initial.rulesetIdentity,
+  )
+  currentFilm(history)!.frames.push(
+    ...[1, 3].map((augmentSockets) => ({
+      state: { ...item, augmentSockets },
+      action: 'ARTIFICER',
+      rulesetIdentity: initial.rulesetIdentity,
+      manual: {
+        action: 'ARTIFICER',
+        rulesetIdentity: initial.rulesetIdentity,
+        consumedOmens: [],
+      },
+    })),
+  )
+  new LocalFilmRepository(localStorage).save(history)
+  const install = vi.fn(fixtureFetch).mockImplementation((url, init) => {
+    if (!String(url).endsWith('/augments/install'))
+      return fixtureFetch(url, init)
+    const { state, slotIndex, augmentId } = JSON.parse(String(init?.body))
+    return Promise.resolve(
+      jsonResponse({
+        applied: true,
+        action: 'INSTALL_AUGMENT',
+        rulesetIdentity: initial.rulesetIdentity,
+        state: { ...state, installedAugments: [{ slotIndex, augmentId }] },
+        snapshotId: state.snapshotId,
+        ruleVersion: 'socket-augments-v1',
+        ledgerVersion: 'socket-augments-v1',
+        reason: '',
+        assumptions: [],
+        events: [],
+        consumedOmens: [],
+        remainingOmens: [],
+      }),
+    )
+  })
+  vi.stubGlobal('fetch', install)
+  await show()
+  const sockets = () =>
+    document.querySelectorAll<HTMLButtonElement>('.bench-item-top .wb-socket')
+  expect(sockets()).toHaveLength(0)
+  const next = screen.getByRole('button', { name: 'Next crafting step' })
+  const previous = screen.getByRole('button', {
+    name: 'Previous crafting step',
+  })
+  await act(async () => fireEvent.click(next))
+  expect(sockets()).toHaveLength(1)
+  const record = document.querySelector('.wb-session-notation')!
+  const second = record.querySelector<HTMLButtonElement>(
+    '[data-frame-index="2"] button',
+  )!
+  await act(async () => fireEvent.click(second))
+  expect(second).toHaveAttribute('aria-current', 'step')
+  expect(sockets()).toHaveLength(3)
+  expect(next).toBeDisabled()
+  await act(async () => fireEvent.click(previous))
+  expect(sockets()).toHaveLength(1)
+  await act(async () => fireEvent.click(next))
+  fireEvent.click(screen.getByRole('tab', { name: 'Augments' }))
+  const rune = screen.getByRole('button', { name: 'Perfect Desert Rune' })
+  const dataTransfer = {
+    types: [stashDragType],
+    setData: vi.fn(),
+    getData: () => 'Perfect_Desert_Rune',
+    dropEffect: 'none',
+  }
+  fireEvent.dragStart(rune, { dataTransfer })
+  expect(dataTransfer.setData).toHaveBeenCalledWith(
+    stashDragType,
+    'Perfect_Desert_Rune',
+  )
+  const slot = sockets()[2]!
+  expect(slot).toBeEnabled()
+  expect(fireEvent.dragOver(slot, { dataTransfer })).toBe(false)
+  fireEvent.drop(slot, { dataTransfer })
+  const craftCalls = install.mock.calls.filter(([url]) =>
+    /\/(?:apply|augments\/install)$/.test(String(url)),
+  )
+  await waitFor(() =>
+    expect(sockets()[2]).toHaveAccessibleName('Socket 3: Perfect Desert Rune'),
+  )
+  expect(craftCalls).toHaveLength(1)
+  expect(JSON.parse(String(craftCalls[0]![1]?.body))).toMatchObject({
+    slotIndex: 2,
+    augmentId: 'Perfect_Desert_Rune',
+  })
+})
+
 it('opens the favorites-only session view without rewriting the full saved history', async () => {
   const state = concreteInitial(initialFixture)
   let history = startFilm(

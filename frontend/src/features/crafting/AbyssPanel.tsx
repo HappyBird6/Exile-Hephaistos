@@ -21,9 +21,8 @@ import {
 import { rulesetHeaders, verifyRulesetResponse } from './rulesetIdentity'
 import type { ConcreteItem, WorkbenchAction } from './workbenchApi'
 import type { Definition, Initial } from './craftingApi'
+import { specialCraftMessages } from './item-slot/specialCraftMessages'
 import { UnrevealedRune } from './abyss-workbench/UnrevealedRune'
-import { RevealIcon } from './abyss-workbench/RevealIcon'
-import { RevealPopover } from './abyss-workbench/RevealPopover'
 import { abyssWorkbenchMessages } from './abyss-workbench/messages'
 
 import type { AbyssState, Modifier } from './crafting-state/types'
@@ -277,7 +276,6 @@ export function AbyssPanel({
   const [revealingSlotId, setRevealingSlotId] = useState<string | null>(null)
   const [saveError, setSaveError] = useState(false)
   const focus = useRef<HTMLSelectElement>(null)
-  const revealTrigger = useRef<HTMLButtonElement>(null)
   const client = useQueryClient()
   const [useDraft] = useState(() =>
     create<{
@@ -481,14 +479,6 @@ export function AbyssPanel({
         setSaveError(true)
       }
       focus.current?.focus()
-      if (compact)
-        requestAnimationFrame(() => {
-          const target =
-            document.querySelector<HTMLButtonElement>(
-              '.abyss-reveal-bar > button:not(:disabled)',
-            ) ?? document.querySelector<HTMLButtonElement>('.item-slot')
-          target?.focus()
-        })
     },
     onSettled: () => {
       mutationPending.current = false
@@ -497,8 +487,8 @@ export function AbyssPanel({
   })
   const mutationPending = useRef(false)
   useEffect(() => {
-    onBusyChange?.(query.isFetching || mutation.isPending)
-  }, [query.isFetching, mutation.isPending, onBusyChange])
+    onBusyChange?.((!compact && query.isFetching) || mutation.isPending)
+  }, [compact, query.isFetching, mutation.isPending, onBusyChange])
   useEffect(
     () => () => {
       onBusyChange?.(false)
@@ -552,7 +542,7 @@ export function AbyssPanel({
       directSelection &&
       !!state &&
       !!selected &&
-      selected.id === revealingSlotId &&
+      (compact || selected.id === revealingSlotId) &&
       selected.modifier === null,
     retry: false,
     queryFn: ({ signal }) =>
@@ -641,12 +631,7 @@ export function AbyssPanel({
       })
     }
     return (
-      <div
-        className="abyss-reveal-bar"
-        aria-label={`${copy.desecration} ${copy.reveal}`}
-        aria-busy={busy}
-      >
-        <span>{copy.desecration}</span>
+      <div aria-busy={busy || eligible.isFetching}>
         {hiddenSlots.length > 1 && (
           <select
             aria-label={t[5]}
@@ -657,7 +642,6 @@ export function AbyssPanel({
                 slotId: event.target.value,
                 candidates: [null, null, null],
               })
-              setRevealingSlotId(null)
             }}
           >
             {hiddenSlots.map((slot, index) => (
@@ -669,122 +653,91 @@ export function AbyssPanel({
           </select>
         )}
         {(query.isError || mutation.isError || saveError) && (
-          <span role="alert" aria-label={t[14]}>
-            !
-          </span>
+          <p role="alert">{t[14]}</p>
         )}
-        <button
-          type="button"
-          ref={revealTrigger}
-          disabled={busy || !selected}
-          aria-label={`${copy.desecration} ${copy.reveal}`}
-          aria-expanded={!!selected && revealingSlotId === selected.id}
-          onClick={() => {
-            if (
-              !busy &&
-              !mutationPending.current &&
-              canMutate?.() !== false &&
-              selected
-            )
-              setRevealingSlotId(selected.id)
-          }}
-        >
-          <RevealIcon />
-          {copy.reveal}
-        </button>
-        {selected && revealingSlotId === selected.id && (
-          <RevealPopover
-            anchor={revealTrigger}
-            label={`${copy.desecration} ${copy.reveal}`}
-            closeLabel={copy.close}
-            onClose={() => setRevealingSlotId(null)}
-          >
-            <fieldset disabled={busy} className="abyss-reveal-picker__controls">
-              {eligible.isFetching && (
-                <span role="status" aria-label={copy.reveal}>
-                  ◌
-                </span>
-              )}
-              {eligible.isError && (
-                <span role="alert" aria-label={t[14]}>
-                  !
-                </span>
-              )}
-              <div className="abyss-reveal-picker__choice">
-                <select
-                  aria-label={directCopy[1]}
-                  value={candidate?.modifierId ?? ''}
-                  disabled={busy || eligible.isFetching}
-                  onChange={(event) => choose(event.target.value)}
-                >
-                  <option value="">—</option>
-                  {candidateDefinitions.map((d) => (
-                    <option key={d.id} value={d.id}>
-                      {label(d)}
-                    </option>
-                  ))}
-                </select>
-                <button
-                  type="button"
-                  aria-label={copy.reveal}
-                  disabled={
-                    busy ||
-                    !candidate ||
-                    !eligible.data?.includes(candidate.modifierId) ||
-                    eligible.isFetching
-                  }
-                  onClick={() =>
-                    submit('select', { slotId: selected.id, candidate })
-                  }
-                >
-                  ✓
-                </button>
-              </div>
-              <div className="abyss-reveal-picker__rolls">
-                {candidate &&
-                  initial.modifiers[candidate.modifierId]?.stats?.map(
-                    (stat) => {
-                      const divisor = modifierRollDivisor(
+        {query.isFetching && <p role="status">{copy.reveal}…</p>}
+        {selected && (
+          <fieldset disabled={busy} className="abyss-reveal-picker__controls">
+            {eligible.isFetching && (
+              <span role="status" aria-label={copy.reveal}>
+                ◌
+              </span>
+            )}
+            {eligible.isError && <p role="alert">{t[14]}</p>}
+            {eligible.isSuccess && !candidateDefinitions.length && (
+              <p>{specialCraftMessages[locale].noReveal}</p>
+            )}
+            <div className="abyss-reveal-picker__choice">
+              <select
+                aria-label={directCopy[1]}
+                value={candidate?.modifierId ?? ''}
+                disabled={busy || eligible.isFetching}
+                onChange={(event) => choose(event.target.value)}
+              >
+                <option value="">—</option>
+                {candidateDefinitions.map((d) => (
+                  <option key={d.id} value={d.id}>
+                    {label(d)}
+                  </option>
+                ))}
+              </select>
+              <button
+                type="button"
+                disabled={
+                  busy ||
+                  !candidate ||
+                  !eligible.data?.includes(candidate.modifierId) ||
+                  eligible.isFetching
+                }
+                onClick={() =>
+                  submit('select', { slotId: selected.id, candidate })
+                }
+              >
+                {directCopy[2]}
+              </button>
+            </div>
+            <div className="abyss-reveal-picker__rolls">
+              {candidate &&
+                initial.modifiers[candidate.modifierId]?.stats?.map((stat) => {
+                  const divisor = modifierRollDivisor(
+                    initial.modifiers[candidate.modifierId]!,
+                    stat.id,
+                  )
+                  return (
+                    <input
+                      key={stat.id}
+                      type="number"
+                      aria-label={label(
                         initial.modifiers[candidate.modifierId]!,
-                        stat.id,
-                      )
-                      return (
-                        <input
-                          key={stat.id}
-                          type="number"
-                          aria-label={label(
-                            initial.modifiers[candidate.modifierId]!,
-                          )}
-                          title={`${stat.min / divisor}–${stat.max / divisor}`}
-                          min={stat.min / divisor}
-                          max={stat.max / divisor}
-                          step={1 / divisor}
-                          value={(candidate.values[stat.id] ?? 0) / divisor}
-                          onChange={(event) =>
-                            draft.edit({
-                              candidates: [
-                                {
-                                  ...candidate,
-                                  values: {
-                                    ...candidate.values,
-                                    [stat.id]: storedModifierRoll(
-                                      event.target.valueAsNumber,
-                                      divisor,
-                                    ),
-                                  },
-                                },
-                                null,
-                                null,
-                              ],
-                            })
-                          }
-                        />
-                      )
-                    },
-                  )}
-              </div>
-            </fieldset>
-          </RevealPopover>
+                      )}
+                      title={`${stat.min / divisor}–${stat.max / divisor}`}
+                      min={stat.min / divisor}
+                      max={stat.max / divisor}
+                      step={1 / divisor}
+                      value={(candidate.values[stat.id] ?? 0) / divisor}
+                      onChange={(event) =>
+                        draft.edit({
+                          candidates: [
+                            {
+                              ...candidate,
+                              values: {
+                                ...candidate.values,
+                                [stat.id]: storedModifierRoll(
+                                  event.target.valueAsNumber,
+                                  divisor,
+                                ),
+                              },
+                            },
+                            null,
+                            null,
+                          ],
+                        })
+                      }
+                    />
+                  )
+                })}
+            </div>
+          </fieldset>
         )}
       </div>
     )

@@ -11,13 +11,14 @@ import {
   within,
   waitFor,
 } from '@testing-library/react'
-import { beforeEach, describe, expect, it } from 'vitest'
+import { beforeEach, describe, expect, it, vi } from 'vitest'
 import { CraftingPage } from './CraftingPage'
 import { MaterialDescription } from './MaterialTooltip'
 import { gameTerm, locales, setLocale } from '../../shared/i18n/i18n'
 import { useItemDraft } from './draft'
 import { currencies } from './currencies'
 import { additionalStashCurrencies, materials } from './materials'
+import { stashDragType } from './stash/stashDragType'
 import tooltips from './materialTooltips.json'
 
 function show() {
@@ -28,8 +29,6 @@ function show() {
   )
 }
 const tab = outerMaterialTab
-const favorite = (slot: number) =>
-  screen.getByRole('button', { name: new RegExp(`^Favorite slot ${slot}:`) })
 const pick = (name: string) =>
   fireEvent.click(
     within(document.getElementById('material-list')!).getByRole('button', {
@@ -38,8 +37,8 @@ const pick = (name: string) =>
   )
 beforeEach(() => useItemDraft.getState().setBase())
 
-describe('Material stash and shared favorites', () => {
-  it('offers Perfect-only reviewed rune families in search and favorites while retaining Tempered and Soul Cores', () => {
+describe('Material stash', () => {
+  it('offers Perfect-only reviewed rune families in search while retaining Tempered and Soul Cores', () => {
     show()
     fireEvent.click(tab('Augments'))
     const list = within(document.getElementById('material-list')!)
@@ -61,14 +60,11 @@ describe('Material stash and shared favorites', () => {
     expect(list.queryAllByRole('button')).toHaveLength(0)
     fireEvent.change(search, { target: { value: 'Perfect Desert Rune' } })
     expect(list.getAllByRole('button')).toHaveLength(1)
-    fireEvent.dragStart(
-      list.getByRole('button', { name: 'Perfect Desert Rune' }),
-      {
-        dataTransfer: { setData() {} },
-      },
-    )
-    fireEvent.click(favorite(1))
-    expect(favorite(1)).toHaveAccessibleName(/Perfect Desert Rune/)
+    const rune = list.getByRole('button', { name: 'Perfect Desert Rune' })
+    const setData = vi.fn()
+    fireEvent.dragStart(rune, { dataTransfer: { setData } })
+    expect(setData).toHaveBeenCalledWith(stashDragType, 'Perfect_Desert_Rune')
+    expect(rune).toHaveClass('is-held')
   })
   it('has a sourced description for every visible currency and material', () => {
     const descriptions: Record<
@@ -188,9 +184,6 @@ describe('Material stash and shared favorites', () => {
         document.querySelector('.workbench-feedback-region'),
       ).toContainElement(screen.getByRole('tooltip'))
       expect(screen.getByRole('tooltip')).toHaveTextContent(name)
-      fireEvent.click(favorite(1))
-      expect(favorite(1)).toHaveAccessibleName('Favorite slot 1: empty')
-      expect(material).toHaveAttribute('aria-pressed', 'false')
       fireEvent.contextMenu(material)
       fireEvent.click(
         screen.getByRole('button', {
@@ -202,14 +195,12 @@ describe('Material stash and shared favorites', () => {
       ).toHaveTextContent('Wait for the crafting catalog or retry loading it.')
       expect(useItemDraft.getState().source).toBe('base')
       fireEvent.click(material)
-      expect(material).toHaveClass('is-held')
-      expect(material).not.toHaveClass('is-selected')
-      fireEvent.click(favorite(1))
-      expect(favorite(1)).toHaveAccessibleName(`Favorite slot 1: ${name}`)
+      expect(material).toHaveClass('is-selected')
+      expect(material).not.toHaveClass('is-held')
     },
   )
 
-  it('activates and deactivates a stash Omen directly while left-click registers it in favorites', () => {
+  it('activates and deactivates a stash Omen directly on both pointer paths', () => {
     show()
     fireEvent.click(tab('Omen'))
     const omen = within(document.getElementById('material-list')!).getByRole(
@@ -224,11 +215,6 @@ describe('Material stash and shared favorites', () => {
       'Omen_of_Whittling',
     )
     fireEvent.click(omen)
-    fireEvent.click(favorite(1))
-    expect(favorite(1)).toHaveAccessibleName(
-      'Favorite slot 1: Omen of Whittling',
-    )
-    fireEvent.contextMenu(favorite(1))
     expect(useItemDraft.getState().activeOmens).toContain('Omen_of_Whittling')
   })
 
@@ -274,20 +260,6 @@ describe('Material stash and shared favorites', () => {
       }
     },
   )
-
-  it('does not display native hover titles on empty or occupied favorites', () => {
-    show()
-    expect(favorite(1)).not.toHaveAttribute('title')
-    fireEvent.click(tab('Essence'))
-    pick('Greater Essence of the Body')
-    expect(favorite(1)).not.toHaveAttribute('title')
-    fireEvent.click(favorite(1))
-    expect(favorite(1)).not.toHaveAttribute('title')
-    fireEvent.focusIn(favorite(1))
-    expect(screen.getByRole('tooltip')).toHaveTextContent(
-      'Greater Essence of the Body',
-    )
-  })
 
   it('excludes every requested Omen and filters each material tab', () => {
     show()
@@ -338,7 +310,7 @@ describe('Material stash and shared favorites', () => {
     expect(essence).not.toHaveAttribute('aria-describedby')
   })
 
-  it('shows sourced descriptions on focus, including favorites', () => {
+  it('shows sourced descriptions on focus, including Omens', () => {
     show()
     fireEvent.pointerOver(currencyButton('Chaos Orb'))
     expect(screen.queryByRole('tooltip')).toBeNull()
@@ -354,9 +326,7 @@ describe('Material stash and shared favorites', () => {
     fireEvent.keyDown(document, { key: 'Escape' })
     expect(screen.queryByRole('tooltip')).not.toBeInTheDocument()
     fireEvent.click(tab('Omen'))
-    pick('Omen of Whittling')
-    fireEvent.click(favorite(1))
-    fireEvent.focus(favorite(1))
+    fireEvent.focus(currencyButton('Omen of Whittling'))
     expect(screen.getByRole('tooltip')).toHaveTextContent(
       'lowest level modifier',
     )
@@ -416,7 +386,7 @@ describe('Material stash and shared favorites', () => {
     expect(document.getElementById('panel-explorer')).toBeNull()
   })
 
-  it('shows only the selected catalog while keeping ten favorites and the current card', () => {
+  it('shows only the selected catalog while keeping the current card', () => {
     show()
     const card = screen.getByRole('article')
     for (const [label, count] of [
@@ -466,11 +436,6 @@ describe('Material stash and shared favorites', () => {
         ])
           expect(screen.queryByRole('button', { name })).not.toBeInTheDocument()
       }
-      expect(
-        within(
-          screen.getByRole('group', { name: 'Shared material favorites' }),
-        ).getAllByRole('button'),
-      ).toHaveLength(10)
       expect(screen.getByRole('article')).toBe(card)
       expect(
         within(document.getElementById('material-list')!).queryByRole(
@@ -485,59 +450,16 @@ describe('Material stash and shared favorites', () => {
     )
   })
 
-  it('carries materials across tabs, places and overwrites favorites without consuming source entries', () => {
+  it('keeps a selected material across tabs and clears it on Escape', () => {
     show()
     fireEvent.click(tab('Essence'))
     pick('Greater Essence of the Body')
     fireEvent.click(tab('Currency'))
-    fireEvent.click(favorite(1))
-    expect(favorite(1)).toHaveAccessibleName(
-      'Favorite slot 1: Greater Essence of the Body',
-    )
-    expect(
-      document.querySelector('.craft-page > .sr-only[role="status"]'),
-    ).toHaveTextContent('registered in favorite slot 1')
-    fireEvent.click(favorite(2))
-    expect(favorite(2)).toHaveAccessibleName('Favorite slot 2: empty')
-    expect(favorite(1)).toHaveAttribute('aria-pressed', 'false')
     fireEvent.click(tab('Essence'))
-    expect(
-      screen.getByRole('button', { name: 'Greater Essence of the Body' }),
-    ).toBeVisible()
-    pick('Greater Essence of the Mind')
-    fireEvent.click(favorite(1))
-    expect(favorite(1)).toHaveAccessibleName(
-      'Favorite slot 1: Greater Essence of the Mind',
-    )
-    fireEvent.click(tab('Omen'))
-    expect(favorite(1)).toHaveAccessibleName(
-      'Favorite slot 1: Greater Essence of the Mind',
-    )
-  })
-
-  it('Escape cancels pickup, and selecting a favorite for use cannot overwrite another slot', () => {
-    show()
-    fireEvent.click(tab('Essence'))
-    pick('Greater Essence of the Body')
+    const resource = currencyButton('Greater Essence of the Body')
+    expect(resource).toHaveAttribute('aria-pressed', 'true')
     fireEvent.keyDown(window, { key: 'Escape' })
-    fireEvent.click(favorite(1))
-    expect(favorite(1)).toHaveAccessibleName('Favorite slot 1: empty')
-    pick('Greater Essence of the Body')
-    fireEvent.click(favorite(1))
-    fireEvent.contextMenu(favorite(1))
-    expect(favorite(1)).toHaveAttribute('aria-pressed', 'true')
-    fireEvent.click(favorite(2))
-    expect(favorite(2)).toHaveAccessibleName('Favorite slot 2: empty')
-    const original = screen.getByRole('article').textContent
-    fireEvent.click(
-      screen.getByRole('button', {
-        name: 'Use selected currency on the central item',
-      }),
-    )
-    expect(screen.getByRole('article').textContent).toBe(original)
-    expect(
-      document.querySelector('.craft-page > .sr-only[role="status"]'),
-    ).toHaveTextContent('Select a currency from the stash first.')
+    expect(resource).toHaveAttribute('aria-pressed', 'false')
   })
 
   it('navigates tabs by keyboard and closes input with focus returned to its trigger', async () => {
@@ -558,33 +480,5 @@ describe('Material stash and shared favorites', () => {
     fireEvent.keyDown(window, { key: 'Escape' })
     expect(edit).toHaveFocus()
     expect(edit).toHaveAttribute('aria-expanded', 'false')
-  })
-
-  it('replaces a failed favorite image with the next material image', () => {
-    show()
-    fireEvent.click(tab('Essence'))
-    pick('Perfect Essence of the Mind')
-    fireEvent.click(favorite(1))
-    const missing = favorite(1).querySelector('img')
-    if (!missing) throw new Error('Expected favorite image')
-    fireEvent.error(missing)
-    expect(favorite(1)).toHaveTextContent('Image unavailable')
-    pick('Greater Essence of the Body')
-    fireEvent.click(favorite(1))
-    expect(favorite(1).querySelector('img')).toHaveAttribute(
-      'src',
-      '/assets/materials/Greater_Essence_of_the_Body.webp',
-    )
-    expect(favorite(1)).not.toHaveTextContent('Image unavailable')
-  })
-
-  it('does not persist favorites after leaving the page and remounting', () => {
-    const view = show()
-    fireEvent.click(tab('Essence'))
-    pick('Greater Essence of the Body')
-    fireEvent.click(favorite(10))
-    view.unmount()
-    show()
-    expect(favorite(10)).toHaveAccessibleName('Favorite slot 10: empty')
   })
 })

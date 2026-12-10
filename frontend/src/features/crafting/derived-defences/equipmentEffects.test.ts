@@ -7,7 +7,7 @@ import { installedAugmentEffects, renderAugmentEffect } from '../augmentEffects'
 import { currentItemText } from '../currentItemText'
 import { uiText, locales } from '../../../shared/i18n/i18n'
 import { augmentFeedbackLines } from '../augmentFeedback'
-import { bondedEnabled, setBonded } from '../bonded'
+import { bondedDisplay } from '../bonded'
 import type { ConcreteItem } from '../workbenchApi'
 import type { Definition } from '../craftingApi'
 
@@ -152,8 +152,7 @@ describe('final equipment properties', () => {
     expect(active).toHaveLength(2)
     expect(active[0]!.english).toContain('20% increased Armour')
     expect(active[1]!.english).toContain('+20 to maximum Life')
-    setBonded(true)
-    expect(bondedEnabled()).toBe(true)
+    expect(bondedDisplay).toBe(true)
     expect(JSON.stringify(item)).toBe(before)
   })
   it('localizes Amulet and Boots classification across every supported locale, including Emergent Possibility', () => {

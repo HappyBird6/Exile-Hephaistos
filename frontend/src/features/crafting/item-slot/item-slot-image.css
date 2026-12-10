@@ -26,13 +26,6 @@
   font-size: 2.5rem;
 }
 
-.item-placement > .item-slot {
-  border-color: #c3a568;
-}
-.item-placement > .item-slot.is-augment-ready {
-  outline: 2px solid #70d6c8;
-  outline-offset: 2px;
-}
 .wb-sockets {
   position: absolute;
   left: 10px;

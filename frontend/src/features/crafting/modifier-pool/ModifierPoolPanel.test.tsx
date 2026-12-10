@@ -62,6 +62,7 @@ function show(
   data: Initial | undefined = catalog,
   loading = false,
   level = 82,
+  suffixKind: PoolReference['entries'][number]['kind'] = 'ordinary',
 ) {
   const client = new QueryClient({
     defaultOptions: { queries: { retry: false } },
@@ -72,7 +73,7 @@ function show(
         .filter((d) => d.affixType !== 'NONE')
         .map((d) => ({
           modifierId: d.id,
-          kind: 'ordinary',
+          kind: d.id === 'suffix' ? suffixKind : 'ordinary',
           eligible: d.id !== 'locked',
           reasons: d.id === 'locked' ? ['ITEM_LEVEL'] : [],
           actions: [],
@@ -101,9 +102,7 @@ function show(
 it('keeps each affix denominator intact during search and shows tier probabilities against that same pool', () => {
   show()
   const prefix = screen.getByRole('region', { name: 'Prefixes' })
-  const suffix = screen.getByRole('region', { name: 'Suffixes' })
   expect(within(prefix).getByText('Total weight 200')).toBeVisible()
-  expect(within(suffix).getByText('Total weight 40')).toBeVisible()
   const life = [...prefix.querySelectorAll('details')].find((d) =>
     d.textContent?.includes('maximum Life'),
   )!
@@ -117,19 +116,44 @@ it('keeps each affix denominator intact during search and shows tier probabiliti
     within(life).getByLabelText('Unavailable: Item level is too low'),
   ).toBeVisible()
   expect(within(life).getByText('0.00%')).toBeVisible()
-  expect(
-    within(suffix).getByText('100.00%', { selector: '.modifier-pool__chance' }),
-  ).toBeVisible()
   fireEvent.change(screen.getByRole('searchbox'), {
     target: { value: 'maximum Life' },
   })
   expect(prefix.querySelectorAll('details')).toHaveLength(1)
   expect(within(prefix).getByText('60.00%')).toBeVisible()
   expect(within(prefix).getByText('Total weight 200')).toBeVisible()
+  fireEvent.click(screen.getByRole('button', { name: 'Suffixes' }))
+  const suffix = screen.getByRole('region', { name: 'Suffixes' })
+  expect(within(suffix).getByText('Total weight 40')).toBeVisible()
   expect(within(suffix).getByRole('status')).toHaveTextContent(
     'No matching modifiers.',
   )
+  fireEvent.change(screen.getByRole('searchbox'), { target: { value: '' } })
+  expect(
+    within(suffix).getByText('100.00%', { selector: '.modifier-pool__chance' }),
+  ).toBeVisible()
 })
+it('shows the special suffix heading and note while keeping the selected mode and search', () => {
+  show(catalog, false, 82, 'essence')
+  const text = modifierPoolMessages.en
+  fireEvent.click(screen.getByRole('button', { name: text.static }))
+  fireEvent.change(screen.getByRole('searchbox'), {
+    target: { value: 'strength' },
+  })
+  fireEvent.click(screen.getByRole('button', { name: text.suffix }))
+  expect(screen.getByRole('button', { name: text.static })).toHaveAttribute(
+    'aria-pressed',
+    'true',
+  )
+  expect(screen.getByRole('searchbox')).toHaveValue('strength')
+  expect(screen.getByRole('heading', { name: text.essence })).toBeVisible()
+  expect(screen.getByText(text.essenceNote)).toBeVisible()
+  const row = screen
+    .getByRole('region', { name: `${text.essence} ${text.suffix}` })
+    .querySelector('summary')
+  expect(row).toHaveTextContent('Strength')
+})
+
 it.each([
   'USER_APPROVED_UNIFORM_CANDIDATES_NOT_GAME_WEIGHTS',
   'UNVERIFIED_GAME_WEIGHTS_EXPLICIT_UNIFORM_ELIGIBLE_CANDIDATES',
@@ -142,7 +166,7 @@ it.each([
     if (policy) metadata.weightPolicy = policy
     const { container } = show({ ...catalog, metadata })
     expect(container.querySelector('.modifier-pool__note')).toBeNull()
-    expect(container.querySelectorAll('details')).toHaveLength(3)
+    expect(container.querySelectorAll('details')).toHaveLength(2)
     expect(container.querySelector('.modifier-pool__bar')).toBeNull()
     expect(container.textContent).not.toContain('%')
     const group = container.querySelector('details')!
@@ -166,13 +190,14 @@ it.each(locales)(
       screen.getByRole('searchbox', { name: messages.search }),
     ).toBeEnabled()
     expect(screen.getByRole('region', { name: messages.prefix })).toBeVisible()
-    expect(screen.getByRole('region', { name: messages.suffix })).toBeVisible()
     const percent = new Intl.NumberFormat(locale, {
       style: 'percent',
       minimumFractionDigits: 2,
       maximumFractionDigits: 2,
     }).format(0.6)
     expect(screen.getByText(percent.replace(/\s/g, ' '))).toBeVisible()
+    fireEvent.click(screen.getByRole('button', { name: messages.suffix }))
+    expect(screen.getByRole('region', { name: messages.suffix })).toBeVisible()
   },
 )
 it('clears prior option data on loading/error and keeps unavailable and empty pools distinct', () => {
@@ -200,7 +225,7 @@ it('clears prior option data on loading/error and keeps unavailable and empty po
   )
   unmount()
   show({ ...catalog, modifiers: {} })
-  expect(screen.getAllByRole('status')).toHaveLength(6)
+  expect(screen.getAllByRole('status')).toHaveLength(3)
   expect(screen.getAllByRole('status')[0]).toHaveTextContent(
     'No modifiers at this item level.',
   )
