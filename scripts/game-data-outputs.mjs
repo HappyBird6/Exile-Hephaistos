@@ -691,8 +691,13 @@ export function gameDataOutputs(versionDirectory) {
             `Missing material text: ${id}`,
           )
           const tooltip = { ...materialText[id], ...facts }
-          for (const change of augmentEffectReplacements.get(id) ?? [])
-            if (change.locale === 'en') replaceAugmentDescription(tooltip, change)
+          for (const { itemClass, locale, current } of augmentEffectReplacements.get(id) ?? []) {
+            if (locale !== 'en') continue
+            const prefix = `${itemClass}: `
+            const index = tooltip.lines.findIndex(line => line.startsWith(prefix))
+            tooltip.lines[index < 0 ? tooltip.lines.length : index] = prefix + current
+            tooltip.sourceUrl = release.source
+          }
           return [id, tooltip]
         },
       ),
