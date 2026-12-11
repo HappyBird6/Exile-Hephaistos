@@ -445,11 +445,11 @@ it('retains unknown omen IDs for rejection instead of silently filtering them wi
   expect(localStorage.getItem(historyStorageKey)).toBe(before)
 })
 
-it('treats the limit as a normal final result with the exact confirmed count', async () => {
+it('reopens after the limit and repeats with the same grade and pattern', async () => {
   reply = (request, body) =>
     batchResponse({ ...positive(request, body, 1000), termination: 'LIMIT' })
   show()
-  configure('Chaos_Orb')
+  configure('Perfect_Chaos_Orb')
   submitRepeat()
   await finished(1000)
   expect(document.querySelector('.workbench-feedback-panel')).toHaveAttribute(
@@ -459,6 +459,24 @@ it('treats the limit as a normal final result with the exact confirmed count', a
   expect(document.querySelector('.workbench-feedback-panel')).toHaveTextContent(
     'Reached the limit after 1,000 Chaos uses.',
   )
+  expect(controlRegion()).toBeNull()
+
+  fireEvent.click(repeatSlot())
+  fireEvent.click(slot())
+  expect(controlRegion().querySelector('select')).toHaveDisplayValue(
+    'Perfect Chaos Orb',
+  )
+  expect(controlRegion().querySelector('input')).toHaveValue('.')
+  submitRepeat()
+  await waitFor(() => expect(currentFilm(stored())!.frames).toHaveLength(3))
+  expect(requests).toHaveLength(2)
+  expect(requests[1]).toMatchObject({
+    action: 'PERFECT_CHAOS',
+    pattern: '.',
+    maximumUses: 1000,
+    state: { kind: 'CONCRETE', item: currentFilm(stored())!.frames[1]!.state },
+  })
+  expect(requests[1]!.requestId).not.toBe(requests[0]!.requestId)
 })
 
 it.each(['INAPPLICABLE', 'ERROR'] as const)(

@@ -1,4 +1,4 @@
-import { useId, useState } from 'react'
+import { useId } from 'react'
 import { repeatContract } from '../../../../shared/contracts/public'
 import { useI18n } from '../../../../shared/i18n/i18n'
 import { CraftActionDialog } from '../../item-slot/CraftActionDialog'
@@ -10,21 +10,23 @@ import { chaosRepeatCurrencyIds, type ChaosRepeatCurrencyId } from './types'
 export function ChaosRepeatDialog({
   busy,
   error,
+  rank,
+  pattern,
   onChange,
   onApply,
   onClose,
 }: {
   busy: boolean
   error: string
-  onChange: () => void
+  rank: number
+  pattern: string
+  onChange: (rank: number, pattern: string) => void
   onApply: (id: ChaosRepeatCurrencyId, pattern: string) => void
   onClose: () => void
 }) {
   const { locale } = useI18n()
   const text = chaosRepeatControlMessages[locale]
   const errorId = useId()
-  const [rank, setRank] = useState(0)
-  const [pattern, setPattern] = useState('')
   const valid =
     pattern.length > 0 && pattern.length <= repeatContract.patternLength
   return (
@@ -42,10 +44,7 @@ export function ChaosRepeatDialog({
           ids={chaosRepeatCurrencyIds}
           rank={rank}
           disabled={busy}
-          onChange={(rank) => {
-            setRank(rank)
-            onChange()
-          }}
+          onChange={(rank) => onChange(rank, pattern)}
         />
         <label>
           {text.pattern}
@@ -59,10 +58,7 @@ export function ChaosRepeatDialog({
             spellCheck={false}
             aria-invalid={Boolean(error)}
             aria-describedby={error ? errorId : undefined}
-            onChange={(event) => {
-              setPattern(event.target.value)
-              onChange()
-            }}
+            onChange={(event) => onChange(rank, event.target.value)}
           />
         </label>
         {error && (

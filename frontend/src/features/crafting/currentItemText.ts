@@ -20,13 +20,13 @@ import { grantedSkillLine } from './itemObservations'
 import type { ConcreteItem } from './workbenchApi'
 import type { Definition } from './craftingApi'
 
-// Game clipboard syntax by default. The editor can also show constraints on hidden slots.
+// Editor text mirrors server-validated augment effects and includes hidden slot constraints.
 export function currentItemText(
   state: ConcreteItem,
   definitions: Record<string, Definition>,
   base: string,
   itemClass: string,
-  includeSlotConstraints = false,
+  forEditor = false,
 ): string {
   const desecrated = state.desecrated ?? []
   const lines = [
@@ -60,13 +60,14 @@ export function currentItemText(
   const sockets = state.augmentSockets ?? state.observations?.socketCount
   if (sockets)
     lines.push('--------', `Sockets: ${Array(sockets).fill('S').join(' ')}`)
-  const computed = defenceDisplay(state, definitions, 'en', bondedDisplay)
+  const showBonded = !forEditor && bondedDisplay
+  const computed = defenceDisplay(state, definitions, 'en', showBonded)
     .properties.map((line) =>
       line.text.replaceAll('–', '-').replace(/,(?=\d{3}(?:\D|$))/g, ''),
     )
     .filter((line) => !line.includes('Unknown'))
   if (computed.length) lines.push('--------', ...computed)
-  const effects = augmentEffectText(state, bondedDisplay, definitions)
+  const effects = augmentEffectText(state, showBonded, definitions)
   if (effects.length) lines.push('--------', ...effects)
   const recordedSkills = state.observations?.grantedSkills
   const selectedBase = Object.values(bases).find(
@@ -180,7 +181,7 @@ export function currentItemText(
   if (hidden.length) lines.push('--------')
   for (const slot of hidden)
     lines.push(
-      `Desecrated ${slot.side === 'PREFIX' ? 'Prefix' : 'Suffix'}${includeSlotConstraints ? desecratedSlotConstraints(slot) : ''}`,
+      `Desecrated ${slot.side === 'PREFIX' ? 'Prefix' : 'Suffix'}${forEditor ? desecratedSlotConstraints(slot) : ''}`,
     )
   if (state.conditions.length)
     lines.push(

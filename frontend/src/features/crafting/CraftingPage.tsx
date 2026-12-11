@@ -553,6 +553,7 @@ function ReadyCraftingPage({
     key: typeof repeatContext
   } | null>(null)
   const [repeatError, setRepeatError] = useState('')
+  const [repeatSettings, setRepeatSettings] = useState({ rank: 0, pattern: '' })
   const [abyssBusy, setAbyssBusy] = useState(false)
   const abyssBusyRef = useRef(false)
   const handleAbyssBusy = useCallback((value: boolean) => {
@@ -3236,7 +3237,12 @@ function ReadyCraftingPage({
         <ChaosRepeatDialog
           busy={workbenchPending}
           error={repeatError}
-          onChange={() => setRepeatError('')}
+          rank={repeatSettings.rank}
+          pattern={repeatSettings.pattern}
+          onChange={(rank, pattern) => {
+            setRepeatSettings({ rank, pattern })
+            setRepeatError('')
+          }}
           onClose={() => setSpecialRequest(null)}
           onApply={(id, pattern) => {
             if (!isCurrentCraftContext(specialRequest.key)) return

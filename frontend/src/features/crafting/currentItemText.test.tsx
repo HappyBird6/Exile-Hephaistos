@@ -163,7 +163,19 @@ it('updates socket and installed Rune text from state without altering its ident
   expect(text).toContain('Sockets: S S')
   expect(text).toContain('+22% to Fire Resistance (rune)')
   expect(text).not.toContain('Rune: Slot')
-  expect(state.installedAugments[0]!.augmentId).toBe('Perfect_Desert_Rune')
+  expect(text).toContain('+20 to maximum Life, +20 to maximum Mana (rune)')
+  const editorText = currentItemText(
+    state,
+    initialFixture.modifiers,
+    'Stocky Mitts',
+    'Gloves',
+    true,
+  )
+  expect(editorText).toContain('Sockets: S S')
+  expect(editorText).toContain('+22% to Fire Resistance (rune)')
+  expect(editorText).not.toContain(
+    '+20 to maximum Life, +20 to maximum Mana (rune)',
+  )
 })
 
 it('exports game desecration markers without adding private reveal constraints', () => {

@@ -32,10 +32,20 @@ class TextEditSocketTest {
                 java.util.List.of(),
                 java.util.Set.of(),
                 2),
-            0,
+            1,
             "Perfect_Desert_Rune");
     var text =
-        "Item Class: Gloves\nRarity: Normal\nStocky Mitts\n--------\nItem Level: 81\nSockets: S S\nRune: Slot 1: Perfect Desert Rune";
+        """
+        Item Class: Gloves
+        Rarity: Normal
+        Stocky Mitts
+        --------
+        Item Level: 81
+        --------
+        Sockets: S S
+        --------
+        +22% to Fire Resistance (rune)
+        """;
     var parser = new ItemTextService();
     var mapper = new SolarTextMapper(f.catalog);
     var result = ItemTextEditor.merge(before, mapper.map(parser.parseText(text)), f.catalog);
@@ -47,17 +57,14 @@ class TextEditSocketTest {
             ItemTextEditor.merge(
                     before,
                     mapper.map(
-                        parser.parseText(
-                            text.replace("Perfect Desert Rune", "Perfect Storm Rune"))),
+                        parser.parseText(text.replace("Fire Resistance", "Lightning Resistance"))),
                     f.catalog)
                 .mapped())
         .isFalse();
     assertThat(
             ItemTextEditor.merge(
                     before,
-                    mapper.map(
-                        parser.parseText(
-                            text.replace("Sockets: S S\nRune: Slot 1: Perfect Desert Rune", ""))),
+                    mapper.map(parser.parseText(text.replace("Sockets: S S", "Sockets: S"))),
                     f.catalog)
                 .mapped())
         .isFalse();
