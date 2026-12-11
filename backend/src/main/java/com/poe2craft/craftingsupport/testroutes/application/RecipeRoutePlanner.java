@@ -864,6 +864,12 @@ public final class RecipeRoutePlanner {
 
   private int cachedTerminalOutcomes;
 
+  private enum DrawMode {
+    STANDARD,
+    EXACT_EXALT,
+    TERMINAL_EXALT
+  }
+
   /** 관측 이력은 달라도 같은 아이템에 같은 행동을 적용하면 완전한 작업대 분포를 재사용한다. */
   private record RollRequest(
       ItemState item,
@@ -874,7 +880,7 @@ public final class RecipeRoutePlanner {
       boolean foldRegal,
       boolean foldFill,
       boolean terminalFill,
-      boolean exaltFinish) {}
+      DrawMode mode) {}
 
   private final LinkedHashMap<RollRequest, Law> transitionCache =
       new LinkedHashMap<>(128, .75f, true);
@@ -894,21 +900,8 @@ public final class RecipeRoutePlanner {
       boolean includeMisses,
       boolean foldRegal,
       boolean foldFill,
-      boolean terminalFill) {
-    return cachedSuccessors(
-        item, action, omens, interested, includeMisses, foldRegal, foldFill, terminalFill, false);
-  }
-
-  private Law cachedSuccessors(
-      ItemState item,
-      String action,
-      Set<WorkbenchOmen> omens,
-      Set<String> interested,
-      boolean includeMisses,
-      boolean foldRegal,
-      boolean foldFill,
       boolean terminalFill,
-      boolean exaltFinish) {
+      DrawMode mode) {
     var key =
         new RollRequest(
             item,
@@ -919,7 +912,7 @@ public final class RecipeRoutePlanner {
             foldRegal,
             foldFill,
             terminalFill,
-            exaltFinish);
+            mode);
     boolean exalt =
         RecipeMoves.baseMove(new Move(action, omens, null))
             .action()
@@ -930,24 +923,32 @@ public final class RecipeRoutePlanner {
       remaining--;
       return law;
     }
+    var enumerator =
+        switch (mode) {
+          case STANDARD -> transitions;
+          case EXACT_EXALT -> finishTransitions;
+          case TERMINAL_EXALT -> rankedFinishTransitions;
+        };
     law =
         terminalFill
             ? transitions.finishingFill(
                 item, WorkbenchCurrency.valueOf(action), omens, interested, remaining, stateGroups)
-            : (exaltFinish ? finishTransitions : transitions)
-                .successors(
-                    item,
-                    action,
-                    omens,
-                    interested,
-                    remaining,
-                    includeMisses,
-                    foldRegal
-                        ? stateGroups.finishingDummies()
-                        : foldFill ? stateGroups.fillDummies() : Map.of());
+            : enumerator.successors(
+                item,
+                action,
+                omens,
+                interested,
+                remaining,
+                includeMisses,
+                foldRegal
+                    ? stateGroups.finishingDummies()
+                    : foldFill ? stateGroups.fillDummies() : Map.of(),
+                mode == DrawMode.TERMINAL_EXALT);
     int work = Math.max(1, law.outcomes().size());
     remaining -= work;
-    if (law.complete() && work > 1 && work <= (foldFill ? 24000 : 256)) {
+    if (law.complete()
+        && (work > 1 || (mode == DrawMode.TERMINAL_EXALT && !law.outcomes().isEmpty()))
+        && work <= (foldFill ? 24000 : 256)) {
       int retained = exalt ? cachedExaltOutcomes : cachedWork;
       int maximum = exalt ? 24000 : 4096;
       while (retained + work > maximum)
@@ -961,6 +962,7 @@ public final class RecipeRoutePlanner {
 
   private final RecipeTransitions transitions;
   private final RecipeTransitions finishTransitions;
+  private final RecipeTransitions rankedFinishTransitions;
   private final RecipeMoves moves;
   private final RecipeStateGroups stateGroups;
   private final WorkbenchSimulator simulator;
@@ -1081,6 +1083,11 @@ public final class RecipeRoutePlanner {
     transitions =
         new RecipeTransitions(simulator, presenceOnly, numericSourceStatIds, card.options());
     finishTransitions = new RecipeTransitions(simulator, presenceOnly, numericSourceStatIds);
+    var ranked = card.options().stream().filter(RouteCards.Option::ranked).toList();
+    rankedFinishTransitions =
+        presenceOnly && !ranked.isEmpty()
+            ? new RecipeTransitions(simulator, true, numericSourceStatIds, ranked)
+            : null;
     moves = new RecipeMoves(simulator, fixedSteps != null);
     this.card = card;
     this.cardIndex = cardIndex;
@@ -1988,11 +1995,13 @@ public final class RecipeRoutePlanner {
                 move.action(),
                 move.omens(),
                 interested,
-                added > 1,
+                added > 1 && (!last || rankedFinishTransitions == null),
                 false,
                 false,
                 false,
-                true);
+                last && rankedFinishTransitions != null
+                    ? DrawMode.TERMINAL_EXALT
+                    : DrawMode.EXACT_EXALT);
         var work = trace.actions.computeIfAbsent(move.action(), unused -> new ActionTrace());
         work.trials++;
         work.outcomes += law.outcomes().size();
@@ -2028,6 +2037,20 @@ public final class RecipeRoutePlanner {
         boolean replayDivine = fixedSteps != null && endsWithDivine(fixedSteps);
         if (!replayDivine && !hits.isEmpty()) {
           var hit = hits.values().iterator().next();
+          if (rankedFinishTransitions != null && hits.size() > 1) {
+            var exampleTiers = held(hit.witness().state());
+            for (var candidate : hits.values()) {
+              if (candidate == hit) continue;
+              var candidateTiers = held(candidate.witness().state());
+              if (earlierAcquiredTier(
+                  candidate.steps().subList(prefix.size(), candidate.steps().size()),
+                  candidateTiers,
+                  exampleTiers)) {
+                hit = candidate;
+                exampleTiers = candidateTiers;
+              }
+            }
+          }
           var hitMass = finishMass(hits);
           if (exhaustive && prefix.stream().noneMatch(step -> step.fracturedModifierId() != null)) {
             var range =
@@ -3428,6 +3451,9 @@ public final class RecipeRoutePlanner {
         if (nextId.equals(oldId)) continue;
         var next = simulator.catalog().find(nextId).orElseThrow();
         var old = simulator.catalog().find(oldId).orElseThrow();
+        boolean ranked = card.options().get(number - 1).ranked();
+        if (ranked && next.tier() > 0 && old.tier() > 0 && next.tier() != old.tier())
+          return next.tier() > old.tier();
         if (next.requiredItemLevel() != old.requiredItemLevel())
           return next.requiredItemLevel() < old.requiredItemLevel();
         if (next.tier() > 0 && old.tier() > 0 && next.tier() != old.tier())
@@ -3615,7 +3641,14 @@ public final class RecipeRoutePlanner {
                   qualityFinished
                       && intents.stream()
                           .allMatch(c -> c.purpose() == Purpose.FILL_REPLACEMENT_SIDE)
-                      && canFinishWithFill(item, before, intents));
+                      && canFinishWithFill(item, before, intents),
+                  qualityFinished
+                          && revealToRestore.isEmpty()
+                          && previousSlot == null
+                          && canAggregateFinalExalt(item, before, move, intents)
+                          && (selected == null || terminalDivine)
+                      ? DrawMode.TERMINAL_EXALT
+                      : DrawMode.STANDARD);
         }
       }
       var actionTrace = trace.actions.computeIfAbsent(move.action(), ignored -> new ActionTrace());
@@ -4172,6 +4205,27 @@ public final class RecipeRoutePlanner {
             intents.stream().anyMatch(c -> c.purpose() == Purpose.PROTECTIVE_DONOR)
                 ? EssenceFiller.PROTECTIVE_DONOR
                 : acquiredGoal ? EssenceFiller.SACRIFICED_HIT : EssenceFiller.NON_GOAL);
+  }
+
+  /** 단일 추첨이 남은 목표를 채우면 그대로 완주하는 상태만 열거 전에 합친다. */
+  private boolean canAggregateFinalExalt(
+      ItemState item, Map<Integer, String> before, Move move, List<Choice> intents) {
+    return rankedFinishTransitions != null
+        && before.size() + 1 == allowed.size()
+        && requestedFracture == null
+        && keepForRecovery == null
+        && item.desecrated().stream().noneMatch(slot -> slot.modifierId() == null)
+        && card.rarities().contains(item.rarity())
+        && (card.layout() == null || !card.layout().active())
+        && qualityComplete(item, minimumQuality, qualityCatalyst, false)
+        && !move.omens().contains(WorkbenchOmen.GREATER_EXALTATION)
+        && intents.stream()
+            .allMatch(
+                c ->
+                    targetExalt(c)
+                        && c.followup() == null
+                        && c.target() > 0
+                        && !before.containsKey(c.target()));
   }
 
   /** 모든 목표를 뽑은 제왕 다음에 분열·품질 작업·첫 카오스가 없고, 완료 또는 신성만 남는 카드다. */

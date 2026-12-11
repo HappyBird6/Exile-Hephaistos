@@ -40,7 +40,16 @@ public final class RouteCards {
 
   /** 카드 내 번호·허용 티어·획득처와 목표에 입력한 수치 경계다. 상한만 지정하면 획득 시 티어 최댓값을 사용한다. */
   public record Option(
-      int number, Map<String, List<Source>> tiers, boolean hasLowerBound, boolean hasUpperBound) {
+      int number,
+      Map<String, List<Source>> tiers,
+      boolean hasLowerBound,
+      boolean hasUpperBound,
+      boolean ranked) {
+    public Option(
+        int number, Map<String, List<Source>> tiers, boolean hasLowerBound, boolean hasUpperBound) {
+      this(number, tiers, hasLowerBound, hasUpperBound, false);
+    }
+
     /** 수치 범위 없는 목표는 획득한 티어의 최저값에서 시작한다. */
     public Option(int number, Map<String, List<Source>> tiers) {
       this(number, tiers, false, false);
@@ -497,7 +506,8 @@ public final class RouteCards {
               options.size() + 1,
               Collections.unmodifiableMap(tiers),
               !Collections.disjoint(f.key().stats(), lowerBoundStats),
-              !Collections.disjoint(f.key().stats(), upperBoundStats)));
+              !Collections.disjoint(f.key().stats(), upperBoundStats),
+              !f.key().tierRows().isEmpty()));
     }
     int extra = Math.max(0, requiredCrafted - craftedLimit);
     if (extra <= additionalAstrids)

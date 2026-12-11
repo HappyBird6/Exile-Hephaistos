@@ -29,7 +29,31 @@ public final class RecipeTransitions {
   private final Set<String> numericSourceStatIds;
 
   /** 같은 목표 번호들을 동시에 획득하는 티어만 합한다. 상한만 지정한 경우 높은 경계에서 시작한다. */
-  private record Acquisition(int optionMask, boolean maximum, boolean protectedLow) {}
+  private record Acquisition(
+      int optionMask, boolean maximum, boolean protectedLow, boolean ranked) {}
+
+  private enum TierDraw {
+    OTHER,
+    EXALT,
+    TERMINAL_EXALT
+  }
+
+  private record TerminalTier(
+      Acquisition acquisition,
+      AffixType side,
+      Set<String> families,
+      Set<String> tags,
+      String stat) {}
+
+  private record WeightedTier(ModifierDefinition representative, long weight) {
+    WeightedTier plus(WeightedTier other) {
+      var example =
+          representative.tier() >= other.representative.tier()
+              ? representative
+              : other.representative;
+      return new WeightedTier(example, weight + other.weight);
+    }
+  }
 
   /** 이 카드에서 목표 티어가 되는 실제 ID와 획득 시 적용할 경계다. */
   private final Map<String, Acquisition> acquisitionTiers;
@@ -82,7 +106,8 @@ public final class RecipeTransitions {
                 1 << (option.number() - 1),
                 option.hasUpperBound() && !option.hasLowerBound(),
                 entry.getValue().stream()
-                    .anyMatch(source -> source.frequency() == RouteCards.Frequency.L));
+                    .anyMatch(source -> source.frequency() == RouteCards.Frequency.L),
+                option.ranked());
         tiers.merge(
             entry.getKey(),
             rule,
@@ -90,7 +115,8 @@ public final class RecipeTransitions {
                 new Acquisition(
                     a.optionMask() | b.optionMask(),
                     a.maximum() && b.maximum(),
-                    a.protectedLow() || b.protectedLow()));
+                    a.protectedLow() || b.protectedLow(),
+                    a.ranked() || b.ranked()));
       }
     }
     this.acquisitionTiers = Map.copyOf(tiers);
@@ -203,6 +229,26 @@ public final class RecipeTransitions {
       int remainingOutcomes,
       boolean includeMisses,
       Map<String, ModifierInstance> regalDummies) {
+    return successors(
+        item,
+        action,
+        omens,
+        targetModifierIds,
+        remainingOutcomes,
+        includeMisses,
+        regalDummies,
+        false);
+  }
+
+  Law successors(
+      ItemState item,
+      String action,
+      Set<WorkbenchOmen> omens,
+      Set<String> targetModifierIds,
+      int remainingOutcomes,
+      boolean includeMisses,
+      Map<String, ModifierInstance> regalDummies,
+      boolean terminalExalt) {
     if (remainingOutcomes < 1) return Law.empty(false);
     var workbench = simulator.forItem(item);
     var catalog = workbench.catalog();
@@ -244,6 +290,10 @@ public final class RecipeTransitions {
             : Law.empty(true);
       return prepareDesecration(item, action, omens, targetModifierIds, remainingOutcomes);
     }
+    var tierDraw =
+        currency.baseAction() != CraftingAction.EXALTED
+            ? TierDraw.OTHER
+            : terminalExalt ? TierDraw.TERMINAL_EXALT : TierDraw.EXALT;
     var direction = workbench.exaltDrawDirection(item, omens);
     if (direction != null
         && currency.baseAction() == CraftingAction.EXALTED
@@ -261,7 +311,8 @@ public final class RecipeTransitions {
           remainingOutcomes,
           includeMisses,
           regalDummies,
-          null);
+          null,
+          tierDraw);
     if (currency == WorkbenchCurrency.FRACTURING) {
       if (!omens.isEmpty()) return Law.empty(true);
       var outcomes = workbench.fractureOutcomes(item, targetModifierIds, remainingOutcomes);
@@ -315,7 +366,15 @@ public final class RecipeTransitions {
 
     if (currency.baseAction() == CraftingAction.EXALTED
         && WorkbenchOmen.verifiedDoubleAddition(List.copyOf(omens))) {
-      return exaltSequence(item, currency, omens, targetModifierIds, remainingOutcomes, workbench);
+      return exaltSequence(
+          item,
+          currency,
+          omens,
+          targetModifierIds,
+          remainingOutcomes,
+          workbench,
+          tierDraw,
+          includeMisses);
     }
 
     if (currency.materialPolicy().kind() == WorkbenchDefinitions.MaterialKind.ESSENCE
@@ -383,7 +442,8 @@ public final class RecipeTransitions {
         remainingOutcomes,
         true,
         includeMisses,
-        regalDummies);
+        regalDummies,
+        tierDraw);
   }
 
   /** 마지막 확정 교체의 두 추첨은 첫 실물의 풀을 그대로 사용하고, 최종 더미만 종료 키로 합한다. */
@@ -409,7 +469,8 @@ public final class RecipeTransitions {
         limit,
         true,
         groups.fillDummies(),
-        groups);
+        groups,
+        TierDraw.EXALT);
   }
 
   /** 두 번의 추첨은 한 화폐 사용이다. 첫 옵션이 바꾼 계열과 가중치 분모에서 두 번째를 추첨한다. */
@@ -423,14 +484,23 @@ public final class RecipeTransitions {
       int limit,
       boolean includeMisses,
       Map<String, ModifierInstance> fillDummies,
-      RecipeStateGroups terminal) {
+      RecipeStateGroups terminal,
+      TierDraw tierDraw) {
     if (!item.conditions().isEmpty() || !workbench.availability(item, currency, omens).available())
       return Law.empty(true);
     var first = exaltDraw(workbench, item, currency, direction, Fraction.ONE);
     var lastDummies = terminal == null ? fillDummies : terminal.finishingDummies();
     if (workbench.exaltAdditionCount(item, List.copyOf(omens)) == 1)
       return enumerate(
-          workbench, List.of(first), false, targets, limit, true, includeMisses, lastDummies);
+          workbench,
+          List.of(first),
+          false,
+          targets,
+          limit,
+          true,
+          includeMisses,
+          lastDummies,
+          tierDraw);
 
     var outcomes = new ArrayList<Outcome>();
     // 같은 두 옵션을 반대 순서로 얻은 두 추첨의 정확한 질량을 합한다.
@@ -441,7 +511,8 @@ public final class RecipeTransitions {
     if (total <= 0) return Law.empty(false);
     // 첫 추첨에 실제로 들어온 티어만 대표로 쓴다. 변경이 없는 풀에서는 원본 가중치를 읽는다.
     var groupedWeights = firstFillWeights(first.options(), targets, fillDummies);
-    for (boolean hitFirst : List.of(true, false)) {
+    boolean exhaustMisses = tierDraw != TierDraw.TERMINAL_EXALT || includeMisses;
+    for (boolean hitFirst : exhaustMisses ? List.of(true, false) : List.of(true)) {
       for (var tier : first.options()) {
         long weight = groupedWeights.getOrDefault(tier.id(), (long) tier.weight());
         if (weight <= 0 || hitFirst != targets.contains(tier.id())) continue;
@@ -450,6 +521,7 @@ public final class RecipeTransitions {
             acquisitionRolls(
                 workbench,
                 tier,
+                TierDraw.EXALT,
                 (roll, probability) -> {
                   var intermediate = first.finish().apply(roll);
                   var second =
@@ -467,8 +539,9 @@ public final class RecipeTransitions {
                           targets,
                           indices == null ? limit - outcomes.size() : limit,
                           true,
-                          hitFirst || includeMisses,
-                          lastDummies);
+                          (hitFirst && exhaustMisses) || includeMisses,
+                          lastDummies,
+                          tierDraw);
                   if (indices == null) outcomes.addAll(law.outcomes());
                   else
                     for (var result : law.outcomes()) {
@@ -555,9 +628,12 @@ public final class RecipeTransitions {
       Set<WorkbenchOmen> omens,
       Set<String> targets,
       int limit,
-      WorkbenchSimulator workbench) {
+      WorkbenchSimulator workbench,
+      TierDraw tierDraw,
+      boolean includeMisses) {
     int count = workbench.exaltSequenceLength(start, currency, omens);
     if (count == 0) return Law.empty(true);
+    boolean exhaustMisses = tierDraw != TierDraw.TERMINAL_EXALT || includeMisses;
     var firstPool = workbench.exaltSequencePool(start, start, currency, omens);
     var first =
         enumerate(
@@ -567,8 +643,9 @@ public final class RecipeTransitions {
             targets,
             limit,
             true,
-            true,
-            Map.of());
+            exhaustMisses,
+            Map.of(),
+            count == 1 ? tierDraw : TierDraw.EXALT);
     if (count == 1) return first;
 
     var originalIds =
@@ -602,7 +679,10 @@ public final class RecipeTransitions {
         targets.isEmpty()
             ? targets
             : exaltPriorityTargets(start, omens, targets, workbench.catalog());
-    var priorities = priorityTargets.isEmpty() ? List.of(false) : List.of(true, false);
+    var priorities =
+        !exhaustMisses
+            ? List.of(true)
+            : priorityTargets.isEmpty() ? List.of(false) : List.of(true, false);
     return enumerate(
         workbench,
         second,
@@ -613,7 +693,8 @@ public final class RecipeTransitions {
         priorities,
         Set.of(),
         Map.of(),
-        Draw::totalWeight);
+        Draw::totalWeight,
+        tierDraw);
   }
 
   private static Set<String> exaltPriorityTargets(
@@ -927,7 +1008,10 @@ public final class RecipeTransitions {
   /** 확정된 실제 공개 후보에 일반 획득과 같은 목표 경계 규칙을 적용한다. */
   private Map<ModifierDefinition, Long> revealWeights(ItemCatalog catalog, Set<String> eligible) {
     return boundaryWeights(
-        eligible.stream().map(id -> catalog.find(id).orElseThrow()).toList(), true, Map.of());
+        eligible.stream().map(id -> catalog.find(id).orElseThrow()).toList(),
+        true,
+        Map.of(),
+        TierDraw.OTHER);
   }
 
   /** 작업대의 실제 공개 분포가 조건부 티어 선택을 남기면 상태를 개별 검증한다. */
@@ -978,6 +1062,28 @@ public final class RecipeTransitions {
       boolean complete,
       boolean includeMisses,
       Map<String, ModifierInstance> regalDummies) {
+    return enumerate(
+        workbench,
+        draws,
+        crafted,
+        targets,
+        limit,
+        complete,
+        includeMisses,
+        regalDummies,
+        TierDraw.OTHER);
+  }
+
+  private Law enumerate(
+      WorkbenchSimulator workbench,
+      List<Draw> draws,
+      boolean crafted,
+      Set<String> targets,
+      int limit,
+      boolean complete,
+      boolean includeMisses,
+      Map<String, ModifierInstance> regalDummies,
+      TierDraw tierDraw) {
     var removable =
         draws.stream().flatMap(d -> d.removed().stream()).collect(Collectors.toUnmodifiableSet());
     var priorities = includeMisses ? List.of(true, false) : List.of(true);
@@ -992,7 +1098,8 @@ public final class RecipeTransitions {
         priorities,
         removable,
         regalDummies,
-        draw -> totals.computeIfAbsent(draw, Draw::totalWeight));
+        draw -> totals.computeIfAbsent(draw, Draw::totalWeight),
+        tierDraw);
   }
 
   private Law enumerate(
@@ -1005,7 +1112,8 @@ public final class RecipeTransitions {
       List<Boolean> priorities,
       Set<String> removable,
       Map<String, ModifierInstance> regalDummies,
-      java.util.function.ToLongFunction<Draw> totalWeight) {
+      java.util.function.ToLongFunction<Draw> totalWeight,
+      TierDraw tierDraw) {
     var outcomes = new ArrayList<Outcome>();
     for (boolean priority : priorities) {
       for (var draw : draws) {
@@ -1029,8 +1137,12 @@ public final class RecipeTransitions {
             return new Law(List.copyOf(outcomes), false, removable);
           continue;
         }
+        var candidates = eligible.toList();
         var weights =
-            boundaryWeights(eligible.toList(), draw.uniform(), priority ? Map.of() : regalDummies);
+            tierDraw == TierDraw.TERMINAL_EXALT && presenceOnly && priority && !exactExampleMass
+                ? terminalWeights(workbench, candidates, draw.uniform())
+                : boundaryWeights(
+                    candidates, draw.uniform(), priority ? Map.of() : regalDummies, tierDraw);
         for (var tier : weights.entrySet()) {
           var candidate = tier.getKey();
           if (outcomes.size() >= limit) return new Law(List.copyOf(outcomes), false, removable);
@@ -1041,6 +1153,7 @@ public final class RecipeTransitions {
           if (!acquisitionRolls(
               workbench,
               candidate,
+              tierDraw,
               (roll, probability) -> {
                 if (outcomes.size() >= limit) return false;
                 var value = crafted ? roll.asCrafted() : roll;
@@ -1063,16 +1176,46 @@ public final class RecipeTransitions {
     return new Law(List.copyOf(outcomes), complete, removable);
   }
 
+  /** 마지막 엑잘에서만, 동일 카드 번호를 채우는 같은 단일 옵션 계열의 가중치를 상태 생성 전에 합한다. */
+  private Map<ModifierDefinition, Long> terminalWeights(
+      WorkbenchSimulator workbench, List<ModifierDefinition> candidates, boolean uniform) {
+    var groups = new LinkedHashMap<Object, WeightedTier>();
+    for (var tier : candidates) {
+      long weight = uniform ? 1 : tier.weight();
+      if (weight <= 0) continue;
+      var rule = acquisitionTiers.get(tier.id());
+      Object key = tier;
+      if (rule != null
+          && rule.ranked()
+          && tier.tier() > 0
+          && tier.stats().size() == 1
+          && !ModifierMagnitudes.provider(tier)) {
+        var stat = tier.stats().getFirst();
+        var roll = new ModifierInstance(tier.id(), Map.of(stat.id(), stat.min()));
+        if (scalableRoll(roll, workbench))
+          key =
+              new TerminalTier(
+                  rule, tier.affixType(), tier.familyIds(), tier.tags(), tier.goalSource(stat));
+      }
+      groups.merge(key, new WeightedTier(tier, weight), WeightedTier::plus);
+    }
+    var weights = new LinkedHashMap<ModifierDefinition, Long>();
+    groups.values().forEach(tier -> weights.put(tier.representative(), tier.weight()));
+    return weights;
+  }
+
   /** 실제 후보 풀의 경계 티어를 정하고 제왕 미적중은 같은 그룹에서 처음 나온 경계 티어에 직접 합산한다. */
   private Map<ModifierDefinition, Long> boundaryWeights(
       List<ModifierDefinition> eligible,
       boolean uniform,
-      Map<String, ModifierInstance> regalDummies) {
+      Map<String, ModifierInstance> regalDummies,
+      TierDraw tierDraw) {
     var choices = new HashMap<Acquisition, List<ModifierDefinition>>();
     for (var tier : eligible) {
       if (!uniform && tier.weight() <= 0) continue;
       var rule = acquisitionTiers.get(tier.id());
-      if (rule != null) choices.computeIfAbsent(rule, k -> new ArrayList<>()).add(tier);
+      if (rule != null && (tierDraw == TierDraw.OTHER || !rule.ranked()))
+        choices.computeIfAbsent(rule, k -> new ArrayList<>()).add(tier);
     }
     var edges = new HashMap<Acquisition, ModifierDefinition>();
     for (var entry : choices.entrySet()) {
@@ -1121,9 +1264,11 @@ public final class RecipeTransitions {
   private boolean acquisitionRolls(
       WorkbenchSimulator workbench,
       ModifierDefinition definition,
+      TierDraw tierDraw,
       BiPredicate<ModifierInstance, Fraction> accept) {
     var rule = acquisitionTiers.get(definition.id());
-    if (rule == null) return rolls(workbench, definition, accept);
+    if (rule == null || (tierDraw != TierDraw.OTHER && rule.ranked()))
+      return rolls(workbench, definition, accept);
     boolean maximum = rule.maximum();
     if (definition.stats().size() == 1) {
       var stat = definition.stats().getFirst();
