@@ -95,6 +95,17 @@
   position: relative;
   display: flow-root;
 }
+.item-card__line--explicit {
+  --affix-gutter: min(3.5em, 24%);
+  display: grid;
+  grid-template-columns: var(--affix-gutter) minmax(0, 1fr) var(--affix-gutter);
+  align-items: start;
+}
+.item-card__line--explicit .item-card__line-body {
+  grid-column: 2;
+  grid-row: 1;
+  min-width: 0;
+}
 .item-card__tier-range {
   display: block;
   color: #bbb;
@@ -118,6 +129,19 @@
   margin-inline-end: 0.55em;
   color: #c2c2c2;
   font-size: 12.1px;
+}
+.item-card__line--explicit .item-card__affix {
+  grid-column: 1;
+  grid-row: 1;
+  float: none;
+  max-inline-size: none;
+  text-align: start;
+}
+.item-card__line--explicit[data-last-currency-affected] {
+  padding-inline-start: 0;
+}
+.item-card__line--explicit[data-last-currency-affected] .item-card__affix {
+  padding-inline-start: 0.85em;
 }
 .item-card__line--mutated {
   color: #d986e5;

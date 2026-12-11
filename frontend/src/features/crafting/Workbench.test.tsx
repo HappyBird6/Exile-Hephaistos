@@ -349,7 +349,7 @@ describe('Workbench actual application', () => {
     )
   })
 
-  it('shows all verified modifier ranges while Alt is held and restores rolls on keyup or blur', async () => {
+  it('toggles modifier ranges from the Alt button and ignores physical Alt and blur', async () => {
     vi.stubGlobal('fetch', fixtureFetch)
     show()
     await selectAndApply()
@@ -357,16 +357,62 @@ describe('Workbench actual application', () => {
       expect(screen.getByRole('article')).toHaveClass('item-card--magic'),
     )
     const card = screen.getByRole('article')
+    const alt = screen.getByRole('button', {
+      name: 'Alt · Show modifier ranges',
+    })
     expect(card).toHaveTextContent('+17 to maximum Life')
+    expect(alt).toHaveAttribute('aria-pressed', 'false')
     fireEvent.keyDown(window, { key: 'Alt' })
+    expect(card).toHaveTextContent('+17 to maximum Life')
+    fireEvent.click(alt)
+    expect(alt).toHaveAttribute('aria-pressed', 'true')
     expect(card).toHaveTextContent(initialFixture.modifiers.p!.text)
-    expect(card).not.toHaveTextContent('Source range:')
     fireEvent.keyUp(window, { key: 'Alt' })
-    expect(card).toHaveTextContent('+17 to maximum Life')
-    fireEvent.keyDown(window, { key: 'Alt' })
     fireEvent.blur(window)
+    expect(card).toHaveTextContent(initialFixture.modifiers.p!.text)
+    fireEvent.click(alt)
+    expect(alt).toHaveAttribute('aria-pressed', 'false')
     expect(card).toHaveTextContent('+17 to maximum Life')
   })
+  it('applies a selected currency once from the current card and leaves the recorded step intact', async () => {
+    const fetch = vi.fn(fixtureFetch)
+    vi.stubGlobal('fetch', fetch)
+    show()
+    await waitFor(() =>
+      expect(
+        client.getQueryData(['crafting', 'initial', 'solar', 82, 'manual']),
+      ).toBeDefined(),
+    )
+    const currency = currencyButton('Orb of Transmutation')
+    fireEvent.click(currency)
+    await act(async () => {
+      fireEvent.click(within(screen.getByRole('article')).getByRole('heading'))
+    })
+    await waitFor(() =>
+      expect(screen.getByRole('article')).toHaveClass('item-card--magic'),
+    )
+    const applyCalls = () =>
+      fetch.mock.calls.filter(([url]) =>
+        String(url).endsWith('/workbench/apply'),
+      )
+    expect(applyCalls()).toHaveLength(1)
+    expect(
+      JSON.parse(localStorage.getItem(historyStorageKey)!).films[0].frames,
+    ).toHaveLength(2)
+
+    await act(async () => {
+      fireEvent.keyDown(window, { key: 'q' })
+    })
+    await waitFor(() =>
+      expect(screen.getByRole('article')).toHaveClass('item-card--normal'),
+    )
+    fireEvent.click(currency)
+    await act(async () => {
+      fireEvent.click(screen.getByRole('article'))
+    })
+    expect(applyCalls()).toHaveLength(1)
+  })
+
   it('preserves the current item and tab on a network failure, then retries the same selection', async () => {
     let fail = true
     vi.stubGlobal('fetch', (url: RequestInfo | URL, init?: RequestInit) =>
