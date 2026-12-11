@@ -189,6 +189,9 @@
   width: var(--bench-socket-size);
   height: var(--bench-socket-size);
 }
+.bench-item-top__navigation .wb-socket:focus-visible {
+  outline-offset: -3px;
+}
 .bench-item-top__navigation .workbench-film-toolbar {
   min-height: 0;
 }
