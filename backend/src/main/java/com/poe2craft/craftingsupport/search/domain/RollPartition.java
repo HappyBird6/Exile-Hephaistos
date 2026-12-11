@@ -3,6 +3,7 @@ package com.poe2craft.craftingsupport.search.domain;
 import com.poe2craft.craftingsupport.goal.domain.GoalCatalog;
 import com.poe2craft.craftingsupport.goal.domain.GoalCatalogIndex;
 import com.poe2craft.craftingsupport.goal.domain.GoalFilter;
+import com.poe2craft.craftingsupport.goal.domain.GoalTiers;
 import com.poe2craft.shared.crafting.domain.BasicCurrencyTransitions;
 import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
 import com.poe2craft.shared.item.ItemCatalog;
@@ -94,6 +95,7 @@ public final class RollPartition {
   private final TierPartition tiers;
   private final OrbitPartition orbits;
   private final Set<WorkbenchCurrency> actions;
+  private final Map<String, List<String>> tierMatches;
 
   private RollPartition(
       boolean exact,
@@ -118,19 +120,7 @@ public final class RollPartition {
       TierPartition tiers,
       OrbitPartition orbits,
       Set<WorkbenchCurrency> actions) {
-    this(exact, relevant, intervalSafe, cuts, tiers, orbits, actions, null);
-  }
-
-  private RollPartition(
-      boolean exact,
-      Set<String> relevant,
-      Set<String> intervalSafe,
-      Map<String, NavigableSet<BigInteger>> cuts,
-      TierPartition tiers,
-      OrbitPartition orbits,
-      Set<WorkbenchCurrency> actions,
-      ItemState initial) {
-    this(exact, relevant, intervalSafe, cuts, tiers, orbits, actions, initial, cuts);
+    this(exact, relevant, intervalSafe, cuts, tiers, orbits, actions, null, cuts, Map.of());
   }
 
   private RollPartition(
@@ -142,7 +132,8 @@ public final class RollPartition {
       OrbitPartition orbits,
       Set<WorkbenchCurrency> actions,
       ItemState initial,
-      Map<String, NavigableSet<BigInteger>> automaticCuts) {
+      Map<String, NavigableSet<BigInteger>> automaticCuts,
+      Map<String, List<String>> tierMatches) {
     this.initial = initial;
     this.exact = exact;
     this.relevant = Set.copyOf(relevant);
@@ -156,6 +147,7 @@ public final class RollPartition {
     this.tiers = tiers;
     this.orbits = orbits;
     this.actions = Set.copyOf(actions);
+    this.tierMatches = Map.copyOf(tierMatches);
     cuts.forEach(
         (key, value) ->
             this.cuts.put(key, Collections.unmodifiableNavigableSet(new TreeSet<>(value))));
@@ -165,9 +157,18 @@ public final class RollPartition {
     return initial;
   }
 
-  private RollPartition withInitial(ItemState root) {
+  private RollPartition withInitial(ItemState root, Map<String, List<String>> tierMatches) {
     return new RollPartition(
-        exact, relevant, intervalSafe, cuts, tiers, orbits, actions, root, automaticCuts);
+        exact,
+        relevant,
+        intervalSafe,
+        cuts,
+        tiers,
+        orbits,
+        actions,
+        root,
+        automaticCuts,
+        tierMatches);
   }
 
   public Object automaticRegion(String stat, long value) {
@@ -182,7 +183,8 @@ public final class RollPartition {
 
   public static RollPartition compile(
       ItemCatalog catalog, Map<String, GoalCatalog.Stat> known, GoalFilter goal, ItemState root) {
-    if (root.catalystQuality() != null) return exact().withInitial(root);
+    var tierMatches = tierMatches(catalog, known, goal);
+    if (root.catalystQuality() != null) return exact().withInitial(root, tierMatches);
     var relevant = new HashSet<String>();
     var pending = new ArrayDeque<String>();
     goal.groups().stream()
@@ -196,7 +198,7 @@ public final class RollPartition {
       if (!seen.add(id)) continue;
       var stat = known.get(id);
       if (stat == null || stat.support().evaluation() != GoalFilter.Capability.SUPPORTED)
-        return exact().withInitial(root);
+        return exact().withInitial(root, tierMatches);
       // 별세계 효과들은 같은 표시 수치 키를 공유한다. 개별 옵션·수치가 보존되는 정확한 상태로 비교한다.
       if (stat.sourceStatIds().stream()
           .anyMatch(
@@ -205,7 +207,7 @@ public final class RollPartition {
                       || catalog
                           .find(idSource.split("/", 2)[0])
                           .filter(com.poe2craft.shared.item.ModifierDefinition::individualGoal)
-                          .isPresent())) return exact().withInitial(root);
+                          .isPresent())) return exact().withInitial(root, tierMatches);
       relevant.addAll(stat.sourceStatIds());
       stat.contributions().forEach(c -> pending.add(c.statId()));
     }
@@ -230,7 +232,7 @@ public final class RollPartition {
             if (!entry.disabled()) {
               var mapping = GoalCatalogIndex.mapping(known.get(entry.statId()));
               if (mapping.isEmpty() || mapping.get().numerator() <= 0)
-                return exact().withInitial(root);
+                return exact().withInitial(root, tierMatches);
               var m = mapping.get();
               var producers =
                   catalog.modifiers().values().stream()
@@ -299,7 +301,8 @@ public final class RollPartition {
             OrbitPartition.empty(),
             Set.copyOf(BasicCurrencyTransitions.supportedActions()),
             root,
-            automaticCuts);
+            automaticCuts,
+            tierMatches);
     // The shared minimum-level grouping does not yet support multi-family generation groups.
     if (!root.baseItemId().equals(SolarAmulet.BASE_ID)
         || !simple
@@ -321,7 +324,37 @@ public final class RollPartition {
         OrbitPartition.compile(catalog, root, result, eligibility),
         Set.copyOf(BasicCurrencyTransitions.reachableActions(root)),
         root,
-        automaticCuts);
+        automaticCuts,
+        tierMatches);
+  }
+
+  private static Map<String, List<String>> tierMatches(
+      ItemCatalog catalog, Map<String, GoalCatalog.Stat> known, GoalFilter goal) {
+    var rows =
+        goal.groups().stream()
+            .filter(g -> !g.disabled())
+            .flatMap(g -> g.entries().stream())
+            .filter(e -> !e.disabled() && e.minimumTier() != null)
+            .toList();
+    if (rows.isEmpty()) return Map.of();
+    var matches = new HashMap<String, List<String>>();
+    for (var definition : catalog.modifiers().values()) {
+      var matched =
+          rows.stream()
+              .filter(e -> GoalTiers.matches(known.get(e.statId()), definition, e.minimumTier()))
+              .map(GoalFilter.Entry::id)
+              .toList();
+      if (!matched.isEmpty()) matches.put(definition.id(), matched);
+    }
+    return matches;
+  }
+
+  List<String> tierMatches(ModifierDefinition definition) {
+    return tierMatches.getOrDefault(definition.id(), List.of());
+  }
+
+  boolean hasTierMatches() {
+    return !tierMatches.isEmpty();
   }
 
   private static BigInteger raw(
@@ -366,8 +399,12 @@ public final class RollPartition {
     var stat = definition.stats().getFirst().id();
     var value = modifier.values().get(stat);
     if (value == null) throw new IllegalArgumentException("Missing modifier stat");
-    if (relevant.contains(stat) && !intervalSafe.contains(stat)) return List.of(stat, value);
-    return tierRegion(stat, value);
+    var region =
+        relevant.contains(stat) && !intervalSafe.contains(stat)
+            ? List.of(stat, value)
+            : tierRegion(stat, value);
+    var matches = tierMatches(definition);
+    return matches.isEmpty() ? region : List.of(region, matches);
   }
 
   Object tierRegion(String stat, long first) {

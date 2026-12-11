@@ -296,6 +296,28 @@ class TestRouteControllerTest {
     return input;
   }
 
+  @Test
+  void retainsDisabledTierFromAnotherBaseAndChecksItWhenEnabled() throws Exception {
+    var input = body.deepCopy();
+    var entries =
+        (com.fasterxml.jackson.databind.node.ArrayNode) input.at("/goal/groups/0/entries");
+    var saved =
+        entries
+            .addObject()
+            .put("id", "previous")
+            .put("statId", "hephaistos:v1:explicit:previous-base")
+            .put("unit", "flat")
+            .putNull("weight")
+            .put("disabled", true)
+            .put("minimumTier", 4);
+    saved.putObject("range").putNull("min").putNull("max");
+    assertThat(response(request(input)).required("routes").size()).isPositive();
+    saved.put("disabled", false);
+    request(input)
+        .andExpect(status().isUnprocessableEntity())
+        .andExpect(jsonPath("$.issues[0].code").value("UNAVAILABLE_MINIMUM_TIER"));
+  }
+
   /** 서로 다른 예시 예산을 가진 컨트롤러에 동일한 원본 JSON을 보낸다. */
   private ResultActions request(MockMvc target, ObjectNode data) throws Exception {
     return target.perform(

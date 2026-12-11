@@ -225,11 +225,12 @@ public final class GoalValidator {
                       "TIER_WITH_NUMERIC_GOAL",
                       row + "/minimumTier",
                       "A minimum tier cannot be combined with a numeric range or a weighted score."));
-            if (entry.statId() == null
-                || !catalog
-                    .minimumTiers()
-                    .getOrDefault(entry.statId(), List.of())
-                    .contains(entry.minimumTier()))
+            if (enabledRow
+                && (entry.statId() == null
+                    || !catalog
+                        .minimumTiers()
+                        .getOrDefault(entry.statId(), List.of())
+                        .contains(entry.minimumTier())))
               issues.add(
                   Issue.error(
                       "UNAVAILABLE_MINIMUM_TIER",

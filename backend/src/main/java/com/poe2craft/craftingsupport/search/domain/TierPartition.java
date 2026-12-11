@@ -87,6 +87,7 @@ public final class TierPartition {
    */
   private record Key(
       Object goalRegion,
+      List<String> tierMatches,
       ModifierDefinition.AffixType affix,
       Set<String> families,
       Set<String> tags,
@@ -148,6 +149,7 @@ public final class TierPartition {
         var key =
             new Key(
                 rolls.tierRegion(range.id(), first),
+                rolls.tierMatches(definition),
                 definition.affixType(),
                 definition.familyIds(),
                 definition.tags(),

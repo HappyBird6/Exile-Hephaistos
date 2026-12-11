@@ -51,6 +51,7 @@ public final class AutomaticTierPartition {
   private record Key(
       String stat,
       Object region,
+      List<String> tierMatches,
       ModifierDefinition.AffixType side,
       Set<String> families,
       Set<String> tags,
@@ -107,6 +108,7 @@ public final class AutomaticTierPartition {
             new Key(
                 range.id(),
                 rolls.automaticRegion(range.id(), first),
+                rolls.tierMatches(definition),
                 definition.affixType(),
                 definition.familyIds(),
                 definition.tags(),

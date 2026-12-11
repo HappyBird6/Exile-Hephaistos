@@ -224,6 +224,70 @@ class DeferredProductionTest {
   }
 
   @Test
+  void exaltedTierGoalCountsOnlyConcreteSuccessfulTiers() {
+    try (var release =
+        org.mockito.Mockito.mockStatic(
+            com.poe2craft.shared.item.CatalogReleaseAvailability.class,
+            org.mockito.Mockito.CALLS_REAL_METHODS)) {
+      release
+          .when(
+              () ->
+                  com.poe2craft.shared.item.CatalogReleaseAvailability.poolPending(
+                      SolarAmulet.BASE_ID))
+          .thenReturn(false);
+      verifyExaltedTierGoal();
+    }
+  }
+
+  private void verifyExaltedTierGoal() {
+    var root = root();
+    var goal =
+        new GoalFilter(
+            1,
+            fixture.index.version(),
+            new General(
+                root.item().baseItemId(), new Range(null, null), List.of(ItemState.Rarity.RARE)),
+            List.of(
+                new Group(
+                    "group",
+                    Type.AND,
+                    false,
+                    null,
+                    List.of(
+                        new Entry(
+                            "chaos",
+                            GoalCatalogIndex.id("explicit", "base_chaos_damage_resistance_%"),
+                            "percent",
+                            new Range(null, null),
+                            null,
+                            false,
+                            1)))));
+    var evaluate = fixture.goals.compile(root.item(), goal);
+    var cursor = primitive.primitiveCursor(root, WorkbenchCurrency.EXALTED, Set.of());
+    assertThat(cursor.blocked()).as(cursor.reason()).isFalse();
+    var full = eager(new DeferredItem(root), WorkbenchCurrency.EXALTED);
+    var expected =
+        full.entrySet().stream()
+            .filter(e -> evaluate.apply(e.getKey().item()) == Status.MATCH)
+            .map(Map.Entry::getValue)
+            .reduce(Fraction.ZERO, Fraction::add);
+    var deferred =
+        new DeferredTransitions(primitive, fixture.goals.rollPartition(root.item(), goal));
+    var cells = deferredLaw(deferred, new DeferredItem(root), WorkbenchCurrency.EXALTED);
+    assertThat(expected.numerator().signum()).isPositive();
+    assertThat(restore(cells)).isEqualTo(full);
+    var actual =
+        cells.entrySet().stream()
+            .filter(e -> evaluate.apply(e.getKey().item()) == Status.MATCH)
+            .map(Map.Entry::getValue)
+            .reduce(Fraction.ZERO, Fraction::add);
+    assertThat(actual).isEqualTo(expected);
+    for (var cell : cells.keySet())
+      for (var i = BigInteger.ZERO; i.compareTo(cell.cardinality()) < 0; i = i.add(BigInteger.ONE))
+        assertThat(evaluate.apply(cell.concrete(i).item())).isEqualTo(evaluate.apply(cell.item()));
+  }
+
+  @Test
   void realSolarCellsRestoreTheFullWeightedLawAndSplitGoalThresholds() {
     var partition = fixture.goals.rollPartition(root().item(), goal(48));
     var deferred = new DeferredTransitions(primitive, partition);

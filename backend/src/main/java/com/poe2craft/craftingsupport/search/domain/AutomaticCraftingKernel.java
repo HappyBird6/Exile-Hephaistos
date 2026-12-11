@@ -377,7 +377,8 @@ public final class AutomaticCraftingKernel {
    *   <li>{@code region}: 영역 ({@code Object}).
    * </ul>
    */
-  private record Role(Object attribute, Set<String> tags, Object region) {}
+  private record Role(
+      Object attribute, Set<String> tags, Object region, List<String> tierMatches) {}
 
   /**
    * {@code AutomaticCraftingKernel}에서 사용하는 Behavior의 불변 값이다.
@@ -458,7 +459,11 @@ public final class AutomaticCraftingKernel {
                       .forEach(
                           (stat, value) ->
                               regions.put(stat, partition.automaticRegion(stat, value)));
-                  return new Role(attributeKey(m), definition.tags(), regions);
+                  return new Role(
+                      attributeKey(m),
+                      definition.tags(),
+                      regions,
+                      partition.tierMatches(definition));
                 })
             .sorted(Comparator.comparing(Object::toString))
             .toList();
@@ -827,7 +832,15 @@ public final class AutomaticCraftingKernel {
 
   public AutomaticCraftingKernel withRollPartition(RollPartition partition, String objective) {
     return new AutomaticCraftingKernel(
-        policy, catalog, simulator, family, partition, RollPartition.VERSION + ":" + objective);
+        policy,
+        catalog,
+        simulator,
+        family,
+        partition,
+        RollPartition.VERSION
+            + (partition.hasTierMatches() ? "-minimum-tier-v1" : "")
+            + ":"
+            + objective);
   }
 
   public AutomaticCraftingKernel(
