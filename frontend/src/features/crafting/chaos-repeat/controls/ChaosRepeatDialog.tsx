@@ -63,7 +63,8 @@ export function ChaosRepeatDialog({
   } | null>(null)
   const [slotId, setSlotId] = useState<string | null>(null)
   const [modifierId, setModifierId] = useState<string | null>(null)
-  const needPreview = mode === 'choice' || !usePattern
+  const selectingRepeatTarget = mode === 'repeat' && !usePattern
+  const needPreview = mode === 'choice' || selectingRepeatTarget
   const preview = useQuery({
     queryKey: [
       'crafting',
@@ -85,9 +86,10 @@ export function ChaosRepeatDialog({
   const addition = removal?.additions.find((a) => a.modifierId === modifierId)
   const probability =
     removal && addition ? removal.probability * addition.probability : undefined
-  const repeatTarget = family?.modifierIds.find((id) =>
-    data?.repeatTargets.includes(id),
-  )
+  const repeatTarget =
+    data?.status === 'READY'
+      ? family?.modifierIds.find((id) => data.repeatTargets.includes(id))
+      : undefined
   const condition: ChaosRepeatCondition | undefined = usePattern
     ? pattern.length > 0 && pattern.length <= repeatContract.patternLength
       ? { pattern }
@@ -250,13 +252,13 @@ export function ChaosRepeatDialog({
         {needPreview && preview.isError && (
           <p role="alert">{copy.unavailable}</p>
         )}
-        {mode === 'choice' && data?.status === 'UNCONFIRMED' && (
+        {needPreview && data?.status === 'UNCONFIRMED' && (
           <p>{copy.unconfirmed}</p>
         )}
-        {((mode === 'choice' && data?.status === 'UNAVAILABLE') ||
-          (mode === 'repeat' &&
-            !usePattern &&
-            data?.repeatTargets.length === 0)) && <p>{copy.unavailable}</p>}
+        {((needPreview && data?.status === 'UNAVAILABLE') ||
+          (selectingRepeatTarget &&
+            data?.status === 'READY' &&
+            data.repeatTargets.length === 0)) && <p>{copy.unavailable}</p>}
         {error && (
           <p id={errorId} role="alert">
             {error}

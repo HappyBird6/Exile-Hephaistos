@@ -44,6 +44,7 @@ let requests: ChaosRepeatRequest[]
 let paths: string[]
 let manualReply: ((body: string) => Promise<Response>) | undefined
 let customReplies: number
+let customUnavailable: boolean
 let reply: (
   request: ChaosRepeatRequest,
   body: string,
@@ -61,6 +62,7 @@ beforeEach(() => {
   paths = []
   manualReply = undefined
   customReplies = 0
+  customUnavailable = false
   reply = (request, body) => batchResponse(positive(request, body))
   vi.stubGlobal('crypto', webcrypto)
   vi.stubGlobal('fetch', (input: RequestInfo | URL, init?: RequestInit) => {
@@ -71,18 +73,20 @@ beforeEach(() => {
     if (url.endsWith('/custom-chaos/choices'))
       return Promise.resolve(
         batchResponse({
-          status: 'READY',
+          status: customUnavailable ? 'UNAVAILABLE' : 'READY',
           reason: '',
           repeatTargets: ['p', 's'],
-          removals: [
-            {
-              slotId: 'prefix-0',
-              modifierId: 'p',
-              side: 'PREFIX',
-              probability: 0.25,
-              additions: [{ modifierId: 's', probability: 0.08 }],
-            },
-          ],
+          removals: customUnavailable
+            ? []
+            : [
+                {
+                  slotId: 'prefix-0',
+                  modifierId: 'p',
+                  side: 'PREFIX',
+                  probability: 0.25,
+                  additions: [{ modifierId: 's', probability: 0.08 }],
+                },
+              ],
         }),
       )
     if (url.endsWith('/custom-chaos/apply')) {
@@ -197,6 +201,24 @@ it('keeps the regex text but sends only the selected family when its checkbox is
   expect(within(dialog).getByRole('textbox', { name: 'Pattern' })).toHaveValue(
     '(invalid and unchanged',
   )
+})
+
+it('blocks family repeat when the first use is unavailable even with a selectable target', async () => {
+  customUnavailable = true
+  show()
+  configure()
+  const dialog = controlRegion()
+  fireEvent.click(
+    within(dialog).getByRole('checkbox', { name: 'Use a regular expression' }),
+  )
+  fireEvent.click(
+    await within(dialog).findByRole('button', { name: '+# to maximum Life' }),
+  )
+  const submit = within(dialog).getByRole('button', { name: 'Use' })
+  expect(submit).toBeDisabled()
+  expect(within(dialog).getByText('This craft is unavailable.')).toBeVisible()
+  fireEvent.submit(submit.closest('form')!)
+  expect(requests).toHaveLength(0)
 })
 
 it('opens the same C Chaos dialog from the card and stores one exact replacement at its natural odds', async () => {

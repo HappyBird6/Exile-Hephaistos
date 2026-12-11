@@ -72,6 +72,26 @@ function receipt(frame: Frame) {
   return record?.action === frame.action ? record : undefined
 }
 
+function recordedChaosProbability(
+  frame: Frame,
+  choice: NonNullable<Frame['customChaos']>,
+): number | undefined {
+  const events = frame.evidence?.events
+  if (!Array.isArray(events) || events.length !== 2) return undefined
+  const [removed, added] = events
+  if (
+    removed?.kind !== 'REMOVE' ||
+    removed.modifierId !== (choice.removed?.id ?? choice.removedSlotId) ||
+    added?.kind !== 'ADD' ||
+    added.modifierId !== choice.added.id
+  )
+    return undefined
+  const rates = [removed.selectionProbability, added.selectionProbability]
+  if (!rates.every((rate) => Number.isFinite(rate) && rate > 0 && rate <= 1))
+    return undefined
+  return removed.selectionProbability * added.selectionProbability
+}
+
 /** Only a successful, receipted transition from a hidden slot to a known modifier is a reveal. */
 export function completedReveal(
   frame: Frame,
@@ -227,9 +247,6 @@ export function extractSessionNotation(
         frame.action ?? '',
       ) &&
       typeof chaos.added?.text === 'string' &&
-      Number.isFinite(chaos.probability) &&
-      chaos.probability > 0 &&
-      chaos.probability <= 1 &&
       frame.state.explicits.some((m) => m.modifierId === chaos.added.id) &&
       (chaos.removed === null
         ? before.state.desecrated?.some(
@@ -240,8 +257,13 @@ export function extractSessionNotation(
           before.state.explicits.some(
             (m) => m.modifierId === chaos.removed!.id && !m.fractured,
           ))
+    const chaosProbability = chosenChaos
+      ? recordedChaosProbability(frame, chaos)
+      : undefined
     result.steps.push({
-      ...(chosenChaos ? { customChaos: chaos } : {}),
+      ...(chaos && chaosProbability !== undefined
+        ? { customChaos: { ...chaos, probability: chaosProbability } }
+        : {}),
       ...(reveal ? { kind: 'reveal' as const } : {}),
       ...(reveal && frame.projectedRevealLimit
         ? { maxUses: frame.projectedRevealLimit, expectedUses: null }

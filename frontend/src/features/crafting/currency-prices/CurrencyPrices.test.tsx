@@ -277,6 +277,82 @@ it('uses the recorded modifier-selection odds of a verified single workbench eve
   expect(screen.queryByText(/Step chance/)).toBeNull()
 })
 
+it('uses recorded removal and addition odds when a saved Custom Chaos probability differs', async () => {
+  const initial = {
+    ...initialFixture,
+    state: {
+      ...initialFixture.state,
+      baseItemId: 'Metadata/Items/Amulets/FourAmulet9',
+    },
+  }
+  const base = { ...concreteInitial(initial), rarity: 'RARE' as const }
+  const { rulesetIdentity } = initial
+  const film: Film = {
+    id: 'saved-chaos',
+    createdAt: '2026-11-09T06:00:00Z',
+    rulesetIdentity,
+    frames: [
+      {
+        state: {
+          ...base,
+          explicits: [{ modifierId: 'p', values: { life: 15 } }],
+        },
+        action: null,
+        rulesetIdentity,
+      },
+      {
+        state: {
+          ...base,
+          explicits: [{ modifierId: 's', values: { strength: 6 } }],
+        },
+        action: 'CHAOS',
+        rulesetIdentity,
+        evidence: {
+          action: 'CHAOS',
+          rulesetIdentity,
+          snapshotId: base.snapshotId,
+          ruleVersion: 'test',
+          ledgerVersion: 'test',
+          consumedOmens: [],
+          assumptions: [],
+          events: [
+            {
+              kind: 'REMOVE',
+              modifierId: 'p',
+              values: {},
+              selectionProbability: 0.25,
+            },
+            {
+              kind: 'ADD',
+              modifierId: 's',
+              values: { strength: 6 },
+              selectionProbability: 0.08,
+            },
+          ],
+        },
+        customChaos: {
+          removedSlotId: 'prefix-0',
+          removed: initial.modifiers.p!,
+          added: initial.modifiers.s!,
+          probability: 0.9,
+        },
+      },
+    ],
+  }
+  const client = new QueryClient()
+  client.setQueryData(
+    ['crafting', 'initial', 'solar', base.itemLevel, 'manual'],
+    initial,
+  )
+  render(
+    <QueryClientProvider client={client}>
+      <CraftingCostLine film={film} cursor={1} />
+    </QueryClientProvider>,
+  )
+  expect(await screen.findByText('Step chance 2%')).toBeVisible()
+  expect(screen.queryByText('Step chance 90%')).toBeNull()
+})
+
 it.each(locales)(
   'shows three recorded Whittling outcomes with success first in %s',
   (locale) => {
