@@ -1,6 +1,7 @@
 import { concreteInitial } from '../workbenchApi'
 import { initialFixture } from '../../../shared/test/craftingFixtures'
-import type { Film } from '../workbenchHistory'
+import { LocalFilmRepository, type Film } from '../workbenchHistory'
+import { SessionNotation } from '../session-notation/SessionNotation'
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
 import {
   fireEvent,
@@ -277,7 +278,7 @@ it('uses the recorded modifier-selection odds of a verified single workbench eve
   expect(screen.queryByText(/Step chance/)).toBeNull()
 })
 
-it('uses recorded removal and addition odds when a saved Custom Chaos probability differs', async () => {
+it('shows saved Custom Chaos odds in both views only when the added values match the item', async () => {
   const initial = {
     ...initialFixture,
     state: {
@@ -344,13 +345,34 @@ it('uses recorded removal and addition odds when a saved Custom Chaos probabilit
     ['crafting', 'initial', 'solar', base.itemLevel, 'manual'],
     initial,
   )
-  render(
-    <QueryClientProvider client={client}>
-      <CraftingCostLine film={film} cursor={1} />
-    </QueryClientProvider>,
-  )
+  const storage = new Map<string, string>()
+  const repository = new LocalFilmRepository({
+    getItem: (key) => storage.get(key) ?? null,
+    setItem: (key, value) => {
+      storage.set(key, value)
+    },
+  })
+  function savedViews() {
+    repository.save({ version: 1, films: [film], active: film.id, cursor: 1 })
+    const { films, cursor } = repository.load()
+    const saved = films[0]!
+    return (
+      <QueryClientProvider client={client}>
+        <SessionNotation film={saved} cursor={cursor} resources={[]} />
+        <CraftingCostLine film={saved} cursor={cursor} />
+      </QueryClientProvider>
+    )
+  }
+  const page = render(savedViews())
   expect(await screen.findByText('Step chance 2%')).toBeVisible()
+  expect(screen.getByLabelText('Natural chance')).toHaveTextContent('2%')
   expect(screen.queryByText('Step chance 90%')).toBeNull()
+
+  film.frames[1]!.evidence!.events[1]!.values = { strength: 7 }
+  page.rerender(savedViews())
+  expect(screen.getByRole('listitem')).toBeVisible()
+  expect(screen.queryByText(/Step chance/)).toBeNull()
+  expect(screen.queryByLabelText('Natural chance')).toBeNull()
 })
 
 it.each(locales)(

@@ -1,6 +1,7 @@
 import { revealAction } from '../abyss-workbench/revealAction'
 import { augments } from '../socketAugments'
 import { isBone } from '../desecrationCurrency'
+import { sameValues } from '../currencyResultEquality'
 import { workbenchCurrencyActions, workbenchOmens } from '../workbenchApi'
 import {
   validProjectedCurrencies,
@@ -86,6 +87,10 @@ function recordedChaosProbability(
     added.modifierId !== choice.added.id
   )
     return undefined
+  const modifier = frame.state.explicits.find(
+    (instance) => instance.modifierId === added.modifierId,
+  )
+  if (!sameValues(added.values, modifier?.values)) return undefined
   const rates = [removed.selectionProbability, added.selectionProbability]
   if (!rates.every((rate) => Number.isFinite(rate) && rate > 0 && rate <= 1))
     return undefined
@@ -247,7 +252,6 @@ export function extractSessionNotation(
         frame.action ?? '',
       ) &&
       typeof chaos.added?.text === 'string' &&
-      frame.state.explicits.some((m) => m.modifierId === chaos.added.id) &&
       (chaos.removed === null
         ? before.state.desecrated?.some(
             (slot) =>
