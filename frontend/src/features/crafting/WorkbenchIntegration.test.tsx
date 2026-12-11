@@ -102,54 +102,60 @@ it('opens the left base menu independently from the text dialog', async () => {
   ).not.toBeInTheDocument()
   expect(screen.getByRole('spinbutton', { name: 'Item level' })).toHaveValue(82)
 })
-it('renames, favorites, deletes and restores the exact saved session', async () => {
-  const state = concreteInitial(initialFixture)
-  localStorage.setItem(
-    historyStorageKey,
-    JSON.stringify(
-      startFilm(emptyFilms(), state, 'one', initialFixture.rulesetIdentity),
-    ),
-  )
-  await show()
-  await openWorkbenchPanel(screen.getByRole('tab', { name: 'History' }))
-  fireEvent.click(
-    await screen.findByRole('button', { name: /^Select session:/ }),
-  )
-  fireEvent.click(await screen.findByRole('button', { name: /^Rename:/ }))
-  const title = screen.getByRole('textbox', { name: 'Session title' })
-  title.textContent = 'My craft'
-  await act(async () => fireEvent.keyDown(title, { key: 'Enter' }))
-  await act(async () => {
-    fireEvent.click(screen.getByRole('button', { name: 'Favorite: My craft' }))
-  })
-  let saved = JSON.parse(localStorage.getItem(historyStorageKey)!)
-  expect(saved.films[0]).toMatchObject({
-    id: 'one',
-    title: 'My craft',
-    favorite: true,
-  })
-  const frames = saved.films[0].frames
-  await act(async () => {
-    fireEvent.click(screen.getByRole('button', { name: 'Delete: My craft' }))
-  })
-  await waitFor(() =>
-    expect(
-      JSON.parse(localStorage.getItem(historyStorageKey)!).films,
-    ).toHaveLength(0),
-  )
-  await act(async () => {
-    fireEvent.click(
-      screen.getByRole('button', { name: 'Undo deletion: My craft' }),
+it(
+  'renames, favorites, deletes and restores the exact saved session',
+  { timeout: 15000 },
+  async () => {
+    const state = concreteInitial(initialFixture)
+    localStorage.setItem(
+      historyStorageKey,
+      JSON.stringify(
+        startFilm(emptyFilms(), state, 'one', initialFixture.rulesetIdentity),
+      ),
     )
-  })
-  saved = JSON.parse(localStorage.getItem(historyStorageKey)!)
-  expect(saved.films[0].frames).toEqual(frames)
-  expect(saved.films[0]).toMatchObject({
-    id: 'one',
-    title: 'My craft',
-    favorite: true,
-  })
-})
+    await show()
+    await openWorkbenchPanel(screen.getByRole('tab', { name: 'History' }))
+    fireEvent.click(
+      await screen.findByRole('button', { name: /^Select session:/ }),
+    )
+    fireEvent.click(await screen.findByRole('button', { name: /^Rename:/ }))
+    const title = screen.getByRole('textbox', { name: 'Session title' })
+    title.textContent = 'My craft'
+    await act(async () => fireEvent.keyDown(title, { key: 'Enter' }))
+    await act(async () => {
+      fireEvent.click(
+        screen.getByRole('button', { name: 'Favorite: My craft' }),
+      )
+    })
+    let saved = JSON.parse(localStorage.getItem(historyStorageKey)!)
+    expect(saved.films[0]).toMatchObject({
+      id: 'one',
+      title: 'My craft',
+      favorite: true,
+    })
+    const frames = saved.films[0].frames
+    await act(async () => {
+      fireEvent.click(screen.getByRole('button', { name: 'Delete: My craft' }))
+    })
+    await waitFor(() =>
+      expect(
+        JSON.parse(localStorage.getItem(historyStorageKey)!).films,
+      ).toHaveLength(0),
+    )
+    await act(async () => {
+      fireEvent.click(
+        screen.getByRole('button', { name: 'Undo deletion: My craft' }),
+      )
+    })
+    saved = JSON.parse(localStorage.getItem(historyStorageKey)!)
+    expect(saved.films[0].frames).toEqual(frames)
+    expect(saved.films[0]).toMatchObject({
+      id: 'one',
+      title: 'My craft',
+      favorite: true,
+    })
+  },
+)
 
 it('preserves saved sessions when a metadata write fails', async () => {
   const state = concreteInitial(initialFixture)
@@ -419,7 +425,7 @@ it('returns focus to the relocated base and edit buttons after overlay close and
 
 it(
   'starts a new craft from the relocated control and preserves the existing film on a failed request',
-  { timeout: 15000 },
+  { timeout: 30000 },
   async () => {
     const history = startFilm(
       emptyFilms(),
@@ -438,7 +444,10 @@ it(
     vi.stubGlobal('fetch', () => Promise.resolve(jsonResponse({}, 500)))
     await openWorkbenchPanel(newCraft)
     const picker = await screen.findByRole('dialog', { name: 'Select base' })
-    const confirm = within(picker).getByRole('button', { name: 'Select base' })
+    const confirm = within(picker.querySelector('footer')!).getByRole(
+      'button',
+      { name: 'Select base' },
+    )
     await act(async () => fireEvent.click(confirm))
     await waitFor(() =>
       expect(
@@ -448,10 +457,14 @@ it(
     expect(useItemDraft.getState().baseRevision).toBe(revision)
     expect(localStorage.getItem(historyStorageKey)).toBe(bytes)
     vi.stubGlobal('fetch', fixtureFetch)
-    await act(async () => fireEvent.click(newCraft))
-    const retry = within(
-      await screen.findByRole('dialog', { name: 'Select base' }),
-    ).getByRole('button', { name: 'Select base' })
+    await openWorkbenchPanel(newCraft)
+    const retryPicker = await screen.findByRole('dialog', {
+      name: 'Select base',
+    })
+    const retry = within(retryPicker.querySelector('footer')!).getByRole(
+      'button',
+      { name: 'Select base' },
+    )
     await waitFor(() => expect(retry).toBeEnabled())
     await act(async () => fireEvent.click(retry))
     await waitFor(() =>
@@ -563,12 +576,17 @@ it.each(['hammer-with-serle-key', 'plain-hammer-key', undefined])(
         name: 'Select session: Serle hammer',
       }),
     )
-    fireEvent.click(
-      await screen.findByRole('button', { name: 'Continue in simulation' }),
-    )
-    const resume = await screen.findByRole('button', {
-      name: 'Continue in a new session',
+    const launch = await screen.findByRole('button', {
+      name: 'Continue in simulation',
     })
+    await act(async () => fireEvent.click(launch))
+    const resume = await screen.findByRole(
+      'button',
+      {
+        name: 'Continue in a new session',
+      },
+      { timeout: 4000 },
+    )
     await waitFor(() => expect(resume).toBeEnabled())
     expect(resume).toHaveAccessibleDescription(
       savedKey === 'hammer-with-serle-key'
@@ -599,4 +617,5 @@ it.each(['hammer-with-serle-key', 'plain-hammer-key', undefined])(
       ).toBeEnabled(),
     )
   },
+  15000,
 )

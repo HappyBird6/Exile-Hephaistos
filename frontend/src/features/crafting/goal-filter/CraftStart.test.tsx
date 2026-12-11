@@ -262,7 +262,11 @@ describe('Craft Support starting screen', () => {
     expect(screen.getByRole('alert').textContent).toBe(
       'This starting item or goal is not supported yet.',
     )
-    expect(screen.getByRole('button', { name: 'Start Crafting' })).toBeEnabled()
+    await waitFor(() =>
+      expect(
+        screen.getByRole('button', { name: 'Start Crafting' }),
+      ).toBeEnabled(),
+    )
     expect(vi.mocked(MethodSearch)).not.toHaveBeenCalled()
   })
   it('captures a detached item, existing goal AST and provenance together on start', async () => {

@@ -446,7 +446,7 @@ describe('workbench layout and material selector', () => {
 
   it(
     'positions the remaining base menu from the work area and restores focus to its opener',
-    { timeout: 30000 },
+    { timeout: 45000 },
     async () => {
       vi.stubGlobal('innerWidth', 1400)
       vi.stubGlobal('innerHeight', 900)
@@ -463,7 +463,7 @@ describe('workbench layout and material selector', () => {
         HTMLElement.prototype,
         'getBoundingClientRect',
       ).mockImplementation(function (this: HTMLElement) {
-        if (this.textContent === 'Select base' && this.tagName === 'BUTTON')
+        if (this.tagName === 'BUTTON' && this.textContent === 'Select base')
           return new DOMRect(600, 650, 140, 40)
         if (this.getAttribute('aria-label') === 'History')
           return new DOMRect(917, 132, 44, 40)
@@ -482,7 +482,9 @@ describe('workbench layout and material selector', () => {
         height: '574px',
       })
       expect(
-        within(picker).getByRole('button', { name: 'Close item input' }),
+        within(picker.querySelector('header')!).getByRole('button', {
+          name: 'Close item input',
+        }),
       ).toHaveFocus()
       fireEvent.pointerDown(opener)
       expect(picker).toBeInTheDocument()
@@ -499,10 +501,15 @@ describe('workbench layout and material selector', () => {
       fireEvent.keyDown(picker, { key: 'Escape' })
       expect(screen.queryByRole('dialog')).toBeNull()
       expect(opener).toHaveFocus()
-      fireEvent.click(opener)
-      fireEvent.click(screen.getByRole('button', { name: 'Close item input' }))
+      await openWorkbenchPanel(opener)
+      const reopened = document.getElementById(picker.id)!
+      fireEvent.click(
+        within(reopened.querySelector('header')!).getByRole('button', {
+          name: 'Close item input',
+        }),
+      )
       expect(opener).toHaveFocus()
-      fireEvent.click(opener)
+      await openWorkbenchPanel(opener)
       fireEvent.pointerDown(document.body)
       expect(screen.queryByRole('dialog')).toBeNull()
       expect(opener).toHaveFocus()

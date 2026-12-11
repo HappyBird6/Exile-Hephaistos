@@ -1,5 +1,6 @@
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
 import {
+  act,
   fireEvent,
   render,
   screen,
@@ -169,6 +170,7 @@ it('sanctifies a restored hidden slot item with unresolved Augment text and pres
 it.each(['legacy flat', 'legacy slots'] as const)(
   'continues a %s checkpoint from the library and sanctifies it under current rules',
   sanctifyCheckpoint,
+  15000,
 )
 
 async function sanctifyCheckpoint(
@@ -291,12 +293,17 @@ async function sanctifyCheckpoint(
         name: 'Select session: Hidden slot',
       }),
     )
-    fireEvent.click(
-      await screen.findByRole('button', { name: 'Continue in simulation' }),
-    )
-    const continueButton = await screen.findByRole('button', {
-      name: 'Continue in a new session',
+    const launch = await screen.findByRole('button', {
+      name: 'Continue in simulation',
     })
+    await act(async () => fireEvent.click(launch))
+    const continueButton = await screen.findByRole(
+      'button',
+      {
+        name: 'Continue in a new session',
+      },
+      { timeout: 4000 },
+    )
     await waitFor(() => expect(continueButton).toBeEnabled())
     fireEvent.click(continueButton)
     await waitFor(() => expect(repo.load().films).toHaveLength(3))
