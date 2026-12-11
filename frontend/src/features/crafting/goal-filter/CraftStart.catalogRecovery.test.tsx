@@ -213,7 +213,7 @@ it.each(['valid', 'missing-base', 'invalid-item'])(
   },
 )
 
-it('flushes recent item text and a goal range to the editing account before cross-tab identity verification completes', async () => {
+it('flushes recent item text and a minimum tier to the editing account before cross-tab identity verification completes', async () => {
   localStorage.clear()
   let owner: string | null = 'editor-A'
   let hold = false
@@ -253,7 +253,11 @@ it('flushes recent item text and a goal range to the editing account before cros
           state: { ...initialFixture.state, baseItemId: context.baseItemId },
         })
       if (url.includes('/catalog?'))
-        return jsonResponse({ ...catalog, context })
+        return jsonResponse({
+          ...catalog,
+          context,
+          minimumTiers: { [catalog.stats[0]!.statId]: [1, 2, 3] },
+        })
       return fixtureFetch(input, init)
     },
   )
@@ -271,9 +275,9 @@ it('flushes recent item text and a goal range to the editing account before cros
     </QueryClientProvider>,
   )
   try {
-    const min = await screen.findByPlaceholderText('Min')
+    const min = await screen.findByRole('combobox', { name: 'Minimum tier' })
     const open = screen.getByRole('button', { name: 'Import item text' })
-    fireEvent.change(min, { target: { value: '37' } })
+    fireEvent.change(min, { target: { value: '3' } })
     fireEvent.click(open)
     fireEvent.change(screen.getByLabelText('Starting item text'), {
       target: { value: 'Unsaved A text' },
@@ -287,9 +291,9 @@ it('flushes recent item text and a goal range to the editing account before cros
     expect(screen.queryByLabelText('Starting item text')).toBeNull()
     expect(loadStart('support-test-start')?.text).toBe('Unsaved A text')
     expect(
-      readSupport('support-test-flat-goal', validGoal)?.groups[0]?.entries[0]
-        ?.range.min,
-    ).toBe(37)
+      readSupport('support-test-tier-goal', validGoal)?.groups[0]?.entries[0]
+        ?.minimumTier,
+    ).toBe(3)
     view.unmount()
     hold = false
     finish()
@@ -299,9 +303,9 @@ it('flushes recent item text and a goal range to the editing account before cros
         owner === 'editor-A' ? 'Unsaved A text' : undefined,
       )
       expect(
-        readSupport('support-test-flat-goal', validGoal)?.groups[0]?.entries[0]
-          ?.range.min,
-      ).toBe(owner === 'editor-A' ? 37 : undefined)
+        readSupport('support-test-tier-goal', validGoal)?.groups[0]?.entries[0]
+          ?.minimumTier,
+      ).toBe(owner === 'editor-A' ? 3 : undefined)
     }
   } finally {
     view.unmount()
