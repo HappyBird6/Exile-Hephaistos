@@ -111,6 +111,10 @@ public final class CraftingRegistryLoader {
 
     /** 검증된 등록 목록을 한 번 순회해 기보의 카오스 재료 ID를 공유한다. */
     private static final Set<String> CHAOS_MATERIALS = chaosMaterials(VALUE);
+
+    /** 제작지원 요청에 쓰는 등록된 일반 기폭제의 공개 ID 인덱스다. */
+    private static final Map<String, WorkbenchCurrency> ORDINARY_CATALYSTS =
+        ordinaryCatalysts(VALUE);
   }
 
   /** 등록·구현된 화폐 중 작업대의 기본 행동이 카오스인 공개 식별자를 선택한다. */
@@ -132,18 +136,26 @@ public final class CraftingRegistryLoader {
     return Loaded.CHAOS_MATERIALS.contains(materialId);
   }
 
-  /** 등록된 장신구용 기폭제 재료 ID를 실제 작업대 행동으로 찾는다. 정제형은 주얼 전용이다. */
-  public static Optional<WorkbenchCurrency> ordinaryCatalyst(String materialId) {
-    for (var entry : Loaded.VALUE.path("entries")) {
-      if (entry.path("id").asText().equals(materialId)
-          && entry.path("category").asText().equals("CATALYST")
+  /** 검증된 등록 목록에서 제작지원용 일반 기폭제를 한 번 추린다. */
+  private static Map<String, WorkbenchCurrency> ordinaryCatalysts(JsonNode registry) {
+    var catalysts = new HashMap<String, WorkbenchCurrency>();
+    for (var entry : registry.path("entries")) {
+      if (entry.path("category").asText().equals("CATALYST")
           && entry.path("serviceScope").asText().equals("ACTIVE")
           && entry.hasNonNull("action")) {
         var action = WorkbenchCurrency.valueOf(entry.get("action").asText());
-        if (action.catalystType() != null && !action.refinedCatalyst()) return Optional.of(action);
+        if (action.catalystType() != null && !action.refinedCatalyst())
+          catalysts.put(entry.path("id").asText(), action);
       }
     }
-    return Optional.empty();
+    return Map.copyOf(catalysts);
+  }
+
+  /** 공개 ID로 등록된 일반 기폭제 행동을 찾는다. */
+  public static Optional<WorkbenchCurrency> ordinaryCatalyst(String materialId) {
+    return materialId == null
+        ? Optional.empty()
+        : Optional.ofNullable(Loaded.ORDINARY_CATALYSTS.get(materialId));
   }
 
   public static JsonNode load() {

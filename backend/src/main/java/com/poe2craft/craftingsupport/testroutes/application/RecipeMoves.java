@@ -7,6 +7,7 @@ import com.poe2craft.shared.crafting.domain.QualityCurrencyRules;
 import com.poe2craft.shared.crafting.domain.QualityInfuserRules;
 import com.poe2craft.shared.crafting.domain.QualityLimitRules;
 import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
+import com.poe2craft.shared.crafting.domain.WorkbenchDefinitions;
 import com.poe2craft.shared.crafting.domain.WorkbenchOmen;
 import com.poe2craft.shared.crafting.domain.WorkbenchSimulator;
 import com.poe2craft.shared.item.AugmentCraftingRules;
@@ -1076,14 +1077,22 @@ final class RecipeMoves {
     return limit != null && limit.maximumQuality() >= 40;
   }
 
+  /** 품질 50 준비에 적용하는 주입기 검사 순서다. */
+  private static final List<WorkbenchCurrency> QUALITY_INFUSERS =
+      List.of(
+          WorkbenchCurrency.VAAL_CATALYSING_INFUSER,
+          WorkbenchCurrency.VAAL_ARMOURERS_INFUSER,
+          WorkbenchCurrency.VAAL_BLACKSMITHS_INFUSER,
+          WorkbenchCurrency.VAAL_ARCANISTS_INFUSER);
+
+  /** 장비의 분기별 품질, 조건, 베이스에 따라 적용할 작업을 고른다. */
   List<Choice> equipmentQualityPreparation(ItemState item, int minimumQuality) {
     if (item.equipmentQuality() == null
         || !item.conditions().isEmpty()
         || item.rarity() == ItemState.Rarity.UNIQUE) return List.of();
     if (QualityCurrencyRules.maximum(item) >= minimumQuality) {
-      for (var currency : WorkbenchCurrency.values()) {
-        if (QualityCurrencyRules.isQuality(currency)
-            && QualityCurrencyRules.refusal(item, currency).isEmpty())
+      for (var currency : WorkbenchDefinitions.active().equipmentQualityCurrencies()) {
+        if (QualityCurrencyRules.refusal(item, currency).isEmpty())
           return List.of(new Choice(0, new Move(currency.name()), true, null));
       }
       return List.of();
@@ -1103,14 +1112,8 @@ final class RecipeMoves {
   private List<Choice> qualityFiftyPreparation(
       ItemState item, WorkbenchSimulator workbench, WorkbenchCurrency catalyst) {
     int cap = QualityLimitRules.maximum(item);
-    var infusers =
-        List.of(
-            WorkbenchCurrency.VAAL_CATALYSING_INFUSER,
-            WorkbenchCurrency.VAAL_ARMOURERS_INFUSER,
-            WorkbenchCurrency.VAAL_BLACKSMITHS_INFUSER,
-            WorkbenchCurrency.VAAL_ARCANISTS_INFUSER);
     if (cap >= 40 && cap < QualityLimitRules.HARD_CAP) {
-      for (var infuser : infusers) {
+      for (var infuser : QUALITY_INFUSERS) {
         if (QualityInfuserRules.refusal(item, infuser, workbench.catalog()).isEmpty()
             && QualityInfuserRules.current(item, infuser) >= 40
             && (catalyst == null || item.catalystQuality().type() == catalyst.catalystType())) {

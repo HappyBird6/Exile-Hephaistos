@@ -5,7 +5,7 @@ import com.poe2craft.craftingsupport.testroutes.application.RecipeRoutePlanner.P
 import com.poe2craft.craftingsupport.testroutes.application.RecipeRoutePlanner.Route;
 import com.poe2craft.craftingsupport.testroutes.application.RecipeRoutePlanner.Step;
 import com.poe2craft.shared.crafting.domain.QualityLimitRules;
-import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
+import com.poe2craft.shared.crafting.domain.WorkbenchDefinitions;
 import com.poe2craft.shared.crafting.domain.WorkbenchOmen;
 import com.poe2craft.shared.crafting.domain.WorkbenchSimulator;
 import com.poe2craft.shared.item.ItemState;
@@ -217,8 +217,7 @@ public final class RecipeBranchExamples {
     // Histories that independently reached the same completion status may reuse that view.
     var completedViews = new HashMap<List<Outcome>, List<Outcome>>();
     var points = new ArrayList<Point>();
-    var currencies = new HashSet<String>();
-    for (var currency : WorkbenchCurrency.values()) currencies.add(currency.name());
+    var definitions = WorkbenchDefinitions.active();
     boolean qualityWork = RecipeMoves.highQualityGoal(minimumQuality);
     var protectedTiers = cards.stream().map(RouteCards.Card::protectedTiers).toList();
     var transitions = new HashMap<Integer, RecipeTransitions>();
@@ -239,7 +238,7 @@ public final class RecipeBranchExamples {
         if (!dummyExalt && !singleDraw(step)) continue;
         int previous = j == 0 ? -1 : route.stateIndices().get(j - 1);
         var before = previous < 0 ? start : original.get(previous);
-        boolean currency = currencies.contains(step.action());
+        boolean currency = definitions.hasCurrency(step.action());
         if (!currency
             && original.get(route.stateIndices().get(j)).desecrated().size()
                 <= before.desecrated().size()) continue;

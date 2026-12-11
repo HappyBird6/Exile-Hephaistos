@@ -65,6 +65,46 @@ class BaseMaterialEligibilityTest {
     }
   }
 
+  /** 대표 베이스를 실제 서비스에 등록된 실행 카탈로그로 조회한다. */
+  private WorkbenchSimulator simulator(String base) {
+    var initial = service.initial(base, 82);
+    var state = initial.state();
+    return service.baseSimulator(
+        new ItemState(
+            state.snapshotId(),
+            state.baseItemId(),
+            state.itemLevel(),
+            state.rarity(),
+            state.implicits(),
+            java.util.List.of(),
+            state.conditions()));
+  }
+
+  /** 각 카탈로그가 목록을 재사용하면서 화폐별 레벨 하한과 베이스 지원 범위를 유지한다. */
+  @Test
+  void reusesBaseCurrenciesAndAppliesTheSourceLevelForEachCatalog() {
+    var wand = simulator("wand");
+    var ruby = simulator("ruby");
+    var action = WorkbenchCurrency.GREATER_ESSENCE_SEEKING;
+    var targets = wand.sourceMaterialTargets(action, 100);
+    assertThat(targets).isNotEmpty();
+    int required =
+        targets.stream()
+            .map(wand.catalog()::find)
+            .mapToInt(definition -> definition.orElseThrow().requiredItemLevel())
+            .max()
+            .orElseThrow();
+    required = Math.max(required, action.minimumModifierLevel());
+    assertThat(required).isGreaterThan(1);
+    assertThat(wand.baseMaterialActions()).isSameAs(wand.baseMaterialActions()).contains(action);
+    assertThat(wand.sourceMaterialTargets(action, required - 1)).isEmpty();
+    assertThat(wand.sourceMaterialTargets(required - 1)).doesNotContainKey(action);
+    assertThat(wand.sourceMaterialTargets(action, required)).isSameAs(targets);
+    assertThat(wand.sourceMaterialTargets(required)).containsEntry(action, targets);
+    assertThat(ruby.baseMaterialActions()).doesNotContain(action);
+    assertThat(ruby.sourceMaterialTargets(action, 100)).isEmpty();
+  }
+
   @Test
   void keepsSupportedMaterialsVisibleBeforeTheirCurrentExecutionConditionsAreMet() {
     var solar = service.initial("solar", 82);

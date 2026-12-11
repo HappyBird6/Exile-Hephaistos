@@ -42,6 +42,17 @@ final class WorkbenchMaterials {
   final Map<WorkbenchCurrency, List<String>> essenceTargetOverrides;
   final Map<WorkbenchCurrency, List<String>> replacementTargetOverrides;
   private final ItemCatalog catalog;
+
+  /** 실제 카탈로그와 대상 대체 목록의 조합으로 만든 공유 후보 목록이다. */
+  private final CatalogCurrencies catalogCurrencies;
+
+  /** baseActions는 베이스 지원 순서, sources는 목표 카드와 전이가 쓰는 화폐별 대상이다. */
+  private record CatalogCurrencies(
+      List<WorkbenchCurrency> baseActions, Map<WorkbenchCurrency, SourceTargets> sources) {}
+
+  /** ids는 추가·교체 순서의 대상, minimumLevel은 화폐와 모든 대상이 유효한 최소 레벨이다. */
+  private record SourceTargets(List<String> ids, int minimumLevel) {}
+
   private final Map<WorkbenchCurrency, List<String>> additions =
       new EnumMap<>(WorkbenchCurrency.class);
   private final Map<WorkbenchCurrency, List<String>> replacements =
@@ -103,11 +114,80 @@ final class WorkbenchMaterials {
     this.replacementTargetOverrides = Map.copyOf(replacements);
     this.essenceTargetOverrides = Map.copyOf(reviewed);
 
-    for (var action : WorkbenchCurrency.values()) {
+    for (var action : WorkbenchDefinitions.active().currencyOrder()) {
       additions.putIfAbsent(
           action, this.essenceTargetOverrides.getOrDefault(action, action.essenceModifierIds()));
       this.replacements.put(action, resolveReplacements(action));
     }
+    catalogCurrencies = prepareCatalogCurrencies();
+  }
+
+  /** 베이스 지원 여부와 레벨 하한을 검증해 카탈로그가 공유할 목록을 준비한다. */
+  private CatalogCurrencies prepareCatalogCurrencies() {
+    var base = catalog.base().id();
+    boolean jewel = BasicJewel.supportedCrafting(base);
+    var baseActions = new ArrayList<WorkbenchCurrency>();
+    var sources = new EnumMap<WorkbenchCurrency, SourceTargets>(WorkbenchCurrency.class);
+    for (var action : WorkbenchDefinitions.active().currencyOrder()) {
+      if (action.catalystType() != null) {
+        if (action.refinedCatalyst()
+            ? BaseRegistry.refinedCatalyst(base)
+            : BaseRegistry.ordinaryCatalyst(base)) baseActions.add(action);
+        continue;
+      }
+      boolean liquid = action.isLiquid();
+      if (liquid) {
+        if (!jewel || replacementTargets(action).isEmpty()) continue;
+        baseActions.add(action);
+      } else if (jewel
+          || (action.materialPolicy().kind() != WorkbenchDefinitions.MaterialKind.ESSENCE
+              && !action.isAlloy())) {
+        continue;
+      }
+
+      var added = essenceTargets(action);
+      var replaced = replacementTargets(action);
+      if (added.isEmpty() && replaced.isEmpty()) continue;
+      var ids =
+          java.util.stream.Stream.concat(added.stream(), replaced.stream()).distinct().toList();
+      int minimumLevel = action.minimumModifierLevel();
+      boolean allPresent = true;
+      for (var id : ids) {
+        var definition = catalog.find(id);
+        if (definition.isEmpty()) {
+          allPresent = false;
+          break;
+        }
+        minimumLevel = Math.max(minimumLevel, definition.get().requiredItemLevel());
+      }
+      if (!allPresent) continue;
+      if (!liquid) baseActions.add(action);
+      sources.put(action, new SourceTargets(ids, minimumLevel));
+    }
+    return new CatalogCurrencies(List.copyOf(baseActions), Map.copyOf(sources));
+  }
+
+  /** 아이템 상태와 독립적인 베이스 지원 화폐를 기존 순서대로 조회한다. */
+  List<WorkbenchCurrency> baseMaterialActions() {
+    return catalogCurrencies.baseActions();
+  }
+
+  /** 목표 카드는 전체 후보에서 요청의 아이템 레벨을 적용한다. */
+  Map<WorkbenchCurrency, List<String>> sourceTargets(int itemLevel) {
+    var result = new EnumMap<WorkbenchCurrency, List<String>>(WorkbenchCurrency.class);
+    catalogCurrencies
+        .sources()
+        .forEach(
+            (action, targets) -> {
+              if (targets.minimumLevel() <= itemLevel) result.put(action, targets.ids());
+            });
+    return result;
+  }
+
+  /** 분기에서 사용하는 한 화폐의 후보만 현재 아이템 레벨로 조회한다. */
+  List<String> sourceTargets(WorkbenchCurrency action, int itemLevel) {
+    var targets = catalogCurrencies.sources().get(action);
+    return targets == null || itemLevel < targets.minimumLevel() ? List.of() : targets.ids();
   }
 
   List<String> essenceTargets(WorkbenchCurrency action) {

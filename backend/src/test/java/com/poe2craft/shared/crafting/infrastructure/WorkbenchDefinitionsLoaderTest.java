@@ -221,6 +221,29 @@ class WorkbenchDefinitionsLoaderTest {
     assertThrows(IllegalArgumentException.class, () -> read(data()).validateTargets(known));
   }
 
+  /** 각 번들이 기존 행동 순서를 보존하면서 불변 목록을 직접 보유하는지 검사한다. */
+  @Test
+  void preparesOrderedCurrencyListsOncePerBundle() throws Exception {
+    var active = WorkbenchDefinitionsLoader.initialize();
+    var separatelyLoaded = WorkbenchDefinitionsLoader.load();
+    assertSame(active.currencyOrder(), WorkbenchDefinitionsLoader.initialize().currencyOrder());
+    assertNotSame(active.currencyOrder(), separatelyLoaded.currencyOrder());
+    assertEquals(List.of(WorkbenchCurrency.values()), active.currencyOrder());
+    assertEquals(
+        List.of(
+            WorkbenchCurrency.ARMOURERS_SCRAP,
+            WorkbenchCurrency.BLACKSMITHS_WHETSTONE,
+            WorkbenchCurrency.ARCANISTS_ETCHER),
+        active.equipmentQualityCurrencies());
+    assertEquals(
+        Arrays.stream(WorkbenchCurrency.values())
+            .filter(action -> action.catalystType() != null && !action.refinedCatalyst())
+            .toList(),
+        active.ordinaryCatalysts());
+    assertNotSame(active.ordinaryCatalysts(), separatelyLoaded.ordinaryCatalysts());
+    assertThrows(UnsupportedOperationException.class, () -> active.catalysts().clear());
+  }
+
   @Test
   void dataOnlyLevelEditsAreTypedButCannotReplaceTheActiveBundleInPlace() throws Exception {
     var updated = data();

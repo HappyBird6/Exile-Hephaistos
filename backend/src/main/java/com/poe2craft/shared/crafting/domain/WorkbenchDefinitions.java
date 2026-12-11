@@ -340,6 +340,17 @@ public final class WorkbenchDefinitions {
   private final Document automaticDocument;
   private final Map<WorkbenchCurrency, Currency> currencies;
   private final Map<WorkbenchOmen, Omen> omens;
+
+  /** 검증된 카탈로그의 화폐 순서와 이름 인덱스다. */
+  private final List<WorkbenchCurrency> currencyOrder;
+
+  private final Set<String> currencyNames;
+
+  /** 제작지원이 상태 확인 전에 사용하는 정적 화폐 분류다. */
+  private final List<WorkbenchCurrency> equipmentQualityCurrencies;
+
+  private final List<WorkbenchCurrency> catalysts;
+  private final List<WorkbenchCurrency> ordinaryCatalysts;
   private static volatile WorkbenchDefinitions active;
 
   public WorkbenchDefinitions(Document document) {
@@ -395,10 +406,8 @@ public final class WorkbenchDefinitions {
       url(c.replacementEssenceSource());
       url(c.replacementSource());
     }
-    if (!document.currencies().stream()
-        .map(Currency::id)
-        .toList()
-        .equals(List.of(WorkbenchCurrency.values())))
+    currencyOrder = document.currencies().stream().map(Currency::id).toList();
+    if (!currencyOrder.equals(List.of(WorkbenchCurrency.values())))
       throw new IllegalArgumentException(
           "Currency definitions must cover enum identities in API order");
     var omenMap = new EnumMap<WorkbenchOmen, Omen>(WorkbenchOmen.class);
@@ -455,6 +464,14 @@ public final class WorkbenchDefinitions {
           "Omen definitions must cover enum identities in API order");
     currencies = Collections.unmodifiableMap(currencyMap);
     omens = Collections.unmodifiableMap(omenMap);
+    currencyNames =
+        currencyOrder.stream()
+            .map(WorkbenchCurrency::name)
+            .collect(java.util.stream.Collectors.toUnmodifiableSet());
+    equipmentQualityCurrencies =
+        currencyOrder.stream().filter(QualityCurrencyRules::isQuality).toList();
+    catalysts = currencyOrder.stream().filter(action -> action.catalystType() != null).toList();
+    ordinaryCatalysts = catalysts.stream().filter(action -> !action.refinedCatalyst()).toList();
     // 자동 탐색에 참여하지 않는 식각기를 제외해 종전 작업의 커서를 그대로 재개한다.
     automaticDocument =
         new Document(
@@ -487,6 +504,31 @@ public final class WorkbenchDefinitions {
 
   Document automaticDocument() {
     return automaticDocument;
+  }
+
+  /** 기존 열거 순서와 일치하는 검증된 화폐 목록을 돌려준다. */
+  public List<WorkbenchCurrency> currencyOrder() {
+    return currencyOrder;
+  }
+
+  /** 제작 단계 이름이 이 카탈로그에 등록된 화폐인지 확인한다. */
+  public boolean hasCurrency(String name) {
+    return name != null && currencyNames.contains(name);
+  }
+
+  /** 장비 품질 화폐를 기존 순서대로 돌려준다. */
+  public List<WorkbenchCurrency> equipmentQualityCurrencies() {
+    return equipmentQualityCurrencies;
+  }
+
+  /** 일반·정제 기폭제의 후보를 기존 순서대로 돌려준다. */
+  public List<WorkbenchCurrency> catalysts() {
+    return catalysts;
+  }
+
+  /** 장신구 품질 탐색에 쓰는 일반 기폭제 후보를 돌려준다. */
+  public List<WorkbenchCurrency> ordinaryCatalysts() {
+    return ordinaryCatalysts;
   }
 
   public Currency currency(WorkbenchCurrency id) {

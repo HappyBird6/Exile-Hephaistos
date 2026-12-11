@@ -11,6 +11,7 @@ import com.poe2craft.shared.crafting.domain.CoupledStatRollModel;
 import com.poe2craft.shared.crafting.domain.QualityInfuserRules;
 import com.poe2craft.shared.crafting.domain.QualityLimitRules;
 import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
+import com.poe2craft.shared.crafting.domain.WorkbenchDefinitions;
 import com.poe2craft.shared.crafting.domain.WorkbenchOmen;
 import com.poe2craft.shared.crafting.domain.WorkbenchSimulator;
 import com.poe2craft.shared.item.BasicJewel;
@@ -553,10 +554,8 @@ public final class AutomaticCraftingKernel {
       if (used.applied() && workedQuality(used.state(), 0) >= qualityGoal)
         return List.of(List.of(infuser));
     }
-    for (var material : WorkbenchCurrency.values()) {
-      if (material.catalystType() == null
-          || material.refinedCatalyst()
-          || (existing != null && existing.type() != material.catalystType())) continue;
+    for (var material : WorkbenchDefinitions.active().ordinaryCatalysts()) {
+      if (existing != null && existing.type() != material.catalystType()) continue;
       var catalyst = qualityCurrency(material);
       var preparation = executeQualityCurrency(item, catalyst);
       if (!preparation.applied() || item.equals(preparation.state())) continue;

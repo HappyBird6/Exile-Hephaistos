@@ -297,10 +297,8 @@ public final class WorkbenchSimulator {
   /** The same resolved targets used by manual execution, limited to this catalog. */
   public Map<String, List<String>> referenceEssenceTargets() {
     var result = new TreeMap<String, List<String>>();
-    var supported = Set.copyOf(baseMaterialActions());
-    for (var action : WorkbenchCurrency.values()) {
-      if (!supported.contains(action)
-          || action.materialPolicy().kind() != WorkbenchDefinitions.MaterialKind.ESSENCE) continue;
+    for (var action : baseMaterialActions()) {
+      if (action.materialPolicy().kind() != WorkbenchDefinitions.MaterialKind.ESSENCE) continue;
       var targets =
           java.util.stream.Stream.concat(
                   materials.essenceTargets(action).stream(),
@@ -316,23 +314,12 @@ public final class WorkbenchSimulator {
 
   /** 해당 베이스의 실제 제작기에서 재료별로 부여할 수 있는 적격 옵션 ID를 조회한다. */
   public Map<WorkbenchCurrency, List<String>> sourceMaterialTargets(int itemLevel) {
-    var result = new EnumMap<WorkbenchCurrency, List<String>>(WorkbenchCurrency.class);
-    for (var action : baseMaterialActions()) {
-      if (action.minimumModifierLevel() > itemLevel) continue;
-      var targets =
-          java.util.stream.Stream.concat(
-                  materials.essenceTargets(action).stream(),
-                  materials.replacementTargets(action).stream())
-              .distinct()
-              .toList();
-      if (!targets.isEmpty()
-          && targets.stream()
-              .allMatch(
-                  id ->
-                      catalog.find(id).filter(d -> d.requiredItemLevel() <= itemLevel).isPresent()))
-        result.put(action, targets);
-    }
-    return result;
+    return materials.sourceTargets(itemLevel);
+  }
+
+  /** 전체 후보 맵 구성 없이 분기의 한 화폐에 아이템 레벨을 적용한다. */
+  public List<String> sourceMaterialTargets(WorkbenchCurrency action, int itemLevel) {
+    return materials.sourceTargets(action, itemLevel);
   }
 
   /** Per-base mechanics identity; cosmetics and other catalogs never participate. */
@@ -429,31 +416,7 @@ public final class WorkbenchSimulator {
 
   /** Base/catalog eligibility only: no rarity, rolls, socket count, or active omens. */
   public List<WorkbenchCurrency> baseMaterialActions() {
-    String base = catalog.base().id();
-    return Arrays.stream(WorkbenchCurrency.values())
-        .filter(
-            action -> {
-              if (action.catalystType() != null) {
-                return action.refinedCatalyst()
-                    ? BaseRegistry.refinedCatalyst(base)
-                    : BaseRegistry.ordinaryCatalyst(base);
-              }
-              if (action.isLiquid()) {
-                return BasicJewel.supportedCrafting(base)
-                    && !materials.replacementTargets(action).isEmpty();
-              }
-              if (BasicJewel.supportedCrafting(base)
-                  || (action.materialPolicy().kind() != WorkbenchDefinitions.MaterialKind.ESSENCE
-                      && !action.isAlloy())) return false;
-              var targets =
-                  java.util.stream.Stream.concat(
-                          materials.essenceTargets(action).stream(),
-                          materials.replacementTargets(action).stream())
-                      .toList();
-              return !targets.isEmpty()
-                  && targets.stream().allMatch(id -> catalog.find(id).isPresent());
-            })
-        .toList();
+    return materials.baseMaterialActions();
   }
 
   public List<Availability> actions(ItemState state, Set<String> activeOmens) {
@@ -468,7 +431,7 @@ public final class WorkbenchSimulator {
             : null;
     var chaosOmens =
         concealed == null ? Set.<String>of() : triggeredOmens(WorkbenchCurrency.CHAOS, activeOmens);
-    return Arrays.stream(WorkbenchCurrency.values())
+    return WorkbenchDefinitions.active().currencyOrder().stream()
         .filter(a -> !a.isLiquid() || BasicJewel.supportedCrafting(state.baseItemId()))
         .filter(
             a ->

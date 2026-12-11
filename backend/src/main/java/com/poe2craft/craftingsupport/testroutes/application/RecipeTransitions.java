@@ -673,8 +673,7 @@ public final class RecipeTransitions {
             ? slots.remainingSuffixes() == 0
             : slots.remainingPrefixes() == 0;
     if (!otherSideFull) return false;
-    var targets =
-        workbench.sourceMaterialTargets(item.itemLevel()).getOrDefault(currency, List.of());
+    var targets = workbench.sourceMaterialTargets(currency, item.itemLevel());
     return !targets.isEmpty()
         && targets.stream().allMatch(id -> catalog.find(id).orElseThrow().affixType() != side);
   }

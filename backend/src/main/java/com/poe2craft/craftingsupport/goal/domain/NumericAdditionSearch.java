@@ -5,6 +5,7 @@ import com.poe2craft.craftingsupport.goal.domain.GoalFilter.Status;
 import com.poe2craft.shared.crafting.domain.AdditionRules;
 import com.poe2craft.shared.crafting.domain.CraftingAction;
 import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
+import com.poe2craft.shared.crafting.domain.WorkbenchDefinitions;
 import com.poe2craft.shared.item.ItemCatalog;
 import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.probability.Fraction;
@@ -264,7 +265,7 @@ public final class NumericAdditionSearch {
       int level) {
     result.add(List.copyOf(prefix));
     if (count >= 6) return;
-    for (var action : WorkbenchCurrency.values()) {
+    for (var action : WorkbenchDefinitions.active().currencyOrder()) {
       if (!AdditionRules.isAddition(action) || action.minimumModifierLevel() > level) continue;
       boolean legal =
           switch (action.baseAction()) {

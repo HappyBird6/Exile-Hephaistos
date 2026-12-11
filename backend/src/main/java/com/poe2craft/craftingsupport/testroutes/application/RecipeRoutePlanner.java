@@ -2571,10 +2571,8 @@ public final class RecipeRoutePlanner {
           && minimumQuality != null
           && minimumQuality
               > (item.catalystQuality() == null ? 0 : item.catalystQuality().amount())) {
-        for (var currency : WorkbenchCurrency.values()) {
-          if (currency.catalystType() != null)
-            choices.add(new Choice(0, new Move(currency.name()), true, null));
-        }
+        for (var currency : WorkbenchDefinitions.active().catalysts())
+          choices.add(new Choice(0, new Move(currency.name()), true, null));
       }
       if (!seeking && !needsQuality && before.size() == allowed.size() && !matchesGoal.test(item)) {
 
