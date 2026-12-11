@@ -114,9 +114,6 @@
   margin: 0;
 }
 
-.custom-exalt-dialog form > select {
-  margin-bottom: 12px;
-}
 .custom-exalt-dialog :is(p, button) {
   overflow-wrap: anywhere;
 }

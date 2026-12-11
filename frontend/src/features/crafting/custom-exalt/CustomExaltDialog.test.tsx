@@ -21,6 +21,18 @@ import { emptyFilms, LocalFilmRepository, startFilm } from '../workbenchHistory'
 
 afterEach(() => vi.unstubAllGlobals())
 
+async function selectLife(dialog: HTMLElement) {
+  const choices = within(dialog).getByRole('group', { name: 'Choose modifier' })
+  fireEvent.click(
+    await within(choices).findByRole('button', { name: '+# to maximum Life' }),
+  )
+  fireEvent.click(
+    within(choices).getByRole('button', {
+      name: 'T1 +(10—20) to maximum Life',
+    }),
+  )
+}
+
 it.each(['while choosing', 'just before applying', 'while applying'])(
   'expires the choice when the same active history is reloaded %s',
   async (timing) => {
@@ -100,11 +112,16 @@ it.each(['while choosing', 'just before applying', 'while applying'])(
       const dialog = await screen.findByRole('dialog', {
         name: 'Custom Exalted Orb',
       })
-      const select = within(dialog).getByRole('combobox', {
+      expect(
+        within(dialog).getByRole('button', { name: 'Exalted Orb' }),
+      ).toHaveAttribute('aria-pressed', 'true')
+      const select = within(dialog).getByRole('group', {
         name: 'Choose modifier',
       })
-      await waitFor(() => expect(select).toBeEnabled())
-      fireEvent.change(select, { target: { value: 'p' } })
+      await selectLife(dialog)
+      expect(select).toContainElement(
+        within(dialog).getByRole('button', { name: /T1/, pressed: true }),
+      )
       const apply = within(dialog).getByRole('button', { name: 'Apply' })
       expect(apply).toBeEnabled()
       if (timing === 'while applying') {
@@ -138,16 +155,31 @@ it.each(['while choosing', 'just before applying', 'while applying'])(
       ).toBeNull()
       if (timing === 'while applying') {
         const nextDialog = screen.getByRole('dialog')
-        const grade = within(nextDialog).getByRole('combobox', {
+        const grade = within(nextDialog).getByRole('group', {
           name: 'Currency grade',
         })
-        expect(grade).toHaveDisplayValue('Exalted Orb')
-        fireEvent.change(grade, { target: { value: '2' } })
-        const select = within(nextDialog).getByRole('combobox', {
-          name: 'Choose modifier',
+        expect(
+          within(grade).getByRole('button', { name: 'Exalted Orb' }),
+        ).toHaveAttribute('aria-pressed', 'true')
+        await selectLife(nextDialog)
+        const greater = within(grade).getByRole('button', {
+          name: 'Greater Exalted Orb',
         })
-        await waitFor(() => expect(select).toBeEnabled())
-        fireEvent.change(select, { target: { value: 'p' } })
+        fireEvent.click(greater)
+        expect(greater).toHaveAttribute('aria-pressed', 'true')
+        expect(
+          within(nextDialog).getByRole('button', { name: 'Apply' }),
+        ).toBeDisabled()
+        await selectLife(nextDialog)
+        const perfect = within(grade).getByRole('button', {
+          name: 'Perfect Exalted Orb',
+        })
+        fireEvent.click(perfect)
+        expect(perfect).toHaveAttribute('aria-pressed', 'true')
+        expect(
+          within(nextDialog).getByRole('button', { name: 'Apply' }),
+        ).toBeDisabled()
+        await selectLife(nextDialog)
         fireEvent.click(
           within(nextDialog).getByRole('button', { name: 'Apply' }),
         )
