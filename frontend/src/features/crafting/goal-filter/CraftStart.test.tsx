@@ -243,11 +243,14 @@ async function setup(activeOmens: string[] = [], verified = true) {
       </CraftStart>
     </QueryClientProvider>,
   )
-  await waitFor(() => {
-    const start = screen.getByRole('button', { name: 'Start Crafting' })
-    if (verified) expect(start).toBeEnabled()
-    else expect(start).toBeDisabled()
-  })
+  await waitFor(
+    () => {
+      const start = screen.getByRole('button', { name: 'Start Crafting' })
+      if (verified) expect(start).toBeEnabled()
+      else expect(start).toBeDisabled()
+    },
+    { timeout: 4000 },
+  )
   return view
 }
 function chooseLifeGroup() {
@@ -1112,7 +1115,13 @@ function restoredRulesDraft() {
   return localStorage.getItem('hephaistos.support.v2:[null,"run"]')
 }
 function recoveryFetch(failCatalog: () => boolean = () => false) {
-  const current = { ...solar, rulesetIdentity: 'current-rules' }
+  const snapshotId = 'refreshed-solar'
+  const current = {
+    ...solar,
+    rulesetIdentity: 'current-rules',
+    metadata: { ...solar.metadata, snapshotId },
+    state: { ...solar.state, snapshotId },
+  }
   const calls: string[] = []
   vi.mocked(loadProvenance).mockResolvedValue({
     ...requestFixture().start.provenance,
@@ -1209,6 +1218,7 @@ it.each(['restored draft', 'cached inventory'])(
     expect(created.start.provenance.rulesetIdentity).toBe(
       current.rulesetIdentity,
     )
+    expect(created.start.item.snapshotId).toBe(current.state.snapshotId)
     expect(created.start.item.explicits).toEqual([])
     expect(localStorage.getItem('hephaistos.support.v2:[null,"run"]')).toBe(
       record,

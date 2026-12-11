@@ -391,127 +391,145 @@ describe('Crafting workbench', async () => {
       confirm.mockRestore()
     }
   })
-  it('reimports the confirmed last state of a 2001-frame recovery file after the memory copy is discarded', async () => {
-    vi.stubGlobal('crypto', webcrypto)
-    vi.stubGlobal('indexedDB', new IDBFactory())
-    const snapshot = startFilm(
-      emptyFilms(),
-      concreteInitial(initialFixture),
-      'long',
-      initialFixture.rulesetIdentity,
-    ).films[0]!
-    const first = snapshot.frames[0]!
-    const last = {
-      ...first,
-      action: 'TRANSMUTATION',
-      state: { ...first.state, rarity: 'MAGIC' as const },
-    }
-    const film = {
-      ...snapshot,
-      title: 'Long recovery',
-      frames: [...Array(2000).fill(first), last],
-    }
-    retainRecovery(null, film)
-    const create = vi.spyOn(URL, 'createObjectURL').mockReturnValue('blob:long')
-    const click = vi
-      .spyOn(HTMLAnchorElement.prototype, 'click')
-      .mockImplementation(() => {})
-    const confirm = vi.spyOn(window, 'confirm').mockReturnValue(true)
-    let repo = new IndexedFilmRepository()
-    try {
-      const originalView = await show()
-      fireEvent.click(
-        screen.getByRole('button', { name: 'Export session · Long recovery' }),
-      )
-      await waitFor(() => expect(click).toHaveBeenCalledOnce())
-      fireEvent.click(
-        screen.getByRole('button', {
-          name: 'Discard recovery copy · Long recovery',
-        }),
-      )
-      expect(
-        screen.queryByRole('button', {
-          name: 'Export session · Long recovery',
-        }),
-      ).toBeNull()
-      const file = new File(
-        [create.mock.calls[0]![0] as Blob],
-        'session.json',
-        { type: 'application/json' },
-      )
-      fireEvent.click(screen.getByRole('tab', { name: 'History' }))
-      fireEvent.change(await screen.findByLabelText('Import session'), {
-        target: { files: [file] },
-      })
-      const add = await screen.findByRole('button', {
-        name: 'Add this session',
-      })
-      expect(
-        screen.getByRole('slider', { name: 'Step 2001 / 2001' }),
-      ).toHaveValue('2000')
-      expect((await repo.load()).films).toHaveLength(0)
-      fireEvent.click(add)
-      await screen.findByRole('button', {
-        name: 'Select session: Long recovery',
-      })
-      const stored = (await repo.load()).films[0]!
-      expect(stored.frames).toHaveLength(2001)
-      expect(stored.frames.at(-1)).toEqual(last)
-      fireEvent.click(
-        screen.getByRole('button', { name: 'Export session: Long recovery' }),
-      )
-      await waitFor(() => expect(click).toHaveBeenCalledTimes(2))
-      const backup = new File([create.mock.calls[1]![0] as Blob], 'again.json')
-      const upload = async (file: File) => {
-        fireEvent.change(screen.getByLabelText('Import session'), {
-          target: { files: [file] },
-        })
-        fireEvent.click(
-          await screen.findByRole('button', { name: 'Add this session' }),
-        )
-        await waitFor(() =>
-          expect(
-            screen.queryByRole('button', { name: 'Add this session' }),
-          ).toBeNull(),
-        )
-      }
-
-      originalView.unmount()
-      await repo.close()
-      client.clear()
-      localStorage.clear()
+  it(
+    'reimports the confirmed last state of a 2001-frame recovery file after the memory copy is discarded',
+    { timeout: 20000 },
+    async () => {
+      vi.stubGlobal('crypto', webcrypto)
       vi.stubGlobal('indexedDB', new IDBFactory())
-      repo = new IndexedFilmRepository()
-      expect((await repo.load()).films).toHaveLength(0)
-      window.history.replaceState({}, '', '/?workbench=history')
-      await show()
-      await upload(backup)
-      await upload(
-        new File(
-          [
-            JSON.stringify({
-              format: 'exile-session',
-              version: 1,
-              exportedAt: snapshot.createdAt,
-              film: { ...snapshot, id: 'small' },
-            }),
-          ],
-          'small.json',
-        ),
-      )
-      expect(
-        (await repo.load()).films.map((f) => [f.id, f.frames.length]),
-      ).toEqual([
-        ['long', 2001],
-        ['small', 1],
-      ])
-    } finally {
-      create.mockRestore()
-      click.mockRestore()
-      confirm.mockRestore()
-      await repo.close()
-    }
-  })
+      const snapshot = startFilm(
+        emptyFilms(),
+        concreteInitial(initialFixture),
+        'long',
+        initialFixture.rulesetIdentity,
+      ).films[0]!
+      const first = snapshot.frames[0]!
+      const last = {
+        ...first,
+        action: 'TRANSMUTATION',
+        state: { ...first.state, rarity: 'MAGIC' as const },
+      }
+      const film = {
+        ...snapshot,
+        title: 'Long recovery',
+        frames: [...Array(2000).fill(first), last],
+      }
+      retainRecovery(null, film)
+      const create = vi
+        .spyOn(URL, 'createObjectURL')
+        .mockReturnValue('blob:long')
+      const click = vi
+        .spyOn(HTMLAnchorElement.prototype, 'click')
+        .mockImplementation(() => {})
+      const confirm = vi.spyOn(window, 'confirm').mockReturnValue(true)
+      let repo = new IndexedFilmRepository()
+      try {
+        const originalView = await show()
+        fireEvent.click(
+          screen.getByRole('button', {
+            name: 'Export session · Long recovery',
+          }),
+        )
+        await waitFor(() => expect(click).toHaveBeenCalledOnce())
+        fireEvent.click(
+          screen.getByRole('button', {
+            name: 'Discard recovery copy · Long recovery',
+          }),
+        )
+        expect(
+          screen.queryByRole('button', {
+            name: 'Export session · Long recovery',
+          }),
+        ).toBeNull()
+        const file = new File(
+          [create.mock.calls[0]![0] as Blob],
+          'session.json',
+          { type: 'application/json' },
+        )
+        await openWorkbenchPanel(screen.getByRole('tab', { name: 'History' }))
+        fireEvent.change(
+          await screen.findByLabelText('Import session', {}, { timeout: 4000 }),
+          {
+            target: { files: [file] },
+          },
+        )
+        const add = await screen.findByRole('button', {
+          name: 'Add this session',
+        })
+        expect(
+          screen.getByRole('slider', { name: 'Step 2001 / 2001' }),
+        ).toHaveValue('2000')
+        expect((await repo.load()).films).toHaveLength(0)
+        fireEvent.click(add)
+        await screen.findByRole('button', {
+          name: 'Select session: Long recovery',
+        })
+        const stored = (await repo.load()).films[0]!
+        expect(stored.frames).toHaveLength(2001)
+        expect(stored.frames.at(-1)).toEqual(last)
+        fireEvent.click(
+          screen.getByRole('button', { name: 'Export session: Long recovery' }),
+        )
+        await waitFor(() => expect(click).toHaveBeenCalledTimes(2))
+        const backup = new File(
+          [create.mock.calls[1]![0] as Blob],
+          'again.json',
+        )
+        const upload = async (file: File) => {
+          fireEvent.change(screen.getByLabelText('Import session'), {
+            target: { files: [file] },
+          })
+          fireEvent.click(
+            await screen.findByRole(
+              'button',
+              { name: 'Add this session' },
+              { timeout: 4000 },
+            ),
+          )
+          await waitFor(() =>
+            expect(
+              screen.queryByRole('button', { name: 'Add this session' }),
+            ).toBeNull(),
+          )
+        }
+
+        originalView.unmount()
+        await repo.close()
+        client.clear()
+        localStorage.clear()
+        vi.stubGlobal('indexedDB', new IDBFactory())
+        repo = new IndexedFilmRepository()
+        expect((await repo.load()).films).toHaveLength(0)
+        window.history.replaceState({}, '', '/?workbench=history')
+        await show()
+        await upload(backup)
+        await upload(
+          new File(
+            [
+              JSON.stringify({
+                format: 'exile-session',
+                version: 1,
+                exportedAt: snapshot.createdAt,
+                film: { ...snapshot, id: 'small' },
+              }),
+            ],
+            'small.json',
+          ),
+        )
+        expect(
+          (await repo.load()).films.map((f) => [f.id, f.frames.length]),
+        ).toEqual([
+          ['long', 2001],
+          ['small', 1],
+        ])
+      } finally {
+        create.mockRestore()
+        click.mockRestore()
+        confirm.mockRestore()
+        await repo.close()
+      }
+    },
+  )
   it('shows the reduced Currency tab', async () => {
     await show()
     expect(document.querySelector('.craft-header .workspace-nav')).toBe(

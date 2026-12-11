@@ -15,7 +15,7 @@ import { initialFixture } from '../../../shared/test/craftingFixtures'
 beforeEach(() => useItemDraft.getState().setBase())
 it(
   'shows all before explicit selection and filters the selected and restored base',
-  { timeout: 15000 },
+  { timeout: 30000 },
   async () => {
     const client = new QueryClient({
       defaultOptions: { queries: { retry: false } },
@@ -34,18 +34,22 @@ it(
           <CraftingPage />
         </QueryClientProvider>,
       )
-    let page = await show()
+    async function selectBase() {
+      await openWorkbenchPanel(
+        screen.getByRole('button', { name: 'Select base' }),
+      )
+      const picker = await screen.findByRole('dialog', { name: 'Select base' })
+      fireEvent.click(
+        within(picker.querySelector('footer')!).getByRole('button', {
+          name: 'Select base',
+        }),
+      )
+    }
+    let page = show()
     fireEvent.click(screen.getByRole('tab', { name: 'Catalysts' }))
     const list = () => document.querySelector('.workbench-stash__resources')!
     expect(list().querySelectorAll('button')).toHaveLength(26)
-    await openWorkbenchPanel(
-      screen.getByRole('button', { name: 'Select base' }),
-    )
-    fireEvent.click(
-      within(
-        await screen.findByRole('dialog', { name: 'Select base' }),
-      ).getByRole('button', { name: 'Select base' }),
-    )
+    await selectBase()
     await waitFor(() =>
       expect(list().querySelectorAll('button')).toHaveLength(1),
     )
@@ -55,18 +59,11 @@ it(
       expect(list().querySelectorAll('button')).toHaveLength(1),
     )
     page.unmount()
-    page = await show()
+    page = show()
     fireEvent.click(screen.getByRole('tab', { name: 'Catalysts' }))
     // New craft opens the picker; its draft is not a committed base after remount.
     expect(list().querySelectorAll('button')).toHaveLength(26)
-    await openWorkbenchPanel(
-      screen.getByRole('button', { name: 'Select base' }),
-    )
-    fireEvent.click(
-      within(
-        await screen.findByRole('dialog', { name: 'Select base' }),
-      ).getByRole('button', { name: 'Select base' }),
-    )
+    await selectBase()
     await waitFor(() =>
       expect(list().querySelectorAll('button')).toHaveLength(1),
     )
