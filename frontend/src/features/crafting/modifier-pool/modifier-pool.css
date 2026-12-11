@@ -69,6 +69,25 @@
   font-size: 15px;
   line-height: 1.6;
 }
+.modifier-pool__refresh {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 1;
+  block-size: 0;
+  pointer-events: none;
+}
+.modifier-pool__refresh span {
+  position: absolute;
+  inset-block-start: 2px;
+  inset-inline-end: 8px;
+  padding: 1px 8px;
+  border: 1px solid #575142;
+  border-radius: 4px;
+  background: #22271f;
+  color: #e4c58d;
+  font-size: 12px;
+  line-height: 16px;
+}
 .modifier-pool__columns {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

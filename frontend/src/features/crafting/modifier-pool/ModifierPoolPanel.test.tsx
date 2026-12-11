@@ -1,11 +1,21 @@
-import { modifierPoolKey } from './poolQuery'
+import { modifierPoolKey, type ModifierPoolSnapshot } from './poolQuery'
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
 import { concreteInitial } from '../workbenchApi'
 import type { PoolReference } from '../workbenchReferenceApi'
-import { fireEvent, render, screen, within } from '@testing-library/react'
-import { expect, it } from 'vitest'
+import {
+  act,
+  fireEvent,
+  render,
+  screen,
+  waitFor,
+  within,
+} from '@testing-library/react'
+import { expect, it, vi } from 'vitest'
 import { setLocale, locales } from '../../../shared/i18n/i18n'
-import { initialFixture } from '../../../shared/test/craftingFixtures'
+import {
+  initialFixture,
+  jsonResponse,
+} from '../../../shared/test/craftingFixtures'
 import type { Definition, Initial } from '../craftingApi'
 import { ModifierPoolPanel } from './ModifierPoolPanel'
 import { modifierPoolMessages } from './modifierPoolMessages'
@@ -80,10 +90,12 @@ function show(
         })),
     }
     for (const mode of ['dynamic', 'static'] as const)
-      client.setQueryData(
-        modifierPoolKey(data, concreteInitial(data), mode),
+      client.setQueryData(modifierPoolKey(data, concreteInitial(data), mode), {
+        catalog: data,
+        state: concreteInitial(data),
+        mode,
         reference,
-      )
+      } satisfies ModifierPoolSnapshot)
   }
   return render(
     <ModifierPoolPanel
@@ -200,7 +212,7 @@ it.each(locales)(
     expect(screen.getByRole('region', { name: messages.suffix })).toBeVisible()
   },
 )
-it('clears prior option data on loading/error and keeps unavailable and empty pools distinct', () => {
+it('clears prior option data when the catalog is missing and distinguishes loading, unavailable and empty pools', () => {
   const { rerender, unmount } = show()
   rerender(
     <ModifierPoolPanel
@@ -229,6 +241,138 @@ it('clears prior option data on loading/error and keeps unavailable and empty po
   expect(screen.getAllByRole('status')[0]).toHaveTextContent(
     'No modifiers at this item level.',
   )
+})
+
+it('keeps the completed table and its controls while a newer item is awaiting its own pool', async () => {
+  const replies: ((response: Response) => void)[] = []
+  const fetchPool = vi.fn(
+    () => new Promise<Response>((resolve) => replies.push(resolve)),
+  )
+  vi.stubGlobal('fetch', fetchPool)
+  const { rerender } = show()
+  const prefix = screen.getByRole('region', { name: 'Prefixes' })
+  const search = screen.getByRole('searchbox')
+  const life = [...prefix.querySelectorAll('details')].find((group) =>
+    group.textContent?.includes('maximum Life'),
+  )!
+  fireEvent.click(life.querySelector('summary')!)
+  fireEvent.change(search, { target: { value: 'maximum Life' } })
+  search.focus()
+
+  const item = concreteInitial(catalog)
+  const nextCatalog = {
+    ...catalog,
+    modifiers: {
+      ...catalog.modifiers,
+      defence: definition('defence', {
+        ...catalog.modifiers.defence,
+        weight: 40,
+      }),
+    },
+  }
+  const renderState = (rarity: 'MAGIC' | 'RARE') =>
+    rerender(
+      <ModifierPoolPanel
+        catalog={nextCatalog}
+        baseName="Solar Amulet"
+        itemLevel={82}
+        loading={false}
+        item={{ ...item, rarity }}
+      />,
+    )
+  const result = (modifierId: string) =>
+    jsonResponse({
+      entries: [
+        {
+          modifierId,
+          kind: 'ordinary',
+          eligible: true,
+          reasons: [],
+          actions: [],
+        },
+      ],
+    })
+  renderState('MAGIC')
+  expect(screen.getByText('Updating modifiers…')).toBeVisible()
+  await waitFor(() => expect(fetchPool).toHaveBeenCalledTimes(1))
+  renderState('RARE')
+  await waitFor(() => expect(fetchPool).toHaveBeenCalledTimes(2))
+  expect(screen.getByRole('region', { name: 'Prefixes' })).toBe(prefix)
+  expect(within(prefix).getByText('Total weight 200')).toBeVisible()
+  expect(within(life).getByText('60.00%')).toBeVisible()
+  expect(life).toHaveAttribute('open')
+  expect(search).toHaveFocus()
+  expect(search).toHaveValue('maximum Life')
+
+  await act(async () => replies[1]!(result('low')))
+  expect(await within(prefix).findByText('Total weight 100')).toBeVisible()
+  expect(within(life).getAllByText('100.00%')).toHaveLength(2)
+  expect(life).toHaveAttribute('open')
+  expect(search).toHaveFocus()
+  expect(screen.queryByText('Updating modifiers…')).toBeNull()
+
+  await act(async () => replies[0]!(result('defence')))
+  expect(within(prefix).getByText('Total weight 100')).toBeVisible()
+  expect(within(prefix).queryByText('Total weight 40')).toBeNull()
+})
+
+it('does not show another mode or base while loading and removes failed refresh probabilities until retry succeeds', async () => {
+  const fetchPool = vi
+    .fn()
+    .mockResolvedValueOnce(jsonResponse({}, 503))
+    .mockResolvedValueOnce(
+      jsonResponse({
+        entries: [
+          {
+            modifierId: 'defence',
+            kind: 'ordinary',
+            eligible: true,
+            reasons: [],
+            actions: [],
+          },
+        ],
+      }),
+    )
+    .mockImplementation(() => new Promise<Response>(() => {}))
+  vi.stubGlobal('fetch', fetchPool)
+  const { rerender } = show()
+  const state = concreteInitial(catalog)
+  const renderItem = (baseItemId: string) =>
+    rerender(
+      <ModifierPoolPanel
+        catalog={{ ...catalog, state: { ...catalog.state, baseItemId } }}
+        baseName={baseItemId}
+        itemLevel={82}
+        loading={false}
+        item={{ ...state, baseItemId, rarity: 'MAGIC' }}
+      />,
+    )
+  renderItem(state.baseItemId)
+  expect(screen.getByText('Updating modifiers…')).toBeVisible()
+  expect(
+    await screen.findByText('Modifier data is unavailable for this item.'),
+  ).toBeVisible()
+  expect(screen.queryByText('Total weight 200')).toBeNull()
+  expect(screen.queryByText('Updating modifiers…')).toBeNull()
+  fireEvent.click(screen.getByRole('button', { name: 'Retry' }))
+  expect(await screen.findByText('Total weight 80')).toBeVisible()
+
+  fireEvent.click(
+    screen.getByRole('button', { name: modifierPoolMessages.en.static }),
+  )
+  expect(screen.getByText('Total weight 200')).toBeVisible()
+  fireEvent.click(
+    screen.getByRole('button', { name: modifierPoolMessages.en.dynamic }),
+  )
+  expect(screen.getByText('Total weight 80')).toBeVisible()
+  renderItem('different-base')
+  expect(screen.getByText('Loading modifiers…')).toBeVisible()
+  expect(screen.queryByText('Total weight 80')).toBeNull()
+  fireEvent.click(
+    screen.getByRole('button', { name: modifierPoolMessages.en.static }),
+  )
+  expect(screen.getByText('Loading modifiers…')).toBeVisible()
+  expect(screen.queryByText('Total weight 200')).toBeNull()
 })
 it('does not link to an unrecognized source host', () => {
   show({
