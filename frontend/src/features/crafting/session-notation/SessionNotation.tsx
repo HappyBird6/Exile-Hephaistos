@@ -5,6 +5,9 @@ import {
   customExaltMessages,
 } from '../custom-exalt/messages'
 import { workbenchCurrencyActions } from '../workbenchApi'
+import { customChaosMessages } from '../chaos-repeat/controls/customChaosMessages'
+import { localizedModifierChoiceText } from '../localizedModifiers'
+import type { Definition } from '../craftingApi'
 import '../custom-exalt/custom-exalt.css'
 import { freshCraftMessages } from '../session-library/freshCraftMessages'
 import { RevealIcon } from '../abyss-workbench/RevealIcon'
@@ -51,7 +54,7 @@ function ResourceIcon({
   focusable = true,
   custom = false,
 }: {
-  custom?: boolean
+  custom?: false | 'exalt' | 'chaos'
   id: string
   resource: WorkbenchResource | undefined
   omen?: boolean
@@ -83,7 +86,7 @@ function ResourceIcon({
       className={`wb-session-notation__icon ${custom ? 'custom-currency-art' : ''}`}
       role="img"
       tabIndex={focusable ? 0 : undefined}
-      aria-label={`${custom ? customExaltMessages[locale].title + ' · ' : ''}${label}${missing ? ` · ${text.imageUnavailable}` : ''}`}
+      aria-label={`${custom ? (custom === 'chaos' ? customChaosMessages(locale).title : customExaltMessages[locale].title) + ' · ' : ''}${label}${missing ? ` · ${text.imageUnavailable}` : ''}`}
       {...(resource
         ? focusable
           ? { 'data-material-tooltip': id }
@@ -261,6 +264,13 @@ export function NotationResources({
       </>
     )
   const uses = text.repeatUses(new Intl.NumberFormat(locale).format(step.uses))
+  const customChance =
+    step.customChaos?.probability ?? step.customExalt?.probability
+  const chaosText = customChaosMessages(locale)
+  const modifier = (d: Definition | null) =>
+    d
+      ? `${d.tier > 0 && !d.tags?.includes('tier_unknown') ? `T${d.tier} · ` : ''}${localizedModifierChoiceText(d, locale)}`
+      : chaosText.hidden
   return (
     <>
       <span className="wb-session-notation__number" aria-hidden="true">
@@ -289,7 +299,9 @@ export function NotationResources({
           ))}
           <span className="wb-session-notation__currency">
             <ResourceIcon
-              custom={!!step.customExalt}
+              custom={
+                step.customChaos ? 'chaos' : step.customExalt ? 'exalt' : false
+              }
               id={step.currencyId}
               resource={registry.get(step.currencyId)}
               focusable={focusable}
@@ -301,12 +313,19 @@ export function NotationResources({
             )}
           </span>
         </span>
-        {step.customExalt && (
+        {customChance !== undefined && (
           <span
             className="wb-session-notation__chance"
             aria-label={customExaltMessages[locale].chance}
           >
-            {chanceText(step.customExalt.probability, locale)}
+            {chanceText(customChance, locale)}
+          </span>
+        )}
+        {step.customChaos && (
+          <span className="wb-session-notation__replacement">
+            {chaosText.history
+              .replace('{removed}', modifier(step.customChaos.removed))
+              .replace('{added}', modifier(step.customChaos.added))}
           </span>
         )}
         {step.expectedUses != null && (

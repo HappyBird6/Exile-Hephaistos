@@ -10,12 +10,15 @@ export type ChaosRepeatState =
   | { kind: 'CONCRETE'; item: ConcreteItem }
   | { kind: 'ABYSS'; abyss: AbyssState }
 
-export type ChaosRepeatRequest = {
+export type ChaosRepeatCondition =
+  | { pattern: string; targetModifierId?: never }
+  | { pattern?: never; targetModifierId: string }
+
+export type ChaosRepeatRequest = ChaosRepeatCondition & {
   requestId: string
   state: ChaosRepeatState
   action: ChaosRepeatAction
   activeOmens: string[]
-  pattern: string
   locale: Locale
   maximumUses?: number
 }

@@ -3,6 +3,7 @@ import { equivalent } from '../../sanctification/equivalence'
 import { verifiedFrameEvidence } from '../../workbenchHistory'
 import { workbenchOmens } from '../../workbenchApi'
 import { preservesChaosJewelOverflow } from '../../jewelChaos'
+import { groupStartModifiers } from '../../goal-filter/modifierGroups'
 import {
   createChaosRepeatReceipt,
   createAbyssChaosRepeatReceipt,
@@ -25,6 +26,7 @@ import type {
 } from './types'
 
 export const chaosRepeatMatcherVersion = 'chaos-repeat-re2j-1.8-find-ci-v1'
+export const chaosRepeatFamilyMatcherVersion = 'chaos-repeat-modifier-family-v1'
 const chaosOmenIds = new Set(
   workbenchOmens
     .filter((omen) => omen.trigger === 'CHAOS')
@@ -82,7 +84,10 @@ export function validateChaosRepeatResponse(
       binding.action !== request.action ||
       binding.locale !== request.locale ||
       binding.maximumUses !== maximumUses ||
-      binding.matcherVersion !== chaosRepeatMatcherVersion ||
+      binding.matcherVersion !==
+        (request.targetModifierId === undefined
+          ? chaosRepeatMatcherVersion
+          : chaosRepeatFamilyMatcherVersion) ||
       !validRepeatState(raw.finalState, initial) ||
       !chaosInvariants(request.state, raw.finalState) ||
       !preservesChaosJewelOverflow(
@@ -100,6 +105,28 @@ export function validateChaosRepeatResponse(
       !['MATCH', 'LIMIT', 'INAPPLICABLE', 'ERROR'].includes(raw.termination)
     )
       return null
+    if (
+      request.targetModifierId !== undefined &&
+      (raw.termination === 'MATCH' || raw.termination === 'LIMIT')
+    ) {
+      const target = initial.modifiers[request.targetModifierId]
+      if (!target) return null
+      const achieved = repeatItem(raw.finalState).explicits.some(
+        ({ modifierId }) => {
+          const candidate = initial.modifiers[modifierId]
+          return (
+            candidate?.id === target.id ||
+            (candidate &&
+              target.tier > 0 &&
+              candidate.tier > 0 &&
+              !target.tags?.includes('tier_unknown') &&
+              !candidate.tags?.includes('tier_unknown') &&
+              groupStartModifiers([target, candidate]).length === 1)
+          )
+        },
+      )
+      if (achieved !== (raw.termination === 'MATCH')) return null
+    }
     const uses = raw.actualUses
     const termination = raw.termination as ChaosRepeatTermination
     const remaining = raw.remainingOmens

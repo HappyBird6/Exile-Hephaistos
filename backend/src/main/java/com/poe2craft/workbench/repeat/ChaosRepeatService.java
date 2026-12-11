@@ -7,14 +7,17 @@ import com.poe2craft.configuration.BackendSettings;
 import com.poe2craft.shared.crafting.application.CraftingOperations;
 import com.poe2craft.shared.crafting.domain.AbyssCraftingState;
 import com.poe2craft.shared.crafting.domain.AbyssCurrencyExecutor;
+import com.poe2craft.shared.crafting.domain.ChaosModifierFamily;
 import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
 import com.poe2craft.shared.crafting.domain.WorkbenchOmen;
 import com.poe2craft.shared.item.ItemCatalog;
 import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ItemStateValidator;
+import com.poe2craft.shared.item.ModifierDefinition;
 import com.poe2craft.workbench.display.DisplayLocale;
 import java.util.*;
 import java.util.concurrent.Semaphore;
+import java.util.function.Predicate;
 import java.util.random.RandomGenerator;
 
 /**
@@ -188,8 +191,32 @@ public final class ChaosRepeatService {
           throw RepeatRejected.input();
         workbench.actions(initial, input.activeOmens());
       }
-      display.format(initial, catalog, locale); // capability validation, never an initial match
-      var pattern = ChaosRepeatPattern.compile(input.pattern());
+      if ((input.pattern() == null) == (input.targetModifierId() == null))
+        throw RepeatRejected.input();
+      Predicate<ItemState> matcher;
+      String matcherVersion;
+      if (input.targetModifierId() == null) {
+        display.format(initial, catalog, locale); // capability validation, never an initial match
+        var pattern = ChaosRepeatPattern.compile(input.pattern());
+        matcher = state -> matches(state, catalog, locale, pattern);
+        matcherVersion = ChaosRepeatPattern.VERSION;
+      } else {
+        var target = catalog.find(input.targetModifierId()).orElseThrow(RepeatRejected::input);
+        if (target.layer() != ModifierDefinition.Layer.EXPLICIT
+            || target.affixType() == ModifierDefinition.AffixType.NONE
+            || target.weight() <= 0
+            || target.requiredItemLevel() > initial.itemLevel()
+            || target.requiredItemLevel() < input.action().minimumModifierLevel())
+          throw RepeatRejected.input();
+        matcher =
+            state ->
+                state.explicits().stream()
+                    .anyMatch(
+                        modifier ->
+                            ChaosModifierFamily.matches(
+                                target, catalog.find(modifier.modifierId()).orElse(null)));
+        matcherVersion = "chaos-repeat-modifier-family-v1";
+      }
       var binding =
           new Binding(
               input.requestId(),
@@ -197,7 +224,7 @@ public final class ChaosRepeatService {
               input.action(),
               input.locale(),
               input.maximumUses(),
-              ChaosRepeatPattern.VERSION);
+              matcherVersion);
       if (input.state() instanceof Concrete concrete) {
         var result =
             new ChaosRepeatRunner(concreteApply)
@@ -207,7 +234,7 @@ public final class ChaosRepeatService {
                     input.activeOmens(),
                     input.maximumUses(),
                     random,
-                    state -> matches(state, catalog, locale, pattern),
+                    matcher,
                     stop);
         return outcome(
             binding,
@@ -228,7 +255,7 @@ public final class ChaosRepeatService {
                     ? null
                     : new Failure("REPEAT_EXECUTION_FAILED", result.failureStage().name()));
       }
-      return abyss(input, binding, catalog, locale, pattern, random, stop);
+      return abyss(input, binding, matcher, random, stop);
     } catch (RepeatRejected rejected) {
       throw rejected;
     } catch (IllegalArgumentException invalid) {
@@ -247,9 +274,7 @@ public final class ChaosRepeatService {
   private Outcome abyss(
       Input input,
       Binding binding,
-      ItemCatalog catalog,
-      DisplayLocale locale,
-      ChaosRepeatPattern pattern,
+      Predicate<ItemState> matcher,
       RandomGenerator random,
       java.util.function.BooleanSupplier stop) {
     var state = ((Abyss) input.state()).abyss();
@@ -291,7 +316,7 @@ public final class ChaosRepeatService {
         remaining = Set.copyOf(step.remainingOmens());
         step.consumedOmens().forEach(id -> consumed.merge(id, 1, Integer::sum));
         stage = "MATCHER";
-        if (matches(state.storedItem(), catalog, locale, pattern))
+        if (matcher.test(state.storedItem()))
           return outcome(
               binding, new Abyss(state), count, consumed, remaining, witness, "MATCH", null, null);
       }

@@ -16,6 +16,7 @@ export type NotationStep = {
   expectedUses?: number | null
   maxUses?: number
   customExalt?: { modifierId: string; probability: number }
+  customChaos?: NonNullable<Frame['customChaos']>
   work?: Frame['projectedWork']
   kind?: 'reveal'
 
@@ -217,7 +218,30 @@ export function extractSessionNotation(
     const omensKnown =
       validArray && consumedOmenIds.every((id) => omenIds.has(id))
     result.incompleteOmens ||= !omensKnown
+    const chaos = frame.customChaos
+    const before = film.frames[frameIndex - 1]!
+    const chosenChaos =
+      chaos &&
+      !frame.chaosRepeat &&
+      ['CHAOS', 'GREATER_CHAOS', 'PERFECT_CHAOS'].includes(
+        frame.action ?? '',
+      ) &&
+      typeof chaos.added?.text === 'string' &&
+      Number.isFinite(chaos.probability) &&
+      chaos.probability > 0 &&
+      chaos.probability <= 1 &&
+      frame.state.explicits.some((m) => m.modifierId === chaos.added.id) &&
+      (chaos.removed === null
+        ? before.state.desecrated?.some(
+            (slot) =>
+              slot.id === chaos.removedSlotId && slot.modifierId === null,
+          )
+        : typeof chaos.removed?.text === 'string' &&
+          before.state.explicits.some(
+            (m) => m.modifierId === chaos.removed!.id && !m.fractured,
+          ))
     result.steps.push({
+      ...(chosenChaos ? { customChaos: chaos } : {}),
       ...(reveal ? { kind: 'reveal' as const } : {}),
       ...(reveal && frame.projectedRevealLimit
         ? { maxUses: frame.projectedRevealLimit, expectedUses: null }

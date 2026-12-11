@@ -119,12 +119,53 @@ const messages: Record<
   },
 }
 
+const additionalMessages = {
+  en: [
+    'The selected modifier family matched after {n} Chaos uses.',
+    'Stopped after {n} confirmed Chaos uses.',
+  ],
+  ko: [
+    '카오스 {n}회 사용 후 선택한 옵션 계열이 나왔습니다.',
+    '확인된 카오스 사용 {n}회에서 중단됐습니다.',
+  ],
+  'zh-CN': [
+    '使用混沌石 {n} 次后获得了所选词缀系列。',
+    '确认使用混沌石 {n} 次后已停止。',
+  ],
+  'zh-TW': [
+    '使用混沌石 {n} 次後獲得了所選詞綴系列。',
+    '確認使用混沌石 {n} 次後已停止。',
+  ],
+  ja: [
+    'カオスを{n}回使用後、選んだ系統のモッドが付きました。',
+    '確認済みのカオス使用{n}回で停止しました。',
+  ],
+  es: [
+    'La familia de modificadores elegida apareció tras {n} usos de Caos.',
+    'Se detuvo tras {n} usos confirmados de Caos.',
+  ],
+  ru: [
+    'Выбранное семейство свойств выпало после {n} применений сферы хаоса.',
+    'Остановлено после {n} подтверждённых применений сферы хаоса.',
+  ],
+  th: [
+    'ได้กลุ่มม็อดที่เลือกหลังจากใช้ Chaos {n} ครั้ง',
+    'หยุดหลังจากยืนยันการใช้ Chaos {n} ครั้ง',
+  ],
+} as const
+
 export function chaosRepeatResultMessage(
   locale: Locale,
-  kind: keyof (typeof messages)['en'],
+  kind: keyof (typeof messages)['en'] | 'optionMatch' | 'stopped',
   uses?: number,
 ) {
-  return messages[locale][kind].replace(
+  const text =
+    kind === 'optionMatch'
+      ? additionalMessages[locale][0]
+      : kind === 'stopped'
+        ? additionalMessages[locale][1]
+        : messages[locale][kind]
+  return text.replace(
     '{n}',
     uses === undefined ? '' : new Intl.NumberFormat(locale).format(uses),
   )

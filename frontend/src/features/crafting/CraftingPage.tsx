@@ -131,6 +131,13 @@ import { getLocale, useI18n, uiText, translate } from '../../shared/i18n/i18n'
 import { LocaleSelector } from '../../shared/i18n/LocaleSelector'
 import { localizedAction, sessionCatalystProperty } from './localizedCrafting'
 import { localizedModifierText } from './localizedModifiers'
+import {
+  applyCustomChaos,
+  type CustomChaosChoice,
+} from './chaos-repeat/api/customChaos'
+import type { ChaosRepeatCondition } from './chaos-repeat/api/types'
+import type { ChaosRepeatAction } from './chaos-repeat/chaosRepeatReceipt'
+import { customChaosMessages } from './chaos-repeat/controls/customChaosMessages'
 import { inServiceScope } from './serviceScope'
 import { catalystProjection } from './catalystQuality'
 import type { CatalystQuality } from './catalystQuality'
@@ -553,7 +560,11 @@ function ReadyCraftingPage({
     key: typeof repeatContext
   } | null>(null)
   const [repeatError, setRepeatError] = useState('')
-  const [repeatSettings, setRepeatSettings] = useState({ rank: 0, pattern: '' })
+  const [repeatSettings, setRepeatSettings] = useState({
+    rank: 0,
+    pattern: '',
+    usePattern: true,
+  })
   const [abyssBusy, setAbyssBusy] = useState(false)
   const abyssBusyRef = useRef(false)
   const handleAbyssBusy = useCallback((value: boolean) => {
@@ -625,7 +636,7 @@ function ReadyCraftingPage({
     revision: number
     film: string | null
     cursor: number
-    kind: 'match' | 'limit'
+    kind: 'match' | 'optionMatch' | 'limit'
     uses: number
   } | null>(null)
   const repeatSuccess =
@@ -646,7 +657,7 @@ function ReadyCraftingPage({
       ? pendingApplication.controller
       : null
   const applyingRequest = useRef<AbortController | null>(null)
-  const pendingCustomExalt = useRef<AbortController | null>(null)
+  const pendingCustomCraft = useRef<AbortController | null>(null)
   const augmentFocusRevision = useRef<number | null>(null)
   const placementRequest = useRef(0)
   const placementPending = useRef(false)
@@ -795,9 +806,9 @@ function ReadyCraftingPage({
   useLayoutEffect(() => {
     latestRepeatContext.current = repeatContext
     return () => {
-      const controller = pendingCustomExalt.current
+      const controller = pendingCustomCraft.current
       if (!controller) return
-      pendingCustomExalt.current = null
+      pendingCustomCraft.current = null
       controller.abort()
       if (applyingRequest.current === controller) applyingRequest.current = null
       setApplying((current) =>
@@ -1306,7 +1317,7 @@ function ReadyCraftingPage({
     }
     const controller = new AbortController()
     applyingRequest.current = controller
-    pendingCustomExalt.current = controller
+    pendingCustomCraft.current = controller
     setApplying({ controller, revision: request.revision })
     try {
       const applied = await applyCustomExalt(
@@ -1323,7 +1334,7 @@ function ReadyCraftingPage({
       )
         return
       // The response has been accepted. Saving now owns the checkpoint.
-      pendingCustomExalt.current = null
+      pendingCustomCraft.current = null
       const next = recordCraft(
         filmState.history,
         request.context.state,
@@ -1348,20 +1359,94 @@ function ReadyCraftingPage({
       if (!controller.signal.aborted)
         setCustomExaltError(customExaltMessages[locale].error)
     } finally {
-      if (pendingCustomExalt.current === controller)
-        pendingCustomExalt.current = null
+      if (pendingCustomCraft.current === controller)
+        pendingCustomCraft.current = null
       if (applyingRequest.current === controller) applyingRequest.current = null
       setApplying((current) =>
         current?.controller === controller ? null : current,
       )
     }
   }
+  async function confirmCustomChaos(
+    action: ChaosRepeatAction,
+    choice: CustomChaosChoice,
+  ) {
+    if (
+      !initial.data ||
+      !chaosContext ||
+      specialRequest?.kind !== 'repeat' ||
+      !isCurrentCraftContext(specialRequest.key) ||
+      mutationLocked() ||
+      filmState.blockedSaving
+    )
+      return
+    const request = specialRequest
+    const revision = draft.baseRevision
+    const controller = new AbortController()
+    applyingRequest.current = controller
+    pendingCustomCraft.current = controller
+    setApplying({ controller, revision })
+    try {
+      const applied = await applyCustomChaos(
+        chaosContext,
+        action,
+        choice,
+        initial.data,
+        controller.signal,
+      )
+      if (
+        controller.signal.aborted ||
+        applyingRequest.current !== controller ||
+        !isCurrentCraftContext(request.key) ||
+        useItemDraft.getState().baseRevision !== revision
+      )
+        return
+      pendingCustomCraft.current = null
+      const next = recordCraft(
+        filmState.history,
+        chaosContext.state,
+        applied.result,
+        filmId(),
+        initial.data.compatibilityId,
+        applied.abyss ?? undefined,
+      )
+      currentFrame(next)!.customChaos = {
+        removedSlotId: applied.removedSlotId,
+        removed: applied.removedModifierId
+          ? initial.data.modifiers[applied.removedModifierId]!
+          : null,
+        added: initial.data.modifiers[applied.modifierId]!,
+        probability: applied.probability,
+      }
+      if (!(await saveFilms(next, revision, true))) throw Error('Save failed')
+      client.setQueryData(workbenchKey, applied.result)
+      draft.setActiveOmens(applied.result.remainingOmens, revision)
+      setSpecialRequest(null)
+      setSelected(null)
+      setHeld(null)
+      setPointer(null)
+      setAnnouncement(
+        t('craft.applied', { name: customChaosMessages(locale).title }),
+      )
+    } catch {
+      if (!controller.signal.aborted)
+        setRepeatError(customChaosMessages(locale).applyError)
+    } finally {
+      if (pendingCustomCraft.current === controller)
+        pendingCustomCraft.current = null
+      if (applyingRequest.current === controller) applyingRequest.current = null
+      setApplying((current) =>
+        current?.controller === controller ? null : current,
+      )
+    }
+  }
+
   async function apply(
     repeat = false,
     socketSlot?: number,
     augmentId?: string,
     selectedMaterial: Selection | null = selected,
-    pattern?: string,
+    repeatCondition?: ChaosRepeatCondition,
   ) {
     if (mutationLocked() || filmState.blockedSaving) return
     const selection = augmentId
@@ -1400,7 +1485,7 @@ function ReadyCraftingPage({
       return
     }
     const repeatingChaos =
-      pattern !== undefined &&
+      repeatCondition !== undefined &&
       (action === 'CHAOS' ||
         action === 'GREATER_CHAOS' ||
         action === 'PERFECT_CHAOS')
@@ -1453,7 +1538,7 @@ function ReadyCraftingPage({
           activeOmens: abyssRepeat
             ? boneRemainingOmens(draft.activeOmens)
             : [...draft.activeOmens],
-          pattern,
+          ...repeatCondition,
           locale,
           maximumUses: chaosRepeatMaximumUsesLimit,
         }
@@ -1494,15 +1579,23 @@ function ReadyCraftingPage({
           if (!saved) return
           client.setQueryData(['crafting', 'chaos-repeat', revision], result)
           draft.setActiveOmens([...result.remainingOmens, ...dormant], revision)
-          const message = chaosRepeatResultMessage(
-            locale,
+          const matchKind = repeatCondition.targetModifierId
+            ? 'optionMatch'
+            : 'match'
+          const kind =
             result.kind === 'partial'
-              ? 'partial'
+              ? result.failure?.stage === 'STOP_SIGNAL'
+                ? 'stopped'
+                : 'partial'
               : result.termination === 'MATCH'
-                ? 'match'
-                : 'limit',
-            result.actualUses,
-          )
+                ? matchKind
+                : 'limit'
+          const message = [
+            chaosRepeatResultMessage(locale, kind, result.actualUses),
+            result.lastRejection && customChaosMessages(locale).unavailable,
+          ]
+            .filter(Boolean)
+            .join(' ')
           if (result.kind === 'partial') {
             setRepeatError(message)
             failApply(message)
@@ -1511,7 +1604,7 @@ function ReadyCraftingPage({
               revision,
               film: next.active,
               cursor: next.cursor,
-              kind: result.termination === 'MATCH' ? 'match' : 'limit',
+              kind: result.termination === 'MATCH' ? matchKind : 'limit',
               uses: result.actualUses,
             })
             setAnnouncement(message)
@@ -1532,10 +1625,21 @@ function ReadyCraftingPage({
                 : result.kind === 'uncertain'
                   ? 'uncertain'
                   : 'invalid'
-          const message =
+          const summary =
             result.kind === 'rejected' && result.patternError
               ? specialCraftMessages[locale].invalidPattern
-              : chaosRepeatResultMessage(locale, kind)
+              : result.kind === 'no-use' &&
+                  result.failure?.stage === 'STOP_SIGNAL'
+                ? chaosRepeatResultMessage(locale, 'stopped', 0)
+                : chaosRepeatResultMessage(locale, kind)
+          const message = [
+            summary,
+            result.kind === 'no-use' &&
+              result.lastRejection &&
+              customChaosMessages(locale).unavailable,
+          ]
+            .filter(Boolean)
+            .join(' ')
           setRepeatError(message)
           failApply(message)
         }
@@ -2172,6 +2276,18 @@ function ReadyCraftingPage({
   ])
   const revealLabel = `${abyssWorkbenchMessages[locale].desecration} ${abyssWorkbenchMessages[locale].reveal}`
   const workbenchCopy = specialCraftMessages[locale]
+  const chaosContext =
+    initial.data && specialRequest?.kind === 'repeat'
+      ? {
+          state:
+            restoredState ??
+            workbench.data?.state ??
+            mapping.data?.state ??
+            concreteInitial(initial.data),
+          abyss: storedFrame?.abyss,
+          activeOmens: draft.activeOmens,
+        }
+      : null
   const specialSlots = [
     {
       id: 'custom-exalt',
@@ -2182,9 +2298,9 @@ function ReadyCraftingPage({
     },
     {
       id: 'chaos-repeat',
-      name: `${name('Chaos_Orb', currencyNames.Chaos_Orb)} x${chaosRepeatMaximumUsesLimit}`,
+      name: customChaosMessages(locale).title,
       image: '/assets/currency/CurrencyRerollRare.webp',
-      mark: `x${chaosRepeatMaximumUsesLimit}`,
+      mark: 'C',
       hint: workbenchCopy.repeatHint,
     },
     {
@@ -3292,18 +3408,20 @@ function ReadyCraftingPage({
           }}
         />
       )}
-      {specialRequest?.kind === 'repeat' && (
+      {specialRequest?.kind === 'repeat' && initial.data && chaosContext && (
         <ChaosRepeatDialog
           busy={workbenchPending}
           error={repeatError}
-          rank={repeatSettings.rank}
-          pattern={repeatSettings.pattern}
-          onChange={(rank, pattern) => {
-            setRepeatSettings({ rank, pattern })
+          settings={repeatSettings}
+          context={chaosContext}
+          initial={initial.data}
+          onChange={(settings) => {
+            setRepeatSettings(settings)
             setRepeatError('')
           }}
           onClose={() => setSpecialRequest(null)}
-          onApply={(id, pattern) => {
+          onChoose={(action, choice) => void confirmCustomChaos(action, choice)}
+          onApply={(id, condition) => {
             if (!isCurrentCraftContext(specialRequest.key)) return
             const currency = currencies.find((currency) => currency.id === id)!
             void apply(
@@ -3311,7 +3429,7 @@ function ReadyCraftingPage({
               undefined,
               undefined,
               { ...currency, name: currencyNames[id] },
-              pattern,
+              condition,
             )
           }}
         />

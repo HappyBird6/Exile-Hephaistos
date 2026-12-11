@@ -103,7 +103,16 @@ public final class ChaosRepeatSubmission {
   private Input input(JsonNode body, String digest) {
     fields(
         body,
-        Set.of("requestId", "state", "action", "activeOmens", "pattern", "locale", "maximumUses"));
+        Set.of(
+            "requestId",
+            "state",
+            "action",
+            "activeOmens",
+            "pattern",
+            "targetModifierId",
+            "locale",
+            "maximumUses"));
+    if (body.has("pattern") == body.has("targetModifierId")) throw RepeatRejected.input();
     String requestId = text(body.get("requestId"));
     if (requestId.length() != 36
         || !UUID.fromString(requestId).toString().equalsIgnoreCase(requestId))
@@ -133,9 +142,10 @@ public final class ChaosRepeatSubmission {
         state,
         WorkbenchCurrency.valueOf(text(body.get("action"))),
         omens,
-        text(body.get("pattern")),
+        body.has("pattern") ? text(body.get("pattern")) : null,
         text(body.get("locale")),
-        limit);
+        limit,
+        body.has("targetModifierId") ? text(body.get("targetModifierId")) : null);
   }
 
   private static void fields(JsonNode node, Set<String> allowed) {

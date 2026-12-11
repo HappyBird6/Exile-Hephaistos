@@ -50,10 +50,11 @@ function RecordedChance({
     return null
   const receipt = verifiedFrameEvidence(frame, initial.data)
   if (!receipt) return null
-  if (frame.customExalt) {
-    const choice = extractSessionNotation(film, cursor).steps.find(
+  if (frame.customExalt || frame.customChaos) {
+    const step = extractSessionNotation(film, cursor).steps.find(
       (step) => step.frameIndex === cursor,
-    )?.customExalt
+    )
+    const choice = step?.customChaos ?? step?.customExalt
     return choice ? (
       <RecordedProbability probability={choice.probability} />
     ) : null
@@ -151,7 +152,9 @@ export function SelectedStepChance({
       ) : cursor > 0 &&
         !frame.chaosRepeat &&
         frame.evidence &&
-        (frame.customExalt || frame.evidence.events?.length === 1) ? (
+        (frame.customChaos ||
+          frame.customExalt ||
+          frame.evidence.events?.length === 1) ? (
         <RecordedChance film={film} frame={frame} cursor={cursor} />
       ) : null}
     </>

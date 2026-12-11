@@ -135,6 +135,13 @@
   gap: 0.2rem;
 }
 
+.wb-session-notation__replacement {
+  flex-basis: 100%;
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+  font-size: 0.75rem;
+}
+
 .wb-session-notation__uses {
   min-width: 0;
   max-width: 100%;

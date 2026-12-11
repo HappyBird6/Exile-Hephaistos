@@ -60,6 +60,36 @@ public final class RepeatTestWorkbench {
         .state();
   }
 
+  /** 현재 공개된 방패 풀에서 네 옵션의 희귀 아이템을 만든다. */
+  public static ItemState ringedRare() {
+    var state = WORKBENCH.initial("ringed-buckler", 82, true).state();
+    var normal =
+        new ItemState(
+            state.snapshotId(),
+            state.baseItemId(),
+            82,
+            ItemState.Rarity.NORMAL,
+            List.of(),
+            List.of(),
+            Set.of());
+    var result = WORKBENCH.apply(normal, WorkbenchCurrency.ALCHEMY, Set.of(), new Random(4));
+    if (!result.applied()) throw new AssertionError(result.reason());
+    return result.state();
+  }
+
+  /** 일반 방패에서 옵션 하나를 미공개 슬롯으로 대체한다. */
+  public static AbyssCraftingState ringedHidden() {
+    var item = ringedRare();
+    var catalog = WORKBENCH.abyssCatalog(item);
+    var state = AbyssCraftingState.from(item, catalog);
+    var slots = new ArrayList<>(state.slots());
+    var last = slots.getLast();
+    slots.set(slots.size() - 1, new AbyssCraftingState.Slot(last.id(), last.side(), null, true));
+    var hidden = new AbyssCraftingState(state.item(), slots, null);
+    hidden.validate(catalog);
+    return hidden;
+  }
+
   public static AbyssCraftingState abyss(boolean hidden) {
     var item = rare();
     var catalog = WORKBENCH.abyssCatalog(item);

@@ -7,6 +7,7 @@ import static org.mockito.Mockito.mock;
 
 import com.poe2craft.shared.crafting.domain.AbyssCraftingState;
 import com.poe2craft.shared.crafting.domain.AbyssCurrencyExecutor;
+import com.poe2craft.shared.crafting.domain.ChaosModifierFamily;
 import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
 import com.poe2craft.shared.crafting.domain.WorkbenchOmen;
 import com.poe2craft.shared.crafting.domain.WorkbenchSimulator;
@@ -52,6 +53,120 @@ import org.junit.jupiter.params.provider.EnumSource;
 class ChaosRepeatServiceTest {
   private ChaosRepeatService service() {
     return new ChaosRepeatService(WORKBENCH, DISPLAY, "test-ruleset");
+  }
+
+  /** 서로 다른 티어의 동일 계열도 첫 사용 또는 마지막 사용 직후에만 성공으로 처리한다. */
+  @Test
+  void familyConditionCanMatchOnFirstOrThousandthUseAndIgnoresOtherFamilies() {
+    var base = ringedRare();
+    var catalog = WORKBENCH.abyssCatalog(base);
+    var target =
+        catalog.modifiers().values().stream()
+            .filter(d -> d.name().equals("Vigorous") && d.weight() > 0)
+            .findFirst()
+            .orElseThrow();
+    var otherTier =
+        catalog.modifiers().values().stream()
+            .filter(
+                d ->
+                    !d.id().equals(target.id())
+                        && d.tier() != target.tier()
+                        && ChaosModifierFamily.matches(target, d))
+            .findFirst()
+            .orElseThrow();
+    var rolled = new HashMap<String, Long>();
+    otherTier.stats().forEach(s -> rolled.put(s.id(), s.min()));
+    var matched =
+        new ItemState(
+            base.snapshotId(),
+            base.baseItemId(),
+            base.itemLevel(),
+            base.rarity(),
+            base.implicits(),
+            List.of(new ModifierInstance(otherTier.id(), rolled)),
+            base.conditions());
+    var unmatched =
+        new ItemState(
+            base.snapshotId(),
+            base.baseItemId(),
+            base.itemLevel(),
+            base.rarity(),
+            base.implicits(),
+            base.explicits().stream()
+                .filter(
+                    m ->
+                        !ChaosModifierFamily.matches(
+                            target, catalog.find(m.modifierId()).orElseThrow()))
+                .toList(),
+            base.conditions());
+    for (int matchAt : List.of(1, 1000, 1001)) {
+      for (boolean abyss : List.of(false, true)) {
+        var uses = new AtomicInteger();
+        var simulate =
+            new ChaosRepeatService(
+                WORKBENCH,
+                DISPLAY,
+                "test-ruleset",
+                (state, action, omens, random) ->
+                    new WorkbenchSimulator.Result(
+                        "rule",
+                        "ledger",
+                        state.snapshotId(),
+                        uses.incrementAndGet() == matchAt ? matched : unmatched,
+                        action,
+                        true,
+                        "",
+                        List.of(),
+                        List.of(),
+                        List.of(),
+                        List.of(),
+                        null),
+                (state, action, omens, random) ->
+                    new AbyssCurrencyExecutor.Result(
+                        AbyssCraftingState.from(
+                            uses.incrementAndGet() == matchAt ? matched : unmatched, catalog),
+                        action,
+                        true,
+                        "",
+                        List.of(),
+                        List.of()));
+        State start =
+            abyss ? new Abyss(AbyssCraftingState.from(matched, catalog)) : new Concrete(matched);
+        var outcome =
+            simulate.run(
+                new Input(
+                    ID,
+                    "0".repeat(64),
+                    start,
+                    WorkbenchCurrency.CHAOS,
+                    Set.of(),
+                    null,
+                    "en",
+                    1000,
+                    target.id()),
+                new Random(3));
+        assertThat(outcome.actualUses()).isEqualTo(Math.min(matchAt, 1000));
+        assertThat(outcome.termination()).isEqualTo(matchAt <= 1000 ? "MATCH" : "LIMIT");
+        assertThat(outcome.requestBinding().matcherVersion())
+            .isEqualTo("chaos-repeat-modifier-family-v1");
+      }
+    }
+    assertThatThrownBy(
+            () ->
+                service()
+                    .run(
+                        new Input(
+                            ID,
+                            "0".repeat(64),
+                            new Concrete(matched),
+                            WorkbenchCurrency.CHAOS,
+                            Set.of(),
+                            ".*",
+                            "en",
+                            1,
+                            target.id()),
+                        new Random(3)))
+        .isInstanceOf(RepeatRejected.class);
   }
 
   @Test

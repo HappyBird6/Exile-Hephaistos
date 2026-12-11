@@ -1,6 +1,7 @@
 package com.poe2craft.shared.crafting.domain;
 
 import com.poe2craft.shared.item.ItemCatalog;
+import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ManualRevealCatalog;
 import com.poe2craft.shared.item.ModifierDefinition;
 import com.poe2craft.shared.item.ModifierInstance;
@@ -174,10 +175,9 @@ public final class AbyssCurrencyExecutor {
       // families.
       var matching = simulator.triggeredOmens(action, omens);
       if (action.baseAction() == CraftingAction.CHAOS) {
-        var effects = matching.stream().map(WorkbenchOmen::fromId).toList();
-        if (effects.contains(WorkbenchOmen.WHITTLING)) {
-          var plan = simulator.abyssPlan(state, action, matching);
-          if (!plan.available()) return blocked(state, action, omens, plan.reason());
+        var plan = hiddenChaosPlan(state, action, matching);
+        if (!plan.available()) return blocked(state, action, omens, plan.reason());
+        if (matching.contains(WorkbenchOmen.WHITTLING.id())) {
           var next = simulator.applyAbyssPlan(state, action, plan, random);
           return new Result(
               next,
@@ -187,14 +187,6 @@ public final class AbyssCurrencyExecutor {
               List.copyOf(matching),
               omens.stream().filter(id -> !matching.contains(id)).sorted().toList());
         }
-        if (effects.size() > 1
-            || effects.stream()
-                .anyMatch(o -> action.minimumModifierLevel() > 0 && !o.supportsTieredCurrency()))
-          return blocked(state, action, omens, "ABYSS_OMEN_COMBINATION_UNSUPPORTED");
-        if (state.offer() != null)
-          return blocked(state, action, omens, "RESOLVE_OFFER_BEFORE_CURRENCY");
-        var plan = simulator.abyssChaosPlan(state, action, Set.copyOf(effects));
-        if (!plan.available()) return blocked(state, action, omens, plan.reason());
         var branch = plan.branches().get(random.nextInt(plan.branches().size()));
         var pool = branch.candidates();
         long draw = random.nextLong(pool.stream().mapToLong(ModifierDefinition::weight).sum());
@@ -280,6 +272,106 @@ public final class AbyssCurrencyExecutor {
       throw new IllegalArgumentException("Choose an eligible Exalted modifier");
     return exaltTransition(
         state, action, activeOmens == null ? Set.of() : activeOmens, random, modifierId);
+  }
+
+  /** 미공개 슬롯이 있는 카오스의 공통 적용 자격과 제거·추가 분포다. */
+  private AbyssCraftingPlan hiddenChaosPlan(
+      AbyssCraftingState state, WorkbenchCurrency action, Set<String> matching) {
+    var effects = matching.stream().map(WorkbenchOmen::fromId).toList();
+    if (effects.contains(WorkbenchOmen.WHITTLING))
+      return simulator.abyssPlan(state, action, matching);
+    if (effects.size() > 1
+        || effects.stream()
+            .anyMatch(o -> action.minimumModifierLevel() > 0 && !o.supportsTieredCurrency()))
+      return AbyssCraftingPlan.blocked("ABYSS_OMEN_COMBINATION_UNSUPPORTED");
+    if (state.offer() != null) return AbyssCraftingPlan.blocked("RESOLVE_OFFER_BEFORE_CURRENCY");
+    return simulator.abyssChaosPlan(state, action, Set.copyOf(effects));
+  }
+
+  /** 실제 단일 카오스와 동일한 슬롯별 조건부 분포를 미리 보여 준다. */
+  public AbyssCraftingPlan chaosChoices(
+      AbyssCraftingState state, WorkbenchCurrency action, Set<String> omens) {
+    if (action.baseAction() != CraftingAction.CHAOS)
+      throw new IllegalArgumentException("Expected a Chaos Orb");
+    state.validate(catalog);
+    if (!state.item().conditions().isEmpty()) return AbyssCraftingPlan.blocked("ITEM_CONDITION");
+    if (state.item().rarity() != ItemState.Rarity.RARE)
+      return AbyssCraftingPlan.blocked("RARITY_NOT_APPLICABLE");
+    return hasHidden(state)
+        ? hiddenChaosPlan(state, action, simulator.triggeredOmens(action, omens))
+        : simulator.concreteChaosPlan(state, action, omens);
+  }
+
+  /** 검증된 자연 제거·추가 확률을 영수증에 남기고 선택한 교체를 한 번 실행한다. */
+  public Transition applyChosenChaos(
+      AbyssCraftingState state,
+      WorkbenchCurrency action,
+      Set<String> omens,
+      AbyssCraftingPlan.Branch branch,
+      String modifierId,
+      RandomGenerator random) {
+    var removed =
+        state.slots().stream()
+            .filter(s -> s.id().equals(branch.removedSlotId()))
+            .findFirst()
+            .orElseThrow();
+    if (!hasHidden(state)) {
+      var receipt =
+          simulator.applyChosenChaos(
+              state.knownItem(),
+              action,
+              omens,
+              removed.modifier().modifierId(),
+              modifierId,
+              random);
+      if (!receipt.applied()) throw new IllegalArgumentException(receipt.reason());
+      var next =
+          state.withKnownItem(receipt.state(), Set.of(removed.modifier().modifierId()), catalog);
+      return transition(
+          next,
+          action,
+          receipt.reason(),
+          receipt.events(),
+          receipt.assumptions(),
+          receipt.consumedOmens(),
+          receipt.remainingOmens());
+    }
+    var next = simulator.applyChosenAbyssChaos(state, action, branch, modifierId, random);
+    var added =
+        next.slots().stream()
+            .filter(s -> s.id().equals(removed.id()))
+            .findFirst()
+            .orElseThrow()
+            .modifier();
+    var matching = simulator.triggeredOmens(action, omens);
+    return transition(
+        next,
+        action,
+        "",
+        List.of(
+            new WorkbenchSimulator.Event(
+                "REMOVE",
+                removed.modifier() == null ? removed.id() : removed.modifier().modifierId(),
+                Map.of(),
+                branch.removalProbability()),
+            new WorkbenchSimulator.Event(
+                "ADD", modifierId, added.values(), chaosAdditionProbability(branch, modifierId))),
+        List.of(),
+        matching.stream().sorted().toList(),
+        omens.stream().filter(id -> !matching.contains(id)).sorted().toList());
+  }
+
+  /** 선택한 티어의 가중치를 해당 제거 이후 전체 추첨 가중치로 나눈다. */
+  public static double chaosAdditionProbability(
+      AbyssCraftingPlan.Branch branch, String modifierId) {
+    long total = branch.candidates().stream().mapToLong(ModifierDefinition::weight).sum();
+    if (total <= 0) return 0;
+    return (double)
+            branch.candidates().stream()
+                .filter(d -> d.id().equals(modifierId))
+                .mapToLong(ModifierDefinition::weight)
+                .sum()
+        / total;
   }
 
   private Transition exaltTransition(
