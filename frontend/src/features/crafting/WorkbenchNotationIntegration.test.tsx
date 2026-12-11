@@ -118,7 +118,9 @@ it('places notation below the stash with cost and feedback and prioritizes the s
   const augmentation = currencyButton('Orb of Augmentation')
   act(() => augmentation.focus())
   expect(await screen.findByRole('tooltip')).toHaveTextContent('Exalted Orb')
-  expect(panel.parentElement).toContainElement(screen.getByRole('tooltip'))
+  expect(document.querySelector('.workbench-craft-help')).toContainElement(
+    screen.getByRole('tooltip'),
+  )
   expect(panel).toHaveAttribute('role', 'alert')
   fireEvent.keyDown(document, { key: 'Escape' })
   expect(screen.queryByRole('tooltip')).toBeNull()

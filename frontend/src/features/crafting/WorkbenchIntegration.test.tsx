@@ -197,11 +197,13 @@ it('keeps item controls in the simulation and exposes a separate History tab', a
   expect(
     plane.querySelectorAll('.workbench-special-slots button'),
   ).toHaveLength(3)
-  const controls = plane.querySelector('.workbench-item-controls')!
+  const settings = canvas.querySelector('.workbench-settings-bar')!
+  expect(plane.previousElementSibling).toBe(settings)
+  const controls = settings.querySelector('.workbench-item-controls')!
   for (const name of ['Select base', 'Edit item', 'New craft'])
     expect(controls).toContainElement(screen.getByRole('button', { name }))
   const buttons = document.querySelector('.workbench-film-toolbar')!
-  expect(buttons.previousElementSibling).toBeNull()
+  expect(buttons.previousElementSibling).toHaveClass('bench-item-top__sockets')
   expect(buttons).toContainElement(
     screen.getByRole('button', { name: 'Previous crafting step' }),
   )

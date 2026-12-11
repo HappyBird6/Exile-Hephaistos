@@ -154,16 +154,18 @@ it('restores the workbench affected-option mark at each saved step and clears it
     </QueryClientProvider>
   )
   const rendered = render(view(1))
-  expect(await screen.findByText('+17 to maximum Life')).toHaveAttribute(
-    'data-last-currency-affected',
-  )
+  expect(
+    (await screen.findByText('+17 to maximum Life')).closest(
+      '.item-card__line',
+    ),
+  ).toHaveAttribute('data-last-currency-affected')
   rendered.rerender(view(2))
-  expect(await screen.findByText('+6 to Strength')).toHaveAttribute(
-    'data-last-currency-affected',
-  )
-  expect(screen.getByText('+17 to maximum Life')).not.toHaveAttribute(
-    'data-last-currency-affected',
-  )
+  expect(
+    (await screen.findByText('+6 to Strength')).closest('.item-card__line'),
+  ).toHaveAttribute('data-last-currency-affected')
+  expect(
+    screen.getByText('+17 to maximum Life').closest('.item-card__line'),
+  ).not.toHaveAttribute('data-last-currency-affected')
   rendered.rerender(view(0))
   expect(
     rendered.container.querySelector('[data-last-currency-affected]'),

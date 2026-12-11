@@ -72,7 +72,7 @@ it('shows only a failed-use reason, preserves history and clears it on a new sel
   )
   document.head.append(style)
   const region = document.querySelector<HTMLElement>(
-    '.workbench-feedback-region',
+    '.workbench-stash-column > .workbench-feedback-region',
   )!
   const history = region.previousElementSibling
   expect(history).toHaveClass('wb-session-notation')
@@ -99,7 +99,11 @@ it('shows only a failed-use reason, preserves history and clears it on a new sel
   expect(region.previousElementSibling).toBe(history)
   fireEvent.click(currencyButton('Orb of Transmutation'))
   expect(panel()).toBeNull()
-  expect(document.querySelector('.workbench-feedback-region')).toBe(region)
+  expect(
+    document.querySelector(
+      '.workbench-stash-column > .workbench-feedback-region',
+    ),
+  ).toBe(region)
   expect(region.previousElementSibling).toBe(history)
 })
 
