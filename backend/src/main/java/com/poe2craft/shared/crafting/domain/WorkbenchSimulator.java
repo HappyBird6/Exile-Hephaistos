@@ -1200,7 +1200,7 @@ public final class WorkbenchSimulator {
 
   public Result apply(
       ItemState state, WorkbenchCurrency action, Set<String> activeOmens, RandomGenerator random) {
-    return apply(state, action, activeOmens, random, null);
+    return apply(state, action, activeOmens, random, null, null);
   }
 
   /** A user-selected modifier uses ordinary roll rules; this is explicitly a custom operation. */
@@ -1214,7 +1214,68 @@ public final class WorkbenchSimulator {
         || exaltChoices(state, action, activeOmens).stream()
             .noneMatch(c -> c.modifierId().equals(modifierId)))
       throw new IllegalArgumentException("Choose an eligible Exalted modifier");
-    return apply(state, action, activeOmens, random, modifierId);
+    return apply(state, action, activeOmens, random, modifierId, null);
+  }
+
+  /** 선택한 제거와 추가만 고정하고 일반 카오스의 수치 추첨, 품질 및 징조 처리를 실행한다. */
+  Result applyChosenChaos(
+      ItemState state,
+      WorkbenchCurrency action,
+      Set<String> activeOmens,
+      String removedModifierId,
+      String modifierId,
+      RandomGenerator random) {
+    if (action.baseAction() != CraftingAction.CHAOS
+        || removedModifierId == null
+        || modifierId == null) throw new IllegalArgumentException("Expected a Chaos replacement");
+    return apply(state, action, activeOmens, random, modifierId, removedModifierId);
+  }
+
+  /** 작업대 일반 카오스의 제거 후보와 제거 이후 추가 풀이다. */
+  AbyssCraftingPlan concreteChaosPlan(
+      AbyssCraftingState slots, WorkbenchCurrency action, Set<String> activeOmens) {
+    var item = slots.knownItem();
+    var omens = WorkbenchOmens.parseOmens(activeOmens);
+    var available = availability(item, action, omens);
+    if (!available.available()) return AbyssCraftingPlan.blocked(available.reason());
+    var candidates = removalCandidates(item, action, WorkbenchOmens.matching(action, omens));
+    var branches = new ArrayList<AbyssCraftingPlan.Branch>();
+    for (var modifier : candidates) {
+      var slot =
+          slots.slots().stream()
+              .filter(s -> modifier.equals(s.modifier()))
+              .findFirst()
+              .orElseThrow();
+      var remaining = slots.remove(slot.id(), null, catalog);
+      branches.add(
+          new AbyssCraftingPlan.Branch(
+              slot.id(),
+              1.0 / candidates.size(),
+              remaining,
+              pool(remaining.knownItem(), action, null),
+              false));
+    }
+    return new AbyssCraftingPlan(true, "", branches);
+  }
+
+  /** 현재 카탈로그와 화폐에서 반복 중 붙을 수 있는 옵션의 상한 후보 목록이다. */
+  public List<String> chaosRepeatTargets(ItemState state, WorkbenchCurrency action) {
+    if (action.baseAction() != CraftingAction.CHAOS
+        || state.rarity() != ItemState.Rarity.RARE
+        || !state.conditions().isEmpty()) return List.of();
+    var empty = AbyssCraftingState.withExplicits(state, List.of());
+    return pool(empty, action, null).stream().map(ModifierDefinition::id).toList();
+  }
+
+  /** 훼손 분기를 직접 선택한 후 일반 작업대와 같은 슬롯 교체 및 수치 추첨을 수행한다. */
+  AbyssCraftingState applyChosenAbyssChaos(
+      AbyssCraftingState state,
+      WorkbenchCurrency action,
+      AbyssCraftingPlan.Branch branch,
+      String modifierId,
+      RandomGenerator random) {
+    return abyss.applyPlan(
+        state, action, new AbyssCraftingPlan(true, "", List.of(branch)), random, modifierId);
   }
 
   /**
@@ -1426,7 +1487,8 @@ public final class WorkbenchSimulator {
       WorkbenchCurrency action,
       Set<String> activeOmens,
       RandomGenerator random,
-      String forcedModifierId) {
+      String forcedModifierId,
+      String forcedRemovalId) {
     validate(state);
     if (action == null || random == null)
       throw new IllegalArgumentException("Action and random required");
@@ -1806,7 +1868,13 @@ public final class WorkbenchSimulator {
               basicPlan == null
                   ? removalCandidates(copy(state, rarity, implicits, explicits), action, matched)
                   : basicPlan.removals();
-          var removed = candidates.get(random.nextInt(candidates.size()));
+          var removed =
+              forcedRemovalId == null
+                  ? candidates.get(random.nextInt(candidates.size()))
+                  : candidates.stream()
+                      .filter(candidate -> candidate.modifierId().equals(forcedRemovalId))
+                      .findFirst()
+                      .orElseThrow(() -> new IllegalArgumentException("Ineligible Chaos removal"));
           explicits.remove(removed);
           events.add(new Event("REMOVE", removed.modifierId(), Map.of(), 1.0 / candidates.size()));
           if (basicPlan != null) assumptions.add(basicRemovalAssumption(candidates, action));

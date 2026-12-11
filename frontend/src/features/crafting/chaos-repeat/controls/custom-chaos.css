@@ -1,0 +1,34 @@
+.custom-chaos-modes,
+.custom-chaos-removals {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-block-end: 12px;
+}
+
+.custom-chaos-removals {
+  min-inline-size: 0;
+  border: 1px solid #74603c;
+  padding: 8px;
+}
+
+.custom-chaos-modes button[aria-pressed='true'],
+.custom-chaos-removals button[aria-pressed='true'] {
+  background: #46381e;
+  border-color: #ebcf89;
+}
+
+.custom-exalt-dialog .custom-chaos-condition {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-block-end: 8px;
+}
+
+.custom-exalt-dialog .custom-chaos-condition input {
+  width: auto;
+}
+
+.custom-chaos-condition ~ .modifier-choice-picker {
+  margin-block-start: 12px;
+}

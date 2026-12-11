@@ -131,6 +131,13 @@ import { getLocale, useI18n, uiText, translate } from '../../shared/i18n/i18n'
 import { LocaleSelector } from '../../shared/i18n/LocaleSelector'
 import { localizedAction, sessionCatalystProperty } from './localizedCrafting'
 import { localizedModifierText } from './localizedModifiers'
+import {
+  applyCustomChaos,
+  type CustomChaosChoice,
+} from './chaos-repeat/api/customChaos'
+import type { ChaosRepeatCondition } from './chaos-repeat/api/types'
+import type { ChaosRepeatAction } from './chaos-repeat/chaosRepeatReceipt'
+import { customChaosMessages } from './chaos-repeat/controls/customChaosMessages'
 import { inServiceScope } from './serviceScope'
 import { catalystProjection } from './catalystQuality'
 import type { CatalystQuality } from './catalystQuality'
@@ -553,7 +560,11 @@ function ReadyCraftingPage({
     key: typeof repeatContext
   } | null>(null)
   const [repeatError, setRepeatError] = useState('')
-  const [repeatSettings, setRepeatSettings] = useState({ rank: 0, pattern: '' })
+  const [repeatSettings, setRepeatSettings] = useState({
+    rank: 0,
+    pattern: '',
+    usePattern: true,
+  })
   const [abyssBusy, setAbyssBusy] = useState(false)
   const abyssBusyRef = useRef(false)
   const handleAbyssBusy = useCallback((value: boolean) => {
@@ -625,7 +636,7 @@ function ReadyCraftingPage({
     revision: number
     film: string | null
     cursor: number
-    kind: 'match' | 'limit'
+    kind: 'match' | 'optionMatch' | 'limit'
     uses: number
   } | null>(null)
   const repeatSuccess =
@@ -634,7 +645,7 @@ function ReadyCraftingPage({
     repeatNotice.cursor === filmState.history.cursor
       ? chaosRepeatResultMessage(locale, repeatNotice.kind, repeatNotice.uses)
       : ''
-  const [altHeld, setAltHeld] = useState(false)
+  const [showDetails, setShowDetails] = useState(false)
   const editRequest = useRef<AbortController | null>(null)
   const [editPending, setEditPending] = useState(false)
   const [pendingApplication, setApplying] = useState<{
@@ -646,7 +657,7 @@ function ReadyCraftingPage({
       ? pendingApplication.controller
       : null
   const applyingRequest = useRef<AbortController | null>(null)
-  const pendingCustomExalt = useRef<AbortController | null>(null)
+  const pendingCustomCraft = useRef<AbortController | null>(null)
   const augmentFocusRevision = useRef<number | null>(null)
   const placementRequest = useRef(0)
   const placementPending = useRef(false)
@@ -795,9 +806,9 @@ function ReadyCraftingPage({
   useLayoutEffect(() => {
     latestRepeatContext.current = repeatContext
     return () => {
-      const controller = pendingCustomExalt.current
+      const controller = pendingCustomCraft.current
       if (!controller) return
-      pendingCustomExalt.current = null
+      pendingCustomCraft.current = null
       controller.abort()
       if (applyingRequest.current === controller) applyingRequest.current = null
       setApplying((current) =>
@@ -1161,7 +1172,6 @@ function ReadyCraftingPage({
           document.querySelector('dialog[open]:not(#item-input-panel)'))
       )
         return
-      if (event.key === 'Alt') setAltHeld(true)
       if (event.key === 'Escape') {
         setFailedApplication(null)
         setRepeatNotice(null)
@@ -1176,19 +1186,13 @@ function ReadyCraftingPage({
         setAnnouncement(translate('notice.selection_cleared'))
       }
     }
-    const release = (event: KeyboardEvent) => {
-      if (event.key === 'Alt') setAltHeld(false)
-    }
     const hide = () => {
       setPointer(null)
-      setAltHeld(false)
     }
     window.addEventListener('keydown', cancel)
-    window.addEventListener('keyup', release)
     window.addEventListener('blur', hide)
     return () => {
       window.removeEventListener('keydown', cancel)
-      window.removeEventListener('keyup', release)
       window.removeEventListener('blur', hide)
     }
   }, [inputOpen, mutationLocked, inputMutationLocked])
@@ -1313,7 +1317,7 @@ function ReadyCraftingPage({
     }
     const controller = new AbortController()
     applyingRequest.current = controller
-    pendingCustomExalt.current = controller
+    pendingCustomCraft.current = controller
     setApplying({ controller, revision: request.revision })
     try {
       const applied = await applyCustomExalt(
@@ -1330,7 +1334,7 @@ function ReadyCraftingPage({
       )
         return
       // The response has been accepted. Saving now owns the checkpoint.
-      pendingCustomExalt.current = null
+      pendingCustomCraft.current = null
       const next = recordCraft(
         filmState.history,
         request.context.state,
@@ -1355,20 +1359,94 @@ function ReadyCraftingPage({
       if (!controller.signal.aborted)
         setCustomExaltError(customExaltMessages[locale].error)
     } finally {
-      if (pendingCustomExalt.current === controller)
-        pendingCustomExalt.current = null
+      if (pendingCustomCraft.current === controller)
+        pendingCustomCraft.current = null
       if (applyingRequest.current === controller) applyingRequest.current = null
       setApplying((current) =>
         current?.controller === controller ? null : current,
       )
     }
   }
+  async function confirmCustomChaos(
+    action: ChaosRepeatAction,
+    choice: CustomChaosChoice,
+  ) {
+    if (
+      !initial.data ||
+      !chaosContext ||
+      specialRequest?.kind !== 'repeat' ||
+      !isCurrentCraftContext(specialRequest.key) ||
+      mutationLocked() ||
+      filmState.blockedSaving
+    )
+      return
+    const request = specialRequest
+    const revision = draft.baseRevision
+    const controller = new AbortController()
+    applyingRequest.current = controller
+    pendingCustomCraft.current = controller
+    setApplying({ controller, revision })
+    try {
+      const applied = await applyCustomChaos(
+        chaosContext,
+        action,
+        choice,
+        initial.data,
+        controller.signal,
+      )
+      if (
+        controller.signal.aborted ||
+        applyingRequest.current !== controller ||
+        !isCurrentCraftContext(request.key) ||
+        useItemDraft.getState().baseRevision !== revision
+      )
+        return
+      pendingCustomCraft.current = null
+      const next = recordCraft(
+        filmState.history,
+        chaosContext.state,
+        applied.result,
+        filmId(),
+        initial.data.compatibilityId,
+        applied.abyss ?? undefined,
+      )
+      currentFrame(next)!.customChaos = {
+        removedSlotId: applied.removedSlotId,
+        removed: applied.removedModifierId
+          ? initial.data.modifiers[applied.removedModifierId]!
+          : null,
+        added: initial.data.modifiers[applied.modifierId]!,
+        probability: applied.probability,
+      }
+      if (!(await saveFilms(next, revision, true))) throw Error('Save failed')
+      client.setQueryData(workbenchKey, applied.result)
+      draft.setActiveOmens(applied.result.remainingOmens, revision)
+      setSpecialRequest(null)
+      setSelected(null)
+      setHeld(null)
+      setPointer(null)
+      setAnnouncement(
+        t('craft.applied', { name: customChaosMessages(locale).title }),
+      )
+    } catch {
+      if (!controller.signal.aborted)
+        setRepeatError(customChaosMessages(locale).applyError)
+    } finally {
+      if (pendingCustomCraft.current === controller)
+        pendingCustomCraft.current = null
+      if (applyingRequest.current === controller) applyingRequest.current = null
+      setApplying((current) =>
+        current?.controller === controller ? null : current,
+      )
+    }
+  }
+
   async function apply(
     repeat = false,
     socketSlot?: number,
     augmentId?: string,
     selectedMaterial: Selection | null = selected,
-    pattern?: string,
+    repeatCondition?: ChaosRepeatCondition,
   ) {
     if (mutationLocked() || filmState.blockedSaving) return
     const selection = augmentId
@@ -1407,7 +1485,7 @@ function ReadyCraftingPage({
       return
     }
     const repeatingChaos =
-      pattern !== undefined &&
+      repeatCondition !== undefined &&
       (action === 'CHAOS' ||
         action === 'GREATER_CHAOS' ||
         action === 'PERFECT_CHAOS')
@@ -1460,7 +1538,7 @@ function ReadyCraftingPage({
           activeOmens: abyssRepeat
             ? boneRemainingOmens(draft.activeOmens)
             : [...draft.activeOmens],
-          pattern,
+          ...repeatCondition,
           locale,
           maximumUses: chaosRepeatMaximumUsesLimit,
         }
@@ -1501,15 +1579,23 @@ function ReadyCraftingPage({
           if (!saved) return
           client.setQueryData(['crafting', 'chaos-repeat', revision], result)
           draft.setActiveOmens([...result.remainingOmens, ...dormant], revision)
-          const message = chaosRepeatResultMessage(
-            locale,
+          const matchKind = repeatCondition.targetModifierId
+            ? 'optionMatch'
+            : 'match'
+          const kind =
             result.kind === 'partial'
-              ? 'partial'
+              ? result.failure?.stage === 'STOP_SIGNAL'
+                ? 'stopped'
+                : 'partial'
               : result.termination === 'MATCH'
-                ? 'match'
-                : 'limit',
-            result.actualUses,
-          )
+                ? matchKind
+                : 'limit'
+          const message = [
+            chaosRepeatResultMessage(locale, kind, result.actualUses),
+            result.lastRejection && customChaosMessages(locale).unavailable,
+          ]
+            .filter(Boolean)
+            .join(' ')
           if (result.kind === 'partial') {
             setRepeatError(message)
             failApply(message)
@@ -1518,7 +1604,7 @@ function ReadyCraftingPage({
               revision,
               film: next.active,
               cursor: next.cursor,
-              kind: result.termination === 'MATCH' ? 'match' : 'limit',
+              kind: result.termination === 'MATCH' ? matchKind : 'limit',
               uses: result.actualUses,
             })
             setAnnouncement(message)
@@ -1539,10 +1625,21 @@ function ReadyCraftingPage({
                 : result.kind === 'uncertain'
                   ? 'uncertain'
                   : 'invalid'
-          const message =
+          const summary =
             result.kind === 'rejected' && result.patternError
               ? specialCraftMessages[locale].invalidPattern
-              : chaosRepeatResultMessage(locale, kind)
+              : result.kind === 'no-use' &&
+                  result.failure?.stage === 'STOP_SIGNAL'
+                ? chaosRepeatResultMessage(locale, 'stopped', 0)
+                : chaosRepeatResultMessage(locale, kind)
+          const message = [
+            summary,
+            result.kind === 'no-use' &&
+              result.lastRejection &&
+              customChaosMessages(locale).unavailable,
+          ]
+            .filter(Boolean)
+            .join(' ')
           setRepeatError(message)
           failApply(message)
         }
@@ -2123,7 +2220,7 @@ function ReadyCraftingPage({
                     i >= concrete.implicits.length &&
                     (removalCandidates?.modifiers.includes(m.modifierId) ??
                       false),
-                  text: altHeld ? localizedModifierText(d) : displayText,
+                  text: showDetails ? localizedModifierText(d) : displayText,
                   fractured: 'fractured' in m && Boolean(m.fractured),
                   detail:
                     concrete.catalystQuality ||
@@ -2155,7 +2252,7 @@ function ReadyCraftingPage({
               )
               .sort((a, b) => {
                 const rank = (line: typeof a) =>
-                  !altHeld && line.fractured
+                  !showDetails && line.fractured
                     ? -1
                     : line.kind === 'implicit'
                       ? 0
@@ -2178,24 +2275,52 @@ function ReadyCraftingPage({
     inputOpen,
   ])
   const revealLabel = `${abyssWorkbenchMessages[locale].desecration} ${abyssWorkbenchMessages[locale].reveal}`
+  const workbenchCopy = specialCraftMessages[locale]
+  const chaosContext =
+    initial.data && specialRequest?.kind === 'repeat'
+      ? {
+          state:
+            restoredState ??
+            workbench.data?.state ??
+            mapping.data?.state ??
+            concreteInitial(initial.data),
+          abyss: storedFrame?.abyss,
+          activeOmens: draft.activeOmens,
+        }
+      : null
   const specialSlots = [
     {
       id: 'custom-exalt',
       name: customExaltMessages[locale].title,
       image: '/assets/currency/CurrencyAddModToRare.webp',
       mark: 'C',
+      hint: workbenchCopy.exaltHint,
     },
     {
       id: 'chaos-repeat',
-      name: `${name('Chaos_Orb', currencyNames.Chaos_Orb)} x${chaosRepeatMaximumUsesLimit}`,
+      name: customChaosMessages(locale).title,
       image: '/assets/currency/CurrencyRerollRare.webp',
-      mark: `x${chaosRepeatMaximumUsesLimit}`,
+      mark: 'C',
+      hint: workbenchCopy.repeatHint,
     },
-    { id: revealAction, name: revealLabel, image: '' },
+    {
+      id: revealAction,
+      name: revealLabel,
+      image: '',
+      hint: workbenchCopy.revealHint,
+    },
   ]
+  const specialHint = specialSlots.find((slot) => slot.id === selected?.id)
+  const canApplyFromCard = Boolean(
+    cursor &&
+    !isSelectableAugment(cursor.id) &&
+    canCraft &&
+    !workbenchBusy &&
+    (!film || filmState.history.cursor === film.frames.length - 1),
+  )
   const page = (
     <main
-      className={`craft-page${view === 'support' ? ' craft-page--framed' : ' craft-page--workbench'}`}
+      className={`craft-page ${view === 'support' ? 'craft-page--support' : 'craft-page--workbench'}`}
       onClickCapture={rememberFeedbackAnchor}
       onContextMenuCapture={rememberFeedbackAnchor}
       onDragStartCapture={rememberFeedbackAnchor}
@@ -2308,6 +2433,118 @@ function ReadyCraftingPage({
           <div className="stash-board">
             <div className="stash-viewport">
               <div className="stash-canvas" aria-label={t('ui.currency_stash')}>
+                <div className="workbench-settings-bar">
+                  <div className="workbench-item-controls">
+                    <button
+                      type="button"
+                      className="item-input-toggle"
+                      disabled={workbenchBusy}
+                      ref={baseAnchor}
+                      aria-expanded={leftMenu === 'base'}
+                      aria-controls="workbench-base-picker"
+                      onClick={() => {
+                        if (mutationLocked()) return
+                        const nextBase =
+                          supersededBases[catalogBase] ?? catalogBase
+                        if (nextBase !== baseChoice) {
+                          setBaseRarity(baseStartingRarity(nextBase))
+                          setBaseAffixes([])
+                        }
+                        setBaseChoice(nextBase)
+                        setLeftMenu(leftMenu === 'base' ? null : 'base')
+                      }}
+                    >
+                      {t('ui.select_base')}
+                    </button>
+                    <button
+                      type="button"
+                      ref={inputToggle}
+                      className="item-input-toggle"
+                      disabled={
+                        workbenchBusy || !initial.data || generatedText === null
+                      }
+                      aria-expanded={inputOpen}
+                      aria-controls="item-input-panel"
+                      onClick={(event) => {
+                        if (mutationLocked()) return
+                        inputOpener.current = event.currentTarget
+                        if (inputOpen) {
+                          closeInput()
+                          return
+                        }
+                        invalidateInput()
+                        draft.resetText(generatedText ?? draft.currentText.text)
+                        setEditContext(textContext)
+                        setEditorProblems([])
+                        setInputOpen(true)
+                      }}
+                    >
+                      {t('ui.edit_item')}
+                    </button>
+                    <button
+                      type="button"
+                      className="item-input-toggle"
+                      disabled={workbenchBusy}
+                      onClick={() => {
+                        if (mutationLocked()) return
+                        invalidateInput()
+                        const next = supersededBases[catalogBase] ?? catalogBase
+                        setBaseChoice(next)
+                        setBaseRarity(baseStartingRarity(next))
+                        setBaseLevel(String(catalogLevel))
+                        setBaseAffixes([])
+                        setLeftMenu('base')
+                        setAnnouncement('')
+                        setSelected(null)
+                        setHeld(null)
+                      }}
+                    >
+                      {t('ui.new_craft')}
+                    </button>
+                    <button
+                      type="button"
+                      className="item-input-toggle"
+                      disabled={
+                        workbenchBusy || !film || film.frames.length <= 1
+                      }
+                      onClick={async () => {
+                        if (mutationLocked()) return
+                        invalidateInput()
+                        if (
+                          await commitLibraryHistory(
+                            resetCurrentFilm(filmState.history),
+                          )
+                        ) {
+                          draft.setActiveOmens([])
+                          setObservedPreview(null)
+                          setSelected(null)
+                          setHeld(null)
+                          setAnnouncement('')
+                        }
+                      }}
+                    >
+                      {freshCraftMessages[locale].reset}
+                    </button>
+                  </div>
+                  <div className="workbench-settings-bar__shortcuts">
+                    <span>
+                      <kbd>Q</kbd>, <kbd>E</kbd> · {workbenchCopy.changeStep}
+                    </span>
+                    <button
+                      type="button"
+                      className="item-input-toggle"
+                      aria-label={`Alt · ${workbenchCopy.modifierRanges}`}
+                      aria-pressed={showDetails}
+                      disabled={workbenchBusy}
+                      onClick={() => {
+                        if (!mutationLocked())
+                          setShowDetails((visible) => !visible)
+                      }}
+                    >
+                      Alt
+                    </button>
+                  </div>
+                </div>
                 <div className="stash-canvas__content" ref={simulationCanvas}>
                   <div className="stash-canvas__upper">
                     <div className="currency-catalog">
@@ -2379,12 +2616,13 @@ function ReadyCraftingPage({
                   </div>
                   <div className="workbench-left-controls">
                     <div className="workbench-special-slots">
-                      {specialSlots.map(({ mark, ...slot }) => (
+                      {specialSlots.map((slot) => (
                         <button
                           key={slot.id}
                           type="button"
                           className={`currency-slot ${selected?.id === slot.id ? 'is-selected' : ''}`}
                           aria-label={slot.name}
+                          data-material-tooltip={slot.id}
                           aria-pressed={selected?.id === slot.id}
                           disabled={workbenchBusy}
                           onClick={() => {
@@ -2405,106 +2643,12 @@ function ReadyCraftingPage({
                           ) : (
                             <RevealIcon />
                           )}
-                          {mark && <b aria-hidden="true">{mark}</b>}
+                          {slot.mark && <b aria-hidden="true">{slot.mark}</b>}
                         </button>
                       ))}
                     </div>
-                    <div className="workbench-item-controls">
-                      <button
-                        type="button"
-                        className="item-input-toggle"
-                        disabled={workbenchBusy}
-                        ref={baseAnchor}
-                        aria-expanded={leftMenu === 'base'}
-                        aria-controls="workbench-base-picker"
-                        onClick={() => {
-                          if (mutationLocked()) return
-                          const nextBase =
-                            supersededBases[catalogBase] ?? catalogBase
-                          if (nextBase !== baseChoice) {
-                            setBaseRarity(baseStartingRarity(nextBase))
-                            setBaseAffixes([])
-                          }
-                          setBaseChoice(nextBase)
-                          setLeftMenu(leftMenu === 'base' ? null : 'base')
-                        }}
-                      >
-                        {t('ui.select_base')}
-                      </button>
-                      <button
-                        type="button"
-                        ref={inputToggle}
-                        className="item-input-toggle"
-                        disabled={
-                          workbenchBusy ||
-                          !initial.data ||
-                          generatedText === null
-                        }
-                        aria-expanded={inputOpen}
-                        aria-controls="item-input-panel"
-                        onClick={(event) => {
-                          if (mutationLocked()) return
-                          inputOpener.current = event.currentTarget
-                          if (inputOpen) {
-                            closeInput()
-                            return
-                          }
-                          invalidateInput()
-                          draft.resetText(
-                            generatedText ?? draft.currentText.text,
-                          )
-                          setEditContext(textContext)
-                          setEditorProblems([])
-                          setInputOpen(true)
-                        }}
-                      >
-                        {t('ui.edit_item')}
-                      </button>
-                      <button
-                        type="button"
-                        className="item-input-toggle"
-                        disabled={workbenchBusy}
-                        onClick={() => {
-                          if (mutationLocked()) return
-                          invalidateInput()
-                          const next =
-                            supersededBases[catalogBase] ?? catalogBase
-                          setBaseChoice(next)
-                          setBaseRarity(baseStartingRarity(next))
-                          setBaseLevel(String(catalogLevel))
-                          setBaseAffixes([])
-                          setLeftMenu('base')
-                          setAnnouncement('')
-                          setSelected(null)
-                          setHeld(null)
-                        }}
-                      >
-                        {t('ui.new_craft')}
-                      </button>
-                      <button
-                        type="button"
-                        className="item-input-toggle"
-                        disabled={
-                          workbenchBusy || !film || film.frames.length <= 1
-                        }
-                        onClick={async () => {
-                          if (mutationLocked()) return
-                          invalidateInput()
-                          if (
-                            await commitLibraryHistory(
-                              resetCurrentFilm(filmState.history),
-                            )
-                          ) {
-                            draft.setActiveOmens([])
-                            setObservedPreview(null)
-                            setSelected(null)
-                            setHeld(null)
-                            setAnnouncement('')
-                          }
-                        }}
-                      >
-                        {freshCraftMessages[locale].reset}
-                      </button>
+                    <div className="workbench-craft-help workbench-feedback-region">
+                      <FeedbackTooltipOutlet />
                     </div>
                   </div>
                   <div className="bench-item">
@@ -2575,33 +2719,35 @@ function ReadyCraftingPage({
                           />
                         </button>
                       )}
-                      <div className="bench-item-top__navigation">
-                        {concrete?.augmentSockets != null &&
-                          concrete.augmentSockets > 0 && (
-                            <SocketAugmentSlots
-                              key={
-                                held?.category === 'Augments'
-                                  ? `drag:${held.id}`
-                                  : 'selected'
-                              }
-                              item={concrete}
-                              augmentId={cursor?.id}
-                              draggedAugmentId={
-                                held?.category === 'Augments'
-                                  ? held.id
-                                  : undefined
-                              }
-                              ready={augmentReady}
-                              onInstall={(slot, id) =>
-                                void apply(false, slot, id)
-                              }
-                            />
-                          )}
-                        {!concrete &&
-                          storedFrame &&
-                          !!storedFrame.state.augmentSockets && (
-                            <RecordedSockets item={storedFrame.state} />
-                          )}
+                      <div className="bench-item-top__navigation wb-scrollbar">
+                        <div className="bench-item-top__sockets">
+                          {concrete?.augmentSockets != null &&
+                            concrete.augmentSockets > 0 && (
+                              <SocketAugmentSlots
+                                key={
+                                  held?.category === 'Augments'
+                                    ? `drag:${held.id}`
+                                    : 'selected'
+                                }
+                                item={concrete}
+                                augmentId={cursor?.id}
+                                draggedAugmentId={
+                                  held?.category === 'Augments'
+                                    ? held.id
+                                    : undefined
+                                }
+                                ready={augmentReady}
+                                onInstall={(slot, id) =>
+                                  void apply(false, slot, id)
+                                }
+                              />
+                            )}
+                          {!concrete &&
+                            storedFrame &&
+                            !!storedFrame.state.augmentSockets && (
+                              <RecordedSockets item={storedFrame.state} />
+                            )}
+                        </div>
                         <SessionStepControls
                           film={film}
                           cursor={filmState.history.cursor}
@@ -2611,9 +2757,39 @@ function ReadyCraftingPage({
                       </div>
                     </div>
                     <div
-                      className="bench-item-card wb-scrollbar"
+                      className={`bench-item-card wb-scrollbar${canApplyFromCard ? ' bench-item-card--applicable' : ''}`}
                       tabIndex={0}
-                      aria-label={t('ui.item')}
+                      role="region"
+                      aria-label={t(
+                        canApplyFromCard
+                          ? 'ui.use_selected_currency_on_the_central_item'
+                          : 'ui.item',
+                      )}
+                      onClick={(event) => {
+                        const target = event.target
+                        if (
+                          !canApplyFromCard ||
+                          event.defaultPrevented ||
+                          !(target instanceof Element) ||
+                          !target.closest('.item-card') ||
+                          target.closest(
+                            'button, a, input, select, textarea, label, summary, [role="button"], [role="link"]',
+                          )
+                        )
+                          return
+                        event.stopPropagation()
+                        applySelection(event.shiftKey)
+                      }}
+                      onKeyDown={(event) => {
+                        if (
+                          canApplyFromCard &&
+                          event.target === event.currentTarget &&
+                          (event.key === 'Enter' || event.key === ' ')
+                        ) {
+                          event.preventDefault()
+                          applySelection(event.shiftKey)
+                        }
+                      }}
                     >
                       <>
                         {observedPreview && (
@@ -2658,7 +2834,7 @@ function ReadyCraftingPage({
                                   })),
                               ],
                             }}
-                            showOriginalOrder={altHeld}
+                            showOriginalOrder={showDetails}
                             {...(concrete
                               ? { baseItemId: baseSlugs[catalogBase] }
                               : {})}
@@ -2826,7 +3002,6 @@ function ReadyCraftingPage({
                           </p>
                         </div>
                       )}
-                      <FeedbackTooltipOutlet />
                     </div>
                   </div>
                 </div>
@@ -3233,18 +3408,20 @@ function ReadyCraftingPage({
           }}
         />
       )}
-      {specialRequest?.kind === 'repeat' && (
+      {specialRequest?.kind === 'repeat' && initial.data && chaosContext && (
         <ChaosRepeatDialog
           busy={workbenchPending}
           error={repeatError}
-          rank={repeatSettings.rank}
-          pattern={repeatSettings.pattern}
-          onChange={(rank, pattern) => {
-            setRepeatSettings({ rank, pattern })
+          settings={repeatSettings}
+          context={chaosContext}
+          initial={initial.data}
+          onChange={(settings) => {
+            setRepeatSettings(settings)
             setRepeatError('')
           }}
           onClose={() => setSpecialRequest(null)}
-          onApply={(id, pattern) => {
+          onChoose={(action, choice) => void confirmCustomChaos(action, choice)}
+          onApply={(id, condition) => {
             if (!isCurrentCraftContext(specialRequest.key)) return
             const currency = currencies.find((currency) => currency.id === id)!
             void apply(
@@ -3252,7 +3429,7 @@ function ReadyCraftingPage({
               undefined,
               undefined,
               { ...currency, name: currencyNames[id] },
-              pattern,
+              condition,
             )
           }}
         />
@@ -3353,6 +3530,11 @@ function ReadyCraftingPage({
         enabled={view === 'workbench'}
         priorityMaterialId={cursor?.id ?? null}
         priorityAnchor={feedbackAnchor}
+        priorityMaterialHint={
+          specialHint && !customExaltRequest && !specialRequest
+            ? { materialId: specialHint.id, text: specialHint.hint }
+            : null
+        }
         contextKey={feedbackContextKey}
         interactionLocked={workbenchBusy}
         isInteractionLocked={mutationLocked}

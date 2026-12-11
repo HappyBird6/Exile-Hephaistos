@@ -142,7 +142,22 @@ public final class ChaosRepeatProtocol {
       Set<String> activeOmens,
       String pattern,
       String locale,
-      int maximumUses) {
+      int maximumUses,
+      String targetModifierId) {
+    /** 기존 정규식 호출은 옵션 조건 없이 해석한다. */
+    public Input(
+        String requestId,
+        String requestSha256,
+        State state,
+        WorkbenchCurrency action,
+        Set<String> activeOmens,
+        String pattern,
+        String locale,
+        int maximumUses) {
+      this(
+          requestId, requestSha256, state, action, activeOmens, pattern, locale, maximumUses, null);
+    }
+
     public Input {
       activeOmens = Set.copyOf(activeOmens);
     }

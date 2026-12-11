@@ -396,9 +396,6 @@
   cursor: pointer;
 }
 @media (min-width: 1100px) {
-  .craft-start.craft-start {
-    margin-inline: -46px;
-  }
   .craft-start .goal-filter {
     padding-inline: 12px;
   }

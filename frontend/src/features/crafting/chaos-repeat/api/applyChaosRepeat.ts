@@ -51,9 +51,13 @@ export async function applyChaosRepeat(
       maximumUses < repeatContract.minimumUses ||
       maximumUses > chaosRepeatMaximumUsesLimit ||
       !locales.includes(snapshot.locale) ||
-      typeof snapshot.pattern !== 'string' ||
-      snapshot.pattern.length === 0 ||
-      snapshot.pattern.length > repeatContract.patternLength ||
+      (snapshot.targetModifierId === undefined
+        ? typeof snapshot.pattern !== 'string' ||
+          snapshot.pattern.length === 0 ||
+          snapshot.pattern.length > repeatContract.patternLength
+        : snapshot.pattern !== undefined ||
+          typeof snapshot.targetModifierId !== 'string' ||
+          !Object.hasOwn(catalog.modifiers, snapshot.targetModifierId)) ||
       !Array.isArray(snapshot.activeOmens) ||
       !Array.from(snapshot.activeOmens).every(
         (id) => typeof id === 'string' && omenIds.has(id),

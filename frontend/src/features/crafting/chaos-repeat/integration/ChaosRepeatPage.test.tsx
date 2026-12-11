@@ -43,8 +43,8 @@ function show() {
     </QueryClientProvider>,
   )
 }
-const controls = () => screen.getByRole('dialog', { name: 'Chaos repeat mode' })
-const toggle = () => screen.getByRole('button', { name: 'Chaos Orb x1000' })
+const controls = () => screen.getByRole('dialog', { name: 'Custom Chaos Orb' })
+const toggle = () => screen.getByRole('button', { name: 'Custom Chaos Orb' })
 const slot = () =>
   screen.getByRole('button', {
     name: 'Use selected currency on the central item',
@@ -59,15 +59,18 @@ const craftingCalls = () =>
 it('opens from the item, cancels without applying and restores item focus', async () => {
   show()
   const before = localStorage.getItem(historyStorageKey)
-  expect(toggle()).toHaveTextContent('x1000')
+  expect(toggle()).toHaveTextContent('C')
   fireEvent.click(toggle())
   expect(toggle()).toHaveAttribute('aria-pressed', 'true')
   expect(screen.queryByRole('dialog')).toBeNull()
   const item = slot()
   act(() => item.focus())
   fireEvent.click(item)
-  expect(within(controls()).getByRole('combobox')).toHaveDisplayValue(
-    'Chaos Orb',
+  expect(
+    within(controls()).getByRole('button', { name: 'Chaos Orb' }),
+  ).toHaveAttribute('aria-pressed', 'true')
+  fireEvent.click(
+    within(controls()).getByRole('button', { name: 'Greater Chaos Orb' }),
   )
   expect(within(controls()).getByRole('button', { name: 'Use' })).toBeDisabled()
   fireEvent.change(
@@ -81,6 +84,13 @@ it('opens from the item, cancels without applying and restores item focus', asyn
   expect(screen.queryByRole('dialog')).toBeNull()
   expect(localStorage.getItem(historyStorageKey)).toBe(before)
   expect(craftingCalls()).toHaveLength(0)
+  fireEvent.click(item)
+  expect(
+    within(controls()).getByRole('button', { name: 'Greater Chaos Orb' }),
+  ).toHaveAttribute('aria-pressed', 'true')
+  expect(
+    within(controls()).getByRole('textbox', { name: 'Pattern' }),
+  ).toHaveValue('^.+Life$')
 })
 
 it('replaces the repeat selection and sends ordinary Chaos through single crafting', async () => {

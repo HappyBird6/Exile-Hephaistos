@@ -22,6 +22,7 @@ import { rulesetHeaders, verifyRulesetResponse } from './rulesetIdentity'
 import type { ConcreteItem, WorkbenchAction } from './workbenchApi'
 import type { Definition, Initial } from './craftingApi'
 import { specialCraftMessages } from './item-slot/specialCraftMessages'
+import { ModifierChoicePicker } from './item-slot/ModifierChoicePicker'
 import { UnrevealedRune } from './abyss-workbench/UnrevealedRune'
 import { abyssWorkbenchMessages } from './abyss-workbench/messages'
 
@@ -612,20 +613,34 @@ export function AbyssPanel({
   if (compact && directSelection) {
     if (state && !hiddenSlots.length) return null
     const copy = abyssWorkbenchMessages[locale]
-    const candidate = draft.candidates[0]
+    const draftCandidate = draft.candidates[0]
+    const definition = candidateDefinitions.find(
+      (entry) => entry.id === draftCandidate?.modifierId,
+    )
+    const candidate = definition ? draftCandidate : null
+    const unavailable = busy || eligible.isFetching || eligible.isError
+    const validRolls =
+      definition?.stats?.every(({ id, min, max }) => {
+        const value = candidate?.values[id]
+        return (
+          value !== undefined &&
+          Number.isSafeInteger(value) &&
+          value >= min &&
+          value <= max
+        )
+      }) ?? true
     const choose = (id: string) => {
-      const d = initial.modifiers[id]
+      const d = candidateDefinitions.find((entry) => entry.id === id)
+      if (!d || unavailable) return
       draft.edit({
         candidates: [
-          d
-            ? {
-                modifierId: d.id,
-                values: Object.fromEntries(
-                  (d.stats ?? []).map((stat) => [stat.id, stat.min]),
-                ),
-                fractured: false,
-              }
-            : null,
+          {
+            modifierId: d.id,
+            values: Object.fromEntries(
+              (d.stats ?? []).map((stat) => [stat.id, stat.min]),
+            ),
+            fractured: false,
+          },
           null,
           null,
         ],
@@ -668,49 +683,27 @@ export function AbyssPanel({
             {eligible.isSuccess && !candidateDefinitions.length && (
               <p>{specialCraftMessages[locale].noReveal}</p>
             )}
-            <div className="abyss-reveal-picker__choice">
-              <select
-                aria-label={directCopy[1]}
-                value={candidate?.modifierId ?? ''}
-                disabled={busy || eligible.isFetching}
-                onChange={(event) => choose(event.target.value)}
-              >
-                <option value="">—</option>
-                {candidateDefinitions.map((d) => (
-                  <option key={d.id} value={d.id}>
-                    {label(d)}
-                  </option>
-                ))}
-              </select>
-              <button
-                type="button"
-                disabled={
-                  busy ||
-                  !candidate ||
-                  !eligible.data?.includes(candidate.modifierId) ||
-                  eligible.isFetching
-                }
-                onClick={() =>
-                  submit('select', { slotId: selected.id, candidate })
-                }
-              >
-                {directCopy[2]}
-              </button>
-            </div>
+            <ModifierChoicePicker
+              key={selected.id}
+              label={directCopy[1]!}
+              candidates={candidateDefinitions}
+              disabled={unavailable}
+              selection={{
+                mode: 'tier',
+                value: candidate?.modifierId ?? null,
+                onSelect: choose,
+              }}
+            />
             <div className="abyss-reveal-picker__rolls">
               {candidate &&
-                initial.modifiers[candidate.modifierId]?.stats?.map((stat) => {
-                  const divisor = modifierRollDivisor(
-                    initial.modifiers[candidate.modifierId]!,
-                    stat.id,
-                  )
+                definition &&
+                definition.stats?.map((stat) => {
+                  const divisor = modifierRollDivisor(definition, stat.id)
                   return (
                     <input
                       key={stat.id}
                       type="number"
-                      aria-label={label(
-                        initial.modifiers[candidate.modifierId]!,
-                      )}
+                      aria-label={label(definition)}
                       title={`${stat.min / divisor}–${stat.max / divisor}`}
                       min={stat.min / divisor}
                       max={stat.max / divisor}
@@ -738,6 +731,17 @@ export function AbyssPanel({
                   )
                 })}
             </div>
+            <button
+              className="abyss-reveal-picker__apply"
+              type="button"
+              disabled={unavailable || !candidate || !validRolls}
+              onClick={() => {
+                if (candidate && validRolls && !unavailable)
+                  submit('select', { slotId: selected.id, candidate })
+              }}
+            >
+              {directCopy[2]}
+            </button>
           </fieldset>
         )}
       </div>

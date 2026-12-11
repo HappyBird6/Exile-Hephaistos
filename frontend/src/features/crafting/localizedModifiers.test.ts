@@ -9,6 +9,7 @@ import reveal from './manualRevealDefinitions.json'
 import { locales } from '../../shared/i18n/i18n'
 import type { Definition } from './craftingApi'
 import {
+  localizedModifierChoiceText,
   localizedModifierText,
   localizedModifierValueLabel,
   modifierTranslationStatus,
@@ -32,6 +33,20 @@ function definition(id: keyof typeof catalog.definitions): Definition {
 }
 
 describe('verified modifier display templates', () => {
+  it('keeps compound placeholders and exact reveal decimals in picker labels', () => {
+    const compound = definition('stocky-mitts:prefix:oyster-s')
+    expect(localizedModifierChoiceText(compound, 'en', true)).toBe(
+      '#% increased Armour\n+# to maximum Life',
+    )
+    expect(localizedModifierChoiceText(compound, 'en')).toContain('+(7—10)')
+    const precise = definition(
+      'reveal:AbyssModRadiusJewelPrefixRegeneratePercentLifePerSecond',
+    )
+    expect(localizedModifierChoiceText(precise, 'en')).toContain('(0.03-0.07)%')
+    expect(localizedModifierChoiceText(precise, 'es')).toContain('(0,03-0,07)%')
+    expect(localizedModifierChoiceText(precise, 'en', true)).toContain('#%')
+  })
+
   it('renders a copied Brigand Mace roll as an effect on the item card', () => {
     const implicit = definition('brigand-mace:implicit:break-armour')
     const values = { flat_armour_break_on_hit: 20 }

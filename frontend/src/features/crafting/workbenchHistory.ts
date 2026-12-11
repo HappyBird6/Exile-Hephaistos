@@ -11,7 +11,7 @@ import { supportsConcreteStateShape } from './workbenchStateShape'
 import { isWorkbenchJewel, reviewedBasicJewel } from './basicJewel'
 import { verifiedCatalystQuality } from './catalystQuality'
 import { maximumQuality, qualityLimitMatches } from './qualityLimit'
-import type { Initial } from './craftingApi'
+import type { Definition, Initial } from './craftingApi'
 import type { AppliedItem, ConcreteItem } from './workbenchApi'
 import {
   baseWorkbenchAction,
@@ -173,6 +173,12 @@ export type Frame = {
   abyss?: AbyssState
   manual?: { rulesetIdentity: string; action: string; consumedOmens?: string[] }
   customExalt?: { modifierId: string; probability: number }
+  customChaos?: {
+    removedSlotId: string
+    removed: Definition | null
+    added: Definition
+    probability: number
+  }
   chaosRepeat?: ChaosRepeatMetadata
   chaosRepeatWitness?: ChaosRepeatWitness
 }

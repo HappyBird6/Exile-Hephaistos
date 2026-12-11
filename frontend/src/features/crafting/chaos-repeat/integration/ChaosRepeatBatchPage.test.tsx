@@ -43,6 +43,7 @@ let client: QueryClient
 let requests: ChaosRepeatRequest[]
 let paths: string[]
 let manualReply: ((body: string) => Promise<Response>) | undefined
+let customReplies: number
 let reply: (
   request: ChaosRepeatRequest,
   body: string,
@@ -59,6 +60,7 @@ beforeEach(() => {
   requests = []
   paths = []
   manualReply = undefined
+  customReplies = 0
   reply = (request, body) => batchResponse(positive(request, body))
   vi.stubGlobal('crypto', webcrypto)
   vi.stubGlobal('fetch', (input: RequestInfo | URL, init?: RequestInit) => {
@@ -66,6 +68,60 @@ beforeEach(() => {
     paths.push(url)
     if (url.endsWith('/abyss/select') && manualReply)
       return manualReply(init!.body as string)
+    if (url.endsWith('/custom-chaos/choices'))
+      return Promise.resolve(
+        batchResponse({
+          status: 'READY',
+          reason: '',
+          repeatTargets: ['p', 's'],
+          removals: [
+            {
+              slotId: 'prefix-0',
+              modifierId: 'p',
+              side: 'PREFIX',
+              probability: 0.25,
+              additions: [{ modifierId: 's', probability: 0.08 }],
+            },
+          ],
+        }),
+      )
+    if (url.endsWith('/custom-chaos/apply')) {
+      customReplies++
+      const request = JSON.parse(init!.body as string)
+      const modifier = {
+        modifierId: request.modifierId,
+        values: { strength: 6 },
+      }
+      const removed = {
+        kind: 'REMOVE',
+        modifierId: 'p',
+        values: {},
+        selectionProbability: 0.25,
+      }
+      const added = { ...modifier, kind: 'ADD', selectionProbability: 0.08 }
+      return Promise.resolve(
+        batchResponse({
+          removedSlotId: request.slotId,
+          removedModifierId: 'p',
+          modifierId: request.modifierId,
+          probability: 0.02,
+          abyss: null,
+          result: {
+            applied: true,
+            action: request.action,
+            state: { ...request.state, explicits: [modifier] },
+            snapshotId: request.state.snapshotId,
+            reason: '',
+            ruleVersion: 'test',
+            ledgerVersion: 'test',
+            events: [removed, added],
+            assumptions: [],
+            consumedOmens: [],
+            remainingOmens: request.activeOmens,
+          },
+        }),
+      )
+    }
     if (url.endsWith('/chaos-repeat')) {
       const body = init!.body as string
       const request = JSON.parse(body) as ChaosRepeatRequest
@@ -103,6 +159,8 @@ function seed(kind: 'CONCRETE' | 'ABYSS' = 'CONCRETE') {
 }
 function positive(request: ChaosRepeatRequest, body: string, uses = 3) {
   const value = envelopeFor(request, body)
+  if (request.targetModifierId)
+    value.requestBinding.matcherVersion = 'chaos-repeat-modifier-family-v1'
   const consumed = request.activeOmens.includes('Omen_of_Sinistral_Erasure')
     ? ['Omen_of_Sinistral_Erasure']
     : []
@@ -115,6 +173,69 @@ function positive(request: ChaosRepeatRequest, body: string, uses = 3) {
   value.lastAppliedWitness!.consumedOmens = uses === 1 ? consumed : []
   return value
 }
+
+it('keeps the regex text but sends only the selected family when its checkbox is off', async () => {
+  show()
+  configure()
+  let dialog = controlRegion()
+  const pattern = within(dialog).getByRole('textbox', { name: 'Pattern' })
+  fireEvent.change(pattern, { target: { value: '(invalid and unchanged' } })
+  fireEvent.click(
+    within(dialog).getByRole('checkbox', { name: 'Use a regular expression' }),
+  )
+  expect(pattern).toBeDisabled()
+  fireEvent.click(
+    await within(dialog).findByRole('button', { name: '+# to maximum Life' }),
+  )
+  submitRepeat()
+  await finished()
+  expect(requests[0]).toMatchObject({ targetModifierId: 'p' })
+  expect(requests[0]).not.toHaveProperty('pattern')
+  fireEvent.click(repeatSlot())
+  fireEvent.click(slot())
+  dialog = controlRegion()
+  expect(within(dialog).getByRole('textbox', { name: 'Pattern' })).toHaveValue(
+    '(invalid and unchanged',
+  )
+})
+
+it('opens the same C Chaos dialog from the card and stores one exact replacement at its natural odds', async () => {
+  show()
+  fireEvent.click(repeatSlot())
+  const card = document.querySelector('.bench-item-card article')!
+  fireEvent.click(card)
+  const dialog = controlRegion()
+  fireEvent.click(
+    within(dialog).getByRole('button', { name: 'Choose replacement' }),
+  )
+  fireEvent.click(
+    await within(dialog).findByRole('button', {
+      name: '+(10—20) to maximum Life',
+    }),
+  )
+  fireEvent.click(
+    within(dialog).getByRole('button', { name: '+# to Strength' }),
+  )
+  fireEvent.click(
+    within(dialog).getByRole('button', { name: 'T1 +(5—8) to Strength' }),
+  )
+  expect(within(dialog).getByText('2%')).toBeVisible()
+  const submit = within(dialog).getByRole('button', { name: 'Apply' })
+  act(() => {
+    fireEvent.click(submit)
+    fireEvent.click(submit)
+  })
+  await waitFor(() =>
+    expect(currentFrame(stored())?.customChaos?.probability).toBe(0.02),
+  )
+  expect(customReplies).toBe(1)
+  expect(requests).toHaveLength(0)
+  expect(currentFilm(stored())!.frames).toHaveLength(2)
+  expect(currentFrame(stored())?.state.explicits).toEqual([
+    { modifierId: 's', values: { strength: 6 } },
+  ])
+  expect(currentFrame(stored())?.chaosRepeat).toBeUndefined()
+})
 function show() {
   return render(
     <QueryClientProvider client={client}>
@@ -125,6 +246,10 @@ function show() {
 const slot = () => document.querySelector<HTMLButtonElement>('.item-slot')!
 const controlRegion = () =>
   document.querySelector<HTMLDialogElement>('dialog.custom-exalt-dialog[open]')!
+const gradeButton = (id: ChaosRepeatCurrencyId) =>
+  controlRegion().querySelectorAll('.craft-grade-picker button')[
+    chaosRepeatCurrencyIds.indexOf(id)
+  ]!
 const stored = () => new LocalFilmRepository(localStorage).load()
 const notation = () =>
   document.querySelector<HTMLElement>('.wb-session-notation')!
@@ -135,12 +260,13 @@ const repeatSlot = () =>
 function configure(id: ChaosRepeatCurrencyId = 'Chaos_Orb') {
   fireEvent.click(repeatSlot())
   fireEvent.click(slot())
-  fireEvent.change(controlRegion().querySelector('select')!, {
-    target: { value: String(chaosRepeatCurrencyIds.indexOf(id)) },
-  })
-  fireEvent.change(controlRegion().querySelector('input')!, {
-    target: { value: '.' },
-  })
+  fireEvent.click(gradeButton(id))
+  fireEvent.change(
+    controlRegion().querySelector('input:not([type="checkbox"])')!,
+    {
+      target: { value: '.' },
+    },
+  )
 }
 const submitRepeat = () =>
   fireEvent.click(controlRegion().querySelector('button[type="submit"]')!)
@@ -463,10 +589,13 @@ it('reopens after the limit and repeats with the same grade and pattern', async 
 
   fireEvent.click(repeatSlot())
   fireEvent.click(slot())
-  expect(controlRegion().querySelector('select')).toHaveDisplayValue(
-    'Perfect Chaos Orb',
+  expect(gradeButton('Perfect_Chaos_Orb')).toHaveAttribute(
+    'aria-pressed',
+    'true',
   )
-  expect(controlRegion().querySelector('input')).toHaveValue('.')
+  expect(
+    controlRegion().querySelector('input:not([type="checkbox"])'),
+  ).toHaveValue('.')
   submitRepeat()
   await waitFor(() => expect(currentFilm(stored())!.frames).toHaveLength(3))
   expect(requests).toHaveLength(2)
@@ -614,9 +743,9 @@ it('shows server regex validation beside the input without recording a step', as
   expect(input).toHaveAttribute('aria-invalid', 'true')
   expect(localStorage.getItem(historyStorageKey)).toBe(before)
   expect(requests).toHaveLength(1)
-  fireEvent.change(within(dialog).getByRole('combobox'), {
-    target: { value: '1' },
-  })
+  fireEvent.click(
+    within(dialog).getByRole('button', { name: 'Greater Chaos Orb' }),
+  )
   expect(input).toHaveAttribute('aria-invalid', 'false')
 })
 
@@ -665,8 +794,10 @@ it('locks the dialog and crafting controls during a repeat, even for duplicate s
   })
   await waitFor(() => expect(requests).toHaveLength(1))
   expect(controlRegion()).toHaveAttribute('aria-busy', 'true')
-  expect(controlRegion().querySelector('input')).toBeDisabled()
-  expect(controlRegion().querySelector('select')).toBeDisabled()
+  expect(
+    controlRegion().querySelector('input:not([type="checkbox"])'),
+  ).toBeDisabled()
+  expect(gradeButton('Chaos_Orb')).toBeDisabled()
   expect(
     within(controlRegion()).getByRole('button', { name: 'Cancel' }),
   ).toBeDisabled()
@@ -820,11 +951,15 @@ it('blocks a same-event Chaos request while Abyss selection owns the mutation, t
   await waitFor(() => expect(reveal).toBeEnabled())
   fireEvent.click(reveal)
   fireEvent.click(slot())
-  const candidate = await screen.findByRole('combobox', {
+  const candidate = await screen.findByRole('group', {
     name: 'Choose modifier',
   })
-  await within(candidate).findByRole('option', { name: /Strength/ })
-  fireEvent.change(candidate, { target: { value: 's' } })
+  fireEvent.click(
+    await within(candidate).findByRole('button', { name: '+# to Strength' }),
+  )
+  fireEvent.click(
+    within(candidate).getByRole('button', { name: 'T1 +(5—8) to Strength' }),
+  )
   const manualButton = screen.getByRole('button', {
     name: 'Apply chosen modifier',
   })

@@ -154,7 +154,9 @@ it('shows touch descriptions and routes missing-image and removal-candidate titl
   expect(
     within(screen.getByRole('tooltip')).getByRole('link', { name: 'PoE2DB' }),
   ).toBeVisible()
-  const candidate = screen.getByText('Candidate modifier')
+  const candidate = screen
+    .getByText('Candidate modifier')
+    .closest('.item-card__line')!
   expect(candidate).not.toHaveAttribute('title')
   expect(candidate).toHaveAttribute('tabindex', '0')
   fireEvent.focusIn(candidate)
@@ -199,10 +201,9 @@ it('keeps standalone tooltip compatibility without a manual workbench destinatio
   expect(
     document.querySelector('.workbench-feedback-region'),
   ).not.toContainElement(screen.getByRole('tooltip'))
-  expect(screen.getByText('Candidate modifier')).toHaveAttribute(
-    'title',
-    translate('omen.candidate_title'),
-  )
+  expect(
+    screen.getByText('Candidate modifier').closest('.item-card__line'),
+  ).toHaveAttribute('title', translate('omen.candidate_title'))
 })
 
 it(
