@@ -519,10 +519,10 @@ it('lists compact reveal candidates and keeps the historical checkpoint immutabl
       ([, event]) => event.operation !== 'restore',
     ),
   ).toHaveLength(0)
-  await screen.findByRole('option', { name: /maximum Life/ })
-  fireEvent.change(screen.getByRole('combobox', { name: 'Choose modifier' }), {
-    target: { value: 'life' },
-  })
+  fireEvent.click(
+    await screen.findByRole('button', { name: '+# to maximum Life' }),
+  )
+  fireEvent.click(screen.getByRole('button', { name: 'T1 +# to maximum Life' }))
   fireEvent.click(screen.getByRole('button', { name: 'Apply chosen modifier' }))
   await waitFor(() =>
     expect(onTransition).toHaveBeenCalledWith(
@@ -562,7 +562,7 @@ it('lists compact reveal candidates and keeps the historical checkpoint immutabl
     </QueryClientProvider>,
   )
   expect(
-    await screen.findByRole('option', { name: /maximum Life/ }),
+    await screen.findByRole('button', { name: '+# to maximum Life' }),
   ).toBeVisible()
   rewound.unmount()
   client.clear()

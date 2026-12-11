@@ -66,8 +66,11 @@ it('opens from the item, cancels without applying and restores item focus', asyn
   const item = slot()
   act(() => item.focus())
   fireEvent.click(item)
-  expect(within(controls()).getByRole('combobox')).toHaveDisplayValue(
-    'Chaos Orb',
+  expect(
+    within(controls()).getByRole('button', { name: 'Chaos Orb' }),
+  ).toHaveAttribute('aria-pressed', 'true')
+  fireEvent.click(
+    within(controls()).getByRole('button', { name: 'Greater Chaos Orb' }),
   )
   expect(within(controls()).getByRole('button', { name: 'Use' })).toBeDisabled()
   fireEvent.change(
@@ -81,6 +84,13 @@ it('opens from the item, cancels without applying and restores item focus', asyn
   expect(screen.queryByRole('dialog')).toBeNull()
   expect(localStorage.getItem(historyStorageKey)).toBe(before)
   expect(craftingCalls()).toHaveLength(0)
+  fireEvent.click(item)
+  expect(
+    within(controls()).getByRole('button', { name: 'Greater Chaos Orb' }),
+  ).toHaveAttribute('aria-pressed', 'true')
+  expect(
+    within(controls()).getByRole('textbox', { name: 'Pattern' }),
+  ).toHaveValue('^.+Life$')
 })
 
 it('replaces the repeat selection and sends ordinary Chaos through single crafting', async () => {

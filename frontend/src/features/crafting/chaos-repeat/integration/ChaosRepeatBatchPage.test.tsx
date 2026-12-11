@@ -125,6 +125,10 @@ function show() {
 const slot = () => document.querySelector<HTMLButtonElement>('.item-slot')!
 const controlRegion = () =>
   document.querySelector<HTMLDialogElement>('dialog.custom-exalt-dialog[open]')!
+const gradeButton = (id: ChaosRepeatCurrencyId) =>
+  controlRegion().querySelectorAll('.craft-grade-picker button')[
+    chaosRepeatCurrencyIds.indexOf(id)
+  ]!
 const stored = () => new LocalFilmRepository(localStorage).load()
 const notation = () =>
   document.querySelector<HTMLElement>('.wb-session-notation')!
@@ -135,9 +139,7 @@ const repeatSlot = () =>
 function configure(id: ChaosRepeatCurrencyId = 'Chaos_Orb') {
   fireEvent.click(repeatSlot())
   fireEvent.click(slot())
-  fireEvent.change(controlRegion().querySelector('select')!, {
-    target: { value: String(chaosRepeatCurrencyIds.indexOf(id)) },
-  })
+  fireEvent.click(gradeButton(id))
   fireEvent.change(controlRegion().querySelector('input')!, {
     target: { value: '.' },
   })
@@ -463,8 +465,9 @@ it('reopens after the limit and repeats with the same grade and pattern', async 
 
   fireEvent.click(repeatSlot())
   fireEvent.click(slot())
-  expect(controlRegion().querySelector('select')).toHaveDisplayValue(
-    'Perfect Chaos Orb',
+  expect(gradeButton('Perfect_Chaos_Orb')).toHaveAttribute(
+    'aria-pressed',
+    'true',
   )
   expect(controlRegion().querySelector('input')).toHaveValue('.')
   submitRepeat()
@@ -614,9 +617,9 @@ it('shows server regex validation beside the input without recording a step', as
   expect(input).toHaveAttribute('aria-invalid', 'true')
   expect(localStorage.getItem(historyStorageKey)).toBe(before)
   expect(requests).toHaveLength(1)
-  fireEvent.change(within(dialog).getByRole('combobox'), {
-    target: { value: '1' },
-  })
+  fireEvent.click(
+    within(dialog).getByRole('button', { name: 'Greater Chaos Orb' }),
+  )
   expect(input).toHaveAttribute('aria-invalid', 'false')
 })
 
@@ -666,7 +669,7 @@ it('locks the dialog and crafting controls during a repeat, even for duplicate s
   await waitFor(() => expect(requests).toHaveLength(1))
   expect(controlRegion()).toHaveAttribute('aria-busy', 'true')
   expect(controlRegion().querySelector('input')).toBeDisabled()
-  expect(controlRegion().querySelector('select')).toBeDisabled()
+  expect(gradeButton('Chaos_Orb')).toBeDisabled()
   expect(
     within(controlRegion()).getByRole('button', { name: 'Cancel' }),
   ).toBeDisabled()
@@ -820,11 +823,15 @@ it('blocks a same-event Chaos request while Abyss selection owns the mutation, t
   await waitFor(() => expect(reveal).toBeEnabled())
   fireEvent.click(reveal)
   fireEvent.click(slot())
-  const candidate = await screen.findByRole('combobox', {
+  const candidate = await screen.findByRole('group', {
     name: 'Choose modifier',
   })
-  await within(candidate).findByRole('option', { name: /Strength/ })
-  fireEvent.change(candidate, { target: { value: 's' } })
+  fireEvent.click(
+    await within(candidate).findByRole('button', { name: '+# to Strength' }),
+  )
+  fireEvent.click(
+    within(candidate).getByRole('button', { name: 'T1 +(5—8) to Strength' }),
+  )
   const manualButton = screen.getByRole('button', {
     name: 'Apply chosen modifier',
   })

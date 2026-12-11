@@ -1,6 +1,11 @@
 import { useI18n } from '../../../shared/i18n/i18n'
 import { currencyNames } from '../currencyNames'
+import { currencies } from '../currencies'
+import type { CurrencyRank } from '../custom-exalt/messages'
 import { specialCraftMessages } from './specialCraftMessages'
+import './craft-choice-picker.css'
+
+const grades: readonly CurrencyRank[] = ['I', 'II', 'III']
 
 export function CurrencyGradeSelect({
   ids,
@@ -8,24 +13,40 @@ export function CurrencyGradeSelect({
   disabled,
   onChange,
 }: {
-  ids: readonly (keyof typeof currencyNames)[]
+  ids: readonly [
+    keyof typeof currencyNames,
+    keyof typeof currencyNames,
+    keyof typeof currencyNames,
+  ]
   rank: number
   disabled: boolean
   onChange: (rank: number) => void
 }) {
   const { locale, name } = useI18n()
   return (
-    <select
+    <div
+      className="craft-grade-picker"
+      role="group"
       aria-label={specialCraftMessages[locale].grade}
-      disabled={disabled}
-      value={rank}
-      onChange={(event) => onChange(Number(event.target.value))}
     >
       {ids.map((id, index) => (
-        <option value={index} key={id}>
-          {name(id, currencyNames[id])}
-        </option>
+        <button
+          type="button"
+          key={id}
+          aria-label={name(id, currencyNames[id])}
+          aria-pressed={rank === index}
+          disabled={disabled}
+          onClick={() => {
+            if (rank !== index) onChange(index)
+          }}
+        >
+          <img
+            src={currencies.find((currency) => currency.id === id)?.image}
+            alt=""
+          />
+          <span aria-hidden="true">{grades[index]}</span>
+        </button>
       ))}
-    </select>
+    </div>
   )
 }

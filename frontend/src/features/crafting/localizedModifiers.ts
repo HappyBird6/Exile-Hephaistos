@@ -2,6 +2,7 @@ import { modifierTemplates as catalog } from '../../shared/i18n/localeData'
 import { getLocale } from '../../shared/i18n/i18n'
 import type { Locale } from '../../shared/i18n/i18n'
 import type { Definition } from './craftingApi'
+import { modifierSummary } from './outcomeGroups'
 import { rolledText } from './workbenchApi'
 import {
   formatAttributeNumber,
@@ -122,6 +123,30 @@ export function modifierTranslationStatus(
   return locale === 'en' || verifiedTemplate(definition, locale)
     ? 'VERIFIED'
     : 'ENGLISH_FALLBACK'
+}
+
+/** Keep the exact published decimals and mask only the verified numeric spans. */
+export function localizedModifierChoiceText(
+  definition: Definition,
+  locale: Locale,
+  summary = false,
+): string {
+  const verified = verifiedTemplate(definition, locale)
+  if (!verified)
+    return summary
+      ? modifierSummary(definition.text, definition.stats)
+      : definition.text
+  const { binding, translation } = verified
+  const decimal = new Intl.NumberFormat(locale)
+    .formatToParts(1.1)
+    .find((part) => part.type === 'decimal')!.value
+  return translation.template.replace(/\{v(\d+)\}/g, (token, index: string) => {
+    const value = binding.values[Number(index)]
+    if (value === undefined) return token
+    return summary
+      ? modifierSummary(value).replace(/\d+(?:\.\d+)?/g, '#')
+      : value.replace(/(?<=\d)\.(?=\d)/g, decimal)
+  })
 }
 
 /** Mark the edited value in its verified effect sentence, without internal IDs. */
