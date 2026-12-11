@@ -2907,7 +2907,7 @@ function ReadyCraftingPage({
             </div>
             <div className="bench-lower">
               <ModifierPoolPanel
-                key={`${catalogBase}:${catalogLevel}:${initial.data?.rulesetIdentity ?? ''}`}
+                key={`${draft.baseRevision}:${catalogBase}:${catalogLevel}:${initial.data?.rulesetIdentity ?? ''}`}
                 catalog={
                   !imported.pending &&
                   (!storedFrame || restoredValid) &&

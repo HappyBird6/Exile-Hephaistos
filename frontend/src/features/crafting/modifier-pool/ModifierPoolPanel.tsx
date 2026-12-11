@@ -1,4 +1,6 @@
 import { modifierPoolKey } from './poolQuery'
+import type { ModifierPoolSnapshot } from './poolQuery'
+import { cachedPool } from './poolSnapshots'
 import { useVisible } from '../../../shared/useVisible'
 import { performanceSettings } from '../../../shared/performance'
 import { effectiveDefinitions } from '../augmentRules'
@@ -47,10 +49,11 @@ export function ModifierPoolPanel({
   const [query, setQuery] = useState('')
   const [mode, setMode] = useState<ModifierPoolMode>('dynamic')
   const state = item ?? (catalog ? concreteInitial(catalog) : undefined)
-  const ordinaryPending =
-    state != null && release.pendingPoolBaseIds.includes(state.baseItemId)
+  const requestState =
+    mode === 'static' && catalog ? concreteInitial(catalog) : state
   const { ref, visible: inViewport } = useVisible<HTMLElement>()
-  const identity = JSON.stringify(modifierPoolKey(catalog, state, mode))
+  const key = modifierPoolKey(catalog, state, mode)
+  const identity = JSON.stringify(key)
   const [settled, setSettled] = useState(identity)
   useEffect(() => {
     const timer = setTimeout(
@@ -59,35 +62,71 @@ export function ModifierPoolPanel({
     )
     return () => clearTimeout(timer)
   }, [identity])
-  const reference = useQuery({
-    queryKey: modifierPoolKey(catalog, state, mode),
-    queryFn: ({ signal }) =>
-      loadModifierPools(
+  const reference = useQuery<ModifierPoolSnapshot>({
+    queryKey: key,
+    queryFn: async ({ signal }) => ({
+      catalog: catalog!,
+      state: requestState!,
+      mode,
+      reference: await loadModifierPools(
         catalog!,
-        mode === 'static' ? concreteInitial(catalog!) : state!,
+        requestState!,
         mode === 'dynamic',
         signal,
       ),
+    }),
+    initialData: () => {
+      if (!catalog || !requestState || loading) return undefined
+      const reference = cachedPool(
+        requestState,
+        mode === 'dynamic',
+        catalog.rulesetIdentity,
+      )
+      return reference
+        ? { catalog, state: requestState, mode, reference }
+        : undefined
+    },
+    placeholderData: (previous) =>
+      !loading &&
+      catalog &&
+      requestState &&
+      previous?.mode === mode &&
+      previous.catalog.rulesetIdentity === catalog.rulesetIdentity &&
+      previous.state.baseItemId === requestState.baseItemId &&
+      previous.state.snapshotId === requestState.snapshotId &&
+      previous.state.itemLevel === requestState.itemLevel
+        ? previous
+        : undefined,
     enabled:
-      !!catalog && !!state && !loading && inViewport && identity === settled,
+      !!catalog &&
+      !!requestState &&
+      !loading &&
+      inViewport &&
+      identity === settled,
     retry: false,
     staleTime: Infinity,
     gcTime: performanceSettings.referenceRetentionMs,
   })
+  const snapshot =
+    !loading && catalog && !reference.isError ? reference.data : undefined
+  const refreshing =
+    !!snapshot && (reference.isPlaceholderData || reference.isFetching)
   const pending = loading || (!!catalog && reference.isPending)
+  const ordinaryPending =
+    state != null && release.pendingPoolBaseIds.includes(state.baseItemId)
   const sides = useMemo(
     () =>
-      catalog && reference.data
+      snapshot
         ? modifierPoolSections(
             {
-              ...catalog,
+              ...snapshot.catalog,
               modifiers: effectiveDefinitions(
-                state!,
-                catalog.modifiers,
-                mode === 'static',
+                snapshot.state,
+                snapshot.catalog.modifiers,
+                snapshot.mode === 'static',
               ),
             },
-            reference.data,
+            snapshot.reference,
           ).map((side) => ({
             ...side,
             groups: side.groups
@@ -119,12 +158,13 @@ export function ModifierPoolPanel({
               .sort((a, b) => {
                 // Each section shares one denominator, so eligible weight orders
                 // probabilities without rounding ties in displayed percentages.
-                const chanceOrder = mode === 'dynamic' ? b.weight - a.weight : 0
+                const chanceOrder =
+                  snapshot.mode === 'dynamic' ? b.weight - a.weight : 0
                 return chanceOrder || a.label.localeCompare(b.label, locale)
               }),
           }))
         : [],
-    [catalog, locale, reference.data, state, mode],
+    [snapshot, locale],
   )
   const number = useMemo(() => new Intl.NumberFormat(locale), [locale])
   const percent = useMemo(
@@ -146,11 +186,16 @@ export function ModifierPoolPanel({
     query.normalize('NFC').trim().toLocaleLowerCase(locale),
   )
   const visibleSides = sides.filter((side) => side.affix === affix)
-  const source = catalog?.metadata.sourceUrl
+  const source = (snapshot?.catalog ?? catalog)?.metadata.sourceUrl
   const sourceUrl =
     source && /^https:\/\/poe2db\.tw\//.test(source) ? source : null
   return (
     <section ref={ref} className="modifier-pool" aria-labelledby={titleId}>
+      {refreshing && (
+        <div className="modifier-pool__refresh">
+          <span role="status">{text.refreshing}</span>
+        </div>
+      )}
       <header className="modifier-pool__header">
         <div>
           <h2 id={titleId}>{text.title}</h2>
@@ -200,7 +245,7 @@ export function ModifierPoolPanel({
             aria-label={text.search}
             placeholder={text.search}
             value={query}
-            disabled={!catalog || pending || reference.isError}
+            disabled={!catalog}
             onChange={(event) => setQuery(event.target.value)}
           />
           {sourceUrl && (
@@ -220,7 +265,7 @@ export function ModifierPoolPanel({
           {releaseMessages[locale].pool}
         </p>
       )}
-      {pending || !catalog || reference.isError ? (
+      {!snapshot ? (
         <p className="modifier-pool__status" role="status">
           {pending ? text.loading : text.unavailable}
           {reference.isError && catalog && (
@@ -231,7 +276,7 @@ export function ModifierPoolPanel({
         </p>
       ) : (
         <>
-          <div className="modifier-pool__columns">
+          <div className="modifier-pool__columns" aria-busy={refreshing}>
             {visibleSides.map((side) => {
               const published =
                 side.kind === 'ordinary' &&
@@ -239,7 +284,7 @@ export function ModifierPoolPanel({
                 [
                   'POE2DB_AS_PUBLISHED',
                   'POE2DB_WITH_MODELED_PLACEHOLDERS',
-                ].includes(catalog.metadata.weightPolicy ?? '')
+                ].includes(snapshot.catalog.metadata.weightPolicy ?? '')
               const unavailable =
                 side.kind === 'essence' ? '—' : text.unpublished
               const category = side.kind === 'ordinary' ? '' : text[side.kind]

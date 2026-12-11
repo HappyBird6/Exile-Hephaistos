@@ -27,6 +27,7 @@ type Messages = {
   empty: string
   noMatch: string
   loading: string
+  refreshing: string
   unavailable: string
   effect: string
   basis: string
@@ -70,6 +71,7 @@ export const modifierPoolMessages: Record<Locale, Messages> = {
     empty: 'No modifiers at this item level.',
     noMatch: 'No matching modifiers.',
     loading: 'Loading modifiers…',
+    refreshing: 'Updating modifiers…',
     unavailable: 'Modifier data is unavailable for this item.',
     unpublished: 'Not published',
   },
@@ -108,6 +110,7 @@ export const modifierPoolMessages: Record<Locale, Messages> = {
     empty: '이 아이템 레벨에 해당하는 옵션이 없습니다.',
     noMatch: '일치하는 옵션이 없습니다.',
     loading: '옵션을 불러오는 중…',
+    refreshing: '옵션 갱신 중…',
     unavailable: '이 장비의 옵션 정보를 불러올 수 없습니다.',
     unpublished: '미공개',
   },
@@ -145,6 +148,7 @@ export const modifierPoolMessages: Record<Locale, Messages> = {
     empty: '此物品等级没有可用词缀。',
     noMatch: '没有匹配的词缀。',
     loading: '正在加载词缀…',
+    refreshing: '正在更新词缀…',
     unavailable: '无法获取此物品的词缀信息。',
     unpublished: '未公开',
   },
@@ -182,6 +186,7 @@ export const modifierPoolMessages: Record<Locale, Messages> = {
     empty: '此物品等級沒有可用詞綴。',
     noMatch: '沒有符合的詞綴。',
     loading: '正在載入詞綴…',
+    refreshing: '正在更新詞綴…',
     unavailable: '無法取得此物品的詞綴資訊。',
     unpublished: '未公開',
   },
@@ -220,6 +225,7 @@ export const modifierPoolMessages: Record<Locale, Messages> = {
     empty: 'このアイテムレベルのモッドはありません。',
     noMatch: '一致するモッドはありません。',
     loading: 'モッドを読み込み中…',
+    refreshing: 'モッドを更新中…',
     unavailable: 'この装備のモッド情報を取得できません。',
     unpublished: '非公開',
   },
@@ -258,6 +264,7 @@ export const modifierPoolMessages: Record<Locale, Messages> = {
     empty: 'No hay modificadores para este nivel de objeto.',
     noMatch: 'No hay modificadores coincidentes.',
     loading: 'Cargando modificadores…',
+    refreshing: 'Actualizando modificadores…',
     unavailable:
       'La información de modificadores de este objeto no está disponible.',
     unpublished: 'No publicado',
@@ -298,6 +305,7 @@ export const modifierPoolMessages: Record<Locale, Messages> = {
     empty: 'На этом уровне предмета модификаторов нет.',
     noMatch: 'Нет соответствующих модификаторов.',
     loading: 'Загрузка модификаторов…',
+    refreshing: 'Обновление модификаторов…',
     unavailable: 'Данные модификатора для этого предмета недоступны.',
     unpublished: 'Не опубликовано',
   },
@@ -336,6 +344,7 @@ export const modifierPoolMessages: Record<Locale, Messages> = {
     empty: 'ไม่มีม็อดในเลเวลไอเทมนี้',
     noMatch: 'ไม่มีม็อดที่ตรงกัน',
     loading: 'กำลังโหลดม็อด...',
+    refreshing: 'กำลังอัปเดตม็อด…',
     unavailable: 'ไม่มีข้อมูลม็อดสำหรับไอเทมนี้',
     unpublished: 'ไม่ได้เผยแพร่',
   },
