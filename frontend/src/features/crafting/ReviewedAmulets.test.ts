@@ -97,7 +97,7 @@ for (const key of keys)
     ).toBe(true)
     expect(
       verifiedCatalystQuality(
-        { ...state, catalystQuality: { type: 'REAVER', amount: 41 } },
+        { ...state, catalystQuality: { type: 'REAVER', amount: 51 } },
         { [d.id]: d },
       ),
     ).toBe(false)

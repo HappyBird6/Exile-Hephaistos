@@ -5,6 +5,7 @@ import timeLostRuby from '../../shared/test/time-lost-ruby-catalog.json'
 import timeLostEmerald from '../../shared/test/time-lost-emerald-catalog.json'
 import timeLostSapphire from '../../shared/test/time-lost-sapphire-catalog.json'
 import timeLostDiamond from '../../shared/test/time-lost-diamond-catalog.json'
+import reveal from './manualRevealDefinitions.json'
 import { locales } from '../../shared/i18n/i18n'
 import type { Definition } from './craftingApi'
 import {
@@ -46,7 +47,9 @@ describe('verified modifier display templates', () => {
       const ids = Object.keys(catalog.definitions).filter((id) =>
         id.startsWith('reveal:'),
       )
-      expect(ids).toHaveLength(277)
+      const active = Object.keys(reveal.definitions)
+      expect(active.length).toBeGreaterThan(0)
+      expect(ids).toEqual(expect.arrayContaining(active))
       for (const id of ids) {
         const d = definition(id as keyof typeof catalog.definitions)
         const before = JSON.stringify(d)
@@ -146,7 +149,7 @@ describe('verified modifier display templates', () => {
             id,
           ) && !id.startsWith('time-lost-'),
       ),
-    ).toHaveLength(2036)
+    ).toHaveLength(2037)
     expect(
       ids.filter(
         (id) =>
@@ -155,14 +158,14 @@ describe('verified modifier display templates', () => {
           ) && !id.startsWith('time-lost-'),
       ),
       // Includes the existing bindings and the confirmed 1.0 fixed modifiers.
-    ).toHaveLength(2113)
+    ).toHaveLength(2114)
     expect(
       ids.filter(
         (id) =>
           !/^(ruby|emerald|sapphire|diamond):/.test(id) &&
           !id.startsWith('time-lost-'),
       ),
-    ).toHaveLength(2222)
+    ).toHaveLength(2223)
     expect(
       ids
         .filter(

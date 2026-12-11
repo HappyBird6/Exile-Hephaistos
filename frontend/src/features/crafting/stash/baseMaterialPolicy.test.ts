@@ -46,24 +46,40 @@ describe('base material policy', () => {
     [bases['breach-ring'].id, 40],
     [bases['refined-breach-ring'].id, 45],
   ] as const)(
-    'accepts an applied catalyst at the higher cap for %s',
+    'preserves applied quality while enforcing a lower cap on new crafts for %s',
     (base, cap) => {
       const state = {
         ...concreteInitial(initialFixture),
         baseItemId: base,
         catalystQuality: { type: 'REAVER' as const, amount: cap },
       }
-      expect(maximumQuality(state, {})).toBe(cap)
+      expect(maximumQuality(state, {})).toBe(20)
       expect(verifiedCatalystQuality(state, {})).toBe(true)
+      expect(
+        verifiedCatalystQuality(
+          { ...state, catalystQuality: { type: 'REAVER', amount: 20 } },
+          {},
+        ),
+      ).toBe(true)
     },
   )
 
   it('keeps all globally selectable materials until a base is actually selected', () => {
     for (const entry of materials)
       expect(supportsBaseMaterial(entry)).toBe(true)
-    expect(
-      materials.filter((m) => m.category === 'Augments' && visibilityPolicy(m)),
-    ).toHaveLength(244)
+    const visible = materials.filter(
+      (m) => m.category === 'Augments' && visibilityPolicy(m),
+    )
+    expect(visible.map((m) => m.id)).toEqual(
+      expect.arrayContaining([
+        'Perfect_Desert_Rune',
+        'Tempered_Rune',
+        'Soul_Core_of_Xopec',
+      ]),
+    )
+    expect(visible.map((m) => m.id)).toContain('Lesser_Desert_Rune')
+    expect(visible.map((m) => m.id)).not.toContain('Greater_Desert_Rune')
+    expect(new Set(visible.map((m) => m.id)).size).toBe(visible.length)
   })
   it('preserves an unclassified legacy base without guessing its target groups', () => {
     expect(

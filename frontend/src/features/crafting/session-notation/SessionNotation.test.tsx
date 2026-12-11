@@ -210,7 +210,7 @@ describe('icon-based session notation', () => {
         icon.getAttribute('data-material-tooltip'),
       ),
     ).toEqual([...consumed, 'Exalted_Orb'])
-    expect(row.textContent).toBe('1.+')
+    expect(row.textContent).toBe('1.')
     expect(
       row.querySelector('.wb-session-notation__rank svg'),
     ).toBeInTheDocument()

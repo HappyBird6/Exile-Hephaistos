@@ -3,6 +3,7 @@ import ruby from '../../shared/test/ruby-catalog.json'
 import emerald from '../../shared/test/emerald-catalog.json'
 import diamond from '../../shared/test/diamond-catalog.json'
 import sapphire from '../../shared/test/sapphire-catalog.json'
+import reveal from './manualRevealDefinitions.json'
 import type { Definition } from './craftingApi'
 import type { ConcreteItem } from './workbenchApi'
 import { reviewedBasicJewel, jewelCapacity } from './basicJewel'
@@ -61,9 +62,11 @@ it('validates per-base Crafted identity, expanded slots, preserved overflow and 
   for (const [base, c] of Object.entries(catalogs)) {
     const families = new Set<string>(),
       ids: string[] = []
-    for (const d of c.modifiers)
+    const available = (reveal.bases as Record<string, string[]>)[
+      c.base.id
+    ]!.map((id) => (reveal.definitions as Record<string, Definition>)[id]!)
+    for (const d of available)
       if (
-        d.weight > 0 &&
         d.affixType === 'PREFIX' &&
         !d.familyIds.some((f) => families.has(f)) &&
         ids.length < 3
@@ -71,17 +74,28 @@ it('validates per-base Crafted identity, expanded slots, preserved overflow and 
         ids.push(d.id)
         d.familyIds.forEach((f) => families.add(f))
       }
-    const suffix = c.modifiers.find(
+    const suffix = available.find(
       (d) =>
-        d.weight > 0 &&
-        d.affixType === 'SUFFIX' &&
-        !d.familyIds.some((f) => families.has(f)),
+        d.affixType === 'SUFFIX' && !d.familyIds.some((f) => families.has(f)),
     )!
-    const expanded = state(c, [
-      ...ids,
-      suffix.id,
-      base + ':crafted:CraftedJewelAdditionalPrefixAllowed',
-    ])
+    const grant = c.modifiers.find(
+      (d) => d.id === base + ':crafted:CraftedJewelAdditionalPrefixAllowed',
+    )!
+    const selected = [...ids, suffix.id].map((id) =>
+      available.find((d) => d.id === id)!,
+    )
+    const expanded = {
+      ...state(c, [grant.id]),
+      explicits: [...selected, grant].map((d) => ({
+        modifierId: d.id,
+        values: Object.fromEntries(d.stats!.map((s) => [s.id, s.min])),
+      })),
+      desecrated: selected.map((d, i) => ({
+        id: 'confirmed-' + i,
+        modifierId: d.id,
+        side: d.affixType as 'PREFIX' | 'SUFFIX',
+      })),
+    }
     expect(reviewedBasicJewel(expanded)).toBe(true)
     expect(jewelCapacity(expanded, 'PREFIX')).toBe(3)
     const overflow = {
@@ -95,7 +109,9 @@ it('validates per-base Crafted identity, expanded slots, preserved overflow and 
     const initial = {
       metadata: c.metadata,
       state: overflow,
-      modifiers: Object.fromEntries(c.modifiers.map((d) => [d.id, d])),
+      modifiers: Object.fromEntries(
+        [...c.modifiers, ...selected].map((d) => [d.id, d]),
+      ),
     } as unknown as Initial
     expect(verifiedHistoryState(overflow, initial)).toBe(true)
     expect(

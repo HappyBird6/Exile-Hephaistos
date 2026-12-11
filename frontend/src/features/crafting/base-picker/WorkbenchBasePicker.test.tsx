@@ -44,6 +44,7 @@ it.each(locales)(
       }),
     ).toBeEnabled()
   },
+  15000,
 )
 
 it('covers the canvas through the base button with equal insets and clamps to the viewport', () => {

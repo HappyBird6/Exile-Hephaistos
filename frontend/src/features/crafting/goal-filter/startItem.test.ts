@@ -4,6 +4,7 @@ import { concreteInitial } from '../workbenchApi'
 import type { ConcreteItem } from '../workbenchApi'
 import type { Definition, Initial } from '../craftingApi'
 import jewelDefinitions from '../basicJewelDefinitions.json'
+import reveal from '../manualRevealDefinitions.json'
 import { baseClass, baseSlugs, newBaseSelectionAllowed } from '../baseRegistry'
 import { topBase } from '../topBases'
 import {
@@ -17,8 +18,7 @@ import {
 } from './startItem'
 
 it('offers every reviewed registry base exactly once with its canonical class and name', () => {
-  expect(startBases).toHaveLength(175)
-  expect(new Set(startBases.map(([key]) => key)).size).toBe(175)
+  expect(new Set(startBases.map(([key]) => key)).size).toBe(startBases.length)
   expect(startBases.map(([key]) => key).sort()).toEqual(
     Object.keys(baseSlugs).filter(newBaseSelectionAllowed).sort(),
   )
@@ -45,37 +45,35 @@ const ruby: Initial = {
     baseItemId: 'Metadata/Items/Jewels/JewelStr',
     implicits: [],
   },
-  modifiers: Object.fromEntries(
-    Object.entries(jewelDefinitions)
-      .filter(([, d]) => d.baseItemId === 'Metadata/Items/Jewels/JewelStr')
-      .map(([id, d]) => [
+  modifiers: {
+    ...Object.fromEntries(
+      reveal.bases['Metadata/Items/Jewels/JewelStr'].map((id) => [
         id,
-        {
-          id,
-          name: id,
-          text: id,
-          tier: 1,
-          affixType: d.affixType,
-          familyIds: d.familyIds,
-          stats: d.stats,
-          layer: 'EXPLICIT',
-          tags: d.crafted ? ['crafted'] : [],
-        },
+        (reveal.definitions as Record<string, Definition>)[id]!,
       ]),
-  ) as Record<string, Definition>,
+    ),
+    ...(Object.fromEntries(
+      Object.entries(jewelDefinitions)
+        .filter(([, d]) => d.baseItemId === 'Metadata/Items/Jewels/JewelStr')
+        .map(([id, d]) => [
+          id,
+          {
+            id,
+            name: id,
+            text: id,
+            tier: 1,
+            affixType: d.affixType,
+            familyIds: d.familyIds,
+            stats: d.stats,
+            layer: 'EXPLICIT',
+            tags: d.crafted ? ['crafted'] : [],
+          },
+        ]),
+    ) as Record<string, Definition>),
+  },
 }
 function add(item: ConcreteItem, definition: Definition): ConcreteItem {
-  return {
-    ...item,
-    rarity: 'RARE',
-    explicits: [
-      ...item.explicits,
-      {
-        modifierId: definition.id,
-        values: Object.fromEntries(definition.stats!.map((s) => [s.id, s.min])),
-      },
-    ],
-  }
+  return appendStartModifier({ ...item, rarity: 'RARE' }, definition)
 }
 function ordinary(initial: Initial, item: ConcreteItem, side: string) {
   return eligibleStartModifiers(initial, item).find(

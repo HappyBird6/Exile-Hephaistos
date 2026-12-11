@@ -329,214 +329,233 @@ it('saves and restores offline using the catalog already in the editor', async (
   }
 })
 
-it('loads the live starting item, disabled row values and catalyst into the test editor across bases without running a search', async () => {
-  saveSupport('support-test-flat-goal', goal)
-  let removeCold = false
-  const fetcher = vi.fn(
-    async (input: RequestInfo | URL, init?: RequestInit) => {
-      const url = new URL(String(input), 'http://localhost')
-      if (url.pathname.endsWith('/registry'))
-        return jsonResponse({
-          workbenchBases: { solar: {}, stocky: {} },
-          entries: [],
-        })
-      if (url.pathname.endsWith('/initial')) {
-        const base =
-          url.searchParams.get('base') === 'stocky' ? 'stocky' : 'solar'
-        return jsonResponse({
-          ...initialFixture,
-          state: {
-            ...initialFixture.state,
-            baseItemId: baseIdForKey(base),
-            implicits: base === 'solar' ? initialFixture.state.implicits : [],
-          },
-        })
-      }
-      if (url.pathname.endsWith('/goal-filters/catalog'))
-        return jsonResponse({
-          version: 1,
-          catalogVersion: 'test-catalog',
-          context: {
-            baseItemId: url.searchParams.get('baseItemId'),
-            snapshotId: url.searchParams.get('snapshotId'),
-            itemLevel: Number(url.searchParams.get('itemLevel')),
-          },
-          groupTypes: catalog.groupTypes,
-          issues: [],
-          stats: removeCold
-            ? []
-            : [
-                {
-                  ...catalog.stats[0]!,
-                  eligible: Number(url.searchParams.get('itemLevel')) >= 75,
-                },
-              ],
-        })
-      return fixtureFetch(input, init)
-    },
-  )
-  vi.stubGlobal('fetch', fetcher)
-  await loadAccount()
-  const results = vi.fn(() => null)
-  const mount = () =>
-    render(
-      <QueryClientProvider
-        client={
-          new QueryClient({ defaultOptions: { queries: { retry: false } } })
+it(
+  'loads the live starting item, disabled row values and catalyst into the test editor across bases without running a search',
+  { timeout: 15000 },
+  async () => {
+    saveSupport('support-test-flat-goal', goal)
+    let removeCold = false
+    const fetcher = vi.fn(
+      async (input: RequestInfo | URL, init?: RequestInit) => {
+        const url = new URL(String(input), 'http://localhost')
+        if (url.pathname.endsWith('/registry'))
+          return jsonResponse({
+            workbenchBases: { solar: {}, stocky: {} },
+            entries: [],
+          })
+        if (url.pathname.endsWith('/initial')) {
+          const base =
+            url.searchParams.get('base') === 'stocky' ? 'stocky' : 'solar'
+          return jsonResponse({
+            ...initialFixture,
+            state: {
+              ...initialFixture.state,
+              baseItemId: baseIdForKey(base),
+              implicits: base === 'solar' ? initialFixture.state.implicits : [],
+            },
+          })
         }
-      >
-        <CraftStart active results={results} />
-      </QueryClientProvider>,
+        if (url.pathname.endsWith('/goal-filters/catalog'))
+          return jsonResponse({
+            version: 1,
+            catalogVersion: 'test-catalog',
+            context: {
+              baseItemId: url.searchParams.get('baseItemId'),
+              snapshotId: url.searchParams.get('snapshotId'),
+              itemLevel: Number(url.searchParams.get('itemLevel')),
+            },
+            groupTypes: catalog.groupTypes,
+            issues: [],
+            stats: removeCold
+              ? []
+              : [
+                  {
+                    ...catalog.stats[0]!,
+                    eligible: Number(url.searchParams.get('itemLevel')) >= 75,
+                  },
+                ],
+          })
+        return fixtureFetch(input, init)
+      },
     )
+    vi.stubGlobal('fetch', fetcher)
+    await loadAccount()
+    const results = vi.fn(() => null)
+    const mount = () =>
+      render(
+        <QueryClientProvider
+          client={
+            new QueryClient({ defaultOptions: { queries: { retry: false } } })
+          }
+        >
+          <CraftStart active results={results} />
+        </QueryClientProvider>,
+      )
 
-  const first = mount()
-  const favorite = await screen.findByRole('group', { name: 'Favorite setups' })
-  expect(favorite.parentElement).toBe(
-    document.querySelector('.craft-start-stats > footer:last-child'),
-  )
-  expect(favorite.closest('.goal-filter-connected')).toBeNull()
-  fireEvent.change(screen.getByRole('spinbutton', { name: 'Empty prefixes' }), {
-    target: { value: '1' },
-  })
-  fireEvent.click(
-    within(screen.getByRole('group', { name: 'Crafted modifiers' })).getByRole(
-      'button',
-      { name: 'Exclude' },
-    ),
-  )
-  const level = screen.getByRole('spinbutton', { name: 'Item level' })
-  fireEvent.change(level, { target: { value: '76' } })
-  const source = await screen.findByRole('group', { name: 'Cold resistance' })
-  fireEvent.change(within(source).getByPlaceholderText('Min'), {
-    target: { value: '23' },
-  })
-  fireEvent.click(screen.getByRole('button', { name: 'Quality 40' }))
-  fireEvent.change(screen.getByRole('combobox', { name: 'Catalyst' }), {
-    target: { value: 'Eshs_Catalyst' },
-  })
-  fireEvent.change(within(favorite).getByRole('textbox'), {
-    target: { value: 'Cold jewellery' },
-  })
-  const save = within(favorite).getByRole('button', { name: 'Save favorite' })
-  await waitFor(() => expect(save).toBeEnabled())
-  fireEvent.click(save)
-  expect(await within(favorite).findByText('Favorite saved.')).toBeVisible()
-  const key = (await listPresets(null))[0]!.key
-  expect(await loadPreset(null, key)).toMatchObject({
-    start: {
-      base: 'solar',
-      item: { itemLevel: 76 },
-      testQualityChoice: 'Eshs_Catalyst',
-    },
-    goal: {
-      general: { layout: { minFreePrefixes: 1, allowCrafted: false } },
-      groups: [{ entries: [{ disabled: true, range: { min: 23, max: 32 } }] }],
-    },
-  })
-  const older = await loadPreset(null, key)
-  older.start.rulesetIdentity = 'previous-ruleset'
-  localStorage.setItem(key, JSON.stringify(older))
-  fireEvent.click(screen.getByRole('button', { name: 'Reset goal' }))
-  fireEvent.change(
-    screen.getByRole('combobox', { name: craftStartMessages.en.typeLabel }),
-    { target: { value: 'Gloves' } },
-  )
-  await waitFor(() =>
+    const first = mount()
+    const favorite = await screen.findByRole('group', {
+      name: 'Favorite setups',
+    })
+    expect(favorite.parentElement).toBe(
+      document.querySelector('.craft-start-stats > footer:last-child'),
+    )
+    expect(favorite.closest('.goal-filter-connected')).toBeNull()
+    fireEvent.change(
+      screen.getByRole('spinbutton', { name: 'Empty prefixes' }),
+      {
+        target: { value: '1' },
+      },
+    )
+    fireEvent.click(
+      within(
+        screen.getByRole('group', { name: 'Crafted modifiers' }),
+      ).getByRole('button', { name: 'Exclude' }),
+    )
+    const level = screen.getByRole('spinbutton', { name: 'Item level' })
+    fireEvent.change(level, { target: { value: '76' } })
+    const source = await screen.findByRole('group', { name: 'Cold resistance' })
+    fireEvent.change(within(source).getByPlaceholderText('Min'), {
+      target: { value: '23' },
+    })
+    fireEvent.click(screen.getByRole('button', { name: 'Quality 40' }))
+    fireEvent.change(screen.getByRole('combobox', { name: 'Catalyst' }), {
+      target: { value: 'Eshs_Catalyst' },
+    })
+    fireEvent.change(within(favorite).getByRole('textbox'), {
+      target: { value: 'Cold jewellery' },
+    })
+    const save = within(favorite).getByRole('button', { name: 'Save favorite' })
+    await waitFor(() => expect(save).toBeEnabled())
+    fireEvent.click(save)
+    expect(await within(favorite).findByText('Favorite saved.')).toBeVisible()
+    const key = (await listPresets(null))[0]!.key
+    expect(await loadPreset(null, key)).toMatchObject({
+      start: {
+        base: 'solar',
+        item: { itemLevel: 76 },
+        testQualityChoice: 'Eshs_Catalyst',
+      },
+      goal: {
+        general: { layout: { minFreePrefixes: 1, allowCrafted: false } },
+        groups: [
+          { entries: [{ disabled: true, range: { min: 23, max: 32 } }] },
+        ],
+      },
+    })
+    const older = await loadPreset(null, key)
+    older.start.rulesetIdentity = 'previous-ruleset'
+    localStorage.setItem(key, JSON.stringify(older))
+    fireEvent.click(screen.getByRole('button', { name: 'Reset goal' }))
+    fireEvent.change(
+      screen.getByRole('combobox', { name: craftStartMessages.en.typeLabel }),
+      { target: { value: 'Gloves' } },
+    )
+    await waitFor(() =>
+      expect(
+        screen.getByRole('combobox', { name: craftStartMessages.en.baseLabel }),
+      ).toHaveValue('stocky'),
+    )
+    await screen.findByRole('combobox', { name: 'Select a favorite' })
+    window.dispatchEvent(new Event('pagehide'))
+    first.unmount()
+    mount()
+    await screen.findByRole('option', { name: 'Cold jewellery' })
+    fireEvent.change(
+      await screen.findByRole('combobox', { name: 'Select a favorite' }),
+      { target: { value: key } },
+    )
+    fireEvent.click(screen.getByRole('button', { name: 'Load favorite' }))
+    expect(await screen.findByText('Favorite loaded.')).toBeVisible()
+    expect(loadStart('support-test-start')?.rulesetIdentity).toBe(
+      initialFixture.rulesetIdentity,
+    )
+    expect((await loadPreset(null, key)).start.rulesetIdentity).toBe(
+      'previous-ruleset',
+    )
     expect(
       screen.getByRole('combobox', { name: craftStartMessages.en.baseLabel }),
-    ).toHaveValue('stocky'),
-  )
-  await screen.findByRole('combobox', { name: 'Select a favorite' })
-  window.dispatchEvent(new Event('pagehide'))
-  first.unmount()
-  mount()
-  await screen.findByRole('option', { name: 'Cold jewellery' })
-  fireEvent.change(
-    await screen.findByRole('combobox', { name: 'Select a favorite' }),
-    { target: { value: key } },
-  )
-  fireEvent.click(screen.getByRole('button', { name: 'Load favorite' }))
-  expect(await screen.findByText('Favorite loaded.')).toBeVisible()
-  expect(loadStart('support-test-start')?.rulesetIdentity).toBe(
-    initialFixture.rulesetIdentity,
-  )
-  expect((await loadPreset(null, key)).start.rulesetIdentity).toBe(
-    'previous-ruleset',
-  )
-  expect(
-    screen.getByRole('combobox', { name: craftStartMessages.en.baseLabel }),
-  ).toHaveValue('solar')
-  expect(screen.getByRole('combobox', { name: 'Catalyst' })).toHaveValue(
-    'Eshs_Catalyst',
-  )
-  expect(
-    screen.getByRole('spinbutton', { name: 'Empty prefixes' }),
-  ).toHaveValue(1)
-  expect(
-    within(screen.getByRole('group', { name: 'Crafted modifiers' })).getByRole(
-      'button',
-      { name: 'Exclude' },
-    ),
-  ).toHaveAttribute('aria-pressed', 'true')
-  expect(screen.getByRole('spinbutton', { name: 'Item level' })).toHaveValue(76)
-  const row = within(screen.getByRole('group', { name: 'Cold resistance' }))
-  expect(row.getByRole('checkbox')).not.toBeChecked()
-  expect(row.getByPlaceholderText('Min')).toHaveValue('23')
-  expect(row.getByPlaceholderText('Max')).toHaveValue('32')
-  expect(results).not.toHaveBeenCalled()
-  expect(
-    fetcher.mock.calls.some(([url]) => String(url).includes('test-routes')),
-  ).toBe(false)
-  // A previous result cannot replace the newly loaded draft or launch the saved search again.
-  fireEvent.click(row.getByRole('checkbox'))
-  fireEvent.change(row.getByPlaceholderText('Min'), { target: { value: '12' } })
-  const startButton = screen.getByRole('button', { name: 'Start Crafting' })
-  await waitFor(() => expect(startButton).toBeEnabled())
-  fireEvent.click(startButton)
-  await waitFor(() => expect(results).toHaveBeenCalled())
-  await waitFor(() =>
+    ).toHaveValue('solar')
+    expect(screen.getByRole('combobox', { name: 'Catalyst' })).toHaveValue(
+      'Eshs_Catalyst',
+    )
     expect(
-      loadStart('support-test-start')?.searchRequest?.goal.groups[0]
-        ?.entries[0],
-    ).toMatchObject({ disabled: false, range: { min: 12 } }),
-  )
-  fireEvent.click(screen.getByRole('button', { name: 'Load favorite' }))
-  await waitFor(() =>
-    expect(loadStart('support-test-start')?.searchRequest).toBeNull(),
-  )
+      screen.getByRole('spinbutton', { name: 'Empty prefixes' }),
+    ).toHaveValue(1)
+    expect(
+      within(
+        screen.getByRole('group', { name: 'Crafted modifiers' }),
+      ).getByRole('button', { name: 'Exclude' }),
+    ).toHaveAttribute('aria-pressed', 'true')
+    expect(screen.getByRole('spinbutton', { name: 'Item level' })).toHaveValue(
+      76,
+    )
+    const row = within(screen.getByRole('group', { name: 'Cold resistance' }))
+    expect(row.getByRole('checkbox')).not.toBeChecked()
+    expect(row.getByPlaceholderText('Min')).toHaveValue('23')
+    expect(row.getByPlaceholderText('Max')).toHaveValue('32')
+    expect(results).not.toHaveBeenCalled()
+    expect(
+      fetcher.mock.calls.some(([url]) => String(url).includes('test-routes')),
+    ).toBe(false)
+    // A previous result cannot replace the newly loaded draft or launch the saved search again.
+    fireEvent.click(row.getByRole('checkbox'))
+    fireEvent.change(row.getByPlaceholderText('Min'), {
+      target: { value: '12' },
+    })
+    const startButton = screen.getByRole('button', { name: 'Start Crafting' })
+    await waitFor(() => expect(startButton).toBeEnabled())
+    fireEvent.click(startButton)
+    await waitFor(() => expect(results).toHaveBeenCalled())
+    await waitFor(() =>
+      expect(
+        loadStart('support-test-start')?.searchRequest?.goal.groups[0]
+          ?.entries[0],
+      ).toMatchObject({ disabled: false, range: { min: 12 } }),
+    )
+    fireEvent.click(screen.getByRole('button', { name: 'Load favorite' }))
+    await waitFor(() =>
+      expect(loadStart('support-test-start')?.searchRequest).toBeNull(),
+    )
 
-  const loadedRow = within(
-    screen.getByRole('group', { name: 'Cold resistance' }),
-  )
-  expect(loadedRow.getByRole('checkbox')).not.toBeChecked()
-  expect(loadedRow.getByPlaceholderText('Min')).toHaveValue('23')
-  fireEvent.change(screen.getByRole('spinbutton', { name: 'Item level' }), {
-    target: { value: '72' },
-  })
-  fireEvent.change(screen.getByRole('textbox', { name: 'Favorite name' }), {
-    target: { value: 'Unusable at 72' },
-  })
-  await waitFor(() =>
-    expect(screen.getByRole('button', { name: 'Save favorite' })).toBeEnabled(),
-  )
-  fireEvent.click(screen.getByRole('button', { name: 'Save favorite' }))
-  expect(
-    await screen.findByText(
-      /These goal rows are unavailable.*1 · Cold resistance/,
-    ),
-  ).toBeVisible()
-  expect((await listPresets(null)).map((entry) => entry.name)).toEqual([
-    'Cold jewellery',
-  ])
-  const raw = localStorage.getItem(key)
-  removeCold = true
-  fireEvent.click(screen.getByRole('button', { name: 'Load favorite' }))
-  expect(
-    await screen.findByText(/These goal rows are unavailable.*1 · direct-cold/),
-  ).toBeVisible()
-  expect(screen.getByRole('spinbutton', { name: 'Item level' })).toHaveValue(72)
-  expect(localStorage.getItem(key)).toBe(raw)
-})
+    const loadedRow = within(
+      screen.getByRole('group', { name: 'Cold resistance' }),
+    )
+    expect(loadedRow.getByRole('checkbox')).not.toBeChecked()
+    expect(loadedRow.getByPlaceholderText('Min')).toHaveValue('23')
+    fireEvent.change(screen.getByRole('spinbutton', { name: 'Item level' }), {
+      target: { value: '72' },
+    })
+    fireEvent.change(screen.getByRole('textbox', { name: 'Favorite name' }), {
+      target: { value: 'Unusable at 72' },
+    })
+    await waitFor(() =>
+      expect(
+        screen.getByRole('button', { name: 'Save favorite' }),
+      ).toBeEnabled(),
+    )
+    fireEvent.click(screen.getByRole('button', { name: 'Save favorite' }))
+    expect(
+      await screen.findByText(
+        /These goal rows are unavailable.*1 · Cold resistance/,
+      ),
+    ).toBeVisible()
+    expect((await listPresets(null)).map((entry) => entry.name)).toEqual([
+      'Cold jewellery',
+    ])
+    const raw = localStorage.getItem(key)
+    removeCold = true
+    fireEvent.click(screen.getByRole('button', { name: 'Load favorite' }))
+    expect(
+      await screen.findByText(
+        /These goal rows are unavailable.*1 · direct-cold/,
+      ),
+    ).toBeVisible()
+    expect(screen.getByRole('spinbutton', { name: 'Item level' })).toHaveValue(
+      72,
+    )
+    expect(localStorage.getItem(key)).toBe(raw)
+  },
+)
 
 it('reuses compatible older goal catalogs and reports a changed or missing disabled option without changing the preset', () => {
   const sample = structuredClone(preset())

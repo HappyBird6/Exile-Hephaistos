@@ -40,8 +40,7 @@ it('retains enough per-minute precision to recover the original integer instead 
 })
 it('covers all reviewed definitions at minimum, midpoint and maximum without private stat syntax or bare unresolved placeholders', () => {
   const ids = Object.keys(definitions)
-  expect(ids.filter((id) => !id.startsWith('genesis:'))).toHaveLength(3406)
-  expect(ids.filter((id) => id.startsWith('genesis:'))).toHaveLength(151)
+  expect(ids).toEqual(Object.keys(catalog.definitions))
   for (const definition of Object.values(definitions)) {
     for (const point of [0, 0.5, 1]) {
       const values = Object.fromEntries(

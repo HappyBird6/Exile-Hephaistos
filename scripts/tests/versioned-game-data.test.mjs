@@ -8,7 +8,7 @@ import { spawnSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
 import { releaseBaseDisplay, catalogSourceDirectory } from '../catalog-release.mjs'
 import { gameDataOutputs } from '../game-data-outputs.mjs'
-import { allocate, domains, synchronize, versionRoot } from '../versioned-game-data.mjs'
+import { allocate, domains, synchronize, validateJewelDefinitions, versionRoot } from '../versioned-game-data.mjs'
 
 test('IDs survive sorting changes, retirement, restoration and JSON round trips', () => {
   const initial = allocate(null, ['zulu', 'middle'], 'bases')
@@ -550,4 +550,22 @@ test('every linked 1.0 fixed modifier reaches the workbench and its localized pi
     for (const locale of Object.keys(i18n.templates))
       assert.ok(i18n.templates[locale][binding.template]?.template, `${change.name} ${locale}`)
   }
+})
+
+test('jewel parity rejects missing, extra and changed browser definitions', () => {
+  const generated = gameDataOutputs(path.join(repository, versionRoot))
+  const mirror = 'frontend/src/features/crafting/basicJewelDefinitions.json'
+  const { value } = generated.get(mirror)
+  validateJewelDefinitions(generated)
+  const [id] = Object.keys(value)
+  const changed = structuredClone(value)
+  generated.set(mirror, { value: changed })
+
+  delete changed[id]
+  assert.throws(() => validateJewelDefinitions(generated), /Jewel definition differs/)
+  changed[id] = { ...value[id], crafted: !value[id].crafted }
+  assert.throws(() => validateJewelDefinitions(generated), /Jewel definition differs/)
+  changed[id] = value[id]
+  changed.unregistered = value[id]
+  assert.throws(() => validateJewelDefinitions(generated), /absent from server catalogs/)
 })

@@ -20,6 +20,8 @@ import { currencies } from './currencies'
 import { additionalStashCurrencies, materials } from './materials'
 import { stashDragType } from './stash/stashDragType'
 import tooltips from './materialTooltips.json'
+import release from './releaseAvailability.json'
+import { visibilityPolicy } from './stash/visibilityPolicy'
 
 function show() {
   return render(
@@ -38,16 +40,23 @@ const pick = (name: string) =>
 beforeEach(() => useItemDraft.getState().setBase())
 
 describe('Material stash', () => {
-  it('offers Perfect-only reviewed rune families in search while retaining Tempered and Soul Cores', () => {
+  it('offers the confirmed 1.0 Desert Rune tiers and retains Tempered and Soul Cores', () => {
     show()
     fireEvent.click(tab('Augments'))
     const list = within(document.getElementById('material-list')!)
-    expect(list.getAllByRole('button')).toHaveLength(244)
-    for (const name of [
-      'Lesser Desert Rune',
-      'Desert Rune',
-      'Greater Desert Rune',
-    ])
+    const visibleAugments = materials.filter(
+      (entry) => entry.category === 'Augments' && visibilityPolicy(entry),
+    )
+    expect(
+      list
+        .getAllByRole('button')
+        .map((button) => button.getAttribute('aria-label'))
+        .sort(),
+    ).toEqual(visibleAugments.map((entry) => entry.name).sort())
+    expect(
+      list.getByRole('button', { name: 'Lesser Desert Rune' }),
+    ).toBeVisible()
+    for (const name of ['Desert Rune', 'Greater Desert Rune'])
       expect(list.queryByRole('button', { name })).not.toBeInTheDocument()
     for (const name of [
       'Lesser Tempered Rune',
@@ -77,9 +86,13 @@ describe('Material stash', () => {
       ...additionalStashCurrencies,
     ]) {
       expect(descriptions[entry.id]?.lines.length).toBeGreaterThan(0)
-      expect(descriptions[entry.id]?.sourceUrl).toBe(
-        `https://poe2db.tw/us/${entry.id}`,
-      )
+      const url = new URL(descriptions[entry.id]!.sourceUrl)
+      if (url.hostname === 'poe2db.tw')
+        expect(url.href).toBe(`https://poe2db.tw/us/${entry.id}`)
+      else {
+        expect(url.href).toBe(release.source)
+        expect(url.hostname).toBe('pathofexile2.com')
+      }
     }
   })
   it('keeps search above scrolling rows and groups only the greater and perfect essence tiers', () => {

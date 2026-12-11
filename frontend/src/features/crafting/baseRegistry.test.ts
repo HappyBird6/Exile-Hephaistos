@@ -7,6 +7,7 @@ import {
   baseClass,
   basePolicy,
   baseStartingRarity,
+  legacyBaseKeys,
 } from './baseRegistry'
 import { reviewedArmourKeys } from './topBases'
 describe('central base registration', () => {
@@ -24,7 +25,9 @@ describe('central base registration', () => {
       )
     }
     expect(Object.keys(baseline.textMap)).toHaveLength(125)
-    expect(Object.keys(baseTexts)).toHaveLength(179)
+    const keys = new Set([...Object.keys(data), ...legacyBaseKeys])
+    expect(new Set(Object.keys(baseTexts))).toEqual(keys)
+    expect(new Set(Object.keys(baseSlugs))).toEqual(keys)
     expect(reviewedArmourKeys).toEqual(
       Object.keys(data).filter((key) => !['soldier', 'imperial'].includes(key)),
     )
@@ -46,15 +49,18 @@ describe('central base registration', () => {
     expect(basePolicy(data['linen-belt'].id)?.qualityLimit).toBe(false)
     expect(basePolicy('Metadata/Items/Unknown')).toBeUndefined()
   })
-  it('registers six Staves and three Talismans through class policies', () => {
-    for (const [family, count, itemClass] of [
-      ['staves', 6, 'Staves'],
-      ['talismans', 3, 'Talismans'],
+  it('registers the published Staves and Talismans through class policies', () => {
+    for (const [family, itemClass] of [
+      ['staves', 'Staves'],
+      ['talismans', 'Talismans'],
     ] as const) {
       const roster = Object.entries(data).filter(
         ([, base]) => base.family === family,
       )
-      expect(roster).toHaveLength(count)
+      expect(roster.length).toBeGreaterThan(0)
+      expect(new Set(roster.map(([, base]) => base.id)).size).toBe(
+        roster.length,
+      )
       for (const [key, base] of roster) {
         expect(baseClass(key)).toBe(itemClass)
         expect(baseTexts[key as keyof typeof baseTexts]).toBe(

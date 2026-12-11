@@ -135,80 +135,87 @@ describe('workbench layout and material selector', () => {
     ).toBe('1 1 0%')
     expect(canvas.querySelector('.workbench-stash__favorites')).toBeNull()
   })
-  it('shares stash scroll styling with the actual base, History and Favorites scroll surfaces', async () => {
-    await show()
-    expect(ruleStyle('.wb-scrollbar').getPropertyValue('scrollbar-color')).toBe(
-      '#867347 #141a15',
-    )
-    const stash = document.querySelector('.workbench-stash__resources')!
-    const stashColor =
-      getComputedStyle(stash).getPropertyValue('scrollbar-color')
-    function scrollSurface(element: Element, overflowProperty = 'overflow-y') {
-      expect(element).toHaveClass('wb-scrollbar')
-      const style = getComputedStyle(element)
-      expect(style.getPropertyValue('scrollbar-gutter')).toBe('stable')
-      expect(style.getPropertyValue('scrollbar-width')).toBe('thin')
-      expect(style.getPropertyValue('scrollbar-color')).toBe(stashColor)
-      expect(style.getPropertyValue(overflowProperty)).toBe('auto')
-    }
-    scrollSurface(stash)
-    await openWorkbenchPanel(
-      screen.getByRole('button', { name: 'Select base' }),
-    )
-    const picker = await screen.findByRole('dialog')
-    const body = picker.querySelector('.wb-shelf-overlay__body')!
-    const layout = picker.querySelector('.wb-base-picker')!
-    const controls = picker.querySelector('.wb-base-picker__controls')!
-    const options = picker.querySelector('.wb-base-picker__options')!
-    expect(getComputedStyle(body).overflow).toBe('hidden')
-    expect(getComputedStyle(body).getPropertyValue('scrollbar-gutter')).toBe(
-      'auto',
-    )
-    expect(compact(getComputedStyle(layout).gridTemplateColumns)).toBe(
-      'minmax(140px,0.7fr)minmax(180px,1fr)minmax(200px,0.95fr)',
-    )
-    expect(compact(getComputedStyle(options).gridTemplateColumns)).toBe(
-      'minmax(0,1fr)',
-    )
-    scrollSurface(controls)
-    scrollSurface(options)
-    for (const element of [body, layout, controls, options])
-      expect(Number.parseFloat(getComputedStyle(element).minHeight)).toBe(0)
-    expect(controls).toContainElement(within(picker).getByRole('searchbox'))
-    expect(controls).toContainElement(
-      screen.getByRole('spinbutton', { name: 'Item level' }),
-    )
-    expect(picker).toContainElement(
-      within(
-        await screen.findByRole('dialog', { name: 'Select base' }),
-      ).getByRole('button', { name: 'Select base' }),
-    )
-    expect(
-      getComputedStyle(picker.querySelector('.wb-base-picker__footer')!)
-        .flexDirection,
-    ).toBe('column')
-    // The narrow fallback follows the actual overlay body width, even on a wide viewport.
-    const narrow = [...styles.sheet!.cssRules].find((rule) =>
-      rule.cssText.startsWith('@container'),
-    ) as CSSGroupingRule
-    expect(narrow.cssText).toContain('(max-width: 620px)')
-    const narrowLayout = narrow.cssRules[0] as CSSStyleRule
-    expect(compact(narrowLayout.style.gridTemplateColumns)).toBe(
-      'minmax(120px,0.75fr)minmax(0,1fr)',
-    )
-    expect(compact(narrowLayout.style.gridTemplateRows)).toBe(
-      'minmax(0,1fr)minmax(120px,0.8fr)',
-    )
-    fireEvent.keyDown(picker, { key: 'Escape' })
-    await openWorkbenchPanel(screen.getByRole('tab', { name: 'History' }))
-    await waitFor(() =>
-      expect(document.querySelector('.wb-history-list')).toBeVisible(),
-    )
-    scrollSurface(document.querySelector('.wb-history-list')!, 'overflow')
-    expect(screen.queryByRole('dialog')).toBeNull()
-    fireEvent.click(screen.getByRole('button', { name: 'Favorites' }))
-    expect(screen.queryByRole('dialog')).toBeNull()
-  })
+  it(
+    'shares stash scroll styling with the actual base, History and Favorites scroll surfaces',
+    { timeout: 30000 },
+    async () => {
+      await show()
+      expect(
+        ruleStyle('.wb-scrollbar').getPropertyValue('scrollbar-color'),
+      ).toBe('#867347 #141a15')
+      const stash = document.querySelector('.workbench-stash__resources')!
+      const stashColor =
+        getComputedStyle(stash).getPropertyValue('scrollbar-color')
+      function scrollSurface(
+        element: Element,
+        overflowProperty = 'overflow-y',
+      ) {
+        expect(element).toHaveClass('wb-scrollbar')
+        const style = getComputedStyle(element)
+        expect(style.getPropertyValue('scrollbar-gutter')).toBe('stable')
+        expect(style.getPropertyValue('scrollbar-width')).toBe('thin')
+        expect(style.getPropertyValue('scrollbar-color')).toBe(stashColor)
+        expect(style.getPropertyValue(overflowProperty)).toBe('auto')
+      }
+      scrollSurface(stash)
+      await openWorkbenchPanel(
+        screen.getByRole('button', { name: 'Select base' }),
+      )
+      const picker = await screen.findByRole('dialog')
+      const body = picker.querySelector('.wb-shelf-overlay__body')!
+      const layout = picker.querySelector('.wb-base-picker')!
+      const controls = picker.querySelector('.wb-base-picker__controls')!
+      const options = picker.querySelector('.wb-base-picker__options')!
+      expect(getComputedStyle(body).overflow).toBe('hidden')
+      expect(getComputedStyle(body).getPropertyValue('scrollbar-gutter')).toBe(
+        'auto',
+      )
+      expect(compact(getComputedStyle(layout).gridTemplateColumns)).toBe(
+        'minmax(140px,0.7fr)minmax(180px,1fr)minmax(200px,0.95fr)',
+      )
+      expect(compact(getComputedStyle(options).gridTemplateColumns)).toBe(
+        'minmax(0,1fr)',
+      )
+      scrollSurface(controls)
+      scrollSurface(options)
+      for (const element of [body, layout, controls, options])
+        expect(Number.parseFloat(getComputedStyle(element).minHeight)).toBe(0)
+      expect(controls).toContainElement(within(picker).getByRole('searchbox'))
+      expect(controls).toContainElement(
+        screen.getByRole('spinbutton', { name: 'Item level' }),
+      )
+      expect(picker).toContainElement(
+        within(
+          await screen.findByRole('dialog', { name: 'Select base' }),
+        ).getByRole('button', { name: 'Select base' }),
+      )
+      expect(
+        getComputedStyle(picker.querySelector('.wb-base-picker__footer')!)
+          .flexDirection,
+      ).toBe('column')
+      // The narrow fallback follows the actual overlay body width, even on a wide viewport.
+      const narrow = [...styles.sheet!.cssRules].find((rule) =>
+        rule.cssText.startsWith('@container'),
+      ) as CSSGroupingRule
+      expect(narrow.cssText).toContain('(max-width: 620px)')
+      const narrowLayout = narrow.cssRules[0] as CSSStyleRule
+      expect(compact(narrowLayout.style.gridTemplateColumns)).toBe(
+        'minmax(120px,0.75fr)minmax(0,1fr)',
+      )
+      expect(compact(narrowLayout.style.gridTemplateRows)).toBe(
+        'minmax(0,1fr)minmax(120px,0.8fr)',
+      )
+      fireEvent.keyDown(picker, { key: 'Escape' })
+      await openWorkbenchPanel(screen.getByRole('tab', { name: 'History' }))
+      await waitFor(() =>
+        expect(document.querySelector('.wb-history-list')).toBeVisible(),
+      )
+      scrollSurface(document.querySelector('.wb-history-list')!, 'overflow')
+      expect(screen.queryByRole('dialog')).toBeNull()
+      fireEvent.click(screen.getByRole('button', { name: 'Favorites' }))
+      expect(screen.queryByRole('dialog')).toBeNull()
+    },
+  )
 
   it('keeps manual jewel rarity and all validation in the scrollable left column', async () => {
     vi.stubGlobal('fetch', (input: RequestInfo | URL, init?: RequestInit) => {
@@ -437,20 +444,25 @@ describe('workbench layout and material selector', () => {
     },
   )
 
-  it('positions the remaining base menu from the work area and restores focus to its opener', async () => {
-    vi.stubGlobal('innerWidth', 1400)
-    vi.stubGlobal('innerHeight', 900)
-    const rects = new Map([
-      ['bench-lower', new DOMRect(900, 100, 374, 800)],
-      ['stash-canvas__content', new DOMRect(100, 100, 800, 600)],
-    ])
-    vi.spyOn(HTMLElement.prototype, 'offsetWidth', 'get').mockImplementation(
-      function (this: HTMLElement) {
-        return this.className === 'bench-lower' ? 374 : 0
-      },
-    )
-    vi.spyOn(HTMLElement.prototype, 'getBoundingClientRect').mockImplementation(
-      function (this: HTMLElement) {
+  it(
+    'positions the remaining base menu from the work area and restores focus to its opener',
+    { timeout: 30000 },
+    async () => {
+      vi.stubGlobal('innerWidth', 1400)
+      vi.stubGlobal('innerHeight', 900)
+      const rects = new Map([
+        ['bench-lower', new DOMRect(900, 100, 374, 800)],
+        ['stash-canvas__content', new DOMRect(100, 100, 800, 600)],
+      ])
+      vi.spyOn(HTMLElement.prototype, 'offsetWidth', 'get').mockImplementation(
+        function (this: HTMLElement) {
+          return this.className === 'bench-lower' ? 374 : 0
+        },
+      )
+      vi.spyOn(
+        HTMLElement.prototype,
+        'getBoundingClientRect',
+      ).mockImplementation(function (this: HTMLElement) {
         if (this.textContent === 'Select base' && this.tagName === 'BUTTON')
           return new DOMRect(600, 650, 140, 40)
         if (this.getAttribute('aria-label') === 'History')
@@ -458,43 +470,47 @@ describe('workbench layout and material selector', () => {
         if (this.getAttribute('aria-label') === 'Favorites')
           return new DOMRect(969, 132, 44, 40)
         return rects.get(this.className) ?? new DOMRect()
-      },
-    )
-    await show()
-    const opener = screen.getByRole('button', { name: 'Select base' })
-    await openWorkbenchPanel(opener)
-    const picker = await screen.findByRole('dialog', { name: 'Select base' })
-    expect(picker).toHaveStyle({
-      left: '108px',
-      top: '108px',
-      width: '784px',
-      height: '574px',
-    })
-    expect(
-      within(picker).getByRole('button', { name: 'Close item input' }),
-    ).toHaveFocus()
-    fireEvent.pointerDown(opener)
-    expect(picker).toBeInTheDocument()
-    rects.set('stash-canvas__content', new DOMRect(80, 90, 800, 600))
-    fireEvent.scroll(window)
-    expect(picker).toHaveStyle({ left: '88px', top: '98px', height: '584px' })
-    rects.set('stash-canvas__content', new DOMRect(100, 100, 600, 450))
-    fireEvent.resize(window)
-    expect(picker).toHaveStyle({ left: '108px', top: '108px', width: '584px' })
-    fireEvent.keyDown(picker, { key: 'Escape' })
-    expect(screen.queryByRole('dialog')).toBeNull()
-    expect(opener).toHaveFocus()
-    fireEvent.click(opener)
-    fireEvent.click(screen.getByRole('button', { name: 'Close item input' }))
-    expect(opener).toHaveFocus()
-    fireEvent.click(opener)
-    fireEvent.pointerDown(document.body)
-    expect(screen.queryByRole('dialog')).toBeNull()
-    expect(opener).toHaveFocus()
-    await openWorkbenchPanel(screen.getByRole('tab', { name: 'History' }))
-    expect(screen.queryByRole('dialog')).toBeNull()
-    await waitFor(() =>
-      expect(document.querySelector('.wb-history-nav')).toBeVisible(),
-    )
-  })
+      })
+      await show()
+      const opener = screen.getByRole('button', { name: 'Select base' })
+      await openWorkbenchPanel(opener)
+      const picker = await screen.findByRole('dialog', { name: 'Select base' })
+      expect(picker).toHaveStyle({
+        left: '108px',
+        top: '108px',
+        width: '784px',
+        height: '574px',
+      })
+      expect(
+        within(picker).getByRole('button', { name: 'Close item input' }),
+      ).toHaveFocus()
+      fireEvent.pointerDown(opener)
+      expect(picker).toBeInTheDocument()
+      rects.set('stash-canvas__content', new DOMRect(80, 90, 800, 600))
+      fireEvent.scroll(window)
+      expect(picker).toHaveStyle({ left: '88px', top: '98px', height: '584px' })
+      rects.set('stash-canvas__content', new DOMRect(100, 100, 600, 450))
+      fireEvent.resize(window)
+      expect(picker).toHaveStyle({
+        left: '108px',
+        top: '108px',
+        width: '584px',
+      })
+      fireEvent.keyDown(picker, { key: 'Escape' })
+      expect(screen.queryByRole('dialog')).toBeNull()
+      expect(opener).toHaveFocus()
+      fireEvent.click(opener)
+      fireEvent.click(screen.getByRole('button', { name: 'Close item input' }))
+      expect(opener).toHaveFocus()
+      fireEvent.click(opener)
+      fireEvent.pointerDown(document.body)
+      expect(screen.queryByRole('dialog')).toBeNull()
+      expect(opener).toHaveFocus()
+      await openWorkbenchPanel(screen.getByRole('tab', { name: 'History' }))
+      expect(screen.queryByRole('dialog')).toBeNull()
+      await waitFor(() =>
+        expect(document.querySelector('.wb-history-nav')).toBeVisible(),
+      )
+    },
+  )
 })

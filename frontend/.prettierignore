@@ -9,6 +9,7 @@ src/features/crafting/routeMaterialKinds.json
 src/features/crafting/releaseAvailability.json
 src/shared/i18n/augmentDisplay.json
 src/shared/i18n/baseDisplay.json
+src/shared/i18n/gameTerms.json
 src/shared/i18n/modifierTemplates.json
 src/features/crafting/basicJewelDefinitions.json
 src/features/crafting/basicJewelLiquidTargets.json

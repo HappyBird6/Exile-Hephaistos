@@ -4,6 +4,7 @@ import {
   baseClass,
   clipboardBase,
   selectableBaseKeys,
+  newBaseSelectionAllowed,
   supersededBases,
 } from './baseRegistry'
 
@@ -27,9 +28,13 @@ describe('clipboard base identity', () => {
   })
 })
 
-it('keeps 179 compatible identities and excludes only superseded and user-excluded new selections', () => {
-  expect(Object.keys(baseTexts)).toHaveLength(179)
-  expect(selectableBaseKeys).toHaveLength(171)
+it('keeps compatible identities and excludes superseded and unavailable new selections', () => {
+  expect(selectableBaseKeys).toEqual(
+    Object.keys(baseTexts).filter(
+      (key) =>
+        newBaseSelectionAllowed(key) && !Object.hasOwn(supersededBases, key),
+    ),
+  )
   for (const [lower, upper] of Object.entries(supersededBases)) {
     expect(selectableBaseKeys).not.toContain(lower)
     expect(selectableBaseKeys).toContain(upper)

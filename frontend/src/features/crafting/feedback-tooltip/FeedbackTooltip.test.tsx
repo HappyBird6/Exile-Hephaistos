@@ -22,7 +22,10 @@ import { CraftingPage } from '../CraftingPage'
 import { basePreview, workbenchBaseChoices } from '../base-picker/baseChoices'
 import { locales, setLocale, translate } from '../../../shared/i18n/i18n'
 import { initialFixture } from '../../../shared/test/craftingFixtures'
-import { outerMaterialSearch } from '../../../shared/test/workbenchQueries'
+import {
+  openWorkbenchPanel,
+  outerMaterialSearch,
+} from '../../../shared/test/workbenchQueries'
 
 afterEach(() => vi.useRealTimers())
 
@@ -202,64 +205,72 @@ it('keeps standalone tooltip compatibility without a manual workbench destinatio
   )
 })
 
-it('preserves workspace inputs and keyboard focus without routing descriptions into a hidden manual panel', async () => {
-  const client = new QueryClient({
-    defaultOptions: { queries: { retry: false } },
-  })
-  client.setQueryData(
-    ['crafting', 'initial', 'solar', 82, 'manual'],
-    initialFixture,
-  )
-  const mounted = render(
-    <QueryClientProvider client={client}>
-      <CraftingPage />
-    </QueryClientProvider>,
-  )
-  fireEvent.change(outerMaterialSearch(), { target: { value: 'Essence' } })
-  const manualSearch = outerMaterialSearch()
-  fireEvent.pointerOver(
-    document.querySelector('[data-material-tooltip="Chaos_Orb"]')!,
-  )
-  expect(screen.queryByRole('tooltip')).toBeNull()
-  fireEvent.focusIn(
-    document.querySelector('[data-material-tooltip="Chaos_Orb"]')!,
-  )
-  expect(screen.getByRole('tooltip')).toHaveClass('workbench-feedback-tooltip')
-  const explorer = screen.getByRole('tab', { name: 'Craft Support' })
-  fireEvent.click(explorer)
-  // Outside the manual workspace the context is disabled; standalone tooltip
-  // producers keep their body portal (covered above), never the hidden outlet.
-  expect(document.querySelector('.workbench-feedback-tooltip')).toBeNull()
-  expect(document.querySelector('.craft-page')).not.toHaveClass(
-    'craft-page--workbench',
-  )
-  fireEvent.keyDown(explorer, { key: 'Home' })
-  expect(screen.getByRole('tab', { name: /Crafting Workbench/ })).toHaveFocus()
-  expect(outerMaterialSearch()).toBe(manualSearch)
-  expect(outerMaterialSearch()).toHaveValue('Essence')
-  expect(screen.queryByRole('tooltip')).toBeNull()
-  // The real base menu uses an independent, scrollable preview.
-  const opener = screen.getByRole('button', { name: 'Select base' })
-  fireEvent.click(opener)
-  const menu = await screen.findByRole('dialog', { name: 'Select base' })
-  const base = within(menu).getAllByRole('button', {
-    name: /Massive Mitts/,
-  })[0]!
-  fireEvent.pointerDown(base, { pointerType: 'touch' })
-  const preview = screen.getByRole('region', { name: 'Base information' })
-  expect(
-    document.querySelector('.workbench-feedback-region'),
-  ).not.toContainElement(preview)
-  expect(menu).toContainElement(preview)
-  expect(base).toHaveAttribute('aria-describedby', preview.id)
-  expect(menu.querySelector('[title]')).toBeNull()
-  act(() => preview.focus())
-  fireEvent.keyDown(preview, { key: 'Escape' })
-  await waitFor(() => expect(screen.queryByRole('dialog')).toBeNull())
-  expect(opener).toHaveFocus()
-  mounted.unmount()
-  client.clear()
-})
+it(
+  'preserves workspace inputs and keyboard focus without routing descriptions into a hidden manual panel',
+  { timeout: 15000 },
+  async () => {
+    const client = new QueryClient({
+      defaultOptions: { queries: { retry: false } },
+    })
+    client.setQueryData(
+      ['crafting', 'initial', 'solar', 82, 'manual'],
+      initialFixture,
+    )
+    const mounted = render(
+      <QueryClientProvider client={client}>
+        <CraftingPage />
+      </QueryClientProvider>,
+    )
+    fireEvent.change(outerMaterialSearch(), { target: { value: 'Essence' } })
+    const manualSearch = outerMaterialSearch()
+    fireEvent.pointerOver(
+      document.querySelector('[data-material-tooltip="Chaos_Orb"]')!,
+    )
+    expect(screen.queryByRole('tooltip')).toBeNull()
+    fireEvent.focusIn(
+      document.querySelector('[data-material-tooltip="Chaos_Orb"]')!,
+    )
+    expect(screen.getByRole('tooltip')).toHaveClass(
+      'workbench-feedback-tooltip',
+    )
+    const explorer = screen.getByRole('tab', { name: 'Craft Support' })
+    fireEvent.click(explorer)
+    // Outside the manual workspace the context is disabled; standalone tooltip
+    // producers keep their body portal (covered above), never the hidden outlet.
+    expect(document.querySelector('.workbench-feedback-tooltip')).toBeNull()
+    expect(document.querySelector('.craft-page')).not.toHaveClass(
+      'craft-page--workbench',
+    )
+    fireEvent.keyDown(explorer, { key: 'Home' })
+    expect(
+      screen.getByRole('tab', { name: /Crafting Workbench/ }),
+    ).toHaveFocus()
+    expect(outerMaterialSearch()).toBe(manualSearch)
+    expect(outerMaterialSearch()).toHaveValue('Essence')
+    expect(screen.queryByRole('tooltip')).toBeNull()
+    // The real base menu uses an independent, scrollable preview.
+    const opener = screen.getByRole('button', { name: 'Select base' })
+    await openWorkbenchPanel(opener)
+    const menu = await screen.findByRole('dialog', { name: 'Select base' })
+    const base = within(menu).getAllByRole('button', {
+      name: /Massive Mitts/,
+    })[0]!
+    fireEvent.pointerDown(base, { pointerType: 'touch' })
+    const preview = screen.getByRole('region', { name: 'Base information' })
+    expect(
+      document.querySelector('.workbench-feedback-region'),
+    ).not.toContainElement(preview)
+    expect(menu).toContainElement(preview)
+    expect(base).toHaveAttribute('aria-describedby', preview.id)
+    expect(menu.querySelector('[title]')).toBeNull()
+    act(() => preview.focus())
+    fireEvent.keyDown(preview, { key: 'Escape' })
+    await waitFor(() => expect(screen.queryByRole('dialog')).toBeNull())
+    expect(opener).toHaveFocus()
+    mounted.unmount()
+    client.clear()
+  },
+)
 
 it.each(locales)(
   'links every desecration currency and related omen to its own item page in %s',

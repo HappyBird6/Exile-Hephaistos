@@ -119,6 +119,31 @@ function unreviewedGoalStats(resources) {
   return [...missing].sort()
 }
 
+export function validateJewelDefinitions(generated) {
+  const browser = generated.get('frontend/src/features/crafting/basicJewelDefinitions.json')?.value
+  assert(browser, 'Missing browser jewel definitions')
+  const bases = new Set()
+  const ids = new Set()
+  for (const [file, { value }] of generated) {
+    if (!/^backend\/src\/main\/resources\/catalog\/[^/]+\/catalog\.json$/.test(file)) continue
+    const baseItemId = value.base?.id
+    if (!baseItemId?.startsWith('Metadata/Items/Jewels/')) continue
+    assert(!bases.has(baseItemId), `Duplicate server jewel catalog: ${baseItemId}`)
+    bases.add(baseItemId)
+    const modifiers = value.modifiers.filter(modifier => modifier.layer === 'EXPLICIT')
+    assert(modifiers.length, `No explicit jewel definitions for ${baseItemId}`)
+    for (const { id, affixType, familyIds, stats, tags } of modifiers) {
+      assert(!ids.has(id), `Duplicate server jewel modifier: ${id}`)
+      ids.add(id)
+      assert.deepEqual(browser[id], {
+        baseItemId, affixType, familyIds, stats, crafted: tags.includes('crafted'),
+      }, `Jewel definition differs from server catalog: ${id}`)
+    }
+  }
+  assert.equal(bases.size, 8, 'Expected the four basic and four Time-Lost jewel catalogs')
+  assert.deepEqual(new Set(Object.keys(browser)), ids, 'Browser has jewel definitions absent from server catalogs')
+}
+
 export function synchronize(root, write = false) {
   const directory = path.join(root, versionRoot)
   const target = path.join(directory, 'manifest.json')
@@ -132,6 +157,7 @@ export function synchronize(root, write = false) {
     } else assert(unchanged, `Data drift: ${path.relative(root, file)}; review source and run node scripts/versioned-game-data.mjs --write`)
   }
   const generated = gameDataOutputs(directory)
+  validateJewelDefinitions(generated)
   const template = generated.get('frontend/src/shared/i18n/modifierTemplates.json')
   assert(template, 'Missing generated modifier display templates')
   generated.set('backend/src/main/resources/chaosrepeat/modifierTemplates.sha256', {

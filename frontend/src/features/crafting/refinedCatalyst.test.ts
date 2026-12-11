@@ -12,7 +12,7 @@ import {
   verifiedHistoryState,
   currentFrame,
 } from './workbenchHistory'
-import { sapphireBase, sapphireCastSpeed } from './sapphireJewel'
+import { sapphireBase } from './sapphireJewel'
 import {
   qualityCapChangeMatches,
   qualityCapChangeVersion,
@@ -20,6 +20,7 @@ import {
 import { gameName, locales } from '../../shared/i18n/i18n'
 import templates from '../../shared/i18n/modifierTemplates.json'
 
+const sapphireCastSpeed = 'sapphire:crafted:JewelCastSpeed'
 const definitions = Object.fromEntries(
   snapshot.modifiers.map((d) => [d.id, d]),
 ) as Record<string, Definition>
@@ -32,7 +33,8 @@ const root: ConcreteItem = {
   explicits: [
     {
       modifierId: sapphireCastSpeed,
-      values: { display_cast_speed_percent: 3 },
+      values: { display_source_value: 3 },
+      crafted: true,
     },
   ],
   conditions: [],
@@ -77,7 +79,8 @@ it('accepts reviewed Sapphire removal and source-range reroll while preserving t
           : [
               {
                 modifierId: sapphireCastSpeed,
-                values: { display_cast_speed_percent: 4 },
+                values: { display_source_value: 4 },
+                crafted: true,
               },
             ],
     }
@@ -87,8 +90,7 @@ it('accepts reviewed Sapphire removal and source-range reroll while preserving t
         {
           kind: action === 'ANNULMENT' ? 'REMOVE' : 'REROLL_EXPLICIT',
           modifierId: sapphireCastSpeed,
-          values:
-            action === 'ANNULMENT' ? {} : { display_cast_speed_percent: 4 },
+          values: action === 'ANNULMENT' ? {} : { display_source_value: 4 },
           selectionProbability: 1,
         },
       ],
@@ -118,9 +120,9 @@ it('accepts reviewed Sapphire removal and source-range reroll while preserving t
           definitions[sapphireCastSpeed]!,
           next.explicits[0]!.values,
           next.catalystQuality,
-        ).values.display_cast_speed_percent,
+        ).values.display_source_value,
       ).toBe(4)
-      expect(next.explicits[0]!.values.display_cast_speed_percent).toBe(4)
+      expect(next.explicits[0]!.values.display_source_value).toBe(4)
     }
   }
 })
@@ -211,8 +213,8 @@ it('scales the actual matching suffix once and honestly leaves other types witho
     )
     const matching = ['SIBILANT', 'SKITTERING'].includes(type)
     expect(result.status).toBe(matching ? 'SCALED_INTEGER' : 'NO_MATCH')
-    expect(result.values.display_cast_speed_percent).toBe(3)
-    expect(root.explicits[0]!.values.display_cast_speed_percent).toBe(3)
+    expect(result.values.display_source_value).toBe(3)
+    expect(root.explicits[0]!.values.display_source_value).toBe(3)
   }
 })
 it('restores typed Jewel film and rejects Normal, special and out-of-scope starting states', () => {

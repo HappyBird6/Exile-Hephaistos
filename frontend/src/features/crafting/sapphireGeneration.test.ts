@@ -1,5 +1,6 @@
 import { expect, it } from 'vitest'
 import catalog from '../../shared/test/sapphire-catalog.json'
+import reveal from './manualRevealDefinitions.json'
 import templates from '../../shared/i18n/modifierTemplates.json'
 import { reviewedSapphire, sapphireBase } from './sapphireJewel'
 import { workbenchCurrencyActions } from './workbenchApi'
@@ -16,7 +17,14 @@ const item = (
   implicits: [],
   conditions: [],
   explicits: ids.map((id) => {
-    const d = catalog.modifiers.find((d) => d.id === id)!
+    const d =
+      catalog.modifiers.find((d) => d.id === id) ??
+      (
+        reveal.definitions as Record<
+          string,
+          { stats: { id: string; min: number }[] }
+        >
+      )[id]!
     return {
       modifierId: id,
       values: Object.fromEntries(d.stats.map((s) => [s.id, s.min])),
@@ -25,35 +33,28 @@ const item = (
 })
 it('preserves valid four-slot Sapphire films and retains reachable five-slot overflow but rejects six slots, shared families and two Crafted results', () => {
   expect(reviewedSapphire(item([], 'NORMAL'))).toBe(true)
+  const prefixes = reveal.bases[sapphireBase]
+    .filter(
+      (id) =>
+        reveal.definitions[id as keyof typeof reveal.definitions].affixType ===
+        'PREFIX',
+    )
+    .filter((id) => !id.endsWith('PoisonChanceAndMagnitude'))
+    .slice(0, 3)
+  const suffixes = reveal.bases[sapphireBase].filter(
+    (id) =>
+      reveal.definitions[id as keyof typeof reveal.definitions].affixType ===
+      'SUFFIX',
+  )
+  const full = [...prefixes.slice(0, 2), ...suffixes.slice(0, 2)]
   expect(
-    reviewedSapphire(
-      item(
-        ['sapphire:prefix:shimmering', 'sapphire:suffix:of-enchanting'],
-        'MAGIC',
-      ),
-    ),
+    reviewedSapphire(item(['sapphire:crafted:JewelColdDamage'], 'MAGIC')),
   ).toBe(true)
-  const full = [
-    'sapphire:prefix:shimmering',
-    'sapphire:prefix:chilling',
-    'sapphire:suffix:of-enchanting',
-    'sapphire:suffix:of-unmaking',
-  ]
   expect(reviewedSapphire(item(full))).toBe(true)
   expect(reviewedSapphire(item(full, 'MAGIC'))).toBe(false)
-  expect(reviewedSapphire(item([...full, 'sapphire:suffix:of-energy']))).toBe(
-    true,
-  )
-  expect(
-    reviewedSapphire(
-      item([...full, 'sapphire:suffix:of-energy', 'sapphire:prefix:bestial']),
-    ),
-  ).toBe(false)
-  expect(
-    reviewedSapphire(
-      item(['sapphire:prefix:bestial', 'sapphire:prefix:overgrown']),
-    ),
-  ).toBe(false)
+  expect(reviewedSapphire(item([...full, suffixes[2]!]))).toBe(true)
+  expect(reviewedSapphire(item([...prefixes, ...suffixes]))).toBe(false)
+  expect(reviewedSapphire(item([prefixes[0]!, prefixes[0]!]))).toBe(false)
   expect(
     reviewedSapphire(
       item([

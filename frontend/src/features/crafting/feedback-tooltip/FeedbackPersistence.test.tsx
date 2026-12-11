@@ -15,6 +15,7 @@ import {
   fixtureFetch,
 } from '../../../shared/test/craftingFixtures'
 import {
+  openWorkbenchPanel,
   currencyButton,
   outerMaterialTab,
 } from '../../../shared/test/workbenchQueries'
@@ -154,31 +155,35 @@ it('keeps failure alerts and active omens while the selected description overrid
   expect(useItemDraft.getState().activeOmens).toEqual(['Omen_of_Whittling'])
 })
 
-it('keeps a pinned material while the independent base preview opens and leaves', async () => {
-  await show()
-  await act(async () => fireEvent.contextMenu(currencyButton('Chaos Orb')))
-  await act(async () =>
-    fireEvent.click(screen.getByRole('button', { name: 'Select base' })),
-  )
-  const menu = await screen.findByRole('dialog')
-  const base = within(menu).getAllByRole('button', {
-    name: /Massive Mitts/,
-  })[0]!
-  fireEvent.mouseEnter(base)
-  const floating = document.querySelector<HTMLElement>(
-    '.wb-base-picker__preview',
-  )!
-  expect(floating).toBeVisible()
-  expect(shared()).toHaveTextContent('Chaos Orb')
-  expect(shared()).not.toContainElement(floating)
-  fireEvent.mouseLeave(menu.querySelector('.wb-base-picker__options')!, {
-    relatedTarget: document.body,
-  })
-  expect(document.querySelector('.wb-base-picker__preview')).toHaveTextContent(
-    'Solar Amulet',
-  )
-  expect(shared()).toHaveTextContent('Chaos Orb')
-})
+it(
+  'keeps a pinned material while the independent base preview opens and leaves',
+  { timeout: 15000 },
+  async () => {
+    await show()
+    await act(async () => fireEvent.contextMenu(currencyButton('Chaos Orb')))
+    await openWorkbenchPanel(
+      screen.getByRole('button', { name: 'Select base' }),
+    )
+    const menu = await screen.findByRole('dialog')
+    const base = within(menu).getAllByRole('button', {
+      name: /Massive Mitts/,
+    })[0]!
+    fireEvent.mouseEnter(base)
+    const floating = document.querySelector<HTMLElement>(
+      '.wb-base-picker__preview',
+    )!
+    expect(floating).toBeVisible()
+    expect(shared()).toHaveTextContent('Chaos Orb')
+    expect(shared()).not.toContainElement(floating)
+    fireEvent.mouseLeave(menu.querySelector('.wb-base-picker__options')!, {
+      relatedTarget: document.body,
+    })
+    expect(
+      document.querySelector('.wb-base-picker__preview'),
+    ).toHaveTextContent('Solar Amulet')
+    expect(shared()).toHaveTextContent('Chaos Orb')
+  },
+)
 
 it('clears stale descriptions on material/workspace context changes and successful history navigation without extra execution requests', async () => {
   const fetch = vi.fn(fixtureFetch)

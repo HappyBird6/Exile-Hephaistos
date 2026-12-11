@@ -389,8 +389,11 @@ it.each(locales)(
     fireEvent.change(search, { target: { value: 'Lesser Desert Rune' } })
     expect(
       document.querySelectorAll('.workbench-stash__resources button'),
-    ).toHaveLength(0)
+    ).toHaveLength(1)
     fireEvent.click(checkbox)
     expect(search).toHaveValue('Lesser Desert Rune')
+    expect(
+      document.querySelectorAll('.workbench-stash__resources button'),
+    ).toHaveLength(0)
   },
 )

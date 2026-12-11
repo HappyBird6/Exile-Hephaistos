@@ -7,6 +7,8 @@ import { ItemCard } from '../ItemCard'
 import { locales, setLocale } from '../../../shared/i18n/i18n'
 import { augments } from '../socketAugments'
 import { augmentFeedbackLines } from '../augmentFeedback'
+import { runeEffectPending } from '../releaseGates'
+import { releaseMessages } from '../releaseMessages'
 
 let style: HTMLStyleElement
 beforeEach(() => {
@@ -26,7 +28,7 @@ it('groups Rune feedback into sourced equipment categories without invented jewe
   const lines = [...container.querySelectorAll('p')].map((p) => p.textContent)
   expect(lines).toEqual([
     '무도 무기: 화염 피해 17~20 추가',
-    '마법봉 또는 지팡이: 피해의 12%를 추가 화염 피해로 획득',
+    '마법봉 또는 지팡이: 피해의 18%를 추가 화염 피해로 획득',
     '방어구: 화염 저항 +22%',
   ])
   expect(container).not.toHaveTextContent('Gloves:')
@@ -39,11 +41,11 @@ it.each(locales)(
     for (const entry of augments) {
       const lines = augmentFeedbackLines(entry.id, locale)!
       expect(lines.length).toBeGreaterThan(0)
-      for (const effect of Object.values(entry.effects)) {
-        const text = effect[locale] ?? effect.en
-        expect(
-          lines.some((line) => line.endsWith(`: ${visibleAugmentText(text!)}`)),
-        ).toBe(true)
+      for (const [itemClass, effect] of Object.entries(entry.effects)) {
+        const text = runeEffectPending(entry.id, itemClass)
+          ? releaseMessages[locale].rune
+          : visibleAugmentText((effect[locale] ?? effect.en)!)
+        expect(lines.some((line) => line.endsWith(`: ${text}`))).toBe(true)
       }
     }
   },

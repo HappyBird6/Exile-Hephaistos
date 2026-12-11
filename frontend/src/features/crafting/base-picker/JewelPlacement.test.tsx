@@ -1,3 +1,4 @@
+import { openWorkbenchPanel } from '../../../shared/test/workbenchQueries'
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
 import {
   fireEvent,
@@ -79,7 +80,9 @@ it.each(['NORMAL', 'MAGIC', 'RARE'] as const)(
         <CraftingPage />
       </QueryClientProvider>,
     )
-    fireEvent.click(screen.getByRole('button', { name: 'Select base' }))
+    await openWorkbenchPanel(
+      screen.getByRole('button', { name: 'Select base' }),
+    )
     const dialog = await screen.findByRole('dialog')
     fireEvent.change(within(dialog).getByRole('searchbox'), {
       target: { value: 'Sapphire' },

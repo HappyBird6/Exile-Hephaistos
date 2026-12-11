@@ -105,7 +105,7 @@ it('stores the prepared item key when importing a socketed Fortified Hammer', as
     implicits: [
       {
         modifierId: hammer.base.implicitModifierId,
-        values: { 'local_weapon_daze_chance_%': 40 },
+        values: { 'slam_skill_jagged_ground_chance_%': 25 },
       },
     ],
     augmentSockets: 1,

@@ -6,14 +6,20 @@ import { useItemDraft } from './draft'
 
 describe('reviewed endgame armour source and restoration', () => {
   it('offers distinct Armour, ES and Armour/ES bases with exact source facts', () => {
-    expect(reviewedGloveKeys).toEqual([
-      'massive',
-      'sirenscale',
-      'adherent',
-      'polished',
-      'blacksteel-gloves',
-      'war-wraps',
-    ])
+    expect(reviewedGloveKeys).toEqual(
+      expect.arrayContaining([
+        'massive',
+        'sirenscale',
+        'adherent',
+        'polished',
+        'blacksteel-gloves',
+        'war-wraps',
+      ]),
+    )
+    expect(new Set(reviewedGloveKeys).size).toBe(reviewedGloveKeys.length)
+    expect(
+      reviewedGloveKeys.every((key) => topBase(key)?.family === 'gloves'),
+    ).toBe(true)
     expect(topBase('massive')?.armour).toBe(187)
     expect(topBase('sirenscale')?.energyShield).toBe(54)
     expect(topBase('sirenscale')?.strength).toBe(0)

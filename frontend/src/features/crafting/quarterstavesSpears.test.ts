@@ -30,8 +30,21 @@ describe('ordinary Quarterstaff and Spear representatives', () => {
       expect(base.implicitStats?.length === 0).toBe(
         key === 'dreaming-quarterstaff',
       )
-      for (const lines of Object.values(base.sourceProperties!))
-        expect(lines).toHaveLength(5)
+      const source = base.sourceProperties!
+      expect(source.en?.[0]).toBe(itemClass)
+      const physical = source.en?.some((line) =>
+        line.startsWith('Physical Damage:'),
+      )
+      expect(physical).toBe(
+        [
+          'ruination-maul',
+          'fanatic-greathammer',
+          'tawhoan-greatclub',
+          'grand-spear',
+        ].some((documented) => documented === key),
+      )
+      for (const lines of Object.values(source))
+        expect(lines).toHaveLength(physical ? 5 : 4)
       if (itemClass === 'Spears')
         for (const lines of Object.values(base.skillLines!))
           expect(lines).toHaveLength(1)

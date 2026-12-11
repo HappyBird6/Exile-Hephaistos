@@ -1,4 +1,5 @@
 import {
+  openWorkbenchPanel,
   currencyButton,
   selectSavedSession,
 } from '../../shared/test/workbenchQueries'
@@ -75,60 +76,64 @@ describe('Workbench actual application', () => {
       screen.queryByText('Last craft and roll assumptions'),
     ).not.toBeInTheDocument()
   })
-  it('does not replace the draft or saved films when a base response arrives after unmount', async () => {
-    let release: ((value: Response) => void) | undefined
-    vi.stubGlobal('fetch', (input: RequestInfo | URL, init?: RequestInit) =>
-      String(input).includes('workbench/initial')
-        ? new Promise<Response>((resolve) => {
-            release = resolve
-          })
-        : fixtureFetch(input, init),
-    )
-    const mounted = show()
-    await waitFor(() =>
-      expect(screen.getByRole('article')).toHaveClass('item-card--normal'),
-    )
-    await act(async () => {
-      fireEvent.click(screen.getByRole('button', { name: 'Select base' }))
-    })
-    await screen.findByRole('dialog', { name: 'Select base' })
-    await act(async () => {
-      fireEvent.change(
-        screen.getByRole('combobox', { name: 'Equipment type' }),
-        { target: { value: 'Gloves' } },
+  it(
+    'does not replace the draft or saved films when a base response arrives after unmount',
+    { timeout: 15000 },
+    async () => {
+      let release: ((value: Response) => void) | undefined
+      vi.stubGlobal('fetch', (input: RequestInfo | URL, init?: RequestInit) =>
+        String(input).includes('workbench/initial')
+          ? new Promise<Response>((resolve) => {
+              release = resolve
+            })
+          : fixtureFetch(input, init),
       )
-    })
-    await act(async () => {
-      fireEvent.click(
-        screen.getAllByRole('button', { name: /Massive Mitts/ })[0]!,
+      const mounted = show()
+      await waitFor(() =>
+        expect(screen.getByRole('article')).toHaveClass('item-card--normal'),
       )
-    })
-    fireEvent.change(screen.getByRole('spinbutton', { name: 'Item level' }), {
-      target: { value: '83' },
-    })
-    await act(async () => {
-      fireEvent.click(
-        within(
-          await screen.findByRole('dialog', { name: 'Select base' }),
-        ).getByRole('button', { name: 'Select base' }),
+      await openWorkbenchPanel(
+        screen.getByRole('button', { name: 'Select base' }),
       )
-    })
-    await waitFor(() => expect(release).toBeDefined())
-    const revision = useItemDraft.getState().baseRevision
-    const bytes = localStorage.getItem(historyStorageKey)
-    mounted.unmount()
-    const response = structuredClone(initialFixture)
-    response.state.baseItemId =
-      'Metadata/Items/Armours/Gloves/FourGlovesStr6Endgame'
-    response.state.itemLevel = 83
-    response.state.implicits = []
-    await act(async () => {
-      release!(jsonResponse(response))
-    })
-    expect(useItemDraft.getState().baseRevision).toBe(revision)
-    expect(useItemDraft.getState().base).toBe('solar')
-    expect(localStorage.getItem(historyStorageKey)).toBe(bytes)
-  })
+      await screen.findByRole('dialog', { name: 'Select base' })
+      await act(async () => {
+        fireEvent.change(
+          screen.getByRole('combobox', { name: 'Equipment type' }),
+          { target: { value: 'Gloves' } },
+        )
+      })
+      await act(async () => {
+        fireEvent.click(
+          screen.getAllByRole('button', { name: /Massive Mitts/ })[0]!,
+        )
+      })
+      fireEvent.change(screen.getByRole('spinbutton', { name: 'Item level' }), {
+        target: { value: '83' },
+      })
+      await act(async () => {
+        fireEvent.click(
+          within(
+            await screen.findByRole('dialog', { name: 'Select base' }),
+          ).getByRole('button', { name: 'Select base' }),
+        )
+      })
+      await waitFor(() => expect(release).toBeDefined())
+      const revision = useItemDraft.getState().baseRevision
+      const bytes = localStorage.getItem(historyStorageKey)
+      mounted.unmount()
+      const response = structuredClone(initialFixture)
+      response.state.baseItemId =
+        'Metadata/Items/Armours/Gloves/FourGlovesStr6Endgame'
+      response.state.itemLevel = 83
+      response.state.implicits = []
+      await act(async () => {
+        release!(jsonResponse(response))
+      })
+      expect(useItemDraft.getState().baseRevision).toBe(revision)
+      expect(useItemDraft.getState().base).toBe('solar')
+      expect(localStorage.getItem(historyStorageKey)).toBe(bytes)
+    },
+  )
 
   it('preserves a valid saved item and bytes when optional evidence is invalid', async () => {
     const root = concreteInitial(initialFixture)

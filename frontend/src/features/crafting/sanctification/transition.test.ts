@@ -105,7 +105,9 @@ describe('validated Sanctification wire transition', () => {
     const definitions = Object.fromEntries(
       sapphire.modifiers.map((d) => [d.id, d]),
     ) as Record<string, Definition>
-    const d = sapphire.modifiers.find((d) => d.affixType === 'PREFIX')!
+    const d = sapphire.modifiers.find(
+      (d) => d.id === 'sapphire:crafted:JewelEnergyShield',
+    )!
     const item: ConcreteItem = {
       snapshotId: sapphire.metadata.snapshotId,
       baseItemId: sapphire.base.id,

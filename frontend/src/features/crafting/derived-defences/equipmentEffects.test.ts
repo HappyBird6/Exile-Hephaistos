@@ -43,7 +43,7 @@ afterEach(() => {
   localStorage.clear()
 })
 describe('final equipment properties', () => {
-  it('recalculates both weapon damage endpoints after rolls and quality, then applies Rune effects to the final totals', () => {
+  it('recalculates weapon endpoints after rolls and quality while applying only confirmed Rune effects', () => {
     const item = {
       ...state(),
       equipmentQuality: 20,
@@ -64,8 +64,8 @@ describe('final equipment properties', () => {
       ],
     }
     const result = derivedWeapons(item)!
-    expect(result.damage.physical?.[0]).toBeCloseTo((56 + 10) * 1.5 * 1.2 * 1.2)
-    expect(result.damage.physical?.[1]).toBeCloseTo((84 + 20) * 1.5 * 1.2 * 1.2)
+    expect(result.damage.physical?.[0]).toBeCloseTo((56 + 10) * 1.5 * 1.2)
+    expect(result.damage.physical?.[1]).toBeCloseTo((84 + 20) * 1.5 * 1.2)
     expect(result.damage.fire).toEqual([17, 20])
     const rerolled = {
       ...item,
@@ -81,13 +81,13 @@ describe('final equipment properties', () => {
       ],
     }
     expect(derivedWeapons(rerolled)!.damage.physical?.[0]).toBeCloseTo(
-      76 * 1.6 * 1.2 * 1.2,
+      76 * 1.6 * 1.2,
     )
     expect(
       currentItemText({ ...item, explicits: [] }, {}, 'Warmonger Bow', 'Bows'),
-    ).toContain('Physical Damage: 80.6-120.9')
+    ).toContain('Physical Damage: 67.2-100.8')
   })
-  it('rounds the generic 60% Augment amplification and applies percentage bonuses to the completed defence value', () => {
+  it('rounds the generic 60% Augment amplification and withholds unconfirmed armour bonuses', () => {
     const item = {
       ...state('Metadata/Items/Armours/Gloves/FourGlovesStr1'),
       augmentSockets: 1,
@@ -103,10 +103,8 @@ describe('final equipment properties', () => {
         },
       ],
     }
-    expect(installedAugmentEffects(item, 'en')[0]!.english).toContain(
-      '32% increased Armour',
-    )
-    expect(derivedDefences(item, definitions(item)).armour?.value).toBe(396)
+    expect(installedAugmentEffects(item, 'en')).toEqual([])
+    expect(derivedDefences(item, definitions(item)).armour?.value).toBe(300)
     expect(
       renderAugmentEffect(
         { template: '{v0}% increased effect per 10 Strength', values: ['7'] },
@@ -146,11 +144,12 @@ describe('final equipment properties', () => {
       augmentSockets: 1,
       installedAugments: [{ slotIndex: 0, augmentId: 'Perfect_Iron_Rune' }],
     }
+    item.installedAugments[0]!.augmentId = 'Perfect_Desert_Rune'
     const before = JSON.stringify(item)
     expect(installedAugmentEffects(item, 'en', false)).toHaveLength(1)
     const active = installedAugmentEffects(item, 'en', true)
     expect(active).toHaveLength(2)
-    expect(active[0]!.english).toContain('20% increased Armour')
+    expect(active[0]!.english).toBe('+22% to Fire Resistance')
     expect(active[1]!.english).toContain('+20 to maximum Life')
     expect(bondedDisplay).toBe(true)
     expect(JSON.stringify(item)).toBe(before)

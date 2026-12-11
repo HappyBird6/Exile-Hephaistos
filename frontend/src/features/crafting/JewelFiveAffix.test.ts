@@ -1,5 +1,6 @@
 import { readFileSync } from 'node:fs'
 import { expect, it } from 'vitest'
+import reveal from './manualRevealDefinitions.json'
 import { reviewedBasicJewel, jewelCapacity } from './basicJewel'
 import type { ConcreteItem } from './workbenchApi'
 import type { Definition, Initial } from './craftingApi'
@@ -37,23 +38,36 @@ function fixture(base: string, p: number, s: number) {
       'utf8',
     ),
   ) as Catalog
+  const definitions = {
+    ...Object.fromEntries(c.modifiers.map((d) => [d.id, d])),
+    ...reveal.definitions,
+  } as Record<string, Definition>
+  const eligible = (reveal.bases as Record<string, string[]>)[c.base.id]!
+  const desecrated: NonNullable<ConcreteItem['desecrated']> = []
   const families = new Set<string>()
   const explicits: ConcreteItem['explicits'] = []
   const instance = (d: Definition) => ({
     modifierId: d.id,
     values: Object.fromEntries(d.stats!.map((stat) => [stat.id, stat.min])),
   })
-  for (const d of c.modifiers)
+  for (const id of eligible) {
+    const d = definitions[id]!
     if (
-      d.weight! > 0 &&
+      (d.affixType === 'PREFIX' || d.affixType === 'SUFFIX') &&
       !d.familyIds.some((id) => families.has(id)) &&
       (d.affixType === 'PREFIX' ? p > 0 : d.affixType === 'SUFFIX' && s > 0)
     ) {
       explicits.push(instance(d))
+      desecrated.push({
+        id: 'confirmed-' + desecrated.length,
+        side: d.affixType,
+        modifierId: d.id,
+      })
       d.familyIds.forEach((id) => families.add(id))
       if (d.affixType === 'PREFIX') p--
       else s--
     }
+  }
   expect(p + s).toBe(0)
   const item: ConcreteItem = {
     snapshotId: c.metadata.snapshotId,
@@ -62,6 +76,7 @@ function fixture(base: string, p: number, s: number) {
     rarity: 'RARE',
     conditions: [],
     explicits,
+    desecrated,
     implicits: c.base.implicitModifierId
       ? [instance(c.modifiers.find((d) => d.id === c.base.implicitModifierId)!)]
       : [],
@@ -70,7 +85,7 @@ function fixture(base: string, p: number, s: number) {
     metadata: c.metadata,
     state: item,
     baseRules: c.base,
-    modifiers: Object.fromEntries(c.modifiers.map((d) => [d.id, d])),
+    modifiers: definitions,
     rulesetIdentity: 'fixture-ruleset',
     actions: [],
     id: 'fixture',
@@ -121,6 +136,7 @@ it.each(bases)(
     const hidden: ConcreteItem = {
       ...item,
       desecrated: [
+        ...item.desecrated!,
         { id: 'preserved-third-suffix', side: 'SUFFIX', modifierId: null },
       ],
     }
@@ -212,7 +228,10 @@ it('preserves opaque overflow slots and does not lock a still-expanded side', ()
   for (const side of ['PREFIX', 'SUFFIX'] as const) {
     const hidden = {
       ...item,
-      desecrated: [{ id: 'third', side, modifierId: null }],
+      desecrated: [
+        ...item.desecrated!,
+        { id: 'third', side, modifierId: null },
+      ],
     }
     expect(chaosLockedJewelSides(hidden, initial.modifiers)).toEqual([side])
     expect(

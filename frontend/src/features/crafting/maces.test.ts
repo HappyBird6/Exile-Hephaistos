@@ -24,8 +24,21 @@ describe('independent ordinary Mace representatives', () => {
       expect(base.strength).toBe(163)
       expect(base.maximumQuality).toBe(20)
       expect(base.implicitStats).not.toHaveLength(0)
-      for (const lines of Object.values(base.sourceProperties!))
-        expect(lines).toHaveLength(5)
+      const source = base.sourceProperties!
+      expect(source.en?.[0]).toBe(itemClass)
+      const physical = source.en?.some((line) =>
+        line.startsWith('Physical Damage:'),
+      )
+      expect(physical).toBe(
+        [
+          'ruination-maul',
+          'fanatic-greathammer',
+          'tawhoan-greatclub',
+          'grand-spear',
+        ].some((documented) => documented === key),
+      )
+      for (const lines of Object.values(source))
+        expect(lines).toHaveLength(physical ? 5 : 4)
       const state = {
         snapshotId: 'test',
         baseItemId: base.id,

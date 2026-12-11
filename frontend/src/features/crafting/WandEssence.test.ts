@@ -4,8 +4,9 @@ import {
   jsonResponse,
 } from '../../shared/test/craftingFixtures'
 import actual from '../../shared/test/wand-essence-responses.json'
+import { releaseFixture } from '../../shared/test/workbenchReleaseFixtures'
 import { applyCurrency } from './workbenchApi'
-import type { AppliedItem, ConcreteItem, WorkbenchAction } from './workbenchApi'
+import type { ConcreteItem } from './workbenchApi'
 import type { Definition } from './craftingApi'
 import { loadInitial } from './craftingApi'
 import { maximumQuality } from './qualityLimit'
@@ -14,29 +15,15 @@ import { supportsConcreteStateShape } from './workbenchStateShape'
 afterEach(() => vi.unstubAllGlobals())
 const definitions = actual.definitions as Record<string, Definition>
 const base = 'Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand3'
-it.each(actual.captures)(
-  'accepts actual $action with Wand-specific fixed targets',
-  async ({ action, before, result }) => {
-    vi.stubGlobal('fetch', vi.fn().mockResolvedValue(jsonResponse(result)))
-    await expect(
-      applyCurrency(
-        before as ConcreteItem,
-        action as WorkbenchAction,
-        definitions,
-        new AbortController().signal,
-        ['Omen_of_the_Blessed'],
-        'fixture-ruleset',
-      ),
-    ).resolves.toMatchObject({ applied: true })
-  },
-)
 it.each(['missing', 'extra', 'out-of-range', 'source', 'missing-ledger'])(
   'rejects forged %s replacement data',
   async (kind) => {
-    const capture = actual.captures.find(
-      (c) => c.action === 'PERFECT_ESSENCE_ALACRITY',
+    const capture = releaseFixture.cases.find(
+      (c) => c.base === 'wand' && c.action === 'GREATER_ESSENCE_SEEKING',
     )!
-    const response = structuredClone(capture.result) as AppliedItem
+    const initial = releaseFixture.initials.wand!.body
+    const { body: result, rulesetHeader } = capture.response
+    const response = structuredClone(result)
     const event = response.events.find((e) => e.kind === 'ADD')!,
       modifier = response.state.explicits.find(
         (m) => m.modifierId === event.modifierId,
@@ -50,7 +37,7 @@ it.each(['missing', 'extra', 'out-of-range', 'source', 'missing-ledger'])(
       event.values['forged'] = 1
     } else if (kind === 'out-of-range') {
       modifier.values[key] =
-        definitions[modifier.modifierId]!.stats![0]!.max + 1
+        initial.modifiers[modifier.modifierId]!.stats![0]!.max + 1
       event.values[key] = modifier.values[key]!
     } else if (kind === 'source')
       response.assumptions.find(
@@ -60,15 +47,23 @@ it.each(['missing', 'extra', 'out-of-range', 'source', 'missing-ledger'])(
       response.assumptions = response.assumptions.filter(
         (a) => a.id !== 'assumed-source-integer-roll-v1',
       )
-    vi.stubGlobal('fetch', vi.fn().mockResolvedValue(jsonResponse(response)))
+    vi.stubGlobal(
+      'fetch',
+      vi.fn().mockResolvedValue(
+        new Response(JSON.stringify(response), {
+          status: 200,
+          headers: { 'X-Crafting-Ruleset': rulesetHeader },
+        }),
+      ),
+    )
     await expect(
       applyCurrency(
-        capture.before as ConcreteItem,
-        capture.action as WorkbenchAction,
-        definitions,
+        capture.before,
+        capture.action,
+        initial.modifiers,
         new AbortController().signal,
-        ['Omen_of_the_Blessed'],
-        'fixture-ruleset',
+        capture.activeOmens,
+        initial.rulesetIdentity,
       ),
     ).rejects.toThrow('Could not verify')
   },

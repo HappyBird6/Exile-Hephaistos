@@ -57,14 +57,13 @@ it('renders the Lifesprig Overgrowth effect consistently across the wand and mat
   expect(tooltips[id].lines).toEqual([`Wands: ${english}`])
 })
 
-it('boosts other socketed Runes, preserves provider strength, and anchors unidentified effects', () => {
+it('omits an unconfirmed Rune provider and preserves observed socket effects', () => {
   const state = item('Wands', [
     'Legacy_of_Runeseekers_Call',
     'Perfect_Desert_Rune',
   ])
   expect(installedAugmentEffects(state, 'en').map((e) => e.english)).toEqual([
-    '75% increased effect of Socketed Runes',
-    'Gain 21% of Damage as Extra Fire Damage',
+    'Gain 18% of Damage as Extra Fire Damage',
   ])
   const observed = {
     ...state,
@@ -91,17 +90,15 @@ it('boosts other socketed Runes, preserves provider strength, and anchors uniden
   }
   expect(observedAugmentEffects(precise)).toEqual(['12 / 11 / -11'])
 })
-it('activates Idol Bonded effects through Fox without the global toggle', () => {
+it('withholds unconfirmed Fox effects and applies the confirmed Rabbit Bonded effect', () => {
   const state = item('Body Armours', ['Fox_Idol'])
-  const effects = installedAugmentEffects(state, 'en', false)
+  expect(installedAugmentEffects(state, 'en', true)).toEqual([])
+  const rabbit = item('Body Armours', ['Rabbit_Idol'])
   expect(
-    effects.some(
-      (e) => e.bonded && e.english === '+5% to Quality of all Skills',
-    ),
-  ).toBe(true)
-  expect(effects.some((e) => e.english.includes('display additional'))).toBe(
-    false,
-  )
+    installedAugmentEffects(rabbit, 'en', true)
+      .filter((effect) => effect.bonded)
+      .map((effect) => effect.english),
+  ).toEqual(['10% increased Quantity of Gold Dropped by Slain Enemies'])
   expect(
     installedAugmentEffects({ ...state, installedAugments: [] }, 'en', false),
   ).toEqual([])

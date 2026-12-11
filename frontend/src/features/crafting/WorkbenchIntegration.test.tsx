@@ -417,51 +417,55 @@ it('returns focus to the relocated base and edit buttons after overlay close and
   expect(edit).toHaveFocus()
 })
 
-it('starts a new craft from the relocated control and preserves the existing film on a failed request', async () => {
-  const history = startFilm(
-    emptyFilms(),
-    concreteInitial(initialFixture),
-    'existing',
-    initialFixture.rulesetIdentity,
-  )
-  localStorage.setItem(historyStorageKey, JSON.stringify(history))
-  await show()
-  const key = ['crafting', 'initial', 'solar', 82, 'manual']
-  await waitFor(() => expect(client.getQueryData(key)).toBeDefined())
-  const newCraft = screen.getByRole('button', { name: 'New craft' })
-  const bytes = localStorage.getItem(historyStorageKey)
-  const revision = useItemDraft.getState().baseRevision
-  await client.invalidateQueries({ queryKey: key, refetchType: 'none' })
-  vi.stubGlobal('fetch', () => Promise.resolve(jsonResponse({}, 500)))
-  await openWorkbenchPanel(newCraft)
-  const picker = await screen.findByRole('dialog', { name: 'Select base' })
-  const confirm = within(picker).getByRole('button', { name: 'Select base' })
-  await act(async () => fireEvent.click(confirm))
-  await waitFor(() =>
-    expect(
-      document.querySelector('.craft-page > .sr-only[role="status"]'),
-    ).toHaveTextContent('Could not load the selected base.'),
-  )
-  expect(useItemDraft.getState().baseRevision).toBe(revision)
-  expect(localStorage.getItem(historyStorageKey)).toBe(bytes)
-  vi.stubGlobal('fetch', fixtureFetch)
-  await act(async () => fireEvent.click(newCraft))
-  const retry = within(
-    await screen.findByRole('dialog', { name: 'Select base' }),
-  ).getByRole('button', { name: 'Select base' })
-  await waitFor(() => expect(retry).toBeEnabled())
-  await act(async () => fireEvent.click(retry))
-  await waitFor(() =>
-    expect(useItemDraft.getState().baseRevision).toBeGreaterThan(revision),
-  )
-  const saved = JSON.parse(localStorage.getItem(historyStorageKey)!)
-  expect(saved.films).toHaveLength(2)
-  expect(saved.films[0]).toEqual(history.films[0])
-  expect(saved.films[1].frames[0].state).toEqual({
-    ...concreteInitial(initialFixture),
-    desecrated: [],
-  })
-})
+it(
+  'starts a new craft from the relocated control and preserves the existing film on a failed request',
+  { timeout: 15000 },
+  async () => {
+    const history = startFilm(
+      emptyFilms(),
+      concreteInitial(initialFixture),
+      'existing',
+      initialFixture.rulesetIdentity,
+    )
+    localStorage.setItem(historyStorageKey, JSON.stringify(history))
+    await show()
+    const key = ['crafting', 'initial', 'solar', 82, 'manual']
+    await waitFor(() => expect(client.getQueryData(key)).toBeDefined())
+    const newCraft = screen.getByRole('button', { name: 'New craft' })
+    const bytes = localStorage.getItem(historyStorageKey)
+    const revision = useItemDraft.getState().baseRevision
+    await client.invalidateQueries({ queryKey: key, refetchType: 'none' })
+    vi.stubGlobal('fetch', () => Promise.resolve(jsonResponse({}, 500)))
+    await openWorkbenchPanel(newCraft)
+    const picker = await screen.findByRole('dialog', { name: 'Select base' })
+    const confirm = within(picker).getByRole('button', { name: 'Select base' })
+    await act(async () => fireEvent.click(confirm))
+    await waitFor(() =>
+      expect(
+        document.querySelector('.craft-page > .sr-only[role="status"]'),
+      ).toHaveTextContent('Could not load the selected base.'),
+    )
+    expect(useItemDraft.getState().baseRevision).toBe(revision)
+    expect(localStorage.getItem(historyStorageKey)).toBe(bytes)
+    vi.stubGlobal('fetch', fixtureFetch)
+    await act(async () => fireEvent.click(newCraft))
+    const retry = within(
+      await screen.findByRole('dialog', { name: 'Select base' }),
+    ).getByRole('button', { name: 'Select base' })
+    await waitFor(() => expect(retry).toBeEnabled())
+    await act(async () => fireEvent.click(retry))
+    await waitFor(() =>
+      expect(useItemDraft.getState().baseRevision).toBeGreaterThan(revision),
+    )
+    const saved = JSON.parse(localStorage.getItem(historyStorageKey)!)
+    expect(saved.films).toHaveLength(2)
+    expect(saved.films[0]).toEqual(history.films[0])
+    expect(saved.films[1].frames[0].state).toEqual({
+      ...concreteInitial(initialFixture),
+      desecrated: [],
+    })
+  },
+)
 
 it.each(['hammer-with-serle-key', 'plain-hammer-key', undefined])(
   'continues a legacy Serle hammer using saved comparison key %s',

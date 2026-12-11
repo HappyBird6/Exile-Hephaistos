@@ -1,154 +1,68 @@
-import { expect, it, vi } from 'vitest'
-import {
-  initialFixture,
-  jsonResponse,
-} from '../../shared/test/craftingFixtures'
-import { applyCurrency, concreteInitial } from './workbenchApi'
-import type { AppliedItem, ConcreteItem } from './workbenchApi'
+import { afterEach, expect, it, vi } from 'vitest'
+import { releaseFixture } from '../../shared/test/workbenchReleaseFixtures'
+import { applyCurrency } from './workbenchApi'
+import { sameItemState } from './crafting-state/itemIdentity'
+import type { AppliedItem } from './workbenchApi'
 
-const target = 'stocky-mitts:suffix:of-fury'
-const definitions = {
-  ...initialFixture.modifiers,
-  [target]: {
-    ...initialFixture.modifiers.s!,
-    id: target,
-    familyIds: ['CriticalStrikeMultiplier'],
-    stats: [{ id: 'criticalBonus', min: 25, max: 29 }],
-  },
-}
-const before: ConcreteItem = {
-  ...concreteInitial(initialFixture),
-  baseItemId: 'Metadata/Items/Armours/Gloves/FourGlovesStr1',
-  implicits: [],
-  rarity: 'RARE',
-  explicits: [
-    { modifierId: 'p', values: { life: 17 }, fractured: true },
-    { modifierId: 's', values: { strength: 6 } },
-  ],
-}
-const result: AppliedItem = {
-  rulesetIdentity: 'fixture-ruleset',
-  ruleVersion: 'stocky-workbench-hysteria-v19',
-  ledgerVersion: 'stocky-unverified-numeric-assumptions-v11',
-  snapshotId: before.snapshotId,
-  action: 'ESSENCE_HYSTERIA',
-  applied: true,
-  reason: '',
-  state: {
-    ...before,
-    explicits: [
-      { modifierId: target, values: { criticalBonus: 27 } },
-      before.explicits[0]!,
-    ],
-  },
-  events: [
-    { kind: 'REMOVE', modifierId: 's', values: {}, selectionProbability: 1 },
-    {
-      kind: 'ADD',
-      modifierId: target,
-      values: { criticalBonus: 27 },
-      selectionProbability: 1,
-    },
-  ],
-  consumedOmens: [],
-  remainingOmens: [],
-  assumptions: [
-    {
-      id: 'uniform-removal-v1',
-      candidateUnit: 'eligible explicit modifier instance',
-      n: 1,
-      candidates: ['s'],
-      min: null,
-      max: null,
-      sourceUrl: 'https://poe2db.tw/us/Essence_of_Hysteria',
-      reason: 'Uniform removal assumption',
-    },
-  ],
-}
-const apply = () =>
-  applyCurrency(
-    before,
-    'ESSENCE_HYSTERIA',
-    definitions,
-    new AbortController().signal,
-    [],
-    'fixture-ruleset',
+const { before, action, activeOmens, response } = releaseFixture.cases.find(
+  (c) => c.base === 'stocky' && c.action === 'ESSENCE_HYSTERIA',
+)!
+const initial = releaseFixture.initials.stocky!.body
+const result = response.body
+
+function apply(body: AppliedItem) {
+  vi.stubGlobal('fetch', () =>
+    Promise.resolve(
+      new Response(JSON.stringify(body), {
+        headers: { 'X-Crafting-Ruleset': response.rulesetHeader },
+      }),
+    ),
   )
+  return applyCurrency(
+    before,
+    action,
+    initial.modifiers,
+    new AbortController().signal,
+    activeOmens,
+    initial.rulesetIdentity,
+  )
+}
 
-it('accepts the canonical reordered replacement while preserving a fractured roll', async () => {
-  vi.stubGlobal('fetch', () => Promise.resolve(jsonResponse(result)))
-  expect((await apply()).state.explicits).toEqual(result.state.explicits)
+afterEach(() => vi.unstubAllGlobals())
+
+it('keeps the fractured roll and both omens when the 1.0 glove outcome is pending', async () => {
+  const applied = await apply(result)
+  expect(applied.applied).toBe(false)
+  expect(applied.events).toEqual([])
+  expect(sameItemState(applied.state, before)).toBe(true)
+  expect(applied.state.explicits.some((m) => m.fractured)).toBe(true)
+  expect(applied.consumedOmens).toEqual([])
+  expect(applied.remainingOmens).toEqual(activeOmens)
 })
 
-it('rejects wrong removal evidence, invented events, missing assumptions and changed old rolls', async () => {
+it('rejects a misleading pending response that edits a roll, appends an event, or consumes an omen', async () => {
   for (const invalid of [
-    { ...result, events: [...result.events].reverse() },
-    { ...result, assumptions: [] },
     {
       ...result,
-      assumptions: [{ ...result.assumptions[0]!, candidates: ['p'] }],
+      state: { ...result.state, explicits: result.state.explicits.slice(1) },
     },
     {
       ...result,
       events: [
-        { ...result.events[0]!, selectionProbability: 0.5 },
-        result.events[1]!,
+        {
+          kind: 'REMOVE' as const,
+          modifierId: before.explicits[0]!.modifierId,
+          values: {},
+          selectionProbability: 1,
+        },
       ],
     },
     {
       ...result,
-      state: {
-        ...result.state,
-        explicits: [
-          result.state.explicits[0]!,
-          { ...before.explicits[0]!, values: { life: 18 } },
-        ],
-      },
+      consumedOmens: [activeOmens[0]!],
+      remainingOmens: activeOmens.slice(1),
     },
   ]) {
-    vi.stubGlobal('fetch', () => Promise.resolve(jsonResponse(invalid)))
-    await expect(apply()).rejects.toThrow('Your item is unchanged')
+    await expect(apply(invalid)).rejects.toThrow('unchanged')
   }
-})
-
-it('consumes only matching Crystallisation and rejects a substituted Solar target', async () => {
-  const omens = ['Omen_of_Dextral_Crystallisation', 'Omen_of_the_Blessed']
-  const actual = {
-    ...result,
-    consumedOmens: [omens[0]!],
-    remainingOmens: [omens[1]!],
-  }
-  vi.stubGlobal('fetch', () => Promise.resolve(jsonResponse(actual)))
-  expect(
-    (
-      await applyCurrency(
-        before,
-        actual.action,
-        definitions,
-        new AbortController().signal,
-        omens,
-        'fixture-ruleset',
-      )
-    ).consumedOmens,
-  ).toEqual([omens[0]])
-  const solarId = 'amulet:suffix:of-suturing'
-  const invalid = structuredClone(actual)
-  invalid.state.explicits[0]!.modifierId = solarId
-  invalid.events[1]!.modifierId = solarId
-  const both = {
-    ...definitions,
-    [solarId]: { ...definitions[target], id: solarId },
-  }
-  vi.stubGlobal('fetch', () => Promise.resolve(jsonResponse(invalid)))
-  await expect(
-    applyCurrency(
-      before,
-      actual.action,
-      both,
-      new AbortController().signal,
-      omens,
-      'fixture-ruleset',
-    ),
-  ).rejects.toThrow('Your item is unchanged')
-  expect(before.explicits[0]?.fractured).toBe(true)
 })

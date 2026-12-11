@@ -169,14 +169,15 @@ export function HistoryCard({
                 )
                   ? candidate
                   : undefined
-              const values = definition
-                ? displayedModifierValues(
-                    state,
-                    definition,
-                    m,
-                    i < state.implicits.length ? 'implicits' : 'explicits',
-                  )
-                : m.values
+              const values =
+                definition && valid
+                  ? displayedModifierValues(
+                      state,
+                      definition,
+                      m,
+                      i < state.implicits.length ? 'implicits' : 'explicits',
+                    )
+                  : m.values
               const preview =
                 valid && i >= state.implicits.length
                   ? frame[acquisitionPreview]

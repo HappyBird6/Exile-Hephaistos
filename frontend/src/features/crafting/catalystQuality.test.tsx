@@ -199,7 +199,7 @@ it('preserves typed and legacy frames without rewriting storage and sends suppor
   expect(fetch).toHaveBeenCalledOnce()
   expect(
     verifiedCatalystQuality(
-      { ...state, catalystQuality: { type: 'FLESH', amount: 41 } },
+      { ...state, catalystQuality: { type: 'FLESH', amount: 51 } },
       reviewedInitial.modifiers,
     ),
   ).toBe(false)

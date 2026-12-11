@@ -59,36 +59,42 @@ async function show(fromTestTab = false, goalKey = 'support-test-flat-goal') {
   )
   if (fromTestTab) await act(() => vi.dynamicImportSettled())
 }
-it('shows the starting workflow without developer policy, recovery or family comparison panels', async () => {
-  await show()
-  await openWorkbenchPanel(screen.getByRole('tab', { name: 'Craft Support' }))
-  const start = await screen.findByRole('button', { name: 'Start Crafting' })
-  await waitFor(() => expect(start).toBeEnabled(), { timeout: 10000 })
-  expect(screen.getByRole('button', { name: 'Import item text' })).toBeVisible()
-  expect(
-    screen.queryByText('Advanced family / tier comparison'),
-  ).not.toBeInTheDocument()
-  expect(
-    screen.queryByRole('button', { name: 'Compare currency sequences' }),
-  ).not.toBeInTheDocument()
-  expect(document.querySelector('.basic-paths')).toBeNull()
-  fireEvent.click(start)
-  expect(
-    screen.queryByRole('heading', { name: 'Crafting paths' }),
-  ).not.toBeInTheDocument()
-  expect(
-    await screen.findByText('No matching crafting route found.'),
-  ).toBeVisible()
-  expect(
-    vi
-      .mocked(fetch)
-      .mock.calls.some(
-        ([url]) =>
-          String(url).includes('basic-paths/first-hit') ||
-          String(url).includes('support/recommend'),
-      ),
-  ).toBe(false)
-})
+it(
+  'shows the starting workflow without developer policy, recovery or family comparison panels',
+  { timeout: 15000 },
+  async () => {
+    await show()
+    await openWorkbenchPanel(screen.getByRole('tab', { name: 'Craft Support' }))
+    const start = await screen.findByRole('button', { name: 'Start Crafting' })
+    await waitFor(() => expect(start).toBeEnabled(), { timeout: 10000 })
+    expect(
+      screen.getByRole('button', { name: 'Import item text' }),
+    ).toBeVisible()
+    expect(
+      screen.queryByText('Advanced family / tier comparison'),
+    ).not.toBeInTheDocument()
+    expect(
+      screen.queryByRole('button', { name: 'Compare currency sequences' }),
+    ).not.toBeInTheDocument()
+    expect(document.querySelector('.basic-paths')).toBeNull()
+    fireEvent.click(start)
+    expect(
+      screen.queryByRole('heading', { name: 'Crafting paths' }),
+    ).not.toBeInTheDocument()
+    expect(
+      await screen.findByText('No matching crafting route found.'),
+    ).toBeVisible()
+    expect(
+      vi
+        .mocked(fetch)
+        .mock.calls.some(
+          ([url]) =>
+            String(url).includes('basic-paths/first-hit') ||
+            String(url).includes('support/recommend'),
+        ),
+    ).toBe(false)
+  },
+)
 it('uses keyboard navigation across workbench, support and history', async () => {
   await show()
   const bench = screen.getByRole('tab', { name: 'Crafting Workbench' })

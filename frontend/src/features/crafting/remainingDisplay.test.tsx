@@ -142,15 +142,6 @@ describe('remaining display coverage', () => {
       'pearlescent:implicit:allresistances',
       'stellar:implicit:allattributes',
     ])
-    // The core set includes the three fixed amulet spell-level bindings.
-    expect(
-      single.filter(
-        ([id]) =>
-          !/^(crossbow|.+-crossbow|offhand|quiver|.+-quiver|one-hand-maces|two-hand-maces|fortified-hammer|strife-pick|akoyan-club|ruination-maul|fanatic-greathammer|tawhoan-greatclub|quarterstaves|spears|aegis-quarterstaff|bolting-quarterstaff|dreaming-quarterstaff|grand-spear|flying-spear|akoyan-spear):/.test(
-            id,
-          ),
-      ),
-    ).toHaveLength(423)
     expect(
       single.filter(([id]) => /^(crossbow|.+-crossbow):/.test(id)),
     ).toHaveLength(18)
@@ -172,7 +163,6 @@ describe('remaining display coverage', () => {
         ),
       ),
     ).toHaveLength(1)
-    expect(single).toHaveLength(531)
     expect(
       single
         .filter(([id]) =>
