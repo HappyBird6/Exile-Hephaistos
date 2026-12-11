@@ -177,21 +177,81 @@ public final class RecipeTransitions {
       Fraction probability,
       Set<String> removed,
       Function<ModifierInstance, ItemState> finish,
-      RevealGroup revealGroup) {
+      RevealGroup revealGroup,
+      SecondExaltPool secondExaltPool) {
     Draw(
         List<ModifierDefinition> options,
         boolean uniform,
         Fraction probability,
         Set<String> removed,
         Function<ModifierInstance, ItemState> finish) {
-      this(options, uniform, probability, removed, finish, null);
+      this(options, uniform, probability, removed, finish, null, null);
+    }
+
+    Draw(
+        List<ModifierDefinition> options,
+        boolean uniform,
+        Fraction probability,
+        Set<String> removed,
+        Function<ModifierInstance, ItemState> finish,
+        RevealGroup revealGroup) {
+      this(options, uniform, probability, removed, finish, revealGroup, null);
     }
 
     /** 목표·미적중 후보가 공유하는 전체 추첨 풀의 분모다. */
     long totalWeight() {
+      if (secondExaltPool != null) return secondExaltPool.totalWeight;
       return uniform
           ? options.size()
           : options.stream().mapToLong(ModifierDefinition::weight).sum();
+    }
+  }
+
+  /** 두 번째 추첨의 분모와 우선순위별 가중치를 공유한다. 상태와 첫 추첨 확률은 Draw에 남긴다. */
+  private static final class SecondExaltPool {
+    private final List<ModifierDefinition> options;
+    private final long totalWeight;
+    private Map<ModifierDefinition, Long> hits;
+    private Map<ModifierDefinition, Long> misses;
+
+    SecondExaltPool(List<ModifierDefinition> options) {
+      this.options = options;
+      totalWeight = options.stream().mapToLong(ModifierDefinition::weight).sum();
+    }
+
+    Map<ModifierDefinition, Long> weights(boolean priority) {
+      return priority ? hits : misses;
+    }
+
+    void remember(boolean priority, Map<ModifierDefinition, Long> weights) {
+      if (priority) hits = weights;
+      else misses = weights;
+    }
+  }
+
+  /** 한 화폐 사용에 고정된 목표와 합산 규칙을 공유하며 최근 풀만 보관한다. */
+  private static final class SecondExaltPools {
+    private static final int LIMIT = 8;
+    private final LinkedHashMap<WorkbenchSimulator.ExaltPoolKey, SecondExaltPool> pools =
+        new LinkedHashMap<>(LIMIT, 0.75f, true);
+    private final WorkbenchSimulator workbench;
+    private final Function<ItemState, List<ModifierDefinition>> candidates;
+
+    SecondExaltPools(
+        WorkbenchSimulator workbench, Function<ItemState, List<ModifierDefinition>> candidates) {
+      this.workbench = workbench;
+      this.candidates = candidates;
+    }
+
+    SecondExaltPool forFirstResult(ItemState item, ModifierDefinition added) {
+      var key = workbench.exaltSecondPoolKey(added);
+      var pool = pools.get(key);
+      if (pool == null) {
+        pool = new SecondExaltPool(candidates.apply(item));
+        if (pools.size() == LIMIT) pools.pollFirstEntry();
+        pools.put(key, pool);
+      }
+      return pool;
     }
   }
 
@@ -488,7 +548,7 @@ public final class RecipeTransitions {
       TierDraw tierDraw) {
     if (!item.conditions().isEmpty() || !workbench.availability(item, currency, omens).available())
       return Law.empty(true);
-    var first = exaltDraw(workbench, item, currency, direction, Fraction.ONE);
+    var first = exaltDraw(workbench, item, workbench.pool(item, currency, direction), Fraction.ONE);
     var lastDummies = terminal == null ? fillDummies : terminal.finishingDummies();
     if (workbench.exaltAdditionCount(item, List.copyOf(omens)) == 1)
       return enumerate(
@@ -511,6 +571,8 @@ public final class RecipeTransitions {
     if (total <= 0) return Law.empty(false);
     // 첫 추첨에 실제로 들어온 티어만 대표로 쓴다. 변경이 없는 풀에서는 원본 가중치를 읽는다.
     var groupedWeights = firstFillWeights(first.options(), targets, fillDummies);
+    var secondPools =
+        new SecondExaltPools(workbench, state -> workbench.pool(state, currency, direction));
     boolean exhaustMisses = tierDraw != TierDraw.GROUPED_EXALT_FINISH || includeMisses;
     for (boolean hitFirst : exhaustMisses ? List.of(true, false) : List.of(true)) {
       for (var tier : first.options()) {
@@ -528,8 +590,7 @@ public final class RecipeTransitions {
                       exaltDraw(
                           workbench,
                           intermediate,
-                          currency,
-                          direction,
+                          secondPools.forFirstResult(intermediate, tier),
                           tierChance.multiply(probability));
                   var law =
                       enumerate(
@@ -592,24 +653,6 @@ public final class RecipeTransitions {
     return weights;
   }
 
-  private static Draw exaltDraw(
-      WorkbenchSimulator workbench,
-      ItemState item,
-      WorkbenchCurrency currency,
-      WorkbenchOmen direction,
-      Fraction mass) {
-    return new Draw(
-        workbench.pool(item, currency, direction),
-        false,
-        mass,
-        Set.of(),
-        modifier -> {
-          var affixes = new ArrayList<>(item.explicits());
-          affixes.add(modifier);
-          return workbench.finishBasicCurrency(item, affixes);
-        });
-  }
-
   /** 지정 분열은 적중 상태만 생성하고, 미적중까지 포함한 원래 분모를 유지한다. */
   Law requestedFracture(ItemState item, String modifierId) {
     var results = simulator.forItem(item).fractureOutcomes(item, modifierId);
@@ -650,9 +693,9 @@ public final class RecipeTransitions {
 
     var originalIds =
         start.explicits().stream().map(ModifierInstance::modifierId).collect(Collectors.toSet());
-    var pools =
-        new LinkedHashMap<WorkbenchSimulator.ExaltPoolKey, List<ModifierDefinition>>(
-            8, 0.75f, true);
+    var secondPools =
+        new SecondExaltPools(
+            workbench, state -> workbench.exaltSequencePool(start, state, currency, omens));
     Iterable<Draw> second =
         () ->
             first.outcomes().stream()
@@ -665,13 +708,7 @@ public final class RecipeTransitions {
                               .findFirst()
                               .orElseThrow();
                       var definition = workbench.catalog().find(added.modifierId()).orElseThrow();
-                      var key = workbench.exaltSecondPoolKey(definition);
-                      var pool = pools.get(key);
-                      if (pool == null) {
-                        pool = workbench.exaltSequencePool(start, current, currency, omens);
-                        if (pools.size() == 8) pools.pollFirstEntry();
-                        pools.put(key, pool);
-                      }
+                      var pool = secondPools.forFirstResult(current, definition);
                       return exaltDraw(workbench, current, pool, previous.probability());
                     })
                 .iterator();
@@ -720,6 +757,20 @@ public final class RecipeTransitions {
       ItemState item,
       List<ModifierDefinition> pool,
       Fraction probability) {
+    return exaltDraw(workbench, item, pool, probability, null);
+  }
+
+  private static Draw exaltDraw(
+      WorkbenchSimulator workbench, ItemState item, SecondExaltPool pool, Fraction probability) {
+    return exaltDraw(workbench, item, pool.options, probability, pool);
+  }
+
+  private static Draw exaltDraw(
+      WorkbenchSimulator workbench,
+      ItemState item,
+      List<ModifierDefinition> pool,
+      Fraction probability,
+      SecondExaltPool secondExaltPool) {
     return new Draw(
         pool,
         false,
@@ -729,7 +780,9 @@ public final class RecipeTransitions {
           var mods = new ArrayList<>(item.explicits());
           mods.add(modifier);
           return workbench.finishBasicCurrency(item, mods);
-        });
+        },
+        null,
+        secondExaltPool);
   }
 
   /** 교체형 에센스의 결정화 방향에 제거할 옵션이 없거나, 그 제거로는 모든 적격 결과의 자리가 막혀 있으면 확정 실패다. */
@@ -1130,22 +1183,34 @@ public final class RecipeTransitions {
           complete = false;
           continue;
         }
-        var eligible = draw.options().stream().filter(d -> targets.contains(d.id()) == priority);
+        var secondPool = draw.secondExaltPool();
+        var weights = secondPool == null ? null : secondPool.weights(priority);
         if (outcomes.size() >= limit) {
           // 실제로 열거할 티어가 남아 있을 때만 예산 초과다.
-          if (eligible.anyMatch(d -> draw.uniform() || d.weight() > 0))
-            return new Law(List.copyOf(outcomes), false, removable);
+          boolean remaining =
+              weights != null
+                  ? !weights.isEmpty()
+                  : draw.options().stream()
+                      .anyMatch(
+                          d ->
+                              targets.contains(d.id()) == priority
+                                  && (draw.uniform() || d.weight() > 0));
+          if (remaining) return new Law(List.copyOf(outcomes), false, removable);
           continue;
         }
-        var candidates = eligible.toList();
-        var weights =
-            tierDraw == TierDraw.GROUPED_EXALT_FINISH
-                    && presenceOnly
-                    && priority
-                    && !exactExampleMass
-                ? exaltFinishWeights(workbench, candidates, draw.uniform())
-                : boundaryWeights(
-                    candidates, draw.uniform(), priority ? Map.of() : regalDummies, tierDraw);
+        if (weights == null) {
+          var candidates =
+              draw.options().stream().filter(d -> targets.contains(d.id()) == priority).toList();
+          weights =
+              tierDraw == TierDraw.GROUPED_EXALT_FINISH
+                      && presenceOnly
+                      && priority
+                      && !exactExampleMass
+                  ? exaltFinishWeights(workbench, candidates, draw.uniform())
+                  : boundaryWeights(
+                      candidates, draw.uniform(), priority ? Map.of() : regalDummies, tierDraw);
+          if (secondPool != null) secondPool.remember(priority, weights);
+        }
         for (var tier : weights.entrySet()) {
           var candidate = tier.getKey();
           if (outcomes.size() >= limit) return new Law(List.copyOf(outcomes), false, removable);

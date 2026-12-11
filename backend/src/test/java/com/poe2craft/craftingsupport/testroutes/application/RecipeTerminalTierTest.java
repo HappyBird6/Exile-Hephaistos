@@ -3,6 +3,10 @@ package com.poe2craft.craftingsupport.testroutes.application;
 import static com.poe2craft.shared.item.ModifierDefinition.AffixType.PREFIX;
 import static com.poe2craft.shared.item.ModifierDefinition.AffixType.SUFFIX;
 import static org.assertj.core.api.Assertions.assertThat;
+import static org.mockito.ArgumentMatchers.any;
+import static org.mockito.Mockito.spy;
+import static org.mockito.Mockito.times;
+import static org.mockito.Mockito.verify;
 
 import com.poe2craft.shared.crafting.domain.CraftingEngine;
 import com.poe2craft.shared.crafting.domain.WorkbenchOmen;
@@ -127,6 +131,32 @@ class RecipeTerminalTierTest {
     // T1 and T2 retain resistance; T3's level ties mana and only half its mass survives.
     assertThat(recoverable).isEqualTo(Fraction.of(15, 260));
     assertThat(transitions.successors(state, "EXALTED", Set.of(), TIERS, 1).complete()).isFalse();
+  }
+
+  @Test
+  void doubleExaltBuildsOneSecondPoolForAllTiersInTheSameFamily() {
+    for (boolean directional : List.of(false, true)) {
+      var observed = spy(workbench);
+      var transitions = new RecipeTransitions(observed, true, Set.of(), List.of(resistance, fire));
+      var state = item("mana");
+      var omens =
+          directional
+              ? Set.of(WorkbenchOmen.GREATER_EXALTATION, WorkbenchOmen.DEXTRAL_EXALTATION)
+              : Set.of(WorkbenchOmen.GREATER_EXALTATION);
+      var targets = Set.of("chaos1", "chaos2", "chaos3", "fire");
+      var law = transitions.successors(state, "EXALTED", omens, targets, 100, true, Map.of(), true);
+
+      assertThat(law.complete()).isTrue();
+      assertThat(mass(law, outcome -> true)).isEqualTo(Fraction.ONE);
+      // The first pool is separate. The four resistance tiers share one second pool.
+      if (directional) verify(observed, times(4)).pool(any(), any(), any());
+      else verify(observed, times(6)).exaltSequencePool(any(), any(), any(), any());
+
+      var limited =
+          transitions.successors(state, "EXALTED", omens, targets, 12, true, Map.of(), true);
+      assertThat(limited.complete()).isFalse();
+      assertThat(limited.outcomes()).containsExactlyElementsOf(law.outcomes().subList(0, 12));
+    }
   }
 
   @Test
