@@ -10,6 +10,7 @@ import com.poe2craft.shared.crafting.domain.WorkbenchOmen;
 import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ModifierDefinition;
 import com.poe2craft.shared.item.ModifierInstance;
+import com.poe2craft.workbench.application.CustomChaosService;
 import com.poe2craft.workbench.repeat.RepeatRequestStore;
 import java.util.*;
 import java.util.function.BooleanSupplier;
@@ -138,7 +139,7 @@ class CustomChaosControllerTest {
                       .collect(java.util.stream.Collectors.toSet()));
       var preview = controller.choices(request(state, null, active, null, null, null));
       assertThat(preview.removals())
-          .map(CustomChaosController.Removal::modifierId)
+          .map(CustomChaosService.Removal::modifierId)
           .containsExactlyInAnyOrderElementsOf(
               oracle.stream().map(ModifierInstance::modifierId).toList());
       assertThat(preview.removals())
@@ -205,14 +206,14 @@ class CustomChaosControllerTest {
   }
 
   /** 작업대의 동일한 HTTP 입력 객체를 구성한다. */
-  private CustomChaosController.Request request(
+  private CustomChaosService.Request request(
       ItemState item,
       AbyssCraftingState abyss,
       Set<String> omens,
       String id,
       String slot,
       String modifier) {
-    return new CustomChaosController.Request(
+    return new CustomChaosService.Request(
         JSON.valueToTree(item),
         JSON.valueToTree(abyss),
         WorkbenchCurrency.CHAOS,
