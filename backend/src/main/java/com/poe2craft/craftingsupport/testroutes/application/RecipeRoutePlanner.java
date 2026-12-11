@@ -867,7 +867,7 @@ public final class RecipeRoutePlanner {
   private enum DrawMode {
     STANDARD,
     EXACT_EXALT,
-    TERMINAL_EXALT
+    GROUPED_EXALT_FINISH
   }
 
   /** 관측 이력은 달라도 같은 아이템에 같은 행동을 적용하면 완전한 작업대 분포를 재사용한다. */
@@ -927,7 +927,7 @@ public final class RecipeRoutePlanner {
         switch (mode) {
           case STANDARD -> transitions;
           case EXACT_EXALT -> finishTransitions;
-          case TERMINAL_EXALT -> rankedFinishTransitions;
+          case GROUPED_EXALT_FINISH -> rankedFinishTransitions;
         };
     law =
         terminalFill
@@ -943,11 +943,11 @@ public final class RecipeRoutePlanner {
                 foldRegal
                     ? stateGroups.finishingDummies()
                     : foldFill ? stateGroups.fillDummies() : Map.of(),
-                mode == DrawMode.TERMINAL_EXALT);
+                mode == DrawMode.GROUPED_EXALT_FINISH);
     int work = Math.max(1, law.outcomes().size());
     remaining -= work;
     if (law.complete()
-        && (work > 1 || (mode == DrawMode.TERMINAL_EXALT && !law.outcomes().isEmpty()))
+        && (work > 1 || (mode == DrawMode.GROUPED_EXALT_FINISH && !law.outcomes().isEmpty()))
         && work <= (foldFill ? 24000 : 256)) {
       int retained = exalt ? cachedExaltOutcomes : cachedWork;
       int maximum = exalt ? 24000 : 4096;
@@ -1989,19 +1989,25 @@ public final class RecipeRoutePlanner {
         }
         var item = frame.witness().state();
         var before = held(item);
+        // Only the scheduled Exalts can observe the added tier before this finish ends.
+        boolean groupTiers =
+            rankedFinishTransitions != null
+                && (last
+                    || (!BasicJewel.supportedCrafting(item.baseItemId())
+                        && item.conditions().isEmpty()
+                        && item.desecrated().isEmpty()
+                        && (card.layout() == null || !card.layout().active())));
         var law =
             cachedSuccessors(
                 item,
                 move.action(),
                 move.omens(),
                 interested,
-                added > 1 && (!last || rankedFinishTransitions == null),
+                added > 1 && !groupTiers,
                 false,
                 false,
                 false,
-                last && rankedFinishTransitions != null
-                    ? DrawMode.TERMINAL_EXALT
-                    : DrawMode.EXACT_EXALT);
+                groupTiers ? DrawMode.GROUPED_EXALT_FINISH : DrawMode.EXACT_EXALT);
         var work = trace.actions.computeIfAbsent(move.action(), unused -> new ActionTrace());
         work.trials++;
         work.outcomes += law.outcomes().size();
@@ -3647,7 +3653,7 @@ public final class RecipeRoutePlanner {
                           && previousSlot == null
                           && canAggregateFinalExalt(item, before, move, intents)
                           && (selected == null || terminalDivine)
-                      ? DrawMode.TERMINAL_EXALT
+                      ? DrawMode.GROUPED_EXALT_FINISH
                       : DrawMode.STANDARD);
         }
       }

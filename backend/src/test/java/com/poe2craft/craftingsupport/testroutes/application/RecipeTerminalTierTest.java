@@ -130,6 +130,63 @@ class RecipeTerminalTierTest {
   }
 
   @Test
+  void aFixedExaltFinishSharesStatesOnlyBetweenIdenticalSuccessorPools() {
+    var state = item("life", "mana", "ward");
+    var steps =
+        List.of(
+            new RecipeRoutePlanner.Step("EXALTED", List.of(), List.of(1), List.of(), null),
+            new RecipeRoutePlanner.Step("EXALTED", List.of(), List.of(2), List.of(), null));
+    var card = new RouteCards.Card(List.of(resistance, fire), 0);
+    var route =
+        RecipeRoutePlanner.evaluateFixed(
+            workbench,
+            state,
+            card,
+            end ->
+                end.explicits().stream().anyMatch(m -> TIERS.contains(m.modifierId()))
+                    && end.explicits().stream().anyMatch(m -> m.modifierId().equals("fire")),
+            100,
+            true,
+            null,
+            steps,
+            Set.of(),
+            null,
+            null,
+            0);
+    var rawFirst = draw(state, "EXALTED", Set.of(), List.of(resistance, fire), false);
+    Fraction expected = Fraction.ZERO;
+    for (var first : rawFirst.outcomes()) {
+      if (!hasChaosTarget(first) && !ids(first).contains("fire")) continue;
+      var rawSecond = draw(first.state(), "EXALTED", Set.of(), List.of(resistance, fire), false);
+      expected =
+          expected.add(
+              first
+                  .probability()
+                  .multiply(
+                      mass(rawSecond, hit -> hasChaosTarget(hit) && ids(hit).contains("fire"))));
+    }
+    assertThat(route.routes())
+        .singleElement()
+        .satisfies(
+            method -> {
+              assertThat(method.probability())
+                  .isEqualTo(RecipeRoutePlanner.decimal(expectedProbability()));
+              var displayed = route.states().get(method.stateIndices().getLast());
+              assertThat(displayed.explicits())
+                  .extracting(ModifierInstance::modifierId)
+                  .contains("chaos3", "fire");
+            });
+    assertThat(expected).isEqualTo(expectedProbability());
+    assertThat(route.trace().actions.get("EXALTED").outcomes).isEqualTo(4);
+  }
+
+  private static Fraction expectedProbability() {
+    return Fraction.of(10, 100)
+        .multiply(Fraction.of(25, 75))
+        .add(Fraction.of(25, 100).multiply(Fraction.of(10, 75)));
+  }
+
+  @Test
   void keepsDistinctGoalMembershipAndDoesNotUseAnUnconfirmedPool() {
     var state = item("life", "mana", "ward");
     var options = List.of(resistance, option(2, Set.of("chaos1")));

@@ -35,10 +35,10 @@ public final class RecipeTransitions {
   private enum TierDraw {
     OTHER,
     EXALT,
-    TERMINAL_EXALT
+    GROUPED_EXALT_FINISH
   }
 
-  private record TerminalTier(
+  private record ExaltTierGroup(
       Acquisition acquisition,
       AffixType side,
       Set<String> families,
@@ -248,7 +248,7 @@ public final class RecipeTransitions {
       int remainingOutcomes,
       boolean includeMisses,
       Map<String, ModifierInstance> regalDummies,
-      boolean terminalExalt) {
+      boolean groupExaltTargets) {
     if (remainingOutcomes < 1) return Law.empty(false);
     var workbench = simulator.forItem(item);
     var catalog = workbench.catalog();
@@ -293,7 +293,7 @@ public final class RecipeTransitions {
     var tierDraw =
         currency.baseAction() != CraftingAction.EXALTED
             ? TierDraw.OTHER
-            : terminalExalt ? TierDraw.TERMINAL_EXALT : TierDraw.EXALT;
+            : groupExaltTargets ? TierDraw.GROUPED_EXALT_FINISH : TierDraw.EXALT;
     var direction = workbench.exaltDrawDirection(item, omens);
     if (direction != null
         && currency.baseAction() == CraftingAction.EXALTED
@@ -511,7 +511,7 @@ public final class RecipeTransitions {
     if (total <= 0) return Law.empty(false);
     // 첫 추첨에 실제로 들어온 티어만 대표로 쓴다. 변경이 없는 풀에서는 원본 가중치를 읽는다.
     var groupedWeights = firstFillWeights(first.options(), targets, fillDummies);
-    boolean exhaustMisses = tierDraw != TierDraw.TERMINAL_EXALT || includeMisses;
+    boolean exhaustMisses = tierDraw != TierDraw.GROUPED_EXALT_FINISH || includeMisses;
     for (boolean hitFirst : exhaustMisses ? List.of(true, false) : List.of(true)) {
       for (var tier : first.options()) {
         long weight = groupedWeights.getOrDefault(tier.id(), (long) tier.weight());
@@ -633,7 +633,7 @@ public final class RecipeTransitions {
       boolean includeMisses) {
     int count = workbench.exaltSequenceLength(start, currency, omens);
     if (count == 0) return Law.empty(true);
-    boolean exhaustMisses = tierDraw != TierDraw.TERMINAL_EXALT || includeMisses;
+    boolean exhaustMisses = tierDraw != TierDraw.GROUPED_EXALT_FINISH || includeMisses;
     var firstPool = workbench.exaltSequencePool(start, start, currency, omens);
     var first =
         enumerate(
@@ -1139,8 +1139,11 @@ public final class RecipeTransitions {
         }
         var candidates = eligible.toList();
         var weights =
-            tierDraw == TierDraw.TERMINAL_EXALT && presenceOnly && priority && !exactExampleMass
-                ? terminalWeights(workbench, candidates, draw.uniform())
+            tierDraw == TierDraw.GROUPED_EXALT_FINISH
+                    && presenceOnly
+                    && priority
+                    && !exactExampleMass
+                ? exaltFinishWeights(workbench, candidates, draw.uniform())
                 : boundaryWeights(
                     candidates, draw.uniform(), priority ? Map.of() : regalDummies, tierDraw);
         for (var tier : weights.entrySet()) {
@@ -1176,8 +1179,8 @@ public final class RecipeTransitions {
     return new Law(List.copyOf(outcomes), complete, removable);
   }
 
-  /** 마지막 엑잘에서만, 동일 카드 번호를 채우는 같은 단일 옵션 계열의 가중치를 상태 생성 전에 합한다. */
-  private Map<ModifierDefinition, Long> terminalWeights(
+  /** 엑잘 마무리에서 동일 카드 번호를 채우고 다음 추첨 풀을 공유하는 단일 옵션의 가중치를 먼저 합한다. */
+  private Map<ModifierDefinition, Long> exaltFinishWeights(
       WorkbenchSimulator workbench, List<ModifierDefinition> candidates, boolean uniform) {
     var groups = new LinkedHashMap<Object, WeightedTier>();
     for (var tier : candidates) {
@@ -1194,7 +1197,7 @@ public final class RecipeTransitions {
         var roll = new ModifierInstance(tier.id(), Map.of(stat.id(), stat.min()));
         if (scalableRoll(roll, workbench))
           key =
-              new TerminalTier(
+              new ExaltTierGroup(
                   rule, tier.affixType(), tier.familyIds(), tier.tags(), tier.goalSource(stat));
       }
       groups.merge(key, new WeightedTier(tier, weight), WeightedTier::plus);
