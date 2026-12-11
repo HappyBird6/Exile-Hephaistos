@@ -44,7 +44,7 @@ final class WorkbenchMaterials {
   private final ItemCatalog catalog;
 
   /** 실제 카탈로그와 대상 대체 목록의 조합으로 만든 공유 후보 목록이다. */
-  private final CatalogCurrencies catalogCurrencies;
+  private volatile CatalogCurrencies catalogCurrencies;
 
   /** baseActions는 베이스 지원 순서, sources는 목표 카드와 전이가 쓰는 화폐별 대상이다. */
   private record CatalogCurrencies(
@@ -119,7 +119,16 @@ final class WorkbenchMaterials {
           action, this.essenceTargetOverrides.getOrDefault(action, action.essenceModifierIds()));
       this.replacements.put(action, resolveReplacements(action));
     }
-    catalogCurrencies = prepareCatalogCurrencies();
+  }
+
+  /** 후보를 조회하는 시뮬레이터만 목록을 최초 한 번 준비한다. */
+  private CatalogCurrencies catalogCurrencies() {
+    var prepared = catalogCurrencies;
+    if (prepared != null) return prepared;
+    synchronized (this) {
+      if (catalogCurrencies == null) catalogCurrencies = prepareCatalogCurrencies();
+      return catalogCurrencies;
+    }
   }
 
   /** 베이스 지원 여부와 레벨 하한을 검증해 카탈로그가 공유할 목록을 준비한다. */
@@ -169,13 +178,13 @@ final class WorkbenchMaterials {
 
   /** 아이템 상태와 독립적인 베이스 지원 화폐를 기존 순서대로 조회한다. */
   List<WorkbenchCurrency> baseMaterialActions() {
-    return catalogCurrencies.baseActions();
+    return catalogCurrencies().baseActions();
   }
 
   /** 목표 카드는 전체 후보에서 요청의 아이템 레벨을 적용한다. */
   Map<WorkbenchCurrency, List<String>> sourceTargets(int itemLevel) {
     var result = new EnumMap<WorkbenchCurrency, List<String>>(WorkbenchCurrency.class);
-    catalogCurrencies
+    catalogCurrencies()
         .sources()
         .forEach(
             (action, targets) -> {
@@ -186,7 +195,7 @@ final class WorkbenchMaterials {
 
   /** 분기에서 사용하는 한 화폐의 후보만 현재 아이템 레벨로 조회한다. */
   List<String> sourceTargets(WorkbenchCurrency action, int itemLevel) {
-    var targets = catalogCurrencies.sources().get(action);
+    var targets = catalogCurrencies().sources().get(action);
     return targets == null || itemLevel < targets.minimumLevel() ? List.of() : targets.ids();
   }
 
