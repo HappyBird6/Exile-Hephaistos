@@ -13,7 +13,6 @@ import com.poe2craft.shared.crafting.domain.WorkbenchOmen;
 import com.poe2craft.shared.item.ItemCatalog;
 import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ItemStateValidator;
-import com.poe2craft.shared.item.ModifierDefinition;
 import com.poe2craft.workbench.display.DisplayLocale;
 import java.util.*;
 import java.util.concurrent.Semaphore;
@@ -202,12 +201,10 @@ public final class ChaosRepeatService {
         matcherVersion = ChaosRepeatPattern.VERSION;
       } else {
         var target = catalog.find(input.targetModifierId()).orElseThrow(RepeatRejected::input);
-        if (target.layer() != ModifierDefinition.Layer.EXPLICIT
-            || target.affixType() == ModifierDefinition.AffixType.NONE
-            || target.weight() <= 0
-            || target.requiredItemLevel() > initial.itemLevel()
-            || target.requiredItemLevel() < input.action().minimumModifierLevel())
-          throw RepeatRejected.input();
+        if (!workbench
+            .simulator(initial)
+            .chaosRepeatTargets(initial, input.action())
+            .contains(target.id())) throw RepeatRejected.input();
         matcher =
             state ->
                 state.explicits().stream()

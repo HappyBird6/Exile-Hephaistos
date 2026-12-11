@@ -48,7 +48,11 @@ function RecordedChance({
     filmRulesetStatus(film, initial.data.rulesetIdentity) !== 'current'
   )
     return null
-  const receipt = verifiedFrameEvidence(frame, initial.data)
+  const receipt = verifiedFrameEvidence(
+    frame,
+    initial.data,
+    film.frames[cursor - 1]?.state,
+  )
   if (!receipt) return null
   if (frame.customExalt || frame.customChaos) {
     const step = extractSessionNotation(film, cursor).steps.find(

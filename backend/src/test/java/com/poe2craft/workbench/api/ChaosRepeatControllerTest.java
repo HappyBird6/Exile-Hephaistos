@@ -10,8 +10,13 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.node.ObjectNode;
+import com.poe2craft.shared.crafting.domain.AbyssCraftingState;
 import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
+import com.poe2craft.shared.item.ItemState;
+import com.poe2craft.shared.item.ModifierDefinition;
+import com.poe2craft.shared.item.ModifierInstance;
 import com.poe2craft.shared.ruleset.api.RulesetBoundary;
+import com.poe2craft.workbench.application.CustomChaosService;
 import com.poe2craft.workbench.repeat.ChaosRepeatPattern;
 import com.poe2craft.workbench.repeat.ChaosRepeatService;
 import com.poe2craft.workbench.repeat.ChaosRepeatSubmission;
@@ -109,6 +114,92 @@ class ChaosRepeatControllerTest {
             .andReturn()
             .getResponse();
     return JSON.readTree(response.getContentAsByteArray());
+  }
+
+  @Test
+  void perfectChaosAcceptsTheHighestTierEvenBelowTheMinimumModifierLevel() throws Exception {
+    var item = repeatItem("helmet", "rusted-greathelm:prefix:hale", null);
+    var action = WorkbenchCurrency.PERFECT_CHAOS;
+    var target = "rusted-greathelm:suffix:of-the-despot";
+    assertThat(repeatTargets(item, action))
+        .contains(target)
+        .doesNotContain("rusted-greathelm:suffix:of-the-taskmaster");
+    var body = targetedRequest(new Concrete(item), action, target, 1);
+    var reply = send(body, 200);
+    assertThat(reply.path("actualUses").asInt()).isEqualTo(1);
+    assertThat(reply.path("requestBinding").path("matcherVersion").asText())
+        .isEqualTo("chaos-repeat-modifier-family-v1");
+  }
+
+  @Test
+  void fracturedFamiliesAreAbsentFromPreviewAndRejectedBeforeUsingChaos() throws Exception {
+    var item =
+        repeatItem(
+            "adherent-leggings",
+            "tasalian-greaves:prefix:runner-s",
+            "tasalian-greaves:suffix:of-grounding");
+    var action = WorkbenchCurrency.CHAOS;
+    var target = "tasalian-greaves:suffix:of-thawing";
+    var catalog = WORKBENCH.abyssCatalog(item);
+    assertThat(repeatTargets(item, action)).doesNotContain(target);
+    var slots = AbyssCraftingState.from(item, catalog);
+    for (State start : List.of(new Concrete(item), new Abyss(slots))) {
+      var response = send(targetedRequest(start, action, target, 1000), 422);
+      assertThat(response.has("actualUses")).isFalse();
+    }
+    var mutable = repeatItem("adherent-leggings", "tasalian-greaves:suffix:of-grounding", null);
+    assertThat(repeatTargets(mutable, action)).contains(target);
+    assertThat(
+            send(targetedRequest(new Concrete(mutable), action, target, 1), 200)
+                .path("actualUses")
+                .asInt())
+        .isEqualTo(1);
+  }
+
+  private static ItemState repeatItem(String base, String mutable, String fractured) {
+    var initial = WORKBENCH.initial(base, 82, true).state();
+    var catalog =
+        WORKBENCH.reviewedCatalogs().stream()
+            .filter(c -> c.base().id().equals(initial.baseItemId()))
+            .findFirst()
+            .orElseThrow();
+    var modifiers = new ArrayList<ModifierInstance>();
+    modifiers.add(roll(catalog.find(mutable).orElseThrow(), false));
+    if (fractured != null) modifiers.add(roll(catalog.find(fractured).orElseThrow(), true));
+    return new ItemState(
+        initial.snapshotId(),
+        initial.baseItemId(),
+        initial.itemLevel(),
+        ItemState.Rarity.RARE,
+        initial.implicits(),
+        modifiers,
+        Set.of());
+  }
+
+  private static ModifierInstance roll(ModifierDefinition definition, boolean fractured) {
+    var values = new HashMap<String, Long>();
+    definition.stats().forEach(stat -> values.put(stat.id(), stat.min()));
+    return new ModifierInstance(definition.id(), values, fractured);
+  }
+
+  private static List<String> repeatTargets(ItemState item, WorkbenchCurrency action) {
+    var controller = new CustomChaosController(WORKBENCH, JSON, mock());
+    return controller
+        .choices(
+            new CustomChaosService.Request(
+                JSON.valueToTree(item), null, action, Set.of(), null, null, null))
+        .repeatTargets();
+  }
+
+  private ObjectNode targetedRequest(State item, WorkbenchCurrency action, String target, int max) {
+    var body = request(false);
+    body.put("requestId", UUID.randomUUID().toString());
+    body.set("state", JSON.valueToTree(item));
+    body.put("action", action.name());
+    body.remove("pattern");
+    body.put("targetModifierId", target);
+    body.put("maximumUses", max);
+    return body;
   }
 
   @Test

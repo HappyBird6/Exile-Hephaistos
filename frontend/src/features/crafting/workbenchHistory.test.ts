@@ -510,6 +510,86 @@ describe('linear crafting films', () => {
     )
   })
 
+  it('verifies a saved Custom Chaos removal against the preceding hidden slot', async () => {
+    const applied = await craft()
+    const base = { ...root, rarity: 'RARE' as const }
+    const hidden = {
+      id: 'hidden-slot',
+      side: 'PREFIX' as const,
+      modifierId: null,
+    }
+    const before = { ...base, desecrated: [hidden] }
+    const added = applied.state.explicits[0]!
+    const events: AppliedItem['events'] = [
+      {
+        kind: 'REMOVE',
+        modifierId: hidden.id,
+        values: {},
+        selectionProbability: 0.25,
+      },
+      { kind: 'ADD', ...added, selectionProbability: 0.08 },
+    ]
+    const history = recordCraft(
+      startFilm(
+        emptyFilms(),
+        before,
+        'hidden-chaos',
+        initialFixture.rulesetIdentity,
+      ),
+      before,
+      {
+        ...applied,
+        action: 'CHAOS',
+        state: { ...base, explicits: [added], desecrated: [] },
+        events,
+        assumptions: [],
+      },
+      'unused',
+      undefined,
+      {
+        item: base,
+        slots: [
+          {
+            id: hidden.id,
+            side: hidden.side,
+            modifier: added,
+            desecrated: false,
+          },
+        ],
+        offer: null,
+      },
+    )
+    currentFrame(history)!.customChaos = {
+      removedSlotId: hidden.id,
+      removed: null,
+      added: initialFixture.modifiers[added.modifierId]!,
+      probability: 0.02,
+    }
+
+    const repository = new LocalFilmRepository(localStorage)
+    repository.save(history)
+    const restored = repository.load()
+    const after = currentFrame(restored)!
+    const previous = currentFilm(restored)!.frames[0]!.state
+    expect(
+      verifiedFrameEvidence(after, initialFixture, previous)?.events,
+    ).toEqual(events)
+    expect(verifiedFrameEvidence(after, initialFixture)).toBeUndefined()
+    expect(
+      verifiedFrameEvidence(after, initialFixture, {
+        ...previous,
+        desecrated: [{ ...hidden, id: 'another-slot' }],
+      }),
+    ).toBeUndefined()
+    expect(
+      verifiedFrameEvidence(after, initialFixture, {
+        ...previous,
+        desecrated: [{ ...hidden, modifierId: added.modifierId }],
+        explicits: [added],
+      }),
+    ).toBeUndefined()
+  })
+
   it('rejects malformed optional evidence without discarding frames or rewriting storage', async () => {
     const films = recordCraft(
       startFilm(emptyFilms(), root, 'evidence', 'fixture-ruleset'),

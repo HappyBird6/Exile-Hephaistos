@@ -2062,7 +2062,11 @@ function ReadyCraftingPage({
   }, [inputOpen, draft, generatedText, textContext])
   const craftEvidence =
     storedFrame && initial.data
-      ? verifiedFrameEvidence(storedFrame, initial.data)
+      ? verifiedFrameEvidence(
+          storedFrame,
+          initial.data,
+          activeFilm?.frames[filmState.history.cursor - 1]?.state,
+        )
       : workbench.data && sameItemState(concrete, workbench.data.state)
         ? workbench.data
         : undefined

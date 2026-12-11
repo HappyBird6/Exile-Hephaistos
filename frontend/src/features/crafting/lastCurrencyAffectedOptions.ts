@@ -50,7 +50,7 @@ export function lastCurrencyAffectedOptions(
     )
   )
     return visible
-  const evidence = verifiedFrameEvidence(step, initial)
+  const evidence = verifiedFrameEvidence(step, initial, before)
   const manualCurrency =
     step.manual?.action === step.action &&
     step.manual.rulesetIdentity === initial.rulesetIdentity &&

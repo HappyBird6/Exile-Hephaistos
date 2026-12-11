@@ -1258,13 +1258,16 @@ public final class WorkbenchSimulator {
     return new AbyssCraftingPlan(true, "", branches);
   }
 
-  /** 현재 카탈로그와 화폐에서 반복 중 붙을 수 있는 옵션의 상한 후보 목록이다. */
+  /** 분열은 매 회차에 남고, 교체 가능한 옵션의 계열 충돌은 반복 중 사라질 수 있다. */
   public List<String> chaosRepeatTargets(ItemState state, WorkbenchCurrency action) {
     if (action.baseAction() != CraftingAction.CHAOS
         || state.rarity() != ItemState.Rarity.RARE
+        || state.itemLevel() < action.minimumModifierLevel()
         || !state.conditions().isEmpty()) return List.of();
-    var empty = AbyssCraftingState.withExplicits(state, List.of());
-    return pool(empty, action, null).stream().map(ModifierDefinition::id).toList();
+    var fractures = state.explicits().stream().filter(ModifierInstance::fractured).toList();
+    return pool(AbyssCraftingState.withExplicits(state, fractures), action, null).stream()
+        .map(ModifierDefinition::id)
+        .toList();
   }
 
   /** 훼손 분기를 직접 선택한 후 일반 작업대와 같은 슬롯 교체 및 수치 추첨을 수행한다. */

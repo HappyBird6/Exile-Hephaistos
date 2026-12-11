@@ -1042,10 +1042,43 @@ export function viewFrame(films: Films, cursor: number): Films {
     : films
 }
 
+function removedHiddenChaosSlot(
+  frame: Frame,
+  before: ConcreteItem | undefined,
+  initial: Initial,
+  slotId: string,
+): boolean {
+  const choice = frame.customChaos
+  const action = frame.evidence?.action
+  if (
+    !before ||
+    frame.chaosRepeat ||
+    !action ||
+    baseWorkbenchAction(action) !== 'CHAOS' ||
+    choice?.removed !== null ||
+    choice.removedSlotId !== slotId ||
+    before.itemLevel !== frame.state.itemLevel ||
+    !before.desecrated?.some(
+      (slot) => slot.id === slotId && slot.modifierId === null,
+    ) ||
+    !verifiedHistoryState(before, initial)
+  )
+    return false
+  const abyss = frame.abyss
+  const replacement = abyss?.slots.find((slot) => slot.id === slotId)
+  return (
+    !!abyss &&
+    replacement?.desecrated === false &&
+    replacement.modifier?.modifierId === choice.added.id &&
+    sameItemState(itemFromSlots(abyss), frame.state)
+  )
+}
+
 // Invalid optional evidence does not discard item frames or overwrite existing storage.
 export function verifiedFrameEvidence(
   frame: Frame,
   initial: Initial,
+  before?: ConcreteItem,
 ): CraftEvidence | undefined {
   try {
     const e = frame.evidence
@@ -1088,7 +1121,11 @@ export function verifiedFrameEvidence(
             'REROLL_EXPLICIT',
             'FRACTURE',
           ].includes(event.kind) ||
-          !initial.modifiers[event.modifierId] ||
+          (!Object.hasOwn(initial.modifiers, event.modifierId) &&
+            !(
+              event.kind === 'REMOVE' &&
+              removedHiddenChaosSlot(frame, before, initial, event.modifierId)
+            )) ||
           !event.values ||
           !Number.isFinite(event.selectionProbability) ||
           event.selectionProbability < 0 ||
