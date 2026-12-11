@@ -540,6 +540,7 @@ export function AbyssPanel({
     enabled:
       open &&
       directSelection &&
+      !immutable &&
       !!state &&
       !!selected &&
       (compact || selected.id === revealingSlotId) &&

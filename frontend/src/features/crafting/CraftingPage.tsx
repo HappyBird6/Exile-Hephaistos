@@ -18,6 +18,7 @@ import { SiteHeader } from '../../shared/site/SiteHeader'
 import { SessionStepControls } from './session-detail/SessionStepControls'
 import { SessionNotation } from './session-notation/SessionNotation'
 import { CraftingCostLine } from './currency-prices/CurrencyPrices'
+import { RouteChanceSummary } from './currency-prices/SelectedStepChance'
 import './session-detail/session-detail.css'
 import { HistoryCard } from './session-history/HistoryCard'
 import { sessionNotationMessages } from './session-notation/messages'
@@ -2800,10 +2801,13 @@ function ReadyCraftingPage({
                           void newCraftFromFrame(film, storedFrame)
                       }}
                       costSummary={
-                        <CraftingCostLine
-                          film={film}
-                          cursor={filmState.history.cursor}
-                        />
+                        <>
+                          <RouteChanceSummary film={film} />
+                          <CraftingCostLine
+                            film={film}
+                            cursor={filmState.history.cursor}
+                          />
+                        </>
                       }
                     />
                     <div className="workbench-feedback-region wb-scrollbar">

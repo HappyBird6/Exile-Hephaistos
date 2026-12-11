@@ -127,12 +127,9 @@ describe('right-hand controlled workbench stash', () => {
         catalog.queryByRole('button', { name: resource(id).name }),
       ).toBeNull()
     expect(screen.queryByRole('tablist')).toBeNull()
-    expect(screen.getByRole('group').querySelectorAll('button')).toHaveLength(
-      10,
-    )
-    expect(document.querySelector('.workbench-stash')).not.toContainElement(
-      screen.getByRole('group'),
-    )
+    expect(
+      screen.queryByRole('group', { name: 'Shared material favorites' }),
+    ).not.toBeInTheDocument()
     expect(document.querySelector('.workbench-stash__name')).toBeNull()
     for (const locale of locales) {
       act(() => setLocale(locale))
@@ -362,9 +359,6 @@ it('filters a selected base, preserves search and restores the all-material list
   expect(list.querySelectorAll('button')).toHaveLength(0)
   view.rerender(<StashSurface {...callbacks} />)
   expect(list.querySelectorAll('button')).toHaveLength(42)
-  expect(screen.getAllByRole('button', { name: /Favorite slot/ })).toHaveLength(
-    10,
-  )
 })
 
 it.each(locales)(

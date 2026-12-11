@@ -1,5 +1,11 @@
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
-import { fireEvent, render, screen, waitFor } from '@testing-library/react'
+import {
+  fireEvent,
+  render,
+  screen,
+  waitFor,
+  within,
+} from '@testing-library/react'
 import { afterEach, expect, it, vi } from 'vitest'
 import { CraftingPage } from './CraftingPage'
 import { useItemDraft } from './draft'
@@ -365,6 +371,15 @@ async function sanctifyCheckpoint(
   show()
   expect(await screen.findByText('Sanctified')).toBeVisible()
   expect(screen.getByText(/13.*maximum Life/)).toBeVisible()
+  fireEvent.click(screen.getByRole('button', { name: 'Desecrated Reveal' }))
+  fireEvent.click(
+    screen.getByRole('button', {
+      name: 'Use selected currency on the central item',
+    }),
+  )
+  const dialog = await screen.findByRole('dialog', {
+    name: 'Desecrated Reveal',
+  })
   await waitFor(() => {
     const validation = fetch.mock.calls.find(([url]) =>
       String(url).endsWith('/abyss/validate'),
@@ -374,6 +389,11 @@ async function sanctifyCheckpoint(
     })
   })
   expect(
-    screen.getByRole('button', { name: 'Desecrated Reveal' }),
+    await within(dialog).findByRole('button', {
+      name: 'Apply chosen modifier',
+    }),
   ).toBeDisabled()
+  expect(
+    fetch.mock.calls.some(([url]) => String(url).endsWith('/abyss/eligible')),
+  ).toBe(false)
 }

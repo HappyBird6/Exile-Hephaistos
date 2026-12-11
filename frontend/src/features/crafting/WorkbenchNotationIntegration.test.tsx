@@ -15,7 +15,13 @@ import {
   initialFixture,
 } from '../../shared/test/craftingFixtures'
 import { currencyButton } from '../../shared/test/workbenchQueries'
-import { historyStorageKey } from './workbenchHistory'
+import { concreteInitial } from './workbenchApi'
+import {
+  emptyFilms,
+  historyStorageKey,
+  LocalFilmRepository,
+  startFilm,
+} from './workbenchHistory'
 
 let client: QueryClient
 beforeEach(() => {
@@ -50,6 +56,32 @@ function useCurrency(name: string) {
     }),
   )
 }
+
+it('shows a saved route success chance alongside the selected step chance', async () => {
+  const item = concreteInitial(initialFixture)
+  const history = startFilm(
+    emptyFilms(),
+    item,
+    'projected-route',
+    initialFixture.rulesetIdentity,
+  )
+  const film = history.films[0]!
+  film.projectedRouteChance = { probability: 0.25 }
+  film.frames.push({
+    state: item,
+    action: 'SESSION_PLAN',
+    rulesetIdentity: initialFixture.rulesetIdentity,
+    projectedCurrencies: [{ currencyId: 'Orb_of_Transmutation', omenIds: [] }],
+    projectedChance: { probability: 0.5 },
+  })
+  history.cursor = 1
+  new LocalFilmRepository(localStorage).save(history)
+  show()
+
+  expect(await screen.findByText('Route success chance · 25%')).toBeVisible()
+  expect(screen.getByText('Step chance 50%')).toBeVisible()
+})
+
 it('places notation below the stash with cost and feedback and prioritizes the selected currency until Escape', async () => {
   show()
   useCurrency('Orb of Transmutation')

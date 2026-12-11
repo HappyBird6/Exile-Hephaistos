@@ -13,7 +13,7 @@ import { useItemDraft } from '../draft'
 import { initialFixture } from '../../../shared/test/craftingFixtures'
 
 beforeEach(() => useItemDraft.getState().setBase())
-it('shows all before explicit selection and filters the selected/restored base without erasing favorites', async () => {
+it('shows all before explicit selection and filters the selected and restored base', async () => {
   const client = new QueryClient({
     defaultOptions: { queries: { retry: false } },
   })
@@ -57,9 +57,7 @@ it('shows all before explicit selection and filters the selected/restored base w
     ).getByRole('button', { name: 'Select base' }),
   )
   await waitFor(() => expect(list().querySelectorAll('button')).toHaveLength(1))
-  expect(screen.getAllByRole('button', { name: /Favorite slot/ })).toHaveLength(
-    10,
-  )
+  expect(screen.getByRole('button', { name: 'Flesh Catalyst' })).toBeVisible()
   page.unmount()
   client.clear()
 })

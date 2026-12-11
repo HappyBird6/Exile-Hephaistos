@@ -1,5 +1,5 @@
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
-import { act, render, screen } from '@testing-library/react'
+import { act, render, screen, within } from '@testing-library/react'
 import { IDBFactory } from 'fake-indexeddb'
 import { beforeAll, expect, it, vi } from 'vitest'
 import { App } from '../../../app/App'
@@ -65,8 +65,9 @@ it('ignores an existing account session and opens only guest records', async () 
     </QueryClientProvider>,
   )
   try {
+    const panel = await screen.findByRole('tabpanel', { name: 'History' })
     expect(
-      await screen.findByRole('button', {
+      await within(panel).findByRole('button', {
         name: 'Select session: Guest record',
       }),
     ).toBeVisible()
