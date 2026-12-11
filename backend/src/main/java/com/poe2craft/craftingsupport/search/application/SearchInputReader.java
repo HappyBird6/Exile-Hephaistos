@@ -86,13 +86,16 @@ public final class SearchInputReader {
         if (!body.has("abstractQuality"))
           body.put("abstractQuality", body.path("abstractQuality40").asBoolean() ? 40 : 0);
       }
-      for (var general :
-          List.of(
-              body.path("goal").path("general"), body.path("request").path("goal").path("general")))
-        if (general instanceof ObjectNode object) {
+      for (var goal : List.of(body.path("goal"), body.path("request").path("goal"))) {
+        if (goal.path("general") instanceof ObjectNode object) {
           if (!object.has("quality")) object.putNull("quality");
           if (!object.has("layout")) object.putNull("layout");
         }
+        for (var group : goal.path("groups"))
+          for (var entry : group.path("entries"))
+            if (entry instanceof ObjectNode object && !object.has("minimumTier"))
+              object.putNull("minimumTier");
+      }
       for (var item :
           List.of(
               body.path("start").path("item"), body.path("request").path("start").path("item"))) {

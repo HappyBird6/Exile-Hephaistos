@@ -50,7 +50,20 @@ class AutomaticSearchInputReaderTest {
                 root.baseItemId(),
                 new GoalFilter.Range(null, null),
                 List.of(ItemState.Rarity.RARE)),
-            List.of());
+            List.of(
+                new GoalFilter.Group(
+                    "group",
+                    GoalFilter.Type.AND,
+                    false,
+                    null,
+                    List.of(
+                        new GoalFilter.Entry(
+                            "life",
+                            "hephaistos:v1:explicit:base_maximum_life",
+                            "flat",
+                            new GoalFilter.Range(java.math.BigDecimal.valueOf(17), null),
+                            null,
+                            false)))));
     return new AutomaticSearchService.Input(
         new MethodSearchProtocol.Create(
             2, UUID.randomUUID().toString(), fixture.state(root), goal, List.of()),
@@ -64,6 +77,7 @@ class AutomaticSearchInputReaderTest {
     ((ObjectNode) body.path("request").path("goal").path("general"))
         .remove(List.of("quality", "layout"));
     ((ObjectNode) body.path("request").path("start").path("item")).remove("equipmentQuality");
+    assertThat(body.at("/request/goal/groups/0/entries/0/minimumTier").isMissingNode()).isTrue();
     assertThat(reader.read(json.writeValueAsString(body), AutomaticSearchService.Input.class))
         .isEqualTo(original);
   }
