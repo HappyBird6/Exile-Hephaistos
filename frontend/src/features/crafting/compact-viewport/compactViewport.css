@@ -1,4 +1,5 @@
-.craft-page--workbench {
+.craft-page--workbench,
+.craft-page--support {
   box-sizing: border-box;
   width: 100%;
   max-width: 1880px;
@@ -48,12 +49,8 @@
   margin-top: calc(532 / 935 * 100cqi);
   min-width: 0;
 }
-.workbench-special-slots,
-.workbench-item-controls {
-  display: grid;
-  gap: 8px;
-}
 .workbench-special-slots {
+  display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   column-gap: 6.3%;
 }
@@ -77,21 +74,52 @@
     0 1px 2px #000,
     1px 0 2px #000;
 }
-.workbench-item-controls {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  margin-top: 10px;
-}
-.workbench-item-controls > .item-input-toggle {
-  min-height: 44px;
-  min-width: 0;
+.workbench-settings-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 12px;
+  margin: 12px 3.1% 0;
   padding: 6px;
-  font-size: 15px !important;
-  white-space: normal;
-  overflow-wrap: anywhere;
+  background: #191d1b;
+  border: 1px solid #5a513b;
 }
-.workbench-item-controls > .item-input-toggle:focus-visible {
+.workbench-item-controls,
+.workbench-settings-bar__shortcuts {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+.workbench-settings-bar__shortcuts {
+  margin-inline-start: auto;
+  color: #dccc9e;
+}
+.workbench-settings-bar__shortcuts kbd {
+  font: inherit;
+  color: #f1dfb1;
+}
+.workbench-settings-bar .item-input-toggle {
+  min-height: 36px;
+  min-width: 0;
+  padding: 6px 10px;
+  font-size: 14px !important;
+  white-space: nowrap;
+}
+.workbench-settings-bar .item-input-toggle[aria-pressed='true'] {
+  background: #483b21;
+  border-color: #e7d477;
+  color: #ffecaf;
+}
+.workbench-settings-bar .item-input-toggle:focus-visible {
   outline: 2px solid #d4c399;
   outline-offset: -2px;
+}
+.workbench-left-controls .workbench-craft-help {
+  block-size: clamp(12rem, 15vw, 15rem);
+  margin-block: 10px 8px;
+  padding-block-end: 12px;
+  overflow: hidden;
 }
 .bench-item {
   grid-column: 2;
@@ -100,7 +128,7 @@
 }
 .bench-item-top {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   gap: 8px;
   min-width: 0;
   margin-bottom: 8px;
@@ -139,25 +167,37 @@
   flex-wrap: wrap;
 }
 .bench-item-top__navigation {
+  --bench-socket-size: clamp(28px, 3vw, 44px);
   flex: 1;
   min-width: 0;
+  /* Match the scroll gutter reserved beside the card below. */
+  overflow: hidden;
+}
+.bench-item-top__sockets {
+  height: calc(var(--bench-socket-size) + 4px);
+  overflow-x: auto;
+  scrollbar-width: none;
 }
 .bench-item-top__navigation .wb-sockets {
   position: static;
   flex-direction: row;
   justify-content: flex-start;
-  flex-wrap: wrap;
+  padding: 2px;
 }
 .bench-item-top__navigation .wb-socket {
-  width: clamp(28px, 3vw, 44px);
-  height: auto;
-  aspect-ratio: 1;
+  flex: 0 0 auto;
+  width: var(--bench-socket-size);
+  height: var(--bench-socket-size);
+}
+.bench-item-top__navigation .wb-socket:focus-visible {
+  outline-offset: -3px;
 }
 .bench-item-top__navigation .workbench-film-toolbar {
   min-height: 0;
 }
 .bench-item-top__navigation .workbench-film-controls button {
   padding-inline: 8px;
+  outline-offset: -2px;
 }
 .bench-item-card {
   max-height: clamp(290px, 42vh, 560px);
@@ -168,6 +208,9 @@
 .bench-item-card .item-card {
   max-width: none;
   font-size: 16px;
+}
+.bench-item-card--applicable .item-card {
+  cursor: pointer;
 }
 .workbench-stash-column {
   grid-column: 3;
@@ -206,7 +249,6 @@
   max-height: 100%;
   overflow: auto;
   overscroll-behavior: contain;
-  scrollbar-gutter: stable;
 }
 .bench-lower .modifier-pool__header {
   padding: 12px;
@@ -260,12 +302,13 @@
   overflow: hidden;
   scrollbar-gutter: stable;
 }
-.workbench-feedback-region:has(.workbench-feedback-tooltip)
-  .workbench-feedback-panel {
-  max-height: 50%;
-}
-
 @media (max-width: 1200px) {
+  .workbench-settings-bar {
+    flex-wrap: wrap;
+    margin-inline: auto;
+    max-width: 620px;
+    box-sizing: border-box;
+  }
   .craft-page--workbench .stash-board {
     grid-template-columns: minmax(0, 1fr);
   }
@@ -287,8 +330,15 @@
     width: calc(74 / 620 * 100%);
   }
   .workbench-left-controls {
-    margin: 0 0 0 calc(29 / 620 * 100%);
+    margin-top: 0;
+  }
+  .workbench-left-controls .workbench-special-slots {
+    margin-inline-start: calc(29 / 620 * 100%);
     width: max(42%, 156px);
+  }
+  .workbench-left-controls .workbench-craft-help {
+    margin-inline: calc(29 / 620 * 100%);
+    block-size: 9rem;
   }
   .bench-item,
   .workbench-stash-column {
@@ -306,5 +356,18 @@
     border-style: solid;
     border-color: #494737;
     padding: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .workbench-item-controls {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
+  }
+  .workbench-settings-bar .item-input-toggle {
+    min-height: 44px;
+    white-space: normal;
+    overflow-wrap: anywhere;
   }
 }

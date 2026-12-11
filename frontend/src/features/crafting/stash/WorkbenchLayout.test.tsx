@@ -158,6 +158,10 @@ describe('workbench layout and material selector', () => {
         expect(style.getPropertyValue(overflowProperty)).toBe('auto')
       }
       scrollSurface(stash)
+      scrollSurface(
+        document.querySelector('.bench-lower > .modifier-pool')!,
+        'overflow',
+      )
       await openWorkbenchPanel(
         screen.getByRole('button', { name: 'Select base' }),
       )
@@ -380,7 +384,7 @@ describe('workbench layout and material selector', () => {
   })
 
   it.each(locales)(
-    'shares the edit style across four ordered %s controls without reserving the former row',
+    'shows four ordered %s controls in the settings bar and reserves the craft help area',
     async (locale) => {
       setLocale(locale)
       await show()
@@ -397,7 +401,10 @@ describe('workbench layout and material selector', () => {
       const controls = document.querySelector<HTMLElement>(
         '.workbench-item-controls',
       )!
-      expect(controls.parentElement).toHaveClass('workbench-left-controls')
+      expect(controls.parentElement).toHaveClass('workbench-settings-bar')
+      expect(
+        document.querySelector('.workbench-left-controls'),
+      ).toContainElement(document.querySelector('.workbench-craft-help'))
       expect([...controls.children].map((node) => node.textContent)).toEqual([
         translate('ui.select_base', {}, locale),
         translate('ui.edit_item', {}, locale),
@@ -423,9 +430,7 @@ describe('workbench layout and material selector', () => {
         ] as const)
           expect(style[property]).toBe(editStyle[property])
       }
-      expect(compact(getComputedStyle(controls).gridTemplateColumns)).toBe(
-        'repeat(2,minmax(0,1fr))',
-      )
+      expect(getComputedStyle(controls).display).toBe('flex')
       expect(document.querySelector('.workbench-session-entry')).toBeNull()
       expect(
         document.querySelector('.bench-item-top__navigation')?.lastElementChild,
@@ -464,7 +469,7 @@ describe('workbench layout and material selector', () => {
         'getBoundingClientRect',
       ).mockImplementation(function (this: HTMLElement) {
         if (this.tagName === 'BUTTON' && this.textContent === 'Select base')
-          return new DOMRect(600, 650, 140, 40)
+          return new DOMRect(100, 54, 140, 40)
         if (this.getAttribute('aria-label') === 'History')
           return new DOMRect(917, 132, 44, 40)
         if (this.getAttribute('aria-label') === 'Favorites')
@@ -479,7 +484,7 @@ describe('workbench layout and material selector', () => {
         left: '108px',
         top: '108px',
         width: '784px',
-        height: '574px',
+        height: '584px',
       })
       expect(
         within(picker.querySelector('header')!).getByRole('button', {

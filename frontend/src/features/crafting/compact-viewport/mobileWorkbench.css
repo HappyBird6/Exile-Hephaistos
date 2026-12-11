@@ -5,6 +5,7 @@
 }
 @media (max-width: 1200px) {
   .craft-page.craft-page--workbench,
+  .craft-page.craft-page--support,
   .craft-page.craft-page--framed {
     zoom: 1;
     width: 100%;
@@ -172,7 +173,7 @@
     color: #f2dfac;
     font: inherit;
   }
-  .craft-page:has(.mobile-craft-action) {
+  .craft-page--workbench:has(> .workbench-layout:not([hidden])) {
     padding-bottom: calc(100px + env(safe-area-inset-bottom));
   }
 }

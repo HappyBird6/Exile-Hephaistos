@@ -45,45 +45,11 @@ function Lines({
             : side === 'SUFFIX'
               ? modifierPickerMessages[locale].suffix
               : undefined
-        return (
-          <div
-            key={`${line.unrevealedDesecrated ? 'slot' : 'line'}:${line.id}`}
-            className={`item-card__line item-card__line--${sanctified ? 'sanctified' : flags && /^(Corrupted|Twice Corrupted)$/.test(line.text.trim()) ? 'corrupted' : (line.kind ?? 'property')}${line.removalCandidate ? ' item-card__line--removal-candidate' : ''}${changes?.[line.id] ? ' item-card__line--' + changes[line.id] : ''}`}
-            data-removal-candidate={line.removalCandidate ? line.id : undefined}
-            data-fractured={
-              line.fractured || line.kind === 'fractured' ? true : undefined
-            }
-            data-last-currency-affected={
-              line.lastCurrencyAffected ? line.id : undefined
-            }
-            {...(line.removalCandidate
-              ? { ...candidateTitle, tabIndex: 0 }
-              : {})}
-          >
-            {line.sourceLabel && (
-              <span className="item-card__source">{line.sourceLabel}</span>
-            )}
-            {line.lastCurrencyAffected && (
-              <span
-                className="item-card__last-currency-mark"
-                role="img"
-                aria-label={itemCardMessages[locale].lastCurrencyAffected}
-              />
-            )}
-            {(sideLabel || line.affixLabel) && (
-              <span className="item-card__affix" title={sideLabel}>
-                {sideLabel && (
-                  <>
-                    <span className="sr-only">{sideLabel}</span>
-                    <span aria-hidden="true">
-                      {side === 'PREFIX' ? 'P' : 'S'}
-                    </span>
-                  </>
-                )}
-                {sideLabel && line.affixLabel && ' '}
-                {line.affixLabel}{' '}
-              </span>
-            )}
+        const source = line.sourceLabel ? (
+          <span className="item-card__source">{line.sourceLabel}</span>
+        ) : null
+        const body = (
+          <>
             {line.unrevealedDesecrated ? (
               <UnrevealedRune />
             ) : line.tierRows?.length ? (
@@ -126,6 +92,53 @@ function Lines({
               <small className="item-card__tier-range">
                 {itemCardMessages[locale].tierRange} · {line.tierRange}
               </small>
+            )}
+          </>
+        )
+        return (
+          <div
+            key={`${line.unrevealedDesecrated ? 'slot' : 'line'}:${line.id}`}
+            className={`item-card__line item-card__line--${sanctified ? 'sanctified' : flags && /^(Corrupted|Twice Corrupted)$/.test(line.text.trim()) ? 'corrupted' : (line.kind ?? 'property')}${line.removalCandidate ? ' item-card__line--removal-candidate' : ''}${changes?.[line.id] ? ' item-card__line--' + changes[line.id] : ''}`}
+            data-removal-candidate={line.removalCandidate ? line.id : undefined}
+            data-fractured={
+              line.fractured || line.kind === 'fractured' ? true : undefined
+            }
+            data-last-currency-affected={
+              line.lastCurrencyAffected ? line.id : undefined
+            }
+            {...(line.removalCandidate
+              ? { ...candidateTitle, tabIndex: 0 }
+              : {})}
+          >
+            {line.kind !== 'explicit' && source}
+            {line.lastCurrencyAffected && (
+              <span
+                className="item-card__last-currency-mark"
+                role="img"
+                aria-label={itemCardMessages[locale].lastCurrencyAffected}
+              />
+            )}
+            {(sideLabel || line.affixLabel) && (
+              <span className="item-card__affix" title={sideLabel}>
+                {sideLabel && (
+                  <>
+                    <span className="sr-only">{sideLabel}</span>
+                    <span aria-hidden="true">
+                      {side === 'PREFIX' ? 'P' : 'S'}
+                    </span>
+                  </>
+                )}
+                {sideLabel && line.affixLabel && ' '}
+                {line.affixLabel}{' '}
+              </span>
+            )}
+            {line.kind === 'explicit' ? (
+              <div className="item-card__line-body">
+                {source}
+                {body}
+              </div>
+            ) : (
+              body
             )}
           </div>
         )

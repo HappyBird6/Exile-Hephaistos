@@ -150,7 +150,11 @@ export function ModifierPoolPanel({
   const sourceUrl =
     source && /^https:\/\/poe2db\.tw\//.test(source) ? source : null
   return (
-    <section ref={ref} className="modifier-pool" aria-labelledby={titleId}>
+    <section
+      ref={ref}
+      className="modifier-pool wb-scrollbar"
+      aria-labelledby={titleId}
+    >
       <header className="modifier-pool__header">
         <div>
           <h2 id={titleId}>{text.title}</h2>

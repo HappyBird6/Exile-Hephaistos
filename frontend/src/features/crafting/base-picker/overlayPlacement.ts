@@ -18,9 +18,7 @@ export function overlayPlacement(
     Math.min(canvas.right - gap, viewport.width - gap),
   )
   const top = Math.max(gap, Math.min(canvas.top + gap, viewport.height - gap))
-  const bottom = Math.max(
-    top,
-    Math.min(opener.bottom - gap, viewport.height - gap),
-  )
+  const lowerEdge = opener.top <= canvas.top ? canvas.bottom : opener.bottom
+  const bottom = Math.max(top, Math.min(lowerEdge - gap, viewport.height - gap))
   return { left, top, width: right - left, height: bottom - top }
 }

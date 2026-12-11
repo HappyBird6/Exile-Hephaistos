@@ -65,7 +65,9 @@ export function FeedbackTooltipProvider({
       const previous = current.current
       priority.current = materialId
       dismiss()
-      if (!materialId || !Object.hasOwn(descriptions, materialId)) return
+      if (!materialId) return
+      const knownMaterial = Object.hasOwn(descriptions, materialId)
+      if (!knownMaterial && !hint) return
       const valid = (
         element: HTMLElement | null | undefined,
       ): element is HTMLElement =>
@@ -90,13 +92,13 @@ export function FeedbackTooltipProvider({
       publish({
         anchor,
         materialId,
-        id: 'material-description',
-        content: (
-          <>
-            <MaterialDescription materialId={materialId}>
-              {hint && <p className="chaos-repeat-priority-hint">{hint}</p>}
-            </MaterialDescription>
-          </>
+        id: knownMaterial ? 'material-description' : 'workbench-description',
+        content: knownMaterial ? (
+          <MaterialDescription materialId={materialId}>
+            {hint && <p className="chaos-repeat-priority-hint">{hint}</p>}
+          </MaterialDescription>
+        ) : (
+          <p>{hint}</p>
         ),
       })
     }
