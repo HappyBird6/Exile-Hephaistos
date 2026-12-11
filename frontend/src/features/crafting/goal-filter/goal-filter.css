@@ -347,6 +347,17 @@
   padding: 7px 8px;
   overflow-wrap: anywhere;
 }
+.goal-filter-tier {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 4px;
+}
+.goal-filter .goal-filter-tier select {
+  width: auto;
+  max-width: 100%;
+}
 .goal-filter .goal-filter-row-warning {
   order: 1;
   flex-basis: 100%;
@@ -357,6 +368,7 @@
 }
 .goal-filter-disabled > .goal-filter-row-label,
 .goal-filter-disabled > .goal-filter-number,
+.goal-filter-disabled > .goal-filter-tier,
 .goal-filter-disabled .goal-filter-group-type {
   opacity: 0.5;
 }

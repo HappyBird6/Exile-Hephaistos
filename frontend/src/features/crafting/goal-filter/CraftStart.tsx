@@ -11,7 +11,11 @@ import { supportLayoutMessages } from '../supportLayoutMessages'
 import { resetMessages } from './resetMessages'
 import { currentPresetGoal, type PresetEditor } from './supportPresetStorage'
 import { accountScope } from '../../account/auth'
-import { restoredStart, type SavedStart } from './savedStart'
+import {
+  restoredStart,
+  supportEditorStartKey,
+  type SavedStart,
+} from './savedStart'
 import { readSupport, saveSupport } from '../method-search/supportStorage'
 import { canonical } from '../path-tree/validation'
 import { workspaceMessages } from '../method-search/workspaceMessages'
@@ -123,9 +127,10 @@ export function CraftStart({
   const setup = setupMessages[locale]
   const levels = levelMessages[locale]
   const pickerCopy = modifierPickerMessages[locale]
+  const [startStorageKey] = useState(supportEditorStartKey)
   const [editor] = useState(() =>
     createStore<Draft>(() => {
-      const restored = restoredStart(storagePrefix + 'start')
+      const restored = restoredStart(startStorageKey)
       return {
         testQualityChoice: null,
         abstractQuality40: false,
@@ -165,7 +170,7 @@ export function CraftStart({
     const d = editor.getState()
     setStorageFailed(
       !saveSupport(
-        storagePrefix + 'start',
+        startStorageKey,
         {
           base: d.base,
           testQualityChoice: d.testQualityChoice,
@@ -183,7 +188,7 @@ export function CraftStart({
         draftOwner,
       ),
     )
-  }, [editor, storagePrefix, draftOwner])
+  }, [editor, startStorageKey, draftOwner])
   useEffect(() => {
     let timer: ReturnType<typeof setTimeout> | undefined
     const flush = () => {
@@ -1426,7 +1431,7 @@ export function CraftStart({
               <section className="craft-start-stats" aria-label={copy.target}>
                 {context && (
                   <ConnectedGoalFilter
-                    storageKey="support-test-flat-goal"
+                    storageKey="support-test-tier-goal"
                     testQuality={testQuality}
                     presets={{
                       start:

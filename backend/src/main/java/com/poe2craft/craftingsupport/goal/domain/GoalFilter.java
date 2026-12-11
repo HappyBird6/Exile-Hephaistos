@@ -197,7 +197,24 @@ public record GoalFilter(
    * </ul>
    */
   public record Entry(
-      String id, String statId, String unit, Range range, BigDecimal weight, Boolean disabled) {}
+      String id,
+      String statId,
+      String unit,
+      Range range,
+      BigDecimal weight,
+      Boolean disabled,
+      @com.fasterxml.jackson.annotation.JsonInclude(
+              com.fasterxml.jackson.annotation.JsonInclude.Include.NON_NULL)
+          Integer minimumTier) {
+    public Entry(
+        String id, String statId, String unit, Range range, BigDecimal weight, Boolean disabled) {
+      this(id, statId, unit, range, weight, disabled, null);
+    }
+
+    public boolean bounded() {
+      return range != null && (range.min() != null || range.max() != null);
+    }
+  }
 
   /**
    * {@code GoalFilter}의 타입 구분값을 정의한다.

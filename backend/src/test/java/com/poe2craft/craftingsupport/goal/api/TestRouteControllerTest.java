@@ -49,6 +49,7 @@ import org.springframework.test.web.servlet.setup.MockMvcBuilders;
 class TestRouteControllerTest {
   private static final String URL = "/api/v1/crafting/support/goal-filters/routes";
   private static final String LIFE = "base_maximum_life";
+  private static final String CHAOS_RESISTANCE = "base_chaos_damage_resistance_%";
 
   /** HTTP 입력에 사용하는 작업대와 같은 검증된 카탈로그다. */
   private final ItemCatalog catalog = ItemCatalogLoader.loadDefault();
@@ -219,6 +220,80 @@ class TestRouteControllerTest {
 
   private ResultActions request(ObjectNode data) throws Exception {
     return request(mvc, data);
+  }
+
+  @ParameterizedTest
+  @ValueSource(ints = {1, 2, 3, 4})
+  void minimumTierUsesModifierIdentityThroughTheRouteEndpoint(int tier) throws Exception {
+    var input = tierGoal();
+    var modifier =
+        catalog.modifiers().values().stream()
+            .filter(
+                d ->
+                    d.tier() == tier
+                        && d.stats().stream().anyMatch(s -> s.id().equals(CHAOS_RESISTANCE)))
+            .findFirst()
+            .orElseThrow();
+    long value = modifier.stats().getFirst().min();
+    ((ObjectNode) input.required("item"))
+        .putArray("explicits")
+        .add(
+            json.<JsonNode>valueToTree(
+                new ModifierInstance(modifier.id(), Map.of(CHAOS_RESISTANCE, value), true)));
+    var result = response(request(input));
+    if (tier <= 3) {
+      assertThat(result.required("routes").valueStream())
+          .anyMatch(
+              route ->
+                  route.required("steps").isEmpty()
+                      && route.required("probability").asDouble() == 1.0);
+    } else {
+      assertThat(result.required("routes").size()).isZero();
+    }
+    if (tier == 3) {
+      assertThat(value).isLessThan(20);
+      var row = (ObjectNode) input.at("/goal/groups/0/entries/0");
+      row.remove("minimumTier");
+      row.putObject("range").put("min", 20).putNull("max");
+      assertThat(response(request(input)).required("routes").size()).isZero();
+    }
+  }
+
+  @Test
+  void tierRouteCandidatesOnlyContainEligibleModifiersAndRejectUndefinedTier() throws Exception {
+    var input = tierGoal();
+    ((ObjectNode) input.required("item")).putArray("explicits");
+    var result = response(request(input));
+    assertThat(result.required("routes").size()).isPositive();
+    assertThat(
+            result.required("routes").valueStream().flatMap(r -> r.required("steps").valueStream()))
+        .noneMatch(step -> step.required("action").asText().equals("DIVINE"));
+    var tiers =
+        result
+            .required("cards")
+            .valueStream()
+            .flatMap(card -> card.required("options").valueStream())
+            .flatMap(option -> option.required("modifierIds").valueStream())
+            .map(id -> catalog.find(id.asText()).orElseThrow().tier())
+            .distinct()
+            .toList();
+    assertThat(tiers).containsExactlyInAnyOrder(1, 2, 3);
+    ((ObjectNode) input.at("/goal/groups/0/entries/0")).put("minimumTier", 99);
+    request(input)
+        .andExpect(status().isUnprocessableEntity())
+        .andExpect(jsonPath("$.issues[0].code").value("UNAVAILABLE_MINIMUM_TIER"));
+  }
+
+  private ObjectNode tierGoal() {
+    var input = body.deepCopy();
+    var row = (ObjectNode) input.at("/goal/groups/0/entries/0");
+    row.put("statId", GoalCatalogIndex.id("explicit", CHAOS_RESISTANCE))
+        .put("unit", "percent")
+        .put("minimumTier", 3)
+        .putObject("range")
+        .putNull("min")
+        .putNull("max");
+    return input;
   }
 
   /** 서로 다른 예시 예산을 가진 컨트롤러에 동일한 원본 JSON을 보낸다. */

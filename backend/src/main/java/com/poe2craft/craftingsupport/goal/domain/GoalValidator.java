@@ -218,6 +218,24 @@ public final class GoalValidator {
                     row + "/weight",
                     "Weights are only allowed in weighted groups."));
           var stat = entry.statId() == null ? null : known.get(entry.statId());
+          if (entry.minimumTier() != null) {
+            if (entry.bounded() || weighted)
+              issues.add(
+                  Issue.error(
+                      "TIER_WITH_NUMERIC_GOAL",
+                      row + "/minimumTier",
+                      "A minimum tier cannot be combined with a numeric range or a weighted score."));
+            if (entry.statId() == null
+                || !catalog
+                    .minimumTiers()
+                    .getOrDefault(entry.statId(), List.of())
+                    .contains(entry.minimumTier()))
+              issues.add(
+                  Issue.error(
+                      "UNAVAILABLE_MINIMUM_TIER",
+                      row + "/minimumTier",
+                      "This tier is not defined for this modifier on the selected base."));
+          }
           if (stat == null
               && enabledRow
               && !historicalDisplay

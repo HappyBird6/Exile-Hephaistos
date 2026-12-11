@@ -1,8 +1,53 @@
 import { expect, it } from 'vitest'
 import { saveSupport } from '../method-search/supportStorage'
-import { loadStart, restoredStart } from './savedStart'
+import {
+  loadStart,
+  restoredStart,
+  savedSupportRequest,
+  supportEditorStartKey,
+  supportStartKey,
+} from './savedStart'
 import { baseIdForKey } from '../baseRegistry'
 import { requestFixture } from '../path-tree/fixtures.test-support'
+
+it('preserves a numeric request while saving and restoring a tier request with a rune and quality zero', () => {
+  const legacy = requestFixture()
+  const startingItem = legacy.start.item
+  startingItem.augmentSockets = 1
+  startingItem.installedAugments = [{ slotIndex: 0, augmentId: 'Iron_Rune' }]
+  startingItem.equipmentQuality = 0
+  legacy.goal.groups[0]!.entries[0]!.range = { min: 20, max: null }
+  const saved = {
+    base: 'solar',
+    text: '',
+    item: startingItem,
+    rulesetIdentity: legacy.start.provenance.rulesetIdentity,
+    abstractQuality40: false,
+    editing: false,
+    started: true,
+    levelEdited: false,
+    searchRequest: legacy,
+  }
+  saveSupport(supportStartKey, saved)
+  const key = supportEditorStartKey()
+  expect(key).not.toBe(supportStartKey)
+  expect(restoredStart(key).searchRequest).toEqual(legacy)
+  const tier = structuredClone(legacy)
+  tier.clientRequestId = crypto.randomUUID()
+  const row = tier.goal.groups[0]!.entries[0]!
+  row.range = { min: null, max: null }
+  row.minimumTier = 3
+  saveSupport(key, { ...saved, searchRequest: tier })
+  expect(supportEditorStartKey()).toBe(key)
+  expect(restoredStart(key)).toMatchObject({
+    item: startingItem,
+    searchRequest: tier,
+  })
+  expect(loadStart(supportStartKey)).toEqual(saved)
+  expect(savedSupportRequest(legacy.clientRequestId)).toEqual(legacy)
+  expect(savedSupportRequest(tier.clientRequestId)).toEqual(tier)
+})
+
 it('restores editor items with omitted optional defaults and keeps the immutable request', () => {
   const request = requestFixture()
   const {

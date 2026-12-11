@@ -6,6 +6,7 @@ import com.poe2craft.craftingsupport.goal.domain.GoalCatalogIndex;
 import com.poe2craft.craftingsupport.goal.domain.GoalEvaluator;
 import com.poe2craft.craftingsupport.goal.domain.GoalFilter;
 import com.poe2craft.craftingsupport.goal.domain.GoalFilter.*;
+import com.poe2craft.craftingsupport.goal.domain.GoalTiers;
 import com.poe2craft.craftingsupport.goal.domain.GoalValidator;
 import com.poe2craft.craftingsupport.goal.domain.ItemStatProjection;
 import com.poe2craft.craftingsupport.goal.domain.NumericAdditionKernel;
@@ -116,7 +117,8 @@ public final class GoalFilterService {
         catalog.groupTypes(),
         catalog.stats().stream().filter(s -> s.kind() != GoalCatalog.Kind.PSEUDO).toList(),
         catalog.issues(),
-        catalog.sourceModifiers());
+        catalog.sourceModifiers(),
+        catalog.minimumTiers());
   }
 
   public RollPartition rollPartition(ItemState item, GoalFilter goal) {
@@ -129,11 +131,10 @@ public final class GoalFilterService {
 
   public GoalValidator.Validation validate(Context context, GoalFilter goal) {
     requireContext(context);
-    var result =
-        validator.validate(
-            context, goal, index.catalog(context), index.knownStats(context), historicalDisplay);
-    if (!result.valid()) throw new InvalidGoal(result.issues());
     var catalog = index.catalog(context);
+    var known = index.knownStats(context);
+    var result = validator.validate(context, goal, catalog, known, historicalDisplay);
+    if (!result.valid()) throw new InvalidGoal(result.issues());
     boolean numeric =
         catalog.groupTypes().stream().allMatch(g -> g.probability() == Capability.SUPPORTED)
             && goal.groups().stream()
@@ -141,9 +142,7 @@ public final class GoalFilterService {
                 .flatMap(g -> g.entries().stream())
                 .filter(e -> !e.disabled())
                 .allMatch(
-                    e ->
-                        index.knownStats(context).get(e.statId()).support().probability()
-                            == Capability.SUPPORTED);
+                    e -> known.get(e.statId()).support().probability() == Capability.SUPPORTED);
     return new GoalValidator.Validation(
         result.version(),
         result.valid(),
@@ -183,7 +182,10 @@ public final class GoalFilterService {
     // Quality can change displayed values. Never assume its source values are final display values.
     if (!testRoute
         && item.catalystQuality() != null
-        && goal.groups().stream().anyMatch(g -> !g.disabled())) {
+        && goal.groups().stream()
+            .filter(g -> !g.disabled())
+            .flatMap(g -> g.entries().stream())
+            .anyMatch(e -> !e.disabled() && e.minimumTier() == null)) {
       supported = false;
       issues.add(
           Issue.warning(
@@ -193,15 +195,14 @@ public final class GoalFilterService {
     }
     if (issues.stream().anyMatch(i -> i.severity() == Severity.ERROR))
       throw new InvalidGoal(issues);
-    var observations =
-        projection.project(
-            item, requiredStats(goal, index.knownStats(context)), supported, itemCatalog);
+    var known = index.knownStats(context);
+    var observations = projection.project(item, requiredStats(goal, known), supported, itemCatalog);
     for (int i = 0; i < goal.groups().size(); i++) {
       var group = goal.groups().get(i);
       if (group.disabled()) continue;
       for (int j = 0; j < group.entries().size(); j++) {
         var entry = group.entries().get(j);
-        if (entry.disabled()) continue;
+        if (entry.disabled() || entry.minimumTier() != null) continue;
         var observation = observations.get(entry.statId());
         if (observation != null && observation.support() != Capability.SUPPORTED)
           issues.add(
@@ -214,7 +215,14 @@ public final class GoalFilterService {
       }
     }
     var generalStatus = generalStatus(item, goal.general(), testRoute, itemCatalog);
-    var result = evaluator.evaluate(goal, generalStatus, observations, issues);
+    var result =
+        evaluator.evaluate(
+            goal,
+            generalStatus,
+            observations,
+            issues,
+            entry ->
+                tierObservation(item, itemCatalog, known.get(entry.statId()), entry.minimumTier()));
     if (supported) return result;
     return new GoalEvaluator.Evaluation(
         result.version(),
@@ -257,14 +265,33 @@ public final class GoalFilterService {
     if (initial.status() == Status.UNKNOWN || initial.status() == Status.UNSUPPORTED)
       return state -> evaluate(state, goal, testRoute);
     var context = new Context(item.snapshotId(), item.baseItemId(), item.itemLevel());
-    var known = requiredStats(goal, index.knownStats(context));
+    var known = index.knownStats(context);
+    var numeric = requiredStats(goal, known);
     var catalog = index.itemCatalog(context).orElse(null);
     return state ->
         evaluator.evaluate(
             goal,
             generalStatus(state, goal.general(), testRoute, catalog),
-            projection.project(state, known, true, catalog),
-            List.of());
+            projection.project(state, numeric, true, catalog),
+            List.of(),
+            entry ->
+                tierObservation(state, catalog, known.get(entry.statId()), entry.minimumTier()));
+  }
+
+  private static GoalEvaluator.TierObservation tierObservation(
+      ItemState item, ItemCatalog catalog, GoalCatalog.Stat stat, int minimumTier) {
+    if (catalog == null)
+      return new GoalEvaluator.TierObservation(Status.UNSUPPORTED, Presence.UNKNOWN);
+    boolean present = false;
+    for (var affix : item.explicits()) {
+      var modifier = catalog.find(affix.modifierId()).orElse(null);
+      if (modifier == null || !GoalTiers.supplies(stat, modifier)) continue;
+      present = true;
+      if (GoalTiers.matches(stat, modifier, minimumTier))
+        return new GoalEvaluator.TierObservation(Status.MATCH, Presence.PRESENT);
+    }
+    return new GoalEvaluator.TierObservation(
+        Status.NO_MATCH, present ? Presence.PRESENT : Presence.ABSENT);
   }
 
   /** 기존 최소 품질은 상태에서 판정하며, 테스트 경로의 40 목표는 전이상의 체크포인트로 별도 판정한다. */
@@ -294,7 +321,8 @@ public final class GoalFilterService {
     var pending = new java.util.ArrayDeque<String>();
     for (var group : goal.groups())
       if (!group.disabled())
-        for (var entry : group.entries()) if (!entry.disabled()) pending.add(entry.statId());
+        for (var entry : group.entries())
+          if (!entry.disabled() && entry.minimumTier() == null) pending.add(entry.statId());
     var result = new java.util.LinkedHashMap<String, GoalCatalog.Stat>();
     while (!pending.isEmpty()) {
       var id = pending.remove();
@@ -438,21 +466,12 @@ public final class GoalFilterService {
                             ? "UNIT_OR_EFFECT_NOT_REVIEWED"
                             : null;
     if (blocked == null) {
-      var known = index.knownStats(context);
-      var general = goal.general();
       var search =
           new NumericAdditionSearch()
               .compare(
                   catalog,
                   item,
-                  state ->
-                      evaluator
-                          .evaluate(
-                              goal,
-                              generalStatus(state, general, false, catalog),
-                              projection.project(state, known, true, catalog),
-                              List.of())
-                          .status(),
+                  compile(item, goal),
                   new NumericAdditionSearch.Budget(
                       limits.maxStates(), limits.maxEdges(), limits.maxMillis()));
       return new Recommendation(

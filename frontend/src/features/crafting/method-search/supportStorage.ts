@@ -40,6 +40,11 @@ export function validGoal(value: unknown): value is GoalFilter {
             typeof e.statId === 'string' &&
             typeof e.unit === 'string' &&
             !!e.range &&
+            (e.minimumTier === undefined ||
+              (Number.isInteger(e.minimumTier) &&
+                e.minimumTier > 0 &&
+                e.range.min === null &&
+                e.range.max === null)) &&
             [e.range.min, e.range.max].every(
               (n) =>
                 n === null || (typeof n === 'number' && Number.isFinite(n)),

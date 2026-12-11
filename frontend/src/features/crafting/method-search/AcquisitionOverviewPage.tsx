@@ -5,7 +5,7 @@ import { useI18n } from '../../../shared/i18n/i18n'
 import { craftStartMessages } from '../goal-filter/craftStartMessages'
 import { hasActiveTotalGoal } from '../goal-filter/types'
 import { isFlatRouteGoal } from '../goal-filter/testRouteGoal'
-import { loadStart } from '../goal-filter/savedStart'
+import { savedSupportRequest } from '../goal-filter/savedStart'
 import { acquisitionRouteQuery, coverageComplete } from './acquisitionRouteApi'
 import { acquisitionRouteFilm } from './acquisitionRouteFilm'
 import { branchExampleRoute, resolveBranchOverview } from './routeBranches'
@@ -41,7 +41,7 @@ export default function AcquisitionOverviewPage() {
     ])
   const saved =
     valid && !cached && params.has('routeKey')
-      ? loadStart('support-test-start')?.searchRequest
+      ? savedSupportRequest(requestId)
       : null
   const request =
     saved &&

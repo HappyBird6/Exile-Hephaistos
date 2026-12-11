@@ -17,7 +17,9 @@ beforeEach(() => {
     'run',
     'workspace',
     'support-test-start',
+    'support-test-tier-start',
     'support-test-flat-goal',
+    'support-test-tier-goal',
     'support-test-settings-expanded',
   ]) {
     window.localStorage.removeItem(`hephaistos.support.v1:${key}`)

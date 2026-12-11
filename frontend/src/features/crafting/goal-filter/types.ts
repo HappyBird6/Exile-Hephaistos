@@ -21,6 +21,7 @@ export type Entry = {
   range: Range
   weight: number | null
   disabled: boolean
+  minimumTier?: number
 }
 export type Group = {
   id: string
@@ -56,6 +57,17 @@ export type GoalFilter = {
   }
   groups: Group[]
 }
+export function hasNumericAffixRange(goal: GoalFilter) {
+  return goal.groups.some(
+    (group) =>
+      !group.disabled &&
+      group.entries.some(
+        (entry) =>
+          !entry.disabled &&
+          (entry.range.min !== null || entry.range.max !== null),
+      ),
+  )
+}
 export type Issue = {
   code: string
   path: string
@@ -81,6 +93,7 @@ export type Stat = {
 }
 export type Catalog = {
   sourceModifiers?: Record<string, import('../craftingApi').Definition>
+  minimumTiers?: Record<string, number[]>
   version: 1
   catalogVersion: string
   context: Context

@@ -2,11 +2,32 @@ import type { ConcreteItem } from '../workbenchApi'
 import type { CreateRequest } from '../path-tree'
 import { assertShape } from '../path-tree/validation'
 import { hasImplicitGoal, readSupport } from '../method-search/supportStorage'
-import { hasActiveTotalGoal } from './types'
+import { hasActiveTotalGoal, hasNumericAffixRange } from './types'
 import { qualityShape } from '../catalystQuality'
 import { baseIdForKey } from '../baseRegistry'
 import { isFlatRouteGoal, isOrdinaryCatalyst } from './testRouteGoal'
 import { observationsShape } from '../itemObservations'
+export const supportStartKey = 'support-test-start'
+const tierStartKey = 'support-test-tier-start'
+
+export function supportEditorStartKey() {
+  const previous = loadStart(supportStartKey)?.searchRequest
+  return loadStart(tierStartKey) ||
+    (previous && hasNumericAffixRange(previous.goal))
+    ? tierStartKey
+    : supportStartKey
+}
+
+export function savedSupportRequest(id: string) {
+  const current = loadStart(tierStartKey)?.searchRequest
+  if (current?.clientRequestId === id) return current
+  const previous = loadStart(supportStartKey)?.searchRequest
+  return previous?.clientRequestId === id ? previous : null
+}
+
+function isSupportStartKey(key: string) {
+  return key === supportStartKey || key === tierStartKey
+}
 export type SavedStart = {
   testQualityChoice?: string | null
   base: string
@@ -67,7 +88,7 @@ export function loadStart(key = 'start') {
       )
         return false
       if (
-        key === 'support-test-start' &&
+        isSupportStartKey(key) &&
         v.testQualityChoice != null &&
         v.testQualityChoice !== '' &&
         !isOrdinaryCatalyst(v.testQualityChoice)
@@ -87,7 +108,7 @@ export function loadStart(key = 'start') {
       )
         return false
       if (v.searchRequest !== null) {
-        if (key === 'support-test-start') {
+        if (isSupportStartKey(key)) {
           const { qualityCatalyst, ...request } = v.searchRequest
           if (
             qualityCatalyst !== undefined &&
@@ -105,8 +126,9 @@ export function loadStart(key = 'start') {
   })
 }
 export function restoredStart(key = 'start'): Partial<SavedStart> {
-  const stored = loadStart(key)
-  if (!stored && key === 'support-test-start') {
+  const stored =
+    loadStart(key) ?? (key === tierStartKey ? loadStart(supportStartKey) : null)
+  if (!stored && isSupportStartKey(key)) {
     const legacy = loadStart('start')
     if (legacy)
       return {
@@ -122,7 +144,7 @@ export function restoredStart(key = 'start'): Partial<SavedStart> {
   const saved = stored
     ? {
         ...stored,
-        ...(key === 'support-test-start'
+        ...(isSupportStartKey(key)
           ? {
               testQualityChoice:
                 stored.testQualityChoice !== undefined
@@ -138,7 +160,7 @@ export function restoredStart(key = 'start'): Partial<SavedStart> {
     : null
   if (!saved) return {}
   if (
-    key === 'support-test-start' &&
+    isSupportStartKey(key) &&
     saved.searchRequest &&
     (!isFlatRouteGoal(saved.searchRequest.goal) ||
       saved.searchRequest.start.item.baseItemId !== saved.item?.baseItemId ||

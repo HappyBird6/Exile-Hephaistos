@@ -284,6 +284,7 @@ function ConnectedEditor({
     const saved =
       (compact ? readSupport(storageKey, validGoal) : null) ??
       savedRequestGoal ??
+      (testQuality ? readSupport('support-test-flat-goal', validGoal) : null) ??
       (testQuality ? readSupport('support-test-goal', validGoal) : null)
     const legacy = !saved && testQuality ? readSupport('goal', validGoal) : null
     const compatible =

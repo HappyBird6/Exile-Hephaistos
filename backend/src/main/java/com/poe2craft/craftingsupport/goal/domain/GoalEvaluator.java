@@ -197,11 +197,27 @@ public final class GoalEvaluator {
       List<GroupResult> groups,
       List<Issue> issues) {}
 
+  public record TierObservation(Status status, Presence presence) {}
+
   public Evaluation evaluate(
       GoalFilter goal, Status general, Map<String, Observation> observations, List<Issue> issues) {
+    return evaluate(
+        goal,
+        general,
+        observations,
+        issues,
+        entry -> new TierObservation(Status.UNKNOWN, Presence.UNKNOWN));
+  }
+
+  public Evaluation evaluate(
+      GoalFilter goal,
+      Status general,
+      Map<String, Observation> observations,
+      List<Issue> issues,
+      java.util.function.Function<Entry, TierObservation> tiers) {
     var results = new ArrayList<GroupResult>();
     for (var group : goal.groups()) {
-      if (!group.disabled()) results.add(group(group, observations));
+      if (!group.disabled()) results.add(group(group, observations, tiers));
     }
     var statuses = new ArrayList<Status>();
     statuses.add(general);
@@ -233,7 +249,10 @@ public final class GoalEvaluator {
     return present ? Observation.presentNumber(sum) : Observation.absent();
   }
 
-  private GroupResult group(Group group, Map<String, Observation> observations) {
+  private GroupResult group(
+      Group group,
+      Map<String, Observation> observations,
+      java.util.function.Function<Entry, TierObservation> tiers) {
     var entries = new ArrayList<EntryResult>();
     var hard = new ArrayList<Status>();
     int matched = 0, uncertain = 0, present = 0;
@@ -241,18 +260,20 @@ public final class GoalEvaluator {
     for (var entry : group.entries()) {
       if (entry.disabled()) continue;
       var value = observations.getOrDefault(entry.statId(), Observation.unknown());
-      var status = row(entry, value);
+      var tier = entry.minimumTier() == null ? null : tiers.apply(entry);
+      var status = tier == null ? row(entry, value) : tier.status();
+      var presence = tier == null ? value.presence() : tier.presence();
       entries.add(
           new EntryResult(
               entry.id(),
               status,
-              value.presence(),
+              presence,
               value.value(),
               value.exact() == null ? null : value.exact().ratio()));
       if (status == Status.MATCH) matched++;
       if (status == Status.UNKNOWN || status == Status.UNSUPPORTED) uncertain++;
-      if (value.presence() == Presence.PRESENT) present++;
-      var ifStatus = value.presence() == Presence.ABSENT ? Status.MATCH : status;
+      if (presence == Presence.PRESENT) present++;
+      var ifStatus = presence == Presence.ABSENT ? Status.MATCH : status;
       hard.add(ifStatus);
       if (value.presence() == Presence.PRESENT
           && entry.weight() != null

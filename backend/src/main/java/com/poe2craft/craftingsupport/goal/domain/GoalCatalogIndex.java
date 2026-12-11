@@ -182,14 +182,40 @@ public final class GoalCatalogIndex {
                         numeric ? Capability.SUPPORTED : Capability.UNSUPPORTED,
                         numeric ? null : "NUMERIC_BASE_NOT_IMPLEMENTED"))
             .toList();
+    var stats = itemCatalog == null ? List.<Stat>of() : stats(itemCatalog, context.itemLevel());
     return new GoalCatalog(
         1,
         version,
         context,
         groups,
-        itemCatalog == null ? List.of() : stats(itemCatalog, context.itemLevel()),
+        stats,
         List.copyOf(issues),
-        itemCatalog == null ? Map.of() : itemCatalog.modifiers());
+        itemCatalog == null ? Map.of() : itemCatalog.modifiers(),
+        itemCatalog == null ? Map.of() : minimumTiers(itemCatalog, stats));
+  }
+
+  private Map<String, List<Integer>> minimumTiers(ItemCatalog catalog, List<Stat> stats) {
+    var indexed = modifiersByStat.get(catalog.base().id());
+    var tiers = new TreeMap<String, List<Integer>>();
+    for (var stat : stats) {
+      if (stat.kind() != Kind.EXPLICIT) continue;
+      var available =
+          stat.sourceStatIds().stream()
+              .map(
+                  source ->
+                      ModifierDefinition.isSidedSource(source)
+                          ? source.substring(source.indexOf('/') + 1)
+                          : source)
+              .flatMap(source -> indexed.getOrDefault(id("explicit", source), List.of()).stream())
+              .filter(GoalTiers::ranked)
+              .filter(modifier -> GoalTiers.supplies(stat, modifier))
+              .map(ModifierDefinition::tier)
+              .distinct()
+              .sorted()
+              .toList();
+      if (!available.isEmpty()) tiers.put(stat.statId(), available);
+    }
+    return Collections.unmodifiableMap(tiers);
   }
 
   /** Retains known IDs across base changes so validation can diagnose ineligibility. */

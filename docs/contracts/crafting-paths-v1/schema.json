@@ -376,6 +376,10 @@
         },
         "disabled": {
           "type": "boolean"
+        },
+        "minimumTier": {
+          "type": "integer",
+          "minimum": 1
         }
       }
     },

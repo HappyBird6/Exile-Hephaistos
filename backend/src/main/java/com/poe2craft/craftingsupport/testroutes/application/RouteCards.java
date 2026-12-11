@@ -2,6 +2,7 @@ package com.poe2craft.craftingsupport.testroutes.application;
 
 import com.poe2craft.craftingsupport.goal.domain.GoalCatalog;
 import com.poe2craft.craftingsupport.goal.domain.GoalFilter;
+import com.poe2craft.craftingsupport.goal.domain.GoalTiers;
 import com.poe2craft.shared.crafting.domain.DesecrationCurrency;
 import com.poe2craft.shared.crafting.domain.QualityLimitRules;
 import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
@@ -94,7 +95,10 @@ public final class RouteCards {
 
   /** 선택 시 같은 접두·접미 칸, 같은 계열 충돌, 같은 능력치 조합을 갖는 티어들을 묶는다. */
   private record Family(
-      ModifierDefinition.AffixType side, Set<String> families, List<String> stats) {}
+      ModifierDefinition.AffixType side,
+      Set<String> families,
+      List<String> stats,
+      Set<String> tierRows) {}
 
   /** 같은 배타 계열과 스탯을 가진 티어 목록. key는 계열 충돌과 복합 스탯 기여를 판정한다. */
   private record TierGroup(Family key, List<ModifierDefinition> tiers) {}
@@ -129,6 +133,7 @@ public final class RouteCards {
 
   private final Map<String, List<Source>> sources;
   private final Set<String> relevant = new HashSet<>();
+  private final Set<String> unrankedSources = new HashSet<>();
 
   /** 실제 옵션에 기여하는 원본 stat 중 하한 또는 상한이 명시된 집합이다. */
   private final Set<String> lowerBoundStats = new HashSet<>();
@@ -196,10 +201,17 @@ public final class RouteCards {
     this.highProbability = highProbability;
     groups = goal.groups().stream().filter(g -> !g.disabled()).toList();
     catalog.stats().forEach(s -> stats.put(s.statId(), s));
+    var tierRows = new ArrayList<GoalFilter.Entry>();
     for (var group : groups)
-      for (var entry : group.entries())
-        if (!entry.disabled())
-          addStats(entry.statId(), entry.range().min() != null, entry.range().max() != null);
+      for (var entry : group.entries()) {
+        if (entry.disabled()) continue;
+        addStats(
+            entry.statId(),
+            entry.range().min() != null,
+            entry.range().max() != null,
+            entry.minimumTier() == null);
+        if (entry.minimumTier() != null) tierRows.add(entry);
+      }
     for (var mod : start.explicits()) held.put(mod.modifierId(), mod);
     itemCatalog = simulator.catalog();
     checkTierRanges =
@@ -229,6 +241,11 @@ public final class RouteCards {
                 .thenComparing(ModifierDefinition::id))
         .forEach(
             d -> {
+              var matchingRows = new HashSet<String>();
+              for (var entry : tierRows)
+                if (GoalTiers.matches(stats.get(entry.statId()), d, entry.minimumTier()))
+                  matchingRows.add(entry.id());
+              if (matchingRows.isEmpty() && !suppliesActiveGoal(d, unrankedSources)) return;
               var key =
                   new Family(
                       d.affixType(),
@@ -241,7 +258,8 @@ public final class RouteCards {
                                           d.goalSource(s), d.sidedGoalSource(s))
                                       : java.util.stream.Stream.of(d.goalSource(s)))
                           .sorted()
-                          .toList());
+                          .toList(),
+                      Set.copyOf(matchingRows));
               byFamily.computeIfAbsent(key, ignored -> new ArrayList<>()).add(d);
             });
     families =
@@ -298,15 +316,16 @@ public final class RouteCards {
   }
 
   /** 파생 스탯은 원래 필터에 등록된 기여 스탯들로 펼친다. 암묵 옵션은 새 획득 단계에서 제외한다. */
-  private void addStats(String id, boolean lowerBound, boolean upperBound) {
+  private void addStats(String id, boolean lowerBound, boolean upperBound, boolean unranked) {
     var stat = stats.get(id);
     if (stat == null) return;
     if (stat.kind() == GoalCatalog.Kind.EXPLICIT) {
       relevant.addAll(stat.sourceStatIds());
+      if (unranked) unrankedSources.addAll(stat.sourceStatIds());
       if (lowerBound) lowerBoundStats.addAll(stat.sourceStatIds());
       if (upperBound) upperBoundStats.addAll(stat.sourceStatIds());
     } else if (stat.kind() == GoalCatalog.Kind.PSEUDO)
-      stat.contributions().forEach(c -> addStats(c.statId(), lowerBound, upperBound));
+      stat.contributions().forEach(c -> addStats(c.statId(), lowerBound, upperBound, unranked));
   }
 
   private static boolean suppliesActiveGoal(ModifierDefinition definition, Set<String> relevant) {
@@ -452,7 +471,14 @@ public final class RouteCards {
     selected.forEach(f -> rows.addAll(f.key().stats()));
     for (var group : groups) {
       var active = group.entries().stream().filter(e -> !e.disabled()).toList();
-      long present = active.stream().filter(e -> canSupply(e.statId(), rows)).count();
+      long present =
+          active.stream()
+              .filter(
+                  e ->
+                      e.minimumTier() == null
+                          ? canSupply(e.statId(), rows)
+                          : selected.stream().anyMatch(f -> f.key().tierRows().contains(e.id())))
+              .count();
       if (group.type() == GoalFilter.Type.AND && present < active.size()) return;
       if (group.type() == GoalFilter.Type.COUNT
           && group.range().min() != null

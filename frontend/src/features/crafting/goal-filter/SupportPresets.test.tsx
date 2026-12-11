@@ -333,7 +333,9 @@ it(
   'loads the live starting item, disabled row values and catalyst into the test editor across bases without running a search',
   { timeout: 15000 },
   async () => {
-    saveSupport('support-test-flat-goal', goal)
+    const legacy = structuredClone(goal)
+    legacy.groups[0]!.entries[0]!.range.min = 23
+    saveSupport('support-test-flat-goal', legacy)
     let removeCold = false
     const fetcher = vi.fn(
       async (input: RequestInfo | URL, init?: RequestInit) => {
@@ -366,6 +368,7 @@ it(
             },
             groupTypes: catalog.groupTypes,
             issues: [],
+            minimumTiers: { 'direct-cold': [1, 2, 3, 4] },
             stats: removeCold
               ? []
               : [
@@ -414,9 +417,7 @@ it(
     const level = screen.getByRole('spinbutton', { name: 'Item level' })
     fireEvent.change(level, { target: { value: '76' } })
     const source = await screen.findByRole('group', { name: 'Cold resistance' })
-    fireEvent.change(within(source).getByPlaceholderText('Min'), {
-      target: { value: '23' },
-    })
+    expect(source).toHaveTextContent('Previous value range 23 ~ 32')
     fireEvent.click(screen.getByRole('button', { name: 'Quality 40' }))
     fireEvent.change(screen.getByRole('combobox', { name: 'Catalyst' }), {
       target: { value: 'Eshs_Catalyst' },
@@ -491,18 +492,20 @@ it(
     )
     const row = within(screen.getByRole('group', { name: 'Cold resistance' }))
     expect(row.getByRole('checkbox')).not.toBeChecked()
-    expect(row.getByPlaceholderText('Min')).toHaveValue('23')
-    expect(row.getByPlaceholderText('Max')).toHaveValue('32')
+    expect(
+      screen.getByRole('group', { name: 'Cold resistance' }),
+    ).toHaveTextContent('Previous value range 23 ~ 32')
     expect(results).not.toHaveBeenCalled()
     expect(
       fetcher.mock.calls.some(([url]) => String(url).includes('test-routes')),
     ).toBe(false)
     // A previous result cannot replace the newly loaded draft or launch the saved search again.
     fireEvent.click(row.getByRole('checkbox'))
-    fireEvent.change(row.getByPlaceholderText('Min'), {
-      target: { value: '12' },
-    })
     const startButton = screen.getByRole('button', { name: 'Start Crafting' })
+    expect(startButton).toBeDisabled()
+    fireEvent.change(row.getByRole('combobox', { name: 'Minimum tier' }), {
+      target: { value: '3' },
+    })
     await waitFor(() => expect(startButton).toBeEnabled())
     fireEvent.click(startButton)
     await waitFor(() => expect(results).toHaveBeenCalled())
@@ -510,8 +513,15 @@ it(
       expect(
         loadStart('support-test-start')?.searchRequest?.goal.groups[0]
           ?.entries[0],
-      ).toMatchObject({ disabled: false, range: { min: 12 } }),
+      ).toMatchObject({
+        disabled: false,
+        minimumTier: 3,
+        range: { min: null, max: null },
+      }),
     )
+    expect(
+      (await loadPreset(null, key)).goal.groups[0]!.entries[0]!.range,
+    ).toEqual({ min: 23, max: 32 })
     fireEvent.click(screen.getByRole('button', { name: 'Load favorite' }))
     await waitFor(() =>
       expect(loadStart('support-test-start')?.searchRequest).toBeNull(),
@@ -521,7 +531,9 @@ it(
       screen.getByRole('group', { name: 'Cold resistance' }),
     )
     expect(loadedRow.getByRole('checkbox')).not.toBeChecked()
-    expect(loadedRow.getByPlaceholderText('Min')).toHaveValue('23')
+    expect(
+      loadedRow.getByRole('combobox', { name: 'Minimum tier' }),
+    ).toHaveValue('')
     fireEvent.change(screen.getByRole('spinbutton', { name: 'Item level' }), {
       target: { value: '72' },
     })

@@ -49,7 +49,21 @@ public record GoalCatalog(
     List<GroupSupport> groupTypes,
     List<Stat> stats,
     List<Issue> issues,
-    Map<String, ModifierDefinition> sourceModifiers) {
+    Map<String, ModifierDefinition> sourceModifiers,
+    @com.fasterxml.jackson.annotation.JsonInclude(
+            com.fasterxml.jackson.annotation.JsonInclude.Include.NON_EMPTY)
+        Map<String, List<Integer>> minimumTiers) {
+  public GoalCatalog(
+      int version,
+      String catalogVersion,
+      Context context,
+      List<GroupSupport> groupTypes,
+      List<Stat> stats,
+      List<Issue> issues,
+      Map<String, ModifierDefinition> sourceModifiers) {
+    this(version, catalogVersion, context, groupTypes, stats, issues, sourceModifiers, Map.of());
+  }
+
   public GoalCatalog(
       int version,
       String catalogVersion,

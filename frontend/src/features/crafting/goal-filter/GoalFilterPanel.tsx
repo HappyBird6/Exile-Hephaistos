@@ -21,12 +21,14 @@ import type { GroupPresentation } from './groupPresentation'
 import { GoalFilterApiError } from './api'
 import type { Editor } from './editor'
 import { goalFilterMessages, goalFilterActions } from './i18n'
+import { goalTierMessages } from './goalTierMessages'
 import type { GoalFilterLanguage } from './i18n'
 import {
   groupTypes,
   weighted,
   isTotalStat,
   hasActiveTotalGoal,
+  hasNumericAffixRange,
   savedTotalLabel,
 } from './types'
 import { setupMessages } from './setupMessages'
@@ -135,6 +137,7 @@ export function GoalFilterPanel({
   testQuality?: TestQualityEditor | undefined
 }) {
   const t = goalFilterMessages[language]
+  const tierCopy = goalTierMessages[language]
   const actions = goalFilterActions[language]
   const setup = setupMessages[language]
   const unitLabel = (unit: string) =>
@@ -182,9 +185,11 @@ export function GoalFilterPanel({
     ? testRouteGoal(goal, allowQualityWork && testQuality.choice !== null)
     : qualityWorkGoal(goal, allowQualityWork)
   const invalidNumber = Object.values(invalidFields).some(Boolean)
+  const needsTierSelection = !!testQuality && hasNumericAffixRange(goal)
   const validInput =
     !implicitGoal &&
     !totalGoal &&
+    !needsTierSelection &&
     hasCompleteGoal(calculationGoal) &&
     !invalidNumber
   const recovery = useCatalogRecovery(
@@ -706,6 +711,14 @@ export function GoalFilterPanel({
                   const label =
                     stat?.label ??
                     (total ? savedTotalLabel(entry.statId) : entry.statId)
+                  const tierOptions =
+                    catalog.data?.minimumTiers?.[entry.statId] ?? []
+                  const previousRange =
+                    entry.range.min !== null || entry.range.max !== null
+                  const unavailableTier =
+                    entry.minimumTier !== undefined &&
+                    !!catalog.data &&
+                    !tierOptions.includes(entry.minimumTier)
                   return (
                     <div
                       key={entry.id}
@@ -730,7 +743,64 @@ export function GoalFilterPanel({
                             : (stat?.eligibilityReason ?? 'UNKNOWN_STAT')}
                         </p>
                       )}
-                      {entry.unit !== 'presence' &&
+                      {testQuality &&
+                        stat?.kind === 'EXPLICIT' &&
+                        (tierOptions.length > 0 ||
+                          previousRange ||
+                          entry.minimumTier !== undefined) && (
+                          <label className="goal-filter-tier">
+                            <span>{tierCopy.minimum}</span>
+                            <select
+                              value={
+                                entry.minimumTier ??
+                                (previousRange ? '' : 'any')
+                              }
+                              aria-invalid={unavailableTier || previousRange}
+                              onChange={(event) => {
+                                const value = event.target.value
+                                edit((goal) => {
+                                  const target =
+                                    goal.groups[index]!.entries[row]!
+                                  target.range = { min: null, max: null }
+                                  if (value === 'any') delete target.minimumTier
+                                  else target.minimumTier = Number(value)
+                                })
+                              }}
+                            >
+                              {previousRange && (
+                                <option value="" disabled>
+                                  {tierCopy.minimum}
+                                </option>
+                              )}
+                              {(!previousRange || tierOptions.length === 0) && (
+                                <option value="any">{tierCopy.any}</option>
+                              )}
+                              {unavailableTier && (
+                                <option value={entry.minimumTier} disabled>
+                                  T{entry.minimumTier}
+                                </option>
+                              )}
+                              {tierOptions.map((tier) => (
+                                <option key={tier} value={tier}>
+                                  T{tier}
+                                </option>
+                              ))}
+                            </select>
+                          </label>
+                        )}
+                      {testQuality && previousRange && (
+                        <p className="goal-filter-row-warning">
+                          {tierCopy.previous} {entry.range.min ?? '–'} ~{' '}
+                          {entry.range.max ?? '–'}
+                        </p>
+                      )}
+                      {testQuality && unavailableTier && (
+                        <p className="goal-filter-row-warning" role="status">
+                          {tierCopy.unavailable}
+                        </p>
+                      )}
+                      {!testQuality &&
+                        entry.unit !== 'presence' &&
                         (['min', 'max'] as const).map((bound) => (
                           <NumberField
                             fieldId={`${entry.id}:${bound}`}

@@ -48,6 +48,7 @@ export type Entry = {
   range: Range
   weight: number | null
   disabled: boolean
+  minimumTier?: number
 }
 export type Group = {
   id: string
