@@ -95,7 +95,7 @@ class RulesetManifestLoaderTest {
     assertTrue(manifest.files().containsKey("catalog/manual-reveal.json"));
     assertTrue(manifest.files().containsKey("crafting/automatic-currency-policy-v1.json"));
     assertEquals("UNVERIFIED", manifest.gameSeason());
-    assertEquals("UNVERIFIED", manifest.gamePatch());
+    assertEquals("1.0", manifest.gamePatch());
     assertThrows(UnsupportedOperationException.class, () -> manifest.files().clear());
     var wrong = new TreeMap<>(manifest.files());
     wrong.put(wrong.firstKey(), "0".repeat(64));

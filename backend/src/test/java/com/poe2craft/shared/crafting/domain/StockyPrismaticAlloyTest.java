@@ -57,7 +57,7 @@ class StockyPrismaticAlloyTest {
       assertThat(proof.path("row").path("IsAlloy").asBoolean()).isTrue();
       assertThat(proof.path("row").path("reqlvl").asInt()).isEqualTo(36);
     }
-    assertThat(f.catalog.modifiers()).hasSize(194);
+    assertThat(f.catalog.modifiers()).hasSize(204);
     assertThat(f.catalog.modifiers().values().stream().filter(m -> m.weight() > 0)).hasSize(182);
     assertThat(f.catalog.metadata().prefixWeight()).isEqualTo(63700);
     assertThat(f.catalog.metadata().suffixWeight()).isEqualTo(84500);
@@ -104,19 +104,29 @@ class StockyPrismaticAlloyTest {
             f.rare(44, "", "stocky-mitts:prefix:sanguine"),
             f.rare(36, "", "stocky-mitts:prefix:sanguine"),
             f.rare(82, target, target),
-            f.rare(82, "", target, "stocky-mitts:suffix:of-the-brute"),
-            f.rare(
-                82,
-                "",
-                "stocky-mitts:prefix:sanguine",
-                "stocky-mitts:prefix:hunter-s",
-                "stocky-mitts:prefix:azure",
-                "stocky-mitts:suffix:of-the-brute"))) {
+            f.rare(82, "", target, "stocky-mitts:suffix:of-the-brute"))) {
       var r = f.simulator.apply(before, action, Set.of(), new Random());
       assertThat(r.applied()).isFalse();
       assertThat(r.state()).isEqualTo(before);
       assertThat(r.events()).isEmpty();
     }
+    // Fixed-side alloy must remove from its own side when that side is full.
+    var full =
+        f.rare(
+            82,
+            "",
+            "stocky-mitts:prefix:sanguine",
+            "stocky-mitts:prefix:hunter-s",
+            "stocky-mitts:prefix:azure",
+            "stocky-mitts:suffix:of-the-brute");
+    var result = f.simulator.apply(full, action, Set.of(), new Random(1));
+    assertThat(result.applied()).isTrue();
+    assertThat(result.events()).hasSize(2);
+    var removal = result.events().getFirst();
+    assertThat(f.catalog.find(removal.modifierId()).orElseThrow().affixType())
+        .isEqualTo(f.catalog.find(target).orElseThrow().affixType());
+    assertThat(removal.selectionProbability()).isEqualTo(1.0 / 3);
+    assertThat(result.events().getLast().modifierId()).isEqualTo(target);
     assertThat(f.simulator.apply(f.rare(45, "", target), action, Set.of(), new Random()).applied())
         .isFalse();
   }

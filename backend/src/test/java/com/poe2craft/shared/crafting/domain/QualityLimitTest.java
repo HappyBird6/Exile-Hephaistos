@@ -116,7 +116,7 @@ class QualityLimitTest {
     var result = f.simulator.apply(rare, WorkbenchCurrency.DIVINE, Set.of(), new Random(7));
     assertThat(result.qualityLimit().maximumQuality()).isEqualTo(20);
     assertThat(f.simulator.actions(f.root, Set.of()))
-        .hasSize(92)
+        .hasSize(99)
         .extracting(WorkbenchSimulator.Availability::action)
         .containsOnlyOnce(
             WorkbenchCurrency.LESSER_ESSENCE_INFINITE,

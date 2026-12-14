@@ -86,7 +86,7 @@ class StockyPerfectGloveEssenceTest {
             .isEqualTo("Global");
       }
     }
-    assertThat(f.catalog.modifiers()).hasSize(194);
+    assertThat(f.catalog.modifiers()).hasSize(204);
     assertThat(f.catalog.modifiers().values().stream().filter(d -> d.weight() > 0)).hasSize(182);
     assertThat(f.catalog.metadata().prefixWeight()).isEqualTo(63700);
     assertThat(f.catalog.metadata().suffixWeight()).isEqualTo(84500);
@@ -262,7 +262,7 @@ class StockyPerfectGloveEssenceTest {
               ItemCatalogLoader.loadWithSpecial(data, raw, details, abyss, abyssRaw),
               horror,
               new java.io.ByteArrayInputStream(bytes));
-      assertThat(prior.modifiers()).hasSize(185);
+      assertThat(prior.modifiers()).hasSize(195);
       assertThat(prior.metadata().snapshotId())
           .isEqualTo(
               "stocky-special-4b2a7d6b0d70eecbbcf6ad4c01a5206dfde6c68fd065db5e0de72bdbce03de07");

@@ -27,7 +27,8 @@ import org.junit.jupiter.params.provider.ValueSource;
  * </ul>
  */
 class ReviewedBodyHelmetBundleTest {
-  private static final com.poe2craft.shared.item.ItemCatalog SOLAR = ItemCatalogLoader.loadDefault();
+  private static final com.poe2craft.shared.item.ItemCatalog SOLAR =
+      ItemCatalogLoader.loadDefault();
   private static final com.poe2craft.shared.crafting.application.CatalogCraftingService WORKBENCH =
       new CatalogConfiguration()
           .workbenchService(SOLAR, new WorkbenchSimulator(SOLAR, new CraftingEngine(SOLAR)));
@@ -107,8 +108,10 @@ class ReviewedBodyHelmetBundleTest {
                           a.id()
                                   .equals(
                                       switch (c.metadata().weightPolicy()) {
-                                        case "VERIFIED_1_0_ORDINARY_WEIGHTS" -> "verified-1.0-ordinary-weights";
-                                        case "POE2DB_WITH_MODELED_PLACEHOLDERS" -> "ordinary-weight-fallback-v1";
+                                        case "VERIFIED_1_0_ORDINARY_WEIGHTS" ->
+                                            "verified-1.0-ordinary-weights";
+                                        case "POE2DB_WITH_MODELED_PLACEHOLDERS" ->
+                                            "ordinary-weight-fallback-v1";
                                         default -> "poe2db-published-candidates-v1";
                                       })
                               && a.candidates().contains(event.modifierId()))

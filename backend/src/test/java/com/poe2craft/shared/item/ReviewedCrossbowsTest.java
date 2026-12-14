@@ -91,10 +91,10 @@ class ReviewedCrossbowsTest {
             Set.of(),
             1);
     assertThat(AugmentSocketRules.supportedState(socketed)).isTrue();
-    assertThat(c.base().hasImplicit())
-        .isEqualTo(!key.equals("engraved-crossbow"));
+    assertThat(c.base().hasImplicit()).isEqualTo(!key.equals("engraved-crossbow"));
     if (key.equals("gemini-crossbow"))
-      assertThat(implicits.getFirst().values()).containsEntry("rain_skill_number_of_additional_projectiles", 1L);
+      assertThat(implicits.getFirst().values())
+          .containsEntry("rain_skill_number_of_additional_projectiles", 1L);
     if (key.equals("desolate-crossbow"))
       assertThat(implicits.getFirst().values()).containsEntry("base_number_of_crossbow_bolts", 1L);
     if (key.equals("siege-crossbow"))

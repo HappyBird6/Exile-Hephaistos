@@ -222,7 +222,7 @@ class StockyHysteriaTest extends StockyCraftingFixture {
       assertThat(definition.stats())
           .containsExactly(
               new ModifierDefinition.StatRange("base_critical_strike_multiplier_+", 25, 29));
-      assertThat(catalog.modifiers()).hasSize(194);
+      assertThat(catalog.modifiers()).hasSize(204);
     }
   }
 }

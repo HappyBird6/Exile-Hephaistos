@@ -178,7 +178,7 @@ class StockyWorkbenchTest {
       assertThat(result.state()).isEqualTo(magic);
       assertThat(result.events()).isEmpty();
     }
-    assertThat(service.initial("solar", 82).modifiers()).hasSize(219);
+    assertThat(service.initial("solar", 82).modifiers()).hasSize(241);
     assertThatThrownBy(() -> service.initial("unknown", 82))
         .isInstanceOf(IllegalArgumentException.class);
   }
@@ -208,7 +208,7 @@ class StockyWorkbenchTest {
                   catalog.find(m.modifierId()).orElseThrow().affixType()
                       == ModifierDefinition.AffixType.PREFIX);
     }
-    assertThat(catalog.modifiers()).hasSize(194);
+    assertThat(catalog.modifiers()).hasSize(204);
     assertThat(
             service
                 .apply(
@@ -239,7 +239,22 @@ class StockyWorkbenchTest {
         var action = WorkbenchCurrency.valueOf(proof.get("action").asText());
         var target = StockyEssenceTargets.VERIFIED.get(action).getFirst();
         var definition = catalog.find(target).orElseThrow();
-        assertThat(target).isEqualTo(proof.get("definition").get("id").asText());
+        var historicalId = proof.get("definition").get("id").asText();
+        var historical = catalog.find(historicalId).orElseThrow();
+        if (!target.equals(historicalId)) {
+          assertThat(historical.tags()).contains("retired_1_0");
+          int tier =
+              switch (action) {
+                case ESSENCE_BODY -> 6;
+                case GREATER_ESSENCE_BODY -> 7;
+                default -> throw new AssertionError(action);
+              };
+          assertThat(target).isEqualTo("ordinary:1.0:gloves-str:IncreasedLife" + tier);
+          assertThat(definition.stats().getFirst().min()).isEqualTo(tier == 6 ? 80 : 100);
+          assertThat(definition.stats().getFirst().max()).isEqualTo(tier == 6 ? 99 : 119);
+          assertThat(definition.stats().getFirst().id())
+              .isEqualTo(historical.stats().getFirst().id());
+        }
         assertThat(definition.requiredItemLevel())
             .isEqualTo(proof.get("sourceRow").get("Level").asInt());
         assertThat(definition.familyIds())
@@ -247,7 +262,7 @@ class StockyWorkbenchTest {
         assertThat(proof.get("matched").asBoolean()).isTrue();
         for (var sourceStat : proof.get("parsed").get("stats")) {
           var stat =
-              definition.stats().stream()
+              historical.stats().stream()
                   .filter(x -> x.id().equals(sourceStat.get("id").asText()))
                   .findFirst()
                   .orElseThrow();
@@ -301,7 +316,7 @@ class StockyWorkbenchTest {
         }
       }
     }
-    assertThat(service.actions(root, Set.of())).hasSize(92);
+    assertThat(service.actions(root, Set.of())).hasSize(99);
     assertThat(
             service.actions(
                 new ItemState(
@@ -313,7 +328,7 @@ class StockyWorkbenchTest {
                     List.of(),
                     Set.of()),
                 Set.of()))
-        .hasSize(82);
-    assertThat(catalog.modifiers()).hasSize(194);
+        .hasSize(89);
+    assertThat(catalog.modifiers()).hasSize(204);
   }
 }

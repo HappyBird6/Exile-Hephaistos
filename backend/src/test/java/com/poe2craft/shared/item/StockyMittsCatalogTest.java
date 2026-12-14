@@ -31,26 +31,62 @@ class StockyMittsCatalogTest {
   @Test
   void completePublishedPoolLoadsWithoutPruningOrChangingTheDefault() throws Exception {
     var catalog = load();
-    assertThat(catalog.modifiers()).hasSize(182);
+    assertThat(catalog.modifiers()).hasSize(192);
     assertThat(catalog.base().hasImplicit()).isFalse();
-    assertThat(catalog.metadata().prefixCount()).isEqualTo(83);
-    assertThat(catalog.metadata().suffixCount()).isEqualTo(99);
+    assertThat(catalog.metadata().prefixCount()).isEqualTo(88);
+    assertThat(catalog.metadata().suffixCount()).isEqualTo(104);
     assertThat(catalog.metadata().prefixWeight()).isEqualTo(63700);
     assertThat(catalog.metadata().suffixWeight()).isEqualTo(84500);
-    assertThat(catalog.modifiers().values().stream().filter(d -> d.stats().size() > 1).count())
+    assertThat(
+            catalog.modifiers().values().stream()
+                .filter(d -> d.weight() > 0 && d.stats().size() > 1)
+                .count())
         .isEqualTo(42);
-    assertThat(ItemCatalogLoader.loadDefault().modifiers()).hasSize(218);
+    assertThat(ItemCatalogLoader.loadDefault().modifiers()).hasSize(240);
     try (var raw = resource("base.raw.json")) {
       var rows = new ObjectMapper().readTree(raw);
       for (var row : rows) {
         var matches =
             catalog.modifiers().values().stream()
+                .filter(d -> !d.id().startsWith("ordinary:1.0:"))
                 .filter(d -> d.name().equals(row.get("Name").asText()))
                 .filter(d -> d.requiredItemLevel() == row.get("Level").asInt())
                 .toList();
         assertThat(matches).hasSize(1);
         var definition = matches.getFirst();
-        assertThat(definition.weight()).isEqualTo(row.get("DropChance").asInt());
+        if (definition.tags().contains("retired_1_0")
+            || definition.id().equals("stocky-mitts:suffix:of-fury")) {
+          assertThat(definition.weight()).isZero();
+          // 1.0 replaces the five critical damage tiers with critical chance tiers.
+          String family =
+              definition.familyIds().contains("IncreasedLife")
+                  ? "IncreasedLife"
+                  : "CriticalStrikeChanceIncrease";
+          int level =
+              family.equals("IncreasedLife")
+                  ? definition.requiredItemLevel()
+                  : switch (definition.requiredItemLevel()) {
+                    case 8 -> 5;
+                    case 21 -> 20;
+                    case 31 -> 30;
+                    case 45 -> 44;
+                    case 59 -> 58;
+                    default -> throw new AssertionError(definition);
+                  };
+          assertThat(
+                  catalog.modifiers().values().stream()
+                      .filter(
+                          d ->
+                              d.weight() > 0
+                                  && d.requiredItemLevel() == level
+                                  && d.familyIds().contains(family)))
+              .singleElement()
+              .satisfies(
+                  d -> {
+                    assertThat(d.weight()).isEqualTo(row.get("DropChance").asInt());
+                    assertThat(d.affixType()).isEqualTo(definition.affixType());
+                  });
+        } else assertThat(definition.weight()).isEqualTo(row.get("DropChance").asInt());
         assertThat(definition.familyIds())
             .containsExactly(row.get("ModFamilyList").get(0).asText());
         assertThat(definition.affixType())
@@ -102,12 +138,12 @@ class StockyMittsCatalogTest {
     try (var special = resource("abyss-essence.catalog.json");
         var raw = resource("abyss-essence.raw.json")) {
       var extended = ItemCatalogLoader.addSpecial(ordinary, special, raw);
-      assertThat(extended.modifiers()).hasSize(184);
+      assertThat(extended.modifiers()).hasSize(194);
       assertThat(extended.compatibleSnapshotIds())
           .containsExactly(ordinary.metadata().snapshotId());
       assertThat(extended.metadata().snapshotId()).hasSizeLessThanOrEqualTo(120);
-      assertThat(extended.metadata().prefixCount()).isEqualTo(84);
-      assertThat(extended.metadata().suffixCount()).isEqualTo(100);
+      assertThat(extended.metadata().prefixCount()).isEqualTo(89);
+      assertThat(extended.metadata().suffixCount()).isEqualTo(105);
       assertThat(extended.metadata().prefixWeight()).isEqualTo(63700);
       assertThat(extended.metadata().suffixWeight()).isEqualTo(84500);
       assertThat(extended.base()).isEqualTo(ordinary.base());
@@ -116,7 +152,10 @@ class StockyMittsCatalogTest {
           .forEach((id, definition) -> assertThat(extended.find(id)).contains(definition));
       assertThat(extended.modifiers().values().stream().filter(d -> d.weight() > 0).count())
           .isEqualTo(182);
-      assertThat(extended.modifiers().values().stream().filter(d -> d.weight() == 0).toList())
+      assertThat(
+              extended.modifiers().values().stream()
+                  .filter(d -> d.weight() == 0 && ordinary.find(d.id()).isEmpty())
+                  .toList())
           .hasSize(2)
           .allSatisfy(
               d -> {
