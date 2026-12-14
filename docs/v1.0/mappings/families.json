@@ -516,7 +516,7 @@
     {
       "id": "f002v",
       "sourceKey": "ColdResistancePenetration",
-      "retired": true
+      "retired": false
     },
     {
       "id": "f002w",
@@ -886,7 +886,7 @@
     {
       "id": "f004x",
       "sourceKey": "FireResistancePenetration",
-      "retired": true
+      "retired": false
     },
     {
       "id": "f004y",
@@ -1616,7 +1616,7 @@
     {
       "id": "f008z",
       "sourceKey": "LightningResistancePenetration",
-      "retired": true
+      "retired": false
     },
     {
       "id": "f0090",
@@ -2876,6 +2876,146 @@
     {
       "id": "f00fz",
       "sourceKey": "ordinary-implicit:1929",
+      "retired": false
+    },
+    {
+      "id": "f00g0",
+      "sourceKey": "AdditionalMaximumImpale",
+      "retired": false
+    },
+    {
+      "id": "f00g1",
+      "sourceKey": "AmbushDamage",
+      "retired": false
+    },
+    {
+      "id": "f00g2",
+      "sourceKey": "AmbushImmobilisationBuildup",
+      "retired": false
+    },
+    {
+      "id": "f00g3",
+      "sourceKey": "AttackDamageWhileSurrounded",
+      "retired": false
+    },
+    {
+      "id": "f00g4",
+      "sourceKey": "BuriedBladeLimit",
+      "retired": false
+    },
+    {
+      "id": "f00g5",
+      "sourceKey": "ChanceForAdditionalRemnant",
+      "retired": false
+    },
+    {
+      "id": "f00g6",
+      "sourceKey": "ChannelledSkillDamage",
+      "retired": false
+    },
+    {
+      "id": "f00g7",
+      "sourceKey": "ChaosDamage",
+      "retired": false
+    },
+    {
+      "id": "f00g8",
+      "sourceKey": "DaggerChanceToDoubleProjectiles",
+      "retired": false
+    },
+    {
+      "id": "f00g9",
+      "sourceKey": "DamageWhileActiveBuriedBlades",
+      "retired": false
+    },
+    {
+      "id": "f00ga",
+      "sourceKey": "DamageWithShades",
+      "retired": false
+    },
+    {
+      "id": "f00gb",
+      "sourceKey": "HazardAreaOfEffect",
+      "retired": false
+    },
+    {
+      "id": "f00gc",
+      "sourceKey": "HazardImmobilisationBuildup",
+      "retired": false
+    },
+    {
+      "id": "f00gd",
+      "sourceKey": "ImpaleEffect",
+      "retired": false
+    },
+    {
+      "id": "f00ge",
+      "sourceKey": "ImpaleSurpassingChanceExtraction",
+      "retired": false
+    },
+    {
+      "id": "f00gf",
+      "sourceKey": "IncreasedCriticalStrikeChanceForAmbushingHits",
+      "retired": false
+    },
+    {
+      "id": "f00gg",
+      "sourceKey": "MeleeStrikeRange",
+      "retired": false
+    },
+    {
+      "id": "f00gh",
+      "sourceKey": "ReadiedSkillEchoChance",
+      "retired": false
+    },
+    {
+      "id": "f00gi",
+      "sourceKey": "ReadyStanceDamage",
+      "retired": false
+    },
+    {
+      "id": "f00gj",
+      "sourceKey": "ReadyStanceMovementPenalty",
+      "retired": false
+    },
+    {
+      "id": "f00gk",
+      "sourceKey": "ShadeDuration",
+      "retired": false
+    },
+    {
+      "id": "f00gl",
+      "sourceKey": "ShadeLife",
+      "retired": false
+    },
+    {
+      "id": "f00gm",
+      "sourceKey": "SkillLifeCost",
+      "retired": false
+    },
+    {
+      "id": "f00gn",
+      "sourceKey": "SurroundedAreaOfEffect",
+      "retired": false
+    },
+    {
+      "id": "f00go",
+      "sourceKey": "TrapAdditionalCooldown",
+      "retired": false
+    },
+    {
+      "id": "f00gp",
+      "sourceKey": "TrapCooldownRecovery",
+      "retired": false
+    },
+    {
+      "id": "f00gq",
+      "sourceKey": "TrapRearmChance",
+      "retired": false
+    },
+    {
+      "id": "f00gr",
+      "sourceKey": "identity:reveal:1.0:AbyssModDaggerAmanamuSuffixMaximumImpales",
       "retired": false
     }
   ]

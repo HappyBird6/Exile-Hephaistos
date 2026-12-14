@@ -99975,6 +99975,1434 @@
       ],
       "englishText": "+(200—224) to maximum Life"
     },
+    "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration": {
+      "values": [
+        "(15—25)"
+      ],
+      "valueStats": [
+        {
+          "id": "local_lightning_penetration_%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "template": "release.reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "stats": [
+        {
+          "id": "local_lightning_penetration_%",
+          "min": 15,
+          "max": 25
+        }
+      ],
+      "englishText": "Hits with this Weapon Penetrate (15—25)% Lightning Resistance"
+    },
+    "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife": {
+      "values": [
+        "(15—20)"
+      ],
+      "valueStats": [
+        {
+          "id": "base_skill_cost_life_instead_of_mana_%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "template": "release.reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "stats": [
+        {
+          "id": "base_skill_cost_life_instead_of_mana_%",
+          "min": 15,
+          "max": 20
+        }
+      ],
+      "englishText": "(15—20)% of Skill Mana Costs Converted to Life Costs"
+    },
+    "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration": {
+      "values": [
+        "(15—25)"
+      ],
+      "valueStats": [
+        {
+          "id": "local_fire_penetration_%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "template": "release.reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "stats": [
+        {
+          "id": "local_fire_penetration_%",
+          "min": 15,
+          "max": 25
+        }
+      ],
+      "englishText": "Hits with this Weapon Penetrate (15—25)% Fire Resistance"
+    },
+    "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency": {
+      "values": [
+        "(5—10)"
+      ],
+      "valueStats": [
+        {
+          "id": "base_spirit_reservation_efficiency_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "template": "release.reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "stats": [
+        {
+          "id": "base_spirit_reservation_efficiency_+%",
+          "min": 5,
+          "max": 10
+        }
+      ],
+      "englishText": "(5—10)% increased Spirit Reservation Efficiency of Skills"
+    },
+    "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration": {
+      "values": [
+        "(15—25)"
+      ],
+      "valueStats": [
+        {
+          "id": "local_cold_penetration_%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "template": "release.reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "stats": [
+        {
+          "id": "local_cold_penetration_%",
+          "min": 15,
+          "max": 25
+        }
+      ],
+      "englishText": "Hits with this Weapon Penetrate (15—25)% Cold Resistance"
+    },
+    "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency": {
+      "values": [
+        "(8—15)"
+      ],
+      "valueStats": [
+        {
+          "id": "base_attack_skill_cost_efficiency_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "template": "release.reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "stats": [
+        {
+          "id": "base_attack_skill_cost_efficiency_+%",
+          "min": 8,
+          "max": 15
+        }
+      ],
+      "englishText": "(8—15)% increased Cost Efficiency of Attacks"
+    },
+    "reveal:1.0:AbyssMod1HSwordUlamanPrefixSkillFromReadyStanceDamage": {
+      "values": [
+        "(60—79)"
+      ],
+      "valueStats": [
+        {
+          "id": "damage_+%_if_you_have_used_a_skill_from_readied_stance_recently",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssMod1HSwordUlamanPrefixSkillFromReadyStanceDamage",
+      "template": "release.reveal:1.0:AbyssMod1HSwordUlamanPrefixSkillFromReadyStanceDamage",
+      "stats": [
+        {
+          "id": "damage_+%_if_you_have_used_a_skill_from_readied_stance_recently",
+          "min": 60,
+          "max": 79
+        }
+      ],
+      "englishText": "(60—79)% increased Damage if you have used a skill from Ready Stance Recently"
+    },
+    "reveal:1.0:AbyssMod1HSwordUlamanPrefixDamagingAilmentMagnitude": {
+      "values": [
+        "(30—42)"
+      ],
+      "valueStats": [
+        {
+          "id": "base_damaging_ailment_effect_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssMod1HSwordUlamanPrefixDamagingAilmentMagnitude",
+      "template": "release.reveal:1.0:AbyssMod1HSwordUlamanPrefixDamagingAilmentMagnitude",
+      "stats": [
+        {
+          "id": "base_damaging_ailment_effect_+%",
+          "min": 30,
+          "max": 42
+        }
+      ],
+      "englishText": "(30—42)% increased Magnitude of Damaging Ailments you inflict"
+    },
+    "reveal:1.0:AbyssMod1HSwordUlamanSuffixDamagingAilmentDuration": {
+      "values": [
+        "(12—22)"
+      ],
+      "valueStats": [
+        {
+          "id": "damaging_ailment_duration_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssMod1HSwordUlamanSuffixDamagingAilmentDuration",
+      "template": "release.reveal:1.0:AbyssMod1HSwordUlamanSuffixDamagingAilmentDuration",
+      "stats": [
+        {
+          "id": "damaging_ailment_duration_+%",
+          "min": 12,
+          "max": 22
+        }
+      ],
+      "englishText": "(12—22)% increased Duration of Damaging Ailments on Enemies"
+    },
+    "reveal:1.0:AbyssMod1HSwordUlamanSuffixReadyStanceMovementPenaltyReduction": {
+      "values": [
+        "(14—22)"
+      ],
+      "valueStats": [
+        {
+          "id": "movement_speed_penalty_+%_while_performing_ready_stance",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssMod1HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+      "template": "release.reveal:1.0:AbyssMod1HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+      "stats": [
+        {
+          "id": "movement_speed_penalty_+%_while_performing_ready_stance",
+          "min": 14,
+          "max": 22
+        }
+      ],
+      "englishText": "(14—22)% increased Movement Speed Penalty while Readied"
+    },
+    "reveal:1.0:AbyssMod1HSwordAmanamuPrefixAttackDamageWhileSurrounded": {
+      "values": [
+        "(60—79)"
+      ],
+      "valueStats": [
+        {
+          "id": "attack_damage_+%_while_surrounded",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssMod1HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+      "template": "release.reveal:1.0:AbyssMod1HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+      "stats": [
+        {
+          "id": "attack_damage_+%_while_surrounded",
+          "min": 60,
+          "max": 79
+        }
+      ],
+      "englishText": "(60—79)% increased Attack Damage while Surrounded"
+    },
+    "reveal:1.0:AbyssMod1HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect": {
+      "values": [
+        "(7—15)"
+      ],
+      "valueStats": [
+        {
+          "id": "skill_area_of_effect_+%_if_used_from_readied",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssMod1HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+      "template": "release.reveal:1.0:AbyssMod1HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+      "stats": [
+        {
+          "id": "skill_area_of_effect_+%_if_used_from_readied",
+          "min": 7,
+          "max": 15
+        }
+      ],
+      "englishText": "Skills used while Readied have (7—15)% increased Area of Effect"
+    },
+    "reveal:1.0:AbyssMod1HSwordAmanamuSuffixSkillFromReadyStanceEchoChance": {
+      "values": [
+        "(12—15)"
+      ],
+      "valueStats": [
+        {
+          "id": "sword_skills_used_from_readied_stance_gain_additional_echoing_strike_chance_%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssMod1HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+      "template": "release.reveal:1.0:AbyssMod1HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+      "stats": [
+        {
+          "id": "sword_skills_used_from_readied_stance_gain_additional_echoing_strike_chance_%",
+          "min": 12,
+          "max": 15
+        }
+      ],
+      "englishText": "Sword Skills used from Ready Stance have (12—15)% chance to be Echoed"
+    },
+    "reveal:1.0:AbyssMod1HSwordAmanamuSuffixSurroundedAreaOfEffect": {
+      "values": [
+        "(10—20)"
+      ],
+      "valueStats": [
+        {
+          "id": "surrounded_area_of_effect_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssMod1HSwordAmanamuSuffixSurroundedAreaOfEffect",
+      "template": "release.reveal:1.0:AbyssMod1HSwordAmanamuSuffixSurroundedAreaOfEffect",
+      "stats": [
+        {
+          "id": "surrounded_area_of_effect_+%",
+          "min": 10,
+          "max": 20
+        }
+      ],
+      "englishText": "(10—20)% increased Surrounded Area of Effect"
+    },
+    "reveal:1.0:AbyssMod1HSwordKurgalPrefixChannelingSkillDamage": {
+      "values": [
+        "(60—79)"
+      ],
+      "valueStats": [
+        {
+          "id": "channelled_skill_damage_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssMod1HSwordKurgalPrefixChannelingSkillDamage",
+      "template": "release.reveal:1.0:AbyssMod1HSwordKurgalPrefixChannelingSkillDamage",
+      "stats": [
+        {
+          "id": "channelled_skill_damage_+%",
+          "min": 60,
+          "max": 79
+        }
+      ],
+      "englishText": "Channelling Skills deal (60—79)% increased Damage"
+    },
+    "reveal:1.0:AbyssMod1HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence": {
+      "values": [
+        "(60—79)"
+      ],
+      "valueStats": [
+        {
+          "id": "damage_+%_while_5_blade_pillar_in_presence",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssMod1HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+      "template": "release.reveal:1.0:AbyssMod1HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+      "stats": [
+        {
+          "id": "damage_+%_while_5_blade_pillar_in_presence",
+          "min": 60,
+          "max": 79
+        }
+      ],
+      "englishText": "(60—79)% increased Damage while at least 5 Buried Blades are in your Presence"
+    },
+    "reveal:1.0:AbyssMod1HSwordKurgalSuffixChannelingSkillManaCostEfficiency": {
+      "values": [
+        "(7—15)"
+      ],
+      "valueStats": [
+        {
+          "id": "base_mana_cost_efficiency_+%_of_channelling_skills",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssMod1HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+      "template": "release.reveal:1.0:AbyssMod1HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+      "stats": [
+        {
+          "id": "base_mana_cost_efficiency_+%_of_channelling_skills",
+          "min": 7,
+          "max": 15
+        }
+      ],
+      "englishText": "(7—15)% increased Mana Cost Efficiency of Channelling Skills"
+    },
+    "reveal:1.0:AbyssMod1HSwordKurgalSuffixBuriedBladeLimit": {
+      "values": [
+        "+(1—3)"
+      ],
+      "valueStats": [
+        {
+          "id": "base_maximum_number_of_blade_pillars_allowed",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssMod1HSwordKurgalSuffixBuriedBladeLimit",
+      "template": "release.reveal:1.0:AbyssMod1HSwordKurgalSuffixBuriedBladeLimit",
+      "stats": [
+        {
+          "id": "base_maximum_number_of_blade_pillars_allowed",
+          "min": 1,
+          "max": 3
+        }
+      ],
+      "englishText": "+(1—3) to Buried Blade Limit"
+    },
+    "reveal:1.0:AbyssMod2HSwordUlamanPrefixSkillFromReadyStanceDamage": {
+      "values": [
+        "(86—99)"
+      ],
+      "valueStats": [
+        {
+          "id": "damage_+%_if_you_have_used_a_skill_from_readied_stance_recently",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssMod2HSwordUlamanPrefixSkillFromReadyStanceDamage",
+      "template": "release.reveal:1.0:AbyssMod2HSwordUlamanPrefixSkillFromReadyStanceDamage",
+      "stats": [
+        {
+          "id": "damage_+%_if_you_have_used_a_skill_from_readied_stance_recently",
+          "min": 86,
+          "max": 99
+        }
+      ],
+      "englishText": "(86—99)% increased Damage if you have used a skill from Ready Stance Recently"
+    },
+    "reveal:1.0:AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude": {
+      "values": [
+        "(40—64)"
+      ],
+      "valueStats": [
+        {
+          "id": "base_damaging_ailment_effect_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude",
+      "template": "release.reveal:1.0:AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude",
+      "stats": [
+        {
+          "id": "base_damaging_ailment_effect_+%",
+          "min": 40,
+          "max": 64
+        }
+      ],
+      "englishText": "(40—64)% increased Magnitude of Damaging Ailments you inflict"
+    },
+    "reveal:1.0:AbyssMod2HSwordUlamanSuffixDamagingAilmentDuration": {
+      "values": [
+        "(20—30)"
+      ],
+      "valueStats": [
+        {
+          "id": "damaging_ailment_duration_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssMod2HSwordUlamanSuffixDamagingAilmentDuration",
+      "template": "release.reveal:1.0:AbyssMod2HSwordUlamanSuffixDamagingAilmentDuration",
+      "stats": [
+        {
+          "id": "damaging_ailment_duration_+%",
+          "min": 20,
+          "max": 30
+        }
+      ],
+      "englishText": "(20—30)% increased Duration of Damaging Ailments on Enemies"
+    },
+    "reveal:1.0:AbyssMod2HSwordUlamanSuffixReadyStanceMovementPenaltyReduction": {
+      "values": [
+        "(20—30)"
+      ],
+      "valueStats": [
+        {
+          "id": "movement_speed_penalty_+%_while_performing_ready_stance",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssMod2HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+      "template": "release.reveal:1.0:AbyssMod2HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+      "stats": [
+        {
+          "id": "movement_speed_penalty_+%_while_performing_ready_stance",
+          "min": 20,
+          "max": 30
+        }
+      ],
+      "englishText": "(20—30)% increased Movement Speed Penalty while Readied"
+    },
+    "reveal:1.0:AbyssMod2HSwordAmanamuPrefixAttackDamageWhileSurrounded": {
+      "values": [
+        "(86—99)"
+      ],
+      "valueStats": [
+        {
+          "id": "attack_damage_+%_while_surrounded",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssMod2HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+      "template": "release.reveal:1.0:AbyssMod2HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+      "stats": [
+        {
+          "id": "attack_damage_+%_while_surrounded",
+          "min": 86,
+          "max": 99
+        }
+      ],
+      "englishText": "(86—99)% increased Attack Damage while Surrounded"
+    },
+    "reveal:1.0:AbyssMod2HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect": {
+      "values": [
+        "(10—20)"
+      ],
+      "valueStats": [
+        {
+          "id": "skill_area_of_effect_+%_if_used_from_readied",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssMod2HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+      "template": "release.reveal:1.0:AbyssMod2HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+      "stats": [
+        {
+          "id": "skill_area_of_effect_+%_if_used_from_readied",
+          "min": 10,
+          "max": 20
+        }
+      ],
+      "englishText": "Skills used while Readied have (10—20)% increased Area of Effect"
+    },
+    "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSkillFromReadyStanceEchoChance": {
+      "values": [
+        "(12—20)"
+      ],
+      "valueStats": [
+        {
+          "id": "sword_skills_used_from_readied_stance_gain_additional_echoing_strike_chance_%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssMod2HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+      "template": "release.reveal:1.0:AbyssMod2HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+      "stats": [
+        {
+          "id": "sword_skills_used_from_readied_stance_gain_additional_echoing_strike_chance_%",
+          "min": 12,
+          "max": 20
+        }
+      ],
+      "englishText": "Sword Skills used from Ready Stance have (12—20)% chance to be Echoed"
+    },
+    "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSurroundedAreaOfEffect": {
+      "values": [
+        "(15—25)"
+      ],
+      "valueStats": [
+        {
+          "id": "surrounded_area_of_effect_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssMod2HSwordAmanamuSuffixSurroundedAreaOfEffect",
+      "template": "release.reveal:1.0:AbyssMod2HSwordAmanamuSuffixSurroundedAreaOfEffect",
+      "stats": [
+        {
+          "id": "surrounded_area_of_effect_+%",
+          "min": 15,
+          "max": 25
+        }
+      ],
+      "englishText": "(15—25)% increased Surrounded Area of Effect"
+    },
+    "reveal:1.0:AbyssMod2HSwordKurgalPrefixChannelingSkillDamage": {
+      "values": [
+        "(86—99)"
+      ],
+      "valueStats": [
+        {
+          "id": "channelled_skill_damage_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssMod2HSwordKurgalPrefixChannelingSkillDamage",
+      "template": "release.reveal:1.0:AbyssMod2HSwordKurgalPrefixChannelingSkillDamage",
+      "stats": [
+        {
+          "id": "channelled_skill_damage_+%",
+          "min": 86,
+          "max": 99
+        }
+      ],
+      "englishText": "Channelling Skills deal (86—99)% increased Damage"
+    },
+    "reveal:1.0:AbyssMod2HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence": {
+      "values": [
+        "(86—99)"
+      ],
+      "valueStats": [
+        {
+          "id": "damage_+%_while_5_blade_pillar_in_presence",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssMod2HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+      "template": "release.reveal:1.0:AbyssMod2HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+      "stats": [
+        {
+          "id": "damage_+%_while_5_blade_pillar_in_presence",
+          "min": 86,
+          "max": 99
+        }
+      ],
+      "englishText": "(86—99)% increased Damage while at least 5 Buried Blades are in your Presence"
+    },
+    "reveal:1.0:AbyssMod2HSwordKurgalSuffixChannelingSkillManaCostEfficiency": {
+      "values": [
+        "(10—20)"
+      ],
+      "valueStats": [
+        {
+          "id": "base_mana_cost_efficiency_+%_of_channelling_skills",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssMod2HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+      "template": "release.reveal:1.0:AbyssMod2HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+      "stats": [
+        {
+          "id": "base_mana_cost_efficiency_+%_of_channelling_skills",
+          "min": 10,
+          "max": 20
+        }
+      ],
+      "englishText": "(10—20)% increased Mana Cost Efficiency of Channelling Skills"
+    },
+    "reveal:1.0:AbyssMod2HSwordKurgalSuffixBuriedBladeLimit": {
+      "values": [
+        "+(2—4)"
+      ],
+      "valueStats": [
+        {
+          "id": "base_maximum_number_of_blade_pillars_allowed",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssMod2HSwordKurgalSuffixBuriedBladeLimit",
+      "template": "release.reveal:1.0:AbyssMod2HSwordKurgalSuffixBuriedBladeLimit",
+      "stats": [
+        {
+          "id": "base_maximum_number_of_blade_pillars_allowed",
+          "min": 2,
+          "max": 4
+        }
+      ],
+      "englishText": "+(2—4) to Buried Blade Limit"
+    },
+    "reveal:1.0:AbyssModDaggerUlamanPrefixAmbushingSkillDamage": {
+      "values": [
+        "(60—79)"
+      ],
+      "valueStats": [
+        {
+          "id": "ambushing_skill_damage_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssModDaggerUlamanPrefixAmbushingSkillDamage",
+      "template": "release.reveal:1.0:AbyssModDaggerUlamanPrefixAmbushingSkillDamage",
+      "stats": [
+        {
+          "id": "ambushing_skill_damage_+%",
+          "min": 60,
+          "max": 79
+        }
+      ],
+      "englishText": "(60—79)% increased Damage with Ambushing Skills"
+    },
+    "reveal:1.0:AbyssModDaggerUlamanPrefixDaggerChanceToDoubleProjectiles": {
+      "values": [
+        "(15—25)"
+      ],
+      "valueStats": [
+        {
+          "id": "dagger_skills_%_chance_to_fire_doubled_amount_of_projectiles",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssModDaggerUlamanPrefixDaggerChanceToDoubleProjectiles",
+      "template": "release.reveal:1.0:AbyssModDaggerUlamanPrefixDaggerChanceToDoubleProjectiles",
+      "stats": [
+        {
+          "id": "dagger_skills_%_chance_to_fire_doubled_amount_of_projectiles",
+          "min": 15,
+          "max": 25
+        }
+      ],
+      "englishText": "Dagger Skills have (15—25)% chance to double number of Projectiles fired"
+    },
+    "reveal:1.0:AbyssModDaggerUlamanSuffixDaggerMeleeStrikeRange": {
+      "values": [
+        "+(0.1—0.3)"
+      ],
+      "valueStats": [
+        {
+          "id": "melee_range_+_with_dagger",
+          "divisor": 10
+        }
+      ],
+      "sourceCode": "AbyssModDaggerUlamanSuffixDaggerMeleeStrikeRange",
+      "template": "release.reveal:1.0:AbyssModDaggerUlamanSuffixDaggerMeleeStrikeRange",
+      "stats": [
+        {
+          "id": "melee_range_+_with_dagger",
+          "min": 1,
+          "max": 3
+        }
+      ],
+      "englishText": "+(0.1—0.3) metres to Melee Strike Range with Daggers"
+    },
+    "reveal:1.0:AbyssModDaggerUlamanSuffixMaximumDarkness": {
+      "values": [
+        "+(4—8)"
+      ],
+      "valueStats": [
+        {
+          "id": "maximum_darkness",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssModDaggerUlamanSuffixMaximumDarkness",
+      "template": "release.reveal:1.0:AbyssModDaggerUlamanSuffixMaximumDarkness",
+      "stats": [
+        {
+          "id": "maximum_darkness",
+          "min": 4,
+          "max": 8
+        }
+      ],
+      "englishText": "+(4—8) to Maximum Darkness"
+    },
+    "reveal:1.0:AbyssModDaggerAmanamuPrefixImpaleEffect": {
+      "values": [
+        "(15—25)"
+      ],
+      "valueStats": [
+        {
+          "id": "impale_magnitude_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssModDaggerAmanamuPrefixImpaleEffect",
+      "template": "release.reveal:1.0:AbyssModDaggerAmanamuPrefixImpaleEffect",
+      "stats": [
+        {
+          "id": "impale_magnitude_+%",
+          "min": 15,
+          "max": 25
+        }
+      ],
+      "englishText": "(15—25)% increased Impale Magnitude"
+    },
+    "reveal:1.0:AbyssModDaggerAmanamuPrefixRemnantEffect": {
+      "values": [
+        "(10—15)"
+      ],
+      "valueStats": [
+        {
+          "id": "remnant_effect_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssModDaggerAmanamuPrefixRemnantEffect",
+      "template": "release.reveal:1.0:AbyssModDaggerAmanamuPrefixRemnantEffect",
+      "stats": [
+        {
+          "id": "remnant_effect_+%",
+          "min": 10,
+          "max": 15
+        }
+      ],
+      "englishText": "Remnants you create have (10—15)% increased effect"
+    },
+    "reveal:1.0:AbyssModDaggerAmanamuSuffixMaximumImpales": {
+      "values": [
+        "+(20—30)"
+      ],
+      "valueStats": [
+        {
+          "id": "number_of_additional_maximum_impale_stacks",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssModDaggerAmanamuSuffixMaximumImpales",
+      "template": "release.reveal:1.0:AbyssModDaggerAmanamuSuffixMaximumImpales",
+      "stats": [
+        {
+          "id": "number_of_additional_maximum_impale_stacks",
+          "min": 20,
+          "max": 30
+        }
+      ],
+      "englishText": "You can apply +(20—30) Maximum Impales on targets"
+    },
+    "reveal:1.0:AbyssModDaggerAmanamuSuffixAdditionalRemnantChance": {
+      "values": [
+        "(10—20)"
+      ],
+      "valueStats": [
+        {
+          "id": "chance_%_to_create_additional_remnant",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssModDaggerAmanamuSuffixAdditionalRemnantChance",
+      "template": "release.reveal:1.0:AbyssModDaggerAmanamuSuffixAdditionalRemnantChance",
+      "stats": [
+        {
+          "id": "chance_%_to_create_additional_remnant",
+          "min": 10,
+          "max": 20
+        }
+      ],
+      "englishText": "(10—20)% chance to create an additional Remnant"
+    },
+    "reveal:1.0:AbyssModDaggerKurgalPrefixDamageWithShades": {
+      "values": [
+        "(60—79)"
+      ],
+      "valueStats": [
+        {
+          "id": "damage_with_shades_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssModDaggerKurgalPrefixDamageWithShades",
+      "template": "release.reveal:1.0:AbyssModDaggerKurgalPrefixDamageWithShades",
+      "stats": [
+        {
+          "id": "damage_with_shades_+%",
+          "min": 60,
+          "max": 79
+        }
+      ],
+      "englishText": "(60—79)% increased damage with Shades"
+    },
+    "reveal:1.0:AbyssModDaggerKurgalPrefixShadeLife": {
+      "values": [
+        "(20—30)"
+      ],
+      "valueStats": [
+        {
+          "id": "shade_maximum_life_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssModDaggerKurgalPrefixShadeLife",
+      "template": "release.reveal:1.0:AbyssModDaggerKurgalPrefixShadeLife",
+      "stats": [
+        {
+          "id": "shade_maximum_life_+%",
+          "min": 20,
+          "max": 30
+        }
+      ],
+      "englishText": "Shades have (20—30)% increased maximum Life"
+    },
+    "reveal:1.0:AbyssModDaggerKurgalSuffixShadeDuration": {
+      "values": [
+        "(20—30)"
+      ],
+      "valueStats": [
+        {
+          "id": "shade_duration_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssModDaggerKurgalSuffixShadeDuration",
+      "template": "release.reveal:1.0:AbyssModDaggerKurgalSuffixShadeDuration",
+      "stats": [
+        {
+          "id": "shade_duration_+%",
+          "min": 20,
+          "max": 30
+        }
+      ],
+      "englishText": "(20—30)% increased Shade duration"
+    },
+    "reveal:1.0:AbyssModDaggerKurgalSuffixShadeLimit": {
+      "values": [
+        "+1"
+      ],
+      "valueStats": [
+        {
+          "id": "base_number_of_shades_limit_+",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssModDaggerKurgalSuffixShadeLimit",
+      "template": "release.reveal:1.0:AbyssModDaggerKurgalSuffixShadeLimit",
+      "stats": [
+        {
+          "id": "base_number_of_shades_limit_+",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "englishText": "+1 to Shade Limit"
+    },
+    "reveal:1.0:AbyssModTrapUlamanPrefixTrapSurpassingRearmChance": {
+      "values": [
+        "(15—25)"
+      ],
+      "valueStats": [
+        {
+          "id": "trap_rearm_surpassing_%_chance",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssModTrapUlamanPrefixTrapSurpassingRearmChance",
+      "template": "release.reveal:1.0:AbyssModTrapUlamanPrefixTrapSurpassingRearmChance",
+      "stats": [
+        {
+          "id": "trap_rearm_surpassing_%_chance",
+          "min": 15,
+          "max": 25
+        }
+      ],
+      "englishText": "Traps have (15—25)% Surpassing Chance to Rearm"
+    },
+    "reveal:1.0:AbyssModTrapUlamanPrefixDamagingAilmentMagnitude": {
+      "values": [
+        "(40—64)"
+      ],
+      "valueStats": [
+        {
+          "id": "base_damaging_ailment_effect_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssModTrapUlamanPrefixDamagingAilmentMagnitude",
+      "template": "release.reveal:1.0:AbyssModTrapUlamanPrefixDamagingAilmentMagnitude",
+      "stats": [
+        {
+          "id": "base_damaging_ailment_effect_+%",
+          "min": 40,
+          "max": 64
+        }
+      ],
+      "englishText": "(40—64)% increased Magnitude of Damaging Ailments you inflict"
+    },
+    "reveal:1.0:AbyssModTrapUlamanSuffixTrapLimit": {
+      "values": [
+        "+1"
+      ],
+      "valueStats": [
+        {
+          "id": "base_number_of_traps_allowed",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssModTrapUlamanSuffixTrapLimit",
+      "template": "release.reveal:1.0:AbyssModTrapUlamanSuffixTrapLimit",
+      "stats": [
+        {
+          "id": "base_number_of_traps_allowed",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "englishText": "+1 to Trap Limit"
+    },
+    "reveal:1.0:AbyssModTrapUlamanSuffixAmbushingSkillCriticalHitChance": {
+      "values": [
+        "(30—40)"
+      ],
+      "valueStats": [
+        {
+          "id": "ambushing_skill_critical_strike_chance_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssModTrapUlamanSuffixAmbushingSkillCriticalHitChance",
+      "template": "release.reveal:1.0:AbyssModTrapUlamanSuffixAmbushingSkillCriticalHitChance",
+      "stats": [
+        {
+          "id": "ambushing_skill_critical_strike_chance_+%",
+          "min": 30,
+          "max": 40
+        }
+      ],
+      "englishText": "(30—40)% increased Critical Hit chance with Ambushing Skills"
+    },
+    "reveal:1.0:AbyssModTrapAmanamuPrefixImpaleEffect": {
+      "values": [
+        "(20—30)"
+      ],
+      "valueStats": [
+        {
+          "id": "impale_magnitude_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssModTrapAmanamuPrefixImpaleEffect",
+      "template": "release.reveal:1.0:AbyssModTrapAmanamuPrefixImpaleEffect",
+      "stats": [
+        {
+          "id": "impale_magnitude_+%",
+          "min": 20,
+          "max": 30
+        }
+      ],
+      "englishText": "(20—30)% increased Impale Magnitude"
+    },
+    "reveal:1.0:AbyssModTrapAmanamuPrefixAdditionalImpaleExtractionSurpassingChance": {
+      "values": [
+        "(30—50)"
+      ],
+      "valueStats": [
+        {
+          "id": "surpassing_chance_%_to_extract_up_to_an_additional_impale_stack",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssModTrapAmanamuPrefixAdditionalImpaleExtractionSurpassingChance",
+      "template": "release.reveal:1.0:AbyssModTrapAmanamuPrefixAdditionalImpaleExtractionSurpassingChance",
+      "stats": [
+        {
+          "id": "surpassing_chance_%_to_extract_up_to_an_additional_impale_stack",
+          "min": 30,
+          "max": 50
+        }
+      ],
+      "englishText": "(30—50)% Surpassing chance to extract an additional Impale"
+    },
+    "reveal:1.0:AbyssModTrapAmanamuSuffixMaximumImpales": {
+      "values": [
+        "+(3—5)"
+      ],
+      "valueStats": [
+        {
+          "id": "number_of_additional_maximum_impale_stacks",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssModTrapAmanamuSuffixMaximumImpales",
+      "template": "release.reveal:1.0:AbyssModTrapAmanamuSuffixMaximumImpales",
+      "stats": [
+        {
+          "id": "number_of_additional_maximum_impale_stacks",
+          "min": 3,
+          "max": 5
+        }
+      ],
+      "englishText": "You can apply +(3—5) Maximum Impales on targets"
+    },
+    "reveal:1.0:AbyssModTrapAmanamuSuffixAmbushingSkillImmobilisationBuildup": {
+      "values": [
+        "(25—35)"
+      ],
+      "valueStats": [
+        {
+          "id": "ambushing_skill_immobilisation_buildup_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssModTrapAmanamuSuffixAmbushingSkillImmobilisationBuildup",
+      "template": "release.reveal:1.0:AbyssModTrapAmanamuSuffixAmbushingSkillImmobilisationBuildup",
+      "stats": [
+        {
+          "id": "ambushing_skill_immobilisation_buildup_+%",
+          "min": 25,
+          "max": 35
+        }
+      ],
+      "englishText": "(25—35)% increased Immobilisation Buildup with Ambushing Skills"
+    },
+    "reveal:1.0:AbyssModTrapKurgalPrefixAdditionalTrapCooldown": {
+      "values": [
+        "1"
+      ],
+      "valueStats": [
+        {
+          "id": "trap_skill_added_cooldown_count",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssModTrapKurgalPrefixAdditionalTrapCooldown",
+      "template": "release.reveal:1.0:AbyssModTrapKurgalPrefixAdditionalTrapCooldown",
+      "stats": [
+        {
+          "id": "trap_skill_added_cooldown_count",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "englishText": "Skills which Throw Traps have +1 Cooldown Uses"
+    },
+    "reveal:1.0:AbyssModTrapKurgalPrefixHazardAreaOfEffect": {
+      "values": [
+        "(10—20)"
+      ],
+      "valueStats": [
+        {
+          "id": "hazard_area_of_effect_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssModTrapKurgalPrefixHazardAreaOfEffect",
+      "template": "release.reveal:1.0:AbyssModTrapKurgalPrefixHazardAreaOfEffect",
+      "stats": [
+        {
+          "id": "hazard_area_of_effect_+%",
+          "min": 10,
+          "max": 20
+        }
+      ],
+      "englishText": "(10—20)% increased Hazard Area of Effect"
+    },
+    "reveal:1.0:AbyssModTrapKurgalSuffixHazardImmobilisationBuildup": {
+      "values": [
+        "(20—30)"
+      ],
+      "valueStats": [
+        {
+          "id": "hazard_hit_damage_immobilisation_multiplier_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssModTrapKurgalSuffixHazardImmobilisationBuildup",
+      "template": "release.reveal:1.0:AbyssModTrapKurgalSuffixHazardImmobilisationBuildup",
+      "stats": [
+        {
+          "id": "hazard_hit_damage_immobilisation_multiplier_+%",
+          "min": 20,
+          "max": 30
+        }
+      ],
+      "englishText": "(20—30)% increased Hazard Immobilisation buildup"
+    },
+    "reveal:1.0:AbyssModTrapKurgalSuffixTrapCooldownRecoveryRate": {
+      "values": [
+        "(15—25)"
+      ],
+      "valueStats": [
+        {
+          "id": "placing_traps_cooldown_recovery_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssModTrapKurgalSuffixTrapCooldownRecoveryRate",
+      "template": "release.reveal:1.0:AbyssModTrapKurgalSuffixTrapCooldownRecoveryRate",
+      "stats": [
+        {
+          "id": "placing_traps_cooldown_recovery_+%",
+          "min": 15,
+          "max": 25
+        }
+      ],
+      "englishText": "(15—25)% increased Cooldown Recovery Rate for throwing Traps"
+    },
+    "reveal:1.0:AbyssModStaffUlamanPrefixSpellDamagePer100MaximumLife": {
+      "values": [
+        "(4—5)"
+      ],
+      "valueStats": [
+        {
+          "id": "spell_damage_+%_per_100_max_life",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssModStaffUlamanPrefixSpellDamagePer100MaximumLife",
+      "template": "release.reveal:1.0:AbyssModStaffUlamanPrefixSpellDamagePer100MaximumLife",
+      "stats": [
+        {
+          "id": "spell_damage_+%_per_100_max_life",
+          "min": 4,
+          "max": 5
+        }
+      ],
+      "englishText": "(4—5)% increased Spell Damage per 100 Maximum Life"
+    },
+    "reveal:1.0:AbyssModStaffUlamanPrefixMagnitudeOfDamagingAilments": {
+      "values": [
+        "(40—64)"
+      ],
+      "valueStats": [
+        {
+          "id": "base_damaging_ailment_effect_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssModStaffUlamanPrefixMagnitudeOfDamagingAilments",
+      "template": "release.reveal:1.0:AbyssModStaffUlamanPrefixMagnitudeOfDamagingAilments",
+      "stats": [
+        {
+          "id": "base_damaging_ailment_effect_+%",
+          "min": 40,
+          "max": 64
+        }
+      ],
+      "englishText": "(40—64)% increased Magnitude of Damaging Ailments you inflict"
+    },
+    "reveal:1.0:AbyssModStaffUlamanSuffixCastSpeedWhileLowLife": {
+      "values": [
+        "(30—40)"
+      ],
+      "valueStats": [
+        {
+          "id": "cast_speed_+%_when_on_low_life",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssModStaffUlamanSuffixCastSpeedWhileLowLife",
+      "template": "release.reveal:1.0:AbyssModStaffUlamanSuffixCastSpeedWhileLowLife",
+      "stats": [
+        {
+          "id": "cast_speed_+%_when_on_low_life",
+          "min": 30,
+          "max": 40
+        }
+      ],
+      "englishText": "(30—40)% increased Cast Speed when on Low Life"
+    },
+    "reveal:1.0:AbyssModStaffUlamanSuffixChanceForSpellsToFireTwoAdditionalProjectiles": {
+      "values": [
+        "(25—35)"
+      ],
+      "valueStats": [
+        {
+          "id": "spell_skills_fire_2_additional_projectiles_final_chance_%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssModStaffUlamanSuffixChanceForSpellsToFireTwoAdditionalProjectiles",
+      "template": "release.reveal:1.0:AbyssModStaffUlamanSuffixChanceForSpellsToFireTwoAdditionalProjectiles",
+      "stats": [
+        {
+          "id": "spell_skills_fire_2_additional_projectiles_final_chance_%",
+          "min": 25,
+          "max": 35
+        }
+      ],
+      "englishText": "(25—35)% chance for Spell Skills to fire 2 additional Projectiles"
+    },
+    "reveal:1.0:AbyssModStaffAmanamuPrefixMoreSpellDamageWithSpellsThatCostLife": {
+      "values": [
+        "(71—81)"
+      ],
+      "valueStats": [
+        {
+          "id": "abyss_mod_spell_damage_+%_final_with_spells_that_cost_life",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssModStaffAmanamuPrefixMoreSpellDamageWithSpellsThatCostLife",
+      "template": "release.reveal:1.0:AbyssModStaffAmanamuPrefixMoreSpellDamageWithSpellsThatCostLife",
+      "stats": [
+        {
+          "id": "abyss_mod_spell_damage_+%_final_with_spells_that_cost_life",
+          "min": 71,
+          "max": 81
+        }
+      ],
+      "englishText": "(71—81)% more Spell Damage with Spells that cost Life"
+    },
+    "reveal:1.0:AbyssModStaffAmanamuPrefixFlatSpirit": {
+      "values": [
+        "+(35—50)"
+      ],
+      "valueStats": [
+        {
+          "id": "base_spirit_from_equipment",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssModStaffAmanamuPrefixFlatSpirit",
+      "template": "release.reveal:1.0:AbyssModStaffAmanamuPrefixFlatSpirit",
+      "stats": [
+        {
+          "id": "base_spirit_from_equipment",
+          "min": 35,
+          "max": 50
+        }
+      ],
+      "englishText": "+(35—50) to Spirit"
+    },
+    "reveal:1.0:AbyssModStaffAmanamuPrefixDamageAsChaos": {
+      "values": [
+        "(40—50)"
+      ],
+      "valueStats": [
+        {
+          "id": "non_skill_base_all_damage_%_to_gain_as_chaos",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssModStaffAmanamuPrefixDamageAsChaos",
+      "template": "release.reveal:1.0:AbyssModStaffAmanamuPrefixDamageAsChaos",
+      "stats": [
+        {
+          "id": "non_skill_base_all_damage_%_to_gain_as_chaos",
+          "min": 40,
+          "max": 50
+        }
+      ],
+      "englishText": "Gain (40—50)% of Damage as Extra Chaos Damage"
+    },
+    "reveal:1.0:AbyssModStaffAmanamuSuffixSpellManaCostConvertedToLifeCost": {
+      "values": [
+        "(25—35)"
+      ],
+      "valueStats": [
+        {
+          "id": "spells_cost_life_instead_of_mana_%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssModStaffAmanamuSuffixSpellManaCostConvertedToLifeCost",
+      "template": "release.reveal:1.0:AbyssModStaffAmanamuSuffixSpellManaCostConvertedToLifeCost",
+      "stats": [
+        {
+          "id": "spells_cost_life_instead_of_mana_%",
+          "min": 25,
+          "max": 35
+        }
+      ],
+      "englishText": "(25—35)% of Spell Mana Cost Converted to Life Cost"
+    },
+    "reveal:1.0:AbyssModStaffAmanamuSuffixArchonDuration": {
+      "values": [
+        "(25—35)"
+      ],
+      "valueStats": [
+        {
+          "id": "archon_duration_+%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssModStaffAmanamuSuffixArchonDuration",
+      "template": "release.reveal:1.0:AbyssModStaffAmanamuSuffixArchonDuration",
+      "stats": [
+        {
+          "id": "archon_duration_+%",
+          "min": 25,
+          "max": 35
+        }
+      ],
+      "englishText": "(25—35)% increased Archon Buff duration"
+    },
+    "reveal:1.0:AbyssModStaffAmanamuSuffixBlockChance": {
+      "values": [
+        "+(20—25)"
+      ],
+      "valueStats": [
+        {
+          "id": "additional_block_%",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssModStaffAmanamuSuffixBlockChance",
+      "template": "release.reveal:1.0:AbyssModStaffAmanamuSuffixBlockChance",
+      "stats": [
+        {
+          "id": "additional_block_%",
+          "min": 20,
+          "max": 25
+        }
+      ],
+      "englishText": "+(20—25)% to Block chance"
+    },
+    "reveal:1.0:AbyssModStaffKurgalPrefixSpellDamagePer100MaximumMana": {
+      "values": [
+        "(4—5)"
+      ],
+      "valueStats": [
+        {
+          "id": "spell_damage_+%_per_100_maximum_mana",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssModStaffKurgalPrefixSpellDamagePer100MaximumMana",
+      "template": "release.reveal:1.0:AbyssModStaffKurgalPrefixSpellDamagePer100MaximumMana",
+      "stats": [
+        {
+          "id": "spell_damage_+%_per_100_maximum_mana",
+          "min": 4,
+          "max": 5
+        }
+      ],
+      "englishText": "(4—5)% increased Spell Damage per 100 maximum Mana"
+    },
+    "reveal:1.0:AbyssModStaffKurgalPrefixMaximumInfusions": {
+      "values": [
+        "+(1—2)"
+      ],
+      "valueStats": [
+        {
+          "id": "additional_maximum_infusion_stacks",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssModStaffKurgalPrefixMaximumInfusions",
+      "template": "release.reveal:1.0:AbyssModStaffKurgalPrefixMaximumInfusions",
+      "stats": [
+        {
+          "id": "additional_maximum_infusion_stacks",
+          "min": 1,
+          "max": 2
+        }
+      ],
+      "englishText": "+(1—2) to maximum number of Elemental Infusions"
+    },
+    "reveal:1.0:AbyssModStaffKurgalSuffixArchonCooldownRecovery": {
+      "values": [
+        "(25—35)"
+      ],
+      "valueStats": [
+        {
+          "id": "archon_delay_expires_x%_faster",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssModStaffKurgalSuffixArchonCooldownRecovery",
+      "template": "release.reveal:1.0:AbyssModStaffKurgalSuffixArchonCooldownRecovery",
+      "stats": [
+        {
+          "id": "archon_delay_expires_x%_faster",
+          "min": 25,
+          "max": 35
+        }
+      ],
+      "englishText": "Archon recovery period expires (25—35)% faster"
+    },
+    "reveal:1.0:AbyssModStaffKurgalSuffixPuppetMasterStacks": {
+      "values": [
+        "(3—4)"
+      ],
+      "valueStats": [
+        {
+          "id": "max_puppet_master_stacks_+",
+          "divisor": 1
+        }
+      ],
+      "sourceCode": "AbyssModStaffKurgalSuffixPuppetMasterStacks",
+      "template": "release.reveal:1.0:AbyssModStaffKurgalSuffixPuppetMasterStacks",
+      "stats": [
+        {
+          "id": "max_puppet_master_stacks_+",
+          "min": 3,
+          "max": 4
+        }
+      ],
+      "englishText": "+(3—4) maximum stacks of Puppet Master"
+    },
     "blackfire-crossbow:implicit:ignite-magnitude": {
       "stats": [
         {
@@ -118043,6 +119471,278 @@
         "name": "Rapturous",
         "template": "{v0} to maximum Life"
       },
+      "release.reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration": {
+        "name": "Ulaman's",
+        "template": "Hits with this Weapon Penetrate {v0}% Lightning Resistance"
+      },
+      "release.reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife": {
+        "name": "of Ulaman",
+        "template": "{v0}% of Skill Mana Costs Converted to Life Costs"
+      },
+      "release.reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration": {
+        "name": "Amanamu's",
+        "template": "Hits with this Weapon Penetrate {v0}% Fire Resistance"
+      },
+      "release.reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency": {
+        "name": "of Amanamu",
+        "template": "{v0}% increased Spirit Reservation Efficiency of Skills"
+      },
+      "release.reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration": {
+        "name": "Kurgal's",
+        "template": "Hits with this Weapon Penetrate {v0}% Cold Resistance"
+      },
+      "release.reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency": {
+        "name": "of Kurgal",
+        "template": "{v0}% increased Cost Efficiency of Attacks"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordUlamanPrefixSkillFromReadyStanceDamage": {
+        "name": "Ulaman's",
+        "template": "{v0}% increased Damage if you have used a skill from Ready Stance Recently"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordUlamanPrefixDamagingAilmentMagnitude": {
+        "name": "Ulaman's",
+        "template": "{v0}% increased Magnitude of Damaging Ailments you inflict"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordUlamanSuffixDamagingAilmentDuration": {
+        "name": "of Ulaman",
+        "template": "{v0}% increased Duration of Damaging Ailments on Enemies"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordUlamanSuffixReadyStanceMovementPenaltyReduction": {
+        "name": "of Ulaman",
+        "template": "{v0}% increased Movement Speed Penalty while Readied"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordAmanamuPrefixAttackDamageWhileSurrounded": {
+        "name": "Amanamu's",
+        "template": "{v0}% increased Attack Damage while Surrounded"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect": {
+        "name": "Amanamu's",
+        "template": "Skills used while Readied have {v0}% increased Area of Effect"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordAmanamuSuffixSkillFromReadyStanceEchoChance": {
+        "name": "of Amanamu",
+        "template": "Sword Skills used from Ready Stance have {v0}% chance to be Echoed"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordAmanamuSuffixSurroundedAreaOfEffect": {
+        "name": "of Amanamu",
+        "template": "{v0}% increased Surrounded Area of Effect"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordKurgalPrefixChannelingSkillDamage": {
+        "name": "Kurgal's",
+        "template": "Channelling Skills deal {v0}% increased Damage"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence": {
+        "name": "Kurgal's",
+        "template": "{v0}% increased Damage while at least 5 Buried Blades are in your Presence"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordKurgalSuffixChannelingSkillManaCostEfficiency": {
+        "name": "of Kurgal",
+        "template": "{v0}% increased Mana Cost Efficiency of Channelling Skills"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordKurgalSuffixBuriedBladeLimit": {
+        "name": "of Kurgal",
+        "template": "{v0} to Buried Blade Limit"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordUlamanPrefixSkillFromReadyStanceDamage": {
+        "name": "Ulaman's",
+        "template": "{v0}% increased Damage if you have used a skill from Ready Stance Recently"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude": {
+        "name": "Ulaman's",
+        "template": "{v0}% increased Magnitude of Damaging Ailments you inflict"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordUlamanSuffixDamagingAilmentDuration": {
+        "name": "of Ulaman",
+        "template": "{v0}% increased Duration of Damaging Ailments on Enemies"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordUlamanSuffixReadyStanceMovementPenaltyReduction": {
+        "name": "of Ulaman",
+        "template": "{v0}% increased Movement Speed Penalty while Readied"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordAmanamuPrefixAttackDamageWhileSurrounded": {
+        "name": "Amanamu's",
+        "template": "{v0}% increased Attack Damage while Surrounded"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect": {
+        "name": "Amanamu's",
+        "template": "Skills used while Readied have {v0}% increased Area of Effect"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordAmanamuSuffixSkillFromReadyStanceEchoChance": {
+        "name": "of Amanamu",
+        "template": "Sword Skills used from Ready Stance have {v0}% chance to be Echoed"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordAmanamuSuffixSurroundedAreaOfEffect": {
+        "name": "of Amanamu",
+        "template": "{v0}% increased Surrounded Area of Effect"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordKurgalPrefixChannelingSkillDamage": {
+        "name": "Kurgal's",
+        "template": "Channelling Skills deal {v0}% increased Damage"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence": {
+        "name": "Kurgal's",
+        "template": "{v0}% increased Damage while at least 5 Buried Blades are in your Presence"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordKurgalSuffixChannelingSkillManaCostEfficiency": {
+        "name": "of Kurgal",
+        "template": "{v0}% increased Mana Cost Efficiency of Channelling Skills"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordKurgalSuffixBuriedBladeLimit": {
+        "name": "of Kurgal",
+        "template": "{v0} to Buried Blade Limit"
+      },
+      "release.reveal:1.0:AbyssModDaggerUlamanPrefixAmbushingSkillDamage": {
+        "name": "Ulaman's",
+        "template": "{v0}% increased Damage with Ambushing Skills"
+      },
+      "release.reveal:1.0:AbyssModDaggerUlamanPrefixDaggerChanceToDoubleProjectiles": {
+        "name": "Ulaman's",
+        "template": "Dagger Skills have {v0}% chance to double number of Projectiles fired"
+      },
+      "release.reveal:1.0:AbyssModDaggerUlamanSuffixDaggerMeleeStrikeRange": {
+        "name": "of Ulaman",
+        "template": "{v0} metres to Melee Strike Range with Daggers"
+      },
+      "release.reveal:1.0:AbyssModDaggerUlamanSuffixMaximumDarkness": {
+        "name": "of Ulaman",
+        "template": "{v0} to Maximum Darkness"
+      },
+      "release.reveal:1.0:AbyssModDaggerAmanamuPrefixImpaleEffect": {
+        "name": "Amanamu's",
+        "template": "{v0}% increased Impale Magnitude"
+      },
+      "release.reveal:1.0:AbyssModDaggerAmanamuPrefixRemnantEffect": {
+        "name": "Amanamu's",
+        "template": "Remnants you create have {v0}% increased effect"
+      },
+      "release.reveal:1.0:AbyssModDaggerAmanamuSuffixMaximumImpales": {
+        "name": "of Amanamu",
+        "template": "You can apply {v0} Maximum Impales on targets"
+      },
+      "release.reveal:1.0:AbyssModDaggerAmanamuSuffixAdditionalRemnantChance": {
+        "name": "of Amanamu",
+        "template": "{v0}% chance to create an additional Remnant"
+      },
+      "release.reveal:1.0:AbyssModDaggerKurgalPrefixDamageWithShades": {
+        "name": "Kurgal's",
+        "template": "{v0}% increased damage with Shades"
+      },
+      "release.reveal:1.0:AbyssModDaggerKurgalPrefixShadeLife": {
+        "name": "Kurgal's",
+        "template": "Shades have {v0}% increased maximum Life"
+      },
+      "release.reveal:1.0:AbyssModDaggerKurgalSuffixShadeDuration": {
+        "name": "of Kurgal",
+        "template": "{v0}% increased Shade duration"
+      },
+      "release.reveal:1.0:AbyssModDaggerKurgalSuffixShadeLimit": {
+        "name": "of Kurgal",
+        "template": "{v0} to Shade Limit"
+      },
+      "release.reveal:1.0:AbyssModTrapUlamanPrefixTrapSurpassingRearmChance": {
+        "name": "Ulaman's",
+        "template": "Traps have {v0}% Surpassing Chance to Rearm"
+      },
+      "release.reveal:1.0:AbyssModTrapUlamanPrefixDamagingAilmentMagnitude": {
+        "name": "Ulaman's",
+        "template": "{v0}% increased Magnitude of Damaging Ailments you inflict"
+      },
+      "release.reveal:1.0:AbyssModTrapUlamanSuffixTrapLimit": {
+        "name": "of Ulaman",
+        "template": "{v0} to Trap Limit"
+      },
+      "release.reveal:1.0:AbyssModTrapUlamanSuffixAmbushingSkillCriticalHitChance": {
+        "name": "of Ulaman",
+        "template": "{v0}% increased Critical Hit chance with Ambushing Skills"
+      },
+      "release.reveal:1.0:AbyssModTrapAmanamuPrefixImpaleEffect": {
+        "name": "Amanamu's",
+        "template": "{v0}% increased Impale Magnitude"
+      },
+      "release.reveal:1.0:AbyssModTrapAmanamuPrefixAdditionalImpaleExtractionSurpassingChance": {
+        "name": "Amanamu's",
+        "template": "{v0}% Surpassing chance to extract an additional Impale"
+      },
+      "release.reveal:1.0:AbyssModTrapAmanamuSuffixMaximumImpales": {
+        "name": "of Amanamu",
+        "template": "You can apply {v0} Maximum Impales on targets"
+      },
+      "release.reveal:1.0:AbyssModTrapAmanamuSuffixAmbushingSkillImmobilisationBuildup": {
+        "name": "of Amanamu",
+        "template": "{v0}% increased Immobilisation Buildup with Ambushing Skills"
+      },
+      "release.reveal:1.0:AbyssModTrapKurgalPrefixAdditionalTrapCooldown": {
+        "name": "Kurgal's",
+        "template": "Skills which Throw Traps have +{v0} Cooldown Uses"
+      },
+      "release.reveal:1.0:AbyssModTrapKurgalPrefixHazardAreaOfEffect": {
+        "name": "Kurgal's",
+        "template": "{v0}% increased Hazard Area of Effect"
+      },
+      "release.reveal:1.0:AbyssModTrapKurgalSuffixHazardImmobilisationBuildup": {
+        "name": "of Kurgal",
+        "template": "{v0}% increased Hazard Immobilisation buildup"
+      },
+      "release.reveal:1.0:AbyssModTrapKurgalSuffixTrapCooldownRecoveryRate": {
+        "name": "of Kurgal",
+        "template": "{v0}% increased Cooldown Recovery Rate for throwing Traps"
+      },
+      "release.reveal:1.0:AbyssModStaffUlamanPrefixSpellDamagePer100MaximumLife": {
+        "name": "Ulaman's",
+        "template": "{v0}% increased Spell Damage per 100 Maximum Life"
+      },
+      "release.reveal:1.0:AbyssModStaffUlamanPrefixMagnitudeOfDamagingAilments": {
+        "name": "Ulaman's",
+        "template": "{v0}% increased Magnitude of Damaging Ailments you inflict"
+      },
+      "release.reveal:1.0:AbyssModStaffUlamanSuffixCastSpeedWhileLowLife": {
+        "name": "of Ulaman",
+        "template": "{v0}% increased Cast Speed when on Low Life"
+      },
+      "release.reveal:1.0:AbyssModStaffUlamanSuffixChanceForSpellsToFireTwoAdditionalProjectiles": {
+        "name": "of Ulaman",
+        "template": "{v0}% chance for Spell Skills to fire 2 additional Projectiles"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuPrefixMoreSpellDamageWithSpellsThatCostLife": {
+        "name": "Amanamu's",
+        "template": "{v0}% more Spell Damage with Spells that cost Life"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuPrefixFlatSpirit": {
+        "name": "Amanamu's",
+        "template": "{v0} to Spirit"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuPrefixDamageAsChaos": {
+        "name": "Amanamu's",
+        "template": "Gain {v0}% of Damage as Extra Chaos Damage"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuSuffixSpellManaCostConvertedToLifeCost": {
+        "name": "of Amanamu",
+        "template": "{v0}% of Spell Mana Cost Converted to Life Cost"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuSuffixArchonDuration": {
+        "name": "of Amanamu",
+        "template": "{v0}% increased Archon Buff duration"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuSuffixBlockChance": {
+        "name": "of Amanamu",
+        "template": "{v0}% to Block chance"
+      },
+      "release.reveal:1.0:AbyssModStaffKurgalPrefixSpellDamagePer100MaximumMana": {
+        "name": "Kurgal's",
+        "template": "{v0}% increased Spell Damage per 100 maximum Mana"
+      },
+      "release.reveal:1.0:AbyssModStaffKurgalPrefixMaximumInfusions": {
+        "name": "Kurgal's",
+        "template": "{v0} to maximum number of Elemental Infusions"
+      },
+      "release.reveal:1.0:AbyssModStaffKurgalSuffixArchonCooldownRecovery": {
+        "name": "of Kurgal",
+        "template": "Archon recovery period expires {v0}% faster"
+      },
+      "release.reveal:1.0:AbyssModStaffKurgalSuffixPuppetMasterStacks": {
+        "name": "of Kurgal",
+        "template": "+{v0} maximum stacks of Puppet Master"
+      },
       "release.blackfire-crossbow:implicit:ignite-magnitude": {
         "name": "Ignite Magnitude",
         "template": "{v0}% increased Ignite Magnitude"
@@ -135416,6 +137116,278 @@
       "release.ordinary:1.0:body-armours-str:IncreasedLife12": {
         "name": "열광적인",
         "template": "생명력 최대치 {v0}"
+      },
+      "release.reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration": {
+        "name": "울라만의",
+        "template": "이 무기로 명중 시 {v0}%의 번개 저항 관통"
+      },
+      "release.reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife": {
+        "name": "- 울라만",
+        "template": "스킬의 마나 소모의 {v0}%가 생명력 소모로 전환"
+      },
+      "release.reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration": {
+        "name": "아마나무의",
+        "template": "이 무기로 명중 시 {v0}%의 화염 저항 관통"
+      },
+      "release.reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency": {
+        "name": "- 아마나무",
+        "template": "스킬의 정신력 점유 효율 {v0}% 증가"
+      },
+      "release.reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration": {
+        "name": "쿠르갈의",
+        "template": "이 무기로 명중 시 {v0}%의 냉기 저항 관통"
+      },
+      "release.reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency": {
+        "name": "- 쿠르갈",
+        "template": "공격의 소모 효율 {v0}% 증가"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordUlamanPrefixSkillFromReadyStanceDamage": {
+        "name": "울라만의",
+        "template": "최근 4초 이내 준비 태세에서 스킬을 사용한 경우 피해 {v0}% 증가"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordUlamanPrefixDamagingAilmentMagnitude": {
+        "name": "울라만의",
+        "template": "플레이어가 유발하는 피해를 주는 상태 이상의 강도 {v0}% 증가"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordUlamanSuffixDamagingAilmentDuration": {
+        "name": "- 울라만",
+        "template": "적에게 적용되는 피해를 주는 상태 이상의 지속시간 {v0}% 증가"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordUlamanSuffixReadyStanceMovementPenaltyReduction": {
+        "name": "- 울라만",
+        "template": "이동 중 준비 태세 사용 시 적용되는 이동 속도 페널티 {v0}% 증가"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordAmanamuPrefixAttackDamageWhileSurrounded": {
+        "name": "아마나무의",
+        "template": "포위당한 동안 공격 피해 {v0}% 증가"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect": {
+        "name": "아마나무의",
+        "template": "준비 완료 상태인 동안 사용하는 스킬의 효과 범위 {v0}% 증가"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordAmanamuSuffixSkillFromReadyStanceEchoChance": {
+        "name": "- 아마나무",
+        "template": "준비 태세에서 사용하는 검 스킬이 {v0}%의 확률로 메아리침"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordAmanamuSuffixSurroundedAreaOfEffect": {
+        "name": "- 아마나무",
+        "template": "포위 효과 범위 {v0}% 증가"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordKurgalPrefixChannelingSkillDamage": {
+        "name": "쿠르갈의",
+        "template": "집중 유지 스킬로 주는 피해 {v0}% 증가"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence": {
+        "name": "쿠르갈의",
+        "template": "매장된 칼날이 5개 이상 접근해 있는 동안 피해 {v0}% 증가"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordKurgalSuffixChannelingSkillManaCostEfficiency": {
+        "name": "- 쿠르갈",
+        "template": "집중 유지 스킬의 마나 소모 효율 {v0}% 증가"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordKurgalSuffixBuriedBladeLimit": {
+        "name": "- 쿠르갈",
+        "template": "매장된 칼날 제한 {v0}"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordUlamanPrefixSkillFromReadyStanceDamage": {
+        "name": "울라만의",
+        "template": "최근 4초 이내 준비 태세에서 스킬을 사용한 경우 피해 {v0}% 증가"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude": {
+        "name": "울라만의",
+        "template": "플레이어가 유발하는 피해를 주는 상태 이상의 강도 {v0}% 증가"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordUlamanSuffixDamagingAilmentDuration": {
+        "name": "- 울라만",
+        "template": "적에게 적용되는 피해를 주는 상태 이상의 지속시간 {v0}% 증가"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordUlamanSuffixReadyStanceMovementPenaltyReduction": {
+        "name": "- 울라만",
+        "template": "이동 중 준비 태세 사용 시 적용되는 이동 속도 페널티 {v0}% 증가"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordAmanamuPrefixAttackDamageWhileSurrounded": {
+        "name": "아마나무의",
+        "template": "포위당한 동안 공격 피해 {v0}% 증가"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect": {
+        "name": "아마나무의",
+        "template": "준비 완료 상태인 동안 사용하는 스킬의 효과 범위 {v0}% 증가"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordAmanamuSuffixSkillFromReadyStanceEchoChance": {
+        "name": "- 아마나무",
+        "template": "준비 태세에서 사용하는 검 스킬이 {v0}%의 확률로 메아리침"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordAmanamuSuffixSurroundedAreaOfEffect": {
+        "name": "- 아마나무",
+        "template": "포위 효과 범위 {v0}% 증가"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordKurgalPrefixChannelingSkillDamage": {
+        "name": "쿠르갈의",
+        "template": "집중 유지 스킬로 주는 피해 {v0}% 증가"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence": {
+        "name": "쿠르갈의",
+        "template": "매장된 칼날이 5개 이상 접근해 있는 동안 피해 {v0}% 증가"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordKurgalSuffixChannelingSkillManaCostEfficiency": {
+        "name": "- 쿠르갈",
+        "template": "집중 유지 스킬의 마나 소모 효율 {v0}% 증가"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordKurgalSuffixBuriedBladeLimit": {
+        "name": "- 쿠르갈",
+        "template": "매장된 칼날 제한 {v0}"
+      },
+      "release.reveal:1.0:AbyssModDaggerUlamanPrefixAmbushingSkillDamage": {
+        "name": "울라만의",
+        "template": "매복 스킬의 피해 {v0}% 증가"
+      },
+      "release.reveal:1.0:AbyssModDaggerUlamanPrefixDaggerChanceToDoubleProjectiles": {
+        "name": "울라만의",
+        "template": "단검 스킬 사용 시 {v0}% 확률로 발사하는 투사체 개수 2배"
+      },
+      "release.reveal:1.0:AbyssModDaggerUlamanSuffixDaggerMeleeStrikeRange": {
+        "name": "- 울라만",
+        "template": "단검 사용 시 근접 타격 범위 {v0}미터"
+      },
+      "release.reveal:1.0:AbyssModDaggerUlamanSuffixMaximumDarkness": {
+        "name": "- 울라만",
+        "template": "어둠 최대치 {v0}"
+      },
+      "release.reveal:1.0:AbyssModDaggerAmanamuPrefixImpaleEffect": {
+        "name": "아마나무의",
+        "template": "꿰뚫기 강도 {v0}% 증가"
+      },
+      "release.reveal:1.0:AbyssModDaggerAmanamuPrefixRemnantEffect": {
+        "name": "아마나무의",
+        "template": "플레이어가 생성하는 잔류물의 효과 {v0}% 증가"
+      },
+      "release.reveal:1.0:AbyssModDaggerAmanamuSuffixMaximumImpales": {
+        "name": "- 아마나무",
+        "template": "대상에게 적용할 수 있는 꿰뚫기 최대 횟수 {v0}"
+      },
+      "release.reveal:1.0:AbyssModDaggerAmanamuSuffixAdditionalRemnantChance": {
+        "name": "- 아마나무",
+        "template": "{v0}% 확률로 잔류물 1개 추가 생성"
+      },
+      "release.reveal:1.0:AbyssModDaggerKurgalPrefixDamageWithShades": {
+        "name": "쿠르갈의",
+        "template": "음영 사용 시 피해 {v0}% 증가"
+      },
+      "release.reveal:1.0:AbyssModDaggerKurgalPrefixShadeLife": {
+        "name": "쿠르갈의",
+        "template": "음영 생명력 최대치 {v0}% 증가"
+      },
+      "release.reveal:1.0:AbyssModDaggerKurgalSuffixShadeDuration": {
+        "name": "- 쿠르갈",
+        "template": "음영 지속시간 {v0}% 증가"
+      },
+      "release.reveal:1.0:AbyssModDaggerKurgalSuffixShadeLimit": {
+        "name": "- 쿠르갈",
+        "template": "음영 제한 {v0}"
+      },
+      "release.reveal:1.0:AbyssModTrapUlamanPrefixTrapSurpassingRearmChance": {
+        "name": "울라만의",
+        "template": "덫이 {v0}%의 초과 확률로 재무장"
+      },
+      "release.reveal:1.0:AbyssModTrapUlamanPrefixDamagingAilmentMagnitude": {
+        "name": "울라만의",
+        "template": "플레이어가 유발하는 피해를 주는 상태 이상의 강도 {v0}% 증가"
+      },
+      "release.reveal:1.0:AbyssModTrapUlamanSuffixTrapLimit": {
+        "name": "- 울라만",
+        "template": "덫 제한 {v0}"
+      },
+      "release.reveal:1.0:AbyssModTrapUlamanSuffixAmbushingSkillCriticalHitChance": {
+        "name": "- 울라만",
+        "template": "매복 스킬의 치명타 명중 확률 {v0}% 증가"
+      },
+      "release.reveal:1.0:AbyssModTrapAmanamuPrefixImpaleEffect": {
+        "name": "아마나무의",
+        "template": "꿰뚫기 강도 {v0}% 증가"
+      },
+      "release.reveal:1.0:AbyssModTrapAmanamuPrefixAdditionalImpaleExtractionSurpassingChance": {
+        "name": "아마나무의",
+        "template": "{v0}%의 초과 확률로 추가 꿰뚫기 1개 추출"
+      },
+      "release.reveal:1.0:AbyssModTrapAmanamuSuffixMaximumImpales": {
+        "name": "- 아마나무",
+        "template": "대상에게 적용할 수 있는 꿰뚫기 최대 횟수 {v0}"
+      },
+      "release.reveal:1.0:AbyssModTrapAmanamuSuffixAmbushingSkillImmobilisationBuildup": {
+        "name": "- 아마나무",
+        "template": "매복 스킬의 이동 불가 축적 {v0}% 증가"
+      },
+      "release.reveal:1.0:AbyssModTrapKurgalPrefixAdditionalTrapCooldown": {
+        "name": "쿠르갈의",
+        "template": "덫 투척 스킬의 재사용 횟수 +{v0}회"
+      },
+      "release.reveal:1.0:AbyssModTrapKurgalPrefixHazardAreaOfEffect": {
+        "name": "쿠르갈의",
+        "template": "위해 요소 효과 범위 {v0}% 증가"
+      },
+      "release.reveal:1.0:AbyssModTrapKurgalSuffixHazardImmobilisationBuildup": {
+        "name": "- 쿠르갈",
+        "template": "위해 요소의 이동 불가 축적 {v0}% 증가"
+      },
+      "release.reveal:1.0:AbyssModTrapKurgalSuffixTrapCooldownRecoveryRate": {
+        "name": "- 쿠르갈",
+        "template": "덫 투척에 대한 재사용 대기시간 회복 속도 {v0}% 증가"
+      },
+      "release.reveal:1.0:AbyssModStaffUlamanPrefixSpellDamagePer100MaximumLife": {
+        "name": "울라만의",
+        "template": "생명력 최대치 100당 주문 피해 {v0}% 증가"
+      },
+      "release.reveal:1.0:AbyssModStaffUlamanPrefixMagnitudeOfDamagingAilments": {
+        "name": "울라만의",
+        "template": "플레이어가 유발하는 피해를 주는 상태 이상의 강도 {v0}% 증가"
+      },
+      "release.reveal:1.0:AbyssModStaffUlamanSuffixCastSpeedWhileLowLife": {
+        "name": "- 울라만",
+        "template": "낮은 생명력 상태일 때 시전 속도 {v0}% 증가"
+      },
+      "release.reveal:1.0:AbyssModStaffUlamanSuffixChanceForSpellsToFireTwoAdditionalProjectiles": {
+        "name": "- 울라만",
+        "template": "주문 스킬이 {v0}%의 확률로 투사체 2개 추가 발사"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuPrefixMoreSpellDamageWithSpellsThatCostLife": {
+        "name": "Amanamu's",
+        "template": "{v0}% more Spell Damage with Spells that cost Life"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuPrefixFlatSpirit": {
+        "name": "아마나무의",
+        "template": "정신력 {v0}"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuPrefixDamageAsChaos": {
+        "name": "아마나무의",
+        "template": "피해의 {v0}%를 추가 카오스 피해로 획득"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuSuffixSpellManaCostConvertedToLifeCost": {
+        "name": "- 아마나무",
+        "template": "주문의 마나 소모의 {v0}%가 생명력 소모로 전환"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuSuffixArchonDuration": {
+        "name": "- 아마나무",
+        "template": "집정관 버프 지속시간 {v0}% 증가"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuSuffixBlockChance": {
+        "name": "- 아마나무",
+        "template": "막기 확률 {v0}%"
+      },
+      "release.reveal:1.0:AbyssModStaffKurgalPrefixSpellDamagePer100MaximumMana": {
+        "name": "쿠르갈의",
+        "template": "최대 마나 100당 주문 피해 {v0}% 증가"
+      },
+      "release.reveal:1.0:AbyssModStaffKurgalPrefixMaximumInfusions": {
+        "name": "쿠르갈의",
+        "template": "원소 주입 수치 최대치 {v0}"
+      },
+      "release.reveal:1.0:AbyssModStaffKurgalSuffixArchonCooldownRecovery": {
+        "name": "- 쿠르갈",
+        "template": "집정관 회복 시간이 {v0}% 빠르게 만료"
+      },
+      "release.reveal:1.0:AbyssModStaffKurgalSuffixPuppetMasterStacks": {
+        "name": "- 쿠르갈",
+        "template": "인형사 최대 중첩 +{v0}"
       },
       "release.blackfire-crossbow:implicit:ignite-magnitude": {
         "name": "Ignite Magnitude",
@@ -152791,6 +154763,278 @@
         "name": "狂喜的",
         "template": "{v0} 生命上限"
       },
+      "release.reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration": {
+        "name": "乌拉曼的",
+        "template": "使用该武器击中时穿透 {v0}% 的闪电抗性"
+      },
+      "release.reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife": {
+        "name": "乌拉曼之",
+        "template": "技能的魔力消耗的 {v0}% 转化为生命消耗"
+      },
+      "release.reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration": {
+        "name": "阿曼娜姆的",
+        "template": "使用该武器击中时穿透 {v0}% 的火焰抗性"
+      },
+      "release.reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency": {
+        "name": "阿曼娜姆之",
+        "template": "技能的精魂保留效能提高 {v0}%"
+      },
+      "release.reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration": {
+        "name": "古加尔的",
+        "template": "使用该武器击中时穿透 {v0}% 的冰霜抗性"
+      },
+      "release.reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency": {
+        "name": "古加尔之",
+        "template": "攻击的消耗效能提高 {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordUlamanPrefixSkillFromReadyStanceDamage": {
+        "name": "乌拉曼的",
+        "template": "若你近期在准备姿态下使用过技能，伤害提高 {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordUlamanPrefixDamagingAilmentMagnitude": {
+        "name": "乌拉曼的",
+        "template": "你造成的伤害性异常状态强度提高 {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordUlamanSuffixDamagingAilmentDuration": {
+        "name": "乌拉曼之",
+        "template": "敌人受到伤害性异常状态的持续时间延长 {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordUlamanSuffixReadyStanceMovementPenaltyReduction": {
+        "name": "乌拉曼之",
+        "template": "移动时使用预备姿态的移动速度惩罚提高 {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordAmanamuPrefixAttackDamageWhileSurrounded": {
+        "name": "阿曼娜姆的",
+        "template": "被包围时攻击伤害提高 {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect": {
+        "name": "阿曼娜姆的",
+        "template": "蓄势状态下使用的技能效果区域提高 {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordAmanamuSuffixSkillFromReadyStanceEchoChance": {
+        "name": "阿曼娜姆之",
+        "template": "在就绪姿态下使用的剑类技能有 {v0}% 的几率被回响"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordAmanamuSuffixSurroundedAreaOfEffect": {
+        "name": "阿曼娜姆之",
+        "template": "被包围效果范围提高 {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordKurgalPrefixChannelingSkillDamage": {
+        "name": "古加尔的",
+        "template": "吟唱技能伤害提高 {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence": {
+        "name": "古加尔的",
+        "template": "在场至少有 5 把埋藏之刃时，伤害提高 {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordKurgalSuffixChannelingSkillManaCostEfficiency": {
+        "name": "古加尔之",
+        "template": "吟唱技能的魔力消耗效能提高 {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordKurgalSuffixBuriedBladeLimit": {
+        "name": "古加尔之",
+        "template": "{v0} 把埋藏之刃上限"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordUlamanPrefixSkillFromReadyStanceDamage": {
+        "name": "乌拉曼的",
+        "template": "若你近期在准备姿态下使用过技能，伤害提高 {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude": {
+        "name": "乌拉曼的",
+        "template": "你造成的伤害性异常状态强度提高 {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordUlamanSuffixDamagingAilmentDuration": {
+        "name": "乌拉曼之",
+        "template": "敌人受到伤害性异常状态的持续时间延长 {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordUlamanSuffixReadyStanceMovementPenaltyReduction": {
+        "name": "乌拉曼之",
+        "template": "移动时使用预备姿态的移动速度惩罚提高 {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordAmanamuPrefixAttackDamageWhileSurrounded": {
+        "name": "阿曼娜姆的",
+        "template": "被包围时攻击伤害提高 {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect": {
+        "name": "阿曼娜姆的",
+        "template": "蓄势状态下使用的技能效果区域提高 {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordAmanamuSuffixSkillFromReadyStanceEchoChance": {
+        "name": "阿曼娜姆之",
+        "template": "在就绪姿态下使用的剑类技能有 {v0}% 的几率被回响"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordAmanamuSuffixSurroundedAreaOfEffect": {
+        "name": "阿曼娜姆之",
+        "template": "被包围效果范围提高 {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordKurgalPrefixChannelingSkillDamage": {
+        "name": "古加尔的",
+        "template": "吟唱技能伤害提高 {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence": {
+        "name": "古加尔的",
+        "template": "在场至少有 5 把埋藏之刃时，伤害提高 {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordKurgalSuffixChannelingSkillManaCostEfficiency": {
+        "name": "古加尔之",
+        "template": "吟唱技能的魔力消耗效能提高 {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordKurgalSuffixBuriedBladeLimit": {
+        "name": "古加尔之",
+        "template": "{v0} 把埋藏之刃上限"
+      },
+      "release.reveal:1.0:AbyssModDaggerUlamanPrefixAmbushingSkillDamage": {
+        "name": "乌拉曼的",
+        "template": "伏击技能的伤害提高 {v0}%"
+      },
+      "release.reveal:1.0:AbyssModDaggerUlamanPrefixDaggerChanceToDoubleProjectiles": {
+        "name": "乌拉曼的",
+        "template": "匕首技能有 {v0}% 的几率使发射的投射物数量翻倍"
+      },
+      "release.reveal:1.0:AbyssModDaggerUlamanSuffixDaggerMeleeStrikeRange": {
+        "name": "乌拉曼之",
+        "template": "{v0} 米持匕首时的近战打击范围"
+      },
+      "release.reveal:1.0:AbyssModDaggerUlamanSuffixMaximumDarkness": {
+        "name": "乌拉曼之",
+        "template": "黑暗上限 {v0}"
+      },
+      "release.reveal:1.0:AbyssModDaggerAmanamuPrefixImpaleEffect": {
+        "name": "阿曼娜姆的",
+        "template": "穿刺强度提高 {v0}%"
+      },
+      "release.reveal:1.0:AbyssModDaggerAmanamuPrefixRemnantEffect": {
+        "name": "阿曼娜姆的",
+        "template": "你生成的残片效果提高 {v0}%"
+      },
+      "release.reveal:1.0:AbyssModDaggerAmanamuSuffixMaximumImpales": {
+        "name": "阿曼娜姆之",
+        "template": "你可以对目标施加的穿刺上限 {v0}"
+      },
+      "release.reveal:1.0:AbyssModDaggerAmanamuSuffixAdditionalRemnantChance": {
+        "name": "阿曼娜姆之",
+        "template": "有 {v0}% 的几率产生一个额外残片"
+      },
+      "release.reveal:1.0:AbyssModDaggerKurgalPrefixDamageWithShades": {
+        "name": "古加尔的",
+        "template": "使用[shade|幽影]造成的伤害提高 {v0}%"
+      },
+      "release.reveal:1.0:AbyssModDaggerKurgalPrefixShadeLife": {
+        "name": "古加尔的",
+        "template": "[shade|幽影]生命上限提高 {v0}%"
+      },
+      "release.reveal:1.0:AbyssModDaggerKurgalSuffixShadeDuration": {
+        "name": "古加尔之",
+        "template": "[shade|幽影]持续时间提高 {v0}%"
+      },
+      "release.reveal:1.0:AbyssModDaggerKurgalSuffixShadeLimit": {
+        "name": "古加尔之",
+        "template": "{v0} [shade|幽影]上限"
+      },
+      "release.reveal:1.0:AbyssModTrapUlamanPrefixTrapSurpassingRearmChance": {
+        "name": "乌拉曼的",
+        "template": "陷阱有 {v0}% 溢出几率重新武装"
+      },
+      "release.reveal:1.0:AbyssModTrapUlamanPrefixDamagingAilmentMagnitude": {
+        "name": "乌拉曼的",
+        "template": "你造成的伤害性异常状态强度提高 {v0}%"
+      },
+      "release.reveal:1.0:AbyssModTrapUlamanSuffixTrapLimit": {
+        "name": "乌拉曼之",
+        "template": "{v0} 陷阱上限"
+      },
+      "release.reveal:1.0:AbyssModTrapUlamanSuffixAmbushingSkillCriticalHitChance": {
+        "name": "乌拉曼之",
+        "template": "伏击技能的暴击率提高 {v0}%"
+      },
+      "release.reveal:1.0:AbyssModTrapAmanamuPrefixImpaleEffect": {
+        "name": "阿曼娜姆的",
+        "template": "穿刺强度提高 {v0}%"
+      },
+      "release.reveal:1.0:AbyssModTrapAmanamuPrefixAdditionalImpaleExtractionSurpassingChance": {
+        "name": "阿曼娜姆的",
+        "template": "有 {v0}% 溢出几率额外提取一层穿刺"
+      },
+      "release.reveal:1.0:AbyssModTrapAmanamuSuffixMaximumImpales": {
+        "name": "阿曼娜姆之",
+        "template": "你可以对目标施加的穿刺上限 {v0}"
+      },
+      "release.reveal:1.0:AbyssModTrapAmanamuSuffixAmbushingSkillImmobilisationBuildup": {
+        "name": "阿曼娜姆之",
+        "template": "伏击技能的不可移动积蓄值提高 {v0}%"
+      },
+      "release.reveal:1.0:AbyssModTrapKurgalPrefixAdditionalTrapCooldown": {
+        "name": "古加尔的",
+        "template": "陷阱投掷技能 +{v0} 冷却时间次数"
+      },
+      "release.reveal:1.0:AbyssModTrapKurgalPrefixHazardAreaOfEffect": {
+        "name": "古加尔的",
+        "template": "危害效果范围提高 {v0}%"
+      },
+      "release.reveal:1.0:AbyssModTrapKurgalSuffixHazardImmobilisationBuildup": {
+        "name": "古加尔之",
+        "template": "危害的不可移动积蓄提高 {v0}%"
+      },
+      "release.reveal:1.0:AbyssModTrapKurgalSuffixTrapCooldownRecoveryRate": {
+        "name": "古加尔之",
+        "template": "投掷陷阱冷却回复速度提高 {v0}%"
+      },
+      "release.reveal:1.0:AbyssModStaffUlamanPrefixSpellDamagePer100MaximumLife": {
+        "name": "乌拉曼的",
+        "template": "每 100 点生命上限使法术伤害提高 {v0}%"
+      },
+      "release.reveal:1.0:AbyssModStaffUlamanPrefixMagnitudeOfDamagingAilments": {
+        "name": "乌拉曼的",
+        "template": "你造成的伤害性异常状态强度提高 {v0}%"
+      },
+      "release.reveal:1.0:AbyssModStaffUlamanSuffixCastSpeedWhileLowLife": {
+        "name": "乌拉曼之",
+        "template": "低血时施法速度提高 {v0}%"
+      },
+      "release.reveal:1.0:AbyssModStaffUlamanSuffixChanceForSpellsToFireTwoAdditionalProjectiles": {
+        "name": "乌拉曼之",
+        "template": "法术技能有 {v0}% 的几率发射 2 个额外投射物"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuPrefixMoreSpellDamageWithSpellsThatCostLife": {
+        "name": "阿曼娜姆的",
+        "template": "消耗生命的法术造成的法术伤害总增 {v0}%"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuPrefixFlatSpirit": {
+        "name": "阿曼娜姆的",
+        "template": "{v0} 精魂"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuPrefixDamageAsChaos": {
+        "name": "阿曼娜姆的",
+        "template": "获得等同于{v0}%伤害的额外混沌伤害"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuSuffixSpellManaCostConvertedToLifeCost": {
+        "name": "阿曼娜姆之",
+        "template": "法术魔力消耗的 {v0}% 转化为生命消耗"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuSuffixArchonDuration": {
+        "name": "阿曼娜姆之",
+        "template": "执政官增益状态持续时间延长 {v0}%"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuSuffixBlockChance": {
+        "name": "阿曼娜姆之",
+        "template": "格挡几率 {v0}%"
+      },
+      "release.reveal:1.0:AbyssModStaffKurgalPrefixSpellDamagePer100MaximumMana": {
+        "name": "古加尔的",
+        "template": "每 100 魔力上限使法术伤害提高 {v0}%"
+      },
+      "release.reveal:1.0:AbyssModStaffKurgalPrefixMaximumInfusions": {
+        "name": "古加尔的",
+        "template": "元素灌注数量上限 {v0}"
+      },
+      "release.reveal:1.0:AbyssModStaffKurgalSuffixArchonCooldownRecovery": {
+        "name": "古加尔之",
+        "template": "执政官间隔期的消减速度加快 {v0}%"
+      },
+      "release.reveal:1.0:AbyssModStaffKurgalSuffixPuppetMasterStacks": {
+        "name": "古加尔之",
+        "template": "+{v0} 傀儡大师层数上限"
+      },
       "release.blackfire-crossbow:implicit:ignite-magnitude": {
         "name": "Ignite Magnitude",
         "template": "点燃幅度提高 {v0}%"
@@ -170164,6 +172408,278 @@
       "release.ordinary:1.0:body-armours-str:IncreasedLife12": {
         "name": "狂喜的",
         "template": "{v0}最大生命"
+      },
+      "release.reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration": {
+        "name": "烏拉曼的",
+        "template": "以此武器造成的擊中會穿透{v0}%閃電抗性"
+      },
+      "release.reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife": {
+        "name": "烏拉曼之",
+        "template": "{v0}%技能魔力消耗轉換為生命消耗"
+      },
+      "release.reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration": {
+        "name": "阿姆那姆的",
+        "template": "以此武器造成的擊中會穿透{v0}%火焰抗性"
+      },
+      "release.reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency": {
+        "name": "阿姆那姆之",
+        "template": "技能增加{v0}%精魂保留效用"
+      },
+      "release.reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration": {
+        "name": "柯戈的",
+        "template": "以此武器造成的擊中會穿透{v0}%冰冷抗性"
+      },
+      "release.reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency": {
+        "name": "柯戈之",
+        "template": "增加{v0}%攻擊消耗效用"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordUlamanPrefixSkillFromReadyStanceDamage": {
+        "name": "烏拉曼的",
+        "template": "若你近期從準備姿態下使用過技能，增加{v0}%傷害"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordUlamanPrefixDamagingAilmentMagnitude": {
+        "name": "烏拉曼的",
+        "template": "增加{v0}%你所施加之傷害型異常狀態的幅度"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordUlamanSuffixDamagingAilmentDuration": {
+        "name": "烏拉曼之",
+        "template": "增加{v0}%敵人身上的傷害型異常狀態持續時間"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordUlamanSuffixReadyStanceMovementPenaltyReduction": {
+        "name": "烏拉曼之",
+        "template": "增加{v0}%在準備姿態下移動的移動速度懲罰"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordAmanamuPrefixAttackDamageWhileSurrounded": {
+        "name": "阿姆那姆的",
+        "template": "被包圍時，增加{v0}%攻擊傷害"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect": {
+        "name": "阿姆那姆的",
+        "template": "增加{v0}%你在準備時所使用技能的範圍效果"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordAmanamuSuffixSkillFromReadyStanceEchoChance": {
+        "name": "阿姆那姆之",
+        "template": "從準備姿態下使用的劍技能有{v0}%機率會被迴響"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordAmanamuSuffixSurroundedAreaOfEffect": {
+        "name": "阿姆那姆之",
+        "template": "增加{v0}%被包圍的範圍效果"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordKurgalPrefixChannelingSkillDamage": {
+        "name": "柯戈的",
+        "template": "引導技能增加{v0}%傷害"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence": {
+        "name": "柯戈的",
+        "template": "若你的存在範圍內至少有5把埋藏之刃，增加{v0}%傷害"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordKurgalSuffixChannelingSkillManaCostEfficiency": {
+        "name": "柯戈之",
+        "template": "增加{v0}%引導技能的魔力消耗效用"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordKurgalSuffixBuriedBladeLimit": {
+        "name": "柯戈之",
+        "template": "{v0}埋藏之刃的上限"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordUlamanPrefixSkillFromReadyStanceDamage": {
+        "name": "烏拉曼的",
+        "template": "若你近期從準備姿態下使用過技能，增加{v0}%傷害"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude": {
+        "name": "烏拉曼的",
+        "template": "增加{v0}%你所施加之傷害型異常狀態的幅度"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordUlamanSuffixDamagingAilmentDuration": {
+        "name": "烏拉曼之",
+        "template": "增加{v0}%敵人身上的傷害型異常狀態持續時間"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordUlamanSuffixReadyStanceMovementPenaltyReduction": {
+        "name": "烏拉曼之",
+        "template": "增加{v0}%在準備姿態下移動的移動速度懲罰"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordAmanamuPrefixAttackDamageWhileSurrounded": {
+        "name": "阿姆那姆的",
+        "template": "被包圍時，增加{v0}%攻擊傷害"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect": {
+        "name": "阿姆那姆的",
+        "template": "增加{v0}%你在準備時所使用技能的範圍效果"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordAmanamuSuffixSkillFromReadyStanceEchoChance": {
+        "name": "阿姆那姆之",
+        "template": "從準備姿態下使用的劍技能有{v0}%機率會被迴響"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordAmanamuSuffixSurroundedAreaOfEffect": {
+        "name": "阿姆那姆之",
+        "template": "增加{v0}%被包圍的範圍效果"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordKurgalPrefixChannelingSkillDamage": {
+        "name": "柯戈的",
+        "template": "引導技能增加{v0}%傷害"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence": {
+        "name": "柯戈的",
+        "template": "若你的存在範圍內至少有5把埋藏之刃，增加{v0}%傷害"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordKurgalSuffixChannelingSkillManaCostEfficiency": {
+        "name": "柯戈之",
+        "template": "增加{v0}%引導技能的魔力消耗效用"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordKurgalSuffixBuriedBladeLimit": {
+        "name": "柯戈之",
+        "template": "{v0}埋藏之刃的上限"
+      },
+      "release.reveal:1.0:AbyssModDaggerUlamanPrefixAmbushingSkillDamage": {
+        "name": "烏拉曼的",
+        "template": "增加{v0}%伏擊技能的傷害"
+      },
+      "release.reveal:1.0:AbyssModDaggerUlamanPrefixDaggerChanceToDoubleProjectiles": {
+        "name": "烏拉曼的",
+        "template": "匕首技能有{v0}%機率使發射的投射物數量加倍"
+      },
+      "release.reveal:1.0:AbyssModDaggerUlamanSuffixDaggerMeleeStrikeRange": {
+        "name": "烏拉曼之",
+        "template": "持有匕首時，近戰打擊範圍{v0}公尺"
+      },
+      "release.reveal:1.0:AbyssModDaggerUlamanSuffixMaximumDarkness": {
+        "name": "烏拉曼之",
+        "template": "{v0}最大黑暗"
+      },
+      "release.reveal:1.0:AbyssModDaggerAmanamuPrefixImpaleEffect": {
+        "name": "阿姆那姆的",
+        "template": "增加{v0}%穿刺幅度"
+      },
+      "release.reveal:1.0:AbyssModDaggerAmanamuPrefixRemnantEffect": {
+        "name": "阿姆那姆的",
+        "template": "增加{v0}%你產生的痕跡效果"
+      },
+      "release.reveal:1.0:AbyssModDaggerAmanamuSuffixMaximumImpales": {
+        "name": "阿姆那姆之",
+        "template": "{v0}你可以在目標身上施加的最大穿刺數量"
+      },
+      "release.reveal:1.0:AbyssModDaggerAmanamuSuffixAdditionalRemnantChance": {
+        "name": "阿姆那姆之",
+        "template": "有{v0}%機率額外創造一道痕跡"
+      },
+      "release.reveal:1.0:AbyssModDaggerKurgalPrefixDamageWithShades": {
+        "name": "柯戈的",
+        "template": "增加{v0}%幽影所造成的傷害"
+      },
+      "release.reveal:1.0:AbyssModDaggerKurgalPrefixShadeLife": {
+        "name": "柯戈的",
+        "template": "增加{v0}%幽影最大生命"
+      },
+      "release.reveal:1.0:AbyssModDaggerKurgalSuffixShadeDuration": {
+        "name": "柯戈之",
+        "template": "增加{v0}%幽影持續時間"
+      },
+      "release.reveal:1.0:AbyssModDaggerKurgalSuffixShadeLimit": {
+        "name": "柯戈之",
+        "template": "{v0}幽影上限"
+      },
+      "release.reveal:1.0:AbyssModTrapUlamanPrefixTrapSurpassingRearmChance": {
+        "name": "烏拉曼的",
+        "template": "陷阱有{v0}%滿溢機率會於觸發後再次武裝"
+      },
+      "release.reveal:1.0:AbyssModTrapUlamanPrefixDamagingAilmentMagnitude": {
+        "name": "烏拉曼的",
+        "template": "增加{v0}%你所施加之傷害型異常狀態的幅度"
+      },
+      "release.reveal:1.0:AbyssModTrapUlamanSuffixTrapLimit": {
+        "name": "烏拉曼之",
+        "template": "{v0}陷阱上限"
+      },
+      "release.reveal:1.0:AbyssModTrapUlamanSuffixAmbushingSkillCriticalHitChance": {
+        "name": "烏拉曼之",
+        "template": "伏擊技能增加{v0}%暴擊率"
+      },
+      "release.reveal:1.0:AbyssModTrapAmanamuPrefixImpaleEffect": {
+        "name": "阿姆那姆的",
+        "template": "增加{v0}%穿刺幅度"
+      },
+      "release.reveal:1.0:AbyssModTrapAmanamuPrefixAdditionalImpaleExtractionSurpassingChance": {
+        "name": "阿姆那姆的",
+        "template": "{v0}%滿溢機率穿刺可以被額外抽取一次"
+      },
+      "release.reveal:1.0:AbyssModTrapAmanamuSuffixMaximumImpales": {
+        "name": "阿姆那姆之",
+        "template": "{v0}你可以在目標身上施加的最大穿刺數量"
+      },
+      "release.reveal:1.0:AbyssModTrapAmanamuSuffixAmbushingSkillImmobilisationBuildup": {
+        "name": "阿姆那姆之",
+        "template": "伏擊技能增加{v0}%禁錮累積"
+      },
+      "release.reveal:1.0:AbyssModTrapKurgalPrefixAdditionalTrapCooldown": {
+        "name": "柯戈的",
+        "template": "投擲陷阱的技能+{v0}冷卻使用次數"
+      },
+      "release.reveal:1.0:AbyssModTrapKurgalPrefixHazardAreaOfEffect": {
+        "name": "柯戈的",
+        "template": "危險增加{v0}%範圍效果"
+      },
+      "release.reveal:1.0:AbyssModTrapKurgalSuffixHazardImmobilisationBuildup": {
+        "name": "柯戈之",
+        "template": "增加{v0}%危險的禁錮累積"
+      },
+      "release.reveal:1.0:AbyssModTrapKurgalSuffixTrapCooldownRecoveryRate": {
+        "name": "柯戈之",
+        "template": "增加{v0}%投擲陷阱的 冷卻時間恢復率"
+      },
+      "release.reveal:1.0:AbyssModStaffUlamanPrefixSpellDamagePer100MaximumLife": {
+        "name": "烏拉曼的",
+        "template": "每100最大生命增加{v0}%法術傷害"
+      },
+      "release.reveal:1.0:AbyssModStaffUlamanPrefixMagnitudeOfDamagingAilments": {
+        "name": "烏拉曼的",
+        "template": "增加{v0}%你所施加之傷害型異常狀態的幅度"
+      },
+      "release.reveal:1.0:AbyssModStaffUlamanSuffixCastSpeedWhileLowLife": {
+        "name": "烏拉曼之",
+        "template": "貧血狀態時增加{v0}%施法速度"
+      },
+      "release.reveal:1.0:AbyssModStaffUlamanSuffixChanceForSpellsToFireTwoAdditionalProjectiles": {
+        "name": "烏拉曼之",
+        "template": "法術技能有{v0}%機率發射額外2個投射物"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuPrefixMoreSpellDamageWithSpellsThatCostLife": {
+        "name": "阿姆那姆的",
+        "template": "消耗生命的法術會造成{v0}%更多法術傷害"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuPrefixFlatSpirit": {
+        "name": "阿姆那姆的",
+        "template": "{v0}精魂"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuPrefixDamageAsChaos": {
+        "name": "阿姆那姆的",
+        "template": "獲得等同於傷害{v0}%的額外混沌傷害"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuSuffixSpellManaCostConvertedToLifeCost": {
+        "name": "阿姆那姆之",
+        "template": "{v0}%法術魔力消耗轉換為生命消耗"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuSuffixArchonDuration": {
+        "name": "阿姆那姆之",
+        "template": "增加{v0}%統治者持續時間"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuSuffixBlockChance": {
+        "name": "阿姆那姆之",
+        "template": "{v0}%至格擋率"
+      },
+      "release.reveal:1.0:AbyssModStaffKurgalPrefixSpellDamagePer100MaximumMana": {
+        "name": "柯戈的",
+        "template": "每100最大魔力增加{v0}%法術傷害"
+      },
+      "release.reveal:1.0:AbyssModStaffKurgalPrefixMaximumInfusions": {
+        "name": "柯戈的",
+        "template": "{v0}最大元素灌注數量"
+      },
+      "release.reveal:1.0:AbyssModStaffKurgalSuffixArchonCooldownRecovery": {
+        "name": "柯戈之",
+        "template": "統治者增益效果恢復期加快{v0}%"
+      },
+      "release.reveal:1.0:AbyssModStaffKurgalSuffixPuppetMasterStacks": {
+        "name": "柯戈之",
+        "template": "+{v0}最大魁儡大師層數"
       },
       "release.blackfire-crossbow:implicit:ignite-magnitude": {
         "name": "Ignite Magnitude",
@@ -187539,6 +190055,278 @@
         "name": "欣快とした",
         "template": "最大ライフ {v0}"
       },
+      "release.reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration": {
+        "name": "ウラマンによる",
+        "template": "この武器によるヒットは{v0}%の雷耐性を貫通する"
+      },
+      "release.reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife": {
+        "name": "ウラマンの",
+        "template": "スキルのマナコストの{v0}%がライフコストに変換される"
+      },
+      "release.reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration": {
+        "name": "アマナムによる",
+        "template": "この武器によるヒットは{v0}%の火耐性を貫通する"
+      },
+      "release.reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency": {
+        "name": "アマナムの",
+        "template": "スキルのスピリットリザーブ効率が{v0}%増加する"
+      },
+      "release.reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration": {
+        "name": "クルガルによる",
+        "template": "この武器によるヒットは{v0}%の冷気耐性を貫通する"
+      },
+      "release.reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency": {
+        "name": "クルガルの",
+        "template": "アタックのコスト効率が{v0}%増加する"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordUlamanPrefixSkillFromReadyStanceDamage": {
+        "name": "ウラマンによる",
+        "template": "直近レディスタンスでスキルを使用していればダメージが{v0}%増加する"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordUlamanPrefixDamagingAilmentMagnitude": {
+        "name": "ウラマンによる",
+        "template": "プレイヤーが付与したダメージ性状態異常の強度が{v0}%増加する"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordUlamanSuffixDamagingAilmentDuration": {
+        "name": "ウラマンの",
+        "template": "敵に付与したダメージ性状態異常の持続時間が{v0}%増加する"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordUlamanSuffixReadyStanceMovementPenaltyReduction": {
+        "name": "ウラマンの",
+        "template": "移動中にレディスタンス状態で使用することによる移動スピードペナルティが{v0}%増加する"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordAmanamuPrefixAttackDamageWhileSurrounded": {
+        "name": "アマナムによる",
+        "template": "包囲されている間アタックダメージが{v0}%増加する"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect": {
+        "name": "アマナムによる",
+        "template": "レディスタンス状態で使用したスキルの効果範囲が{v0}%増加する"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordAmanamuSuffixSkillFromReadyStanceEchoChance": {
+        "name": "アマナムの",
+        "template": "レディスタンス状態で使用した剣スキルはそのスキル使用時に{v0}%の確率でエコーする"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordAmanamuSuffixSurroundedAreaOfEffect": {
+        "name": "アマナムの",
+        "template": "包囲状態の効果範囲が{v0}%増加する"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordKurgalPrefixChannelingSkillDamage": {
+        "name": "クルガルによる",
+        "template": "チャネリングスキルのダメージが{v0}%増加する"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence": {
+        "name": "クルガルによる",
+        "template": "プレイヤーの存在下に埋もれし刃が最低5本ある間ダメージが{v0}%増加する"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordKurgalSuffixChannelingSkillManaCostEfficiency": {
+        "name": "クルガルの",
+        "template": "チャネリングスキルのマナコスト効率が{v0}%増加する"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordKurgalSuffixBuriedBladeLimit": {
+        "name": "クルガルの",
+        "template": "埋もれし刃の上限 {v0}"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordUlamanPrefixSkillFromReadyStanceDamage": {
+        "name": "ウラマンによる",
+        "template": "直近レディスタンスでスキルを使用していればダメージが{v0}%増加する"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude": {
+        "name": "ウラマンによる",
+        "template": "プレイヤーが付与したダメージ性状態異常の強度が{v0}%増加する"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordUlamanSuffixDamagingAilmentDuration": {
+        "name": "ウラマンの",
+        "template": "敵に付与したダメージ性状態異常の持続時間が{v0}%増加する"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordUlamanSuffixReadyStanceMovementPenaltyReduction": {
+        "name": "ウラマンの",
+        "template": "移動中にレディスタンス状態で使用することによる移動スピードペナルティが{v0}%増加する"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordAmanamuPrefixAttackDamageWhileSurrounded": {
+        "name": "アマナムによる",
+        "template": "包囲されている間アタックダメージが{v0}%増加する"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect": {
+        "name": "アマナムによる",
+        "template": "レディスタンス状態で使用したスキルの効果範囲が{v0}%増加する"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordAmanamuSuffixSkillFromReadyStanceEchoChance": {
+        "name": "アマナムの",
+        "template": "レディスタンス状態で使用した剣スキルはそのスキル使用時に{v0}%の確率でエコーする"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordAmanamuSuffixSurroundedAreaOfEffect": {
+        "name": "アマナムの",
+        "template": "包囲状態の効果範囲が{v0}%増加する"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordKurgalPrefixChannelingSkillDamage": {
+        "name": "クルガルによる",
+        "template": "チャネリングスキルのダメージが{v0}%増加する"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence": {
+        "name": "クルガルによる",
+        "template": "プレイヤーの存在下に埋もれし刃が最低5本ある間ダメージが{v0}%増加する"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordKurgalSuffixChannelingSkillManaCostEfficiency": {
+        "name": "クルガルの",
+        "template": "チャネリングスキルのマナコスト効率が{v0}%増加する"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordKurgalSuffixBuriedBladeLimit": {
+        "name": "クルガルの",
+        "template": "埋もれし刃の上限 {v0}"
+      },
+      "release.reveal:1.0:AbyssModDaggerUlamanPrefixAmbushingSkillDamage": {
+        "name": "ウラマンによる",
+        "template": "奇襲スキルのダメージが{v0}%増加する"
+      },
+      "release.reveal:1.0:AbyssModDaggerUlamanPrefixDaggerChanceToDoubleProjectiles": {
+        "name": "ウラマンによる",
+        "template": "{v0}%の確率で短剣スキルで二倍の数の投射物を放つ"
+      },
+      "release.reveal:1.0:AbyssModDaggerUlamanSuffixDaggerMeleeStrikeRange": {
+        "name": "ウラマンの",
+        "template": "ダガー装備中の近接ストライク距離 {v0}m"
+      },
+      "release.reveal:1.0:AbyssModDaggerUlamanSuffixMaximumDarkness": {
+        "name": "ウラマンの",
+        "template": "ダークネスの最大数 {v0}"
+      },
+      "release.reveal:1.0:AbyssModDaggerAmanamuPrefixImpaleEffect": {
+        "name": "アマナムによる",
+        "template": "串刺しの強度が{v0}%増加する"
+      },
+      "release.reveal:1.0:AbyssModDaggerAmanamuPrefixRemnantEffect": {
+        "name": "アマナムによる",
+        "template": "プレイヤーが生成したレムナントは効果が{v0}%増加する"
+      },
+      "release.reveal:1.0:AbyssModDaggerAmanamuSuffixMaximumImpales": {
+        "name": "アマナムの",
+        "template": "対象に付与できる串刺しの最大数 {v0}"
+      },
+      "release.reveal:1.0:AbyssModDaggerAmanamuSuffixAdditionalRemnantChance": {
+        "name": "アマナムの",
+        "template": "{v0}%の確率でレムナントを追加で1個生成する"
+      },
+      "release.reveal:1.0:AbyssModDaggerKurgalPrefixDamageWithShades": {
+        "name": "クルガルによる",
+        "template": "シェードのダメージが{v0}%増加する"
+      },
+      "release.reveal:1.0:AbyssModDaggerKurgalPrefixShadeLife": {
+        "name": "クルガルによる",
+        "template": "シェードの最大ライフが{v0}%増加する"
+      },
+      "release.reveal:1.0:AbyssModDaggerKurgalSuffixShadeDuration": {
+        "name": "クルガルの",
+        "template": "シェードの持続時間が{v0}%増加する"
+      },
+      "release.reveal:1.0:AbyssModDaggerKurgalSuffixShadeLimit": {
+        "name": "クルガルの",
+        "template": "シェードの上限 {v0}"
+      },
+      "release.reveal:1.0:AbyssModTrapUlamanPrefixTrapSurpassingRearmChance": {
+        "name": "ウラマンによる",
+        "template": "トラップは{v0}%の超過可能確率で再武装する"
+      },
+      "release.reveal:1.0:AbyssModTrapUlamanPrefixDamagingAilmentMagnitude": {
+        "name": "ウラマンによる",
+        "template": "プレイヤーが付与したダメージ性状態異常の強度が{v0}%増加する"
+      },
+      "release.reveal:1.0:AbyssModTrapUlamanSuffixTrapLimit": {
+        "name": "ウラマンの",
+        "template": "トラップの上限 {v0}"
+      },
+      "release.reveal:1.0:AbyssModTrapUlamanSuffixAmbushingSkillCriticalHitChance": {
+        "name": "ウラマンの",
+        "template": "奇襲スキルのクリティカルヒット率が{v0}%増加する"
+      },
+      "release.reveal:1.0:AbyssModTrapAmanamuPrefixImpaleEffect": {
+        "name": "アマナムによる",
+        "template": "串刺しの強度が{v0}%増加する"
+      },
+      "release.reveal:1.0:AbyssModTrapAmanamuPrefixAdditionalImpaleExtractionSurpassingChance": {
+        "name": "アマナムによる",
+        "template": "{v0}%の超過可能確率で串刺しを追加で1個取り出す"
+      },
+      "release.reveal:1.0:AbyssModTrapAmanamuSuffixMaximumImpales": {
+        "name": "アマナムの",
+        "template": "対象に付与できる串刺しの最大数 {v0}"
+      },
+      "release.reveal:1.0:AbyssModTrapAmanamuSuffixAmbushingSkillImmobilisationBuildup": {
+        "name": "アマナムの",
+        "template": "奇襲スキルの移動不可蓄積が{v0}%増加する"
+      },
+      "release.reveal:1.0:AbyssModTrapKurgalPrefixAdditionalTrapCooldown": {
+        "name": "クルガルによる",
+        "template": "トラップを投げるスキルのクールダウン使用回数 +{v0}回"
+      },
+      "release.reveal:1.0:AbyssModTrapKurgalPrefixHazardAreaOfEffect": {
+        "name": "クルガルによる",
+        "template": "ハザードの効果範囲が{v0}%増加する"
+      },
+      "release.reveal:1.0:AbyssModTrapKurgalSuffixHazardImmobilisationBuildup": {
+        "name": "クルガルの",
+        "template": "ハザードの移動不可蓄積が{v0}%増加する"
+      },
+      "release.reveal:1.0:AbyssModTrapKurgalSuffixTrapCooldownRecoveryRate": {
+        "name": "クルガルの",
+        "template": "トラップ投擲のクールダウン解消レートが{v0}%増加する"
+      },
+      "release.reveal:1.0:AbyssModStaffUlamanPrefixSpellDamagePer100MaximumLife": {
+        "name": "ウラマンによる",
+        "template": "最大ライフ100ごとにスペルダメージが{v0}%増加する"
+      },
+      "release.reveal:1.0:AbyssModStaffUlamanPrefixMagnitudeOfDamagingAilments": {
+        "name": "ウラマンによる",
+        "template": "プレイヤーが付与したダメージ性状態異常の強度が{v0}%増加する"
+      },
+      "release.reveal:1.0:AbyssModStaffUlamanSuffixCastSpeedWhileLowLife": {
+        "name": "ウラマンの",
+        "template": "低ライフ時にキャストスピードが{v0}%増加する"
+      },
+      "release.reveal:1.0:AbyssModStaffUlamanSuffixChanceForSpellsToFireTwoAdditionalProjectiles": {
+        "name": "ウラマンの",
+        "template": "{v0}%の確率でスペルスキルは投射物を追加で2個放つ"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuPrefixMoreSpellDamageWithSpellsThatCostLife": {
+        "name": "Amanamu's",
+        "template": "{v0}% more Spell Damage with Spells that cost Life"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuPrefixFlatSpirit": {
+        "name": "アマナムによる",
+        "template": "スピリット {v0}"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuPrefixDamageAsChaos": {
+        "name": "アマナムによる\r\n",
+        "template": "ダメージの{v0}%を追加混沌ダメージとして獲得する"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuSuffixSpellManaCostConvertedToLifeCost": {
+        "name": "アマナムの",
+        "template": "スペルのマナコストの{v0}%がライフコストに変換される"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuSuffixArchonDuration": {
+        "name": "アマナムの",
+        "template": "アルコンの持続時間が{v0}%増加する"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuSuffixBlockChance": {
+        "name": "アマナムの",
+        "template": "ブロック率 {v0}%"
+      },
+      "release.reveal:1.0:AbyssModStaffKurgalPrefixSpellDamagePer100MaximumMana": {
+        "name": "クルガルによる",
+        "template": "最大マナ100ごとにスペルダメージが{v0}%増加する"
+      },
+      "release.reveal:1.0:AbyssModStaffKurgalPrefixMaximumInfusions": {
+        "name": "クルガルによる",
+        "template": "エレメンタルインフュージョンの最大数 {v0}"
+      },
+      "release.reveal:1.0:AbyssModStaffKurgalSuffixArchonCooldownRecovery": {
+        "name": "クルガルの",
+        "template": "アルコン待機時間の解消が{v0}%速くなる"
+      },
+      "release.reveal:1.0:AbyssModStaffKurgalSuffixPuppetMasterStacks": {
+        "name": "クルガルの",
+        "template": "パペットマスターの最大スタック数 +{v0}"
+      },
       "release.blackfire-crossbow:implicit:ignite-magnitude": {
         "name": "Ignite Magnitude",
         "template": "発火の強度が{v0}%増加する"
@@ -204912,6 +207700,278 @@
       "release.ordinary:1.0:body-armours-str:IncreasedLife12": {
         "name": "arrebatado",
         "template": "{v0} a la vida máxima"
+      },
+      "release.reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration": {
+        "name": "de Ulaman",
+        "template": "Los impactos con esta arma penetran el {v0}% de la resistencia al rayo"
+      },
+      "release.reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife": {
+        "name": "de Ulaman",
+        "template": "El {v0}% de los costos de maná de las habilidades se convierte en costos de vida"
+      },
+      "release.reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration": {
+        "name": "de Amanamu",
+        "template": "Los impactos con esta arma penetran el {v0}% de la resistencia al fuego"
+      },
+      "release.reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency": {
+        "name": "de Amanamu",
+        "template": "Eficiencia de la reserva de espíritu de las habilidades aumentada un {v0}%"
+      },
+      "release.reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration": {
+        "name": "de Kurgal",
+        "template": "Los impactos con esta arma penetran el {v0}% de la resistencia al hielo"
+      },
+      "release.reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency": {
+        "name": "de Kurgal",
+        "template": "Eficiencia del costo de los ataques aumentada un {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordUlamanPrefixSkillFromReadyStanceDamage": {
+        "name": "de Ulaman",
+        "template": "Daño aumentado un {v0}% si has usado una habilidad desde la postura preparada recientemente"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordUlamanPrefixDamagingAilmentMagnitude": {
+        "name": "de Ulaman",
+        "template": "Magnitud de los estados alterados dañinos que aplicas aumentada un {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordUlamanSuffixDamagingAilmentDuration": {
+        "name": "de Ulaman",
+        "template": "Duración de los estados alterados en los enemigos aumentada un {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordUlamanSuffixReadyStanceMovementPenaltyReduction": {
+        "name": "de Ulaman",
+        "template": "Penalización de la velocidad de movimiento aumentada un {v0}% al usar la postura preparada mientras te mueves"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordAmanamuPrefixAttackDamageWhileSurrounded": {
+        "name": "de Amanamu",
+        "template": "Daño de ataques aumentado un {v0}% mientras estés rodeado"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect": {
+        "name": "de Amanamu",
+        "template": "Las habilidades que usas mientras estás preparado tienen el área de efecto aumentada un {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordAmanamuSuffixSkillFromReadyStanceEchoChance": {
+        "name": "de Amanamu",
+        "template": "Las habilidades de espada que se usan desde la postura preparada tienen un {v0}% de probabilidad de resonar"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordAmanamuSuffixSurroundedAreaOfEffect": {
+        "name": "de Amanamu",
+        "template": "Área de efecto del estado rodeado aumentada un {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordKurgalPrefixChannelingSkillDamage": {
+        "name": "de Kurgal",
+        "template": "Las habilidades de canalización infligen el daño aumentado un {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence": {
+        "name": "de Kurgal",
+        "template": "Daño aumentado un {v0}% mientras haya al menos 5 filos enterrados en tu presencia"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordKurgalSuffixChannelingSkillManaCostEfficiency": {
+        "name": "de Kurgal",
+        "template": "Eficiencia del costo de maná de las habilidades de canalización aumentada un {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordKurgalSuffixBuriedBladeLimit": {
+        "name": "de Kurgal",
+        "template": "{v0} al límite de filos enterrados"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordUlamanPrefixSkillFromReadyStanceDamage": {
+        "name": "de Ulaman",
+        "template": "Daño aumentado un {v0}% si has usado una habilidad desde la postura preparada recientemente"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude": {
+        "name": "de Ulaman",
+        "template": "Magnitud de los estados alterados dañinos que aplicas aumentada un {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordUlamanSuffixDamagingAilmentDuration": {
+        "name": "de Ulaman",
+        "template": "Duración de los estados alterados en los enemigos aumentada un {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordUlamanSuffixReadyStanceMovementPenaltyReduction": {
+        "name": "de Ulaman",
+        "template": "Penalización de la velocidad de movimiento aumentada un {v0}% al usar la postura preparada mientras te mueves"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordAmanamuPrefixAttackDamageWhileSurrounded": {
+        "name": "de Amanamu",
+        "template": "Daño de ataques aumentado un {v0}% mientras estés rodeado"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect": {
+        "name": "de Amanamu",
+        "template": "Las habilidades que usas mientras estás preparado tienen el área de efecto aumentada un {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordAmanamuSuffixSkillFromReadyStanceEchoChance": {
+        "name": "de Amanamu",
+        "template": "Las habilidades de espada que se usan desde la postura preparada tienen un {v0}% de probabilidad de resonar"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordAmanamuSuffixSurroundedAreaOfEffect": {
+        "name": "de Amanamu",
+        "template": "Área de efecto del estado rodeado aumentada un {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordKurgalPrefixChannelingSkillDamage": {
+        "name": "de Kurgal",
+        "template": "Las habilidades de canalización infligen el daño aumentado un {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence": {
+        "name": "de Kurgal",
+        "template": "Daño aumentado un {v0}% mientras haya al menos 5 filos enterrados en tu presencia"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordKurgalSuffixChannelingSkillManaCostEfficiency": {
+        "name": "de Kurgal",
+        "template": "Eficiencia del costo de maná de las habilidades de canalización aumentada un {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordKurgalSuffixBuriedBladeLimit": {
+        "name": "de Kurgal",
+        "template": "{v0} al límite de filos enterrados"
+      },
+      "release.reveal:1.0:AbyssModDaggerUlamanPrefixAmbushingSkillDamage": {
+        "name": "de Ulaman",
+        "template": "Daño aumentado un {v0}% con habilidades de emboscada"
+      },
+      "release.reveal:1.0:AbyssModDaggerUlamanPrefixDaggerChanceToDoubleProjectiles": {
+        "name": "de Ulaman",
+        "template": "Las habilidades de dagas tienen un {v0}% de probabilidad de duplicar la cantidad de proyectiles disparados"
+      },
+      "release.reveal:1.0:AbyssModDaggerUlamanSuffixDaggerMeleeStrikeRange": {
+        "name": "de Ulaman",
+        "template": "{v0} metros al alcance de los golpes cuerpo a cuerpo con dagas"
+      },
+      "release.reveal:1.0:AbyssModDaggerUlamanSuffixMaximumDarkness": {
+        "name": "de Ulaman",
+        "template": "{v0} al máximo de oscuridad"
+      },
+      "release.reveal:1.0:AbyssModDaggerAmanamuPrefixImpaleEffect": {
+        "name": "de Amanamu",
+        "template": "Magnitud del empalamiento aumentada un {v0}%"
+      },
+      "release.reveal:1.0:AbyssModDaggerAmanamuPrefixRemnantEffect": {
+        "name": "de Amanamu",
+        "template": "Los remanentes que creas tienen su efecto aumentado un {v0}%"
+      },
+      "release.reveal:1.0:AbyssModDaggerAmanamuSuffixMaximumImpales": {
+        "name": "de Amanamu",
+        "template": "Puedes aplicar {v0} empalamientos máximos a los objetivos"
+      },
+      "release.reveal:1.0:AbyssModDaggerAmanamuSuffixAdditionalRemnantChance": {
+        "name": "de Amanamu",
+        "template": "{v0}% de probabilidad de crea un remanente adicional"
+      },
+      "release.reveal:1.0:AbyssModDaggerKurgalPrefixDamageWithShades": {
+        "name": "de Kurgal",
+        "template": "Daño aumentado un {v0}% con las sombras"
+      },
+      "release.reveal:1.0:AbyssModDaggerKurgalPrefixShadeLife": {
+        "name": "de Kurgal",
+        "template": "Las sombras tienen su vida máxima aumentada un {v0}%"
+      },
+      "release.reveal:1.0:AbyssModDaggerKurgalSuffixShadeDuration": {
+        "name": "de Kurgal",
+        "template": "Duración de las sombras aumentada un {v0}%"
+      },
+      "release.reveal:1.0:AbyssModDaggerKurgalSuffixShadeLimit": {
+        "name": "de Kurgal",
+        "template": "{v0} al límite de sombras"
+      },
+      "release.reveal:1.0:AbyssModTrapUlamanPrefixTrapSurpassingRearmChance": {
+        "name": "de Ulaman",
+        "template": "Las trampas tienen un {v0}% de probabilidad sobrepasante de rearmarse"
+      },
+      "release.reveal:1.0:AbyssModTrapUlamanPrefixDamagingAilmentMagnitude": {
+        "name": "de Ulaman",
+        "template": "Magnitud de los estados alterados dañinos que aplicas aumentada un {v0}%"
+      },
+      "release.reveal:1.0:AbyssModTrapUlamanSuffixTrapLimit": {
+        "name": "de Ulaman",
+        "template": "{v0} al límite de trampas"
+      },
+      "release.reveal:1.0:AbyssModTrapUlamanSuffixAmbushingSkillCriticalHitChance": {
+        "name": "de Ulaman",
+        "template": "Probabilidad de impacto crítico aumentada un {v0}% con las habilidades de emboscada"
+      },
+      "release.reveal:1.0:AbyssModTrapAmanamuPrefixImpaleEffect": {
+        "name": "de Amanamu",
+        "template": "Magnitud del empalamiento aumentada un {v0}%"
+      },
+      "release.reveal:1.0:AbyssModTrapAmanamuPrefixAdditionalImpaleExtractionSurpassingChance": {
+        "name": "de Amanamu",
+        "template": "{v0}% de probabilidad sobrepasante de extraer un empalamiento adicional"
+      },
+      "release.reveal:1.0:AbyssModTrapAmanamuSuffixMaximumImpales": {
+        "name": "de Amanamu",
+        "template": "Puedes aplicar {v0} empalamientos máximos a los objetivos"
+      },
+      "release.reveal:1.0:AbyssModTrapAmanamuSuffixAmbushingSkillImmobilisationBuildup": {
+        "name": "de Amanamu",
+        "template": "Acumulación de inmovilización aumentada un {v0}% con las habilidades de emboscada"
+      },
+      "release.reveal:1.0:AbyssModTrapKurgalPrefixAdditionalTrapCooldown": {
+        "name": "de Kurgal",
+        "template": "Las habilidades que lanzan trampas tienen +{v0} usos del enfriamiento"
+      },
+      "release.reveal:1.0:AbyssModTrapKurgalPrefixHazardAreaOfEffect": {
+        "name": "de Kurgal",
+        "template": "Área de efecto de los peligros aumentada un {v0}%"
+      },
+      "release.reveal:1.0:AbyssModTrapKurgalSuffixHazardImmobilisationBuildup": {
+        "name": "de Kurgal",
+        "template": "Acumulación de inmovilización de los peligros aumentada un {v0}%"
+      },
+      "release.reveal:1.0:AbyssModTrapKurgalSuffixTrapCooldownRecoveryRate": {
+        "name": "de Kurgal",
+        "template": "Velocidad de recuperación del enfriamiento para lanzar trampas aumentada un {v0}%"
+      },
+      "release.reveal:1.0:AbyssModStaffUlamanPrefixSpellDamagePer100MaximumLife": {
+        "name": "de Ulaman",
+        "template": "Daño de hechizos aumentado un {v0}% por cada 100 de vida máxima"
+      },
+      "release.reveal:1.0:AbyssModStaffUlamanPrefixMagnitudeOfDamagingAilments": {
+        "name": "de Ulaman",
+        "template": "Magnitud de los estados alterados dañinos que aplicas aumentada un {v0}%"
+      },
+      "release.reveal:1.0:AbyssModStaffUlamanSuffixCastSpeedWhileLowLife": {
+        "name": "de Ulaman",
+        "template": "Velocidad de lanzamiento de hechizos aumentada un {v0}% mientras tengas la vida baja"
+      },
+      "release.reveal:1.0:AbyssModStaffUlamanSuffixChanceForSpellsToFireTwoAdditionalProjectiles": {
+        "name": "de Ulaman",
+        "template": "{v0}% de probabilidad de que las habilidades de hechizos disparen 2 proyectiles adicionales"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuPrefixMoreSpellDamageWithSpellsThatCostLife": {
+        "name": "Amanamu's",
+        "template": "{v0}% more Spell Damage with Spells that cost Life"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuPrefixFlatSpirit": {
+        "name": "de Amanamu",
+        "template": "{v0} al espíritu"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuPrefixDamageAsChaos": {
+        "name": "de Amanamu",
+        "template": "Ganas el {v0}% del daño como daño de caos extra"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuSuffixSpellManaCostConvertedToLifeCost": {
+        "name": "de Amanamu",
+        "template": "El {v0}% del costo de maná de los hechizos se convierte en costo de vida"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuSuffixArchonDuration": {
+        "name": "de Amanamu",
+        "template": "Duración de los arcontes aumentada un {v0}%"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuSuffixBlockChance": {
+        "name": "de Amanamu",
+        "template": "{v0}% a la probabilidad de bloqueo"
+      },
+      "release.reveal:1.0:AbyssModStaffKurgalPrefixSpellDamagePer100MaximumMana": {
+        "name": "de Kurgal",
+        "template": "Daño de hechizos aumentado un {v0}% por cada 100 de maná máximo"
+      },
+      "release.reveal:1.0:AbyssModStaffKurgalPrefixMaximumInfusions": {
+        "name": "de Kurgal",
+        "template": "{v0} a la cantidad máxima de infusiones elementales"
+      },
+      "release.reveal:1.0:AbyssModStaffKurgalSuffixArchonCooldownRecovery": {
+        "name": "de Kurgal",
+        "template": "El período de recuperación del arconte expira un {v0}% más rápido"
+      },
+      "release.reveal:1.0:AbyssModStaffKurgalSuffixPuppetMasterStacks": {
+        "name": "de Kurgal",
+        "template": "+{v0} al máximo de acumulaciones de Maestro titiritero"
       },
       "release.blackfire-crossbow:implicit:ignite-magnitude": {
         "name": "Ignite Magnitude",
@@ -222287,6 +225347,278 @@
         "name": "Нетленный",
         "template": "{v0} к максимуму здоровья"
       },
+      "release.reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration": {
+        "name": "Усиленный Уламаном",
+        "template": "Удары этим оружием пробивают {v0}% сопротивления молнии"
+      },
+      "release.reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife": {
+        "name": "Уламана",
+        "template": "{v0}% стоимости умений в мане берется из здоровья"
+      },
+      "release.reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration": {
+        "name": "Усиленный Аманаму",
+        "template": "Удары этим оружием пробивают {v0}% сопротивления огню"
+      },
+      "release.reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency": {
+        "name": "Аманаму",
+        "template": "{v0}% увеличение эффективности удержания духа умениями"
+      },
+      "release.reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration": {
+        "name": "Усиленный Каргалом",
+        "template": "Удары этим оружием пробивают {v0}% сопротивления холоду"
+      },
+      "release.reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency": {
+        "name": "Каргала",
+        "template": "{v0}% увеличение эффективности расхода ресурсов атаками"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordUlamanPrefixSkillFromReadyStanceDamage": {
+        "name": "Усиленный Уламаном",
+        "template": "{v0}% увеличение урона, если недавно вы использовали умение с оружием наизготовку"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordUlamanPrefixDamagingAilmentMagnitude": {
+        "name": "Усиленный Уламаном",
+        "template": "{v0}% увеличение силы накладываемых вами наносящих урон состояний"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordUlamanSuffixDamagingAilmentDuration": {
+        "name": "Уламана",
+        "template": "{v0}% увеличение длительности наносящих урон состояний на врагах"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordUlamanSuffixReadyStanceMovementPenaltyReduction": {
+        "name": "Уламана",
+        "template": "{v0}% увеличение штрафа к скорости передвижения с оружием наизготовку"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordAmanamuPrefixAttackDamageWhileSurrounded": {
+        "name": "Усиленный Аманаму",
+        "template": "{v0}% увеличение урона от атак в окружении"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect": {
+        "name": "Усиленный Аманаму",
+        "template": "{v0}% увеличение области действия умений, используемых с оружием наизготовку"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordAmanamuSuffixSkillFromReadyStanceEchoChance": {
+        "name": "Аманаму",
+        "template": "Используемые с оружием наизготовку умения мечей с {v0}% шансом могут отразиться эхом"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordAmanamuSuffixSurroundedAreaOfEffect": {
+        "name": "Аманаму",
+        "template": "{v0}% увеличение области действия окружения"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordKurgalPrefixChannelingSkillDamage": {
+        "name": "Усиленный Каргалом",
+        "template": "{v0}% увеличение урона поддерживаемыми умениями"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence": {
+        "name": "Усиленный Каргалом",
+        "template": "{v0}% увеличение уронв, пока в вашем присутствии есть как минимум 5 вкопанных клинков"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordKurgalSuffixChannelingSkillManaCostEfficiency": {
+        "name": "Каргала",
+        "template": "{v0}% увеличение эффективности расхода маны умениями поддержания"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordKurgalSuffixBuriedBladeLimit": {
+        "name": "Каргала",
+        "template": "{v0} к лимиту вкопанных клинков"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordUlamanPrefixSkillFromReadyStanceDamage": {
+        "name": "Усиленный Уламаном",
+        "template": "{v0}% увеличение урона, если недавно вы использовали умение с оружием наизготовку"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude": {
+        "name": "Усиленный Уламаном",
+        "template": "{v0}% увеличение силы накладываемых вами наносящих урон состояний"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordUlamanSuffixDamagingAilmentDuration": {
+        "name": "Уламана",
+        "template": "{v0}% увеличение длительности наносящих урон состояний на врагах"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordUlamanSuffixReadyStanceMovementPenaltyReduction": {
+        "name": "Уламана",
+        "template": "{v0}% увеличение штрафа к скорости передвижения с оружием наизготовку"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordAmanamuPrefixAttackDamageWhileSurrounded": {
+        "name": "Усиленный Аманаму",
+        "template": "{v0}% увеличение урона от атак в окружении"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect": {
+        "name": "Усиленный Аманаму",
+        "template": "{v0}% увеличение области действия умений, используемых с оружием наизготовку"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordAmanamuSuffixSkillFromReadyStanceEchoChance": {
+        "name": "Аманаму",
+        "template": "Используемые с оружием наизготовку умения мечей с {v0}% шансом могут отразиться эхом"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordAmanamuSuffixSurroundedAreaOfEffect": {
+        "name": "Аманаму",
+        "template": "{v0}% увеличение области действия окружения"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordKurgalPrefixChannelingSkillDamage": {
+        "name": "Усиленный Каргалом",
+        "template": "{v0}% увеличение урона поддерживаемыми умениями"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence": {
+        "name": "Усиленный Каргалом",
+        "template": "{v0}% увеличение уронв, пока в вашем присутствии есть как минимум 5 вкопанных клинков"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordKurgalSuffixChannelingSkillManaCostEfficiency": {
+        "name": "Каргала",
+        "template": "{v0}% увеличение эффективности расхода маны умениями поддержания"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordKurgalSuffixBuriedBladeLimit": {
+        "name": "Каргала",
+        "template": "{v0} к лимиту вкопанных клинков"
+      },
+      "release.reveal:1.0:AbyssModDaggerUlamanPrefixAmbushingSkillDamage": {
+        "name": "Усиленный Уламаном",
+        "template": "{v0}% увеличение урона умениями нападения из засады"
+      },
+      "release.reveal:1.0:AbyssModDaggerUlamanPrefixDaggerChanceToDoubleProjectiles": {
+        "name": "Усиленный Уламаном",
+        "template": "{v0}% шанс выпустить в два раза больше снарядов умениями кинжалов"
+      },
+      "release.reveal:1.0:AbyssModDaggerUlamanSuffixDaggerMeleeStrikeRange": {
+        "name": "Уламана",
+        "template": "{v0} м к дальности ударов ближнего боя кинжалами"
+      },
+      "release.reveal:1.0:AbyssModDaggerUlamanSuffixMaximumDarkness": {
+        "name": "Уламана",
+        "template": "{v0} к максимуму тьмы"
+      },
+      "release.reveal:1.0:AbyssModDaggerAmanamuPrefixImpaleEffect": {
+        "name": "Усиленный Аманаму",
+        "template": "{v0}% увеличение силы прокола"
+      },
+      "release.reveal:1.0:AbyssModDaggerAmanamuPrefixRemnantEffect": {
+        "name": "Усиленный Аманаму",
+        "template": "{v0}% усиление эффекта создаваемых вами сгустков"
+      },
+      "release.reveal:1.0:AbyssModDaggerAmanamuSuffixMaximumImpales": {
+        "name": "Аманаму",
+        "template": "{v0} максимуму накладываемых вами Проколов на врагов"
+      },
+      "release.reveal:1.0:AbyssModDaggerAmanamuSuffixAdditionalRemnantChance": {
+        "name": "Аманаму",
+        "template": "{v0}% шанс создать дополнительный сгусток"
+      },
+      "release.reveal:1.0:AbyssModDaggerKurgalPrefixDamageWithShades": {
+        "name": "Усиленный Каргалом",
+        "template": "{v0}% увеличение урона тенями"
+      },
+      "release.reveal:1.0:AbyssModDaggerKurgalPrefixShadeLife": {
+        "name": "Усиленный Каргалом",
+        "template": "{v0}% увеличение максимума здоровья теней"
+      },
+      "release.reveal:1.0:AbyssModDaggerKurgalSuffixShadeDuration": {
+        "name": "Каргала",
+        "template": "{v0}% увеличение длительности тени"
+      },
+      "release.reveal:1.0:AbyssModDaggerKurgalSuffixShadeLimit": {
+        "name": "Каргала",
+        "template": "{v0} к лимиту теней"
+      },
+      "release.reveal:1.0:AbyssModTrapUlamanPrefixTrapSurpassingRearmChance": {
+        "name": "Усиленный Уламаном",
+        "template": "Ловушки имеют {v0}% к превосходящему шансу повторной зарядки после их срабатывания"
+      },
+      "release.reveal:1.0:AbyssModTrapUlamanPrefixDamagingAilmentMagnitude": {
+        "name": "Усиленный Уламаном",
+        "template": "{v0}% увеличение силы накладываемых вами наносящих урон состояний"
+      },
+      "release.reveal:1.0:AbyssModTrapUlamanSuffixTrapLimit": {
+        "name": "Уламана",
+        "template": "{v0} к лимиту ловушек"
+      },
+      "release.reveal:1.0:AbyssModTrapUlamanSuffixAmbushingSkillCriticalHitChance": {
+        "name": "Уламана",
+        "template": "{v0}% увеличение шанса критического удара умениями нападения из засады"
+      },
+      "release.reveal:1.0:AbyssModTrapAmanamuPrefixImpaleEffect": {
+        "name": "Усиленный Аманаму",
+        "template": "{v0}% увеличение силы прокола"
+      },
+      "release.reveal:1.0:AbyssModTrapAmanamuPrefixAdditionalImpaleExtractionSurpassingChance": {
+        "name": "Усиленный Аманаму",
+        "template": "{v0}% к превосходящему шансу извлечь дополнительный Прокол"
+      },
+      "release.reveal:1.0:AbyssModTrapAmanamuSuffixMaximumImpales": {
+        "name": "Аманаму",
+        "template": "{v0} максимуму накладываемых вами Проколов на врагов"
+      },
+      "release.reveal:1.0:AbyssModTrapAmanamuSuffixAmbushingSkillImmobilisationBuildup": {
+        "name": "Аманаму",
+        "template": "{v0}% увеличение накопления шкалы обездвиживания умениями нападения из засады"
+      },
+      "release.reveal:1.0:AbyssModTrapKurgalPrefixAdditionalTrapCooldown": {
+        "name": "Усиленный Каргалом",
+        "template": "Бросающие ловушки умения имеют +{v0} к зарядам"
+      },
+      "release.reveal:1.0:AbyssModTrapKurgalPrefixHazardAreaOfEffect": {
+        "name": "Усиленный Каргалом",
+        "template": "{v0}% увеличение области действия помех"
+      },
+      "release.reveal:1.0:AbyssModTrapKurgalSuffixHazardImmobilisationBuildup": {
+        "name": "Каргала",
+        "template": "{v0}% увеличение накопления шкалы обездвиживания помехами"
+      },
+      "release.reveal:1.0:AbyssModTrapKurgalSuffixTrapCooldownRecoveryRate": {
+        "name": "Каргала",
+        "template": "{v0}% повышение скорости перезарядки броска ловушек"
+      },
+      "release.reveal:1.0:AbyssModStaffUlamanPrefixSpellDamagePer100MaximumLife": {
+        "name": "Усиленный Уламаном",
+        "template": "{v0}% увеличение урона от чар за каждые 100 максимума здоровья"
+      },
+      "release.reveal:1.0:AbyssModStaffUlamanPrefixMagnitudeOfDamagingAilments": {
+        "name": "Усиленный Уламаном",
+        "template": "{v0}% увеличение силы накладываемых вами наносящих урон состояний"
+      },
+      "release.reveal:1.0:AbyssModStaffUlamanSuffixCastSpeedWhileLowLife": {
+        "name": "Уламана",
+        "template": "{v0}% повышение скорости сотворения чар при малом количестве здоровья"
+      },
+      "release.reveal:1.0:AbyssModStaffUlamanSuffixChanceForSpellsToFireTwoAdditionalProjectiles": {
+        "name": "Уламана",
+        "template": "Умения чар с {v0}% шансом могут выпустить 2 дополнительных снаряда"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuPrefixMoreSpellDamageWithSpellsThatCostLife": {
+        "name": "Amanamu's",
+        "template": "{v0}% more Spell Damage with Spells that cost Life"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuPrefixFlatSpirit": {
+        "name": "Усиленный Аманаму",
+        "template": "{v0} к духу"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuPrefixDamageAsChaos": {
+        "name": "Усиленный Аманаму",
+        "template": "Наносит {v0}% урона в виде дополнительного урона хаосом"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuSuffixSpellManaCostConvertedToLifeCost": {
+        "name": "Аманаму",
+        "template": "{v0}% стоимости чар в мане берется из здоровья"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuSuffixArchonDuration": {
+        "name": "Аманаму",
+        "template": "{v0}% увеличение длительности эффекта Архонта"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuSuffixBlockChance": {
+        "name": "Аманаму",
+        "template": "{v0}% к шансу блока"
+      },
+      "release.reveal:1.0:AbyssModStaffKurgalPrefixSpellDamagePer100MaximumMana": {
+        "name": "Усиленный Каргалом",
+        "template": "{v0}% увеличение урона от чар за каждые 100 максимума маны"
+      },
+      "release.reveal:1.0:AbyssModStaffKurgalPrefixMaximumInfusions": {
+        "name": "Усиленный Каргалом",
+        "template": "{v0} к максимальному количеству стихийных насыщений"
+      },
+      "release.reveal:1.0:AbyssModStaffKurgalSuffixArchonCooldownRecovery": {
+        "name": "Каргала",
+        "template": "Период восстановления архонта истекает на {v0}% быстрее"
+      },
+      "release.reveal:1.0:AbyssModStaffKurgalSuffixPuppetMasterStacks": {
+        "name": "Каргала",
+        "template": "+{v0} к максимуму зарядов Кукловода"
+      },
       "release.blackfire-crossbow:implicit:ignite-magnitude": {
         "name": "Ignite Magnitude",
         "template": "Увеличение силы поджога на {v0}%"
@@ -239660,6 +242992,278 @@
       "release.ordinary:1.0:body-armours-str:IncreasedLife12": {
         "name": "Prime",
         "template": "พลังชีวิตสูงสุด {v0}"
+      },
+      "release.reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration": {
+        "name": "Ulaman's",
+        "template": "การปะทะด้วยอาวุธนี้ เจาะต้านทาน สายฟ้า {v0}%"
+      },
+      "release.reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife": {
+        "name": "of Ulaman",
+        "template": "แปลง ค่าใช้งานมานาของสกิล {v0}% เป็น ค่าใช้งานพลังชีวิต"
+      },
+      "release.reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration": {
+        "name": "Amanamu's",
+        "template": "การปะทะด้วยอาวุธนี้ เจาะต้านทาน ไฟ {v0}%"
+      },
+      "release.reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency": {
+        "name": "of Amanamu",
+        "template": "ลดประสิทธิภาพการสำรองพลังวิญญาณของ สกิล {v0}%"
+      },
+      "release.reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration": {
+        "name": "Kurgal's",
+        "template": "การปะทะด้วยอาวุธนี้ เจาะต้านทาน น้ำแข็ง {v0}%"
+      },
+      "release.reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency": {
+        "name": "of Kurgal",
+        "template": "เพิ่มประสิทธิภาพการใช้งานของ การโจมตี {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordUlamanPrefixSkillFromReadyStanceDamage": {
+        "name": "Ulaman's",
+        "template": "เพิ่มความเสียหาย {v0}% หากคุณใช้สกิลจากกระบวนท่าพร้อมรบมาเร็วๆ นี้"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordUlamanPrefixDamagingAilmentMagnitude": {
+        "name": "Ulaman's",
+        "template": "เพิ่มจำนวนค่าของ สถานะเจ็บป่วยมีความเสียหาย ที่คุณสร้าง {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordUlamanSuffixDamagingAilmentDuration": {
+        "name": "of Ulaman",
+        "template": "เพิ่มระยะเวลาของ สถานะเจ็บป่วยมีความเสียหาย ต่อศัตรู {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordUlamanSuffixReadyStanceMovementPenaltyReduction": {
+        "name": "of Ulaman",
+        "template": "เพิ่มการสูญเสีย ความเร็วการเคลื่อนที่ {v0}% เมื่อใช้กระบวนท่าพร้อมรบขณะเคลื่อนที่"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordAmanamuPrefixAttackDamageWhileSurrounded": {
+        "name": "Amanamu's",
+        "template": "เพิ่มความเสียหาย โจมตี {v0}% ขณะที่ ถูกล้อมรอบ"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect": {
+        "name": "Amanamu's",
+        "template": "สกิลที่ใช้งานขณะที่พร้อมรบ มีพื้นที่ส่งผล เพิ่มขึ้น {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordAmanamuSuffixSkillFromReadyStanceEchoChance": {
+        "name": "of Amanamu",
+        "template": "สกิลดาบที่ใช้ในกระบวนท่าพร้อมรบ มีโอกาส ก้องกังวาน {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordAmanamuSuffixSurroundedAreaOfEffect": {
+        "name": "of Amanamu",
+        "template": "เพิ่มพื้นที่ส่งผลของ การถูกล้อมรอบ {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordKurgalPrefixChannelingSkillDamage": {
+        "name": "Kurgal's",
+        "template": "สกิลแชนเนล สร้างความเสียหาย เพิ่มขึ้น {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence": {
+        "name": "Kurgal's",
+        "template": "เพิ่มความเสียหาย {v0}% ขณะที่มีดาบฝังดิน อย่างน้อย 5 เล่ม ในระยะปรากฏกายของคุณ"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordKurgalSuffixChannelingSkillManaCostEfficiency": {
+        "name": "of Kurgal",
+        "template": "เพิ่มประสิทธิภาพการใช้มานาของ สกิลแชนเนล {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod1HSwordKurgalSuffixBuriedBladeLimit": {
+        "name": "of Kurgal",
+        "template": "จำนวนจำกัดของ ดาบฝังดิน {v0}"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordUlamanPrefixSkillFromReadyStanceDamage": {
+        "name": "Ulaman's",
+        "template": "เพิ่มความเสียหาย {v0}% หากคุณใช้สกิลจากกระบวนท่าพร้อมรบมาเร็วๆ นี้"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude": {
+        "name": "Ulaman's",
+        "template": "เพิ่มจำนวนค่าของ สถานะเจ็บป่วยมีความเสียหาย ที่คุณสร้าง {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordUlamanSuffixDamagingAilmentDuration": {
+        "name": "of Ulaman",
+        "template": "เพิ่มระยะเวลาของ สถานะเจ็บป่วยมีความเสียหาย ต่อศัตรู {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordUlamanSuffixReadyStanceMovementPenaltyReduction": {
+        "name": "of Ulaman",
+        "template": "เพิ่มการสูญเสีย ความเร็วการเคลื่อนที่ {v0}% เมื่อใช้กระบวนท่าพร้อมรบขณะเคลื่อนที่"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordAmanamuPrefixAttackDamageWhileSurrounded": {
+        "name": "Amanamu's",
+        "template": "เพิ่มความเสียหาย โจมตี {v0}% ขณะที่ ถูกล้อมรอบ"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect": {
+        "name": "Amanamu's",
+        "template": "สกิลที่ใช้งานขณะที่พร้อมรบ มีพื้นที่ส่งผล เพิ่มขึ้น {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordAmanamuSuffixSkillFromReadyStanceEchoChance": {
+        "name": "of Amanamu",
+        "template": "สกิลดาบที่ใช้ในกระบวนท่าพร้อมรบ มีโอกาส ก้องกังวาน {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordAmanamuSuffixSurroundedAreaOfEffect": {
+        "name": "of Amanamu",
+        "template": "เพิ่มพื้นที่ส่งผลของ การถูกล้อมรอบ {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordKurgalPrefixChannelingSkillDamage": {
+        "name": "Kurgal's",
+        "template": "สกิลแชนเนล สร้างความเสียหาย เพิ่มขึ้น {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence": {
+        "name": "Kurgal's",
+        "template": "เพิ่มความเสียหาย {v0}% ขณะที่มีดาบฝังดิน อย่างน้อย 5 เล่ม ในระยะปรากฏกายของคุณ"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordKurgalSuffixChannelingSkillManaCostEfficiency": {
+        "name": "of Kurgal",
+        "template": "เพิ่มประสิทธิภาพการใช้มานาของ สกิลแชนเนล {v0}%"
+      },
+      "release.reveal:1.0:AbyssMod2HSwordKurgalSuffixBuriedBladeLimit": {
+        "name": "of Kurgal",
+        "template": "จำนวนจำกัดของ ดาบฝังดิน {v0}"
+      },
+      "release.reveal:1.0:AbyssModDaggerUlamanPrefixAmbushingSkillDamage": {
+        "name": "Ulaman's",
+        "template": "เพิ่มความเสียหายด้วย สกิลซุ่มโจมตี {v0}%"
+      },
+      "release.reveal:1.0:AbyssModDaggerUlamanPrefixDaggerChanceToDoubleProjectiles": {
+        "name": "Ulaman's",
+        "template": "สกิลมีด มีโอกาสเพิ่มจำนวนของโพรเจกไทล์ที่ยิงเป็นสองเท่า {v0}%"
+      },
+      "release.reveal:1.0:AbyssModDaggerUlamanSuffixDaggerMeleeStrikeRange": {
+        "name": "of Ulaman",
+        "template": "ระยะการฟาดประชิดด้วย มีด {v0} เมตร"
+      },
+      "release.reveal:1.0:AbyssModDaggerUlamanSuffixMaximumDarkness": {
+        "name": "of Ulaman",
+        "template": "ความมืดสูงสุด {v0}"
+      },
+      "release.reveal:1.0:AbyssModDaggerAmanamuPrefixImpaleEffect": {
+        "name": "Amanamu's",
+        "template": "เพิ่มจำนวนค่าของสถานะ ทิ่มแทง {v0}%"
+      },
+      "release.reveal:1.0:AbyssModDaggerAmanamuPrefixRemnantEffect": {
+        "name": "Amanamu's",
+        "template": "หยาดที่คุณสร้าง มีผล เพิ่มขึ้น {v0}%"
+      },
+      "release.reveal:1.0:AbyssModDaggerAmanamuSuffixMaximumImpales": {
+        "name": "of Amanamu",
+        "template": "คุณสร้างสถานะ ทิ่มแทง ต่อเป้าหมายได้สูงสุด {v0} ระดับ"
+      },
+      "release.reveal:1.0:AbyssModDaggerAmanamuSuffixAdditionalRemnantChance": {
+        "name": "of Amanamu",
+        "template": "มีโอกาสสร้าง หยาด เพิ่มเติม 1 หยาด {v0}%"
+      },
+      "release.reveal:1.0:AbyssModDaggerKurgalPrefixDamageWithShades": {
+        "name": "Kurgal's",
+        "template": "เพิ่มความเสียหายด้วย ร่างแฝง {v0}%"
+      },
+      "release.reveal:1.0:AbyssModDaggerKurgalPrefixShadeLife": {
+        "name": "Kurgal's",
+        "template": "ร่างแฝง มีพลังชีวิตสูงสุด เพิ่มขึ้น {v0}%"
+      },
+      "release.reveal:1.0:AbyssModDaggerKurgalSuffixShadeDuration": {
+        "name": "of Kurgal",
+        "template": "เพิ่มระยะเวลาของร่างแฝง {v0}%"
+      },
+      "release.reveal:1.0:AbyssModDaggerKurgalSuffixShadeLimit": {
+        "name": "of Kurgal",
+        "template": "จำนวนจำกัดของร่างแฝง {v0}"
+      },
+      "release.reveal:1.0:AbyssModTrapUlamanPrefixTrapSurpassingRearmChance": {
+        "name": "Ulaman's",
+        "template": "กับดัก มีโอกาสติดตั้งอีกครั้ง {v0}% โดยไม่จำกัดโอกาสสูงสุด"
+      },
+      "release.reveal:1.0:AbyssModTrapUlamanPrefixDamagingAilmentMagnitude": {
+        "name": "Ulaman's",
+        "template": "เพิ่มจำนวนค่าของ สถานะเจ็บป่วยมีความเสียหาย ที่คุณสร้าง {v0}%"
+      },
+      "release.reveal:1.0:AbyssModTrapUlamanSuffixTrapLimit": {
+        "name": "of Ulaman",
+        "template": "กับดัก มีจำนวนจำกัด {v0}"
+      },
+      "release.reveal:1.0:AbyssModTrapUlamanSuffixAmbushingSkillCriticalHitChance": {
+        "name": "of Ulaman",
+        "template": "เพิ่มโอกาสปะทะคริติคอลด้วย สกิลซุ่มโจมตี {v0}%"
+      },
+      "release.reveal:1.0:AbyssModTrapAmanamuPrefixImpaleEffect": {
+        "name": "Amanamu's",
+        "template": "เพิ่มจำนวนค่าของสถานะ ทิ่มแทง {v0}%"
+      },
+      "release.reveal:1.0:AbyssModTrapAmanamuPrefixAdditionalImpaleExtractionSurpassingChance": {
+        "name": "Amanamu's",
+        "template": "มีโอกาสถอนสถานะ ทิ่มแทง เพิ่มเติม 1 ระดับ {v0}% โดยไม่จำกัดโอกาสสูงสุด"
+      },
+      "release.reveal:1.0:AbyssModTrapAmanamuSuffixMaximumImpales": {
+        "name": "of Amanamu",
+        "template": "คุณสร้างสถานะ ทิ่มแทง ต่อเป้าหมายได้สูงสุด {v0} ระดับ"
+      },
+      "release.reveal:1.0:AbyssModTrapAmanamuSuffixAmbushingSkillImmobilisationBuildup": {
+        "name": "of Amanamu",
+        "template": "เพิ่มการสะสมค่าขยับไม่ได้ด้วย สกิลซุ่มโจมตี {v0}%"
+      },
+      "release.reveal:1.0:AbyssModTrapKurgalPrefixAdditionalTrapCooldown": {
+        "name": "Kurgal's",
+        "template": "สกิลที่โยนกับดัก เก็บการใช้งานได้ +{v0} ครั้ง"
+      },
+      "release.reveal:1.0:AbyssModTrapKurgalPrefixHazardAreaOfEffect": {
+        "name": "Kurgal's",
+        "template": "เพิ่มพื้นที่ส่งผลของ พื้นที่อันตราย {v0}%"
+      },
+      "release.reveal:1.0:AbyssModTrapKurgalSuffixHazardImmobilisationBuildup": {
+        "name": "of Kurgal",
+        "template": "เพิ่มการสะสมค่าขยับไม่ได้ของ พื้นที่อันตราย {v0}%"
+      },
+      "release.reveal:1.0:AbyssModTrapKurgalSuffixTrapCooldownRecoveryRate": {
+        "name": "of Kurgal",
+        "template": "เพิ่มความเร็วในการฟื้นฟูคูลดาวน์ของ การโยนกับดัก {v0}%"
+      },
+      "release.reveal:1.0:AbyssModStaffUlamanPrefixSpellDamagePer100MaximumLife": {
+        "name": "Ulaman's",
+        "template": "เพิ่มความเสียหาย เวท {v0}% ต่อ 100 พลังชีวิตสูงสุด"
+      },
+      "release.reveal:1.0:AbyssModStaffUlamanPrefixMagnitudeOfDamagingAilments": {
+        "name": "Ulaman's",
+        "template": "เพิ่มจำนวนค่าของ สถานะเจ็บป่วยมีความเสียหาย ที่คุณสร้าง {v0}%"
+      },
+      "release.reveal:1.0:AbyssModStaffUlamanSuffixCastSpeedWhileLowLife": {
+        "name": "of Ulaman",
+        "template": "เพิ่มความเร็วในการร่าย {v0}% เมื่อ พลังชีวิตเหลือน้อย"
+      },
+      "release.reveal:1.0:AbyssModStaffUlamanSuffixChanceForSpellsToFireTwoAdditionalProjectiles": {
+        "name": "of Ulaman",
+        "template": "สกิลเวท มีโอกาสยิงโพรเจกไทล์ เพิ่มเติม 2 ลูก {v0}%"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuPrefixMoreSpellDamageWithSpellsThatCostLife": {
+        "name": "Amanamu's",
+        "template": "เพิ่มความเสียหาย เวท ด้วยเวทที่ใช้งานพลังชีวิต อีก {v0}%"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuPrefixFlatSpirit": {
+        "name": "Amanamu's",
+        "template": "พลังวิญญาณ {v0}"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuPrefixDamageAsChaos": {
+        "name": "Amanamu's",
+        "template": "นำความเสียหาย {v0}% ไปเสริมเป็น เคออส"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuSuffixSpellManaCostConvertedToLifeCost": {
+        "name": "of Amanamu",
+        "template": "แปลง ค่าใช้งานมานาของเวท {v0}% เป็น ค่าใช้งานพลังชีวิต"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuSuffixArchonDuration": {
+        "name": "of Amanamu",
+        "template": "เพิ่มระยะเวลาของสถานะ อาร์คอน {v0}%"
+      },
+      "release.reveal:1.0:AbyssModStaffAmanamuSuffixBlockChance": {
+        "name": "of Amanamu",
+        "template": "โอกาสบล็อค {v0}%"
+      },
+      "release.reveal:1.0:AbyssModStaffKurgalPrefixSpellDamagePer100MaximumMana": {
+        "name": "Kurgal's",
+        "template": "เพิ่มความเสียหาย เวท {v0}% ต่อ มานาสูงสุด 100"
+      },
+      "release.reveal:1.0:AbyssModStaffKurgalPrefixMaximumInfusions": {
+        "name": "Kurgal's",
+        "template": "จำนวนสูงสุดของ ชุบพลังธาตุ {v0}"
+      },
+      "release.reveal:1.0:AbyssModStaffKurgalSuffixArchonCooldownRecovery": {
+        "name": "of Kurgal",
+        "template": "ช่วงเวลาฟื้นฟูสถานะ อาร์คอน หมดเวลา เร็วขึ้น {v0}%"
+      },
+      "release.reveal:1.0:AbyssModStaffKurgalSuffixPuppetMasterStacks": {
+        "name": "of Kurgal",
+        "template": "จำนวนสูงสุดของสถานะ ผู้เชิดหุ่น +{v0}"
       },
       "release.blackfire-crossbow:implicit:ignite-magnitude": {
         "name": "Ignite Magnitude",

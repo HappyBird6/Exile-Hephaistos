@@ -11,14 +11,14 @@
     {
       "path": "mappings/modifiers.json",
       "domain": "modifiers",
-      "count": 4993,
-      "sha256": "6460bce81a18980036795ae3d9bf92e9d53a34c3c836883399eafc1c9a5ffe70"
+      "count": 5061,
+      "sha256": "4b4fe22c8da20c05ef9c36ab1533aa50369aaf7ddc64038ec26f5ea04314a4d6"
     },
     {
       "path": "mappings/stats.json",
       "domain": "stats",
-      "count": 381,
-      "sha256": "b8c218112308b02419cd1d2c7ff42838885ca7886b08b8680a49f2c2c1c60935"
+      "count": 419,
+      "sha256": "6b152ae22872af357cbe89e8a2b7a44e7956c149ea6756d6beeb95b92dd92b56"
     },
     {
       "path": "mappings/materials.json",
@@ -53,8 +53,8 @@
     {
       "path": "mappings/families.json",
       "domain": "families",
-      "count": 575,
-      "sha256": "fe67a32f12695410b89abd8f81c22b48e3152959b3dd07338cb28550eb639860"
+      "count": 603,
+      "sha256": "2bea982457086bc406568f205197cccb645963955a62a7856efb54dcba42e2e2"
     },
     {
       "path": "mappings/pseudos.json",
@@ -77,8 +77,8 @@
     {
       "path": "mappings/templates.json",
       "domain": "templates",
-      "count": 4360,
-      "sha256": "36b6e8ba301c786057a1a8a29048b43aaccbb99e7683b8e8ad81043eaea1732b"
+      "count": 4428,
+      "sha256": "fd43e99ac35acda62c2f46d9896640786a19cb15cfd6129ca83c0d499eb920a8"
     },
     {
       "path": "mappings/messages.json",
@@ -6378,7 +6378,7 @@
     },
     {
       "path": "base-catalog.json",
-      "sha256": "d9aaf07b9dbf28a3be9c000ac2cad662838d34099a5b19dde9bdd35b6f24c0ec"
+      "sha256": "a37110f37db75485b8f25b12c34472289eb4bc7d1cb11e600e72c1fe5527469f"
     },
     {
       "path": "crafting-changes.json",
@@ -6386,7 +6386,7 @@
     },
     {
       "path": "external-roster.json",
-      "sha256": "491f48c17819b3bcbcd6d404f3eef217c187c3f9b06249493658666dea3b06a5"
+      "sha256": "12582adc2a7a2855620939b701e8e29d6c4162b76a2dd963292dcfd028f6e4d2"
     },
     {
       "path": "game-data/assets/base-images.json",
@@ -6994,11 +6994,11 @@
     },
     {
       "path": "patch-evidence.json",
-      "sha256": "6f4a1f3d6e2066bcb2e57840b9ab8bd8fa6667180ab7cdb2b7d8207049105a1c"
+      "sha256": "7f119224a2d759b214e6c4693854971d587a2f7db790d51859c99573ffe46ed8"
     },
     {
       "path": "ruleset-v1.json",
-      "sha256": "d71ae2d7abfe78c7292c545958917a47d1c71a29f2db2fb16b40373deb69b5c3"
+      "sha256": "d4be627e007a3ae8f3c54466c3abb8547bb8e4ca6cb3d9f9435c70da32f84e52"
     },
     {
       "path": "verified-ordinary-pools.json",
@@ -8756,7 +8756,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/manual-reveal.json",
-      "sha256": "c23099e63c832acc48f123d57091c6c39a939ad8bb4f633d28be790788d838c1"
+      "sha256": "6abd7cbde3c872229e0bf75a5da94ab56232424bd7e5d475aa3a8279915cf5dc"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/marabout-garb/catalog.json",
@@ -9212,7 +9212,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/release-availability.json",
-      "sha256": "34c58cf99fa5d5e7759946e78abb6b1916915355595aff1527a5b5e59ec2afd4"
+      "sha256": "dafa7d08a5d8e88c81b40d8bf7d1ea48ad25266635dd933f7ad4aff5540e3806"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/rending-staff/catalog.json",
@@ -10332,7 +10332,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/chaosrepeat/modifierTemplates.sha256",
-      "sha256": "8e633871aae00f955c910e1cf01f59f23188841c4f8026c7daba9395e223a703"
+      "sha256": "c5fa9307353e7ab92967ef1136ea1d3178659b3e662e809dd0a27d7def180675"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/automatic-currency-policy-v1.json",
@@ -10388,7 +10388,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/ruleset-v1.json",
-      "sha256": "d71ae2d7abfe78c7292c545958917a47d1c71a29f2db2fb16b40373deb69b5c3"
+      "sha256": "d4be627e007a3ae8f3c54466c3abb8547bb8e4ca6cb3d9f9435c70da32f84e52"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/supported-base-sets-v1.json",
@@ -10412,7 +10412,7 @@
     },
     {
       "runtimePath": "frontend/src/features/crafting/manualRevealDefinitions.json",
-      "sha256": "c979ae276cf159f85915572dbe400c33d179151b2e4fcfa3196aef321c0244d2"
+      "sha256": "a1864e9c896a5b4b3c0293dc3ee9dcbe3d43a355362de5791e6b42888b2b2f5d"
     },
     {
       "runtimePath": "frontend/src/features/crafting/materialTargetClasses.json",
@@ -10428,7 +10428,7 @@
     },
     {
       "runtimePath": "frontend/src/features/crafting/releaseAvailability.json",
-      "sha256": "34c58cf99fa5d5e7759946e78abb6b1916915355595aff1527a5b5e59ec2afd4"
+      "sha256": "dafa7d08a5d8e88c81b40d8bf7d1ea48ad25266635dd933f7ad4aff5540e3806"
     },
     {
       "runtimePath": "frontend/src/features/crafting/routeMaterialKinds.json",
@@ -10456,7 +10456,7 @@
     },
     {
       "runtimePath": "frontend/src/shared/i18n/modifierTemplates.json",
-      "sha256": "4cbb1dfc684fb0e853a1ce1b8dfa89e18b3adbfa3fb522cc750ffacce9f8593c"
+      "sha256": "d499352b8f591186a4e0cd6276182bede2f7b510145c44f02bb6d519a8a61edb"
     }
   ]
 }

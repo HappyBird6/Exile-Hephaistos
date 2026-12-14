@@ -583,3 +583,30 @@ test('jewel parity rejects missing, extra and changed browser definitions', () =
   changed.unregistered = value[id]
   assert.throws(() => validateJewelDefinitions(generated), /absent from server catalogs/)
 })
+
+test('every new weapon binds its reviewed manual reveal list, without weighted rolls', () => {
+  const load = name => JSON.parse(fs.readFileSync(path.join(repository, name)))
+  const source = load('docs/v1.0/verified-reveal-pools.json')
+  const release = load('backend/src/main/resources/catalog/release-availability.json')
+  const reveal = load('backend/src/main/resources/catalog/manual-reveal.json')
+  const ui = load('frontend/src/features/crafting/manualRevealDefinitions.json')
+  const defs = new Map(reveal.definitions.map(row => [row.id, row]))
+  const weapons = release.baseChanges.filter(row => row.modifierPool)
+  assert.equal(weapons.length, 72)
+  const used = new Set()
+  for (const { metadataId, modifierPool } of weapons) {
+    const ids = source.profiles[modifierPool].modifierRefs
+    assert.equal(ids.length, modifierPool === 'Staves:64' ? 14 : 18)
+    assert.deepEqual(reveal.bases[metadataId], ids)
+    assert.deepEqual(ui.bases[metadataId], ids)
+    for (const id of ids) {
+      used.add(id)
+      const row = defs.get(id)
+      assert.equal(row.weight, 0)
+      assert.ok(row.familyIds.length && row.tags.includes('reveal_only'))
+      assert.deepEqual(row, source.definitions[id].definition)
+      assert.deepEqual(ui.definitions[id].stats, row.stats)
+    }
+  }
+  assert.equal(used.size, 68)
+})

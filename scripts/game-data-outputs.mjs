@@ -59,6 +59,9 @@ const policyFields = [
 export function gameDataOutputs(versionDirectory) {
   const release = catalogRelease(versionDirectory)
   const ordinary = release ? verifiedOrdinaryPools(versionDirectory) : { byBase: new Map(), definitions: {} }
+  const manual = release
+    ? JSON.parse(fs.readFileSync(path.join(versionDirectory, 'verified-reveal-pools.json'), 'utf8'))
+    : { profiles: {}, definitions: {} }
   const directory = catalogSourceDirectory(versionDirectory, release)
   const outputs = new Map()
   const consumed = new Set()
@@ -802,6 +805,31 @@ export function gameDataOutputs(versionDirectory) {
       bases,
     }
   }
+  // Match the separately reviewed desecrated classes only. Published eligibility
+  // flags are not weights and must never be included in the ordinary distribution.
+  const used = new Set()
+  const existing = new Set(reveal.definitions.map(({ id }) => id))
+  for (const [key, profile] of Object.entries(manual.profiles)) {
+    const ids = profile.modifierRefs
+    assert(ids.length && ids.length === new Set(ids).size, `Missing or duplicate reveal rows: ${key}`)
+    for (const id of ids) {
+      assert(own(manual.definitions, id) && !existing.has(id) &&
+        !own(ordinary.definitions, id), `Invalid release reveal: ${id}`)
+      used.add(id)
+    }
+    const targets = baseChanges.filter(row => row.modifierPool === key)
+    assert(targets.length, `Missing reveal target: ${key}`)
+    for (const { metadataId } of targets) {
+      assert(bases.has(metadataId) && reveal.bases[metadataId].length === 0,
+        `Invalid or overlapping reveal binding: ${metadataId}`)
+      reveal.bases[metadataId] = ids
+    }
+  }
+  for (const [id, { definition }] of Object.entries(manual.definitions)) {
+    assert(used.has(id) && definition.id === id && definition.tier === 0 &&
+      definition.familyIds.length && definition.stats.length && definition.tags.includes('tier_unknown'), `Invalid reveal definition: ${id}`)
+    reveal.definitions.push(definition)
+  }
   assert(
     reveal.definitions.every(
       (row) => row.weight === 0 && row.tags.includes('reveal_only'),
@@ -1105,7 +1133,7 @@ export function gameDataOutputs(versionDirectory) {
       }
       emit('frontend/src/shared/i18n/' + relative, value)
     } else if (release && relative === 'modifierTemplates.json') {
-      for (const [id, { definition, display }] of Object.entries(ordinary.definitions)) {
+      for (const [id, { definition, display }] of Object.entries({ ...ordinary.definitions, ...manual.definitions })) {
         assert(!value.definitions[id], `Duplicate verified modifier template: ${id}`)
         const { locales, ...binding } = display
         assert.deepEqual(Object.keys(locales).sort(), Object.keys(value.templates).sort(), id)

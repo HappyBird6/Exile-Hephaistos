@@ -397,6 +397,55 @@ class CatalogReleaseCraftingTest {
             });
   }
 
+  /** 신규 장비군의 공개 대상은 65레벨부터 올바른 슬롯에서만 선택하고 저장할 수 있다. */
+  @Test
+  void revealsReleaseWeaponsOnlyOnTheMatchingSideAndPreservesTheChosenRoll() {
+    var config = new CatalogConfiguration();
+    var solar = config.itemCatalog(config.workbenchDefinitions());
+    var workbench =
+        config.workbenchService(
+            solar, config.workbenchSimulator(solar, config.craftingEngine(solar)));
+    for (var key :
+        List.of("rending-staff", "broadsword", "bastard-sword", "glass-shank", "basket-trap")) {
+      for (var level : List.of(64, 65)) {
+        var initial = workbench.initial(key, level).state();
+        var item =
+            new ItemState(
+                initial.snapshotId(),
+                initial.baseItemId(),
+                level,
+                ItemState.Rarity.RARE,
+                initial.implicits(),
+                List.of(),
+                Set.of());
+        var catalog = ManualRevealCatalog.enrich(workbench.simulator(item).catalog());
+        int candidates = 0;
+        for (var side : List.of(AffixType.PREFIX, AffixType.SUFFIX)) {
+          var abyss = AbyssCraftingState.from(item, catalog).addUnrevealed("slot", side, catalog);
+          var ids =
+              abyss.eligibleRevealIds("slot", catalog).stream()
+                  .filter(id -> catalog.find(id).orElseThrow().tags().contains("reveal_only"))
+                  .toList();
+          candidates += ids.size();
+          for (var id : ids) {
+            var definition = catalog.find(id).orElseThrow();
+            assertThat(definition.affixType()).isEqualTo(side);
+            assertThat(definition.weight()).isZero();
+            var values = new java.util.HashMap<String, Long>();
+            definition.stats().forEach(stat -> values.put(stat.id(), stat.max()));
+            var option = new ModifierInstance(id, values);
+            var stored = abyss.selectDirect("slot", option, catalog).storedItem();
+            assertThat(AbyssCraftingState.fromStoredItem(stored, catalog).storedItem().explicits())
+                .containsExactly(option);
+          }
+        }
+        assertThat(candidates)
+            .as("%s level %d", key, level)
+            .isEqualTo(level < 65 ? 0 : key.equals("rending-staff") ? 14 : 18);
+      }
+    }
+  }
+
   @Test
   void allTenWandsRevealOnlyTheNewDamageOverTimeOptionAndKeepOldStoredRolls() {
     var config = new CatalogConfiguration();

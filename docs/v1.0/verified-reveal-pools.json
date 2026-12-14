@@ -1,0 +1,5511 @@
+{
+  "source": {
+    "url": "https://beta.craftofexile.com/json/poe2/1.0.0.1/data.json?v=1797119469",
+    "retrievedAt": "2026-12-14T00:40:34+00:00",
+    "sha256": "645e5eddd46d1f8037bbf25691ec26df94aef1b65dae508b2a5997becdab14be"
+  },
+  "profiles": {
+    "One_Hand_Swords:54": {
+      "sources": {
+        "en": {
+          "url": "https://poe2db.tw/us/One_Hand_Swords#ModifiersCalc",
+          "retrievedAt": "2026-12-14T04:46:03+00:00",
+          "sha256": "d078c7ff195ce66c20ad9f1e497d33383e4ed8055fdec29997cb487a1dbbcba8"
+        },
+        "ko": {
+          "url": "https://poe2db.tw/kr/One_Hand_Swords#ModifiersCalc",
+          "retrievedAt": "2026-12-14T04:46:03+00:00",
+          "sha256": "a0f5a4991b1becbed4c307dbb477f90a21db71194d48c109858921cee6e9121e"
+        },
+        "es": {
+          "url": "https://poe2db.tw/sp/One_Hand_Swords#ModifiersCalc",
+          "retrievedAt": "2026-12-14T04:46:29+00:00",
+          "sha256": "0940c31e57593088876bc825883f6e022c9f9dd73eeabda6705115ce8f7ce6fa"
+        },
+        "ru": {
+          "url": "https://poe2db.tw/ru/One_Hand_Swords#ModifiersCalc",
+          "retrievedAt": "2026-12-14T04:46:03+00:00",
+          "sha256": "0184c2aca37d7a58c66979a659cd9f40d6422dd7522056cc4b0a1e1d64a2646c"
+        },
+        "th": {
+          "url": "https://poe2db.tw/th/One_Hand_Swords#ModifiersCalc",
+          "retrievedAt": "2026-12-14T04:46:03+00:00",
+          "sha256": "d0f724c3d462c7779cf18e56c233d83eb2ffd4d4d637b3c8194302a36bdab7fa"
+        },
+        "ja": {
+          "url": "https://poe2db.tw/jp/One_Hand_Swords#ModifiersCalc",
+          "retrievedAt": "2026-12-14T04:46:03+00:00",
+          "sha256": "630817a13370d4a3a7e9289cb43009db1ff41d8cc32d0a82df63d2ba7f95c614"
+        },
+        "zh-CN": {
+          "url": "https://poe2db.tw/cn/One_Hand_Swords#ModifiersCalc",
+          "retrievedAt": "2026-12-14T04:46:03+00:00",
+          "sha256": "65d14b68dcb095dc2da4c5faa9bca9248a4293e70f93c69c837d65b7bcab393d"
+        },
+        "zh-TW": {
+          "url": "https://poe2db.tw/tw/One_Hand_Swords#ModifiersCalc",
+          "retrievedAt": "2026-12-14T04:46:03+00:00",
+          "sha256": "583013ea98fcec9a09dacb5dd9a67d1480c9ac23907d84acee208b4546edf7f9"
+        }
+      },
+      "modifierRefs": [
+        "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+        "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+        "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+        "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+        "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+        "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+        "reveal:1.0:AbyssMod1HSwordUlamanPrefixSkillFromReadyStanceDamage",
+        "reveal:1.0:AbyssMod1HSwordUlamanPrefixDamagingAilmentMagnitude",
+        "reveal:1.0:AbyssMod1HSwordUlamanSuffixDamagingAilmentDuration",
+        "reveal:1.0:AbyssMod1HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+        "reveal:1.0:AbyssMod1HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+        "reveal:1.0:AbyssMod1HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+        "reveal:1.0:AbyssMod1HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+        "reveal:1.0:AbyssMod1HSwordAmanamuSuffixSurroundedAreaOfEffect",
+        "reveal:1.0:AbyssMod1HSwordKurgalPrefixChannelingSkillDamage",
+        "reveal:1.0:AbyssMod1HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+        "reveal:1.0:AbyssMod1HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+        "reveal:1.0:AbyssMod1HSwordKurgalSuffixBuriedBladeLimit"
+      ]
+    },
+    "Two_Hand_Swords:67": {
+      "sources": {
+        "en": {
+          "url": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+          "retrievedAt": "2026-12-14T04:46:04+00:00",
+          "sha256": "498df4259c090ca7fa55eebec4e41ddbc9c9f4dd9f8ff98ba7c6ea81bab9a59a"
+        },
+        "ko": {
+          "url": "https://poe2db.tw/kr/Two_Hand_Swords#ModifiersCalc",
+          "retrievedAt": "2026-12-14T04:46:03+00:00",
+          "sha256": "46a8337d2552275522f90817d4c9100bb29c429de464c50284c5946d062276d7"
+        },
+        "es": {
+          "url": "https://poe2db.tw/sp/Two_Hand_Swords#ModifiersCalc",
+          "retrievedAt": "2026-12-14T04:46:29+00:00",
+          "sha256": "971a82ae26d75016160f8aeb006a647a7b50bab9c216719dd7607f3068741b16"
+        },
+        "ru": {
+          "url": "https://poe2db.tw/ru/Two_Hand_Swords#ModifiersCalc",
+          "retrievedAt": "2026-12-14T04:46:04+00:00",
+          "sha256": "d402674349cef1aeaafb30dd6dc079377b5fa2e4ea188f5339b48e6b6dc44043"
+        },
+        "th": {
+          "url": "https://poe2db.tw/th/Two_Hand_Swords#ModifiersCalc",
+          "retrievedAt": "2026-12-14T04:46:04+00:00",
+          "sha256": "dabe7fcee40a750f28de743a505107348955510e09848fb5ec3f786a4a991396"
+        },
+        "ja": {
+          "url": "https://poe2db.tw/jp/Two_Hand_Swords#ModifiersCalc",
+          "retrievedAt": "2026-12-14T04:46:04+00:00",
+          "sha256": "e346aa2a48880481e7d77d42e90fee2683333daa67e950283eaf7bd2edf8d21e"
+        },
+        "zh-CN": {
+          "url": "https://poe2db.tw/cn/Two_Hand_Swords#ModifiersCalc",
+          "retrievedAt": "2026-12-14T04:46:04+00:00",
+          "sha256": "c415fb52c226e3ff11ee0efa5e15aec952c4e0225241c53daca461ea6d2e37cb"
+        },
+        "zh-TW": {
+          "url": "https://poe2db.tw/tw/Two_Hand_Swords#ModifiersCalc",
+          "retrievedAt": "2026-12-14T04:46:04+00:00",
+          "sha256": "d5ce6d6465cc6b6302af9b51e9071d8d63b780749e71942d9b505079748fa947"
+        }
+      },
+      "modifierRefs": [
+        "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+        "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+        "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+        "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+        "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+        "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+        "reveal:1.0:AbyssMod2HSwordUlamanPrefixSkillFromReadyStanceDamage",
+        "reveal:1.0:AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude",
+        "reveal:1.0:AbyssMod2HSwordUlamanSuffixDamagingAilmentDuration",
+        "reveal:1.0:AbyssMod2HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+        "reveal:1.0:AbyssMod2HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+        "reveal:1.0:AbyssMod2HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+        "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+        "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSurroundedAreaOfEffect",
+        "reveal:1.0:AbyssMod2HSwordKurgalPrefixChannelingSkillDamage",
+        "reveal:1.0:AbyssMod2HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+        "reveal:1.0:AbyssMod2HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+        "reveal:1.0:AbyssMod2HSwordKurgalSuffixBuriedBladeLimit"
+      ]
+    },
+    "Daggers:51": {
+      "sources": {
+        "en": {
+          "url": "https://poe2db.tw/us/Daggers#ModifiersCalc",
+          "retrievedAt": "2026-12-14T04:46:04+00:00",
+          "sha256": "9babd86c87548898e56809e2296636a1b59afc1fa0b5907a8e040e8fd1f5ae5c"
+        },
+        "ko": {
+          "url": "https://poe2db.tw/kr/Daggers#ModifiersCalc",
+          "retrievedAt": "2026-12-14T04:46:04+00:00",
+          "sha256": "d6b2b01cf658add47aa7a3fe2d4cdf3150ac22e11db7ba91c06e333fe49c5b96"
+        },
+        "es": {
+          "url": "https://poe2db.tw/sp/Daggers#ModifiersCalc",
+          "retrievedAt": "2026-12-14T04:46:29+00:00",
+          "sha256": "0bbf5684656c8a0377436fca137c0f6ef4bcd9d394584a8e1aa55e57278e66fa"
+        },
+        "ru": {
+          "url": "https://poe2db.tw/ru/Daggers#ModifiersCalc",
+          "retrievedAt": "2026-12-14T04:46:05+00:00",
+          "sha256": "2c7ec721b787929e08e739f0da43bd11316a4d853fad5165b5f9bf21624a1bc3"
+        },
+        "th": {
+          "url": "https://poe2db.tw/th/Daggers#ModifiersCalc",
+          "retrievedAt": "2026-12-14T04:46:05+00:00",
+          "sha256": "5df32a58bffecc36f995e560ebd47d4a8f940ccbc3b73a4b0e57f0402f754e1e"
+        },
+        "ja": {
+          "url": "https://poe2db.tw/jp/Daggers#ModifiersCalc",
+          "retrievedAt": "2026-12-14T04:46:05+00:00",
+          "sha256": "ad704014b3ded67ed17a4d31ffa68444714667c5cf173c73d61919d310f85a91"
+        },
+        "zh-CN": {
+          "url": "https://poe2db.tw/cn/Daggers#ModifiersCalc",
+          "retrievedAt": "2026-12-14T04:46:05+00:00",
+          "sha256": "00a712eaa7d909a5282594cca124a95f83c5d798ec02b55c0fbc17acceb528ea"
+        },
+        "zh-TW": {
+          "url": "https://poe2db.tw/tw/Daggers#ModifiersCalc",
+          "retrievedAt": "2026-12-14T04:46:05+00:00",
+          "sha256": "3f38c97be9e9ebed0a99e002423cbac2372f842efa6ed45c71981fe9edfee2b1"
+        }
+      },
+      "modifierRefs": [
+        "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+        "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+        "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+        "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+        "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+        "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+        "reveal:1.0:AbyssModDaggerUlamanPrefixAmbushingSkillDamage",
+        "reveal:1.0:AbyssModDaggerUlamanPrefixDaggerChanceToDoubleProjectiles",
+        "reveal:1.0:AbyssModDaggerUlamanSuffixDaggerMeleeStrikeRange",
+        "reveal:1.0:AbyssModDaggerUlamanSuffixMaximumDarkness",
+        "reveal:1.0:AbyssModDaggerAmanamuPrefixImpaleEffect",
+        "reveal:1.0:AbyssModDaggerAmanamuPrefixRemnantEffect",
+        "reveal:1.0:AbyssModDaggerAmanamuSuffixMaximumImpales",
+        "reveal:1.0:AbyssModDaggerAmanamuSuffixAdditionalRemnantChance",
+        "reveal:1.0:AbyssModDaggerKurgalPrefixDamageWithShades",
+        "reveal:1.0:AbyssModDaggerKurgalPrefixShadeLife",
+        "reveal:1.0:AbyssModDaggerKurgalSuffixShadeDuration",
+        "reveal:1.0:AbyssModDaggerKurgalSuffixShadeLimit"
+      ]
+    },
+    "Traps:107": {
+      "sources": {
+        "en": {
+          "url": "https://poe2db.tw/us/Traps#ModifiersCalc",
+          "retrievedAt": "2026-12-14T04:46:05+00:00",
+          "sha256": "e82019b5b4f39b5d64ff7eca1e6a6044f8d1111495e79ba0e9702b1d78e16ed9"
+        },
+        "ko": {
+          "url": "https://poe2db.tw/kr/Traps#ModifiersCalc",
+          "retrievedAt": "2026-12-14T04:46:05+00:00",
+          "sha256": "cd95464d5dfd9d1db05c9c7ccf715beee6dd398ca181bafc373cd2915b6c9625"
+        },
+        "es": {
+          "url": "https://poe2db.tw/sp/Traps#ModifiersCalc",
+          "retrievedAt": "2026-12-14T04:46:29+00:00",
+          "sha256": "c3fecc08637c249f0b7df49f512129b54781f6015502a4dfc0d074695e8770bf"
+        },
+        "ru": {
+          "url": "https://poe2db.tw/ru/Traps#ModifiersCalc",
+          "retrievedAt": "2026-12-14T04:46:06+00:00",
+          "sha256": "658f07dab6c43f7c731243638cd9806b81d8371f5f6c154ab4a8a7373c249eda"
+        },
+        "th": {
+          "url": "https://poe2db.tw/th/Traps#ModifiersCalc",
+          "retrievedAt": "2026-12-14T04:46:06+00:00",
+          "sha256": "cb45edd547318a9d670808bc536b2666995691ce32d83e0f860019ffeac8cc05"
+        },
+        "ja": {
+          "url": "https://poe2db.tw/jp/Traps#ModifiersCalc",
+          "retrievedAt": "2026-12-14T04:46:05+00:00",
+          "sha256": "4aa6ece897b579a3b0cc286b178e563a06b504fc9a8b830bc02b65e2f4734ed8"
+        },
+        "zh-CN": {
+          "url": "https://poe2db.tw/cn/Traps#ModifiersCalc",
+          "retrievedAt": "2026-12-14T04:46:05+00:00",
+          "sha256": "8b01447022c9a3085cf03adeb90d06adf392719b5e26e360a95e62056fcf3f8c"
+        },
+        "zh-TW": {
+          "url": "https://poe2db.tw/tw/Traps#ModifiersCalc",
+          "retrievedAt": "2026-12-14T04:46:05+00:00",
+          "sha256": "9f72af89809eea171cfa1752ddec3bc810c66fb12b8417f23382ad5a7a9bd42b"
+        }
+      },
+      "modifierRefs": [
+        "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+        "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+        "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+        "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+        "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+        "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+        "reveal:1.0:AbyssModTrapUlamanPrefixTrapSurpassingRearmChance",
+        "reveal:1.0:AbyssModTrapUlamanPrefixDamagingAilmentMagnitude",
+        "reveal:1.0:AbyssModTrapUlamanSuffixTrapLimit",
+        "reveal:1.0:AbyssModTrapUlamanSuffixAmbushingSkillCriticalHitChance",
+        "reveal:1.0:AbyssModTrapAmanamuPrefixImpaleEffect",
+        "reveal:1.0:AbyssModTrapAmanamuPrefixAdditionalImpaleExtractionSurpassingChance",
+        "reveal:1.0:AbyssModTrapAmanamuSuffixMaximumImpales",
+        "reveal:1.0:AbyssModTrapAmanamuSuffixAmbushingSkillImmobilisationBuildup",
+        "reveal:1.0:AbyssModTrapKurgalPrefixAdditionalTrapCooldown",
+        "reveal:1.0:AbyssModTrapKurgalPrefixHazardAreaOfEffect",
+        "reveal:1.0:AbyssModTrapKurgalSuffixHazardImmobilisationBuildup",
+        "reveal:1.0:AbyssModTrapKurgalSuffixTrapCooldownRecoveryRate"
+      ]
+    },
+    "Staves:64": {
+      "sources": {
+        "en": {
+          "url": "https://poe2db.tw/us/Staves#ModifiersCalc",
+          "retrievedAt": "2026-12-14T02:04:10+00:00",
+          "sha256": "09268d88d4bb78234c99e82315b553966eeda50c419840d875e1a01911d2c951"
+        },
+        "ko": {
+          "url": "https://poe2db.tw/kr/Staves#ModifiersCalc",
+          "retrievedAt": "2026-12-14T02:10:35+00:00",
+          "sha256": "0c13f96379a36966eed9f1b25e2e5c92c8be079b8ef35b0577229517a32290b2"
+        },
+        "es": {
+          "url": "https://poe2db.tw/sp/Staves#ModifiersCalc",
+          "retrievedAt": "2026-12-14T02:10:35+00:00",
+          "sha256": "32ff9a20a7c25a464bdb4d197278ce250b96cd63db3acf97b45f7414eb1be495"
+        },
+        "ru": {
+          "url": "https://poe2db.tw/ru/Staves#ModifiersCalc",
+          "retrievedAt": "2026-12-14T02:10:35+00:00",
+          "sha256": "70f9fd3fc5982a378b5f6e71dc3a5a2d965cef3c841f7f8c9c08e66485087f91"
+        },
+        "th": {
+          "url": "https://poe2db.tw/th/Staves#ModifiersCalc",
+          "retrievedAt": "2026-12-14T02:10:35+00:00",
+          "sha256": "6abf33cfb124e0735ce186c38aa3b43c64630dd9118e72ea339e563be75cad68"
+        },
+        "ja": {
+          "url": "https://poe2db.tw/jp/Staves#ModifiersCalc",
+          "retrievedAt": "2026-12-14T02:10:35+00:00",
+          "sha256": "a36f31497becc25674a383efd9e62fdc10435d5619cebe7671c334695d01142c"
+        },
+        "zh-CN": {
+          "url": "https://poe2db.tw/cn/Staves#ModifiersCalc",
+          "retrievedAt": "2026-12-14T02:10:35+00:00",
+          "sha256": "84cad16e36256189561a5034f16ed7fd3c85d97920120bf5f4717f33fa26622f"
+        },
+        "zh-TW": {
+          "url": "https://poe2db.tw/tw/Staves#ModifiersCalc",
+          "retrievedAt": "2026-12-14T02:10:35+00:00",
+          "sha256": "c19f1a5ad4f38380a83c47bd51890d40f57e8bfb3ac87b025583725cece3a13f"
+        }
+      },
+      "modifierRefs": [
+        "reveal:1.0:AbyssModStaffUlamanPrefixSpellDamagePer100MaximumLife",
+        "reveal:1.0:AbyssModStaffUlamanPrefixMagnitudeOfDamagingAilments",
+        "reveal:1.0:AbyssModStaffUlamanSuffixCastSpeedWhileLowLife",
+        "reveal:1.0:AbyssModStaffUlamanSuffixChanceForSpellsToFireTwoAdditionalProjectiles",
+        "reveal:1.0:AbyssModStaffAmanamuPrefixMoreSpellDamageWithSpellsThatCostLife",
+        "reveal:1.0:AbyssModStaffAmanamuPrefixFlatSpirit",
+        "reveal:1.0:AbyssModStaffAmanamuPrefixDamageAsChaos",
+        "reveal:1.0:AbyssModStaffAmanamuSuffixSpellManaCostConvertedToLifeCost",
+        "reveal:1.0:AbyssModStaffAmanamuSuffixArchonDuration",
+        "reveal:1.0:AbyssModStaffAmanamuSuffixBlockChance",
+        "reveal:1.0:AbyssModStaffKurgalPrefixSpellDamagePer100MaximumMana",
+        "reveal:1.0:AbyssModStaffKurgalPrefixMaximumInfusions",
+        "reveal:1.0:AbyssModStaffKurgalSuffixArchonCooldownRecovery",
+        "reveal:1.0:AbyssModStaffKurgalSuffixPuppetMasterStacks"
+      ]
+    }
+  },
+  "definitions": {
+    "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration": {
+      "definition": {
+        "id": "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+        "name": "Ulaman's",
+        "layer": "EXPLICIT",
+        "affixType": "PREFIX",
+        "familyIds": [
+          "LightningResistancePenetration"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "Hits with this Weapon Penetrate (15—25)% Lightning Resistance",
+        "stats": [
+          {
+            "id": "local_lightning_penetration_%",
+            "min": 15,
+            "max": 25
+          }
+        ],
+        "tags": [
+          "elemental_damage",
+          "unveiled_mod",
+          "ulaman_mod",
+          "damage",
+          "elemental",
+          "lightning",
+          "attack",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/One_Hand_Swords#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(15—25)"
+        ],
+        "valueStats": [
+          {
+            "id": "local_lightning_penetration_%",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "Ulaman's",
+            "template": "Hits with this Weapon Penetrate {v0}% Lightning Resistance"
+          },
+          "ko": {
+            "name": "울라만의",
+            "template": "이 무기로 명중 시 {v0}%의 번개 저항 관통"
+          },
+          "es": {
+            "name": "de Ulaman",
+            "template": "Los impactos con esta arma penetran el {v0}% de la resistencia al rayo"
+          },
+          "ru": {
+            "name": "Усиленный Уламаном",
+            "template": "Удары этим оружием пробивают {v0}% сопротивления молнии"
+          },
+          "th": {
+            "name": "Ulaman's",
+            "template": "การปะทะด้วยอาวุธนี้ เจาะต้านทาน สายฟ้า {v0}%"
+          },
+          "ja": {
+            "name": "ウラマンによる",
+            "template": "この武器によるヒットは{v0}%の雷耐性を貫通する"
+          },
+          "zh-CN": {
+            "name": "乌拉曼的",
+            "template": "使用该武器击中时穿透 {v0}% 的闪电抗性"
+          },
+          "zh-TW": {
+            "name": "烏拉曼的",
+            "template": "以此武器造成的擊中會穿透{v0}%閃電抗性"
+          }
+        },
+        "sourceCode": "AbyssModGenWeaponUlamanPrefixLightningPenetration"
+      }
+    },
+    "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife": {
+      "definition": {
+        "id": "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+        "name": "of Ulaman",
+        "layer": "EXPLICIT",
+        "affixType": "SUFFIX",
+        "familyIds": [
+          "LifeCost"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "(15—20)% of Skill Mana Costs Converted to Life Costs",
+        "stats": [
+          {
+            "id": "base_skill_cost_life_instead_of_mana_%",
+            "min": 15,
+            "max": 20
+          }
+        ],
+        "tags": [
+          "resource",
+          "unveiled_mod",
+          "ulaman_mod",
+          "life",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/One_Hand_Swords#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(15—20)"
+        ],
+        "valueStats": [
+          {
+            "id": "base_skill_cost_life_instead_of_mana_%",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "of Ulaman",
+            "template": "{v0}% of Skill Mana Costs Converted to Life Costs"
+          },
+          "ko": {
+            "name": "- 울라만",
+            "template": "스킬의 마나 소모의 {v0}%가 생명력 소모로 전환"
+          },
+          "es": {
+            "name": "de Ulaman",
+            "template": "El {v0}% de los costos de maná de las habilidades se convierte en costos de vida"
+          },
+          "ru": {
+            "name": "Уламана",
+            "template": "{v0}% стоимости умений в мане берется из здоровья"
+          },
+          "th": {
+            "name": "of Ulaman",
+            "template": "แปลง ค่าใช้งานมานาของสกิล {v0}% เป็น ค่าใช้งานพลังชีวิต"
+          },
+          "ja": {
+            "name": "ウラマンの",
+            "template": "スキルのマナコストの{v0}%がライフコストに変換される"
+          },
+          "zh-CN": {
+            "name": "乌拉曼之",
+            "template": "技能的魔力消耗的 {v0}% 转化为生命消耗"
+          },
+          "zh-TW": {
+            "name": "烏拉曼之",
+            "template": "{v0}%技能魔力消耗轉換為生命消耗"
+          }
+        },
+        "sourceCode": "AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife"
+      }
+    },
+    "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration": {
+      "definition": {
+        "id": "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+        "name": "Amanamu's",
+        "layer": "EXPLICIT",
+        "affixType": "PREFIX",
+        "familyIds": [
+          "FireResistancePenetration"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "Hits with this Weapon Penetrate (15—25)% Fire Resistance",
+        "stats": [
+          {
+            "id": "local_fire_penetration_%",
+            "min": 15,
+            "max": 25
+          }
+        ],
+        "tags": [
+          "elemental_damage",
+          "unveiled_mod",
+          "amanamu_mod",
+          "damage",
+          "elemental",
+          "fire",
+          "attack",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/One_Hand_Swords#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(15—25)"
+        ],
+        "valueStats": [
+          {
+            "id": "local_fire_penetration_%",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "Amanamu's",
+            "template": "Hits with this Weapon Penetrate {v0}% Fire Resistance"
+          },
+          "ko": {
+            "name": "아마나무의",
+            "template": "이 무기로 명중 시 {v0}%의 화염 저항 관통"
+          },
+          "es": {
+            "name": "de Amanamu",
+            "template": "Los impactos con esta arma penetran el {v0}% de la resistencia al fuego"
+          },
+          "ru": {
+            "name": "Усиленный Аманаму",
+            "template": "Удары этим оружием пробивают {v0}% сопротивления огню"
+          },
+          "th": {
+            "name": "Amanamu's",
+            "template": "การปะทะด้วยอาวุธนี้ เจาะต้านทาน ไฟ {v0}%"
+          },
+          "ja": {
+            "name": "アマナムによる",
+            "template": "この武器によるヒットは{v0}%の火耐性を貫通する"
+          },
+          "zh-CN": {
+            "name": "阿曼娜姆的",
+            "template": "使用该武器击中时穿透 {v0}% 的火焰抗性"
+          },
+          "zh-TW": {
+            "name": "阿姆那姆的",
+            "template": "以此武器造成的擊中會穿透{v0}%火焰抗性"
+          }
+        },
+        "sourceCode": "AbyssModGenWeaponAmanamuPrefixFirePenetration"
+      }
+    },
+    "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency": {
+      "definition": {
+        "id": "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+        "name": "of Amanamu",
+        "layer": "EXPLICIT",
+        "affixType": "SUFFIX",
+        "familyIds": [
+          "SpiritReservationEfficiency"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "(5—10)% increased Spirit Reservation Efficiency of Skills",
+        "stats": [
+          {
+            "id": "base_spirit_reservation_efficiency_+%",
+            "min": 5,
+            "max": 10
+          }
+        ],
+        "tags": [
+          "unveiled_mod",
+          "amanamu_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/One_Hand_Swords#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(5—10)"
+        ],
+        "valueStats": [
+          {
+            "id": "base_spirit_reservation_efficiency_+%",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "of Amanamu",
+            "template": "{v0}% increased Spirit Reservation Efficiency of Skills"
+          },
+          "ko": {
+            "name": "- 아마나무",
+            "template": "스킬의 정신력 점유 효율 {v0}% 증가"
+          },
+          "es": {
+            "name": "de Amanamu",
+            "template": "Eficiencia de la reserva de espíritu de las habilidades aumentada un {v0}%"
+          },
+          "ru": {
+            "name": "Аманаму",
+            "template": "{v0}% увеличение эффективности удержания духа умениями"
+          },
+          "th": {
+            "name": "of Amanamu",
+            "template": "ลดประสิทธิภาพการสำรองพลังวิญญาณของ สกิล {v0}%"
+          },
+          "ja": {
+            "name": "アマナムの",
+            "template": "スキルのスピリットリザーブ効率が{v0}%増加する"
+          },
+          "zh-CN": {
+            "name": "阿曼娜姆之",
+            "template": "技能的精魂保留效能提高 {v0}%"
+          },
+          "zh-TW": {
+            "name": "阿姆那姆之",
+            "template": "技能增加{v0}%精魂保留效用"
+          }
+        },
+        "sourceCode": "AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency"
+      }
+    },
+    "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration": {
+      "definition": {
+        "id": "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+        "name": "Kurgal's",
+        "layer": "EXPLICIT",
+        "affixType": "PREFIX",
+        "familyIds": [
+          "ColdResistancePenetration"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "Hits with this Weapon Penetrate (15—25)% Cold Resistance",
+        "stats": [
+          {
+            "id": "local_cold_penetration_%",
+            "min": 15,
+            "max": 25
+          }
+        ],
+        "tags": [
+          "elemental_damage",
+          "unveiled_mod",
+          "kurgal_mod",
+          "damage",
+          "elemental",
+          "cold",
+          "attack",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/One_Hand_Swords#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(15—25)"
+        ],
+        "valueStats": [
+          {
+            "id": "local_cold_penetration_%",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "Kurgal's",
+            "template": "Hits with this Weapon Penetrate {v0}% Cold Resistance"
+          },
+          "ko": {
+            "name": "쿠르갈의",
+            "template": "이 무기로 명중 시 {v0}%의 냉기 저항 관통"
+          },
+          "es": {
+            "name": "de Kurgal",
+            "template": "Los impactos con esta arma penetran el {v0}% de la resistencia al hielo"
+          },
+          "ru": {
+            "name": "Усиленный Каргалом",
+            "template": "Удары этим оружием пробивают {v0}% сопротивления холоду"
+          },
+          "th": {
+            "name": "Kurgal's",
+            "template": "การปะทะด้วยอาวุธนี้ เจาะต้านทาน น้ำแข็ง {v0}%"
+          },
+          "ja": {
+            "name": "クルガルによる",
+            "template": "この武器によるヒットは{v0}%の冷気耐性を貫通する"
+          },
+          "zh-CN": {
+            "name": "古加尔的",
+            "template": "使用该武器击中时穿透 {v0}% 的冰霜抗性"
+          },
+          "zh-TW": {
+            "name": "柯戈的",
+            "template": "以此武器造成的擊中會穿透{v0}%冰冷抗性"
+          }
+        },
+        "sourceCode": "AbyssModGenWeaponKurgalPrefixColdPenetration"
+      }
+    },
+    "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency": {
+      "definition": {
+        "id": "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+        "name": "of Kurgal",
+        "layer": "EXPLICIT",
+        "affixType": "SUFFIX",
+        "familyIds": [
+          "ManaCostEfficiency"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "(8—15)% increased Cost Efficiency of Attacks",
+        "stats": [
+          {
+            "id": "base_attack_skill_cost_efficiency_+%",
+            "min": 8,
+            "max": 15
+          }
+        ],
+        "tags": [
+          "unveiled_mod",
+          "kurgal_mod",
+          "attack",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/One_Hand_Swords#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(8—15)"
+        ],
+        "valueStats": [
+          {
+            "id": "base_attack_skill_cost_efficiency_+%",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "of Kurgal",
+            "template": "{v0}% increased Cost Efficiency of Attacks"
+          },
+          "ko": {
+            "name": "- 쿠르갈",
+            "template": "공격의 소모 효율 {v0}% 증가"
+          },
+          "es": {
+            "name": "de Kurgal",
+            "template": "Eficiencia del costo de los ataques aumentada un {v0}%"
+          },
+          "ru": {
+            "name": "Каргала",
+            "template": "{v0}% увеличение эффективности расхода ресурсов атаками"
+          },
+          "th": {
+            "name": "of Kurgal",
+            "template": "เพิ่มประสิทธิภาพการใช้งานของ การโจมตี {v0}%"
+          },
+          "ja": {
+            "name": "クルガルの",
+            "template": "アタックのコスト効率が{v0}%増加する"
+          },
+          "zh-CN": {
+            "name": "古加尔之",
+            "template": "攻击的消耗效能提高 {v0}%"
+          },
+          "zh-TW": {
+            "name": "柯戈之",
+            "template": "增加{v0}%攻擊消耗效用"
+          }
+        },
+        "sourceCode": "AbyssModGenWeaponKurgalSuffixAttackCostEfficiency"
+      }
+    },
+    "reveal:1.0:AbyssMod1HSwordUlamanPrefixSkillFromReadyStanceDamage": {
+      "definition": {
+        "id": "reveal:1.0:AbyssMod1HSwordUlamanPrefixSkillFromReadyStanceDamage",
+        "name": "Ulaman's",
+        "layer": "EXPLICIT",
+        "affixType": "PREFIX",
+        "familyIds": [
+          "ReadyStanceDamage"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "(60—79)% increased Damage if you have used a skill from Ready Stance Recently",
+        "stats": [
+          {
+            "id": "damage_+%_if_you_have_used_a_skill_from_readied_stance_recently",
+            "min": 60,
+            "max": 79
+          }
+        ],
+        "tags": [
+          "damage",
+          "attack",
+          "unveiled_mod",
+          "ulaman_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/One_Hand_Swords#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(60—79)"
+        ],
+        "valueStats": [
+          {
+            "id": "damage_+%_if_you_have_used_a_skill_from_readied_stance_recently",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "Ulaman's",
+            "template": "{v0}% increased Damage if you have used a skill from Ready Stance Recently"
+          },
+          "ko": {
+            "name": "울라만의",
+            "template": "최근 4초 이내 준비 태세에서 스킬을 사용한 경우 피해 {v0}% 증가"
+          },
+          "es": {
+            "name": "de Ulaman",
+            "template": "Daño aumentado un {v0}% si has usado una habilidad desde la postura preparada recientemente"
+          },
+          "ru": {
+            "name": "Усиленный Уламаном",
+            "template": "{v0}% увеличение урона, если недавно вы использовали умение с оружием наизготовку"
+          },
+          "th": {
+            "name": "Ulaman's",
+            "template": "เพิ่มความเสียหาย {v0}% หากคุณใช้สกิลจากกระบวนท่าพร้อมรบมาเร็วๆ นี้"
+          },
+          "ja": {
+            "name": "ウラマンによる",
+            "template": "直近レディスタンスでスキルを使用していればダメージが{v0}%増加する"
+          },
+          "zh-CN": {
+            "name": "乌拉曼的",
+            "template": "若你近期在准备姿态下使用过技能，伤害提高 {v0}%"
+          },
+          "zh-TW": {
+            "name": "烏拉曼的",
+            "template": "若你近期從準備姿態下使用過技能，增加{v0}%傷害"
+          }
+        },
+        "sourceCode": "AbyssMod1HSwordUlamanPrefixSkillFromReadyStanceDamage"
+      }
+    },
+    "reveal:1.0:AbyssMod1HSwordUlamanPrefixDamagingAilmentMagnitude": {
+      "definition": {
+        "id": "reveal:1.0:AbyssMod1HSwordUlamanPrefixDamagingAilmentMagnitude",
+        "name": "Ulaman's",
+        "layer": "EXPLICIT",
+        "affixType": "PREFIX",
+        "familyIds": [
+          "AilmentEffect"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "(30—42)% increased Magnitude of Damaging Ailments you inflict",
+        "stats": [
+          {
+            "id": "base_damaging_ailment_effect_+%",
+            "min": 30,
+            "max": 42
+          }
+        ],
+        "tags": [
+          "ailment",
+          "unveiled_mod",
+          "ulaman_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/One_Hand_Swords#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(30—42)"
+        ],
+        "valueStats": [
+          {
+            "id": "base_damaging_ailment_effect_+%",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "Ulaman's",
+            "template": "{v0}% increased Magnitude of Damaging Ailments you inflict"
+          },
+          "ko": {
+            "name": "울라만의",
+            "template": "플레이어가 유발하는 피해를 주는 상태 이상의 강도 {v0}% 증가"
+          },
+          "es": {
+            "name": "de Ulaman",
+            "template": "Magnitud de los estados alterados dañinos que aplicas aumentada un {v0}%"
+          },
+          "ru": {
+            "name": "Усиленный Уламаном",
+            "template": "{v0}% увеличение силы накладываемых вами наносящих урон состояний"
+          },
+          "th": {
+            "name": "Ulaman's",
+            "template": "เพิ่มจำนวนค่าของ สถานะเจ็บป่วยมีความเสียหาย ที่คุณสร้าง {v0}%"
+          },
+          "ja": {
+            "name": "ウラマンによる",
+            "template": "プレイヤーが付与したダメージ性状態異常の強度が{v0}%増加する"
+          },
+          "zh-CN": {
+            "name": "乌拉曼的",
+            "template": "你造成的伤害性异常状态强度提高 {v0}%"
+          },
+          "zh-TW": {
+            "name": "烏拉曼的",
+            "template": "增加{v0}%你所施加之傷害型異常狀態的幅度"
+          }
+        },
+        "sourceCode": "AbyssMod1HSwordUlamanPrefixDamagingAilmentMagnitude"
+      }
+    },
+    "reveal:1.0:AbyssMod1HSwordUlamanSuffixDamagingAilmentDuration": {
+      "definition": {
+        "id": "reveal:1.0:AbyssMod1HSwordUlamanSuffixDamagingAilmentDuration",
+        "name": "of Ulaman",
+        "layer": "EXPLICIT",
+        "affixType": "SUFFIX",
+        "familyIds": [
+          "DamagingAilmentDuration"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "(12—22)% increased Duration of Damaging Ailments on Enemies",
+        "stats": [
+          {
+            "id": "damaging_ailment_duration_+%",
+            "min": 12,
+            "max": 22
+          }
+        ],
+        "tags": [
+          "ailment",
+          "unveiled_mod",
+          "ulaman_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/One_Hand_Swords#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(12—22)"
+        ],
+        "valueStats": [
+          {
+            "id": "damaging_ailment_duration_+%",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "of Ulaman",
+            "template": "{v0}% increased Duration of Damaging Ailments on Enemies"
+          },
+          "ko": {
+            "name": "- 울라만",
+            "template": "적에게 적용되는 피해를 주는 상태 이상의 지속시간 {v0}% 증가"
+          },
+          "es": {
+            "name": "de Ulaman",
+            "template": "Duración de los estados alterados en los enemigos aumentada un {v0}%"
+          },
+          "ru": {
+            "name": "Уламана",
+            "template": "{v0}% увеличение длительности наносящих урон состояний на врагах"
+          },
+          "th": {
+            "name": "of Ulaman",
+            "template": "เพิ่มระยะเวลาของ สถานะเจ็บป่วยมีความเสียหาย ต่อศัตรู {v0}%"
+          },
+          "ja": {
+            "name": "ウラマンの",
+            "template": "敵に付与したダメージ性状態異常の持続時間が{v0}%増加する"
+          },
+          "zh-CN": {
+            "name": "乌拉曼之",
+            "template": "敌人受到伤害性异常状态的持续时间延长 {v0}%"
+          },
+          "zh-TW": {
+            "name": "烏拉曼之",
+            "template": "增加{v0}%敵人身上的傷害型異常狀態持續時間"
+          }
+        },
+        "sourceCode": "AbyssMod1HSwordUlamanSuffixDamagingAilmentDuration"
+      }
+    },
+    "reveal:1.0:AbyssMod1HSwordUlamanSuffixReadyStanceMovementPenaltyReduction": {
+      "definition": {
+        "id": "reveal:1.0:AbyssMod1HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+        "name": "of Ulaman",
+        "layer": "EXPLICIT",
+        "affixType": "SUFFIX",
+        "familyIds": [
+          "ReadyStanceMovementPenalty"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "(14—22)% increased Movement Speed Penalty while Readied",
+        "stats": [
+          {
+            "id": "movement_speed_penalty_+%_while_performing_ready_stance",
+            "min": 14,
+            "max": 22
+          }
+        ],
+        "tags": [
+          "speed",
+          "unveiled_mod",
+          "ulaman_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/One_Hand_Swords#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(14—22)"
+        ],
+        "valueStats": [
+          {
+            "id": "movement_speed_penalty_+%_while_performing_ready_stance",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "of Ulaman",
+            "template": "{v0}% increased Movement Speed Penalty while Readied"
+          },
+          "ko": {
+            "name": "- 울라만",
+            "template": "이동 중 준비 태세 사용 시 적용되는 이동 속도 페널티 {v0}% 증가"
+          },
+          "es": {
+            "name": "de Ulaman",
+            "template": "Penalización de la velocidad de movimiento aumentada un {v0}% al usar la postura preparada mientras te mueves"
+          },
+          "ru": {
+            "name": "Уламана",
+            "template": "{v0}% увеличение штрафа к скорости передвижения с оружием наизготовку"
+          },
+          "th": {
+            "name": "of Ulaman",
+            "template": "เพิ่มการสูญเสีย ความเร็วการเคลื่อนที่ {v0}% เมื่อใช้กระบวนท่าพร้อมรบขณะเคลื่อนที่"
+          },
+          "ja": {
+            "name": "ウラマンの",
+            "template": "移動中にレディスタンス状態で使用することによる移動スピードペナルティが{v0}%増加する"
+          },
+          "zh-CN": {
+            "name": "乌拉曼之",
+            "template": "移动时使用预备姿态的移动速度惩罚提高 {v0}%"
+          },
+          "zh-TW": {
+            "name": "烏拉曼之",
+            "template": "增加{v0}%在準備姿態下移動的移動速度懲罰"
+          }
+        },
+        "sourceCode": "AbyssMod1HSwordUlamanSuffixReadyStanceMovementPenaltyReduction"
+      }
+    },
+    "reveal:1.0:AbyssMod1HSwordAmanamuPrefixAttackDamageWhileSurrounded": {
+      "definition": {
+        "id": "reveal:1.0:AbyssMod1HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+        "name": "Amanamu's",
+        "layer": "EXPLICIT",
+        "affixType": "PREFIX",
+        "familyIds": [
+          "AttackDamageWhileSurrounded"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "(60—79)% increased Attack Damage while Surrounded",
+        "stats": [
+          {
+            "id": "attack_damage_+%_while_surrounded",
+            "min": 60,
+            "max": 79
+          }
+        ],
+        "tags": [
+          "damage",
+          "attack",
+          "unveiled_mod",
+          "amanamu_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/One_Hand_Swords#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(60—79)"
+        ],
+        "valueStats": [
+          {
+            "id": "attack_damage_+%_while_surrounded",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "Amanamu's",
+            "template": "{v0}% increased Attack Damage while Surrounded"
+          },
+          "ko": {
+            "name": "아마나무의",
+            "template": "포위당한 동안 공격 피해 {v0}% 증가"
+          },
+          "es": {
+            "name": "de Amanamu",
+            "template": "Daño de ataques aumentado un {v0}% mientras estés rodeado"
+          },
+          "ru": {
+            "name": "Усиленный Аманаму",
+            "template": "{v0}% увеличение урона от атак в окружении"
+          },
+          "th": {
+            "name": "Amanamu's",
+            "template": "เพิ่มความเสียหาย โจมตี {v0}% ขณะที่ ถูกล้อมรอบ"
+          },
+          "ja": {
+            "name": "アマナムによる",
+            "template": "包囲されている間アタックダメージが{v0}%増加する"
+          },
+          "zh-CN": {
+            "name": "阿曼娜姆的",
+            "template": "被包围时攻击伤害提高 {v0}%"
+          },
+          "zh-TW": {
+            "name": "阿姆那姆的",
+            "template": "被包圍時，增加{v0}%攻擊傷害"
+          }
+        },
+        "sourceCode": "AbyssMod1HSwordAmanamuPrefixAttackDamageWhileSurrounded"
+      }
+    },
+    "reveal:1.0:AbyssMod1HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect": {
+      "definition": {
+        "id": "reveal:1.0:AbyssMod1HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+        "name": "Amanamu's",
+        "layer": "EXPLICIT",
+        "affixType": "PREFIX",
+        "familyIds": [
+          "AreaOfEffect"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "Skills used while Readied have (7—15)% increased Area of Effect",
+        "stats": [
+          {
+            "id": "skill_area_of_effect_+%_if_used_from_readied",
+            "min": 7,
+            "max": 15
+          }
+        ],
+        "tags": [
+          "unveiled_mod",
+          "amanamu_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/One_Hand_Swords#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(7—15)"
+        ],
+        "valueStats": [
+          {
+            "id": "skill_area_of_effect_+%_if_used_from_readied",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "Amanamu's",
+            "template": "Skills used while Readied have {v0}% increased Area of Effect"
+          },
+          "ko": {
+            "name": "아마나무의",
+            "template": "준비 완료 상태인 동안 사용하는 스킬의 효과 범위 {v0}% 증가"
+          },
+          "es": {
+            "name": "de Amanamu",
+            "template": "Las habilidades que usas mientras estás preparado tienen el área de efecto aumentada un {v0}%"
+          },
+          "ru": {
+            "name": "Усиленный Аманаму",
+            "template": "{v0}% увеличение области действия умений, используемых с оружием наизготовку"
+          },
+          "th": {
+            "name": "Amanamu's",
+            "template": "สกิลที่ใช้งานขณะที่พร้อมรบ มีพื้นที่ส่งผล เพิ่มขึ้น {v0}%"
+          },
+          "ja": {
+            "name": "アマナムによる",
+            "template": "レディスタンス状態で使用したスキルの効果範囲が{v0}%増加する"
+          },
+          "zh-CN": {
+            "name": "阿曼娜姆的",
+            "template": "蓄势状态下使用的技能效果区域提高 {v0}%"
+          },
+          "zh-TW": {
+            "name": "阿姆那姆的",
+            "template": "增加{v0}%你在準備時所使用技能的範圍效果"
+          }
+        },
+        "sourceCode": "AbyssMod1HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect"
+      }
+    },
+    "reveal:1.0:AbyssMod1HSwordAmanamuSuffixSkillFromReadyStanceEchoChance": {
+      "definition": {
+        "id": "reveal:1.0:AbyssMod1HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+        "name": "of Amanamu",
+        "layer": "EXPLICIT",
+        "affixType": "SUFFIX",
+        "familyIds": [
+          "ReadiedSkillEchoChance"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "Sword Skills used from Ready Stance have (12—15)% chance to be Echoed",
+        "stats": [
+          {
+            "id": "sword_skills_used_from_readied_stance_gain_additional_echoing_strike_chance_%",
+            "min": 12,
+            "max": 15
+          }
+        ],
+        "tags": [
+          "attack",
+          "unveiled_mod",
+          "amanamu_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/One_Hand_Swords#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(12—15)"
+        ],
+        "valueStats": [
+          {
+            "id": "sword_skills_used_from_readied_stance_gain_additional_echoing_strike_chance_%",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "of Amanamu",
+            "template": "Sword Skills used from Ready Stance have {v0}% chance to be Echoed"
+          },
+          "ko": {
+            "name": "- 아마나무",
+            "template": "준비 태세에서 사용하는 검 스킬이 {v0}%의 확률로 메아리침"
+          },
+          "es": {
+            "name": "de Amanamu",
+            "template": "Las habilidades de espada que se usan desde la postura preparada tienen un {v0}% de probabilidad de resonar"
+          },
+          "ru": {
+            "name": "Аманаму",
+            "template": "Используемые с оружием наизготовку умения мечей с {v0}% шансом могут отразиться эхом"
+          },
+          "th": {
+            "name": "of Amanamu",
+            "template": "สกิลดาบที่ใช้ในกระบวนท่าพร้อมรบ มีโอกาส ก้องกังวาน {v0}%"
+          },
+          "ja": {
+            "name": "アマナムの",
+            "template": "レディスタンス状態で使用した剣スキルはそのスキル使用時に{v0}%の確率でエコーする"
+          },
+          "zh-CN": {
+            "name": "阿曼娜姆之",
+            "template": "在就绪姿态下使用的剑类技能有 {v0}% 的几率被回响"
+          },
+          "zh-TW": {
+            "name": "阿姆那姆之",
+            "template": "從準備姿態下使用的劍技能有{v0}%機率會被迴響"
+          }
+        },
+        "sourceCode": "AbyssMod1HSwordAmanamuSuffixSkillFromReadyStanceEchoChance"
+      }
+    },
+    "reveal:1.0:AbyssMod1HSwordAmanamuSuffixSurroundedAreaOfEffect": {
+      "definition": {
+        "id": "reveal:1.0:AbyssMod1HSwordAmanamuSuffixSurroundedAreaOfEffect",
+        "name": "of Amanamu",
+        "layer": "EXPLICIT",
+        "affixType": "SUFFIX",
+        "familyIds": [
+          "SurroundedAreaOfEffect"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "(10—20)% increased Surrounded Area of Effect",
+        "stats": [
+          {
+            "id": "surrounded_area_of_effect_+%",
+            "min": 10,
+            "max": 20
+          }
+        ],
+        "tags": [
+          "unveiled_mod",
+          "amanamu_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/One_Hand_Swords#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(10—20)"
+        ],
+        "valueStats": [
+          {
+            "id": "surrounded_area_of_effect_+%",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "of Amanamu",
+            "template": "{v0}% increased Surrounded Area of Effect"
+          },
+          "ko": {
+            "name": "- 아마나무",
+            "template": "포위 효과 범위 {v0}% 증가"
+          },
+          "es": {
+            "name": "de Amanamu",
+            "template": "Área de efecto del estado rodeado aumentada un {v0}%"
+          },
+          "ru": {
+            "name": "Аманаму",
+            "template": "{v0}% увеличение области действия окружения"
+          },
+          "th": {
+            "name": "of Amanamu",
+            "template": "เพิ่มพื้นที่ส่งผลของ การถูกล้อมรอบ {v0}%"
+          },
+          "ja": {
+            "name": "アマナムの",
+            "template": "包囲状態の効果範囲が{v0}%増加する"
+          },
+          "zh-CN": {
+            "name": "阿曼娜姆之",
+            "template": "被包围效果范围提高 {v0}%"
+          },
+          "zh-TW": {
+            "name": "阿姆那姆之",
+            "template": "增加{v0}%被包圍的範圍效果"
+          }
+        },
+        "sourceCode": "AbyssMod1HSwordAmanamuSuffixSurroundedAreaOfEffect"
+      }
+    },
+    "reveal:1.0:AbyssMod1HSwordKurgalPrefixChannelingSkillDamage": {
+      "definition": {
+        "id": "reveal:1.0:AbyssMod1HSwordKurgalPrefixChannelingSkillDamage",
+        "name": "Kurgal's",
+        "layer": "EXPLICIT",
+        "affixType": "PREFIX",
+        "familyIds": [
+          "ChannelledSkillDamage"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "Channelling Skills deal (60—79)% increased Damage",
+        "stats": [
+          {
+            "id": "channelled_skill_damage_+%",
+            "min": 60,
+            "max": 79
+          }
+        ],
+        "tags": [
+          "damage",
+          "unveiled_mod",
+          "kurgal_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/One_Hand_Swords#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(60—79)"
+        ],
+        "valueStats": [
+          {
+            "id": "channelled_skill_damage_+%",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "Kurgal's",
+            "template": "Channelling Skills deal {v0}% increased Damage"
+          },
+          "ko": {
+            "name": "쿠르갈의",
+            "template": "집중 유지 스킬로 주는 피해 {v0}% 증가"
+          },
+          "es": {
+            "name": "de Kurgal",
+            "template": "Las habilidades de canalización infligen el daño aumentado un {v0}%"
+          },
+          "ru": {
+            "name": "Усиленный Каргалом",
+            "template": "{v0}% увеличение урона поддерживаемыми умениями"
+          },
+          "th": {
+            "name": "Kurgal's",
+            "template": "สกิลแชนเนล สร้างความเสียหาย เพิ่มขึ้น {v0}%"
+          },
+          "ja": {
+            "name": "クルガルによる",
+            "template": "チャネリングスキルのダメージが{v0}%増加する"
+          },
+          "zh-CN": {
+            "name": "古加尔的",
+            "template": "吟唱技能伤害提高 {v0}%"
+          },
+          "zh-TW": {
+            "name": "柯戈的",
+            "template": "引導技能增加{v0}%傷害"
+          }
+        },
+        "sourceCode": "AbyssMod1HSwordKurgalPrefixChannelingSkillDamage"
+      }
+    },
+    "reveal:1.0:AbyssMod1HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence": {
+      "definition": {
+        "id": "reveal:1.0:AbyssMod1HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+        "name": "Kurgal's",
+        "layer": "EXPLICIT",
+        "affixType": "PREFIX",
+        "familyIds": [
+          "DamageWhileActiveBuriedBlades"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "(60—79)% increased Damage while at least 5 Buried Blades are in your Presence",
+        "stats": [
+          {
+            "id": "damage_+%_while_5_blade_pillar_in_presence",
+            "min": 60,
+            "max": 79
+          }
+        ],
+        "tags": [
+          "damage",
+          "unveiled_mod",
+          "kurgal_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/One_Hand_Swords#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(60—79)"
+        ],
+        "valueStats": [
+          {
+            "id": "damage_+%_while_5_blade_pillar_in_presence",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "Kurgal's",
+            "template": "{v0}% increased Damage while at least 5 Buried Blades are in your Presence"
+          },
+          "ko": {
+            "name": "쿠르갈의",
+            "template": "매장된 칼날이 5개 이상 접근해 있는 동안 피해 {v0}% 증가"
+          },
+          "es": {
+            "name": "de Kurgal",
+            "template": "Daño aumentado un {v0}% mientras haya al menos 5 filos enterrados en tu presencia"
+          },
+          "ru": {
+            "name": "Усиленный Каргалом",
+            "template": "{v0}% увеличение уронв, пока в вашем присутствии есть как минимум 5 вкопанных клинков"
+          },
+          "th": {
+            "name": "Kurgal's",
+            "template": "เพิ่มความเสียหาย {v0}% ขณะที่มีดาบฝังดิน อย่างน้อย 5 เล่ม ในระยะปรากฏกายของคุณ"
+          },
+          "ja": {
+            "name": "クルガルによる",
+            "template": "プレイヤーの存在下に埋もれし刃が最低5本ある間ダメージが{v0}%増加する"
+          },
+          "zh-CN": {
+            "name": "古加尔的",
+            "template": "在场至少有 5 把埋藏之刃时，伤害提高 {v0}%"
+          },
+          "zh-TW": {
+            "name": "柯戈的",
+            "template": "若你的存在範圍內至少有5把埋藏之刃，增加{v0}%傷害"
+          }
+        },
+        "sourceCode": "AbyssMod1HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence"
+      }
+    },
+    "reveal:1.0:AbyssMod1HSwordKurgalSuffixChannelingSkillManaCostEfficiency": {
+      "definition": {
+        "id": "reveal:1.0:AbyssMod1HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+        "name": "of Kurgal",
+        "layer": "EXPLICIT",
+        "affixType": "SUFFIX",
+        "familyIds": [
+          "ManaCostEfficiency"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "(7—15)% increased Mana Cost Efficiency of Channelling Skills",
+        "stats": [
+          {
+            "id": "base_mana_cost_efficiency_+%_of_channelling_skills",
+            "min": 7,
+            "max": 15
+          }
+        ],
+        "tags": [
+          "resource",
+          "mana",
+          "unveiled_mod",
+          "kurgal_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/One_Hand_Swords#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(7—15)"
+        ],
+        "valueStats": [
+          {
+            "id": "base_mana_cost_efficiency_+%_of_channelling_skills",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "of Kurgal",
+            "template": "{v0}% increased Mana Cost Efficiency of Channelling Skills"
+          },
+          "ko": {
+            "name": "- 쿠르갈",
+            "template": "집중 유지 스킬의 마나 소모 효율 {v0}% 증가"
+          },
+          "es": {
+            "name": "de Kurgal",
+            "template": "Eficiencia del costo de maná de las habilidades de canalización aumentada un {v0}%"
+          },
+          "ru": {
+            "name": "Каргала",
+            "template": "{v0}% увеличение эффективности расхода маны умениями поддержания"
+          },
+          "th": {
+            "name": "of Kurgal",
+            "template": "เพิ่มประสิทธิภาพการใช้มานาของ สกิลแชนเนล {v0}%"
+          },
+          "ja": {
+            "name": "クルガルの",
+            "template": "チャネリングスキルのマナコスト効率が{v0}%増加する"
+          },
+          "zh-CN": {
+            "name": "古加尔之",
+            "template": "吟唱技能的魔力消耗效能提高 {v0}%"
+          },
+          "zh-TW": {
+            "name": "柯戈之",
+            "template": "增加{v0}%引導技能的魔力消耗效用"
+          }
+        },
+        "sourceCode": "AbyssMod1HSwordKurgalSuffixChannelingSkillManaCostEfficiency"
+      }
+    },
+    "reveal:1.0:AbyssMod1HSwordKurgalSuffixBuriedBladeLimit": {
+      "definition": {
+        "id": "reveal:1.0:AbyssMod1HSwordKurgalSuffixBuriedBladeLimit",
+        "name": "of Kurgal",
+        "layer": "EXPLICIT",
+        "affixType": "SUFFIX",
+        "familyIds": [
+          "BuriedBladeLimit"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "+(1—3) to Buried Blade Limit",
+        "stats": [
+          {
+            "id": "base_maximum_number_of_blade_pillars_allowed",
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "tags": [
+          "unveiled_mod",
+          "kurgal_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/One_Hand_Swords#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "+(1—3)"
+        ],
+        "valueStats": [
+          {
+            "id": "base_maximum_number_of_blade_pillars_allowed",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "of Kurgal",
+            "template": "{v0} to Buried Blade Limit"
+          },
+          "ko": {
+            "name": "- 쿠르갈",
+            "template": "매장된 칼날 제한 {v0}"
+          },
+          "es": {
+            "name": "de Kurgal",
+            "template": "{v0} al límite de filos enterrados"
+          },
+          "ru": {
+            "name": "Каргала",
+            "template": "{v0} к лимиту вкопанных клинков"
+          },
+          "th": {
+            "name": "of Kurgal",
+            "template": "จำนวนจำกัดของ ดาบฝังดิน {v0}"
+          },
+          "ja": {
+            "name": "クルガルの",
+            "template": "埋もれし刃の上限 {v0}"
+          },
+          "zh-CN": {
+            "name": "古加尔之",
+            "template": "{v0} 把埋藏之刃上限"
+          },
+          "zh-TW": {
+            "name": "柯戈之",
+            "template": "{v0}埋藏之刃的上限"
+          }
+        },
+        "sourceCode": "AbyssMod1HSwordKurgalSuffixBuriedBladeLimit"
+      }
+    },
+    "reveal:1.0:AbyssMod2HSwordUlamanPrefixSkillFromReadyStanceDamage": {
+      "definition": {
+        "id": "reveal:1.0:AbyssMod2HSwordUlamanPrefixSkillFromReadyStanceDamage",
+        "name": "Ulaman's",
+        "layer": "EXPLICIT",
+        "affixType": "PREFIX",
+        "familyIds": [
+          "ReadyStanceDamage"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "(86—99)% increased Damage if you have used a skill from Ready Stance Recently",
+        "stats": [
+          {
+            "id": "damage_+%_if_you_have_used_a_skill_from_readied_stance_recently",
+            "min": 86,
+            "max": 99
+          }
+        ],
+        "tags": [
+          "damage",
+          "attack",
+          "unveiled_mod",
+          "ulaman_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(86—99)"
+        ],
+        "valueStats": [
+          {
+            "id": "damage_+%_if_you_have_used_a_skill_from_readied_stance_recently",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "Ulaman's",
+            "template": "{v0}% increased Damage if you have used a skill from Ready Stance Recently"
+          },
+          "ko": {
+            "name": "울라만의",
+            "template": "최근 4초 이내 준비 태세에서 스킬을 사용한 경우 피해 {v0}% 증가"
+          },
+          "es": {
+            "name": "de Ulaman",
+            "template": "Daño aumentado un {v0}% si has usado una habilidad desde la postura preparada recientemente"
+          },
+          "ru": {
+            "name": "Усиленный Уламаном",
+            "template": "{v0}% увеличение урона, если недавно вы использовали умение с оружием наизготовку"
+          },
+          "th": {
+            "name": "Ulaman's",
+            "template": "เพิ่มความเสียหาย {v0}% หากคุณใช้สกิลจากกระบวนท่าพร้อมรบมาเร็วๆ นี้"
+          },
+          "ja": {
+            "name": "ウラマンによる",
+            "template": "直近レディスタンスでスキルを使用していればダメージが{v0}%増加する"
+          },
+          "zh-CN": {
+            "name": "乌拉曼的",
+            "template": "若你近期在准备姿态下使用过技能，伤害提高 {v0}%"
+          },
+          "zh-TW": {
+            "name": "烏拉曼的",
+            "template": "若你近期從準備姿態下使用過技能，增加{v0}%傷害"
+          }
+        },
+        "sourceCode": "AbyssMod2HSwordUlamanPrefixSkillFromReadyStanceDamage"
+      }
+    },
+    "reveal:1.0:AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude": {
+      "definition": {
+        "id": "reveal:1.0:AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude",
+        "name": "Ulaman's",
+        "layer": "EXPLICIT",
+        "affixType": "PREFIX",
+        "familyIds": [
+          "AilmentEffect"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "(40—64)% increased Magnitude of Damaging Ailments you inflict",
+        "stats": [
+          {
+            "id": "base_damaging_ailment_effect_+%",
+            "min": 40,
+            "max": 64
+          }
+        ],
+        "tags": [
+          "ailment",
+          "unveiled_mod",
+          "ulaman_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(40—64)"
+        ],
+        "valueStats": [
+          {
+            "id": "base_damaging_ailment_effect_+%",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "Ulaman's",
+            "template": "{v0}% increased Magnitude of Damaging Ailments you inflict"
+          },
+          "ko": {
+            "name": "울라만의",
+            "template": "플레이어가 유발하는 피해를 주는 상태 이상의 강도 {v0}% 증가"
+          },
+          "es": {
+            "name": "de Ulaman",
+            "template": "Magnitud de los estados alterados dañinos que aplicas aumentada un {v0}%"
+          },
+          "ru": {
+            "name": "Усиленный Уламаном",
+            "template": "{v0}% увеличение силы накладываемых вами наносящих урон состояний"
+          },
+          "th": {
+            "name": "Ulaman's",
+            "template": "เพิ่มจำนวนค่าของ สถานะเจ็บป่วยมีความเสียหาย ที่คุณสร้าง {v0}%"
+          },
+          "ja": {
+            "name": "ウラマンによる",
+            "template": "プレイヤーが付与したダメージ性状態異常の強度が{v0}%増加する"
+          },
+          "zh-CN": {
+            "name": "乌拉曼的",
+            "template": "你造成的伤害性异常状态强度提高 {v0}%"
+          },
+          "zh-TW": {
+            "name": "烏拉曼的",
+            "template": "增加{v0}%你所施加之傷害型異常狀態的幅度"
+          }
+        },
+        "sourceCode": "AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude"
+      }
+    },
+    "reveal:1.0:AbyssMod2HSwordUlamanSuffixDamagingAilmentDuration": {
+      "definition": {
+        "id": "reveal:1.0:AbyssMod2HSwordUlamanSuffixDamagingAilmentDuration",
+        "name": "of Ulaman",
+        "layer": "EXPLICIT",
+        "affixType": "SUFFIX",
+        "familyIds": [
+          "DamagingAilmentDuration"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "(20—30)% increased Duration of Damaging Ailments on Enemies",
+        "stats": [
+          {
+            "id": "damaging_ailment_duration_+%",
+            "min": 20,
+            "max": 30
+          }
+        ],
+        "tags": [
+          "ailment",
+          "unveiled_mod",
+          "ulaman_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(20—30)"
+        ],
+        "valueStats": [
+          {
+            "id": "damaging_ailment_duration_+%",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "of Ulaman",
+            "template": "{v0}% increased Duration of Damaging Ailments on Enemies"
+          },
+          "ko": {
+            "name": "- 울라만",
+            "template": "적에게 적용되는 피해를 주는 상태 이상의 지속시간 {v0}% 증가"
+          },
+          "es": {
+            "name": "de Ulaman",
+            "template": "Duración de los estados alterados en los enemigos aumentada un {v0}%"
+          },
+          "ru": {
+            "name": "Уламана",
+            "template": "{v0}% увеличение длительности наносящих урон состояний на врагах"
+          },
+          "th": {
+            "name": "of Ulaman",
+            "template": "เพิ่มระยะเวลาของ สถานะเจ็บป่วยมีความเสียหาย ต่อศัตรู {v0}%"
+          },
+          "ja": {
+            "name": "ウラマンの",
+            "template": "敵に付与したダメージ性状態異常の持続時間が{v0}%増加する"
+          },
+          "zh-CN": {
+            "name": "乌拉曼之",
+            "template": "敌人受到伤害性异常状态的持续时间延长 {v0}%"
+          },
+          "zh-TW": {
+            "name": "烏拉曼之",
+            "template": "增加{v0}%敵人身上的傷害型異常狀態持續時間"
+          }
+        },
+        "sourceCode": "AbyssMod2HSwordUlamanSuffixDamagingAilmentDuration"
+      }
+    },
+    "reveal:1.0:AbyssMod2HSwordUlamanSuffixReadyStanceMovementPenaltyReduction": {
+      "definition": {
+        "id": "reveal:1.0:AbyssMod2HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+        "name": "of Ulaman",
+        "layer": "EXPLICIT",
+        "affixType": "SUFFIX",
+        "familyIds": [
+          "ReadyStanceMovementPenalty"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "(20—30)% increased Movement Speed Penalty while Readied",
+        "stats": [
+          {
+            "id": "movement_speed_penalty_+%_while_performing_ready_stance",
+            "min": 20,
+            "max": 30
+          }
+        ],
+        "tags": [
+          "speed",
+          "unveiled_mod",
+          "ulaman_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(20—30)"
+        ],
+        "valueStats": [
+          {
+            "id": "movement_speed_penalty_+%_while_performing_ready_stance",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "of Ulaman",
+            "template": "{v0}% increased Movement Speed Penalty while Readied"
+          },
+          "ko": {
+            "name": "- 울라만",
+            "template": "이동 중 준비 태세 사용 시 적용되는 이동 속도 페널티 {v0}% 증가"
+          },
+          "es": {
+            "name": "de Ulaman",
+            "template": "Penalización de la velocidad de movimiento aumentada un {v0}% al usar la postura preparada mientras te mueves"
+          },
+          "ru": {
+            "name": "Уламана",
+            "template": "{v0}% увеличение штрафа к скорости передвижения с оружием наизготовку"
+          },
+          "th": {
+            "name": "of Ulaman",
+            "template": "เพิ่มการสูญเสีย ความเร็วการเคลื่อนที่ {v0}% เมื่อใช้กระบวนท่าพร้อมรบขณะเคลื่อนที่"
+          },
+          "ja": {
+            "name": "ウラマンの",
+            "template": "移動中にレディスタンス状態で使用することによる移動スピードペナルティが{v0}%増加する"
+          },
+          "zh-CN": {
+            "name": "乌拉曼之",
+            "template": "移动时使用预备姿态的移动速度惩罚提高 {v0}%"
+          },
+          "zh-TW": {
+            "name": "烏拉曼之",
+            "template": "增加{v0}%在準備姿態下移動的移動速度懲罰"
+          }
+        },
+        "sourceCode": "AbyssMod2HSwordUlamanSuffixReadyStanceMovementPenaltyReduction"
+      }
+    },
+    "reveal:1.0:AbyssMod2HSwordAmanamuPrefixAttackDamageWhileSurrounded": {
+      "definition": {
+        "id": "reveal:1.0:AbyssMod2HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+        "name": "Amanamu's",
+        "layer": "EXPLICIT",
+        "affixType": "PREFIX",
+        "familyIds": [
+          "AttackDamageWhileSurrounded"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "(86—99)% increased Attack Damage while Surrounded",
+        "stats": [
+          {
+            "id": "attack_damage_+%_while_surrounded",
+            "min": 86,
+            "max": 99
+          }
+        ],
+        "tags": [
+          "damage",
+          "attack",
+          "unveiled_mod",
+          "amanamu_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(86—99)"
+        ],
+        "valueStats": [
+          {
+            "id": "attack_damage_+%_while_surrounded",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "Amanamu's",
+            "template": "{v0}% increased Attack Damage while Surrounded"
+          },
+          "ko": {
+            "name": "아마나무의",
+            "template": "포위당한 동안 공격 피해 {v0}% 증가"
+          },
+          "es": {
+            "name": "de Amanamu",
+            "template": "Daño de ataques aumentado un {v0}% mientras estés rodeado"
+          },
+          "ru": {
+            "name": "Усиленный Аманаму",
+            "template": "{v0}% увеличение урона от атак в окружении"
+          },
+          "th": {
+            "name": "Amanamu's",
+            "template": "เพิ่มความเสียหาย โจมตี {v0}% ขณะที่ ถูกล้อมรอบ"
+          },
+          "ja": {
+            "name": "アマナムによる",
+            "template": "包囲されている間アタックダメージが{v0}%増加する"
+          },
+          "zh-CN": {
+            "name": "阿曼娜姆的",
+            "template": "被包围时攻击伤害提高 {v0}%"
+          },
+          "zh-TW": {
+            "name": "阿姆那姆的",
+            "template": "被包圍時，增加{v0}%攻擊傷害"
+          }
+        },
+        "sourceCode": "AbyssMod2HSwordAmanamuPrefixAttackDamageWhileSurrounded"
+      }
+    },
+    "reveal:1.0:AbyssMod2HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect": {
+      "definition": {
+        "id": "reveal:1.0:AbyssMod2HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+        "name": "Amanamu's",
+        "layer": "EXPLICIT",
+        "affixType": "PREFIX",
+        "familyIds": [
+          "AreaOfEffect"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "Skills used while Readied have (10—20)% increased Area of Effect",
+        "stats": [
+          {
+            "id": "skill_area_of_effect_+%_if_used_from_readied",
+            "min": 10,
+            "max": 20
+          }
+        ],
+        "tags": [
+          "unveiled_mod",
+          "amanamu_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(10—20)"
+        ],
+        "valueStats": [
+          {
+            "id": "skill_area_of_effect_+%_if_used_from_readied",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "Amanamu's",
+            "template": "Skills used while Readied have {v0}% increased Area of Effect"
+          },
+          "ko": {
+            "name": "아마나무의",
+            "template": "준비 완료 상태인 동안 사용하는 스킬의 효과 범위 {v0}% 증가"
+          },
+          "es": {
+            "name": "de Amanamu",
+            "template": "Las habilidades que usas mientras estás preparado tienen el área de efecto aumentada un {v0}%"
+          },
+          "ru": {
+            "name": "Усиленный Аманаму",
+            "template": "{v0}% увеличение области действия умений, используемых с оружием наизготовку"
+          },
+          "th": {
+            "name": "Amanamu's",
+            "template": "สกิลที่ใช้งานขณะที่พร้อมรบ มีพื้นที่ส่งผล เพิ่มขึ้น {v0}%"
+          },
+          "ja": {
+            "name": "アマナムによる",
+            "template": "レディスタンス状態で使用したスキルの効果範囲が{v0}%増加する"
+          },
+          "zh-CN": {
+            "name": "阿曼娜姆的",
+            "template": "蓄势状态下使用的技能效果区域提高 {v0}%"
+          },
+          "zh-TW": {
+            "name": "阿姆那姆的",
+            "template": "增加{v0}%你在準備時所使用技能的範圍效果"
+          }
+        },
+        "sourceCode": "AbyssMod2HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect"
+      }
+    },
+    "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSkillFromReadyStanceEchoChance": {
+      "definition": {
+        "id": "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+        "name": "of Amanamu",
+        "layer": "EXPLICIT",
+        "affixType": "SUFFIX",
+        "familyIds": [
+          "ReadiedSkillEchoChance"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "Sword Skills used from Ready Stance have (12—20)% chance to be Echoed",
+        "stats": [
+          {
+            "id": "sword_skills_used_from_readied_stance_gain_additional_echoing_strike_chance_%",
+            "min": 12,
+            "max": 20
+          }
+        ],
+        "tags": [
+          "attack",
+          "unveiled_mod",
+          "amanamu_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(12—20)"
+        ],
+        "valueStats": [
+          {
+            "id": "sword_skills_used_from_readied_stance_gain_additional_echoing_strike_chance_%",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "of Amanamu",
+            "template": "Sword Skills used from Ready Stance have {v0}% chance to be Echoed"
+          },
+          "ko": {
+            "name": "- 아마나무",
+            "template": "준비 태세에서 사용하는 검 스킬이 {v0}%의 확률로 메아리침"
+          },
+          "es": {
+            "name": "de Amanamu",
+            "template": "Las habilidades de espada que se usan desde la postura preparada tienen un {v0}% de probabilidad de resonar"
+          },
+          "ru": {
+            "name": "Аманаму",
+            "template": "Используемые с оружием наизготовку умения мечей с {v0}% шансом могут отразиться эхом"
+          },
+          "th": {
+            "name": "of Amanamu",
+            "template": "สกิลดาบที่ใช้ในกระบวนท่าพร้อมรบ มีโอกาส ก้องกังวาน {v0}%"
+          },
+          "ja": {
+            "name": "アマナムの",
+            "template": "レディスタンス状態で使用した剣スキルはそのスキル使用時に{v0}%の確率でエコーする"
+          },
+          "zh-CN": {
+            "name": "阿曼娜姆之",
+            "template": "在就绪姿态下使用的剑类技能有 {v0}% 的几率被回响"
+          },
+          "zh-TW": {
+            "name": "阿姆那姆之",
+            "template": "從準備姿態下使用的劍技能有{v0}%機率會被迴響"
+          }
+        },
+        "sourceCode": "AbyssMod2HSwordAmanamuSuffixSkillFromReadyStanceEchoChance"
+      }
+    },
+    "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSurroundedAreaOfEffect": {
+      "definition": {
+        "id": "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSurroundedAreaOfEffect",
+        "name": "of Amanamu",
+        "layer": "EXPLICIT",
+        "affixType": "SUFFIX",
+        "familyIds": [
+          "SurroundedAreaOfEffect"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "(15—25)% increased Surrounded Area of Effect",
+        "stats": [
+          {
+            "id": "surrounded_area_of_effect_+%",
+            "min": 15,
+            "max": 25
+          }
+        ],
+        "tags": [
+          "unveiled_mod",
+          "amanamu_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(15—25)"
+        ],
+        "valueStats": [
+          {
+            "id": "surrounded_area_of_effect_+%",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "of Amanamu",
+            "template": "{v0}% increased Surrounded Area of Effect"
+          },
+          "ko": {
+            "name": "- 아마나무",
+            "template": "포위 효과 범위 {v0}% 증가"
+          },
+          "es": {
+            "name": "de Amanamu",
+            "template": "Área de efecto del estado rodeado aumentada un {v0}%"
+          },
+          "ru": {
+            "name": "Аманаму",
+            "template": "{v0}% увеличение области действия окружения"
+          },
+          "th": {
+            "name": "of Amanamu",
+            "template": "เพิ่มพื้นที่ส่งผลของ การถูกล้อมรอบ {v0}%"
+          },
+          "ja": {
+            "name": "アマナムの",
+            "template": "包囲状態の効果範囲が{v0}%増加する"
+          },
+          "zh-CN": {
+            "name": "阿曼娜姆之",
+            "template": "被包围效果范围提高 {v0}%"
+          },
+          "zh-TW": {
+            "name": "阿姆那姆之",
+            "template": "增加{v0}%被包圍的範圍效果"
+          }
+        },
+        "sourceCode": "AbyssMod2HSwordAmanamuSuffixSurroundedAreaOfEffect"
+      }
+    },
+    "reveal:1.0:AbyssMod2HSwordKurgalPrefixChannelingSkillDamage": {
+      "definition": {
+        "id": "reveal:1.0:AbyssMod2HSwordKurgalPrefixChannelingSkillDamage",
+        "name": "Kurgal's",
+        "layer": "EXPLICIT",
+        "affixType": "PREFIX",
+        "familyIds": [
+          "ChannelledSkillDamage"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "Channelling Skills deal (86—99)% increased Damage",
+        "stats": [
+          {
+            "id": "channelled_skill_damage_+%",
+            "min": 86,
+            "max": 99
+          }
+        ],
+        "tags": [
+          "damage",
+          "unveiled_mod",
+          "kurgal_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(86—99)"
+        ],
+        "valueStats": [
+          {
+            "id": "channelled_skill_damage_+%",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "Kurgal's",
+            "template": "Channelling Skills deal {v0}% increased Damage"
+          },
+          "ko": {
+            "name": "쿠르갈의",
+            "template": "집중 유지 스킬로 주는 피해 {v0}% 증가"
+          },
+          "es": {
+            "name": "de Kurgal",
+            "template": "Las habilidades de canalización infligen el daño aumentado un {v0}%"
+          },
+          "ru": {
+            "name": "Усиленный Каргалом",
+            "template": "{v0}% увеличение урона поддерживаемыми умениями"
+          },
+          "th": {
+            "name": "Kurgal's",
+            "template": "สกิลแชนเนล สร้างความเสียหาย เพิ่มขึ้น {v0}%"
+          },
+          "ja": {
+            "name": "クルガルによる",
+            "template": "チャネリングスキルのダメージが{v0}%増加する"
+          },
+          "zh-CN": {
+            "name": "古加尔的",
+            "template": "吟唱技能伤害提高 {v0}%"
+          },
+          "zh-TW": {
+            "name": "柯戈的",
+            "template": "引導技能增加{v0}%傷害"
+          }
+        },
+        "sourceCode": "AbyssMod2HSwordKurgalPrefixChannelingSkillDamage"
+      }
+    },
+    "reveal:1.0:AbyssMod2HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence": {
+      "definition": {
+        "id": "reveal:1.0:AbyssMod2HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+        "name": "Kurgal's",
+        "layer": "EXPLICIT",
+        "affixType": "PREFIX",
+        "familyIds": [
+          "DamageWhileActiveBuriedBlades"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "(86—99)% increased Damage while at least 5 Buried Blades are in your Presence",
+        "stats": [
+          {
+            "id": "damage_+%_while_5_blade_pillar_in_presence",
+            "min": 86,
+            "max": 99
+          }
+        ],
+        "tags": [
+          "damage",
+          "unveiled_mod",
+          "kurgal_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(86—99)"
+        ],
+        "valueStats": [
+          {
+            "id": "damage_+%_while_5_blade_pillar_in_presence",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "Kurgal's",
+            "template": "{v0}% increased Damage while at least 5 Buried Blades are in your Presence"
+          },
+          "ko": {
+            "name": "쿠르갈의",
+            "template": "매장된 칼날이 5개 이상 접근해 있는 동안 피해 {v0}% 증가"
+          },
+          "es": {
+            "name": "de Kurgal",
+            "template": "Daño aumentado un {v0}% mientras haya al menos 5 filos enterrados en tu presencia"
+          },
+          "ru": {
+            "name": "Усиленный Каргалом",
+            "template": "{v0}% увеличение уронв, пока в вашем присутствии есть как минимум 5 вкопанных клинков"
+          },
+          "th": {
+            "name": "Kurgal's",
+            "template": "เพิ่มความเสียหาย {v0}% ขณะที่มีดาบฝังดิน อย่างน้อย 5 เล่ม ในระยะปรากฏกายของคุณ"
+          },
+          "ja": {
+            "name": "クルガルによる",
+            "template": "プレイヤーの存在下に埋もれし刃が最低5本ある間ダメージが{v0}%増加する"
+          },
+          "zh-CN": {
+            "name": "古加尔的",
+            "template": "在场至少有 5 把埋藏之刃时，伤害提高 {v0}%"
+          },
+          "zh-TW": {
+            "name": "柯戈的",
+            "template": "若你的存在範圍內至少有5把埋藏之刃，增加{v0}%傷害"
+          }
+        },
+        "sourceCode": "AbyssMod2HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence"
+      }
+    },
+    "reveal:1.0:AbyssMod2HSwordKurgalSuffixChannelingSkillManaCostEfficiency": {
+      "definition": {
+        "id": "reveal:1.0:AbyssMod2HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+        "name": "of Kurgal",
+        "layer": "EXPLICIT",
+        "affixType": "SUFFIX",
+        "familyIds": [
+          "ManaCostEfficiency"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "(10—20)% increased Mana Cost Efficiency of Channelling Skills",
+        "stats": [
+          {
+            "id": "base_mana_cost_efficiency_+%_of_channelling_skills",
+            "min": 10,
+            "max": 20
+          }
+        ],
+        "tags": [
+          "resource",
+          "mana",
+          "unveiled_mod",
+          "kurgal_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(10—20)"
+        ],
+        "valueStats": [
+          {
+            "id": "base_mana_cost_efficiency_+%_of_channelling_skills",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "of Kurgal",
+            "template": "{v0}% increased Mana Cost Efficiency of Channelling Skills"
+          },
+          "ko": {
+            "name": "- 쿠르갈",
+            "template": "집중 유지 스킬의 마나 소모 효율 {v0}% 증가"
+          },
+          "es": {
+            "name": "de Kurgal",
+            "template": "Eficiencia del costo de maná de las habilidades de canalización aumentada un {v0}%"
+          },
+          "ru": {
+            "name": "Каргала",
+            "template": "{v0}% увеличение эффективности расхода маны умениями поддержания"
+          },
+          "th": {
+            "name": "of Kurgal",
+            "template": "เพิ่มประสิทธิภาพการใช้มานาของ สกิลแชนเนล {v0}%"
+          },
+          "ja": {
+            "name": "クルガルの",
+            "template": "チャネリングスキルのマナコスト効率が{v0}%増加する"
+          },
+          "zh-CN": {
+            "name": "古加尔之",
+            "template": "吟唱技能的魔力消耗效能提高 {v0}%"
+          },
+          "zh-TW": {
+            "name": "柯戈之",
+            "template": "增加{v0}%引導技能的魔力消耗效用"
+          }
+        },
+        "sourceCode": "AbyssMod2HSwordKurgalSuffixChannelingSkillManaCostEfficiency"
+      }
+    },
+    "reveal:1.0:AbyssMod2HSwordKurgalSuffixBuriedBladeLimit": {
+      "definition": {
+        "id": "reveal:1.0:AbyssMod2HSwordKurgalSuffixBuriedBladeLimit",
+        "name": "of Kurgal",
+        "layer": "EXPLICIT",
+        "affixType": "SUFFIX",
+        "familyIds": [
+          "BuriedBladeLimit"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "+(2—4) to Buried Blade Limit",
+        "stats": [
+          {
+            "id": "base_maximum_number_of_blade_pillars_allowed",
+            "min": 2,
+            "max": 4
+          }
+        ],
+        "tags": [
+          "unveiled_mod",
+          "kurgal_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "+(2—4)"
+        ],
+        "valueStats": [
+          {
+            "id": "base_maximum_number_of_blade_pillars_allowed",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "of Kurgal",
+            "template": "{v0} to Buried Blade Limit"
+          },
+          "ko": {
+            "name": "- 쿠르갈",
+            "template": "매장된 칼날 제한 {v0}"
+          },
+          "es": {
+            "name": "de Kurgal",
+            "template": "{v0} al límite de filos enterrados"
+          },
+          "ru": {
+            "name": "Каргала",
+            "template": "{v0} к лимиту вкопанных клинков"
+          },
+          "th": {
+            "name": "of Kurgal",
+            "template": "จำนวนจำกัดของ ดาบฝังดิน {v0}"
+          },
+          "ja": {
+            "name": "クルガルの",
+            "template": "埋もれし刃の上限 {v0}"
+          },
+          "zh-CN": {
+            "name": "古加尔之",
+            "template": "{v0} 把埋藏之刃上限"
+          },
+          "zh-TW": {
+            "name": "柯戈之",
+            "template": "{v0}埋藏之刃的上限"
+          }
+        },
+        "sourceCode": "AbyssMod2HSwordKurgalSuffixBuriedBladeLimit"
+      }
+    },
+    "reveal:1.0:AbyssModDaggerUlamanPrefixAmbushingSkillDamage": {
+      "definition": {
+        "id": "reveal:1.0:AbyssModDaggerUlamanPrefixAmbushingSkillDamage",
+        "name": "Ulaman's",
+        "layer": "EXPLICIT",
+        "affixType": "PREFIX",
+        "familyIds": [
+          "AmbushDamage"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "(60—79)% increased Damage with Ambushing Skills",
+        "stats": [
+          {
+            "id": "ambushing_skill_damage_+%",
+            "min": 60,
+            "max": 79
+          }
+        ],
+        "tags": [
+          "damage",
+          "unveiled_mod",
+          "ulaman_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Daggers#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(60—79)"
+        ],
+        "valueStats": [
+          {
+            "id": "ambushing_skill_damage_+%",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "Ulaman's",
+            "template": "{v0}% increased Damage with Ambushing Skills"
+          },
+          "ko": {
+            "name": "울라만의",
+            "template": "매복 스킬의 피해 {v0}% 증가"
+          },
+          "es": {
+            "name": "de Ulaman",
+            "template": "Daño aumentado un {v0}% con habilidades de emboscada"
+          },
+          "ru": {
+            "name": "Усиленный Уламаном",
+            "template": "{v0}% увеличение урона умениями нападения из засады"
+          },
+          "th": {
+            "name": "Ulaman's",
+            "template": "เพิ่มความเสียหายด้วย สกิลซุ่มโจมตี {v0}%"
+          },
+          "ja": {
+            "name": "ウラマンによる",
+            "template": "奇襲スキルのダメージが{v0}%増加する"
+          },
+          "zh-CN": {
+            "name": "乌拉曼的",
+            "template": "伏击技能的伤害提高 {v0}%"
+          },
+          "zh-TW": {
+            "name": "烏拉曼的",
+            "template": "增加{v0}%伏擊技能的傷害"
+          }
+        },
+        "sourceCode": "AbyssModDaggerUlamanPrefixAmbushingSkillDamage"
+      }
+    },
+    "reveal:1.0:AbyssModDaggerUlamanPrefixDaggerChanceToDoubleProjectiles": {
+      "definition": {
+        "id": "reveal:1.0:AbyssModDaggerUlamanPrefixDaggerChanceToDoubleProjectiles",
+        "name": "Ulaman's",
+        "layer": "EXPLICIT",
+        "affixType": "PREFIX",
+        "familyIds": [
+          "DaggerChanceToDoubleProjectiles"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "Dagger Skills have (15—25)% chance to double number of Projectiles fired",
+        "stats": [
+          {
+            "id": "dagger_skills_%_chance_to_fire_doubled_amount_of_projectiles",
+            "min": 15,
+            "max": 25
+          }
+        ],
+        "tags": [
+          "unveiled_mod",
+          "ulaman_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Daggers#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(15—25)"
+        ],
+        "valueStats": [
+          {
+            "id": "dagger_skills_%_chance_to_fire_doubled_amount_of_projectiles",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "Ulaman's",
+            "template": "Dagger Skills have {v0}% chance to double number of Projectiles fired"
+          },
+          "ko": {
+            "name": "울라만의",
+            "template": "단검 스킬 사용 시 {v0}% 확률로 발사하는 투사체 개수 2배"
+          },
+          "es": {
+            "name": "de Ulaman",
+            "template": "Las habilidades de dagas tienen un {v0}% de probabilidad de duplicar la cantidad de proyectiles disparados"
+          },
+          "ru": {
+            "name": "Усиленный Уламаном",
+            "template": "{v0}% шанс выпустить в два раза больше снарядов умениями кинжалов"
+          },
+          "th": {
+            "name": "Ulaman's",
+            "template": "สกิลมีด มีโอกาสเพิ่มจำนวนของโพรเจกไทล์ที่ยิงเป็นสองเท่า {v0}%"
+          },
+          "ja": {
+            "name": "ウラマンによる",
+            "template": "{v0}%の確率で短剣スキルで二倍の数の投射物を放つ"
+          },
+          "zh-CN": {
+            "name": "乌拉曼的",
+            "template": "匕首技能有 {v0}% 的几率使发射的投射物数量翻倍"
+          },
+          "zh-TW": {
+            "name": "烏拉曼的",
+            "template": "匕首技能有{v0}%機率使發射的投射物數量加倍"
+          }
+        },
+        "sourceCode": "AbyssModDaggerUlamanPrefixDaggerChanceToDoubleProjectiles"
+      }
+    },
+    "reveal:1.0:AbyssModDaggerUlamanSuffixDaggerMeleeStrikeRange": {
+      "definition": {
+        "id": "reveal:1.0:AbyssModDaggerUlamanSuffixDaggerMeleeStrikeRange",
+        "name": "of Ulaman",
+        "layer": "EXPLICIT",
+        "affixType": "SUFFIX",
+        "familyIds": [
+          "MeleeStrikeRange"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "+(0.1—0.3) metres to Melee Strike Range with Daggers",
+        "stats": [
+          {
+            "id": "melee_range_+_with_dagger",
+            "min": 1,
+            "max": 3
+          }
+        ],
+        "tags": [
+          "attack",
+          "unveiled_mod",
+          "ulaman_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Daggers#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "+(0.1—0.3)"
+        ],
+        "valueStats": [
+          {
+            "id": "melee_range_+_with_dagger",
+            "divisor": 10
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "of Ulaman",
+            "template": "{v0} metres to Melee Strike Range with Daggers"
+          },
+          "ko": {
+            "name": "- 울라만",
+            "template": "단검 사용 시 근접 타격 범위 {v0}미터"
+          },
+          "es": {
+            "name": "de Ulaman",
+            "template": "{v0} metros al alcance de los golpes cuerpo a cuerpo con dagas"
+          },
+          "ru": {
+            "name": "Уламана",
+            "template": "{v0} м к дальности ударов ближнего боя кинжалами"
+          },
+          "th": {
+            "name": "of Ulaman",
+            "template": "ระยะการฟาดประชิดด้วย มีด {v0} เมตร"
+          },
+          "ja": {
+            "name": "ウラマンの",
+            "template": "ダガー装備中の近接ストライク距離 {v0}m"
+          },
+          "zh-CN": {
+            "name": "乌拉曼之",
+            "template": "{v0} 米持匕首时的近战打击范围"
+          },
+          "zh-TW": {
+            "name": "烏拉曼之",
+            "template": "持有匕首時，近戰打擊範圍{v0}公尺"
+          }
+        },
+        "sourceCode": "AbyssModDaggerUlamanSuffixDaggerMeleeStrikeRange"
+      }
+    },
+    "reveal:1.0:AbyssModDaggerUlamanSuffixMaximumDarkness": {
+      "definition": {
+        "id": "reveal:1.0:AbyssModDaggerUlamanSuffixMaximumDarkness",
+        "name": "of Ulaman",
+        "layer": "EXPLICIT",
+        "affixType": "SUFFIX",
+        "familyIds": [
+          "MaximumDarkness"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "+(4—8) to Maximum Darkness",
+        "stats": [
+          {
+            "id": "maximum_darkness",
+            "min": 4,
+            "max": 8
+          }
+        ],
+        "tags": [
+          "unveiled_mod",
+          "ulaman_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Daggers#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "+(4—8)"
+        ],
+        "valueStats": [
+          {
+            "id": "maximum_darkness",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "of Ulaman",
+            "template": "{v0} to Maximum Darkness"
+          },
+          "ko": {
+            "name": "- 울라만",
+            "template": "어둠 최대치 {v0}"
+          },
+          "es": {
+            "name": "de Ulaman",
+            "template": "{v0} al máximo de oscuridad"
+          },
+          "ru": {
+            "name": "Уламана",
+            "template": "{v0} к максимуму тьмы"
+          },
+          "th": {
+            "name": "of Ulaman",
+            "template": "ความมืดสูงสุด {v0}"
+          },
+          "ja": {
+            "name": "ウラマンの",
+            "template": "ダークネスの最大数 {v0}"
+          },
+          "zh-CN": {
+            "name": "乌拉曼之",
+            "template": "黑暗上限 {v0}"
+          },
+          "zh-TW": {
+            "name": "烏拉曼之",
+            "template": "{v0}最大黑暗"
+          }
+        },
+        "sourceCode": "AbyssModDaggerUlamanSuffixMaximumDarkness"
+      }
+    },
+    "reveal:1.0:AbyssModDaggerAmanamuPrefixImpaleEffect": {
+      "definition": {
+        "id": "reveal:1.0:AbyssModDaggerAmanamuPrefixImpaleEffect",
+        "name": "Amanamu's",
+        "layer": "EXPLICIT",
+        "affixType": "PREFIX",
+        "familyIds": [
+          "ImpaleEffect"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "(15—25)% increased Impale Magnitude",
+        "stats": [
+          {
+            "id": "impale_magnitude_+%",
+            "min": 15,
+            "max": 25
+          }
+        ],
+        "tags": [
+          "physical",
+          "unveiled_mod",
+          "amanamu_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Daggers#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(15—25)"
+        ],
+        "valueStats": [
+          {
+            "id": "impale_magnitude_+%",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "Amanamu's",
+            "template": "{v0}% increased Impale Magnitude"
+          },
+          "ko": {
+            "name": "아마나무의",
+            "template": "꿰뚫기 강도 {v0}% 증가"
+          },
+          "es": {
+            "name": "de Amanamu",
+            "template": "Magnitud del empalamiento aumentada un {v0}%"
+          },
+          "ru": {
+            "name": "Усиленный Аманаму",
+            "template": "{v0}% увеличение силы прокола"
+          },
+          "th": {
+            "name": "Amanamu's",
+            "template": "เพิ่มจำนวนค่าของสถานะ ทิ่มแทง {v0}%"
+          },
+          "ja": {
+            "name": "アマナムによる",
+            "template": "串刺しの強度が{v0}%増加する"
+          },
+          "zh-CN": {
+            "name": "阿曼娜姆的",
+            "template": "穿刺强度提高 {v0}%"
+          },
+          "zh-TW": {
+            "name": "阿姆那姆的",
+            "template": "增加{v0}%穿刺幅度"
+          }
+        },
+        "sourceCode": "AbyssModDaggerAmanamuPrefixImpaleEffect"
+      }
+    },
+    "reveal:1.0:AbyssModDaggerAmanamuPrefixRemnantEffect": {
+      "definition": {
+        "id": "reveal:1.0:AbyssModDaggerAmanamuPrefixRemnantEffect",
+        "name": "Amanamu's",
+        "layer": "EXPLICIT",
+        "affixType": "PREFIX",
+        "familyIds": [
+          "RemnantEffect"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "Remnants you create have (10—15)% increased effect",
+        "stats": [
+          {
+            "id": "remnant_effect_+%",
+            "min": 10,
+            "max": 15
+          }
+        ],
+        "tags": [
+          "unveiled_mod",
+          "amanamu_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Daggers#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(10—15)"
+        ],
+        "valueStats": [
+          {
+            "id": "remnant_effect_+%",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "Amanamu's",
+            "template": "Remnants you create have {v0}% increased effect"
+          },
+          "ko": {
+            "name": "아마나무의",
+            "template": "플레이어가 생성하는 잔류물의 효과 {v0}% 증가"
+          },
+          "es": {
+            "name": "de Amanamu",
+            "template": "Los remanentes que creas tienen su efecto aumentado un {v0}%"
+          },
+          "ru": {
+            "name": "Усиленный Аманаму",
+            "template": "{v0}% усиление эффекта создаваемых вами сгустков"
+          },
+          "th": {
+            "name": "Amanamu's",
+            "template": "หยาดที่คุณสร้าง มีผล เพิ่มขึ้น {v0}%"
+          },
+          "ja": {
+            "name": "アマナムによる",
+            "template": "プレイヤーが生成したレムナントは効果が{v0}%増加する"
+          },
+          "zh-CN": {
+            "name": "阿曼娜姆的",
+            "template": "你生成的残片效果提高 {v0}%"
+          },
+          "zh-TW": {
+            "name": "阿姆那姆的",
+            "template": "增加{v0}%你產生的痕跡效果"
+          }
+        },
+        "sourceCode": "AbyssModDaggerAmanamuPrefixRemnantEffect"
+      }
+    },
+    "reveal:1.0:AbyssModDaggerAmanamuSuffixMaximumImpales": {
+      "definition": {
+        "id": "reveal:1.0:AbyssModDaggerAmanamuSuffixMaximumImpales",
+        "name": "of Amanamu",
+        "layer": "EXPLICIT",
+        "affixType": "SUFFIX",
+        "familyIds": [
+          "identity:reveal:1.0:AbyssModDaggerAmanamuSuffixMaximumImpales"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "You can apply +(20—30) Maximum Impales on targets",
+        "stats": [
+          {
+            "id": "number_of_additional_maximum_impale_stacks",
+            "min": 20,
+            "max": 30
+          }
+        ],
+        "tags": [
+          "unveiled_mod",
+          "amanamu_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Daggers#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "+(20—30)"
+        ],
+        "valueStats": [
+          {
+            "id": "number_of_additional_maximum_impale_stacks",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "of Amanamu",
+            "template": "You can apply {v0} Maximum Impales on targets"
+          },
+          "ko": {
+            "name": "- 아마나무",
+            "template": "대상에게 적용할 수 있는 꿰뚫기 최대 횟수 {v0}"
+          },
+          "es": {
+            "name": "de Amanamu",
+            "template": "Puedes aplicar {v0} empalamientos máximos a los objetivos"
+          },
+          "ru": {
+            "name": "Аманаму",
+            "template": "{v0} максимуму накладываемых вами Проколов на врагов"
+          },
+          "th": {
+            "name": "of Amanamu",
+            "template": "คุณสร้างสถานะ ทิ่มแทง ต่อเป้าหมายได้สูงสุด {v0} ระดับ"
+          },
+          "ja": {
+            "name": "アマナムの",
+            "template": "対象に付与できる串刺しの最大数 {v0}"
+          },
+          "zh-CN": {
+            "name": "阿曼娜姆之",
+            "template": "你可以对目标施加的穿刺上限 {v0}"
+          },
+          "zh-TW": {
+            "name": "阿姆那姆之",
+            "template": "{v0}你可以在目標身上施加的最大穿刺數量"
+          }
+        },
+        "sourceCode": "AbyssModDaggerAmanamuSuffixMaximumImpales"
+      },
+      "sourceFamilyIds": []
+    },
+    "reveal:1.0:AbyssModDaggerAmanamuSuffixAdditionalRemnantChance": {
+      "definition": {
+        "id": "reveal:1.0:AbyssModDaggerAmanamuSuffixAdditionalRemnantChance",
+        "name": "of Amanamu",
+        "layer": "EXPLICIT",
+        "affixType": "SUFFIX",
+        "familyIds": [
+          "ChanceForAdditionalRemnant"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "(10—20)% chance to create an additional Remnant",
+        "stats": [
+          {
+            "id": "chance_%_to_create_additional_remnant",
+            "min": 10,
+            "max": 20
+          }
+        ],
+        "tags": [
+          "unveiled_mod",
+          "amanamu_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Daggers#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(10—20)"
+        ],
+        "valueStats": [
+          {
+            "id": "chance_%_to_create_additional_remnant",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "of Amanamu",
+            "template": "{v0}% chance to create an additional Remnant"
+          },
+          "ko": {
+            "name": "- 아마나무",
+            "template": "{v0}% 확률로 잔류물 1개 추가 생성"
+          },
+          "es": {
+            "name": "de Amanamu",
+            "template": "{v0}% de probabilidad de crea un remanente adicional"
+          },
+          "ru": {
+            "name": "Аманаму",
+            "template": "{v0}% шанс создать дополнительный сгусток"
+          },
+          "th": {
+            "name": "of Amanamu",
+            "template": "มีโอกาสสร้าง หยาด เพิ่มเติม 1 หยาด {v0}%"
+          },
+          "ja": {
+            "name": "アマナムの",
+            "template": "{v0}%の確率でレムナントを追加で1個生成する"
+          },
+          "zh-CN": {
+            "name": "阿曼娜姆之",
+            "template": "有 {v0}% 的几率产生一个额外残片"
+          },
+          "zh-TW": {
+            "name": "阿姆那姆之",
+            "template": "有{v0}%機率額外創造一道痕跡"
+          }
+        },
+        "sourceCode": "AbyssModDaggerAmanamuSuffixAdditionalRemnantChance"
+      }
+    },
+    "reveal:1.0:AbyssModDaggerKurgalPrefixDamageWithShades": {
+      "definition": {
+        "id": "reveal:1.0:AbyssModDaggerKurgalPrefixDamageWithShades",
+        "name": "Kurgal's",
+        "layer": "EXPLICIT",
+        "affixType": "PREFIX",
+        "familyIds": [
+          "DamageWithShades"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "(60—79)% increased damage with Shades",
+        "stats": [
+          {
+            "id": "damage_with_shades_+%",
+            "min": 60,
+            "max": 79
+          }
+        ],
+        "tags": [
+          "damage",
+          "unveiled_mod",
+          "kurgal_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Daggers#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(60—79)"
+        ],
+        "valueStats": [
+          {
+            "id": "damage_with_shades_+%",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "Kurgal's",
+            "template": "{v0}% increased damage with Shades"
+          },
+          "ko": {
+            "name": "쿠르갈의",
+            "template": "음영 사용 시 피해 {v0}% 증가"
+          },
+          "es": {
+            "name": "de Kurgal",
+            "template": "Daño aumentado un {v0}% con las sombras"
+          },
+          "ru": {
+            "name": "Усиленный Каргалом",
+            "template": "{v0}% увеличение урона тенями"
+          },
+          "th": {
+            "name": "Kurgal's",
+            "template": "เพิ่มความเสียหายด้วย ร่างแฝง {v0}%"
+          },
+          "ja": {
+            "name": "クルガルによる",
+            "template": "シェードのダメージが{v0}%増加する"
+          },
+          "zh-CN": {
+            "name": "古加尔的",
+            "template": "使用[shade|幽影]造成的伤害提高 {v0}%"
+          },
+          "zh-TW": {
+            "name": "柯戈的",
+            "template": "增加{v0}%幽影所造成的傷害"
+          }
+        },
+        "sourceCode": "AbyssModDaggerKurgalPrefixDamageWithShades"
+      }
+    },
+    "reveal:1.0:AbyssModDaggerKurgalPrefixShadeLife": {
+      "definition": {
+        "id": "reveal:1.0:AbyssModDaggerKurgalPrefixShadeLife",
+        "name": "Kurgal's",
+        "layer": "EXPLICIT",
+        "affixType": "PREFIX",
+        "familyIds": [
+          "ShadeLife"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "Shades have (20—30)% increased maximum Life",
+        "stats": [
+          {
+            "id": "shade_maximum_life_+%",
+            "min": 20,
+            "max": 30
+          }
+        ],
+        "tags": [
+          "resource",
+          "life",
+          "unveiled_mod",
+          "kurgal_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Daggers#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(20—30)"
+        ],
+        "valueStats": [
+          {
+            "id": "shade_maximum_life_+%",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "Kurgal's",
+            "template": "Shades have {v0}% increased maximum Life"
+          },
+          "ko": {
+            "name": "쿠르갈의",
+            "template": "음영 생명력 최대치 {v0}% 증가"
+          },
+          "es": {
+            "name": "de Kurgal",
+            "template": "Las sombras tienen su vida máxima aumentada un {v0}%"
+          },
+          "ru": {
+            "name": "Усиленный Каргалом",
+            "template": "{v0}% увеличение максимума здоровья теней"
+          },
+          "th": {
+            "name": "Kurgal's",
+            "template": "ร่างแฝง มีพลังชีวิตสูงสุด เพิ่มขึ้น {v0}%"
+          },
+          "ja": {
+            "name": "クルガルによる",
+            "template": "シェードの最大ライフが{v0}%増加する"
+          },
+          "zh-CN": {
+            "name": "古加尔的",
+            "template": "[shade|幽影]生命上限提高 {v0}%"
+          },
+          "zh-TW": {
+            "name": "柯戈的",
+            "template": "增加{v0}%幽影最大生命"
+          }
+        },
+        "sourceCode": "AbyssModDaggerKurgalPrefixShadeLife"
+      }
+    },
+    "reveal:1.0:AbyssModDaggerKurgalSuffixShadeDuration": {
+      "definition": {
+        "id": "reveal:1.0:AbyssModDaggerKurgalSuffixShadeDuration",
+        "name": "of Kurgal",
+        "layer": "EXPLICIT",
+        "affixType": "SUFFIX",
+        "familyIds": [
+          "ShadeDuration"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "(20—30)% increased Shade duration",
+        "stats": [
+          {
+            "id": "shade_duration_+%",
+            "min": 20,
+            "max": 30
+          }
+        ],
+        "tags": [
+          "unveiled_mod",
+          "kurgal_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Daggers#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(20—30)"
+        ],
+        "valueStats": [
+          {
+            "id": "shade_duration_+%",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "of Kurgal",
+            "template": "{v0}% increased Shade duration"
+          },
+          "ko": {
+            "name": "- 쿠르갈",
+            "template": "음영 지속시간 {v0}% 증가"
+          },
+          "es": {
+            "name": "de Kurgal",
+            "template": "Duración de las sombras aumentada un {v0}%"
+          },
+          "ru": {
+            "name": "Каргала",
+            "template": "{v0}% увеличение длительности тени"
+          },
+          "th": {
+            "name": "of Kurgal",
+            "template": "เพิ่มระยะเวลาของร่างแฝง {v0}%"
+          },
+          "ja": {
+            "name": "クルガルの",
+            "template": "シェードの持続時間が{v0}%増加する"
+          },
+          "zh-CN": {
+            "name": "古加尔之",
+            "template": "[shade|幽影]持续时间提高 {v0}%"
+          },
+          "zh-TW": {
+            "name": "柯戈之",
+            "template": "增加{v0}%幽影持續時間"
+          }
+        },
+        "sourceCode": "AbyssModDaggerKurgalSuffixShadeDuration"
+      }
+    },
+    "reveal:1.0:AbyssModDaggerKurgalSuffixShadeLimit": {
+      "definition": {
+        "id": "reveal:1.0:AbyssModDaggerKurgalSuffixShadeLimit",
+        "name": "of Kurgal",
+        "layer": "EXPLICIT",
+        "affixType": "SUFFIX",
+        "familyIds": [
+          "AdditionalShadeLimit"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "+1 to Shade Limit",
+        "stats": [
+          {
+            "id": "base_number_of_shades_limit_+",
+            "min": 1,
+            "max": 1
+          }
+        ],
+        "tags": [
+          "unveiled_mod",
+          "kurgal_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Daggers#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "+1"
+        ],
+        "valueStats": [
+          {
+            "id": "base_number_of_shades_limit_+",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "of Kurgal",
+            "template": "{v0} to Shade Limit"
+          },
+          "ko": {
+            "name": "- 쿠르갈",
+            "template": "음영 제한 {v0}"
+          },
+          "es": {
+            "name": "de Kurgal",
+            "template": "{v0} al límite de sombras"
+          },
+          "ru": {
+            "name": "Каргала",
+            "template": "{v0} к лимиту теней"
+          },
+          "th": {
+            "name": "of Kurgal",
+            "template": "จำนวนจำกัดของร่างแฝง {v0}"
+          },
+          "ja": {
+            "name": "クルガルの",
+            "template": "シェードの上限 {v0}"
+          },
+          "zh-CN": {
+            "name": "古加尔之",
+            "template": "{v0} [shade|幽影]上限"
+          },
+          "zh-TW": {
+            "name": "柯戈之",
+            "template": "{v0}幽影上限"
+          }
+        },
+        "sourceCode": "AbyssModDaggerKurgalSuffixShadeLimit"
+      }
+    },
+    "reveal:1.0:AbyssModTrapUlamanPrefixTrapSurpassingRearmChance": {
+      "definition": {
+        "id": "reveal:1.0:AbyssModTrapUlamanPrefixTrapSurpassingRearmChance",
+        "name": "Ulaman's",
+        "layer": "EXPLICIT",
+        "affixType": "PREFIX",
+        "familyIds": [
+          "TrapRearmChance"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "Traps have (15—25)% Surpassing Chance to Rearm",
+        "stats": [
+          {
+            "id": "trap_rearm_surpassing_%_chance",
+            "min": 15,
+            "max": 25
+          }
+        ],
+        "tags": [
+          "unveiled_mod",
+          "ulaman_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Traps#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(15—25)"
+        ],
+        "valueStats": [
+          {
+            "id": "trap_rearm_surpassing_%_chance",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "Ulaman's",
+            "template": "Traps have {v0}% Surpassing Chance to Rearm"
+          },
+          "ko": {
+            "name": "울라만의",
+            "template": "덫이 {v0}%의 초과 확률로 재무장"
+          },
+          "es": {
+            "name": "de Ulaman",
+            "template": "Las trampas tienen un {v0}% de probabilidad sobrepasante de rearmarse"
+          },
+          "ru": {
+            "name": "Усиленный Уламаном",
+            "template": "Ловушки имеют {v0}% к превосходящему шансу повторной зарядки после их срабатывания"
+          },
+          "th": {
+            "name": "Ulaman's",
+            "template": "กับดัก มีโอกาสติดตั้งอีกครั้ง {v0}% โดยไม่จำกัดโอกาสสูงสุด"
+          },
+          "ja": {
+            "name": "ウラマンによる",
+            "template": "トラップは{v0}%の超過可能確率で再武装する"
+          },
+          "zh-CN": {
+            "name": "乌拉曼的",
+            "template": "陷阱有 {v0}% 溢出几率重新武装"
+          },
+          "zh-TW": {
+            "name": "烏拉曼的",
+            "template": "陷阱有{v0}%滿溢機率會於觸發後再次武裝"
+          }
+        },
+        "sourceCode": "AbyssModTrapUlamanPrefixTrapSurpassingRearmChance"
+      }
+    },
+    "reveal:1.0:AbyssModTrapUlamanPrefixDamagingAilmentMagnitude": {
+      "definition": {
+        "id": "reveal:1.0:AbyssModTrapUlamanPrefixDamagingAilmentMagnitude",
+        "name": "Ulaman's",
+        "layer": "EXPLICIT",
+        "affixType": "PREFIX",
+        "familyIds": [
+          "AilmentEffect"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "(40—64)% increased Magnitude of Damaging Ailments you inflict",
+        "stats": [
+          {
+            "id": "base_damaging_ailment_effect_+%",
+            "min": 40,
+            "max": 64
+          }
+        ],
+        "tags": [
+          "ailment",
+          "unveiled_mod",
+          "ulaman_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Traps#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(40—64)"
+        ],
+        "valueStats": [
+          {
+            "id": "base_damaging_ailment_effect_+%",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "Ulaman's",
+            "template": "{v0}% increased Magnitude of Damaging Ailments you inflict"
+          },
+          "ko": {
+            "name": "울라만의",
+            "template": "플레이어가 유발하는 피해를 주는 상태 이상의 강도 {v0}% 증가"
+          },
+          "es": {
+            "name": "de Ulaman",
+            "template": "Magnitud de los estados alterados dañinos que aplicas aumentada un {v0}%"
+          },
+          "ru": {
+            "name": "Усиленный Уламаном",
+            "template": "{v0}% увеличение силы накладываемых вами наносящих урон состояний"
+          },
+          "th": {
+            "name": "Ulaman's",
+            "template": "เพิ่มจำนวนค่าของ สถานะเจ็บป่วยมีความเสียหาย ที่คุณสร้าง {v0}%"
+          },
+          "ja": {
+            "name": "ウラマンによる",
+            "template": "プレイヤーが付与したダメージ性状態異常の強度が{v0}%増加する"
+          },
+          "zh-CN": {
+            "name": "乌拉曼的",
+            "template": "你造成的伤害性异常状态强度提高 {v0}%"
+          },
+          "zh-TW": {
+            "name": "烏拉曼的",
+            "template": "增加{v0}%你所施加之傷害型異常狀態的幅度"
+          }
+        },
+        "sourceCode": "AbyssModTrapUlamanPrefixDamagingAilmentMagnitude"
+      }
+    },
+    "reveal:1.0:AbyssModTrapUlamanSuffixTrapLimit": {
+      "definition": {
+        "id": "reveal:1.0:AbyssModTrapUlamanSuffixTrapLimit",
+        "name": "of Ulaman",
+        "layer": "EXPLICIT",
+        "affixType": "SUFFIX",
+        "familyIds": [
+          "TrapGlobalLimit"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "+1 to Trap Limit",
+        "stats": [
+          {
+            "id": "base_number_of_traps_allowed",
+            "min": 1,
+            "max": 1
+          }
+        ],
+        "tags": [
+          "unveiled_mod",
+          "ulaman_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Traps#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "+1"
+        ],
+        "valueStats": [
+          {
+            "id": "base_number_of_traps_allowed",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "of Ulaman",
+            "template": "{v0} to Trap Limit"
+          },
+          "ko": {
+            "name": "- 울라만",
+            "template": "덫 제한 {v0}"
+          },
+          "es": {
+            "name": "de Ulaman",
+            "template": "{v0} al límite de trampas"
+          },
+          "ru": {
+            "name": "Уламана",
+            "template": "{v0} к лимиту ловушек"
+          },
+          "th": {
+            "name": "of Ulaman",
+            "template": "กับดัก มีจำนวนจำกัด {v0}"
+          },
+          "ja": {
+            "name": "ウラマンの",
+            "template": "トラップの上限 {v0}"
+          },
+          "zh-CN": {
+            "name": "乌拉曼之",
+            "template": "{v0} 陷阱上限"
+          },
+          "zh-TW": {
+            "name": "烏拉曼之",
+            "template": "{v0}陷阱上限"
+          }
+        },
+        "sourceCode": "AbyssModTrapUlamanSuffixTrapLimit"
+      }
+    },
+    "reveal:1.0:AbyssModTrapUlamanSuffixAmbushingSkillCriticalHitChance": {
+      "definition": {
+        "id": "reveal:1.0:AbyssModTrapUlamanSuffixAmbushingSkillCriticalHitChance",
+        "name": "of Ulaman",
+        "layer": "EXPLICIT",
+        "affixType": "SUFFIX",
+        "familyIds": [
+          "IncreasedCriticalStrikeChanceForAmbushingHits"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "(30—40)% increased Critical Hit chance with Ambushing Skills",
+        "stats": [
+          {
+            "id": "ambushing_skill_critical_strike_chance_+%",
+            "min": 30,
+            "max": 40
+          }
+        ],
+        "tags": [
+          "critical",
+          "unveiled_mod",
+          "ulaman_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Traps#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(30—40)"
+        ],
+        "valueStats": [
+          {
+            "id": "ambushing_skill_critical_strike_chance_+%",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "of Ulaman",
+            "template": "{v0}% increased Critical Hit chance with Ambushing Skills"
+          },
+          "ko": {
+            "name": "- 울라만",
+            "template": "매복 스킬의 치명타 명중 확률 {v0}% 증가"
+          },
+          "es": {
+            "name": "de Ulaman",
+            "template": "Probabilidad de impacto crítico aumentada un {v0}% con las habilidades de emboscada"
+          },
+          "ru": {
+            "name": "Уламана",
+            "template": "{v0}% увеличение шанса критического удара умениями нападения из засады"
+          },
+          "th": {
+            "name": "of Ulaman",
+            "template": "เพิ่มโอกาสปะทะคริติคอลด้วย สกิลซุ่มโจมตี {v0}%"
+          },
+          "ja": {
+            "name": "ウラマンの",
+            "template": "奇襲スキルのクリティカルヒット率が{v0}%増加する"
+          },
+          "zh-CN": {
+            "name": "乌拉曼之",
+            "template": "伏击技能的暴击率提高 {v0}%"
+          },
+          "zh-TW": {
+            "name": "烏拉曼之",
+            "template": "伏擊技能增加{v0}%暴擊率"
+          }
+        },
+        "sourceCode": "AbyssModTrapUlamanSuffixAmbushingSkillCriticalHitChance"
+      }
+    },
+    "reveal:1.0:AbyssModTrapAmanamuPrefixImpaleEffect": {
+      "definition": {
+        "id": "reveal:1.0:AbyssModTrapAmanamuPrefixImpaleEffect",
+        "name": "Amanamu's",
+        "layer": "EXPLICIT",
+        "affixType": "PREFIX",
+        "familyIds": [
+          "ImpaleEffect"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "(20—30)% increased Impale Magnitude",
+        "stats": [
+          {
+            "id": "impale_magnitude_+%",
+            "min": 20,
+            "max": 30
+          }
+        ],
+        "tags": [
+          "physical",
+          "unveiled_mod",
+          "amanamu_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Traps#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(20—30)"
+        ],
+        "valueStats": [
+          {
+            "id": "impale_magnitude_+%",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "Amanamu's",
+            "template": "{v0}% increased Impale Magnitude"
+          },
+          "ko": {
+            "name": "아마나무의",
+            "template": "꿰뚫기 강도 {v0}% 증가"
+          },
+          "es": {
+            "name": "de Amanamu",
+            "template": "Magnitud del empalamiento aumentada un {v0}%"
+          },
+          "ru": {
+            "name": "Усиленный Аманаму",
+            "template": "{v0}% увеличение силы прокола"
+          },
+          "th": {
+            "name": "Amanamu's",
+            "template": "เพิ่มจำนวนค่าของสถานะ ทิ่มแทง {v0}%"
+          },
+          "ja": {
+            "name": "アマナムによる",
+            "template": "串刺しの強度が{v0}%増加する"
+          },
+          "zh-CN": {
+            "name": "阿曼娜姆的",
+            "template": "穿刺强度提高 {v0}%"
+          },
+          "zh-TW": {
+            "name": "阿姆那姆的",
+            "template": "增加{v0}%穿刺幅度"
+          }
+        },
+        "sourceCode": "AbyssModTrapAmanamuPrefixImpaleEffect"
+      }
+    },
+    "reveal:1.0:AbyssModTrapAmanamuPrefixAdditionalImpaleExtractionSurpassingChance": {
+      "definition": {
+        "id": "reveal:1.0:AbyssModTrapAmanamuPrefixAdditionalImpaleExtractionSurpassingChance",
+        "name": "Amanamu's",
+        "layer": "EXPLICIT",
+        "affixType": "PREFIX",
+        "familyIds": [
+          "ImpaleSurpassingChanceExtraction"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "(30—50)% Surpassing chance to extract an additional Impale",
+        "stats": [
+          {
+            "id": "surpassing_chance_%_to_extract_up_to_an_additional_impale_stack",
+            "min": 30,
+            "max": 50
+          }
+        ],
+        "tags": [
+          "physical_damage",
+          "damage",
+          "physical",
+          "unveiled_mod",
+          "amanamu_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Traps#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(30—50)"
+        ],
+        "valueStats": [
+          {
+            "id": "surpassing_chance_%_to_extract_up_to_an_additional_impale_stack",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "Amanamu's",
+            "template": "{v0}% Surpassing chance to extract an additional Impale"
+          },
+          "ko": {
+            "name": "아마나무의",
+            "template": "{v0}%의 초과 확률로 추가 꿰뚫기 1개 추출"
+          },
+          "es": {
+            "name": "de Amanamu",
+            "template": "{v0}% de probabilidad sobrepasante de extraer un empalamiento adicional"
+          },
+          "ru": {
+            "name": "Усиленный Аманаму",
+            "template": "{v0}% к превосходящему шансу извлечь дополнительный Прокол"
+          },
+          "th": {
+            "name": "Amanamu's",
+            "template": "มีโอกาสถอนสถานะ ทิ่มแทง เพิ่มเติม 1 ระดับ {v0}% โดยไม่จำกัดโอกาสสูงสุด"
+          },
+          "ja": {
+            "name": "アマナムによる",
+            "template": "{v0}%の超過可能確率で串刺しを追加で1個取り出す"
+          },
+          "zh-CN": {
+            "name": "阿曼娜姆的",
+            "template": "有 {v0}% 溢出几率额外提取一层穿刺"
+          },
+          "zh-TW": {
+            "name": "阿姆那姆的",
+            "template": "{v0}%滿溢機率穿刺可以被額外抽取一次"
+          }
+        },
+        "sourceCode": "AbyssModTrapAmanamuPrefixAdditionalImpaleExtractionSurpassingChance"
+      }
+    },
+    "reveal:1.0:AbyssModTrapAmanamuSuffixMaximumImpales": {
+      "definition": {
+        "id": "reveal:1.0:AbyssModTrapAmanamuSuffixMaximumImpales",
+        "name": "of Amanamu",
+        "layer": "EXPLICIT",
+        "affixType": "SUFFIX",
+        "familyIds": [
+          "AdditionalMaximumImpale"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "You can apply +(3—5) Maximum Impales on targets",
+        "stats": [
+          {
+            "id": "number_of_additional_maximum_impale_stacks",
+            "min": 3,
+            "max": 5
+          }
+        ],
+        "tags": [
+          "physical_damage",
+          "damage",
+          "physical",
+          "unveiled_mod",
+          "amanamu_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Traps#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "+(3—5)"
+        ],
+        "valueStats": [
+          {
+            "id": "number_of_additional_maximum_impale_stacks",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "of Amanamu",
+            "template": "You can apply {v0} Maximum Impales on targets"
+          },
+          "ko": {
+            "name": "- 아마나무",
+            "template": "대상에게 적용할 수 있는 꿰뚫기 최대 횟수 {v0}"
+          },
+          "es": {
+            "name": "de Amanamu",
+            "template": "Puedes aplicar {v0} empalamientos máximos a los objetivos"
+          },
+          "ru": {
+            "name": "Аманаму",
+            "template": "{v0} максимуму накладываемых вами Проколов на врагов"
+          },
+          "th": {
+            "name": "of Amanamu",
+            "template": "คุณสร้างสถานะ ทิ่มแทง ต่อเป้าหมายได้สูงสุด {v0} ระดับ"
+          },
+          "ja": {
+            "name": "アマナムの",
+            "template": "対象に付与できる串刺しの最大数 {v0}"
+          },
+          "zh-CN": {
+            "name": "阿曼娜姆之",
+            "template": "你可以对目标施加的穿刺上限 {v0}"
+          },
+          "zh-TW": {
+            "name": "阿姆那姆之",
+            "template": "{v0}你可以在目標身上施加的最大穿刺數量"
+          }
+        },
+        "sourceCode": "AbyssModTrapAmanamuSuffixMaximumImpales"
+      }
+    },
+    "reveal:1.0:AbyssModTrapAmanamuSuffixAmbushingSkillImmobilisationBuildup": {
+      "definition": {
+        "id": "reveal:1.0:AbyssModTrapAmanamuSuffixAmbushingSkillImmobilisationBuildup",
+        "name": "of Amanamu",
+        "layer": "EXPLICIT",
+        "affixType": "SUFFIX",
+        "familyIds": [
+          "AmbushImmobilisationBuildup"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "(25—35)% increased Immobilisation Buildup with Ambushing Skills",
+        "stats": [
+          {
+            "id": "ambushing_skill_immobilisation_buildup_+%",
+            "min": 25,
+            "max": 35
+          }
+        ],
+        "tags": [
+          "ailment",
+          "unveiled_mod",
+          "amanamu_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Traps#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(25—35)"
+        ],
+        "valueStats": [
+          {
+            "id": "ambushing_skill_immobilisation_buildup_+%",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "of Amanamu",
+            "template": "{v0}% increased Immobilisation Buildup with Ambushing Skills"
+          },
+          "ko": {
+            "name": "- 아마나무",
+            "template": "매복 스킬의 이동 불가 축적 {v0}% 증가"
+          },
+          "es": {
+            "name": "de Amanamu",
+            "template": "Acumulación de inmovilización aumentada un {v0}% con las habilidades de emboscada"
+          },
+          "ru": {
+            "name": "Аманаму",
+            "template": "{v0}% увеличение накопления шкалы обездвиживания умениями нападения из засады"
+          },
+          "th": {
+            "name": "of Amanamu",
+            "template": "เพิ่มการสะสมค่าขยับไม่ได้ด้วย สกิลซุ่มโจมตี {v0}%"
+          },
+          "ja": {
+            "name": "アマナムの",
+            "template": "奇襲スキルの移動不可蓄積が{v0}%増加する"
+          },
+          "zh-CN": {
+            "name": "阿曼娜姆之",
+            "template": "伏击技能的不可移动积蓄值提高 {v0}%"
+          },
+          "zh-TW": {
+            "name": "阿姆那姆之",
+            "template": "伏擊技能增加{v0}%禁錮累積"
+          }
+        },
+        "sourceCode": "AbyssModTrapAmanamuSuffixAmbushingSkillImmobilisationBuildup"
+      }
+    },
+    "reveal:1.0:AbyssModTrapKurgalPrefixAdditionalTrapCooldown": {
+      "definition": {
+        "id": "reveal:1.0:AbyssModTrapKurgalPrefixAdditionalTrapCooldown",
+        "name": "Kurgal's",
+        "layer": "EXPLICIT",
+        "affixType": "PREFIX",
+        "familyIds": [
+          "TrapAdditionalCooldown"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "Skills which Throw Traps have +1 Cooldown Uses",
+        "stats": [
+          {
+            "id": "trap_skill_added_cooldown_count",
+            "min": 1,
+            "max": 1
+          }
+        ],
+        "tags": [
+          "unveiled_mod",
+          "kurgal_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Traps#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "1"
+        ],
+        "valueStats": [
+          {
+            "id": "trap_skill_added_cooldown_count",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "Kurgal's",
+            "template": "Skills which Throw Traps have +{v0} Cooldown Uses"
+          },
+          "ko": {
+            "name": "쿠르갈의",
+            "template": "덫 투척 스킬의 재사용 횟수 +{v0}회"
+          },
+          "es": {
+            "name": "de Kurgal",
+            "template": "Las habilidades que lanzan trampas tienen +{v0} usos del enfriamiento"
+          },
+          "ru": {
+            "name": "Усиленный Каргалом",
+            "template": "Бросающие ловушки умения имеют +{v0} к зарядам"
+          },
+          "th": {
+            "name": "Kurgal's",
+            "template": "สกิลที่โยนกับดัก เก็บการใช้งานได้ +{v0} ครั้ง"
+          },
+          "ja": {
+            "name": "クルガルによる",
+            "template": "トラップを投げるスキルのクールダウン使用回数 +{v0}回"
+          },
+          "zh-CN": {
+            "name": "古加尔的",
+            "template": "陷阱投掷技能 +{v0} 冷却时间次数"
+          },
+          "zh-TW": {
+            "name": "柯戈的",
+            "template": "投擲陷阱的技能+{v0}冷卻使用次數"
+          }
+        },
+        "sourceCode": "AbyssModTrapKurgalPrefixAdditionalTrapCooldown"
+      }
+    },
+    "reveal:1.0:AbyssModTrapKurgalPrefixHazardAreaOfEffect": {
+      "definition": {
+        "id": "reveal:1.0:AbyssModTrapKurgalPrefixHazardAreaOfEffect",
+        "name": "Kurgal's",
+        "layer": "EXPLICIT",
+        "affixType": "PREFIX",
+        "familyIds": [
+          "HazardAreaOfEffect"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "(10—20)% increased Hazard Area of Effect",
+        "stats": [
+          {
+            "id": "hazard_area_of_effect_+%",
+            "min": 10,
+            "max": 20
+          }
+        ],
+        "tags": [
+          "unveiled_mod",
+          "kurgal_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Traps#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(10—20)"
+        ],
+        "valueStats": [
+          {
+            "id": "hazard_area_of_effect_+%",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "Kurgal's",
+            "template": "{v0}% increased Hazard Area of Effect"
+          },
+          "ko": {
+            "name": "쿠르갈의",
+            "template": "위해 요소 효과 범위 {v0}% 증가"
+          },
+          "es": {
+            "name": "de Kurgal",
+            "template": "Área de efecto de los peligros aumentada un {v0}%"
+          },
+          "ru": {
+            "name": "Усиленный Каргалом",
+            "template": "{v0}% увеличение области действия помех"
+          },
+          "th": {
+            "name": "Kurgal's",
+            "template": "เพิ่มพื้นที่ส่งผลของ พื้นที่อันตราย {v0}%"
+          },
+          "ja": {
+            "name": "クルガルによる",
+            "template": "ハザードの効果範囲が{v0}%増加する"
+          },
+          "zh-CN": {
+            "name": "古加尔的",
+            "template": "危害效果范围提高 {v0}%"
+          },
+          "zh-TW": {
+            "name": "柯戈的",
+            "template": "危險增加{v0}%範圍效果"
+          }
+        },
+        "sourceCode": "AbyssModTrapKurgalPrefixHazardAreaOfEffect"
+      }
+    },
+    "reveal:1.0:AbyssModTrapKurgalSuffixHazardImmobilisationBuildup": {
+      "definition": {
+        "id": "reveal:1.0:AbyssModTrapKurgalSuffixHazardImmobilisationBuildup",
+        "name": "of Kurgal",
+        "layer": "EXPLICIT",
+        "affixType": "SUFFIX",
+        "familyIds": [
+          "HazardImmobilisationBuildup"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "(20—30)% increased Hazard Immobilisation buildup",
+        "stats": [
+          {
+            "id": "hazard_hit_damage_immobilisation_multiplier_+%",
+            "min": 20,
+            "max": 30
+          }
+        ],
+        "tags": [
+          "ailment",
+          "unveiled_mod",
+          "kurgal_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Traps#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(20—30)"
+        ],
+        "valueStats": [
+          {
+            "id": "hazard_hit_damage_immobilisation_multiplier_+%",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "of Kurgal",
+            "template": "{v0}% increased Hazard Immobilisation buildup"
+          },
+          "ko": {
+            "name": "- 쿠르갈",
+            "template": "위해 요소의 이동 불가 축적 {v0}% 증가"
+          },
+          "es": {
+            "name": "de Kurgal",
+            "template": "Acumulación de inmovilización de los peligros aumentada un {v0}%"
+          },
+          "ru": {
+            "name": "Каргала",
+            "template": "{v0}% увеличение накопления шкалы обездвиживания помехами"
+          },
+          "th": {
+            "name": "of Kurgal",
+            "template": "เพิ่มการสะสมค่าขยับไม่ได้ของ พื้นที่อันตราย {v0}%"
+          },
+          "ja": {
+            "name": "クルガルの",
+            "template": "ハザードの移動不可蓄積が{v0}%増加する"
+          },
+          "zh-CN": {
+            "name": "古加尔之",
+            "template": "危害的不可移动积蓄提高 {v0}%"
+          },
+          "zh-TW": {
+            "name": "柯戈之",
+            "template": "增加{v0}%危險的禁錮累積"
+          }
+        },
+        "sourceCode": "AbyssModTrapKurgalSuffixHazardImmobilisationBuildup"
+      }
+    },
+    "reveal:1.0:AbyssModTrapKurgalSuffixTrapCooldownRecoveryRate": {
+      "definition": {
+        "id": "reveal:1.0:AbyssModTrapKurgalSuffixTrapCooldownRecoveryRate",
+        "name": "of Kurgal",
+        "layer": "EXPLICIT",
+        "affixType": "SUFFIX",
+        "familyIds": [
+          "TrapCooldownRecovery"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "(15—25)% increased Cooldown Recovery Rate for throwing Traps",
+        "stats": [
+          {
+            "id": "placing_traps_cooldown_recovery_+%",
+            "min": 15,
+            "max": 25
+          }
+        ],
+        "tags": [
+          "unveiled_mod",
+          "kurgal_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Traps#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(15—25)"
+        ],
+        "valueStats": [
+          {
+            "id": "placing_traps_cooldown_recovery_+%",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "of Kurgal",
+            "template": "{v0}% increased Cooldown Recovery Rate for throwing Traps"
+          },
+          "ko": {
+            "name": "- 쿠르갈",
+            "template": "덫 투척에 대한 재사용 대기시간 회복 속도 {v0}% 증가"
+          },
+          "es": {
+            "name": "de Kurgal",
+            "template": "Velocidad de recuperación del enfriamiento para lanzar trampas aumentada un {v0}%"
+          },
+          "ru": {
+            "name": "Каргала",
+            "template": "{v0}% повышение скорости перезарядки броска ловушек"
+          },
+          "th": {
+            "name": "of Kurgal",
+            "template": "เพิ่มความเร็วในการฟื้นฟูคูลดาวน์ของ การโยนกับดัก {v0}%"
+          },
+          "ja": {
+            "name": "クルガルの",
+            "template": "トラップ投擲のクールダウン解消レートが{v0}%増加する"
+          },
+          "zh-CN": {
+            "name": "古加尔之",
+            "template": "投掷陷阱冷却回复速度提高 {v0}%"
+          },
+          "zh-TW": {
+            "name": "柯戈之",
+            "template": "增加{v0}%投擲陷阱的 冷卻時間恢復率"
+          }
+        },
+        "sourceCode": "AbyssModTrapKurgalSuffixTrapCooldownRecoveryRate"
+      }
+    },
+    "reveal:1.0:AbyssModStaffUlamanPrefixSpellDamagePer100MaximumLife": {
+      "definition": {
+        "id": "reveal:1.0:AbyssModStaffUlamanPrefixSpellDamagePer100MaximumLife",
+        "name": "Ulaman's",
+        "layer": "EXPLICIT",
+        "affixType": "PREFIX",
+        "familyIds": [
+          "WeaponCasterDamagePrefix"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "(4—5)% increased Spell Damage per 100 Maximum Life",
+        "stats": [
+          {
+            "id": "spell_damage_+%_per_100_max_life",
+            "min": 4,
+            "max": 5
+          }
+        ],
+        "tags": [
+          "caster_damage",
+          "resource",
+          "unveiled_mod",
+          "ulaman_mod",
+          "life",
+          "damage",
+          "caster",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(4—5)"
+        ],
+        "valueStats": [
+          {
+            "id": "spell_damage_+%_per_100_max_life",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "Ulaman's",
+            "template": "{v0}% increased Spell Damage per 100 Maximum Life"
+          },
+          "ko": {
+            "name": "울라만의",
+            "template": "생명력 최대치 100당 주문 피해 {v0}% 증가"
+          },
+          "es": {
+            "name": "de Ulaman",
+            "template": "Daño de hechizos aumentado un {v0}% por cada 100 de vida máxima"
+          },
+          "ru": {
+            "name": "Усиленный Уламаном",
+            "template": "{v0}% увеличение урона от чар за каждые 100 максимума здоровья"
+          },
+          "th": {
+            "name": "Ulaman's",
+            "template": "เพิ่มความเสียหาย เวท {v0}% ต่อ 100 พลังชีวิตสูงสุด"
+          },
+          "ja": {
+            "name": "ウラマンによる",
+            "template": "最大ライフ100ごとにスペルダメージが{v0}%増加する"
+          },
+          "zh-CN": {
+            "name": "乌拉曼的",
+            "template": "每 100 点生命上限使法术伤害提高 {v0}%"
+          },
+          "zh-TW": {
+            "name": "烏拉曼的",
+            "template": "每100最大生命增加{v0}%法術傷害"
+          }
+        },
+        "sourceCode": "AbyssModStaffUlamanPrefixSpellDamagePer100MaximumLife"
+      }
+    },
+    "reveal:1.0:AbyssModStaffUlamanPrefixMagnitudeOfDamagingAilments": {
+      "definition": {
+        "id": "reveal:1.0:AbyssModStaffUlamanPrefixMagnitudeOfDamagingAilments",
+        "name": "Ulaman's",
+        "layer": "EXPLICIT",
+        "affixType": "PREFIX",
+        "familyIds": [
+          "AilmentEffect"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "(40—64)% increased Magnitude of Damaging Ailments you inflict",
+        "stats": [
+          {
+            "id": "base_damaging_ailment_effect_+%",
+            "min": 40,
+            "max": 64
+          }
+        ],
+        "tags": [
+          "unveiled_mod",
+          "ulaman_mod",
+          "ailment",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(40—64)"
+        ],
+        "valueStats": [
+          {
+            "id": "base_damaging_ailment_effect_+%",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "Ulaman's",
+            "template": "{v0}% increased Magnitude of Damaging Ailments you inflict"
+          },
+          "ko": {
+            "name": "울라만의",
+            "template": "플레이어가 유발하는 피해를 주는 상태 이상의 강도 {v0}% 증가"
+          },
+          "es": {
+            "name": "de Ulaman",
+            "template": "Magnitud de los estados alterados dañinos que aplicas aumentada un {v0}%"
+          },
+          "ru": {
+            "name": "Усиленный Уламаном",
+            "template": "{v0}% увеличение силы накладываемых вами наносящих урон состояний"
+          },
+          "th": {
+            "name": "Ulaman's",
+            "template": "เพิ่มจำนวนค่าของ สถานะเจ็บป่วยมีความเสียหาย ที่คุณสร้าง {v0}%"
+          },
+          "ja": {
+            "name": "ウラマンによる",
+            "template": "プレイヤーが付与したダメージ性状態異常の強度が{v0}%増加する"
+          },
+          "zh-CN": {
+            "name": "乌拉曼的",
+            "template": "你造成的伤害性异常状态强度提高 {v0}%"
+          },
+          "zh-TW": {
+            "name": "烏拉曼的",
+            "template": "增加{v0}%你所施加之傷害型異常狀態的幅度"
+          }
+        },
+        "sourceCode": "AbyssModStaffUlamanPrefixMagnitudeOfDamagingAilments"
+      }
+    },
+    "reveal:1.0:AbyssModStaffUlamanSuffixCastSpeedWhileLowLife": {
+      "definition": {
+        "id": "reveal:1.0:AbyssModStaffUlamanSuffixCastSpeedWhileLowLife",
+        "name": "of Ulaman",
+        "layer": "EXPLICIT",
+        "affixType": "SUFFIX",
+        "familyIds": [
+          "CastSpeedOnLowLife"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "(30—40)% increased Cast Speed when on Low Life",
+        "stats": [
+          {
+            "id": "cast_speed_+%_when_on_low_life",
+            "min": 30,
+            "max": 40
+          }
+        ],
+        "tags": [
+          "caster_speed",
+          "unveiled_mod",
+          "ulaman_mod",
+          "caster",
+          "speed",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(30—40)"
+        ],
+        "valueStats": [
+          {
+            "id": "cast_speed_+%_when_on_low_life",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "of Ulaman",
+            "template": "{v0}% increased Cast Speed when on Low Life"
+          },
+          "ko": {
+            "name": "- 울라만",
+            "template": "낮은 생명력 상태일 때 시전 속도 {v0}% 증가"
+          },
+          "es": {
+            "name": "de Ulaman",
+            "template": "Velocidad de lanzamiento de hechizos aumentada un {v0}% mientras tengas la vida baja"
+          },
+          "ru": {
+            "name": "Уламана",
+            "template": "{v0}% повышение скорости сотворения чар при малом количестве здоровья"
+          },
+          "th": {
+            "name": "of Ulaman",
+            "template": "เพิ่มความเร็วในการร่าย {v0}% เมื่อ พลังชีวิตเหลือน้อย"
+          },
+          "ja": {
+            "name": "ウラマンの",
+            "template": "低ライフ時にキャストスピードが{v0}%増加する"
+          },
+          "zh-CN": {
+            "name": "乌拉曼之",
+            "template": "低血时施法速度提高 {v0}%"
+          },
+          "zh-TW": {
+            "name": "烏拉曼之",
+            "template": "貧血狀態時增加{v0}%施法速度"
+          }
+        },
+        "sourceCode": "AbyssModStaffUlamanSuffixCastSpeedWhileLowLife"
+      }
+    },
+    "reveal:1.0:AbyssModStaffUlamanSuffixChanceForSpellsToFireTwoAdditionalProjectiles": {
+      "definition": {
+        "id": "reveal:1.0:AbyssModStaffUlamanSuffixChanceForSpellsToFireTwoAdditionalProjectiles",
+        "name": "of Ulaman",
+        "layer": "EXPLICIT",
+        "affixType": "SUFFIX",
+        "familyIds": [
+          "SpellsFire2AdditionalProjectileChance"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "(25—35)% chance for Spell Skills to fire 2 additional Projectiles",
+        "stats": [
+          {
+            "id": "spell_skills_fire_2_additional_projectiles_final_chance_%",
+            "min": 25,
+            "max": 35
+          }
+        ],
+        "tags": [
+          "unveiled_mod",
+          "ulaman_mod",
+          "caster",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(25—35)"
+        ],
+        "valueStats": [
+          {
+            "id": "spell_skills_fire_2_additional_projectiles_final_chance_%",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "of Ulaman",
+            "template": "{v0}% chance for Spell Skills to fire 2 additional Projectiles"
+          },
+          "ko": {
+            "name": "- 울라만",
+            "template": "주문 스킬이 {v0}%의 확률로 투사체 2개 추가 발사"
+          },
+          "es": {
+            "name": "de Ulaman",
+            "template": "{v0}% de probabilidad de que las habilidades de hechizos disparen 2 proyectiles adicionales"
+          },
+          "ru": {
+            "name": "Уламана",
+            "template": "Умения чар с {v0}% шансом могут выпустить 2 дополнительных снаряда"
+          },
+          "th": {
+            "name": "of Ulaman",
+            "template": "สกิลเวท มีโอกาสยิงโพรเจกไทล์ เพิ่มเติม 2 ลูก {v0}%"
+          },
+          "ja": {
+            "name": "ウラマンの",
+            "template": "{v0}%の確率でスペルスキルは投射物を追加で2個放つ"
+          },
+          "zh-CN": {
+            "name": "乌拉曼之",
+            "template": "法术技能有 {v0}% 的几率发射 2 个额外投射物"
+          },
+          "zh-TW": {
+            "name": "烏拉曼之",
+            "template": "法術技能有{v0}%機率發射額外2個投射物"
+          }
+        },
+        "sourceCode": "AbyssModStaffUlamanSuffixChanceForSpellsToFireTwoAdditionalProjectiles"
+      }
+    },
+    "reveal:1.0:AbyssModStaffAmanamuPrefixMoreSpellDamageWithSpellsThatCostLife": {
+      "definition": {
+        "id": "reveal:1.0:AbyssModStaffAmanamuPrefixMoreSpellDamageWithSpellsThatCostLife",
+        "name": "Amanamu's",
+        "layer": "EXPLICIT",
+        "affixType": "PREFIX",
+        "familyIds": [
+          "WeaponCasterDamagePrefix"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "(71—81)% more Spell Damage with Spells that cost Life",
+        "stats": [
+          {
+            "id": "abyss_mod_spell_damage_+%_final_with_spells_that_cost_life",
+            "min": 71,
+            "max": 81
+          }
+        ],
+        "tags": [
+          "unveiled_mod",
+          "amanamu_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(71—81)"
+        ],
+        "valueStats": [
+          {
+            "id": "abyss_mod_spell_damage_+%_final_with_spells_that_cost_life",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "Amanamu's",
+            "template": "{v0}% more Spell Damage with Spells that cost Life"
+          },
+          "ko": {
+            "name": "Amanamu's",
+            "template": "{v0}% more Spell Damage with Spells that cost Life"
+          },
+          "es": {
+            "name": "Amanamu's",
+            "template": "{v0}% more Spell Damage with Spells that cost Life"
+          },
+          "ru": {
+            "name": "Amanamu's",
+            "template": "{v0}% more Spell Damage with Spells that cost Life"
+          },
+          "th": {
+            "name": "Amanamu's",
+            "template": "เพิ่มความเสียหาย เวท ด้วยเวทที่ใช้งานพลังชีวิต อีก {v0}%"
+          },
+          "ja": {
+            "name": "Amanamu's",
+            "template": "{v0}% more Spell Damage with Spells that cost Life"
+          },
+          "zh-CN": {
+            "name": "阿曼娜姆的",
+            "template": "消耗生命的法术造成的法术伤害总增 {v0}%"
+          },
+          "zh-TW": {
+            "name": "阿姆那姆的",
+            "template": "消耗生命的法術會造成{v0}%更多法術傷害"
+          }
+        },
+        "sourceCode": "AbyssModStaffAmanamuPrefixMoreSpellDamageWithSpellsThatCostLife"
+      }
+    },
+    "reveal:1.0:AbyssModStaffAmanamuPrefixFlatSpirit": {
+      "definition": {
+        "id": "reveal:1.0:AbyssModStaffAmanamuPrefixFlatSpirit",
+        "name": "Amanamu's",
+        "layer": "EXPLICIT",
+        "affixType": "PREFIX",
+        "familyIds": [
+          "BaseSpirit"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "+(35—50) to Spirit",
+        "stats": [
+          {
+            "id": "base_spirit_from_equipment",
+            "min": 35,
+            "max": 50
+          }
+        ],
+        "tags": [
+          "unveiled_mod",
+          "amanamu_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "+(35—50)"
+        ],
+        "valueStats": [
+          {
+            "id": "base_spirit_from_equipment",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "Amanamu's",
+            "template": "{v0} to Spirit"
+          },
+          "ko": {
+            "name": "아마나무의",
+            "template": "정신력 {v0}"
+          },
+          "es": {
+            "name": "de Amanamu",
+            "template": "{v0} al espíritu"
+          },
+          "ru": {
+            "name": "Усиленный Аманаму",
+            "template": "{v0} к духу"
+          },
+          "th": {
+            "name": "Amanamu's",
+            "template": "พลังวิญญาณ {v0}"
+          },
+          "ja": {
+            "name": "アマナムによる",
+            "template": "スピリット {v0}"
+          },
+          "zh-CN": {
+            "name": "阿曼娜姆的",
+            "template": "{v0} 精魂"
+          },
+          "zh-TW": {
+            "name": "阿姆那姆的",
+            "template": "{v0}精魂"
+          }
+        },
+        "sourceCode": "AbyssModStaffAmanamuPrefixFlatSpirit"
+      }
+    },
+    "reveal:1.0:AbyssModStaffAmanamuPrefixDamageAsChaos": {
+      "definition": {
+        "id": "reveal:1.0:AbyssModStaffAmanamuPrefixDamageAsChaos",
+        "name": "Amanamu's",
+        "layer": "EXPLICIT",
+        "affixType": "PREFIX",
+        "familyIds": [
+          "ChaosDamage"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "Gain (40—50)% of Damage as Extra Chaos Damage",
+        "stats": [
+          {
+            "id": "non_skill_base_all_damage_%_to_gain_as_chaos",
+            "min": 40,
+            "max": 50
+          }
+        ],
+        "tags": [
+          "chaos_damage",
+          "unveiled_mod",
+          "amanamu_mod",
+          "damage",
+          "chaos",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(40—50)"
+        ],
+        "valueStats": [
+          {
+            "id": "non_skill_base_all_damage_%_to_gain_as_chaos",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "Amanamu's",
+            "template": "Gain {v0}% of Damage as Extra Chaos Damage"
+          },
+          "ko": {
+            "name": "아마나무의",
+            "template": "피해의 {v0}%를 추가 카오스 피해로 획득"
+          },
+          "es": {
+            "name": "de Amanamu",
+            "template": "Ganas el {v0}% del daño como daño de caos extra"
+          },
+          "ru": {
+            "name": "Усиленный Аманаму",
+            "template": "Наносит {v0}% урона в виде дополнительного урона хаосом"
+          },
+          "th": {
+            "name": "Amanamu's",
+            "template": "นำความเสียหาย {v0}% ไปเสริมเป็น เคออส"
+          },
+          "ja": {
+            "name": "アマナムによる\r\n",
+            "template": "ダメージの{v0}%を追加混沌ダメージとして獲得する"
+          },
+          "zh-CN": {
+            "name": "阿曼娜姆的",
+            "template": "获得等同于{v0}%伤害的额外混沌伤害"
+          },
+          "zh-TW": {
+            "name": "阿姆那姆的",
+            "template": "獲得等同於傷害{v0}%的額外混沌傷害"
+          }
+        },
+        "sourceCode": "AbyssModStaffAmanamuPrefixDamageAsChaos"
+      }
+    },
+    "reveal:1.0:AbyssModStaffAmanamuSuffixSpellManaCostConvertedToLifeCost": {
+      "definition": {
+        "id": "reveal:1.0:AbyssModStaffAmanamuSuffixSpellManaCostConvertedToLifeCost",
+        "name": "of Amanamu",
+        "layer": "EXPLICIT",
+        "affixType": "SUFFIX",
+        "familyIds": [
+          "SkillLifeCost"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "(25—35)% of Spell Mana Cost Converted to Life Cost",
+        "stats": [
+          {
+            "id": "spells_cost_life_instead_of_mana_%",
+            "min": 25,
+            "max": 35
+          }
+        ],
+        "tags": [
+          "resource",
+          "unveiled_mod",
+          "amanamu_mod",
+          "life",
+          "caster",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(25—35)"
+        ],
+        "valueStats": [
+          {
+            "id": "spells_cost_life_instead_of_mana_%",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "of Amanamu",
+            "template": "{v0}% of Spell Mana Cost Converted to Life Cost"
+          },
+          "ko": {
+            "name": "- 아마나무",
+            "template": "주문의 마나 소모의 {v0}%가 생명력 소모로 전환"
+          },
+          "es": {
+            "name": "de Amanamu",
+            "template": "El {v0}% del costo de maná de los hechizos se convierte en costo de vida"
+          },
+          "ru": {
+            "name": "Аманаму",
+            "template": "{v0}% стоимости чар в мане берется из здоровья"
+          },
+          "th": {
+            "name": "of Amanamu",
+            "template": "แปลง ค่าใช้งานมานาของเวท {v0}% เป็น ค่าใช้งานพลังชีวิต"
+          },
+          "ja": {
+            "name": "アマナムの",
+            "template": "スペルのマナコストの{v0}%がライフコストに変換される"
+          },
+          "zh-CN": {
+            "name": "阿曼娜姆之",
+            "template": "法术魔力消耗的 {v0}% 转化为生命消耗"
+          },
+          "zh-TW": {
+            "name": "阿姆那姆之",
+            "template": "{v0}%法術魔力消耗轉換為生命消耗"
+          }
+        },
+        "sourceCode": "AbyssModStaffAmanamuSuffixSpellManaCostConvertedToLifeCost"
+      }
+    },
+    "reveal:1.0:AbyssModStaffAmanamuSuffixArchonDuration": {
+      "definition": {
+        "id": "reveal:1.0:AbyssModStaffAmanamuSuffixArchonDuration",
+        "name": "of Amanamu",
+        "layer": "EXPLICIT",
+        "affixType": "SUFFIX",
+        "familyIds": [
+          "ArchonDuration"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "(25—35)% increased Archon Buff duration",
+        "stats": [
+          {
+            "id": "archon_duration_+%",
+            "min": 25,
+            "max": 35
+          }
+        ],
+        "tags": [
+          "unveiled_mod",
+          "amanamu_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(25—35)"
+        ],
+        "valueStats": [
+          {
+            "id": "archon_duration_+%",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "of Amanamu",
+            "template": "{v0}% increased Archon Buff duration"
+          },
+          "ko": {
+            "name": "- 아마나무",
+            "template": "집정관 버프 지속시간 {v0}% 증가"
+          },
+          "es": {
+            "name": "de Amanamu",
+            "template": "Duración de los arcontes aumentada un {v0}%"
+          },
+          "ru": {
+            "name": "Аманаму",
+            "template": "{v0}% увеличение длительности эффекта Архонта"
+          },
+          "th": {
+            "name": "of Amanamu",
+            "template": "เพิ่มระยะเวลาของสถานะ อาร์คอน {v0}%"
+          },
+          "ja": {
+            "name": "アマナムの",
+            "template": "アルコンの持続時間が{v0}%増加する"
+          },
+          "zh-CN": {
+            "name": "阿曼娜姆之",
+            "template": "执政官增益状态持续时间延长 {v0}%"
+          },
+          "zh-TW": {
+            "name": "阿姆那姆之",
+            "template": "增加{v0}%統治者持續時間"
+          }
+        },
+        "sourceCode": "AbyssModStaffAmanamuSuffixArchonDuration"
+      }
+    },
+    "reveal:1.0:AbyssModStaffAmanamuSuffixBlockChance": {
+      "definition": {
+        "id": "reveal:1.0:AbyssModStaffAmanamuSuffixBlockChance",
+        "name": "of Amanamu",
+        "layer": "EXPLICIT",
+        "affixType": "SUFFIX",
+        "familyIds": [
+          "AdditionalBlock"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "+(20—25)% to Block chance",
+        "stats": [
+          {
+            "id": "additional_block_%",
+            "min": 20,
+            "max": 25
+          }
+        ],
+        "tags": [
+          "block",
+          "unveiled_mod",
+          "amanamu_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "+(20—25)"
+        ],
+        "valueStats": [
+          {
+            "id": "additional_block_%",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "of Amanamu",
+            "template": "{v0}% to Block chance"
+          },
+          "ko": {
+            "name": "- 아마나무",
+            "template": "막기 확률 {v0}%"
+          },
+          "es": {
+            "name": "de Amanamu",
+            "template": "{v0}% a la probabilidad de bloqueo"
+          },
+          "ru": {
+            "name": "Аманаму",
+            "template": "{v0}% к шансу блока"
+          },
+          "th": {
+            "name": "of Amanamu",
+            "template": "โอกาสบล็อค {v0}%"
+          },
+          "ja": {
+            "name": "アマナムの",
+            "template": "ブロック率 {v0}%"
+          },
+          "zh-CN": {
+            "name": "阿曼娜姆之",
+            "template": "格挡几率 {v0}%"
+          },
+          "zh-TW": {
+            "name": "阿姆那姆之",
+            "template": "{v0}%至格擋率"
+          }
+        },
+        "sourceCode": "AbyssModStaffAmanamuSuffixBlockChance"
+      }
+    },
+    "reveal:1.0:AbyssModStaffKurgalPrefixSpellDamagePer100MaximumMana": {
+      "definition": {
+        "id": "reveal:1.0:AbyssModStaffKurgalPrefixSpellDamagePer100MaximumMana",
+        "name": "Kurgal's",
+        "layer": "EXPLICIT",
+        "affixType": "PREFIX",
+        "familyIds": [
+          "WeaponCasterDamagePrefix"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "(4—5)% increased Spell Damage per 100 maximum Mana",
+        "stats": [
+          {
+            "id": "spell_damage_+%_per_100_maximum_mana",
+            "min": 4,
+            "max": 5
+          }
+        ],
+        "tags": [
+          "caster_damage",
+          "resource",
+          "unveiled_mod",
+          "kurgal_mod",
+          "mana",
+          "damage",
+          "caster",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(4—5)"
+        ],
+        "valueStats": [
+          {
+            "id": "spell_damage_+%_per_100_maximum_mana",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "Kurgal's",
+            "template": "{v0}% increased Spell Damage per 100 maximum Mana"
+          },
+          "ko": {
+            "name": "쿠르갈의",
+            "template": "최대 마나 100당 주문 피해 {v0}% 증가"
+          },
+          "es": {
+            "name": "de Kurgal",
+            "template": "Daño de hechizos aumentado un {v0}% por cada 100 de maná máximo"
+          },
+          "ru": {
+            "name": "Усиленный Каргалом",
+            "template": "{v0}% увеличение урона от чар за каждые 100 максимума маны"
+          },
+          "th": {
+            "name": "Kurgal's",
+            "template": "เพิ่มความเสียหาย เวท {v0}% ต่อ มานาสูงสุด 100"
+          },
+          "ja": {
+            "name": "クルガルによる",
+            "template": "最大マナ100ごとにスペルダメージが{v0}%増加する"
+          },
+          "zh-CN": {
+            "name": "古加尔的",
+            "template": "每 100 魔力上限使法术伤害提高 {v0}%"
+          },
+          "zh-TW": {
+            "name": "柯戈的",
+            "template": "每100最大魔力增加{v0}%法術傷害"
+          }
+        },
+        "sourceCode": "AbyssModStaffKurgalPrefixSpellDamagePer100MaximumMana"
+      }
+    },
+    "reveal:1.0:AbyssModStaffKurgalPrefixMaximumInfusions": {
+      "definition": {
+        "id": "reveal:1.0:AbyssModStaffKurgalPrefixMaximumInfusions",
+        "name": "Kurgal's",
+        "layer": "EXPLICIT",
+        "affixType": "PREFIX",
+        "familyIds": [
+          "ElementalInfusion"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "+(1—2) to maximum number of Elemental Infusions",
+        "stats": [
+          {
+            "id": "additional_maximum_infusion_stacks",
+            "min": 1,
+            "max": 2
+          }
+        ],
+        "tags": [
+          "unveiled_mod",
+          "kurgal_mod",
+          "elemental",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "+(1—2)"
+        ],
+        "valueStats": [
+          {
+            "id": "additional_maximum_infusion_stacks",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "Kurgal's",
+            "template": "{v0} to maximum number of Elemental Infusions"
+          },
+          "ko": {
+            "name": "쿠르갈의",
+            "template": "원소 주입 수치 최대치 {v0}"
+          },
+          "es": {
+            "name": "de Kurgal",
+            "template": "{v0} a la cantidad máxima de infusiones elementales"
+          },
+          "ru": {
+            "name": "Усиленный Каргалом",
+            "template": "{v0} к максимальному количеству стихийных насыщений"
+          },
+          "th": {
+            "name": "Kurgal's",
+            "template": "จำนวนสูงสุดของ ชุบพลังธาตุ {v0}"
+          },
+          "ja": {
+            "name": "クルガルによる",
+            "template": "エレメンタルインフュージョンの最大数 {v0}"
+          },
+          "zh-CN": {
+            "name": "古加尔的",
+            "template": "元素灌注数量上限 {v0}"
+          },
+          "zh-TW": {
+            "name": "柯戈的",
+            "template": "{v0}最大元素灌注數量"
+          }
+        },
+        "sourceCode": "AbyssModStaffKurgalPrefixMaximumInfusions"
+      }
+    },
+    "reveal:1.0:AbyssModStaffKurgalSuffixArchonCooldownRecovery": {
+      "definition": {
+        "id": "reveal:1.0:AbyssModStaffKurgalSuffixArchonCooldownRecovery",
+        "name": "of Kurgal",
+        "layer": "EXPLICIT",
+        "affixType": "SUFFIX",
+        "familyIds": [
+          "ArchonDelayRecovery"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "Archon recovery period expires (25—35)% faster",
+        "stats": [
+          {
+            "id": "archon_delay_expires_x%_faster",
+            "min": 25,
+            "max": 35
+          }
+        ],
+        "tags": [
+          "unveiled_mod",
+          "kurgal_mod",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(25—35)"
+        ],
+        "valueStats": [
+          {
+            "id": "archon_delay_expires_x%_faster",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "of Kurgal",
+            "template": "Archon recovery period expires {v0}% faster"
+          },
+          "ko": {
+            "name": "- 쿠르갈",
+            "template": "집정관 회복 시간이 {v0}% 빠르게 만료"
+          },
+          "es": {
+            "name": "de Kurgal",
+            "template": "El período de recuperación del arconte expira un {v0}% más rápido"
+          },
+          "ru": {
+            "name": "Каргала",
+            "template": "Период восстановления архонта истекает на {v0}% быстрее"
+          },
+          "th": {
+            "name": "of Kurgal",
+            "template": "ช่วงเวลาฟื้นฟูสถานะ อาร์คอน หมดเวลา เร็วขึ้น {v0}%"
+          },
+          "ja": {
+            "name": "クルガルの",
+            "template": "アルコン待機時間の解消が{v0}%速くなる"
+          },
+          "zh-CN": {
+            "name": "古加尔之",
+            "template": "执政官间隔期的消减速度加快 {v0}%"
+          },
+          "zh-TW": {
+            "name": "柯戈之",
+            "template": "統治者增益效果恢復期加快{v0}%"
+          }
+        },
+        "sourceCode": "AbyssModStaffKurgalSuffixArchonCooldownRecovery"
+      }
+    },
+    "reveal:1.0:AbyssModStaffKurgalSuffixPuppetMasterStacks": {
+      "definition": {
+        "id": "reveal:1.0:AbyssModStaffKurgalSuffixPuppetMasterStacks",
+        "name": "of Kurgal",
+        "layer": "EXPLICIT",
+        "affixType": "SUFFIX",
+        "familyIds": [
+          "MaximumPuppeteerStacks"
+        ],
+        "requiredItemLevel": 65,
+        "weight": 0,
+        "tier": 0,
+        "text": "+(3—4) maximum stacks of Puppet Master",
+        "stats": [
+          {
+            "id": "max_puppet_master_stacks_+",
+            "min": 3,
+            "max": 4
+          }
+        ],
+        "tags": [
+          "unveiled_mod",
+          "kurgal_mod",
+          "minion",
+          "reveal_only",
+          "tier_unknown"
+        ],
+        "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc"
+      },
+      "display": {
+        "values": [
+          "(3—4)"
+        ],
+        "valueStats": [
+          {
+            "id": "max_puppet_master_stacks_+",
+            "divisor": 1
+          }
+        ],
+        "locales": {
+          "en": {
+            "name": "of Kurgal",
+            "template": "+{v0} maximum stacks of Puppet Master"
+          },
+          "ko": {
+            "name": "- 쿠르갈",
+            "template": "인형사 최대 중첩 +{v0}"
+          },
+          "es": {
+            "name": "de Kurgal",
+            "template": "+{v0} al máximo de acumulaciones de Maestro titiritero"
+          },
+          "ru": {
+            "name": "Каргала",
+            "template": "+{v0} к максимуму зарядов Кукловода"
+          },
+          "th": {
+            "name": "of Kurgal",
+            "template": "จำนวนสูงสุดของสถานะ ผู้เชิดหุ่น +{v0}"
+          },
+          "ja": {
+            "name": "クルガルの",
+            "template": "パペットマスターの最大スタック数 +{v0}"
+          },
+          "zh-CN": {
+            "name": "古加尔之",
+            "template": "+{v0} 傀儡大师层数上限"
+          },
+          "zh-TW": {
+            "name": "柯戈之",
+            "template": "+{v0}最大魁儡大師層數"
+          }
+        },
+        "sourceCode": "AbyssModStaffKurgalSuffixPuppetMasterStacks"
+      }
+    }
+  }
+}

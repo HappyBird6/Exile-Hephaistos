@@ -21802,6 +21802,346 @@
       "id": "x03d4",
       "sourceKey": "release.equipment:prefix:alloy-accuracy-critical-chance-hybrid1-v2",
       "retired": false
+    },
+    {
+      "id": "x03d5",
+      "sourceKey": "release.reveal:1.0:AbyssMod1HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+      "retired": false
+    },
+    {
+      "id": "x03d6",
+      "sourceKey": "release.reveal:1.0:AbyssMod1HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+      "retired": false
+    },
+    {
+      "id": "x03d7",
+      "sourceKey": "release.reveal:1.0:AbyssMod1HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+      "retired": false
+    },
+    {
+      "id": "x03d8",
+      "sourceKey": "release.reveal:1.0:AbyssMod1HSwordAmanamuSuffixSurroundedAreaOfEffect",
+      "retired": false
+    },
+    {
+      "id": "x03d9",
+      "sourceKey": "release.reveal:1.0:AbyssMod1HSwordKurgalPrefixChannelingSkillDamage",
+      "retired": false
+    },
+    {
+      "id": "x03da",
+      "sourceKey": "release.reveal:1.0:AbyssMod1HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+      "retired": false
+    },
+    {
+      "id": "x03db",
+      "sourceKey": "release.reveal:1.0:AbyssMod1HSwordKurgalSuffixBuriedBladeLimit",
+      "retired": false
+    },
+    {
+      "id": "x03dc",
+      "sourceKey": "release.reveal:1.0:AbyssMod1HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+      "retired": false
+    },
+    {
+      "id": "x03dd",
+      "sourceKey": "release.reveal:1.0:AbyssMod1HSwordUlamanPrefixDamagingAilmentMagnitude",
+      "retired": false
+    },
+    {
+      "id": "x03de",
+      "sourceKey": "release.reveal:1.0:AbyssMod1HSwordUlamanPrefixSkillFromReadyStanceDamage",
+      "retired": false
+    },
+    {
+      "id": "x03df",
+      "sourceKey": "release.reveal:1.0:AbyssMod1HSwordUlamanSuffixDamagingAilmentDuration",
+      "retired": false
+    },
+    {
+      "id": "x03dg",
+      "sourceKey": "release.reveal:1.0:AbyssMod1HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+      "retired": false
+    },
+    {
+      "id": "x03dh",
+      "sourceKey": "release.reveal:1.0:AbyssMod2HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+      "retired": false
+    },
+    {
+      "id": "x03di",
+      "sourceKey": "release.reveal:1.0:AbyssMod2HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+      "retired": false
+    },
+    {
+      "id": "x03dj",
+      "sourceKey": "release.reveal:1.0:AbyssMod2HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+      "retired": false
+    },
+    {
+      "id": "x03dk",
+      "sourceKey": "release.reveal:1.0:AbyssMod2HSwordAmanamuSuffixSurroundedAreaOfEffect",
+      "retired": false
+    },
+    {
+      "id": "x03dl",
+      "sourceKey": "release.reveal:1.0:AbyssMod2HSwordKurgalPrefixChannelingSkillDamage",
+      "retired": false
+    },
+    {
+      "id": "x03dm",
+      "sourceKey": "release.reveal:1.0:AbyssMod2HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+      "retired": false
+    },
+    {
+      "id": "x03dn",
+      "sourceKey": "release.reveal:1.0:AbyssMod2HSwordKurgalSuffixBuriedBladeLimit",
+      "retired": false
+    },
+    {
+      "id": "x03do",
+      "sourceKey": "release.reveal:1.0:AbyssMod2HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+      "retired": false
+    },
+    {
+      "id": "x03dp",
+      "sourceKey": "release.reveal:1.0:AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude",
+      "retired": false
+    },
+    {
+      "id": "x03dq",
+      "sourceKey": "release.reveal:1.0:AbyssMod2HSwordUlamanPrefixSkillFromReadyStanceDamage",
+      "retired": false
+    },
+    {
+      "id": "x03dr",
+      "sourceKey": "release.reveal:1.0:AbyssMod2HSwordUlamanSuffixDamagingAilmentDuration",
+      "retired": false
+    },
+    {
+      "id": "x03ds",
+      "sourceKey": "release.reveal:1.0:AbyssMod2HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+      "retired": false
+    },
+    {
+      "id": "x03dt",
+      "sourceKey": "release.reveal:1.0:AbyssModDaggerAmanamuPrefixImpaleEffect",
+      "retired": false
+    },
+    {
+      "id": "x03du",
+      "sourceKey": "release.reveal:1.0:AbyssModDaggerAmanamuPrefixRemnantEffect",
+      "retired": false
+    },
+    {
+      "id": "x03dv",
+      "sourceKey": "release.reveal:1.0:AbyssModDaggerAmanamuSuffixAdditionalRemnantChance",
+      "retired": false
+    },
+    {
+      "id": "x03dw",
+      "sourceKey": "release.reveal:1.0:AbyssModDaggerAmanamuSuffixMaximumImpales",
+      "retired": false
+    },
+    {
+      "id": "x03dx",
+      "sourceKey": "release.reveal:1.0:AbyssModDaggerKurgalPrefixDamageWithShades",
+      "retired": false
+    },
+    {
+      "id": "x03dy",
+      "sourceKey": "release.reveal:1.0:AbyssModDaggerKurgalPrefixShadeLife",
+      "retired": false
+    },
+    {
+      "id": "x03dz",
+      "sourceKey": "release.reveal:1.0:AbyssModDaggerKurgalSuffixShadeDuration",
+      "retired": false
+    },
+    {
+      "id": "x03e0",
+      "sourceKey": "release.reveal:1.0:AbyssModDaggerKurgalSuffixShadeLimit",
+      "retired": false
+    },
+    {
+      "id": "x03e1",
+      "sourceKey": "release.reveal:1.0:AbyssModDaggerUlamanPrefixAmbushingSkillDamage",
+      "retired": false
+    },
+    {
+      "id": "x03e2",
+      "sourceKey": "release.reveal:1.0:AbyssModDaggerUlamanPrefixDaggerChanceToDoubleProjectiles",
+      "retired": false
+    },
+    {
+      "id": "x03e3",
+      "sourceKey": "release.reveal:1.0:AbyssModDaggerUlamanSuffixDaggerMeleeStrikeRange",
+      "retired": false
+    },
+    {
+      "id": "x03e4",
+      "sourceKey": "release.reveal:1.0:AbyssModDaggerUlamanSuffixMaximumDarkness",
+      "retired": false
+    },
+    {
+      "id": "x03e5",
+      "sourceKey": "release.reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "retired": false
+    },
+    {
+      "id": "x03e6",
+      "sourceKey": "release.reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "retired": false
+    },
+    {
+      "id": "x03e7",
+      "sourceKey": "release.reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "retired": false
+    },
+    {
+      "id": "x03e8",
+      "sourceKey": "release.reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "retired": false
+    },
+    {
+      "id": "x03e9",
+      "sourceKey": "release.reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "retired": false
+    },
+    {
+      "id": "x03ea",
+      "sourceKey": "release.reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "retired": false
+    },
+    {
+      "id": "x03eb",
+      "sourceKey": "release.reveal:1.0:AbyssModStaffAmanamuPrefixDamageAsChaos",
+      "retired": false
+    },
+    {
+      "id": "x03ec",
+      "sourceKey": "release.reveal:1.0:AbyssModStaffAmanamuPrefixFlatSpirit",
+      "retired": false
+    },
+    {
+      "id": "x03ed",
+      "sourceKey": "release.reveal:1.0:AbyssModStaffAmanamuPrefixMoreSpellDamageWithSpellsThatCostLife",
+      "retired": false
+    },
+    {
+      "id": "x03ee",
+      "sourceKey": "release.reveal:1.0:AbyssModStaffAmanamuSuffixArchonDuration",
+      "retired": false
+    },
+    {
+      "id": "x03ef",
+      "sourceKey": "release.reveal:1.0:AbyssModStaffAmanamuSuffixBlockChance",
+      "retired": false
+    },
+    {
+      "id": "x03eg",
+      "sourceKey": "release.reveal:1.0:AbyssModStaffAmanamuSuffixSpellManaCostConvertedToLifeCost",
+      "retired": false
+    },
+    {
+      "id": "x03eh",
+      "sourceKey": "release.reveal:1.0:AbyssModStaffKurgalPrefixMaximumInfusions",
+      "retired": false
+    },
+    {
+      "id": "x03ei",
+      "sourceKey": "release.reveal:1.0:AbyssModStaffKurgalPrefixSpellDamagePer100MaximumMana",
+      "retired": false
+    },
+    {
+      "id": "x03ej",
+      "sourceKey": "release.reveal:1.0:AbyssModStaffKurgalSuffixArchonCooldownRecovery",
+      "retired": false
+    },
+    {
+      "id": "x03ek",
+      "sourceKey": "release.reveal:1.0:AbyssModStaffKurgalSuffixPuppetMasterStacks",
+      "retired": false
+    },
+    {
+      "id": "x03el",
+      "sourceKey": "release.reveal:1.0:AbyssModStaffUlamanPrefixMagnitudeOfDamagingAilments",
+      "retired": false
+    },
+    {
+      "id": "x03em",
+      "sourceKey": "release.reveal:1.0:AbyssModStaffUlamanPrefixSpellDamagePer100MaximumLife",
+      "retired": false
+    },
+    {
+      "id": "x03en",
+      "sourceKey": "release.reveal:1.0:AbyssModStaffUlamanSuffixCastSpeedWhileLowLife",
+      "retired": false
+    },
+    {
+      "id": "x03eo",
+      "sourceKey": "release.reveal:1.0:AbyssModStaffUlamanSuffixChanceForSpellsToFireTwoAdditionalProjectiles",
+      "retired": false
+    },
+    {
+      "id": "x03ep",
+      "sourceKey": "release.reveal:1.0:AbyssModTrapAmanamuPrefixAdditionalImpaleExtractionSurpassingChance",
+      "retired": false
+    },
+    {
+      "id": "x03eq",
+      "sourceKey": "release.reveal:1.0:AbyssModTrapAmanamuPrefixImpaleEffect",
+      "retired": false
+    },
+    {
+      "id": "x03er",
+      "sourceKey": "release.reveal:1.0:AbyssModTrapAmanamuSuffixAmbushingSkillImmobilisationBuildup",
+      "retired": false
+    },
+    {
+      "id": "x03es",
+      "sourceKey": "release.reveal:1.0:AbyssModTrapAmanamuSuffixMaximumImpales",
+      "retired": false
+    },
+    {
+      "id": "x03et",
+      "sourceKey": "release.reveal:1.0:AbyssModTrapKurgalPrefixAdditionalTrapCooldown",
+      "retired": false
+    },
+    {
+      "id": "x03eu",
+      "sourceKey": "release.reveal:1.0:AbyssModTrapKurgalPrefixHazardAreaOfEffect",
+      "retired": false
+    },
+    {
+      "id": "x03ev",
+      "sourceKey": "release.reveal:1.0:AbyssModTrapKurgalSuffixHazardImmobilisationBuildup",
+      "retired": false
+    },
+    {
+      "id": "x03ew",
+      "sourceKey": "release.reveal:1.0:AbyssModTrapKurgalSuffixTrapCooldownRecoveryRate",
+      "retired": false
+    },
+    {
+      "id": "x03ex",
+      "sourceKey": "release.reveal:1.0:AbyssModTrapUlamanPrefixDamagingAilmentMagnitude",
+      "retired": false
+    },
+    {
+      "id": "x03ey",
+      "sourceKey": "release.reveal:1.0:AbyssModTrapUlamanPrefixTrapSurpassingRearmChance",
+      "retired": false
+    },
+    {
+      "id": "x03ez",
+      "sourceKey": "release.reveal:1.0:AbyssModTrapUlamanSuffixAmbushingSkillCriticalHitChance",
+      "retired": false
+    },
+    {
+      "id": "x03f0",
+      "sourceKey": "release.reveal:1.0:AbyssModTrapUlamanSuffixTrapLimit",
+      "retired": false
     }
   ]
 }

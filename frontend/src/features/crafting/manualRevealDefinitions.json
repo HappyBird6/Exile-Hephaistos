@@ -7904,6 +7904,1925 @@
         "tier_unknown"
       ],
       "sourceUrl": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/bb52d6b368307457eb9c54bb13f1829993d390b1/src/Data/ModVeiled.lua"
+    },
+    "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration": {
+      "id": "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "name": "Ulaman's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LightningResistancePenetration"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "Hits with this Weapon Penetrate (15—25)% Lightning Resistance",
+      "stats": [
+        {
+          "id": "local_lightning_penetration_%",
+          "min": 15,
+          "max": 25
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "unveiled_mod",
+        "ulaman_mod",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/One_Hand_Swords#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife": {
+      "id": "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "name": "of Ulaman",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "LifeCost"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "(15—20)% of Skill Mana Costs Converted to Life Costs",
+      "stats": [
+        {
+          "id": "base_skill_cost_life_instead_of_mana_%",
+          "min": 15,
+          "max": 20
+        }
+      ],
+      "tags": [
+        "resource",
+        "unveiled_mod",
+        "ulaman_mod",
+        "life",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/One_Hand_Swords#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration": {
+      "id": "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "name": "Amanamu's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "FireResistancePenetration"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "Hits with this Weapon Penetrate (15—25)% Fire Resistance",
+      "stats": [
+        {
+          "id": "local_fire_penetration_%",
+          "min": 15,
+          "max": 25
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "unveiled_mod",
+        "amanamu_mod",
+        "damage",
+        "elemental",
+        "fire",
+        "attack",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/One_Hand_Swords#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency": {
+      "id": "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "name": "of Amanamu",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "SpiritReservationEfficiency"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "(5—10)% increased Spirit Reservation Efficiency of Skills",
+      "stats": [
+        {
+          "id": "base_spirit_reservation_efficiency_+%",
+          "min": 5,
+          "max": 10
+        }
+      ],
+      "tags": [
+        "unveiled_mod",
+        "amanamu_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/One_Hand_Swords#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration": {
+      "id": "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "name": "Kurgal's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ColdResistancePenetration"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "Hits with this Weapon Penetrate (15—25)% Cold Resistance",
+      "stats": [
+        {
+          "id": "local_cold_penetration_%",
+          "min": 15,
+          "max": 25
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "unveiled_mod",
+        "kurgal_mod",
+        "damage",
+        "elemental",
+        "cold",
+        "attack",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/One_Hand_Swords#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency": {
+      "id": "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "name": "of Kurgal",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "ManaCostEfficiency"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "(8—15)% increased Cost Efficiency of Attacks",
+      "stats": [
+        {
+          "id": "base_attack_skill_cost_efficiency_+%",
+          "min": 8,
+          "max": 15
+        }
+      ],
+      "tags": [
+        "unveiled_mod",
+        "kurgal_mod",
+        "attack",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/One_Hand_Swords#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssMod1HSwordUlamanPrefixSkillFromReadyStanceDamage": {
+      "id": "reveal:1.0:AbyssMod1HSwordUlamanPrefixSkillFromReadyStanceDamage",
+      "name": "Ulaman's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ReadyStanceDamage"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "(60—79)% increased Damage if you have used a skill from Ready Stance Recently",
+      "stats": [
+        {
+          "id": "damage_+%_if_you_have_used_a_skill_from_readied_stance_recently",
+          "min": 60,
+          "max": 79
+        }
+      ],
+      "tags": [
+        "damage",
+        "attack",
+        "unveiled_mod",
+        "ulaman_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/One_Hand_Swords#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssMod1HSwordUlamanPrefixDamagingAilmentMagnitude": {
+      "id": "reveal:1.0:AbyssMod1HSwordUlamanPrefixDamagingAilmentMagnitude",
+      "name": "Ulaman's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "AilmentEffect"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "(30—42)% increased Magnitude of Damaging Ailments you inflict",
+      "stats": [
+        {
+          "id": "base_damaging_ailment_effect_+%",
+          "min": 30,
+          "max": 42
+        }
+      ],
+      "tags": [
+        "ailment",
+        "unveiled_mod",
+        "ulaman_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/One_Hand_Swords#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssMod1HSwordUlamanSuffixDamagingAilmentDuration": {
+      "id": "reveal:1.0:AbyssMod1HSwordUlamanSuffixDamagingAilmentDuration",
+      "name": "of Ulaman",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "DamagingAilmentDuration"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "(12—22)% increased Duration of Damaging Ailments on Enemies",
+      "stats": [
+        {
+          "id": "damaging_ailment_duration_+%",
+          "min": 12,
+          "max": 22
+        }
+      ],
+      "tags": [
+        "ailment",
+        "unveiled_mod",
+        "ulaman_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/One_Hand_Swords#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssMod1HSwordUlamanSuffixReadyStanceMovementPenaltyReduction": {
+      "id": "reveal:1.0:AbyssMod1HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+      "name": "of Ulaman",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "ReadyStanceMovementPenalty"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "(14—22)% increased Movement Speed Penalty while Readied",
+      "stats": [
+        {
+          "id": "movement_speed_penalty_+%_while_performing_ready_stance",
+          "min": 14,
+          "max": 22
+        }
+      ],
+      "tags": [
+        "speed",
+        "unveiled_mod",
+        "ulaman_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/One_Hand_Swords#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssMod1HSwordAmanamuPrefixAttackDamageWhileSurrounded": {
+      "id": "reveal:1.0:AbyssMod1HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+      "name": "Amanamu's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "AttackDamageWhileSurrounded"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "(60—79)% increased Attack Damage while Surrounded",
+      "stats": [
+        {
+          "id": "attack_damage_+%_while_surrounded",
+          "min": 60,
+          "max": 79
+        }
+      ],
+      "tags": [
+        "damage",
+        "attack",
+        "unveiled_mod",
+        "amanamu_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/One_Hand_Swords#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssMod1HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect": {
+      "id": "reveal:1.0:AbyssMod1HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+      "name": "Amanamu's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "AreaOfEffect"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "Skills used while Readied have (7—15)% increased Area of Effect",
+      "stats": [
+        {
+          "id": "skill_area_of_effect_+%_if_used_from_readied",
+          "min": 7,
+          "max": 15
+        }
+      ],
+      "tags": [
+        "unveiled_mod",
+        "amanamu_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/One_Hand_Swords#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssMod1HSwordAmanamuSuffixSkillFromReadyStanceEchoChance": {
+      "id": "reveal:1.0:AbyssMod1HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+      "name": "of Amanamu",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "ReadiedSkillEchoChance"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "Sword Skills used from Ready Stance have (12—15)% chance to be Echoed",
+      "stats": [
+        {
+          "id": "sword_skills_used_from_readied_stance_gain_additional_echoing_strike_chance_%",
+          "min": 12,
+          "max": 15
+        }
+      ],
+      "tags": [
+        "attack",
+        "unveiled_mod",
+        "amanamu_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/One_Hand_Swords#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssMod1HSwordAmanamuSuffixSurroundedAreaOfEffect": {
+      "id": "reveal:1.0:AbyssMod1HSwordAmanamuSuffixSurroundedAreaOfEffect",
+      "name": "of Amanamu",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "SurroundedAreaOfEffect"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "(10—20)% increased Surrounded Area of Effect",
+      "stats": [
+        {
+          "id": "surrounded_area_of_effect_+%",
+          "min": 10,
+          "max": 20
+        }
+      ],
+      "tags": [
+        "unveiled_mod",
+        "amanamu_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/One_Hand_Swords#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssMod1HSwordKurgalPrefixChannelingSkillDamage": {
+      "id": "reveal:1.0:AbyssMod1HSwordKurgalPrefixChannelingSkillDamage",
+      "name": "Kurgal's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ChannelledSkillDamage"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "Channelling Skills deal (60—79)% increased Damage",
+      "stats": [
+        {
+          "id": "channelled_skill_damage_+%",
+          "min": 60,
+          "max": 79
+        }
+      ],
+      "tags": [
+        "damage",
+        "unveiled_mod",
+        "kurgal_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/One_Hand_Swords#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssMod1HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence": {
+      "id": "reveal:1.0:AbyssMod1HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+      "name": "Kurgal's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "DamageWhileActiveBuriedBlades"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "(60—79)% increased Damage while at least 5 Buried Blades are in your Presence",
+      "stats": [
+        {
+          "id": "damage_+%_while_5_blade_pillar_in_presence",
+          "min": 60,
+          "max": 79
+        }
+      ],
+      "tags": [
+        "damage",
+        "unveiled_mod",
+        "kurgal_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/One_Hand_Swords#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssMod1HSwordKurgalSuffixChannelingSkillManaCostEfficiency": {
+      "id": "reveal:1.0:AbyssMod1HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+      "name": "of Kurgal",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "ManaCostEfficiency"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "(7—15)% increased Mana Cost Efficiency of Channelling Skills",
+      "stats": [
+        {
+          "id": "base_mana_cost_efficiency_+%_of_channelling_skills",
+          "min": 7,
+          "max": 15
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana",
+        "unveiled_mod",
+        "kurgal_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/One_Hand_Swords#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssMod1HSwordKurgalSuffixBuriedBladeLimit": {
+      "id": "reveal:1.0:AbyssMod1HSwordKurgalSuffixBuriedBladeLimit",
+      "name": "of Kurgal",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "BuriedBladeLimit"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "+(1—3) to Buried Blade Limit",
+      "stats": [
+        {
+          "id": "base_maximum_number_of_blade_pillars_allowed",
+          "min": 1,
+          "max": 3
+        }
+      ],
+      "tags": [
+        "unveiled_mod",
+        "kurgal_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/One_Hand_Swords#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssMod2HSwordUlamanPrefixSkillFromReadyStanceDamage": {
+      "id": "reveal:1.0:AbyssMod2HSwordUlamanPrefixSkillFromReadyStanceDamage",
+      "name": "Ulaman's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ReadyStanceDamage"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "(86—99)% increased Damage if you have used a skill from Ready Stance Recently",
+      "stats": [
+        {
+          "id": "damage_+%_if_you_have_used_a_skill_from_readied_stance_recently",
+          "min": 86,
+          "max": 99
+        }
+      ],
+      "tags": [
+        "damage",
+        "attack",
+        "unveiled_mod",
+        "ulaman_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude": {
+      "id": "reveal:1.0:AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude",
+      "name": "Ulaman's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "AilmentEffect"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "(40—64)% increased Magnitude of Damaging Ailments you inflict",
+      "stats": [
+        {
+          "id": "base_damaging_ailment_effect_+%",
+          "min": 40,
+          "max": 64
+        }
+      ],
+      "tags": [
+        "ailment",
+        "unveiled_mod",
+        "ulaman_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssMod2HSwordUlamanSuffixDamagingAilmentDuration": {
+      "id": "reveal:1.0:AbyssMod2HSwordUlamanSuffixDamagingAilmentDuration",
+      "name": "of Ulaman",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "DamagingAilmentDuration"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "(20—30)% increased Duration of Damaging Ailments on Enemies",
+      "stats": [
+        {
+          "id": "damaging_ailment_duration_+%",
+          "min": 20,
+          "max": 30
+        }
+      ],
+      "tags": [
+        "ailment",
+        "unveiled_mod",
+        "ulaman_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssMod2HSwordUlamanSuffixReadyStanceMovementPenaltyReduction": {
+      "id": "reveal:1.0:AbyssMod2HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+      "name": "of Ulaman",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "ReadyStanceMovementPenalty"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "(20—30)% increased Movement Speed Penalty while Readied",
+      "stats": [
+        {
+          "id": "movement_speed_penalty_+%_while_performing_ready_stance",
+          "min": 20,
+          "max": 30
+        }
+      ],
+      "tags": [
+        "speed",
+        "unveiled_mod",
+        "ulaman_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssMod2HSwordAmanamuPrefixAttackDamageWhileSurrounded": {
+      "id": "reveal:1.0:AbyssMod2HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+      "name": "Amanamu's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "AttackDamageWhileSurrounded"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "(86—99)% increased Attack Damage while Surrounded",
+      "stats": [
+        {
+          "id": "attack_damage_+%_while_surrounded",
+          "min": 86,
+          "max": 99
+        }
+      ],
+      "tags": [
+        "damage",
+        "attack",
+        "unveiled_mod",
+        "amanamu_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssMod2HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect": {
+      "id": "reveal:1.0:AbyssMod2HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+      "name": "Amanamu's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "AreaOfEffect"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "Skills used while Readied have (10—20)% increased Area of Effect",
+      "stats": [
+        {
+          "id": "skill_area_of_effect_+%_if_used_from_readied",
+          "min": 10,
+          "max": 20
+        }
+      ],
+      "tags": [
+        "unveiled_mod",
+        "amanamu_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSkillFromReadyStanceEchoChance": {
+      "id": "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+      "name": "of Amanamu",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "ReadiedSkillEchoChance"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "Sword Skills used from Ready Stance have (12—20)% chance to be Echoed",
+      "stats": [
+        {
+          "id": "sword_skills_used_from_readied_stance_gain_additional_echoing_strike_chance_%",
+          "min": 12,
+          "max": 20
+        }
+      ],
+      "tags": [
+        "attack",
+        "unveiled_mod",
+        "amanamu_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSurroundedAreaOfEffect": {
+      "id": "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSurroundedAreaOfEffect",
+      "name": "of Amanamu",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "SurroundedAreaOfEffect"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "(15—25)% increased Surrounded Area of Effect",
+      "stats": [
+        {
+          "id": "surrounded_area_of_effect_+%",
+          "min": 15,
+          "max": 25
+        }
+      ],
+      "tags": [
+        "unveiled_mod",
+        "amanamu_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssMod2HSwordKurgalPrefixChannelingSkillDamage": {
+      "id": "reveal:1.0:AbyssMod2HSwordKurgalPrefixChannelingSkillDamage",
+      "name": "Kurgal's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ChannelledSkillDamage"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "Channelling Skills deal (86—99)% increased Damage",
+      "stats": [
+        {
+          "id": "channelled_skill_damage_+%",
+          "min": 86,
+          "max": 99
+        }
+      ],
+      "tags": [
+        "damage",
+        "unveiled_mod",
+        "kurgal_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssMod2HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence": {
+      "id": "reveal:1.0:AbyssMod2HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+      "name": "Kurgal's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "DamageWhileActiveBuriedBlades"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "(86—99)% increased Damage while at least 5 Buried Blades are in your Presence",
+      "stats": [
+        {
+          "id": "damage_+%_while_5_blade_pillar_in_presence",
+          "min": 86,
+          "max": 99
+        }
+      ],
+      "tags": [
+        "damage",
+        "unveiled_mod",
+        "kurgal_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssMod2HSwordKurgalSuffixChannelingSkillManaCostEfficiency": {
+      "id": "reveal:1.0:AbyssMod2HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+      "name": "of Kurgal",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "ManaCostEfficiency"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "(10—20)% increased Mana Cost Efficiency of Channelling Skills",
+      "stats": [
+        {
+          "id": "base_mana_cost_efficiency_+%_of_channelling_skills",
+          "min": 10,
+          "max": 20
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana",
+        "unveiled_mod",
+        "kurgal_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssMod2HSwordKurgalSuffixBuriedBladeLimit": {
+      "id": "reveal:1.0:AbyssMod2HSwordKurgalSuffixBuriedBladeLimit",
+      "name": "of Kurgal",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "BuriedBladeLimit"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "+(2—4) to Buried Blade Limit",
+      "stats": [
+        {
+          "id": "base_maximum_number_of_blade_pillars_allowed",
+          "min": 2,
+          "max": 4
+        }
+      ],
+      "tags": [
+        "unveiled_mod",
+        "kurgal_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssModDaggerUlamanPrefixAmbushingSkillDamage": {
+      "id": "reveal:1.0:AbyssModDaggerUlamanPrefixAmbushingSkillDamage",
+      "name": "Ulaman's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "AmbushDamage"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "(60—79)% increased Damage with Ambushing Skills",
+      "stats": [
+        {
+          "id": "ambushing_skill_damage_+%",
+          "min": 60,
+          "max": 79
+        }
+      ],
+      "tags": [
+        "damage",
+        "unveiled_mod",
+        "ulaman_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Daggers#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssModDaggerUlamanPrefixDaggerChanceToDoubleProjectiles": {
+      "id": "reveal:1.0:AbyssModDaggerUlamanPrefixDaggerChanceToDoubleProjectiles",
+      "name": "Ulaman's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "DaggerChanceToDoubleProjectiles"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "Dagger Skills have (15—25)% chance to double number of Projectiles fired",
+      "stats": [
+        {
+          "id": "dagger_skills_%_chance_to_fire_doubled_amount_of_projectiles",
+          "min": 15,
+          "max": 25
+        }
+      ],
+      "tags": [
+        "unveiled_mod",
+        "ulaman_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Daggers#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssModDaggerUlamanSuffixDaggerMeleeStrikeRange": {
+      "id": "reveal:1.0:AbyssModDaggerUlamanSuffixDaggerMeleeStrikeRange",
+      "name": "of Ulaman",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "MeleeStrikeRange"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "+(0.1—0.3) metres to Melee Strike Range with Daggers",
+      "stats": [
+        {
+          "id": "melee_range_+_with_dagger",
+          "min": 1,
+          "max": 3
+        }
+      ],
+      "tags": [
+        "attack",
+        "unveiled_mod",
+        "ulaman_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Daggers#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssModDaggerUlamanSuffixMaximumDarkness": {
+      "id": "reveal:1.0:AbyssModDaggerUlamanSuffixMaximumDarkness",
+      "name": "of Ulaman",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "MaximumDarkness"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "+(4—8) to Maximum Darkness",
+      "stats": [
+        {
+          "id": "maximum_darkness",
+          "min": 4,
+          "max": 8
+        }
+      ],
+      "tags": [
+        "unveiled_mod",
+        "ulaman_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Daggers#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssModDaggerAmanamuPrefixImpaleEffect": {
+      "id": "reveal:1.0:AbyssModDaggerAmanamuPrefixImpaleEffect",
+      "name": "Amanamu's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ImpaleEffect"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "(15—25)% increased Impale Magnitude",
+      "stats": [
+        {
+          "id": "impale_magnitude_+%",
+          "min": 15,
+          "max": 25
+        }
+      ],
+      "tags": [
+        "physical",
+        "unveiled_mod",
+        "amanamu_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Daggers#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssModDaggerAmanamuPrefixRemnantEffect": {
+      "id": "reveal:1.0:AbyssModDaggerAmanamuPrefixRemnantEffect",
+      "name": "Amanamu's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "RemnantEffect"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "Remnants you create have (10—15)% increased effect",
+      "stats": [
+        {
+          "id": "remnant_effect_+%",
+          "min": 10,
+          "max": 15
+        }
+      ],
+      "tags": [
+        "unveiled_mod",
+        "amanamu_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Daggers#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssModDaggerAmanamuSuffixMaximumImpales": {
+      "id": "reveal:1.0:AbyssModDaggerAmanamuSuffixMaximumImpales",
+      "name": "of Amanamu",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "identity:reveal:1.0:AbyssModDaggerAmanamuSuffixMaximumImpales"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "You can apply +(20—30) Maximum Impales on targets",
+      "stats": [
+        {
+          "id": "number_of_additional_maximum_impale_stacks",
+          "min": 20,
+          "max": 30
+        }
+      ],
+      "tags": [
+        "unveiled_mod",
+        "amanamu_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Daggers#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssModDaggerAmanamuSuffixAdditionalRemnantChance": {
+      "id": "reveal:1.0:AbyssModDaggerAmanamuSuffixAdditionalRemnantChance",
+      "name": "of Amanamu",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "ChanceForAdditionalRemnant"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "(10—20)% chance to create an additional Remnant",
+      "stats": [
+        {
+          "id": "chance_%_to_create_additional_remnant",
+          "min": 10,
+          "max": 20
+        }
+      ],
+      "tags": [
+        "unveiled_mod",
+        "amanamu_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Daggers#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssModDaggerKurgalPrefixDamageWithShades": {
+      "id": "reveal:1.0:AbyssModDaggerKurgalPrefixDamageWithShades",
+      "name": "Kurgal's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "DamageWithShades"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "(60—79)% increased damage with Shades",
+      "stats": [
+        {
+          "id": "damage_with_shades_+%",
+          "min": 60,
+          "max": 79
+        }
+      ],
+      "tags": [
+        "damage",
+        "unveiled_mod",
+        "kurgal_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Daggers#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssModDaggerKurgalPrefixShadeLife": {
+      "id": "reveal:1.0:AbyssModDaggerKurgalPrefixShadeLife",
+      "name": "Kurgal's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ShadeLife"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "Shades have (20—30)% increased maximum Life",
+      "stats": [
+        {
+          "id": "shade_maximum_life_+%",
+          "min": 20,
+          "max": 30
+        }
+      ],
+      "tags": [
+        "resource",
+        "life",
+        "unveiled_mod",
+        "kurgal_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Daggers#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssModDaggerKurgalSuffixShadeDuration": {
+      "id": "reveal:1.0:AbyssModDaggerKurgalSuffixShadeDuration",
+      "name": "of Kurgal",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "ShadeDuration"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "(20—30)% increased Shade duration",
+      "stats": [
+        {
+          "id": "shade_duration_+%",
+          "min": 20,
+          "max": 30
+        }
+      ],
+      "tags": [
+        "unveiled_mod",
+        "kurgal_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Daggers#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssModDaggerKurgalSuffixShadeLimit": {
+      "id": "reveal:1.0:AbyssModDaggerKurgalSuffixShadeLimit",
+      "name": "of Kurgal",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "AdditionalShadeLimit"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "+1 to Shade Limit",
+      "stats": [
+        {
+          "id": "base_number_of_shades_limit_+",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "tags": [
+        "unveiled_mod",
+        "kurgal_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Daggers#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssModTrapUlamanPrefixTrapSurpassingRearmChance": {
+      "id": "reveal:1.0:AbyssModTrapUlamanPrefixTrapSurpassingRearmChance",
+      "name": "Ulaman's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "TrapRearmChance"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "Traps have (15—25)% Surpassing Chance to Rearm",
+      "stats": [
+        {
+          "id": "trap_rearm_surpassing_%_chance",
+          "min": 15,
+          "max": 25
+        }
+      ],
+      "tags": [
+        "unveiled_mod",
+        "ulaman_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Traps#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssModTrapUlamanPrefixDamagingAilmentMagnitude": {
+      "id": "reveal:1.0:AbyssModTrapUlamanPrefixDamagingAilmentMagnitude",
+      "name": "Ulaman's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "AilmentEffect"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "(40—64)% increased Magnitude of Damaging Ailments you inflict",
+      "stats": [
+        {
+          "id": "base_damaging_ailment_effect_+%",
+          "min": 40,
+          "max": 64
+        }
+      ],
+      "tags": [
+        "ailment",
+        "unveiled_mod",
+        "ulaman_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Traps#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssModTrapUlamanSuffixTrapLimit": {
+      "id": "reveal:1.0:AbyssModTrapUlamanSuffixTrapLimit",
+      "name": "of Ulaman",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "TrapGlobalLimit"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "+1 to Trap Limit",
+      "stats": [
+        {
+          "id": "base_number_of_traps_allowed",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "tags": [
+        "unveiled_mod",
+        "ulaman_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Traps#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssModTrapUlamanSuffixAmbushingSkillCriticalHitChance": {
+      "id": "reveal:1.0:AbyssModTrapUlamanSuffixAmbushingSkillCriticalHitChance",
+      "name": "of Ulaman",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreasedCriticalStrikeChanceForAmbushingHits"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "(30—40)% increased Critical Hit chance with Ambushing Skills",
+      "stats": [
+        {
+          "id": "ambushing_skill_critical_strike_chance_+%",
+          "min": 30,
+          "max": 40
+        }
+      ],
+      "tags": [
+        "critical",
+        "unveiled_mod",
+        "ulaman_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Traps#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssModTrapAmanamuPrefixImpaleEffect": {
+      "id": "reveal:1.0:AbyssModTrapAmanamuPrefixImpaleEffect",
+      "name": "Amanamu's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ImpaleEffect"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "(20—30)% increased Impale Magnitude",
+      "stats": [
+        {
+          "id": "impale_magnitude_+%",
+          "min": 20,
+          "max": 30
+        }
+      ],
+      "tags": [
+        "physical",
+        "unveiled_mod",
+        "amanamu_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Traps#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssModTrapAmanamuPrefixAdditionalImpaleExtractionSurpassingChance": {
+      "id": "reveal:1.0:AbyssModTrapAmanamuPrefixAdditionalImpaleExtractionSurpassingChance",
+      "name": "Amanamu's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ImpaleSurpassingChanceExtraction"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "(30—50)% Surpassing chance to extract an additional Impale",
+      "stats": [
+        {
+          "id": "surpassing_chance_%_to_extract_up_to_an_additional_impale_stack",
+          "min": 30,
+          "max": 50
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "unveiled_mod",
+        "amanamu_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Traps#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssModTrapAmanamuSuffixMaximumImpales": {
+      "id": "reveal:1.0:AbyssModTrapAmanamuSuffixMaximumImpales",
+      "name": "of Amanamu",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "AdditionalMaximumImpale"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "You can apply +(3—5) Maximum Impales on targets",
+      "stats": [
+        {
+          "id": "number_of_additional_maximum_impale_stacks",
+          "min": 3,
+          "max": 5
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "unveiled_mod",
+        "amanamu_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Traps#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssModTrapAmanamuSuffixAmbushingSkillImmobilisationBuildup": {
+      "id": "reveal:1.0:AbyssModTrapAmanamuSuffixAmbushingSkillImmobilisationBuildup",
+      "name": "of Amanamu",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "AmbushImmobilisationBuildup"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "(25—35)% increased Immobilisation Buildup with Ambushing Skills",
+      "stats": [
+        {
+          "id": "ambushing_skill_immobilisation_buildup_+%",
+          "min": 25,
+          "max": 35
+        }
+      ],
+      "tags": [
+        "ailment",
+        "unveiled_mod",
+        "amanamu_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Traps#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssModTrapKurgalPrefixAdditionalTrapCooldown": {
+      "id": "reveal:1.0:AbyssModTrapKurgalPrefixAdditionalTrapCooldown",
+      "name": "Kurgal's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "TrapAdditionalCooldown"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "Skills which Throw Traps have +1 Cooldown Uses",
+      "stats": [
+        {
+          "id": "trap_skill_added_cooldown_count",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "tags": [
+        "unveiled_mod",
+        "kurgal_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Traps#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssModTrapKurgalPrefixHazardAreaOfEffect": {
+      "id": "reveal:1.0:AbyssModTrapKurgalPrefixHazardAreaOfEffect",
+      "name": "Kurgal's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "HazardAreaOfEffect"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "(10—20)% increased Hazard Area of Effect",
+      "stats": [
+        {
+          "id": "hazard_area_of_effect_+%",
+          "min": 10,
+          "max": 20
+        }
+      ],
+      "tags": [
+        "unveiled_mod",
+        "kurgal_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Traps#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssModTrapKurgalSuffixHazardImmobilisationBuildup": {
+      "id": "reveal:1.0:AbyssModTrapKurgalSuffixHazardImmobilisationBuildup",
+      "name": "of Kurgal",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "HazardImmobilisationBuildup"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "(20—30)% increased Hazard Immobilisation buildup",
+      "stats": [
+        {
+          "id": "hazard_hit_damage_immobilisation_multiplier_+%",
+          "min": 20,
+          "max": 30
+        }
+      ],
+      "tags": [
+        "ailment",
+        "unveiled_mod",
+        "kurgal_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Traps#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssModTrapKurgalSuffixTrapCooldownRecoveryRate": {
+      "id": "reveal:1.0:AbyssModTrapKurgalSuffixTrapCooldownRecoveryRate",
+      "name": "of Kurgal",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "TrapCooldownRecovery"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "(15—25)% increased Cooldown Recovery Rate for throwing Traps",
+      "stats": [
+        {
+          "id": "placing_traps_cooldown_recovery_+%",
+          "min": 15,
+          "max": 25
+        }
+      ],
+      "tags": [
+        "unveiled_mod",
+        "kurgal_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Traps#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssModStaffUlamanPrefixSpellDamagePer100MaximumLife": {
+      "id": "reveal:1.0:AbyssModStaffUlamanPrefixSpellDamagePer100MaximumLife",
+      "name": "Ulaman's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponCasterDamagePrefix"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "(4—5)% increased Spell Damage per 100 Maximum Life",
+      "stats": [
+        {
+          "id": "spell_damage_+%_per_100_max_life",
+          "min": 4,
+          "max": 5
+        }
+      ],
+      "tags": [
+        "caster_damage",
+        "resource",
+        "unveiled_mod",
+        "ulaman_mod",
+        "life",
+        "damage",
+        "caster",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssModStaffUlamanPrefixMagnitudeOfDamagingAilments": {
+      "id": "reveal:1.0:AbyssModStaffUlamanPrefixMagnitudeOfDamagingAilments",
+      "name": "Ulaman's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "AilmentEffect"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "(40—64)% increased Magnitude of Damaging Ailments you inflict",
+      "stats": [
+        {
+          "id": "base_damaging_ailment_effect_+%",
+          "min": 40,
+          "max": 64
+        }
+      ],
+      "tags": [
+        "unveiled_mod",
+        "ulaman_mod",
+        "ailment",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssModStaffUlamanSuffixCastSpeedWhileLowLife": {
+      "id": "reveal:1.0:AbyssModStaffUlamanSuffixCastSpeedWhileLowLife",
+      "name": "of Ulaman",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CastSpeedOnLowLife"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "(30—40)% increased Cast Speed when on Low Life",
+      "stats": [
+        {
+          "id": "cast_speed_+%_when_on_low_life",
+          "min": 30,
+          "max": 40
+        }
+      ],
+      "tags": [
+        "caster_speed",
+        "unveiled_mod",
+        "ulaman_mod",
+        "caster",
+        "speed",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssModStaffUlamanSuffixChanceForSpellsToFireTwoAdditionalProjectiles": {
+      "id": "reveal:1.0:AbyssModStaffUlamanSuffixChanceForSpellsToFireTwoAdditionalProjectiles",
+      "name": "of Ulaman",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "SpellsFire2AdditionalProjectileChance"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "(25—35)% chance for Spell Skills to fire 2 additional Projectiles",
+      "stats": [
+        {
+          "id": "spell_skills_fire_2_additional_projectiles_final_chance_%",
+          "min": 25,
+          "max": 35
+        }
+      ],
+      "tags": [
+        "unveiled_mod",
+        "ulaman_mod",
+        "caster",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssModStaffAmanamuPrefixMoreSpellDamageWithSpellsThatCostLife": {
+      "id": "reveal:1.0:AbyssModStaffAmanamuPrefixMoreSpellDamageWithSpellsThatCostLife",
+      "name": "Amanamu's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponCasterDamagePrefix"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "(71—81)% more Spell Damage with Spells that cost Life",
+      "stats": [
+        {
+          "id": "abyss_mod_spell_damage_+%_final_with_spells_that_cost_life",
+          "min": 71,
+          "max": 81
+        }
+      ],
+      "tags": [
+        "unveiled_mod",
+        "amanamu_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssModStaffAmanamuPrefixFlatSpirit": {
+      "id": "reveal:1.0:AbyssModStaffAmanamuPrefixFlatSpirit",
+      "name": "Amanamu's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "BaseSpirit"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "+(35—50) to Spirit",
+      "stats": [
+        {
+          "id": "base_spirit_from_equipment",
+          "min": 35,
+          "max": 50
+        }
+      ],
+      "tags": [
+        "unveiled_mod",
+        "amanamu_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssModStaffAmanamuPrefixDamageAsChaos": {
+      "id": "reveal:1.0:AbyssModStaffAmanamuPrefixDamageAsChaos",
+      "name": "Amanamu's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ChaosDamage"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "Gain (40—50)% of Damage as Extra Chaos Damage",
+      "stats": [
+        {
+          "id": "non_skill_base_all_damage_%_to_gain_as_chaos",
+          "min": 40,
+          "max": 50
+        }
+      ],
+      "tags": [
+        "chaos_damage",
+        "unveiled_mod",
+        "amanamu_mod",
+        "damage",
+        "chaos",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssModStaffAmanamuSuffixSpellManaCostConvertedToLifeCost": {
+      "id": "reveal:1.0:AbyssModStaffAmanamuSuffixSpellManaCostConvertedToLifeCost",
+      "name": "of Amanamu",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "SkillLifeCost"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "(25—35)% of Spell Mana Cost Converted to Life Cost",
+      "stats": [
+        {
+          "id": "spells_cost_life_instead_of_mana_%",
+          "min": 25,
+          "max": 35
+        }
+      ],
+      "tags": [
+        "resource",
+        "unveiled_mod",
+        "amanamu_mod",
+        "life",
+        "caster",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssModStaffAmanamuSuffixArchonDuration": {
+      "id": "reveal:1.0:AbyssModStaffAmanamuSuffixArchonDuration",
+      "name": "of Amanamu",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "ArchonDuration"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "(25—35)% increased Archon Buff duration",
+      "stats": [
+        {
+          "id": "archon_duration_+%",
+          "min": 25,
+          "max": 35
+        }
+      ],
+      "tags": [
+        "unveiled_mod",
+        "amanamu_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssModStaffAmanamuSuffixBlockChance": {
+      "id": "reveal:1.0:AbyssModStaffAmanamuSuffixBlockChance",
+      "name": "of Amanamu",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "AdditionalBlock"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "+(20—25)% to Block chance",
+      "stats": [
+        {
+          "id": "additional_block_%",
+          "min": 20,
+          "max": 25
+        }
+      ],
+      "tags": [
+        "block",
+        "unveiled_mod",
+        "amanamu_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssModStaffKurgalPrefixSpellDamagePer100MaximumMana": {
+      "id": "reveal:1.0:AbyssModStaffKurgalPrefixSpellDamagePer100MaximumMana",
+      "name": "Kurgal's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "WeaponCasterDamagePrefix"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "(4—5)% increased Spell Damage per 100 maximum Mana",
+      "stats": [
+        {
+          "id": "spell_damage_+%_per_100_maximum_mana",
+          "min": 4,
+          "max": 5
+        }
+      ],
+      "tags": [
+        "caster_damage",
+        "resource",
+        "unveiled_mod",
+        "kurgal_mod",
+        "mana",
+        "damage",
+        "caster",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssModStaffKurgalPrefixMaximumInfusions": {
+      "id": "reveal:1.0:AbyssModStaffKurgalPrefixMaximumInfusions",
+      "name": "Kurgal's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ElementalInfusion"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "+(1—2) to maximum number of Elemental Infusions",
+      "stats": [
+        {
+          "id": "additional_maximum_infusion_stacks",
+          "min": 1,
+          "max": 2
+        }
+      ],
+      "tags": [
+        "unveiled_mod",
+        "kurgal_mod",
+        "elemental",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssModStaffKurgalSuffixArchonCooldownRecovery": {
+      "id": "reveal:1.0:AbyssModStaffKurgalSuffixArchonCooldownRecovery",
+      "name": "of Kurgal",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "ArchonDelayRecovery"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "Archon recovery period expires (25—35)% faster",
+      "stats": [
+        {
+          "id": "archon_delay_expires_x%_faster",
+          "min": 25,
+          "max": 35
+        }
+      ],
+      "tags": [
+        "unveiled_mod",
+        "kurgal_mod",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc"
+    },
+    "reveal:1.0:AbyssModStaffKurgalSuffixPuppetMasterStacks": {
+      "id": "reveal:1.0:AbyssModStaffKurgalSuffixPuppetMasterStacks",
+      "name": "of Kurgal",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "MaximumPuppeteerStacks"
+      ],
+      "requiredItemLevel": 65,
+      "weight": 0,
+      "tier": 0,
+      "text": "+(3—4) maximum stacks of Puppet Master",
+      "stats": [
+        {
+          "id": "max_puppet_master_stacks_+",
+          "min": 3,
+          "max": 4
+        }
+      ],
+      "tags": [
+        "unveiled_mod",
+        "kurgal_mod",
+        "minion",
+        "reveal_only",
+        "tier_unknown"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Staves#ModifiersCalc"
     }
   },
   "bases": {
@@ -20959,77 +22878,1441 @@
       "reveal:GenesisTreeRingMaximumInvocationEnergy",
       "reveal:GenesisTreeRingSpellImpaleEffect"
     ],
-    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8": [],
-    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger13": [],
-    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5Endgame": [],
-    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6": [],
-    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger1": [],
-    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3Endgame": [],
-    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger9": [],
-    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7Endgame": [],
-    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5": [],
-    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7": [],
-    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6Endgame": [],
-    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger11": [],
-    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10": [],
-    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger9Endgame": [],
-    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8Endgame": [],
-    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3": [],
-    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger4": [],
-    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10Endgame": [],
-    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDaggerUnique1": [],
-    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword2": [],
-    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12": [],
-    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword13": [],
-    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword14": [],
-    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12Endgame": [],
-    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword11": [],
-    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7Endgame": [],
-    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword4Endgame": [],
-    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword4": [],
-    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword1": [],
-    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword6": [],
-    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7": [],
-    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword1Unique": [],
-    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword8": [],
-    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword14Endgame": [],
-    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7": [],
-    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap4Endgame": [],
-    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap1": [],
-    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap6": [],
-    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap3": [],
-    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap2": [],
-    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap12": [],
-    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap9Endgame": [],
-    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap3Endgame": [],
-    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap6Endgame": [],
-    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap13Endgame": [],
-    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap12Endgame": [],
-    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap13": [],
-    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap9": [],
-    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap7": [],
-    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap4": [],
-    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10Endgame": [],
-    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword6": [],
-    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword9": [],
-    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7Endgame": [],
-    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword2": [],
-    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10": [],
-    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword11": [],
-    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword1": [],
-    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSwordUnique2": [],
-    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword15": [],
-    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4Endgame": [],
-    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7": [],
-    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword16": [],
-    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14Endgame": [],
-    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5Endgame": [],
-    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword6Endgame": [],
-    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword13": [],
-    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14": [],
-    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4": [],
-    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5": [],
-    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword8": [],
-    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword15Endgame": []
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssModDaggerUlamanPrefixAmbushingSkillDamage",
+      "reveal:1.0:AbyssModDaggerUlamanPrefixDaggerChanceToDoubleProjectiles",
+      "reveal:1.0:AbyssModDaggerUlamanSuffixDaggerMeleeStrikeRange",
+      "reveal:1.0:AbyssModDaggerUlamanSuffixMaximumDarkness",
+      "reveal:1.0:AbyssModDaggerAmanamuPrefixImpaleEffect",
+      "reveal:1.0:AbyssModDaggerAmanamuPrefixRemnantEffect",
+      "reveal:1.0:AbyssModDaggerAmanamuSuffixMaximumImpales",
+      "reveal:1.0:AbyssModDaggerAmanamuSuffixAdditionalRemnantChance",
+      "reveal:1.0:AbyssModDaggerKurgalPrefixDamageWithShades",
+      "reveal:1.0:AbyssModDaggerKurgalPrefixShadeLife",
+      "reveal:1.0:AbyssModDaggerKurgalSuffixShadeDuration",
+      "reveal:1.0:AbyssModDaggerKurgalSuffixShadeLimit"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger13": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssModDaggerUlamanPrefixAmbushingSkillDamage",
+      "reveal:1.0:AbyssModDaggerUlamanPrefixDaggerChanceToDoubleProjectiles",
+      "reveal:1.0:AbyssModDaggerUlamanSuffixDaggerMeleeStrikeRange",
+      "reveal:1.0:AbyssModDaggerUlamanSuffixMaximumDarkness",
+      "reveal:1.0:AbyssModDaggerAmanamuPrefixImpaleEffect",
+      "reveal:1.0:AbyssModDaggerAmanamuPrefixRemnantEffect",
+      "reveal:1.0:AbyssModDaggerAmanamuSuffixMaximumImpales",
+      "reveal:1.0:AbyssModDaggerAmanamuSuffixAdditionalRemnantChance",
+      "reveal:1.0:AbyssModDaggerKurgalPrefixDamageWithShades",
+      "reveal:1.0:AbyssModDaggerKurgalPrefixShadeLife",
+      "reveal:1.0:AbyssModDaggerKurgalSuffixShadeDuration",
+      "reveal:1.0:AbyssModDaggerKurgalSuffixShadeLimit"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5Endgame": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssModDaggerUlamanPrefixAmbushingSkillDamage",
+      "reveal:1.0:AbyssModDaggerUlamanPrefixDaggerChanceToDoubleProjectiles",
+      "reveal:1.0:AbyssModDaggerUlamanSuffixDaggerMeleeStrikeRange",
+      "reveal:1.0:AbyssModDaggerUlamanSuffixMaximumDarkness",
+      "reveal:1.0:AbyssModDaggerAmanamuPrefixImpaleEffect",
+      "reveal:1.0:AbyssModDaggerAmanamuPrefixRemnantEffect",
+      "reveal:1.0:AbyssModDaggerAmanamuSuffixMaximumImpales",
+      "reveal:1.0:AbyssModDaggerAmanamuSuffixAdditionalRemnantChance",
+      "reveal:1.0:AbyssModDaggerKurgalPrefixDamageWithShades",
+      "reveal:1.0:AbyssModDaggerKurgalPrefixShadeLife",
+      "reveal:1.0:AbyssModDaggerKurgalSuffixShadeDuration",
+      "reveal:1.0:AbyssModDaggerKurgalSuffixShadeLimit"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssModDaggerUlamanPrefixAmbushingSkillDamage",
+      "reveal:1.0:AbyssModDaggerUlamanPrefixDaggerChanceToDoubleProjectiles",
+      "reveal:1.0:AbyssModDaggerUlamanSuffixDaggerMeleeStrikeRange",
+      "reveal:1.0:AbyssModDaggerUlamanSuffixMaximumDarkness",
+      "reveal:1.0:AbyssModDaggerAmanamuPrefixImpaleEffect",
+      "reveal:1.0:AbyssModDaggerAmanamuPrefixRemnantEffect",
+      "reveal:1.0:AbyssModDaggerAmanamuSuffixMaximumImpales",
+      "reveal:1.0:AbyssModDaggerAmanamuSuffixAdditionalRemnantChance",
+      "reveal:1.0:AbyssModDaggerKurgalPrefixDamageWithShades",
+      "reveal:1.0:AbyssModDaggerKurgalPrefixShadeLife",
+      "reveal:1.0:AbyssModDaggerKurgalSuffixShadeDuration",
+      "reveal:1.0:AbyssModDaggerKurgalSuffixShadeLimit"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger1": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssModDaggerUlamanPrefixAmbushingSkillDamage",
+      "reveal:1.0:AbyssModDaggerUlamanPrefixDaggerChanceToDoubleProjectiles",
+      "reveal:1.0:AbyssModDaggerUlamanSuffixDaggerMeleeStrikeRange",
+      "reveal:1.0:AbyssModDaggerUlamanSuffixMaximumDarkness",
+      "reveal:1.0:AbyssModDaggerAmanamuPrefixImpaleEffect",
+      "reveal:1.0:AbyssModDaggerAmanamuPrefixRemnantEffect",
+      "reveal:1.0:AbyssModDaggerAmanamuSuffixMaximumImpales",
+      "reveal:1.0:AbyssModDaggerAmanamuSuffixAdditionalRemnantChance",
+      "reveal:1.0:AbyssModDaggerKurgalPrefixDamageWithShades",
+      "reveal:1.0:AbyssModDaggerKurgalPrefixShadeLife",
+      "reveal:1.0:AbyssModDaggerKurgalSuffixShadeDuration",
+      "reveal:1.0:AbyssModDaggerKurgalSuffixShadeLimit"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3Endgame": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssModDaggerUlamanPrefixAmbushingSkillDamage",
+      "reveal:1.0:AbyssModDaggerUlamanPrefixDaggerChanceToDoubleProjectiles",
+      "reveal:1.0:AbyssModDaggerUlamanSuffixDaggerMeleeStrikeRange",
+      "reveal:1.0:AbyssModDaggerUlamanSuffixMaximumDarkness",
+      "reveal:1.0:AbyssModDaggerAmanamuPrefixImpaleEffect",
+      "reveal:1.0:AbyssModDaggerAmanamuPrefixRemnantEffect",
+      "reveal:1.0:AbyssModDaggerAmanamuSuffixMaximumImpales",
+      "reveal:1.0:AbyssModDaggerAmanamuSuffixAdditionalRemnantChance",
+      "reveal:1.0:AbyssModDaggerKurgalPrefixDamageWithShades",
+      "reveal:1.0:AbyssModDaggerKurgalPrefixShadeLife",
+      "reveal:1.0:AbyssModDaggerKurgalSuffixShadeDuration",
+      "reveal:1.0:AbyssModDaggerKurgalSuffixShadeLimit"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger9": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssModDaggerUlamanPrefixAmbushingSkillDamage",
+      "reveal:1.0:AbyssModDaggerUlamanPrefixDaggerChanceToDoubleProjectiles",
+      "reveal:1.0:AbyssModDaggerUlamanSuffixDaggerMeleeStrikeRange",
+      "reveal:1.0:AbyssModDaggerUlamanSuffixMaximumDarkness",
+      "reveal:1.0:AbyssModDaggerAmanamuPrefixImpaleEffect",
+      "reveal:1.0:AbyssModDaggerAmanamuPrefixRemnantEffect",
+      "reveal:1.0:AbyssModDaggerAmanamuSuffixMaximumImpales",
+      "reveal:1.0:AbyssModDaggerAmanamuSuffixAdditionalRemnantChance",
+      "reveal:1.0:AbyssModDaggerKurgalPrefixDamageWithShades",
+      "reveal:1.0:AbyssModDaggerKurgalPrefixShadeLife",
+      "reveal:1.0:AbyssModDaggerKurgalSuffixShadeDuration",
+      "reveal:1.0:AbyssModDaggerKurgalSuffixShadeLimit"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7Endgame": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssModDaggerUlamanPrefixAmbushingSkillDamage",
+      "reveal:1.0:AbyssModDaggerUlamanPrefixDaggerChanceToDoubleProjectiles",
+      "reveal:1.0:AbyssModDaggerUlamanSuffixDaggerMeleeStrikeRange",
+      "reveal:1.0:AbyssModDaggerUlamanSuffixMaximumDarkness",
+      "reveal:1.0:AbyssModDaggerAmanamuPrefixImpaleEffect",
+      "reveal:1.0:AbyssModDaggerAmanamuPrefixRemnantEffect",
+      "reveal:1.0:AbyssModDaggerAmanamuSuffixMaximumImpales",
+      "reveal:1.0:AbyssModDaggerAmanamuSuffixAdditionalRemnantChance",
+      "reveal:1.0:AbyssModDaggerKurgalPrefixDamageWithShades",
+      "reveal:1.0:AbyssModDaggerKurgalPrefixShadeLife",
+      "reveal:1.0:AbyssModDaggerKurgalSuffixShadeDuration",
+      "reveal:1.0:AbyssModDaggerKurgalSuffixShadeLimit"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssModDaggerUlamanPrefixAmbushingSkillDamage",
+      "reveal:1.0:AbyssModDaggerUlamanPrefixDaggerChanceToDoubleProjectiles",
+      "reveal:1.0:AbyssModDaggerUlamanSuffixDaggerMeleeStrikeRange",
+      "reveal:1.0:AbyssModDaggerUlamanSuffixMaximumDarkness",
+      "reveal:1.0:AbyssModDaggerAmanamuPrefixImpaleEffect",
+      "reveal:1.0:AbyssModDaggerAmanamuPrefixRemnantEffect",
+      "reveal:1.0:AbyssModDaggerAmanamuSuffixMaximumImpales",
+      "reveal:1.0:AbyssModDaggerAmanamuSuffixAdditionalRemnantChance",
+      "reveal:1.0:AbyssModDaggerKurgalPrefixDamageWithShades",
+      "reveal:1.0:AbyssModDaggerKurgalPrefixShadeLife",
+      "reveal:1.0:AbyssModDaggerKurgalSuffixShadeDuration",
+      "reveal:1.0:AbyssModDaggerKurgalSuffixShadeLimit"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssModDaggerUlamanPrefixAmbushingSkillDamage",
+      "reveal:1.0:AbyssModDaggerUlamanPrefixDaggerChanceToDoubleProjectiles",
+      "reveal:1.0:AbyssModDaggerUlamanSuffixDaggerMeleeStrikeRange",
+      "reveal:1.0:AbyssModDaggerUlamanSuffixMaximumDarkness",
+      "reveal:1.0:AbyssModDaggerAmanamuPrefixImpaleEffect",
+      "reveal:1.0:AbyssModDaggerAmanamuPrefixRemnantEffect",
+      "reveal:1.0:AbyssModDaggerAmanamuSuffixMaximumImpales",
+      "reveal:1.0:AbyssModDaggerAmanamuSuffixAdditionalRemnantChance",
+      "reveal:1.0:AbyssModDaggerKurgalPrefixDamageWithShades",
+      "reveal:1.0:AbyssModDaggerKurgalPrefixShadeLife",
+      "reveal:1.0:AbyssModDaggerKurgalSuffixShadeDuration",
+      "reveal:1.0:AbyssModDaggerKurgalSuffixShadeLimit"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6Endgame": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssModDaggerUlamanPrefixAmbushingSkillDamage",
+      "reveal:1.0:AbyssModDaggerUlamanPrefixDaggerChanceToDoubleProjectiles",
+      "reveal:1.0:AbyssModDaggerUlamanSuffixDaggerMeleeStrikeRange",
+      "reveal:1.0:AbyssModDaggerUlamanSuffixMaximumDarkness",
+      "reveal:1.0:AbyssModDaggerAmanamuPrefixImpaleEffect",
+      "reveal:1.0:AbyssModDaggerAmanamuPrefixRemnantEffect",
+      "reveal:1.0:AbyssModDaggerAmanamuSuffixMaximumImpales",
+      "reveal:1.0:AbyssModDaggerAmanamuSuffixAdditionalRemnantChance",
+      "reveal:1.0:AbyssModDaggerKurgalPrefixDamageWithShades",
+      "reveal:1.0:AbyssModDaggerKurgalPrefixShadeLife",
+      "reveal:1.0:AbyssModDaggerKurgalSuffixShadeDuration",
+      "reveal:1.0:AbyssModDaggerKurgalSuffixShadeLimit"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger11": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssModDaggerUlamanPrefixAmbushingSkillDamage",
+      "reveal:1.0:AbyssModDaggerUlamanPrefixDaggerChanceToDoubleProjectiles",
+      "reveal:1.0:AbyssModDaggerUlamanSuffixDaggerMeleeStrikeRange",
+      "reveal:1.0:AbyssModDaggerUlamanSuffixMaximumDarkness",
+      "reveal:1.0:AbyssModDaggerAmanamuPrefixImpaleEffect",
+      "reveal:1.0:AbyssModDaggerAmanamuPrefixRemnantEffect",
+      "reveal:1.0:AbyssModDaggerAmanamuSuffixMaximumImpales",
+      "reveal:1.0:AbyssModDaggerAmanamuSuffixAdditionalRemnantChance",
+      "reveal:1.0:AbyssModDaggerKurgalPrefixDamageWithShades",
+      "reveal:1.0:AbyssModDaggerKurgalPrefixShadeLife",
+      "reveal:1.0:AbyssModDaggerKurgalSuffixShadeDuration",
+      "reveal:1.0:AbyssModDaggerKurgalSuffixShadeLimit"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssModDaggerUlamanPrefixAmbushingSkillDamage",
+      "reveal:1.0:AbyssModDaggerUlamanPrefixDaggerChanceToDoubleProjectiles",
+      "reveal:1.0:AbyssModDaggerUlamanSuffixDaggerMeleeStrikeRange",
+      "reveal:1.0:AbyssModDaggerUlamanSuffixMaximumDarkness",
+      "reveal:1.0:AbyssModDaggerAmanamuPrefixImpaleEffect",
+      "reveal:1.0:AbyssModDaggerAmanamuPrefixRemnantEffect",
+      "reveal:1.0:AbyssModDaggerAmanamuSuffixMaximumImpales",
+      "reveal:1.0:AbyssModDaggerAmanamuSuffixAdditionalRemnantChance",
+      "reveal:1.0:AbyssModDaggerKurgalPrefixDamageWithShades",
+      "reveal:1.0:AbyssModDaggerKurgalPrefixShadeLife",
+      "reveal:1.0:AbyssModDaggerKurgalSuffixShadeDuration",
+      "reveal:1.0:AbyssModDaggerKurgalSuffixShadeLimit"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger9Endgame": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssModDaggerUlamanPrefixAmbushingSkillDamage",
+      "reveal:1.0:AbyssModDaggerUlamanPrefixDaggerChanceToDoubleProjectiles",
+      "reveal:1.0:AbyssModDaggerUlamanSuffixDaggerMeleeStrikeRange",
+      "reveal:1.0:AbyssModDaggerUlamanSuffixMaximumDarkness",
+      "reveal:1.0:AbyssModDaggerAmanamuPrefixImpaleEffect",
+      "reveal:1.0:AbyssModDaggerAmanamuPrefixRemnantEffect",
+      "reveal:1.0:AbyssModDaggerAmanamuSuffixMaximumImpales",
+      "reveal:1.0:AbyssModDaggerAmanamuSuffixAdditionalRemnantChance",
+      "reveal:1.0:AbyssModDaggerKurgalPrefixDamageWithShades",
+      "reveal:1.0:AbyssModDaggerKurgalPrefixShadeLife",
+      "reveal:1.0:AbyssModDaggerKurgalSuffixShadeDuration",
+      "reveal:1.0:AbyssModDaggerKurgalSuffixShadeLimit"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8Endgame": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssModDaggerUlamanPrefixAmbushingSkillDamage",
+      "reveal:1.0:AbyssModDaggerUlamanPrefixDaggerChanceToDoubleProjectiles",
+      "reveal:1.0:AbyssModDaggerUlamanSuffixDaggerMeleeStrikeRange",
+      "reveal:1.0:AbyssModDaggerUlamanSuffixMaximumDarkness",
+      "reveal:1.0:AbyssModDaggerAmanamuPrefixImpaleEffect",
+      "reveal:1.0:AbyssModDaggerAmanamuPrefixRemnantEffect",
+      "reveal:1.0:AbyssModDaggerAmanamuSuffixMaximumImpales",
+      "reveal:1.0:AbyssModDaggerAmanamuSuffixAdditionalRemnantChance",
+      "reveal:1.0:AbyssModDaggerKurgalPrefixDamageWithShades",
+      "reveal:1.0:AbyssModDaggerKurgalPrefixShadeLife",
+      "reveal:1.0:AbyssModDaggerKurgalSuffixShadeDuration",
+      "reveal:1.0:AbyssModDaggerKurgalSuffixShadeLimit"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssModDaggerUlamanPrefixAmbushingSkillDamage",
+      "reveal:1.0:AbyssModDaggerUlamanPrefixDaggerChanceToDoubleProjectiles",
+      "reveal:1.0:AbyssModDaggerUlamanSuffixDaggerMeleeStrikeRange",
+      "reveal:1.0:AbyssModDaggerUlamanSuffixMaximumDarkness",
+      "reveal:1.0:AbyssModDaggerAmanamuPrefixImpaleEffect",
+      "reveal:1.0:AbyssModDaggerAmanamuPrefixRemnantEffect",
+      "reveal:1.0:AbyssModDaggerAmanamuSuffixMaximumImpales",
+      "reveal:1.0:AbyssModDaggerAmanamuSuffixAdditionalRemnantChance",
+      "reveal:1.0:AbyssModDaggerKurgalPrefixDamageWithShades",
+      "reveal:1.0:AbyssModDaggerKurgalPrefixShadeLife",
+      "reveal:1.0:AbyssModDaggerKurgalSuffixShadeDuration",
+      "reveal:1.0:AbyssModDaggerKurgalSuffixShadeLimit"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger4": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssModDaggerUlamanPrefixAmbushingSkillDamage",
+      "reveal:1.0:AbyssModDaggerUlamanPrefixDaggerChanceToDoubleProjectiles",
+      "reveal:1.0:AbyssModDaggerUlamanSuffixDaggerMeleeStrikeRange",
+      "reveal:1.0:AbyssModDaggerUlamanSuffixMaximumDarkness",
+      "reveal:1.0:AbyssModDaggerAmanamuPrefixImpaleEffect",
+      "reveal:1.0:AbyssModDaggerAmanamuPrefixRemnantEffect",
+      "reveal:1.0:AbyssModDaggerAmanamuSuffixMaximumImpales",
+      "reveal:1.0:AbyssModDaggerAmanamuSuffixAdditionalRemnantChance",
+      "reveal:1.0:AbyssModDaggerKurgalPrefixDamageWithShades",
+      "reveal:1.0:AbyssModDaggerKurgalPrefixShadeLife",
+      "reveal:1.0:AbyssModDaggerKurgalSuffixShadeDuration",
+      "reveal:1.0:AbyssModDaggerKurgalSuffixShadeLimit"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10Endgame": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssModDaggerUlamanPrefixAmbushingSkillDamage",
+      "reveal:1.0:AbyssModDaggerUlamanPrefixDaggerChanceToDoubleProjectiles",
+      "reveal:1.0:AbyssModDaggerUlamanSuffixDaggerMeleeStrikeRange",
+      "reveal:1.0:AbyssModDaggerUlamanSuffixMaximumDarkness",
+      "reveal:1.0:AbyssModDaggerAmanamuPrefixImpaleEffect",
+      "reveal:1.0:AbyssModDaggerAmanamuPrefixRemnantEffect",
+      "reveal:1.0:AbyssModDaggerAmanamuSuffixMaximumImpales",
+      "reveal:1.0:AbyssModDaggerAmanamuSuffixAdditionalRemnantChance",
+      "reveal:1.0:AbyssModDaggerKurgalPrefixDamageWithShades",
+      "reveal:1.0:AbyssModDaggerKurgalPrefixShadeLife",
+      "reveal:1.0:AbyssModDaggerKurgalSuffixShadeDuration",
+      "reveal:1.0:AbyssModDaggerKurgalSuffixShadeLimit"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDaggerUnique1": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssModDaggerUlamanPrefixAmbushingSkillDamage",
+      "reveal:1.0:AbyssModDaggerUlamanPrefixDaggerChanceToDoubleProjectiles",
+      "reveal:1.0:AbyssModDaggerUlamanSuffixDaggerMeleeStrikeRange",
+      "reveal:1.0:AbyssModDaggerUlamanSuffixMaximumDarkness",
+      "reveal:1.0:AbyssModDaggerAmanamuPrefixImpaleEffect",
+      "reveal:1.0:AbyssModDaggerAmanamuPrefixRemnantEffect",
+      "reveal:1.0:AbyssModDaggerAmanamuSuffixMaximumImpales",
+      "reveal:1.0:AbyssModDaggerAmanamuSuffixAdditionalRemnantChance",
+      "reveal:1.0:AbyssModDaggerKurgalPrefixDamageWithShades",
+      "reveal:1.0:AbyssModDaggerKurgalPrefixShadeLife",
+      "reveal:1.0:AbyssModDaggerKurgalSuffixShadeDuration",
+      "reveal:1.0:AbyssModDaggerKurgalSuffixShadeLimit"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword2": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssMod1HSwordUlamanPrefixSkillFromReadyStanceDamage",
+      "reveal:1.0:AbyssMod1HSwordUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssMod1HSwordUlamanSuffixDamagingAilmentDuration",
+      "reveal:1.0:AbyssMod1HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+      "reveal:1.0:AbyssMod1HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+      "reveal:1.0:AbyssMod1HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+      "reveal:1.0:AbyssMod1HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+      "reveal:1.0:AbyssMod1HSwordAmanamuSuffixSurroundedAreaOfEffect",
+      "reveal:1.0:AbyssMod1HSwordKurgalPrefixChannelingSkillDamage",
+      "reveal:1.0:AbyssMod1HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+      "reveal:1.0:AbyssMod1HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+      "reveal:1.0:AbyssMod1HSwordKurgalSuffixBuriedBladeLimit"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssMod1HSwordUlamanPrefixSkillFromReadyStanceDamage",
+      "reveal:1.0:AbyssMod1HSwordUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssMod1HSwordUlamanSuffixDamagingAilmentDuration",
+      "reveal:1.0:AbyssMod1HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+      "reveal:1.0:AbyssMod1HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+      "reveal:1.0:AbyssMod1HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+      "reveal:1.0:AbyssMod1HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+      "reveal:1.0:AbyssMod1HSwordAmanamuSuffixSurroundedAreaOfEffect",
+      "reveal:1.0:AbyssMod1HSwordKurgalPrefixChannelingSkillDamage",
+      "reveal:1.0:AbyssMod1HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+      "reveal:1.0:AbyssMod1HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+      "reveal:1.0:AbyssMod1HSwordKurgalSuffixBuriedBladeLimit"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword13": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssMod1HSwordUlamanPrefixSkillFromReadyStanceDamage",
+      "reveal:1.0:AbyssMod1HSwordUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssMod1HSwordUlamanSuffixDamagingAilmentDuration",
+      "reveal:1.0:AbyssMod1HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+      "reveal:1.0:AbyssMod1HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+      "reveal:1.0:AbyssMod1HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+      "reveal:1.0:AbyssMod1HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+      "reveal:1.0:AbyssMod1HSwordAmanamuSuffixSurroundedAreaOfEffect",
+      "reveal:1.0:AbyssMod1HSwordKurgalPrefixChannelingSkillDamage",
+      "reveal:1.0:AbyssMod1HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+      "reveal:1.0:AbyssMod1HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+      "reveal:1.0:AbyssMod1HSwordKurgalSuffixBuriedBladeLimit"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword14": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssMod1HSwordUlamanPrefixSkillFromReadyStanceDamage",
+      "reveal:1.0:AbyssMod1HSwordUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssMod1HSwordUlamanSuffixDamagingAilmentDuration",
+      "reveal:1.0:AbyssMod1HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+      "reveal:1.0:AbyssMod1HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+      "reveal:1.0:AbyssMod1HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+      "reveal:1.0:AbyssMod1HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+      "reveal:1.0:AbyssMod1HSwordAmanamuSuffixSurroundedAreaOfEffect",
+      "reveal:1.0:AbyssMod1HSwordKurgalPrefixChannelingSkillDamage",
+      "reveal:1.0:AbyssMod1HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+      "reveal:1.0:AbyssMod1HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+      "reveal:1.0:AbyssMod1HSwordKurgalSuffixBuriedBladeLimit"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12Endgame": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssMod1HSwordUlamanPrefixSkillFromReadyStanceDamage",
+      "reveal:1.0:AbyssMod1HSwordUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssMod1HSwordUlamanSuffixDamagingAilmentDuration",
+      "reveal:1.0:AbyssMod1HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+      "reveal:1.0:AbyssMod1HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+      "reveal:1.0:AbyssMod1HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+      "reveal:1.0:AbyssMod1HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+      "reveal:1.0:AbyssMod1HSwordAmanamuSuffixSurroundedAreaOfEffect",
+      "reveal:1.0:AbyssMod1HSwordKurgalPrefixChannelingSkillDamage",
+      "reveal:1.0:AbyssMod1HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+      "reveal:1.0:AbyssMod1HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+      "reveal:1.0:AbyssMod1HSwordKurgalSuffixBuriedBladeLimit"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword11": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssMod1HSwordUlamanPrefixSkillFromReadyStanceDamage",
+      "reveal:1.0:AbyssMod1HSwordUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssMod1HSwordUlamanSuffixDamagingAilmentDuration",
+      "reveal:1.0:AbyssMod1HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+      "reveal:1.0:AbyssMod1HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+      "reveal:1.0:AbyssMod1HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+      "reveal:1.0:AbyssMod1HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+      "reveal:1.0:AbyssMod1HSwordAmanamuSuffixSurroundedAreaOfEffect",
+      "reveal:1.0:AbyssMod1HSwordKurgalPrefixChannelingSkillDamage",
+      "reveal:1.0:AbyssMod1HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+      "reveal:1.0:AbyssMod1HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+      "reveal:1.0:AbyssMod1HSwordKurgalSuffixBuriedBladeLimit"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7Endgame": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssMod1HSwordUlamanPrefixSkillFromReadyStanceDamage",
+      "reveal:1.0:AbyssMod1HSwordUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssMod1HSwordUlamanSuffixDamagingAilmentDuration",
+      "reveal:1.0:AbyssMod1HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+      "reveal:1.0:AbyssMod1HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+      "reveal:1.0:AbyssMod1HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+      "reveal:1.0:AbyssMod1HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+      "reveal:1.0:AbyssMod1HSwordAmanamuSuffixSurroundedAreaOfEffect",
+      "reveal:1.0:AbyssMod1HSwordKurgalPrefixChannelingSkillDamage",
+      "reveal:1.0:AbyssMod1HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+      "reveal:1.0:AbyssMod1HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+      "reveal:1.0:AbyssMod1HSwordKurgalSuffixBuriedBladeLimit"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword4Endgame": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssMod1HSwordUlamanPrefixSkillFromReadyStanceDamage",
+      "reveal:1.0:AbyssMod1HSwordUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssMod1HSwordUlamanSuffixDamagingAilmentDuration",
+      "reveal:1.0:AbyssMod1HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+      "reveal:1.0:AbyssMod1HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+      "reveal:1.0:AbyssMod1HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+      "reveal:1.0:AbyssMod1HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+      "reveal:1.0:AbyssMod1HSwordAmanamuSuffixSurroundedAreaOfEffect",
+      "reveal:1.0:AbyssMod1HSwordKurgalPrefixChannelingSkillDamage",
+      "reveal:1.0:AbyssMod1HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+      "reveal:1.0:AbyssMod1HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+      "reveal:1.0:AbyssMod1HSwordKurgalSuffixBuriedBladeLimit"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword4": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssMod1HSwordUlamanPrefixSkillFromReadyStanceDamage",
+      "reveal:1.0:AbyssMod1HSwordUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssMod1HSwordUlamanSuffixDamagingAilmentDuration",
+      "reveal:1.0:AbyssMod1HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+      "reveal:1.0:AbyssMod1HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+      "reveal:1.0:AbyssMod1HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+      "reveal:1.0:AbyssMod1HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+      "reveal:1.0:AbyssMod1HSwordAmanamuSuffixSurroundedAreaOfEffect",
+      "reveal:1.0:AbyssMod1HSwordKurgalPrefixChannelingSkillDamage",
+      "reveal:1.0:AbyssMod1HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+      "reveal:1.0:AbyssMod1HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+      "reveal:1.0:AbyssMod1HSwordKurgalSuffixBuriedBladeLimit"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword1": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssMod1HSwordUlamanPrefixSkillFromReadyStanceDamage",
+      "reveal:1.0:AbyssMod1HSwordUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssMod1HSwordUlamanSuffixDamagingAilmentDuration",
+      "reveal:1.0:AbyssMod1HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+      "reveal:1.0:AbyssMod1HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+      "reveal:1.0:AbyssMod1HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+      "reveal:1.0:AbyssMod1HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+      "reveal:1.0:AbyssMod1HSwordAmanamuSuffixSurroundedAreaOfEffect",
+      "reveal:1.0:AbyssMod1HSwordKurgalPrefixChannelingSkillDamage",
+      "reveal:1.0:AbyssMod1HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+      "reveal:1.0:AbyssMod1HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+      "reveal:1.0:AbyssMod1HSwordKurgalSuffixBuriedBladeLimit"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword6": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssMod1HSwordUlamanPrefixSkillFromReadyStanceDamage",
+      "reveal:1.0:AbyssMod1HSwordUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssMod1HSwordUlamanSuffixDamagingAilmentDuration",
+      "reveal:1.0:AbyssMod1HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+      "reveal:1.0:AbyssMod1HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+      "reveal:1.0:AbyssMod1HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+      "reveal:1.0:AbyssMod1HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+      "reveal:1.0:AbyssMod1HSwordAmanamuSuffixSurroundedAreaOfEffect",
+      "reveal:1.0:AbyssMod1HSwordKurgalPrefixChannelingSkillDamage",
+      "reveal:1.0:AbyssMod1HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+      "reveal:1.0:AbyssMod1HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+      "reveal:1.0:AbyssMod1HSwordKurgalSuffixBuriedBladeLimit"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssMod1HSwordUlamanPrefixSkillFromReadyStanceDamage",
+      "reveal:1.0:AbyssMod1HSwordUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssMod1HSwordUlamanSuffixDamagingAilmentDuration",
+      "reveal:1.0:AbyssMod1HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+      "reveal:1.0:AbyssMod1HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+      "reveal:1.0:AbyssMod1HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+      "reveal:1.0:AbyssMod1HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+      "reveal:1.0:AbyssMod1HSwordAmanamuSuffixSurroundedAreaOfEffect",
+      "reveal:1.0:AbyssMod1HSwordKurgalPrefixChannelingSkillDamage",
+      "reveal:1.0:AbyssMod1HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+      "reveal:1.0:AbyssMod1HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+      "reveal:1.0:AbyssMod1HSwordKurgalSuffixBuriedBladeLimit"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword1Unique": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssMod1HSwordUlamanPrefixSkillFromReadyStanceDamage",
+      "reveal:1.0:AbyssMod1HSwordUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssMod1HSwordUlamanSuffixDamagingAilmentDuration",
+      "reveal:1.0:AbyssMod1HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+      "reveal:1.0:AbyssMod1HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+      "reveal:1.0:AbyssMod1HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+      "reveal:1.0:AbyssMod1HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+      "reveal:1.0:AbyssMod1HSwordAmanamuSuffixSurroundedAreaOfEffect",
+      "reveal:1.0:AbyssMod1HSwordKurgalPrefixChannelingSkillDamage",
+      "reveal:1.0:AbyssMod1HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+      "reveal:1.0:AbyssMod1HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+      "reveal:1.0:AbyssMod1HSwordKurgalSuffixBuriedBladeLimit"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword8": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssMod1HSwordUlamanPrefixSkillFromReadyStanceDamage",
+      "reveal:1.0:AbyssMod1HSwordUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssMod1HSwordUlamanSuffixDamagingAilmentDuration",
+      "reveal:1.0:AbyssMod1HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+      "reveal:1.0:AbyssMod1HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+      "reveal:1.0:AbyssMod1HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+      "reveal:1.0:AbyssMod1HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+      "reveal:1.0:AbyssMod1HSwordAmanamuSuffixSurroundedAreaOfEffect",
+      "reveal:1.0:AbyssMod1HSwordKurgalPrefixChannelingSkillDamage",
+      "reveal:1.0:AbyssMod1HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+      "reveal:1.0:AbyssMod1HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+      "reveal:1.0:AbyssMod1HSwordKurgalSuffixBuriedBladeLimit"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword14Endgame": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssMod1HSwordUlamanPrefixSkillFromReadyStanceDamage",
+      "reveal:1.0:AbyssMod1HSwordUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssMod1HSwordUlamanSuffixDamagingAilmentDuration",
+      "reveal:1.0:AbyssMod1HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+      "reveal:1.0:AbyssMod1HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+      "reveal:1.0:AbyssMod1HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+      "reveal:1.0:AbyssMod1HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+      "reveal:1.0:AbyssMod1HSwordAmanamuSuffixSurroundedAreaOfEffect",
+      "reveal:1.0:AbyssMod1HSwordKurgalPrefixChannelingSkillDamage",
+      "reveal:1.0:AbyssMod1HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+      "reveal:1.0:AbyssMod1HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+      "reveal:1.0:AbyssMod1HSwordKurgalSuffixBuriedBladeLimit"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7": [
+      "reveal:1.0:AbyssModStaffUlamanPrefixSpellDamagePer100MaximumLife",
+      "reveal:1.0:AbyssModStaffUlamanPrefixMagnitudeOfDamagingAilments",
+      "reveal:1.0:AbyssModStaffUlamanSuffixCastSpeedWhileLowLife",
+      "reveal:1.0:AbyssModStaffUlamanSuffixChanceForSpellsToFireTwoAdditionalProjectiles",
+      "reveal:1.0:AbyssModStaffAmanamuPrefixMoreSpellDamageWithSpellsThatCostLife",
+      "reveal:1.0:AbyssModStaffAmanamuPrefixFlatSpirit",
+      "reveal:1.0:AbyssModStaffAmanamuPrefixDamageAsChaos",
+      "reveal:1.0:AbyssModStaffAmanamuSuffixSpellManaCostConvertedToLifeCost",
+      "reveal:1.0:AbyssModStaffAmanamuSuffixArchonDuration",
+      "reveal:1.0:AbyssModStaffAmanamuSuffixBlockChance",
+      "reveal:1.0:AbyssModStaffKurgalPrefixSpellDamagePer100MaximumMana",
+      "reveal:1.0:AbyssModStaffKurgalPrefixMaximumInfusions",
+      "reveal:1.0:AbyssModStaffKurgalSuffixArchonCooldownRecovery",
+      "reveal:1.0:AbyssModStaffKurgalSuffixPuppetMasterStacks"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap4Endgame": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssModTrapUlamanPrefixTrapSurpassingRearmChance",
+      "reveal:1.0:AbyssModTrapUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssModTrapUlamanSuffixTrapLimit",
+      "reveal:1.0:AbyssModTrapUlamanSuffixAmbushingSkillCriticalHitChance",
+      "reveal:1.0:AbyssModTrapAmanamuPrefixImpaleEffect",
+      "reveal:1.0:AbyssModTrapAmanamuPrefixAdditionalImpaleExtractionSurpassingChance",
+      "reveal:1.0:AbyssModTrapAmanamuSuffixMaximumImpales",
+      "reveal:1.0:AbyssModTrapAmanamuSuffixAmbushingSkillImmobilisationBuildup",
+      "reveal:1.0:AbyssModTrapKurgalPrefixAdditionalTrapCooldown",
+      "reveal:1.0:AbyssModTrapKurgalPrefixHazardAreaOfEffect",
+      "reveal:1.0:AbyssModTrapKurgalSuffixHazardImmobilisationBuildup",
+      "reveal:1.0:AbyssModTrapKurgalSuffixTrapCooldownRecoveryRate"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap1": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssModTrapUlamanPrefixTrapSurpassingRearmChance",
+      "reveal:1.0:AbyssModTrapUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssModTrapUlamanSuffixTrapLimit",
+      "reveal:1.0:AbyssModTrapUlamanSuffixAmbushingSkillCriticalHitChance",
+      "reveal:1.0:AbyssModTrapAmanamuPrefixImpaleEffect",
+      "reveal:1.0:AbyssModTrapAmanamuPrefixAdditionalImpaleExtractionSurpassingChance",
+      "reveal:1.0:AbyssModTrapAmanamuSuffixMaximumImpales",
+      "reveal:1.0:AbyssModTrapAmanamuSuffixAmbushingSkillImmobilisationBuildup",
+      "reveal:1.0:AbyssModTrapKurgalPrefixAdditionalTrapCooldown",
+      "reveal:1.0:AbyssModTrapKurgalPrefixHazardAreaOfEffect",
+      "reveal:1.0:AbyssModTrapKurgalSuffixHazardImmobilisationBuildup",
+      "reveal:1.0:AbyssModTrapKurgalSuffixTrapCooldownRecoveryRate"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap6": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssModTrapUlamanPrefixTrapSurpassingRearmChance",
+      "reveal:1.0:AbyssModTrapUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssModTrapUlamanSuffixTrapLimit",
+      "reveal:1.0:AbyssModTrapUlamanSuffixAmbushingSkillCriticalHitChance",
+      "reveal:1.0:AbyssModTrapAmanamuPrefixImpaleEffect",
+      "reveal:1.0:AbyssModTrapAmanamuPrefixAdditionalImpaleExtractionSurpassingChance",
+      "reveal:1.0:AbyssModTrapAmanamuSuffixMaximumImpales",
+      "reveal:1.0:AbyssModTrapAmanamuSuffixAmbushingSkillImmobilisationBuildup",
+      "reveal:1.0:AbyssModTrapKurgalPrefixAdditionalTrapCooldown",
+      "reveal:1.0:AbyssModTrapKurgalPrefixHazardAreaOfEffect",
+      "reveal:1.0:AbyssModTrapKurgalSuffixHazardImmobilisationBuildup",
+      "reveal:1.0:AbyssModTrapKurgalSuffixTrapCooldownRecoveryRate"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap3": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssModTrapUlamanPrefixTrapSurpassingRearmChance",
+      "reveal:1.0:AbyssModTrapUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssModTrapUlamanSuffixTrapLimit",
+      "reveal:1.0:AbyssModTrapUlamanSuffixAmbushingSkillCriticalHitChance",
+      "reveal:1.0:AbyssModTrapAmanamuPrefixImpaleEffect",
+      "reveal:1.0:AbyssModTrapAmanamuPrefixAdditionalImpaleExtractionSurpassingChance",
+      "reveal:1.0:AbyssModTrapAmanamuSuffixMaximumImpales",
+      "reveal:1.0:AbyssModTrapAmanamuSuffixAmbushingSkillImmobilisationBuildup",
+      "reveal:1.0:AbyssModTrapKurgalPrefixAdditionalTrapCooldown",
+      "reveal:1.0:AbyssModTrapKurgalPrefixHazardAreaOfEffect",
+      "reveal:1.0:AbyssModTrapKurgalSuffixHazardImmobilisationBuildup",
+      "reveal:1.0:AbyssModTrapKurgalSuffixTrapCooldownRecoveryRate"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap2": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssModTrapUlamanPrefixTrapSurpassingRearmChance",
+      "reveal:1.0:AbyssModTrapUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssModTrapUlamanSuffixTrapLimit",
+      "reveal:1.0:AbyssModTrapUlamanSuffixAmbushingSkillCriticalHitChance",
+      "reveal:1.0:AbyssModTrapAmanamuPrefixImpaleEffect",
+      "reveal:1.0:AbyssModTrapAmanamuPrefixAdditionalImpaleExtractionSurpassingChance",
+      "reveal:1.0:AbyssModTrapAmanamuSuffixMaximumImpales",
+      "reveal:1.0:AbyssModTrapAmanamuSuffixAmbushingSkillImmobilisationBuildup",
+      "reveal:1.0:AbyssModTrapKurgalPrefixAdditionalTrapCooldown",
+      "reveal:1.0:AbyssModTrapKurgalPrefixHazardAreaOfEffect",
+      "reveal:1.0:AbyssModTrapKurgalSuffixHazardImmobilisationBuildup",
+      "reveal:1.0:AbyssModTrapKurgalSuffixTrapCooldownRecoveryRate"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap12": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssModTrapUlamanPrefixTrapSurpassingRearmChance",
+      "reveal:1.0:AbyssModTrapUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssModTrapUlamanSuffixTrapLimit",
+      "reveal:1.0:AbyssModTrapUlamanSuffixAmbushingSkillCriticalHitChance",
+      "reveal:1.0:AbyssModTrapAmanamuPrefixImpaleEffect",
+      "reveal:1.0:AbyssModTrapAmanamuPrefixAdditionalImpaleExtractionSurpassingChance",
+      "reveal:1.0:AbyssModTrapAmanamuSuffixMaximumImpales",
+      "reveal:1.0:AbyssModTrapAmanamuSuffixAmbushingSkillImmobilisationBuildup",
+      "reveal:1.0:AbyssModTrapKurgalPrefixAdditionalTrapCooldown",
+      "reveal:1.0:AbyssModTrapKurgalPrefixHazardAreaOfEffect",
+      "reveal:1.0:AbyssModTrapKurgalSuffixHazardImmobilisationBuildup",
+      "reveal:1.0:AbyssModTrapKurgalSuffixTrapCooldownRecoveryRate"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap9Endgame": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssModTrapUlamanPrefixTrapSurpassingRearmChance",
+      "reveal:1.0:AbyssModTrapUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssModTrapUlamanSuffixTrapLimit",
+      "reveal:1.0:AbyssModTrapUlamanSuffixAmbushingSkillCriticalHitChance",
+      "reveal:1.0:AbyssModTrapAmanamuPrefixImpaleEffect",
+      "reveal:1.0:AbyssModTrapAmanamuPrefixAdditionalImpaleExtractionSurpassingChance",
+      "reveal:1.0:AbyssModTrapAmanamuSuffixMaximumImpales",
+      "reveal:1.0:AbyssModTrapAmanamuSuffixAmbushingSkillImmobilisationBuildup",
+      "reveal:1.0:AbyssModTrapKurgalPrefixAdditionalTrapCooldown",
+      "reveal:1.0:AbyssModTrapKurgalPrefixHazardAreaOfEffect",
+      "reveal:1.0:AbyssModTrapKurgalSuffixHazardImmobilisationBuildup",
+      "reveal:1.0:AbyssModTrapKurgalSuffixTrapCooldownRecoveryRate"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap3Endgame": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssModTrapUlamanPrefixTrapSurpassingRearmChance",
+      "reveal:1.0:AbyssModTrapUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssModTrapUlamanSuffixTrapLimit",
+      "reveal:1.0:AbyssModTrapUlamanSuffixAmbushingSkillCriticalHitChance",
+      "reveal:1.0:AbyssModTrapAmanamuPrefixImpaleEffect",
+      "reveal:1.0:AbyssModTrapAmanamuPrefixAdditionalImpaleExtractionSurpassingChance",
+      "reveal:1.0:AbyssModTrapAmanamuSuffixMaximumImpales",
+      "reveal:1.0:AbyssModTrapAmanamuSuffixAmbushingSkillImmobilisationBuildup",
+      "reveal:1.0:AbyssModTrapKurgalPrefixAdditionalTrapCooldown",
+      "reveal:1.0:AbyssModTrapKurgalPrefixHazardAreaOfEffect",
+      "reveal:1.0:AbyssModTrapKurgalSuffixHazardImmobilisationBuildup",
+      "reveal:1.0:AbyssModTrapKurgalSuffixTrapCooldownRecoveryRate"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap6Endgame": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssModTrapUlamanPrefixTrapSurpassingRearmChance",
+      "reveal:1.0:AbyssModTrapUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssModTrapUlamanSuffixTrapLimit",
+      "reveal:1.0:AbyssModTrapUlamanSuffixAmbushingSkillCriticalHitChance",
+      "reveal:1.0:AbyssModTrapAmanamuPrefixImpaleEffect",
+      "reveal:1.0:AbyssModTrapAmanamuPrefixAdditionalImpaleExtractionSurpassingChance",
+      "reveal:1.0:AbyssModTrapAmanamuSuffixMaximumImpales",
+      "reveal:1.0:AbyssModTrapAmanamuSuffixAmbushingSkillImmobilisationBuildup",
+      "reveal:1.0:AbyssModTrapKurgalPrefixAdditionalTrapCooldown",
+      "reveal:1.0:AbyssModTrapKurgalPrefixHazardAreaOfEffect",
+      "reveal:1.0:AbyssModTrapKurgalSuffixHazardImmobilisationBuildup",
+      "reveal:1.0:AbyssModTrapKurgalSuffixTrapCooldownRecoveryRate"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap13Endgame": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssModTrapUlamanPrefixTrapSurpassingRearmChance",
+      "reveal:1.0:AbyssModTrapUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssModTrapUlamanSuffixTrapLimit",
+      "reveal:1.0:AbyssModTrapUlamanSuffixAmbushingSkillCriticalHitChance",
+      "reveal:1.0:AbyssModTrapAmanamuPrefixImpaleEffect",
+      "reveal:1.0:AbyssModTrapAmanamuPrefixAdditionalImpaleExtractionSurpassingChance",
+      "reveal:1.0:AbyssModTrapAmanamuSuffixMaximumImpales",
+      "reveal:1.0:AbyssModTrapAmanamuSuffixAmbushingSkillImmobilisationBuildup",
+      "reveal:1.0:AbyssModTrapKurgalPrefixAdditionalTrapCooldown",
+      "reveal:1.0:AbyssModTrapKurgalPrefixHazardAreaOfEffect",
+      "reveal:1.0:AbyssModTrapKurgalSuffixHazardImmobilisationBuildup",
+      "reveal:1.0:AbyssModTrapKurgalSuffixTrapCooldownRecoveryRate"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap12Endgame": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssModTrapUlamanPrefixTrapSurpassingRearmChance",
+      "reveal:1.0:AbyssModTrapUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssModTrapUlamanSuffixTrapLimit",
+      "reveal:1.0:AbyssModTrapUlamanSuffixAmbushingSkillCriticalHitChance",
+      "reveal:1.0:AbyssModTrapAmanamuPrefixImpaleEffect",
+      "reveal:1.0:AbyssModTrapAmanamuPrefixAdditionalImpaleExtractionSurpassingChance",
+      "reveal:1.0:AbyssModTrapAmanamuSuffixMaximumImpales",
+      "reveal:1.0:AbyssModTrapAmanamuSuffixAmbushingSkillImmobilisationBuildup",
+      "reveal:1.0:AbyssModTrapKurgalPrefixAdditionalTrapCooldown",
+      "reveal:1.0:AbyssModTrapKurgalPrefixHazardAreaOfEffect",
+      "reveal:1.0:AbyssModTrapKurgalSuffixHazardImmobilisationBuildup",
+      "reveal:1.0:AbyssModTrapKurgalSuffixTrapCooldownRecoveryRate"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap13": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssModTrapUlamanPrefixTrapSurpassingRearmChance",
+      "reveal:1.0:AbyssModTrapUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssModTrapUlamanSuffixTrapLimit",
+      "reveal:1.0:AbyssModTrapUlamanSuffixAmbushingSkillCriticalHitChance",
+      "reveal:1.0:AbyssModTrapAmanamuPrefixImpaleEffect",
+      "reveal:1.0:AbyssModTrapAmanamuPrefixAdditionalImpaleExtractionSurpassingChance",
+      "reveal:1.0:AbyssModTrapAmanamuSuffixMaximumImpales",
+      "reveal:1.0:AbyssModTrapAmanamuSuffixAmbushingSkillImmobilisationBuildup",
+      "reveal:1.0:AbyssModTrapKurgalPrefixAdditionalTrapCooldown",
+      "reveal:1.0:AbyssModTrapKurgalPrefixHazardAreaOfEffect",
+      "reveal:1.0:AbyssModTrapKurgalSuffixHazardImmobilisationBuildup",
+      "reveal:1.0:AbyssModTrapKurgalSuffixTrapCooldownRecoveryRate"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap9": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssModTrapUlamanPrefixTrapSurpassingRearmChance",
+      "reveal:1.0:AbyssModTrapUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssModTrapUlamanSuffixTrapLimit",
+      "reveal:1.0:AbyssModTrapUlamanSuffixAmbushingSkillCriticalHitChance",
+      "reveal:1.0:AbyssModTrapAmanamuPrefixImpaleEffect",
+      "reveal:1.0:AbyssModTrapAmanamuPrefixAdditionalImpaleExtractionSurpassingChance",
+      "reveal:1.0:AbyssModTrapAmanamuSuffixMaximumImpales",
+      "reveal:1.0:AbyssModTrapAmanamuSuffixAmbushingSkillImmobilisationBuildup",
+      "reveal:1.0:AbyssModTrapKurgalPrefixAdditionalTrapCooldown",
+      "reveal:1.0:AbyssModTrapKurgalPrefixHazardAreaOfEffect",
+      "reveal:1.0:AbyssModTrapKurgalSuffixHazardImmobilisationBuildup",
+      "reveal:1.0:AbyssModTrapKurgalSuffixTrapCooldownRecoveryRate"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap7": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssModTrapUlamanPrefixTrapSurpassingRearmChance",
+      "reveal:1.0:AbyssModTrapUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssModTrapUlamanSuffixTrapLimit",
+      "reveal:1.0:AbyssModTrapUlamanSuffixAmbushingSkillCriticalHitChance",
+      "reveal:1.0:AbyssModTrapAmanamuPrefixImpaleEffect",
+      "reveal:1.0:AbyssModTrapAmanamuPrefixAdditionalImpaleExtractionSurpassingChance",
+      "reveal:1.0:AbyssModTrapAmanamuSuffixMaximumImpales",
+      "reveal:1.0:AbyssModTrapAmanamuSuffixAmbushingSkillImmobilisationBuildup",
+      "reveal:1.0:AbyssModTrapKurgalPrefixAdditionalTrapCooldown",
+      "reveal:1.0:AbyssModTrapKurgalPrefixHazardAreaOfEffect",
+      "reveal:1.0:AbyssModTrapKurgalSuffixHazardImmobilisationBuildup",
+      "reveal:1.0:AbyssModTrapKurgalSuffixTrapCooldownRecoveryRate"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap4": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssModTrapUlamanPrefixTrapSurpassingRearmChance",
+      "reveal:1.0:AbyssModTrapUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssModTrapUlamanSuffixTrapLimit",
+      "reveal:1.0:AbyssModTrapUlamanSuffixAmbushingSkillCriticalHitChance",
+      "reveal:1.0:AbyssModTrapAmanamuPrefixImpaleEffect",
+      "reveal:1.0:AbyssModTrapAmanamuPrefixAdditionalImpaleExtractionSurpassingChance",
+      "reveal:1.0:AbyssModTrapAmanamuSuffixMaximumImpales",
+      "reveal:1.0:AbyssModTrapAmanamuSuffixAmbushingSkillImmobilisationBuildup",
+      "reveal:1.0:AbyssModTrapKurgalPrefixAdditionalTrapCooldown",
+      "reveal:1.0:AbyssModTrapKurgalPrefixHazardAreaOfEffect",
+      "reveal:1.0:AbyssModTrapKurgalSuffixHazardImmobilisationBuildup",
+      "reveal:1.0:AbyssModTrapKurgalSuffixTrapCooldownRecoveryRate"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10Endgame": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssMod2HSwordUlamanPrefixSkillFromReadyStanceDamage",
+      "reveal:1.0:AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssMod2HSwordUlamanSuffixDamagingAilmentDuration",
+      "reveal:1.0:AbyssMod2HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+      "reveal:1.0:AbyssMod2HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+      "reveal:1.0:AbyssMod2HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+      "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+      "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSurroundedAreaOfEffect",
+      "reveal:1.0:AbyssMod2HSwordKurgalPrefixChannelingSkillDamage",
+      "reveal:1.0:AbyssMod2HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+      "reveal:1.0:AbyssMod2HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+      "reveal:1.0:AbyssMod2HSwordKurgalSuffixBuriedBladeLimit"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword6": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssMod2HSwordUlamanPrefixSkillFromReadyStanceDamage",
+      "reveal:1.0:AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssMod2HSwordUlamanSuffixDamagingAilmentDuration",
+      "reveal:1.0:AbyssMod2HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+      "reveal:1.0:AbyssMod2HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+      "reveal:1.0:AbyssMod2HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+      "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+      "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSurroundedAreaOfEffect",
+      "reveal:1.0:AbyssMod2HSwordKurgalPrefixChannelingSkillDamage",
+      "reveal:1.0:AbyssMod2HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+      "reveal:1.0:AbyssMod2HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+      "reveal:1.0:AbyssMod2HSwordKurgalSuffixBuriedBladeLimit"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword9": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssMod2HSwordUlamanPrefixSkillFromReadyStanceDamage",
+      "reveal:1.0:AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssMod2HSwordUlamanSuffixDamagingAilmentDuration",
+      "reveal:1.0:AbyssMod2HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+      "reveal:1.0:AbyssMod2HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+      "reveal:1.0:AbyssMod2HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+      "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+      "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSurroundedAreaOfEffect",
+      "reveal:1.0:AbyssMod2HSwordKurgalPrefixChannelingSkillDamage",
+      "reveal:1.0:AbyssMod2HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+      "reveal:1.0:AbyssMod2HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+      "reveal:1.0:AbyssMod2HSwordKurgalSuffixBuriedBladeLimit"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7Endgame": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssMod2HSwordUlamanPrefixSkillFromReadyStanceDamage",
+      "reveal:1.0:AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssMod2HSwordUlamanSuffixDamagingAilmentDuration",
+      "reveal:1.0:AbyssMod2HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+      "reveal:1.0:AbyssMod2HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+      "reveal:1.0:AbyssMod2HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+      "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+      "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSurroundedAreaOfEffect",
+      "reveal:1.0:AbyssMod2HSwordKurgalPrefixChannelingSkillDamage",
+      "reveal:1.0:AbyssMod2HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+      "reveal:1.0:AbyssMod2HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+      "reveal:1.0:AbyssMod2HSwordKurgalSuffixBuriedBladeLimit"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword2": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssMod2HSwordUlamanPrefixSkillFromReadyStanceDamage",
+      "reveal:1.0:AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssMod2HSwordUlamanSuffixDamagingAilmentDuration",
+      "reveal:1.0:AbyssMod2HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+      "reveal:1.0:AbyssMod2HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+      "reveal:1.0:AbyssMod2HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+      "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+      "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSurroundedAreaOfEffect",
+      "reveal:1.0:AbyssMod2HSwordKurgalPrefixChannelingSkillDamage",
+      "reveal:1.0:AbyssMod2HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+      "reveal:1.0:AbyssMod2HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+      "reveal:1.0:AbyssMod2HSwordKurgalSuffixBuriedBladeLimit"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssMod2HSwordUlamanPrefixSkillFromReadyStanceDamage",
+      "reveal:1.0:AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssMod2HSwordUlamanSuffixDamagingAilmentDuration",
+      "reveal:1.0:AbyssMod2HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+      "reveal:1.0:AbyssMod2HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+      "reveal:1.0:AbyssMod2HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+      "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+      "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSurroundedAreaOfEffect",
+      "reveal:1.0:AbyssMod2HSwordKurgalPrefixChannelingSkillDamage",
+      "reveal:1.0:AbyssMod2HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+      "reveal:1.0:AbyssMod2HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+      "reveal:1.0:AbyssMod2HSwordKurgalSuffixBuriedBladeLimit"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword11": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssMod2HSwordUlamanPrefixSkillFromReadyStanceDamage",
+      "reveal:1.0:AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssMod2HSwordUlamanSuffixDamagingAilmentDuration",
+      "reveal:1.0:AbyssMod2HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+      "reveal:1.0:AbyssMod2HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+      "reveal:1.0:AbyssMod2HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+      "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+      "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSurroundedAreaOfEffect",
+      "reveal:1.0:AbyssMod2HSwordKurgalPrefixChannelingSkillDamage",
+      "reveal:1.0:AbyssMod2HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+      "reveal:1.0:AbyssMod2HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+      "reveal:1.0:AbyssMod2HSwordKurgalSuffixBuriedBladeLimit"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword1": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssMod2HSwordUlamanPrefixSkillFromReadyStanceDamage",
+      "reveal:1.0:AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssMod2HSwordUlamanSuffixDamagingAilmentDuration",
+      "reveal:1.0:AbyssMod2HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+      "reveal:1.0:AbyssMod2HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+      "reveal:1.0:AbyssMod2HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+      "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+      "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSurroundedAreaOfEffect",
+      "reveal:1.0:AbyssMod2HSwordKurgalPrefixChannelingSkillDamage",
+      "reveal:1.0:AbyssMod2HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+      "reveal:1.0:AbyssMod2HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+      "reveal:1.0:AbyssMod2HSwordKurgalSuffixBuriedBladeLimit"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSwordUnique2": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssMod2HSwordUlamanPrefixSkillFromReadyStanceDamage",
+      "reveal:1.0:AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssMod2HSwordUlamanSuffixDamagingAilmentDuration",
+      "reveal:1.0:AbyssMod2HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+      "reveal:1.0:AbyssMod2HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+      "reveal:1.0:AbyssMod2HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+      "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+      "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSurroundedAreaOfEffect",
+      "reveal:1.0:AbyssMod2HSwordKurgalPrefixChannelingSkillDamage",
+      "reveal:1.0:AbyssMod2HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+      "reveal:1.0:AbyssMod2HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+      "reveal:1.0:AbyssMod2HSwordKurgalSuffixBuriedBladeLimit"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword15": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssMod2HSwordUlamanPrefixSkillFromReadyStanceDamage",
+      "reveal:1.0:AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssMod2HSwordUlamanSuffixDamagingAilmentDuration",
+      "reveal:1.0:AbyssMod2HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+      "reveal:1.0:AbyssMod2HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+      "reveal:1.0:AbyssMod2HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+      "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+      "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSurroundedAreaOfEffect",
+      "reveal:1.0:AbyssMod2HSwordKurgalPrefixChannelingSkillDamage",
+      "reveal:1.0:AbyssMod2HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+      "reveal:1.0:AbyssMod2HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+      "reveal:1.0:AbyssMod2HSwordKurgalSuffixBuriedBladeLimit"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4Endgame": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssMod2HSwordUlamanPrefixSkillFromReadyStanceDamage",
+      "reveal:1.0:AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssMod2HSwordUlamanSuffixDamagingAilmentDuration",
+      "reveal:1.0:AbyssMod2HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+      "reveal:1.0:AbyssMod2HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+      "reveal:1.0:AbyssMod2HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+      "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+      "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSurroundedAreaOfEffect",
+      "reveal:1.0:AbyssMod2HSwordKurgalPrefixChannelingSkillDamage",
+      "reveal:1.0:AbyssMod2HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+      "reveal:1.0:AbyssMod2HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+      "reveal:1.0:AbyssMod2HSwordKurgalSuffixBuriedBladeLimit"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssMod2HSwordUlamanPrefixSkillFromReadyStanceDamage",
+      "reveal:1.0:AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssMod2HSwordUlamanSuffixDamagingAilmentDuration",
+      "reveal:1.0:AbyssMod2HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+      "reveal:1.0:AbyssMod2HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+      "reveal:1.0:AbyssMod2HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+      "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+      "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSurroundedAreaOfEffect",
+      "reveal:1.0:AbyssMod2HSwordKurgalPrefixChannelingSkillDamage",
+      "reveal:1.0:AbyssMod2HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+      "reveal:1.0:AbyssMod2HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+      "reveal:1.0:AbyssMod2HSwordKurgalSuffixBuriedBladeLimit"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword16": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssMod2HSwordUlamanPrefixSkillFromReadyStanceDamage",
+      "reveal:1.0:AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssMod2HSwordUlamanSuffixDamagingAilmentDuration",
+      "reveal:1.0:AbyssMod2HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+      "reveal:1.0:AbyssMod2HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+      "reveal:1.0:AbyssMod2HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+      "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+      "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSurroundedAreaOfEffect",
+      "reveal:1.0:AbyssMod2HSwordKurgalPrefixChannelingSkillDamage",
+      "reveal:1.0:AbyssMod2HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+      "reveal:1.0:AbyssMod2HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+      "reveal:1.0:AbyssMod2HSwordKurgalSuffixBuriedBladeLimit"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14Endgame": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssMod2HSwordUlamanPrefixSkillFromReadyStanceDamage",
+      "reveal:1.0:AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssMod2HSwordUlamanSuffixDamagingAilmentDuration",
+      "reveal:1.0:AbyssMod2HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+      "reveal:1.0:AbyssMod2HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+      "reveal:1.0:AbyssMod2HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+      "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+      "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSurroundedAreaOfEffect",
+      "reveal:1.0:AbyssMod2HSwordKurgalPrefixChannelingSkillDamage",
+      "reveal:1.0:AbyssMod2HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+      "reveal:1.0:AbyssMod2HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+      "reveal:1.0:AbyssMod2HSwordKurgalSuffixBuriedBladeLimit"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5Endgame": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssMod2HSwordUlamanPrefixSkillFromReadyStanceDamage",
+      "reveal:1.0:AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssMod2HSwordUlamanSuffixDamagingAilmentDuration",
+      "reveal:1.0:AbyssMod2HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+      "reveal:1.0:AbyssMod2HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+      "reveal:1.0:AbyssMod2HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+      "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+      "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSurroundedAreaOfEffect",
+      "reveal:1.0:AbyssMod2HSwordKurgalPrefixChannelingSkillDamage",
+      "reveal:1.0:AbyssMod2HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+      "reveal:1.0:AbyssMod2HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+      "reveal:1.0:AbyssMod2HSwordKurgalSuffixBuriedBladeLimit"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword6Endgame": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssMod2HSwordUlamanPrefixSkillFromReadyStanceDamage",
+      "reveal:1.0:AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssMod2HSwordUlamanSuffixDamagingAilmentDuration",
+      "reveal:1.0:AbyssMod2HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+      "reveal:1.0:AbyssMod2HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+      "reveal:1.0:AbyssMod2HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+      "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+      "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSurroundedAreaOfEffect",
+      "reveal:1.0:AbyssMod2HSwordKurgalPrefixChannelingSkillDamage",
+      "reveal:1.0:AbyssMod2HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+      "reveal:1.0:AbyssMod2HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+      "reveal:1.0:AbyssMod2HSwordKurgalSuffixBuriedBladeLimit"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword13": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssMod2HSwordUlamanPrefixSkillFromReadyStanceDamage",
+      "reveal:1.0:AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssMod2HSwordUlamanSuffixDamagingAilmentDuration",
+      "reveal:1.0:AbyssMod2HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+      "reveal:1.0:AbyssMod2HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+      "reveal:1.0:AbyssMod2HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+      "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+      "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSurroundedAreaOfEffect",
+      "reveal:1.0:AbyssMod2HSwordKurgalPrefixChannelingSkillDamage",
+      "reveal:1.0:AbyssMod2HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+      "reveal:1.0:AbyssMod2HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+      "reveal:1.0:AbyssMod2HSwordKurgalSuffixBuriedBladeLimit"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssMod2HSwordUlamanPrefixSkillFromReadyStanceDamage",
+      "reveal:1.0:AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssMod2HSwordUlamanSuffixDamagingAilmentDuration",
+      "reveal:1.0:AbyssMod2HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+      "reveal:1.0:AbyssMod2HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+      "reveal:1.0:AbyssMod2HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+      "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+      "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSurroundedAreaOfEffect",
+      "reveal:1.0:AbyssMod2HSwordKurgalPrefixChannelingSkillDamage",
+      "reveal:1.0:AbyssMod2HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+      "reveal:1.0:AbyssMod2HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+      "reveal:1.0:AbyssMod2HSwordKurgalSuffixBuriedBladeLimit"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssMod2HSwordUlamanPrefixSkillFromReadyStanceDamage",
+      "reveal:1.0:AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssMod2HSwordUlamanSuffixDamagingAilmentDuration",
+      "reveal:1.0:AbyssMod2HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+      "reveal:1.0:AbyssMod2HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+      "reveal:1.0:AbyssMod2HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+      "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+      "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSurroundedAreaOfEffect",
+      "reveal:1.0:AbyssMod2HSwordKurgalPrefixChannelingSkillDamage",
+      "reveal:1.0:AbyssMod2HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+      "reveal:1.0:AbyssMod2HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+      "reveal:1.0:AbyssMod2HSwordKurgalSuffixBuriedBladeLimit"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssMod2HSwordUlamanPrefixSkillFromReadyStanceDamage",
+      "reveal:1.0:AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssMod2HSwordUlamanSuffixDamagingAilmentDuration",
+      "reveal:1.0:AbyssMod2HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+      "reveal:1.0:AbyssMod2HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+      "reveal:1.0:AbyssMod2HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+      "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+      "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSurroundedAreaOfEffect",
+      "reveal:1.0:AbyssMod2HSwordKurgalPrefixChannelingSkillDamage",
+      "reveal:1.0:AbyssMod2HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+      "reveal:1.0:AbyssMod2HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+      "reveal:1.0:AbyssMod2HSwordKurgalSuffixBuriedBladeLimit"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword8": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssMod2HSwordUlamanPrefixSkillFromReadyStanceDamage",
+      "reveal:1.0:AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssMod2HSwordUlamanSuffixDamagingAilmentDuration",
+      "reveal:1.0:AbyssMod2HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+      "reveal:1.0:AbyssMod2HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+      "reveal:1.0:AbyssMod2HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+      "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+      "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSurroundedAreaOfEffect",
+      "reveal:1.0:AbyssMod2HSwordKurgalPrefixChannelingSkillDamage",
+      "reveal:1.0:AbyssMod2HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+      "reveal:1.0:AbyssMod2HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+      "reveal:1.0:AbyssMod2HSwordKurgalSuffixBuriedBladeLimit"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword15Endgame": [
+      "reveal:1.0:AbyssModGenWeaponUlamanPrefixLightningPenetration",
+      "reveal:1.0:AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
+      "reveal:1.0:AbyssModGenWeaponAmanamuPrefixFirePenetration",
+      "reveal:1.0:AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
+      "reveal:1.0:AbyssModGenWeaponKurgalPrefixColdPenetration",
+      "reveal:1.0:AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
+      "reveal:1.0:AbyssMod2HSwordUlamanPrefixSkillFromReadyStanceDamage",
+      "reveal:1.0:AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude",
+      "reveal:1.0:AbyssMod2HSwordUlamanSuffixDamagingAilmentDuration",
+      "reveal:1.0:AbyssMod2HSwordUlamanSuffixReadyStanceMovementPenaltyReduction",
+      "reveal:1.0:AbyssMod2HSwordAmanamuPrefixAttackDamageWhileSurrounded",
+      "reveal:1.0:AbyssMod2HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect",
+      "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSkillFromReadyStanceEchoChance",
+      "reveal:1.0:AbyssMod2HSwordAmanamuSuffixSurroundedAreaOfEffect",
+      "reveal:1.0:AbyssMod2HSwordKurgalPrefixChannelingSkillDamage",
+      "reveal:1.0:AbyssMod2HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence",
+      "reveal:1.0:AbyssMod2HSwordKurgalSuffixChannelingSkillManaCostEfficiency",
+      "reveal:1.0:AbyssMod2HSwordKurgalSuffixBuriedBladeLimit"
+    ]
   }
 }

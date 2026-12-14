@@ -2755,12 +2755,6 @@
   ],
   "pendingBases": [
     {
-      "previousName": "Trarthan Cannon Crossbow",
-      "metadataId": null,
-      "status": "unmatched",
-      "additionalImplicitText": "15-25% increased Cooldown Recovery Rate for Grenade Skills"
-    },
-    {
       "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace3Endgame",
       "name": "Anvil Maul",
       "status": "changed",
@@ -3310,6 +3304,13 @@
       "name": "Tense Crossbow",
       "status": "changed",
       "requiredLevel": 5
+    },
+    {
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow14Endgame",
+      "name": "Trarthan Cannon",
+      "status": "changed",
+      "additionalImplicitText": "25-35% increased Cooldown Recovery Rate for Grenade Skills",
+      "affectsExistingItems": false
     },
     {
       "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow5Cruel",

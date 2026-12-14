@@ -1907,6 +1907,196 @@
       "id": "s00al",
       "sourceKey": "trap_skill_added_cooldown_count",
       "retired": false
+    },
+    {
+      "id": "s00am",
+      "sourceKey": "abyss_mod_spell_damage_+%_final_with_spells_that_cost_life",
+      "retired": false
+    },
+    {
+      "id": "s00an",
+      "sourceKey": "ambushing_skill_critical_strike_chance_+%",
+      "retired": false
+    },
+    {
+      "id": "s00ao",
+      "sourceKey": "ambushing_skill_damage_+%",
+      "retired": false
+    },
+    {
+      "id": "s00ap",
+      "sourceKey": "ambushing_skill_immobilisation_buildup_+%",
+      "retired": false
+    },
+    {
+      "id": "s00aq",
+      "sourceKey": "archon_delay_expires_x%_faster",
+      "retired": false
+    },
+    {
+      "id": "s00ar",
+      "sourceKey": "attack_damage_+%_while_surrounded",
+      "retired": false
+    },
+    {
+      "id": "s00as",
+      "sourceKey": "base_attack_skill_cost_efficiency_+%",
+      "retired": false
+    },
+    {
+      "id": "s00at",
+      "sourceKey": "base_mana_cost_efficiency_+%_of_channelling_skills",
+      "retired": false
+    },
+    {
+      "id": "s00au",
+      "sourceKey": "base_maximum_number_of_blade_pillars_allowed",
+      "retired": false
+    },
+    {
+      "id": "s00av",
+      "sourceKey": "base_skill_cost_life_instead_of_mana_%",
+      "retired": false
+    },
+    {
+      "id": "s00aw",
+      "sourceKey": "base_spirit_reservation_efficiency_+%",
+      "retired": false
+    },
+    {
+      "id": "s00ax",
+      "sourceKey": "cast_speed_+%_when_on_low_life",
+      "retired": false
+    },
+    {
+      "id": "s00ay",
+      "sourceKey": "chance_%_to_create_additional_remnant",
+      "retired": false
+    },
+    {
+      "id": "s00az",
+      "sourceKey": "channelled_skill_damage_+%",
+      "retired": false
+    },
+    {
+      "id": "s00b0",
+      "sourceKey": "dagger_skills_%_chance_to_fire_doubled_amount_of_projectiles",
+      "retired": false
+    },
+    {
+      "id": "s00b1",
+      "sourceKey": "damage_+%_if_you_have_used_a_skill_from_readied_stance_recently",
+      "retired": false
+    },
+    {
+      "id": "s00b2",
+      "sourceKey": "damage_+%_while_5_blade_pillar_in_presence",
+      "retired": false
+    },
+    {
+      "id": "s00b3",
+      "sourceKey": "damage_with_shades_+%",
+      "retired": false
+    },
+    {
+      "id": "s00b4",
+      "sourceKey": "hazard_area_of_effect_+%",
+      "retired": false
+    },
+    {
+      "id": "s00b5",
+      "sourceKey": "hazard_hit_damage_immobilisation_multiplier_+%",
+      "retired": false
+    },
+    {
+      "id": "s00b6",
+      "sourceKey": "impale_magnitude_+%",
+      "retired": false
+    },
+    {
+      "id": "s00b7",
+      "sourceKey": "local_cold_penetration_%",
+      "retired": false
+    },
+    {
+      "id": "s00b8",
+      "sourceKey": "local_fire_penetration_%",
+      "retired": false
+    },
+    {
+      "id": "s00b9",
+      "sourceKey": "local_lightning_penetration_%",
+      "retired": false
+    },
+    {
+      "id": "s00ba",
+      "sourceKey": "melee_range_+_with_dagger",
+      "retired": false
+    },
+    {
+      "id": "s00bb",
+      "sourceKey": "movement_speed_penalty_+%_while_performing_ready_stance",
+      "retired": false
+    },
+    {
+      "id": "s00bc",
+      "sourceKey": "non_skill_base_all_damage_%_to_gain_as_chaos",
+      "retired": false
+    },
+    {
+      "id": "s00bd",
+      "sourceKey": "number_of_additional_maximum_impale_stacks",
+      "retired": false
+    },
+    {
+      "id": "s00be",
+      "sourceKey": "remnant_effect_+%",
+      "retired": false
+    },
+    {
+      "id": "s00bf",
+      "sourceKey": "shade_duration_+%",
+      "retired": false
+    },
+    {
+      "id": "s00bg",
+      "sourceKey": "shade_maximum_life_+%",
+      "retired": false
+    },
+    {
+      "id": "s00bh",
+      "sourceKey": "spell_damage_+%_per_100_max_life",
+      "retired": false
+    },
+    {
+      "id": "s00bi",
+      "sourceKey": "spell_damage_+%_per_100_maximum_mana",
+      "retired": false
+    },
+    {
+      "id": "s00bj",
+      "sourceKey": "spells_cost_life_instead_of_mana_%",
+      "retired": false
+    },
+    {
+      "id": "s00bk",
+      "sourceKey": "surpassing_chance_%_to_extract_up_to_an_additional_impale_stack",
+      "retired": false
+    },
+    {
+      "id": "s00bl",
+      "sourceKey": "surrounded_area_of_effect_+%",
+      "retired": false
+    },
+    {
+      "id": "s00bm",
+      "sourceKey": "sword_skills_used_from_readied_stance_gain_additional_echoing_strike_chance_%",
+      "retired": false
+    },
+    {
+      "id": "s00bn",
+      "sourceKey": "trap_rearm_surpassing_%_chance",
+      "retired": false
     }
   ]
 }

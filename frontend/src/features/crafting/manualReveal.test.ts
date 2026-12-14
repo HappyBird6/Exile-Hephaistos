@@ -30,7 +30,7 @@ it('keeps manual definitions identical to the sealed backend catalog with no sam
     ].sort(),
   )
   expect(Object.values(reveal.definitions)).toEqual(backend.definitions)
-  expect(backend.definitions).toHaveLength(272)
+  expect(backend.definitions).toHaveLength(340)
   for (const definition of backend.definitions) {
     expect(definition.weight).toBe(0)
     expect(definition.tier).toBe(0)
