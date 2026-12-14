@@ -48,7 +48,15 @@ class SolarTextMapperTest {
   private final ItemTextService parser = new ItemTextService();
 
   private String text(String explicit) {
-    return "Item Class: Amulets\nRarity: Rare\nTest Item\nSolar Amulet\n--------\nItem Level: 82\n--------\n+15 to Spirit (implicit)\n--------\n"
+    return "Item Class: Amulets\n"
+               + "Rarity: Rare\n"
+               + "Test Item\n"
+               + "Solar Amulet\n"
+               + "--------\n"
+               + "Item Level: 82\n"
+               + "--------\n"
+               + "+15 to Spirit (implicit)\n"
+               + "--------\n"
         + explicit;
   }
 
@@ -145,15 +153,19 @@ class SolarTextMapperTest {
           .isEqualTo(new CatalystQuality(CatalystQuality.Type.FLESH, amount));
     }
     var source =
-        text("+17 to maximum Life")
+        text("+16 to maximum Life")
             .replace("Item Level: 82", "Quality (Life Modifiers): +20%\nItem Level: 82");
     var result = mapper.map(parser.parseText(source));
     assertThat(result.issues()).isEmpty();
     assertThat(result.state().explicits().getFirst().values())
         .containsEntry("base_maximum_life", 14L);
+    // 14 × 1.2 truncates to 16 and 15 × 1.2 is 18. No roll can display 17.
+    var gap = mapper.map(parser.parseText(source.replace("+16 to", "+17 to")));
+    assertThat(gap.mapped()).isFalse();
+    assertThat(gap.issues()).isNotEmpty();
     var zero = mapper.map(parser.parseText(source.replace("+20%", "+0%")));
     assertThat(zero.issues()).isEmpty();
-    assertThat(zero.state().explicits().getFirst().values()).containsValue(17L);
+    assertThat(zero.state().explicits().getFirst().values()).containsValue(16L);
     var unaffected =
         mapper.map(parser.parseText(source.replace("Life Modifiers", "Caster Modifiers")));
     assertThat(unaffected.issues()).isEmpty();

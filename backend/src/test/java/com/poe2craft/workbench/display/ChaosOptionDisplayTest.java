@@ -198,9 +198,9 @@ class ChaosOptionDisplayTest {
     String before = JSON.writeValueAsString(item);
     var display = new ChaosOptionDisplay(templates());
     assertThat(display.format(item, catalog, DisplayLocale.EN).groups().getFirst().text())
-        .isEqualTo("13.2 Life Regeneration per second");
+        .isEqualTo("13.1 Life Regeneration per second");
     assertThat(display.format(item, catalog, DisplayLocale.ES).groups().getFirst().text())
-        .contains("13,2");
+        .contains("13,1");
     for (var locale : DisplayLocale.values()) {
       var result = display.format(item, catalog, locale);
       assertThat(result.supported()).isTrue();
@@ -345,7 +345,7 @@ class ChaosOptionDisplayTest {
   void excludesActualImplicitAndKeepsCanonicalQualityProjectionUnchanged() throws Exception {
     var catalog = ItemCatalogLoader.loadDefault();
     var root = SolarAmulet.initial(catalog);
-    var definition = catalog.find("amulet:prefix:athlete-s").orElseThrow();
+    var definition = catalog.find("ordinary:1.0:amulets:IncreasedLife8").orElseThrow();
     var item =
         new ItemState(
             root.snapshotId(),
@@ -368,8 +368,10 @@ class ChaosOptionDisplayTest {
   }
 
   @Test
-  void validJewelUsesExistingPrefixEffectAndTypedQualityWithoutChangingRolls() throws Exception {
-    var catalog = ItemCatalogLoader.loadSapphire();
+  void archivedJewelUsesExistingPrefixEffectAndTypedQualityWithoutChangingRolls() throws Exception {
+    var catalog =
+        com.poe2craft.shared.crafting.domain.HistoricalCatalogFixture.forBase(
+            ItemCatalogLoader.loadSapphire().base().id());
     var item =
         new ItemState(
             catalog.metadata().snapshotId(),
@@ -395,7 +397,7 @@ class ChaosOptionDisplayTest {
         .extracting(ChaosOptionDisplay.Group::text)
         .containsExactly(
             "15% increased Magnitude of Ailments you inflict",
-            "40% increased Effect of Prefixes", "4% increased Cast Speed");
+            "40% increased Effect of Prefixes", "3% increased Cast Speed");
     assertThat(result.issues())
         .anyMatch(i -> i.code() == ChaosOptionDisplay.Code.JEWEL_EFFECT_AND_QUALITY_PROVISIONAL);
     assertThat(JSON.writeValueAsString(item)).isEqualTo(before);
