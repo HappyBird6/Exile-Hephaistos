@@ -148,13 +148,31 @@ class AutomaticSearchServiceTest {
   }
 
   AutomaticSearchService service(Repository repository, Clock clock) {
+    return service(repository, clock, kernel);
+  }
+
+  // 이 두 호환성 검사는 품질 정책만 달랐던 시점의 모델 쌍을 사용한다.
+  private AutomaticSearchService qualityPolicyService(Repository repository) {
+    var simulator =
+        org.mockito.Mockito.spy(
+            new WorkbenchSimulator(tiny.catalog, new CraftingEngine(tiny.catalog)));
+    var model = HistoricalWorkbenchModelTest.qualityPolicyModel(simulator.automaticIdentity());
+    org.mockito.Mockito.doReturn(model).when(simulator).automaticIdentity();
+    return service(
+        repository,
+        Clock.systemUTC(),
+        new AutomaticCraftingKernel(policy, tiny.catalog, simulator, "amulets"));
+  }
+
+  private AutomaticSearchService service(
+      Repository repository, Clock clock, AutomaticCraftingKernel activeKernel) {
     return new AutomaticSearchService(
         new ObjectMapper(),
         repository,
         policy,
         request ->
             new AutomaticSearchService.Runtime(
-                kernel,
+                activeKernel,
                 item ->
                     new AutomaticMethodGraph.Progress(
                         GoalFilter.Status.NO_MATCH, List.of(GoalFilter.Status.NO_MATCH)),
@@ -230,7 +248,7 @@ class AutomaticSearchServiceTest {
     var repository = new Repository();
     var json = new ObjectMapper();
     String id;
-    try (var service = service(repository)) {
+    try (var service = qualityPolicyService(repository)) {
       id = service.create("owner", request("previous-quality-policy")).id();
     }
     var document =
@@ -248,7 +266,7 @@ class AutomaticSearchServiceTest {
                 "user-selected-equipment-quality-plus-one-v1"));
     repository.save(id, json.writeValueAsBytes(document));
     var before = repository.read(id);
-    try (var service = service(repository)) {
+    try (var service = qualityPolicyService(repository)) {
       var view = service.get("owner", id);
       assertThat(view.reason()).isEqualTo("LEGACY_READ_ONLY");
       assertThat(view.canResume()).isFalse();
@@ -269,7 +287,7 @@ class AutomaticSearchServiceTest {
     var repository = new Repository();
     var json = new ObjectMapper();
     String id;
-    try (var service = service(repository)) {
+    try (var service = qualityPolicyService(repository)) {
       id = service.create("owner", request("pre-manual-additions")).id();
     }
     var document =
@@ -284,6 +302,7 @@ class AutomaticSearchServiceTest {
             .asText()
             .replaceFirst("-sanctification-independent-stat-percent-v1-.*$", ""));
     var defs = (com.fasterxml.jackson.databind.node.ObjectNode) model.path("definitions");
+    defs.putObject("baseTargets");
     var currencies = defs.putArray("currencies");
     for (var currency : kernel.identity().model().definitions().currencies())
       if (currency.id() != WorkbenchCurrency.ARMOURERS_SCRAP
@@ -294,7 +313,7 @@ class AutomaticSearchServiceTest {
       if (omen.key() != WorkbenchOmen.SANCTIFICATION) omens.add(json.valueToTree(omen));
     repository.save(id, json.writeValueAsBytes(document));
     var before = repository.read(id);
-    try (var service = service(repository)) {
+    try (var service = qualityPolicyService(repository)) {
       var view = service.get("owner", id);
       assertThat(view.reason()).isEqualTo("LEGACY_READ_ONLY");
       assertThat(view.canResume()).isFalse();
@@ -447,8 +466,8 @@ class AutomaticSearchServiceTest {
               started.id(),
               new AutomaticSearchService.Control(
                   "advance", started.revision(), started.generation(), "ADVANCE"));
-      assertThat(completed.status()).isEqualTo("PARTIAL");
-      assertThat(completed.reason()).isEqualTo("UNRESOLVED_MODEL_OR_POLICY");
+      assertThat(completed.status()).isEqualTo("COMPLETE");
+      assertThat(completed.reason()).isEqualTo("NO_PLAN_IN_SUPPORTED_SCOPE");
       assertThat(completed.nodes()).anyMatch(n -> !n.item().desecrated().isEmpty());
       var cancelled =
           service.control(
