@@ -11,7 +11,7 @@ import org.junit.jupiter.api.Test;
 /** 근접 스킬 레벨의 티어 합산 확률과 그 경로에서 실제로 얻은 대표 티어를 태양의 목걸이로 검증한다. */
 class RecipeWitnessTierTest {
   private final RecipeTransitionsTest fixture = new RecipeTransitionsTest();
-  private final String one = "amulet:suffix:of-combat";
+  private final String one = "ordinary:1.0:amulets:GlobalMeleeSkillGemLevel1";
   private final String two = "amulet:suffix:of-dueling";
   private final String three = "amulet:suffix:of-battle";
 

@@ -48,7 +48,7 @@ class RecipeRoutePlannerTest {
             ItemState.Rarity.RARE,
             "amulet:prefix:countess",
             def,
-            "amulet:prefix:adept-s",
+            "ordinary:1.0:amulets:SpellDamage2",
             "amulet:suffix:of-the-overseer");
     var card =
         new RouteCards.Card(
@@ -199,7 +199,7 @@ class RecipeRoutePlannerTest {
   /** 제거할 접미가 없을 때는 접미 더미부터 확보하여 보호하고, 준비에는 획득 번호를 붙이지 않는다. */
   @Test
   void preparesDisposableSuffixBeforeEssence() {
-    var start = fixture.item(ItemState.Rarity.RARE, life, "amulet:prefix:adept-s");
+    var start = fixture.item(ItemState.Rarity.RARE, life, "ordinary:1.0:amulets:SpellDamage2");
     var result =
         RecipeRoutePlanner.calculate(
             fixture.workbench,
@@ -231,7 +231,11 @@ class RecipeRoutePlannerTest {
   void forcedLowLossStaysInDenominator() {
     var start =
         fixture.item(
-            ItemState.Rarity.RARE, life, "amulet:prefix:adept-s", "amulet:prefix:azure", strength);
+            ItemState.Rarity.RARE,
+            life,
+            "ordinary:1.0:amulets:SpellDamage2",
+            "amulet:prefix:azure",
+            strength);
     var result =
         RecipeRoutePlanner.calculate(
             fixture.workbench, start, cards(RouteCards.Frequency.L), this::matches, 5000);
@@ -404,7 +408,8 @@ class RecipeRoutePlannerTest {
             List.of(card),
             state ->
                 state.explicits().stream()
-                        .anyMatch(m -> m.modifierId().equals(life) && m.values().containsValue(99L))
+                        .anyMatch(
+                            m -> m.modifierId().equals(life) && m.values().containsValue(119L))
                     && state.explicits().stream()
                         .anyMatch(m -> m.modifierId().equals(def) && m.values().containsValue(25L)),
             50000);
@@ -427,7 +432,7 @@ class RecipeRoutePlannerTest {
             .findFirst()
             .orElseThrow();
     var adjustment = materialRoute.steps().getLast();
-    double hit = 1d / 165; // 생명력 85~99와 전체 방어 20~30의 두 독립 굴림이다.
+    double hit = 1d / 220; // 생명력 100~119와 전체 방어 20~30의 두 독립 굴림이다.
     assertThat(adjustment.chance().probability()).isEqualTo(hit);
     assertThat(materialRoute.probability())
         .isCloseTo(
@@ -449,7 +454,7 @@ class RecipeRoutePlannerTest {
                   .outcomes())
           .extracting(RecipeTransitions.Outcome::state)
           .contains(next);
-      long expectedLife = i == 2 ? 99L : 85L;
+      long expectedLife = i == 2 ? 119L : 100L;
       assertThat(next.explicits())
           .anyMatch(m -> m.modifierId().equals(life) && m.values().containsValue(expectedLife));
       if (i > 0) {

@@ -16,9 +16,13 @@ import org.mockito.Mockito;
 /** 태양의 목걸이에서 후보 선별 전 확률, 보호 징조, 미관측 공개와 승급 전이를 대조한다. */
 class RecipeTransitionsTest {
   final ItemCatalog catalog = ItemCatalogLoader.loadDefault();
-  final WorkbenchSimulator workbench = new WorkbenchSimulator(catalog, new CraftingEngine(catalog));
+  private final WorkbenchDefinitions.BaseTargets targets =
+      WorkbenchDefinitions.active().targets(catalog.base().id());
+  final WorkbenchSimulator workbench =
+      new WorkbenchSimulator(
+          catalog, new CraftingEngine(catalog), Set.of(), targets.fixed(), targets.replacements());
   final RecipeTransitions law = new RecipeTransitions(workbench);
-  final String life = "amulet:prefix:rotund";
+  final String life = "ordinary:1.0:amulets:IncreasedLife7";
   final String strength = "amulet:suffix:of-the-brute";
   final String defences = "amulet:prefix:essence-global-defences";
 
@@ -133,7 +137,7 @@ class RecipeTransitionsTest {
   @Test
   void fractureDrawsFromEveryKnownExplicitBeforeRevealAndKeepsTheDenominatorWhenLimited() {
     var before =
-        item(ItemState.Rarity.RARE, life, strength, defences)
+        item(ItemState.Rarity.RARE, life, strength, defences, "amulet:suffix:of-the-penguin")
             .withDesecrated(
                 List.of(
                     new ItemState.DesecratedSlot(
@@ -141,10 +145,10 @@ class RecipeTransitionsTest {
     var full = law.successors(before, "FRACTURING", Set.of(), Set.of(defences), 20);
     assertThat(full.complete()).isTrue();
     assertThat(full.outcomes())
-        .hasSize(3)
+        .hasSize(4)
         .allSatisfy(
             o -> {
-              assertThat(o.probability()).isEqualTo(Fraction.of(1, 3));
+              assertThat(o.probability()).isEqualTo(Fraction.of(1, 4));
               assertThat(o.removedModifierIds()).isEmpty();
               assertThat(o.state().desecrated()).isEqualTo(before.desecrated());
             });
@@ -154,7 +158,7 @@ class RecipeTransitionsTest {
         .singleElement()
         .satisfies(
             hit -> {
-              assertThat(hit.probability()).isEqualTo(Fraction.of(1, 3));
+              assertThat(hit.probability()).isEqualTo(Fraction.of(1, 4));
               assertThat(hit.state().explicits())
                   .filteredOn(ModifierInstance::fractured)
                   .extracting(ModifierInstance::modifierId)
@@ -282,7 +286,7 @@ class RecipeTransitionsTest {
               assertThat(hit.state().explicits())
                   .containsExactly(new ModifierInstance(top, Map.of(spirit, 47L)), held);
             });
-    var both = Map.of(life, base, "amulet:prefix:virile", base);
+    var both = Map.of(life, base, "ordinary:1.0:amulets:IncreasedLife8", base);
     var essence =
         new RecipeTransitions(
             workbench, false, Set.of(), List.of(new RouteCards.Option(1, both, true, false)));
@@ -459,7 +463,12 @@ class RecipeTransitionsTest {
     assertThat(allowed.outcomes()).isNotEmpty();
     // 접미를 지울 수 있어도 비어 있지 않은 접두 세 자리에 목표 접두를 추가할 수 없다.
     var fullPrefixes =
-        item(ItemState.Rarity.RARE, life, "amulet:prefix:azure", "amulet:prefix:adept-s", strength);
+        item(
+            ItemState.Rarity.RARE,
+            life,
+            "amulet:prefix:azure",
+            "ordinary:1.0:amulets:SpellDamage2",
+            strength);
     var noRoom =
         law.successors(
             fullPrefixes,
@@ -488,7 +497,7 @@ class RecipeTransitionsTest {
     var empty = item(ItemState.Rarity.RARE);
     var result = law.successors(empty, "EXALTED", Set.of(), Set.of(life), 100, false);
     assertThat(result.complete()).isTrue();
-    assertThat(result.outcomes()).hasSize(15);
+    assertThat(result.outcomes()).hasSize(20);
     var actual =
         result.outcomes().stream()
             .map(RecipeTransitions.Outcome::probability)
@@ -581,7 +590,7 @@ class RecipeTransitionsTest {
             false);
     assertThat(result.complete()).isTrue();
     assertThat(result.outcomes())
-        .hasSize(15)
+        .hasSize(20)
         .allMatch(
             o ->
                 o.state().rarity() == ItemState.Rarity.RARE
@@ -609,14 +618,17 @@ class RecipeTransitionsTest {
     assertThat(law.singleRevealTier(opened.state(), Set.of(life))).isEqualTo(life);
     assertThat(law.singleRevealTier(opened.state(), Set.of(life, strength))).isEqualTo(life);
     assertThat(law.singleRevealTier(opened.state(), Set.of(strength))).isNull();
-    assertThat(law.singleRevealTier(opened.state(), Set.of(life, "amulet:prefix:virile"))).isNull();
+    assertThat(
+            law.singleRevealTier(
+                opened.state(), Set.of(life, "ordinary:1.0:amulets:IncreasedLife8")))
+        .isNull();
     var revealed = law.successors(opened.state(), "REVEAL", Set.of(), Set.of(life), 32);
     assertThat(revealed.complete()).isTrue();
     assertThat(revealed.outcomes())
-        .hasSize(15)
+        .hasSize(20)
         .allSatisfy(
             o -> {
-              assertThat(o.probability()).isEqualTo(Fraction.of(1, 15));
+              assertThat(o.probability()).isEqualTo(Fraction.of(1, 20));
               assertThat(o.removedModifierIds()).isEmpty();
               assertThat(o.state().desecrated().getFirst().id()).isEqualTo(slot.id());
               assertThat(o.state().desecrated().getFirst().modifierId()).isEqualTo(life);
@@ -630,7 +642,7 @@ class RecipeTransitionsTest {
     var mods = new ArrayList<>(five.explicits());
     mods.add(minimum(catalog.find(life).orElseThrow()));
     var full = workbench.finishBasicCurrency(five, mods);
-    var target = "amulet:prefix:virile";
+    var target = "ordinary:1.0:amulets:IncreasedLife8";
     var law =
         new RecipeTransitions(workbench, true)
             .successors(full, "Preserved_Collarbone", Set.of(), Set.of(target), 100, false);
@@ -653,8 +665,8 @@ class RecipeTransitionsTest {
     var result = law.successors(start, "DIVINE", Set.of(), Set.of(life, strength), 100);
     assertThat(result.complete()).isTrue();
     assertThat(result.outcomes())
-        .hasSize(60)
-        .allMatch(o -> o.probability().equals(Fraction.of(1, 60)));
+        .hasSize(80)
+        .allMatch(o -> o.probability().equals(Fraction.of(1, 80)));
     assertThat(result.outcomes())
         .extracting(RecipeTransitions.Outcome::state)
         .doesNotHaveDuplicates();
@@ -958,44 +970,47 @@ class RecipeTransitionsTest {
     }
   }
 
-  /** 감정액은 해당 주얼의 교체 후 적격 결과만 분모에 포함한다. */
-  @Test
-  void jewelLiquidUsesEligibleReplacementLaw() {
-    var jewel = ItemCatalogLoader.loadBasicJewel("time-lost-ruby");
-    var sim = new WorkbenchSimulator(jewel, new CraftingEngine(jewel));
-    var start =
-        new ItemState(
-            jewel.metadata().snapshotId(),
-            jewel.base().id(),
-            82,
-            ItemState.Rarity.RARE,
-            List.of(minimum(jewel.find(jewel.base().implicitModifierId()).orElseThrow())),
-            List.of(
-                minimum(
-                    jewel.modifiers().values().stream()
-                        .filter(
-                            m ->
-                                m.affixType() == ModifierDefinition.AffixType.PREFIX
-                                    && m.weight() > 0)
-                        .findFirst()
-                        .orElseThrow())),
-            Set.of());
-    var currency =
-        sim.baseMaterialActions().stream()
-            .filter(WorkbenchCurrency::isLiquid)
-            .findFirst()
-            .orElseThrow();
-    var result =
-        new RecipeTransitions(sim).successors(start, currency.name(), Set.of(), Set.of(), 250);
-    assertThat(result.outcomes())
-        .isNotEmpty()
-        .allMatch(o -> o.state().explicits().getFirst().crafted());
-    assertThat(result.complete()).isTrue();
-    assertThat(
-            result.outcomes().stream()
-                .map(RecipeTransitions.Outcome::probability)
-                .reduce(Fraction.ZERO, Fraction::add))
-        .isEqualTo(Fraction.ONE);
+  @org.junit.jupiter.api.Nested
+  class HistoricalJewelRecipe extends JewelAlgorithmFixture {
+    /** 감정액은 해당 주얼의 교체 후 적격 결과만 분모에 포함한다. */
+    @Test
+    void jewelLiquidUsesEligibleReplacementLaw() {
+      var jewel = jewel("time-lost-ruby");
+      var sim = new WorkbenchSimulator(jewel, new CraftingEngine(jewel));
+      var start =
+          new ItemState(
+              jewel.metadata().snapshotId(),
+              jewel.base().id(),
+              82,
+              ItemState.Rarity.RARE,
+              List.of(minimum(jewel.find(jewel.base().implicitModifierId()).orElseThrow())),
+              List.of(
+                  minimum(
+                      jewel.modifiers().values().stream()
+                          .filter(
+                              m ->
+                                  m.affixType() == ModifierDefinition.AffixType.PREFIX
+                                      && m.weight() > 0)
+                          .findFirst()
+                          .orElseThrow())),
+              Set.of());
+      var currency =
+          sim.baseMaterialActions().stream()
+              .filter(WorkbenchCurrency::isLiquid)
+              .findFirst()
+              .orElseThrow();
+      var result =
+          new RecipeTransitions(sim).successors(start, currency.name(), Set.of(), Set.of(), 250);
+      assertThat(result.outcomes())
+          .isNotEmpty()
+          .allMatch(o -> o.state().explicits().getFirst().crafted());
+      assertThat(result.complete()).isTrue();
+      assertThat(
+              result.outcomes().stream()
+                  .map(RecipeTransitions.Outcome::probability)
+                  .reduce(Fraction.ZERO, Fraction::add))
+          .isEqualTo(Fraction.ONE);
+    }
   }
 
   /** 옵션 정의의 검증된 최소 수치 인스턴스를 생성한다. */
@@ -1090,7 +1105,7 @@ class RecipeTransitionsTest {
             : Set.of(WorkbenchOmen.GREATER_EXALTATION);
     Set<String> targets =
         switch (targetType) {
-          case "held-family" -> Set.of(life, "amulet:prefix:virile");
+          case "held-family" -> Set.of(life, "ordinary:1.0:amulets:IncreasedLife8");
           case "wrong-side" -> Set.of("amulet:prefix:countess");
           default -> Set.of();
         };

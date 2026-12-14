@@ -104,7 +104,7 @@ class RecipeChaosRouteTest {
               .stream()
               .mapToLong(ModifierDefinition::weight)
               .sum();
-      assertThat(total).isEqualTo(170350);
+      assertThat(total).isEqualTo(174500);
       assertThat(corrected.routes())
           .singleElement()
           .satisfies(
@@ -267,8 +267,8 @@ class RecipeChaosRouteTest {
   @Test
   void nativePerfectExaltComparesBothLowerGradesOnTheSameRoute() {
     var actual = new RecipeTransitionsTest();
-    var rare = actual.item(ItemState.Rarity.RARE, "amulet:prefix:adept-s");
-    String target = "amulet:prefix:virile";
+    var rare = actual.item(ItemState.Rarity.RARE, "ordinary:1.0:amulets:SpellDamage2");
+    String target = "ordinary:1.0:amulets:IncreasedLife8";
     var goals =
         new RouteCards.Card(
             List.of(
@@ -306,8 +306,8 @@ class RecipeChaosRouteTest {
   @Test
   void preservesTheOriginalTierPolicyWhenBothExaltRoutesExist() {
     var actual = new RecipeTransitionsTest();
-    var start = actual.item(ItemState.Rarity.RARE, "amulet:prefix:adept-s");
-    String low = "amulet:prefix:virile";
+    var start = actual.item(ItemState.Rarity.RARE, "ordinary:1.0:amulets:SpellDamage2");
+    String low = "ordinary:1.0:amulets:IncreasedLife8";
     String high = actual.life;
     var goals =
         new RouteCards.Card(

@@ -37,7 +37,11 @@ class RecipeBranchObservationTest {
             outcome -> {
               assertThat(outcome.acquired()).isEmpty();
               assertThat(outcome.lost()).isEmpty();
-              assertThat(outcome.blocked()).isFalse();
+              var after = examples.states().get(outcome.stateIndex());
+              assertThat(outcome.blocked())
+                  .isEqualTo(
+                      after.explicits().stream()
+                          .noneMatch(mod -> mod.modifierId().equals(BREACH_ID)));
             });
     var states =
         outcomes.stream().map(outcome -> examples.states().get(outcome.stateIndex())).toList();

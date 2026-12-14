@@ -18,7 +18,7 @@ class RecipeWhittlingMovesTest {
   void provesEmptyHiddenWhittlingOnlyIfEveryRemovalOnThatSideFails() {
     var fixture = new RecipeTransitionsTest();
     String dummy = "amulet:prefix:azure";
-    String life = "amulet:prefix:athlete-s";
+    String life = "ordinary:1.0:amulets:IncreasedLife9";
     var held = List.of(fixture.strength);
     var suffix = new ItemState.DesecratedSlot("hidden", ModifierDefinition.AffixType.SUFFIX, null);
     var prefix = new ItemState.DesecratedSlot("other", ModifierDefinition.AffixType.PREFIX, null);
@@ -111,7 +111,7 @@ class RecipeWhittlingMovesTest {
     var fixture = new RecipeTransitionsTest();
     String prefix = "amulet:prefix:azure";
     String higherPrefix = "amulet:prefix:professor-s";
-    String life = "amulet:prefix:athlete-s";
+    String life = "ordinary:1.0:amulets:IncreasedLife9";
     var item = fixture.item(ItemState.Rarity.RARE, prefix, higherPrefix, fixture.strength);
     var whittling = WorkbenchOmen.WHITTLING;
     var groups =
@@ -193,7 +193,7 @@ class RecipeWhittlingMovesTest {
   void fixedOmenChaosReplaysOnlyWhittlingCombinations() {
     var fixture = new RecipeTransitionsTest();
     var item = fixture.item(ItemState.Rarity.RARE, "amulet:prefix:azure", fixture.strength);
-    String life = "amulet:prefix:athlete-s";
+    String life = "ordinary:1.0:amulets:IncreasedLife9";
     var source = new RouteCards.Source("B", null, RouteCards.Frequency.M);
     var card =
         new RouteCards.Card(List.of(new RouteCards.Option(1, Map.of(life, List.of(source)))), 0);

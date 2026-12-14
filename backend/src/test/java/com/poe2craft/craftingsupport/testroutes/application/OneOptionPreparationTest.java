@@ -86,7 +86,12 @@ class OneOptionPreparationTest {
       assertThat(first.state().explicits()).hasSize(2);
       assertThat(OneOptionPreparation.ready(first.state())).isFalse();
       var last = advance(first.state(), WorkbenchCurrency.ANNULMENT, suffixOnly).getFirst().state();
-      assertThat(last.explicits()).containsExactly(start.explicits().getFirst());
+      assertThat(last.explicits())
+          .containsExactly(
+              start.explicits().stream()
+                  .filter(m -> m.modifierId().equals(fixture.life))
+                  .findFirst()
+                  .orElseThrow());
       assertThat(OneOptionPreparation.ready(last)).isTrue();
     }
   }
@@ -141,7 +146,8 @@ class OneOptionPreparationTest {
     assertThat(exalted.explicits()).contains(fracture);
     assertThat(OneOptionPreparation.ready(exalted)).isTrue();
     assertThat(OneOptionPreparation.choices(exalted, 1, fixture.workbench, Set.of())).isEmpty();
-    var twoMore = fixture.item(ItemState.Rarity.RARE, fixture.strength, "amulet:prefix:adept-s");
+    var twoMore =
+        fixture.item(ItemState.Rarity.RARE, fixture.strength, "ordinary:1.0:amulets:SpellDamage2");
     var beforeAnnul =
         new ItemState(
             plain.snapshotId(),

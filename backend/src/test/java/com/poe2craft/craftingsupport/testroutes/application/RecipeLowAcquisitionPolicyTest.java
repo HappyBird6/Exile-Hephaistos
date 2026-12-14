@@ -29,14 +29,14 @@ import org.junit.jupiter.api.Test;
 class RecipeLowAcquisitionPolicyTest {
   private final RecipeTransitionsTest fixture = new RecipeTransitionsTest();
   private final RecipeMoves moves = new RecipeMoves(fixture.workbench);
-  private final String low = "amulet:prefix:virile";
+  private final String low = "ordinary:1.0:amulets:IncreasedLife8";
   private final RouteCards.Source rare = new RouteCards.Source("B", null, RouteCards.Frequency.L);
   private final RouteCards.Source common = new RouteCards.Source("B", null, RouteCards.Frequency.H);
 
   /** 첫 L의 허용 티어는 실제로 얻은 경우에만 적중하며, 같은 카드의 H 목표가 먼저 일반 엑잘을 열지 않는다. */
   @Test
   void missingLowHasItsOwnPerfectExaltOnlyForTheActualEligibleTier() {
-    var start = fixture.item(ItemState.Rarity.RARE, "amulet:prefix:adept-s");
+    var start = fixture.item(ItemState.Rarity.RARE, "ordinary:1.0:amulets:SpellDamage2");
     var lowOption = new RouteCards.Option(1, Map.of(low, List.of(rare)));
     var highOption = new RouteCards.Option(2, Map.of(fixture.strength, List.of(common)));
     var c = new RouteCards.Card(List.of(lowOption, highOption), 0);
@@ -75,7 +75,7 @@ class RecipeLowAcquisitionPolicyTest {
   void canFinishGuaranteedEssenceBeforeGamblingOnThePerfectExalt() {
     String owned = "amulet:suffix:of-battle";
     String essence = "PERFECT_ESSENCE_ENHANCEMENT";
-    var start = fixture.item(ItemState.Rarity.RARE, owned, "amulet:prefix:adept-s");
+    var start = fixture.item(ItemState.Rarity.RARE, owned, "ordinary:1.0:amulets:SpellDamage2");
     var card =
         new RouteCards.Card(
             List.of(
@@ -185,7 +185,7 @@ class RecipeLowAcquisitionPolicyTest {
         List.of(
             new RouteCards.Option(1, Map.of(low, rareWithReveal)),
             new RouteCards.Option(2, Map.of(fixture.strength, List.of(rare))),
-            new RouteCards.Option(3, Map.of("amulet:prefix:adept-s", List.of(common))),
+            new RouteCards.Option(3, Map.of("ordinary:1.0:amulets:SpellDamage2", List.of(common))),
             new RouteCards.Option(4, Map.of("amulet:suffix:of-the-seal", List.of(common))),
             new RouteCards.Option(5, Map.of("amulet:prefix:azure", List.of(common))),
             new RouteCards.Option(6, Map.of("amulet:suffix:of-the-whelpling", List.of(common))));
@@ -208,7 +208,7 @@ class RecipeLowAcquisitionPolicyTest {
   @Test
   void necromancyTargetsTheSecondLowWithoutFillingSlots() {
     String spirit = "amulet:prefix:countess", melee = "amulet:suffix:of-battle";
-    var initial = fixture.item(ItemState.Rarity.RARE, spirit, "amulet:prefix:adept-s");
+    var initial = fixture.item(ItemState.Rarity.RARE, spirit, "ordinary:1.0:amulets:SpellDamage2");
     var sources = new ArrayList<>(List.of(rare));
     var actual =
         DesecrationCurrency.sources(

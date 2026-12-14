@@ -176,10 +176,10 @@ class RecipeBranchBudgetTest {
   }
 
   @Test
-  void partialExaltWitnessUsesTheProbabilityOfLife85RatherThanTheWholeTier() {
+  void partialExaltWitnessUsesTheProbabilityOfLife100RatherThanTheWholeTier() {
     String spirit = com.poe2craft.shared.item.SolarAmulet.SPIRIT_STAT;
     String spiritTier = "amulet:prefix:countess";
-    String lifeTier = "amulet:prefix:rotund";
+    String lifeTier = "ordinary:1.0:amulets:IncreasedLife7";
     var start = fixture.item(ItemState.Rarity.RARE, fixture.strength);
     var planned = fixture.item(ItemState.Rarity.RARE, fixture.strength, spiritTier);
     var currency = WorkbenchCurrency.EXALTED;
@@ -239,7 +239,7 @@ class RecipeBranchBudgetTest {
     assertThat(point.partial()).isTrue();
     assertThat(result.stats().outcomesEnumerated()).isEqualTo(budget);
     var wholeTier = candidates.outcomes().get(lifeIndex);
-    var expected = wholeTier.probability().divide(Fraction.of(15, 1));
+    var expected = wholeTier.probability().divide(Fraction.of(20, 1));
     assertThat(point.outcomes())
         .filteredOn(outcome -> result.states().get(outcome.stateIndex()).equals(wholeTier.state()))
         .singleElement()
@@ -250,7 +250,7 @@ class RecipeBranchBudgetTest {
                       .filter(mod -> mod.modifierId().equals(lifeTier))
                       .findFirst()
                       .orElseThrow();
-              assertThat(life.values()).containsEntry("base_maximum_life", 85L);
+              assertThat(life.values()).containsEntry("base_maximum_life", 100L);
               assertThat(outcome.outcomeProbability())
                   .isEqualTo(RecipeRoutePlanner.decimal(expected));
               assertThat(outcome.outcomeProbabilityBounds()).isNull();

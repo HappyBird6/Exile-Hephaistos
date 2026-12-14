@@ -205,43 +205,10 @@ final class RecipeMoves {
               null,
               Purpose.FRACTURE,
               Set.of()));
-    // 공개된 훼손은 위에서 제외했다. 미공개 슬롯은 사용 자격을 위한 점유에 포함한다.
-    if (item.explicits().size() + item.desecrated().size() != 3) return List.of();
-
-    var reserved =
-        item.desecrated().isEmpty()
-            ? preferredReveals(item, card, held, Set.of(), protectedIds, Set.of())
-            : Map.<Integer, Set<String>>of();
+    // Since 1.0 only fracture candidates count. An unrevealed slot cannot
+    // supply the fourth modifier, even if a bone could reserve that side.
+    if (workbench.fractureCandidates(item).size() != 3) return List.of();
     var result = new LinkedHashSet<Choice>();
-    for (var option : card.options()) {
-      var tiers = reserved.get(option.number());
-      if (tiers == null) continue;
-      var bones = new LinkedHashMap<String, Set<String>>();
-      for (var tier : tiers)
-        for (var source : option.tiers().get(tier))
-          if (source.reveal())
-            bones.computeIfAbsent(source.id(), ignored -> new TreeSet<>()).add(tier);
-      addBoneChoices(result, item, option.number(), bones, false);
-    }
-    // 일부 베이스는 공개 슬롯을 열 수 있어도 분열을 지원하지 않는다. 실제 준비 결과에서 자격을 확인한다.
-    var transitions = new RecipeTransitions(workbench);
-    result.removeIf(
-        choice ->
-            transitions
-                .prepareBone(
-                    item,
-                    choice.move().action(),
-                    Set.copyOf(choice.move().omenIds()),
-                    choice.eligibleTiers(),
-                    2,
-                    false)
-                .outcomes()
-                .stream()
-                .noneMatch(
-                    outcome ->
-                        workbench
-                            .availability(outcome.state(), WorkbenchCurrency.FRACTURING, Set.of())
-                            .available()));
     if (requestedFracture != null
         && held.containsValue(requestedFracture)
         && workbench.availability(item, WorkbenchCurrency.EXALTED, Set.of()).available())

@@ -84,33 +84,38 @@ class RecipeFractureMovesTest {
       assertThat(moves.fractureChoices(locked, goal, held())).isEmpty();
   }
 
-  /** 마지막 공개가 가능한 방향만 예약하며 양쪽 모두 후보일 때에는 두 방향을 별도로 보존한다. */
+  /** 1.0 분열은 방향에 관계없이 미공개 슬롯을 네 번째 대상으로 세지 않는다. */
   @Test
-  void reservesOnlyEligibleFutureGoalsAndSeparatesBothAvailableDirections() {
+  void noBoneCanReplaceTheFourthFractureCandidate() {
     var three = fixture.item(ItemState.Rarity.RARE, SPIRIT, fixture.life, FIRE);
     var suffix = option(4, COLD, BONE);
     String right = DesecrationCurrency.directionOmen(AffixType.SUFFIX),
         left = DesecrationCurrency.directionOmen(AffixType.PREFIX);
     assertThat(moves.fractureChoices(three, card(), held())).isEmpty();
-    var reserved = moves.fractureChoices(three, card(suffix), held());
-    assertThat(reserved)
-        .singleElement()
-        .satisfies(
-            c -> {
-              assertThat(c.move().action()).isEqualTo("Preserved_Collarbone");
-              assertThat(c.move().omenIds()).containsExactly(right);
-              assertThat(c.eligibleTiers()).containsExactly(COLD);
-            });
+    assertThat(moves.fractureChoices(three, card(suffix), held())).isEmpty();
     var both = card(suffix, option(5, MANA, BONE));
-    assertThat(moves.fractureChoices(three, both, held()))
-        .extracting(c -> c.move().omenIds())
-        .containsExactlyInAnyOrder(List.of(left), List.of(right));
+    assertThat(moves.fractureChoices(three, both, held())).isEmpty();
+    for (var side : List.of(AffixType.PREFIX, AffixType.SUFFIX)) {
+      var bone =
+          fixture.law.prepareBone(
+              three,
+              "Preserved_Collarbone",
+              Set.of(side == AffixType.PREFIX ? left : right),
+              Set.of(side == AffixType.PREFIX ? MANA : COLD),
+              1,
+              false);
+      assertThat(bone.outcomes())
+          .singleElement()
+          .satisfies(
+              outcome -> {
+                assertThat(outcome.state().desecrated().getFirst().side()).isEqualTo(side);
+                assertThat(fixture.workbench.fractureOutcomes(outcome.state())).isEmpty();
+              });
+    }
     var hidden =
         three.withDesecrated(
             List.of(new ItemState.DesecratedSlot("reserved", AffixType.SUFFIX, null)));
-    assertThat(moves.fractureChoices(hidden, both, held()))
-        .extracting(c -> c.move().action())
-        .containsExactly("FRACTURING");
+    assertThat(moves.fractureChoices(hidden, both, held())).isEmpty();
     var revealed =
         fixture
             .item(ItemState.Rarity.RARE, SPIRIT, fixture.life, FIRE, COLD)
@@ -119,9 +124,9 @@ class RecipeFractureMovesTest {
     assertThat(moves.fractureChoices(revealed, both, held())).isEmpty();
   }
 
-  /** 이미 접두 세 칸이 찬 경우 접미의 뼈 예약에는 징조를 소비하지 않는다. */
+  /** 접미만 비어 있어도 뼈는 분열 자격을 부여하지 않으며, 접미 준비 자체는 징조 없이 가능하다. */
   @Test
-  void usesTheBoneAloneWhenOnlyTheMatchingSideIsOpen() {
+  void onlyOpenSideCanBePreparedButDoesNotEnableFracture() {
     var threePrefixes = fixture.item(ItemState.Rarity.RARE, SPIRIT, fixture.life, MANA);
     var goal =
         new RouteCards.Card(
@@ -133,12 +138,17 @@ class RecipeFractureMovesTest {
             0);
     assertThat(
             moves.fractureChoices(threePrefixes, goal, Map.of(1, SPIRIT, 2, fixture.life, 3, MANA)))
+        .isEmpty();
+    var bone =
+        fixture.law.prepareDesecration(
+            threePrefixes, "Preserved_Collarbone", Set.of(), Set.of(COLD), 1);
+    assertThat(bone.outcomes())
         .singleElement()
         .satisfies(
-            c -> {
-              assertThat(c.move().action()).isEqualTo("Preserved_Collarbone");
-              assertThat(c.move().omenIds()).isEmpty();
-              assertThat(c.eligibleTiers()).containsExactly(COLD);
+            outcome -> {
+              assertThat(outcome.state().desecrated().getFirst().side())
+                  .isEqualTo(AffixType.SUFFIX);
+              assertThat(fixture.workbench.fractureOutcomes(outcome.state())).isEmpty();
             });
   }
 }

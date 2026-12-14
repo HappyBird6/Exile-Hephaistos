@@ -73,7 +73,8 @@ class RecipeLightTransitionTest {
     mods.add(fixture.item(ItemState.Rarity.RARE, fixture.life).explicits().getFirst());
     var full = fixture.workbench.finishBasicCurrency(five, mods);
     var replace =
-        fixture.law.prepareDesecration(full, bone, Set.of(), Set.of("amulet:prefix:virile"), 1);
+        fixture.law.prepareDesecration(
+            full, bone, Set.of(), Set.of("ordinary:1.0:amulets:IncreasedLife8"), 1);
     assertThat(replace.complete()).isTrue();
     assertThat(replace.removableModifierIds()).hasSize(6);
     assertThat(replace.outcomes())

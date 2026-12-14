@@ -167,7 +167,7 @@ class RecipeStepChanceTest {
   /** 엑잘로 노린 목표는 바로 다음 에센스로 희생하지 않는다. 같은 제거 풀의 다른 옵션이 빠지는 확률은 그대로다. */
   @Test
   void fixedEssenceKeepsTheNewExaltedHitWithItsOriginalRemovalProbability() {
-    var item = fixture.item(ItemState.Rarity.RARE, "amulet:prefix:adept-s");
+    var item = fixture.item(ItemState.Rarity.RARE, "ordinary:1.0:amulets:SpellDamage2");
     var essence = new RouteCards.Source("C", "PERFECT_ESSENCE_ENHANCEMENT", null);
     var card =
         new RouteCards.Card(
@@ -227,7 +227,7 @@ class RecipeStepChanceTest {
                           .anyMatch(
                               m ->
                                   m.modifierId().equals(fixture.life)
-                                      && m.values().get("base_maximum_life") >= 90),
+                                      && m.values().get("base_maximum_life") >= 110),
               30000,
               false,
               null,
@@ -241,7 +241,7 @@ class RecipeStepChanceTest {
       assertThat(withDivine.steps().getLast().reachChance().probability())
           .isEqualTo(withDivine.probability());
       assertThat(withDivine.steps().getLast().chance().probability())
-          .isCloseTo(10d / 15, offset(1e-14));
+          .isCloseTo(10d / 20, offset(1e-14));
       var lost =
           RecipeRoutePlanner.evaluateFixed(
               fixture.workbench,
@@ -254,7 +254,8 @@ class RecipeStepChanceTest {
               List.of(draw, sacrifice, recover));
       assertThat(lost.routes()).isEmpty();
     }
-    var alreadyHeld = fixture.item(ItemState.Rarity.RARE, "amulet:prefix:adept-s", fixture.life);
+    var alreadyHeld =
+        fixture.item(ItemState.Rarity.RARE, "ordinary:1.0:amulets:SpellDamage2", fixture.life);
     var recovered =
         RecipeRoutePlanner.evaluateFixed(
             fixture.workbench,
@@ -304,7 +305,7 @@ class RecipeStepChanceTest {
                 assertThat(route.steps().getFirst().chance().probability())
                     .isEqualTo(route.probability());
                 assertThat(route.probabilityBounds()).isNull();
-                assertThat(selectedLife(result, route, 0)).isEqualTo(85);
+                assertThat(selectedLife(result, route, 0)).isEqualTo(100);
               });
     }
   }
@@ -530,7 +531,7 @@ class RecipeStepChanceTest {
     }
   }
 
-  /** 목표 99에 대해 공개는 Rotund의 85로 시작하고, 실제 85~99 중 99를 굴릴 확률은 Divine에서만 쓴다. */
+  /** 목표 119에 대해 공개는 Rotund의 100로 시작하고, 실제 100~119 중 119를 굴릴 확률은 Divine에서만 쓴다. */
   @Test
   void guaranteedTierStartsAtItsBoundaryAndDivineRollsTheActualValues() {
     var start =
@@ -548,7 +549,7 @@ class RecipeStepChanceTest {
         s ->
             s.explicits().stream()
                 .anyMatch(
-                    m -> m.modifierId().equals(fixture.life) && m.values().containsValue(99L));
+                    m -> m.modifierId().equals(fixture.life) && m.values().containsValue(119L));
     var search =
         RecipeRoutePlanner.calculate(
             fixture.workbench, start, List.of(card), done, 10000, false, null);
@@ -559,18 +560,18 @@ class RecipeStepChanceTest {
             .findFirst()
             .orElseThrow();
     assertThat(divine.steps().getFirst().chance().probability()).isEqualTo(1);
-    assertThat(selectedLife(search, divine, 0)).isEqualTo(85);
-    assertThat(selectedLife(search, divine, 1)).isEqualTo(99);
-    assertThat(divine.steps().getLast().chance().probability()).isCloseTo(1.0 / 15, offset(1e-12));
-    double completed = 1 - Math.pow(14.0 / 15, 1000);
+    assertThat(selectedLife(search, divine, 0)).isEqualTo(100);
+    assertThat(selectedLife(search, divine, 1)).isEqualTo(119);
+    assertThat(divine.steps().getLast().chance().probability()).isCloseTo(1.0 / 20, offset(1e-12));
+    double completed = 1 - Math.pow(19.0 / 20, 1000);
     assertThat(divine.probability()).isCloseTo(completed, offset(1e-12));
-    assertThat(divine.steps().getLast().expectedUses()).isCloseTo(15 * completed, offset(1e-12));
+    assertThat(divine.steps().getLast().expectedUses()).isCloseTo(20 * completed, offset(1e-12));
   }
 
-  /** 공개에서 허용된 같은 계열의 두 티어는 Rotund 85로 모으고, 뼈가 여는 방향 확률은 보존한다. */
+  /** 공개에서 허용된 같은 계열의 두 티어는 Rotund 100로 모으고, 뼈가 여는 방향 확률은 보존한다. */
   @Test
   void revealCombinesEligibleTiersAtTheBoundaryAndPreservesBoneDirectionRisk() {
-    var high = "amulet:prefix:virile";
+    var high = "ordinary:1.0:amulets:IncreasedLife8";
     var d = new RouteCards.Source("D", "Preserved_Collarbone", null);
     var tiers = Map.of(fixture.life, List.of(d), high, List.of(d));
     var card = new RouteCards.Card(List.of(new RouteCards.Option(1, tiers)), 0);
@@ -600,45 +601,45 @@ class RecipeStepChanceTest {
                 double expected = start == bare ? 0.5 : 1.0;
                 assertThat(r.steps().getFirst().chance().probability()).isEqualTo(expected);
                 assertThat(r.probability()).isEqualTo(expected);
-                assertThat(selectedLife(fixed, r, r.steps().size() - 1)).isEqualTo(85);
+                assertThat(selectedLife(fixed, r, r.steps().size() - 1)).isEqualTo(100);
               });
     }
-    var needs99 =
+    var needs119 =
         RecipeRoutePlanner.evaluateFixed(
             fixture.workbench,
             hidden,
             card,
             s ->
                 s.explicits().stream()
-                    .anyMatch(m -> m.values().getOrDefault("base_maximum_life", 0L) >= 99L),
+                    .anyMatch(m -> m.values().getOrDefault("base_maximum_life", 0L) >= 119L),
             20000,
             false,
             null,
             List.of(new RecipeRoutePlanner.Step("REVEAL", List.of(), List.of(1), List.of(), null)));
-    assertThat(needs99.complete()).isTrue();
-    assertThat(needs99.routes()).isEmpty();
+    assertThat(needs119.complete()).isTrue();
+    assertThat(needs119.routes()).isEmpty();
   }
 
-  /** 두 허용 티어의 가중치를 전부 합쳐 Rotund 85에 적립하고 Divine에서 90 이상일 실제 확률을 적용한다. */
+  /** 두 허용 티어의 가중치를 전부 합쳐 Rotund 100에 적립하고 Divine에서 110 이상일 실제 확률을 적용한다. */
   @Test
   void sumsBothTierWeightsAtTheLowerBoundaryBeforeDivine() {
     var start = fixture.item(ItemState.Rarity.RARE);
-    var higher = "amulet:prefix:virile";
+    var higher = "ordinary:1.0:amulets:IncreasedLife8";
     var tiers = Map.of(fixture.life, List.of(base), higher, List.of(base));
     var card = new RouteCards.Card(List.of(new RouteCards.Option(1, tiers)), 0);
     var exalted = new RecipeRoutePlanner.Step("EXALTED", List.of(), List.of(1), List.of(), null);
     var divine = new RecipeRoutePlanner.Step("DIVINE", List.of(), List.of(), List.of(), null);
-    java.util.function.Predicate<ItemState> needs90 =
+    java.util.function.Predicate<ItemState> needs110 =
         state ->
             state.explicits().stream()
-                .anyMatch(m -> m.values().getOrDefault("base_maximum_life", 0L) >= 90);
+                .anyMatch(m -> m.values().getOrDefault("base_maximum_life", 0L) >= 110);
     var direct =
         RecipeRoutePlanner.evaluateFixed(
-            fixture.workbench, start, card, needs90, 30000, false, null, List.of(exalted));
+            fixture.workbench, start, card, needs110, 30000, false, null, List.of(exalted));
     assertThat(direct.routes()).isEmpty();
     var result =
         RecipeRoutePlanner.evaluateFixed(
-            fixture.workbench, start, card, needs90, 30000, false, null, List.of(exalted, divine));
+            fixture.workbench, start, card, needs110, 30000, false, null, List.of(exalted, divine));
     long total =
         fixture.workbench.pool(start, WorkbenchCurrency.EXALTED, null).stream()
             .mapToLong(ModifierDefinition::weight)
@@ -653,16 +654,16 @@ class RecipeStepChanceTest {
             route -> {
               assertThat(route.steps().getFirst().chance().probability())
                   .isCloseTo(tierHit, offset(1e-14));
-              assertThat(selectedLife(result, route, 0)).isEqualTo(85);
-              assertThat(selectedLife(result, route, 1)).isBetween(90L, 99L);
+              assertThat(selectedLife(result, route, 0)).isEqualTo(100);
+              assertThat(selectedLife(result, route, 1)).isBetween(110L, 119L);
               assertThat(route.steps().getLast().chance().probability())
-                  .isCloseTo(10d / 15, offset(1e-14));
+                  .isCloseTo(10d / 20, offset(1e-14));
               assertThat(route.probability())
-                  .isCloseTo(tierHit * (1 - Math.pow(5d / 15, 1000)), offset(1e-14));
+                  .isCloseTo(tierHit * (1 - Math.pow(10d / 20, 1000)), offset(1e-14));
             });
   }
 
-  /** 일반 승급 에센스의 대표 수치 85는 항상 미달이므로 모든 질량이 마지막 Divine에 진입한다. */
+  /** 일반 승급 에센스의 대표 수치 100는 항상 미달이므로 모든 질량이 마지막 Divine에 진입한다. */
   @Test
   void everyGuaranteedEssenceHitEntersDivineFromTheBoundary() {
     var start = fixture.item(ItemState.Rarity.MAGIC, fixture.strength);
@@ -673,7 +674,7 @@ class RecipeStepChanceTest {
     Predicate<ItemState> enoughLife =
         state ->
             state.explicits().stream()
-                .anyMatch(m -> m.values().getOrDefault("base_maximum_life", 0L) >= 90);
+                .anyMatch(m -> m.values().getOrDefault("base_maximum_life", 0L) >= 110);
     var result =
         RecipeRoutePlanner.calculate(fixture.workbench, start, List.of(card), enoughLife, 8000);
     var route =
@@ -682,8 +683,8 @@ class RecipeStepChanceTest {
             .findFirst()
             .orElseThrow();
     assertThat(route.steps().getFirst().chance().probability()).isEqualTo(1);
-    assertThat(route.steps().getLast().chance().probability()).isCloseTo(10d / 15, offset(1e-14));
-    assertThat(selectedLife(result, route, 0)).isEqualTo(85);
+    assertThat(route.steps().getLast().chance().probability()).isCloseTo(10d / 20, offset(1e-14));
+    assertThat(selectedLife(result, route, 0)).isEqualTo(100);
     var beforeDivine = result.states().get(route.stateIndices().getFirst());
     var rolls =
         new RecipeTransitions(fixture.workbench)
@@ -699,9 +700,9 @@ class RecipeStepChanceTest {
     assertThat(result.states().get(route.stateIndices().getLast())).isEqualTo(firstSuccess);
     var divine = result.trace().actions.get("DIVINE");
     assertThat(divine.outcomes).isEqualTo(2 * divine.trials);
-    assertThat(route.steps().getLast().expectedUses()).isEqualTo(1.5);
+    assertThat(route.steps().getLast().expectedUses()).isEqualTo(2.0);
     assertThat(route.steps().getLast().maxUses()).isEqualTo(1000);
-    assertThat(route.probability()).isCloseTo(1 - Math.pow(5d / 15, 1000), offset(1e-14));
+    assertThat(route.probability()).isCloseTo(1 - Math.pow(10d / 20, 1000), offset(1e-14));
   }
 
   /** 반환한 경로의 지정 프레임에서 실제 Rotund 생명력 수치를 읽는다. 다른 허용 티어가 대신 들어가면 실패한다. */
