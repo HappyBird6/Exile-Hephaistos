@@ -144,6 +144,59 @@ export function validateJewelDefinitions(generated) {
   assert.deepEqual(new Set(Object.keys(browser)), ids, 'Browser has jewel definitions absent from server catalogs')
 }
 
+// A missing profile is different from a reviewed class with no published outcomes.
+export function validateReleaseBindings(generated, emptyReviews) {
+  const get = file => {
+    const value = generated.get(file)?.value
+    assert(value, 'Missing projection: ' + file)
+    return value
+  }
+  const server = name => get('backend/src/main/resources/catalog/' + name + '.json')
+  const ui = name => get('frontend/src/features/crafting/' + name + '.json')
+  const tops = server('top-bases')
+  const registered = [...Object.values(tops), ...Object.values(server('base-policies').legacy)]
+  const ids = new Set(registered.map(row => row.id))
+  assert.equal(ids.size, registered.length, 'Duplicate registered base ID')
+  const reveal = server('manual-reveal')
+  const expectedEmpty = new Set()
+  for (const review of emptyReviews) {
+    assert(review.poe2db.desecrated === 0 && review.craftOfExile.abyssModifiers === 0 &&
+      /^[0-9a-f]{64}$/.test(review.poe2db.sha256), 'Missing empty reveal pool evidence')
+    for (const id of review.baseIds) {
+      assert(!expectedEmpty.has(id) && registered.some(row => row.id === id && row.family === review.family),
+        'Invalid empty reveal exception: ' + id)
+      expectedEmpty.add(id)
+    }
+  }
+  const definitions = Object.fromEntries(reveal.definitions.map(row => [row.id, row]))
+  assert.equal(Object.keys(definitions).length, reveal.definitions.length, 'Duplicate manual reveal definition')
+  assert.deepEqual(new Set(Object.keys(reveal.bases)), ids, 'Reveal base registry mismatch')
+  for (const [base, options] of Object.entries(reveal.bases)) {
+    assert.equal(options.length === 0, expectedEmpty.has(base), 'Unreviewed reveal coverage change: ' + base)
+    assert.equal(options.length, new Set(options).size, 'Duplicate reveal option: ' + base)
+    for (const id of options) assert(Object.hasOwn(definitions, id), 'Missing reveal option: ' + id)
+  }
+  assert.deepEqual(ui('manualRevealDefinitions'), { definitions, bases: reveal.bases }, 'Reveal projection mismatch')
+  const release = server('release-availability')
+  assert.deepEqual(ui('releaseAvailability'), release, 'Availability projection mismatch')
+  const templates = server('augment-effect-templates')
+  const augments = server('augments')
+  assert.equal(Object.keys(templates).length, augments.length, 'Augment count mismatch')
+  const locales = new Set(['en', 'ko', 'zh-CN', 'zh-TW', 'ja', 'es', 'ru', 'th'])
+  for (const { id, effects } of augments) {
+    const { ordinary, bonded } = templates[id]
+    const classes = new Set(ordinary.flatMap(group => group.classes))
+    assert.deepEqual(classes, new Set(Object.keys(effects)), 'Augment class mismatch: ' + id)
+    for (const target of release.confirmedRuneClasses[id] ?? [])
+      assert(classes.has(target), 'Unbound partial augment: ' + id)
+    for (const group of [...ordinary, ...bonded]) {
+      assert.deepEqual(new Set(Object.keys(group.locales)), locales, 'Incomplete augment locales: ' + id)
+      for (const lines of Object.values(group.locales))
+        assert(lines.length && lines.every(line => line.template.trim()), 'Empty augment translation: ' + id)
+    }
+  }
+}
+
 export function synchronize(root, write = false) {
   const directory = path.join(root, versionRoot)
   const target = path.join(directory, 'manifest.json')
@@ -158,6 +211,7 @@ export function synchronize(root, write = false) {
   }
   const generated = gameDataOutputs(directory)
   validateJewelDefinitions(generated)
+  validateReleaseBindings(generated, read(path.join(directory, 'verified-reveal-pools.json')).reviewedEmpty)
   const template = generated.get('frontend/src/shared/i18n/modifierTemplates.json')
   assert(template, 'Missing generated modifier display templates')
   generated.set('backend/src/main/resources/chaosrepeat/modifierTemplates.sha256', {

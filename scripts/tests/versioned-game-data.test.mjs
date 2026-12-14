@@ -8,7 +8,7 @@ import { spawnSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
 import { releaseBaseDisplay, catalogSourceDirectory } from '../catalog-release.mjs'
 import { gameDataOutputs } from '../game-data-outputs.mjs'
-import { allocate, domains, synchronize, validateJewelDefinitions, versionRoot } from '../versioned-game-data.mjs'
+import { allocate, domains, synchronize, validateJewelDefinitions, validateReleaseBindings, versionRoot } from '../versioned-game-data.mjs'
 
 test('IDs survive sorting changes, retirement, restoration and JSON round trips', () => {
   const initial = allocate(null, ['zulu', 'middle'], 'bases')
@@ -651,4 +651,36 @@ test('destruction uses verified per-base weights independently of eligibility fl
       assert.equal(weights[id], id.endsWith('DestructionInfluenceElementalModifierEffect') ? 250 : 500)
     }
   }
+})
+
+test('release rejects dropped reveal pools, unknown outcomes and incomplete augment effects', () => {
+  const read = file => JSON.parse(fs.readFileSync(path.join(repository, file)))
+  const { reviewedEmpty } = read('docs/v1.0/verified-reveal-pools.json')
+  const generated = new Map()
+  const catalog = 'backend/src/main/resources/catalog/'
+  const browser = 'frontend/src/features/crafting/'
+  for (const file of [
+    ...['top-bases', 'base-policies', 'manual-reveal', 'release-availability', 'augment-effect-templates', 'augments'].map(name => catalog + name + '.json'),
+    browser + 'manualRevealDefinitions.json', browser + 'releaseAvailability.json',
+  ]) generated.set(file, { value: read(file) })
+  const validate = () => validateReleaseBindings(generated, reviewedEmpty)
+  validate()
+  const pools = generated.get(catalog + 'manual-reveal.json').value.bases
+  assert.equal(Object.keys(pools).length, 805)
+  assert.equal(Object.values(pools).filter(ids => !ids.length).length, 8)
+  const key = Object.keys(pools).find(k => pools[k].length)
+  const original = pools[key]
+  pools[key] = []
+  assert.throws(validate, /Unreviewed reveal coverage change/)
+  pools[key] = ['missing']
+  assert.throws(validate, /Missing reveal option/)
+  pools[key] = original
+  const templates = generated.get(catalog + 'augment-effect-templates.json').value
+  assert.deepEqual(templates, read(browser + 'augmentEffectTemplates.json'))
+  const rune = templates.Perfect_Iron_Rune.ordinary[0]
+  const target = rune.classes.pop()
+  assert.throws(validate, /Augment class mismatch/)
+  rune.classes.push(target)
+  delete rune.locales.th
+  assert.throws(validate, /Incomplete augment locales/)
 })

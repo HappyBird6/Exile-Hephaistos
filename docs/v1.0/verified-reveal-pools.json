@@ -5516,5 +5516,30 @@
         "sourceCode": "AbyssModStaffKurgalSuffixPuppetMasterStacks"
       }
     }
-  }
+  },
+  "reviewedEmpty": [
+    {
+      "family": "sceptres",
+      "baseIds": [
+        "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre13",
+        "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre2",
+        "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre4",
+        "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre6a",
+        "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre6b",
+        "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre6c",
+        "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre8",
+        "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre10"
+      ],
+      "poe2db": {
+        "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+        "sha256": "211f6b81a22e4cb28b8aa00d9e30bdbfa8cae4f2abb7a15e15f6ee9d1faaa0b6",
+        "desecrated": 0
+      },
+      "craftOfExile": {
+        "classId": 56,
+        "abyssModifiers": 0
+      },
+      "status": "noPublishedCandidates"
+    }
+  ]
 }
