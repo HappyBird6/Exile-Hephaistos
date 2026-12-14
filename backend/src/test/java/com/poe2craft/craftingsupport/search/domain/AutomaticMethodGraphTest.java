@@ -4,6 +4,7 @@ import static org.assertj.core.api.Assertions.*;
 
 import com.poe2craft.craftingsupport.goal.domain.GoalFilter.Status;
 import com.poe2craft.craftingsupport.search.infrastructure.AutomaticCurrencyPolicyLoader;
+import com.poe2craft.shared.crafting.domain.AbyssCraftingState;
 import com.poe2craft.shared.crafting.domain.AutomaticCraftingAction;
 import com.poe2craft.shared.crafting.domain.AutomaticCurrencyPolicy;
 import com.poe2craft.shared.crafting.domain.BasicCurrencyFixture;
@@ -34,6 +35,21 @@ import org.junit.jupiter.api.Test;
  * </ul>
  */
 class AutomaticMethodGraphTest {
+  @Test
+  void missingAlloyTargetBlocksOnlyThatChoiceBeforeLookingUpItsSide() {
+    var tiny = new BasicCurrencyFixture();
+    var state =
+        tiny.item(ItemState.Rarity.RARE, List.of(new ModifierInstance("a", Map.of("a", 1L))));
+    var simulator = new WorkbenchSimulator(tiny.catalog, new CraftingEngine(tiny.catalog));
+    var slots = AbyssCraftingState.from(state, tiny.catalog);
+    var blocked = simulator.abyssPlan(slots, WorkbenchCurrency.RUNIC_ALLOY, Set.of());
+    assertThat(blocked.available()).isFalse();
+    assertThat(blocked.reason()).isEqualTo("UNREVIEWED_REPLACEMENT");
+    assertThat(blocked.branches()).isEmpty();
+    assertThat(simulator.abyssPlan(slots, WorkbenchCurrency.ANNULMENT, Set.of()).available())
+        .isTrue();
+  }
+
   @Test
   void approvedInventoryDiscoversDiamondAndParallelMethodsWithIndependentTinyCatalog() {
     var tiny = new BasicCurrencyFixture();

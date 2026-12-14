@@ -120,6 +120,11 @@ final class AbyssWorkbench {
     } else {
       var removals = state.removalCandidates(omen == null ? null : omen.affix());
       if (action.isAlloy()) {
+        // A partial catalog cannot establish the output side. Reject the whole material
+        // before filtering removals, just as we would when resolving the branch targets.
+        for (var id : materials.replacementTargets(action))
+          if (catalog.find(id).isEmpty())
+            return AbyssCraftingPlan.blocked("UNREVIEWED_REPLACEMENT");
         var fullSide = materials.fullAlloySide(state.storedItem(), action);
         if (fullSide != null)
           removals = removals.stream().filter(slot -> slot.side() == fullSide).toList();
