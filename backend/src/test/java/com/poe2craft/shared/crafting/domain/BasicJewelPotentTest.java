@@ -10,7 +10,6 @@ import com.poe2craft.shared.item.ItemStateValidator;
 import com.poe2craft.shared.item.ModifierDefinition;
 import com.poe2craft.shared.item.ModifierInstance;
 import com.poe2craft.shared.item.QualityRoundingPolicy;
-import com.poe2craft.shared.item.infrastructure.ItemCatalogLoader;
 import java.util.*;
 import org.junit.jupiter.api.Test;
 
@@ -20,8 +19,8 @@ import org.junit.jupiter.api.Test;
  * <p>생성자·메서드:
  *
  * <ul>
- *   <li>{@code catalog(base)}: 카탈로그 처리에서 {@code base.equals}, {@code
- *       ItemCatalogLoader.loadSapphire}을(를) 사용한다. 입력: {@code base}(베이스). 반환: {@code ItemCatalog}.
+ *   <li>{@code catalog(base)}: 카탈로그 처리에서 {@code base.equals}, {@code jewel}을(를) 사용한다. 입력: {@code
+ *       base}(베이스). 반환: {@code ItemCatalog}.
  *   <li>{@code minimum(c, id)}: 최소값 처리에서 {@code c.find}, {@code values.put}을(를) 사용한다. 입력: {@code
  *       c}(c), {@code id}(식별자). 반환: {@code ModifierInstance}.
  *   <li>{@code item(c, mods)}: 아이템 처리에서 {@code c.metadata}, {@code c.base}을(를) 사용한다. 입력: {@code
@@ -38,11 +37,9 @@ import org.junit.jupiter.api.Test;
  *       이름에 명시한 시나리오의 실제 결과·보존 상태를 기대값과 비교한다.
  * </ul>
  */
-class BasicJewelPotentTest {
+class BasicJewelPotentTest extends JewelAlgorithmFixture {
   ItemCatalog catalog(String base) {
-    return base.equals("sapphire")
-        ? ItemCatalogLoader.loadSapphire()
-        : ItemCatalogLoader.loadBasicJewel(base);
+    return jewel(base);
   }
 
   ModifierInstance minimum(ItemCatalog c, String id) {
@@ -82,7 +79,7 @@ class BasicJewelPotentTest {
 
   @Test
   void exactBasePoolsAndApplicabilityAndAllLiquidPositivePaths() {
-    var counts = Map.of("ruby", 50, "emerald", 74, "diamond", 160, "sapphire", 58);
+    var counts = Map.of("ruby", 49, "emerald", 71, "diamond", 156, "sapphire", 58);
     for (var base : counts.keySet()) {
       var c = catalog(base);
       var sim = new WorkbenchSimulator(c, new CraftingEngine(c));

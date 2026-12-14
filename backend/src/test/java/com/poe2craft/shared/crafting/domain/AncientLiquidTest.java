@@ -9,7 +9,6 @@ import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ItemStateValidator;
 import com.poe2craft.shared.item.ModifierDefinition;
 import com.poe2craft.shared.item.ModifierInstance;
-import com.poe2craft.shared.item.infrastructure.ItemCatalogLoader;
 import java.util.*;
 import org.junit.jupiter.api.Test;
 
@@ -42,7 +41,7 @@ import org.junit.jupiter.api.Test;
  *       상태를 기대값과 비교한다.
  * </ul>
  */
-class AncientLiquidTest {
+class AncientLiquidTest extends JewelAlgorithmFixture {
   static final List<String> BASES =
       List.of("time-lost-ruby", "time-lost-emerald", "time-lost-sapphire", "time-lost-diamond");
 
@@ -92,7 +91,7 @@ class AncientLiquidTest {
             "time-lost-diamond",
             156);
     for (var base : BASES) {
-      var c = ItemCatalogLoader.loadBasicJewel(base);
+      var c = jewel(base);
       var sim = new WorkbenchSimulator(c, new CraftingEngine(c));
       assertThat(c.modifiers().values().stream().filter(d -> d.weight() > 0))
           .hasSize(counts.get(base));
@@ -148,7 +147,7 @@ class AncientLiquidTest {
   @Test
   void ordinaryCurrenciesAndRareOnlyLiquidFailures() {
     for (var base : BASES) {
-      var c = ItemCatalogLoader.loadBasicJewel(base);
+      var c = jewel(base);
       var sim = new WorkbenchSimulator(c, new CraftingEngine(c));
       var full = item(c, ordinary(c, 2, 2, Set.of()));
       for (var a : WorkbenchCurrency.values())
@@ -207,7 +206,7 @@ class AncientLiquidTest {
   @Test
   void ancientPotentSemanticsAreNotBasicFerocityAndRadiusFamilyMustBeRemoved() {
     for (var base : BASES) {
-      var c = ItemCatalogLoader.loadBasicJewel(base);
+      var c = jewel(base);
       var sim = new WorkbenchSimulator(c, new CraftingEngine(c));
       var full = item(c, ordinary(c, 2, 2, Set.of()));
       var ferocity =
@@ -246,7 +245,7 @@ class AncientLiquidTest {
       throws Exception {
     var json = new ObjectMapper();
     for (var base : BASES) {
-      var c = ItemCatalogLoader.loadBasicJewel(base);
+      var c = jewel(base);
       var sim = new WorkbenchSimulator(c, new CraftingEngine(c));
       var directions = new HashSet<String>();
       for (int seed = 0; seed < 100 && directions.size() < 2; seed++) {

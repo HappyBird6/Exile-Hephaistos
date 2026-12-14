@@ -9,7 +9,6 @@ import com.poe2craft.shared.item.ItemStateValidator;
 import com.poe2craft.shared.item.ManualRevealCatalog;
 import com.poe2craft.shared.item.ModifierDefinition.AffixType;
 import com.poe2craft.shared.item.ModifierInstance;
-import com.poe2craft.shared.item.infrastructure.ItemCatalogLoader;
 import java.util.*;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;
@@ -33,7 +32,7 @@ import org.junit.jupiter.params.provider.ValueSource;
  *       시나리오의 실제 결과·보존 상태를 기대값과 비교한다.
  * </ul>
  */
-class JewelFiveAffixTest {
+class JewelFiveAffixTest extends JewelAlgorithmFixture {
   ModifierInstance minimum(ItemCatalog c, String id) {
     var values = new HashMap<String, Long>();
     c.find(id).orElseThrow().stats().forEach(s -> values.put(s.id(), s.min()));
@@ -70,10 +69,7 @@ class JewelFiveAffixTest {
         "time-lost-diamond"
       })
   void fillsOnlyTheOpenSideWithoutPersistingAnExpansion(String base) {
-    var c =
-        base.equals("sapphire")
-            ? ItemCatalogLoader.loadSapphire()
-            : ItemCatalogLoader.loadBasicJewel(base);
+    var c = jewel(base);
     var sim = new WorkbenchSimulator(c, new CraftingEngine(c));
     for (var overflowSide : List.of(AffixType.PREFIX, AffixType.SUFFIX)) {
       var start =
@@ -112,7 +108,7 @@ class JewelFiveAffixTest {
 
   @Test
   void craniumCapLossHiddenExaltRevealAndKnownCraftsPreserveTheThirdSuffix() {
-    var c = ManualRevealCatalog.enrich(ItemCatalogLoader.loadSapphire());
+    var c = ManualRevealCatalog.enrich(jewel("sapphire"));
     var sim = new WorkbenchSimulator(c, new CraftingEngine(c));
     var executor = new AbyssCurrencyExecutor(c, sim);
     var mods = new ArrayList<ModifierInstance>();

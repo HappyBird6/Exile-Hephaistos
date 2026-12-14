@@ -172,7 +172,16 @@ class CatalogReleaseCraftingTest {
     var workbench =
         config.workbenchService(
             solar, config.workbenchSimulator(solar, config.craftingEngine(solar)));
-    for (var key : List.of("sapphire", "time-lost-sapphire")) {
+    for (var key :
+        List.of(
+            "ruby",
+            "emerald",
+            "diamond",
+            "sapphire",
+            "time-lost-ruby",
+            "time-lost-emerald",
+            "time-lost-diamond",
+            "time-lost-sapphire")) {
       var initial = workbench.initial(key, 82).state();
       var item =
           new ItemState(

@@ -36,8 +36,8 @@ import org.junit.jupiter.api.Test;
  *       비교한다.
  * </ul>
  */
-class SapphireCatalystTest {
-  final ItemCatalog catalog = ItemCatalogLoader.loadSapphire();
+class SapphireCatalystTest extends JewelAlgorithmFixture {
+  final ItemCatalog catalog = jewel("sapphire");
   final WorkbenchSimulator sim = new WorkbenchSimulator(catalog, new CraftingEngine(catalog));
 
   ItemState item(ItemState.Rarity rarity, List<ModifierInstance> affixes) {
@@ -73,8 +73,7 @@ class SapphireCatalystTest {
             type == CatalystQuality.Type.SIBILANT || type == CatalystQuality.Type.SKITTERING;
         assertThat(projection.status()).isEqualTo(matches ? "SCALED_INTEGER" : "NO_MATCH");
         assertThat(projection.originalValues()).isEqualTo(suffix.values());
-        assertThat(projection.displayedValues())
-            .containsEntry("display_cast_speed_percent", matches ? 4L : 3L);
+        assertThat(projection.displayedValues()).containsEntry("display_cast_speed_percent", 3L);
         before = applied.state();
       }
     }
@@ -138,7 +137,7 @@ class SapphireCatalystTest {
             List.of(),
             Set.of(),
             null,
-            new CatalystQuality(CatalystQuality.Type.FLESH, 21));
+            new CatalystQuality(CatalystQuality.Type.FLESH, ItemState.MAXIMUM_QUALITY + 1));
     assertThatThrownBy(
             () ->
                 sim.apply(

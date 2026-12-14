@@ -8,7 +8,6 @@ import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ItemStateValidator;
 import com.poe2craft.shared.item.ModifierInstance;
 import com.poe2craft.shared.item.SapphireJewel;
-import com.poe2craft.shared.item.infrastructure.ItemCatalogLoader;
 import java.util.*;
 import org.junit.jupiter.api.Test;
 
@@ -35,8 +34,8 @@ import org.junit.jupiter.api.Test;
  *       결과·보존 상태를 기대값과 비교한다.
  * </ul>
  */
-class SapphireExistingCurrencyTest {
-  final ItemCatalog catalog = ItemCatalogLoader.loadSapphire();
+class SapphireExistingCurrencyTest extends JewelAlgorithmFixture {
+  final ItemCatalog catalog = jewel("sapphire");
   final WorkbenchSimulator simulator = new WorkbenchSimulator(catalog, new CraftingEngine(catalog));
 
   ItemState item(ItemState.Rarity rarity) {

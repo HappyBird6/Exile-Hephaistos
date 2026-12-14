@@ -8,7 +8,6 @@ import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ItemStateValidator;
 import com.poe2craft.shared.item.ModifierDefinition.AffixType;
 import com.poe2craft.shared.item.ModifierInstance;
-import com.poe2craft.shared.item.infrastructure.ItemCatalogLoader;
 import com.poe2craft.workbench.repeat.ChaosRepeatRunner;
 import java.util.*;
 import org.junit.jupiter.api.Test;
@@ -45,7 +44,7 @@ import org.junit.jupiter.params.provider.ValueSource;
  *       시나리오의 실제 결과·보존 상태를 기대값과 비교한다.
  * </ul>
  */
-class JewelChaosOverflowTest {
+class JewelChaosOverflowTest extends JewelAlgorithmFixture {
   private final JewelFiveAffixTest fixtures = new JewelFiveAffixTest();
 
   private List<ModifierInstance> ordinary(ItemCatalog catalog, int p, int s) {
@@ -81,10 +80,7 @@ class JewelChaosOverflowTest {
         "time-lost-diamond"
       })
   void allChaosTiersReplaceOnlyTheSideWithinItsCurrentCap(String base) {
-    var c =
-        base.equals("sapphire")
-            ? ItemCatalogLoader.loadSapphire()
-            : ItemCatalogLoader.loadBasicJewel(base);
+    var c = jewel(base);
     var sim = new WorkbenchSimulator(c, new CraftingEngine(c));
     for (var locked : List.of(AffixType.PREFIX, AffixType.SUFFIX)) {
       var before =
@@ -119,7 +115,7 @@ class JewelChaosOverflowTest {
 
   @Test
   void hiddenOverflowAndItsSlotIdentityAreProtectedBeforeChaosSelection() {
-    var c = ItemCatalogLoader.loadSapphire();
+    var c = jewel("sapphire");
     var sim = new WorkbenchSimulator(c, new CraftingEngine(c));
     var executor = new AbyssCurrencyExecutor(c, sim);
     for (var locked : List.of(AffixType.PREFIX, AffixType.SUFFIX)) {
@@ -150,7 +146,7 @@ class JewelChaosOverflowTest {
 
   @Test
   void repeatsThousandTimesAfterAnOmenIsConsumedWithoutTouchingTheOverflow() {
-    var c = ItemCatalogLoader.loadSapphire();
+    var c = jewel("sapphire");
     var sim = new WorkbenchSimulator(c, new CraftingEngine(c));
     for (var locked : List.of(AffixType.PREFIX, AffixType.SUFFIX)) {
       var before =
@@ -175,7 +171,7 @@ class JewelChaosOverflowTest {
 
   @Test
   void whittlingChoosesWithinTheUnlockedSideAndAnnulmentStillCanRemoveOverflow() {
-    var c = ItemCatalogLoader.loadSapphire();
+    var c = jewel("sapphire");
     var sim = new WorkbenchSimulator(c, new CraftingEngine(c));
     var before = item(c, ordinary(c, 3, 2));
     var result =
