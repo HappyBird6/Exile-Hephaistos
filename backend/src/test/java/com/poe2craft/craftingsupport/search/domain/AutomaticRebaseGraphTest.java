@@ -60,7 +60,18 @@ class AutomaticRebaseGraphTest {
               m ->
                   assertThat(m.points().get(100).exits().get(ExactMethodRunner.Exit.REBASE))
                       .isNotEmpty());
-      assertThat(graph.nodes()).allMatch(n -> n.id() == 0 || n.progress().goal() == Status.MATCH);
+      // A lossless first hit can end at a single acquired goal. Rare outcomes
+      // are still sent to REBASE rather than becoming independent retry nodes.
+      assertThat(graph.nodes())
+          .filteredOn(n -> n.id() != 0 && n.progress().goal() != Status.MATCH)
+          .isNotEmpty()
+          .allSatisfy(
+              n -> {
+                assertThat(n.item().explicits()).hasSize(1);
+                assertThat(n.progress().entries())
+                    .containsExactlyInAnyOrder(Status.MATCH, Status.NO_MATCH);
+                assertThat(n.progress()).isEqualTo(evaluate.apply(n.item()));
+              });
       graph.refineStrategy(graph.strategy(100), 16);
       assertThat(graph.policyCandidates(3))
           .anySatisfy(

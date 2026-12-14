@@ -7,6 +7,7 @@ import com.poe2craft.craftingsupport.search.domain.AutomaticCraftingKernel;
 import com.poe2craft.craftingsupport.search.domain.AutomaticMethodExecution;
 import com.poe2craft.craftingsupport.search.domain.AutomaticMethodGraph;
 import com.poe2craft.craftingsupport.search.domain.CertifiedInterval;
+import com.poe2craft.craftingsupport.search.domain.ExactMethodRunner;
 import com.poe2craft.craftingsupport.search.infrastructure.AutomaticCurrencyPolicyLoader;
 import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ModifierInstance;
@@ -22,8 +23,8 @@ import org.junit.jupiter.api.Test;
  * <ul>
  *   <li>{@code singleExaltedKeepsFirstPassProbabilityAndOneUseAtEveryHorizon()}: 이름에 명시한 시나리오의 실제
  *       결과·보존 상태를 기대값과 비교한다.
- *   <li>{@code repeatableChaosRetainsSeparateFirstPassAndFiniteHorizonObservations()}: 이름에 명시한
- *       시나리오의 실제 결과·보존 상태를 기대값과 비교한다.
+ *   <li>{@code losslessChaosPublishesFirstHitUsageAtEachSupportedHorizon()}: 이름에 명시한 시나리오의 실제 결과·보존
+ *       상태를 기대값과 비교한다.
  * </ul>
  */
 class AutomaticObservationTest {
@@ -80,7 +81,7 @@ class AutomaticObservationTest {
   }
 
   @Test
-  void repeatableChaosRetainsSeparateFirstPassAndFiniteHorizonObservations() {
+  void losslessChaosPublishesFirstHitUsageAtEachSupportedHorizon() {
     var tiny = new BasicCurrencyFixture();
     var policy = AutomaticCurrencyPolicyLoader.load();
     var kernel =
@@ -119,9 +120,22 @@ class AutomaticObservationTest {
               .findFirst()
               .orElseThrow();
       assertThat(method.executionMode()).isEqualTo("REPEATABLE");
-      assertThat(method.points()).containsKeys(1, 100).doesNotContainKeys(300, 500);
-      assertThat(method.points().get(1).active()).isNotEmpty();
-      assertThat(method.points().get(1).initialUses()).isEmpty();
+      // The three units of b weight out of four give a mean of 4/3 rolls.
+      assertThat(method.points()).containsOnlyKeys(1, 100, 300, 500);
+      for (var point : method.points().values()) {
+        assertThat(point.active()).isEmpty();
+        assertThat(point.initialUses()).isEmpty();
+        assertThat(
+                point
+                    .cycleUses()
+                    .get(method.template().cycle().getFirst())
+                    .contains(Fraction.of(4, 3)))
+            .isTrue();
+        assertThat(point.exits().get(ExactMethodRunner.Exit.GOAL).keySet())
+            .isNotEmpty()
+            .allSatisfy(state -> assertThat(state.expectedChaos()).isEqualTo(Fraction.of(4, 3)));
+        assertThat(point.mass().contains(Fraction.ONE)).isTrue();
+      }
     }
   }
 }

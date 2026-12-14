@@ -327,7 +327,10 @@ class AutomaticMethodGraphTest {
                       || m.template().cycle().getFirst().purpose()
                           == AutomaticCurrencyPolicy.Purpose.ORDINARY
                       || m.template().cycle().getFirst().purpose()
-                          == AutomaticCurrencyPolicy.Purpose.GOAL_ACQUISITION);
+                          == AutomaticCurrencyPolicy.Purpose.GOAL_ACQUISITION
+                      || (m.template().cycle().getFirst().currency() == WorkbenchCurrency.EXALTED
+                          && m.template().cycle().getFirst().purpose()
+                              == AutomaticCurrencyPolicy.Purpose.LAST_RESORT_EXALTED));
       assertThat(graph.methods())
           .noneMatch(
               m ->
