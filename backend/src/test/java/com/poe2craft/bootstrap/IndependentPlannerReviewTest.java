@@ -224,19 +224,29 @@ class IndependentPlannerReviewTest extends GoalDirectedPlannerScenariosTest {
                               .isTrue();
                         }
                         if (rejected && s.id().equals("06-tier-preparation")) {
-                          assertThat(graph.complete()).isFalse();
+                          // Multi-affix Chaos remains excluded. Remove the low suffix and
+                          // refill with an Exalted Orb while preserving the life prefix.
+                          assertThat(graph.complete()).isTrue();
                           assertThat(graph.hasPendingObservation()).isTrue();
                           assertThat(graph.methods())
-                              .hasSize(2)
-                              .allMatch(
+                              .anyMatch(
                                   m ->
-                                      m.template().cycle().getFirst().operation()
-                                          == com.poe2craft.shared.crafting.domain
-                                              .AutomaticCraftingAction.Operation.DESECRATE);
-                          assertThat(goalCount).isZero();
-                          assertThat(reachability.status()).isEqualTo("PENDING");
-                          assertThat(reachability.value().lower()).isEqualTo(Fraction.ZERO);
-                          assertThat(reachability.value().upper()).isEqualTo(Fraction.ONE);
+                                      m.template().initial().size() == 1
+                                          && m.template().initial().getFirst().currency()
+                                              == WorkbenchCurrency.ANNULMENT
+                                          && m.template().cycle().getFirst().currency()
+                                              == WorkbenchCurrency.EXALTED);
+                          assertThat(graph.methods())
+                              .filteredOn(m -> m.source() == 0)
+                              .noneMatch(
+                                  m ->
+                                      m.template().cycle().getFirst().currency()
+                                          == WorkbenchCurrency.CHAOS);
+                          assertThat(goalCount).isOne();
+                          assertThat(reachability.status()).isEqualTo("ACTION_CERTIFIED");
+                          assertThat(reachability.value().lower().numerator().signum())
+                              .isPositive();
+                          assertThat(reachability.value().upper()).isNotEqualTo(Fraction.ONE);
                         } else if (rejected) {
                           // These unchanged goals previously depended on now-forbidden multi-affix
                           // Chaos.

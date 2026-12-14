@@ -32,7 +32,7 @@ import org.junit.jupiter.api.Test;
  * <p>생성자·메서드:
  *
  * <ul>
- *   <li>{@code fourGoalsKeepPartialEssenceStatesWithoutInventingFinishingExalt()}: 이름에 명시한 시나리오의 실제
+ *   <li>{@code fourGoalsKeepPartialEssenceStatesAndReachVerifiedFinishingExalt()}: 이름에 명시한 시나리오의 실제
  *       결과·보존 상태를 기대값과 비교한다.
  *   <li>{@code fourSuffixGoalDoesNotBecomeCompleteSuccessByCompression()}: 이름에 명시한 시나리오의 실제 결과·보존
  *       상태를 기대값과 비교한다.
@@ -46,23 +46,34 @@ class TerminalBranchingScenariosTest {
   final GoalDirectedPlannerScenariosTest f = new GoalDirectedPlannerScenariosTest();
 
   @Test
-  void fourGoalsKeepPartialEssenceStatesWithoutInventingFinishingExalt() {
+  void fourGoalsKeepPartialEssenceStatesAndReachVerifiedFinishingExalt() {
     var root = f.item(ItemState.Rarity.MAGIC, 82, List.of(f.life()));
     var goal =
         f.goal(root, Map.of(LIFE, 1L, CHAOS, 1L, COLD, 1L, "base_fire_damage_resistance_%", 1L));
     try (var graph = f.graph(root, goal)) {
       f.exhaust(graph);
-      assertThat(graph.hasGoal()).isFalse();
+      assertThat(graph.hasGoal()).isTrue();
+      var evaluated = f.evaluation(root, goal);
+      assertThat(graph.nodes())
+          .filteredOn(n -> n.progress().goal() == GoalFilter.Status.MATCH)
+          .isNotEmpty()
+          .allSatisfy(
+              n -> {
+                assertThat(n.item().explicits()).hasSizeGreaterThanOrEqualTo(4);
+                assertThat(evaluated.apply(n.item()).goal()).isEqualTo(GoalFilter.Status.MATCH);
+              });
       assertThat(graph.nodes()).anyMatch(n -> n.item().explicits().size() == 2);
       assertThat(graph.methods())
-          .noneMatch(
+          .anyMatch(
               m ->
                   m.template().initial().isEmpty()
                       && m.template().cycle().getFirst().currency() == WorkbenchCurrency.EXALTED);
       assertThat(graph.executionCount()).isEqualTo(graph.methods().size());
       assertThat(graph.nodes()).allMatch(n -> n.item().explicitSlotCount() <= 6);
-      if (graph.resourceLimited() || graph.hasPendingObservation())
-        assertThat(graph.complete()).isFalse();
+      // A pending reveal is a concrete observation boundary, independent of exhaustion.
+      assertThat(graph.resourceLimited()).isFalse();
+      assertThat(graph.hasPendingObservation()).isTrue();
+      assertThat(graph.complete()).isTrue();
       try (var restored =
           AutomaticMethodGraph.restore(
               graph.checkpoint(goal.toString()),
