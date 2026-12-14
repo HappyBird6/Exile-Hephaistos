@@ -5,8 +5,8 @@
     {
       "path": "mappings/bases.json",
       "domain": "bases",
-      "count": 1466,
-      "sha256": "5d75625acf908f73caa1edf8d2910fbedd97fb47bb2c04c242bd57a8a1815ac7"
+      "count": 1468,
+      "sha256": "f575f5873dc62446acd36599c763f0d8b5d771cb7f89b4c380930ddd2f01227b"
     },
     {
       "path": "mappings/modifiers.json",
@@ -71,8 +71,8 @@
     {
       "path": "mappings/terms.json",
       "domain": "terms",
-      "count": 1257,
-      "sha256": "a137621fa2685627b23102dfbf6e198ce9615d6cd5541ce586f32cde589a8edd"
+      "count": 1258,
+      "sha256": "9238701fc18f052862673f470bf65022013c699e5ddcbc1ccf3c11726fa39de1"
     },
     {
       "path": "mappings/templates.json",
@@ -6378,7 +6378,7 @@
     },
     {
       "path": "base-catalog.json",
-      "sha256": "fcb937a4df8157fd98263fa8ad2cb0aa671725413f0e5a358e43f7eebada7a8a"
+      "sha256": "554d09a349c22636e2e17cf7604ce5541f95c2cf299f07932bf646fa330f86d4"
     },
     {
       "path": "crafting-changes.json",
@@ -6386,7 +6386,31 @@
     },
     {
       "path": "external-roster.json",
-      "sha256": "c971da8591e4c161299469c719d19df33a044187fd0cdcc34c0317c788b1122f"
+      "sha256": "491f48c17819b3bcbcd6d404f3eef217c187c3f9b06249493658666dea3b06a5"
+    },
+    {
+      "path": "game-data/assets/base-images.json",
+      "sha256": "da9e7d76baa89b056e7065ebd9722760e83a5c03079b5e4c811085ce056d9f11"
+    },
+    {
+      "path": "game-data/catalog/staves/rending-staff/base.json",
+      "sha256": "476231457a2b4516c2336bbacb3a04cf0ee98bdefcacd02efdbedcbe06c3e7e4"
+    },
+    {
+      "path": "game-data/catalog/staves/rending-staff/catalog.json",
+      "sha256": "8e50a919fe5ea01f951392e46327afcf2271c4d99362708029bb620d0b4667e6"
+    },
+    {
+      "path": "game-data/sources.json",
+      "sha256": "a288825f34f0a564b8302e68a02f9e3dbec655ff22edc466d9b07366e7767e29"
+    },
+    {
+      "path": "i18n/catalog/base-terms.json",
+      "sha256": "130b494a7c92888a5476ff12d8957709dc6573ffd6d326072575dc3ad558fe61"
+    },
+    {
+      "path": "i18n/catalog/bases.json",
+      "sha256": "8dfdc8c86d8a25a9d6fc1c873a249802bab1a87c394ae11631aad0ddc9c1b2c4"
     },
     {
       "path": "ordinary-pool-evidence.json",
@@ -6394,15 +6418,15 @@
     },
     {
       "path": "patch-evidence.json",
-      "sha256": "46639bf299be890d917eaa96cfa8fae929cfd5df4503ec55626fe446b2386196"
+      "sha256": "dab4a8a899a8742eee7476e88bf81bb0fd00528f3a3daabe51b3f22f28018062"
     },
     {
       "path": "ruleset-v1.json",
-      "sha256": "79bc0ea029e4f595251d02f0671012e14d5886f99f81d87e175020ab823f448c"
+      "sha256": "47f89d3cb1eb16dfba0851e3e9e079e10c188ebec45bb4c5b6937cad3dc91152"
     },
     {
       "path": "verified-ordinary-pools.json",
-      "sha256": "3739fe3042f0e78be12162d9ae314fa01034507e398d95936d88155c337a8f8e"
+      "sha256": "4ca8f598a065432faf049187d1a7b4af4411b50468fa6e2d656fcec5effb4f92"
     }
   ],
   "generated": [
@@ -8408,7 +8432,11 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/release-availability.json",
-      "sha256": "748ed18aa112ae6ff12b5ff7e2e3f10c6d579c0fca9fae122072ba68d935d26e"
+      "sha256": "3c6d4f98ad624478f94eb4a5d55166bedb2d8d198002330727b894558ccd6dc6"
+    },
+    {
+      "runtimePath": "backend/src/main/resources/catalog/rending-staff/catalog.json",
+      "sha256": "278ee2b789f7123e60a78c6193c117477870b65b7691142d194a8f95b023757c"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/rhoahide-coat/catalog.json",
@@ -9096,11 +9124,11 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/top-base-essences.json",
-      "sha256": "3fcf839879ac10d0233a2e3ade4107d2ff1a1fe4d1a2df31b47e738bb03d7197"
+      "sha256": "3b6813f2b0d84cff66238921b17db8bb8141aac22e3df1f2730a3966d8ec8c8b"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/top-bases.json",
-      "sha256": "e1cc15a8f85775ecba3c37e33d241b9b91b18b029d9f0fd029a00ed648144fe9"
+      "sha256": "dc56e59c596ff7aeb9c0555a4b33179160d2c687a06329b8fb43711915329c35"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/topaz-ring/catalog.json",
@@ -9496,11 +9524,11 @@
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/registry-v2.json",
-      "sha256": "1801f2bcff2e757f19ef0b6c1d848da1611f714a9a172ac075f6813841185d14"
+      "sha256": "e5b87289eed604412c0fc2b4134d8eb147aeead949a1a3318257d3814938815a"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/ruleset-v1.json",
-      "sha256": "79bc0ea029e4f595251d02f0671012e14d5886f99f81d87e175020ab823f448c"
+      "sha256": "47f89d3cb1eb16dfba0851e3e9e079e10c188ebec45bb4c5b6937cad3dc91152"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/supported-base-sets-v1.json",
@@ -9512,7 +9540,7 @@
     },
     {
       "runtimePath": "frontend/src/features/crafting/base-picker/baseImageSources.json",
-      "sha256": "88b6b8c29878c3d3098cffb137acdd18d3b1794adabf76f0fbdb896a34eff798"
+      "sha256": "bb4bf2f77683a3d8cfdccf4961f644b7c43e3fada5b9f3e6015389f5a580b254"
     },
     {
       "runtimePath": "frontend/src/features/crafting/basicJewelDefinitions.json",
@@ -9536,11 +9564,11 @@
     },
     {
       "runtimePath": "frontend/src/features/crafting/materialVerification.json",
-      "sha256": "b9d3203ca62d0a6198140ea14e771970fbcfe310afc75c3b48b039a2c37d4950"
+      "sha256": "5c8f5a486d443a03e4c4da18f3c12c41c5b4fa9c099773d4d62c4cf27caaf542"
     },
     {
       "runtimePath": "frontend/src/features/crafting/releaseAvailability.json",
-      "sha256": "748ed18aa112ae6ff12b5ff7e2e3f10c6d579c0fca9fae122072ba68d935d26e"
+      "sha256": "3c6d4f98ad624478f94eb4a5d55166bedb2d8d198002330727b894558ccd6dc6"
     },
     {
       "runtimePath": "frontend/src/features/crafting/routeMaterialKinds.json",
@@ -9556,7 +9584,7 @@
     },
     {
       "runtimePath": "frontend/src/shared/i18n/gameTerms.json",
-      "sha256": "7494ac64dcd1f1116c477409f1259e035b8fdb61ef78772a3f2130e0c23a1e4f"
+      "sha256": "05a6e7de89f43e1445410244c9573ed246812188cf9a3e367329e5c7ad7da017"
     },
     {
       "runtimePath": "frontend/src/shared/i18n/itemClassNames.json",

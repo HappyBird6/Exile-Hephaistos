@@ -75,7 +75,17 @@ export function gameDataOutputs(versionDirectory) {
     return JSON.parse(fs.readFileSync(sourceFile(file), 'utf8'))
   }
   const raw = (relative) => document(path.join(directory, relative))
-  const sources = raw('game-data/sources.json')
+  // These indexes accept release additions while retaining inherited entries.
+  const extendedIndex = (relative) => {
+    const file = path.join(directory, relative)
+    const value = document(file)
+    if (sourceFile(file) === file) return value
+    const inherited = JSON.parse(fs.readFileSync(file, 'utf8'))
+    for (const key of Object.keys(value))
+      assert(!own(inherited, key), `Duplicate ${relative} entry: ${key}`)
+    return { ...inherited, ...value }
+  }
+  const sources = extendedIndex('game-data/sources.json')
   const knownRoots = new Set([
     'catalog',
     'modifiers',
@@ -155,7 +165,10 @@ export function gameDataOutputs(versionDirectory) {
     return definitions
   }
 
-  const names = raw('i18n/catalog/bases.json')
+  const names = extendedIndex('i18n/catalog/bases.json')
+  const termAdditionsFile = path.join(directory, 'i18n/catalog/base-terms.json')
+  const termAdditions = release && fs.existsSync(sourceFile(termAdditionsFile))
+    ? document(termAdditionsFile) : {}
   const candidates = release && buildCandidate(
     JSON.parse(fs.readFileSync(path.join(directory, 'i18n/catalog/bases.json'), 'utf8')),
     JSON.parse(fs.readFileSync(path.join(versionDirectory, 'base-catalog.json'), 'utf8')),
@@ -548,6 +561,13 @@ export function gameDataOutputs(versionDirectory) {
         { fixed: row.fixed, replacements: row.replacements },
       ]),
   )
+  for (const base of Object.values(top)) {
+    const legacyCatalog =
+      compatibility.baseOverrides[base.key]?.legacyCatalog ??
+      compatibility.families[base.family]?.legacyCatalog
+    if (!legacyCatalog && !own(essences, base.key))
+      essences[base.key] = { fixed: {}, replacements: {} }
+  }
   backend('catalog/top-base-essences.json', essences)
   const equipmentTargets = {}
   const equipmentDefinitions = new Map()
@@ -757,7 +777,7 @@ export function gameDataOutputs(versionDirectory) {
   )
   browser(
     'base-picker/baseImageSources.json',
-    read('game-data/assets/base-images.json'),
+    hydrate(extendedIndex('game-data/assets/base-images.json')),
   )
 
   const materialPolicies = read('game-data/crafting/materials/execution.json')
@@ -1021,7 +1041,8 @@ export function gameDataOutputs(versionDirectory) {
           if (value[id]?.[locale]?.effects?.[itemClass])
             value[id][locale].effects[itemClass] = current
       emit('frontend/src/shared/i18n/' + relative, value)
-    } else if (augmentEffectReplacements.size && relative === 'gameTerms.json') {
+    } else if (relative === 'gameTerms.json' &&
+        (augmentEffectReplacements.size || Object.keys(termAdditions).length)) {
       let projected = bytes.toString('utf8')
       for (const [id, changes] of augmentEffectReplacements)
         for (const change of changes) {
@@ -1034,6 +1055,20 @@ export function gameDataOutputs(versionDirectory) {
             projected = projected.replace(token, () => JSON.stringify(current))
           }
         }
+      for (const [locale, terms] of Object.entries(termAdditions)) {
+        assert(own(value, locale), `Unrecognized base term locale: ${locale}`)
+        for (const [key, term] of Object.entries(terms)) {
+          assert(!own(value[locale], key), `Duplicate base term: ${locale}:${key}`)
+          value[locale][key] = term
+        }
+        if (!Object.keys(terms).length) continue
+        const additions = Object.entries(terms).map(([key, term]) =>
+          `    ${JSON.stringify(key)}: ${JSON.stringify(term, null, 2).replaceAll('\n', '\n    ')}`,
+        ).join(',\n')
+        const anchor = `  ${JSON.stringify(locale)}: {\n`
+        assert.equal(projected.split(anchor).length, 2, locale)
+        projected = projected.replace(anchor, () => `${anchor}${additions},\n`)
+      }
       // Preserve the inherited display formatting while changing only the reviewed entries.
       assert.deepEqual(JSON.parse(projected), value)
       emit('frontend/src/shared/i18n/' + relative, value, Buffer.from(projected))

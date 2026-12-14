@@ -50,6 +50,35 @@ import org.junit.jupiter.api.Test;
 class RegisteredTextMapperTest {
   private final ItemTextService parser = new ItemTextService();
 
+  /** 렌딩 스태프 원본의 스킬 관찰값과 일반 카오스 스킬 옵션을 함께 보존한다. */
+  @Test
+  void readsRendingStaffWithItsGrantedSkillAndChaosGemModifier() {
+    var catalog = ItemCatalogLoader.loadTopBase("rending-staff");
+    var input =
+        """
+        Item Class: Staves
+        Rarity: Rare
+        Test Staff
+        Rending Staff
+        --------
+        Requires: Level 33, 60 Int
+        Grants Skill: Soulrend
+        --------
+        Item Level: 82
+        --------
+        +2 to Level of all Chaos Spell Skills
+        """;
+    var result = new SolarTextMapper(catalog).map(parser.parseText(input));
+    assertThat(result.issues()).isEmpty();
+    assertThat(result.state().observations().grantedSkills())
+        .containsExactly(new ItemObservations.GrantedSkill("Soulrend", null));
+    assertThat(result.state().explicits())
+        .singleElement()
+        .satisfies(
+            modifier ->
+                assertThat(modifier.values()).containsEntry("chaos_spell_skill_gem_level_+", 2L));
+  }
+
   /** 지팡이 시전 속도는 현행 범위를 우선하고 구버전에만 존재하는 수치도 가져온다. */
   @Test
   void mapsCurrentAndLegacyCastSpeedAcrossAllSixStaves() {

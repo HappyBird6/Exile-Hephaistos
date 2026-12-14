@@ -5861,5 +5861,13 @@
     "file": "c3f72d78532be627165d.webp",
     "sha256": "c3f72d78532be627165da9d471b65927aa72aa91c08fe1ce96eec05d74aef7eb",
     "size": 6270
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Staves/Basetypes/Staff07.webp",
+    "source": "https://poe2db.tw/us/Rending_Staff",
+    "sourceSha256": "bd1adc936ea7b0efaaa8d936ec195b6b7dfde7849bb357299b7379ad57eecbea",
+    "file": "751985c706b834d6a349.webp",
+    "sha256": "751985c706b834d6a34960cb27d995a83923463df0c3c757f8ed7a8929ccd5d0",
+    "size": 10258
   }
 }

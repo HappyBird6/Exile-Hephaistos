@@ -64048,5 +64048,9 @@
         "ring:suffix:essence-hysteria-mana-regeneration"
       ]
     }
+  },
+  "rending-staff": {
+    "fixed": {},
+    "replacements": {}
   }
 }

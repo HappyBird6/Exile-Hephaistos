@@ -1028,6 +1028,33 @@
         "min": 104,
         "max": 156
       }
+    },
+    {
+      "key": "rending-staff",
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7",
+      "status": "added",
+      "name": "Rending Staff",
+      "itemClass": "Staves",
+      "grantedSkill": "Soul Rend",
+      "requiredLevel": 33,
+      "implicitModifiers": [],
+      "baseStats": {
+        "maximumQuality": 20,
+        "ordinarySocketMaximum": 2
+      },
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Staves/Basetypes/Staff07.webp",
+      "translations": {
+        "en": "Rending Staff",
+        "ko": "분리 지팡이",
+        "zh-CN": "撕裂长杖",
+        "zh-TW": "撕裂長杖",
+        "ja": "裂断のスタッフ",
+        "es": "Báculo desgarrador",
+        "ru": "Раздирающий посох",
+        "th": "Rending Staff"
+      },
+      "modifierPool": "Staves:64",
+      "requiredIntelligence": 60
     }
   ],
   "pendingBases": [
@@ -1635,21 +1662,6 @@
         "min": 12,
         "max": 23
       }
-    },
-    {
-      "key": "rending-staff",
-      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7",
-      "status": "added",
-      "name": "Rending Staff",
-      "itemClass": "Staves",
-      "grantedSkill": "Soul Rend",
-      "requiredLevel": 33,
-      "implicitModifiers": null,
-      "baseStats": null,
-      "image": null,
-      "translations": null,
-      "modifierPool": null,
-      "requiredIntelligence": 60
     }
   ],
   "pendingMaterialByBase": {

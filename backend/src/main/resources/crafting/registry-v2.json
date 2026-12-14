@@ -20811,6 +20811,11 @@
           "locality": "Global"
         }
       ]
+    },
+    "rending-staff": {
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7",
+      "source": "https://poe2db.tw/us/Rending_Staff",
+      "numericModelStatus": "UNVERIFIED"
     }
   },
   "serviceScope": {

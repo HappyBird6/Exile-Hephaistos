@@ -27,7 +27,7 @@ class StavesTalismansWorkbenchTest {
         config.workbenchService(
             catalog, config.workbenchSimulator(catalog, config.craftingEngine(catalog)));
     var bases = BaseRegistry.familyBases("staves", "talismans");
-    assertThat(bases).hasSize(9);
+    assertThat(bases).hasSize(19).containsKey("rending-staff");
     for (var entry : bases.entrySet()) {
       var base = BaseRegistry.require(entry.getKey());
       assertThat(base.policy().itemClass())
@@ -39,7 +39,7 @@ class StavesTalismansWorkbenchTest {
         assertThat(initial.state().baseItemId()).isEqualTo(entry.getValue());
         assertThat(initial.state().itemLevel()).isEqualTo(level);
         assertThat(initial.modifiers().values().stream().filter(d -> d.weight() > 0).count())
-            .isEqualTo(base.family().equals("staves") ? 185 : 158);
+            .isEqualTo(entry.getKey().equals("rending-staff") ? 118 : 158);
         var s = initial.state();
         var state =
             new ItemState(

@@ -9879,7 +9879,123 @@
       "properties": {
         "requiredLevel": 33
       },
-      "requiredIntelligence": 60
+      "requiredIntelligence": 60,
+      "localized": {
+        "en": {
+          "url": "https://poe2db.tw/us/Rending_Staff",
+          "retrievedAt": "2026-12-14T04:46:02+00:00",
+          "sha256": "bd1adc936ea7b0efaaa8d936ec195b6b7dfde7849bb357299b7379ad57eecbea",
+          "name": "Rending Staff",
+          "properties": [
+            "Staves",
+            "Grants Skill: Soulrend"
+          ],
+          "skills": [
+            "Grants Skill: Soulrend"
+          ],
+          "requirement": "Requires: Level 33, 60 Int"
+        },
+        "ko": {
+          "url": "https://poe2db.tw/kr/Rending_Staff",
+          "retrievedAt": "2026-12-14T04:46:02+00:00",
+          "sha256": "c96d33cbfd644e47ce917c5caa9d1c5beeecb6ce3c97d465e4c65dfd7fd7c57a",
+          "name": "분리 지팡이",
+          "properties": [
+            "지팡이",
+            "스킬 부여: 영혼 분리"
+          ],
+          "skills": [
+            "스킬 부여: 영혼 분리"
+          ],
+          "requirement": "요구 사항: 레벨 33, 60 지능"
+        },
+        "zh-CN": {
+          "url": "https://poe2db.tw/cn/Rending_Staff",
+          "retrievedAt": "2026-12-14T04:46:02+00:00",
+          "sha256": "e255a02de94c398d743ec4898f65159a642cdf3cdf626e776ff24950ae02f312",
+          "name": "撕裂长杖",
+          "properties": [
+            "长杖",
+            "获得技能: 裂魂术"
+          ],
+          "skills": [
+            "获得技能: 裂魂术"
+          ],
+          "requirement": "需求： 等级 33, 60 智慧"
+        },
+        "zh-TW": {
+          "url": "https://poe2db.tw/tw/Rending_Staff",
+          "retrievedAt": "2026-12-14T04:46:02+00:00",
+          "sha256": "ddeafe2913f8553ac3682643233e466f61df6575cdeee11e3e628068450e1743",
+          "name": "撕裂長杖",
+          "properties": [
+            "長杖",
+            "賦予技能: 靈體撕裂"
+          ],
+          "skills": [
+            "賦予技能: 靈體撕裂"
+          ],
+          "requirement": "需求: 等級 33, 60 智慧"
+        },
+        "ja": {
+          "url": "https://poe2db.tw/jp/Rending_Staff",
+          "retrievedAt": "2026-12-14T04:46:02+00:00",
+          "sha256": "ae35a27d4da5a68137c1a9569b87b0dc5fa1062f3ec65b78a6769e0493a38ad3",
+          "name": "裂断のスタッフ",
+          "properties": [
+            "スタッフ",
+            "スキルを付与: ソウルレンド"
+          ],
+          "skills": [
+            "スキルを付与: ソウルレンド"
+          ],
+          "requirement": "装備条件： レベル 33, 60 知性"
+        },
+        "es": {
+          "url": "https://poe2db.tw/sp/Rending_Staff",
+          "retrievedAt": "2026-12-14T04:46:29+00:00",
+          "sha256": "2bb03d006b926521c9e4e1eea70c754a24715f9694dd1ab7ec909280f99f7031",
+          "name": "Báculo desgarrador",
+          "properties": [
+            "Báculos",
+            "Otorga la habilidad: Desgarrador de almas"
+          ],
+          "skills": [
+            "Otorga la habilidad: Desgarrador de almas"
+          ],
+          "requirement": "Requiere: Nivel 33, 60 Int"
+        },
+        "ru": {
+          "url": "https://poe2db.tw/ru/Rending_Staff",
+          "retrievedAt": "2026-12-14T04:46:03+00:00",
+          "sha256": "ab04a1bf84e47a6ef88d25d9b8da9818cbcdc79a95a6e8a3b7af29a0db26bceb",
+          "name": "Раздирающий посох",
+          "properties": [
+            "Посохи",
+            "Дарует умение: Разрыв души"
+          ],
+          "skills": [
+            "Дарует умение: Разрыв души"
+          ],
+          "requirement": "Требуется: Уровень 33, 60 Инт."
+        },
+        "th": {
+          "url": "https://poe2db.tw/th/Rending_Staff",
+          "retrievedAt": "2026-12-14T04:46:03+00:00",
+          "sha256": "5467f71c7d406fdbd7a6c578d7256aacdb75fc28d43a6cddbe58975d34c187dd",
+          "name": "Rending Staff",
+          "properties": [
+            "ไม้พลอง",
+            "ให้สกิล: {ฉีกวิญญาณ}"
+          ],
+          "skills": [
+            "ให้สกิล: {ฉีกวิญญาณ}"
+          ],
+          "requirement": "ต้องการ: เลเวล 33, 60 Int"
+        }
+      },
+      "ordinaryPoolProfile": "Staves:64",
+      "ordinaryPoolSourceClass": "Staves (Chaos)"
     }
   }
 }

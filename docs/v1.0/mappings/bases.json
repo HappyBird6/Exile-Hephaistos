@@ -7332,6 +7332,16 @@
       "id": "b014q",
       "sourceKey": "stalking-belt",
       "retired": false
+    },
+    {
+      "id": "b014r",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7",
+      "retired": false
+    },
+    {
+      "id": "b014s",
+      "sourceKey": "rending-staff",
+      "retired": false
     }
   ]
 }

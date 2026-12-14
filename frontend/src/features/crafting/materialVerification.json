@@ -877,23 +877,24 @@
     "grasping-ring": 25,
     "breach-ring": 25,
     "refined-breach-ring": 25,
-    "solar": 44,
+    "rending-staff": 44,
+    "solar": 45,
     "stocky": 2,
     "bow": 24,
     "wand": 28,
     "body": 0,
     "sceptre": 27,
-    "belt": 45,
+    "belt": 46,
     "helmet": 1,
-    "ring": 46,
-    "ruby": 47,
-    "emerald": 48,
-    "sapphire": 49,
-    "diamond": 50,
-    "time-lost-ruby": 51,
-    "time-lost-emerald": 52,
-    "time-lost-sapphire": 53,
-    "time-lost-diamond": 54
+    "ring": 47,
+    "ruby": 48,
+    "emerald": 49,
+    "sapphire": 50,
+    "diamond": 51,
+    "time-lost-ruby": 52,
+    "time-lost-emerald": 53,
+    "time-lost-sapphire": 54,
+    "time-lost-diamond": 55
   },
   "rows": [
     {
@@ -13824,6 +13825,11 @@
           ]
         }
       },
+      "coupled": true
+    },
+    {
+      "targets": {},
+      "details": {},
       "coupled": true
     },
     {

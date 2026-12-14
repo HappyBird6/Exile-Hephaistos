@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "identity": "game-ids-v1-fb01eca8d9ded2009fffc805260953840a067ed5f43ee60cdd31198ae64de341",
+  "identity": "game-ids-v1-923b019ac6046a118823749983c2a53fdc1d17d50646f92aa8f80c5a898bbfb5",
   "domains": {
     "actions": {
       "c0001": "ADAPTIVE_ALLOY",
@@ -1933,7 +1933,9 @@
       "b014n": "breach-ring",
       "b014o": "grasping-ring",
       "b014p": "refined-breach-ring",
-      "b014q": "stalking-belt"
+      "b014q": "stalking-belt",
+      "b014r": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7",
+      "b014s": "rending-staff"
     },
     "families": {
       "f0001": "AdditionalAmmo",

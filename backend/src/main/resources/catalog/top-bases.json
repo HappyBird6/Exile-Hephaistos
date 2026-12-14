@@ -50018,5 +50018,105 @@
       "ru": [],
       "th": []
     }
+  },
+  "rending-staff": {
+    "key": "rending-staff",
+    "family": "staves",
+    "pool": "rending-staff",
+    "slug": "Rending_Staff",
+    "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7",
+    "name": "Rending Staff",
+    "sourceUrl": "https://poe2db.tw/us/Rending_Staff",
+    "sourceSha256": "bd1adc936ea7b0efaaa8d936ec195b6b7dfde7849bb357299b7379ad57eecbea",
+    "sourceTags": [
+      "no_fire_spell_mods",
+      "no_cold_spell_mods",
+      "no_lightning_spell_mods",
+      "no_physical_spell_mods",
+      "chaos_implicit_skill",
+      "staff",
+      "twohand"
+    ],
+    "armour": 0,
+    "strength": 0,
+    "dexterity": 0,
+    "intelligence": 60,
+    "requiredLevel": 33,
+    "maximumQuality": 20,
+    "implicitModifierId": "",
+    "implicitStats": [],
+    "implicitLocalities": [],
+    "ordinarySocketMaximum": 2,
+    "classId": 14,
+    "requirements": {
+      "en": "Requires: Level 33, 60 Int",
+      "ko": "요구 사항: 레벨 33, 60 지능",
+      "zh-CN": "需求： 等级 33, 60 智慧",
+      "zh-TW": "需求: 等級 33, 60 智慧",
+      "ja": "装備条件： レベル 33, 60 知性",
+      "es": "Requiere: Nivel 33, 60 Int",
+      "ru": "Требуется: Уровень 33, 60 Инт.",
+      "th": "ต้องการ: เลเวล 33, 60 Int"
+    },
+    "sourceProperties": {
+      "en": [
+        "Staves",
+        "Grants Skill: Soulrend"
+      ],
+      "ko": [
+        "지팡이",
+        "스킬 부여: 영혼 분리"
+      ],
+      "zh-CN": [
+        "长杖",
+        "获得技能: 裂魂术"
+      ],
+      "zh-TW": [
+        "長杖",
+        "賦予技能: 靈體撕裂"
+      ],
+      "ja": [
+        "スタッフ",
+        "スキルを付与: ソウルレンド"
+      ],
+      "es": [
+        "Báculos",
+        "Otorga la habilidad: Desgarrador de almas"
+      ],
+      "ru": [
+        "Посохи",
+        "Дарует умение: Разрыв души"
+      ],
+      "th": [
+        "ไม้พลอง",
+        "ให้สกิล: {ฉีกวิญญาณ}"
+      ]
+    },
+    "skillLines": {
+      "en": [
+        "Grants Skill: Soulrend"
+      ],
+      "ko": [
+        "스킬 부여: 영혼 분리"
+      ],
+      "zh-CN": [
+        "获得技能: 裂魂术"
+      ],
+      "zh-TW": [
+        "賦予技能: 靈體撕裂"
+      ],
+      "ja": [
+        "スキルを付与: ソウルレンド"
+      ],
+      "es": [
+        "Otorga la habilidad: Desgarrador de almas"
+      ],
+      "ru": [
+        "Дарует умение: Разрыв души"
+      ],
+      "th": [
+        "ให้สกิล: {ฉีกวิญญาณ}"
+      ]
+    }
   }
 }

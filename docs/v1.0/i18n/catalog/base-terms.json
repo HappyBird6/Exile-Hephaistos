@@ -1,0 +1,90 @@
+{
+  "en": {
+    "Rending_Staff": {
+      "name": "Rending Staff",
+      "lines": [
+        "Staves",
+        "Grants Skill: Soulrend"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7",
+      "sourceUrl": "https://poe2db.tw/us/Rending_Staff"
+    }
+  },
+  "ko": {
+    "Rending_Staff": {
+      "name": "분리 지팡이",
+      "lines": [
+        "지팡이",
+        "스킬 부여: 영혼 분리"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7",
+      "sourceUrl": "https://poe2db.tw/kr/Rending_Staff"
+    }
+  },
+  "zh-CN": {
+    "Rending_Staff": {
+      "name": "撕裂长杖",
+      "lines": [
+        "长杖",
+        "获得技能: 裂魂术"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7",
+      "sourceUrl": "https://poe2db.tw/cn/Rending_Staff"
+    }
+  },
+  "zh-TW": {
+    "Rending_Staff": {
+      "name": "撕裂長杖",
+      "lines": [
+        "長杖",
+        "賦予技能: 靈體撕裂"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7",
+      "sourceUrl": "https://poe2db.tw/tw/Rending_Staff"
+    }
+  },
+  "ja": {
+    "Rending_Staff": {
+      "name": "裂断のスタッフ",
+      "lines": [
+        "スタッフ",
+        "スキルを付与: ソウルレンド"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7",
+      "sourceUrl": "https://poe2db.tw/jp/Rending_Staff"
+    }
+  },
+  "es": {
+    "Rending_Staff": {
+      "name": "Báculo desgarrador",
+      "lines": [
+        "Báculos",
+        "Otorga la habilidad: Desgarrador de almas"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7",
+      "sourceUrl": "https://poe2db.tw/sp/Rending_Staff"
+    }
+  },
+  "ru": {
+    "Rending_Staff": {
+      "name": "Раздирающий посох",
+      "lines": [
+        "Посохи",
+        "Дарует умение: Разрыв души"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7",
+      "sourceUrl": "https://poe2db.tw/ru/Rending_Staff"
+    }
+  },
+  "th": {
+    "Rending_Staff": {
+      "name": "Rending Staff",
+      "lines": [
+        "ไม้พลอง",
+        "ให้สกิล: {ฉีกวิญญาณ}"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7",
+      "sourceUrl": "https://poe2db.tw/th/Rending_Staff"
+    }
+  }
+}

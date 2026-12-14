@@ -106,6 +106,34 @@ it('offers all requested missing accessories and preserves excluded identities o
   }
 })
 
+it('offers Rending Staff with its localized name, skill and requirements', () => {
+  const base = topBase('rending-staff')!
+  expect(base.requiredLevel).toBe(33)
+  expect(base.intelligence).toBe(60)
+  for (const locale of [
+    'en',
+    'ko',
+    'zh-CN',
+    'zh-TW',
+    'ja',
+    'es',
+    'ru',
+    'th',
+  ] as const) {
+    const choice = workbenchBaseChoices(locale).find(
+      ({ key }) => key === 'rending-staff',
+    )!
+    expect(choice.baseItemId).toBe(base.id)
+    expect(choice.name).toBeTruthy()
+    expect(base.requirements[locale]).toContain('33')
+    expect(base.skillLines?.[locale]).toHaveLength(1)
+  }
+  expect(
+    workbenchBaseChoices('ko').find(({ key }) => key === 'rending-staff')?.name,
+  ).toBe('분리 지팡이')
+  expect(clipboardBase('Rending Staff', 'Staves')).toBe('rending-staff')
+})
+
 it('keeps the unobtainable Stout Crossbow available to existing and imported items', () => {
   expect(newBaseSelectionAllowed('stout-crossbow')).toBe(false)
   expect(workbenchBaseChoices('en').map(({ key }) => key)).not.toContain(

@@ -1,5 +1,14 @@
 {
   "en": {
+    "Rending_Staff": {
+      "name": "Rending Staff",
+      "lines": [
+        "Staves",
+        "Grants Skill: Soulrend"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7",
+      "sourceUrl": "https://poe2db.tw/us/Rending_Staff"
+    },
     "Chaos_Orb": {
       "name": "Chaos Orb",
       "lines": [
@@ -9874,6 +9883,15 @@
     }
   },
   "ko": {
+    "Rending_Staff": {
+      "name": "분리 지팡이",
+      "lines": [
+        "지팡이",
+        "스킬 부여: 영혼 분리"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7",
+      "sourceUrl": "https://poe2db.tw/kr/Rending_Staff"
+    },
     "Chaos_Orb": {
       "name": "카오스 오브",
       "lines": [
@@ -19642,6 +19660,15 @@
     }
   },
   "zh-CN": {
+    "Rending_Staff": {
+      "name": "撕裂长杖",
+      "lines": [
+        "长杖",
+        "获得技能: 裂魂术"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7",
+      "sourceUrl": "https://poe2db.tw/cn/Rending_Staff"
+    },
     "Chaos_Orb": {
       "name": "混沌石",
       "lines": ["移除一个随机词缀，并强化一件稀有物品，使其随机获得一个新词缀"],
@@ -29247,6 +29274,15 @@
     }
   },
   "zh-TW": {
+    "Rending_Staff": {
+      "name": "撕裂長杖",
+      "lines": [
+        "長杖",
+        "賦予技能: 靈體撕裂"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7",
+      "sourceUrl": "https://poe2db.tw/tw/Rending_Staff"
+    },
     "Chaos_Orb": {
       "name": "混沌石",
       "lines": ["移除一條隨機詞綴，並為一件稀有物品新增一項隨機詞綴"],
@@ -38832,6 +38868,15 @@
     }
   },
   "ja": {
+    "Rending_Staff": {
+      "name": "裂断のスタッフ",
+      "lines": [
+        "スタッフ",
+        "スキルを付与: ソウルレンド"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7",
+      "sourceUrl": "https://poe2db.tw/jp/Rending_Staff"
+    },
     "Chaos_Orb": {
       "name": "カオスオーブ",
       "lines": [
@@ -48650,6 +48695,15 @@
     }
   },
   "es": {
+    "Rending_Staff": {
+      "name": "Báculo desgarrador",
+      "lines": [
+        "Báculos",
+        "Otorga la habilidad: Desgarrador de almas"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7",
+      "sourceUrl": "https://poe2db.tw/sp/Rending_Staff"
+    },
     "Chaos_Orb": {
       "name": "Orbe de caos",
       "lines": [
@@ -58482,6 +58536,15 @@
     }
   },
   "ru": {
+    "Rending_Staff": {
+      "name": "Раздирающий посох",
+      "lines": [
+        "Посохи",
+        "Дарует умение: Разрыв души"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7",
+      "sourceUrl": "https://poe2db.tw/ru/Rending_Staff"
+    },
     "Chaos_Orb": {
       "name": "Сфера хаоса",
       "lines": [
@@ -67487,6 +67550,15 @@
     }
   },
   "th": {
+    "Rending_Staff": {
+      "name": "Rending Staff",
+      "lines": [
+        "ไม้พลอง",
+        "ให้สกิล: {ฉีกวิญญาณ}"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7",
+      "sourceUrl": "https://poe2db.tw/th/Rending_Staff"
+    },
     "Chaos_Orb": {
       "name": "Chaos Orb",
       "lines": [

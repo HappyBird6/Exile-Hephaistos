@@ -1,0 +1,38 @@
+{
+  "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7",
+  "sourceRef": "v1.0-rending-staff",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "rending-staff",
+    "slug": "Rending_Staff",
+    "family": "staves",
+    "sourceSha256": "bd1adc936ea7b0efaaa8d936ec195b6b7dfde7849bb357299b7379ad57eecbea",
+    "sourceTags": [
+      "no_fire_spell_mods",
+      "no_cold_spell_mods",
+      "no_lightning_spell_mods",
+      "no_physical_spell_mods",
+      "chaos_implicit_skill",
+      "staff",
+      "twohand"
+    ],
+    "armour": 0,
+    "strength": 0,
+    "dexterity": 0,
+    "intelligence": 60,
+    "requiredLevel": 33,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "implicitLocalities": [],
+    "ordinarySocketMaximum": 2,
+    "classId": 14,
+    "order": 716
+  }
+}

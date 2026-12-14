@@ -133,6 +133,16 @@ class PriorReleaseAutomaticResultTest {
       assertThat(actual.required(field)).as(field).isEqualTo(expected.required(field));
   }
 
+  /** 신규 1.0 베이스 등록 전에 생성된 자동 제작 결과의 기록과 확률을 보존한다. */
+  @Test
+  void readsSavedResultFromBeforeFullTransition() throws Exception {
+    var bytes = fixture("automatic-2b35a77d");
+    var expected = json.readTree(fixture("view-2b35a77d"));
+    var actual = json.readTree(json.writeValueAsBytes(readOnlyJob(bytes)));
+    for (var field : java.util.List.of("complete", "operations", "nodes", "methods", "candidates"))
+      assertThat(actual.required(field)).as(field).isEqualTo(expected.required(field));
+  }
+
   @Test
   void countsExpectedChaosInUnpublishedObservationsAndPolicy() throws Exception {
     var saved = (ObjectNode) json.readTree(fixture("automatic-23de"));
