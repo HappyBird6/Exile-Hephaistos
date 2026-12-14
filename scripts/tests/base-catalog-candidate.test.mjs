@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { readdirSync, readFileSync } from 'node:fs'
 import { test } from 'node:test'
-import { buildCandidate, compareRoster, includeLegacyRegistrations, reviewIdentities } from '../base-catalog-candidate.mjs'
+import { acquisitionCoverage, releaseBlockers, buildCandidate, compareRoster, includeLegacyRegistrations, reviewIdentities } from '../base-catalog-candidate.mjs'
 import { readBaseCard } from '../base-audit/poe2db-base-card.mjs'
 
 const read = (relative) => JSON.parse(readFileSync(new URL(relative, import.meta.url), 'utf8'))
@@ -231,4 +231,30 @@ test('accounts for primary, upgraded, source-only and unmodifiable IDs separatel
   assert.equal(cannon.metadataId, page.metadataId)
   assert.equal(cannon.affectsExistingItems, false)
   assert.equal(cannon.additionalImplicitText, page.properties.implicitText[1].replace('(25—35)', '25-35'))
+})
+
+test('distinguishes static material bindings from pending draw weights and rejects orphan actions', () => {
+  const material = {
+    actions: { LIQUID: 'liquid' }, profiles: { liquid: { kind: 'LIQUID' } },
+    byBase: { ruby: 0 }, rows: [{ targets: { LIQUID: { ids: ['mod'] } } }],
+  }
+  const run = () => acquisitionCoverage({ ruby: { id: 'R' } }, material, { bases: { R: ['reveal'] } },
+    { pools: {} }, { pendingPoolBaseIds: ['R'] })
+  assert.deepEqual(run()[0], {
+    key: 'ruby', metadataId: 'R', ordinaryWeightPending: true, manualRevealCandidates: 1,
+    augmentPools: {}, materialBindings: { LIQUID: ['LIQUID'] },
+  })
+  material.actions.ORPHAN = 'liquid'
+  assert.throws(run, /without a target/)
+  material.rows[0].targets.LIQUID.ids.push('mod')
+  assert.throws(run, /Invalid material outcomes/)
+})
+
+test('the release check distinguishes classified evidence gaps from completed work', () => {
+  const review = { statuses: { registered: 10, historical: 1 }, additional: [] }
+  const data = { pendingBases: [], pendingPoolBaseIds: [], pendingRuneIds: [], pendingCurrencyIds: [], pendingMaterials: [], fluxes: [] }
+  assert.deepEqual(releaseBlockers(review, data, []), {})
+  data.pendingPoolBaseIds.push('unverified')
+  review.statuses['index-only'] = 2
+  assert.deepEqual(releaseBlockers(review, data, []), { indexOnly: 2, pendingPoolWeights: 1 })
 })

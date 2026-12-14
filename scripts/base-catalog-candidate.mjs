@@ -151,10 +151,57 @@ export function includeLegacyRegistrations(topBases, legacyPolicies, baseNames) 
   return registrations
 }
 
+// These are static bindings, before item level, available slots, conflicts and Omens.
+// An empty list records no binding. It is not evidence of in-game impossibility.
+export function acquisitionCoverage(registrations, material, reveal, augments, availability) {
+  const keys = Object.keys(registrations)
+  assert.deepEqual(new Set(Object.keys(material.byBase)), new Set(keys), 'Material registry mismatch')
+  const used = new Set()
+  const rows = keys.map(key => {
+    const { id } = registrations[key]
+    const row = material.rows[material.byBase[key]]
+    assert(row && Array.isArray(reveal.bases[id]), 'Missing material or reveal row: ' + key)
+    const actions = {}
+    for (const [action, { ids }] of Object.entries(row.targets)) {
+      const policy = material.profiles[material.actions[action]]
+      assert(policy && ids.length > 0 && ids.length === new Set(ids).size, 'Invalid material outcomes: ' + key + '/' + action)
+      const list = actions[policy.kind] ??= []
+      list.push(action)
+      used.add(action)
+    }
+    return {
+      key, metadataId: id,
+      ordinaryWeightPending: availability.pendingPoolBaseIds.includes(id),
+      manualRevealCandidates: reveal.bases[id].length,
+      augmentPools: Object.fromEntries(Object.entries(augments.pools[id] ?? {})
+        .map(([pool, weights]) => [pool, Object.keys(weights).length])),
+      materialBindings: actions,
+    }
+  })
+  assert.deepEqual(used, new Set(Object.keys(material.actions)), 'Registered material without a target')
+  return rows
+}
+
+export function releaseBlockers(review, availability, coinGaps) {
+  const counts = {
+    acquisitionUnverified: (review.statuses['acquisition-unverified'] ?? 0) + review.additional.length,
+    indexOnly: review.statuses['index-only'] ?? 0,
+    conditionalUpgrades: review.statuses['conditional-upgrade'] ?? 0,
+    unregisteredChanges: availability.pendingBases.length,
+    pendingPoolWeights: availability.pendingPoolBaseIds.length,
+    pendingAugments: availability.pendingRuneIds.length,
+    pendingCurrencyRules: availability.pendingCurrencyIds.length,
+    pendingMaterials: availability.pendingMaterials.length,
+    pendingFluxRules: availability.fluxes.length,
+    pendingCoinRules: coinGaps.length,
+  }
+  return Object.fromEntries(Object.entries(counts).filter(([, count]) => count > 0))
+}
+
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const [mode, output] = process.argv.slice(2)
-  assert((mode === '--check' && !output) || (mode === '--write' && output),
-    'Use --check or --write <output.json>')
+  assert((['--check', '--release-check'].includes(mode) && !output) || (mode === '--write' && output),
+    'Use --check, --release-check or --write <output.json>')
   const baseNames = read(new URL('../docs/v0.5.5/i18n/catalog/bases.json', import.meta.url))
   const candidate = buildCandidate(baseNames, read(new URL('../docs/v1.0/base-catalog.json', import.meta.url)))
   const evidence = read(new URL('../docs/v1.0/external-roster.json', import.meta.url))
@@ -213,10 +260,18 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
     assert(page.entries.reduce((count, entry) => count + entry.occurrences, 0) >= minimumCount,
       `External listing has fewer entries than the patch announced for ${itemClass}`)
   }
+  const catalog = name => read(new URL('../backend/src/main/resources/catalog/' + name + '.json', import.meta.url))
+  const availability = catalog('release-availability')
+  const bindings = acquisitionCoverage(registrations,
+    read(new URL('../frontend/src/features/crafting/materialVerification.json', import.meta.url)),
+    catalog('manual-reveal'), catalog('augment-crafting'), availability)
+  const blockers = releaseBlockers(review, availability, patch.externalChecks.prosperosCoin.executionGaps)
+  console.log('Unresolved release evidence:', JSON.stringify(blockers))
+  if (mode === '--release-check') assert.equal(Object.keys(blockers).length, 0, 'Release evidence is incomplete')
   if (mode === '--write') writeFileSync(output, JSON.stringify({
     ...candidate, rosterComparison, materialComparison, publishedIdComparison,
     registeredWithoutPublishedId, ordinaryPoolEvidence,
-    identityStatus: review.statuses, outsideIndex: review.additional,
+    bindings, blockers, identityStatus: review.statuses, outsideIndex: review.additional,
   }, null, 2) + '\n', { flag: 'wx' })
   const matched = candidate.bases.filter((base) => base.status === 'changed').length
   const unmatched = candidate.pending.filter((base) => base.status === 'unmatched').length
