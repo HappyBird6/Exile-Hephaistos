@@ -229,6 +229,7 @@ class GoalCatalogParityTest {
                             false)))));
     var support = new TestRouteService(workbench, goals, BackendSettings.defaults().testRoutes());
     var boneOmens = List.of("Omen_of_Dextral_Necromancy", "Omen_of_the_Liege");
+    // 목표를 획득하지 않는 대찬미 2회 추첨은 일반 엑잘로만 허용한다.
     for (var essence : List.of("GREATER_ESSENCE_ABRASION", "GREATER_ESSENCE_SEEKING")) {
       var grade =
           support.calculate(
@@ -239,13 +240,10 @@ class GoalCatalogParityTest {
                   new Step(essence, List.of(), List.of(), List.of(), null),
                   new Step("Preserved_Jawbone", boneOmens, List.of(), List.of(), null),
                   new Step(
-                      "PERFECT_EXALTED",
-                      List.of("Omen_of_Greater_Exaltation"),
-                      List.of(),
-                      List.of(),
-                      null),
+                      "EXALTED", List.of("Omen_of_Greater_Exaltation"), List.of(), List.of(), null),
                   new Step("REVEAL", List.of(), List.of(1), List.of(), null)));
       assertThat(grade.routes())
+          .as(essence)
           .singleElement()
           .satisfies(
               route -> {
@@ -262,7 +260,7 @@ class GoalCatalogParityTest {
   }
 
   @Test
-  void explicitFractureOnAncestralTiaraCanBeSearchedAndReplayedWithTwoGoals() {
+  void startingFractureOnAncestralTiaraSurvivesSearchAndReplayWithTwoGoals() {
     var cfg = new CatalogConfiguration();
     var solar = cfg.itemCatalog(cfg.workbenchDefinitions());
     var workbench =
@@ -275,14 +273,14 @@ class GoalCatalogParityTest {
     for (var id : List.of(modifierId, "stocky-mitts:suffix:of-the-whelpling")) {
       var values = new HashMap<String, Long>();
       initial.modifiers().get(id).stats().forEach(stat -> values.put(stat.id(), stat.min()));
-      mods.add(new ModifierInstance(id, values));
+      mods.add(new ModifierInstance(id, values, id.equals(modifierId)));
     }
     var start =
         new ItemState(
                 root.snapshotId(),
                 root.baseItemId(),
                 82,
-                ItemState.Rarity.MAGIC,
+                ItemState.Rarity.RARE,
                 root.implicits(),
                 mods,
                 Set.of(),
@@ -312,13 +310,22 @@ class GoalCatalogParityTest {
             new General(start.baseItemId(), new Range(null, null), List.of(ItemState.Rarity.RARE)),
             List.of(new Group("g", Type.AND, false, null, entries)));
     var support = new TestRouteService(workbench, goals, BackendSettings.defaults().testRoutes());
-    var search = support.calculate(start, goal, null, List.of(), null, modifierId);
+    assertThatThrownBy(() -> support.calculate(start, goal, null, List.of(), null, modifierId))
+        .isInstanceOfSatisfying(
+            GoalFilterService.InvalidGoal.class,
+            problem ->
+                assertThat(problem.issues())
+                    .extracting(GoalFilter.Issue::code)
+                    .containsExactly("UNSUPPORTED_FRACTURE_ROUTE"));
+    var search = support.calculate(start, goal, null, List.of());
     assertThat(search.routes())
         .isNotEmpty()
         .allSatisfy(
-            route ->
-                assertThat(route.steps())
-                    .anyMatch(step -> modifierId.equals(step.fracturedModifierId())));
+            route -> {
+              assertThat(route.steps()).noneMatch(step -> step.fracturedModifierId() != null);
+              for (var frame : route.stateIndices())
+                assertThat(search.states().get(frame).explicits()).contains(mods.getFirst());
+            });
     int card =
         java.util.stream.IntStream.range(0, search.cards().size())
             .filter(
@@ -336,14 +343,8 @@ class GoalCatalogParityTest {
             .number();
     var steps =
         List.of(
-            new Step("GREATER_ESSENCE_INFINITE", List.of(), List.of(), List.of(), null),
             new Step(
                 "Ancient_Rib", List.of("Omen_of_Sinistral_Necromancy"), List.of(), List.of(), null),
-            new Step("DIVINE", List.of(), List.of(), List.of(), null),
-            new Step("FRACTURING", List.of(), List.of(), List.of(), null)
-                .withFracturedModifier(modifierId),
-            new Step("EXALTED", List.of("Omen_of_Dextral_Exaltation"), List.of(), List.of(), null),
-            new Step("EXALTED", List.of(), List.of(), List.of(), null),
             new Step("REVEAL", List.of(), List.of(rarity), List.of(), null));
     var grade = support.calculate(start, goal, card, steps);
     assertThat(grade.routes())
