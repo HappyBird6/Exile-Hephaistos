@@ -21592,6 +21592,3146 @@
       "id": "m03by",
       "sourceKey": "ordinary:1.0:gloves-str:IncreasedLife9",
       "retired": false
+    },
+    {
+      "id": "m03bz",
+      "sourceKey": "ordinary:1.0:daggers:DamagingAilmentMagnitude1",
+      "retired": false
+    },
+    {
+      "id": "m03c0",
+      "sourceKey": "ordinary:1.0:daggers:DamagingAilmentMagnitude2",
+      "retired": false
+    },
+    {
+      "id": "m03c1",
+      "sourceKey": "ordinary:1.0:daggers:Dexterity1",
+      "retired": false
+    },
+    {
+      "id": "m03c2",
+      "sourceKey": "ordinary:1.0:daggers:Dexterity2",
+      "retired": false
+    },
+    {
+      "id": "m03c3",
+      "sourceKey": "ordinary:1.0:daggers:Dexterity3",
+      "retired": false
+    },
+    {
+      "id": "m03c4",
+      "sourceKey": "ordinary:1.0:daggers:Dexterity4",
+      "retired": false
+    },
+    {
+      "id": "m03c5",
+      "sourceKey": "ordinary:1.0:daggers:Dexterity5",
+      "retired": false
+    },
+    {
+      "id": "m03c6",
+      "sourceKey": "ordinary:1.0:daggers:Dexterity6",
+      "retired": false
+    },
+    {
+      "id": "m03c7",
+      "sourceKey": "ordinary:1.0:daggers:Dexterity7",
+      "retired": false
+    },
+    {
+      "id": "m03c8",
+      "sourceKey": "ordinary:1.0:daggers:Dexterity8",
+      "retired": false
+    },
+    {
+      "id": "m03c9",
+      "sourceKey": "ordinary:1.0:daggers:GlobalMeleeSkillGemLevelWeapon2",
+      "retired": false
+    },
+    {
+      "id": "m03ca",
+      "sourceKey": "ordinary:1.0:daggers:GlobalMeleeSkillGemLevelWeapon3",
+      "retired": false
+    },
+    {
+      "id": "m03cb",
+      "sourceKey": "ordinary:1.0:daggers:GlobalMeleeSkillGemLevelWeapon4",
+      "retired": false
+    },
+    {
+      "id": "m03cc",
+      "sourceKey": "ordinary:1.0:daggers:GlobalMeleeSkillGemLevelWeapon5",
+      "retired": false
+    },
+    {
+      "id": "m03cd",
+      "sourceKey": "ordinary:1.0:daggers:Intelligence1",
+      "retired": false
+    },
+    {
+      "id": "m03ce",
+      "sourceKey": "ordinary:1.0:daggers:Intelligence2",
+      "retired": false
+    },
+    {
+      "id": "m03cf",
+      "sourceKey": "ordinary:1.0:daggers:Intelligence3",
+      "retired": false
+    },
+    {
+      "id": "m03cg",
+      "sourceKey": "ordinary:1.0:daggers:Intelligence4",
+      "retired": false
+    },
+    {
+      "id": "m03ch",
+      "sourceKey": "ordinary:1.0:daggers:Intelligence5",
+      "retired": false
+    },
+    {
+      "id": "m03ci",
+      "sourceKey": "ordinary:1.0:daggers:Intelligence6",
+      "retired": false
+    },
+    {
+      "id": "m03cj",
+      "sourceKey": "ordinary:1.0:daggers:Intelligence7",
+      "retired": false
+    },
+    {
+      "id": "m03ck",
+      "sourceKey": "ordinary:1.0:daggers:Intelligence8",
+      "retired": false
+    },
+    {
+      "id": "m03cl",
+      "sourceKey": "ordinary:1.0:daggers:LifeGainPerTargetLocal1",
+      "retired": false
+    },
+    {
+      "id": "m03cm",
+      "sourceKey": "ordinary:1.0:daggers:LifeGainPerTargetLocal2",
+      "retired": false
+    },
+    {
+      "id": "m03cn",
+      "sourceKey": "ordinary:1.0:daggers:LifeGainPerTargetLocal3",
+      "retired": false
+    },
+    {
+      "id": "m03co",
+      "sourceKey": "ordinary:1.0:daggers:LifeGainPerTargetLocal4",
+      "retired": false
+    },
+    {
+      "id": "m03cp",
+      "sourceKey": "ordinary:1.0:daggers:LifeGainedFromEnemyDeath1",
+      "retired": false
+    },
+    {
+      "id": "m03cq",
+      "sourceKey": "ordinary:1.0:daggers:LifeGainedFromEnemyDeath2",
+      "retired": false
+    },
+    {
+      "id": "m03cr",
+      "sourceKey": "ordinary:1.0:daggers:LifeGainedFromEnemyDeath3",
+      "retired": false
+    },
+    {
+      "id": "m03cs",
+      "sourceKey": "ordinary:1.0:daggers:LifeGainedFromEnemyDeath4",
+      "retired": false
+    },
+    {
+      "id": "m03ct",
+      "sourceKey": "ordinary:1.0:daggers:LifeGainedFromEnemyDeath5",
+      "retired": false
+    },
+    {
+      "id": "m03cu",
+      "sourceKey": "ordinary:1.0:daggers:LifeGainedFromEnemyDeath6",
+      "retired": false
+    },
+    {
+      "id": "m03cv",
+      "sourceKey": "ordinary:1.0:daggers:LifeGainedFromEnemyDeath7",
+      "retired": false
+    },
+    {
+      "id": "m03cw",
+      "sourceKey": "ordinary:1.0:daggers:LifeGainedFromEnemyDeath8",
+      "retired": false
+    },
+    {
+      "id": "m03cx",
+      "sourceKey": "ordinary:1.0:daggers:LifeLeechLocal2",
+      "retired": false
+    },
+    {
+      "id": "m03cy",
+      "sourceKey": "ordinary:1.0:daggers:LifeLeechLocal3",
+      "retired": false
+    },
+    {
+      "id": "m03cz",
+      "sourceKey": "ordinary:1.0:daggers:LifeLeechLocal4",
+      "retired": false
+    },
+    {
+      "id": "m03d0",
+      "sourceKey": "ordinary:1.0:daggers:LifeLeechLocal5",
+      "retired": false
+    },
+    {
+      "id": "m03d1",
+      "sourceKey": "ordinary:1.0:daggers:LocalAddedColdDamage1",
+      "retired": false
+    },
+    {
+      "id": "m03d2",
+      "sourceKey": "ordinary:1.0:daggers:LocalAddedColdDamage10__",
+      "retired": false
+    },
+    {
+      "id": "m03d3",
+      "sourceKey": "ordinary:1.0:daggers:LocalAddedColdDamage2",
+      "retired": false
+    },
+    {
+      "id": "m03d4",
+      "sourceKey": "ordinary:1.0:daggers:LocalAddedColdDamage3",
+      "retired": false
+    },
+    {
+      "id": "m03d5",
+      "sourceKey": "ordinary:1.0:daggers:LocalAddedColdDamage4",
+      "retired": false
+    },
+    {
+      "id": "m03d6",
+      "sourceKey": "ordinary:1.0:daggers:LocalAddedColdDamage5",
+      "retired": false
+    },
+    {
+      "id": "m03d7",
+      "sourceKey": "ordinary:1.0:daggers:LocalAddedColdDamage6",
+      "retired": false
+    },
+    {
+      "id": "m03d8",
+      "sourceKey": "ordinary:1.0:daggers:LocalAddedColdDamage7",
+      "retired": false
+    },
+    {
+      "id": "m03d9",
+      "sourceKey": "ordinary:1.0:daggers:LocalAddedColdDamage8",
+      "retired": false
+    },
+    {
+      "id": "m03da",
+      "sourceKey": "ordinary:1.0:daggers:LocalAddedColdDamage9",
+      "retired": false
+    },
+    {
+      "id": "m03db",
+      "sourceKey": "ordinary:1.0:daggers:LocalAddedFireDamage1",
+      "retired": false
+    },
+    {
+      "id": "m03dc",
+      "sourceKey": "ordinary:1.0:daggers:LocalAddedFireDamage10_",
+      "retired": false
+    },
+    {
+      "id": "m03dd",
+      "sourceKey": "ordinary:1.0:daggers:LocalAddedFireDamage2",
+      "retired": false
+    },
+    {
+      "id": "m03de",
+      "sourceKey": "ordinary:1.0:daggers:LocalAddedFireDamage3",
+      "retired": false
+    },
+    {
+      "id": "m03df",
+      "sourceKey": "ordinary:1.0:daggers:LocalAddedFireDamage4",
+      "retired": false
+    },
+    {
+      "id": "m03dg",
+      "sourceKey": "ordinary:1.0:daggers:LocalAddedFireDamage5",
+      "retired": false
+    },
+    {
+      "id": "m03dh",
+      "sourceKey": "ordinary:1.0:daggers:LocalAddedFireDamage6",
+      "retired": false
+    },
+    {
+      "id": "m03di",
+      "sourceKey": "ordinary:1.0:daggers:LocalAddedFireDamage7",
+      "retired": false
+    },
+    {
+      "id": "m03dj",
+      "sourceKey": "ordinary:1.0:daggers:LocalAddedFireDamage8",
+      "retired": false
+    },
+    {
+      "id": "m03dk",
+      "sourceKey": "ordinary:1.0:daggers:LocalAddedFireDamage9",
+      "retired": false
+    },
+    {
+      "id": "m03dl",
+      "sourceKey": "ordinary:1.0:daggers:LocalAddedLightningDamage1",
+      "retired": false
+    },
+    {
+      "id": "m03dm",
+      "sourceKey": "ordinary:1.0:daggers:LocalAddedLightningDamage10",
+      "retired": false
+    },
+    {
+      "id": "m03dn",
+      "sourceKey": "ordinary:1.0:daggers:LocalAddedLightningDamage2",
+      "retired": false
+    },
+    {
+      "id": "m03do",
+      "sourceKey": "ordinary:1.0:daggers:LocalAddedLightningDamage3",
+      "retired": false
+    },
+    {
+      "id": "m03dp",
+      "sourceKey": "ordinary:1.0:daggers:LocalAddedLightningDamage4",
+      "retired": false
+    },
+    {
+      "id": "m03dq",
+      "sourceKey": "ordinary:1.0:daggers:LocalAddedLightningDamage5",
+      "retired": false
+    },
+    {
+      "id": "m03dr",
+      "sourceKey": "ordinary:1.0:daggers:LocalAddedLightningDamage6",
+      "retired": false
+    },
+    {
+      "id": "m03ds",
+      "sourceKey": "ordinary:1.0:daggers:LocalAddedLightningDamage7",
+      "retired": false
+    },
+    {
+      "id": "m03dt",
+      "sourceKey": "ordinary:1.0:daggers:LocalAddedLightningDamage8",
+      "retired": false
+    },
+    {
+      "id": "m03du",
+      "sourceKey": "ordinary:1.0:daggers:LocalAddedLightningDamage9",
+      "retired": false
+    },
+    {
+      "id": "m03dv",
+      "sourceKey": "ordinary:1.0:daggers:LocalAddedPhysicalDamage1",
+      "retired": false
+    },
+    {
+      "id": "m03dw",
+      "sourceKey": "ordinary:1.0:daggers:LocalAddedPhysicalDamage2",
+      "retired": false
+    },
+    {
+      "id": "m03dx",
+      "sourceKey": "ordinary:1.0:daggers:LocalAddedPhysicalDamage3",
+      "retired": false
+    },
+    {
+      "id": "m03dy",
+      "sourceKey": "ordinary:1.0:daggers:LocalAddedPhysicalDamage4",
+      "retired": false
+    },
+    {
+      "id": "m03dz",
+      "sourceKey": "ordinary:1.0:daggers:LocalAddedPhysicalDamage5",
+      "retired": false
+    },
+    {
+      "id": "m03e0",
+      "sourceKey": "ordinary:1.0:daggers:LocalAddedPhysicalDamage6",
+      "retired": false
+    },
+    {
+      "id": "m03e1",
+      "sourceKey": "ordinary:1.0:daggers:LocalAddedPhysicalDamage7",
+      "retired": false
+    },
+    {
+      "id": "m03e2",
+      "sourceKey": "ordinary:1.0:daggers:LocalAddedPhysicalDamage8",
+      "retired": false
+    },
+    {
+      "id": "m03e3",
+      "sourceKey": "ordinary:1.0:daggers:LocalAddedPhysicalDamage9",
+      "retired": false
+    },
+    {
+      "id": "m03e4",
+      "sourceKey": "ordinary:1.0:daggers:LocalCriticalMultiplier1",
+      "retired": false
+    },
+    {
+      "id": "m03e5",
+      "sourceKey": "ordinary:1.0:daggers:LocalCriticalMultiplier2",
+      "retired": false
+    },
+    {
+      "id": "m03e6",
+      "sourceKey": "ordinary:1.0:daggers:LocalCriticalMultiplier3",
+      "retired": false
+    },
+    {
+      "id": "m03e7",
+      "sourceKey": "ordinary:1.0:daggers:LocalCriticalMultiplier4",
+      "retired": false
+    },
+    {
+      "id": "m03e8",
+      "sourceKey": "ordinary:1.0:daggers:LocalCriticalMultiplier5",
+      "retired": false
+    },
+    {
+      "id": "m03e9",
+      "sourceKey": "ordinary:1.0:daggers:LocalCriticalMultiplier6",
+      "retired": false
+    },
+    {
+      "id": "m03ea",
+      "sourceKey": "ordinary:1.0:daggers:LocalIncreasedAccuracy1",
+      "retired": false
+    },
+    {
+      "id": "m03eb",
+      "sourceKey": "ordinary:1.0:daggers:LocalIncreasedAccuracy2",
+      "retired": false
+    },
+    {
+      "id": "m03ec",
+      "sourceKey": "ordinary:1.0:daggers:LocalIncreasedAccuracy3",
+      "retired": false
+    },
+    {
+      "id": "m03ed",
+      "sourceKey": "ordinary:1.0:daggers:LocalIncreasedAccuracy4",
+      "retired": false
+    },
+    {
+      "id": "m03ee",
+      "sourceKey": "ordinary:1.0:daggers:LocalIncreasedAccuracy5",
+      "retired": false
+    },
+    {
+      "id": "m03ef",
+      "sourceKey": "ordinary:1.0:daggers:LocalIncreasedAccuracy6",
+      "retired": false
+    },
+    {
+      "id": "m03eg",
+      "sourceKey": "ordinary:1.0:daggers:LocalIncreasedAccuracy7",
+      "retired": false
+    },
+    {
+      "id": "m03eh",
+      "sourceKey": "ordinary:1.0:daggers:LocalIncreasedAccuracy8",
+      "retired": false
+    },
+    {
+      "id": "m03ei",
+      "sourceKey": "ordinary:1.0:daggers:LocalIncreasedAccuracy9_",
+      "retired": false
+    },
+    {
+      "id": "m03ej",
+      "sourceKey": "ordinary:1.0:daggers:LocalIncreasedAttackSpeed1",
+      "retired": false
+    },
+    {
+      "id": "m03ek",
+      "sourceKey": "ordinary:1.0:daggers:LocalIncreasedAttackSpeed2",
+      "retired": false
+    },
+    {
+      "id": "m03el",
+      "sourceKey": "ordinary:1.0:daggers:LocalIncreasedAttackSpeed3",
+      "retired": false
+    },
+    {
+      "id": "m03em",
+      "sourceKey": "ordinary:1.0:daggers:LocalIncreasedAttackSpeed4",
+      "retired": false
+    },
+    {
+      "id": "m03en",
+      "sourceKey": "ordinary:1.0:daggers:LocalIncreasedAttackSpeed5",
+      "retired": false
+    },
+    {
+      "id": "m03eo",
+      "sourceKey": "ordinary:1.0:daggers:LocalIncreasedAttackSpeed6",
+      "retired": false
+    },
+    {
+      "id": "m03ep",
+      "sourceKey": "ordinary:1.0:daggers:LocalIncreasedAttackSpeed7",
+      "retired": false
+    },
+    {
+      "id": "m03eq",
+      "sourceKey": "ordinary:1.0:daggers:LocalIncreasedAttackSpeed8",
+      "retired": false
+    },
+    {
+      "id": "m03er",
+      "sourceKey": "ordinary:1.0:daggers:LocalIncreasedCriticalStrikeChance1",
+      "retired": false
+    },
+    {
+      "id": "m03es",
+      "sourceKey": "ordinary:1.0:daggers:LocalIncreasedCriticalStrikeChance2",
+      "retired": false
+    },
+    {
+      "id": "m03et",
+      "sourceKey": "ordinary:1.0:daggers:LocalIncreasedCriticalStrikeChance3",
+      "retired": false
+    },
+    {
+      "id": "m03eu",
+      "sourceKey": "ordinary:1.0:daggers:LocalIncreasedCriticalStrikeChance4",
+      "retired": false
+    },
+    {
+      "id": "m03ev",
+      "sourceKey": "ordinary:1.0:daggers:LocalIncreasedCriticalStrikeChance5",
+      "retired": false
+    },
+    {
+      "id": "m03ew",
+      "sourceKey": "ordinary:1.0:daggers:LocalIncreasedCriticalStrikeChance6",
+      "retired": false
+    },
+    {
+      "id": "m03ex",
+      "sourceKey": "ordinary:1.0:daggers:LocalIncreasedPhysicalDamagePercent1",
+      "retired": false
+    },
+    {
+      "id": "m03ey",
+      "sourceKey": "ordinary:1.0:daggers:LocalIncreasedPhysicalDamagePercent2",
+      "retired": false
+    },
+    {
+      "id": "m03ez",
+      "sourceKey": "ordinary:1.0:daggers:LocalIncreasedPhysicalDamagePercent3",
+      "retired": false
+    },
+    {
+      "id": "m03f0",
+      "sourceKey": "ordinary:1.0:daggers:LocalIncreasedPhysicalDamagePercent4",
+      "retired": false
+    },
+    {
+      "id": "m03f1",
+      "sourceKey": "ordinary:1.0:daggers:LocalIncreasedPhysicalDamagePercent5",
+      "retired": false
+    },
+    {
+      "id": "m03f2",
+      "sourceKey": "ordinary:1.0:daggers:LocalIncreasedPhysicalDamagePercent6",
+      "retired": false
+    },
+    {
+      "id": "m03f3",
+      "sourceKey": "ordinary:1.0:daggers:LocalIncreasedPhysicalDamagePercent7",
+      "retired": false
+    },
+    {
+      "id": "m03f4",
+      "sourceKey": "ordinary:1.0:daggers:LocalIncreasedPhysicalDamagePercent8",
+      "retired": false
+    },
+    {
+      "id": "m03f5",
+      "sourceKey": "ordinary:1.0:daggers:LocalIncreasedPhysicalDamagePercentAndAccuracyRating1",
+      "retired": false
+    },
+    {
+      "id": "m03f6",
+      "sourceKey": "ordinary:1.0:daggers:LocalIncreasedPhysicalDamagePercentAndAccuracyRating2",
+      "retired": false
+    },
+    {
+      "id": "m03f7",
+      "sourceKey": "ordinary:1.0:daggers:LocalIncreasedPhysicalDamagePercentAndAccuracyRating3",
+      "retired": false
+    },
+    {
+      "id": "m03f8",
+      "sourceKey": "ordinary:1.0:daggers:LocalIncreasedPhysicalDamagePercentAndAccuracyRating4",
+      "retired": false
+    },
+    {
+      "id": "m03f9",
+      "sourceKey": "ordinary:1.0:daggers:LocalIncreasedPhysicalDamagePercentAndAccuracyRating5",
+      "retired": false
+    },
+    {
+      "id": "m03fa",
+      "sourceKey": "ordinary:1.0:daggers:LocalIncreasedPhysicalDamagePercentAndAccuracyRating6",
+      "retired": false
+    },
+    {
+      "id": "m03fb",
+      "sourceKey": "ordinary:1.0:daggers:LocalIncreasedPhysicalDamagePercentAndAccuracyRating7",
+      "retired": false
+    },
+    {
+      "id": "m03fc",
+      "sourceKey": "ordinary:1.0:daggers:LocalIncreasedPhysicalDamagePercentAndAccuracyRating8",
+      "retired": false
+    },
+    {
+      "id": "m03fd",
+      "sourceKey": "ordinary:1.0:daggers:LocalLightRadiusAndAccuracy1",
+      "retired": false
+    },
+    {
+      "id": "m03fe",
+      "sourceKey": "ordinary:1.0:daggers:LocalLightRadiusAndAccuracy2",
+      "retired": false
+    },
+    {
+      "id": "m03ff",
+      "sourceKey": "ordinary:1.0:daggers:LocalLightRadiusAndAccuracy3",
+      "retired": false
+    },
+    {
+      "id": "m03fg",
+      "sourceKey": "ordinary:1.0:daggers:ManaGainedFromEnemyDeath1",
+      "retired": false
+    },
+    {
+      "id": "m03fh",
+      "sourceKey": "ordinary:1.0:daggers:ManaGainedFromEnemyDeath2",
+      "retired": false
+    },
+    {
+      "id": "m03fi",
+      "sourceKey": "ordinary:1.0:daggers:ManaGainedFromEnemyDeath3",
+      "retired": false
+    },
+    {
+      "id": "m03fj",
+      "sourceKey": "ordinary:1.0:daggers:ManaGainedFromEnemyDeath4",
+      "retired": false
+    },
+    {
+      "id": "m03fk",
+      "sourceKey": "ordinary:1.0:daggers:ManaGainedFromEnemyDeath5",
+      "retired": false
+    },
+    {
+      "id": "m03fl",
+      "sourceKey": "ordinary:1.0:daggers:ManaGainedFromEnemyDeath6",
+      "retired": false
+    },
+    {
+      "id": "m03fm",
+      "sourceKey": "ordinary:1.0:daggers:ManaGainedFromEnemyDeath7",
+      "retired": false
+    },
+    {
+      "id": "m03fn",
+      "sourceKey": "ordinary:1.0:daggers:ManaGainedFromEnemyDeath8",
+      "retired": false
+    },
+    {
+      "id": "m03fo",
+      "sourceKey": "ordinary:1.0:daggers:ManaLeechLocal2",
+      "retired": false
+    },
+    {
+      "id": "m03fp",
+      "sourceKey": "ordinary:1.0:daggers:ManaLeechLocal3",
+      "retired": false
+    },
+    {
+      "id": "m03fq",
+      "sourceKey": "ordinary:1.0:daggers:ManaLeechLocal4",
+      "retired": false
+    },
+    {
+      "id": "m03fr",
+      "sourceKey": "ordinary:1.0:daggers:ManaLeechLocal5",
+      "retired": false
+    },
+    {
+      "id": "m03fs",
+      "sourceKey": "ordinary:1.0:daggers:MaximumDarkness1",
+      "retired": false
+    },
+    {
+      "id": "m03ft",
+      "sourceKey": "ordinary:1.0:daggers:MaximumDarkness2",
+      "retired": false
+    },
+    {
+      "id": "m03fu",
+      "sourceKey": "ordinary:1.0:daggers:MaximumShades1",
+      "retired": false
+    },
+    {
+      "id": "m03fv",
+      "sourceKey": "ordinary:1.0:daggers:ReducedLocalAttributeRequirements1",
+      "retired": false
+    },
+    {
+      "id": "m03fw",
+      "sourceKey": "ordinary:1.0:daggers:ReducedLocalAttributeRequirements2",
+      "retired": false
+    },
+    {
+      "id": "m03fx",
+      "sourceKey": "ordinary:1.0:daggers:ReducedLocalAttributeRequirements3",
+      "retired": false
+    },
+    {
+      "id": "m03fy",
+      "sourceKey": "ordinary:1.0:daggers:ReducedLocalAttributeRequirements4",
+      "retired": false
+    },
+    {
+      "id": "m03fz",
+      "sourceKey": "ordinary:1.0:daggers:ReducedLocalAttributeRequirements5",
+      "retired": false
+    },
+    {
+      "id": "m03g0",
+      "sourceKey": "ordinary:1.0:daggers:StunDamageIncrease1",
+      "retired": false
+    },
+    {
+      "id": "m03g1",
+      "sourceKey": "ordinary:1.0:daggers:StunDamageIncrease2",
+      "retired": false
+    },
+    {
+      "id": "m03g2",
+      "sourceKey": "ordinary:1.0:daggers:StunDamageIncrease3",
+      "retired": false
+    },
+    {
+      "id": "m03g3",
+      "sourceKey": "ordinary:1.0:daggers:StunDamageIncrease4",
+      "retired": false
+    },
+    {
+      "id": "m03g4",
+      "sourceKey": "ordinary:1.0:daggers:StunDamageIncrease5",
+      "retired": false
+    },
+    {
+      "id": "m03g5",
+      "sourceKey": "ordinary:1.0:daggers:StunDamageIncrease6",
+      "retired": false
+    },
+    {
+      "id": "m03g6",
+      "sourceKey": "ordinary:1.0:daggers:WeaponElementalDamage1",
+      "retired": false
+    },
+    {
+      "id": "m03g7",
+      "sourceKey": "ordinary:1.0:daggers:WeaponElementalDamage2",
+      "retired": false
+    },
+    {
+      "id": "m03g8",
+      "sourceKey": "ordinary:1.0:daggers:WeaponElementalDamage3",
+      "retired": false
+    },
+    {
+      "id": "m03g9",
+      "sourceKey": "ordinary:1.0:daggers:WeaponElementalDamage4",
+      "retired": false
+    },
+    {
+      "id": "m03ga",
+      "sourceKey": "ordinary:1.0:daggers:WeaponElementalDamage5",
+      "retired": false
+    },
+    {
+      "id": "m03gb",
+      "sourceKey": "ordinary:1.0:daggers:WeaponElementalDamage6_",
+      "retired": false
+    },
+    {
+      "id": "m03gc",
+      "sourceKey": "ordinary:1.0:one-hand-swords:ArmourBreak1",
+      "retired": false
+    },
+    {
+      "id": "m03gd",
+      "sourceKey": "ordinary:1.0:one-hand-swords:ArmourBreak2",
+      "retired": false
+    },
+    {
+      "id": "m03ge",
+      "sourceKey": "ordinary:1.0:one-hand-swords:ChanceForAdditionalFrenzy1",
+      "retired": false
+    },
+    {
+      "id": "m03gf",
+      "sourceKey": "ordinary:1.0:one-hand-swords:DamagingAilmentMagnitude1",
+      "retired": false
+    },
+    {
+      "id": "m03gg",
+      "sourceKey": "ordinary:1.0:one-hand-swords:DamagingAilmentMagnitude2",
+      "retired": false
+    },
+    {
+      "id": "m03gh",
+      "sourceKey": "ordinary:1.0:one-hand-swords:Dexterity1",
+      "retired": false
+    },
+    {
+      "id": "m03gi",
+      "sourceKey": "ordinary:1.0:one-hand-swords:Dexterity2",
+      "retired": false
+    },
+    {
+      "id": "m03gj",
+      "sourceKey": "ordinary:1.0:one-hand-swords:Dexterity3",
+      "retired": false
+    },
+    {
+      "id": "m03gk",
+      "sourceKey": "ordinary:1.0:one-hand-swords:Dexterity4",
+      "retired": false
+    },
+    {
+      "id": "m03gl",
+      "sourceKey": "ordinary:1.0:one-hand-swords:Dexterity5",
+      "retired": false
+    },
+    {
+      "id": "m03gm",
+      "sourceKey": "ordinary:1.0:one-hand-swords:Dexterity6",
+      "retired": false
+    },
+    {
+      "id": "m03gn",
+      "sourceKey": "ordinary:1.0:one-hand-swords:Dexterity7",
+      "retired": false
+    },
+    {
+      "id": "m03go",
+      "sourceKey": "ordinary:1.0:one-hand-swords:Dexterity8",
+      "retired": false
+    },
+    {
+      "id": "m03gp",
+      "sourceKey": "ordinary:1.0:one-hand-swords:GlobalMeleeSkillGemLevelWeapon2",
+      "retired": false
+    },
+    {
+      "id": "m03gq",
+      "sourceKey": "ordinary:1.0:one-hand-swords:GlobalMeleeSkillGemLevelWeapon3",
+      "retired": false
+    },
+    {
+      "id": "m03gr",
+      "sourceKey": "ordinary:1.0:one-hand-swords:GlobalMeleeSkillGemLevelWeapon4",
+      "retired": false
+    },
+    {
+      "id": "m03gs",
+      "sourceKey": "ordinary:1.0:one-hand-swords:GlobalMeleeSkillGemLevelWeapon5",
+      "retired": false
+    },
+    {
+      "id": "m03gt",
+      "sourceKey": "ordinary:1.0:one-hand-swords:GloryOnKill1",
+      "retired": false
+    },
+    {
+      "id": "m03gu",
+      "sourceKey": "ordinary:1.0:one-hand-swords:GloryOnKill2",
+      "retired": false
+    },
+    {
+      "id": "m03gv",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LifeGainPerTargetLocal1",
+      "retired": false
+    },
+    {
+      "id": "m03gw",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LifeGainPerTargetLocal2",
+      "retired": false
+    },
+    {
+      "id": "m03gx",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LifeGainPerTargetLocal3",
+      "retired": false
+    },
+    {
+      "id": "m03gy",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LifeGainPerTargetLocal4",
+      "retired": false
+    },
+    {
+      "id": "m03gz",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LifeGainedFromEnemyDeath1",
+      "retired": false
+    },
+    {
+      "id": "m03h0",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LifeGainedFromEnemyDeath2",
+      "retired": false
+    },
+    {
+      "id": "m03h1",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LifeGainedFromEnemyDeath3",
+      "retired": false
+    },
+    {
+      "id": "m03h2",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LifeGainedFromEnemyDeath4",
+      "retired": false
+    },
+    {
+      "id": "m03h3",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LifeGainedFromEnemyDeath5",
+      "retired": false
+    },
+    {
+      "id": "m03h4",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LifeGainedFromEnemyDeath6",
+      "retired": false
+    },
+    {
+      "id": "m03h5",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LifeGainedFromEnemyDeath7",
+      "retired": false
+    },
+    {
+      "id": "m03h6",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LifeGainedFromEnemyDeath8",
+      "retired": false
+    },
+    {
+      "id": "m03h7",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LifeLeechLocal2",
+      "retired": false
+    },
+    {
+      "id": "m03h8",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LifeLeechLocal3",
+      "retired": false
+    },
+    {
+      "id": "m03h9",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LifeLeechLocal4",
+      "retired": false
+    },
+    {
+      "id": "m03ha",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LifeLeechLocal5",
+      "retired": false
+    },
+    {
+      "id": "m03hb",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalAddedColdDamage1",
+      "retired": false
+    },
+    {
+      "id": "m03hc",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalAddedColdDamage10__",
+      "retired": false
+    },
+    {
+      "id": "m03hd",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalAddedColdDamage2",
+      "retired": false
+    },
+    {
+      "id": "m03he",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalAddedColdDamage3",
+      "retired": false
+    },
+    {
+      "id": "m03hf",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalAddedColdDamage4",
+      "retired": false
+    },
+    {
+      "id": "m03hg",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalAddedColdDamage5",
+      "retired": false
+    },
+    {
+      "id": "m03hh",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalAddedColdDamage6",
+      "retired": false
+    },
+    {
+      "id": "m03hi",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalAddedColdDamage7",
+      "retired": false
+    },
+    {
+      "id": "m03hj",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalAddedColdDamage8",
+      "retired": false
+    },
+    {
+      "id": "m03hk",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalAddedColdDamage9",
+      "retired": false
+    },
+    {
+      "id": "m03hl",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalAddedFireDamage1",
+      "retired": false
+    },
+    {
+      "id": "m03hm",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalAddedFireDamage10_",
+      "retired": false
+    },
+    {
+      "id": "m03hn",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalAddedFireDamage2",
+      "retired": false
+    },
+    {
+      "id": "m03ho",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalAddedFireDamage3",
+      "retired": false
+    },
+    {
+      "id": "m03hp",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalAddedFireDamage4",
+      "retired": false
+    },
+    {
+      "id": "m03hq",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalAddedFireDamage5",
+      "retired": false
+    },
+    {
+      "id": "m03hr",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalAddedFireDamage6",
+      "retired": false
+    },
+    {
+      "id": "m03hs",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalAddedFireDamage7",
+      "retired": false
+    },
+    {
+      "id": "m03ht",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalAddedFireDamage8",
+      "retired": false
+    },
+    {
+      "id": "m03hu",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalAddedFireDamage9",
+      "retired": false
+    },
+    {
+      "id": "m03hv",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalAddedLightningDamage1",
+      "retired": false
+    },
+    {
+      "id": "m03hw",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalAddedLightningDamage10",
+      "retired": false
+    },
+    {
+      "id": "m03hx",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalAddedLightningDamage2",
+      "retired": false
+    },
+    {
+      "id": "m03hy",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalAddedLightningDamage3",
+      "retired": false
+    },
+    {
+      "id": "m03hz",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalAddedLightningDamage4",
+      "retired": false
+    },
+    {
+      "id": "m03i0",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalAddedLightningDamage5",
+      "retired": false
+    },
+    {
+      "id": "m03i1",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalAddedLightningDamage6",
+      "retired": false
+    },
+    {
+      "id": "m03i2",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalAddedLightningDamage7",
+      "retired": false
+    },
+    {
+      "id": "m03i3",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalAddedLightningDamage8",
+      "retired": false
+    },
+    {
+      "id": "m03i4",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalAddedLightningDamage9",
+      "retired": false
+    },
+    {
+      "id": "m03i5",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalAddedPhysicalDamage1",
+      "retired": false
+    },
+    {
+      "id": "m03i6",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalAddedPhysicalDamage2",
+      "retired": false
+    },
+    {
+      "id": "m03i7",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalAddedPhysicalDamage3",
+      "retired": false
+    },
+    {
+      "id": "m03i8",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalAddedPhysicalDamage4",
+      "retired": false
+    },
+    {
+      "id": "m03i9",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalAddedPhysicalDamage5",
+      "retired": false
+    },
+    {
+      "id": "m03ia",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalAddedPhysicalDamage6",
+      "retired": false
+    },
+    {
+      "id": "m03ib",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalAddedPhysicalDamage7",
+      "retired": false
+    },
+    {
+      "id": "m03ic",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalAddedPhysicalDamage8",
+      "retired": false
+    },
+    {
+      "id": "m03id",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalAddedPhysicalDamage9",
+      "retired": false
+    },
+    {
+      "id": "m03ie",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalCriticalMultiplier1",
+      "retired": false
+    },
+    {
+      "id": "m03if",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalCriticalMultiplier2",
+      "retired": false
+    },
+    {
+      "id": "m03ig",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalCriticalMultiplier3",
+      "retired": false
+    },
+    {
+      "id": "m03ih",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalCriticalMultiplier4",
+      "retired": false
+    },
+    {
+      "id": "m03ii",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalCriticalMultiplier5",
+      "retired": false
+    },
+    {
+      "id": "m03ij",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalCriticalMultiplier6",
+      "retired": false
+    },
+    {
+      "id": "m03ik",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalIncreasedAccuracy1",
+      "retired": false
+    },
+    {
+      "id": "m03il",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalIncreasedAccuracy2",
+      "retired": false
+    },
+    {
+      "id": "m03im",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalIncreasedAccuracy3",
+      "retired": false
+    },
+    {
+      "id": "m03in",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalIncreasedAccuracy4",
+      "retired": false
+    },
+    {
+      "id": "m03io",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalIncreasedAccuracy5",
+      "retired": false
+    },
+    {
+      "id": "m03ip",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalIncreasedAccuracy6",
+      "retired": false
+    },
+    {
+      "id": "m03iq",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalIncreasedAccuracy7",
+      "retired": false
+    },
+    {
+      "id": "m03ir",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalIncreasedAccuracy8",
+      "retired": false
+    },
+    {
+      "id": "m03is",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalIncreasedAccuracy9_",
+      "retired": false
+    },
+    {
+      "id": "m03it",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalIncreasedAttackSpeed1",
+      "retired": false
+    },
+    {
+      "id": "m03iu",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalIncreasedAttackSpeed2",
+      "retired": false
+    },
+    {
+      "id": "m03iv",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalIncreasedAttackSpeed3",
+      "retired": false
+    },
+    {
+      "id": "m03iw",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalIncreasedAttackSpeed4",
+      "retired": false
+    },
+    {
+      "id": "m03ix",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalIncreasedAttackSpeed5",
+      "retired": false
+    },
+    {
+      "id": "m03iy",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalIncreasedAttackSpeed6",
+      "retired": false
+    },
+    {
+      "id": "m03iz",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalIncreasedAttackSpeed7",
+      "retired": false
+    },
+    {
+      "id": "m03j0",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalIncreasedAttackSpeed8",
+      "retired": false
+    },
+    {
+      "id": "m03j1",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalIncreasedCriticalStrikeChance1",
+      "retired": false
+    },
+    {
+      "id": "m03j2",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalIncreasedCriticalStrikeChance2",
+      "retired": false
+    },
+    {
+      "id": "m03j3",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalIncreasedCriticalStrikeChance3",
+      "retired": false
+    },
+    {
+      "id": "m03j4",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalIncreasedCriticalStrikeChance4",
+      "retired": false
+    },
+    {
+      "id": "m03j5",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalIncreasedCriticalStrikeChance5",
+      "retired": false
+    },
+    {
+      "id": "m03j6",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalIncreasedCriticalStrikeChance6",
+      "retired": false
+    },
+    {
+      "id": "m03j7",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalIncreasedPhysicalDamagePercent1",
+      "retired": false
+    },
+    {
+      "id": "m03j8",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalIncreasedPhysicalDamagePercent2",
+      "retired": false
+    },
+    {
+      "id": "m03j9",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalIncreasedPhysicalDamagePercent3",
+      "retired": false
+    },
+    {
+      "id": "m03ja",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalIncreasedPhysicalDamagePercent4",
+      "retired": false
+    },
+    {
+      "id": "m03jb",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalIncreasedPhysicalDamagePercent5",
+      "retired": false
+    },
+    {
+      "id": "m03jc",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalIncreasedPhysicalDamagePercent6",
+      "retired": false
+    },
+    {
+      "id": "m03jd",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalIncreasedPhysicalDamagePercent7",
+      "retired": false
+    },
+    {
+      "id": "m03je",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalIncreasedPhysicalDamagePercent8",
+      "retired": false
+    },
+    {
+      "id": "m03jf",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalIncreasedPhysicalDamagePercentAndAccuracyRating1",
+      "retired": false
+    },
+    {
+      "id": "m03jg",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalIncreasedPhysicalDamagePercentAndAccuracyRating2",
+      "retired": false
+    },
+    {
+      "id": "m03jh",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalIncreasedPhysicalDamagePercentAndAccuracyRating3",
+      "retired": false
+    },
+    {
+      "id": "m03ji",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalIncreasedPhysicalDamagePercentAndAccuracyRating4",
+      "retired": false
+    },
+    {
+      "id": "m03jj",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalIncreasedPhysicalDamagePercentAndAccuracyRating5",
+      "retired": false
+    },
+    {
+      "id": "m03jk",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalIncreasedPhysicalDamagePercentAndAccuracyRating6",
+      "retired": false
+    },
+    {
+      "id": "m03jl",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalIncreasedPhysicalDamagePercentAndAccuracyRating7",
+      "retired": false
+    },
+    {
+      "id": "m03jm",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalIncreasedPhysicalDamagePercentAndAccuracyRating8",
+      "retired": false
+    },
+    {
+      "id": "m03jn",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalLightRadiusAndAccuracy1",
+      "retired": false
+    },
+    {
+      "id": "m03jo",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalLightRadiusAndAccuracy2",
+      "retired": false
+    },
+    {
+      "id": "m03jp",
+      "sourceKey": "ordinary:1.0:one-hand-swords:LocalLightRadiusAndAccuracy3",
+      "retired": false
+    },
+    {
+      "id": "m03jq",
+      "sourceKey": "ordinary:1.0:one-hand-swords:ManaGainedFromEnemyDeath1",
+      "retired": false
+    },
+    {
+      "id": "m03jr",
+      "sourceKey": "ordinary:1.0:one-hand-swords:ManaGainedFromEnemyDeath2",
+      "retired": false
+    },
+    {
+      "id": "m03js",
+      "sourceKey": "ordinary:1.0:one-hand-swords:ManaGainedFromEnemyDeath3",
+      "retired": false
+    },
+    {
+      "id": "m03jt",
+      "sourceKey": "ordinary:1.0:one-hand-swords:ManaGainedFromEnemyDeath4",
+      "retired": false
+    },
+    {
+      "id": "m03ju",
+      "sourceKey": "ordinary:1.0:one-hand-swords:ManaGainedFromEnemyDeath5",
+      "retired": false
+    },
+    {
+      "id": "m03jv",
+      "sourceKey": "ordinary:1.0:one-hand-swords:ManaGainedFromEnemyDeath6",
+      "retired": false
+    },
+    {
+      "id": "m03jw",
+      "sourceKey": "ordinary:1.0:one-hand-swords:ManaGainedFromEnemyDeath7",
+      "retired": false
+    },
+    {
+      "id": "m03jx",
+      "sourceKey": "ordinary:1.0:one-hand-swords:ManaGainedFromEnemyDeath8",
+      "retired": false
+    },
+    {
+      "id": "m03jy",
+      "sourceKey": "ordinary:1.0:one-hand-swords:ManaLeechLocal2",
+      "retired": false
+    },
+    {
+      "id": "m03jz",
+      "sourceKey": "ordinary:1.0:one-hand-swords:ManaLeechLocal3",
+      "retired": false
+    },
+    {
+      "id": "m03k0",
+      "sourceKey": "ordinary:1.0:one-hand-swords:ManaLeechLocal4",
+      "retired": false
+    },
+    {
+      "id": "m03k1",
+      "sourceKey": "ordinary:1.0:one-hand-swords:ManaLeechLocal5",
+      "retired": false
+    },
+    {
+      "id": "m03k2",
+      "sourceKey": "ordinary:1.0:one-hand-swords:MaximumRage1",
+      "retired": false
+    },
+    {
+      "id": "m03k3",
+      "sourceKey": "ordinary:1.0:one-hand-swords:MaximumRage2",
+      "retired": false
+    },
+    {
+      "id": "m03k4",
+      "sourceKey": "ordinary:1.0:one-hand-swords:ReducedLocalAttributeRequirements1",
+      "retired": false
+    },
+    {
+      "id": "m03k5",
+      "sourceKey": "ordinary:1.0:one-hand-swords:ReducedLocalAttributeRequirements2",
+      "retired": false
+    },
+    {
+      "id": "m03k6",
+      "sourceKey": "ordinary:1.0:one-hand-swords:ReducedLocalAttributeRequirements3",
+      "retired": false
+    },
+    {
+      "id": "m03k7",
+      "sourceKey": "ordinary:1.0:one-hand-swords:ReducedLocalAttributeRequirements4",
+      "retired": false
+    },
+    {
+      "id": "m03k8",
+      "sourceKey": "ordinary:1.0:one-hand-swords:ReducedLocalAttributeRequirements5",
+      "retired": false
+    },
+    {
+      "id": "m03k9",
+      "sourceKey": "ordinary:1.0:one-hand-swords:Strength1",
+      "retired": false
+    },
+    {
+      "id": "m03ka",
+      "sourceKey": "ordinary:1.0:one-hand-swords:Strength2",
+      "retired": false
+    },
+    {
+      "id": "m03kb",
+      "sourceKey": "ordinary:1.0:one-hand-swords:Strength3",
+      "retired": false
+    },
+    {
+      "id": "m03kc",
+      "sourceKey": "ordinary:1.0:one-hand-swords:Strength4",
+      "retired": false
+    },
+    {
+      "id": "m03kd",
+      "sourceKey": "ordinary:1.0:one-hand-swords:Strength5",
+      "retired": false
+    },
+    {
+      "id": "m03ke",
+      "sourceKey": "ordinary:1.0:one-hand-swords:Strength6",
+      "retired": false
+    },
+    {
+      "id": "m03kf",
+      "sourceKey": "ordinary:1.0:one-hand-swords:Strength7",
+      "retired": false
+    },
+    {
+      "id": "m03kg",
+      "sourceKey": "ordinary:1.0:one-hand-swords:Strength8",
+      "retired": false
+    },
+    {
+      "id": "m03kh",
+      "sourceKey": "ordinary:1.0:one-hand-swords:StunDamageIncrease1",
+      "retired": false
+    },
+    {
+      "id": "m03ki",
+      "sourceKey": "ordinary:1.0:one-hand-swords:StunDamageIncrease2",
+      "retired": false
+    },
+    {
+      "id": "m03kj",
+      "sourceKey": "ordinary:1.0:one-hand-swords:StunDamageIncrease3",
+      "retired": false
+    },
+    {
+      "id": "m03kk",
+      "sourceKey": "ordinary:1.0:one-hand-swords:StunDamageIncrease4",
+      "retired": false
+    },
+    {
+      "id": "m03kl",
+      "sourceKey": "ordinary:1.0:one-hand-swords:StunDamageIncrease5",
+      "retired": false
+    },
+    {
+      "id": "m03km",
+      "sourceKey": "ordinary:1.0:one-hand-swords:StunDamageIncrease6",
+      "retired": false
+    },
+    {
+      "id": "m03kn",
+      "sourceKey": "ordinary:1.0:one-hand-swords:WeaponElementalDamage1",
+      "retired": false
+    },
+    {
+      "id": "m03ko",
+      "sourceKey": "ordinary:1.0:one-hand-swords:WeaponElementalDamage2",
+      "retired": false
+    },
+    {
+      "id": "m03kp",
+      "sourceKey": "ordinary:1.0:one-hand-swords:WeaponElementalDamage3",
+      "retired": false
+    },
+    {
+      "id": "m03kq",
+      "sourceKey": "ordinary:1.0:one-hand-swords:WeaponElementalDamage4",
+      "retired": false
+    },
+    {
+      "id": "m03kr",
+      "sourceKey": "ordinary:1.0:one-hand-swords:WeaponElementalDamage5",
+      "retired": false
+    },
+    {
+      "id": "m03ks",
+      "sourceKey": "ordinary:1.0:one-hand-swords:WeaponElementalDamage6_",
+      "retired": false
+    },
+    {
+      "id": "m03kt",
+      "sourceKey": "ordinary:1.0:traps:Dexterity1",
+      "retired": false
+    },
+    {
+      "id": "m03ku",
+      "sourceKey": "ordinary:1.0:traps:Dexterity2",
+      "retired": false
+    },
+    {
+      "id": "m03kv",
+      "sourceKey": "ordinary:1.0:traps:Dexterity3",
+      "retired": false
+    },
+    {
+      "id": "m03kw",
+      "sourceKey": "ordinary:1.0:traps:Dexterity4",
+      "retired": false
+    },
+    {
+      "id": "m03kx",
+      "sourceKey": "ordinary:1.0:traps:Dexterity5",
+      "retired": false
+    },
+    {
+      "id": "m03ky",
+      "sourceKey": "ordinary:1.0:traps:Dexterity6",
+      "retired": false
+    },
+    {
+      "id": "m03kz",
+      "sourceKey": "ordinary:1.0:traps:Dexterity7",
+      "retired": false
+    },
+    {
+      "id": "m03l0",
+      "sourceKey": "ordinary:1.0:traps:Dexterity8",
+      "retired": false
+    },
+    {
+      "id": "m03l1",
+      "sourceKey": "ordinary:1.0:traps:GlobalTrapSkillGemLevelWeapon2",
+      "retired": false
+    },
+    {
+      "id": "m03l2",
+      "sourceKey": "ordinary:1.0:traps:GlobalTrapSkillGemLevelWeapon3",
+      "retired": false
+    },
+    {
+      "id": "m03l3",
+      "sourceKey": "ordinary:1.0:traps:GlobalTrapSkillGemLevelWeapon4",
+      "retired": false
+    },
+    {
+      "id": "m03l4",
+      "sourceKey": "ordinary:1.0:traps:GlobalTrapSkillGemLevelWeapon5",
+      "retired": false
+    },
+    {
+      "id": "m03l5",
+      "sourceKey": "ordinary:1.0:traps:Intelligence1",
+      "retired": false
+    },
+    {
+      "id": "m03l6",
+      "sourceKey": "ordinary:1.0:traps:Intelligence2",
+      "retired": false
+    },
+    {
+      "id": "m03l7",
+      "sourceKey": "ordinary:1.0:traps:Intelligence3",
+      "retired": false
+    },
+    {
+      "id": "m03l8",
+      "sourceKey": "ordinary:1.0:traps:Intelligence4",
+      "retired": false
+    },
+    {
+      "id": "m03l9",
+      "sourceKey": "ordinary:1.0:traps:Intelligence5",
+      "retired": false
+    },
+    {
+      "id": "m03la",
+      "sourceKey": "ordinary:1.0:traps:Intelligence6",
+      "retired": false
+    },
+    {
+      "id": "m03lb",
+      "sourceKey": "ordinary:1.0:traps:Intelligence7",
+      "retired": false
+    },
+    {
+      "id": "m03lc",
+      "sourceKey": "ordinary:1.0:traps:Intelligence8",
+      "retired": false
+    },
+    {
+      "id": "m03ld",
+      "sourceKey": "ordinary:1.0:traps:LifeGainPerTargetLocal1",
+      "retired": false
+    },
+    {
+      "id": "m03le",
+      "sourceKey": "ordinary:1.0:traps:LifeGainPerTargetLocal2",
+      "retired": false
+    },
+    {
+      "id": "m03lf",
+      "sourceKey": "ordinary:1.0:traps:LifeGainPerTargetLocal3",
+      "retired": false
+    },
+    {
+      "id": "m03lg",
+      "sourceKey": "ordinary:1.0:traps:LifeGainPerTargetLocal4",
+      "retired": false
+    },
+    {
+      "id": "m03lh",
+      "sourceKey": "ordinary:1.0:traps:LifeGainedFromEnemyDeath1",
+      "retired": false
+    },
+    {
+      "id": "m03li",
+      "sourceKey": "ordinary:1.0:traps:LifeGainedFromEnemyDeath2",
+      "retired": false
+    },
+    {
+      "id": "m03lj",
+      "sourceKey": "ordinary:1.0:traps:LifeGainedFromEnemyDeath3",
+      "retired": false
+    },
+    {
+      "id": "m03lk",
+      "sourceKey": "ordinary:1.0:traps:LifeGainedFromEnemyDeath4",
+      "retired": false
+    },
+    {
+      "id": "m03ll",
+      "sourceKey": "ordinary:1.0:traps:LifeGainedFromEnemyDeath5",
+      "retired": false
+    },
+    {
+      "id": "m03lm",
+      "sourceKey": "ordinary:1.0:traps:LifeGainedFromEnemyDeath6",
+      "retired": false
+    },
+    {
+      "id": "m03ln",
+      "sourceKey": "ordinary:1.0:traps:LifeGainedFromEnemyDeath7",
+      "retired": false
+    },
+    {
+      "id": "m03lo",
+      "sourceKey": "ordinary:1.0:traps:LifeGainedFromEnemyDeath8",
+      "retired": false
+    },
+    {
+      "id": "m03lp",
+      "sourceKey": "ordinary:1.0:traps:LifeLeechLocal2",
+      "retired": false
+    },
+    {
+      "id": "m03lq",
+      "sourceKey": "ordinary:1.0:traps:LifeLeechLocal3",
+      "retired": false
+    },
+    {
+      "id": "m03lr",
+      "sourceKey": "ordinary:1.0:traps:LifeLeechLocal4",
+      "retired": false
+    },
+    {
+      "id": "m03ls",
+      "sourceKey": "ordinary:1.0:traps:LifeLeechLocal5",
+      "retired": false
+    },
+    {
+      "id": "m03lt",
+      "sourceKey": "ordinary:1.0:traps:LocalAddedColdDamageTwoHand1",
+      "retired": false
+    },
+    {
+      "id": "m03lu",
+      "sourceKey": "ordinary:1.0:traps:LocalAddedColdDamageTwoHand10",
+      "retired": false
+    },
+    {
+      "id": "m03lv",
+      "sourceKey": "ordinary:1.0:traps:LocalAddedColdDamageTwoHand2",
+      "retired": false
+    },
+    {
+      "id": "m03lw",
+      "sourceKey": "ordinary:1.0:traps:LocalAddedColdDamageTwoHand3",
+      "retired": false
+    },
+    {
+      "id": "m03lx",
+      "sourceKey": "ordinary:1.0:traps:LocalAddedColdDamageTwoHand4",
+      "retired": false
+    },
+    {
+      "id": "m03ly",
+      "sourceKey": "ordinary:1.0:traps:LocalAddedColdDamageTwoHand5",
+      "retired": false
+    },
+    {
+      "id": "m03lz",
+      "sourceKey": "ordinary:1.0:traps:LocalAddedColdDamageTwoHand6",
+      "retired": false
+    },
+    {
+      "id": "m03m0",
+      "sourceKey": "ordinary:1.0:traps:LocalAddedColdDamageTwoHand7",
+      "retired": false
+    },
+    {
+      "id": "m03m1",
+      "sourceKey": "ordinary:1.0:traps:LocalAddedColdDamageTwoHand8",
+      "retired": false
+    },
+    {
+      "id": "m03m2",
+      "sourceKey": "ordinary:1.0:traps:LocalAddedColdDamageTwoHand9",
+      "retired": false
+    },
+    {
+      "id": "m03m3",
+      "sourceKey": "ordinary:1.0:traps:LocalAddedFireDamageTwoHand1",
+      "retired": false
+    },
+    {
+      "id": "m03m4",
+      "sourceKey": "ordinary:1.0:traps:LocalAddedFireDamageTwoHand10",
+      "retired": false
+    },
+    {
+      "id": "m03m5",
+      "sourceKey": "ordinary:1.0:traps:LocalAddedFireDamageTwoHand2",
+      "retired": false
+    },
+    {
+      "id": "m03m6",
+      "sourceKey": "ordinary:1.0:traps:LocalAddedFireDamageTwoHand3",
+      "retired": false
+    },
+    {
+      "id": "m03m7",
+      "sourceKey": "ordinary:1.0:traps:LocalAddedFireDamageTwoHand4",
+      "retired": false
+    },
+    {
+      "id": "m03m8",
+      "sourceKey": "ordinary:1.0:traps:LocalAddedFireDamageTwoHand5",
+      "retired": false
+    },
+    {
+      "id": "m03m9",
+      "sourceKey": "ordinary:1.0:traps:LocalAddedFireDamageTwoHand6",
+      "retired": false
+    },
+    {
+      "id": "m03ma",
+      "sourceKey": "ordinary:1.0:traps:LocalAddedFireDamageTwoHand7",
+      "retired": false
+    },
+    {
+      "id": "m03mb",
+      "sourceKey": "ordinary:1.0:traps:LocalAddedFireDamageTwoHand8_",
+      "retired": false
+    },
+    {
+      "id": "m03mc",
+      "sourceKey": "ordinary:1.0:traps:LocalAddedFireDamageTwoHand9",
+      "retired": false
+    },
+    {
+      "id": "m03md",
+      "sourceKey": "ordinary:1.0:traps:LocalAddedLightningDamageTwoHand10",
+      "retired": false
+    },
+    {
+      "id": "m03me",
+      "sourceKey": "ordinary:1.0:traps:LocalAddedLightningDamageTwoHand1_",
+      "retired": false
+    },
+    {
+      "id": "m03mf",
+      "sourceKey": "ordinary:1.0:traps:LocalAddedLightningDamageTwoHand2",
+      "retired": false
+    },
+    {
+      "id": "m03mg",
+      "sourceKey": "ordinary:1.0:traps:LocalAddedLightningDamageTwoHand3",
+      "retired": false
+    },
+    {
+      "id": "m03mh",
+      "sourceKey": "ordinary:1.0:traps:LocalAddedLightningDamageTwoHand4",
+      "retired": false
+    },
+    {
+      "id": "m03mi",
+      "sourceKey": "ordinary:1.0:traps:LocalAddedLightningDamageTwoHand5",
+      "retired": false
+    },
+    {
+      "id": "m03mj",
+      "sourceKey": "ordinary:1.0:traps:LocalAddedLightningDamageTwoHand6",
+      "retired": false
+    },
+    {
+      "id": "m03mk",
+      "sourceKey": "ordinary:1.0:traps:LocalAddedLightningDamageTwoHand7",
+      "retired": false
+    },
+    {
+      "id": "m03ml",
+      "sourceKey": "ordinary:1.0:traps:LocalAddedLightningDamageTwoHand8",
+      "retired": false
+    },
+    {
+      "id": "m03mm",
+      "sourceKey": "ordinary:1.0:traps:LocalAddedLightningDamageTwoHand9",
+      "retired": false
+    },
+    {
+      "id": "m03mn",
+      "sourceKey": "ordinary:1.0:traps:LocalAddedPhysicalDamageTwoHand1",
+      "retired": false
+    },
+    {
+      "id": "m03mo",
+      "sourceKey": "ordinary:1.0:traps:LocalAddedPhysicalDamageTwoHand2",
+      "retired": false
+    },
+    {
+      "id": "m03mp",
+      "sourceKey": "ordinary:1.0:traps:LocalAddedPhysicalDamageTwoHand3",
+      "retired": false
+    },
+    {
+      "id": "m03mq",
+      "sourceKey": "ordinary:1.0:traps:LocalAddedPhysicalDamageTwoHand4",
+      "retired": false
+    },
+    {
+      "id": "m03mr",
+      "sourceKey": "ordinary:1.0:traps:LocalAddedPhysicalDamageTwoHand5",
+      "retired": false
+    },
+    {
+      "id": "m03ms",
+      "sourceKey": "ordinary:1.0:traps:LocalAddedPhysicalDamageTwoHand6",
+      "retired": false
+    },
+    {
+      "id": "m03mt",
+      "sourceKey": "ordinary:1.0:traps:LocalAddedPhysicalDamageTwoHand7",
+      "retired": false
+    },
+    {
+      "id": "m03mu",
+      "sourceKey": "ordinary:1.0:traps:LocalAddedPhysicalDamageTwoHand8",
+      "retired": false
+    },
+    {
+      "id": "m03mv",
+      "sourceKey": "ordinary:1.0:traps:LocalAddedPhysicalDamageTwoHand9",
+      "retired": false
+    },
+    {
+      "id": "m03mw",
+      "sourceKey": "ordinary:1.0:traps:LocalCriticalMultiplier1",
+      "retired": false
+    },
+    {
+      "id": "m03mx",
+      "sourceKey": "ordinary:1.0:traps:LocalCriticalMultiplier2",
+      "retired": false
+    },
+    {
+      "id": "m03my",
+      "sourceKey": "ordinary:1.0:traps:LocalCriticalMultiplier3",
+      "retired": false
+    },
+    {
+      "id": "m03mz",
+      "sourceKey": "ordinary:1.0:traps:LocalCriticalMultiplier4",
+      "retired": false
+    },
+    {
+      "id": "m03n0",
+      "sourceKey": "ordinary:1.0:traps:LocalCriticalMultiplier5",
+      "retired": false
+    },
+    {
+      "id": "m03n1",
+      "sourceKey": "ordinary:1.0:traps:LocalCriticalMultiplier6",
+      "retired": false
+    },
+    {
+      "id": "m03n2",
+      "sourceKey": "ordinary:1.0:traps:LocalIncreasedAccuracy1",
+      "retired": false
+    },
+    {
+      "id": "m03n3",
+      "sourceKey": "ordinary:1.0:traps:LocalIncreasedAccuracy10",
+      "retired": false
+    },
+    {
+      "id": "m03n4",
+      "sourceKey": "ordinary:1.0:traps:LocalIncreasedAccuracy2",
+      "retired": false
+    },
+    {
+      "id": "m03n5",
+      "sourceKey": "ordinary:1.0:traps:LocalIncreasedAccuracy3",
+      "retired": false
+    },
+    {
+      "id": "m03n6",
+      "sourceKey": "ordinary:1.0:traps:LocalIncreasedAccuracy4",
+      "retired": false
+    },
+    {
+      "id": "m03n7",
+      "sourceKey": "ordinary:1.0:traps:LocalIncreasedAccuracy5",
+      "retired": false
+    },
+    {
+      "id": "m03n8",
+      "sourceKey": "ordinary:1.0:traps:LocalIncreasedAccuracy6",
+      "retired": false
+    },
+    {
+      "id": "m03n9",
+      "sourceKey": "ordinary:1.0:traps:LocalIncreasedAccuracy7",
+      "retired": false
+    },
+    {
+      "id": "m03na",
+      "sourceKey": "ordinary:1.0:traps:LocalIncreasedAccuracy8",
+      "retired": false
+    },
+    {
+      "id": "m03nb",
+      "sourceKey": "ordinary:1.0:traps:LocalIncreasedAccuracy9_",
+      "retired": false
+    },
+    {
+      "id": "m03nc",
+      "sourceKey": "ordinary:1.0:traps:LocalIncreasedAttackSpeed1",
+      "retired": false
+    },
+    {
+      "id": "m03nd",
+      "sourceKey": "ordinary:1.0:traps:LocalIncreasedAttackSpeed2",
+      "retired": false
+    },
+    {
+      "id": "m03ne",
+      "sourceKey": "ordinary:1.0:traps:LocalIncreasedAttackSpeed3",
+      "retired": false
+    },
+    {
+      "id": "m03nf",
+      "sourceKey": "ordinary:1.0:traps:LocalIncreasedAttackSpeed4",
+      "retired": false
+    },
+    {
+      "id": "m03ng",
+      "sourceKey": "ordinary:1.0:traps:LocalIncreasedAttackSpeed5",
+      "retired": false
+    },
+    {
+      "id": "m03nh",
+      "sourceKey": "ordinary:1.0:traps:LocalIncreasedCriticalStrikeChance1",
+      "retired": false
+    },
+    {
+      "id": "m03ni",
+      "sourceKey": "ordinary:1.0:traps:LocalIncreasedCriticalStrikeChance2",
+      "retired": false
+    },
+    {
+      "id": "m03nj",
+      "sourceKey": "ordinary:1.0:traps:LocalIncreasedCriticalStrikeChance3",
+      "retired": false
+    },
+    {
+      "id": "m03nk",
+      "sourceKey": "ordinary:1.0:traps:LocalIncreasedCriticalStrikeChance4",
+      "retired": false
+    },
+    {
+      "id": "m03nl",
+      "sourceKey": "ordinary:1.0:traps:LocalIncreasedCriticalStrikeChance5",
+      "retired": false
+    },
+    {
+      "id": "m03nm",
+      "sourceKey": "ordinary:1.0:traps:LocalIncreasedCriticalStrikeChance6",
+      "retired": false
+    },
+    {
+      "id": "m03nn",
+      "sourceKey": "ordinary:1.0:traps:LocalIncreasedPhysicalDamagePercent1",
+      "retired": false
+    },
+    {
+      "id": "m03no",
+      "sourceKey": "ordinary:1.0:traps:LocalIncreasedPhysicalDamagePercent2",
+      "retired": false
+    },
+    {
+      "id": "m03np",
+      "sourceKey": "ordinary:1.0:traps:LocalIncreasedPhysicalDamagePercent3",
+      "retired": false
+    },
+    {
+      "id": "m03nq",
+      "sourceKey": "ordinary:1.0:traps:LocalIncreasedPhysicalDamagePercent4",
+      "retired": false
+    },
+    {
+      "id": "m03nr",
+      "sourceKey": "ordinary:1.0:traps:LocalIncreasedPhysicalDamagePercent5",
+      "retired": false
+    },
+    {
+      "id": "m03ns",
+      "sourceKey": "ordinary:1.0:traps:LocalIncreasedPhysicalDamagePercent6",
+      "retired": false
+    },
+    {
+      "id": "m03nt",
+      "sourceKey": "ordinary:1.0:traps:LocalIncreasedPhysicalDamagePercent7",
+      "retired": false
+    },
+    {
+      "id": "m03nu",
+      "sourceKey": "ordinary:1.0:traps:LocalIncreasedPhysicalDamagePercent8",
+      "retired": false
+    },
+    {
+      "id": "m03nv",
+      "sourceKey": "ordinary:1.0:traps:LocalIncreasedPhysicalDamagePercentAndAccuracyRating1",
+      "retired": false
+    },
+    {
+      "id": "m03nw",
+      "sourceKey": "ordinary:1.0:traps:LocalIncreasedPhysicalDamagePercentAndAccuracyRating2",
+      "retired": false
+    },
+    {
+      "id": "m03nx",
+      "sourceKey": "ordinary:1.0:traps:LocalIncreasedPhysicalDamagePercentAndAccuracyRating3",
+      "retired": false
+    },
+    {
+      "id": "m03ny",
+      "sourceKey": "ordinary:1.0:traps:LocalIncreasedPhysicalDamagePercentAndAccuracyRating4",
+      "retired": false
+    },
+    {
+      "id": "m03nz",
+      "sourceKey": "ordinary:1.0:traps:LocalIncreasedPhysicalDamagePercentAndAccuracyRating5",
+      "retired": false
+    },
+    {
+      "id": "m03o0",
+      "sourceKey": "ordinary:1.0:traps:LocalIncreasedPhysicalDamagePercentAndAccuracyRating6",
+      "retired": false
+    },
+    {
+      "id": "m03o1",
+      "sourceKey": "ordinary:1.0:traps:LocalIncreasedPhysicalDamagePercentAndAccuracyRating7",
+      "retired": false
+    },
+    {
+      "id": "m03o2",
+      "sourceKey": "ordinary:1.0:traps:LocalIncreasedPhysicalDamagePercentAndAccuracyRating8",
+      "retired": false
+    },
+    {
+      "id": "m03o3",
+      "sourceKey": "ordinary:1.0:traps:LocalLightRadiusAndAccuracy1",
+      "retired": false
+    },
+    {
+      "id": "m03o4",
+      "sourceKey": "ordinary:1.0:traps:LocalLightRadiusAndAccuracy2",
+      "retired": false
+    },
+    {
+      "id": "m03o5",
+      "sourceKey": "ordinary:1.0:traps:LocalLightRadiusAndAccuracy3",
+      "retired": false
+    },
+    {
+      "id": "m03o6",
+      "sourceKey": "ordinary:1.0:traps:ManaGainedFromEnemyDeath1",
+      "retired": false
+    },
+    {
+      "id": "m03o7",
+      "sourceKey": "ordinary:1.0:traps:ManaGainedFromEnemyDeath2",
+      "retired": false
+    },
+    {
+      "id": "m03o8",
+      "sourceKey": "ordinary:1.0:traps:ManaGainedFromEnemyDeath3",
+      "retired": false
+    },
+    {
+      "id": "m03o9",
+      "sourceKey": "ordinary:1.0:traps:ManaGainedFromEnemyDeath4",
+      "retired": false
+    },
+    {
+      "id": "m03oa",
+      "sourceKey": "ordinary:1.0:traps:ManaGainedFromEnemyDeath5",
+      "retired": false
+    },
+    {
+      "id": "m03ob",
+      "sourceKey": "ordinary:1.0:traps:ManaGainedFromEnemyDeath6",
+      "retired": false
+    },
+    {
+      "id": "m03oc",
+      "sourceKey": "ordinary:1.0:traps:ManaGainedFromEnemyDeath7",
+      "retired": false
+    },
+    {
+      "id": "m03od",
+      "sourceKey": "ordinary:1.0:traps:ManaGainedFromEnemyDeath8",
+      "retired": false
+    },
+    {
+      "id": "m03oe",
+      "sourceKey": "ordinary:1.0:traps:ManaLeechLocal2",
+      "retired": false
+    },
+    {
+      "id": "m03of",
+      "sourceKey": "ordinary:1.0:traps:ManaLeechLocal3",
+      "retired": false
+    },
+    {
+      "id": "m03og",
+      "sourceKey": "ordinary:1.0:traps:ManaLeechLocal4",
+      "retired": false
+    },
+    {
+      "id": "m03oh",
+      "sourceKey": "ordinary:1.0:traps:ManaLeechLocal5",
+      "retired": false
+    },
+    {
+      "id": "m03oi",
+      "sourceKey": "ordinary:1.0:traps:ReducedLocalAttributeRequirements1",
+      "retired": false
+    },
+    {
+      "id": "m03oj",
+      "sourceKey": "ordinary:1.0:traps:ReducedLocalAttributeRequirements2",
+      "retired": false
+    },
+    {
+      "id": "m03ok",
+      "sourceKey": "ordinary:1.0:traps:ReducedLocalAttributeRequirements3",
+      "retired": false
+    },
+    {
+      "id": "m03ol",
+      "sourceKey": "ordinary:1.0:traps:ReducedLocalAttributeRequirements4",
+      "retired": false
+    },
+    {
+      "id": "m03om",
+      "sourceKey": "ordinary:1.0:traps:ReducedLocalAttributeRequirements5",
+      "retired": false
+    },
+    {
+      "id": "m03on",
+      "sourceKey": "ordinary:1.0:traps:TrapCooldownRecoveryWeapon1",
+      "retired": false
+    },
+    {
+      "id": "m03oo",
+      "sourceKey": "ordinary:1.0:traps:TrapCooldownRecoveryWeapon2",
+      "retired": false
+    },
+    {
+      "id": "m03op",
+      "sourceKey": "ordinary:1.0:traps:TrapCooldownRecoveryWeapon3",
+      "retired": false
+    },
+    {
+      "id": "m03oq",
+      "sourceKey": "ordinary:1.0:traps:TrapGlobalLimit1",
+      "retired": false
+    },
+    {
+      "id": "m03or",
+      "sourceKey": "ordinary:1.0:traps:TrapGlobalLimit2",
+      "retired": false
+    },
+    {
+      "id": "m03os",
+      "sourceKey": "ordinary:1.0:traps:WeaponElementalDamageOnTwohandWeapon1",
+      "retired": false
+    },
+    {
+      "id": "m03ot",
+      "sourceKey": "ordinary:1.0:traps:WeaponElementalDamageOnTwohandWeapon2____",
+      "retired": false
+    },
+    {
+      "id": "m03ou",
+      "sourceKey": "ordinary:1.0:traps:WeaponElementalDamageOnTwohandWeapon3",
+      "retired": false
+    },
+    {
+      "id": "m03ov",
+      "sourceKey": "ordinary:1.0:traps:WeaponElementalDamageOnTwohandWeapon4",
+      "retired": false
+    },
+    {
+      "id": "m03ow",
+      "sourceKey": "ordinary:1.0:traps:WeaponElementalDamageOnTwohandWeapon5",
+      "retired": false
+    },
+    {
+      "id": "m03ox",
+      "sourceKey": "ordinary:1.0:traps:WeaponElementalDamageOnTwohandWeapon6",
+      "retired": false
+    },
+    {
+      "id": "m03oy",
+      "sourceKey": "ordinary:1.0:two-hand-swords:ArmourBreak1",
+      "retired": false
+    },
+    {
+      "id": "m03oz",
+      "sourceKey": "ordinary:1.0:two-hand-swords:ArmourBreak2",
+      "retired": false
+    },
+    {
+      "id": "m03p0",
+      "sourceKey": "ordinary:1.0:two-hand-swords:ChanceForAdditionalFrenzy1",
+      "retired": false
+    },
+    {
+      "id": "m03p1",
+      "sourceKey": "ordinary:1.0:two-hand-swords:DamagingAilmentMagnitude1",
+      "retired": false
+    },
+    {
+      "id": "m03p2",
+      "sourceKey": "ordinary:1.0:two-hand-swords:DamagingAilmentMagnitude2",
+      "retired": false
+    },
+    {
+      "id": "m03p3",
+      "sourceKey": "ordinary:1.0:two-hand-swords:Dexterity1",
+      "retired": false
+    },
+    {
+      "id": "m03p4",
+      "sourceKey": "ordinary:1.0:two-hand-swords:Dexterity2",
+      "retired": false
+    },
+    {
+      "id": "m03p5",
+      "sourceKey": "ordinary:1.0:two-hand-swords:Dexterity3",
+      "retired": false
+    },
+    {
+      "id": "m03p6",
+      "sourceKey": "ordinary:1.0:two-hand-swords:Dexterity4",
+      "retired": false
+    },
+    {
+      "id": "m03p7",
+      "sourceKey": "ordinary:1.0:two-hand-swords:Dexterity5",
+      "retired": false
+    },
+    {
+      "id": "m03p8",
+      "sourceKey": "ordinary:1.0:two-hand-swords:Dexterity6",
+      "retired": false
+    },
+    {
+      "id": "m03p9",
+      "sourceKey": "ordinary:1.0:two-hand-swords:Dexterity7",
+      "retired": false
+    },
+    {
+      "id": "m03pa",
+      "sourceKey": "ordinary:1.0:two-hand-swords:Dexterity8",
+      "retired": false
+    },
+    {
+      "id": "m03pb",
+      "sourceKey": "ordinary:1.0:two-hand-swords:GlobalMeleeSkillGemLevelTwoHandWeapon2",
+      "retired": false
+    },
+    {
+      "id": "m03pc",
+      "sourceKey": "ordinary:1.0:two-hand-swords:GlobalMeleeSkillGemLevelTwoHandWeapon3",
+      "retired": false
+    },
+    {
+      "id": "m03pd",
+      "sourceKey": "ordinary:1.0:two-hand-swords:GlobalMeleeSkillGemLevelTwoHandWeapon4",
+      "retired": false
+    },
+    {
+      "id": "m03pe",
+      "sourceKey": "ordinary:1.0:two-hand-swords:GlobalMeleeSkillGemLevelTwoHandWeapon5",
+      "retired": false
+    },
+    {
+      "id": "m03pf",
+      "sourceKey": "ordinary:1.0:two-hand-swords:GloryOnKill1",
+      "retired": false
+    },
+    {
+      "id": "m03pg",
+      "sourceKey": "ordinary:1.0:two-hand-swords:GloryOnKill2",
+      "retired": false
+    },
+    {
+      "id": "m03ph",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LifeGainPerTargetLocal1",
+      "retired": false
+    },
+    {
+      "id": "m03pi",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LifeGainPerTargetLocal2",
+      "retired": false
+    },
+    {
+      "id": "m03pj",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LifeGainPerTargetLocal3",
+      "retired": false
+    },
+    {
+      "id": "m03pk",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LifeGainPerTargetLocal4",
+      "retired": false
+    },
+    {
+      "id": "m03pl",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LifeGainedFromEnemyDeath1",
+      "retired": false
+    },
+    {
+      "id": "m03pm",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LifeGainedFromEnemyDeath2",
+      "retired": false
+    },
+    {
+      "id": "m03pn",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LifeGainedFromEnemyDeath3",
+      "retired": false
+    },
+    {
+      "id": "m03po",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LifeGainedFromEnemyDeath4",
+      "retired": false
+    },
+    {
+      "id": "m03pp",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LifeGainedFromEnemyDeath5",
+      "retired": false
+    },
+    {
+      "id": "m03pq",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LifeGainedFromEnemyDeath6",
+      "retired": false
+    },
+    {
+      "id": "m03pr",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LifeGainedFromEnemyDeath7",
+      "retired": false
+    },
+    {
+      "id": "m03ps",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LifeGainedFromEnemyDeath8",
+      "retired": false
+    },
+    {
+      "id": "m03pt",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LifeLeechLocal2",
+      "retired": false
+    },
+    {
+      "id": "m03pu",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LifeLeechLocal3",
+      "retired": false
+    },
+    {
+      "id": "m03pv",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LifeLeechLocal4",
+      "retired": false
+    },
+    {
+      "id": "m03pw",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LifeLeechLocal5",
+      "retired": false
+    },
+    {
+      "id": "m03px",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalAddedColdDamageTwoHand1",
+      "retired": false
+    },
+    {
+      "id": "m03py",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalAddedColdDamageTwoHand10",
+      "retired": false
+    },
+    {
+      "id": "m03pz",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalAddedColdDamageTwoHand2",
+      "retired": false
+    },
+    {
+      "id": "m03q0",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalAddedColdDamageTwoHand3",
+      "retired": false
+    },
+    {
+      "id": "m03q1",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalAddedColdDamageTwoHand4",
+      "retired": false
+    },
+    {
+      "id": "m03q2",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalAddedColdDamageTwoHand5",
+      "retired": false
+    },
+    {
+      "id": "m03q3",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalAddedColdDamageTwoHand6",
+      "retired": false
+    },
+    {
+      "id": "m03q4",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalAddedColdDamageTwoHand7",
+      "retired": false
+    },
+    {
+      "id": "m03q5",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalAddedColdDamageTwoHand8",
+      "retired": false
+    },
+    {
+      "id": "m03q6",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalAddedColdDamageTwoHand9",
+      "retired": false
+    },
+    {
+      "id": "m03q7",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalAddedFireDamageTwoHand1",
+      "retired": false
+    },
+    {
+      "id": "m03q8",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalAddedFireDamageTwoHand10",
+      "retired": false
+    },
+    {
+      "id": "m03q9",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalAddedFireDamageTwoHand2",
+      "retired": false
+    },
+    {
+      "id": "m03qa",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalAddedFireDamageTwoHand3",
+      "retired": false
+    },
+    {
+      "id": "m03qb",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalAddedFireDamageTwoHand4",
+      "retired": false
+    },
+    {
+      "id": "m03qc",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalAddedFireDamageTwoHand5",
+      "retired": false
+    },
+    {
+      "id": "m03qd",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalAddedFireDamageTwoHand6",
+      "retired": false
+    },
+    {
+      "id": "m03qe",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalAddedFireDamageTwoHand7",
+      "retired": false
+    },
+    {
+      "id": "m03qf",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalAddedFireDamageTwoHand8_",
+      "retired": false
+    },
+    {
+      "id": "m03qg",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalAddedFireDamageTwoHand9",
+      "retired": false
+    },
+    {
+      "id": "m03qh",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalAddedLightningDamageTwoHand10",
+      "retired": false
+    },
+    {
+      "id": "m03qi",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalAddedLightningDamageTwoHand1_",
+      "retired": false
+    },
+    {
+      "id": "m03qj",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalAddedLightningDamageTwoHand2",
+      "retired": false
+    },
+    {
+      "id": "m03qk",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalAddedLightningDamageTwoHand3",
+      "retired": false
+    },
+    {
+      "id": "m03ql",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalAddedLightningDamageTwoHand4",
+      "retired": false
+    },
+    {
+      "id": "m03qm",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalAddedLightningDamageTwoHand5",
+      "retired": false
+    },
+    {
+      "id": "m03qn",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalAddedLightningDamageTwoHand6",
+      "retired": false
+    },
+    {
+      "id": "m03qo",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalAddedLightningDamageTwoHand7",
+      "retired": false
+    },
+    {
+      "id": "m03qp",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalAddedLightningDamageTwoHand8",
+      "retired": false
+    },
+    {
+      "id": "m03qq",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalAddedLightningDamageTwoHand9",
+      "retired": false
+    },
+    {
+      "id": "m03qr",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalAddedPhysicalDamageTwoHand1",
+      "retired": false
+    },
+    {
+      "id": "m03qs",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalAddedPhysicalDamageTwoHand2",
+      "retired": false
+    },
+    {
+      "id": "m03qt",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalAddedPhysicalDamageTwoHand3",
+      "retired": false
+    },
+    {
+      "id": "m03qu",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalAddedPhysicalDamageTwoHand4",
+      "retired": false
+    },
+    {
+      "id": "m03qv",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalAddedPhysicalDamageTwoHand5",
+      "retired": false
+    },
+    {
+      "id": "m03qw",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalAddedPhysicalDamageTwoHand6",
+      "retired": false
+    },
+    {
+      "id": "m03qx",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalAddedPhysicalDamageTwoHand7",
+      "retired": false
+    },
+    {
+      "id": "m03qy",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalAddedPhysicalDamageTwoHand8",
+      "retired": false
+    },
+    {
+      "id": "m03qz",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalAddedPhysicalDamageTwoHand9",
+      "retired": false
+    },
+    {
+      "id": "m03r0",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalCriticalMultiplier1",
+      "retired": false
+    },
+    {
+      "id": "m03r1",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalCriticalMultiplier2",
+      "retired": false
+    },
+    {
+      "id": "m03r2",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalCriticalMultiplier3",
+      "retired": false
+    },
+    {
+      "id": "m03r3",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalCriticalMultiplier4",
+      "retired": false
+    },
+    {
+      "id": "m03r4",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalCriticalMultiplier5",
+      "retired": false
+    },
+    {
+      "id": "m03r5",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalCriticalMultiplier6",
+      "retired": false
+    },
+    {
+      "id": "m03r6",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalIncreasedAccuracy1",
+      "retired": false
+    },
+    {
+      "id": "m03r7",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalIncreasedAccuracy2",
+      "retired": false
+    },
+    {
+      "id": "m03r8",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalIncreasedAccuracy3",
+      "retired": false
+    },
+    {
+      "id": "m03r9",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalIncreasedAccuracy4",
+      "retired": false
+    },
+    {
+      "id": "m03ra",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalIncreasedAccuracy5",
+      "retired": false
+    },
+    {
+      "id": "m03rb",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalIncreasedAccuracy6",
+      "retired": false
+    },
+    {
+      "id": "m03rc",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalIncreasedAccuracy7",
+      "retired": false
+    },
+    {
+      "id": "m03rd",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalIncreasedAccuracy8",
+      "retired": false
+    },
+    {
+      "id": "m03re",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalIncreasedAccuracy9_",
+      "retired": false
+    },
+    {
+      "id": "m03rf",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalIncreasedAttackSpeed1",
+      "retired": false
+    },
+    {
+      "id": "m03rg",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalIncreasedAttackSpeed2",
+      "retired": false
+    },
+    {
+      "id": "m03rh",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalIncreasedAttackSpeed3",
+      "retired": false
+    },
+    {
+      "id": "m03ri",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalIncreasedAttackSpeed4",
+      "retired": false
+    },
+    {
+      "id": "m03rj",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalIncreasedAttackSpeed5",
+      "retired": false
+    },
+    {
+      "id": "m03rk",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalIncreasedAttackSpeed6",
+      "retired": false
+    },
+    {
+      "id": "m03rl",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalIncreasedAttackSpeed7",
+      "retired": false
+    },
+    {
+      "id": "m03rm",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalIncreasedAttackSpeed8",
+      "retired": false
+    },
+    {
+      "id": "m03rn",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalIncreasedCriticalStrikeChance1",
+      "retired": false
+    },
+    {
+      "id": "m03ro",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalIncreasedCriticalStrikeChance2",
+      "retired": false
+    },
+    {
+      "id": "m03rp",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalIncreasedCriticalStrikeChance3",
+      "retired": false
+    },
+    {
+      "id": "m03rq",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalIncreasedCriticalStrikeChance4",
+      "retired": false
+    },
+    {
+      "id": "m03rr",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalIncreasedCriticalStrikeChance5",
+      "retired": false
+    },
+    {
+      "id": "m03rs",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalIncreasedCriticalStrikeChance6",
+      "retired": false
+    },
+    {
+      "id": "m03rt",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercent1",
+      "retired": false
+    },
+    {
+      "id": "m03ru",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercent2",
+      "retired": false
+    },
+    {
+      "id": "m03rv",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercent3",
+      "retired": false
+    },
+    {
+      "id": "m03rw",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercent4",
+      "retired": false
+    },
+    {
+      "id": "m03rx",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercent5",
+      "retired": false
+    },
+    {
+      "id": "m03ry",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercent6",
+      "retired": false
+    },
+    {
+      "id": "m03rz",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercent7",
+      "retired": false
+    },
+    {
+      "id": "m03s0",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercent8",
+      "retired": false
+    },
+    {
+      "id": "m03s1",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercentAndAccuracyRating1",
+      "retired": false
+    },
+    {
+      "id": "m03s2",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercentAndAccuracyRating2",
+      "retired": false
+    },
+    {
+      "id": "m03s3",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercentAndAccuracyRating3",
+      "retired": false
+    },
+    {
+      "id": "m03s4",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercentAndAccuracyRating4",
+      "retired": false
+    },
+    {
+      "id": "m03s5",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercentAndAccuracyRating5",
+      "retired": false
+    },
+    {
+      "id": "m03s6",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercentAndAccuracyRating6",
+      "retired": false
+    },
+    {
+      "id": "m03s7",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercentAndAccuracyRating7",
+      "retired": false
+    },
+    {
+      "id": "m03s8",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercentAndAccuracyRating8",
+      "retired": false
+    },
+    {
+      "id": "m03s9",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalLightRadiusAndAccuracy1",
+      "retired": false
+    },
+    {
+      "id": "m03sa",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalLightRadiusAndAccuracy2",
+      "retired": false
+    },
+    {
+      "id": "m03sb",
+      "sourceKey": "ordinary:1.0:two-hand-swords:LocalLightRadiusAndAccuracy3",
+      "retired": false
+    },
+    {
+      "id": "m03sc",
+      "sourceKey": "ordinary:1.0:two-hand-swords:ManaGainedFromEnemyDeath1",
+      "retired": false
+    },
+    {
+      "id": "m03sd",
+      "sourceKey": "ordinary:1.0:two-hand-swords:ManaGainedFromEnemyDeath2",
+      "retired": false
+    },
+    {
+      "id": "m03se",
+      "sourceKey": "ordinary:1.0:two-hand-swords:ManaGainedFromEnemyDeath3",
+      "retired": false
+    },
+    {
+      "id": "m03sf",
+      "sourceKey": "ordinary:1.0:two-hand-swords:ManaGainedFromEnemyDeath4",
+      "retired": false
+    },
+    {
+      "id": "m03sg",
+      "sourceKey": "ordinary:1.0:two-hand-swords:ManaGainedFromEnemyDeath5",
+      "retired": false
+    },
+    {
+      "id": "m03sh",
+      "sourceKey": "ordinary:1.0:two-hand-swords:ManaGainedFromEnemyDeath6",
+      "retired": false
+    },
+    {
+      "id": "m03si",
+      "sourceKey": "ordinary:1.0:two-hand-swords:ManaGainedFromEnemyDeath7",
+      "retired": false
+    },
+    {
+      "id": "m03sj",
+      "sourceKey": "ordinary:1.0:two-hand-swords:ManaGainedFromEnemyDeath8",
+      "retired": false
+    },
+    {
+      "id": "m03sk",
+      "sourceKey": "ordinary:1.0:two-hand-swords:ManaLeechLocal2",
+      "retired": false
+    },
+    {
+      "id": "m03sl",
+      "sourceKey": "ordinary:1.0:two-hand-swords:ManaLeechLocal3",
+      "retired": false
+    },
+    {
+      "id": "m03sm",
+      "sourceKey": "ordinary:1.0:two-hand-swords:ManaLeechLocal4",
+      "retired": false
+    },
+    {
+      "id": "m03sn",
+      "sourceKey": "ordinary:1.0:two-hand-swords:ManaLeechLocal5",
+      "retired": false
+    },
+    {
+      "id": "m03so",
+      "sourceKey": "ordinary:1.0:two-hand-swords:MaximumRageTwoHand1",
+      "retired": false
+    },
+    {
+      "id": "m03sp",
+      "sourceKey": "ordinary:1.0:two-hand-swords:MaximumRageTwoHand2",
+      "retired": false
+    },
+    {
+      "id": "m03sq",
+      "sourceKey": "ordinary:1.0:two-hand-swords:ReducedLocalAttributeRequirements1",
+      "retired": false
+    },
+    {
+      "id": "m03sr",
+      "sourceKey": "ordinary:1.0:two-hand-swords:ReducedLocalAttributeRequirements2",
+      "retired": false
+    },
+    {
+      "id": "m03ss",
+      "sourceKey": "ordinary:1.0:two-hand-swords:ReducedLocalAttributeRequirements3",
+      "retired": false
+    },
+    {
+      "id": "m03st",
+      "sourceKey": "ordinary:1.0:two-hand-swords:ReducedLocalAttributeRequirements4",
+      "retired": false
+    },
+    {
+      "id": "m03su",
+      "sourceKey": "ordinary:1.0:two-hand-swords:ReducedLocalAttributeRequirements5",
+      "retired": false
+    },
+    {
+      "id": "m03sv",
+      "sourceKey": "ordinary:1.0:two-hand-swords:Strength1",
+      "retired": false
+    },
+    {
+      "id": "m03sw",
+      "sourceKey": "ordinary:1.0:two-hand-swords:Strength2",
+      "retired": false
+    },
+    {
+      "id": "m03sx",
+      "sourceKey": "ordinary:1.0:two-hand-swords:Strength3",
+      "retired": false
+    },
+    {
+      "id": "m03sy",
+      "sourceKey": "ordinary:1.0:two-hand-swords:Strength4",
+      "retired": false
+    },
+    {
+      "id": "m03sz",
+      "sourceKey": "ordinary:1.0:two-hand-swords:Strength5",
+      "retired": false
+    },
+    {
+      "id": "m03t0",
+      "sourceKey": "ordinary:1.0:two-hand-swords:Strength6",
+      "retired": false
+    },
+    {
+      "id": "m03t1",
+      "sourceKey": "ordinary:1.0:two-hand-swords:Strength7",
+      "retired": false
+    },
+    {
+      "id": "m03t2",
+      "sourceKey": "ordinary:1.0:two-hand-swords:Strength8",
+      "retired": false
+    },
+    {
+      "id": "m03t3",
+      "sourceKey": "ordinary:1.0:two-hand-swords:StunDamageIncrease1",
+      "retired": false
+    },
+    {
+      "id": "m03t4",
+      "sourceKey": "ordinary:1.0:two-hand-swords:StunDamageIncrease2",
+      "retired": false
+    },
+    {
+      "id": "m03t5",
+      "sourceKey": "ordinary:1.0:two-hand-swords:StunDamageIncrease3",
+      "retired": false
+    },
+    {
+      "id": "m03t6",
+      "sourceKey": "ordinary:1.0:two-hand-swords:StunDamageIncrease4",
+      "retired": false
+    },
+    {
+      "id": "m03t7",
+      "sourceKey": "ordinary:1.0:two-hand-swords:StunDamageIncrease5",
+      "retired": false
+    },
+    {
+      "id": "m03t8",
+      "sourceKey": "ordinary:1.0:two-hand-swords:StunDamageIncrease6",
+      "retired": false
+    },
+    {
+      "id": "m03t9",
+      "sourceKey": "ordinary:1.0:two-hand-swords:WeaponElementalDamageOnTwohandWeapon1",
+      "retired": false
+    },
+    {
+      "id": "m03ta",
+      "sourceKey": "ordinary:1.0:two-hand-swords:WeaponElementalDamageOnTwohandWeapon2____",
+      "retired": false
+    },
+    {
+      "id": "m03tb",
+      "sourceKey": "ordinary:1.0:two-hand-swords:WeaponElementalDamageOnTwohandWeapon3",
+      "retired": false
+    },
+    {
+      "id": "m03tc",
+      "sourceKey": "ordinary:1.0:two-hand-swords:WeaponElementalDamageOnTwohandWeapon4",
+      "retired": false
+    },
+    {
+      "id": "m03td",
+      "sourceKey": "ordinary:1.0:two-hand-swords:WeaponElementalDamageOnTwohandWeapon5",
+      "retired": false
+    },
+    {
+      "id": "m03te",
+      "sourceKey": "ordinary:1.0:two-hand-swords:WeaponElementalDamageOnTwohandWeapon6",
+      "retired": false
     }
   ]
 }

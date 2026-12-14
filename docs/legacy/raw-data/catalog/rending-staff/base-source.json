@@ -1,0 +1,228 @@
+{
+  "localized": {
+    "en": {
+      "fields": {
+        "DropLevel": "33",
+        "BaseType": "Rending Staff",
+        "Class": "Staves",
+        "Flags": "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge",
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7",
+        "Tags": "no_fire_spell_mods, no_cold_spell_mods, no_lightning_spell_mods, no_physical_spell_mods, chaos_implicit_skill, staff, twohand",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Staves/Basetypes/Staff07",
+        "Base.base_level": "1",
+        "Base.tag": "default, staff, twohand",
+        "client.RenderItem": ",",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Weapon",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100 2:5:100"
+      },
+      "name": "Rending Staff",
+      "requirements": "Requires: Level 33, 60 Int",
+      "properties": [
+        "Staves",
+        "Grants Skill: Soulrend"
+      ],
+      "sha256": "bd1adc936ea7b0efaaa8d936ec195b6b7dfde7849bb357299b7379ad57eecbea",
+      "url": "https://poe2db.tw/us/Rending_Staff"
+    },
+    "ko": {
+      "fields": {
+        "DropLevel": "33",
+        "BaseType": "분리 지팡이",
+        "Class": "지팡이",
+        "Flags": "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge",
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7",
+        "Tags": "no_fire_spell_mods, no_cold_spell_mods, no_lightning_spell_mods, no_physical_spell_mods, chaos_implicit_skill, staff, twohand",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Staves/Basetypes/Staff07",
+        "Base.base_level": "1",
+        "Base.tag": "default, staff, twohand",
+        "client.RenderItem": ",",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Weapon",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100 2:5:100"
+      },
+      "name": "분리 지팡이",
+      "requirements": "요구 사항: 레벨 33, 60 지능",
+      "properties": [
+        "지팡이",
+        "스킬 부여: 영혼 분리"
+      ],
+      "sha256": "c96d33cbfd644e47ce917c5caa9d1c5beeecb6ce3c97d465e4c65dfd7fd7c57a",
+      "url": "https://poe2db.tw/kr/Rending_Staff"
+    },
+    "zh-CN": {
+      "fields": {
+        "DropLevel": "33",
+        "BaseType": "撕裂长杖",
+        "Class": "长杖",
+        "Flags": "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge",
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7",
+        "Tags": "no_fire_spell_mods, no_cold_spell_mods, no_lightning_spell_mods, no_physical_spell_mods, chaos_implicit_skill, staff, twohand",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Staves/Basetypes/Staff07",
+        "Base.base_level": "1",
+        "Base.tag": "default, staff, twohand",
+        "client.RenderItem": ",",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Weapon",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100 2:5:100"
+      },
+      "name": "撕裂长杖",
+      "requirements": "需求： 等级 33, 60 智慧",
+      "properties": [
+        "长杖",
+        "获得技能: 裂魂术"
+      ],
+      "sha256": "e255a02de94c398d743ec4898f65159a642cdf3cdf626e776ff24950ae02f312",
+      "url": "https://poe2db.tw/cn/Rending_Staff"
+    },
+    "zh-TW": {
+      "fields": {
+        "DropLevel": "33",
+        "BaseType": "撕裂長杖",
+        "Class": "長杖",
+        "Flags": "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge",
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7",
+        "Tags": "no_fire_spell_mods, no_cold_spell_mods, no_lightning_spell_mods, no_physical_spell_mods, chaos_implicit_skill, staff, twohand",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Staves/Basetypes/Staff07",
+        "Base.base_level": "1",
+        "Base.tag": "default, staff, twohand",
+        "client.RenderItem": ",",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Weapon",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100 2:5:100"
+      },
+      "name": "撕裂長杖",
+      "requirements": "需求: 等級 33, 60 智慧",
+      "properties": [
+        "長杖",
+        "賦予技能: 靈體撕裂"
+      ],
+      "sha256": "ddeafe2913f8553ac3682643233e466f61df6575cdeee11e3e628068450e1743",
+      "url": "https://poe2db.tw/tw/Rending_Staff"
+    },
+    "ja": {
+      "fields": {
+        "DropLevel": "33",
+        "BaseType": "裂断のスタッフ",
+        "Class": "スタッフ",
+        "Flags": "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge",
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7",
+        "Tags": "no_fire_spell_mods, no_cold_spell_mods, no_lightning_spell_mods, no_physical_spell_mods, chaos_implicit_skill, staff, twohand",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Staves/Basetypes/Staff07",
+        "Base.base_level": "1",
+        "Base.tag": "default, staff, twohand",
+        "client.RenderItem": ",",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Weapon",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100 2:5:100"
+      },
+      "name": "裂断のスタッフ",
+      "requirements": "装備条件： レベル 33, 60 知性",
+      "properties": [
+        "スタッフ",
+        "スキルを付与: ソウルレンド"
+      ],
+      "sha256": "ae35a27d4da5a68137c1a9569b87b0dc5fa1062f3ec65b78a6769e0493a38ad3",
+      "url": "https://poe2db.tw/jp/Rending_Staff"
+    },
+    "es": {
+      "fields": {
+        "DropLevel": "33",
+        "BaseType": "Báculo desgarrador",
+        "Class": "Báculos",
+        "Flags": "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge",
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7",
+        "Tags": "no_fire_spell_mods, no_cold_spell_mods, no_lightning_spell_mods, no_physical_spell_mods, chaos_implicit_skill, staff, twohand",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Staves/Basetypes/Staff07",
+        "Base.base_level": "1",
+        "Base.tag": "default, staff, twohand",
+        "client.RenderItem": ",",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Weapon",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100 2:5:100"
+      },
+      "name": "Báculo desgarrador",
+      "requirements": "Requiere: Nivel 33, 60 Int",
+      "properties": [
+        "Báculos",
+        "Otorga la habilidad: Desgarrador de almas"
+      ],
+      "sha256": "2bb03d006b926521c9e4e1eea70c754a24715f9694dd1ab7ec909280f99f7031",
+      "url": "https://poe2db.tw/sp/Rending_Staff"
+    },
+    "ru": {
+      "fields": {
+        "DropLevel": "33",
+        "BaseType": "Раздирающий посох",
+        "Class": "Посохи",
+        "Flags": "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge",
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7",
+        "Tags": "no_fire_spell_mods, no_cold_spell_mods, no_lightning_spell_mods, no_physical_spell_mods, chaos_implicit_skill, staff, twohand",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Staves/Basetypes/Staff07",
+        "Base.base_level": "1",
+        "Base.tag": "default, staff, twohand",
+        "client.RenderItem": ",",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Weapon",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100 2:5:100"
+      },
+      "name": "Раздирающий посох",
+      "requirements": "Требуется: Уровень 33, 60 Инт.",
+      "properties": [
+        "Посохи",
+        "Дарует умение: Разрыв души"
+      ],
+      "sha256": "ab04a1bf84e47a6ef88d25d9b8da9818cbcdc79a95a6e8a3b7af29a0db26bceb",
+      "url": "https://poe2db.tw/ru/Rending_Staff"
+    },
+    "th": {
+      "fields": {
+        "DropLevel": "33",
+        "BaseType": "Rending Staff",
+        "Class": "ไม้พลอง",
+        "Flags": "CanHaveInfluence, CanBeCorrupted, CanBeDoubleCorrupted, CanHaveIncubators, CanHaveAspects, CanHaveVeiledMods, CanScourge",
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7",
+        "Tags": "no_fire_spell_mods, no_cold_spell_mods, no_lightning_spell_mods, no_physical_spell_mods, chaos_implicit_skill, staff, twohand",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Staves/Basetypes/Staff07",
+        "Base.base_level": "1",
+        "Base.tag": "default, staff, twohand",
+        "client.RenderItem": ",",
+        "Mods.stat_description_list": "Data/StatDescriptions/stat_descriptions.csd",
+        "Mods.mod_stat_description_list": "Data/StatDescriptions/advanced_mod_stat_descriptions.csd",
+        "Mods.enable_rarity": "normal, magic, rare, unique",
+        "Mods.inventory_type": "Weapon",
+        "Quality.max_quality": "20",
+        "Sockets.socket_info": "1:5:100 2:5:100"
+      },
+      "name": "Rending Staff",
+      "requirements": "ต้องการ: เลเวล 33, 60 Int",
+      "properties": [
+        "ไม้พลอง",
+        "ให้สกิล: {ฉีกวิญญาณ}"
+      ],
+      "sha256": "5467f71c7d406fdbd7a6c578d7256aacdb75fc28d43a6cddbe58975d34c187dd",
+      "url": "https://poe2db.tw/th/Rending_Staff"
+    }
+  }
+}

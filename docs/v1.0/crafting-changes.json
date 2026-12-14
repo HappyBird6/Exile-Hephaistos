@@ -224,7 +224,11 @@
     "one-hand-maces",
     "two-hand-maces",
     "quarterstaves",
-    "spears"
+    "spears",
+    "one-hand-swords",
+    "two-hand-swords",
+    "daggers",
+    "traps"
   ],
   "pendingCurrencyIds": [
     "CELESTIAL_ALLOY",

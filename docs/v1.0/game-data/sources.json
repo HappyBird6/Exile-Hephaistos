@@ -4,5 +4,140 @@
   },
   "v1.0-staff-calculator": {
     "url": "https://poe2db.tw/us/Staves#ModifiersCalc"
+  },
+  "v1.0-granted-skill-parry-ja": {
+    "url": "https://poe2db.tw/jp/Parry",
+    "sha256": "f8e07d678b2a900cd94ff5a19eab9edf43db010bc772f9d2cbfde56f6504e5ba"
+  },
+  "v1.0-granted-skill-parry-es": {
+    "url": "https://poe2db.tw/sp/Parry",
+    "sha256": "541a9fac8897e07ecd9c3406acfc97518b5198c7504fb6a3cfa2931bcadd8764"
+  },
+  "v1.0-granted-skill-parry-ru": {
+    "url": "https://poe2db.tw/ru/Parry",
+    "sha256": "4cdc2f90bbc3c0cbf9d70ee6a70c2d9c7a0c8897a5a72cc28a0ca2d8f882e7f6"
+  },
+  "v1.0-granted-skill-parry-th": {
+    "url": "https://poe2db.tw/th/Parry",
+    "sha256": "43af3ccf823245d515b00267c741c662f343d9d7a7b812fae29c1bba6d3be917"
+  },
+  "v1.0-broadsword": {
+    "url": "https://poe2db.tw/us/Broadsword"
+  },
+  "v1.0-one-hand-swords-calculator": {
+    "url": "https://poe2db.tw/us/One_Hand_Swords#ModifiersCalc"
+  },
+  "v1.0-falchion": {
+    "url": "https://poe2db.tw/us/Falchion"
+  },
+  "v1.0-kopis": {
+    "url": "https://poe2db.tw/us/Kopis"
+  },
+  "v1.0-machete": {
+    "url": "https://poe2db.tw/us/Machete"
+  },
+  "v1.0-sabre": {
+    "url": "https://poe2db.tw/us/Sabre"
+  },
+  "v1.0-scimitar": {
+    "url": "https://poe2db.tw/us/Scimitar"
+  },
+  "v1.0-shortsword": {
+    "url": "https://poe2db.tw/us/Shortsword"
+  },
+  "v1.0-slaughter-blade": {
+    "url": "https://poe2db.tw/us/Slaughter_Blade"
+  },
+  "v1.0-arced-blade": {
+    "url": "https://poe2db.tw/us/Arced_Blade"
+  },
+  "v1.0-two-hand-swords-calculator": {
+    "url": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc"
+  },
+  "v1.0-arming-longsword": {
+    "url": "https://poe2db.tw/us/Arming_Longsword"
+  },
+  "v1.0-balanced-longsword": {
+    "url": "https://poe2db.tw/us/Balanced_Longsword"
+  },
+  "v1.0-bastard-sword": {
+    "url": "https://poe2db.tw/us/Bastard_Sword"
+  },
+  "v1.0-corroded-longsword": {
+    "url": "https://poe2db.tw/us/Corroded_Longsword"
+  },
+  "v1.0-flourished-longsword": {
+    "url": "https://poe2db.tw/us/Flourished_Longsword"
+  },
+  "v1.0-lithe-blade": {
+    "url": "https://poe2db.tw/us/Lithe_Blade"
+  },
+  "v1.0-glass-shank": {
+    "url": "https://poe2db.tw/us/Glass_Shank"
+  },
+  "v1.0-daggers-calculator": {
+    "url": "https://poe2db.tw/us/Daggers#ModifiersCalc"
+  },
+  "v1.0-honed-dagger": {
+    "url": "https://poe2db.tw/us/Honed_Dagger"
+  },
+  "v1.0-parrying-dagger": {
+    "url": "https://poe2db.tw/us/Parrying_Dagger"
+  },
+  "v1.0-simple-dagger": {
+    "url": "https://poe2db.tw/us/Simple_Dagger"
+  },
+  "v1.0-granted-skill-shrapnel_trap-ja": {
+    "url": "https://poe2db.tw/jp/Shrapnel_Trap",
+    "sha256": "005025e384e91e81e65f9bc3e8841377493896acec33692600a426d8425a28fb"
+  },
+  "v1.0-granted-skill-release_toxins-ja": {
+    "url": "https://poe2db.tw/jp/Amphora_Trap",
+    "sha256": "2ea985c5d5fe88858f9e0ad3f59a68659f02cdd313be4ffb3526b377973e6806"
+  },
+  "v1.0-granted-skill-shrapnel_trap-es": {
+    "url": "https://poe2db.tw/sp/Shrapnel_Trap",
+    "sha256": "fe3ac66f06766e91940fe2f370d735a4d08cfa5448a0b32bd25bb9d25c624c63"
+  },
+  "v1.0-granted-skill-release_toxins-es": {
+    "url": "https://poe2db.tw/sp/Amphora_Trap",
+    "sha256": "cf2fa541ab4814245c8de5337b1e4ff51f593aed41bcb1eafae69570fdda57e8"
+  },
+  "v1.0-granted-skill-shrapnel_trap-ru": {
+    "url": "https://poe2db.tw/ru/Shrapnel_Trap",
+    "sha256": "ea1a72ab3e469966bbf685639f01a92b10f2023438e0b6ae3773086b2ab1a67e"
+  },
+  "v1.0-granted-skill-release_toxins-ru": {
+    "url": "https://poe2db.tw/ru/Amphora_Trap",
+    "sha256": "78356e48cf4be7ee61b1342ff8bba7c777f628de8c143d7c2e5f3bdb116dcb44"
+  },
+  "v1.0-granted-skill-shrapnel_trap-th": {
+    "url": "https://poe2db.tw/th/Shrapnel_Trap",
+    "sha256": "e9d1b12fc2e1ba8bbd3962a34b4b4f49aa19f60ba90967b0de2ec1692f092f13"
+  },
+  "v1.0-granted-skill-release_toxins-th": {
+    "url": "https://poe2db.tw/th/Amphora_Trap",
+    "sha256": "d942a01ff2b0fd0339ecf09e0be5fb03413f2c02e62d0877df6d7e32d38003d0"
+  },
+  "v1.0-amphora-trap": {
+    "url": "https://poe2db.tw/us/Amphora_Trap"
+  },
+  "v1.0-traps-calculator": {
+    "url": "https://poe2db.tw/us/Traps#ModifiersCalc"
+  },
+  "v1.0-basket-trap": {
+    "url": "https://poe2db.tw/us/Basket_Trap"
+  },
+  "v1.0-bladed-trap": {
+    "url": "https://poe2db.tw/us/Bladed_Trap"
+  },
+  "v1.0-clay-trap": {
+    "url": "https://poe2db.tw/us/Clay_Trap"
+  },
+  "v1.0-lethal-trap": {
+    "url": "https://poe2db.tw/us/Lethal_Trap"
+  },
+  "v1.0-urn-trap": {
+    "url": "https://poe2db.tw/us/Urn_Trap"
   }
 }

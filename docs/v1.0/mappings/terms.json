@@ -6292,6 +6292,131 @@
       "id": "n00yy",
       "sourceKey": "Rending_Staff",
       "retired": false
+    },
+    {
+      "id": "n00yz",
+      "sourceKey": "Amphora_Trap",
+      "retired": false
+    },
+    {
+      "id": "n00z0",
+      "sourceKey": "Arced_Blade",
+      "retired": false
+    },
+    {
+      "id": "n00z1",
+      "sourceKey": "Arming_Longsword",
+      "retired": false
+    },
+    {
+      "id": "n00z2",
+      "sourceKey": "Balanced_Longsword",
+      "retired": false
+    },
+    {
+      "id": "n00z3",
+      "sourceKey": "Basket_Trap",
+      "retired": false
+    },
+    {
+      "id": "n00z4",
+      "sourceKey": "Bastard_Sword",
+      "retired": false
+    },
+    {
+      "id": "n00z5",
+      "sourceKey": "Bladed_Trap",
+      "retired": false
+    },
+    {
+      "id": "n00z6",
+      "sourceKey": "Broadsword",
+      "retired": false
+    },
+    {
+      "id": "n00z7",
+      "sourceKey": "Clay_Trap",
+      "retired": false
+    },
+    {
+      "id": "n00z8",
+      "sourceKey": "Corroded_Longsword",
+      "retired": false
+    },
+    {
+      "id": "n00z9",
+      "sourceKey": "Falchion",
+      "retired": false
+    },
+    {
+      "id": "n00za",
+      "sourceKey": "Flourished_Longsword",
+      "retired": false
+    },
+    {
+      "id": "n00zb",
+      "sourceKey": "Glass_Shank",
+      "retired": false
+    },
+    {
+      "id": "n00zc",
+      "sourceKey": "Honed_Dagger",
+      "retired": false
+    },
+    {
+      "id": "n00zd",
+      "sourceKey": "Kopis",
+      "retired": false
+    },
+    {
+      "id": "n00ze",
+      "sourceKey": "Lethal_Trap",
+      "retired": false
+    },
+    {
+      "id": "n00zf",
+      "sourceKey": "Lithe_Blade",
+      "retired": false
+    },
+    {
+      "id": "n00zg",
+      "sourceKey": "Machete",
+      "retired": false
+    },
+    {
+      "id": "n00zh",
+      "sourceKey": "Parrying_Dagger",
+      "retired": false
+    },
+    {
+      "id": "n00zi",
+      "sourceKey": "Sabre",
+      "retired": false
+    },
+    {
+      "id": "n00zj",
+      "sourceKey": "Scimitar",
+      "retired": false
+    },
+    {
+      "id": "n00zk",
+      "sourceKey": "Shortsword",
+      "retired": false
+    },
+    {
+      "id": "n00zl",
+      "sourceKey": "Simple_Dagger",
+      "retired": false
+    },
+    {
+      "id": "n00zm",
+      "sourceKey": "Slaughter_Blade",
+      "retired": false
+    },
+    {
+      "id": "n00zn",
+      "sourceKey": "Urn_Trap",
+      "retired": false
     }
   ]
 }

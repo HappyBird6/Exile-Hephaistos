@@ -180,7 +180,7 @@ export function gameDataOutputs(versionDirectory) {
   const implicitTemplates = new Map()
   const replacementTemplates = new Map()
   const initials = raw('i18n/catalog/legacy-initial-text.json')
-  const classes = read('game-data/catalog/classes.json')
+  const classes = hydrate(extendedIndex('game-data/catalog/classes.json'))
   const support = read('game-data/crafting/policies/base-support.json')
   const compatibility = read(
     'game-data/crafting/policies/catalog-compatibility.json',

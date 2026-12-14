@@ -162,6 +162,26 @@
       "id": "k000w",
       "sourceKey": "Wands",
       "retired": false
+    },
+    {
+      "id": "k000x",
+      "sourceKey": "Daggers",
+      "retired": false
+    },
+    {
+      "id": "k000y",
+      "sourceKey": "One Hand Swords",
+      "retired": false
+    },
+    {
+      "id": "k000z",
+      "sourceKey": "Traps",
+      "retired": false
+    },
+    {
+      "id": "k0010",
+      "sourceKey": "Two Hand Swords",
+      "retired": false
     }
   ]
 }

@@ -1,0 +1,35 @@
+{
+  "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7",
+  "sourceRef": "v1.0-flourished-longsword",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "flourished-longsword",
+    "slug": "Flourished_Longsword",
+    "family": "two-hand-swords",
+    "sourceSha256": "1e060fff691e554decd49d101f752b73ed77bf9f19193e8e9ce0f51d407e4b7d",
+    "sourceTags": [
+      "vaal_basetype",
+      "sword",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "armour": 0,
+    "strength": 39,
+    "dexterity": 29,
+    "intelligence": 0,
+    "requiredLevel": 33,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "implicitLocalities": [],
+    "ordinarySocketMaximum": 2,
+    "order": 1013
+  }
+}

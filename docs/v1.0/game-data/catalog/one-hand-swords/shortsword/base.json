@@ -1,0 +1,35 @@
+{
+  "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword1",
+  "sourceRef": "v1.0-shortsword",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "shortsword",
+    "slug": "Shortsword",
+    "family": "one-hand-swords",
+    "sourceSha256": "08aea6ef5f4c0b1a41ccc81862e0f842d084d5484dd9a6958b20bdd5eedc9c95",
+    "sourceTags": [
+      "ezomyte_basetype",
+      "sword",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "armour": 0,
+    "strength": 0,
+    "dexterity": 0,
+    "intelligence": 0,
+    "requiredLevel": 0,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "implicitLocalities": [],
+    "ordinarySocketMaximum": 1,
+    "order": 1006
+  }
+}

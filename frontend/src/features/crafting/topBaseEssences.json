@@ -64052,5 +64052,105 @@
   "rending-staff": {
     "fixed": {},
     "replacements": {}
+  },
+  "broadsword": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "falchion": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "kopis": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "machete": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "sabre": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "scimitar": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "shortsword": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "slaughter-blade": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "arced-blade": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "arming-longsword": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "balanced-longsword": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "bastard-sword": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "corroded-longsword": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "flourished-longsword": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "lithe-blade": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "glass-shank": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "honed-dagger": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "parrying-dagger": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "simple-dagger": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "amphora-trap": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "basket-trap": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "bladed-trap": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "clay-trap": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "lethal-trap": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "urn-trap": {
+    "fixed": {},
+    "replacements": {}
   }
 }

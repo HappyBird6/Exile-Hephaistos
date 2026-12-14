@@ -1782,6 +1782,26 @@
       "id": "s009w",
       "sourceKey": "trap_skill_gem_level_+",
       "retired": false
+    },
+    {
+      "id": "s009x",
+      "sourceKey": "base_number_of_shades_limit_+",
+      "retired": false
+    },
+    {
+      "id": "s009y",
+      "sourceKey": "base_number_of_traps_allowed",
+      "retired": false
+    },
+    {
+      "id": "s009z",
+      "sourceKey": "maximum_darkness",
+      "retired": false
+    },
+    {
+      "id": "s00a0",
+      "sourceKey": "placing_traps_cooldown_recovery_+%",
+      "retired": false
     }
   ]
 }

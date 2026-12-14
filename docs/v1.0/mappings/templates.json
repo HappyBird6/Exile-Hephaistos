@@ -18427,6 +18427,3146 @@
       "id": "x02ud",
       "sourceKey": "release.ordinary:1.0:gloves-str:IncreasedLife9",
       "retired": false
+    },
+    {
+      "id": "x02ue",
+      "sourceKey": "release.ordinary:1.0:daggers:DamagingAilmentMagnitude1",
+      "retired": false
+    },
+    {
+      "id": "x02uf",
+      "sourceKey": "release.ordinary:1.0:daggers:DamagingAilmentMagnitude2",
+      "retired": false
+    },
+    {
+      "id": "x02ug",
+      "sourceKey": "release.ordinary:1.0:daggers:Dexterity1",
+      "retired": false
+    },
+    {
+      "id": "x02uh",
+      "sourceKey": "release.ordinary:1.0:daggers:Dexterity2",
+      "retired": false
+    },
+    {
+      "id": "x02ui",
+      "sourceKey": "release.ordinary:1.0:daggers:Dexterity3",
+      "retired": false
+    },
+    {
+      "id": "x02uj",
+      "sourceKey": "release.ordinary:1.0:daggers:Dexterity4",
+      "retired": false
+    },
+    {
+      "id": "x02uk",
+      "sourceKey": "release.ordinary:1.0:daggers:Dexterity5",
+      "retired": false
+    },
+    {
+      "id": "x02ul",
+      "sourceKey": "release.ordinary:1.0:daggers:Dexterity6",
+      "retired": false
+    },
+    {
+      "id": "x02um",
+      "sourceKey": "release.ordinary:1.0:daggers:Dexterity7",
+      "retired": false
+    },
+    {
+      "id": "x02un",
+      "sourceKey": "release.ordinary:1.0:daggers:Dexterity8",
+      "retired": false
+    },
+    {
+      "id": "x02uo",
+      "sourceKey": "release.ordinary:1.0:daggers:GlobalMeleeSkillGemLevelWeapon2",
+      "retired": false
+    },
+    {
+      "id": "x02up",
+      "sourceKey": "release.ordinary:1.0:daggers:GlobalMeleeSkillGemLevelWeapon3",
+      "retired": false
+    },
+    {
+      "id": "x02uq",
+      "sourceKey": "release.ordinary:1.0:daggers:GlobalMeleeSkillGemLevelWeapon4",
+      "retired": false
+    },
+    {
+      "id": "x02ur",
+      "sourceKey": "release.ordinary:1.0:daggers:GlobalMeleeSkillGemLevelWeapon5",
+      "retired": false
+    },
+    {
+      "id": "x02us",
+      "sourceKey": "release.ordinary:1.0:daggers:Intelligence1",
+      "retired": false
+    },
+    {
+      "id": "x02ut",
+      "sourceKey": "release.ordinary:1.0:daggers:Intelligence2",
+      "retired": false
+    },
+    {
+      "id": "x02uu",
+      "sourceKey": "release.ordinary:1.0:daggers:Intelligence3",
+      "retired": false
+    },
+    {
+      "id": "x02uv",
+      "sourceKey": "release.ordinary:1.0:daggers:Intelligence4",
+      "retired": false
+    },
+    {
+      "id": "x02uw",
+      "sourceKey": "release.ordinary:1.0:daggers:Intelligence5",
+      "retired": false
+    },
+    {
+      "id": "x02ux",
+      "sourceKey": "release.ordinary:1.0:daggers:Intelligence6",
+      "retired": false
+    },
+    {
+      "id": "x02uy",
+      "sourceKey": "release.ordinary:1.0:daggers:Intelligence7",
+      "retired": false
+    },
+    {
+      "id": "x02uz",
+      "sourceKey": "release.ordinary:1.0:daggers:Intelligence8",
+      "retired": false
+    },
+    {
+      "id": "x02v0",
+      "sourceKey": "release.ordinary:1.0:daggers:LifeGainPerTargetLocal1",
+      "retired": false
+    },
+    {
+      "id": "x02v1",
+      "sourceKey": "release.ordinary:1.0:daggers:LifeGainPerTargetLocal2",
+      "retired": false
+    },
+    {
+      "id": "x02v2",
+      "sourceKey": "release.ordinary:1.0:daggers:LifeGainPerTargetLocal3",
+      "retired": false
+    },
+    {
+      "id": "x02v3",
+      "sourceKey": "release.ordinary:1.0:daggers:LifeGainPerTargetLocal4",
+      "retired": false
+    },
+    {
+      "id": "x02v4",
+      "sourceKey": "release.ordinary:1.0:daggers:LifeGainedFromEnemyDeath1",
+      "retired": false
+    },
+    {
+      "id": "x02v5",
+      "sourceKey": "release.ordinary:1.0:daggers:LifeGainedFromEnemyDeath2",
+      "retired": false
+    },
+    {
+      "id": "x02v6",
+      "sourceKey": "release.ordinary:1.0:daggers:LifeGainedFromEnemyDeath3",
+      "retired": false
+    },
+    {
+      "id": "x02v7",
+      "sourceKey": "release.ordinary:1.0:daggers:LifeGainedFromEnemyDeath4",
+      "retired": false
+    },
+    {
+      "id": "x02v8",
+      "sourceKey": "release.ordinary:1.0:daggers:LifeGainedFromEnemyDeath5",
+      "retired": false
+    },
+    {
+      "id": "x02v9",
+      "sourceKey": "release.ordinary:1.0:daggers:LifeGainedFromEnemyDeath6",
+      "retired": false
+    },
+    {
+      "id": "x02va",
+      "sourceKey": "release.ordinary:1.0:daggers:LifeGainedFromEnemyDeath7",
+      "retired": false
+    },
+    {
+      "id": "x02vb",
+      "sourceKey": "release.ordinary:1.0:daggers:LifeGainedFromEnemyDeath8",
+      "retired": false
+    },
+    {
+      "id": "x02vc",
+      "sourceKey": "release.ordinary:1.0:daggers:LifeLeechLocal2",
+      "retired": false
+    },
+    {
+      "id": "x02vd",
+      "sourceKey": "release.ordinary:1.0:daggers:LifeLeechLocal3",
+      "retired": false
+    },
+    {
+      "id": "x02ve",
+      "sourceKey": "release.ordinary:1.0:daggers:LifeLeechLocal4",
+      "retired": false
+    },
+    {
+      "id": "x02vf",
+      "sourceKey": "release.ordinary:1.0:daggers:LifeLeechLocal5",
+      "retired": false
+    },
+    {
+      "id": "x02vg",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalAddedColdDamage1",
+      "retired": false
+    },
+    {
+      "id": "x02vh",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalAddedColdDamage10__",
+      "retired": false
+    },
+    {
+      "id": "x02vi",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalAddedColdDamage2",
+      "retired": false
+    },
+    {
+      "id": "x02vj",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalAddedColdDamage3",
+      "retired": false
+    },
+    {
+      "id": "x02vk",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalAddedColdDamage4",
+      "retired": false
+    },
+    {
+      "id": "x02vl",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalAddedColdDamage5",
+      "retired": false
+    },
+    {
+      "id": "x02vm",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalAddedColdDamage6",
+      "retired": false
+    },
+    {
+      "id": "x02vn",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalAddedColdDamage7",
+      "retired": false
+    },
+    {
+      "id": "x02vo",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalAddedColdDamage8",
+      "retired": false
+    },
+    {
+      "id": "x02vp",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalAddedColdDamage9",
+      "retired": false
+    },
+    {
+      "id": "x02vq",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalAddedFireDamage1",
+      "retired": false
+    },
+    {
+      "id": "x02vr",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalAddedFireDamage10_",
+      "retired": false
+    },
+    {
+      "id": "x02vs",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalAddedFireDamage2",
+      "retired": false
+    },
+    {
+      "id": "x02vt",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalAddedFireDamage3",
+      "retired": false
+    },
+    {
+      "id": "x02vu",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalAddedFireDamage4",
+      "retired": false
+    },
+    {
+      "id": "x02vv",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalAddedFireDamage5",
+      "retired": false
+    },
+    {
+      "id": "x02vw",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalAddedFireDamage6",
+      "retired": false
+    },
+    {
+      "id": "x02vx",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalAddedFireDamage7",
+      "retired": false
+    },
+    {
+      "id": "x02vy",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalAddedFireDamage8",
+      "retired": false
+    },
+    {
+      "id": "x02vz",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalAddedFireDamage9",
+      "retired": false
+    },
+    {
+      "id": "x02w0",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalAddedLightningDamage1",
+      "retired": false
+    },
+    {
+      "id": "x02w1",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalAddedLightningDamage10",
+      "retired": false
+    },
+    {
+      "id": "x02w2",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalAddedLightningDamage2",
+      "retired": false
+    },
+    {
+      "id": "x02w3",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalAddedLightningDamage3",
+      "retired": false
+    },
+    {
+      "id": "x02w4",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalAddedLightningDamage4",
+      "retired": false
+    },
+    {
+      "id": "x02w5",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalAddedLightningDamage5",
+      "retired": false
+    },
+    {
+      "id": "x02w6",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalAddedLightningDamage6",
+      "retired": false
+    },
+    {
+      "id": "x02w7",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalAddedLightningDamage7",
+      "retired": false
+    },
+    {
+      "id": "x02w8",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalAddedLightningDamage8",
+      "retired": false
+    },
+    {
+      "id": "x02w9",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalAddedLightningDamage9",
+      "retired": false
+    },
+    {
+      "id": "x02wa",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalAddedPhysicalDamage1",
+      "retired": false
+    },
+    {
+      "id": "x02wb",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalAddedPhysicalDamage2",
+      "retired": false
+    },
+    {
+      "id": "x02wc",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalAddedPhysicalDamage3",
+      "retired": false
+    },
+    {
+      "id": "x02wd",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalAddedPhysicalDamage4",
+      "retired": false
+    },
+    {
+      "id": "x02we",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalAddedPhysicalDamage5",
+      "retired": false
+    },
+    {
+      "id": "x02wf",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalAddedPhysicalDamage6",
+      "retired": false
+    },
+    {
+      "id": "x02wg",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalAddedPhysicalDamage7",
+      "retired": false
+    },
+    {
+      "id": "x02wh",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalAddedPhysicalDamage8",
+      "retired": false
+    },
+    {
+      "id": "x02wi",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalAddedPhysicalDamage9",
+      "retired": false
+    },
+    {
+      "id": "x02wj",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalCriticalMultiplier1",
+      "retired": false
+    },
+    {
+      "id": "x02wk",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalCriticalMultiplier2",
+      "retired": false
+    },
+    {
+      "id": "x02wl",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalCriticalMultiplier3",
+      "retired": false
+    },
+    {
+      "id": "x02wm",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalCriticalMultiplier4",
+      "retired": false
+    },
+    {
+      "id": "x02wn",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalCriticalMultiplier5",
+      "retired": false
+    },
+    {
+      "id": "x02wo",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalCriticalMultiplier6",
+      "retired": false
+    },
+    {
+      "id": "x02wp",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalIncreasedAccuracy1",
+      "retired": false
+    },
+    {
+      "id": "x02wq",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalIncreasedAccuracy2",
+      "retired": false
+    },
+    {
+      "id": "x02wr",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalIncreasedAccuracy3",
+      "retired": false
+    },
+    {
+      "id": "x02ws",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalIncreasedAccuracy4",
+      "retired": false
+    },
+    {
+      "id": "x02wt",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalIncreasedAccuracy5",
+      "retired": false
+    },
+    {
+      "id": "x02wu",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalIncreasedAccuracy6",
+      "retired": false
+    },
+    {
+      "id": "x02wv",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalIncreasedAccuracy7",
+      "retired": false
+    },
+    {
+      "id": "x02ww",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalIncreasedAccuracy8",
+      "retired": false
+    },
+    {
+      "id": "x02wx",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalIncreasedAccuracy9_",
+      "retired": false
+    },
+    {
+      "id": "x02wy",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalIncreasedAttackSpeed1",
+      "retired": false
+    },
+    {
+      "id": "x02wz",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalIncreasedAttackSpeed2",
+      "retired": false
+    },
+    {
+      "id": "x02x0",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalIncreasedAttackSpeed3",
+      "retired": false
+    },
+    {
+      "id": "x02x1",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalIncreasedAttackSpeed4",
+      "retired": false
+    },
+    {
+      "id": "x02x2",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalIncreasedAttackSpeed5",
+      "retired": false
+    },
+    {
+      "id": "x02x3",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalIncreasedAttackSpeed6",
+      "retired": false
+    },
+    {
+      "id": "x02x4",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalIncreasedAttackSpeed7",
+      "retired": false
+    },
+    {
+      "id": "x02x5",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalIncreasedAttackSpeed8",
+      "retired": false
+    },
+    {
+      "id": "x02x6",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalIncreasedCriticalStrikeChance1",
+      "retired": false
+    },
+    {
+      "id": "x02x7",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalIncreasedCriticalStrikeChance2",
+      "retired": false
+    },
+    {
+      "id": "x02x8",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalIncreasedCriticalStrikeChance3",
+      "retired": false
+    },
+    {
+      "id": "x02x9",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalIncreasedCriticalStrikeChance4",
+      "retired": false
+    },
+    {
+      "id": "x02xa",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalIncreasedCriticalStrikeChance5",
+      "retired": false
+    },
+    {
+      "id": "x02xb",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalIncreasedCriticalStrikeChance6",
+      "retired": false
+    },
+    {
+      "id": "x02xc",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalIncreasedPhysicalDamagePercent1",
+      "retired": false
+    },
+    {
+      "id": "x02xd",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalIncreasedPhysicalDamagePercent2",
+      "retired": false
+    },
+    {
+      "id": "x02xe",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalIncreasedPhysicalDamagePercent3",
+      "retired": false
+    },
+    {
+      "id": "x02xf",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalIncreasedPhysicalDamagePercent4",
+      "retired": false
+    },
+    {
+      "id": "x02xg",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalIncreasedPhysicalDamagePercent5",
+      "retired": false
+    },
+    {
+      "id": "x02xh",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalIncreasedPhysicalDamagePercent6",
+      "retired": false
+    },
+    {
+      "id": "x02xi",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalIncreasedPhysicalDamagePercent7",
+      "retired": false
+    },
+    {
+      "id": "x02xj",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalIncreasedPhysicalDamagePercent8",
+      "retired": false
+    },
+    {
+      "id": "x02xk",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalIncreasedPhysicalDamagePercentAndAccuracyRating1",
+      "retired": false
+    },
+    {
+      "id": "x02xl",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalIncreasedPhysicalDamagePercentAndAccuracyRating2",
+      "retired": false
+    },
+    {
+      "id": "x02xm",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalIncreasedPhysicalDamagePercentAndAccuracyRating3",
+      "retired": false
+    },
+    {
+      "id": "x02xn",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalIncreasedPhysicalDamagePercentAndAccuracyRating4",
+      "retired": false
+    },
+    {
+      "id": "x02xo",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalIncreasedPhysicalDamagePercentAndAccuracyRating5",
+      "retired": false
+    },
+    {
+      "id": "x02xp",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalIncreasedPhysicalDamagePercentAndAccuracyRating6",
+      "retired": false
+    },
+    {
+      "id": "x02xq",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalIncreasedPhysicalDamagePercentAndAccuracyRating7",
+      "retired": false
+    },
+    {
+      "id": "x02xr",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalIncreasedPhysicalDamagePercentAndAccuracyRating8",
+      "retired": false
+    },
+    {
+      "id": "x02xs",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalLightRadiusAndAccuracy1",
+      "retired": false
+    },
+    {
+      "id": "x02xt",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalLightRadiusAndAccuracy2",
+      "retired": false
+    },
+    {
+      "id": "x02xu",
+      "sourceKey": "release.ordinary:1.0:daggers:LocalLightRadiusAndAccuracy3",
+      "retired": false
+    },
+    {
+      "id": "x02xv",
+      "sourceKey": "release.ordinary:1.0:daggers:ManaGainedFromEnemyDeath1",
+      "retired": false
+    },
+    {
+      "id": "x02xw",
+      "sourceKey": "release.ordinary:1.0:daggers:ManaGainedFromEnemyDeath2",
+      "retired": false
+    },
+    {
+      "id": "x02xx",
+      "sourceKey": "release.ordinary:1.0:daggers:ManaGainedFromEnemyDeath3",
+      "retired": false
+    },
+    {
+      "id": "x02xy",
+      "sourceKey": "release.ordinary:1.0:daggers:ManaGainedFromEnemyDeath4",
+      "retired": false
+    },
+    {
+      "id": "x02xz",
+      "sourceKey": "release.ordinary:1.0:daggers:ManaGainedFromEnemyDeath5",
+      "retired": false
+    },
+    {
+      "id": "x02y0",
+      "sourceKey": "release.ordinary:1.0:daggers:ManaGainedFromEnemyDeath6",
+      "retired": false
+    },
+    {
+      "id": "x02y1",
+      "sourceKey": "release.ordinary:1.0:daggers:ManaGainedFromEnemyDeath7",
+      "retired": false
+    },
+    {
+      "id": "x02y2",
+      "sourceKey": "release.ordinary:1.0:daggers:ManaGainedFromEnemyDeath8",
+      "retired": false
+    },
+    {
+      "id": "x02y3",
+      "sourceKey": "release.ordinary:1.0:daggers:ManaLeechLocal2",
+      "retired": false
+    },
+    {
+      "id": "x02y4",
+      "sourceKey": "release.ordinary:1.0:daggers:ManaLeechLocal3",
+      "retired": false
+    },
+    {
+      "id": "x02y5",
+      "sourceKey": "release.ordinary:1.0:daggers:ManaLeechLocal4",
+      "retired": false
+    },
+    {
+      "id": "x02y6",
+      "sourceKey": "release.ordinary:1.0:daggers:ManaLeechLocal5",
+      "retired": false
+    },
+    {
+      "id": "x02y7",
+      "sourceKey": "release.ordinary:1.0:daggers:MaximumDarkness1",
+      "retired": false
+    },
+    {
+      "id": "x02y8",
+      "sourceKey": "release.ordinary:1.0:daggers:MaximumDarkness2",
+      "retired": false
+    },
+    {
+      "id": "x02y9",
+      "sourceKey": "release.ordinary:1.0:daggers:MaximumShades1",
+      "retired": false
+    },
+    {
+      "id": "x02ya",
+      "sourceKey": "release.ordinary:1.0:daggers:ReducedLocalAttributeRequirements1",
+      "retired": false
+    },
+    {
+      "id": "x02yb",
+      "sourceKey": "release.ordinary:1.0:daggers:ReducedLocalAttributeRequirements2",
+      "retired": false
+    },
+    {
+      "id": "x02yc",
+      "sourceKey": "release.ordinary:1.0:daggers:ReducedLocalAttributeRequirements3",
+      "retired": false
+    },
+    {
+      "id": "x02yd",
+      "sourceKey": "release.ordinary:1.0:daggers:ReducedLocalAttributeRequirements4",
+      "retired": false
+    },
+    {
+      "id": "x02ye",
+      "sourceKey": "release.ordinary:1.0:daggers:ReducedLocalAttributeRequirements5",
+      "retired": false
+    },
+    {
+      "id": "x02yf",
+      "sourceKey": "release.ordinary:1.0:daggers:StunDamageIncrease1",
+      "retired": false
+    },
+    {
+      "id": "x02yg",
+      "sourceKey": "release.ordinary:1.0:daggers:StunDamageIncrease2",
+      "retired": false
+    },
+    {
+      "id": "x02yh",
+      "sourceKey": "release.ordinary:1.0:daggers:StunDamageIncrease3",
+      "retired": false
+    },
+    {
+      "id": "x02yi",
+      "sourceKey": "release.ordinary:1.0:daggers:StunDamageIncrease4",
+      "retired": false
+    },
+    {
+      "id": "x02yj",
+      "sourceKey": "release.ordinary:1.0:daggers:StunDamageIncrease5",
+      "retired": false
+    },
+    {
+      "id": "x02yk",
+      "sourceKey": "release.ordinary:1.0:daggers:StunDamageIncrease6",
+      "retired": false
+    },
+    {
+      "id": "x02yl",
+      "sourceKey": "release.ordinary:1.0:daggers:WeaponElementalDamage1",
+      "retired": false
+    },
+    {
+      "id": "x02ym",
+      "sourceKey": "release.ordinary:1.0:daggers:WeaponElementalDamage2",
+      "retired": false
+    },
+    {
+      "id": "x02yn",
+      "sourceKey": "release.ordinary:1.0:daggers:WeaponElementalDamage3",
+      "retired": false
+    },
+    {
+      "id": "x02yo",
+      "sourceKey": "release.ordinary:1.0:daggers:WeaponElementalDamage4",
+      "retired": false
+    },
+    {
+      "id": "x02yp",
+      "sourceKey": "release.ordinary:1.0:daggers:WeaponElementalDamage5",
+      "retired": false
+    },
+    {
+      "id": "x02yq",
+      "sourceKey": "release.ordinary:1.0:daggers:WeaponElementalDamage6_",
+      "retired": false
+    },
+    {
+      "id": "x02yr",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:ArmourBreak1",
+      "retired": false
+    },
+    {
+      "id": "x02ys",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:ArmourBreak2",
+      "retired": false
+    },
+    {
+      "id": "x02yt",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:ChanceForAdditionalFrenzy1",
+      "retired": false
+    },
+    {
+      "id": "x02yu",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:DamagingAilmentMagnitude1",
+      "retired": false
+    },
+    {
+      "id": "x02yv",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:DamagingAilmentMagnitude2",
+      "retired": false
+    },
+    {
+      "id": "x02yw",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:Dexterity1",
+      "retired": false
+    },
+    {
+      "id": "x02yx",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:Dexterity2",
+      "retired": false
+    },
+    {
+      "id": "x02yy",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:Dexterity3",
+      "retired": false
+    },
+    {
+      "id": "x02yz",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:Dexterity4",
+      "retired": false
+    },
+    {
+      "id": "x02z0",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:Dexterity5",
+      "retired": false
+    },
+    {
+      "id": "x02z1",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:Dexterity6",
+      "retired": false
+    },
+    {
+      "id": "x02z2",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:Dexterity7",
+      "retired": false
+    },
+    {
+      "id": "x02z3",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:Dexterity8",
+      "retired": false
+    },
+    {
+      "id": "x02z4",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:GlobalMeleeSkillGemLevelWeapon2",
+      "retired": false
+    },
+    {
+      "id": "x02z5",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:GlobalMeleeSkillGemLevelWeapon3",
+      "retired": false
+    },
+    {
+      "id": "x02z6",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:GlobalMeleeSkillGemLevelWeapon4",
+      "retired": false
+    },
+    {
+      "id": "x02z7",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:GlobalMeleeSkillGemLevelWeapon5",
+      "retired": false
+    },
+    {
+      "id": "x02z8",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:GloryOnKill1",
+      "retired": false
+    },
+    {
+      "id": "x02z9",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:GloryOnKill2",
+      "retired": false
+    },
+    {
+      "id": "x02za",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LifeGainPerTargetLocal1",
+      "retired": false
+    },
+    {
+      "id": "x02zb",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LifeGainPerTargetLocal2",
+      "retired": false
+    },
+    {
+      "id": "x02zc",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LifeGainPerTargetLocal3",
+      "retired": false
+    },
+    {
+      "id": "x02zd",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LifeGainPerTargetLocal4",
+      "retired": false
+    },
+    {
+      "id": "x02ze",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LifeGainedFromEnemyDeath1",
+      "retired": false
+    },
+    {
+      "id": "x02zf",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LifeGainedFromEnemyDeath2",
+      "retired": false
+    },
+    {
+      "id": "x02zg",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LifeGainedFromEnemyDeath3",
+      "retired": false
+    },
+    {
+      "id": "x02zh",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LifeGainedFromEnemyDeath4",
+      "retired": false
+    },
+    {
+      "id": "x02zi",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LifeGainedFromEnemyDeath5",
+      "retired": false
+    },
+    {
+      "id": "x02zj",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LifeGainedFromEnemyDeath6",
+      "retired": false
+    },
+    {
+      "id": "x02zk",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LifeGainedFromEnemyDeath7",
+      "retired": false
+    },
+    {
+      "id": "x02zl",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LifeGainedFromEnemyDeath8",
+      "retired": false
+    },
+    {
+      "id": "x02zm",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LifeLeechLocal2",
+      "retired": false
+    },
+    {
+      "id": "x02zn",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LifeLeechLocal3",
+      "retired": false
+    },
+    {
+      "id": "x02zo",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LifeLeechLocal4",
+      "retired": false
+    },
+    {
+      "id": "x02zp",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LifeLeechLocal5",
+      "retired": false
+    },
+    {
+      "id": "x02zq",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalAddedColdDamage1",
+      "retired": false
+    },
+    {
+      "id": "x02zr",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalAddedColdDamage10__",
+      "retired": false
+    },
+    {
+      "id": "x02zs",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalAddedColdDamage2",
+      "retired": false
+    },
+    {
+      "id": "x02zt",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalAddedColdDamage3",
+      "retired": false
+    },
+    {
+      "id": "x02zu",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalAddedColdDamage4",
+      "retired": false
+    },
+    {
+      "id": "x02zv",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalAddedColdDamage5",
+      "retired": false
+    },
+    {
+      "id": "x02zw",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalAddedColdDamage6",
+      "retired": false
+    },
+    {
+      "id": "x02zx",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalAddedColdDamage7",
+      "retired": false
+    },
+    {
+      "id": "x02zy",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalAddedColdDamage8",
+      "retired": false
+    },
+    {
+      "id": "x02zz",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalAddedColdDamage9",
+      "retired": false
+    },
+    {
+      "id": "x0300",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalAddedFireDamage1",
+      "retired": false
+    },
+    {
+      "id": "x0301",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalAddedFireDamage10_",
+      "retired": false
+    },
+    {
+      "id": "x0302",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalAddedFireDamage2",
+      "retired": false
+    },
+    {
+      "id": "x0303",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalAddedFireDamage3",
+      "retired": false
+    },
+    {
+      "id": "x0304",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalAddedFireDamage4",
+      "retired": false
+    },
+    {
+      "id": "x0305",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalAddedFireDamage5",
+      "retired": false
+    },
+    {
+      "id": "x0306",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalAddedFireDamage6",
+      "retired": false
+    },
+    {
+      "id": "x0307",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalAddedFireDamage7",
+      "retired": false
+    },
+    {
+      "id": "x0308",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalAddedFireDamage8",
+      "retired": false
+    },
+    {
+      "id": "x0309",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalAddedFireDamage9",
+      "retired": false
+    },
+    {
+      "id": "x030a",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalAddedLightningDamage1",
+      "retired": false
+    },
+    {
+      "id": "x030b",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalAddedLightningDamage10",
+      "retired": false
+    },
+    {
+      "id": "x030c",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalAddedLightningDamage2",
+      "retired": false
+    },
+    {
+      "id": "x030d",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalAddedLightningDamage3",
+      "retired": false
+    },
+    {
+      "id": "x030e",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalAddedLightningDamage4",
+      "retired": false
+    },
+    {
+      "id": "x030f",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalAddedLightningDamage5",
+      "retired": false
+    },
+    {
+      "id": "x030g",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalAddedLightningDamage6",
+      "retired": false
+    },
+    {
+      "id": "x030h",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalAddedLightningDamage7",
+      "retired": false
+    },
+    {
+      "id": "x030i",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalAddedLightningDamage8",
+      "retired": false
+    },
+    {
+      "id": "x030j",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalAddedLightningDamage9",
+      "retired": false
+    },
+    {
+      "id": "x030k",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalAddedPhysicalDamage1",
+      "retired": false
+    },
+    {
+      "id": "x030l",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalAddedPhysicalDamage2",
+      "retired": false
+    },
+    {
+      "id": "x030m",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalAddedPhysicalDamage3",
+      "retired": false
+    },
+    {
+      "id": "x030n",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalAddedPhysicalDamage4",
+      "retired": false
+    },
+    {
+      "id": "x030o",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalAddedPhysicalDamage5",
+      "retired": false
+    },
+    {
+      "id": "x030p",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalAddedPhysicalDamage6",
+      "retired": false
+    },
+    {
+      "id": "x030q",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalAddedPhysicalDamage7",
+      "retired": false
+    },
+    {
+      "id": "x030r",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalAddedPhysicalDamage8",
+      "retired": false
+    },
+    {
+      "id": "x030s",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalAddedPhysicalDamage9",
+      "retired": false
+    },
+    {
+      "id": "x030t",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalCriticalMultiplier1",
+      "retired": false
+    },
+    {
+      "id": "x030u",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalCriticalMultiplier2",
+      "retired": false
+    },
+    {
+      "id": "x030v",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalCriticalMultiplier3",
+      "retired": false
+    },
+    {
+      "id": "x030w",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalCriticalMultiplier4",
+      "retired": false
+    },
+    {
+      "id": "x030x",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalCriticalMultiplier5",
+      "retired": false
+    },
+    {
+      "id": "x030y",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalCriticalMultiplier6",
+      "retired": false
+    },
+    {
+      "id": "x030z",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalIncreasedAccuracy1",
+      "retired": false
+    },
+    {
+      "id": "x0310",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalIncreasedAccuracy2",
+      "retired": false
+    },
+    {
+      "id": "x0311",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalIncreasedAccuracy3",
+      "retired": false
+    },
+    {
+      "id": "x0312",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalIncreasedAccuracy4",
+      "retired": false
+    },
+    {
+      "id": "x0313",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalIncreasedAccuracy5",
+      "retired": false
+    },
+    {
+      "id": "x0314",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalIncreasedAccuracy6",
+      "retired": false
+    },
+    {
+      "id": "x0315",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalIncreasedAccuracy7",
+      "retired": false
+    },
+    {
+      "id": "x0316",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalIncreasedAccuracy8",
+      "retired": false
+    },
+    {
+      "id": "x0317",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalIncreasedAccuracy9_",
+      "retired": false
+    },
+    {
+      "id": "x0318",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalIncreasedAttackSpeed1",
+      "retired": false
+    },
+    {
+      "id": "x0319",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalIncreasedAttackSpeed2",
+      "retired": false
+    },
+    {
+      "id": "x031a",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalIncreasedAttackSpeed3",
+      "retired": false
+    },
+    {
+      "id": "x031b",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalIncreasedAttackSpeed4",
+      "retired": false
+    },
+    {
+      "id": "x031c",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalIncreasedAttackSpeed5",
+      "retired": false
+    },
+    {
+      "id": "x031d",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalIncreasedAttackSpeed6",
+      "retired": false
+    },
+    {
+      "id": "x031e",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalIncreasedAttackSpeed7",
+      "retired": false
+    },
+    {
+      "id": "x031f",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalIncreasedAttackSpeed8",
+      "retired": false
+    },
+    {
+      "id": "x031g",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalIncreasedCriticalStrikeChance1",
+      "retired": false
+    },
+    {
+      "id": "x031h",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalIncreasedCriticalStrikeChance2",
+      "retired": false
+    },
+    {
+      "id": "x031i",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalIncreasedCriticalStrikeChance3",
+      "retired": false
+    },
+    {
+      "id": "x031j",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalIncreasedCriticalStrikeChance4",
+      "retired": false
+    },
+    {
+      "id": "x031k",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalIncreasedCriticalStrikeChance5",
+      "retired": false
+    },
+    {
+      "id": "x031l",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalIncreasedCriticalStrikeChance6",
+      "retired": false
+    },
+    {
+      "id": "x031m",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalIncreasedPhysicalDamagePercent1",
+      "retired": false
+    },
+    {
+      "id": "x031n",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalIncreasedPhysicalDamagePercent2",
+      "retired": false
+    },
+    {
+      "id": "x031o",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalIncreasedPhysicalDamagePercent3",
+      "retired": false
+    },
+    {
+      "id": "x031p",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalIncreasedPhysicalDamagePercent4",
+      "retired": false
+    },
+    {
+      "id": "x031q",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalIncreasedPhysicalDamagePercent5",
+      "retired": false
+    },
+    {
+      "id": "x031r",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalIncreasedPhysicalDamagePercent6",
+      "retired": false
+    },
+    {
+      "id": "x031s",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalIncreasedPhysicalDamagePercent7",
+      "retired": false
+    },
+    {
+      "id": "x031t",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalIncreasedPhysicalDamagePercent8",
+      "retired": false
+    },
+    {
+      "id": "x031u",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalIncreasedPhysicalDamagePercentAndAccuracyRating1",
+      "retired": false
+    },
+    {
+      "id": "x031v",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalIncreasedPhysicalDamagePercentAndAccuracyRating2",
+      "retired": false
+    },
+    {
+      "id": "x031w",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalIncreasedPhysicalDamagePercentAndAccuracyRating3",
+      "retired": false
+    },
+    {
+      "id": "x031x",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalIncreasedPhysicalDamagePercentAndAccuracyRating4",
+      "retired": false
+    },
+    {
+      "id": "x031y",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalIncreasedPhysicalDamagePercentAndAccuracyRating5",
+      "retired": false
+    },
+    {
+      "id": "x031z",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalIncreasedPhysicalDamagePercentAndAccuracyRating6",
+      "retired": false
+    },
+    {
+      "id": "x0320",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalIncreasedPhysicalDamagePercentAndAccuracyRating7",
+      "retired": false
+    },
+    {
+      "id": "x0321",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalIncreasedPhysicalDamagePercentAndAccuracyRating8",
+      "retired": false
+    },
+    {
+      "id": "x0322",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalLightRadiusAndAccuracy1",
+      "retired": false
+    },
+    {
+      "id": "x0323",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalLightRadiusAndAccuracy2",
+      "retired": false
+    },
+    {
+      "id": "x0324",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:LocalLightRadiusAndAccuracy3",
+      "retired": false
+    },
+    {
+      "id": "x0325",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:ManaGainedFromEnemyDeath1",
+      "retired": false
+    },
+    {
+      "id": "x0326",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:ManaGainedFromEnemyDeath2",
+      "retired": false
+    },
+    {
+      "id": "x0327",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:ManaGainedFromEnemyDeath3",
+      "retired": false
+    },
+    {
+      "id": "x0328",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:ManaGainedFromEnemyDeath4",
+      "retired": false
+    },
+    {
+      "id": "x0329",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:ManaGainedFromEnemyDeath5",
+      "retired": false
+    },
+    {
+      "id": "x032a",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:ManaGainedFromEnemyDeath6",
+      "retired": false
+    },
+    {
+      "id": "x032b",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:ManaGainedFromEnemyDeath7",
+      "retired": false
+    },
+    {
+      "id": "x032c",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:ManaGainedFromEnemyDeath8",
+      "retired": false
+    },
+    {
+      "id": "x032d",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:ManaLeechLocal2",
+      "retired": false
+    },
+    {
+      "id": "x032e",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:ManaLeechLocal3",
+      "retired": false
+    },
+    {
+      "id": "x032f",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:ManaLeechLocal4",
+      "retired": false
+    },
+    {
+      "id": "x032g",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:ManaLeechLocal5",
+      "retired": false
+    },
+    {
+      "id": "x032h",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:MaximumRage1",
+      "retired": false
+    },
+    {
+      "id": "x032i",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:MaximumRage2",
+      "retired": false
+    },
+    {
+      "id": "x032j",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:ReducedLocalAttributeRequirements1",
+      "retired": false
+    },
+    {
+      "id": "x032k",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:ReducedLocalAttributeRequirements2",
+      "retired": false
+    },
+    {
+      "id": "x032l",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:ReducedLocalAttributeRequirements3",
+      "retired": false
+    },
+    {
+      "id": "x032m",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:ReducedLocalAttributeRequirements4",
+      "retired": false
+    },
+    {
+      "id": "x032n",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:ReducedLocalAttributeRequirements5",
+      "retired": false
+    },
+    {
+      "id": "x032o",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:Strength1",
+      "retired": false
+    },
+    {
+      "id": "x032p",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:Strength2",
+      "retired": false
+    },
+    {
+      "id": "x032q",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:Strength3",
+      "retired": false
+    },
+    {
+      "id": "x032r",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:Strength4",
+      "retired": false
+    },
+    {
+      "id": "x032s",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:Strength5",
+      "retired": false
+    },
+    {
+      "id": "x032t",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:Strength6",
+      "retired": false
+    },
+    {
+      "id": "x032u",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:Strength7",
+      "retired": false
+    },
+    {
+      "id": "x032v",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:Strength8",
+      "retired": false
+    },
+    {
+      "id": "x032w",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:StunDamageIncrease1",
+      "retired": false
+    },
+    {
+      "id": "x032x",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:StunDamageIncrease2",
+      "retired": false
+    },
+    {
+      "id": "x032y",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:StunDamageIncrease3",
+      "retired": false
+    },
+    {
+      "id": "x032z",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:StunDamageIncrease4",
+      "retired": false
+    },
+    {
+      "id": "x0330",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:StunDamageIncrease5",
+      "retired": false
+    },
+    {
+      "id": "x0331",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:StunDamageIncrease6",
+      "retired": false
+    },
+    {
+      "id": "x0332",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:WeaponElementalDamage1",
+      "retired": false
+    },
+    {
+      "id": "x0333",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:WeaponElementalDamage2",
+      "retired": false
+    },
+    {
+      "id": "x0334",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:WeaponElementalDamage3",
+      "retired": false
+    },
+    {
+      "id": "x0335",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:WeaponElementalDamage4",
+      "retired": false
+    },
+    {
+      "id": "x0336",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:WeaponElementalDamage5",
+      "retired": false
+    },
+    {
+      "id": "x0337",
+      "sourceKey": "release.ordinary:1.0:one-hand-swords:WeaponElementalDamage6_",
+      "retired": false
+    },
+    {
+      "id": "x0338",
+      "sourceKey": "release.ordinary:1.0:traps:Dexterity1",
+      "retired": false
+    },
+    {
+      "id": "x0339",
+      "sourceKey": "release.ordinary:1.0:traps:Dexterity2",
+      "retired": false
+    },
+    {
+      "id": "x033a",
+      "sourceKey": "release.ordinary:1.0:traps:Dexterity3",
+      "retired": false
+    },
+    {
+      "id": "x033b",
+      "sourceKey": "release.ordinary:1.0:traps:Dexterity4",
+      "retired": false
+    },
+    {
+      "id": "x033c",
+      "sourceKey": "release.ordinary:1.0:traps:Dexterity5",
+      "retired": false
+    },
+    {
+      "id": "x033d",
+      "sourceKey": "release.ordinary:1.0:traps:Dexterity6",
+      "retired": false
+    },
+    {
+      "id": "x033e",
+      "sourceKey": "release.ordinary:1.0:traps:Dexterity7",
+      "retired": false
+    },
+    {
+      "id": "x033f",
+      "sourceKey": "release.ordinary:1.0:traps:Dexterity8",
+      "retired": false
+    },
+    {
+      "id": "x033g",
+      "sourceKey": "release.ordinary:1.0:traps:GlobalTrapSkillGemLevelWeapon2",
+      "retired": false
+    },
+    {
+      "id": "x033h",
+      "sourceKey": "release.ordinary:1.0:traps:GlobalTrapSkillGemLevelWeapon3",
+      "retired": false
+    },
+    {
+      "id": "x033i",
+      "sourceKey": "release.ordinary:1.0:traps:GlobalTrapSkillGemLevelWeapon4",
+      "retired": false
+    },
+    {
+      "id": "x033j",
+      "sourceKey": "release.ordinary:1.0:traps:GlobalTrapSkillGemLevelWeapon5",
+      "retired": false
+    },
+    {
+      "id": "x033k",
+      "sourceKey": "release.ordinary:1.0:traps:Intelligence1",
+      "retired": false
+    },
+    {
+      "id": "x033l",
+      "sourceKey": "release.ordinary:1.0:traps:Intelligence2",
+      "retired": false
+    },
+    {
+      "id": "x033m",
+      "sourceKey": "release.ordinary:1.0:traps:Intelligence3",
+      "retired": false
+    },
+    {
+      "id": "x033n",
+      "sourceKey": "release.ordinary:1.0:traps:Intelligence4",
+      "retired": false
+    },
+    {
+      "id": "x033o",
+      "sourceKey": "release.ordinary:1.0:traps:Intelligence5",
+      "retired": false
+    },
+    {
+      "id": "x033p",
+      "sourceKey": "release.ordinary:1.0:traps:Intelligence6",
+      "retired": false
+    },
+    {
+      "id": "x033q",
+      "sourceKey": "release.ordinary:1.0:traps:Intelligence7",
+      "retired": false
+    },
+    {
+      "id": "x033r",
+      "sourceKey": "release.ordinary:1.0:traps:Intelligence8",
+      "retired": false
+    },
+    {
+      "id": "x033s",
+      "sourceKey": "release.ordinary:1.0:traps:LifeGainPerTargetLocal1",
+      "retired": false
+    },
+    {
+      "id": "x033t",
+      "sourceKey": "release.ordinary:1.0:traps:LifeGainPerTargetLocal2",
+      "retired": false
+    },
+    {
+      "id": "x033u",
+      "sourceKey": "release.ordinary:1.0:traps:LifeGainPerTargetLocal3",
+      "retired": false
+    },
+    {
+      "id": "x033v",
+      "sourceKey": "release.ordinary:1.0:traps:LifeGainPerTargetLocal4",
+      "retired": false
+    },
+    {
+      "id": "x033w",
+      "sourceKey": "release.ordinary:1.0:traps:LifeGainedFromEnemyDeath1",
+      "retired": false
+    },
+    {
+      "id": "x033x",
+      "sourceKey": "release.ordinary:1.0:traps:LifeGainedFromEnemyDeath2",
+      "retired": false
+    },
+    {
+      "id": "x033y",
+      "sourceKey": "release.ordinary:1.0:traps:LifeGainedFromEnemyDeath3",
+      "retired": false
+    },
+    {
+      "id": "x033z",
+      "sourceKey": "release.ordinary:1.0:traps:LifeGainedFromEnemyDeath4",
+      "retired": false
+    },
+    {
+      "id": "x0340",
+      "sourceKey": "release.ordinary:1.0:traps:LifeGainedFromEnemyDeath5",
+      "retired": false
+    },
+    {
+      "id": "x0341",
+      "sourceKey": "release.ordinary:1.0:traps:LifeGainedFromEnemyDeath6",
+      "retired": false
+    },
+    {
+      "id": "x0342",
+      "sourceKey": "release.ordinary:1.0:traps:LifeGainedFromEnemyDeath7",
+      "retired": false
+    },
+    {
+      "id": "x0343",
+      "sourceKey": "release.ordinary:1.0:traps:LifeGainedFromEnemyDeath8",
+      "retired": false
+    },
+    {
+      "id": "x0344",
+      "sourceKey": "release.ordinary:1.0:traps:LifeLeechLocal2",
+      "retired": false
+    },
+    {
+      "id": "x0345",
+      "sourceKey": "release.ordinary:1.0:traps:LifeLeechLocal3",
+      "retired": false
+    },
+    {
+      "id": "x0346",
+      "sourceKey": "release.ordinary:1.0:traps:LifeLeechLocal4",
+      "retired": false
+    },
+    {
+      "id": "x0347",
+      "sourceKey": "release.ordinary:1.0:traps:LifeLeechLocal5",
+      "retired": false
+    },
+    {
+      "id": "x0348",
+      "sourceKey": "release.ordinary:1.0:traps:LocalAddedColdDamageTwoHand1",
+      "retired": false
+    },
+    {
+      "id": "x0349",
+      "sourceKey": "release.ordinary:1.0:traps:LocalAddedColdDamageTwoHand10",
+      "retired": false
+    },
+    {
+      "id": "x034a",
+      "sourceKey": "release.ordinary:1.0:traps:LocalAddedColdDamageTwoHand2",
+      "retired": false
+    },
+    {
+      "id": "x034b",
+      "sourceKey": "release.ordinary:1.0:traps:LocalAddedColdDamageTwoHand3",
+      "retired": false
+    },
+    {
+      "id": "x034c",
+      "sourceKey": "release.ordinary:1.0:traps:LocalAddedColdDamageTwoHand4",
+      "retired": false
+    },
+    {
+      "id": "x034d",
+      "sourceKey": "release.ordinary:1.0:traps:LocalAddedColdDamageTwoHand5",
+      "retired": false
+    },
+    {
+      "id": "x034e",
+      "sourceKey": "release.ordinary:1.0:traps:LocalAddedColdDamageTwoHand6",
+      "retired": false
+    },
+    {
+      "id": "x034f",
+      "sourceKey": "release.ordinary:1.0:traps:LocalAddedColdDamageTwoHand7",
+      "retired": false
+    },
+    {
+      "id": "x034g",
+      "sourceKey": "release.ordinary:1.0:traps:LocalAddedColdDamageTwoHand8",
+      "retired": false
+    },
+    {
+      "id": "x034h",
+      "sourceKey": "release.ordinary:1.0:traps:LocalAddedColdDamageTwoHand9",
+      "retired": false
+    },
+    {
+      "id": "x034i",
+      "sourceKey": "release.ordinary:1.0:traps:LocalAddedFireDamageTwoHand1",
+      "retired": false
+    },
+    {
+      "id": "x034j",
+      "sourceKey": "release.ordinary:1.0:traps:LocalAddedFireDamageTwoHand10",
+      "retired": false
+    },
+    {
+      "id": "x034k",
+      "sourceKey": "release.ordinary:1.0:traps:LocalAddedFireDamageTwoHand2",
+      "retired": false
+    },
+    {
+      "id": "x034l",
+      "sourceKey": "release.ordinary:1.0:traps:LocalAddedFireDamageTwoHand3",
+      "retired": false
+    },
+    {
+      "id": "x034m",
+      "sourceKey": "release.ordinary:1.0:traps:LocalAddedFireDamageTwoHand4",
+      "retired": false
+    },
+    {
+      "id": "x034n",
+      "sourceKey": "release.ordinary:1.0:traps:LocalAddedFireDamageTwoHand5",
+      "retired": false
+    },
+    {
+      "id": "x034o",
+      "sourceKey": "release.ordinary:1.0:traps:LocalAddedFireDamageTwoHand6",
+      "retired": false
+    },
+    {
+      "id": "x034p",
+      "sourceKey": "release.ordinary:1.0:traps:LocalAddedFireDamageTwoHand7",
+      "retired": false
+    },
+    {
+      "id": "x034q",
+      "sourceKey": "release.ordinary:1.0:traps:LocalAddedFireDamageTwoHand8_",
+      "retired": false
+    },
+    {
+      "id": "x034r",
+      "sourceKey": "release.ordinary:1.0:traps:LocalAddedFireDamageTwoHand9",
+      "retired": false
+    },
+    {
+      "id": "x034s",
+      "sourceKey": "release.ordinary:1.0:traps:LocalAddedLightningDamageTwoHand10",
+      "retired": false
+    },
+    {
+      "id": "x034t",
+      "sourceKey": "release.ordinary:1.0:traps:LocalAddedLightningDamageTwoHand1_",
+      "retired": false
+    },
+    {
+      "id": "x034u",
+      "sourceKey": "release.ordinary:1.0:traps:LocalAddedLightningDamageTwoHand2",
+      "retired": false
+    },
+    {
+      "id": "x034v",
+      "sourceKey": "release.ordinary:1.0:traps:LocalAddedLightningDamageTwoHand3",
+      "retired": false
+    },
+    {
+      "id": "x034w",
+      "sourceKey": "release.ordinary:1.0:traps:LocalAddedLightningDamageTwoHand4",
+      "retired": false
+    },
+    {
+      "id": "x034x",
+      "sourceKey": "release.ordinary:1.0:traps:LocalAddedLightningDamageTwoHand5",
+      "retired": false
+    },
+    {
+      "id": "x034y",
+      "sourceKey": "release.ordinary:1.0:traps:LocalAddedLightningDamageTwoHand6",
+      "retired": false
+    },
+    {
+      "id": "x034z",
+      "sourceKey": "release.ordinary:1.0:traps:LocalAddedLightningDamageTwoHand7",
+      "retired": false
+    },
+    {
+      "id": "x0350",
+      "sourceKey": "release.ordinary:1.0:traps:LocalAddedLightningDamageTwoHand8",
+      "retired": false
+    },
+    {
+      "id": "x0351",
+      "sourceKey": "release.ordinary:1.0:traps:LocalAddedLightningDamageTwoHand9",
+      "retired": false
+    },
+    {
+      "id": "x0352",
+      "sourceKey": "release.ordinary:1.0:traps:LocalAddedPhysicalDamageTwoHand1",
+      "retired": false
+    },
+    {
+      "id": "x0353",
+      "sourceKey": "release.ordinary:1.0:traps:LocalAddedPhysicalDamageTwoHand2",
+      "retired": false
+    },
+    {
+      "id": "x0354",
+      "sourceKey": "release.ordinary:1.0:traps:LocalAddedPhysicalDamageTwoHand3",
+      "retired": false
+    },
+    {
+      "id": "x0355",
+      "sourceKey": "release.ordinary:1.0:traps:LocalAddedPhysicalDamageTwoHand4",
+      "retired": false
+    },
+    {
+      "id": "x0356",
+      "sourceKey": "release.ordinary:1.0:traps:LocalAddedPhysicalDamageTwoHand5",
+      "retired": false
+    },
+    {
+      "id": "x0357",
+      "sourceKey": "release.ordinary:1.0:traps:LocalAddedPhysicalDamageTwoHand6",
+      "retired": false
+    },
+    {
+      "id": "x0358",
+      "sourceKey": "release.ordinary:1.0:traps:LocalAddedPhysicalDamageTwoHand7",
+      "retired": false
+    },
+    {
+      "id": "x0359",
+      "sourceKey": "release.ordinary:1.0:traps:LocalAddedPhysicalDamageTwoHand8",
+      "retired": false
+    },
+    {
+      "id": "x035a",
+      "sourceKey": "release.ordinary:1.0:traps:LocalAddedPhysicalDamageTwoHand9",
+      "retired": false
+    },
+    {
+      "id": "x035b",
+      "sourceKey": "release.ordinary:1.0:traps:LocalCriticalMultiplier1",
+      "retired": false
+    },
+    {
+      "id": "x035c",
+      "sourceKey": "release.ordinary:1.0:traps:LocalCriticalMultiplier2",
+      "retired": false
+    },
+    {
+      "id": "x035d",
+      "sourceKey": "release.ordinary:1.0:traps:LocalCriticalMultiplier3",
+      "retired": false
+    },
+    {
+      "id": "x035e",
+      "sourceKey": "release.ordinary:1.0:traps:LocalCriticalMultiplier4",
+      "retired": false
+    },
+    {
+      "id": "x035f",
+      "sourceKey": "release.ordinary:1.0:traps:LocalCriticalMultiplier5",
+      "retired": false
+    },
+    {
+      "id": "x035g",
+      "sourceKey": "release.ordinary:1.0:traps:LocalCriticalMultiplier6",
+      "retired": false
+    },
+    {
+      "id": "x035h",
+      "sourceKey": "release.ordinary:1.0:traps:LocalIncreasedAccuracy1",
+      "retired": false
+    },
+    {
+      "id": "x035i",
+      "sourceKey": "release.ordinary:1.0:traps:LocalIncreasedAccuracy10",
+      "retired": false
+    },
+    {
+      "id": "x035j",
+      "sourceKey": "release.ordinary:1.0:traps:LocalIncreasedAccuracy2",
+      "retired": false
+    },
+    {
+      "id": "x035k",
+      "sourceKey": "release.ordinary:1.0:traps:LocalIncreasedAccuracy3",
+      "retired": false
+    },
+    {
+      "id": "x035l",
+      "sourceKey": "release.ordinary:1.0:traps:LocalIncreasedAccuracy4",
+      "retired": false
+    },
+    {
+      "id": "x035m",
+      "sourceKey": "release.ordinary:1.0:traps:LocalIncreasedAccuracy5",
+      "retired": false
+    },
+    {
+      "id": "x035n",
+      "sourceKey": "release.ordinary:1.0:traps:LocalIncreasedAccuracy6",
+      "retired": false
+    },
+    {
+      "id": "x035o",
+      "sourceKey": "release.ordinary:1.0:traps:LocalIncreasedAccuracy7",
+      "retired": false
+    },
+    {
+      "id": "x035p",
+      "sourceKey": "release.ordinary:1.0:traps:LocalIncreasedAccuracy8",
+      "retired": false
+    },
+    {
+      "id": "x035q",
+      "sourceKey": "release.ordinary:1.0:traps:LocalIncreasedAccuracy9_",
+      "retired": false
+    },
+    {
+      "id": "x035r",
+      "sourceKey": "release.ordinary:1.0:traps:LocalIncreasedAttackSpeed1",
+      "retired": false
+    },
+    {
+      "id": "x035s",
+      "sourceKey": "release.ordinary:1.0:traps:LocalIncreasedAttackSpeed2",
+      "retired": false
+    },
+    {
+      "id": "x035t",
+      "sourceKey": "release.ordinary:1.0:traps:LocalIncreasedAttackSpeed3",
+      "retired": false
+    },
+    {
+      "id": "x035u",
+      "sourceKey": "release.ordinary:1.0:traps:LocalIncreasedAttackSpeed4",
+      "retired": false
+    },
+    {
+      "id": "x035v",
+      "sourceKey": "release.ordinary:1.0:traps:LocalIncreasedAttackSpeed5",
+      "retired": false
+    },
+    {
+      "id": "x035w",
+      "sourceKey": "release.ordinary:1.0:traps:LocalIncreasedCriticalStrikeChance1",
+      "retired": false
+    },
+    {
+      "id": "x035x",
+      "sourceKey": "release.ordinary:1.0:traps:LocalIncreasedCriticalStrikeChance2",
+      "retired": false
+    },
+    {
+      "id": "x035y",
+      "sourceKey": "release.ordinary:1.0:traps:LocalIncreasedCriticalStrikeChance3",
+      "retired": false
+    },
+    {
+      "id": "x035z",
+      "sourceKey": "release.ordinary:1.0:traps:LocalIncreasedCriticalStrikeChance4",
+      "retired": false
+    },
+    {
+      "id": "x0360",
+      "sourceKey": "release.ordinary:1.0:traps:LocalIncreasedCriticalStrikeChance5",
+      "retired": false
+    },
+    {
+      "id": "x0361",
+      "sourceKey": "release.ordinary:1.0:traps:LocalIncreasedCriticalStrikeChance6",
+      "retired": false
+    },
+    {
+      "id": "x0362",
+      "sourceKey": "release.ordinary:1.0:traps:LocalIncreasedPhysicalDamagePercent1",
+      "retired": false
+    },
+    {
+      "id": "x0363",
+      "sourceKey": "release.ordinary:1.0:traps:LocalIncreasedPhysicalDamagePercent2",
+      "retired": false
+    },
+    {
+      "id": "x0364",
+      "sourceKey": "release.ordinary:1.0:traps:LocalIncreasedPhysicalDamagePercent3",
+      "retired": false
+    },
+    {
+      "id": "x0365",
+      "sourceKey": "release.ordinary:1.0:traps:LocalIncreasedPhysicalDamagePercent4",
+      "retired": false
+    },
+    {
+      "id": "x0366",
+      "sourceKey": "release.ordinary:1.0:traps:LocalIncreasedPhysicalDamagePercent5",
+      "retired": false
+    },
+    {
+      "id": "x0367",
+      "sourceKey": "release.ordinary:1.0:traps:LocalIncreasedPhysicalDamagePercent6",
+      "retired": false
+    },
+    {
+      "id": "x0368",
+      "sourceKey": "release.ordinary:1.0:traps:LocalIncreasedPhysicalDamagePercent7",
+      "retired": false
+    },
+    {
+      "id": "x0369",
+      "sourceKey": "release.ordinary:1.0:traps:LocalIncreasedPhysicalDamagePercent8",
+      "retired": false
+    },
+    {
+      "id": "x036a",
+      "sourceKey": "release.ordinary:1.0:traps:LocalIncreasedPhysicalDamagePercentAndAccuracyRating1",
+      "retired": false
+    },
+    {
+      "id": "x036b",
+      "sourceKey": "release.ordinary:1.0:traps:LocalIncreasedPhysicalDamagePercentAndAccuracyRating2",
+      "retired": false
+    },
+    {
+      "id": "x036c",
+      "sourceKey": "release.ordinary:1.0:traps:LocalIncreasedPhysicalDamagePercentAndAccuracyRating3",
+      "retired": false
+    },
+    {
+      "id": "x036d",
+      "sourceKey": "release.ordinary:1.0:traps:LocalIncreasedPhysicalDamagePercentAndAccuracyRating4",
+      "retired": false
+    },
+    {
+      "id": "x036e",
+      "sourceKey": "release.ordinary:1.0:traps:LocalIncreasedPhysicalDamagePercentAndAccuracyRating5",
+      "retired": false
+    },
+    {
+      "id": "x036f",
+      "sourceKey": "release.ordinary:1.0:traps:LocalIncreasedPhysicalDamagePercentAndAccuracyRating6",
+      "retired": false
+    },
+    {
+      "id": "x036g",
+      "sourceKey": "release.ordinary:1.0:traps:LocalIncreasedPhysicalDamagePercentAndAccuracyRating7",
+      "retired": false
+    },
+    {
+      "id": "x036h",
+      "sourceKey": "release.ordinary:1.0:traps:LocalIncreasedPhysicalDamagePercentAndAccuracyRating8",
+      "retired": false
+    },
+    {
+      "id": "x036i",
+      "sourceKey": "release.ordinary:1.0:traps:LocalLightRadiusAndAccuracy1",
+      "retired": false
+    },
+    {
+      "id": "x036j",
+      "sourceKey": "release.ordinary:1.0:traps:LocalLightRadiusAndAccuracy2",
+      "retired": false
+    },
+    {
+      "id": "x036k",
+      "sourceKey": "release.ordinary:1.0:traps:LocalLightRadiusAndAccuracy3",
+      "retired": false
+    },
+    {
+      "id": "x036l",
+      "sourceKey": "release.ordinary:1.0:traps:ManaGainedFromEnemyDeath1",
+      "retired": false
+    },
+    {
+      "id": "x036m",
+      "sourceKey": "release.ordinary:1.0:traps:ManaGainedFromEnemyDeath2",
+      "retired": false
+    },
+    {
+      "id": "x036n",
+      "sourceKey": "release.ordinary:1.0:traps:ManaGainedFromEnemyDeath3",
+      "retired": false
+    },
+    {
+      "id": "x036o",
+      "sourceKey": "release.ordinary:1.0:traps:ManaGainedFromEnemyDeath4",
+      "retired": false
+    },
+    {
+      "id": "x036p",
+      "sourceKey": "release.ordinary:1.0:traps:ManaGainedFromEnemyDeath5",
+      "retired": false
+    },
+    {
+      "id": "x036q",
+      "sourceKey": "release.ordinary:1.0:traps:ManaGainedFromEnemyDeath6",
+      "retired": false
+    },
+    {
+      "id": "x036r",
+      "sourceKey": "release.ordinary:1.0:traps:ManaGainedFromEnemyDeath7",
+      "retired": false
+    },
+    {
+      "id": "x036s",
+      "sourceKey": "release.ordinary:1.0:traps:ManaGainedFromEnemyDeath8",
+      "retired": false
+    },
+    {
+      "id": "x036t",
+      "sourceKey": "release.ordinary:1.0:traps:ManaLeechLocal2",
+      "retired": false
+    },
+    {
+      "id": "x036u",
+      "sourceKey": "release.ordinary:1.0:traps:ManaLeechLocal3",
+      "retired": false
+    },
+    {
+      "id": "x036v",
+      "sourceKey": "release.ordinary:1.0:traps:ManaLeechLocal4",
+      "retired": false
+    },
+    {
+      "id": "x036w",
+      "sourceKey": "release.ordinary:1.0:traps:ManaLeechLocal5",
+      "retired": false
+    },
+    {
+      "id": "x036x",
+      "sourceKey": "release.ordinary:1.0:traps:ReducedLocalAttributeRequirements1",
+      "retired": false
+    },
+    {
+      "id": "x036y",
+      "sourceKey": "release.ordinary:1.0:traps:ReducedLocalAttributeRequirements2",
+      "retired": false
+    },
+    {
+      "id": "x036z",
+      "sourceKey": "release.ordinary:1.0:traps:ReducedLocalAttributeRequirements3",
+      "retired": false
+    },
+    {
+      "id": "x0370",
+      "sourceKey": "release.ordinary:1.0:traps:ReducedLocalAttributeRequirements4",
+      "retired": false
+    },
+    {
+      "id": "x0371",
+      "sourceKey": "release.ordinary:1.0:traps:ReducedLocalAttributeRequirements5",
+      "retired": false
+    },
+    {
+      "id": "x0372",
+      "sourceKey": "release.ordinary:1.0:traps:TrapCooldownRecoveryWeapon1",
+      "retired": false
+    },
+    {
+      "id": "x0373",
+      "sourceKey": "release.ordinary:1.0:traps:TrapCooldownRecoveryWeapon2",
+      "retired": false
+    },
+    {
+      "id": "x0374",
+      "sourceKey": "release.ordinary:1.0:traps:TrapCooldownRecoveryWeapon3",
+      "retired": false
+    },
+    {
+      "id": "x0375",
+      "sourceKey": "release.ordinary:1.0:traps:TrapGlobalLimit1",
+      "retired": false
+    },
+    {
+      "id": "x0376",
+      "sourceKey": "release.ordinary:1.0:traps:TrapGlobalLimit2",
+      "retired": false
+    },
+    {
+      "id": "x0377",
+      "sourceKey": "release.ordinary:1.0:traps:WeaponElementalDamageOnTwohandWeapon1",
+      "retired": false
+    },
+    {
+      "id": "x0378",
+      "sourceKey": "release.ordinary:1.0:traps:WeaponElementalDamageOnTwohandWeapon2____",
+      "retired": false
+    },
+    {
+      "id": "x0379",
+      "sourceKey": "release.ordinary:1.0:traps:WeaponElementalDamageOnTwohandWeapon3",
+      "retired": false
+    },
+    {
+      "id": "x037a",
+      "sourceKey": "release.ordinary:1.0:traps:WeaponElementalDamageOnTwohandWeapon4",
+      "retired": false
+    },
+    {
+      "id": "x037b",
+      "sourceKey": "release.ordinary:1.0:traps:WeaponElementalDamageOnTwohandWeapon5",
+      "retired": false
+    },
+    {
+      "id": "x037c",
+      "sourceKey": "release.ordinary:1.0:traps:WeaponElementalDamageOnTwohandWeapon6",
+      "retired": false
+    },
+    {
+      "id": "x037d",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:ArmourBreak1",
+      "retired": false
+    },
+    {
+      "id": "x037e",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:ArmourBreak2",
+      "retired": false
+    },
+    {
+      "id": "x037f",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:ChanceForAdditionalFrenzy1",
+      "retired": false
+    },
+    {
+      "id": "x037g",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:DamagingAilmentMagnitude1",
+      "retired": false
+    },
+    {
+      "id": "x037h",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:DamagingAilmentMagnitude2",
+      "retired": false
+    },
+    {
+      "id": "x037i",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:Dexterity1",
+      "retired": false
+    },
+    {
+      "id": "x037j",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:Dexterity2",
+      "retired": false
+    },
+    {
+      "id": "x037k",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:Dexterity3",
+      "retired": false
+    },
+    {
+      "id": "x037l",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:Dexterity4",
+      "retired": false
+    },
+    {
+      "id": "x037m",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:Dexterity5",
+      "retired": false
+    },
+    {
+      "id": "x037n",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:Dexterity6",
+      "retired": false
+    },
+    {
+      "id": "x037o",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:Dexterity7",
+      "retired": false
+    },
+    {
+      "id": "x037p",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:Dexterity8",
+      "retired": false
+    },
+    {
+      "id": "x037q",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:GlobalMeleeSkillGemLevelTwoHandWeapon2",
+      "retired": false
+    },
+    {
+      "id": "x037r",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:GlobalMeleeSkillGemLevelTwoHandWeapon3",
+      "retired": false
+    },
+    {
+      "id": "x037s",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:GlobalMeleeSkillGemLevelTwoHandWeapon4",
+      "retired": false
+    },
+    {
+      "id": "x037t",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:GlobalMeleeSkillGemLevelTwoHandWeapon5",
+      "retired": false
+    },
+    {
+      "id": "x037u",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:GloryOnKill1",
+      "retired": false
+    },
+    {
+      "id": "x037v",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:GloryOnKill2",
+      "retired": false
+    },
+    {
+      "id": "x037w",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LifeGainPerTargetLocal1",
+      "retired": false
+    },
+    {
+      "id": "x037x",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LifeGainPerTargetLocal2",
+      "retired": false
+    },
+    {
+      "id": "x037y",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LifeGainPerTargetLocal3",
+      "retired": false
+    },
+    {
+      "id": "x037z",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LifeGainPerTargetLocal4",
+      "retired": false
+    },
+    {
+      "id": "x0380",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LifeGainedFromEnemyDeath1",
+      "retired": false
+    },
+    {
+      "id": "x0381",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LifeGainedFromEnemyDeath2",
+      "retired": false
+    },
+    {
+      "id": "x0382",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LifeGainedFromEnemyDeath3",
+      "retired": false
+    },
+    {
+      "id": "x0383",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LifeGainedFromEnemyDeath4",
+      "retired": false
+    },
+    {
+      "id": "x0384",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LifeGainedFromEnemyDeath5",
+      "retired": false
+    },
+    {
+      "id": "x0385",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LifeGainedFromEnemyDeath6",
+      "retired": false
+    },
+    {
+      "id": "x0386",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LifeGainedFromEnemyDeath7",
+      "retired": false
+    },
+    {
+      "id": "x0387",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LifeGainedFromEnemyDeath8",
+      "retired": false
+    },
+    {
+      "id": "x0388",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LifeLeechLocal2",
+      "retired": false
+    },
+    {
+      "id": "x0389",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LifeLeechLocal3",
+      "retired": false
+    },
+    {
+      "id": "x038a",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LifeLeechLocal4",
+      "retired": false
+    },
+    {
+      "id": "x038b",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LifeLeechLocal5",
+      "retired": false
+    },
+    {
+      "id": "x038c",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalAddedColdDamageTwoHand1",
+      "retired": false
+    },
+    {
+      "id": "x038d",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalAddedColdDamageTwoHand10",
+      "retired": false
+    },
+    {
+      "id": "x038e",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalAddedColdDamageTwoHand2",
+      "retired": false
+    },
+    {
+      "id": "x038f",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalAddedColdDamageTwoHand3",
+      "retired": false
+    },
+    {
+      "id": "x038g",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalAddedColdDamageTwoHand4",
+      "retired": false
+    },
+    {
+      "id": "x038h",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalAddedColdDamageTwoHand5",
+      "retired": false
+    },
+    {
+      "id": "x038i",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalAddedColdDamageTwoHand6",
+      "retired": false
+    },
+    {
+      "id": "x038j",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalAddedColdDamageTwoHand7",
+      "retired": false
+    },
+    {
+      "id": "x038k",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalAddedColdDamageTwoHand8",
+      "retired": false
+    },
+    {
+      "id": "x038l",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalAddedColdDamageTwoHand9",
+      "retired": false
+    },
+    {
+      "id": "x038m",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalAddedFireDamageTwoHand1",
+      "retired": false
+    },
+    {
+      "id": "x038n",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalAddedFireDamageTwoHand10",
+      "retired": false
+    },
+    {
+      "id": "x038o",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalAddedFireDamageTwoHand2",
+      "retired": false
+    },
+    {
+      "id": "x038p",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalAddedFireDamageTwoHand3",
+      "retired": false
+    },
+    {
+      "id": "x038q",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalAddedFireDamageTwoHand4",
+      "retired": false
+    },
+    {
+      "id": "x038r",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalAddedFireDamageTwoHand5",
+      "retired": false
+    },
+    {
+      "id": "x038s",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalAddedFireDamageTwoHand6",
+      "retired": false
+    },
+    {
+      "id": "x038t",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalAddedFireDamageTwoHand7",
+      "retired": false
+    },
+    {
+      "id": "x038u",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalAddedFireDamageTwoHand8_",
+      "retired": false
+    },
+    {
+      "id": "x038v",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalAddedFireDamageTwoHand9",
+      "retired": false
+    },
+    {
+      "id": "x038w",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalAddedLightningDamageTwoHand10",
+      "retired": false
+    },
+    {
+      "id": "x038x",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalAddedLightningDamageTwoHand1_",
+      "retired": false
+    },
+    {
+      "id": "x038y",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalAddedLightningDamageTwoHand2",
+      "retired": false
+    },
+    {
+      "id": "x038z",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalAddedLightningDamageTwoHand3",
+      "retired": false
+    },
+    {
+      "id": "x0390",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalAddedLightningDamageTwoHand4",
+      "retired": false
+    },
+    {
+      "id": "x0391",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalAddedLightningDamageTwoHand5",
+      "retired": false
+    },
+    {
+      "id": "x0392",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalAddedLightningDamageTwoHand6",
+      "retired": false
+    },
+    {
+      "id": "x0393",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalAddedLightningDamageTwoHand7",
+      "retired": false
+    },
+    {
+      "id": "x0394",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalAddedLightningDamageTwoHand8",
+      "retired": false
+    },
+    {
+      "id": "x0395",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalAddedLightningDamageTwoHand9",
+      "retired": false
+    },
+    {
+      "id": "x0396",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalAddedPhysicalDamageTwoHand1",
+      "retired": false
+    },
+    {
+      "id": "x0397",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalAddedPhysicalDamageTwoHand2",
+      "retired": false
+    },
+    {
+      "id": "x0398",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalAddedPhysicalDamageTwoHand3",
+      "retired": false
+    },
+    {
+      "id": "x0399",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalAddedPhysicalDamageTwoHand4",
+      "retired": false
+    },
+    {
+      "id": "x039a",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalAddedPhysicalDamageTwoHand5",
+      "retired": false
+    },
+    {
+      "id": "x039b",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalAddedPhysicalDamageTwoHand6",
+      "retired": false
+    },
+    {
+      "id": "x039c",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalAddedPhysicalDamageTwoHand7",
+      "retired": false
+    },
+    {
+      "id": "x039d",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalAddedPhysicalDamageTwoHand8",
+      "retired": false
+    },
+    {
+      "id": "x039e",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalAddedPhysicalDamageTwoHand9",
+      "retired": false
+    },
+    {
+      "id": "x039f",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalCriticalMultiplier1",
+      "retired": false
+    },
+    {
+      "id": "x039g",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalCriticalMultiplier2",
+      "retired": false
+    },
+    {
+      "id": "x039h",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalCriticalMultiplier3",
+      "retired": false
+    },
+    {
+      "id": "x039i",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalCriticalMultiplier4",
+      "retired": false
+    },
+    {
+      "id": "x039j",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalCriticalMultiplier5",
+      "retired": false
+    },
+    {
+      "id": "x039k",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalCriticalMultiplier6",
+      "retired": false
+    },
+    {
+      "id": "x039l",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalIncreasedAccuracy1",
+      "retired": false
+    },
+    {
+      "id": "x039m",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalIncreasedAccuracy2",
+      "retired": false
+    },
+    {
+      "id": "x039n",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalIncreasedAccuracy3",
+      "retired": false
+    },
+    {
+      "id": "x039o",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalIncreasedAccuracy4",
+      "retired": false
+    },
+    {
+      "id": "x039p",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalIncreasedAccuracy5",
+      "retired": false
+    },
+    {
+      "id": "x039q",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalIncreasedAccuracy6",
+      "retired": false
+    },
+    {
+      "id": "x039r",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalIncreasedAccuracy7",
+      "retired": false
+    },
+    {
+      "id": "x039s",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalIncreasedAccuracy8",
+      "retired": false
+    },
+    {
+      "id": "x039t",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalIncreasedAccuracy9_",
+      "retired": false
+    },
+    {
+      "id": "x039u",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalIncreasedAttackSpeed1",
+      "retired": false
+    },
+    {
+      "id": "x039v",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalIncreasedAttackSpeed2",
+      "retired": false
+    },
+    {
+      "id": "x039w",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalIncreasedAttackSpeed3",
+      "retired": false
+    },
+    {
+      "id": "x039x",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalIncreasedAttackSpeed4",
+      "retired": false
+    },
+    {
+      "id": "x039y",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalIncreasedAttackSpeed5",
+      "retired": false
+    },
+    {
+      "id": "x039z",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalIncreasedAttackSpeed6",
+      "retired": false
+    },
+    {
+      "id": "x03a0",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalIncreasedAttackSpeed7",
+      "retired": false
+    },
+    {
+      "id": "x03a1",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalIncreasedAttackSpeed8",
+      "retired": false
+    },
+    {
+      "id": "x03a2",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalIncreasedCriticalStrikeChance1",
+      "retired": false
+    },
+    {
+      "id": "x03a3",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalIncreasedCriticalStrikeChance2",
+      "retired": false
+    },
+    {
+      "id": "x03a4",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalIncreasedCriticalStrikeChance3",
+      "retired": false
+    },
+    {
+      "id": "x03a5",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalIncreasedCriticalStrikeChance4",
+      "retired": false
+    },
+    {
+      "id": "x03a6",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalIncreasedCriticalStrikeChance5",
+      "retired": false
+    },
+    {
+      "id": "x03a7",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalIncreasedCriticalStrikeChance6",
+      "retired": false
+    },
+    {
+      "id": "x03a8",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercent1",
+      "retired": false
+    },
+    {
+      "id": "x03a9",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercent2",
+      "retired": false
+    },
+    {
+      "id": "x03aa",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercent3",
+      "retired": false
+    },
+    {
+      "id": "x03ab",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercent4",
+      "retired": false
+    },
+    {
+      "id": "x03ac",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercent5",
+      "retired": false
+    },
+    {
+      "id": "x03ad",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercent6",
+      "retired": false
+    },
+    {
+      "id": "x03ae",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercent7",
+      "retired": false
+    },
+    {
+      "id": "x03af",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercent8",
+      "retired": false
+    },
+    {
+      "id": "x03ag",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercentAndAccuracyRating1",
+      "retired": false
+    },
+    {
+      "id": "x03ah",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercentAndAccuracyRating2",
+      "retired": false
+    },
+    {
+      "id": "x03ai",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercentAndAccuracyRating3",
+      "retired": false
+    },
+    {
+      "id": "x03aj",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercentAndAccuracyRating4",
+      "retired": false
+    },
+    {
+      "id": "x03ak",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercentAndAccuracyRating5",
+      "retired": false
+    },
+    {
+      "id": "x03al",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercentAndAccuracyRating6",
+      "retired": false
+    },
+    {
+      "id": "x03am",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercentAndAccuracyRating7",
+      "retired": false
+    },
+    {
+      "id": "x03an",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercentAndAccuracyRating8",
+      "retired": false
+    },
+    {
+      "id": "x03ao",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalLightRadiusAndAccuracy1",
+      "retired": false
+    },
+    {
+      "id": "x03ap",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalLightRadiusAndAccuracy2",
+      "retired": false
+    },
+    {
+      "id": "x03aq",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:LocalLightRadiusAndAccuracy3",
+      "retired": false
+    },
+    {
+      "id": "x03ar",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:ManaGainedFromEnemyDeath1",
+      "retired": false
+    },
+    {
+      "id": "x03as",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:ManaGainedFromEnemyDeath2",
+      "retired": false
+    },
+    {
+      "id": "x03at",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:ManaGainedFromEnemyDeath3",
+      "retired": false
+    },
+    {
+      "id": "x03au",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:ManaGainedFromEnemyDeath4",
+      "retired": false
+    },
+    {
+      "id": "x03av",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:ManaGainedFromEnemyDeath5",
+      "retired": false
+    },
+    {
+      "id": "x03aw",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:ManaGainedFromEnemyDeath6",
+      "retired": false
+    },
+    {
+      "id": "x03ax",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:ManaGainedFromEnemyDeath7",
+      "retired": false
+    },
+    {
+      "id": "x03ay",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:ManaGainedFromEnemyDeath8",
+      "retired": false
+    },
+    {
+      "id": "x03az",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:ManaLeechLocal2",
+      "retired": false
+    },
+    {
+      "id": "x03b0",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:ManaLeechLocal3",
+      "retired": false
+    },
+    {
+      "id": "x03b1",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:ManaLeechLocal4",
+      "retired": false
+    },
+    {
+      "id": "x03b2",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:ManaLeechLocal5",
+      "retired": false
+    },
+    {
+      "id": "x03b3",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:MaximumRageTwoHand1",
+      "retired": false
+    },
+    {
+      "id": "x03b4",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:MaximumRageTwoHand2",
+      "retired": false
+    },
+    {
+      "id": "x03b5",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:ReducedLocalAttributeRequirements1",
+      "retired": false
+    },
+    {
+      "id": "x03b6",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:ReducedLocalAttributeRequirements2",
+      "retired": false
+    },
+    {
+      "id": "x03b7",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:ReducedLocalAttributeRequirements3",
+      "retired": false
+    },
+    {
+      "id": "x03b8",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:ReducedLocalAttributeRequirements4",
+      "retired": false
+    },
+    {
+      "id": "x03b9",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:ReducedLocalAttributeRequirements5",
+      "retired": false
+    },
+    {
+      "id": "x03ba",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:Strength1",
+      "retired": false
+    },
+    {
+      "id": "x03bb",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:Strength2",
+      "retired": false
+    },
+    {
+      "id": "x03bc",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:Strength3",
+      "retired": false
+    },
+    {
+      "id": "x03bd",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:Strength4",
+      "retired": false
+    },
+    {
+      "id": "x03be",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:Strength5",
+      "retired": false
+    },
+    {
+      "id": "x03bf",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:Strength6",
+      "retired": false
+    },
+    {
+      "id": "x03bg",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:Strength7",
+      "retired": false
+    },
+    {
+      "id": "x03bh",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:Strength8",
+      "retired": false
+    },
+    {
+      "id": "x03bi",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:StunDamageIncrease1",
+      "retired": false
+    },
+    {
+      "id": "x03bj",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:StunDamageIncrease2",
+      "retired": false
+    },
+    {
+      "id": "x03bk",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:StunDamageIncrease3",
+      "retired": false
+    },
+    {
+      "id": "x03bl",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:StunDamageIncrease4",
+      "retired": false
+    },
+    {
+      "id": "x03bm",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:StunDamageIncrease5",
+      "retired": false
+    },
+    {
+      "id": "x03bn",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:StunDamageIncrease6",
+      "retired": false
+    },
+    {
+      "id": "x03bo",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:WeaponElementalDamageOnTwohandWeapon1",
+      "retired": false
+    },
+    {
+      "id": "x03bp",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:WeaponElementalDamageOnTwohandWeapon2____",
+      "retired": false
+    },
+    {
+      "id": "x03bq",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:WeaponElementalDamageOnTwohandWeapon3",
+      "retired": false
+    },
+    {
+      "id": "x03br",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:WeaponElementalDamageOnTwohandWeapon4",
+      "retired": false
+    },
+    {
+      "id": "x03bs",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:WeaponElementalDamageOnTwohandWeapon5",
+      "retired": false
+    },
+    {
+      "id": "x03bt",
+      "sourceKey": "release.ordinary:1.0:two-hand-swords:WeaponElementalDamageOnTwohandWeapon6",
+      "retired": false
     }
   ]
 }

@@ -2697,6 +2697,26 @@
       "id": "f00ez",
       "sourceKey": "SpellsFire2AdditionalProjectileChance",
       "retired": false
+    },
+    {
+      "id": "f00f0",
+      "sourceKey": "AdditionalShadeLimit",
+      "retired": false
+    },
+    {
+      "id": "f00f1",
+      "sourceKey": "MaximumDarkness",
+      "retired": false
+    },
+    {
+      "id": "f00f2",
+      "sourceKey": "TrapCooldownRecoveryWeapon",
+      "retired": false
+    },
+    {
+      "id": "f00f3",
+      "sourceKey": "TrapGlobalLimit",
+      "retired": false
     }
   ]
 }

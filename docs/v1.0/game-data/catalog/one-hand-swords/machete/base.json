@@ -1,0 +1,34 @@
+{
+  "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7Endgame",
+  "sourceRef": "v1.0-machete",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "machete",
+    "slug": "Machete",
+    "family": "one-hand-swords",
+    "sourceSha256": "5f4153c6ca8eb98d2e2c600b9e4fc07a72ee6a409c5e5eb95cfc38264078c3e5",
+    "sourceTags": [
+      "sword",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "armour": 0,
+    "strength": 74,
+    "dexterity": 94,
+    "intelligence": 0,
+    "requiredLevel": 75,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "implicitLocalities": [],
+    "ordinarySocketMaximum": 1,
+    "order": 1003
+  }
+}

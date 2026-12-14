@@ -9,6 +9,319 @@
       "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7",
       "sourceUrl": "https://poe2db.tw/us/Rending_Staff"
     },
+    "Broadsword": {
+      "name": "Broadsword",
+      "lines": [
+        "One Hand Swords",
+        "Physical Damage: 9-12",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.5",
+        "Weapon Range: 1.3",
+        "Grants Skill: Parry"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword2",
+      "sourceUrl": "https://poe2db.tw/us/Broadsword"
+    },
+    "Falchion": {
+      "name": "Falchion",
+      "lines": [
+        "One Hand Swords",
+        "Physical Damage: 40-67",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.4",
+        "Weapon Range: 1.3",
+        "Grants Skill: Parry"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword13",
+      "sourceUrl": "https://poe2db.tw/us/Falchion"
+    },
+    "Kopis": {
+      "name": "Kopis",
+      "lines": [
+        "One Hand Swords",
+        "Physical Damage: 30-56",
+        "Critical Hit Chance: 8%",
+        "Attacks per Second: 1.4",
+        "Weapon Range: 1.3",
+        "Grants Skill: Parry"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword11",
+      "sourceUrl": "https://poe2db.tw/us/Kopis"
+    },
+    "Machete": {
+      "name": "Machete",
+      "lines": [
+        "One Hand Swords",
+        "Physical Damage: 58-87",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.35",
+        "Weapon Range: 1.3",
+        "Grants Skill: Parry"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7Endgame",
+      "sourceUrl": "https://poe2db.tw/us/Machete"
+    },
+    "Sabre": {
+      "name": "Sabre",
+      "lines": [
+        "One Hand Swords",
+        "Physical Damage: 42-70",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.55",
+        "Weapon Range: 1.3",
+        "Grants Skill: Parry"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword4Endgame",
+      "sourceUrl": "https://poe2db.tw/us/Sabre"
+    },
+    "Scimitar": {
+      "name": "Scimitar",
+      "lines": [
+        "One Hand Swords",
+        "Physical Damage: 14-23",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.55",
+        "Weapon Range: 1.3",
+        "Grants Skill: Parry"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword4",
+      "sourceUrl": "https://poe2db.tw/us/Scimitar"
+    },
+    "Shortsword": {
+      "name": "Shortsword",
+      "lines": [
+        "One Hand Swords",
+        "Physical Damage: 6-9",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.55",
+        "Weapon Range: 1.3",
+        "Grants Skill: Parry"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword1",
+      "sourceUrl": "https://poe2db.tw/us/Shortsword"
+    },
+    "Slaughter_Blade": {
+      "name": "Slaughter Blade",
+      "lines": [
+        "One Hand Swords",
+        "Physical Damage: 29-43",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.35",
+        "Weapon Range: 1.3",
+        "Grants Skill: Parry"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7",
+      "sourceUrl": "https://poe2db.tw/us/Slaughter_Blade"
+    },
+    "Arced_Blade": {
+      "name": "Arced Blade",
+      "lines": [
+        "Two Hand Swords",
+        "Physical Damage: 30-55",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.3",
+        "Weapon Range: 1.6"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword6",
+      "sourceUrl": "https://poe2db.tw/us/Arced_Blade"
+    },
+    "Arming_Longsword": {
+      "name": "Arming Longsword",
+      "lines": [
+        "Two Hand Swords",
+        "Physical Damage: 46-96",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.2",
+        "Weapon Range: 1.6"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword9",
+      "sourceUrl": "https://poe2db.tw/us/Arming_Longsword"
+    },
+    "Balanced_Longsword": {
+      "name": "Balanced Longsword",
+      "lines": [
+        "Two Hand Swords",
+        "Physical Damage: 92-124",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.2",
+        "Weapon Range: 1.6",
+        "Grants Skill: Parry"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7Endgame",
+      "sourceUrl": "https://poe2db.tw/us/Balanced_Longsword"
+    },
+    "Bastard_Sword": {
+      "name": "Bastard Sword",
+      "lines": [
+        "Two Hand Swords",
+        "Physical Damage: 12-22",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.25",
+        "Weapon Range: 1.6"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword2",
+      "sourceUrl": "https://poe2db.tw/us/Bastard_Sword"
+    },
+    "Corroded_Longsword": {
+      "name": "Corroded Longsword",
+      "lines": [
+        "Two Hand Swords",
+        "Physical Damage: 9-14",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.3",
+        "Weapon Range: 1.6"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword1",
+      "sourceUrl": "https://poe2db.tw/us/Corroded_Longsword"
+    },
+    "Flourished_Longsword": {
+      "name": "Flourished Longsword",
+      "lines": [
+        "Two Hand Swords",
+        "Physical Damage: 45-60",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.2",
+        "Weapon Range: 1.6",
+        "Grants Skill: Parry"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7",
+      "sourceUrl": "https://poe2db.tw/us/Flourished_Longsword"
+    },
+    "Lithe_Blade": {
+      "name": "Lithe Blade",
+      "lines": [
+        "Two Hand Swords",
+        "Physical Damage: 64-118",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.3",
+        "Weapon Range: 1.6"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword6Endgame",
+      "sourceUrl": "https://poe2db.tw/us/Lithe_Blade"
+    },
+    "Glass_Shank": {
+      "name": "Glass Shank",
+      "lines": [
+        "Daggers",
+        "Physical Damage: 4-7",
+        "Critical Hit Chance: 15%",
+        "Attacks per Second: 1.85",
+        "Weapon Range: 1.4"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger1",
+      "sourceUrl": "https://poe2db.tw/us/Glass_Shank"
+    },
+    "Honed_Dagger": {
+      "name": "Honed Dagger",
+      "lines": [
+        "Daggers",
+        "Physical Damage: 22-51",
+        "Critical Hit Chance: 15%",
+        "Attacks per Second: 1.9",
+        "Weapon Range: 1.4"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3Endgame",
+      "sourceUrl": "https://poe2db.tw/us/Honed_Dagger"
+    },
+    "Parrying_Dagger": {
+      "name": "Parrying Dagger",
+      "lines": [
+        "Daggers",
+        "Physical Damage: 14-49",
+        "Critical Hit Chance: 15%",
+        "Attacks per Second: 1.8",
+        "Weapon Range: 1.4",
+        "Grants Skill: Parry"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger11",
+      "sourceUrl": "https://poe2db.tw/us/Parrying_Dagger"
+    },
+    "Simple_Dagger": {
+      "name": "Simple Dagger",
+      "lines": [
+        "Daggers",
+        "Physical Damage: 6-14",
+        "Critical Hit Chance: 15%",
+        "Attacks per Second: 1.9",
+        "Weapon Range: 1.4"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3",
+      "sourceUrl": "https://poe2db.tw/us/Simple_Dagger"
+    },
+    "Amphora_Trap": {
+      "name": "Amphora Trap",
+      "lines": [
+        "Traps",
+        "Physical Damage: 46-69",
+        "Critical Hit Chance: 10%",
+        "Attacks per Second: 1.75",
+        "Grants Skill: Shrapnel Trap",
+        "Grants Skill: Release Toxins"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap4Endgame",
+      "sourceUrl": "https://poe2db.tw/us/Amphora_Trap"
+    },
+    "Basket_Trap": {
+      "name": "Basket Trap",
+      "lines": [
+        "Traps",
+        "Physical Damage: 6-9",
+        "Critical Hit Chance: 10%",
+        "Attacks per Second: 1.8",
+        "Grants Skill: Shrapnel Trap"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap1",
+      "sourceUrl": "https://poe2db.tw/us/Basket_Trap"
+    },
+    "Bladed_Trap": {
+      "name": "Bladed Trap",
+      "lines": [
+        "Traps",
+        "Physical Damage: 18-33",
+        "Critical Hit Chance: 14%",
+        "Attacks per Second: 1.75",
+        "Grants Skill: Shrapnel Trap"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap6",
+      "sourceUrl": "https://poe2db.tw/us/Bladed_Trap"
+    },
+    "Clay_Trap": {
+      "name": "Clay Trap",
+      "lines": [
+        "Traps",
+        "Physical Damage: 8-14",
+        "Critical Hit Chance: 10%",
+        "Attacks per Second: 1.75",
+        "Grants Skill: Shrapnel Trap"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap2",
+      "sourceUrl": "https://poe2db.tw/us/Clay_Trap"
+    },
+    "Lethal_Trap": {
+      "name": "Lethal Trap",
+      "lines": [
+        "Traps",
+        "Physical Damage: 36-67",
+        "Critical Hit Chance: 14%",
+        "Attacks per Second: 1.75",
+        "Grants Skill: Shrapnel Trap"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap6Endgame",
+      "sourceUrl": "https://poe2db.tw/us/Lethal_Trap"
+    },
+    "Urn_Trap": {
+      "name": "Urn Trap",
+      "lines": [
+        "Traps",
+        "Physical Damage: 13-20",
+        "Critical Hit Chance: 10%",
+        "Attacks per Second: 1.75",
+        "Grants Skill: Shrapnel Trap",
+        "Grants Skill: Release Toxins"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap4",
+      "sourceUrl": "https://poe2db.tw/us/Urn_Trap"
+    },
     "Chaos_Orb": {
       "name": "Chaos Orb",
       "lines": [
@@ -9892,6 +10205,319 @@
       "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7",
       "sourceUrl": "https://poe2db.tw/kr/Rending_Staff"
     },
+    "Broadsword": {
+      "name": "넓적검",
+      "lines": [
+        "한손 검",
+        "물리 피해: 9-12",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.5",
+        "무기 범위: 1.3",
+        "스킬 부여: 흘려보내기"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword2",
+      "sourceUrl": "https://poe2db.tw/kr/Broadsword"
+    },
+    "Falchion": {
+      "name": "언월도",
+      "lines": [
+        "한손 검",
+        "물리 피해: 40-67",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.4",
+        "무기 범위: 1.3",
+        "스킬 부여: 흘려보내기"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword13",
+      "sourceUrl": "https://poe2db.tw/kr/Falchion"
+    },
+    "Kopis": {
+      "name": "코피스",
+      "lines": [
+        "한손 검",
+        "물리 피해: 30-56",
+        "치명타 명중 확률: 8%",
+        "초당 공격 횟수: 1.4",
+        "무기 범위: 1.3",
+        "스킬 부여: 흘려보내기"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword11",
+      "sourceUrl": "https://poe2db.tw/kr/Kopis"
+    },
+    "Machete": {
+      "name": "마체테",
+      "lines": [
+        "한손 검",
+        "물리 피해: 58-87",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.35",
+        "무기 범위: 1.3",
+        "스킬 부여: 흘려보내기"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7Endgame",
+      "sourceUrl": "https://poe2db.tw/kr/Machete"
+    },
+    "Sabre": {
+      "name": "사브르",
+      "lines": [
+        "한손 검",
+        "물리 피해: 42-70",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.55",
+        "무기 범위: 1.3",
+        "스킬 부여: 흘려보내기"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword4Endgame",
+      "sourceUrl": "https://poe2db.tw/kr/Sabre"
+    },
+    "Scimitar": {
+      "name": "시미터",
+      "lines": [
+        "한손 검",
+        "물리 피해: 14-23",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.55",
+        "무기 범위: 1.3",
+        "스킬 부여: 흘려보내기"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword4",
+      "sourceUrl": "https://poe2db.tw/kr/Scimitar"
+    },
+    "Shortsword": {
+      "name": "절단도",
+      "lines": [
+        "한손 검",
+        "물리 피해: 6-9",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.55",
+        "무기 범위: 1.3",
+        "스킬 부여: 흘려보내기"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword1",
+      "sourceUrl": "https://poe2db.tw/kr/Shortsword"
+    },
+    "Slaughter_Blade": {
+      "name": "살육 칼날",
+      "lines": [
+        "한손 검",
+        "물리 피해: 29-43",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.35",
+        "무기 범위: 1.3",
+        "스킬 부여: 흘려보내기"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7",
+      "sourceUrl": "https://poe2db.tw/kr/Slaughter_Blade"
+    },
+    "Arced_Blade": {
+      "name": "원호 칼날",
+      "lines": [
+        "양손 검",
+        "물리 피해: 30-55",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.3",
+        "무기 범위: 1.6"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword6",
+      "sourceUrl": "https://poe2db.tw/kr/Arced_Blade"
+    },
+    "Arming_Longsword": {
+      "name": "무장 장검",
+      "lines": [
+        "양손 검",
+        "물리 피해: 46-96",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.2",
+        "무기 범위: 1.6"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword9",
+      "sourceUrl": "https://poe2db.tw/kr/Arming_Longsword"
+    },
+    "Balanced_Longsword": {
+      "name": "균형 잡힌 장검",
+      "lines": [
+        "양손 검",
+        "물리 피해: 92-124",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.2",
+        "무기 범위: 1.6",
+        "스킬 부여: 흘려보내기"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7Endgame",
+      "sourceUrl": "https://poe2db.tw/kr/Balanced_Longsword"
+    },
+    "Bastard_Sword": {
+      "name": "바스타드",
+      "lines": [
+        "양손 검",
+        "물리 피해: 12-22",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.25",
+        "무기 범위: 1.6"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword2",
+      "sourceUrl": "https://poe2db.tw/kr/Bastard_Sword"
+    },
+    "Corroded_Longsword": {
+      "name": "부식된 장검",
+      "lines": [
+        "양손 검",
+        "물리 피해: 9-14",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.3",
+        "무기 범위: 1.6"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword1",
+      "sourceUrl": "https://poe2db.tw/kr/Corroded_Longsword"
+    },
+    "Flourished_Longsword": {
+      "name": "과시용 장검",
+      "lines": [
+        "양손 검",
+        "물리 피해: 45-60",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.2",
+        "무기 범위: 1.6",
+        "스킬 부여: 흘려보내기"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7",
+      "sourceUrl": "https://poe2db.tw/kr/Flourished_Longsword"
+    },
+    "Lithe_Blade": {
+      "name": "유연한 검",
+      "lines": [
+        "양손 검",
+        "물리 피해: 64-118",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.3",
+        "무기 범위: 1.6"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword6Endgame",
+      "sourceUrl": "https://poe2db.tw/kr/Lithe_Blade"
+    },
+    "Glass_Shank": {
+      "name": "유리 단도",
+      "lines": [
+        "단검",
+        "물리 피해: 4-7",
+        "치명타 명중 확률: 15%",
+        "초당 공격 횟수: 1.85",
+        "무기 범위: 1.4"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger1",
+      "sourceUrl": "https://poe2db.tw/kr/Glass_Shank"
+    },
+    "Honed_Dagger": {
+      "name": "연마한 단검",
+      "lines": [
+        "단검",
+        "물리 피해: 22-51",
+        "치명타 명중 확률: 15%",
+        "초당 공격 횟수: 1.9",
+        "무기 범위: 1.4"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3Endgame",
+      "sourceUrl": "https://poe2db.tw/kr/Honed_Dagger"
+    },
+    "Parrying_Dagger": {
+      "name": "흘려보내는 단검",
+      "lines": [
+        "단검",
+        "물리 피해: 14-49",
+        "치명타 명중 확률: 15%",
+        "초당 공격 횟수: 1.8",
+        "무기 범위: 1.4",
+        "스킬 부여: 흘려보내기"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger11",
+      "sourceUrl": "https://poe2db.tw/kr/Parrying_Dagger"
+    },
+    "Simple_Dagger": {
+      "name": "단순한 단검",
+      "lines": [
+        "단검",
+        "물리 피해: 6-14",
+        "치명타 명중 확률: 15%",
+        "초당 공격 횟수: 1.9",
+        "무기 범위: 1.4"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3",
+      "sourceUrl": "https://poe2db.tw/kr/Simple_Dagger"
+    },
+    "Amphora_Trap": {
+      "name": "항아리 덫",
+      "lines": [
+        "덫",
+        "물리 피해: 46-69",
+        "치명타 명중 확률: 10%",
+        "초당 공격 횟수: 1.75",
+        "스킬 부여: 파편 덫",
+        "스킬 부여: 독소 방출"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap4Endgame",
+      "sourceUrl": "https://poe2db.tw/kr/Amphora_Trap"
+    },
+    "Basket_Trap": {
+      "name": "바구니 덫",
+      "lines": [
+        "덫",
+        "물리 피해: 6-9",
+        "치명타 명중 확률: 10%",
+        "초당 공격 횟수: 1.8",
+        "스킬 부여: 파편 덫"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap1",
+      "sourceUrl": "https://poe2db.tw/kr/Basket_Trap"
+    },
+    "Bladed_Trap": {
+      "name": "칼날 덫",
+      "lines": [
+        "덫",
+        "물리 피해: 18-33",
+        "치명타 명중 확률: 14%",
+        "초당 공격 횟수: 1.75",
+        "스킬 부여: 파편 덫"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap6",
+      "sourceUrl": "https://poe2db.tw/kr/Bladed_Trap"
+    },
+    "Clay_Trap": {
+      "name": "점토 덫",
+      "lines": [
+        "덫",
+        "물리 피해: 8-14",
+        "치명타 명중 확률: 10%",
+        "초당 공격 횟수: 1.75",
+        "스킬 부여: 파편 덫"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap2",
+      "sourceUrl": "https://poe2db.tw/kr/Clay_Trap"
+    },
+    "Lethal_Trap": {
+      "name": "치명적인 덫",
+      "lines": [
+        "덫",
+        "물리 피해: 36-67",
+        "치명타 명중 확률: 14%",
+        "초당 공격 횟수: 1.75",
+        "스킬 부여: 파편 덫"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap6Endgame",
+      "sourceUrl": "https://poe2db.tw/kr/Lethal_Trap"
+    },
+    "Urn_Trap": {
+      "name": "단지 덫",
+      "lines": [
+        "덫",
+        "물리 피해: 13-20",
+        "치명타 명중 확률: 10%",
+        "초당 공격 횟수: 1.75",
+        "스킬 부여: 파편 덫",
+        "스킬 부여: 독소 방출"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap4",
+      "sourceUrl": "https://poe2db.tw/kr/Urn_Trap"
+    },
     "Chaos_Orb": {
       "name": "카오스 오브",
       "lines": [
@@ -19669,6 +20295,319 @@
       "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7",
       "sourceUrl": "https://poe2db.tw/cn/Rending_Staff"
     },
+    "Broadsword": {
+      "name": "阔剑",
+      "lines": [
+        "单手剑",
+        "物理伤害: 9-12",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.5",
+        "武器范围: 1.3",
+        "获得技能: 招架"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword2",
+      "sourceUrl": "https://poe2db.tw/cn/Broadsword"
+    },
+    "Falchion": {
+      "name": "弯刃大刀",
+      "lines": [
+        "单手剑",
+        "物理伤害: 40-67",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.4",
+        "武器范围: 1.3",
+        "获得技能: 招架"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword13",
+      "sourceUrl": "https://poe2db.tw/cn/Falchion"
+    },
+    "Kopis": {
+      "name": "双刃弯刀",
+      "lines": [
+        "单手剑",
+        "物理伤害: 30-56",
+        "暴击率: 8%",
+        "每秒攻击次数: 1.4",
+        "武器范围: 1.3",
+        "获得技能: 招架"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword11",
+      "sourceUrl": "https://poe2db.tw/cn/Kopis"
+    },
+    "Machete": {
+      "name": "开山砍刀",
+      "lines": [
+        "单手剑",
+        "物理伤害: 58-87",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.35",
+        "武器范围: 1.3",
+        "获得技能: 招架"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7Endgame",
+      "sourceUrl": "https://poe2db.tw/cn/Machete"
+    },
+    "Sabre": {
+      "name": "骑兵马刀",
+      "lines": [
+        "单手剑",
+        "物理伤害: 42-70",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.55",
+        "武器范围: 1.3",
+        "获得技能: 招架"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword4Endgame",
+      "sourceUrl": "https://poe2db.tw/cn/Sabre"
+    },
+    "Scimitar": {
+      "name": "弯刀",
+      "lines": [
+        "单手剑",
+        "物理伤害: 14-23",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.55",
+        "武器范围: 1.3",
+        "获得技能: 招架"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword4",
+      "sourceUrl": "https://poe2db.tw/cn/Scimitar"
+    },
+    "Shortsword": {
+      "name": "短剑",
+      "lines": [
+        "单手剑",
+        "物理伤害: 6-9",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.55",
+        "武器范围: 1.3",
+        "获得技能: 招架"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword1",
+      "sourceUrl": "https://poe2db.tw/cn/Shortsword"
+    },
+    "Slaughter_Blade": {
+      "name": "杀戮之刃",
+      "lines": [
+        "单手剑",
+        "物理伤害: 29-43",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.35",
+        "武器范围: 1.3",
+        "获得技能: 招架"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7",
+      "sourceUrl": "https://poe2db.tw/cn/Slaughter_Blade"
+    },
+    "Arced_Blade": {
+      "name": "弧刃长剑",
+      "lines": [
+        "双手剑",
+        "物理伤害: 30-55",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.3",
+        "武器范围: 1.6"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword6",
+      "sourceUrl": "https://poe2db.tw/cn/Arced_Blade"
+    },
+    "Arming_Longsword": {
+      "name": "护身长剑",
+      "lines": [
+        "双手剑",
+        "物理伤害: 46-96",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.2",
+        "武器范围: 1.6"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword9",
+      "sourceUrl": "https://poe2db.tw/cn/Arming_Longsword"
+    },
+    "Balanced_Longsword": {
+      "name": "平衡长剑",
+      "lines": [
+        "双手剑",
+        "物理伤害: 92-124",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.2",
+        "武器范围: 1.6",
+        "获得技能: 招架"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7Endgame",
+      "sourceUrl": "https://poe2db.tw/cn/Balanced_Longsword"
+    },
+    "Bastard_Sword": {
+      "name": "步兵巨剑",
+      "lines": [
+        "双手剑",
+        "物理伤害: 12-22",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.25",
+        "武器范围: 1.6"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword2",
+      "sourceUrl": "https://poe2db.tw/cn/Bastard_Sword"
+    },
+    "Corroded_Longsword": {
+      "name": "锈斑长剑",
+      "lines": [
+        "双手剑",
+        "物理伤害: 9-14",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.3",
+        "武器范围: 1.6"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword1",
+      "sourceUrl": "https://poe2db.tw/cn/Corroded_Longsword"
+    },
+    "Flourished_Longsword": {
+      "name": "华彩长剑",
+      "lines": [
+        "双手剑",
+        "物理伤害: 45-60",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.2",
+        "武器范围: 1.6",
+        "获得技能: 招架"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7",
+      "sourceUrl": "https://poe2db.tw/cn/Flourished_Longsword"
+    },
+    "Lithe_Blade": {
+      "name": "轻盈之刃",
+      "lines": [
+        "双手剑",
+        "物理伤害: 64-118",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.3",
+        "武器范围: 1.6"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword6Endgame",
+      "sourceUrl": "https://poe2db.tw/cn/Lithe_Blade"
+    },
+    "Glass_Shank": {
+      "name": "玻璃利片",
+      "lines": [
+        "匕首",
+        "物理伤害: 4-7",
+        "暴击率: 15%",
+        "每秒攻击次数: 1.85",
+        "武器范围: 1.4"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger1",
+      "sourceUrl": "https://poe2db.tw/cn/Glass_Shank"
+    },
+    "Honed_Dagger": {
+      "name": "磨砺匕首",
+      "lines": [
+        "匕首",
+        "物理伤害: 22-51",
+        "暴击率: 15%",
+        "每秒攻击次数: 1.9",
+        "武器范围: 1.4"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3Endgame",
+      "sourceUrl": "https://poe2db.tw/cn/Honed_Dagger"
+    },
+    "Parrying_Dagger": {
+      "name": "格挡匕首",
+      "lines": [
+        "匕首",
+        "物理伤害: 14-49",
+        "暴击率: 15%",
+        "每秒攻击次数: 1.8",
+        "武器范围: 1.4",
+        "获得技能: 招架"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger11",
+      "sourceUrl": "https://poe2db.tw/cn/Parrying_Dagger"
+    },
+    "Simple_Dagger": {
+      "name": "朴实匕首",
+      "lines": [
+        "匕首",
+        "物理伤害: 6-14",
+        "暴击率: 15%",
+        "每秒攻击次数: 1.9",
+        "武器范围: 1.4"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3",
+      "sourceUrl": "https://poe2db.tw/cn/Simple_Dagger"
+    },
+    "Amphora_Trap": {
+      "name": "土罐陷阱",
+      "lines": [
+        "陷阱",
+        "物理伤害: 46-69",
+        "暴击率: 10%",
+        "每秒攻击次数: 1.75",
+        "获得技能: 破片陷阱",
+        "获得技能: 释放毒素"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap4Endgame",
+      "sourceUrl": "https://poe2db.tw/cn/Amphora_Trap"
+    },
+    "Basket_Trap": {
+      "name": "篮式陷阱",
+      "lines": [
+        "陷阱",
+        "物理伤害: 6-9",
+        "暴击率: 10%",
+        "每秒攻击次数: 1.8",
+        "获得技能: 破片陷阱"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap1",
+      "sourceUrl": "https://poe2db.tw/cn/Basket_Trap"
+    },
+    "Bladed_Trap": {
+      "name": "利刃陷阱",
+      "lines": [
+        "陷阱",
+        "物理伤害: 18-33",
+        "暴击率: 14%",
+        "每秒攻击次数: 1.75",
+        "获得技能: 破片陷阱"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap6",
+      "sourceUrl": "https://poe2db.tw/cn/Bladed_Trap"
+    },
+    "Clay_Trap": {
+      "name": "黏土陷阱",
+      "lines": [
+        "陷阱",
+        "物理伤害: 8-14",
+        "暴击率: 10%",
+        "每秒攻击次数: 1.75",
+        "获得技能: 破片陷阱"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap2",
+      "sourceUrl": "https://poe2db.tw/cn/Clay_Trap"
+    },
+    "Lethal_Trap": {
+      "name": "致命陷阱",
+      "lines": [
+        "陷阱",
+        "物理伤害: 36-67",
+        "暴击率: 14%",
+        "每秒攻击次数: 1.75",
+        "获得技能: 破片陷阱"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap6Endgame",
+      "sourceUrl": "https://poe2db.tw/cn/Lethal_Trap"
+    },
+    "Urn_Trap": {
+      "name": "古瓮陷阱",
+      "lines": [
+        "陷阱",
+        "物理伤害: 13-20",
+        "暴击率: 10%",
+        "每秒攻击次数: 1.75",
+        "获得技能: 破片陷阱",
+        "获得技能: 释放毒素"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap4",
+      "sourceUrl": "https://poe2db.tw/cn/Urn_Trap"
+    },
     "Chaos_Orb": {
       "name": "混沌石",
       "lines": ["移除一个随机词缀，并强化一件稀有物品，使其随机获得一个新词缀"],
@@ -29283,6 +30222,319 @@
       "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7",
       "sourceUrl": "https://poe2db.tw/tw/Rending_Staff"
     },
+    "Broadsword": {
+      "name": "闊劍",
+      "lines": [
+        "單手劍",
+        "物理傷害: 9-12",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.5",
+        "武器範圍: 1.3",
+        "賦予技能: 招架"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword2",
+      "sourceUrl": "https://poe2db.tw/tw/Broadsword"
+    },
+    "Falchion": {
+      "name": "厚背刀",
+      "lines": [
+        "單手劍",
+        "物理傷害: 40-67",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.4",
+        "武器範圍: 1.3",
+        "賦予技能: 招架"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword13",
+      "sourceUrl": "https://poe2db.tw/tw/Falchion"
+    },
+    "Kopis": {
+      "name": "柯庇斯彎刀",
+      "lines": [
+        "單手劍",
+        "物理傷害: 30-56",
+        "暴擊率: 8%",
+        "每秒攻擊次數: 1.4",
+        "武器範圍: 1.3",
+        "賦予技能: 招架"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword11",
+      "sourceUrl": "https://poe2db.tw/tw/Kopis"
+    },
+    "Machete": {
+      "name": "彎刀",
+      "lines": [
+        "單手劍",
+        "物理傷害: 58-87",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.35",
+        "武器範圍: 1.3",
+        "賦予技能: 招架"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7Endgame",
+      "sourceUrl": "https://poe2db.tw/tw/Machete"
+    },
+    "Sabre": {
+      "name": "軍刀",
+      "lines": [
+        "單手劍",
+        "物理傷害: 42-70",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.55",
+        "武器範圍: 1.3",
+        "賦予技能: 招架"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword4Endgame",
+      "sourceUrl": "https://poe2db.tw/tw/Sabre"
+    },
+    "Scimitar": {
+      "name": "短彎刀",
+      "lines": [
+        "單手劍",
+        "物理傷害: 14-23",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.55",
+        "武器範圍: 1.3",
+        "賦予技能: 招架"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword4",
+      "sourceUrl": "https://poe2db.tw/tw/Scimitar"
+    },
+    "Shortsword": {
+      "name": "短劍",
+      "lines": [
+        "單手劍",
+        "物理傷害: 6-9",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.55",
+        "武器範圍: 1.3",
+        "賦予技能: 招架"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword1",
+      "sourceUrl": "https://poe2db.tw/tw/Shortsword"
+    },
+    "Slaughter_Blade": {
+      "name": "殘暴之刃",
+      "lines": [
+        "單手劍",
+        "物理傷害: 29-43",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.35",
+        "武器範圍: 1.3",
+        "賦予技能: 招架"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7",
+      "sourceUrl": "https://poe2db.tw/tw/Slaughter_Blade"
+    },
+    "Arced_Blade": {
+      "name": "弧形彎刀",
+      "lines": [
+        "雙手劍",
+        "物理傷害: 30-55",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.3",
+        "武器範圍: 1.6"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword6",
+      "sourceUrl": "https://poe2db.tw/tw/Arced_Blade"
+    },
+    "Arming_Longsword": {
+      "name": "武裝長劍",
+      "lines": [
+        "雙手劍",
+        "物理傷害: 46-96",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.2",
+        "武器範圍: 1.6"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword9",
+      "sourceUrl": "https://poe2db.tw/tw/Arming_Longsword"
+    },
+    "Balanced_Longsword": {
+      "name": "平衡長劍",
+      "lines": [
+        "雙手劍",
+        "物理傷害: 92-124",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.2",
+        "武器範圍: 1.6",
+        "賦予技能: 招架"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7Endgame",
+      "sourceUrl": "https://poe2db.tw/tw/Balanced_Longsword"
+    },
+    "Bastard_Sword": {
+      "name": "半手劍",
+      "lines": [
+        "雙手劍",
+        "物理傷害: 12-22",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.25",
+        "武器範圍: 1.6"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword2",
+      "sourceUrl": "https://poe2db.tw/tw/Bastard_Sword"
+    },
+    "Corroded_Longsword": {
+      "name": "腐蝕長劍",
+      "lines": [
+        "雙手劍",
+        "物理傷害: 9-14",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.3",
+        "武器範圍: 1.6"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword1",
+      "sourceUrl": "https://poe2db.tw/tw/Corroded_Longsword"
+    },
+    "Flourished_Longsword": {
+      "name": "華飾長劍",
+      "lines": [
+        "雙手劍",
+        "物理傷害: 45-60",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.2",
+        "武器範圍: 1.6",
+        "賦予技能: 招架"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7",
+      "sourceUrl": "https://poe2db.tw/tw/Flourished_Longsword"
+    },
+    "Lithe_Blade": {
+      "name": "輕盈之刃",
+      "lines": [
+        "雙手劍",
+        "物理傷害: 64-118",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.3",
+        "武器範圍: 1.6"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword6Endgame",
+      "sourceUrl": "https://poe2db.tw/tw/Lithe_Blade"
+    },
+    "Glass_Shank": {
+      "name": "玻璃利片",
+      "lines": [
+        "匕首",
+        "物理傷害: 4-7",
+        "暴擊率: 15%",
+        "每秒攻擊次數: 1.85",
+        "武器範圍: 1.4"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger1",
+      "sourceUrl": "https://poe2db.tw/tw/Glass_Shank"
+    },
+    "Honed_Dagger": {
+      "name": "砥鋒匕首",
+      "lines": [
+        "匕首",
+        "物理傷害: 22-51",
+        "暴擊率: 15%",
+        "每秒攻擊次數: 1.9",
+        "武器範圍: 1.4"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3Endgame",
+      "sourceUrl": "https://poe2db.tw/tw/Honed_Dagger"
+    },
+    "Parrying_Dagger": {
+      "name": "格擋匕首",
+      "lines": [
+        "匕首",
+        "物理傷害: 14-49",
+        "暴擊率: 15%",
+        "每秒攻擊次數: 1.8",
+        "武器範圍: 1.4",
+        "賦予技能: 招架"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger11",
+      "sourceUrl": "https://poe2db.tw/tw/Parrying_Dagger"
+    },
+    "Simple_Dagger": {
+      "name": "簡易匕首",
+      "lines": [
+        "匕首",
+        "物理傷害: 6-14",
+        "暴擊率: 15%",
+        "每秒攻擊次數: 1.9",
+        "武器範圍: 1.4"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3",
+      "sourceUrl": "https://poe2db.tw/tw/Simple_Dagger"
+    },
+    "Amphora_Trap": {
+      "name": "陶罐陷阱",
+      "lines": [
+        "陷阱",
+        "物理傷害: 46-69",
+        "暴擊率: 10%",
+        "每秒攻擊次數: 1.75",
+        "賦予技能: 破片陷阱",
+        "賦予技能: 毒素釋放"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap4Endgame",
+      "sourceUrl": "https://poe2db.tw/tw/Amphora_Trap"
+    },
+    "Basket_Trap": {
+      "name": "編籠陷阱",
+      "lines": [
+        "陷阱",
+        "物理傷害: 6-9",
+        "暴擊率: 10%",
+        "每秒攻擊次數: 1.8",
+        "賦予技能: 破片陷阱"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap1",
+      "sourceUrl": "https://poe2db.tw/tw/Basket_Trap"
+    },
+    "Bladed_Trap": {
+      "name": "刀刃陷阱",
+      "lines": [
+        "陷阱",
+        "物理傷害: 18-33",
+        "暴擊率: 14%",
+        "每秒攻擊次數: 1.75",
+        "賦予技能: 破片陷阱"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap6",
+      "sourceUrl": "https://poe2db.tw/tw/Bladed_Trap"
+    },
+    "Clay_Trap": {
+      "name": "陶泥陷阱",
+      "lines": [
+        "陷阱",
+        "物理傷害: 8-14",
+        "暴擊率: 10%",
+        "每秒攻擊次數: 1.75",
+        "賦予技能: 破片陷阱"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap2",
+      "sourceUrl": "https://poe2db.tw/tw/Clay_Trap"
+    },
+    "Lethal_Trap": {
+      "name": "致命陷阱",
+      "lines": [
+        "陷阱",
+        "物理傷害: 36-67",
+        "暴擊率: 14%",
+        "每秒攻擊次數: 1.75",
+        "賦予技能: 破片陷阱"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap6Endgame",
+      "sourceUrl": "https://poe2db.tw/tw/Lethal_Trap"
+    },
+    "Urn_Trap": {
+      "name": "甕陷阱",
+      "lines": [
+        "陷阱",
+        "物理傷害: 13-20",
+        "暴擊率: 10%",
+        "每秒攻擊次數: 1.75",
+        "賦予技能: 破片陷阱",
+        "賦予技能: 毒素釋放"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap4",
+      "sourceUrl": "https://poe2db.tw/tw/Urn_Trap"
+    },
     "Chaos_Orb": {
       "name": "混沌石",
       "lines": ["移除一條隨機詞綴，並為一件稀有物品新增一項隨機詞綴"],
@@ -38876,6 +40128,319 @@
       ],
       "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7",
       "sourceUrl": "https://poe2db.tw/jp/Rending_Staff"
+    },
+    "Broadsword": {
+      "name": "ブロードソード",
+      "lines": [
+        "片手剣",
+        "物理ダメージ: 9-12",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.5",
+        "武器攻撃距離: 1.3",
+        "スキルを付与: Parry"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword2",
+      "sourceUrl": "https://poe2db.tw/jp/Broadsword"
+    },
+    "Falchion": {
+      "name": "ファルシオン",
+      "lines": [
+        "片手剣",
+        "物理ダメージ: 40-67",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.4",
+        "武器攻撃距離: 1.3",
+        "スキルを付与: Parry"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword13",
+      "sourceUrl": "https://poe2db.tw/jp/Falchion"
+    },
+    "Kopis": {
+      "name": "コピス",
+      "lines": [
+        "片手剣",
+        "物理ダメージ: 30-56",
+        "クリティカルヒット率: 8%",
+        "秒間アタック回数: 1.4",
+        "武器攻撃距離: 1.3",
+        "スキルを付与: Parry"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword11",
+      "sourceUrl": "https://poe2db.tw/jp/Kopis"
+    },
+    "Machete": {
+      "name": "マチェーテ",
+      "lines": [
+        "片手剣",
+        "物理ダメージ: 58-87",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.35",
+        "武器攻撃距離: 1.3",
+        "スキルを付与: Parry"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7Endgame",
+      "sourceUrl": "https://poe2db.tw/jp/Machete"
+    },
+    "Sabre": {
+      "name": "セイバー",
+      "lines": [
+        "片手剣",
+        "物理ダメージ: 42-70",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.55",
+        "武器攻撃距離: 1.3",
+        "スキルを付与: Parry"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword4Endgame",
+      "sourceUrl": "https://poe2db.tw/jp/Sabre"
+    },
+    "Scimitar": {
+      "name": "シミター",
+      "lines": [
+        "片手剣",
+        "物理ダメージ: 14-23",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.55",
+        "武器攻撃距離: 1.3",
+        "スキルを付与: Parry"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword4",
+      "sourceUrl": "https://poe2db.tw/jp/Scimitar"
+    },
+    "Shortsword": {
+      "name": "ショートソード",
+      "lines": [
+        "片手剣",
+        "物理ダメージ: 6-9",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.55",
+        "武器攻撃距離: 1.3",
+        "スキルを付与: Parry"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword1",
+      "sourceUrl": "https://poe2db.tw/jp/Shortsword"
+    },
+    "Slaughter_Blade": {
+      "name": "スローターブレード",
+      "lines": [
+        "片手剣",
+        "物理ダメージ: 29-43",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.35",
+        "武器攻撃距離: 1.3",
+        "スキルを付与: Parry"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7",
+      "sourceUrl": "https://poe2db.tw/jp/Slaughter_Blade"
+    },
+    "Arced_Blade": {
+      "name": "アークドブレード",
+      "lines": [
+        "両手剣",
+        "物理ダメージ: 30-55",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.3",
+        "武器攻撃距離: 1.6"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword6",
+      "sourceUrl": "https://poe2db.tw/jp/Arced_Blade"
+    },
+    "Arming_Longsword": {
+      "name": "アーミングロングソード",
+      "lines": [
+        "両手剣",
+        "物理ダメージ: 46-96",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.2",
+        "武器攻撃距離: 1.6"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword9",
+      "sourceUrl": "https://poe2db.tw/jp/Arming_Longsword"
+    },
+    "Balanced_Longsword": {
+      "name": "バランスロングソード",
+      "lines": [
+        "両手剣",
+        "物理ダメージ: 92-124",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.2",
+        "武器攻撃距離: 1.6",
+        "local grants skill parry two handed sword [1]"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7Endgame",
+      "sourceUrl": "https://poe2db.tw/jp/Balanced_Longsword"
+    },
+    "Bastard_Sword": {
+      "name": "バスタードソード",
+      "lines": [
+        "両手剣",
+        "物理ダメージ: 12-22",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.25",
+        "武器攻撃距離: 1.6"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword2",
+      "sourceUrl": "https://poe2db.tw/jp/Bastard_Sword"
+    },
+    "Corroded_Longsword": {
+      "name": "腐食したロングソード",
+      "lines": [
+        "両手剣",
+        "物理ダメージ: 9-14",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.3",
+        "武器攻撃距離: 1.6"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword1",
+      "sourceUrl": "https://poe2db.tw/jp/Corroded_Longsword"
+    },
+    "Flourished_Longsword": {
+      "name": "装飾のロングソード",
+      "lines": [
+        "両手剣",
+        "物理ダメージ: 45-60",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.2",
+        "武器攻撃距離: 1.6",
+        "local grants skill parry two handed sword [1]"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7",
+      "sourceUrl": "https://poe2db.tw/jp/Flourished_Longsword"
+    },
+    "Lithe_Blade": {
+      "name": "しなやかなブレード",
+      "lines": [
+        "両手剣",
+        "物理ダメージ: 64-118",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.3",
+        "武器攻撃距離: 1.6"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword6Endgame",
+      "sourceUrl": "https://poe2db.tw/jp/Lithe_Blade"
+    },
+    "Glass_Shank": {
+      "name": "ガラスの短剣",
+      "lines": [
+        "短剣",
+        "物理ダメージ: 4-7",
+        "クリティカルヒット率: 15%",
+        "秒間アタック回数: 1.85",
+        "武器攻撃距離: 1.4"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger1",
+      "sourceUrl": "https://poe2db.tw/jp/Glass_Shank"
+    },
+    "Honed_Dagger": {
+      "name": "研ぎ澄まされた短剣",
+      "lines": [
+        "短剣",
+        "物理ダメージ: 22-51",
+        "クリティカルヒット率: 15%",
+        "秒間アタック回数: 1.9",
+        "武器攻撃距離: 1.4"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3Endgame",
+      "sourceUrl": "https://poe2db.tw/jp/Honed_Dagger"
+    },
+    "Parrying_Dagger": {
+      "name": "受け流しの短剣",
+      "lines": [
+        "短剣",
+        "物理ダメージ: 14-49",
+        "クリティカルヒット率: 15%",
+        "秒間アタック回数: 1.8",
+        "武器攻撃距離: 1.4",
+        "local grants skill parry dagger if offhand [1]"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger11",
+      "sourceUrl": "https://poe2db.tw/jp/Parrying_Dagger"
+    },
+    "Simple_Dagger": {
+      "name": "簡素な短剣",
+      "lines": [
+        "短剣",
+        "物理ダメージ: 6-14",
+        "クリティカルヒット率: 15%",
+        "秒間アタック回数: 1.9",
+        "武器攻撃距離: 1.4"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3",
+      "sourceUrl": "https://poe2db.tw/jp/Simple_Dagger"
+    },
+    "Amphora_Trap": {
+      "name": "アンフォラトラップ",
+      "lines": [
+        "トラップ",
+        "物理ダメージ: 46-69",
+        "クリティカルヒット率: 10%",
+        "秒間アタック回数: 1.75",
+        "スキルを付与: シュラプネルトラップ",
+        "スキルを付与: リリーストキシン"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap4Endgame",
+      "sourceUrl": "https://poe2db.tw/jp/Amphora_Trap"
+    },
+    "Basket_Trap": {
+      "name": "籠のトラップ",
+      "lines": [
+        "トラップ",
+        "物理ダメージ: 6-9",
+        "クリティカルヒット率: 10%",
+        "秒間アタック回数: 1.8",
+        "スキルを付与: シュラプネルトラップ"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap1",
+      "sourceUrl": "https://poe2db.tw/jp/Basket_Trap"
+    },
+    "Bladed_Trap": {
+      "name": "刃のトラップ",
+      "lines": [
+        "トラップ",
+        "物理ダメージ: 18-33",
+        "クリティカルヒット率: 14%",
+        "秒間アタック回数: 1.75",
+        "スキルを付与: シュラプネルトラップ"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap6",
+      "sourceUrl": "https://poe2db.tw/jp/Bladed_Trap"
+    },
+    "Clay_Trap": {
+      "name": "粘土のトラップ",
+      "lines": [
+        "トラップ",
+        "物理ダメージ: 8-14",
+        "クリティカルヒット率: 10%",
+        "秒間アタック回数: 1.75",
+        "スキルを付与: シュラプネルトラップ"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap2",
+      "sourceUrl": "https://poe2db.tw/jp/Clay_Trap"
+    },
+    "Lethal_Trap": {
+      "name": "リーサルトラップ",
+      "lines": [
+        "トラップ",
+        "物理ダメージ: 36-67",
+        "クリティカルヒット率: 14%",
+        "秒間アタック回数: 1.75",
+        "スキルを付与: シュラプネルトラップ"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap6Endgame",
+      "sourceUrl": "https://poe2db.tw/jp/Lethal_Trap"
+    },
+    "Urn_Trap": {
+      "name": "壺のトラップ",
+      "lines": [
+        "トラップ",
+        "物理ダメージ: 13-20",
+        "クリティカルヒット率: 10%",
+        "秒間アタック回数: 1.75",
+        "スキルを付与: シュラプネルトラップ",
+        "スキルを付与: リリーストキシン"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap4",
+      "sourceUrl": "https://poe2db.tw/jp/Urn_Trap"
     },
     "Chaos_Orb": {
       "name": "カオスオーブ",
@@ -48703,6 +50268,319 @@
       ],
       "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7",
       "sourceUrl": "https://poe2db.tw/sp/Rending_Staff"
+    },
+    "Broadsword": {
+      "name": "Espada ancha",
+      "lines": [
+        "Espadas a una mano",
+        "Daño físico: 9-12",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.5",
+        "Alcance de arma: 1.3",
+        "Otorga la habilidad: Parry"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword2",
+      "sourceUrl": "https://poe2db.tw/sp/Broadsword"
+    },
+    "Falchion": {
+      "name": "Bracamarte",
+      "lines": [
+        "Espadas a una mano",
+        "Daño físico: 40-67",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.4",
+        "Alcance de arma: 1.3",
+        "Otorga la habilidad: Parry"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword13",
+      "sourceUrl": "https://poe2db.tw/sp/Falchion"
+    },
+    "Kopis": {
+      "name": "Kopis",
+      "lines": [
+        "Espadas a una mano",
+        "Daño físico: 30-56",
+        "Probabilidad de impacto crítico: 8%",
+        "Ataques por segundo: 1.4",
+        "Alcance de arma: 1.3",
+        "Otorga la habilidad: Parry"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword11",
+      "sourceUrl": "https://poe2db.tw/sp/Kopis"
+    },
+    "Machete": {
+      "name": "Machete",
+      "lines": [
+        "Espadas a una mano",
+        "Daño físico: 58-87",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.35",
+        "Alcance de arma: 1.3",
+        "Otorga la habilidad: Parry"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7Endgame",
+      "sourceUrl": "https://poe2db.tw/sp/Machete"
+    },
+    "Sabre": {
+      "name": "Sable",
+      "lines": [
+        "Espadas a una mano",
+        "Daño físico: 42-70",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.55",
+        "Alcance de arma: 1.3",
+        "Otorga la habilidad: Parry"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword4Endgame",
+      "sourceUrl": "https://poe2db.tw/sp/Sabre"
+    },
+    "Scimitar": {
+      "name": "Cimitarra",
+      "lines": [
+        "Espadas a una mano",
+        "Daño físico: 14-23",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.55",
+        "Alcance de arma: 1.3",
+        "Otorga la habilidad: Parry"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword4",
+      "sourceUrl": "https://poe2db.tw/sp/Scimitar"
+    },
+    "Shortsword": {
+      "name": "Espada corta",
+      "lines": [
+        "Espadas a una mano",
+        "Daño físico: 6-9",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.55",
+        "Alcance de arma: 1.3",
+        "Otorga la habilidad: Parry"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword1",
+      "sourceUrl": "https://poe2db.tw/sp/Shortsword"
+    },
+    "Slaughter_Blade": {
+      "name": "Hoja de sacrificio",
+      "lines": [
+        "Espadas a una mano",
+        "Daño físico: 29-43",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.35",
+        "Alcance de arma: 1.3",
+        "Otorga la habilidad: Parry"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7",
+      "sourceUrl": "https://poe2db.tw/sp/Slaughter_Blade"
+    },
+    "Arced_Blade": {
+      "name": "Hoja arqueada",
+      "lines": [
+        "Espadas a dos manos",
+        "Daño físico: 30-55",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.3",
+        "Alcance de arma: 1.6"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword6",
+      "sourceUrl": "https://poe2db.tw/sp/Arced_Blade"
+    },
+    "Arming_Longsword": {
+      "name": "Espada larga armada",
+      "lines": [
+        "Espadas a dos manos",
+        "Daño físico: 46-96",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.2",
+        "Alcance de arma: 1.6"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword9",
+      "sourceUrl": "https://poe2db.tw/sp/Arming_Longsword"
+    },
+    "Balanced_Longsword": {
+      "name": "Espada larga equilibrada",
+      "lines": [
+        "Espadas a dos manos",
+        "Daño físico: 92-124",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.2",
+        "Alcance de arma: 1.6",
+        "local grants skill parry two handed sword [1]"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7Endgame",
+      "sourceUrl": "https://poe2db.tw/sp/Balanced_Longsword"
+    },
+    "Bastard_Sword": {
+      "name": "Espada bastarda",
+      "lines": [
+        "Espadas a dos manos",
+        "Daño físico: 12-22",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.25",
+        "Alcance de arma: 1.6"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword2",
+      "sourceUrl": "https://poe2db.tw/sp/Bastard_Sword"
+    },
+    "Corroded_Longsword": {
+      "name": "Espada larga corroída",
+      "lines": [
+        "Espadas a dos manos",
+        "Daño físico: 9-14",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.3",
+        "Alcance de arma: 1.6"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword1",
+      "sourceUrl": "https://poe2db.tw/sp/Corroded_Longsword"
+    },
+    "Flourished_Longsword": {
+      "name": "Espada larga con florituras",
+      "lines": [
+        "Espadas a dos manos",
+        "Daño físico: 45-60",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.2",
+        "Alcance de arma: 1.6",
+        "local grants skill parry two handed sword [1]"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7",
+      "sourceUrl": "https://poe2db.tw/sp/Flourished_Longsword"
+    },
+    "Lithe_Blade": {
+      "name": "Hoja flexible",
+      "lines": [
+        "Espadas a dos manos",
+        "Daño físico: 64-118",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.3",
+        "Alcance de arma: 1.6"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword6Endgame",
+      "sourceUrl": "https://poe2db.tw/sp/Lithe_Blade"
+    },
+    "Glass_Shank": {
+      "name": "Navaja de vidrio",
+      "lines": [
+        "Dagas",
+        "Daño físico: 4-7",
+        "Probabilidad de impacto crítico: 15%",
+        "Ataques por segundo: 1.85",
+        "Alcance de arma: 1.4"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger1",
+      "sourceUrl": "https://poe2db.tw/sp/Glass_Shank"
+    },
+    "Honed_Dagger": {
+      "name": "Daga afilada",
+      "lines": [
+        "Dagas",
+        "Daño físico: 22-51",
+        "Probabilidad de impacto crítico: 15%",
+        "Ataques por segundo: 1.9",
+        "Alcance de arma: 1.4"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3Endgame",
+      "sourceUrl": "https://poe2db.tw/sp/Honed_Dagger"
+    },
+    "Parrying_Dagger": {
+      "name": "Daga de quite",
+      "lines": [
+        "Dagas",
+        "Daño físico: 14-49",
+        "Probabilidad de impacto crítico: 15%",
+        "Ataques por segundo: 1.8",
+        "Alcance de arma: 1.4",
+        "local grants skill parry dagger if offhand [1]"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger11",
+      "sourceUrl": "https://poe2db.tw/sp/Parrying_Dagger"
+    },
+    "Simple_Dagger": {
+      "name": "Daga simple",
+      "lines": [
+        "Dagas",
+        "Daño físico: 6-14",
+        "Probabilidad de impacto crítico: 15%",
+        "Ataques por segundo: 1.9",
+        "Alcance de arma: 1.4"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3",
+      "sourceUrl": "https://poe2db.tw/sp/Simple_Dagger"
+    },
+    "Amphora_Trap": {
+      "name": "Trampa de ánfora",
+      "lines": [
+        "Trampas",
+        "Daño físico: 46-69",
+        "Probabilidad de impacto crítico: 10%",
+        "Ataques por segundo: 1.75",
+        "Otorga la habilidad: Trampa de metralla",
+        "Otorga la habilidad: Liberar toxinas"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap4Endgame",
+      "sourceUrl": "https://poe2db.tw/sp/Amphora_Trap"
+    },
+    "Basket_Trap": {
+      "name": "Trampa de cesta",
+      "lines": [
+        "Trampas",
+        "Daño físico: 6-9",
+        "Probabilidad de impacto crítico: 10%",
+        "Ataques por segundo: 1.8",
+        "Otorga la habilidad: Trampa de metralla"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap1",
+      "sourceUrl": "https://poe2db.tw/sp/Basket_Trap"
+    },
+    "Bladed_Trap": {
+      "name": "Trampa afilada",
+      "lines": [
+        "Trampas",
+        "Daño físico: 18-33",
+        "Probabilidad de impacto crítico: 14%",
+        "Ataques por segundo: 1.75",
+        "Otorga la habilidad: Trampa de metralla"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap6",
+      "sourceUrl": "https://poe2db.tw/sp/Bladed_Trap"
+    },
+    "Clay_Trap": {
+      "name": "Trampa de arcilla",
+      "lines": [
+        "Trampas",
+        "Daño físico: 8-14",
+        "Probabilidad de impacto crítico: 10%",
+        "Ataques por segundo: 1.75",
+        "Otorga la habilidad: Trampa de metralla"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap2",
+      "sourceUrl": "https://poe2db.tw/sp/Clay_Trap"
+    },
+    "Lethal_Trap": {
+      "name": "Trampa letal",
+      "lines": [
+        "Trampas",
+        "Daño físico: 36-67",
+        "Probabilidad de impacto crítico: 14%",
+        "Ataques por segundo: 1.75",
+        "Otorga la habilidad: Trampa de metralla"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap6Endgame",
+      "sourceUrl": "https://poe2db.tw/sp/Lethal_Trap"
+    },
+    "Urn_Trap": {
+      "name": "Trampa de urna",
+      "lines": [
+        "Trampas",
+        "Daño físico: 13-20",
+        "Probabilidad de impacto crítico: 10%",
+        "Ataques por segundo: 1.75",
+        "Otorga la habilidad: Trampa de metralla",
+        "Otorga la habilidad: Liberar toxinas"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap4",
+      "sourceUrl": "https://poe2db.tw/sp/Urn_Trap"
     },
     "Chaos_Orb": {
       "name": "Orbe de caos",
@@ -58545,6 +60423,319 @@
       "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7",
       "sourceUrl": "https://poe2db.tw/ru/Rending_Staff"
     },
+    "Broadsword": {
+      "name": "Широкий меч",
+      "lines": [
+        "Одноручные мечи",
+        "Физический урон: 9-12",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.5",
+        "Дальность оружия: 1.3",
+        "Дарует умение: Parry"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword2",
+      "sourceUrl": "https://poe2db.tw/ru/Broadsword"
+    },
+    "Falchion": {
+      "name": "Фальшион",
+      "lines": [
+        "Одноручные мечи",
+        "Физический урон: 40-67",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.4",
+        "Дальность оружия: 1.3",
+        "Дарует умение: Parry"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword13",
+      "sourceUrl": "https://poe2db.tw/ru/Falchion"
+    },
+    "Kopis": {
+      "name": "Копис",
+      "lines": [
+        "Одноручные мечи",
+        "Физический урон: 30-56",
+        "Шанс крит. попадания: 8%",
+        "Атак в секунду: 1.4",
+        "Дальность оружия: 1.3",
+        "Дарует умение: Parry"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword11",
+      "sourceUrl": "https://poe2db.tw/ru/Kopis"
+    },
+    "Machete": {
+      "name": "Мачете",
+      "lines": [
+        "Одноручные мечи",
+        "Физический урон: 58-87",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.35",
+        "Дальность оружия: 1.3",
+        "Дарует умение: Parry"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7Endgame",
+      "sourceUrl": "https://poe2db.tw/ru/Machete"
+    },
+    "Sabre": {
+      "name": "Сабля",
+      "lines": [
+        "Одноручные мечи",
+        "Физический урон: 42-70",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.55",
+        "Дальность оружия: 1.3",
+        "Дарует умение: Parry"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword4Endgame",
+      "sourceUrl": "https://poe2db.tw/ru/Sabre"
+    },
+    "Scimitar": {
+      "name": "Скимитар",
+      "lines": [
+        "Одноручные мечи",
+        "Физический урон: 14-23",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.55",
+        "Дальность оружия: 1.3",
+        "Дарует умение: Parry"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword4",
+      "sourceUrl": "https://poe2db.tw/ru/Scimitar"
+    },
+    "Shortsword": {
+      "name": "Короткий меч",
+      "lines": [
+        "Одноручные мечи",
+        "Физический урон: 6-9",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.55",
+        "Дальность оружия: 1.3",
+        "Дарует умение: Parry"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword1",
+      "sourceUrl": "https://poe2db.tw/ru/Shortsword"
+    },
+    "Slaughter_Blade": {
+      "name": "Клинок бойни",
+      "lines": [
+        "Одноручные мечи",
+        "Физический урон: 29-43",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.35",
+        "Дальность оружия: 1.3",
+        "Дарует умение: Parry"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7",
+      "sourceUrl": "https://poe2db.tw/ru/Slaughter_Blade"
+    },
+    "Arced_Blade": {
+      "name": "Изогнутый клинок",
+      "lines": [
+        "Двуручные мечи",
+        "Физический урон: 30-55",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.3",
+        "Дальность оружия: 1.6"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword6",
+      "sourceUrl": "https://poe2db.tw/ru/Arced_Blade"
+    },
+    "Arming_Longsword": {
+      "name": "Эспадон",
+      "lines": [
+        "Двуручные мечи",
+        "Физический урон: 46-96",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.2",
+        "Дальность оружия: 1.6"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword9",
+      "sourceUrl": "https://poe2db.tw/ru/Arming_Longsword"
+    },
+    "Balanced_Longsword": {
+      "name": "Сбалансированный длинный меч",
+      "lines": [
+        "Двуручные мечи",
+        "Физический урон: 92-124",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.2",
+        "Дальность оружия: 1.6",
+        "local grants skill parry two handed sword [1]"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7Endgame",
+      "sourceUrl": "https://poe2db.tw/ru/Balanced_Longsword"
+    },
+    "Bastard_Sword": {
+      "name": "Меч-бастард",
+      "lines": [
+        "Двуручные мечи",
+        "Физический урон: 12-22",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.25",
+        "Дальность оружия: 1.6"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword2",
+      "sourceUrl": "https://poe2db.tw/ru/Bastard_Sword"
+    },
+    "Corroded_Longsword": {
+      "name": "Ржавый длинный меч",
+      "lines": [
+        "Двуручные мечи",
+        "Физический урон: 9-14",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.3",
+        "Дальность оружия: 1.6"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword1",
+      "sourceUrl": "https://poe2db.tw/ru/Corroded_Longsword"
+    },
+    "Flourished_Longsword": {
+      "name": "Расцвеченный длинный меч",
+      "lines": [
+        "Двуручные мечи",
+        "Физический урон: 45-60",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.2",
+        "Дальность оружия: 1.6",
+        "local grants skill parry two handed sword [1]"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7",
+      "sourceUrl": "https://poe2db.tw/ru/Flourished_Longsword"
+    },
+    "Lithe_Blade": {
+      "name": "Гибкий клинок",
+      "lines": [
+        "Двуручные мечи",
+        "Физический урон: 64-118",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.3",
+        "Дальность оружия: 1.6"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword6Endgame",
+      "sourceUrl": "https://poe2db.tw/ru/Lithe_Blade"
+    },
+    "Glass_Shank": {
+      "name": "Осколок стекла",
+      "lines": [
+        "Кинжалы",
+        "Физический урон: 4-7",
+        "Шанс крит. попадания: 15%",
+        "Атак в секунду: 1.85",
+        "Дальность оружия: 1.4"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger1",
+      "sourceUrl": "https://poe2db.tw/ru/Glass_Shank"
+    },
+    "Honed_Dagger": {
+      "name": "Заточенный кинжал",
+      "lines": [
+        "Кинжалы",
+        "Физический урон: 22-51",
+        "Шанс крит. попадания: 15%",
+        "Атак в секунду: 1.9",
+        "Дальность оружия: 1.4"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3Endgame",
+      "sourceUrl": "https://poe2db.tw/ru/Honed_Dagger"
+    },
+    "Parrying_Dagger": {
+      "name": "Дага",
+      "lines": [
+        "Кинжалы",
+        "Физический урон: 14-49",
+        "Шанс крит. попадания: 15%",
+        "Атак в секунду: 1.8",
+        "Дальность оружия: 1.4",
+        "local grants skill parry dagger if offhand [1]"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger11",
+      "sourceUrl": "https://poe2db.tw/ru/Parrying_Dagger"
+    },
+    "Simple_Dagger": {
+      "name": "Простой кинжал",
+      "lines": [
+        "Кинжалы",
+        "Физический урон: 6-14",
+        "Шанс крит. попадания: 15%",
+        "Атак в секунду: 1.9",
+        "Дальность оружия: 1.4"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3",
+      "sourceUrl": "https://poe2db.tw/ru/Simple_Dagger"
+    },
+    "Amphora_Trap": {
+      "name": "Ловушка в амфоре",
+      "lines": [
+        "Ловушки",
+        "Физический урон: 46-69",
+        "Шанс крит. попадания: 10%",
+        "Атак в секунду: 1.75",
+        "Дарует умение: Ловушка со шрапнелью",
+        "Дарует умение: Высвобождение токсинов"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap4Endgame",
+      "sourceUrl": "https://poe2db.tw/ru/Amphora_Trap"
+    },
+    "Basket_Trap": {
+      "name": "Ловушка в корзине",
+      "lines": [
+        "Ловушки",
+        "Физический урон: 6-9",
+        "Шанс крит. попадания: 10%",
+        "Атак в секунду: 1.8",
+        "Дарует умение: Ловушка со шрапнелью"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap1",
+      "sourceUrl": "https://poe2db.tw/ru/Basket_Trap"
+    },
+    "Bladed_Trap": {
+      "name": "Ловушка с лезвиями",
+      "lines": [
+        "Ловушки",
+        "Физический урон: 18-33",
+        "Шанс крит. попадания: 14%",
+        "Атак в секунду: 1.75",
+        "Дарует умение: Ловушка со шрапнелью"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap6",
+      "sourceUrl": "https://poe2db.tw/ru/Bladed_Trap"
+    },
+    "Clay_Trap": {
+      "name": "Глиняная ловушка",
+      "lines": [
+        "Ловушки",
+        "Физический урон: 8-14",
+        "Шанс крит. попадания: 10%",
+        "Атак в секунду: 1.75",
+        "Дарует умение: Ловушка со шрапнелью"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap2",
+      "sourceUrl": "https://poe2db.tw/ru/Clay_Trap"
+    },
+    "Lethal_Trap": {
+      "name": "Смертельная ловушка",
+      "lines": [
+        "Ловушки",
+        "Физический урон: 36-67",
+        "Шанс крит. попадания: 14%",
+        "Атак в секунду: 1.75",
+        "Дарует умение: Ловушка со шрапнелью"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap6Endgame",
+      "sourceUrl": "https://poe2db.tw/ru/Lethal_Trap"
+    },
+    "Urn_Trap": {
+      "name": "Ловушка в кувшине",
+      "lines": [
+        "Ловушки",
+        "Физический урон: 13-20",
+        "Шанс крит. попадания: 10%",
+        "Атак в секунду: 1.75",
+        "Дарует умение: Ловушка со шрапнелью",
+        "Дарует умение: Высвобождение токсинов"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap4",
+      "sourceUrl": "https://poe2db.tw/ru/Urn_Trap"
+    },
     "Chaos_Orb": {
       "name": "Сфера хаоса",
       "lines": [
@@ -67558,6 +69749,319 @@
       ],
       "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7",
       "sourceUrl": "https://poe2db.tw/th/Rending_Staff"
+    },
+    "Broadsword": {
+      "name": "Broadsword",
+      "lines": [
+        "ดาบมือเดียว",
+        "ความเสียหายกายภาพ: 9-12",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.5",
+        "ระยะของอาวุธ: 1.3",
+        "ให้สกิล: Parry"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword2",
+      "sourceUrl": "https://poe2db.tw/th/Broadsword"
+    },
+    "Falchion": {
+      "name": "Falchion",
+      "lines": [
+        "ดาบมือเดียว",
+        "ความเสียหายกายภาพ: 40-67",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.4",
+        "ระยะของอาวุธ: 1.3",
+        "ให้สกิล: Parry"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword13",
+      "sourceUrl": "https://poe2db.tw/th/Falchion"
+    },
+    "Kopis": {
+      "name": "Kopis",
+      "lines": [
+        "ดาบมือเดียว",
+        "ความเสียหายกายภาพ: 30-56",
+        "โอกาสปะทะคริติคอล: 8%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.4",
+        "ระยะของอาวุธ: 1.3",
+        "ให้สกิล: Parry"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword11",
+      "sourceUrl": "https://poe2db.tw/th/Kopis"
+    },
+    "Machete": {
+      "name": "Machete",
+      "lines": [
+        "ดาบมือเดียว",
+        "ความเสียหายกายภาพ: 58-87",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.35",
+        "ระยะของอาวุธ: 1.3",
+        "ให้สกิล: Parry"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7Endgame",
+      "sourceUrl": "https://poe2db.tw/th/Machete"
+    },
+    "Sabre": {
+      "name": "Sabre",
+      "lines": [
+        "ดาบมือเดียว",
+        "ความเสียหายกายภาพ: 42-70",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.55",
+        "ระยะของอาวุธ: 1.3",
+        "ให้สกิล: Parry"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword4Endgame",
+      "sourceUrl": "https://poe2db.tw/th/Sabre"
+    },
+    "Scimitar": {
+      "name": "Scimitar",
+      "lines": [
+        "ดาบมือเดียว",
+        "ความเสียหายกายภาพ: 14-23",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.55",
+        "ระยะของอาวุธ: 1.3",
+        "ให้สกิล: Parry"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword4",
+      "sourceUrl": "https://poe2db.tw/th/Scimitar"
+    },
+    "Shortsword": {
+      "name": "Shortsword",
+      "lines": [
+        "ดาบมือเดียว",
+        "ความเสียหายกายภาพ: 6-9",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.55",
+        "ระยะของอาวุธ: 1.3",
+        "ให้สกิล: Parry"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword1",
+      "sourceUrl": "https://poe2db.tw/th/Shortsword"
+    },
+    "Slaughter_Blade": {
+      "name": "Slaughter Blade",
+      "lines": [
+        "ดาบมือเดียว",
+        "ความเสียหายกายภาพ: 29-43",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.35",
+        "ระยะของอาวุธ: 1.3",
+        "ให้สกิล: Parry"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7",
+      "sourceUrl": "https://poe2db.tw/th/Slaughter_Blade"
+    },
+    "Arced_Blade": {
+      "name": "Arced Blade",
+      "lines": [
+        "ดาบสองมือ",
+        "ความเสียหายกายภาพ: 30-55",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.3",
+        "ระยะของอาวุธ: 1.6"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword6",
+      "sourceUrl": "https://poe2db.tw/th/Arced_Blade"
+    },
+    "Arming_Longsword": {
+      "name": "Arming Longsword",
+      "lines": [
+        "ดาบสองมือ",
+        "ความเสียหายกายภาพ: 46-96",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.2",
+        "ระยะของอาวุธ: 1.6"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword9",
+      "sourceUrl": "https://poe2db.tw/th/Arming_Longsword"
+    },
+    "Balanced_Longsword": {
+      "name": "Balanced Longsword",
+      "lines": [
+        "ดาบสองมือ",
+        "ความเสียหายกายภาพ: 92-124",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.2",
+        "ระยะของอาวุธ: 1.6",
+        "local grants skill parry two handed sword [1]"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7Endgame",
+      "sourceUrl": "https://poe2db.tw/th/Balanced_Longsword"
+    },
+    "Bastard_Sword": {
+      "name": "Bastard Sword",
+      "lines": [
+        "ดาบสองมือ",
+        "ความเสียหายกายภาพ: 12-22",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.25",
+        "ระยะของอาวุธ: 1.6"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword2",
+      "sourceUrl": "https://poe2db.tw/th/Bastard_Sword"
+    },
+    "Corroded_Longsword": {
+      "name": "Corroded Longsword",
+      "lines": [
+        "ดาบสองมือ",
+        "ความเสียหายกายภาพ: 9-14",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.3",
+        "ระยะของอาวุธ: 1.6"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword1",
+      "sourceUrl": "https://poe2db.tw/th/Corroded_Longsword"
+    },
+    "Flourished_Longsword": {
+      "name": "Flourished Longsword",
+      "lines": [
+        "ดาบสองมือ",
+        "ความเสียหายกายภาพ: 45-60",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.2",
+        "ระยะของอาวุธ: 1.6",
+        "local grants skill parry two handed sword [1]"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7",
+      "sourceUrl": "https://poe2db.tw/th/Flourished_Longsword"
+    },
+    "Lithe_Blade": {
+      "name": "Lithe Blade",
+      "lines": [
+        "ดาบสองมือ",
+        "ความเสียหายกายภาพ: 64-118",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.3",
+        "ระยะของอาวุธ: 1.6"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword6Endgame",
+      "sourceUrl": "https://poe2db.tw/th/Lithe_Blade"
+    },
+    "Glass_Shank": {
+      "name": "Glass Shank",
+      "lines": [
+        "มีด",
+        "ความเสียหายกายภาพ: 4-7",
+        "โอกาสปะทะคริติคอล: 15%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.85",
+        "ระยะของอาวุธ: 1.4"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger1",
+      "sourceUrl": "https://poe2db.tw/th/Glass_Shank"
+    },
+    "Honed_Dagger": {
+      "name": "Honed Dagger",
+      "lines": [
+        "มีด",
+        "ความเสียหายกายภาพ: 22-51",
+        "โอกาสปะทะคริติคอล: 15%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.9",
+        "ระยะของอาวุธ: 1.4"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3Endgame",
+      "sourceUrl": "https://poe2db.tw/th/Honed_Dagger"
+    },
+    "Parrying_Dagger": {
+      "name": "Parrying Dagger",
+      "lines": [
+        "มีด",
+        "ความเสียหายกายภาพ: 14-49",
+        "โอกาสปะทะคริติคอล: 15%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.8",
+        "ระยะของอาวุธ: 1.4",
+        "local grants skill parry dagger if offhand [1]"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger11",
+      "sourceUrl": "https://poe2db.tw/th/Parrying_Dagger"
+    },
+    "Simple_Dagger": {
+      "name": "Simple Dagger",
+      "lines": [
+        "มีด",
+        "ความเสียหายกายภาพ: 6-14",
+        "โอกาสปะทะคริติคอล: 15%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.9",
+        "ระยะของอาวุธ: 1.4"
+      ],
+      "itemKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3",
+      "sourceUrl": "https://poe2db.tw/th/Simple_Dagger"
+    },
+    "Amphora_Trap": {
+      "name": "Amphora Trap",
+      "lines": [
+        "กับดัก",
+        "ความเสียหายกายภาพ: 46-69",
+        "โอกาสปะทะคริติคอล: 10%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.75",
+        "ให้สกิล: {กับดักสะเก็ดระเบิด}",
+        "ให้สกิล: {ปล่อยพิษ}"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap4Endgame",
+      "sourceUrl": "https://poe2db.tw/th/Amphora_Trap"
+    },
+    "Basket_Trap": {
+      "name": "Basket Trap",
+      "lines": [
+        "กับดัก",
+        "ความเสียหายกายภาพ: 6-9",
+        "โอกาสปะทะคริติคอล: 10%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.8",
+        "ให้สกิล: {กับดักสะเก็ดระเบิด}"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap1",
+      "sourceUrl": "https://poe2db.tw/th/Basket_Trap"
+    },
+    "Bladed_Trap": {
+      "name": "Bladed Trap",
+      "lines": [
+        "กับดัก",
+        "ความเสียหายกายภาพ: 18-33",
+        "โอกาสปะทะคริติคอล: 14%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.75",
+        "ให้สกิล: {กับดักสะเก็ดระเบิด}"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap6",
+      "sourceUrl": "https://poe2db.tw/th/Bladed_Trap"
+    },
+    "Clay_Trap": {
+      "name": "Clay Trap",
+      "lines": [
+        "กับดัก",
+        "ความเสียหายกายภาพ: 8-14",
+        "โอกาสปะทะคริติคอล: 10%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.75",
+        "ให้สกิล: {กับดักสะเก็ดระเบิด}"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap2",
+      "sourceUrl": "https://poe2db.tw/th/Clay_Trap"
+    },
+    "Lethal_Trap": {
+      "name": "Lethal Trap",
+      "lines": [
+        "กับดัก",
+        "ความเสียหายกายภาพ: 36-67",
+        "โอกาสปะทะคริติคอล: 14%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.75",
+        "ให้สกิล: {กับดักสะเก็ดระเบิด}"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap6Endgame",
+      "sourceUrl": "https://poe2db.tw/th/Lethal_Trap"
+    },
+    "Urn_Trap": {
+      "name": "Urn Trap",
+      "lines": [
+        "กับดัก",
+        "ความเสียหายกายภาพ: 13-20",
+        "โอกาสปะทะคริติคอล: 10%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.75",
+        "ให้สกิล: {กับดักสะเก็ดระเบิด}",
+        "ให้สกิล: {ปล่อยพิษ}"
+      ],
+      "itemKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap4",
+      "sourceUrl": "https://poe2db.tw/th/Urn_Trap"
     },
     "Chaos_Orb": {
       "name": "Chaos Orb",

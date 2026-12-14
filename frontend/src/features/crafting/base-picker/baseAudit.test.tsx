@@ -134,6 +134,30 @@ it('offers Rending Staff with its localized name, skill and requirements', () =>
   expect(clipboardBase('Rending Staff', 'Staves')).toBe('rending-staff')
 })
 
+it('offers each new weapon class in both pickers with localized cards', () => {
+  for (const [key, itemClass, korean] of [
+    ['broadsword', 'One Hand Swords', '넓적검'],
+    ['bastard-sword', 'Two Hand Swords', '바스타드'],
+    ['glass-shank', 'Daggers', '유리 단도'],
+    ['basket-trap', 'Traps', '바구니 덫'],
+  ] as const) {
+    const entry = workbenchBaseChoices('ko').find((row) => row.key === key)!
+    const base = topBase(key)!
+    expect(entry.baseItemId).toBe(base.id)
+    expect(entry.itemClass).toBe(itemClass)
+    expect(entry.name).toBe(korean)
+    expect(startBases.map(([startKey]) => startKey)).toContain(key)
+    expect(clipboardBase(base.name, itemClass)).toBe(key)
+    expect(
+      basePreview(entry, 82, 'en').properties.map((row) => row.text),
+    ).toContain(
+      base.sourceProperties!.en!.find((row) =>
+        row.startsWith('Physical Damage:'),
+      ),
+    )
+  }
+})
+
 it('keeps the unobtainable Stout Crossbow available to existing and imported items', () => {
   expect(newBaseSelectionAllowed('stout-crossbow')).toBe(false)
   expect(workbenchBaseChoices('en').map(({ key }) => key)).not.toContain(

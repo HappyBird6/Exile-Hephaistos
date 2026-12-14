@@ -71,5 +71,2422 @@
         "ให้สกิล: {ฉีกวิญญาณ}"
       ]
     }
+  },
+  "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword2": {
+    "name": "Broadsword",
+    "requirements": {
+      "en": "Requires: Level 5, 8 Str, 9 Dex",
+      "ko": "요구 사항: 레벨 5, 8 힘, 9 민첩",
+      "zh-CN": "需求： 等级 5, 8 力量, 9 敏捷",
+      "zh-TW": "需求: 等級 5, 8 力量, 9 敏捷",
+      "ja": "装備条件： レベル 5, 8 筋力, 9 器用さ",
+      "es": "Requiere: Nivel 5, 8 Fue, 9 Des",
+      "ru": "Требуется: Уровень 5, 8 Сила, 9 Ловк.",
+      "th": "ต้องการ: เลเวล 5, 8 Str, 9 Dex"
+    },
+    "sourceProperties": {
+      "en": [
+        "One Hand Swords",
+        "Physical Damage: 9-12",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.5",
+        "Weapon Range: 1.3",
+        "Grants Skill: Parry"
+      ],
+      "ko": [
+        "한손 검",
+        "물리 피해: 9-12",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.5",
+        "무기 범위: 1.3",
+        "스킬 부여: 흘려보내기"
+      ],
+      "zh-CN": [
+        "单手剑",
+        "物理伤害: 9-12",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.5",
+        "武器范围: 1.3",
+        "获得技能: 招架"
+      ],
+      "zh-TW": [
+        "單手劍",
+        "物理傷害: 9-12",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.5",
+        "武器範圍: 1.3",
+        "賦予技能: 招架"
+      ],
+      "ja": [
+        "片手剣",
+        "物理ダメージ: 9-12",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.5",
+        "武器攻撃距離: 1.3",
+        "スキルを付与: Parry"
+      ],
+      "es": [
+        "Espadas a una mano",
+        "Daño físico: 9-12",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.5",
+        "Alcance de arma: 1.3",
+        "Otorga la habilidad: Parry"
+      ],
+      "ru": [
+        "Одноручные мечи",
+        "Физический урон: 9-12",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.5",
+        "Дальность оружия: 1.3",
+        "Дарует умение: Parry"
+      ],
+      "th": [
+        "ดาบมือเดียว",
+        "ความเสียหายกายภาพ: 9-12",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.5",
+        "ระยะของอาวุธ: 1.3",
+        "ให้สกิล: Parry"
+      ]
+    },
+    "skillLines": {
+      "en": [
+        "Grants Skill: Parry"
+      ],
+      "ko": [
+        "스킬 부여: 흘려보내기"
+      ],
+      "zh-CN": [
+        "获得技能: 招架"
+      ],
+      "zh-TW": [
+        "賦予技能: 招架"
+      ],
+      "ja": [
+        "スキルを付与: Parry"
+      ],
+      "es": [
+        "Otorga la habilidad: Parry"
+      ],
+      "ru": [
+        "Дарует умение: Parry"
+      ],
+      "th": [
+        "ให้สกิล: Parry"
+      ]
+    }
+  },
+  "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword13": {
+    "name": "Falchion",
+    "requirements": {
+      "en": "Requires: Level 57, 46 Str, 65 Dex",
+      "ko": "요구 사항: 레벨 57, 46 힘, 65 민첩",
+      "zh-CN": "需求： 等级 57, 46 力量, 65 敏捷",
+      "zh-TW": "需求: 等級 57, 46 力量, 65 敏捷",
+      "ja": "装備条件： レベル 57, 46 筋力, 65 器用さ",
+      "es": "Requiere: Nivel 57, 46 Fue, 65 Des",
+      "ru": "Требуется: Уровень 57, 46 Сила, 65 Ловк.",
+      "th": "ต้องการ: เลเวล 57, 46 Str, 65 Dex"
+    },
+    "sourceProperties": {
+      "en": [
+        "One Hand Swords",
+        "Physical Damage: 40-67",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.4",
+        "Weapon Range: 1.3",
+        "Grants Skill: Parry"
+      ],
+      "ko": [
+        "한손 검",
+        "물리 피해: 40-67",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.4",
+        "무기 범위: 1.3",
+        "스킬 부여: 흘려보내기"
+      ],
+      "zh-CN": [
+        "单手剑",
+        "物理伤害: 40-67",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.4",
+        "武器范围: 1.3",
+        "获得技能: 招架"
+      ],
+      "zh-TW": [
+        "單手劍",
+        "物理傷害: 40-67",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.4",
+        "武器範圍: 1.3",
+        "賦予技能: 招架"
+      ],
+      "ja": [
+        "片手剣",
+        "物理ダメージ: 40-67",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.4",
+        "武器攻撃距離: 1.3",
+        "スキルを付与: Parry"
+      ],
+      "es": [
+        "Espadas a una mano",
+        "Daño físico: 40-67",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.4",
+        "Alcance de arma: 1.3",
+        "Otorga la habilidad: Parry"
+      ],
+      "ru": [
+        "Одноручные мечи",
+        "Физический урон: 40-67",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.4",
+        "Дальность оружия: 1.3",
+        "Дарует умение: Parry"
+      ],
+      "th": [
+        "ดาบมือเดียว",
+        "ความเสียหายกายภาพ: 40-67",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.4",
+        "ระยะของอาวุธ: 1.3",
+        "ให้สกิล: Parry"
+      ]
+    },
+    "skillLines": {
+      "en": [
+        "Grants Skill: Parry"
+      ],
+      "ko": [
+        "스킬 부여: 흘려보내기"
+      ],
+      "zh-CN": [
+        "获得技能: 招架"
+      ],
+      "zh-TW": [
+        "賦予技能: 招架"
+      ],
+      "ja": [
+        "スキルを付与: Parry"
+      ],
+      "es": [
+        "Otorga la habilidad: Parry"
+      ],
+      "ru": [
+        "Дарует умение: Parry"
+      ],
+      "th": [
+        "ให้สกิล: Parry"
+      ]
+    }
+  },
+  "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword11": {
+    "name": "Kopis",
+    "requirements": {
+      "en": "Requires: Level 51, 42 Str, 59 Dex",
+      "ko": "요구 사항: 레벨 51, 42 힘, 59 민첩",
+      "zh-CN": "需求： 等级 51, 42 力量, 59 敏捷",
+      "zh-TW": "需求: 等級 51, 42 力量, 59 敏捷",
+      "ja": "装備条件： レベル 51, 42 筋力, 59 器用さ",
+      "es": "Requiere: Nivel 51, 42 Fue, 59 Des",
+      "ru": "Требуется: Уровень 51, 42 Сила, 59 Ловк.",
+      "th": "ต้องการ: เลเวล 51, 42 Str, 59 Dex"
+    },
+    "sourceProperties": {
+      "en": [
+        "One Hand Swords",
+        "Physical Damage: 30-56",
+        "Critical Hit Chance: 8%",
+        "Attacks per Second: 1.4",
+        "Weapon Range: 1.3",
+        "Grants Skill: Parry"
+      ],
+      "ko": [
+        "한손 검",
+        "물리 피해: 30-56",
+        "치명타 명중 확률: 8%",
+        "초당 공격 횟수: 1.4",
+        "무기 범위: 1.3",
+        "스킬 부여: 흘려보내기"
+      ],
+      "zh-CN": [
+        "单手剑",
+        "物理伤害: 30-56",
+        "暴击率: 8%",
+        "每秒攻击次数: 1.4",
+        "武器范围: 1.3",
+        "获得技能: 招架"
+      ],
+      "zh-TW": [
+        "單手劍",
+        "物理傷害: 30-56",
+        "暴擊率: 8%",
+        "每秒攻擊次數: 1.4",
+        "武器範圍: 1.3",
+        "賦予技能: 招架"
+      ],
+      "ja": [
+        "片手剣",
+        "物理ダメージ: 30-56",
+        "クリティカルヒット率: 8%",
+        "秒間アタック回数: 1.4",
+        "武器攻撃距離: 1.3",
+        "スキルを付与: Parry"
+      ],
+      "es": [
+        "Espadas a una mano",
+        "Daño físico: 30-56",
+        "Probabilidad de impacto crítico: 8%",
+        "Ataques por segundo: 1.4",
+        "Alcance de arma: 1.3",
+        "Otorga la habilidad: Parry"
+      ],
+      "ru": [
+        "Одноручные мечи",
+        "Физический урон: 30-56",
+        "Шанс крит. попадания: 8%",
+        "Атак в секунду: 1.4",
+        "Дальность оружия: 1.3",
+        "Дарует умение: Parry"
+      ],
+      "th": [
+        "ดาบมือเดียว",
+        "ความเสียหายกายภาพ: 30-56",
+        "โอกาสปะทะคริติคอล: 8%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.4",
+        "ระยะของอาวุธ: 1.3",
+        "ให้สกิล: Parry"
+      ]
+    },
+    "skillLines": {
+      "en": [
+        "Grants Skill: Parry"
+      ],
+      "ko": [
+        "스킬 부여: 흘려보내기"
+      ],
+      "zh-CN": [
+        "获得技能: 招架"
+      ],
+      "zh-TW": [
+        "賦予技能: 招架"
+      ],
+      "ja": [
+        "スキルを付与: Parry"
+      ],
+      "es": [
+        "Otorga la habilidad: Parry"
+      ],
+      "ru": [
+        "Дарует умение: Parry"
+      ],
+      "th": [
+        "ให้สกิล: Parry"
+      ]
+    }
+  },
+  "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7Endgame": {
+    "name": "Machete",
+    "requirements": {
+      "en": "Requires: Level 75, 74 Str, 94 Dex",
+      "ko": "요구 사항: 레벨 75, 74 힘, 94 민첩",
+      "zh-CN": "需求： 等级 75, 74 力量, 94 敏捷",
+      "zh-TW": "需求: 等級 75, 74 力量, 94 敏捷",
+      "ja": "装備条件： レベル 75, 74 筋力, 94 器用さ",
+      "es": "Requiere: Nivel 75, 74 Fue, 94 Des",
+      "ru": "Требуется: Уровень 75, 74 Сила, 94 Ловк.",
+      "th": "ต้องการ: เลเวล 75, 74 Str, 94 Dex"
+    },
+    "sourceProperties": {
+      "en": [
+        "One Hand Swords",
+        "Physical Damage: 58-87",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.35",
+        "Weapon Range: 1.3",
+        "Grants Skill: Parry"
+      ],
+      "ko": [
+        "한손 검",
+        "물리 피해: 58-87",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.35",
+        "무기 범위: 1.3",
+        "스킬 부여: 흘려보내기"
+      ],
+      "zh-CN": [
+        "单手剑",
+        "物理伤害: 58-87",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.35",
+        "武器范围: 1.3",
+        "获得技能: 招架"
+      ],
+      "zh-TW": [
+        "單手劍",
+        "物理傷害: 58-87",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.35",
+        "武器範圍: 1.3",
+        "賦予技能: 招架"
+      ],
+      "ja": [
+        "片手剣",
+        "物理ダメージ: 58-87",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.35",
+        "武器攻撃距離: 1.3",
+        "スキルを付与: Parry"
+      ],
+      "es": [
+        "Espadas a una mano",
+        "Daño físico: 58-87",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.35",
+        "Alcance de arma: 1.3",
+        "Otorga la habilidad: Parry"
+      ],
+      "ru": [
+        "Одноручные мечи",
+        "Физический урон: 58-87",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.35",
+        "Дальность оружия: 1.3",
+        "Дарует умение: Parry"
+      ],
+      "th": [
+        "ดาบมือเดียว",
+        "ความเสียหายกายภาพ: 58-87",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.35",
+        "ระยะของอาวุธ: 1.3",
+        "ให้สกิล: Parry"
+      ]
+    },
+    "skillLines": {
+      "en": [
+        "Grants Skill: Parry"
+      ],
+      "ko": [
+        "스킬 부여: 흘려보내기"
+      ],
+      "zh-CN": [
+        "获得技能: 招架"
+      ],
+      "zh-TW": [
+        "賦予技能: 招架"
+      ],
+      "ja": [
+        "スキルを付与: Parry"
+      ],
+      "es": [
+        "Otorga la habilidad: Parry"
+      ],
+      "ru": [
+        "Дарует умение: Parry"
+      ],
+      "th": [
+        "ให้สกิล: Parry"
+      ]
+    }
+  },
+  "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword4Endgame": {
+    "name": "Sabre",
+    "requirements": {
+      "en": "Requires: Level 71, 67 Str, 88 Dex",
+      "ko": "요구 사항: 레벨 71, 67 힘, 88 민첩",
+      "zh-CN": "需求： 等级 71, 67 力量, 88 敏捷",
+      "zh-TW": "需求: 等級 71, 67 力量, 88 敏捷",
+      "ja": "装備条件： レベル 71, 67 筋力, 88 器用さ",
+      "es": "Requiere: Nivel 71, 67 Fue, 88 Des",
+      "ru": "Требуется: Уровень 71, 67 Сила, 88 Ловк.",
+      "th": "ต้องการ: เลเวล 71, 67 Str, 88 Dex"
+    },
+    "sourceProperties": {
+      "en": [
+        "One Hand Swords",
+        "Physical Damage: 42-70",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.55",
+        "Weapon Range: 1.3",
+        "Grants Skill: Parry"
+      ],
+      "ko": [
+        "한손 검",
+        "물리 피해: 42-70",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.55",
+        "무기 범위: 1.3",
+        "스킬 부여: 흘려보내기"
+      ],
+      "zh-CN": [
+        "单手剑",
+        "物理伤害: 42-70",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.55",
+        "武器范围: 1.3",
+        "获得技能: 招架"
+      ],
+      "zh-TW": [
+        "單手劍",
+        "物理傷害: 42-70",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.55",
+        "武器範圍: 1.3",
+        "賦予技能: 招架"
+      ],
+      "ja": [
+        "片手剣",
+        "物理ダメージ: 42-70",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.55",
+        "武器攻撃距離: 1.3",
+        "スキルを付与: Parry"
+      ],
+      "es": [
+        "Espadas a una mano",
+        "Daño físico: 42-70",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.55",
+        "Alcance de arma: 1.3",
+        "Otorga la habilidad: Parry"
+      ],
+      "ru": [
+        "Одноручные мечи",
+        "Физический урон: 42-70",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.55",
+        "Дальность оружия: 1.3",
+        "Дарует умение: Parry"
+      ],
+      "th": [
+        "ดาบมือเดียว",
+        "ความเสียหายกายภาพ: 42-70",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.55",
+        "ระยะของอาวุธ: 1.3",
+        "ให้สกิล: Parry"
+      ]
+    },
+    "skillLines": {
+      "en": [
+        "Grants Skill: Parry"
+      ],
+      "ko": [
+        "스킬 부여: 흘려보내기"
+      ],
+      "zh-CN": [
+        "获得技能: 招架"
+      ],
+      "zh-TW": [
+        "賦予技能: 招架"
+      ],
+      "ja": [
+        "スキルを付与: Parry"
+      ],
+      "es": [
+        "Otorga la habilidad: Parry"
+      ],
+      "ru": [
+        "Дарует умение: Parry"
+      ],
+      "th": [
+        "ให้สกิล: Parry"
+      ]
+    }
+  },
+  "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword4": {
+    "name": "Scimitar",
+    "requirements": {
+      "en": "Requires: Level 16, 16 Str, 21 Dex",
+      "ko": "요구 사항: 레벨 16, 16 힘, 21 민첩",
+      "zh-CN": "需求： 等级 16, 16 力量, 21 敏捷",
+      "zh-TW": "需求: 等級 16, 16 力量, 21 敏捷",
+      "ja": "装備条件： レベル 16, 16 筋力, 21 器用さ",
+      "es": "Requiere: Nivel 16, 16 Fue, 21 Des",
+      "ru": "Требуется: Уровень 16, 16 Сила, 21 Ловк.",
+      "th": "ต้องการ: เลเวล 16, 16 Str, 21 Dex"
+    },
+    "sourceProperties": {
+      "en": [
+        "One Hand Swords",
+        "Physical Damage: 14-23",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.55",
+        "Weapon Range: 1.3",
+        "Grants Skill: Parry"
+      ],
+      "ko": [
+        "한손 검",
+        "물리 피해: 14-23",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.55",
+        "무기 범위: 1.3",
+        "스킬 부여: 흘려보내기"
+      ],
+      "zh-CN": [
+        "单手剑",
+        "物理伤害: 14-23",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.55",
+        "武器范围: 1.3",
+        "获得技能: 招架"
+      ],
+      "zh-TW": [
+        "單手劍",
+        "物理傷害: 14-23",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.55",
+        "武器範圍: 1.3",
+        "賦予技能: 招架"
+      ],
+      "ja": [
+        "片手剣",
+        "物理ダメージ: 14-23",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.55",
+        "武器攻撃距離: 1.3",
+        "スキルを付与: Parry"
+      ],
+      "es": [
+        "Espadas a una mano",
+        "Daño físico: 14-23",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.55",
+        "Alcance de arma: 1.3",
+        "Otorga la habilidad: Parry"
+      ],
+      "ru": [
+        "Одноручные мечи",
+        "Физический урон: 14-23",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.55",
+        "Дальность оружия: 1.3",
+        "Дарует умение: Parry"
+      ],
+      "th": [
+        "ดาบมือเดียว",
+        "ความเสียหายกายภาพ: 14-23",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.55",
+        "ระยะของอาวุธ: 1.3",
+        "ให้สกิล: Parry"
+      ]
+    },
+    "skillLines": {
+      "en": [
+        "Grants Skill: Parry"
+      ],
+      "ko": [
+        "스킬 부여: 흘려보내기"
+      ],
+      "zh-CN": [
+        "获得技能: 招架"
+      ],
+      "zh-TW": [
+        "賦予技能: 招架"
+      ],
+      "ja": [
+        "スキルを付与: Parry"
+      ],
+      "es": [
+        "Otorga la habilidad: Parry"
+      ],
+      "ru": [
+        "Дарует умение: Parry"
+      ],
+      "th": [
+        "ให้สกิล: Parry"
+      ]
+    }
+  },
+  "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword1": {
+    "name": "Shortsword",
+    "requirements": {
+      "en": "",
+      "ko": "",
+      "zh-CN": "",
+      "zh-TW": "",
+      "ja": "",
+      "es": "",
+      "ru": "",
+      "th": ""
+    },
+    "sourceProperties": {
+      "en": [
+        "One Hand Swords",
+        "Physical Damage: 6-9",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.55",
+        "Weapon Range: 1.3",
+        "Grants Skill: Parry"
+      ],
+      "ko": [
+        "한손 검",
+        "물리 피해: 6-9",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.55",
+        "무기 범위: 1.3",
+        "스킬 부여: 흘려보내기"
+      ],
+      "zh-CN": [
+        "单手剑",
+        "物理伤害: 6-9",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.55",
+        "武器范围: 1.3",
+        "获得技能: 招架"
+      ],
+      "zh-TW": [
+        "單手劍",
+        "物理傷害: 6-9",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.55",
+        "武器範圍: 1.3",
+        "賦予技能: 招架"
+      ],
+      "ja": [
+        "片手剣",
+        "物理ダメージ: 6-9",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.55",
+        "武器攻撃距離: 1.3",
+        "スキルを付与: Parry"
+      ],
+      "es": [
+        "Espadas a una mano",
+        "Daño físico: 6-9",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.55",
+        "Alcance de arma: 1.3",
+        "Otorga la habilidad: Parry"
+      ],
+      "ru": [
+        "Одноручные мечи",
+        "Физический урон: 6-9",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.55",
+        "Дальность оружия: 1.3",
+        "Дарует умение: Parry"
+      ],
+      "th": [
+        "ดาบมือเดียว",
+        "ความเสียหายกายภาพ: 6-9",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.55",
+        "ระยะของอาวุธ: 1.3",
+        "ให้สกิล: Parry"
+      ]
+    },
+    "skillLines": {
+      "en": [
+        "Grants Skill: Parry"
+      ],
+      "ko": [
+        "스킬 부여: 흘려보내기"
+      ],
+      "zh-CN": [
+        "获得技能: 招架"
+      ],
+      "zh-TW": [
+        "賦予技能: 招架"
+      ],
+      "ja": [
+        "スキルを付与: Parry"
+      ],
+      "es": [
+        "Otorga la habilidad: Parry"
+      ],
+      "ru": [
+        "Дарует умение: Parry"
+      ],
+      "th": [
+        "ให้สกิล: Parry"
+      ]
+    }
+  },
+  "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7": {
+    "name": "Slaughter Blade",
+    "requirements": {
+      "en": "Requires: Level 33, 29 Str, 39 Dex",
+      "ko": "요구 사항: 레벨 33, 29 힘, 39 민첩",
+      "zh-CN": "需求： 等级 33, 29 力量, 39 敏捷",
+      "zh-TW": "需求: 等級 33, 29 力量, 39 敏捷",
+      "ja": "装備条件： レベル 33, 29 筋力, 39 器用さ",
+      "es": "Requiere: Nivel 33, 29 Fue, 39 Des",
+      "ru": "Требуется: Уровень 33, 29 Сила, 39 Ловк.",
+      "th": "ต้องการ: เลเวล 33, 29 Str, 39 Dex"
+    },
+    "sourceProperties": {
+      "en": [
+        "One Hand Swords",
+        "Physical Damage: 29-43",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.35",
+        "Weapon Range: 1.3",
+        "Grants Skill: Parry"
+      ],
+      "ko": [
+        "한손 검",
+        "물리 피해: 29-43",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.35",
+        "무기 범위: 1.3",
+        "스킬 부여: 흘려보내기"
+      ],
+      "zh-CN": [
+        "单手剑",
+        "物理伤害: 29-43",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.35",
+        "武器范围: 1.3",
+        "获得技能: 招架"
+      ],
+      "zh-TW": [
+        "單手劍",
+        "物理傷害: 29-43",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.35",
+        "武器範圍: 1.3",
+        "賦予技能: 招架"
+      ],
+      "ja": [
+        "片手剣",
+        "物理ダメージ: 29-43",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.35",
+        "武器攻撃距離: 1.3",
+        "スキルを付与: Parry"
+      ],
+      "es": [
+        "Espadas a una mano",
+        "Daño físico: 29-43",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.35",
+        "Alcance de arma: 1.3",
+        "Otorga la habilidad: Parry"
+      ],
+      "ru": [
+        "Одноручные мечи",
+        "Физический урон: 29-43",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.35",
+        "Дальность оружия: 1.3",
+        "Дарует умение: Parry"
+      ],
+      "th": [
+        "ดาบมือเดียว",
+        "ความเสียหายกายภาพ: 29-43",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.35",
+        "ระยะของอาวุธ: 1.3",
+        "ให้สกิล: Parry"
+      ]
+    },
+    "skillLines": {
+      "en": [
+        "Grants Skill: Parry"
+      ],
+      "ko": [
+        "스킬 부여: 흘려보내기"
+      ],
+      "zh-CN": [
+        "获得技能: 招架"
+      ],
+      "zh-TW": [
+        "賦予技能: 招架"
+      ],
+      "ja": [
+        "スキルを付与: Parry"
+      ],
+      "es": [
+        "Otorga la habilidad: Parry"
+      ],
+      "ru": [
+        "Дарует умение: Parry"
+      ],
+      "th": [
+        "ให้สกิล: Parry"
+      ]
+    }
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword6": {
+    "name": "Arced Blade",
+    "requirements": {
+      "en": "Requires: Level 27, 33 Str, 24 Dex",
+      "ko": "요구 사항: 레벨 27, 33 힘, 24 민첩",
+      "zh-CN": "需求： 等级 27, 33 力量, 24 敏捷",
+      "zh-TW": "需求: 等級 27, 33 力量, 24 敏捷",
+      "ja": "装備条件： レベル 27, 33 筋力, 24 器用さ",
+      "es": "Requiere: Nivel 27, 33 Fue, 24 Des",
+      "ru": "Требуется: Уровень 27, 33 Сила, 24 Ловк.",
+      "th": "ต้องการ: เลเวล 27, 33 Str, 24 Dex"
+    },
+    "sourceProperties": {
+      "en": [
+        "Two Hand Swords",
+        "Physical Damage: 30-55",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.3",
+        "Weapon Range: 1.6"
+      ],
+      "ko": [
+        "양손 검",
+        "물리 피해: 30-55",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.3",
+        "무기 범위: 1.6"
+      ],
+      "zh-CN": [
+        "双手剑",
+        "物理伤害: 30-55",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.3",
+        "武器范围: 1.6"
+      ],
+      "zh-TW": [
+        "雙手劍",
+        "物理傷害: 30-55",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.3",
+        "武器範圍: 1.6"
+      ],
+      "ja": [
+        "両手剣",
+        "物理ダメージ: 30-55",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.3",
+        "武器攻撃距離: 1.6"
+      ],
+      "es": [
+        "Espadas a dos manos",
+        "Daño físico: 30-55",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.3",
+        "Alcance de arma: 1.6"
+      ],
+      "ru": [
+        "Двуручные мечи",
+        "Физический урон: 30-55",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.3",
+        "Дальность оружия: 1.6"
+      ],
+      "th": [
+        "ดาบสองมือ",
+        "ความเสียหายกายภาพ: 30-55",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.3",
+        "ระยะของอาวุธ: 1.6"
+      ]
+    },
+    "skillLines": {
+      "en": [],
+      "ko": [],
+      "zh-CN": [],
+      "zh-TW": [],
+      "ja": [],
+      "es": [],
+      "ru": [],
+      "th": []
+    }
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword9": {
+    "name": "Arming Longsword",
+    "requirements": {
+      "en": "Requires: Level 45, 52 Str, 37 Dex",
+      "ko": "요구 사항: 레벨 45, 52 힘, 37 민첩",
+      "zh-CN": "需求： 等级 45, 52 力量, 37 敏捷",
+      "zh-TW": "需求: 等級 45, 52 力量, 37 敏捷",
+      "ja": "装備条件： レベル 45, 52 筋力, 37 器用さ",
+      "es": "Requiere: Nivel 45, 52 Fue, 37 Des",
+      "ru": "Требуется: Уровень 45, 52 Сила, 37 Ловк.",
+      "th": "ต้องการ: เลเวล 45, 52 Str, 37 Dex"
+    },
+    "sourceProperties": {
+      "en": [
+        "Two Hand Swords",
+        "Physical Damage: 46-96",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.2",
+        "Weapon Range: 1.6"
+      ],
+      "ko": [
+        "양손 검",
+        "물리 피해: 46-96",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.2",
+        "무기 범위: 1.6"
+      ],
+      "zh-CN": [
+        "双手剑",
+        "物理伤害: 46-96",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.2",
+        "武器范围: 1.6"
+      ],
+      "zh-TW": [
+        "雙手劍",
+        "物理傷害: 46-96",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.2",
+        "武器範圍: 1.6"
+      ],
+      "ja": [
+        "両手剣",
+        "物理ダメージ: 46-96",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.2",
+        "武器攻撃距離: 1.6"
+      ],
+      "es": [
+        "Espadas a dos manos",
+        "Daño físico: 46-96",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.2",
+        "Alcance de arma: 1.6"
+      ],
+      "ru": [
+        "Двуручные мечи",
+        "Физический урон: 46-96",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.2",
+        "Дальность оружия: 1.6"
+      ],
+      "th": [
+        "ดาบสองมือ",
+        "ความเสียหายกายภาพ: 46-96",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.2",
+        "ระยะของอาวุธ: 1.6"
+      ]
+    },
+    "skillLines": {
+      "en": [],
+      "ko": [],
+      "zh-CN": [],
+      "zh-TW": [],
+      "ja": [],
+      "es": [],
+      "ru": [],
+      "th": []
+    }
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7Endgame": {
+    "name": "Balanced Longsword",
+    "requirements": {
+      "en": "Requires: Level 79, 104 Str, 74 Dex",
+      "ko": "요구 사항: 레벨 79, 104 힘, 74 민첩",
+      "zh-CN": "需求： 等级 79, 104 力量, 74 敏捷",
+      "zh-TW": "需求: 等級 79, 104 力量, 74 敏捷",
+      "ja": "装備条件： レベル 79, 104 筋力, 74 器用さ",
+      "es": "Requiere: Nivel 79, 104 Fue, 74 Des",
+      "ru": "Требуется: Уровень 79, 104 Сила, 74 Ловк.",
+      "th": "ต้องการ: เลเวล 79, 104 Str, 74 Dex"
+    },
+    "sourceProperties": {
+      "en": [
+        "Two Hand Swords",
+        "Physical Damage: 92-124",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.2",
+        "Weapon Range: 1.6",
+        "Grants Skill: Parry"
+      ],
+      "ko": [
+        "양손 검",
+        "물리 피해: 92-124",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.2",
+        "무기 범위: 1.6",
+        "스킬 부여: 흘려보내기"
+      ],
+      "zh-CN": [
+        "双手剑",
+        "物理伤害: 92-124",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.2",
+        "武器范围: 1.6",
+        "获得技能: 招架"
+      ],
+      "zh-TW": [
+        "雙手劍",
+        "物理傷害: 92-124",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.2",
+        "武器範圍: 1.6",
+        "賦予技能: 招架"
+      ],
+      "ja": [
+        "両手剣",
+        "物理ダメージ: 92-124",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.2",
+        "武器攻撃距離: 1.6",
+        "local grants skill parry two handed sword [1]"
+      ],
+      "es": [
+        "Espadas a dos manos",
+        "Daño físico: 92-124",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.2",
+        "Alcance de arma: 1.6",
+        "local grants skill parry two handed sword [1]"
+      ],
+      "ru": [
+        "Двуручные мечи",
+        "Физический урон: 92-124",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.2",
+        "Дальность оружия: 1.6",
+        "local grants skill parry two handed sword [1]"
+      ],
+      "th": [
+        "ดาบสองมือ",
+        "ความเสียหายกายภาพ: 92-124",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.2",
+        "ระยะของอาวุธ: 1.6",
+        "local grants skill parry two handed sword [1]"
+      ]
+    },
+    "skillLines": {
+      "en": [
+        "Grants Skill: Parry"
+      ],
+      "ko": [
+        "스킬 부여: 흘려보내기"
+      ],
+      "zh-CN": [
+        "获得技能: 招架"
+      ],
+      "zh-TW": [
+        "賦予技能: 招架"
+      ],
+      "ja": [
+        "local grants skill parry two handed sword [1]"
+      ],
+      "es": [
+        "local grants skill parry two handed sword [1]"
+      ],
+      "ru": [
+        "local grants skill parry two handed sword [1]"
+      ],
+      "th": [
+        "local grants skill parry two handed sword [1]"
+      ]
+    }
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword2": {
+    "name": "Bastard Sword",
+    "requirements": {
+      "en": "Requires: Level 5, 9 Str, 8 Dex",
+      "ko": "요구 사항: 레벨 5, 9 힘, 8 민첩",
+      "zh-CN": "需求： 等级 5, 9 力量, 8 敏捷",
+      "zh-TW": "需求: 等級 5, 9 力量, 8 敏捷",
+      "ja": "装備条件： レベル 5, 9 筋力, 8 器用さ",
+      "es": "Requiere: Nivel 5, 9 Fue, 8 Des",
+      "ru": "Требуется: Уровень 5, 9 Сила, 8 Ловк.",
+      "th": "ต้องการ: เลเวล 5, 9 Str, 8 Dex"
+    },
+    "sourceProperties": {
+      "en": [
+        "Two Hand Swords",
+        "Physical Damage: 12-22",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.25",
+        "Weapon Range: 1.6"
+      ],
+      "ko": [
+        "양손 검",
+        "물리 피해: 12-22",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.25",
+        "무기 범위: 1.6"
+      ],
+      "zh-CN": [
+        "双手剑",
+        "物理伤害: 12-22",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.25",
+        "武器范围: 1.6"
+      ],
+      "zh-TW": [
+        "雙手劍",
+        "物理傷害: 12-22",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.25",
+        "武器範圍: 1.6"
+      ],
+      "ja": [
+        "両手剣",
+        "物理ダメージ: 12-22",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.25",
+        "武器攻撃距離: 1.6"
+      ],
+      "es": [
+        "Espadas a dos manos",
+        "Daño físico: 12-22",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.25",
+        "Alcance de arma: 1.6"
+      ],
+      "ru": [
+        "Двуручные мечи",
+        "Физический урон: 12-22",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.25",
+        "Дальность оружия: 1.6"
+      ],
+      "th": [
+        "ดาบสองมือ",
+        "ความเสียหายกายภาพ: 12-22",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.25",
+        "ระยะของอาวุธ: 1.6"
+      ]
+    },
+    "skillLines": {
+      "en": [],
+      "ko": [],
+      "zh-CN": [],
+      "zh-TW": [],
+      "ja": [],
+      "es": [],
+      "ru": [],
+      "th": []
+    }
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword1": {
+    "name": "Corroded Longsword",
+    "requirements": {
+      "en": "",
+      "ko": "",
+      "zh-CN": "",
+      "zh-TW": "",
+      "ja": "",
+      "es": "",
+      "ru": "",
+      "th": ""
+    },
+    "sourceProperties": {
+      "en": [
+        "Two Hand Swords",
+        "Physical Damage: 9-14",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.3",
+        "Weapon Range: 1.6"
+      ],
+      "ko": [
+        "양손 검",
+        "물리 피해: 9-14",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.3",
+        "무기 범위: 1.6"
+      ],
+      "zh-CN": [
+        "双手剑",
+        "物理伤害: 9-14",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.3",
+        "武器范围: 1.6"
+      ],
+      "zh-TW": [
+        "雙手劍",
+        "物理傷害: 9-14",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.3",
+        "武器範圍: 1.6"
+      ],
+      "ja": [
+        "両手剣",
+        "物理ダメージ: 9-14",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.3",
+        "武器攻撃距離: 1.6"
+      ],
+      "es": [
+        "Espadas a dos manos",
+        "Daño físico: 9-14",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.3",
+        "Alcance de arma: 1.6"
+      ],
+      "ru": [
+        "Двуручные мечи",
+        "Физический урон: 9-14",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.3",
+        "Дальность оружия: 1.6"
+      ],
+      "th": [
+        "ดาบสองมือ",
+        "ความเสียหายกายภาพ: 9-14",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.3",
+        "ระยะของอาวุธ: 1.6"
+      ]
+    },
+    "skillLines": {
+      "en": [],
+      "ko": [],
+      "zh-CN": [],
+      "zh-TW": [],
+      "ja": [],
+      "es": [],
+      "ru": [],
+      "th": []
+    }
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7": {
+    "name": "Flourished Longsword",
+    "requirements": {
+      "en": "Requires: Level 33, 39 Str, 29 Dex",
+      "ko": "요구 사항: 레벨 33, 39 힘, 29 민첩",
+      "zh-CN": "需求： 等级 33, 39 力量, 29 敏捷",
+      "zh-TW": "需求: 等級 33, 39 力量, 29 敏捷",
+      "ja": "装備条件： レベル 33, 39 筋力, 29 器用さ",
+      "es": "Requiere: Nivel 33, 39 Fue, 29 Des",
+      "ru": "Требуется: Уровень 33, 39 Сила, 29 Ловк.",
+      "th": "ต้องการ: เลเวล 33, 39 Str, 29 Dex"
+    },
+    "sourceProperties": {
+      "en": [
+        "Two Hand Swords",
+        "Physical Damage: 45-60",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.2",
+        "Weapon Range: 1.6",
+        "Grants Skill: Parry"
+      ],
+      "ko": [
+        "양손 검",
+        "물리 피해: 45-60",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.2",
+        "무기 범위: 1.6",
+        "스킬 부여: 흘려보내기"
+      ],
+      "zh-CN": [
+        "双手剑",
+        "物理伤害: 45-60",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.2",
+        "武器范围: 1.6",
+        "获得技能: 招架"
+      ],
+      "zh-TW": [
+        "雙手劍",
+        "物理傷害: 45-60",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.2",
+        "武器範圍: 1.6",
+        "賦予技能: 招架"
+      ],
+      "ja": [
+        "両手剣",
+        "物理ダメージ: 45-60",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.2",
+        "武器攻撃距離: 1.6",
+        "local grants skill parry two handed sword [1]"
+      ],
+      "es": [
+        "Espadas a dos manos",
+        "Daño físico: 45-60",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.2",
+        "Alcance de arma: 1.6",
+        "local grants skill parry two handed sword [1]"
+      ],
+      "ru": [
+        "Двуручные мечи",
+        "Физический урон: 45-60",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.2",
+        "Дальность оружия: 1.6",
+        "local grants skill parry two handed sword [1]"
+      ],
+      "th": [
+        "ดาบสองมือ",
+        "ความเสียหายกายภาพ: 45-60",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.2",
+        "ระยะของอาวุธ: 1.6",
+        "local grants skill parry two handed sword [1]"
+      ]
+    },
+    "skillLines": {
+      "en": [
+        "Grants Skill: Parry"
+      ],
+      "ko": [
+        "스킬 부여: 흘려보내기"
+      ],
+      "zh-CN": [
+        "获得技能: 招架"
+      ],
+      "zh-TW": [
+        "賦予技能: 招架"
+      ],
+      "ja": [
+        "local grants skill parry two handed sword [1]"
+      ],
+      "es": [
+        "local grants skill parry two handed sword [1]"
+      ],
+      "ru": [
+        "local grants skill parry two handed sword [1]"
+      ],
+      "th": [
+        "local grants skill parry two handed sword [1]"
+      ]
+    }
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword6Endgame": {
+    "name": "Lithe Blade",
+    "requirements": {
+      "en": "Requires: Level 72, 89 Str, 63 Dex",
+      "ko": "요구 사항: 레벨 72, 89 힘, 63 민첩",
+      "zh-CN": "需求： 等级 72, 89 力量, 63 敏捷",
+      "zh-TW": "需求: 等級 72, 89 力量, 63 敏捷",
+      "ja": "装備条件： レベル 72, 89 筋力, 63 器用さ",
+      "es": "Requiere: Nivel 72, 89 Fue, 63 Des",
+      "ru": "Требуется: Уровень 72, 89 Сила, 63 Ловк.",
+      "th": "ต้องการ: เลเวล 72, 89 Str, 63 Dex"
+    },
+    "sourceProperties": {
+      "en": [
+        "Two Hand Swords",
+        "Physical Damage: 64-118",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.3",
+        "Weapon Range: 1.6"
+      ],
+      "ko": [
+        "양손 검",
+        "물리 피해: 64-118",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.3",
+        "무기 범위: 1.6"
+      ],
+      "zh-CN": [
+        "双手剑",
+        "物理伤害: 64-118",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.3",
+        "武器范围: 1.6"
+      ],
+      "zh-TW": [
+        "雙手劍",
+        "物理傷害: 64-118",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.3",
+        "武器範圍: 1.6"
+      ],
+      "ja": [
+        "両手剣",
+        "物理ダメージ: 64-118",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.3",
+        "武器攻撃距離: 1.6"
+      ],
+      "es": [
+        "Espadas a dos manos",
+        "Daño físico: 64-118",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.3",
+        "Alcance de arma: 1.6"
+      ],
+      "ru": [
+        "Двуручные мечи",
+        "Физический урон: 64-118",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.3",
+        "Дальность оружия: 1.6"
+      ],
+      "th": [
+        "ดาบสองมือ",
+        "ความเสียหายกายภาพ: 64-118",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.3",
+        "ระยะของอาวุธ: 1.6"
+      ]
+    },
+    "skillLines": {
+      "en": [],
+      "ko": [],
+      "zh-CN": [],
+      "zh-TW": [],
+      "ja": [],
+      "es": [],
+      "ru": [],
+      "th": []
+    }
+  },
+  "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger1": {
+    "name": "Glass Shank",
+    "requirements": {
+      "en": "",
+      "ko": "",
+      "zh-CN": "",
+      "zh-TW": "",
+      "ja": "",
+      "es": "",
+      "ru": "",
+      "th": ""
+    },
+    "sourceProperties": {
+      "en": [
+        "Daggers",
+        "Physical Damage: 4-7",
+        "Critical Hit Chance: 15%",
+        "Attacks per Second: 1.85",
+        "Weapon Range: 1.4"
+      ],
+      "ko": [
+        "단검",
+        "물리 피해: 4-7",
+        "치명타 명중 확률: 15%",
+        "초당 공격 횟수: 1.85",
+        "무기 범위: 1.4"
+      ],
+      "zh-CN": [
+        "匕首",
+        "物理伤害: 4-7",
+        "暴击率: 15%",
+        "每秒攻击次数: 1.85",
+        "武器范围: 1.4"
+      ],
+      "zh-TW": [
+        "匕首",
+        "物理傷害: 4-7",
+        "暴擊率: 15%",
+        "每秒攻擊次數: 1.85",
+        "武器範圍: 1.4"
+      ],
+      "ja": [
+        "短剣",
+        "物理ダメージ: 4-7",
+        "クリティカルヒット率: 15%",
+        "秒間アタック回数: 1.85",
+        "武器攻撃距離: 1.4"
+      ],
+      "es": [
+        "Dagas",
+        "Daño físico: 4-7",
+        "Probabilidad de impacto crítico: 15%",
+        "Ataques por segundo: 1.85",
+        "Alcance de arma: 1.4"
+      ],
+      "ru": [
+        "Кинжалы",
+        "Физический урон: 4-7",
+        "Шанс крит. попадания: 15%",
+        "Атак в секунду: 1.85",
+        "Дальность оружия: 1.4"
+      ],
+      "th": [
+        "มีด",
+        "ความเสียหายกายภาพ: 4-7",
+        "โอกาสปะทะคริติคอล: 15%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.85",
+        "ระยะของอาวุธ: 1.4"
+      ]
+    },
+    "skillLines": {
+      "en": [],
+      "ko": [],
+      "zh-CN": [],
+      "zh-TW": [],
+      "ja": [],
+      "es": [],
+      "ru": [],
+      "th": []
+    }
+  },
+  "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3Endgame": {
+    "name": "Honed Dagger",
+    "requirements": {
+      "en": "Requires: Level 72, 88 Dex, 67 Int",
+      "ko": "요구 사항: 레벨 72, 88 민첩, 67 지능",
+      "zh-CN": "需求： 等级 72, 88 敏捷, 67 智慧",
+      "zh-TW": "需求: 等級 72, 88 敏捷, 67 智慧",
+      "ja": "装備条件： レベル 72, 88 器用さ, 67 知性",
+      "es": "Requiere: Nivel 72, 88 Des, 67 Int",
+      "ru": "Требуется: Уровень 72, 88 Ловк., 67 Инт.",
+      "th": "ต้องการ: เลเวล 72, 88 Dex, 67 Int"
+    },
+    "sourceProperties": {
+      "en": [
+        "Daggers",
+        "Physical Damage: 22-51",
+        "Critical Hit Chance: 15%",
+        "Attacks per Second: 1.9",
+        "Weapon Range: 1.4"
+      ],
+      "ko": [
+        "단검",
+        "물리 피해: 22-51",
+        "치명타 명중 확률: 15%",
+        "초당 공격 횟수: 1.9",
+        "무기 범위: 1.4"
+      ],
+      "zh-CN": [
+        "匕首",
+        "物理伤害: 22-51",
+        "暴击率: 15%",
+        "每秒攻击次数: 1.9",
+        "武器范围: 1.4"
+      ],
+      "zh-TW": [
+        "匕首",
+        "物理傷害: 22-51",
+        "暴擊率: 15%",
+        "每秒攻擊次數: 1.9",
+        "武器範圍: 1.4"
+      ],
+      "ja": [
+        "短剣",
+        "物理ダメージ: 22-51",
+        "クリティカルヒット率: 15%",
+        "秒間アタック回数: 1.9",
+        "武器攻撃距離: 1.4"
+      ],
+      "es": [
+        "Dagas",
+        "Daño físico: 22-51",
+        "Probabilidad de impacto crítico: 15%",
+        "Ataques por segundo: 1.9",
+        "Alcance de arma: 1.4"
+      ],
+      "ru": [
+        "Кинжалы",
+        "Физический урон: 22-51",
+        "Шанс крит. попадания: 15%",
+        "Атак в секунду: 1.9",
+        "Дальность оружия: 1.4"
+      ],
+      "th": [
+        "มีด",
+        "ความเสียหายกายภาพ: 22-51",
+        "โอกาสปะทะคริติคอล: 15%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.9",
+        "ระยะของอาวุธ: 1.4"
+      ]
+    },
+    "skillLines": {
+      "en": [],
+      "ko": [],
+      "zh-CN": [],
+      "zh-TW": [],
+      "ja": [],
+      "es": [],
+      "ru": [],
+      "th": []
+    }
+  },
+  "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger11": {
+    "name": "Parrying Dagger",
+    "requirements": {
+      "en": "Requires: Level 54, 62 Dex, 44 Int",
+      "ko": "요구 사항: 레벨 54, 62 민첩, 44 지능",
+      "zh-CN": "需求： 等级 54, 62 敏捷, 44 智慧",
+      "zh-TW": "需求: 等級 54, 62 敏捷, 44 智慧",
+      "ja": "装備条件： レベル 54, 62 器用さ, 44 知性",
+      "es": "Requiere: Nivel 54, 62 Des, 44 Int",
+      "ru": "Требуется: Уровень 54, 62 Ловк., 44 Инт.",
+      "th": "ต้องการ: เลเวล 54, 62 Dex, 44 Int"
+    },
+    "sourceProperties": {
+      "en": [
+        "Daggers",
+        "Physical Damage: 14-49",
+        "Critical Hit Chance: 15%",
+        "Attacks per Second: 1.8",
+        "Weapon Range: 1.4",
+        "Grants Skill: Parry"
+      ],
+      "ko": [
+        "단검",
+        "물리 피해: 14-49",
+        "치명타 명중 확률: 15%",
+        "초당 공격 횟수: 1.8",
+        "무기 범위: 1.4",
+        "스킬 부여: 흘려보내기"
+      ],
+      "zh-CN": [
+        "匕首",
+        "物理伤害: 14-49",
+        "暴击率: 15%",
+        "每秒攻击次数: 1.8",
+        "武器范围: 1.4",
+        "获得技能: 招架"
+      ],
+      "zh-TW": [
+        "匕首",
+        "物理傷害: 14-49",
+        "暴擊率: 15%",
+        "每秒攻擊次數: 1.8",
+        "武器範圍: 1.4",
+        "賦予技能: 招架"
+      ],
+      "ja": [
+        "短剣",
+        "物理ダメージ: 14-49",
+        "クリティカルヒット率: 15%",
+        "秒間アタック回数: 1.8",
+        "武器攻撃距離: 1.4",
+        "local grants skill parry dagger if offhand [1]"
+      ],
+      "es": [
+        "Dagas",
+        "Daño físico: 14-49",
+        "Probabilidad de impacto crítico: 15%",
+        "Ataques por segundo: 1.8",
+        "Alcance de arma: 1.4",
+        "local grants skill parry dagger if offhand [1]"
+      ],
+      "ru": [
+        "Кинжалы",
+        "Физический урон: 14-49",
+        "Шанс крит. попадания: 15%",
+        "Атак в секунду: 1.8",
+        "Дальность оружия: 1.4",
+        "local grants skill parry dagger if offhand [1]"
+      ],
+      "th": [
+        "มีด",
+        "ความเสียหายกายภาพ: 14-49",
+        "โอกาสปะทะคริติคอล: 15%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.8",
+        "ระยะของอาวุธ: 1.4",
+        "local grants skill parry dagger if offhand [1]"
+      ]
+    },
+    "skillLines": {
+      "en": [
+        "Grants Skill: Parry"
+      ],
+      "ko": [
+        "스킬 부여: 흘려보내기"
+      ],
+      "zh-CN": [
+        "获得技能: 招架"
+      ],
+      "zh-TW": [
+        "賦予技能: 招架"
+      ],
+      "ja": [
+        "local grants skill parry dagger if offhand [1]"
+      ],
+      "es": [
+        "local grants skill parry dagger if offhand [1]"
+      ],
+      "ru": [
+        "local grants skill parry dagger if offhand [1]"
+      ],
+      "th": [
+        "local grants skill parry dagger if offhand [1]"
+      ]
+    }
+  },
+  "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3": {
+    "name": "Simple Dagger",
+    "requirements": {
+      "en": "Requires: Level 10, 15 Dex, 11 Int",
+      "ko": "요구 사항: 레벨 10, 15 민첩, 11 지능",
+      "zh-CN": "需求： 等级 10, 15 敏捷, 11 智慧",
+      "zh-TW": "需求: 等級 10, 15 敏捷, 11 智慧",
+      "ja": "装備条件： レベル 10, 15 器用さ, 11 知性",
+      "es": "Requiere: Nivel 10, 15 Des, 11 Int",
+      "ru": "Требуется: Уровень 10, 15 Ловк., 11 Инт.",
+      "th": "ต้องการ: เลเวล 10, 15 Dex, 11 Int"
+    },
+    "sourceProperties": {
+      "en": [
+        "Daggers",
+        "Physical Damage: 6-14",
+        "Critical Hit Chance: 15%",
+        "Attacks per Second: 1.9",
+        "Weapon Range: 1.4"
+      ],
+      "ko": [
+        "단검",
+        "물리 피해: 6-14",
+        "치명타 명중 확률: 15%",
+        "초당 공격 횟수: 1.9",
+        "무기 범위: 1.4"
+      ],
+      "zh-CN": [
+        "匕首",
+        "物理伤害: 6-14",
+        "暴击率: 15%",
+        "每秒攻击次数: 1.9",
+        "武器范围: 1.4"
+      ],
+      "zh-TW": [
+        "匕首",
+        "物理傷害: 6-14",
+        "暴擊率: 15%",
+        "每秒攻擊次數: 1.9",
+        "武器範圍: 1.4"
+      ],
+      "ja": [
+        "短剣",
+        "物理ダメージ: 6-14",
+        "クリティカルヒット率: 15%",
+        "秒間アタック回数: 1.9",
+        "武器攻撃距離: 1.4"
+      ],
+      "es": [
+        "Dagas",
+        "Daño físico: 6-14",
+        "Probabilidad de impacto crítico: 15%",
+        "Ataques por segundo: 1.9",
+        "Alcance de arma: 1.4"
+      ],
+      "ru": [
+        "Кинжалы",
+        "Физический урон: 6-14",
+        "Шанс крит. попадания: 15%",
+        "Атак в секунду: 1.9",
+        "Дальность оружия: 1.4"
+      ],
+      "th": [
+        "มีด",
+        "ความเสียหายกายภาพ: 6-14",
+        "โอกาสปะทะคริติคอล: 15%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.9",
+        "ระยะของอาวุธ: 1.4"
+      ]
+    },
+    "skillLines": {
+      "en": [],
+      "ko": [],
+      "zh-CN": [],
+      "zh-TW": [],
+      "ja": [],
+      "es": [],
+      "ru": [],
+      "th": []
+    }
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap4Endgame": {
+    "name": "Amphora Trap",
+    "requirements": {
+      "en": "Requires: Level 72, 79 Dex, 79 Int",
+      "ko": "요구 사항: 레벨 72, 79 민첩, 79 지능",
+      "zh-CN": "需求： 等级 72, 79 敏捷, 79 智慧",
+      "zh-TW": "需求: 等級 72, 79 敏捷, 79 智慧",
+      "ja": "装備条件： レベル 72, 79 器用さ, 79 知性",
+      "es": "Requiere: Nivel 72, 79 Des, 79 Int",
+      "ru": "Требуется: Уровень 72, 79 Ловк., 79 Инт.",
+      "th": "ต้องการ: เลเวล 72, 79 Dex, 79 Int"
+    },
+    "sourceProperties": {
+      "en": [
+        "Traps",
+        "Physical Damage: 46-69",
+        "Critical Hit Chance: 10%",
+        "Attacks per Second: 1.75",
+        "Grants Skill: Shrapnel Trap",
+        "Grants Skill: Release Toxins"
+      ],
+      "ko": [
+        "덫",
+        "물리 피해: 46-69",
+        "치명타 명중 확률: 10%",
+        "초당 공격 횟수: 1.75",
+        "스킬 부여: 파편 덫",
+        "스킬 부여: 독소 방출"
+      ],
+      "zh-CN": [
+        "陷阱",
+        "物理伤害: 46-69",
+        "暴击率: 10%",
+        "每秒攻击次数: 1.75",
+        "获得技能: 破片陷阱",
+        "获得技能: 释放毒素"
+      ],
+      "zh-TW": [
+        "陷阱",
+        "物理傷害: 46-69",
+        "暴擊率: 10%",
+        "每秒攻擊次數: 1.75",
+        "賦予技能: 破片陷阱",
+        "賦予技能: 毒素釋放"
+      ],
+      "ja": [
+        "トラップ",
+        "物理ダメージ: 46-69",
+        "クリティカルヒット率: 10%",
+        "秒間アタック回数: 1.75",
+        "スキルを付与: シュラプネルトラップ",
+        "スキルを付与: リリーストキシン"
+      ],
+      "es": [
+        "Trampas",
+        "Daño físico: 46-69",
+        "Probabilidad de impacto crítico: 10%",
+        "Ataques por segundo: 1.75",
+        "Otorga la habilidad: Trampa de metralla",
+        "Otorga la habilidad: Liberar toxinas"
+      ],
+      "ru": [
+        "Ловушки",
+        "Физический урон: 46-69",
+        "Шанс крит. попадания: 10%",
+        "Атак в секунду: 1.75",
+        "Дарует умение: Ловушка со шрапнелью",
+        "Дарует умение: Высвобождение токсинов"
+      ],
+      "th": [
+        "กับดัก",
+        "ความเสียหายกายภาพ: 46-69",
+        "โอกาสปะทะคริติคอล: 10%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.75",
+        "ให้สกิล: {กับดักสะเก็ดระเบิด}",
+        "ให้สกิล: {ปล่อยพิษ}"
+      ]
+    },
+    "skillLines": {
+      "en": [
+        "Grants Skill: Shrapnel Trap",
+        "Grants Skill: Release Toxins"
+      ],
+      "ko": [
+        "스킬 부여: 파편 덫",
+        "스킬 부여: 독소 방출"
+      ],
+      "zh-CN": [
+        "获得技能: 破片陷阱",
+        "获得技能: 释放毒素"
+      ],
+      "zh-TW": [
+        "賦予技能: 破片陷阱",
+        "賦予技能: 毒素釋放"
+      ],
+      "ja": [
+        "スキルを付与: シュラプネルトラップ",
+        "スキルを付与: リリーストキシン"
+      ],
+      "es": [
+        "Otorga la habilidad: Trampa de metralla",
+        "Otorga la habilidad: Liberar toxinas"
+      ],
+      "ru": [
+        "Дарует умение: Ловушка со шрапнелью",
+        "Дарует умение: Высвобождение токсинов"
+      ],
+      "th": [
+        "ให้สกิล: {กับดักสะเก็ดระเบิด}",
+        "ให้สกิล: {ปล่อยพิษ}"
+      ]
+    }
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap1": {
+    "name": "Basket Trap",
+    "requirements": {
+      "en": "",
+      "ko": "",
+      "zh-CN": "",
+      "zh-TW": "",
+      "ja": "",
+      "es": "",
+      "ru": "",
+      "th": ""
+    },
+    "sourceProperties": {
+      "en": [
+        "Traps",
+        "Physical Damage: 6-9",
+        "Critical Hit Chance: 10%",
+        "Attacks per Second: 1.8",
+        "Grants Skill: Shrapnel Trap"
+      ],
+      "ko": [
+        "덫",
+        "물리 피해: 6-9",
+        "치명타 명중 확률: 10%",
+        "초당 공격 횟수: 1.8",
+        "스킬 부여: 파편 덫"
+      ],
+      "zh-CN": [
+        "陷阱",
+        "物理伤害: 6-9",
+        "暴击率: 10%",
+        "每秒攻击次数: 1.8",
+        "获得技能: 破片陷阱"
+      ],
+      "zh-TW": [
+        "陷阱",
+        "物理傷害: 6-9",
+        "暴擊率: 10%",
+        "每秒攻擊次數: 1.8",
+        "賦予技能: 破片陷阱"
+      ],
+      "ja": [
+        "トラップ",
+        "物理ダメージ: 6-9",
+        "クリティカルヒット率: 10%",
+        "秒間アタック回数: 1.8",
+        "スキルを付与: シュラプネルトラップ"
+      ],
+      "es": [
+        "Trampas",
+        "Daño físico: 6-9",
+        "Probabilidad de impacto crítico: 10%",
+        "Ataques por segundo: 1.8",
+        "Otorga la habilidad: Trampa de metralla"
+      ],
+      "ru": [
+        "Ловушки",
+        "Физический урон: 6-9",
+        "Шанс крит. попадания: 10%",
+        "Атак в секунду: 1.8",
+        "Дарует умение: Ловушка со шрапнелью"
+      ],
+      "th": [
+        "กับดัก",
+        "ความเสียหายกายภาพ: 6-9",
+        "โอกาสปะทะคริติคอล: 10%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.8",
+        "ให้สกิล: {กับดักสะเก็ดระเบิด}"
+      ]
+    },
+    "skillLines": {
+      "en": [
+        "Grants Skill: Shrapnel Trap"
+      ],
+      "ko": [
+        "스킬 부여: 파편 덫"
+      ],
+      "zh-CN": [
+        "获得技能: 破片陷阱"
+      ],
+      "zh-TW": [
+        "賦予技能: 破片陷阱"
+      ],
+      "ja": [
+        "スキルを付与: シュラプネルトラップ"
+      ],
+      "es": [
+        "Otorga la habilidad: Trampa de metralla"
+      ],
+      "ru": [
+        "Дарует умение: Ловушка со шрапнелью"
+      ],
+      "th": [
+        "ให้สกิล: {กับดักสะเก็ดระเบิด}"
+      ]
+    }
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap6": {
+    "name": "Bladed Trap",
+    "requirements": {
+      "en": "Requires: Level 26, 28 Dex, 28 Int",
+      "ko": "요구 사항: 레벨 26, 28 민첩, 28 지능",
+      "zh-CN": "需求： 等级 26, 28 敏捷, 28 智慧",
+      "zh-TW": "需求: 等級 26, 28 敏捷, 28 智慧",
+      "ja": "装備条件： レベル 26, 28 器用さ, 28 知性",
+      "es": "Requiere: Nivel 26, 28 Des, 28 Int",
+      "ru": "Требуется: Уровень 26, 28 Ловк., 28 Инт.",
+      "th": "ต้องการ: เลเวล 26, 28 Dex, 28 Int"
+    },
+    "sourceProperties": {
+      "en": [
+        "Traps",
+        "Physical Damage: 18-33",
+        "Critical Hit Chance: 14%",
+        "Attacks per Second: 1.75",
+        "Grants Skill: Shrapnel Trap"
+      ],
+      "ko": [
+        "덫",
+        "물리 피해: 18-33",
+        "치명타 명중 확률: 14%",
+        "초당 공격 횟수: 1.75",
+        "스킬 부여: 파편 덫"
+      ],
+      "zh-CN": [
+        "陷阱",
+        "物理伤害: 18-33",
+        "暴击率: 14%",
+        "每秒攻击次数: 1.75",
+        "获得技能: 破片陷阱"
+      ],
+      "zh-TW": [
+        "陷阱",
+        "物理傷害: 18-33",
+        "暴擊率: 14%",
+        "每秒攻擊次數: 1.75",
+        "賦予技能: 破片陷阱"
+      ],
+      "ja": [
+        "トラップ",
+        "物理ダメージ: 18-33",
+        "クリティカルヒット率: 14%",
+        "秒間アタック回数: 1.75",
+        "スキルを付与: シュラプネルトラップ"
+      ],
+      "es": [
+        "Trampas",
+        "Daño físico: 18-33",
+        "Probabilidad de impacto crítico: 14%",
+        "Ataques por segundo: 1.75",
+        "Otorga la habilidad: Trampa de metralla"
+      ],
+      "ru": [
+        "Ловушки",
+        "Физический урон: 18-33",
+        "Шанс крит. попадания: 14%",
+        "Атак в секунду: 1.75",
+        "Дарует умение: Ловушка со шрапнелью"
+      ],
+      "th": [
+        "กับดัก",
+        "ความเสียหายกายภาพ: 18-33",
+        "โอกาสปะทะคริติคอล: 14%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.75",
+        "ให้สกิล: {กับดักสะเก็ดระเบิด}"
+      ]
+    },
+    "skillLines": {
+      "en": [
+        "Grants Skill: Shrapnel Trap"
+      ],
+      "ko": [
+        "스킬 부여: 파편 덫"
+      ],
+      "zh-CN": [
+        "获得技能: 破片陷阱"
+      ],
+      "zh-TW": [
+        "賦予技能: 破片陷阱"
+      ],
+      "ja": [
+        "スキルを付与: シュラプネルトラップ"
+      ],
+      "es": [
+        "Otorga la habilidad: Trampa de metralla"
+      ],
+      "ru": [
+        "Дарует умение: Ловушка со шрапнелью"
+      ],
+      "th": [
+        "ให้สกิล: {กับดักสะเก็ดระเบิด}"
+      ]
+    }
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap2": {
+    "name": "Clay Trap",
+    "requirements": {
+      "en": "Requires: Level 5, 9 Dex, 9 Int",
+      "ko": "요구 사항: 레벨 5, 9 민첩, 9 지능",
+      "zh-CN": "需求： 等级 5, 9 敏捷, 9 智慧",
+      "zh-TW": "需求: 等級 5, 9 敏捷, 9 智慧",
+      "ja": "装備条件： レベル 5, 9 器用さ, 9 知性",
+      "es": "Requiere: Nivel 5, 9 Des, 9 Int",
+      "ru": "Требуется: Уровень 5, 9 Ловк., 9 Инт.",
+      "th": "ต้องการ: เลเวล 5, 9 Dex, 9 Int"
+    },
+    "sourceProperties": {
+      "en": [
+        "Traps",
+        "Physical Damage: 8-14",
+        "Critical Hit Chance: 10%",
+        "Attacks per Second: 1.75",
+        "Grants Skill: Shrapnel Trap"
+      ],
+      "ko": [
+        "덫",
+        "물리 피해: 8-14",
+        "치명타 명중 확률: 10%",
+        "초당 공격 횟수: 1.75",
+        "스킬 부여: 파편 덫"
+      ],
+      "zh-CN": [
+        "陷阱",
+        "物理伤害: 8-14",
+        "暴击率: 10%",
+        "每秒攻击次数: 1.75",
+        "获得技能: 破片陷阱"
+      ],
+      "zh-TW": [
+        "陷阱",
+        "物理傷害: 8-14",
+        "暴擊率: 10%",
+        "每秒攻擊次數: 1.75",
+        "賦予技能: 破片陷阱"
+      ],
+      "ja": [
+        "トラップ",
+        "物理ダメージ: 8-14",
+        "クリティカルヒット率: 10%",
+        "秒間アタック回数: 1.75",
+        "スキルを付与: シュラプネルトラップ"
+      ],
+      "es": [
+        "Trampas",
+        "Daño físico: 8-14",
+        "Probabilidad de impacto crítico: 10%",
+        "Ataques por segundo: 1.75",
+        "Otorga la habilidad: Trampa de metralla"
+      ],
+      "ru": [
+        "Ловушки",
+        "Физический урон: 8-14",
+        "Шанс крит. попадания: 10%",
+        "Атак в секунду: 1.75",
+        "Дарует умение: Ловушка со шрапнелью"
+      ],
+      "th": [
+        "กับดัก",
+        "ความเสียหายกายภาพ: 8-14",
+        "โอกาสปะทะคริติคอล: 10%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.75",
+        "ให้สกิล: {กับดักสะเก็ดระเบิด}"
+      ]
+    },
+    "skillLines": {
+      "en": [
+        "Grants Skill: Shrapnel Trap"
+      ],
+      "ko": [
+        "스킬 부여: 파편 덫"
+      ],
+      "zh-CN": [
+        "获得技能: 破片陷阱"
+      ],
+      "zh-TW": [
+        "賦予技能: 破片陷阱"
+      ],
+      "ja": [
+        "スキルを付与: シュラプネルトラップ"
+      ],
+      "es": [
+        "Otorga la habilidad: Trampa de metralla"
+      ],
+      "ru": [
+        "Дарует умение: Ловушка со шрапнелью"
+      ],
+      "th": [
+        "ให้สกิล: {กับดักสะเก็ดระเบิด}"
+      ]
+    }
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap6Endgame": {
+    "name": "Lethal Trap",
+    "requirements": {
+      "en": "Requires: Level 74, 83 Dex, 83 Int",
+      "ko": "요구 사항: 레벨 74, 83 민첩, 83 지능",
+      "zh-CN": "需求： 等级 74, 83 敏捷, 83 智慧",
+      "zh-TW": "需求: 等級 74, 83 敏捷, 83 智慧",
+      "ja": "装備条件： レベル 74, 83 器用さ, 83 知性",
+      "es": "Requiere: Nivel 74, 83 Des, 83 Int",
+      "ru": "Требуется: Уровень 74, 83 Ловк., 83 Инт.",
+      "th": "ต้องการ: เลเวล 74, 83 Dex, 83 Int"
+    },
+    "sourceProperties": {
+      "en": [
+        "Traps",
+        "Physical Damage: 36-67",
+        "Critical Hit Chance: 14%",
+        "Attacks per Second: 1.75",
+        "Grants Skill: Shrapnel Trap"
+      ],
+      "ko": [
+        "덫",
+        "물리 피해: 36-67",
+        "치명타 명중 확률: 14%",
+        "초당 공격 횟수: 1.75",
+        "스킬 부여: 파편 덫"
+      ],
+      "zh-CN": [
+        "陷阱",
+        "物理伤害: 36-67",
+        "暴击率: 14%",
+        "每秒攻击次数: 1.75",
+        "获得技能: 破片陷阱"
+      ],
+      "zh-TW": [
+        "陷阱",
+        "物理傷害: 36-67",
+        "暴擊率: 14%",
+        "每秒攻擊次數: 1.75",
+        "賦予技能: 破片陷阱"
+      ],
+      "ja": [
+        "トラップ",
+        "物理ダメージ: 36-67",
+        "クリティカルヒット率: 14%",
+        "秒間アタック回数: 1.75",
+        "スキルを付与: シュラプネルトラップ"
+      ],
+      "es": [
+        "Trampas",
+        "Daño físico: 36-67",
+        "Probabilidad de impacto crítico: 14%",
+        "Ataques por segundo: 1.75",
+        "Otorga la habilidad: Trampa de metralla"
+      ],
+      "ru": [
+        "Ловушки",
+        "Физический урон: 36-67",
+        "Шанс крит. попадания: 14%",
+        "Атак в секунду: 1.75",
+        "Дарует умение: Ловушка со шрапнелью"
+      ],
+      "th": [
+        "กับดัก",
+        "ความเสียหายกายภาพ: 36-67",
+        "โอกาสปะทะคริติคอล: 14%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.75",
+        "ให้สกิล: {กับดักสะเก็ดระเบิด}"
+      ]
+    },
+    "skillLines": {
+      "en": [
+        "Grants Skill: Shrapnel Trap"
+      ],
+      "ko": [
+        "스킬 부여: 파편 덫"
+      ],
+      "zh-CN": [
+        "获得技能: 破片陷阱"
+      ],
+      "zh-TW": [
+        "賦予技能: 破片陷阱"
+      ],
+      "ja": [
+        "スキルを付与: シュラプネルトラップ"
+      ],
+      "es": [
+        "Otorga la habilidad: Trampa de metralla"
+      ],
+      "ru": [
+        "Дарует умение: Ловушка со шрапнелью"
+      ],
+      "th": [
+        "ให้สกิล: {กับดักสะเก็ดระเบิด}"
+      ]
+    }
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap4": {
+    "name": "Urn Trap",
+    "requirements": {
+      "en": "Requires: Level 16, 19 Dex, 19 Int",
+      "ko": "요구 사항: 레벨 16, 19 민첩, 19 지능",
+      "zh-CN": "需求： 等级 16, 19 敏捷, 19 智慧",
+      "zh-TW": "需求: 等級 16, 19 敏捷, 19 智慧",
+      "ja": "装備条件： レベル 16, 19 器用さ, 19 知性",
+      "es": "Requiere: Nivel 16, 19 Des, 19 Int",
+      "ru": "Требуется: Уровень 16, 19 Ловк., 19 Инт.",
+      "th": "ต้องการ: เลเวล 16, 19 Dex, 19 Int"
+    },
+    "sourceProperties": {
+      "en": [
+        "Traps",
+        "Physical Damage: 13-20",
+        "Critical Hit Chance: 10%",
+        "Attacks per Second: 1.75",
+        "Grants Skill: Shrapnel Trap",
+        "Grants Skill: Release Toxins"
+      ],
+      "ko": [
+        "덫",
+        "물리 피해: 13-20",
+        "치명타 명중 확률: 10%",
+        "초당 공격 횟수: 1.75",
+        "스킬 부여: 파편 덫",
+        "스킬 부여: 독소 방출"
+      ],
+      "zh-CN": [
+        "陷阱",
+        "物理伤害: 13-20",
+        "暴击率: 10%",
+        "每秒攻击次数: 1.75",
+        "获得技能: 破片陷阱",
+        "获得技能: 释放毒素"
+      ],
+      "zh-TW": [
+        "陷阱",
+        "物理傷害: 13-20",
+        "暴擊率: 10%",
+        "每秒攻擊次數: 1.75",
+        "賦予技能: 破片陷阱",
+        "賦予技能: 毒素釋放"
+      ],
+      "ja": [
+        "トラップ",
+        "物理ダメージ: 13-20",
+        "クリティカルヒット率: 10%",
+        "秒間アタック回数: 1.75",
+        "スキルを付与: シュラプネルトラップ",
+        "スキルを付与: リリーストキシン"
+      ],
+      "es": [
+        "Trampas",
+        "Daño físico: 13-20",
+        "Probabilidad de impacto crítico: 10%",
+        "Ataques por segundo: 1.75",
+        "Otorga la habilidad: Trampa de metralla",
+        "Otorga la habilidad: Liberar toxinas"
+      ],
+      "ru": [
+        "Ловушки",
+        "Физический урон: 13-20",
+        "Шанс крит. попадания: 10%",
+        "Атак в секунду: 1.75",
+        "Дарует умение: Ловушка со шрапнелью",
+        "Дарует умение: Высвобождение токсинов"
+      ],
+      "th": [
+        "กับดัก",
+        "ความเสียหายกายภาพ: 13-20",
+        "โอกาสปะทะคริติคอล: 10%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.75",
+        "ให้สกิล: {กับดักสะเก็ดระเบิด}",
+        "ให้สกิล: {ปล่อยพิษ}"
+      ]
+    },
+    "skillLines": {
+      "en": [
+        "Grants Skill: Shrapnel Trap",
+        "Grants Skill: Release Toxins"
+      ],
+      "ko": [
+        "스킬 부여: 파편 덫",
+        "스킬 부여: 독소 방출"
+      ],
+      "zh-CN": [
+        "获得技能: 破片陷阱",
+        "获得技能: 释放毒素"
+      ],
+      "zh-TW": [
+        "賦予技能: 破片陷阱",
+        "賦予技能: 毒素釋放"
+      ],
+      "ja": [
+        "スキルを付与: シュラプネルトラップ",
+        "スキルを付与: リリーストキシン"
+      ],
+      "es": [
+        "Otorga la habilidad: Trampa de metralla",
+        "Otorga la habilidad: Liberar toxinas"
+      ],
+      "ru": [
+        "Дарует умение: Ловушка со шрапнелью",
+        "Дарует умение: Высвобождение токсинов"
+      ],
+      "th": [
+        "ให้สกิล: {กับดักสะเก็ดระเบิด}",
+        "ให้สกิล: {ปล่อยพิษ}"
+      ]
+    }
   }
 }

@@ -67,6 +67,206 @@
       },
       "modifierPool": "Staves:64",
       "requiredIntelligence": 60
+    },
+    {
+      "key": "broadsword",
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword2",
+      "name": "Broadsword",
+      "itemClass": "One Hand Swords",
+      "requiredLevel": 5,
+      "modifierPool": "One_Hand_Swords:54"
+    },
+    {
+      "key": "falchion",
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword13",
+      "name": "Falchion",
+      "itemClass": "One Hand Swords",
+      "requiredLevel": 57,
+      "modifierPool": "One_Hand_Swords:54"
+    },
+    {
+      "key": "kopis",
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword11",
+      "name": "Kopis",
+      "itemClass": "One Hand Swords",
+      "requiredLevel": 51,
+      "modifierPool": "One_Hand_Swords:54"
+    },
+    {
+      "key": "machete",
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7Endgame",
+      "name": "Machete",
+      "itemClass": "One Hand Swords",
+      "requiredLevel": 75,
+      "modifierPool": "One_Hand_Swords:54"
+    },
+    {
+      "key": "sabre",
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword4Endgame",
+      "name": "Sabre",
+      "itemClass": "One Hand Swords",
+      "requiredLevel": 71,
+      "modifierPool": "One_Hand_Swords:54"
+    },
+    {
+      "key": "scimitar",
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword4",
+      "name": "Scimitar",
+      "itemClass": "One Hand Swords",
+      "requiredLevel": 16,
+      "modifierPool": "One_Hand_Swords:54"
+    },
+    {
+      "key": "shortsword",
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword1",
+      "name": "Shortsword",
+      "itemClass": "One Hand Swords",
+      "requiredLevel": 0,
+      "modifierPool": "One_Hand_Swords:54"
+    },
+    {
+      "key": "slaughter-blade",
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7",
+      "name": "Slaughter Blade",
+      "itemClass": "One Hand Swords",
+      "requiredLevel": 33,
+      "modifierPool": "One_Hand_Swords:54"
+    },
+    {
+      "key": "arced-blade",
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword6",
+      "name": "Arced Blade",
+      "itemClass": "Two Hand Swords",
+      "requiredLevel": 27,
+      "modifierPool": "Two_Hand_Swords:67"
+    },
+    {
+      "key": "arming-longsword",
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword9",
+      "name": "Arming Longsword",
+      "itemClass": "Two Hand Swords",
+      "requiredLevel": 45,
+      "modifierPool": "Two_Hand_Swords:67"
+    },
+    {
+      "key": "balanced-longsword",
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7Endgame",
+      "name": "Balanced Longsword",
+      "itemClass": "Two Hand Swords",
+      "requiredLevel": 79,
+      "modifierPool": "Two_Hand_Swords:67"
+    },
+    {
+      "key": "bastard-sword",
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword2",
+      "name": "Bastard Sword",
+      "itemClass": "Two Hand Swords",
+      "requiredLevel": 5,
+      "modifierPool": "Two_Hand_Swords:67"
+    },
+    {
+      "key": "corroded-longsword",
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword1",
+      "name": "Corroded Longsword",
+      "itemClass": "Two Hand Swords",
+      "requiredLevel": 0,
+      "modifierPool": "Two_Hand_Swords:67"
+    },
+    {
+      "key": "flourished-longsword",
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7",
+      "name": "Flourished Longsword",
+      "itemClass": "Two Hand Swords",
+      "requiredLevel": 33,
+      "modifierPool": "Two_Hand_Swords:67"
+    },
+    {
+      "key": "lithe-blade",
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword6Endgame",
+      "name": "Lithe Blade",
+      "itemClass": "Two Hand Swords",
+      "requiredLevel": 72,
+      "modifierPool": "Two_Hand_Swords:67"
+    },
+    {
+      "key": "glass-shank",
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger1",
+      "name": "Glass Shank",
+      "itemClass": "Daggers",
+      "requiredLevel": 0,
+      "modifierPool": "Daggers:51"
+    },
+    {
+      "key": "honed-dagger",
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3Endgame",
+      "name": "Honed Dagger",
+      "itemClass": "Daggers",
+      "requiredLevel": 72,
+      "modifierPool": "Daggers:51"
+    },
+    {
+      "key": "parrying-dagger",
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger11",
+      "name": "Parrying Dagger",
+      "itemClass": "Daggers",
+      "requiredLevel": 54,
+      "modifierPool": "Daggers:51"
+    },
+    {
+      "key": "simple-dagger",
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3",
+      "name": "Simple Dagger",
+      "itemClass": "Daggers",
+      "requiredLevel": 10,
+      "modifierPool": "Daggers:51"
+    },
+    {
+      "key": "amphora-trap",
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap4Endgame",
+      "name": "Amphora Trap",
+      "itemClass": "Traps",
+      "requiredLevel": 72,
+      "modifierPool": "Traps:107"
+    },
+    {
+      "key": "basket-trap",
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap1",
+      "name": "Basket Trap",
+      "itemClass": "Traps",
+      "requiredLevel": 0,
+      "modifierPool": "Traps:107"
+    },
+    {
+      "key": "bladed-trap",
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap6",
+      "name": "Bladed Trap",
+      "itemClass": "Traps",
+      "requiredLevel": 26,
+      "modifierPool": "Traps:107"
+    },
+    {
+      "key": "clay-trap",
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap2",
+      "name": "Clay Trap",
+      "itemClass": "Traps",
+      "requiredLevel": 5,
+      "modifierPool": "Traps:107"
+    },
+    {
+      "key": "lethal-trap",
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap6Endgame",
+      "name": "Lethal Trap",
+      "itemClass": "Traps",
+      "requiredLevel": 74,
+      "modifierPool": "Traps:107"
+    },
+    {
+      "key": "urn-trap",
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap4",
+      "name": "Urn Trap",
+      "itemClass": "Traps",
+      "requiredLevel": 16,
+      "modifierPool": "Traps:107"
     }
   ],
   "changed": [

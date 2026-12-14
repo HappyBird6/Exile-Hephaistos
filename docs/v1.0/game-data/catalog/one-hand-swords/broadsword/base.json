@@ -1,0 +1,35 @@
+{
+  "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword2",
+  "sourceRef": "v1.0-broadsword",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "broadsword",
+    "slug": "Broadsword",
+    "family": "one-hand-swords",
+    "sourceSha256": "e722cde23b28f52dab3a7eeba23dc93acb36f8fe32cbaa6cb86c72757748e211",
+    "sourceTags": [
+      "ezomyte_basetype",
+      "sword",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "armour": 0,
+    "strength": 8,
+    "dexterity": 9,
+    "intelligence": 0,
+    "requiredLevel": 5,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [],
+    "implicitLocalities": [],
+    "ordinarySocketMaximum": 1,
+    "order": 1000
+  }
+}

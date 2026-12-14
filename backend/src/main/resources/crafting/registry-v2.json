@@ -20816,6 +20816,131 @@
       "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7",
       "source": "https://poe2db.tw/us/Rending_Staff",
       "numericModelStatus": "UNVERIFIED"
+    },
+    "broadsword": {
+      "baseItemId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword2",
+      "source": "https://poe2db.tw/us/Broadsword",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "falchion": {
+      "baseItemId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword13",
+      "source": "https://poe2db.tw/us/Falchion",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "kopis": {
+      "baseItemId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword11",
+      "source": "https://poe2db.tw/us/Kopis",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "machete": {
+      "baseItemId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7Endgame",
+      "source": "https://poe2db.tw/us/Machete",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "sabre": {
+      "baseItemId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword4Endgame",
+      "source": "https://poe2db.tw/us/Sabre",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "scimitar": {
+      "baseItemId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword4",
+      "source": "https://poe2db.tw/us/Scimitar",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "shortsword": {
+      "baseItemId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword1",
+      "source": "https://poe2db.tw/us/Shortsword",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "slaughter-blade": {
+      "baseItemId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7",
+      "source": "https://poe2db.tw/us/Slaughter_Blade",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "arced-blade": {
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword6",
+      "source": "https://poe2db.tw/us/Arced_Blade",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "arming-longsword": {
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword9",
+      "source": "https://poe2db.tw/us/Arming_Longsword",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "balanced-longsword": {
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7Endgame",
+      "source": "https://poe2db.tw/us/Balanced_Longsword",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "bastard-sword": {
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword2",
+      "source": "https://poe2db.tw/us/Bastard_Sword",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "corroded-longsword": {
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword1",
+      "source": "https://poe2db.tw/us/Corroded_Longsword",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "flourished-longsword": {
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7",
+      "source": "https://poe2db.tw/us/Flourished_Longsword",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "lithe-blade": {
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword6Endgame",
+      "source": "https://poe2db.tw/us/Lithe_Blade",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "glass-shank": {
+      "baseItemId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger1",
+      "source": "https://poe2db.tw/us/Glass_Shank",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "honed-dagger": {
+      "baseItemId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3Endgame",
+      "source": "https://poe2db.tw/us/Honed_Dagger",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "parrying-dagger": {
+      "baseItemId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger11",
+      "source": "https://poe2db.tw/us/Parrying_Dagger",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "simple-dagger": {
+      "baseItemId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3",
+      "source": "https://poe2db.tw/us/Simple_Dagger",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "amphora-trap": {
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap4Endgame",
+      "source": "https://poe2db.tw/us/Amphora_Trap",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "basket-trap": {
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap1",
+      "source": "https://poe2db.tw/us/Basket_Trap",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "bladed-trap": {
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap6",
+      "source": "https://poe2db.tw/us/Bladed_Trap",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "clay-trap": {
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap2",
+      "source": "https://poe2db.tw/us/Clay_Trap",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "lethal-trap": {
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap6Endgame",
+      "source": "https://poe2db.tw/us/Lethal_Trap",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "urn-trap": {
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap4",
+      "source": "https://poe2db.tw/us/Urn_Trap",
+      "numericModelStatus": "UNVERIFIED"
     }
   },
   "serviceScope": {
