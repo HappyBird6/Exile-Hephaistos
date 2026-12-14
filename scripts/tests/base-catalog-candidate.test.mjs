@@ -258,3 +258,28 @@ test('the release check distinguishes classified evidence gaps from completed wo
   review.statuses['index-only'] = 2
   assert.deepEqual(releaseBlockers(review, data, []), { indexOnly: 2, pendingPoolWeights: 1 })
 })
+
+test('rune name transitions retain the historical source key and never infer seven drops by count', () => {
+  const { runeIndexComparison: review } = read('../../docs/v1.0/patch-evidence.json').externalChecks
+  const rows = Object.entries(review.candidates)
+  assert.equal(review.observedLegacyCount, 73)
+  assert.equal(rows.length, 16)
+  assert.equal(new Set(rows.map(([, row]) => row.metadataId)).size, rows.length)
+  assert.equal(rows.filter(([key, row]) => key.startsWith('Legacy_of_') && !row.previous).length, 10)
+  for (const [key, row] of rows) {
+    assert.equal(row.url, 'https://poe2db.tw/us/' + key)
+    assert.match(row.sha256, /^[a-f0-9]{64}$/)
+    assert.ok(Object.values(row.byType).every(group => group.ordinary.length && group.bonded.length))
+    if (!row.previous) {
+      assert.equal(row.status, 'unverified-acquisition')
+      continue
+    }
+    assert.equal(row.status, 'history-review')
+    assert.ok(row.previous.source.startsWith('docs/legacy/evidence/0.5.5/'))
+    const old = readFileSync(new URL('../../' + row.previous.source, import.meta.url), 'utf8')
+    const token = row.previous.matchedBy === 'metadataId'
+      ? row.metadataId.split('/').at(-1) : 'LegacyofHornsofBynden'
+    assert.ok(old.split(row.previous.id).slice(0, -1).some(chunk => chunk.slice(-300).includes(token)) ||
+      old.split(row.previous.id).slice(1).some(chunk => chunk.slice(0, 300).includes(token)), key)
+  }
+})

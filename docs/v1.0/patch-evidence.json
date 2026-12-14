@@ -1003,6 +1003,413 @@
         ],
         "decision": "Do not publish game probabilities or enable execution from this implementation alone."
       }
+    },
+    "runeIndexComparison": {
+      "candidates": {
+        "Legacy_of_Aegis_Aurora": {
+          "sha256": "b6b67cec723a32577e18708cdb60398ede3f2b4d477972b917725b0f3583149c",
+          "url": "https://poe2db.tw/us/Legacy_of_Aegis_Aurora",
+          "metadataId": "Metadata/Items/SoulCores/RuneOlrothsLegacyAegisAurora",
+          "byType": {
+            "targe": {
+              "ordinary": [
+                "+5% Chance to Block"
+              ],
+              "bonded": [
+                "20% increased Energy Shield Recharge Rate"
+              ],
+              "socketBound": true,
+              "level": 65
+            },
+            "buckler": {
+              "ordinary": [
+                "+5% Chance to Block"
+              ],
+              "bonded": [
+                "20% increased Energy Shield Recharge Rate"
+              ],
+              "socketBound": true,
+              "level": 65
+            },
+            "crest shield": {
+              "ordinary": [
+                "+5% Chance to Block"
+              ],
+              "bonded": [
+                "20% increased Energy Shield Recharge Rate"
+              ],
+              "socketBound": true,
+              "level": 65
+            },
+            "tower shield": {
+              "ordinary": [
+                "+5% Chance to Block"
+              ],
+              "bonded": [
+                "20% increased Energy Shield Recharge Rate"
+              ],
+              "socketBound": true,
+              "level": 65
+            }
+          },
+          "status": "unverified-acquisition"
+        },
+        "Legacy_of_Bluetongue": {
+          "sha256": "957c0eae94eaa4011ff82992aeee8846bb7bd6782deea5eb07eb54073040f7f1",
+          "url": "https://poe2db.tw/us/Legacy_of_Bluetongue",
+          "metadataId": "Metadata/Items/SoulCores/RuneOlrothsLegacyBluetongue",
+          "byType": {
+            "one hand sword": {
+              "ordinary": [
+                "75% increased Damage while on Low Mana"
+              ],
+              "bonded": [
+                "5% increased maximum Mana"
+              ],
+              "socketBound": true,
+              "level": 65
+            }
+          },
+          "status": "unverified-acquisition"
+        },
+        "Legacy_of_Ervigs_Cane": {
+          "sha256": "bdf57591872221216e758a293bab59887891bb661bc4de93d6904bbc48024877",
+          "url": "https://poe2db.tw/us/Legacy_of_Ervigs_Cane",
+          "metadataId": "Metadata/Items/SoulCores/RuneOlrothsLegacyErvigsCane",
+          "byType": {
+            "staff": {
+              "ordinary": [
+                "Enemies you Heavy Stun are permanently Crushed"
+              ],
+              "bonded": [
+                "Cannot be Light Stunned while Channeling"
+              ],
+              "socketBound": true,
+              "level": 65
+            }
+          },
+          "status": "unverified-acquisition"
+        },
+        "Legacy_of_Eyes_of_the_Runefather": {
+          "sha256": "f5b1400474ff9572c44d60d9314cfa235b617017fd897822f8fb85196145ccbf",
+          "url": "https://poe2db.tw/us/Legacy_of_Eyes_of_the_Runefather",
+          "metadataId": "Metadata/Items/SoulCores/RuneOlrothsLegacyEyesOfTheRunefather",
+          "byType": {
+            "targe": {
+              "ordinary": [
+                "Off-hand Hits inflict Runefather's Challenge"
+              ],
+              "bonded": [
+                "+45% to Cold Resistance"
+              ],
+              "socketBound": true,
+              "level": 65
+            },
+            "buckler": {
+              "ordinary": [
+                "Off-hand Hits inflict Runefather's Challenge"
+              ],
+              "bonded": [
+                "+45% to Cold Resistance"
+              ],
+              "socketBound": true,
+              "level": 65
+            },
+            "crest shield": {
+              "ordinary": [
+                "Off-hand Hits inflict Runefather's Challenge"
+              ],
+              "bonded": [
+                "+45% to Cold Resistance"
+              ],
+              "socketBound": true,
+              "level": 65
+            },
+            "tower shield": {
+              "ordinary": [
+                "Off-hand Hits inflict Runefather's Challenge"
+              ],
+              "bonded": [
+                "+45% to Cold Resistance"
+              ],
+              "socketBound": true,
+              "level": 65
+            }
+          },
+          "status": "history-review",
+          "previous": {
+            "id": "Legacy_of_A_Worthy_Foe",
+            "source": "docs/legacy/evidence/0.5.5/i18n/sources/es/offhands-shields-str-int.es.json",
+            "matchedBy": "metadataId"
+          }
+        },
+        "Legacy_of_Gatecrasher": {
+          "sha256": "0ae6d8f417ea93aec8f94841b533291473b10dd3aa07af6fd9b9993ee0e9d614",
+          "url": "https://poe2db.tw/us/Legacy_of_Gatecrasher",
+          "metadataId": "Metadata/Items/SoulCores/RuneOlrothsLegacyGatecrasher",
+          "byType": {
+            "crossbow": {
+              "ordinary": [
+                "Physical Damage from Hits also Contributes to Shock Chance"
+              ],
+              "bonded": [
+                "Loads an additional bolt"
+              ],
+              "socketBound": true,
+              "level": 65
+            }
+          },
+          "status": "unverified-acquisition"
+        },
+        "Legacy_of_Greentusk": {
+          "sha256": "bcc4d2d2716b3a88eaae1cc9b7c2c2b16f16cd9a4ddae29c014eabadbdeb029c",
+          "url": "https://poe2db.tw/us/Legacy_of_Greentusk",
+          "metadataId": "Metadata/Items/SoulCores/RuneOlrothsLegacyGreentusk",
+          "byType": {
+            "one hand sword": {
+              "ordinary": [
+                "Parried Debuff lasts for an additional +1 second"
+              ],
+              "bonded": [
+                "20% increased Parry Hit Area of Effect"
+              ],
+              "socketBound": true,
+              "level": 65
+            }
+          },
+          "status": "unverified-acquisition"
+        },
+        "Legacy_of_Horns_of_Brynden": {
+          "sha256": "e429a991c31b9f528c3a9738889ea00e1c82c98518c1486d313a498656e83002",
+          "url": "https://poe2db.tw/us/Legacy_of_Horns_of_Brynden",
+          "metadataId": "Metadata/Items/SoulCores/RuneOlrothsLegacyHornsofBynden",
+          "byType": {
+            "helmet": {
+              "ordinary": [
+                "Gain 1 Rage on Melee Hit",
+                "Every Rage also grants 1% increased Armour"
+              ],
+              "bonded": [
+                "+3 to Maximum Rage"
+              ],
+              "socketBound": true,
+              "level": 65
+            }
+          },
+          "status": "history-review",
+          "previous": {
+            "id": "Legacy_of_Horns_of_Bynden",
+            "source": "docs/legacy/evidence/0.5.5/sockets/Helmets_str.us.html",
+            "matchedBy": "family"
+          }
+        },
+        "Legacy_of_Redbeak": {
+          "sha256": "b120b560639751cd90230e426fc7318adaf4f3ba0640c899fe41a2894bdc7ce6",
+          "url": "https://poe2db.tw/us/Legacy_of_Redbeak",
+          "metadataId": "Metadata/Items/SoulCores/RuneOlrothsLegacyRedbeak",
+          "byType": {
+            "one hand sword": {
+              "ordinary": [
+                "75% increased Damage while on Low Life"
+              ],
+              "bonded": [
+                "5% increased maximum Life"
+              ],
+              "socketBound": true,
+              "level": 65
+            }
+          },
+          "status": "unverified-acquisition"
+        },
+        "Legacy_of_Seskes_Spoon": {
+          "sha256": "af69cbdfcd6df8e38873d7587767ea9bd8648c2150e78c9ab44814d11a12c15c",
+          "url": "https://poe2db.tw/us/Legacy_of_Seskes_Spoon",
+          "metadataId": "Metadata/Items/SoulCores/RuneOlrothsLegacySeskesSpoon",
+          "byType": {
+            "dagger": {
+              "ordinary": [
+                "Hits Daze enemies that are on full life"
+              ],
+              "bonded": [
+                "25% increased Critical Hit chance with Ambushing Skills"
+              ],
+              "socketBound": true,
+              "level": 65
+            }
+          },
+          "status": "unverified-acquisition"
+        },
+        "Legacy_of_Shiversting": {
+          "sha256": "f1b26e3e365310b14ef8598bbb9268607bee18e5825e1c04aba0c28a7d2bb959",
+          "url": "https://poe2db.tw/us/Legacy_of_Shiversting",
+          "metadataId": "Metadata/Items/SoulCores/RuneOlrothsLegacyShiversting",
+          "byType": {
+            "two hand sword": {
+              "ordinary": [
+                "Cannot be Frozen"
+              ],
+              "bonded": [
+                "Gain 20% of Damage as Extra Cold Damage"
+              ],
+              "socketBound": true,
+              "level": 65
+            }
+          },
+          "status": "unverified-acquisition"
+        },
+        "Legacy_of_The_Fallen_Formation": {
+          "sha256": "7d3e042e3a09a61a6d3c839e49984e1b2c936295bda36067a5bd56d958973e50",
+          "url": "https://poe2db.tw/us/Legacy_of_The_Fallen_Formation",
+          "metadataId": "Metadata/Items/SoulCores/RuneOlrothsLegacyTheFallenFormation",
+          "byType": {
+            "body armour": {
+              "ordinary": [
+                "Allies in your Presence Regenerate Life equal to 2% of your maximum Life per second",
+                "Allies in your Presence Regenerate Mana equal to 2% of your maximum Mana per second"
+              ],
+              "bonded": [
+                "Banner Skills have 12% increased Aura Magnitudes"
+              ],
+              "socketBound": true,
+              "level": 65
+            }
+          },
+          "status": "unverified-acquisition"
+        },
+        "Legacy_of_Winters_Bite": {
+          "sha256": "f8d48d1ab6cb07e87495f9a09dfb30187fa8b06cdbc572f831d33222e2f20883",
+          "url": "https://poe2db.tw/us/Legacy_of_Winters_Bite",
+          "metadataId": "Metadata/Items/SoulCores/RuneOlrothsLegacyWintersBite",
+          "byType": {
+            "dagger": {
+              "ordinary": [
+                "Treat Cold Damage as though it was Physical for determining Impale Magnitude"
+              ],
+              "bonded": [
+                "40% increased Freeze Buildup"
+              ],
+              "socketBound": true,
+              "level": 65
+            }
+          },
+          "status": "unverified-acquisition"
+        },
+        "Ancient_Rune_of_Blades": {
+          "sha256": "a1cdacc5f509c4884c8b90cb4f7ddbd8b6637219027df21fab77856635206d5e",
+          "url": "https://poe2db.tw/us/Ancient_Rune_of_Blades",
+          "metadataId": "Metadata/Items/SoulCores/RuneOfTheAncients28",
+          "byType": {
+            "sword": {
+              "ordinary": [
+                "20% reduced Movement Speed Penalty while Readied"
+              ],
+              "bonded": [
+                "Sword Skills used from Ready Stance have 10% chance to be Echoed"
+              ],
+              "socketBound": false,
+              "level": 30
+            }
+          },
+          "status": "unverified-acquisition"
+        },
+        "Ancient_Rune_of_Extraction": {
+          "sha256": "f7b94d7004a4256dbb0bc826492df3d4b22e05ed14f2efe05283ae56e2dc67e4",
+          "url": "https://poe2db.tw/us/Ancient_Rune_of_Extraction",
+          "metadataId": "Metadata/Items/SoulCores/RuneOfTheAncients27",
+          "byType": {
+            "dagger": {
+              "ordinary": [
+                "30% Surpassing chance to extract an additional Impale"
+              ],
+              "bonded": [
+                "Break 30% increased Armour"
+              ],
+              "socketBound": false,
+              "level": 30
+            }
+          },
+          "status": "unverified-acquisition"
+        },
+        "Ancient_Rune_of_Mechanism": {
+          "sha256": "55867f7ddb265c0ab4d7656c853eee20d7790e9fa1765f7f9b8f4857bfce8184",
+          "url": "https://poe2db.tw/us/Ancient_Rune_of_Mechanism",
+          "metadataId": "Metadata/Items/SoulCores/RuneOfTheAncients29",
+          "byType": {
+            "trap": {
+              "ordinary": [
+                "Traps have 15% Surpassing Chance to Rearm"
+              ],
+              "bonded": [
+                "20% increased Impale Magnitude"
+              ],
+              "socketBound": false,
+              "level": 30
+            }
+          },
+          "status": "unverified-acquisition"
+        },
+        "Rune_of_Liberation": {
+          "sha256": "f91c5e41d47df12645ee4d92f65684bf0e79ce44c81e77dac0731b6028c55f96",
+          "url": "https://poe2db.tw/us/Rune_of_Liberation",
+          "metadataId": "Metadata/Items/SoulCores/RuneOfTheAncients16",
+          "byType": {
+            "weapon": {
+              "ordinary": [
+                "+1 Charm Slot"
+              ],
+              "bonded": [
+                "Charms gain 0.25 charges per Second"
+              ],
+              "socketBound": false,
+              "level": 15
+            },
+            "caster": {
+              "ordinary": [
+                "+1 Charm Slot"
+              ],
+              "bonded": [
+                "Charms gain 0.25 charges per Second"
+              ],
+              "socketBound": false,
+              "level": 15
+            },
+            "boots": {
+              "ordinary": [
+                "+0.3 metres to Dodge Roll distance"
+              ],
+              "bonded": [
+                "30% increased Armour if you haven't Dodge Rolled Recently"
+              ],
+              "socketBound": false,
+              "level": 15
+            }
+          },
+          "status": "history-review",
+          "previous": {
+            "id": "Rune_of_Acrobatics",
+            "source": "docs/legacy/evidence/0.5.5/i18n/sources/es/sceptres-sceptres.es.json",
+            "matchedBy": "metadataId"
+          }
+        }
+      },
+      "sha256": "f25b5a16dfb5e0fd9aa80a1d2de77489d0a8ef7ca1b7f80ab0a8bee10d7e4937",
+      "url": "https://poe2db.tw/us/Runes",
+      "legacyNamesAbsentFromIndex": [
+        "Legacy_of_A_Worthy_Foe",
+        "Legacy_of_Horns_of_Bynden"
+      ],
+      "observedLegacyCount": 73,
+      "comparison": {
+        "v0.25.0": {
+          "url": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/v0.25.0/src/Data/ModRunes.lua",
+          "sha256": "d3dac48143209d7d9a02a8c03bd86f21604a0961a8ced49290d6a1d243f8223a"
+        },
+        "868135ae474ee4014a32e3bd6a4a1d7a6e1ad4e9": {
+          "url": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/868135ae474ee4014a32e3bd6a4a1d7a6e1ad4e9/src/Data/ModRunes.lua",
+          "sha256": "fe76a92022c678e75fd1f66ebab123e4d3530e7e6149979aa4fb9779be2ad20d"
+        }
+      },
+      "remaining": "The 73 published Legacy names include ten additional candidates and two previous-name matches compared with 63 older names. The index does not identify the seven announced drops or prove acquisition, price IDs or gameplay rules. Keep historical names distinct."
     }
   }
 }
