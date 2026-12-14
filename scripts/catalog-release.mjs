@@ -287,3 +287,73 @@ export function releaseBaseDisplay(display, change, canonical) {
   )
   return next
 }
+
+// Each change refers to the anchor class of an identical localized effect group.
+// Never infer a second effect, a drop weight or a new socket type from the name.
+export function applySocketReview(release, augments, templates) {
+  const extra = ['One Hand Swords', 'Two Hand Swords', 'Daggers', 'Traps']
+  const previous = {}
+  const render = effects => effects.map(({ template, values }) =>
+    template.replace(/\{v(\d+)\}/g, (_, i) => values[i])).join('\n')
+  const adjust = (row, [before, after]) => {
+    for (const effects of Object.values(row.locales)) {
+      assert.equal(effects.length, 1)
+      const [effect] = effects
+      assert.equal(effect.values.length, 1)
+      assert.equal(Number(effect.values[0]), before)
+      effect.values[0] = replaceRuneNumber(effect.values[0], { previous: before, current: after })
+    }
+  }
+  for (const [id, evidence] of Object.entries(release.socketReview)) {
+    const item = augments.find(a => a.id === id)
+    assert(item && evidence.url === item.sourceUrl && /^[a-f0-9]{64}$/.test(evidence.sha256), id)
+    if (!evidence.verified) {
+      assert(release.pendingRuneIds.includes(id), id)
+      continue
+    }
+    const data = templates[id]
+    if (evidence.changes) previous[id] = structuredClone(data)
+    if (evidence.changes?.Wands) {
+      const shared = data.ordinary.find(row => row.classes.includes('Wands') && row.classes.includes('Bows'))
+      if (shared) {
+        const caster = ['Wands', 'Staves']
+        shared.classes = shared.classes.filter(c => !caster.includes(c))
+        data.ordinary.push({ ...structuredClone(shared), classes: caster })
+      }
+    }
+    for (const [anchor, pair] of Object.entries(evidence.changes ?? {}))
+      adjust(data.ordinary.find(row => row.classes.includes(anchor)), pair)
+    for (const [anchor, change] of Object.entries(evidence.bondedFrom ?? {})) {
+      const donor = templates[change.id].bonded.find(row => row.classes.includes(anchor))
+      const row = data.bonded.find(row => row.classes.includes(anchor))
+      assert.deepEqual(row.classes, donor.classes)
+      row.locales = structuredClone(donor.locales)
+      adjust(row, [change.previous, change.current])
+    }
+    for (const [group, field] of [['ordinary', 'socketable'], ['bonded', 'bonded']]) {
+      if (!evidence[field]) continue
+      const row = data[group].find(row => row.classes.includes('Bows'))
+      assert.equal(render(row.locales.en), evidence[field], id)
+      row.classes.push(...extra)
+    }
+    item.selectionEnabled = true
+    delete item.selectionClasses
+    if (evidence.verifiedGroups) item.selectionClasses = evidence.verifiedGroups.flatMap(anchor =>
+      data.ordinary.find(row => row.classes.includes(anchor)).classes)
+    for (const row of data.ordinary) {
+      for (const target of row.classes) {
+        const original = item.effects[target]
+        const pair = evidence.changes?.[row.classes[0]]
+        const locales = Object.keys(original ?? item.effects.Bows)
+        item.effects[target] = Object.fromEntries(locales.map(locale => {
+          if (!original || id !== 'Warding_Rune_of_Equinox') return [locale, render(row.locales[locale])]
+          return [locale, pair ? replaceRuneNumber(original[locale], {
+            previous: pair[0], current: pair[1],
+          }) : original[locale]]
+        }))
+        item.sources[target] = Object.fromEntries(locales.map(l => [l, evidence.url]))
+      }
+    }
+  }
+  return previous
+}

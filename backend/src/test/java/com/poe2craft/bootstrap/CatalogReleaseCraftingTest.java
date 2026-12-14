@@ -730,6 +730,22 @@ class CatalogReleaseCraftingTest {
                 item.baseItemId(), "Lesser_Storm_Rune", item.installedAugments(), 1, false))
         .contains("Gain 12% of Damage as Extra Lightning Damage");
 
+    var vizoma = SocketAugments.install(base, 0, "Soul_Core_of_Vizoma");
+    assertThat(
+            SocketAugmentEffects.render(
+                vizoma.baseItemId(), "Soul_Core_of_Vizoma", vizoma.installedAugments(), 1, false))
+        .contains("20% increased Critical Hit Chance for Spells");
+    for (var key : List.of("glass-shank", "broadsword", "bastard-sword", "basket-trap")) {
+      var weapon = workbench.initial(key, 82).state();
+      assertThat(
+              SocketAugmentEffects.render(
+                  weapon.baseItemId(),
+                  "Soul_Core_of_Vizoma",
+                  List.of(new ItemState.InstalledAugment(0, "Soul_Core_of_Vizoma")),
+                  1,
+                  false))
+          .contains("+150 to Accuracy Rating");
+    }
     var simulator = workbench.simulator(item);
     var exalt = simulator.apply(item, WorkbenchCurrency.EXALTED, Set.of(), new Random(1));
     assertThat(exalt.applied()).isTrue();
@@ -798,7 +814,8 @@ class CatalogReleaseCraftingTest {
                       .isEqualTo(200))
           .andExpect(jsonPath("$.routes").isArray());
 
-    var pending = item.withAugments(List.of(new ItemState.InstalledAugment(0, "Lesser_Body_Rune")));
+    var pending =
+        item.withAugments(List.of(new ItemState.InstalledAugment(0, "Lesser_Stone_Rune")));
     mvc.perform(
             post(support)
                 .contentType(MediaType.APPLICATION_JSON)

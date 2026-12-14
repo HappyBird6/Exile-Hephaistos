@@ -145,6 +145,7 @@ public final class AugmentCraftingRules {
       Set<String> craftedModifierIds,
       List<ModifierDefinition> modifiers,
       Map<String, Map<String, Map<String, Integer>>> pools,
+      Map<String, Map<String, Integer>> verifiedWeights,
       Map<String, Effect> effects,
       List<ModifierMagnitudes.Rule> magnitudeRules,
       PoolWeightPolicy poolWeightPolicy) {}
@@ -166,6 +167,17 @@ public final class AugmentCraftingRules {
     } catch (java.io.IOException e) {
       throw new ExceptionInInitializerError(e);
     }
+  }
+
+  /** 검증된 장비별 추첨값을 우선한다. 기존 적격 표식 1은 가중치로 해석하지 않는다. */
+  public static int weight(String baseId, String modifierId) {
+    return DATA.verifiedWeights()
+        .getOrDefault(baseId, Map.of())
+        .getOrDefault(modifierId, poolWeightPolicy().weightPerTier());
+  }
+
+  public static boolean verifiedWeight(String baseId, String modifierId) {
+    return DATA.verifiedWeights().getOrDefault(baseId, Map.of()).containsKey(modifierId);
   }
 
   public static PoolWeightPolicy poolWeightPolicy() {
@@ -271,7 +283,7 @@ public final class AugmentCraftingRules {
       pools
           .getOrDefault(pool, Map.of())
           .keySet()
-          .forEach(id -> selected.put(id, poolWeightPolicy().weightPerTier()));
+          .forEach(id -> selected.put(id, weight(catalog.base().id(), id)));
     var definitions =
         catalog.modifiers().values().stream()
             .map(

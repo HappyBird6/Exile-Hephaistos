@@ -142,6 +142,9 @@ export function HistoryCard({
               locale,
               bondedDisplay,
               definitions,
+              !!initial.data &&
+                filmRulesetStatus(film, initial.data.rulesetIdentity) !==
+                  'current',
             ).map((a) => ({
               id: `augment-${a.slot}-${a.bonded ? 'bonded' : 'ordinary'}`,
               text: `${a.bonded ? bondedLabel[locale] : augmentName(a.id)}: ${a.text}`,

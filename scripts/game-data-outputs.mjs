@@ -3,7 +3,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { isDeepStrictEqual } from 'node:util'
 import { catalogResolver, dataFiles, jsonBytes } from './catalog-data.mjs'
-import { applyVerifiedOrdinaryPool, catalogRelease, catalogSourceDirectory, releaseAugmentText, releaseBaseDisplay, releaseImplicit, releaseModifiers, releasePoolMetadata, releaseReplacement, replaceRuneNumber, validateReleaseFamilies, verifiedOrdinaryPools } from './catalog-release.mjs'
+import { applySocketReview, applyVerifiedOrdinaryPool, catalogRelease, catalogSourceDirectory, releaseAugmentText, releaseBaseDisplay, releaseImplicit, releaseModifiers, releasePoolMetadata, releaseReplacement, replaceRuneNumber, validateReleaseFamilies, verifiedOrdinaryPools } from './catalog-release.mjs'
 import { buildCandidate } from './base-catalog-candidate.mjs'
 import { expandModifierData } from './modifier-data.mjs'
 
@@ -714,6 +714,31 @@ export function gameDataOutputs(versionDirectory) {
   const augmentEffectReplacements = release
     ? releaseAugmentText(release, augments, augmentTemplates)
     : new Map()
+  const socketTerms = new Map()
+  if (release) {
+    const previous = applySocketReview(release, augments, augmentTemplates)
+    browser('priorAugmentTemplates.json', previous)
+    for (const item of augments) {
+      const review = release.socketReview[item.id]
+      if (!review?.verified) continue
+      if (item.selectionClasses) availability.confirmedRuneClasses[item.id] = item.selectionClasses
+      const texts = {}
+      for (const row of augmentTemplates[item.id].ordinary) {
+        for (const [locale, effects] of Object.entries(row.locales)) {
+          const text = effects.map(({ template, values }) =>
+            template.replace(/\{v(\d+)\}/g, (_, i) => values[i])).join('\n')
+          for (const target of row.classes) (texts[locale] ??= {})[target] = text
+        }
+      }
+      socketTerms.set(item.id, texts)
+    }
+  }
+  const updateSocketLines = (lines, texts) => {
+    for (const [target, text] of Object.entries(texts)) {
+      const index = lines.findIndex(line => line.startsWith(target + ': '))
+      lines[index < 0 ? lines.length : index] = target + ': ' + text
+    }
+  }
   const replaceAugmentDescription = (description, { previous, current }) => {
     const index = description.lines.findIndex(line => line.endsWith(`: ${previous}`))
     assert(index >= 0, `Missing augment description: ${description.name}`)
@@ -729,6 +754,26 @@ export function gameDataOutputs(versionDirectory) {
   )
   const ruleText = raw('i18n/augments/rule-descriptions.en.json')
   augmentRules.modifiers = refs(modifierRefs)
+  if (release) {
+    // The inherited pool values are eligibility markers. Store published weights
+    // separately so that a marker can never enter a sampling denominator.
+    const verified = {}
+    const known = new Set(augmentRules.modifiers.map(row => row.id))
+    for (const { baseIds, weights } of Object.values(release.socketReview.Thruds_Might.profiles)) {
+      const eligibility = {}
+      for (const [id, weight] of Object.entries(weights)) {
+        assert(known.has(id) && id.startsWith('augment:destruction:') && Number.isSafeInteger(weight) && weight > 1, id)
+        eligibility[id] = 1
+      }
+      for (const base of baseIds) {
+        assert(bases.has(base) && !verified[base], base)
+        verified[base] = weights
+        ;(augmentRules.pools[base] ??= {}).destruction = eligibility
+      }
+    }
+    assert.equal(Object.keys(verified).length, 191)
+    augmentRules.verifiedWeights = verified
+  }
   augmentRules.magnitudeRules = augmentRules.magnitudeRules.map((rule) => {
     assert(
       own(ruleText, rule.stat),
@@ -749,6 +794,7 @@ export function gameDataOutputs(versionDirectory) {
       'craftedModifierIds',
       'modifiers',
       'pools',
+      'verifiedWeights',
       'effects',
       'magnitudeRules',
       'poolWeightPolicy',
@@ -873,6 +919,7 @@ export function gameDataOutputs(versionDirectory) {
             tooltip.lines[index < 0 ? tooltip.lines.length : index] = prefix + current
             tooltip.sourceUrl = release.source
           }
+          if (socketTerms.has(id)) updateSocketLines(tooltip.lines, socketTerms.get(id).en)
           return [id, tooltip]
         },
       ),
@@ -1169,6 +1216,14 @@ export function gameDataOutputs(versionDirectory) {
           for (const itemClass of change.classes)
             if (row.effects[itemClass])
               row.effects[itemClass] = replaceRuneNumber(row.effects[itemClass], change)
+      for (const [id, texts] of socketTerms)
+        for (const [locale, row] of Object.entries(value[id] ?? {}))
+          for (const [target, text] of Object.entries(texts[locale])) {
+            const group = augmentTemplates[id].ordinary.find(row => row.classes.includes(target))
+            const pair = release.socketReview[id].changes?.[group.classes[0]]
+            if (!row.effects[target]) row.effects[target] = text
+            else if (pair) row.effects[target] = replaceRuneNumber(row.effects[target], { previous: pair[0], current: pair[1] })
+          }
       for (const [id, changes] of augmentEffectReplacements)
         for (const { itemClass, locale, current } of changes)
           if (value[id]?.[locale]?.effects?.[itemClass])
@@ -1204,6 +1259,17 @@ export function gameDataOutputs(versionDirectory) {
           const block = JSON.stringify(term, null, 2).replaceAll('\n', '\n    ')
           projected = projected.slice(0, start) + key + block + projected.slice(end)
         }
+      for (const [locale, terms] of Object.entries(value)) {
+        for (const [id, texts] of socketTerms) {
+          if (!terms[id]) continue
+          updateSocketLines(terms[id].lines, texts[locale])
+        }
+      }
+      // Rebuild only the affected term blocks, preserving the inherited formatting.
+      projected = projected.replace(/^  "([^"]+)": \{\n([\s\S]*?)^  \}/gm, (section, locale) =>
+        section.replace(/^    "([^"]+)": \{\n[\s\S]*?^    \}/gm, (block, id) => socketTerms.has(id)
+          ? '    ' + JSON.stringify(id) + ': ' + JSON.stringify(value[locale][id], null, 2).replaceAll('\n', '\n    ')
+          : block))
       for (const [locale, terms] of Object.entries(termAdditions)) {
         assert(own(value, locale), `Unrecognized base term locale: ${locale}`)
         for (const [key, term] of Object.entries(terms)) {

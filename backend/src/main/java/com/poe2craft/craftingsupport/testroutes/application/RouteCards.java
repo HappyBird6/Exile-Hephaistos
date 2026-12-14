@@ -409,7 +409,7 @@ public final class RouteCards {
   }
 
   /** 이미 열린 전용 풀과 후보 증강물의 전용 풀을 합집합으로 한 번만 세어 총가중치를 구한다. */
-  private static Map<AffixType, Long> weights(
+  private Map<AffixType, Long> weights(
       List<ModifierDefinition> pool, Set<String> enabledAugmentIds) {
     var weights = new EnumMap<AffixType, Long>(AffixType.class);
     for (var d : pool) {
@@ -417,7 +417,7 @@ public final class RouteCards {
       if (d.tags().contains("augment_pool"))
         weight =
             enabledAugmentIds.contains(d.id())
-                ? AugmentCraftingRules.poolWeightPolicy().weightPerTier()
+                ? AugmentCraftingRules.weight(start.baseItemId(), d.id())
                 : 0;
       weights.merge(d.affixType(), weight, Long::sum);
     }
@@ -538,7 +538,7 @@ public final class RouteCards {
         long weight =
             source.label().equals("B")
                 ? d.weight()
-                : AugmentCraftingRules.poolWeightPolicy().weightPerTier();
+                : AugmentCraftingRules.weight(start.baseItemId(), d.id());
         goalWeights.merge(source, weight, Long::sum);
       }
     }

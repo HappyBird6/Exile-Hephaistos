@@ -4935,7 +4935,11 @@
           "Two Hand Maces",
           "Quarterstaves",
           "Spears",
-          "Talismans"
+          "Talismans",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
@@ -5162,7 +5166,11 @@
           "Two Hand Maces",
           "Quarterstaves",
           "Spears",
-          "Talismans"
+          "Talismans",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
@@ -10691,14 +10699,18 @@
           "Two Hand Maces",
           "Quarterstaves",
           "Spears",
-          "Talismans"
+          "Talismans",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
             {
               "template": "Leeches {v0}% of Physical Damage as Life",
               "values": [
-                "4"
+                "6"
               ]
             }
           ],
@@ -10706,7 +10718,7 @@
             {
               "template": "물리 공격 피해의 {v0}%를 생명력으로 흡수",
               "values": [
-                "4"
+                "6"
               ]
             }
           ],
@@ -10714,7 +10726,7 @@
             {
               "template": "物理伤害的 {v0}% 转化为生命偷取",
               "values": [
-                "4"
+                "6"
               ]
             }
           ],
@@ -10722,7 +10734,7 @@
             {
               "template": "以{v0}%物理傷害偷取生命",
               "values": [
-                "4"
+                "6"
               ]
             }
           ],
@@ -10730,7 +10742,7 @@
             {
               "template": "物理ダメージの{v0}%をライフとしてリーチする",
               "values": [
-                "4"
+                "6"
               ]
             }
           ],
@@ -10738,7 +10750,7 @@
             {
               "template": "El {v0}% del daño físico se absorbe como vida",
               "values": [
-                "4"
+                "6"
               ]
             }
           ],
@@ -10746,7 +10758,7 @@
             {
               "template": "{v0}% физического урона от атак похищается в виде здоровья",
               "values": [
-                "4"
+                "6"
               ]
             }
           ],
@@ -10754,7 +10766,7 @@
             {
               "template": "ดูดพลังชีวิต {v0}% จากความเสียหาย กายภาพ",
               "values": [
-                "4"
+                "6"
               ]
             }
           ]
@@ -10770,7 +10782,7 @@
             {
               "template": "{v0} to maximum Energy Shield",
               "values": [
-                "+40"
+                "+45"
               ]
             }
           ],
@@ -10778,7 +10790,7 @@
             {
               "template": "에너지 보호막 최대치 {v0}",
               "values": [
-                "+40"
+                "+45"
               ]
             }
           ],
@@ -10786,7 +10798,7 @@
             {
               "template": "{v0} 能量护盾上限",
               "values": [
-                "+40"
+                "+45"
               ]
             }
           ],
@@ -10794,7 +10806,7 @@
             {
               "template": "{v0}最大能量護盾",
               "values": [
-                "+40"
+                "+45"
               ]
             }
           ],
@@ -10802,7 +10814,7 @@
             {
               "template": "最大エナジーシールド {v0}",
               "values": [
-                "+40"
+                "+45"
               ]
             }
           ],
@@ -10810,7 +10822,7 @@
             {
               "template": "{v0} al escudo de energía máximo",
               "values": [
-                "+40"
+                "+45"
               ]
             }
           ],
@@ -10818,7 +10830,7 @@
             {
               "template": "{v0} к максимуму энергетического щита",
               "values": [
-                "+40"
+                "+45"
               ]
             }
           ],
@@ -10826,7 +10838,7 @@
             {
               "template": "โล่พลังงานสูงสุด {v0}",
               "values": [
-                "+40"
+                "+45"
               ]
             }
           ]
@@ -10846,7 +10858,7 @@
             {
               "template": "{v0} to maximum Life",
               "values": [
-                "+45"
+                "+60"
               ]
             }
           ],
@@ -10854,7 +10866,7 @@
             {
               "template": "생명력 최대치 {v0}",
               "values": [
-                "+45"
+                "+60"
               ]
             }
           ],
@@ -10862,7 +10874,7 @@
             {
               "template": "{v0} 生命上限",
               "values": [
-                "+45"
+                "+60"
               ]
             }
           ],
@@ -10870,7 +10882,7 @@
             {
               "template": "{v0}最大生命",
               "values": [
-                "+45"
+                "+60"
               ]
             }
           ],
@@ -10878,7 +10890,7 @@
             {
               "template": "最大ライフ {v0}",
               "values": [
-                "+45"
+                "+60"
               ]
             }
           ],
@@ -10886,7 +10898,7 @@
             {
               "template": "{v0} a la vida máxima",
               "values": [
-                "+45"
+                "+60"
               ]
             }
           ],
@@ -10894,7 +10906,7 @@
             {
               "template": "{v0} к максимуму здоровья",
               "values": [
-                "+45"
+                "+60"
               ]
             }
           ],
@@ -10902,7 +10914,7 @@
             {
               "template": "พลังชีวิตสูงสุด {v0}",
               "values": [
-                "+45"
+                "+60"
               ]
             }
           ]
@@ -10920,7 +10932,11 @@
           "Spears",
           "Talismans",
           "Wands",
-          "Staves"
+          "Staves",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
@@ -11085,7 +11101,11 @@
           "Two Hand Maces",
           "Quarterstaves",
           "Spears",
-          "Talismans"
+          "Talismans",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
@@ -11312,7 +11332,11 @@
           "Two Hand Maces",
           "Quarterstaves",
           "Spears",
-          "Talismans"
+          "Talismans",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
@@ -12297,14 +12321,18 @@
           "Two Hand Maces",
           "Quarterstaves",
           "Spears",
-          "Talismans"
+          "Talismans",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
             {
               "template": "Leeches {v0}% of Physical Damage as Mana",
               "values": [
-                "5"
+                "8"
               ]
             }
           ],
@@ -12312,7 +12340,7 @@
             {
               "template": "물리 공격 피해의 {v0}%를 마나로 흡수",
               "values": [
-                "5"
+                "8"
               ]
             }
           ],
@@ -12320,7 +12348,7 @@
             {
               "template": "物理伤害的 {v0}% 转化为魔力偷取",
               "values": [
-                "5"
+                "8"
               ]
             }
           ],
@@ -12328,7 +12356,7 @@
             {
               "template": "以{v0}%物理傷害偷取魔力",
               "values": [
-                "5"
+                "8"
               ]
             }
           ],
@@ -12336,7 +12364,7 @@
             {
               "template": "物理ダメージの{v0}%をマナとしてリーチする",
               "values": [
-                "5"
+                "8"
               ]
             }
           ],
@@ -12344,7 +12372,7 @@
             {
               "template": "El {v0}% del daño físico se absorbe como maná",
               "values": [
-                "5"
+                "8"
               ]
             }
           ],
@@ -12352,7 +12380,7 @@
             {
               "template": "{v0}% физического урона от атак похищается в виде маны",
               "values": [
-                "5"
+                "8"
               ]
             }
           ],
@@ -12360,7 +12388,7 @@
             {
               "template": "ดูดมานา {v0}% จากความเสียหาย กายภาพ",
               "values": [
-                "5"
+                "8"
               ]
             }
           ]
@@ -12526,7 +12554,11 @@
           "Spears",
           "Talismans",
           "Wands",
-          "Staves"
+          "Staves",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
@@ -14767,7 +14799,11 @@
           "Two Hand Maces",
           "Quarterstaves",
           "Spears",
-          "Talismans"
+          "Talismans",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
@@ -14994,7 +15030,11 @@
           "Two Hand Maces",
           "Quarterstaves",
           "Spears",
-          "Talismans"
+          "Talismans",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
@@ -18953,7 +18993,7 @@
             {
               "template": "{v0}% less Mana Regeneration Rate, Mana Recovery from Regeneration is also applied to Runic Ward",
               "values": [
-                "40"
+                "60"
               ]
             }
           ],
@@ -18961,7 +19001,7 @@
             {
               "template": "마나 재생 속도 {v0}% 감폭, 재생으로 인한 마나 회복이 룬 수호에도 적용됨",
               "values": [
-                "40"
+                "60"
               ]
             }
           ],
@@ -18969,7 +19009,7 @@
             {
               "template": "魔力回复速度总降 {v0}%, 魔力回复同样作用于符文结界",
               "values": [
-                "40"
+                "60"
               ]
             }
           ],
@@ -18977,7 +19017,7 @@
             {
               "template": "{v0}%更少魔力回復率, 來自回復的魔力恢復也會套用於符文保護",
               "values": [
-                "40"
+                "60"
               ]
             }
           ],
@@ -18985,7 +19025,7 @@
             {
               "template": "マナ自動回復レートが{v0}%低下する, 自動回復によるマナ回復はルーンワードにも適用される",
               "values": [
-                "40"
+                "60"
               ]
             }
           ],
@@ -18993,7 +19033,7 @@
             {
               "template": "{v0}% menos de velocidad de regeneración de maná, La recuperación de maná de la regeneración también se aplica a la barrera rúnica",
               "values": [
-                "40"
+                "60"
               ]
             }
           ],
@@ -19001,7 +19041,7 @@
             {
               "template": "На {v0}% меньше скорости регенерации маны, Восстановление маны от регенерации также применяется к руническому барьеру",
               "values": [
-                "40"
+                "60"
               ]
             }
           ],
@@ -19009,7 +19049,7 @@
             {
               "template": "ลดความเร็วในการ ฟื้นฟูมานา อีก {v0}%, การเติมมานา จากการฟื้นฟู ส่งผลต่อ วอร์ดอักขระ เช่นกัน",
               "values": [
-                "40"
+                "60"
               ]
             }
           ]
@@ -19713,7 +19753,11 @@
           "Two Hand Maces",
           "Quarterstaves",
           "Spears",
-          "Talismans"
+          "Talismans",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
@@ -19950,7 +19994,11 @@
           "Spears",
           "Talismans",
           "Wands",
-          "Staves"
+          "Staves",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
@@ -20115,7 +20163,11 @@
           "Two Hand Maces",
           "Quarterstaves",
           "Spears",
-          "Talismans"
+          "Talismans",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
@@ -20352,7 +20404,11 @@
           "Spears",
           "Talismans",
           "Wands",
-          "Staves"
+          "Staves",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
@@ -21303,7 +21359,11 @@
           "Two Hand Maces",
           "Quarterstaves",
           "Spears",
-          "Talismans"
+          "Talismans",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
@@ -21530,7 +21590,11 @@
           "Two Hand Maces",
           "Quarterstaves",
           "Spears",
-          "Talismans"
+          "Talismans",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
@@ -22581,14 +22645,18 @@
           "Two Hand Maces",
           "Quarterstaves",
           "Spears",
-          "Talismans"
+          "Talismans",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
             {
               "template": "Leeches {v0}% of Physical Damage as Life",
               "values": [
-                "6"
+                "8"
               ]
             }
           ],
@@ -22596,7 +22664,7 @@
             {
               "template": "물리 공격 피해의 {v0}%를 생명력으로 흡수",
               "values": [
-                "6"
+                "8"
               ]
             }
           ],
@@ -22604,7 +22672,7 @@
             {
               "template": "物理伤害的 {v0}% 转化为生命偷取",
               "values": [
-                "6"
+                "8"
               ]
             }
           ],
@@ -22612,7 +22680,7 @@
             {
               "template": "以{v0}%物理傷害偷取生命",
               "values": [
-                "6"
+                "8"
               ]
             }
           ],
@@ -22620,7 +22688,7 @@
             {
               "template": "物理ダメージの{v0}%をライフとしてリーチする",
               "values": [
-                "6"
+                "8"
               ]
             }
           ],
@@ -22628,7 +22696,7 @@
             {
               "template": "El {v0}% del daño físico se absorbe como vida",
               "values": [
-                "6"
+                "8"
               ]
             }
           ],
@@ -22636,7 +22704,7 @@
             {
               "template": "{v0}% физического урона от атак похищается в виде здоровья",
               "values": [
-                "6"
+                "8"
               ]
             }
           ],
@@ -22644,7 +22712,7 @@
             {
               "template": "ดูดพลังชีวิต {v0}% จากความเสียหาย กายภาพ",
               "values": [
-                "6"
+                "8"
               ]
             }
           ]
@@ -22660,7 +22728,7 @@
             {
               "template": "{v0} to maximum Energy Shield",
               "values": [
-                "+60"
+                "+75"
               ]
             }
           ],
@@ -22668,7 +22736,7 @@
             {
               "template": "에너지 보호막 최대치 {v0}",
               "values": [
-                "+60"
+                "+75"
               ]
             }
           ],
@@ -22676,7 +22744,7 @@
             {
               "template": "{v0} 能量护盾上限",
               "values": [
-                "+60"
+                "+75"
               ]
             }
           ],
@@ -22684,7 +22752,7 @@
             {
               "template": "{v0}最大能量護盾",
               "values": [
-                "+60"
+                "+75"
               ]
             }
           ],
@@ -22692,7 +22760,7 @@
             {
               "template": "最大エナジーシールド {v0}",
               "values": [
-                "+60"
+                "+75"
               ]
             }
           ],
@@ -22700,7 +22768,7 @@
             {
               "template": "{v0} al escudo de energía máximo",
               "values": [
-                "+60"
+                "+75"
               ]
             }
           ],
@@ -22708,7 +22776,7 @@
             {
               "template": "{v0} к максимуму энергетического щита",
               "values": [
-                "+60"
+                "+75"
               ]
             }
           ],
@@ -22716,7 +22784,7 @@
             {
               "template": "โล่พลังงานสูงสุด {v0}",
               "values": [
-                "+60"
+                "+75"
               ]
             }
           ]
@@ -22736,7 +22804,7 @@
             {
               "template": "{v0} to maximum Life",
               "values": [
-                "+75"
+                "+90"
               ]
             }
           ],
@@ -22744,7 +22812,7 @@
             {
               "template": "생명력 최대치 {v0}",
               "values": [
-                "+75"
+                "+90"
               ]
             }
           ],
@@ -22752,7 +22820,7 @@
             {
               "template": "{v0} 生命上限",
               "values": [
-                "+75"
+                "+90"
               ]
             }
           ],
@@ -22760,7 +22828,7 @@
             {
               "template": "{v0}最大生命",
               "values": [
-                "+75"
+                "+90"
               ]
             }
           ],
@@ -22768,7 +22836,7 @@
             {
               "template": "最大ライフ {v0}",
               "values": [
-                "+75"
+                "+90"
               ]
             }
           ],
@@ -22776,7 +22844,7 @@
             {
               "template": "{v0} a la vida máxima",
               "values": [
-                "+75"
+                "+90"
               ]
             }
           ],
@@ -22784,7 +22852,7 @@
             {
               "template": "{v0} к максимуму здоровья",
               "values": [
-                "+75"
+                "+90"
               ]
             }
           ],
@@ -22792,7 +22860,7 @@
             {
               "template": "พลังชีวิตสูงสุด {v0}",
               "values": [
-                "+75"
+                "+90"
               ]
             }
           ]
@@ -22810,7 +22878,11 @@
           "Spears",
           "Talismans",
           "Wands",
-          "Staves"
+          "Staves",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
@@ -27119,7 +27191,11 @@
           "Two Hand Maces",
           "Quarterstaves",
           "Spears",
-          "Talismans"
+          "Talismans",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
@@ -27198,7 +27274,7 @@
             {
               "template": "{v0}% increased Spell Damage",
               "values": [
-                "35"
+                "60"
               ]
             }
           ],
@@ -27206,7 +27282,7 @@
             {
               "template": "주문 피해 {v0}% 증가",
               "values": [
-                "35"
+                "60"
               ]
             }
           ],
@@ -27214,7 +27290,7 @@
             {
               "template": "法术伤害提高 {v0}%",
               "values": [
-                "35"
+                "60"
               ]
             }
           ],
@@ -27222,7 +27298,7 @@
             {
               "template": "增加{v0}%法術傷害",
               "values": [
-                "35"
+                "60"
               ]
             }
           ],
@@ -27230,7 +27306,7 @@
             {
               "template": "スペルダメージが{v0}%増加する",
               "values": [
-                "35"
+                "60"
               ]
             }
           ],
@@ -27238,7 +27314,7 @@
             {
               "template": "Daño de hechizos aumentado un {v0}%",
               "values": [
-                "35"
+                "60"
               ]
             }
           ],
@@ -27246,7 +27322,7 @@
             {
               "template": "{v0}% увеличение урона от чар",
               "values": [
-                "35"
+                "60"
               ]
             }
           ],
@@ -27254,7 +27330,7 @@
             {
               "template": "เพิ่มความเสียหาย เวท {v0}%",
               "values": [
-                "35"
+                "60"
               ]
             }
           ]
@@ -27346,7 +27422,11 @@
           "Two Hand Maces",
           "Quarterstaves",
           "Spears",
-          "Talismans"
+          "Talismans",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
@@ -27423,65 +27503,65 @@
         "locales": {
           "en": [
             {
-              "template": "Break Armour on Critical Hit with Spells equal to {v0}% of Physical Damage dealt",
+              "template": "{v0}% increased Immobilisation buildup",
               "values": [
-                "12"
+                "15"
               ]
             }
           ],
           "ko": [
             {
-              "template": "주문 치명타 명중 시 준 물리 피해의 {v0}%와 동일한 방어구 파괴",
+              "template": "이동 불가 축적 {v0}% 증가",
               "values": [
-                "12"
+                "15"
               ]
             }
           ],
           "zh-CN": [
             {
-              "template": "法术暴击会粉碎护甲，相当于造成物理伤害的 {v0}%",
+              "template": "不可移动积蓄提高 {v0}%",
               "values": [
-                "12"
+                "15"
               ]
             }
           ],
           "zh-TW": [
             {
-              "template": "法術暴擊時，破壞等同於{v0}%造成的物理傷害的護甲",
+              "template": "增加{v0}%禁錮累積",
               "values": [
-                "12"
+                "15"
               ]
             }
           ],
           "ja": [
             {
-              "template": "スペルによるクリティカルヒット時に与えた物理ダメージの{v0}%と同量のアーマーをアーマー破壊する",
+              "template": "移動不可蓄積が{v0}%増加する",
               "values": [
-                "12"
+                "15"
               ]
             }
           ],
           "es": [
             {
-              "template": "Rompes una cantidad de armadura equivalente al {v0}% del daño físico infligido al asestar un impacto crítico con hechizos",
+              "template": "Acumulación de inmovilización aumentada un {v0}%",
               "values": [
-                "12"
+                "15"
               ]
             }
           ],
           "ru": [
             {
-              "template": "Разрушает броню при нанесении критического удара чарами в размере {v0}% от нанесенного физического урона",
+              "template": "{v0}% увеличение накопления шкалы обездвиживания",
               "values": [
-                "12"
+                "15"
               ]
             }
           ],
           "th": [
             {
-              "template": "หักเกราะ เมื่อปะทะคริติคอลด้วย เวท เท่ากับ {v0}% ของความเสียหาย กายภาพ ที่สร้าง",
+              "template": "เพิ่มการสะสมค่าขยับไม่ได้ {v0}%",
               "values": [
-                "12"
+                "15"
               ]
             }
           ]
@@ -28952,7 +29032,11 @@
           "Two Hand Maces",
           "Quarterstaves",
           "Spears",
-          "Talismans"
+          "Talismans",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
@@ -29031,7 +29115,7 @@
             {
               "template": "{v0}% increased Spell Damage",
               "values": [
-                "25"
+                "40"
               ]
             }
           ],
@@ -29039,7 +29123,7 @@
             {
               "template": "주문 피해 {v0}% 증가",
               "values": [
-                "25"
+                "40"
               ]
             }
           ],
@@ -29047,7 +29131,7 @@
             {
               "template": "法术伤害提高 {v0}%",
               "values": [
-                "25"
+                "40"
               ]
             }
           ],
@@ -29055,7 +29139,7 @@
             {
               "template": "增加{v0}%法術傷害",
               "values": [
-                "25"
+                "40"
               ]
             }
           ],
@@ -29063,7 +29147,7 @@
             {
               "template": "スペルダメージが{v0}%増加する",
               "values": [
-                "25"
+                "40"
               ]
             }
           ],
@@ -29071,7 +29155,7 @@
             {
               "template": "Daño de hechizos aumentado un {v0}%",
               "values": [
-                "25"
+                "40"
               ]
             }
           ],
@@ -29079,7 +29163,7 @@
             {
               "template": "{v0}% увеличение урона от чар",
               "values": [
-                "25"
+                "40"
               ]
             }
           ],
@@ -29087,7 +29171,7 @@
             {
               "template": "เพิ่มความเสียหาย เวท {v0}%",
               "values": [
-                "25"
+                "40"
               ]
             }
           ]
@@ -29179,7 +29263,11 @@
           "Two Hand Maces",
           "Quarterstaves",
           "Spears",
-          "Talismans"
+          "Talismans",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
@@ -29256,65 +29344,65 @@
         "locales": {
           "en": [
             {
-              "template": "Break Armour on Critical Hit with Spells equal to {v0}% of Physical Damage dealt",
+              "template": "{v0}% increased Immobilisation buildup",
               "values": [
-                "12"
+                "15"
               ]
             }
           ],
           "ko": [
             {
-              "template": "주문 치명타 명중 시 준 물리 피해의 {v0}%와 동일한 방어구 파괴",
+              "template": "이동 불가 축적 {v0}% 증가",
               "values": [
-                "12"
+                "15"
               ]
             }
           ],
           "zh-CN": [
             {
-              "template": "法术暴击会粉碎护甲，相当于造成物理伤害的 {v0}%",
+              "template": "不可移动积蓄提高 {v0}%",
               "values": [
-                "12"
+                "15"
               ]
             }
           ],
           "zh-TW": [
             {
-              "template": "法術暴擊時，破壞等同於{v0}%造成的物理傷害的護甲",
+              "template": "增加{v0}%禁錮累積",
               "values": [
-                "12"
+                "15"
               ]
             }
           ],
           "ja": [
             {
-              "template": "スペルによるクリティカルヒット時に与えた物理ダメージの{v0}%と同量のアーマーをアーマー破壊する",
+              "template": "移動不可蓄積が{v0}%増加する",
               "values": [
-                "12"
+                "15"
               ]
             }
           ],
           "es": [
             {
-              "template": "Rompes una cantidad de armadura equivalente al {v0}% del daño físico infligido al asestar un impacto crítico con hechizos",
+              "template": "Acumulación de inmovilización aumentada un {v0}%",
               "values": [
-                "12"
+                "15"
               ]
             }
           ],
           "ru": [
             {
-              "template": "Разрушает броню при нанесении критического удара чарами в размере {v0}% от нанесенного физического урона",
+              "template": "{v0}% увеличение накопления шкалы обездвиживания",
               "values": [
-                "12"
+                "15"
               ]
             }
           ],
           "th": [
             {
-              "template": "หักเกราะ เมื่อปะทะคริติคอลด้วย เวท เท่ากับ {v0}% ของความเสียหาย กายภาพ ที่สร้าง",
+              "template": "เพิ่มการสะสมค่าขยับไม่ได้ {v0}%",
               "values": [
-                "12"
+                "15"
               ]
             }
           ]
@@ -29712,14 +29800,18 @@
           "Two Hand Maces",
           "Quarterstaves",
           "Spears",
-          "Talismans"
+          "Talismans",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
             {
               "template": "Leeches {v0}% of Physical Damage as Mana",
               "values": [
-                "4"
+                "7"
               ]
             }
           ],
@@ -29727,7 +29819,7 @@
             {
               "template": "물리 공격 피해의 {v0}%를 마나로 흡수",
               "values": [
-                "4"
+                "7"
               ]
             }
           ],
@@ -29735,7 +29827,7 @@
             {
               "template": "物理伤害的 {v0}% 转化为魔力偷取",
               "values": [
-                "4"
+                "7"
               ]
             }
           ],
@@ -29743,7 +29835,7 @@
             {
               "template": "以{v0}%物理傷害偷取魔力",
               "values": [
-                "4"
+                "7"
               ]
             }
           ],
@@ -29751,7 +29843,7 @@
             {
               "template": "物理ダメージの{v0}%をマナとしてリーチする",
               "values": [
-                "4"
+                "7"
               ]
             }
           ],
@@ -29759,7 +29851,7 @@
             {
               "template": "El {v0}% del daño físico se absorbe como maná",
               "values": [
-                "4"
+                "7"
               ]
             }
           ],
@@ -29767,7 +29859,7 @@
             {
               "template": "{v0}% физического урона от атак похищается в виде маны",
               "values": [
-                "4"
+                "7"
               ]
             }
           ],
@@ -29775,7 +29867,7 @@
             {
               "template": "ดูดมานา {v0}% จากความเสียหาย กายภาพ",
               "values": [
-                "4"
+                "7"
               ]
             }
           ]
@@ -29941,7 +30033,11 @@
           "Spears",
           "Talismans",
           "Wands",
-          "Staves"
+          "Staves",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
@@ -30486,14 +30582,18 @@
           "Two Hand Maces",
           "Quarterstaves",
           "Spears",
-          "Talismans"
+          "Talismans",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
             {
               "template": "Leeches {v0}% of Physical Damage as Life",
               "values": [
-                "5"
+                "7"
               ]
             }
           ],
@@ -30501,7 +30601,7 @@
             {
               "template": "물리 공격 피해의 {v0}%를 생명력으로 흡수",
               "values": [
-                "5"
+                "7"
               ]
             }
           ],
@@ -30509,7 +30609,7 @@
             {
               "template": "物理伤害的 {v0}% 转化为生命偷取",
               "values": [
-                "5"
+                "7"
               ]
             }
           ],
@@ -30517,7 +30617,7 @@
             {
               "template": "以{v0}%物理傷害偷取生命",
               "values": [
-                "5"
+                "7"
               ]
             }
           ],
@@ -30525,7 +30625,7 @@
             {
               "template": "物理ダメージの{v0}%をライフとしてリーチする",
               "values": [
-                "5"
+                "7"
               ]
             }
           ],
@@ -30533,7 +30633,7 @@
             {
               "template": "El {v0}% del daño físico se absorbe como vida",
               "values": [
-                "5"
+                "7"
               ]
             }
           ],
@@ -30541,7 +30641,7 @@
             {
               "template": "{v0}% физического урона от атак похищается в виде здоровья",
               "values": [
-                "5"
+                "7"
               ]
             }
           ],
@@ -30549,7 +30649,7 @@
             {
               "template": "ดูดพลังชีวิต {v0}% จากความเสียหาย กายภาพ",
               "values": [
-                "5"
+                "7"
               ]
             }
           ]
@@ -30565,7 +30665,7 @@
             {
               "template": "{v0} to maximum Energy Shield",
               "values": [
-                "+50"
+                "+60"
               ]
             }
           ],
@@ -30573,7 +30673,7 @@
             {
               "template": "에너지 보호막 최대치 {v0}",
               "values": [
-                "+50"
+                "+60"
               ]
             }
           ],
@@ -30581,7 +30681,7 @@
             {
               "template": "{v0} 能量护盾上限",
               "values": [
-                "+50"
+                "+60"
               ]
             }
           ],
@@ -30589,7 +30689,7 @@
             {
               "template": "{v0}最大能量護盾",
               "values": [
-                "+50"
+                "+60"
               ]
             }
           ],
@@ -30597,7 +30697,7 @@
             {
               "template": "最大エナジーシールド {v0}",
               "values": [
-                "+50"
+                "+60"
               ]
             }
           ],
@@ -30605,7 +30705,7 @@
             {
               "template": "{v0} al escudo de energía máximo",
               "values": [
-                "+50"
+                "+60"
               ]
             }
           ],
@@ -30613,7 +30713,7 @@
             {
               "template": "{v0} к максимуму энергетического щита",
               "values": [
-                "+50"
+                "+60"
               ]
             }
           ],
@@ -30621,7 +30721,7 @@
             {
               "template": "โล่พลังงานสูงสุด {v0}",
               "values": [
-                "+50"
+                "+60"
               ]
             }
           ]
@@ -30641,7 +30741,7 @@
             {
               "template": "{v0} to maximum Life",
               "values": [
-                "+60"
+                "+75"
               ]
             }
           ],
@@ -30649,7 +30749,7 @@
             {
               "template": "생명력 최대치 {v0}",
               "values": [
-                "+60"
+                "+75"
               ]
             }
           ],
@@ -30657,7 +30757,7 @@
             {
               "template": "{v0} 生命上限",
               "values": [
-                "+60"
+                "+75"
               ]
             }
           ],
@@ -30665,7 +30765,7 @@
             {
               "template": "{v0}最大生命",
               "values": [
-                "+60"
+                "+75"
               ]
             }
           ],
@@ -30673,7 +30773,7 @@
             {
               "template": "最大ライフ {v0}",
               "values": [
-                "+60"
+                "+75"
               ]
             }
           ],
@@ -30681,7 +30781,7 @@
             {
               "template": "{v0} a la vida máxima",
               "values": [
-                "+60"
+                "+75"
               ]
             }
           ],
@@ -30689,7 +30789,7 @@
             {
               "template": "{v0} к максимуму здоровья",
               "values": [
-                "+60"
+                "+75"
               ]
             }
           ],
@@ -30697,7 +30797,7 @@
             {
               "template": "พลังชีวิตสูงสุด {v0}",
               "values": [
-                "+60"
+                "+75"
               ]
             }
           ]
@@ -30715,7 +30815,11 @@
           "Spears",
           "Talismans",
           "Wands",
-          "Staves"
+          "Staves",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
@@ -31808,7 +31912,11 @@
           "Two Hand Maces",
           "Quarterstaves",
           "Spears",
-          "Talismans"
+          "Talismans",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
@@ -31887,7 +31995,7 @@
             {
               "template": "{v0}% increased Spell Damage",
               "values": [
-                "30"
+                "50"
               ]
             }
           ],
@@ -31895,7 +32003,7 @@
             {
               "template": "주문 피해 {v0}% 증가",
               "values": [
-                "30"
+                "50"
               ]
             }
           ],
@@ -31903,7 +32011,7 @@
             {
               "template": "法术伤害提高 {v0}%",
               "values": [
-                "30"
+                "50"
               ]
             }
           ],
@@ -31911,7 +32019,7 @@
             {
               "template": "增加{v0}%法術傷害",
               "values": [
-                "30"
+                "50"
               ]
             }
           ],
@@ -31919,7 +32027,7 @@
             {
               "template": "スペルダメージが{v0}%増加する",
               "values": [
-                "30"
+                "50"
               ]
             }
           ],
@@ -31927,7 +32035,7 @@
             {
               "template": "Daño de hechizos aumentado un {v0}%",
               "values": [
-                "30"
+                "50"
               ]
             }
           ],
@@ -31935,7 +32043,7 @@
             {
               "template": "{v0}% увеличение урона от чар",
               "values": [
-                "30"
+                "50"
               ]
             }
           ],
@@ -31943,7 +32051,7 @@
             {
               "template": "เพิ่มความเสียหาย เวท {v0}%",
               "values": [
-                "30"
+                "50"
               ]
             }
           ]
@@ -32035,7 +32143,11 @@
           "Two Hand Maces",
           "Quarterstaves",
           "Spears",
-          "Talismans"
+          "Talismans",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
@@ -32112,65 +32224,65 @@
         "locales": {
           "en": [
             {
-              "template": "Break Armour on Critical Hit with Spells equal to {v0}% of Physical Damage dealt",
+              "template": "{v0}% increased Immobilisation buildup",
               "values": [
-                "12"
+                "15"
               ]
             }
           ],
           "ko": [
             {
-              "template": "주문 치명타 명중 시 준 물리 피해의 {v0}%와 동일한 방어구 파괴",
+              "template": "이동 불가 축적 {v0}% 증가",
               "values": [
-                "12"
+                "15"
               ]
             }
           ],
           "zh-CN": [
             {
-              "template": "法术暴击会粉碎护甲，相当于造成物理伤害的 {v0}%",
+              "template": "不可移动积蓄提高 {v0}%",
               "values": [
-                "12"
+                "15"
               ]
             }
           ],
           "zh-TW": [
             {
-              "template": "法術暴擊時，破壞等同於{v0}%造成的物理傷害的護甲",
+              "template": "增加{v0}%禁錮累積",
               "values": [
-                "12"
+                "15"
               ]
             }
           ],
           "ja": [
             {
-              "template": "スペルによるクリティカルヒット時に与えた物理ダメージの{v0}%と同量のアーマーをアーマー破壊する",
+              "template": "移動不可蓄積が{v0}%増加する",
               "values": [
-                "12"
+                "15"
               ]
             }
           ],
           "es": [
             {
-              "template": "Rompes una cantidad de armadura equivalente al {v0}% del daño físico infligido al asestar un impacto crítico con hechizos",
+              "template": "Acumulación de inmovilización aumentada un {v0}%",
               "values": [
-                "12"
+                "15"
               ]
             }
           ],
           "ru": [
             {
-              "template": "Разрушает броню при нанесении критического удара чарами в размере {v0}% от нанесенного физического урона",
+              "template": "{v0}% увеличение накопления шкалы обездвиживания",
               "values": [
-                "12"
+                "15"
               ]
             }
           ],
           "th": [
             {
-              "template": "หักเกราะ เมื่อปะทะคริติคอลด้วย เวท เท่ากับ {v0}% ของความเสียหาย กายภาพ ที่สร้าง",
+              "template": "เพิ่มการสะสมค่าขยับไม่ได้ {v0}%",
               "values": [
-                "12"
+                "15"
               ]
             }
           ]
@@ -34506,14 +34618,18 @@
           "Two Hand Maces",
           "Quarterstaves",
           "Spears",
-          "Talismans"
+          "Talismans",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
             {
               "template": "Leeches {v0}% of Physical Damage as Mana",
               "values": [
-                "2"
+                "5"
               ]
             }
           ],
@@ -34521,7 +34637,7 @@
             {
               "template": "물리 공격 피해의 {v0}%를 마나로 흡수",
               "values": [
-                "2"
+                "5"
               ]
             }
           ],
@@ -34529,7 +34645,7 @@
             {
               "template": "物理伤害的 {v0}% 转化为魔力偷取",
               "values": [
-                "2"
+                "5"
               ]
             }
           ],
@@ -34537,7 +34653,7 @@
             {
               "template": "以{v0}%物理傷害偷取魔力",
               "values": [
-                "2"
+                "5"
               ]
             }
           ],
@@ -34545,7 +34661,7 @@
             {
               "template": "物理ダメージの{v0}%をマナとしてリーチする",
               "values": [
-                "2"
+                "5"
               ]
             }
           ],
@@ -34553,7 +34669,7 @@
             {
               "template": "El {v0}% del daño físico se absorbe como maná",
               "values": [
-                "2"
+                "5"
               ]
             }
           ],
@@ -34561,7 +34677,7 @@
             {
               "template": "{v0}% физического урона от атак похищается в виде маны",
               "values": [
-                "2"
+                "5"
               ]
             }
           ],
@@ -34569,7 +34685,7 @@
             {
               "template": "ดูดมานา {v0}% จากความเสียหาย กายภาพ",
               "values": [
-                "2"
+                "5"
               ]
             }
           ]
@@ -34735,7 +34851,11 @@
           "Spears",
           "Talismans",
           "Wands",
-          "Staves"
+          "Staves",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
@@ -38926,7 +39046,11 @@
           "Two Hand Maces",
           "Quarterstaves",
           "Spears",
-          "Talismans"
+          "Talismans",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
@@ -39163,7 +39287,11 @@
           "Spears",
           "Talismans",
           "Wands",
-          "Staves"
+          "Staves",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
@@ -40881,14 +41009,18 @@
           "Two Hand Maces",
           "Quarterstaves",
           "Spears",
-          "Talismans"
+          "Talismans",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
             {
               "template": "Leeches {v0}% of Physical Damage as Life",
               "values": [
-                "3"
+                "5"
               ]
             }
           ],
@@ -40896,7 +41028,7 @@
             {
               "template": "물리 공격 피해의 {v0}%를 생명력으로 흡수",
               "values": [
-                "3"
+                "5"
               ]
             }
           ],
@@ -40904,7 +41036,7 @@
             {
               "template": "物理伤害的 {v0}% 转化为生命偷取",
               "values": [
-                "3"
+                "5"
               ]
             }
           ],
@@ -40912,7 +41044,7 @@
             {
               "template": "以{v0}%物理傷害偷取生命",
               "values": [
-                "3"
+                "5"
               ]
             }
           ],
@@ -40920,7 +41052,7 @@
             {
               "template": "物理ダメージの{v0}%をライフとしてリーチする",
               "values": [
-                "3"
+                "5"
               ]
             }
           ],
@@ -40928,7 +41060,7 @@
             {
               "template": "El {v0}% del daño físico se absorbe como vida",
               "values": [
-                "3"
+                "5"
               ]
             }
           ],
@@ -40936,7 +41068,7 @@
             {
               "template": "{v0}% физического урона от атак похищается в виде здоровья",
               "values": [
-                "3"
+                "5"
               ]
             }
           ],
@@ -40944,7 +41076,7 @@
             {
               "template": "ดูดพลังชีวิต {v0}% จากความเสียหาย กายภาพ",
               "values": [
-                "3"
+                "5"
               ]
             }
           ]
@@ -41110,7 +41242,11 @@
           "Spears",
           "Talismans",
           "Wands",
-          "Staves"
+          "Staves",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
@@ -42163,7 +42299,11 @@
           "Two Hand Maces",
           "Quarterstaves",
           "Spears",
-          "Talismans"
+          "Talismans",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
@@ -42400,7 +42540,11 @@
           "Spears",
           "Talismans",
           "Wands",
-          "Staves"
+          "Staves",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
@@ -43335,14 +43479,18 @@
           "Two Hand Maces",
           "Quarterstaves",
           "Spears",
-          "Talismans"
+          "Talismans",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
             {
               "template": "Leeches {v0}% of Physical Damage as Mana",
               "values": [
-                "3"
+                "6"
               ]
             }
           ],
@@ -43350,7 +43498,7 @@
             {
               "template": "물리 공격 피해의 {v0}%를 마나로 흡수",
               "values": [
-                "3"
+                "6"
               ]
             }
           ],
@@ -43358,7 +43506,7 @@
             {
               "template": "物理伤害的 {v0}% 转化为魔力偷取",
               "values": [
-                "3"
+                "6"
               ]
             }
           ],
@@ -43366,7 +43514,7 @@
             {
               "template": "以{v0}%物理傷害偷取魔力",
               "values": [
-                "3"
+                "6"
               ]
             }
           ],
@@ -43374,7 +43522,7 @@
             {
               "template": "物理ダメージの{v0}%をマナとしてリーチする",
               "values": [
-                "3"
+                "6"
               ]
             }
           ],
@@ -43382,7 +43530,7 @@
             {
               "template": "El {v0}% del daño físico se absorbe como maná",
               "values": [
-                "3"
+                "6"
               ]
             }
           ],
@@ -43390,7 +43538,7 @@
             {
               "template": "{v0}% физического урона от атак похищается в виде маны",
               "values": [
-                "3"
+                "6"
               ]
             }
           ],
@@ -43398,7 +43546,7 @@
             {
               "template": "ดูดมานา {v0}% จากความเสียหาย กายภาพ",
               "values": [
-                "3"
+                "6"
               ]
             }
           ]
@@ -43564,7 +43712,11 @@
           "Spears",
           "Talismans",
           "Wands",
-          "Staves"
+          "Staves",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
@@ -44675,7 +44827,11 @@
           "Two Hand Maces",
           "Quarterstaves",
           "Spears",
-          "Talismans"
+          "Talismans",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
@@ -44912,7 +45068,11 @@
           "Spears",
           "Talismans",
           "Wands",
-          "Staves"
+          "Staves",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
@@ -46141,7 +46301,11 @@
           "Two Hand Maces",
           "Quarterstaves",
           "Spears",
-          "Talismans"
+          "Talismans",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
@@ -46220,7 +46384,7 @@
             {
               "template": "{v0}% increased Critical Hit Chance for Spells",
               "values": [
-                "30"
+                "20"
               ]
             }
           ],
@@ -46228,7 +46392,7 @@
             {
               "template": "주문 치명타 명중 확률 {v0}% 증가",
               "values": [
-                "30"
+                "20"
               ]
             }
           ],
@@ -46236,7 +46400,7 @@
             {
               "template": "法术暴击率提高 {v0}%",
               "values": [
-                "30"
+                "20"
               ]
             }
           ],
@@ -46244,7 +46408,7 @@
             {
               "template": "增加{v0}%法術暴擊率",
               "values": [
-                "30"
+                "20"
               ]
             }
           ],
@@ -46252,7 +46416,7 @@
             {
               "template": "スペルのクリティカルヒット率が{v0}%増加する",
               "values": [
-                "30"
+                "20"
               ]
             }
           ],
@@ -46260,7 +46424,7 @@
             {
               "template": "Probabilidad de impacto crítico de los hechizos aumentada un {v0}%",
               "values": [
-                "30"
+                "20"
               ]
             }
           ],
@@ -46268,7 +46432,7 @@
             {
               "template": "{v0}% повышение шанса критического удара для чар",
               "values": [
-                "30"
+                "20"
               ]
             }
           ],
@@ -46276,7 +46440,7 @@
             {
               "template": "เพิ่มโอกาสปะทะคริติคอล เวท {v0}%",
               "values": [
-                "30"
+                "20"
               ]
             }
           ]
@@ -47418,8 +47582,10 @@
           "Quarterstaves",
           "Spears",
           "Talismans",
-          "Wands",
-          "Staves"
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
@@ -47487,6 +47653,78 @@
             }
           ]
         }
+      },
+      {
+        "classes": [
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "Gain {v0}% of Damage as Extra Damage of all Elements",
+              "values": [
+                "7"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "피해의 {v0}%를 모든 원소의 추가 피해로 획득",
+              "values": [
+                "7"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "获得相当于伤害 {v0}% 的所有元素额外伤害",
+              "values": [
+                "7"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "獲得等同於{v0}%傷害的全元素額外傷害",
+              "values": [
+                "7"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "ダメ―ジの{v0}%を全ての元素属性の追加ダメージとして獲得する",
+              "values": [
+                "7"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Ganas el {v0}% del daño como daño extra de todos los elementos",
+              "values": [
+                "7"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "Наносит {v0}% от урона в виде дополнительного урона от каждой стихии",
+              "values": [
+                "7"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "นำความเสียหาย {v0}% ไปเสริมเป็น ทุกธาตุ",
+              "values": [
+                "7"
+              ]
+            }
+          ]
+        }
       }
     ],
     "bonded": [
@@ -47498,7 +47736,11 @@
           "Two Hand Maces",
           "Quarterstaves",
           "Spears",
-          "Talismans"
+          "Talismans",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
@@ -47651,7 +47893,11 @@
           "Two Hand Maces",
           "Quarterstaves",
           "Spears",
-          "Talismans"
+          "Talismans",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
@@ -47888,7 +48134,11 @@
           "Spears",
           "Talismans",
           "Wands",
-          "Staves"
+          "Staves",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
@@ -49935,7 +50185,11 @@
           "Two Hand Maces",
           "Quarterstaves",
           "Spears",
-          "Talismans"
+          "Talismans",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
@@ -50172,7 +50426,11 @@
           "Spears",
           "Talismans",
           "Wands",
-          "Staves"
+          "Staves",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
@@ -50865,7 +51123,11 @@
           "Two Hand Maces",
           "Quarterstaves",
           "Spears",
-          "Talismans"
+          "Talismans",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
@@ -50944,7 +51206,7 @@
             {
               "template": "{v0}% increased Spell Damage",
               "values": [
-                "20"
+                "25"
               ]
             }
           ],
@@ -50952,7 +51214,7 @@
             {
               "template": "주문 피해 {v0}% 증가",
               "values": [
-                "20"
+                "25"
               ]
             }
           ],
@@ -50960,7 +51222,7 @@
             {
               "template": "法术伤害提高 {v0}%",
               "values": [
-                "20"
+                "25"
               ]
             }
           ],
@@ -50968,7 +51230,7 @@
             {
               "template": "增加{v0}%法術傷害",
               "values": [
-                "20"
+                "25"
               ]
             }
           ],
@@ -50976,7 +51238,7 @@
             {
               "template": "スペルダメージが{v0}%増加する",
               "values": [
-                "20"
+                "25"
               ]
             }
           ],
@@ -50984,7 +51246,7 @@
             {
               "template": "Daño de hechizos aumentado un {v0}%",
               "values": [
-                "20"
+                "25"
               ]
             }
           ],
@@ -50992,7 +51254,7 @@
             {
               "template": "{v0}% увеличение урона от чар",
               "values": [
-                "20"
+                "25"
               ]
             }
           ],
@@ -51000,7 +51262,7 @@
             {
               "template": "เพิ่มความเสียหาย เวท {v0}%",
               "values": [
-                "20"
+                "25"
               ]
             }
           ]
@@ -51092,7 +51354,11 @@
           "Two Hand Maces",
           "Quarterstaves",
           "Spears",
-          "Talismans"
+          "Talismans",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
@@ -51169,65 +51435,65 @@
         "locales": {
           "en": [
             {
-              "template": "Break Armour on Critical Hit with Spells equal to {v0}% of Physical Damage dealt",
+              "template": "{v0}% increased Immobilisation buildup",
               "values": [
-                "12"
+                "15"
               ]
             }
           ],
           "ko": [
             {
-              "template": "주문 치명타 명중 시 준 물리 피해의 {v0}%와 동일한 방어구 파괴",
+              "template": "이동 불가 축적 {v0}% 증가",
               "values": [
-                "12"
+                "15"
               ]
             }
           ],
           "zh-CN": [
             {
-              "template": "法术暴击会粉碎护甲，相当于造成物理伤害的 {v0}%",
+              "template": "不可移动积蓄提高 {v0}%",
               "values": [
-                "12"
+                "15"
               ]
             }
           ],
           "zh-TW": [
             {
-              "template": "法術暴擊時，破壞等同於{v0}%造成的物理傷害的護甲",
+              "template": "增加{v0}%禁錮累積",
               "values": [
-                "12"
+                "15"
               ]
             }
           ],
           "ja": [
             {
-              "template": "スペルによるクリティカルヒット時に与えた物理ダメージの{v0}%と同量のアーマーをアーマー破壊する",
+              "template": "移動不可蓄積が{v0}%増加する",
               "values": [
-                "12"
+                "15"
               ]
             }
           ],
           "es": [
             {
-              "template": "Rompes una cantidad de armadura equivalente al {v0}% del daño físico infligido al asestar un impacto crítico con hechizos",
+              "template": "Acumulación de inmovilización aumentada un {v0}%",
               "values": [
-                "12"
+                "15"
               ]
             }
           ],
           "ru": [
             {
-              "template": "Разрушает броню при нанесении критического удара чарами в размере {v0}% от нанесенного физического урона",
+              "template": "{v0}% увеличение накопления шкалы обездвиживания",
               "values": [
-                "12"
+                "15"
               ]
             }
           ],
           "th": [
             {
-              "template": "หักเกราะ เมื่อปะทะคริติคอลด้วย เวท เท่ากับ {v0}% ของความเสียหาย กายภาพ ที่สร้าง",
+              "template": "เพิ่มการสะสมค่าขยับไม่ได้ {v0}%",
               "values": [
-                "12"
+                "15"
               ]
             }
           ]
@@ -51633,7 +51899,11 @@
           "Two Hand Maces",
           "Quarterstaves",
           "Spears",
-          "Talismans"
+          "Talismans",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
@@ -51870,7 +52140,11 @@
           "Spears",
           "Talismans",
           "Wands",
-          "Staves"
+          "Staves",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
@@ -59249,7 +59523,11 @@
           "Spears",
           "Talismans",
           "Wands",
-          "Staves"
+          "Staves",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [
@@ -59314,7 +59592,11 @@
           "Spears",
           "Talismans",
           "Wands",
-          "Staves"
+          "Staves",
+          "One Hand Swords",
+          "Two Hand Swords",
+          "Daggers",
+          "Traps"
         ],
         "locales": {
           "en": [

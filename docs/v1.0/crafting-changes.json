@@ -169,33 +169,10 @@
     "Legacy_of_Elevore",
     "Legacy_of_Spiteful_Floret",
     "Rune_of_Acrobatics",
-    "Thruds_Might",
-    "Warding_Rune_of_Equinox",
-    "Lesser_Body_Rune",
-    "Body_Rune",
-    "Greater_Body_Rune",
-    "Perfect_Body_Rune",
-    "Lesser_Glacial_Rune",
-    "Glacial_Rune",
-    "Greater_Glacial_Rune",
-    "Perfect_Glacial_Rune",
-    "Lesser_Iron_Rune",
-    "Iron_Rune",
-    "Greater_Iron_Rune",
-    "Perfect_Iron_Rune",
-    "Lesser_Mind_Rune",
-    "Mind_Rune",
-    "Greater_Mind_Rune",
-    "Perfect_Mind_Rune",
     "Lesser_Stone_Rune",
     "Stone_Rune",
     "Greater_Stone_Rune",
     "Perfect_Stone_Rune",
-    "Lesser_Storm_Rune",
-    "Storm_Rune",
-    "Greater_Storm_Rune",
-    "Perfect_Storm_Rune",
-    "Saqawals_Rune_of_the_Sky",
     "Fox_Idol",
     "Idol_of_Thruldana",
     "Idol_of_Maxarius"
@@ -655,9 +632,6 @@
     {
       "name": "Soul Core of Vizoma",
       "needs": [
-        "id",
-        "socketableClasses",
-        "effects",
         "priceIdentity"
       ]
     },
@@ -1465,5 +1439,901 @@
         }
       ]
     }
-  ]
+  ],
+  "socketReview": {
+    "Legacy_of_Bristleboar": {
+      "metadataId": "Metadata/Items/SoulCores/RuneOlrothsLegacyBristleboar",
+      "url": "https://poe2db.tw/us/Legacy_of_Bristleboar",
+      "sha256": "13d5bd8920c4c0397f01a66160759951854943624bc873868fdbb095e81bcb2e"
+    },
+    "Legacy_of_The_Unleashed": {
+      "metadataId": "Metadata/Items/SoulCores/RuneOlrothsLegacyTheUnleashed",
+      "url": "https://poe2db.tw/us/Legacy_of_The_Unleashed",
+      "sha256": "5257b6b92f1ebd530819900e45324ba51c103bf0a503e0107f8b21220a1bb16c"
+    },
+    "Legacy_of_Wanderlust": {
+      "metadataId": "Metadata/Items/SoulCores/RuneOlrothsLegacyWanderlust",
+      "url": "https://poe2db.tw/us/Legacy_of_Wanderlust",
+      "sha256": "8162d613de96da5226db97dcdf44d2b464af5aff5177a00de6c62482b4e2436e"
+    },
+    "Legacy_of_Hoghunt": {
+      "metadataId": "Metadata/Items/SoulCores/RuneOlrothsLegacyHoghunt",
+      "url": "https://poe2db.tw/us/Legacy_of_Hoghunt",
+      "sha256": "b418431aef35733aed7ffdb2aa62a1ee3a2dbca5ea1560df8abe733ae4a48734"
+    },
+    "Legacy_of_Runeseekers_Call": {
+      "metadataId": "Metadata/Items/SoulCores/RuneOlrothsLegacyRuneseekersCall",
+      "url": "https://poe2db.tw/us/Legacy_of_Runeseekers_Call",
+      "sha256": "27f1844b792bc85e5d8fb096ce3c1376a20aab2630fd20366d08b59c96485b48"
+    },
+    "Legacy_of_The_Smiling_Knight": {
+      "metadataId": "Metadata/Items/SoulCores/RuneOlrothsLegacyTheSmilingKnight",
+      "url": "https://poe2db.tw/us/Legacy_of_The_Smiling_Knight",
+      "sha256": "e5770f84af0f3ef8e6e6bcb5e0bae3d335782fe6bc7ba021d86a8cd162351935"
+    },
+    "Legacy_of_Edyrns_Tusks": {
+      "metadataId": "Metadata/Items/SoulCores/RuneOlrothsLegacyEdyrnsTusks",
+      "url": "https://poe2db.tw/us/Legacy_of_Edyrns_Tusks",
+      "sha256": "fd58814aaf62aa09b298c58c74a623c688f475da6d25e41ee4ef44f6b80d54b5"
+    },
+    "Legacy_of_The_Blood_Thorn": {
+      "metadataId": "Metadata/Items/SoulCores/RuneOlrothsLegacyTheBloodThorn",
+      "url": "https://poe2db.tw/us/Legacy_of_The_Blood_Thorn",
+      "sha256": "3a5be4712f3fbe47a7218ef83f7720e8a322487bdc4030b934d8c415d0e77a4f"
+    },
+    "Legacy_of_Elevore": {
+      "metadataId": "Metadata/Items/SoulCores/RuneOlrothsLegacyElevore",
+      "url": "https://poe2db.tw/us/Legacy_of_Elevore",
+      "sha256": "0173dd711d02d1da42c5cb9acfa955a61f75f588b212d8c5fc2ecc4634810b13"
+    },
+    "Legacy_of_Spiteful_Floret": {
+      "metadataId": "Metadata/Items/SoulCores/RuneOlrothsLegacySpitefulFloret",
+      "url": "https://poe2db.tw/us/Legacy_of_Spiteful_Floret",
+      "sha256": "b651095d71e0019237b57ed305d8a766d0af2ba7ac49f0fa31b042c1182e3466"
+    },
+    "Thruds_Might": {
+      "metadataId": "Metadata/Items/SoulCores/RuneWarpingDestructionInfluence",
+      "url": "https://poe2db.tw/us/Thruds_Might",
+      "sha256": "e6f2cda7ac4d5000dc5d28516979e0edf80225f7dab65d6c7e29786166a6f697",
+      "verified": true,
+      "socketable": "Can roll Destruction modifiers",
+      "bonded": "+5% to all Elemental Resistances",
+      "profiles": {
+        "57": {
+          "baseIds": [
+            "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow1",
+            "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow10",
+            "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow11",
+            "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow12",
+            "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow13",
+            "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2",
+            "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Cruel",
+            "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Endgame",
+            "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow3Endgame",
+            "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow4",
+            "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5",
+            "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Cruel",
+            "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Endgame",
+            "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow6Endgame",
+            "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow7Endgame",
+            "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8",
+            "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8Cruel",
+            "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8Endgame",
+            "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow9Endgame"
+          ],
+          "weights": {
+            "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+            "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+          }
+        },
+        "47": {
+          "baseIds": [
+            "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand2",
+            "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand8"
+          ],
+          "weights": {
+            "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+            "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+          }
+        },
+        "45": {
+          "baseIds": [
+            "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand11",
+            "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand13",
+            "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand3",
+            "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand4",
+            "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand7"
+          ],
+          "weights": {
+            "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+            "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+          }
+        },
+        "48": {
+          "baseIds": [
+            "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand5"
+          ],
+          "weights": {
+            "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+            "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+          }
+        },
+        "49": {
+          "baseIds": [
+            "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand6"
+          ],
+          "weights": {
+            "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+            "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+          }
+        },
+        "46": {
+          "baseIds": [
+            "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand12"
+          ],
+          "weights": {
+            "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+            "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+          }
+        },
+        "58": {
+          "baseIds": [
+            "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow1",
+            "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow10Endgame",
+            "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow12",
+            "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow13",
+            "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow2Endgame",
+            "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3",
+            "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Cruel",
+            "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Endgame",
+            "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4",
+            "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Cruel",
+            "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Endgame",
+            "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow5Endgame",
+            "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow6",
+            "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow7Endgame",
+            "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8",
+            "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8Cruel",
+            "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8Endgame",
+            "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow9"
+          ],
+          "weights": {
+            "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+            "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+          }
+        },
+        "55": {
+          "baseIds": [
+            "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace1",
+            "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace10Endgame",
+            "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace11",
+            "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace12",
+            "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace13",
+            "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace3",
+            "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace3Cruel",
+            "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace3Endgame",
+            "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace4",
+            "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace5Endgame",
+            "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace6",
+            "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace6Cruel",
+            "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace6Endgame",
+            "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace7",
+            "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace7Cruel",
+            "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace7Endgame",
+            "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace8Endgame",
+            "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace9"
+          ],
+          "weights": {
+            "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+            "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+          }
+        },
+        "68": {
+          "baseIds": [
+            "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace1",
+            "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace10Endgame",
+            "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace11",
+            "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace12",
+            "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace13",
+            "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace4",
+            "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace5Endgame",
+            "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace6",
+            "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace6Cruel",
+            "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace6Endgame",
+            "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace7",
+            "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace7Cruel",
+            "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace7Endgame",
+            "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace8Endgame",
+            "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace9"
+          ],
+          "weights": {
+            "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+            "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+          }
+        },
+        "65": {
+          "baseIds": [
+            "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff1",
+            "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff10",
+            "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff10Endgame",
+            "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff11",
+            "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff12",
+            "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff13",
+            "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff3",
+            "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff3Cruel",
+            "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff3Endgame",
+            "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff4Endgame",
+            "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff5",
+            "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff5Cruel",
+            "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff5Endgame",
+            "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff6",
+            "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff7",
+            "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff7Cruel",
+            "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff7Endgame",
+            "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff8Endgame"
+          ],
+          "weights": {
+            "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+            "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+          }
+        },
+        "43": {
+          "baseIds": [
+            "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear10Endgame",
+            "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear5Endgame",
+            "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear8Endgame"
+          ],
+          "weights": {
+            "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+            "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+          }
+        },
+        "59": {
+          "baseIds": [
+            "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff12",
+            "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff13",
+            "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff14",
+            "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique1",
+            "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique3",
+            "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique4"
+          ],
+          "weights": {
+            "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+            "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+          }
+        },
+        "90": {
+          "baseIds": [
+            "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman1",
+            "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman10",
+            "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman10Endgame",
+            "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman12",
+            "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman2",
+            "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman2Endgame",
+            "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman5",
+            "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman5Endgame",
+            "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman7Endgame",
+            "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman8",
+            "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman8Cruel",
+            "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman8Endgame"
+          ],
+          "weights": {
+            "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+            "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+          }
+        },
+        "64": {
+          "baseIds": [
+            "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7"
+          ],
+          "weights": {
+            "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+            "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+          }
+        },
+        "54": {
+          "baseIds": [
+            "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword1",
+            "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword11",
+            "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12",
+            "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12Endgame",
+            "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword13",
+            "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword14",
+            "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword14Endgame",
+            "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword1Unique",
+            "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword2",
+            "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword4",
+            "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword4Endgame",
+            "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword6",
+            "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7",
+            "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7Endgame",
+            "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword8"
+          ],
+          "weights": {
+            "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+            "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+          }
+        },
+        "67": {
+          "baseIds": [
+            "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword1",
+            "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10",
+            "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10Endgame",
+            "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword11",
+            "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword13",
+            "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14",
+            "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14Endgame",
+            "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword15",
+            "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword15Endgame",
+            "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword16",
+            "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword2",
+            "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4",
+            "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4Endgame",
+            "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5",
+            "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5Endgame",
+            "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword6",
+            "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword6Endgame",
+            "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7",
+            "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7Endgame",
+            "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword8",
+            "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword9",
+            "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSwordUnique2"
+          ],
+          "weights": {
+            "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+            "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+          }
+        },
+        "51": {
+          "baseIds": [
+            "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger1",
+            "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10",
+            "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10Endgame",
+            "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger11",
+            "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger13",
+            "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3",
+            "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3Endgame",
+            "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger4",
+            "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5",
+            "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5Endgame",
+            "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6",
+            "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6Endgame",
+            "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7",
+            "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7Endgame",
+            "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8",
+            "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8Endgame",
+            "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger9",
+            "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger9Endgame",
+            "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDaggerUnique1"
+          ],
+          "weights": {
+            "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+            "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+          }
+        },
+        "107": {
+          "baseIds": [
+            "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap1",
+            "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap12",
+            "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap12Endgame",
+            "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap13",
+            "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap13Endgame",
+            "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap2",
+            "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap3",
+            "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap3Endgame",
+            "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap4",
+            "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap4Endgame",
+            "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap6",
+            "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap6Endgame",
+            "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap7",
+            "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap9",
+            "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap9Endgame"
+          ],
+          "weights": {
+            "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+            "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+            "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+          }
+        }
+      }
+    },
+    "Warding_Rune_of_Equinox": {
+      "metadataId": "Metadata/Items/SoulCores/RuneWardSpecial20",
+      "url": "https://poe2db.tw/us/Warding_Rune_of_Equinox",
+      "sha256": "95eb5d1aad3b62af7826138432914b0a08025bb64b9caceb55eee0f3f557ad1f",
+      "changes": {
+        "Wands": [
+          40,
+          60
+        ]
+      },
+      "verified": true
+    },
+    "Lesser_Body_Rune": {
+      "metadataId": "Metadata/Items/SoulCores/RuneLifeLesser",
+      "url": "https://poe2db.tw/us/Lesser_Body_Rune",
+      "sha256": "bb68c3cd71d38cc295941e4c8d9826bb2af653d5921b4880850aea6945306df4",
+      "socketable": "Leeches 5% of Physical Damage as Life",
+      "bonded": "5% increased maximum Life",
+      "changes": {
+        "Bows": [
+          3,
+          5
+        ]
+      },
+      "verified": true
+    },
+    "Body_Rune": {
+      "metadataId": "Metadata/Items/SoulCores/RuneLife",
+      "url": "https://poe2db.tw/us/Body_Rune",
+      "sha256": "ee5e02d09a25a0b6de93b62d7a18922cf707755fd18d69a0f8cc048a3bb449f8",
+      "socketable": "Leeches 6% of Physical Damage as Life",
+      "bonded": "5% increased maximum Life",
+      "changes": {
+        "Bows": [
+          4,
+          6
+        ],
+        "Wands": [
+          40,
+          45
+        ],
+        "Gloves": [
+          45,
+          60
+        ]
+      },
+      "verified": true
+    },
+    "Greater_Body_Rune": {
+      "metadataId": "Metadata/Items/SoulCores/RuneLifeGreater",
+      "url": "https://poe2db.tw/us/Greater_Body_Rune",
+      "sha256": "b43e65f9046c2a937d96c7b330372c2fb1d09953d4ee580dfdb2046faa8fd89b",
+      "socketable": "Leeches 7% of Physical Damage as Life",
+      "bonded": "5% increased maximum Life",
+      "changes": {
+        "Bows": [
+          5,
+          7
+        ],
+        "Wands": [
+          50,
+          60
+        ],
+        "Gloves": [
+          60,
+          75
+        ]
+      },
+      "verified": true
+    },
+    "Perfect_Body_Rune": {
+      "metadataId": "Metadata/Items/SoulCores/RuneLifePerfect",
+      "url": "https://poe2db.tw/us/Perfect_Body_Rune",
+      "sha256": "63daa42695df0d5716cf14314a8b0610deb09cc2844cb60a59b8d9e0d83c6523",
+      "socketable": "Leeches 8% of Physical Damage as Life",
+      "bonded": "5% increased maximum Life",
+      "changes": {
+        "Bows": [
+          6,
+          8
+        ],
+        "Wands": [
+          60,
+          75
+        ],
+        "Gloves": [
+          75,
+          90
+        ]
+      },
+      "verified": true
+    },
+    "Lesser_Glacial_Rune": {
+      "metadataId": "Metadata/Items/SoulCores/RuneColdLesser",
+      "url": "https://poe2db.tw/us/Lesser_Glacial_Rune",
+      "sha256": "bb1a842f3ae7daee5590877124feaab7725507413441be484ee574fe0d81b558",
+      "socketable": "Adds 3 to 5 Cold Damage",
+      "bonded": "30% increased Freeze Buildup",
+      "verified": true
+    },
+    "Glacial_Rune": {
+      "metadataId": "Metadata/Items/SoulCores/RuneCold",
+      "url": "https://poe2db.tw/us/Glacial_Rune",
+      "sha256": "e31719719e2bdc8a62ae0c742e1bfa175f8974f96b85c8822b7649d56a10c5df",
+      "socketable": "Adds 6 to 10 Cold Damage",
+      "bonded": "30% increased Freeze Buildup",
+      "verified": true
+    },
+    "Greater_Glacial_Rune": {
+      "metadataId": "Metadata/Items/SoulCores/RuneColdGreater",
+      "url": "https://poe2db.tw/us/Greater_Glacial_Rune",
+      "sha256": "51509e251631d66f49cf08cc0f40672893187694c75aee543617e6516e03f730",
+      "socketable": "Adds 9 to 15 Cold Damage",
+      "bonded": "30% increased Freeze Buildup",
+      "verified": true
+    },
+    "Perfect_Glacial_Rune": {
+      "metadataId": "Metadata/Items/SoulCores/RuneColdPerfect",
+      "url": "https://poe2db.tw/us/Perfect_Glacial_Rune",
+      "sha256": "ac039612435876b898d52fe0f9ad8b930de2e615d9ba9c46a77bbc4b32eb7f75",
+      "socketable": "Adds 16 to 20 Cold Damage",
+      "bonded": "30% increased Freeze Buildup",
+      "verified": true
+    },
+    "Lesser_Iron_Rune": {
+      "metadataId": "Metadata/Items/SoulCores/RuneEnhanceLesser",
+      "url": "https://poe2db.tw/us/Lesser_Iron_Rune",
+      "sha256": "d9e006bb22b7caab2333522b4af9deddea487b3370973f31c7e2225cd1a79e10",
+      "bondedFrom": {
+        "Wands": {
+          "id": "Stone_Rune",
+          "previous": 30,
+          "current": 15
+        }
+      },
+      "socketable": "14% increased Physical Damage",
+      "bonded": "20% increased effect of Fully Broken Armour",
+      "changes": {
+        "Wands": [
+          20,
+          25
+        ]
+      },
+      "verified": true
+    },
+    "Iron_Rune": {
+      "metadataId": "Metadata/Items/SoulCores/RuneEnhance",
+      "url": "https://poe2db.tw/us/Iron_Rune",
+      "sha256": "91a1ebff2ec75fa376e749de18a0ecb908f846939812ff409f8a2820bf2cd8fc",
+      "bondedFrom": {
+        "Wands": {
+          "id": "Stone_Rune",
+          "previous": 30,
+          "current": 15
+        }
+      },
+      "socketable": "16% increased Physical Damage",
+      "bonded": "20% increased effect of Fully Broken Armour",
+      "changes": {
+        "Wands": [
+          25,
+          40
+        ]
+      },
+      "verified": true
+    },
+    "Greater_Iron_Rune": {
+      "metadataId": "Metadata/Items/SoulCores/RuneEnhanceGreater",
+      "url": "https://poe2db.tw/us/Greater_Iron_Rune",
+      "sha256": "824bbf692058b3d35479ece753f8cd3364f1905f26932acc2f4afe11c11ed13a",
+      "bondedFrom": {
+        "Wands": {
+          "id": "Stone_Rune",
+          "previous": 30,
+          "current": 15
+        }
+      },
+      "socketable": "18% increased Physical Damage",
+      "bonded": "20% increased effect of Fully Broken Armour",
+      "changes": {
+        "Wands": [
+          30,
+          50
+        ]
+      },
+      "verified": true
+    },
+    "Perfect_Iron_Rune": {
+      "metadataId": "Metadata/Items/SoulCores/RuneEnhancePerfect",
+      "url": "https://poe2db.tw/us/Perfect_Iron_Rune",
+      "sha256": "c94120a40c8cf513bc2d6e63ddd9d2c24bbbfe73458a5d6eb1cc565717217ae9",
+      "bondedFrom": {
+        "Wands": {
+          "id": "Stone_Rune",
+          "previous": 30,
+          "current": 15
+        }
+      },
+      "socketable": "20% increased Physical Damage",
+      "bonded": "20% increased effect of Fully Broken Armour",
+      "changes": {
+        "Wands": [
+          35,
+          60
+        ]
+      },
+      "verified": true
+    },
+    "Lesser_Mind_Rune": {
+      "metadataId": "Metadata/Items/SoulCores/RuneManaLesser",
+      "url": "https://poe2db.tw/us/Lesser_Mind_Rune",
+      "sha256": "924045d0a440fc53b8c24d97823dc454f750051facd9d1200a0cd9607851b831",
+      "socketable": "Leeches 5% of Physical Damage as Mana",
+      "bonded": "5% increased maximum Mana",
+      "changes": {
+        "Bows": [
+          2,
+          5
+        ]
+      },
+      "verified": true
+    },
+    "Mind_Rune": {
+      "metadataId": "Metadata/Items/SoulCores/RuneMana",
+      "url": "https://poe2db.tw/us/Mind_Rune",
+      "sha256": "abb5b7583d6b1d89cd5f75e555db3cb8c6564d8913f3947df4c9f46ed30c44cb",
+      "socketable": "Leeches 6% of Physical Damage as Mana",
+      "bonded": "5% increased maximum Mana",
+      "changes": {
+        "Bows": [
+          3,
+          6
+        ]
+      },
+      "verified": true
+    },
+    "Greater_Mind_Rune": {
+      "metadataId": "Metadata/Items/SoulCores/RuneManaGreater",
+      "url": "https://poe2db.tw/us/Greater_Mind_Rune",
+      "sha256": "f821a636a9604954566b97ed68407f65313908df19cf39dacf27631e4efeedd4",
+      "socketable": "Leeches 7% of Physical Damage as Mana",
+      "bonded": "5% increased maximum Mana",
+      "changes": {
+        "Bows": [
+          4,
+          7
+        ]
+      },
+      "verified": true
+    },
+    "Perfect_Mind_Rune": {
+      "metadataId": "Metadata/Items/SoulCores/RuneManaPerfect",
+      "url": "https://poe2db.tw/us/Perfect_Mind_Rune",
+      "sha256": "435277401efc56f4aa141871d0fee65ab353305b4a9c2667cc1032ae90174909",
+      "socketable": "Leeches 8% of Physical Damage as Mana",
+      "bonded": "5% increased maximum Mana",
+      "changes": {
+        "Bows": [
+          5,
+          8
+        ]
+      },
+      "verified": true
+    },
+    "Lesser_Stone_Rune": {
+      "metadataId": "Metadata/Items/SoulCores/RuneStunLesser",
+      "url": "https://poe2db.tw/us/Lesser_Stone_Rune",
+      "sha256": "db3d95235cc2dd2d2b712c6822cb1bda00e05f3eb425d26d9f404d80c4a85c50",
+      "verifiedGroups": [
+        "Bows"
+      ],
+      "socketable": "Causes 20% increased Stun Buildup",
+      "bonded": "40% increased Damage against Immobilised Enemies",
+      "verified": true
+    },
+    "Stone_Rune": {
+      "metadataId": "Metadata/Items/SoulCores/RuneStun",
+      "url": "https://poe2db.tw/us/Stone_Rune",
+      "sha256": "95479954bbd8988c98f41c9ce6b11e5f5b3167cf6b80c07e651c96b8ee7eca78",
+      "verifiedGroups": [
+        "Bows"
+      ],
+      "socketable": "Causes 30% increased Stun Buildup",
+      "bonded": "40% increased Damage against Immobilised Enemies",
+      "verified": true
+    },
+    "Greater_Stone_Rune": {
+      "metadataId": "Metadata/Items/SoulCores/RuneStunGreater",
+      "url": "https://poe2db.tw/us/Greater_Stone_Rune",
+      "sha256": "31a159ebb7f1c8487c78f6239a9a83824a3b8d308e75c868af3536bece2da827",
+      "verifiedGroups": [
+        "Bows"
+      ],
+      "socketable": "Causes 40% increased Stun Buildup",
+      "bonded": "40% increased Damage against Immobilised Enemies",
+      "verified": true
+    },
+    "Perfect_Stone_Rune": {
+      "metadataId": "Metadata/Items/SoulCores/RuneStunPerfect",
+      "url": "https://poe2db.tw/us/Perfect_Stone_Rune",
+      "sha256": "3b939c967b7071a00a7d7447065556c8d164e8afab28508b7240afddadcf61e2",
+      "verifiedGroups": [
+        "Bows"
+      ],
+      "socketable": "Causes 50% increased Stun Buildup",
+      "bonded": "40% increased Damage against Immobilised Enemies",
+      "verified": true
+    },
+    "Lesser_Storm_Rune": {
+      "metadataId": "Metadata/Items/SoulCores/RuneLightningLesser",
+      "url": "https://poe2db.tw/us/Lesser_Storm_Rune",
+      "sha256": "469e655c737ce4494b0e7be202800d7a770d076b94eb34222285c7e28c56bed8",
+      "socketable": "Adds 1 to 10 Lightning Damage",
+      "bonded": "30% increased Magnitude of Shock you inflict",
+      "verified": true
+    },
+    "Storm_Rune": {
+      "metadataId": "Metadata/Items/SoulCores/RuneLightning",
+      "url": "https://poe2db.tw/us/Storm_Rune",
+      "sha256": "abd6be0d62b300ebb7cb25a0d24d3744cf32c115a480a4abc31142d0e948af47",
+      "socketable": "Adds 1 to 20 Lightning Damage",
+      "bonded": "30% increased Magnitude of Shock you inflict",
+      "verified": true
+    },
+    "Greater_Storm_Rune": {
+      "metadataId": "Metadata/Items/SoulCores/RuneLightningGreater",
+      "url": "https://poe2db.tw/us/Greater_Storm_Rune",
+      "sha256": "0fbbf2018080c72349c347da086a8ace159b6b26149ca3b60d66a6f82ddb97a1",
+      "socketable": "Adds 1 to 30 Lightning Damage",
+      "bonded": "30% increased Magnitude of Shock you inflict",
+      "verified": true
+    },
+    "Perfect_Storm_Rune": {
+      "metadataId": "Metadata/Items/SoulCores/RuneLightningPerfect",
+      "url": "https://poe2db.tw/us/Perfect_Storm_Rune",
+      "sha256": "f91ab1d391e2fad93af60d33aa338c1969188624371be4ebf3161c701f9cafe5",
+      "socketable": "Adds 1 to 40 Lightning Damage",
+      "bonded": "30% increased Magnitude of Shock you inflict",
+      "verified": true
+    },
+    "Saqawals_Rune_of_the_Sky": {
+      "metadataId": "Metadata/Items/SoulCores/RuneSpecial6",
+      "url": "https://poe2db.tw/us/Saqawals_Rune_of_the_Sky",
+      "sha256": "0351f025f0a216322341924742f27d6384800d840f180908d2d7f7a8f1b4767d",
+      "socketable": "Gain 5% of Damage as Extra Damage of all Elements",
+      "bonded": "8% chance to gain an additional random Charge when you gain a Charge",
+      "changes": {
+        "Wands": [
+          5,
+          7
+        ]
+      },
+      "verified": true
+    },
+    "Fox_Idol": {
+      "metadataId": "Metadata/Items/SoulCores/TalismanFox",
+      "url": "https://poe2db.tw/us/Fox_Idol",
+      "sha256": "67d05e4889aafe2468fab8bf246fb9293a5e7b72047dc662cfc8f0ccfac2d55c"
+    },
+    "Idol_of_Thruldana": {
+      "metadataId": "Metadata/Items/SoulCores/TalismanSpecial2",
+      "url": "https://poe2db.tw/us/Idol_of_Thruldana",
+      "sha256": "13e1a24c45c872208375764a242e5c6ac58e54672152ba562d669042cccc1e14"
+    },
+    "Idol_of_Maxarius": {
+      "metadataId": "Metadata/Items/SoulCores/TalismanSpecial6",
+      "url": "https://poe2db.tw/us/Idol_of_Maxarius",
+      "sha256": "ca19244decbc8d062cfd0b01e43f05d398f48249993e3a1a1b38c0b9eb645d0e"
+    },
+    "Soul_Core_of_Vizoma": {
+      "metadataId": "Metadata/Items/SoulCores/SoulCoreVision",
+      "url": "https://poe2db.tw/us/Soul_Core_of_Vizoma",
+      "sha256": "fc14f9f0642992f967c4c65d0bf8c26597793dc145f749031e2338177f2e9ee5",
+      "socketable": "+150 to Accuracy Rating",
+      "changes": {
+        "Wands": [
+          30,
+          20
+        ]
+      },
+      "verified": true
+    }
+  }
 }

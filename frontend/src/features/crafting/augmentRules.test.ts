@@ -152,3 +152,26 @@ it('activates declared simulator weights through equipped Runes and retains stat
     ),
   ).toBe(true)
 })
+
+it('uses the published destruction weights only when the pool is active', () => {
+  const definitions = Object.fromEntries(
+    rules.modifiers.map((d) => [d.id, d as Definition]),
+  )
+  for (const [baseItemId, weights] of Object.entries(rules.verifiedWeights)) {
+    const state = { ...item('Bows', ['Thruds_Might']), baseItemId }
+    const on = effectiveDefinitions(state, definitions)
+    const off = effectiveDefinitions(
+      { ...state, installedAugments: [] },
+      definitions,
+    )
+    expect(Object.keys(weights).length).toBeGreaterThanOrEqual(8)
+    for (const [id, weight] of Object.entries(weights)) {
+      expect(on[id]!.weight).toBe(weight)
+      expect(off[id]!.weight).toBe(0)
+    }
+    expect(
+      on['augment:destruction:DestructionInfluenceElementalModifierEffect']!
+        .weight,
+    ).toBe(250)
+  }
+})

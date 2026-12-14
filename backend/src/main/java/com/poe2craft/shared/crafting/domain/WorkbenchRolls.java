@@ -63,7 +63,13 @@ final class WorkbenchRolls {
 
   void recordSelectionAssumptions(
       List<ModifierDefinition> candidates, List<Assumption> assumptions) {
-    var temporary = candidates.stream().filter(d -> d.tags().contains("augment_pool")).toList();
+    var temporary =
+        candidates.stream()
+            .filter(
+                d ->
+                    d.tags().contains("augment_pool")
+                        && !AugmentCraftingRules.verifiedWeight(catalog.base().id(), d.id()))
+            .toList();
     if (!temporary.isEmpty()) {
       var policy = AugmentCraftingRules.poolWeightPolicy();
       assumptions.add(

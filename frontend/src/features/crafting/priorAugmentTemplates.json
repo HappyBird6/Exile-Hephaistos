@@ -1,0 +1,5548 @@
+{
+  "Warding_Rune_of_Equinox": {
+    "ordinary": [
+      {
+        "classes": [
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% less Mana Regeneration Rate, Mana Recovery from Regeneration is also applied to Runic Ward",
+              "values": [
+                "40"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "마나 재생 속도 {v0}% 감폭, 재생으로 인한 마나 회복이 룬 수호에도 적용됨",
+              "values": [
+                "40"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "魔力回复速度总降 {v0}%, 魔力回复同样作用于符文结界",
+              "values": [
+                "40"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}%更少魔力回復率, 來自回復的魔力恢復也會套用於符文保護",
+              "values": [
+                "40"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "マナ自動回復レートが{v0}%低下する, 自動回復によるマナ回復はルーンワードにも適用される",
+              "values": [
+                "40"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0}% menos de velocidad de regeneración de maná, La recuperación de maná de la regeneración también se aplica a la barrera rúnica",
+              "values": [
+                "40"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "На {v0}% меньше скорости регенерации маны, Восстановление маны от регенерации также применяется к руническому барьеру",
+              "values": [
+                "40"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "ลดความเร็วในการ ฟื้นฟูมานา อีก {v0}%, การเติมมานา จากการฟื้นฟู ส่งผลต่อ วอร์ดอักขระ เช่นกัน",
+              "values": [
+                "40"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "bonded": [
+      {
+        "classes": [
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% increased Runic Ward Regeneration Rate if you've dealt a Critical Hit Recently",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "최근 4초 이내 치명타 명중 시 룬 수호 재생 속도 {v0}% 증가",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "若你近期内造成过暴击，则符文结界回复速度提高 {v0}%",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "若你近期有造成暴擊，增加{v0}%符文保護回復率",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "直近クリティカルヒットを与えていればルーンワード自動回復レートが{v0}%増加する",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Velocidad de regeneración de la barrera rúnica aumentada un {v0}% si has infligido un impacto crítico recientemente",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% повышение скорости регенерации рунического барьера, если недавно вы наносили критический удар",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เพิ่มความเร็วในการ ฟื้นฟูวอร์ดอักขระ {v0}% หากคุณปะทะคริติคอลมาเร็วๆ นี้",
+              "values": [
+                "20"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "Lesser_Body_Rune": {
+    "ordinary": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "Leeches {v0}% of Physical Damage as Life",
+              "values": [
+                "3"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "물리 공격 피해의 {v0}%를 생명력으로 흡수",
+              "values": [
+                "3"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "物理伤害的 {v0}% 转化为生命偷取",
+              "values": [
+                "3"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "以{v0}%物理傷害偷取生命",
+              "values": [
+                "3"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "物理ダメージの{v0}%をライフとしてリーチする",
+              "values": [
+                "3"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "El {v0}% del daño físico se absorbe como vida",
+              "values": [
+                "3"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% физического урона от атак похищается в виде здоровья",
+              "values": [
+                "3"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "ดูดพลังชีวิต {v0}% จากความเสียหาย กายภาพ",
+              "values": [
+                "3"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0} to maximum Energy Shield",
+              "values": [
+                "+30"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "에너지 보호막 최대치 {v0}",
+              "values": [
+                "+30"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 能量护盾上限",
+              "values": [
+                "+30"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}最大能量護盾",
+              "values": [
+                "+30"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大エナジーシールド {v0}",
+              "values": [
+                "+30"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} al escudo de energía máximo",
+              "values": [
+                "+30"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0} к максимуму энергетического щита",
+              "values": [
+                "+30"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "โล่พลังงานสูงสุด {v0}",
+              "values": [
+                "+30"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0} to maximum Life",
+              "values": [
+                "+30"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "생명력 최대치 {v0}",
+              "values": [
+                "+30"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 生命上限",
+              "values": [
+                "+30"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}最大生命",
+              "values": [
+                "+30"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大ライフ {v0}",
+              "values": [
+                "+30"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} a la vida máxima",
+              "values": [
+                "+30"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0} к максимуму здоровья",
+              "values": [
+                "+30"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "พลังชีวิตสูงสุด {v0}",
+              "values": [
+                "+30"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "bonded": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans",
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% increased maximum Life",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "최대 생명력 {v0}% 증가",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "生命上限提高 {v0}%",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "增加{v0}%最大生命",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大ライフが{v0}%増加する",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Vida máxima aumentada un {v0}%",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% увеличение максимума здоровья",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เพิ่มพลังชีวิตสูงสุด {v0}%",
+              "values": [
+                "5"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0} to maximum Life, {v1} to maximum Mana",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "생명력 최대치 {v0}, 마나 최대치 {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 生命上限, {v1} 魔力上限",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}最大生命, {v1}最大魔力",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大ライフ {v0}, 最大マナ {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} a la vida máxima, {v1} al maná máximo",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0} к максимуму здоровья, {v1} к максимуму маны",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "พลังชีวิตสูงสุด {v0}, มานาสูงสุด {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "Body_Rune": {
+    "ordinary": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "Leeches {v0}% of Physical Damage as Life",
+              "values": [
+                "4"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "물리 공격 피해의 {v0}%를 생명력으로 흡수",
+              "values": [
+                "4"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "物理伤害的 {v0}% 转化为生命偷取",
+              "values": [
+                "4"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "以{v0}%物理傷害偷取生命",
+              "values": [
+                "4"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "物理ダメージの{v0}%をライフとしてリーチする",
+              "values": [
+                "4"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "El {v0}% del daño físico se absorbe como vida",
+              "values": [
+                "4"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% физического урона от атак похищается в виде здоровья",
+              "values": [
+                "4"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "ดูดพลังชีวิต {v0}% จากความเสียหาย กายภาพ",
+              "values": [
+                "4"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0} to maximum Energy Shield",
+              "values": [
+                "+40"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "에너지 보호막 최대치 {v0}",
+              "values": [
+                "+40"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 能量护盾上限",
+              "values": [
+                "+40"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}最大能量護盾",
+              "values": [
+                "+40"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大エナジーシールド {v0}",
+              "values": [
+                "+40"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} al escudo de energía máximo",
+              "values": [
+                "+40"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0} к максимуму энергетического щита",
+              "values": [
+                "+40"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "โล่พลังงานสูงสุด {v0}",
+              "values": [
+                "+40"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0} to maximum Life",
+              "values": [
+                "+45"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "생명력 최대치 {v0}",
+              "values": [
+                "+45"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 生命上限",
+              "values": [
+                "+45"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}最大生命",
+              "values": [
+                "+45"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大ライフ {v0}",
+              "values": [
+                "+45"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} a la vida máxima",
+              "values": [
+                "+45"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0} к максимуму здоровья",
+              "values": [
+                "+45"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "พลังชีวิตสูงสุด {v0}",
+              "values": [
+                "+45"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "bonded": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans",
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% increased maximum Life",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "최대 생명력 {v0}% 증가",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "生命上限提高 {v0}%",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "增加{v0}%最大生命",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大ライフが{v0}%増加する",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Vida máxima aumentada un {v0}%",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% увеличение максимума здоровья",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เพิ่มพลังชีวิตสูงสุด {v0}%",
+              "values": [
+                "5"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0} to maximum Life, {v1} to maximum Mana",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "생명력 최대치 {v0}, 마나 최대치 {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 生命上限, {v1} 魔力上限",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}最大生命, {v1}最大魔力",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大ライフ {v0}, 最大マナ {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} a la vida máxima, {v1} al maná máximo",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0} к максимуму здоровья, {v1} к максимуму маны",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "พลังชีวิตสูงสุด {v0}, มานาสูงสุด {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "Greater_Body_Rune": {
+    "ordinary": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "Leeches {v0}% of Physical Damage as Life",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "물리 공격 피해의 {v0}%를 생명력으로 흡수",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "物理伤害的 {v0}% 转化为生命偷取",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "以{v0}%物理傷害偷取生命",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "物理ダメージの{v0}%をライフとしてリーチする",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "El {v0}% del daño físico se absorbe como vida",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% физического урона от атак похищается в виде здоровья",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "ดูดพลังชีวิต {v0}% จากความเสียหาย กายภาพ",
+              "values": [
+                "5"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0} to maximum Energy Shield",
+              "values": [
+                "+50"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "에너지 보호막 최대치 {v0}",
+              "values": [
+                "+50"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 能量护盾上限",
+              "values": [
+                "+50"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}最大能量護盾",
+              "values": [
+                "+50"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大エナジーシールド {v0}",
+              "values": [
+                "+50"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} al escudo de energía máximo",
+              "values": [
+                "+50"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0} к максимуму энергетического щита",
+              "values": [
+                "+50"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "โล่พลังงานสูงสุด {v0}",
+              "values": [
+                "+50"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0} to maximum Life",
+              "values": [
+                "+60"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "생명력 최대치 {v0}",
+              "values": [
+                "+60"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 生命上限",
+              "values": [
+                "+60"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}最大生命",
+              "values": [
+                "+60"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大ライフ {v0}",
+              "values": [
+                "+60"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} a la vida máxima",
+              "values": [
+                "+60"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0} к максимуму здоровья",
+              "values": [
+                "+60"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "พลังชีวิตสูงสุด {v0}",
+              "values": [
+                "+60"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "bonded": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans",
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% increased maximum Life",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "최대 생명력 {v0}% 증가",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "生命上限提高 {v0}%",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "增加{v0}%最大生命",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大ライフが{v0}%増加する",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Vida máxima aumentada un {v0}%",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% увеличение максимума здоровья",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เพิ่มพลังชีวิตสูงสุด {v0}%",
+              "values": [
+                "5"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0} to maximum Life, {v1} to maximum Mana",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "생명력 최대치 {v0}, 마나 최대치 {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 生命上限, {v1} 魔力上限",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}最大生命, {v1}最大魔力",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大ライフ {v0}, 最大マナ {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} a la vida máxima, {v1} al maná máximo",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0} к максимуму здоровья, {v1} к максимуму маны",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "พลังชีวิตสูงสุด {v0}, มานาสูงสุด {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "Perfect_Body_Rune": {
+    "ordinary": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "Leeches {v0}% of Physical Damage as Life",
+              "values": [
+                "6"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "물리 공격 피해의 {v0}%를 생명력으로 흡수",
+              "values": [
+                "6"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "物理伤害的 {v0}% 转化为生命偷取",
+              "values": [
+                "6"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "以{v0}%物理傷害偷取生命",
+              "values": [
+                "6"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "物理ダメージの{v0}%をライフとしてリーチする",
+              "values": [
+                "6"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "El {v0}% del daño físico se absorbe como vida",
+              "values": [
+                "6"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% физического урона от атак похищается в виде здоровья",
+              "values": [
+                "6"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "ดูดพลังชีวิต {v0}% จากความเสียหาย กายภาพ",
+              "values": [
+                "6"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0} to maximum Energy Shield",
+              "values": [
+                "+60"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "에너지 보호막 최대치 {v0}",
+              "values": [
+                "+60"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 能量护盾上限",
+              "values": [
+                "+60"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}最大能量護盾",
+              "values": [
+                "+60"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大エナジーシールド {v0}",
+              "values": [
+                "+60"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} al escudo de energía máximo",
+              "values": [
+                "+60"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0} к максимуму энергетического щита",
+              "values": [
+                "+60"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "โล่พลังงานสูงสุด {v0}",
+              "values": [
+                "+60"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0} to maximum Life",
+              "values": [
+                "+75"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "생명력 최대치 {v0}",
+              "values": [
+                "+75"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 生命上限",
+              "values": [
+                "+75"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}最大生命",
+              "values": [
+                "+75"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大ライフ {v0}",
+              "values": [
+                "+75"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} a la vida máxima",
+              "values": [
+                "+75"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0} к максимуму здоровья",
+              "values": [
+                "+75"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "พลังชีวิตสูงสุด {v0}",
+              "values": [
+                "+75"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "bonded": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans",
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% increased maximum Life",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "최대 생명력 {v0}% 증가",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "生命上限提高 {v0}%",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "增加{v0}%最大生命",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大ライフが{v0}%増加する",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Vida máxima aumentada un {v0}%",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% увеличение максимума здоровья",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เพิ่มพลังชีวิตสูงสุด {v0}%",
+              "values": [
+                "5"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0} to maximum Life, {v1} to maximum Mana",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "생명력 최대치 {v0}, 마나 최대치 {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 生命上限, {v1} 魔力上限",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}最大生命, {v1}最大魔力",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大ライフ {v0}, 最大マナ {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} a la vida máxima, {v1} al maná máximo",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0} к максимуму здоровья, {v1} к максимуму маны",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "พลังชีวิตสูงสุด {v0}, มานาสูงสุด {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "Lesser_Iron_Rune": {
+    "ordinary": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% increased Physical Damage",
+              "values": [
+                "14"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "물리 피해 {v0}% 증가",
+              "values": [
+                "14"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "物理伤害提高 {v0}%",
+              "values": [
+                "14"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "增加{v0}%物理傷害",
+              "values": [
+                "14"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "物理ダメージが{v0}%増加する",
+              "values": [
+                "14"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Daño físico aumentado un {v0}%",
+              "values": [
+                "14"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% увеличение физического урона",
+              "values": [
+                "14"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เพิ่มความเสียหาย กายภาพ {v0}%",
+              "values": [
+                "14"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% increased Spell Damage",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "주문 피해 {v0}% 증가",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "法术伤害提高 {v0}%",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "增加{v0}%法術傷害",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "スペルダメージが{v0}%増加する",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Daño de hechizos aumentado un {v0}%",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% увеличение урона от чар",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เพิ่มความเสียหาย เวท {v0}%",
+              "values": [
+                "20"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% increased Armour, Evasion and Energy Shield",
+              "values": [
+                "14"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "방어도, 회피, 에너지 보호막 {v0}% 증가",
+              "values": [
+                "14"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "护甲、闪避和能量护盾提高 {v0}%",
+              "values": [
+                "14"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "增加{v0}%護甲值、閃避和能量護盾",
+              "values": [
+                "14"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "アーマー、回避力およびエナジーシールドが{v0}%増加する",
+              "values": [
+                "14"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Armadura, evasión y escudo de energía aumentados un {v0}%",
+              "values": [
+                "14"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% повышение брони, уклонения и энергетического щита",
+              "values": [
+                "14"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เพิ่มค่าเกราะ, การหลบหลีก, โล่พลังงาน {v0}%",
+              "values": [
+                "14"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "bonded": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% increased effect of Fully Broken Armour",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "완전히 파괴된 방어구의 효과 {v0}% 증가",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "护甲完全破损效果提高 {v0}%",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "增加{v0}%完全破甲的效果",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "完全アーマー破壊の効果が{v0}%増加する",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Efecto de la armadura completamente rota aumentado un {v0}%",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% усиление эффекта полностью разрушенной брони",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เพิ่มผลของ เกราะหักโดยสมบูรณ์ {v0}%",
+              "values": [
+                "20"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "Break Armour on Critical Hit with Spells equal to {v0}% of Physical Damage dealt",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "주문 치명타 명중 시 준 물리 피해의 {v0}%와 동일한 방어구 파괴",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "法术暴击会粉碎护甲，相当于造成物理伤害的 {v0}%",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "法術暴擊時，破壞等同於{v0}%造成的物理傷害的護甲",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "スペルによるクリティカルヒット時に与えた物理ダメージの{v0}%と同量のアーマーをアーマー破壊する",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Rompes una cantidad de armadura equivalente al {v0}% del daño físico infligido al asestar un impacto crítico con hechizos",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "Разрушает броню при нанесении критического удара чарами в размере {v0}% от нанесенного физического урона",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "หักเกราะ เมื่อปะทะคริติคอลด้วย เวท เท่ากับ {v0}% ของความเสียหาย กายภาพ ที่สร้าง",
+              "values": [
+                "12"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0} to maximum Life, {v1} to maximum Mana",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "생명력 최대치 {v0}, 마나 최대치 {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 生命上限, {v1} 魔力上限",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}最大生命, {v1}最大魔力",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大ライフ {v0}, 最大マナ {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} a la vida máxima, {v1} al maná máximo",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0} к максимуму здоровья, {v1} к максимуму маны",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "พลังชีวิตสูงสุด {v0}, มานาสูงสุด {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "Iron_Rune": {
+    "ordinary": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% increased Physical Damage",
+              "values": [
+                "16"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "물리 피해 {v0}% 증가",
+              "values": [
+                "16"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "物理伤害提高 {v0}%",
+              "values": [
+                "16"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "增加{v0}%物理傷害",
+              "values": [
+                "16"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "物理ダメージが{v0}%増加する",
+              "values": [
+                "16"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Daño físico aumentado un {v0}%",
+              "values": [
+                "16"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% увеличение физического урона",
+              "values": [
+                "16"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เพิ่มความเสียหาย กายภาพ {v0}%",
+              "values": [
+                "16"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% increased Spell Damage",
+              "values": [
+                "25"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "주문 피해 {v0}% 증가",
+              "values": [
+                "25"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "法术伤害提高 {v0}%",
+              "values": [
+                "25"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "增加{v0}%法術傷害",
+              "values": [
+                "25"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "スペルダメージが{v0}%増加する",
+              "values": [
+                "25"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Daño de hechizos aumentado un {v0}%",
+              "values": [
+                "25"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% увеличение урона от чар",
+              "values": [
+                "25"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เพิ่มความเสียหาย เวท {v0}%",
+              "values": [
+                "25"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% increased Armour, Evasion and Energy Shield",
+              "values": [
+                "16"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "방어도, 회피, 에너지 보호막 {v0}% 증가",
+              "values": [
+                "16"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "护甲、闪避和能量护盾提高 {v0}%",
+              "values": [
+                "16"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "增加{v0}%護甲值、閃避和能量護盾",
+              "values": [
+                "16"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "アーマー、回避力およびエナジーシールドが{v0}%増加する",
+              "values": [
+                "16"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Armadura, evasión y escudo de energía aumentados un {v0}%",
+              "values": [
+                "16"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% повышение брони, уклонения и энергетического щита",
+              "values": [
+                "16"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เพิ่มค่าเกราะ, การหลบหลีก, โล่พลังงาน {v0}%",
+              "values": [
+                "16"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "bonded": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% increased effect of Fully Broken Armour",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "완전히 파괴된 방어구의 효과 {v0}% 증가",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "护甲完全破损效果提高 {v0}%",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "增加{v0}%完全破甲的效果",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "完全アーマー破壊の効果が{v0}%増加する",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Efecto de la armadura completamente rota aumentado un {v0}%",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% усиление эффекта полностью разрушенной брони",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เพิ่มผลของ เกราะหักโดยสมบูรณ์ {v0}%",
+              "values": [
+                "20"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "Break Armour on Critical Hit with Spells equal to {v0}% of Physical Damage dealt",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "주문 치명타 명중 시 준 물리 피해의 {v0}%와 동일한 방어구 파괴",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "法术暴击会粉碎护甲，相当于造成物理伤害的 {v0}%",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "法術暴擊時，破壞等同於{v0}%造成的物理傷害的護甲",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "スペルによるクリティカルヒット時に与えた物理ダメージの{v0}%と同量のアーマーをアーマー破壊する",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Rompes una cantidad de armadura equivalente al {v0}% del daño físico infligido al asestar un impacto crítico con hechizos",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "Разрушает броню при нанесении критического удара чарами в размере {v0}% от нанесенного физического урона",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "หักเกราะ เมื่อปะทะคริติคอลด้วย เวท เท่ากับ {v0}% ของความเสียหาย กายภาพ ที่สร้าง",
+              "values": [
+                "12"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0} to maximum Life, {v1} to maximum Mana",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "생명력 최대치 {v0}, 마나 최대치 {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 生命上限, {v1} 魔力上限",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}最大生命, {v1}最大魔力",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大ライフ {v0}, 最大マナ {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} a la vida máxima, {v1} al maná máximo",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0} к максимуму здоровья, {v1} к максимуму маны",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "พลังชีวิตสูงสุด {v0}, มานาสูงสุด {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "Greater_Iron_Rune": {
+    "ordinary": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% increased Physical Damage",
+              "values": [
+                "18"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "물리 피해 {v0}% 증가",
+              "values": [
+                "18"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "物理伤害提高 {v0}%",
+              "values": [
+                "18"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "增加{v0}%物理傷害",
+              "values": [
+                "18"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "物理ダメージが{v0}%増加する",
+              "values": [
+                "18"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Daño físico aumentado un {v0}%",
+              "values": [
+                "18"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% увеличение физического урона",
+              "values": [
+                "18"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เพิ่มความเสียหาย กายภาพ {v0}%",
+              "values": [
+                "18"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% increased Spell Damage",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "주문 피해 {v0}% 증가",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "法术伤害提高 {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "增加{v0}%法術傷害",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "スペルダメージが{v0}%増加する",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Daño de hechizos aumentado un {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% увеличение урона от чар",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เพิ่มความเสียหาย เวท {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% increased Armour, Evasion and Energy Shield",
+              "values": [
+                "18"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "방어도, 회피, 에너지 보호막 {v0}% 증가",
+              "values": [
+                "18"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "护甲、闪避和能量护盾提高 {v0}%",
+              "values": [
+                "18"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "增加{v0}%護甲值、閃避和能量護盾",
+              "values": [
+                "18"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "アーマー、回避力およびエナジーシールドが{v0}%増加する",
+              "values": [
+                "18"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Armadura, evasión y escudo de energía aumentados un {v0}%",
+              "values": [
+                "18"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% повышение брони, уклонения и энергетического щита",
+              "values": [
+                "18"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เพิ่มค่าเกราะ, การหลบหลีก, โล่พลังงาน {v0}%",
+              "values": [
+                "18"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "bonded": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% increased effect of Fully Broken Armour",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "완전히 파괴된 방어구의 효과 {v0}% 증가",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "护甲完全破损效果提高 {v0}%",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "增加{v0}%完全破甲的效果",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "完全アーマー破壊の効果が{v0}%増加する",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Efecto de la armadura completamente rota aumentado un {v0}%",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% усиление эффекта полностью разрушенной брони",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เพิ่มผลของ เกราะหักโดยสมบูรณ์ {v0}%",
+              "values": [
+                "20"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "Break Armour on Critical Hit with Spells equal to {v0}% of Physical Damage dealt",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "주문 치명타 명중 시 준 물리 피해의 {v0}%와 동일한 방어구 파괴",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "法术暴击会粉碎护甲，相当于造成物理伤害的 {v0}%",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "法術暴擊時，破壞等同於{v0}%造成的物理傷害的護甲",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "スペルによるクリティカルヒット時に与えた物理ダメージの{v0}%と同量のアーマーをアーマー破壊する",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Rompes una cantidad de armadura equivalente al {v0}% del daño físico infligido al asestar un impacto crítico con hechizos",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "Разрушает броню при нанесении критического удара чарами в размере {v0}% от нанесенного физического урона",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "หักเกราะ เมื่อปะทะคริติคอลด้วย เวท เท่ากับ {v0}% ของความเสียหาย กายภาพ ที่สร้าง",
+              "values": [
+                "12"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0} to maximum Life, {v1} to maximum Mana",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "생명력 최대치 {v0}, 마나 최대치 {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 生命上限, {v1} 魔力上限",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}最大生命, {v1}最大魔力",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大ライフ {v0}, 最大マナ {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} a la vida máxima, {v1} al maná máximo",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0} к максимуму здоровья, {v1} к максимуму маны",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "พลังชีวิตสูงสุด {v0}, มานาสูงสุด {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "Perfect_Iron_Rune": {
+    "ordinary": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% increased Physical Damage",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "물리 피해 {v0}% 증가",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "物理伤害提高 {v0}%",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "增加{v0}%物理傷害",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "物理ダメージが{v0}%増加する",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Daño físico aumentado un {v0}%",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% увеличение физического урона",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เพิ่มความเสียหาย กายภาพ {v0}%",
+              "values": [
+                "20"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% increased Spell Damage",
+              "values": [
+                "35"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "주문 피해 {v0}% 증가",
+              "values": [
+                "35"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "法术伤害提高 {v0}%",
+              "values": [
+                "35"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "增加{v0}%法術傷害",
+              "values": [
+                "35"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "スペルダメージが{v0}%増加する",
+              "values": [
+                "35"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Daño de hechizos aumentado un {v0}%",
+              "values": [
+                "35"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% увеличение урона от чар",
+              "values": [
+                "35"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เพิ่มความเสียหาย เวท {v0}%",
+              "values": [
+                "35"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% increased Armour, Evasion and Energy Shield",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "방어도, 회피, 에너지 보호막 {v0}% 증가",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "护甲、闪避和能量护盾提高 {v0}%",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "增加{v0}%護甲值、閃避和能量護盾",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "アーマー、回避力およびエナジーシールドが{v0}%増加する",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Armadura, evasión y escudo de energía aumentados un {v0}%",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% повышение брони, уклонения и энергетического щита",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เพิ่มค่าเกราะ, การหลบหลีก, โล่พลังงาน {v0}%",
+              "values": [
+                "20"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "bonded": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% increased effect of Fully Broken Armour",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "완전히 파괴된 방어구의 효과 {v0}% 증가",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "护甲完全破损效果提高 {v0}%",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "增加{v0}%完全破甲的效果",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "完全アーマー破壊の効果が{v0}%増加する",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Efecto de la armadura completamente rota aumentado un {v0}%",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% усиление эффекта полностью разрушенной брони",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เพิ่มผลของ เกราะหักโดยสมบูรณ์ {v0}%",
+              "values": [
+                "20"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "Break Armour on Critical Hit with Spells equal to {v0}% of Physical Damage dealt",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "주문 치명타 명중 시 준 물리 피해의 {v0}%와 동일한 방어구 파괴",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "法术暴击会粉碎护甲，相当于造成物理伤害的 {v0}%",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "法術暴擊時，破壞等同於{v0}%造成的物理傷害的護甲",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "スペルによるクリティカルヒット時に与えた物理ダメージの{v0}%と同量のアーマーをアーマー破壊する",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Rompes una cantidad de armadura equivalente al {v0}% del daño físico infligido al asestar un impacto crítico con hechizos",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "Разрушает броню при нанесении критического удара чарами в размере {v0}% от нанесенного физического урона",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "หักเกราะ เมื่อปะทะคริติคอลด้วย เวท เท่ากับ {v0}% ของความเสียหาย กายภาพ ที่สร้าง",
+              "values": [
+                "12"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0} to maximum Life, {v1} to maximum Mana",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "생명력 최대치 {v0}, 마나 최대치 {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 生命上限, {v1} 魔力上限",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}最大生命, {v1}最大魔力",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大ライフ {v0}, 最大マナ {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} a la vida máxima, {v1} al maná máximo",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0} к максимуму здоровья, {v1} к максимуму маны",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "พลังชีวิตสูงสุด {v0}, มานาสูงสุด {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "Lesser_Mind_Rune": {
+    "ordinary": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "Leeches {v0}% of Physical Damage as Mana",
+              "values": [
+                "2"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "물리 공격 피해의 {v0}%를 마나로 흡수",
+              "values": [
+                "2"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "物理伤害的 {v0}% 转化为魔力偷取",
+              "values": [
+                "2"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "以{v0}%物理傷害偷取魔力",
+              "values": [
+                "2"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "物理ダメージの{v0}%をマナとしてリーチする",
+              "values": [
+                "2"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "El {v0}% del daño físico se absorbe como maná",
+              "values": [
+                "2"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% физического урона от атак похищается в виде маны",
+              "values": [
+                "2"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "ดูดมานา {v0}% จากความเสียหาย กายภาพ",
+              "values": [
+                "2"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0} to maximum Mana",
+              "values": [
+                "+45"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "마나 최대치 {v0}",
+              "values": [
+                "+45"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 魔力上限",
+              "values": [
+                "+45"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}最大魔力",
+              "values": [
+                "+45"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大マナ {v0}",
+              "values": [
+                "+45"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} al maná máximo",
+              "values": [
+                "+45"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0} к максимуму маны",
+              "values": [
+                "+45"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "มานาสูงสุด {v0}",
+              "values": [
+                "+45"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0} to maximum Mana",
+              "values": [
+                "+20"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "마나 최대치 {v0}",
+              "values": [
+                "+20"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 魔力上限",
+              "values": [
+                "+20"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}最大魔力",
+              "values": [
+                "+20"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大マナ {v0}",
+              "values": [
+                "+20"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} al maná máximo",
+              "values": [
+                "+20"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0} к максимуму маны",
+              "values": [
+                "+20"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "มานาสูงสุด {v0}",
+              "values": [
+                "+20"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "bonded": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans",
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% increased maximum Mana",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "최대 마나 {v0}% 증가",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "魔力上限提高 {v0}%",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "增加{v0}%最大魔力",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大マナが{v0}%増加する",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Maná máximo aumentado un {v0}%",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% увеличение максимума маны",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เพิ่มมานาสูงสุด {v0}%",
+              "values": [
+                "5"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0} to maximum Life, {v1} to maximum Mana",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "생명력 최대치 {v0}, 마나 최대치 {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 生命上限, {v1} 魔力上限",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}最大生命, {v1}最大魔力",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大ライフ {v0}, 最大マナ {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} a la vida máxima, {v1} al maná máximo",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0} к максимуму здоровья, {v1} к максимуму маны",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "พลังชีวิตสูงสุด {v0}, มานาสูงสุด {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "Mind_Rune": {
+    "ordinary": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "Leeches {v0}% of Physical Damage as Mana",
+              "values": [
+                "3"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "물리 공격 피해의 {v0}%를 마나로 흡수",
+              "values": [
+                "3"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "物理伤害的 {v0}% 转化为魔力偷取",
+              "values": [
+                "3"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "以{v0}%物理傷害偷取魔力",
+              "values": [
+                "3"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "物理ダメージの{v0}%をマナとしてリーチする",
+              "values": [
+                "3"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "El {v0}% del daño físico se absorbe como maná",
+              "values": [
+                "3"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% физического урона от атак похищается в виде маны",
+              "values": [
+                "3"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "ดูดมานา {v0}% จากความเสียหาย กายภาพ",
+              "values": [
+                "3"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0} to maximum Mana",
+              "values": [
+                "+60"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "마나 최대치 {v0}",
+              "values": [
+                "+60"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 魔力上限",
+              "values": [
+                "+60"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}最大魔力",
+              "values": [
+                "+60"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大マナ {v0}",
+              "values": [
+                "+60"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} al maná máximo",
+              "values": [
+                "+60"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0} к максимуму маны",
+              "values": [
+                "+60"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "มานาสูงสุด {v0}",
+              "values": [
+                "+60"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0} to maximum Mana",
+              "values": [
+                "+30"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "마나 최대치 {v0}",
+              "values": [
+                "+30"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 魔力上限",
+              "values": [
+                "+30"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}最大魔力",
+              "values": [
+                "+30"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大マナ {v0}",
+              "values": [
+                "+30"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} al maná máximo",
+              "values": [
+                "+30"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0} к максимуму маны",
+              "values": [
+                "+30"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "มานาสูงสุด {v0}",
+              "values": [
+                "+30"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "bonded": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans",
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% increased maximum Mana",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "최대 마나 {v0}% 증가",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "魔力上限提高 {v0}%",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "增加{v0}%最大魔力",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大マナが{v0}%増加する",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Maná máximo aumentado un {v0}%",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% увеличение максимума маны",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เพิ่มมานาสูงสุด {v0}%",
+              "values": [
+                "5"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0} to maximum Life, {v1} to maximum Mana",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "생명력 최대치 {v0}, 마나 최대치 {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 生命上限, {v1} 魔力上限",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}最大生命, {v1}最大魔力",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大ライフ {v0}, 最大マナ {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} a la vida máxima, {v1} al maná máximo",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0} к максимуму здоровья, {v1} к максимуму маны",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "พลังชีวิตสูงสุด {v0}, มานาสูงสุด {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "Greater_Mind_Rune": {
+    "ordinary": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "Leeches {v0}% of Physical Damage as Mana",
+              "values": [
+                "4"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "물리 공격 피해의 {v0}%를 마나로 흡수",
+              "values": [
+                "4"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "物理伤害的 {v0}% 转化为魔力偷取",
+              "values": [
+                "4"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "以{v0}%物理傷害偷取魔力",
+              "values": [
+                "4"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "物理ダメージの{v0}%をマナとしてリーチする",
+              "values": [
+                "4"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "El {v0}% del daño físico se absorbe como maná",
+              "values": [
+                "4"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% физического урона от атак похищается в виде маны",
+              "values": [
+                "4"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "ดูดมานา {v0}% จากความเสียหาย กายภาพ",
+              "values": [
+                "4"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0} to maximum Mana",
+              "values": [
+                "+75"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "마나 최대치 {v0}",
+              "values": [
+                "+75"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 魔力上限",
+              "values": [
+                "+75"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}最大魔力",
+              "values": [
+                "+75"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大マナ {v0}",
+              "values": [
+                "+75"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} al maná máximo",
+              "values": [
+                "+75"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0} к максимуму маны",
+              "values": [
+                "+75"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "มานาสูงสุด {v0}",
+              "values": [
+                "+75"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0} to maximum Mana",
+              "values": [
+                "+40"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "마나 최대치 {v0}",
+              "values": [
+                "+40"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 魔力上限",
+              "values": [
+                "+40"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}最大魔力",
+              "values": [
+                "+40"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大マナ {v0}",
+              "values": [
+                "+40"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} al maná máximo",
+              "values": [
+                "+40"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0} к максимуму маны",
+              "values": [
+                "+40"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "มานาสูงสุด {v0}",
+              "values": [
+                "+40"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "bonded": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans",
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% increased maximum Mana",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "최대 마나 {v0}% 증가",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "魔力上限提高 {v0}%",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "增加{v0}%最大魔力",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大マナが{v0}%増加する",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Maná máximo aumentado un {v0}%",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% увеличение максимума маны",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เพิ่มมานาสูงสุด {v0}%",
+              "values": [
+                "5"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0} to maximum Life, {v1} to maximum Mana",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "생명력 최대치 {v0}, 마나 최대치 {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 生命上限, {v1} 魔力上限",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}最大生命, {v1}最大魔力",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大ライフ {v0}, 最大マナ {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} a la vida máxima, {v1} al maná máximo",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0} к максимуму здоровья, {v1} к максимуму маны",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "พลังชีวิตสูงสุด {v0}, มานาสูงสุด {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "Perfect_Mind_Rune": {
+    "ordinary": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "Leeches {v0}% of Physical Damage as Mana",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "물리 공격 피해의 {v0}%를 마나로 흡수",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "物理伤害的 {v0}% 转化为魔力偷取",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "以{v0}%物理傷害偷取魔力",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "物理ダメージの{v0}%をマナとしてリーチする",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "El {v0}% del daño físico se absorbe como maná",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% физического урона от атак похищается в виде маны",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "ดูดมานา {v0}% จากความเสียหาย กายภาพ",
+              "values": [
+                "5"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0} to maximum Mana",
+              "values": [
+                "+90"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "마나 최대치 {v0}",
+              "values": [
+                "+90"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 魔力上限",
+              "values": [
+                "+90"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}最大魔力",
+              "values": [
+                "+90"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大マナ {v0}",
+              "values": [
+                "+90"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} al maná máximo",
+              "values": [
+                "+90"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0} к максимуму маны",
+              "values": [
+                "+90"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "มานาสูงสุด {v0}",
+              "values": [
+                "+90"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0} to maximum Mana",
+              "values": [
+                "+50"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "마나 최대치 {v0}",
+              "values": [
+                "+50"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 魔力上限",
+              "values": [
+                "+50"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}最大魔力",
+              "values": [
+                "+50"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大マナ {v0}",
+              "values": [
+                "+50"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} al maná máximo",
+              "values": [
+                "+50"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0} к максимуму маны",
+              "values": [
+                "+50"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "มานาสูงสุด {v0}",
+              "values": [
+                "+50"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "bonded": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans",
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% increased maximum Mana",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "최대 마나 {v0}% 증가",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "魔力上限提高 {v0}%",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "增加{v0}%最大魔力",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大マナが{v0}%増加する",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Maná máximo aumentado un {v0}%",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% увеличение максимума маны",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เพิ่มมานาสูงสุด {v0}%",
+              "values": [
+                "5"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0} to maximum Life, {v1} to maximum Mana",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "생명력 최대치 {v0}, 마나 최대치 {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 生命上限, {v1} 魔力上限",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}最大生命, {v1}最大魔力",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大ライフ {v0}, 最大マナ {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} a la vida máxima, {v1} al maná máximo",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0} к максимуму здоровья, {v1} к максимуму маны",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "พลังชีวิตสูงสุด {v0}, มานาสูงสุด {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "Saqawals_Rune_of_the_Sky": {
+    "ordinary": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans",
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "Gain {v0}% of Damage as Extra Damage of all Elements",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "피해의 {v0}%를 모든 원소의 추가 피해로 획득",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "获得相当于伤害 {v0}% 的所有元素额外伤害",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "獲得等同於{v0}%傷害的全元素額外傷害",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "ダメ―ジの{v0}%を全ての元素属性の追加ダメージとして獲得する",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Ganas el {v0}% del daño como daño extra de todos los elementos",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "Наносит {v0}% от урона в виде дополнительного урона от каждой стихии",
+              "values": [
+                "5"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "นำความเสียหาย {v0}% ไปเสริมเป็น ทุกธาตุ",
+              "values": [
+                "5"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "bonded": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% chance to gain an additional random Charge when you gain a Charge",
+              "values": [
+                "8"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "충전 획득 시 {v0}% 확률로 추가 무작위 충전 획득",
+              "values": [
+                "8"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "获得一个能量球时，有 {v0}% 的几率随机获得一个额外的能量球",
+              "values": [
+                "8"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "當你獲得充能時，有{v0}%機率獲得額外一顆隨機能量球",
+              "values": [
+                "8"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "チャージを1個獲得する時に{v0}%の確率でランダムなチャージ1個を獲得する",
+              "values": [
+                "8"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0}% de probabilidad de ganar una carga aleatoria adicional cuando ganas una carga",
+              "values": [
+                "8"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% шанс получить дополнительный случайный заряд когда вы получаете заряд",
+              "values": [
+                "8"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "มีโอกาสได้รับ Charge แบบสุ่ม เพิ่มเติม 1 ลูก {v0}% เมื่อคุณได้รับ Charge",
+              "values": [
+                "8"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% chance when collecting an Elemental Infusion to gain an\nadditional Elemental Infusion of the same type",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "원소 주입 획득 시 {v0}% 확률로\n같은 유형의 원소 주입 1개를 추가로 획득",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "收集元素灌注时有 {v0}% 的几率\n额外获得一个同类型的元素灌注",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "拾取元素灌注時，有{v0}%機率獲得額外一個同類型的元素灌注",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "エレメンタルインフュージョンを拾った時に{v0}%の確率で同じ属性のエレメンタルインフュージョンを追加で1個獲得する",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0}% de probabilidad al recolectar una infusión elemental de ganar\nuna infusión elemental adicional del mismo tipo",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% шанс при подборе стихийного насыщения получить дополнительное стихийное насыщение того же типа",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "มีโอกาสได้รับ ชุบพลังธาตุ ชนิดเดียวกัน เพิ่มเติม 1 ลูก {v0}% เมื่อคุณเก็บ ชุบพลังธาตุ",
+              "values": [
+                "12"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "Soul_Core_of_Vizoma": {
+    "ordinary": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0} to Accuracy Rating",
+              "values": [
+                "+150"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "정확도 {v0}",
+              "values": [
+                "+150"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 命中值",
+              "values": [
+                "+150"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}命中值",
+              "values": [
+                "+150"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "命中力 {v0}",
+              "values": [
+                "+150"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} a la precisión",
+              "values": [
+                "+150"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0} к меткости",
+              "values": [
+                "+150"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "อัตราความแม่นยำ {v0}",
+              "values": [
+                "+150"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% increased Critical Hit Chance for Spells",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "주문 치명타 명중 확률 {v0}% 증가",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "法术暴击率提高 {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "增加{v0}%法術暴擊率",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "スペルのクリティカルヒット率が{v0}%増加する",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Probabilidad de impacto crítico de los hechizos aumentada un {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% повышение шанса критического удара для чар",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เพิ่มโอกาสปะทะคริติคอล เวท {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "bonded": []
+  }
+}

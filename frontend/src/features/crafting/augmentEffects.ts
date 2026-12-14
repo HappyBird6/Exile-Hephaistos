@@ -1,3 +1,4 @@
+import priorTemplates from './priorAugmentTemplates.json'
 import { runeEffectPending } from './releaseGates'
 import { decimalFraction } from './currency-prices/decimalAmount'
 import { modifierMagnitudeValues } from './modifierMagnitudes'
@@ -102,6 +103,7 @@ export function installedAugmentEffects(
   locale: Locale,
   bonded = false,
   definitions: Record<string, Definition> = {},
+  historical = false,
 ): {
   slot: number
   id: string
@@ -136,7 +138,10 @@ export function installedAugmentEffects(
     ).flatMap((group) => {
       const effectMultiplier =
         group === 'ordinary' && structuralAugment(entry.id) ? 1 : multiplier
-      const effects = source[entry.id]?.[group]?.find((row) =>
+      const previous = historical
+        ? (priorTemplates as typeof source)[entry.id]
+        : undefined
+      const effects = (previous ?? source[entry.id])?.[group]?.find((row) =>
         row.classes.includes(itemClass),
       )?.locales
       const english = effects?.en

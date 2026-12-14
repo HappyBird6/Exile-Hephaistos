@@ -17761,6 +17761,2849 @@
         "augment:decay:DecayInfluenceIncreasedCurseDuration1": 1,
         "augment:decay:DecayInfluenceFasterCurseActivation1": 1
       }
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger1": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10Endgame": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger11": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger13": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3Endgame": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger4": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5Endgame": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6Endgame": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7Endgame": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8Endgame": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger9": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger9Endgame": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDaggerUnique1": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword1": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword11": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12Endgame": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword13": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword14": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword14Endgame": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword1Unique": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword2": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword4": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword4Endgame": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword6": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7Endgame": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword8": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceManaModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword1": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10Endgame": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword11": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword13": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14Endgame": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword15": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword15Endgame": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword16": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword2": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4Endgame": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5Endgame": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword6": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword6Endgame": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7Endgame": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword8": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword9": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSwordUnique2": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap1": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceManaModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap12": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceManaModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap12Endgame": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceManaModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap13": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceManaModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap13Endgame": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceManaModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap2": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceManaModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap3": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceManaModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap3Endgame": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceManaModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap4": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceManaModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap4Endgame": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceManaModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap6": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceManaModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap6Endgame": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceManaModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap7": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceManaModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap9": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceManaModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap9Endgame": {
+      "destruction": {
+        "augment:destruction:DestructionInfluencePhysicalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceFireModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceLightningModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceColdModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceElementalModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceChaosModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceManaModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceSpeedModifierEffect": 1,
+        "augment:destruction:DestructionInfluenceCriticalModifierEffect": 1
+      }
+    }
+  },
+  "verifiedWeights": {
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear10Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear5Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear8Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand11": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand13": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand3": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand4": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand7": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand12": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand2": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand8": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand5": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand6": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger1": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger11": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger13": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger4": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger9": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger9Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDaggerUnique1": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword1": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword11": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword13": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword14": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword14Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword1Unique": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword2": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword4": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword4Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword6": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword8": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace1": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace10Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace11": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace12": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace13": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace3": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace3Cruel": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace3Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace4": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace5Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace6": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace6Cruel": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace6Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace7": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace7Cruel": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace7Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace8Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace9": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow1": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow10": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow11": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow12": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow13": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Cruel": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow3Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow4": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Cruel": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow6Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow7Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8Cruel": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow9Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow1": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow10Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow12": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow13": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow2Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Cruel": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Cruel": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow5Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow6": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow7Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8Cruel": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow9": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff12": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff13": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff14": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique1": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique3": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique4": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff1": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff10": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff10Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff11": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff12": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff13": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff3": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff3Cruel": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff3Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff4Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff5": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff5Cruel": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff5Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff6": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff7": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff7Cruel": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff7Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff8Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword1": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword11": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword13": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword15": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword15Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword16": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword2": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword6": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword6Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword8": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword9": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSwordUnique2": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace1": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace10Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace11": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace12": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace13": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace4": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace5Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace6": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace6Cruel": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace6Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace7": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace7Cruel": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace7Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace8Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace9": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman1": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman10": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman10Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman12": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman2": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman2Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman5": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman5Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman7Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman8": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman8Cruel": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman8Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap1": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap12": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap12Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap13": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap13Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap2": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap3": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap3Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap4": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap4Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap6": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap6Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap7": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap9": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap9Endgame": {
+      "augment:destruction:DestructionInfluencePhysicalModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceFireModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceLightningModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceColdModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceElementalModifierEffect": 250,
+      "augment:destruction:DestructionInfluenceChaosModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceManaModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceSpeedModifierEffect": 500,
+      "augment:destruction:DestructionInfluenceCriticalModifierEffect": 500
     }
   },
   "effects": {

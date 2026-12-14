@@ -14,33 +14,10 @@
     "Legacy_of_Elevore",
     "Legacy_of_Spiteful_Floret",
     "Rune_of_Acrobatics",
-    "Thruds_Might",
-    "Warding_Rune_of_Equinox",
-    "Lesser_Body_Rune",
-    "Body_Rune",
-    "Greater_Body_Rune",
-    "Perfect_Body_Rune",
-    "Lesser_Glacial_Rune",
-    "Glacial_Rune",
-    "Greater_Glacial_Rune",
-    "Perfect_Glacial_Rune",
-    "Lesser_Iron_Rune",
-    "Iron_Rune",
-    "Greater_Iron_Rune",
-    "Perfect_Iron_Rune",
-    "Lesser_Mind_Rune",
-    "Mind_Rune",
-    "Greater_Mind_Rune",
-    "Perfect_Mind_Rune",
     "Lesser_Stone_Rune",
     "Stone_Rune",
     "Greater_Stone_Rune",
     "Perfect_Stone_Rune",
-    "Lesser_Storm_Rune",
-    "Storm_Rune",
-    "Greater_Storm_Rune",
-    "Perfect_Storm_Rune",
-    "Saqawals_Rune_of_the_Sky",
     "Fox_Idol",
     "Idol_of_Thruldana",
     "Idol_of_Maxarius"
@@ -75,37 +52,57 @@
     }
   ],
   "confirmedRuneClasses": {
-    "Lesser_Glacial_Rune": [
-      "Wands",
-      "Staves"
+    "Lesser_Stone_Rune": [
+      "Bows",
+      "Crossbows",
+      "One Hand Maces",
+      "Two Hand Maces",
+      "Quarterstaves",
+      "Spears",
+      "Talismans",
+      "One Hand Swords",
+      "Two Hand Swords",
+      "Daggers",
+      "Traps"
     ],
-    "Glacial_Rune": [
-      "Wands",
-      "Staves"
+    "Stone_Rune": [
+      "Bows",
+      "Crossbows",
+      "One Hand Maces",
+      "Two Hand Maces",
+      "Quarterstaves",
+      "Spears",
+      "Talismans",
+      "One Hand Swords",
+      "Two Hand Swords",
+      "Daggers",
+      "Traps"
     ],
-    "Greater_Glacial_Rune": [
-      "Wands",
-      "Staves"
+    "Greater_Stone_Rune": [
+      "Bows",
+      "Crossbows",
+      "One Hand Maces",
+      "Two Hand Maces",
+      "Quarterstaves",
+      "Spears",
+      "Talismans",
+      "One Hand Swords",
+      "Two Hand Swords",
+      "Daggers",
+      "Traps"
     ],
-    "Perfect_Glacial_Rune": [
-      "Wands",
-      "Staves"
-    ],
-    "Lesser_Storm_Rune": [
-      "Wands",
-      "Staves"
-    ],
-    "Storm_Rune": [
-      "Wands",
-      "Staves"
-    ],
-    "Greater_Storm_Rune": [
-      "Wands",
-      "Staves"
-    ],
-    "Perfect_Storm_Rune": [
-      "Wands",
-      "Staves"
+    "Perfect_Stone_Rune": [
+      "Bows",
+      "Crossbows",
+      "One Hand Maces",
+      "Two Hand Maces",
+      "Quarterstaves",
+      "Spears",
+      "Talismans",
+      "One Hand Swords",
+      "Two Hand Swords",
+      "Daggers",
+      "Traps"
     ]
   },
   "pendingJewelModifiers": {
@@ -120,9 +117,6 @@
     {
       "name": "Soul Core of Vizoma",
       "needs": [
-        "id",
-        "socketableClasses",
-        "effects",
         "priceIdentity"
       ]
     },

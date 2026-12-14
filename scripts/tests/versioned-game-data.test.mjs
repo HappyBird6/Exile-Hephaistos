@@ -628,3 +628,22 @@ test('numeric goal units use the source scaling without authorizing new probabil
     assert.equal(raw / (stat.sourceDivisor ?? 1), displayed)
   }
 })
+
+test('destruction uses verified per-base weights independently of eligibility flags', () => {
+  const load = name => JSON.parse(fs.readFileSync(path.join(repository, name)))
+  const server = load('backend/src/main/resources/catalog/augment-crafting.json')
+  const client = load('frontend/src/features/crafting/augmentCrafting.json')
+  assert.deepEqual(client.verifiedWeights, server.verifiedWeights)
+  const rows = Object.entries(server.verifiedWeights)
+  assert.equal(rows.length, 191)
+  for (const [base, weights] of rows) {
+    const ids = Object.keys(weights)
+    assert.ok([8, 9].includes(ids.length), base)
+    assert.deepEqual(client.pools[base].destruction, server.pools[base].destruction)
+    assert.deepEqual(ids.sort(), Object.keys(server.pools[base].destruction).sort())
+    for (const id of ids) {
+      assert.equal(server.pools[base].destruction[id], 1)
+      assert.equal(weights[id], id.endsWith('DestructionInfluenceElementalModifierEffect') ? 250 : 500)
+    }
+  }
+})

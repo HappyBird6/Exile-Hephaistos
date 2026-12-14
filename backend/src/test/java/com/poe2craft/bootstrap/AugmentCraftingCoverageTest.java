@@ -55,7 +55,7 @@ class AugmentCraftingCoverageTest {
   }
 
   private ItemState empty(ItemCatalog catalog) {
-    return empty(catalog, 2);
+    return empty(catalog, BaseRegistry.socketExecutionMaximum(catalog.base().id()));
   }
 
   private ItemState empty(ItemCatalog catalog, Integer sockets) {
@@ -70,7 +70,11 @@ class AugmentCraftingCoverageTest {
             List.of(),
             Set.of(),
             sockets)
-        .withEquipmentQuality(BaseRegistry.policy(catalog.base().id()).qualityLimit() ? 0 : null);
+        .withEquipmentQuality(
+            BaseRegistry.policy(catalog.base().id()).qualityLimit()
+                    && !BaseRegistry.catalystQuality(catalog.base().id())
+                ? 0
+                : null);
   }
 
   @Test
@@ -131,7 +135,15 @@ class AugmentCraftingCoverageTest {
         assertThat(sourced)
             .as(catalog.base().name() + ":" + id)
             .isNotEmpty()
-            .allSatisfy(d -> assertThat(d.weight()).isEqualTo(500));
+            .allSatisfy(
+                d ->
+                    assertThat(d.weight())
+                        .isEqualTo(
+                            d.id()
+                                    .equals(
+                                        "augment:destruction:DestructionInfluenceElementalModifierEffect")
+                                ? 250
+                                : 500));
         assertThat(service.simulator(original).pool(original, WorkbenchCurrency.EXALTED, null))
             .noneMatch(d -> d.tags().contains("augment_pool"));
         assertThat(pool)
@@ -149,14 +161,14 @@ class AugmentCraftingCoverageTest {
                     installed.implicits(),
                     List.of(selected),
                     Set.of(),
-                    2)
+                    installed.augmentSockets())
                 .withAugments(installed.installedAugments());
         assertThat(new ItemStateValidator(simulator.catalog()).validate(retained)).isEmpty();
         assertThatThrownBy(() -> SocketAugments.install(retained, 0, "Astrids_Creativity"))
             .isInstanceOf(IllegalArgumentException.class);
         checked++;
       }
-    assertThat(checked).isEqualTo(97);
+    assertThat(checked).isEqualTo(698);
   }
 
   @Test

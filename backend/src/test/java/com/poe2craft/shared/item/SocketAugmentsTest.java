@@ -169,7 +169,12 @@ class SocketAugmentsTest {
       var id = entry.path("id").asText();
       if (entry.path("selectionEnabled").asBoolean()) selectable++;
       if (!SocketAugments.supports(f.root.baseItemId(), id)) continue;
-      if (entry.path("selectionEnabled").asBoolean()) {
+      if (entry.path("selectionEnabled").asBoolean()
+          && (!entry.has("selectionClasses")
+              || entry
+                  .path("selectionClasses")
+                  .valueStream()
+                  .anyMatch(node -> node.asText().equals("Gloves")))) {
         assertThat(SocketAugments.install(empty(2), 0, id).installedAugments())
             .containsExactly(new ItemState.InstalledAugment(0, id));
       } else {
@@ -178,13 +183,15 @@ class SocketAugmentsTest {
         var old = empty(2).withAugments(List.of(new ItemState.InstalledAugment(0, id)));
         var result =
             f.simulator.apply(old, WorkbenchCurrency.TRANSMUTATION, Set.of(), new Random(4));
-        assertThat(result.applied()).isTrue();
+        boolean pending = CatalogReleaseAvailability.runePending(old.baseItemId(), id);
+        assertThat(result.applied()).as(id).isEqualTo(!pending);
+        if (pending) assertThat(result.state()).isEqualTo(old);
         assertThat(result.state().installedAugments()).isEqualTo(old.installedAugments());
         assertThat(SocketAugments.install(old, 1, "Perfect_Desert_Rune").installedAugments().get(0))
             .isEqualTo(old.installedAugments().get(0));
       }
     }
-    assertThat(selectable).isEqualTo(244);
+    assertThat(selectable).isEqualTo(247);
     assertThat(SocketAugments.catalog().findValuesAsText("id"))
         .contains("Lesser_Tempered_Rune", "Tempered_Rune", "Greater_Tempered_Rune")
         .doesNotContain("Perfect_Tempered_Rune");

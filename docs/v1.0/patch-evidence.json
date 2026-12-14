@@ -122,7 +122,7 @@
         "wandOrStaffSpellCriticalStrikeChancePercent": 20
       },
       "executionGaps": [
-        "The inherited catalog displays 30% for Wands and Staves. Confirm how the release treats already-socketed copies before migrating stored effects.",
+        "The active projection uses 20%. Archived pre-transition sessions retain their prior 30% template. This does not establish an in-game update policy for previously socketed copies.",
         "Verify price identity and target coverage for the newly released weapons."
       ]
     },
@@ -992,7 +992,17 @@
       "missingExecutionEvidence": [
         "Eligible input groups, blocked or fractured modifier handling, and selection probabilities are not specified by this table.",
         "The table does not specify whether displayed rolls are preserved, converted to another source-unit scale, or rerolled."
-      ]
+      ],
+      "simulatorReview": {
+        "url": "https://beta.craftofexile.com/packages/files/package_poe2.js?v=1797119469",
+        "sha256": "2105166e078d2d0926c3108356083ad474e12c956a5e3265225e72c3e002659b",
+        "activeConversions": 15,
+        "observations": [
+          "flux invokes convertRandomModifier with reroll enabled. getConversions uses only flagged rows.",
+          "replaceModifier can return early on a fractured input while convertRandomModifier still reports success."
+        ],
+        "decision": "Do not publish game probabilities or enable execution from this implementation alone."
+      }
     }
   }
 }

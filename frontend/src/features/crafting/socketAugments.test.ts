@@ -1,3 +1,4 @@
+import { installedAugmentEffects } from './augmentEffects'
 import { afterEach, expect, it, vi } from 'vitest'
 import {
   augments,
@@ -241,9 +242,25 @@ it('preserves installed tiers and limits new 1.0 effects to verified equipment',
     for (const tier of ['Lesser_', '', 'Greater_', 'Perfect_']) {
       const id = `${tier}${element}_Rune`
       expect(canInstallAugment(wand, id, 0)).toBe(true)
-      expect(canInstallAugment(state, id, 0)).toBe(false)
+      expect(canInstallAugment(state, id, 0)).toBe(true)
     }
-  expect(isSelectableAugment('Soul_Core_of_Quipolatl')).toBe(false)
+  const core = 'Soul_Core_of_Quipolatl'
+  const boots = {
+    ...state,
+    baseItemId: 'Metadata/Items/Armours/Boots/FourBootsStr1',
+  }
+  expect(isSelectableAugment(core)).toBe(true)
+  expect(canInstallAugment(boots, core, 0)).toBe(true)
+  expect(
+    canInstallAugment(
+      {
+        ...boots,
+        installedAugments: [{ slotIndex: 0, augmentId: core }],
+      },
+      core,
+      1,
+    ),
+  ).toBe(false)
   expect(isSelectableAugment('Perfect_Tempered_Rune')).toBe(false)
 })
 it('accepts only the requested slot transition and rejects a forged unrelated change', async () => {
@@ -317,4 +334,33 @@ it('shows an unidentified Rune effect without choosing an identity or allowing b
   } finally {
     setLocale('en')
   }
+})
+
+it('keeps the Vizoma spell roll for archived items and scales the reviewed current roll', () => {
+  const wand = {
+    ...state,
+    baseItemId: 'Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand13',
+    installedAugments: [{ slotIndex: 0, augmentId: 'Soul_Core_of_Vizoma' }],
+  }
+  expect(installedAugmentEffects(wand, 'en')[0]?.text).toBe(
+    '20% increased Critical Hit Chance for Spells',
+  )
+  expect(installedAugmentEffects(wand, 'en', false, {}, true)[0]?.text).toBe(
+    '30% increased Critical Hit Chance for Spells',
+  )
+  expect(
+    installedAugmentEffects(
+      {
+        ...wand,
+        explicits: [
+          {
+            modifierId: 'effect',
+            values: { 'local_socketed_items_effect_+%': 25 },
+          },
+        ],
+      },
+      'en',
+    )[0]?.text,
+  ).toBe('25% increased Critical Hit Chance for Spells')
+  expect(canInstallAugment(wand, 'Soul_Core_of_Vizoma', 1)).toBe(false)
 })

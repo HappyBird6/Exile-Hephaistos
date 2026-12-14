@@ -41,6 +41,7 @@ function currentBaseEvidence(baseId) {
   return JSON.parse(fs.readFileSync(path, "utf8")).localized;
 }
 const release = catalogRelease(versionRoot)
+const socketTemplates = JSON.parse(fs.readFileSync('frontend/src/features/crafting/augmentEffectTemplates.json', 'utf8'))
 const changes = release ? new Map(JSON.parse(fs.readFileSync(
   'backend/src/main/resources/catalog/release-availability.json', 'utf8',
 )).baseChanges.map(row => [row.metadataId, row])) : new Map()
@@ -399,7 +400,11 @@ for (const entry of JSON.parse(
         assert.equal(text, replacement[locale], `${locale}:current augment effect:${entry.id}:${equipment}`);
         continue;
       }
-      const patch = release?.runeNumbers[entry.id]
+      const group = socketTemplates[entry.id]?.ordinary.find(row => row.classes.includes(equipment))
+      const review = release?.socketReview[entry.id]
+      const pair = review?.changes?.[group?.classes[0]]
+      const patch = pair ? { classes: group.classes, previous: pair[0], current: pair[1] }
+        : release?.runeNumbers[entry.id]
       const revert = (line) => patch?.classes.includes(equipment)
         ? replaceRuneNumber(line, { previous: patch.current, current: patch.previous }) : line
       const source = addedSources.augmentEffects.find(

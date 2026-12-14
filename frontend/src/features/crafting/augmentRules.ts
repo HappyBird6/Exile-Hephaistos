@@ -92,11 +92,16 @@ export function effectiveDefinitions(
   const active = new Set(
     (state.installedAugments ?? []).map((a) => augmentRule(a.augmentId).pool),
   )
+  const verified = (
+    rules.verifiedWeights as Record<string, Record<string, number>>
+  )[state.baseItemId]
   const weights: Record<string, number> = {}
   for (const [pool, modifiers] of Object.entries(available))
     for (const id of Object.keys(modifiers))
       weights[id] =
-        all || active.has(pool) ? rules.poolWeightPolicy.weightPerTier : 0
+        all || active.has(pool)
+          ? (verified?.[id] ?? rules.poolWeightPolicy.weightPerTier)
+          : 0
   return Object.fromEntries(
     Object.entries(definitions).map(([id, definition]) => [
       id,

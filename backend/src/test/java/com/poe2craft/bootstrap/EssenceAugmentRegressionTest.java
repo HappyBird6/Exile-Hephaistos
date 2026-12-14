@@ -55,7 +55,11 @@ class EssenceAugmentRegressionTest {
             List.of(),
             Set.of(),
             BaseRegistry.socketExecutionMaximum(c.base().id()))
-        .withEquipmentQuality(BaseRegistry.policy(c.base().id()).qualityLimit() ? 0 : null);
+        .withEquipmentQuality(
+            BaseRegistry.policy(c.base().id()).qualityLimit()
+                    && !BaseRegistry.catalystQuality(c.base().id())
+                ? 0
+                : null);
   }
 
   private ItemState fill(WorkbenchSimulator sim, ItemState state) {
@@ -83,6 +87,9 @@ class EssenceAugmentRegressionTest {
         if (!SocketAugments.supports(catalog.base().id(), id)) continue;
         var initial = SocketAugments.install(empty(catalog), 0, id);
         var sim = service.simulator(initial);
+        assertThat(new ItemStateValidator(sim.catalog()).validate(initial))
+            .as(catalog.base().name() + ":" + id)
+            .isEmpty();
         var active =
             sim.pool(initial, WorkbenchCurrency.EXALTED, null).stream()
                 .filter(d -> d.tags().contains("augment_pool"))
@@ -99,7 +106,13 @@ class EssenceAugmentRegressionTest {
             .isNotEmpty()
             .allSatisfy(
                 d -> {
-                  assertThat(d.weight()).isEqualTo(500);
+                  assertThat(d.weight())
+                      .isEqualTo(
+                          d.id()
+                                  .equals(
+                                      "augment:destruction:DestructionInfluenceElementalModifierEffect")
+                              ? 250
+                              : 500);
                   assertThat(reveal).contains(d.id());
                 });
         var selected = active.getFirst();
@@ -112,15 +125,17 @@ class EssenceAugmentRegressionTest {
                 .filter(c -> c.modifierId().equals(selected.id()))
                 .findFirst()
                 .orElseThrow();
-        assertThat(choice.probability()).isEqualTo(500.0 / total);
+        assertThat(choice.probability()).isEqualTo(selected.weight() / total);
         var custom =
             sim.applyCustomExalt(
                 initial, WorkbenchCurrency.EXALTED, Set.of(), new Random(9), selected.id());
         assertThat(custom.applied()).isTrue();
         assertThat(custom.events().getFirst().selectionProbability())
             .isEqualTo(choice.probability());
-        assertThat(custom.assumptions())
-            .anyMatch(a -> a.id().equals("user-approved-augment-weight-v1"));
+        assertThat(
+                custom.assumptions().stream()
+                    .anyMatch(a -> a.id().equals("user-approved-augment-weight-v1")))
+            .isEqualTo(!id.equals("Thruds_Might"));
         var full = fill(sim, initial);
         assertThat(full.explicits()).hasSize(6);
         for (var entry : sim.referenceEssenceTargets().entrySet()) {
@@ -145,7 +160,7 @@ class EssenceAugmentRegressionTest {
         }
         pairs++;
       }
-    assertThat(pairs).isEqualTo(97);
+    assertThat(pairs).isEqualTo(698);
     assertThat(applied).isGreaterThan(200);
   }
 
