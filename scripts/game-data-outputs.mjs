@@ -840,11 +840,25 @@ export function gameDataOutputs(versionDirectory) {
     const relative = path
       .relative(path.join(directory, 'game-data/crafting'), file)
       .replaceAll('\\', '/')
-    if (sourceOnly.has(relative.split('/')[0])) continue
+    if (sourceOnly.has(relative.split('/')[0]) || relative === 'goalfilter/release-stat-units.json') continue
     const value = relative === 'ruleset-v1.json' && release
       ? JSON.parse(fs.readFileSync(path.join(versionDirectory, 'ruleset-v1.json'), 'utf8'))
       : read('game-data/crafting/' + relative)
     if (relative === 'ruleset-v1.json' && release) consumed.add(file)
+    if (relative === 'goalfilter/definitions-v1.json' && release) {
+      const units = path.join(directory, 'game-data/crafting/goalfilter/release-stat-units.json')
+      if (fs.existsSync(sourceFile(units))) {
+        const modifiers = new Map([...poolModifiers.values()].flatMap(pool => [...pool]))
+        const reviewed = new Set(value.stats.map(stat => stat.sourceStatId))
+        for (const { sourceModifierId, ...stat } of document(units)) {
+          assert(!reviewed.has(stat.sourceStatId), `Duplicate goal unit: ${stat.sourceStatId}`)
+          assert(modifiers.get(sourceModifierId)?.stats.some(({ id }) => id === stat.sourceStatId),
+            `Goal unit source ${sourceModifierId} lacks ${stat.sourceStatId}`)
+          reviewed.add(stat.sourceStatId)
+          value.stats.push(stat)
+        }
+      }
+    }
     if (relative === 'workbench-definitions-v1.json') {
       assert.deepEqual(
         Object.keys(materialPolicies.actions).sort(),

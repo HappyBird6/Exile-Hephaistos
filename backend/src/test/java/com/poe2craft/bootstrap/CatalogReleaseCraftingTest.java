@@ -9,6 +9,7 @@ import com.fasterxml.jackson.databind.ObjectMapper;
 import com.poe2craft.configuration.BackendSettings;
 import com.poe2craft.craftingsupport.goal.api.GoalFilterErrors;
 import com.poe2craft.craftingsupport.goal.api.TestRouteController;
+import com.poe2craft.craftingsupport.goal.domain.GoalCatalog;
 import com.poe2craft.craftingsupport.goal.domain.GoalFilter;
 import com.poe2craft.craftingsupport.search.api.PathSearchController;
 import com.poe2craft.craftingsupport.search.api.PathSearchErrors;
@@ -36,6 +37,42 @@ import org.springframework.test.web.servlet.setup.MockMvcBuilders;
 
 /** 같은 1.0 작업대 아이템을 제작지원 및 기존 탐색 요청 경계로 보내 검증한다. */
 class CatalogReleaseCraftingTest {
+  @Test
+  void newWeaponGoalCatalogEvaluatesVerifiedFlatAndPercentageStats() {
+    var config = new CatalogConfiguration();
+    var solar = config.itemCatalog(config.workbenchDefinitions());
+    var workbench =
+        config.workbenchService(
+            solar, config.workbenchSimulator(solar, config.craftingEngine(solar)));
+    var goals = new CraftingSupportConfiguration().goalFilterService(workbench);
+
+    var dagger = workbench.initial("phantom-kris", 82).state();
+    var daggerGoals =
+        goals.catalog(new GoalFilter.Context(dagger.snapshotId(), dagger.baseItemId(), 82));
+    assertThat(daggerGoals.stats())
+        .filteredOn(stat -> stat.sourceStatIds().equals(List.of("maximum_darkness")))
+        .extracting(GoalCatalog.Stat::unit)
+        .containsOnly("flat");
+    assertThat(daggerGoals.stats())
+        .filteredOn(stat -> stat.sourceStatIds().equals(List.of("base_number_of_shades_limit_+")))
+        .singleElement()
+        .satisfies(
+            stat ->
+                assertThat(stat.support().evaluation()).isEqualTo(GoalFilter.Capability.SUPPORTED));
+
+    var trap = workbench.initial("clockwork-trap", 82).state();
+    var trapGoals = goals.catalog(new GoalFilter.Context(trap.snapshotId(), trap.baseItemId(), 82));
+    assertThat(trapGoals.stats())
+        .filteredOn(
+            stat -> stat.sourceStatIds().equals(List.of("placing_traps_cooldown_recovery_+%")))
+        .singleElement()
+        .satisfies(
+            stat -> {
+              assertThat(stat.unit()).isEqualTo("percent");
+              assertThat(stat.support().evaluation()).isEqualTo(GoalFilter.Capability.SUPPORTED);
+            });
+  }
+
   @Test
   void newWeaponBasesInitializeTheirVerifiedImplicits() {
     var config = new CatalogConfiguration();

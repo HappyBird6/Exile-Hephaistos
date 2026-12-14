@@ -1048,6 +1048,671 @@
       "unit": "flat",
       "sourceDivisor": 10,
       "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "accuracy_rating_+%",
+      "label": "Increased Accuracy Rating",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "additional_block_%",
+      "label": "Additional Block Chance",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "additional_maximum_all_elemental_resistances_%",
+      "label": "Maximum Elemental Resistances",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "additional_maximum_all_resistances_%",
+      "label": "Maximum All Resistances",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "additional_maximum_infusion_stacks",
+      "label": "Maximum Elemental Infusions",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "additional_targets_pierced_by_bolts",
+      "label": "Additional Targets Pierced by Bolts",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "ailment_threshold_+%",
+      "label": "Increased Elemental Ailment Threshold",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "allies_in_presence_attack_maximum_added_cold_damage",
+      "label": "Maximum Added Cold Attack Damage for Allies in Presence",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "allies_in_presence_attack_maximum_added_fire_damage",
+      "label": "Maximum Added Fire Attack Damage for Allies in Presence",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "allies_in_presence_attack_maximum_added_lightning_damage",
+      "label": "Maximum Added Lightning Attack Damage for Allies in Presence",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "allies_in_presence_attack_maximum_added_physical_damage",
+      "label": "Maximum Added Physical Attack Damage for Allies in Presence",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "allies_in_presence_attack_minimum_added_cold_damage",
+      "label": "Minimum Added Cold Attack Damage for Allies in Presence",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "allies_in_presence_attack_minimum_added_fire_damage",
+      "label": "Minimum Added Fire Attack Damage for Allies in Presence",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "allies_in_presence_attack_minimum_added_lightning_damage",
+      "label": "Minimum Added Lightning Attack Damage for Allies in Presence",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "allies_in_presence_attack_minimum_added_physical_damage",
+      "label": "Minimum Added Physical Attack Damage for Allies in Presence",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "allies_in_presence_attack_speed_+%",
+      "label": "Increased Attack Speed for Allies in Presence",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "allies_in_presence_cast_speed_+%",
+      "label": "Increased Cast Speed for Allies in Presence",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "allies_in_presence_critical_strike_chance_+%",
+      "label": "Increased Critical Hit Chance for Allies in Presence",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "allies_in_presence_critical_strike_multiplier_+",
+      "label": "Increased Critical Damage Bonus for Allies in Presence",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "allies_in_presence_life_regeneration_rate_per_minute",
+      "label": "Life Regeneration per Second for Allies in Presence",
+      "unit": "flat",
+      "sourceDivisor": 60,
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "allies_in_presence_resist_all_elements_%",
+      "label": "Elemental Resistances for Allies in Presence",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "armour_%_applies_to_fire_cold_lightning_damage",
+      "label": "Armour Applying to Elemental Damage",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "armour_break_amount_+%",
+      "label": "Increased Armour Broken",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "attack_area_of_effect_+%",
+      "label": "Increased Area of Effect for Attacks",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "attack_critical_strike_chance_+%",
+      "label": "Increased Critical Hit Chance for Attacks",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "attack_critical_strike_multiplier_+",
+      "label": "Increased Critical Damage Bonus for Attacks",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "attack_speed_+%",
+      "label": "Increased Attack Speed",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "base_additional_physical_damage_reduction_%",
+      "label": "Additional Physical Damage Reduction",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "base_arrow_speed_+%",
+      "label": "Increased Arrow Speed",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "base_damaging_ailment_effect_+%",
+      "label": "Increased Magnitude of Damaging Ailments Inflicted",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "base_deflection_rating_%_of_evasion_rating",
+      "label": "Deflection Rating as a Share of Evasion Rating",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "base_life_gain_per_target",
+      "label": "Life Gained per Enemy Hit with Attacks",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "base_maximum_chaos_damage_resistance_%",
+      "label": "Maximum Chaos Resistance",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "base_maximum_cold_damage_resistance_%",
+      "label": "Maximum Cold Resistance",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "base_maximum_fire_damage_resistance_%",
+      "label": "Maximum Fire Resistance",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "base_maximum_lightning_damage_resistance_%",
+      "label": "Maximum Lightning Resistance",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "base_number_of_crossbow_bolts",
+      "label": "Additional Crossbow Bolts",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "base_number_of_shades_limit_+",
+      "label": "Additional Shade Limit",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "base_number_of_traps_allowed",
+      "label": "Additional Trap Limit",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "base_physical_damage_reduction_rating",
+      "label": "Armour",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "base_self_chill_duration_-%",
+      "label": "Reduced Chill Duration on You",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "base_self_freeze_duration_-%",
+      "label": "Reduced Freeze Duration on You",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "base_self_ignite_duration_-%",
+      "label": "Reduced Ignite Duration on You",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "base_self_shock_duration_-%",
+      "label": "Reduced Shock Duration on You",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "bleed_on_hit_with_attacks_%",
+      "label": "Chance for Attacks to Cause Bleeding",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "chance_to_fire_1_additional_projectile_%_with_rollover_with_bow_attacks",
+      "label": "Surpassing Chance to Fire an Additional Arrow",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "chance_to_gain_1_more_endurance_charge_%",
+      "label": "Chance to Gain an Additional Endurance Charge",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "chance_to_gain_1_more_frenzy_charge_%",
+      "label": "Chance to Gain an Additional Frenzy Charge",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "chance_to_gain_1_more_power_charge_%",
+      "label": "Chance to Gain an Additional Power Charge",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "chaos_spell_skill_gem_level_+",
+      "label": "Chaos Spell Skill Level",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "charm_charges_gained_+%",
+      "label": "Increased Charm Charges Gained",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "charm_charges_used_+%",
+      "label": "Reduced Charm Charges Used",
+      "unit": "percent",
+      "sourceDivisor": -1,
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "charm_duration_+%",
+      "label": "Increased Charm Effect Duration",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "cold_spell_skill_gem_level_+",
+      "label": "Cold Spell Skill Level",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "damage_+%_with_bow_skills",
+      "label": "Increased Damage with Bow Skills",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "decay_inflicted_+%",
+      "label": "Increased Decay Inflicted",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "elemental_damage_with_attack_skills_+%",
+      "label": "Increased Elemental Damage with Attacks",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "empowered_slam_aftershock_chance_%",
+      "label": "Chance for Empowered Slams to Cause an Aftershock",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "energy_shield_recharge_rate_+%",
+      "label": "Increased Energy Shield Recharge Rate",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "fire_spell_skill_gem_level_+",
+      "label": "Fire Spell Skill Level",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "flat_armour_break_on_hit",
+      "label": "Armour Broken on Hit",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "foci_mod_all_spell_damage_+%_final",
+      "label": "More Spell Damage from Focus",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_+%_weapon_range",
+      "label": "Increased Melee Strike Range with this Weapon",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_apply_X_armour_break_on_hit",
+      "label": "Armour Broken by this Weapon on Hit",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_attack_speed_+%",
+      "label": "Increased Attack Speed with this Weapon",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_block_chance_+%",
+      "label": "Increased Local Block Chance",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_break_X_armour_with_ambushing_skills",
+      "label": "Armour Broken by Ambushing Hits with this Weapon",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_charm_slots",
+      "label": "Charm Slots",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_critical_strike_chance",
+      "label": "Additional Critical Hit Chance with this Weapon",
+      "unit": "percent",
+      "sourceDivisor": 100,
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_critical_strike_chance_+%",
+      "label": "Increased Critical Hit Chance with this Weapon",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_critical_strike_multiplier_+",
+      "label": "Additional Critical Damage Bonus with this Weapon",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_hit_damage_stun_multiplier_+%",
+      "label": "Increased Local Stun Buildup",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_impaling_hits_impales_inflicted_+",
+      "label": "Additional Impales from this Weapon",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_item_additional_skill_slots",
+      "label": "Additional Skill Slots",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_life_gain_per_target",
+      "label": "Life Gained per Enemy Hit with this Weapon",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_maximum_added_cold_damage",
+      "label": "Maximum Added Local Cold Damage",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_maximum_added_fire_damage",
+      "label": "Maximum Added Local Fire Damage",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_maximum_added_lightning_damage",
+      "label": "Maximum Added Local Lightning Damage",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_melee_strike_range_+%",
+      "label": "Increased Local Melee Strike Range",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_minimum_added_cold_damage",
+      "label": "Minimum Added Local Cold Damage",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_minimum_added_fire_damage",
+      "label": "Minimum Added Local Fire Damage",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_minimum_added_lightning_damage",
+      "label": "Minimum Added Local Lightning Damage",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "local_refresh_bleeding_duration_on_hit_%_chance",
+      "label": "Chance to Refresh Bleeding Duration on Hit",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "maximum_darkness",
+      "label": "Maximum Darkness",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "parried_magnitude_+%",
+      "label": "Increased Parried Debuff Magnitude",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "physical_spell_skill_gem_level_+",
+      "label": "Physical Spell Skill Level",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "placing_traps_cooldown_recovery_+%",
+      "label": "Increased Cooldown Recovery Rate for Throwing Traps",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "presence_area_+%",
+      "label": "Increased Presence Area of Effect",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "projectile_speed_+%_with_crossbow_skills",
+      "label": "Increased Bolt Speed",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "rain_skill_number_of_additional_projectiles",
+      "label": "Additional Rain Skill Projectiles",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "self_bleed_duration_+%",
+      "label": "Reduced Bleeding Duration on You",
+      "unit": "percent",
+      "sourceDivisor": -1,
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "self_elemental_status_duration_-%",
+      "label": "Reduced Elemental Ailment Duration on You",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "self_poison_duration_+%",
+      "label": "Reduced Poison Duration on You",
+      "unit": "percent",
+      "sourceDivisor": -1,
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "shock_chance_+%",
+      "label": "Increased Chance to Shock",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "skill_additional_fissure_chance_%",
+      "label": "Chance for Fissure Skills to Create an Additional Fissure",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "skill_area_of_effect_+%_if_used_from_readied",
+      "label": "Increased Area of Effect for Skills Used while Readied",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "skill_speed_+%",
+      "label": "Increased Skill Speed",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "slam_skill_jagged_ground_chance_%",
+      "label": "Chance for Slam Skills to Create Jagged Ground",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "spell_physical_damage_+%",
+      "label": "Increased Spell Physical Damage",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "spell_skills_fire_2_additional_projectiles_final_chance_%",
+      "label": "Chance for Spell Skills to Fire Two Additional Projectiles",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "staff_mod_all_spell_damage_+%_final",
+      "label": "More Spell Damage from Staff",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "stun_threshold_+%",
+      "label": "Increased Stun Threshold",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "sunder_fully_broken_armour_on_hit_chance_%",
+      "label": "Chance to Sunder Fully Broken Armour on Hit",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "thorns_maximum_base_physical_damage",
+      "label": "Maximum Physical Thorns Damage",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "thorns_minimum_base_physical_damage",
+      "label": "Minimum Physical Thorns Damage",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "trap_skill_added_cooldown_count",
+      "label": "Additional Cooldown Uses for Skills that Throw Traps",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "trap_skill_gem_level_+",
+      "label": "Trap Skill Level",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "wand_mod_all_spell_damage_+%_final",
+      "label": "More Spell Damage from Wand",
+      "unit": "percent",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "warcry_empowers_next_x_melee_attacks",
+      "label": "Additional Attacks Empowered by Warcries",
+      "unit": "flat",
+      "evaluationOnly": true
+    },
+    {
+      "sourceStatId": "your_slam_aftershock_chance_%",
+      "label": "Surpassing Chance for Your Slams to Cause an Aftershock",
+      "unit": "percent",
+      "evaluationOnly": true
     }
   ],
   "pseudos": [
