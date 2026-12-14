@@ -5496,18 +5496,6 @@
   },
   "siege-crossbow": {
     "fixed": {
-      "LESSER_ESSENCE_ABRASION": [
-        "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_FLAMES": [
-        "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ICE": [
-        "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-      ],
       "LESSER_ESSENCE_BATTLE": [
         "crude-bow:prefix:focused"
       ],
@@ -5518,18 +5506,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_ABRASION": [
-        "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-      ],
-      "ESSENCE_FLAMES": [
-        "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-      ],
-      "ESSENCE_ICE": [
-        "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-      ],
-      "ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-      ],
       "ESSENCE_BATTLE": [
         "crude-bow:prefix:consistent"
       ],
@@ -5539,18 +5515,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_ABRASION": [
-        "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_FLAMES": [
-        "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ICE": [
-        "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
       ],
       "GREATER_ESSENCE_BATTLE": [
         "crude-bow:prefix:hunter-s"
@@ -5590,18 +5554,6 @@
   },
   "gemini-crossbow": {
     "fixed": {
-      "LESSER_ESSENCE_ABRASION": [
-        "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_FLAMES": [
-        "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ICE": [
-        "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-      ],
       "LESSER_ESSENCE_BATTLE": [
         "crude-bow:prefix:focused"
       ],
@@ -5612,18 +5564,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_ABRASION": [
-        "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-      ],
-      "ESSENCE_FLAMES": [
-        "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-      ],
-      "ESSENCE_ICE": [
-        "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-      ],
-      "ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-      ],
       "ESSENCE_BATTLE": [
         "crude-bow:prefix:consistent"
       ],
@@ -5633,18 +5573,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_ABRASION": [
-        "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_FLAMES": [
-        "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ICE": [
-        "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
       ],
       "GREATER_ESSENCE_BATTLE": [
         "crude-bow:prefix:hunter-s"
@@ -5684,18 +5612,6 @@
   },
   "elegant-crossbow": {
     "fixed": {
-      "LESSER_ESSENCE_ABRASION": [
-        "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_FLAMES": [
-        "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ICE": [
-        "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-      ],
       "LESSER_ESSENCE_BATTLE": [
         "crude-bow:prefix:focused"
       ],
@@ -5706,18 +5622,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_ABRASION": [
-        "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-      ],
-      "ESSENCE_FLAMES": [
-        "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-      ],
-      "ESSENCE_ICE": [
-        "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-      ],
-      "ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-      ],
       "ESSENCE_BATTLE": [
         "crude-bow:prefix:consistent"
       ],
@@ -5727,18 +5631,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_ABRASION": [
-        "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_FLAMES": [
-        "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ICE": [
-        "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
       ],
       "GREATER_ESSENCE_BATTLE": [
         "crude-bow:prefix:hunter-s"
@@ -5778,18 +5670,6 @@
   },
   "flexed-crossbow": {
     "fixed": {
-      "LESSER_ESSENCE_ABRASION": [
-        "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_FLAMES": [
-        "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ICE": [
-        "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-      ],
       "LESSER_ESSENCE_BATTLE": [
         "crude-bow:prefix:focused"
       ],
@@ -5800,18 +5680,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_ABRASION": [
-        "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-      ],
-      "ESSENCE_FLAMES": [
-        "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-      ],
-      "ESSENCE_ICE": [
-        "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-      ],
-      "ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-      ],
       "ESSENCE_BATTLE": [
         "crude-bow:prefix:consistent"
       ],
@@ -5821,18 +5689,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_ABRASION": [
-        "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_FLAMES": [
-        "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ICE": [
-        "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
       ],
       "GREATER_ESSENCE_BATTLE": [
         "crude-bow:prefix:hunter-s"
@@ -5872,18 +5728,6 @@
   },
   "desolate-crossbow": {
     "fixed": {
-      "LESSER_ESSENCE_ABRASION": [
-        "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_FLAMES": [
-        "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ICE": [
-        "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-      ],
       "LESSER_ESSENCE_BATTLE": [
         "crude-bow:prefix:focused"
       ],
@@ -5894,18 +5738,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_ABRASION": [
-        "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-      ],
-      "ESSENCE_FLAMES": [
-        "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-      ],
-      "ESSENCE_ICE": [
-        "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-      ],
-      "ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-      ],
       "ESSENCE_BATTLE": [
         "crude-bow:prefix:consistent"
       ],
@@ -5915,18 +5747,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_ABRASION": [
-        "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_FLAMES": [
-        "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ICE": [
-        "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
       ],
       "GREATER_ESSENCE_BATTLE": [
         "crude-bow:prefix:hunter-s"
@@ -5966,18 +5786,6 @@
   },
   "engraved-crossbow": {
     "fixed": {
-      "LESSER_ESSENCE_ABRASION": [
-        "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_FLAMES": [
-        "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ICE": [
-        "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-      ],
       "LESSER_ESSENCE_BATTLE": [
         "crude-bow:prefix:focused"
       ],
@@ -5988,18 +5796,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_ABRASION": [
-        "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-      ],
-      "ESSENCE_FLAMES": [
-        "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-      ],
-      "ESSENCE_ICE": [
-        "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-      ],
-      "ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-      ],
       "ESSENCE_BATTLE": [
         "crude-bow:prefix:consistent"
       ],
@@ -6009,18 +5805,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_ABRASION": [
-        "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_FLAMES": [
-        "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ICE": [
-        "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
       ],
       "GREATER_ESSENCE_BATTLE": [
         "crude-bow:prefix:hunter-s"
@@ -6964,18 +6748,6 @@
   },
   "ruination-maul": {
     "fixed": {
-      "LESSER_ESSENCE_ABRASION": [
-        "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_FLAMES": [
-        "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ICE": [
-        "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-      ],
       "LESSER_ESSENCE_BATTLE": [
         "crude-bow:prefix:focused"
       ],
@@ -6985,18 +6757,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-wrestler"
       ],
-      "ESSENCE_ABRASION": [
-        "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-      ],
-      "ESSENCE_FLAMES": [
-        "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-      ],
-      "ESSENCE_ICE": [
-        "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-      ],
-      "ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-      ],
       "ESSENCE_BATTLE": [
         "crude-bow:prefix:consistent"
       ],
@@ -7005,18 +6765,6 @@
       ],
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion"
-      ],
-      "GREATER_ESSENCE_ABRASION": [
-        "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_FLAMES": [
-        "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ICE": [
-        "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
       ],
       "GREATER_ESSENCE_BATTLE": [
         "crude-bow:prefix:hunter-s"
@@ -7055,18 +6803,6 @@
   },
   "fanatic-greathammer": {
     "fixed": {
-      "LESSER_ESSENCE_ABRASION": [
-        "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_FLAMES": [
-        "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ICE": [
-        "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-      ],
       "LESSER_ESSENCE_BATTLE": [
         "crude-bow:prefix:focused"
       ],
@@ -7076,18 +6812,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-wrestler"
       ],
-      "ESSENCE_ABRASION": [
-        "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-      ],
-      "ESSENCE_FLAMES": [
-        "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-      ],
-      "ESSENCE_ICE": [
-        "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-      ],
-      "ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-      ],
       "ESSENCE_BATTLE": [
         "crude-bow:prefix:consistent"
       ],
@@ -7096,18 +6820,6 @@
       ],
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion"
-      ],
-      "GREATER_ESSENCE_ABRASION": [
-        "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_FLAMES": [
-        "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ICE": [
-        "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
       ],
       "GREATER_ESSENCE_BATTLE": [
         "crude-bow:prefix:hunter-s"
@@ -7146,18 +6858,6 @@
   },
   "tawhoan-greatclub": {
     "fixed": {
-      "LESSER_ESSENCE_ABRASION": [
-        "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_FLAMES": [
-        "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ICE": [
-        "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-      ],
       "LESSER_ESSENCE_BATTLE": [
         "crude-bow:prefix:focused"
       ],
@@ -7167,18 +6867,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-wrestler"
       ],
-      "ESSENCE_ABRASION": [
-        "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-      ],
-      "ESSENCE_FLAMES": [
-        "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-      ],
-      "ESSENCE_ICE": [
-        "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-      ],
-      "ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-      ],
       "ESSENCE_BATTLE": [
         "crude-bow:prefix:consistent"
       ],
@@ -7187,18 +6875,6 @@
       ],
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion"
-      ],
-      "GREATER_ESSENCE_ABRASION": [
-        "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_FLAMES": [
-        "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ICE": [
-        "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
       ],
       "GREATER_ESSENCE_BATTLE": [
         "crude-bow:prefix:hunter-s"
@@ -12929,18 +12605,6 @@
   },
   "bleak-crossbow": {
     "fixed": {
-      "LESSER_ESSENCE_ABRASION": [
-        "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_FLAMES": [
-        "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ICE": [
-        "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-      ],
       "LESSER_ESSENCE_BATTLE": [
         "crude-bow:prefix:focused"
       ],
@@ -12951,18 +12615,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_ABRASION": [
-        "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-      ],
-      "ESSENCE_FLAMES": [
-        "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-      ],
-      "ESSENCE_ICE": [
-        "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-      ],
-      "ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-      ],
       "ESSENCE_BATTLE": [
         "crude-bow:prefix:consistent"
       ],
@@ -12972,18 +12624,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_ABRASION": [
-        "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_FLAMES": [
-        "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ICE": [
-        "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
       ],
       "GREATER_ESSENCE_BATTLE": [
         "crude-bow:prefix:hunter-s"
@@ -13023,18 +12663,6 @@
   },
   "dedalian-crossbow": {
     "fixed": {
-      "LESSER_ESSENCE_ABRASION": [
-        "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_FLAMES": [
-        "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ICE": [
-        "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-      ],
       "LESSER_ESSENCE_BATTLE": [
         "crude-bow:prefix:focused"
       ],
@@ -13045,18 +12673,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_ABRASION": [
-        "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-      ],
-      "ESSENCE_FLAMES": [
-        "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-      ],
-      "ESSENCE_ICE": [
-        "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-      ],
-      "ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-      ],
       "ESSENCE_BATTLE": [
         "crude-bow:prefix:consistent"
       ],
@@ -13066,18 +12682,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_ABRASION": [
-        "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_FLAMES": [
-        "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ICE": [
-        "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
       ],
       "GREATER_ESSENCE_BATTLE": [
         "crude-bow:prefix:hunter-s"
@@ -13117,18 +12721,6 @@
   },
   "esoteric-crossbow": {
     "fixed": {
-      "LESSER_ESSENCE_ABRASION": [
-        "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_FLAMES": [
-        "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ICE": [
-        "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-      ],
       "LESSER_ESSENCE_BATTLE": [
         "crude-bow:prefix:focused"
       ],
@@ -13139,18 +12731,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_ABRASION": [
-        "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-      ],
-      "ESSENCE_FLAMES": [
-        "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-      ],
-      "ESSENCE_ICE": [
-        "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-      ],
-      "ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-      ],
       "ESSENCE_BATTLE": [
         "crude-bow:prefix:consistent"
       ],
@@ -13160,18 +12740,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_ABRASION": [
-        "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_FLAMES": [
-        "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ICE": [
-        "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
       ],
       "GREATER_ESSENCE_BATTLE": [
         "crude-bow:prefix:hunter-s"
@@ -13211,18 +12779,6 @@
   },
   "painted-crossbow": {
     "fixed": {
-      "LESSER_ESSENCE_ABRASION": [
-        "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_FLAMES": [
-        "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ICE": [
-        "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-      ],
       "LESSER_ESSENCE_BATTLE": [
         "crude-bow:prefix:focused"
       ],
@@ -13233,18 +12789,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_ABRASION": [
-        "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-      ],
-      "ESSENCE_FLAMES": [
-        "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-      ],
-      "ESSENCE_ICE": [
-        "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-      ],
-      "ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-      ],
       "ESSENCE_BATTLE": [
         "crude-bow:prefix:consistent"
       ],
@@ -13254,18 +12798,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_ABRASION": [
-        "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_FLAMES": [
-        "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ICE": [
-        "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
       ],
       "GREATER_ESSENCE_BATTLE": [
         "crude-bow:prefix:hunter-s"
@@ -13305,18 +12837,6 @@
   },
   "robust-crossbow": {
     "fixed": {
-      "LESSER_ESSENCE_ABRASION": [
-        "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_FLAMES": [
-        "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ICE": [
-        "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-      ],
       "LESSER_ESSENCE_BATTLE": [
         "crude-bow:prefix:focused"
       ],
@@ -13327,18 +12847,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_ABRASION": [
-        "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-      ],
-      "ESSENCE_FLAMES": [
-        "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-      ],
-      "ESSENCE_ICE": [
-        "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-      ],
-      "ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-      ],
       "ESSENCE_BATTLE": [
         "crude-bow:prefix:consistent"
       ],
@@ -13348,18 +12856,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_ABRASION": [
-        "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_FLAMES": [
-        "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ICE": [
-        "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
       ],
       "GREATER_ESSENCE_BATTLE": [
         "crude-bow:prefix:hunter-s"
@@ -13399,18 +12895,6 @@
   },
   "stout-crossbow": {
     "fixed": {
-      "LESSER_ESSENCE_ABRASION": [
-        "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_FLAMES": [
-        "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ICE": [
-        "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-      ],
       "LESSER_ESSENCE_BATTLE": [
         "crude-bow:prefix:focused"
       ],
@@ -13421,18 +12905,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_ABRASION": [
-        "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-      ],
-      "ESSENCE_FLAMES": [
-        "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-      ],
-      "ESSENCE_ICE": [
-        "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-      ],
-      "ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-      ],
       "ESSENCE_BATTLE": [
         "crude-bow:prefix:consistent"
       ],
@@ -13442,18 +12914,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_ABRASION": [
-        "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_FLAMES": [
-        "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ICE": [
-        "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
       ],
       "GREATER_ESSENCE_BATTLE": [
         "crude-bow:prefix:hunter-s"
@@ -32691,18 +32151,6 @@
   },
   "makeshift-crossbow": {
     "fixed": {
-      "LESSER_ESSENCE_ABRASION": [
-        "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_FLAMES": [
-        "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ICE": [
-        "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-      ],
       "LESSER_ESSENCE_BATTLE": [
         "crude-bow:prefix:focused"
       ],
@@ -32713,18 +32161,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_ABRASION": [
-        "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-      ],
-      "ESSENCE_FLAMES": [
-        "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-      ],
-      "ESSENCE_ICE": [
-        "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-      ],
-      "ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-      ],
       "ESSENCE_BATTLE": [
         "crude-bow:prefix:consistent"
       ],
@@ -32734,18 +32170,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_ABRASION": [
-        "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_FLAMES": [
-        "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ICE": [
-        "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
       ],
       "GREATER_ESSENCE_BATTLE": [
         "crude-bow:prefix:hunter-s"
@@ -32785,18 +32209,6 @@
   },
   "sturdy-crossbow": {
     "fixed": {
-      "LESSER_ESSENCE_ABRASION": [
-        "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_FLAMES": [
-        "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ICE": [
-        "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-      ],
       "LESSER_ESSENCE_BATTLE": [
         "crude-bow:prefix:focused"
       ],
@@ -32807,18 +32219,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_ABRASION": [
-        "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-      ],
-      "ESSENCE_FLAMES": [
-        "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-      ],
-      "ESSENCE_ICE": [
-        "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-      ],
-      "ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-      ],
       "ESSENCE_BATTLE": [
         "crude-bow:prefix:consistent"
       ],
@@ -32828,18 +32228,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_ABRASION": [
-        "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_FLAMES": [
-        "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ICE": [
-        "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
       ],
       "GREATER_ESSENCE_BATTLE": [
         "crude-bow:prefix:hunter-s"
@@ -32879,18 +32267,6 @@
   },
   "varnished-crossbow": {
     "fixed": {
-      "LESSER_ESSENCE_ABRASION": [
-        "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_FLAMES": [
-        "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ICE": [
-        "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-      ],
       "LESSER_ESSENCE_BATTLE": [
         "crude-bow:prefix:focused"
       ],
@@ -32901,18 +32277,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_ABRASION": [
-        "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-      ],
-      "ESSENCE_FLAMES": [
-        "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-      ],
-      "ESSENCE_ICE": [
-        "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-      ],
-      "ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-      ],
       "ESSENCE_BATTLE": [
         "crude-bow:prefix:consistent"
       ],
@@ -32922,18 +32286,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_ABRASION": [
-        "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_FLAMES": [
-        "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ICE": [
-        "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
       ],
       "GREATER_ESSENCE_BATTLE": [
         "crude-bow:prefix:hunter-s"
@@ -32973,18 +32325,6 @@
   },
   "alloy-crossbow": {
     "fixed": {
-      "LESSER_ESSENCE_ABRASION": [
-        "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_FLAMES": [
-        "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ICE": [
-        "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-      ],
       "LESSER_ESSENCE_BATTLE": [
         "crude-bow:prefix:focused"
       ],
@@ -32995,18 +32335,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_ABRASION": [
-        "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-      ],
-      "ESSENCE_FLAMES": [
-        "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-      ],
-      "ESSENCE_ICE": [
-        "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-      ],
-      "ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-      ],
       "ESSENCE_BATTLE": [
         "crude-bow:prefix:consistent"
       ],
@@ -33016,18 +32344,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_ABRASION": [
-        "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_FLAMES": [
-        "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ICE": [
-        "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
       ],
       "GREATER_ESSENCE_BATTLE": [
         "crude-bow:prefix:hunter-s"
@@ -33067,18 +32383,6 @@
   },
   "construct-crossbow": {
     "fixed": {
-      "LESSER_ESSENCE_ABRASION": [
-        "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_FLAMES": [
-        "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ICE": [
-        "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-      ],
       "LESSER_ESSENCE_BATTLE": [
         "crude-bow:prefix:focused"
       ],
@@ -33089,18 +32393,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_ABRASION": [
-        "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-      ],
-      "ESSENCE_FLAMES": [
-        "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-      ],
-      "ESSENCE_ICE": [
-        "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-      ],
-      "ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-      ],
       "ESSENCE_BATTLE": [
         "crude-bow:prefix:consistent"
       ],
@@ -33110,18 +32402,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_ABRASION": [
-        "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_FLAMES": [
-        "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ICE": [
-        "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
       ],
       "GREATER_ESSENCE_BATTLE": [
         "crude-bow:prefix:hunter-s"
@@ -33161,18 +32441,6 @@
   },
   "blackfire-crossbow": {
     "fixed": {
-      "LESSER_ESSENCE_ABRASION": [
-        "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_FLAMES": [
-        "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ICE": [
-        "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-      ],
       "LESSER_ESSENCE_BATTLE": [
         "crude-bow:prefix:focused"
       ],
@@ -33183,18 +32451,6 @@
         "stocky-mitts:suffix:of-the-wrestler",
         "stocky-mitts:suffix:of-the-lynx"
       ],
-      "ESSENCE_ABRASION": [
-        "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-      ],
-      "ESSENCE_FLAMES": [
-        "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-      ],
-      "ESSENCE_ICE": [
-        "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-      ],
-      "ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-      ],
       "ESSENCE_BATTLE": [
         "crude-bow:prefix:consistent"
       ],
@@ -33204,18 +32460,6 @@
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion",
         "stocky-mitts:suffix:of-the-falcon"
-      ],
-      "GREATER_ESSENCE_ABRASION": [
-        "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_FLAMES": [
-        "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ICE": [
-        "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
       ],
       "GREATER_ESSENCE_BATTLE": [
         "crude-bow:prefix:hunter-s"
@@ -59493,18 +58737,6 @@
   },
   "felled-greatclub": {
     "fixed": {
-      "LESSER_ESSENCE_ABRASION": [
-        "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_FLAMES": [
-        "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ICE": [
-        "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-      ],
       "LESSER_ESSENCE_BATTLE": [
         "crude-bow:prefix:focused"
       ],
@@ -59514,18 +58746,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-wrestler"
       ],
-      "ESSENCE_ABRASION": [
-        "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-      ],
-      "ESSENCE_FLAMES": [
-        "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-      ],
-      "ESSENCE_ICE": [
-        "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-      ],
-      "ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-      ],
       "ESSENCE_BATTLE": [
         "crude-bow:prefix:consistent"
       ],
@@ -59534,18 +58754,6 @@
       ],
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion"
-      ],
-      "GREATER_ESSENCE_ABRASION": [
-        "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_FLAMES": [
-        "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ICE": [
-        "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
       ],
       "GREATER_ESSENCE_BATTLE": [
         "crude-bow:prefix:hunter-s"
@@ -59584,18 +58792,6 @@
   },
   "studded-greatclub": {
     "fixed": {
-      "LESSER_ESSENCE_ABRASION": [
-        "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_FLAMES": [
-        "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ICE": [
-        "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-      ],
       "LESSER_ESSENCE_BATTLE": [
         "crude-bow:prefix:focused"
       ],
@@ -59605,18 +58801,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-wrestler"
       ],
-      "ESSENCE_ABRASION": [
-        "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-      ],
-      "ESSENCE_FLAMES": [
-        "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-      ],
-      "ESSENCE_ICE": [
-        "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-      ],
-      "ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-      ],
       "ESSENCE_BATTLE": [
         "crude-bow:prefix:consistent"
       ],
@@ -59625,18 +58809,6 @@
       ],
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion"
-      ],
-      "GREATER_ESSENCE_ABRASION": [
-        "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_FLAMES": [
-        "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ICE": [
-        "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
       ],
       "GREATER_ESSENCE_BATTLE": [
         "crude-bow:prefix:hunter-s"
@@ -59675,18 +58847,6 @@
   },
   "temple-maul": {
     "fixed": {
-      "LESSER_ESSENCE_ABRASION": [
-        "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_FLAMES": [
-        "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ICE": [
-        "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-      ],
       "LESSER_ESSENCE_BATTLE": [
         "crude-bow:prefix:focused"
       ],
@@ -59696,18 +58856,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-wrestler"
       ],
-      "ESSENCE_ABRASION": [
-        "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-      ],
-      "ESSENCE_FLAMES": [
-        "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-      ],
-      "ESSENCE_ICE": [
-        "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-      ],
-      "ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-      ],
       "ESSENCE_BATTLE": [
         "crude-bow:prefix:consistent"
       ],
@@ -59716,18 +58864,6 @@
       ],
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion"
-      ],
-      "GREATER_ESSENCE_ABRASION": [
-        "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_FLAMES": [
-        "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ICE": [
-        "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
       ],
       "GREATER_ESSENCE_BATTLE": [
         "crude-bow:prefix:hunter-s"
@@ -59766,18 +58902,6 @@
   },
   "leaden-greathammer": {
     "fixed": {
-      "LESSER_ESSENCE_ABRASION": [
-        "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_FLAMES": [
-        "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ICE": [
-        "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-      ],
       "LESSER_ESSENCE_BATTLE": [
         "crude-bow:prefix:focused"
       ],
@@ -59787,18 +58911,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-wrestler"
       ],
-      "ESSENCE_ABRASION": [
-        "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-      ],
-      "ESSENCE_FLAMES": [
-        "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-      ],
-      "ESSENCE_ICE": [
-        "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-      ],
-      "ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-      ],
       "ESSENCE_BATTLE": [
         "crude-bow:prefix:consistent"
       ],
@@ -59807,18 +58919,6 @@
       ],
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion"
-      ],
-      "GREATER_ESSENCE_ABRASION": [
-        "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_FLAMES": [
-        "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ICE": [
-        "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
       ],
       "GREATER_ESSENCE_BATTLE": [
         "crude-bow:prefix:hunter-s"
@@ -59857,18 +58957,6 @@
   },
   "pointed-maul": {
     "fixed": {
-      "LESSER_ESSENCE_ABRASION": [
-        "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_FLAMES": [
-        "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ICE": [
-        "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-      ],
       "LESSER_ESSENCE_BATTLE": [
         "crude-bow:prefix:focused"
       ],
@@ -59878,18 +58966,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-wrestler"
       ],
-      "ESSENCE_ABRASION": [
-        "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-      ],
-      "ESSENCE_FLAMES": [
-        "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-      ],
-      "ESSENCE_ICE": [
-        "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-      ],
-      "ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-      ],
       "ESSENCE_BATTLE": [
         "crude-bow:prefix:consistent"
       ],
@@ -59898,18 +58974,6 @@
       ],
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion"
-      ],
-      "GREATER_ESSENCE_ABRASION": [
-        "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_FLAMES": [
-        "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ICE": [
-        "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
       ],
       "GREATER_ESSENCE_BATTLE": [
         "crude-bow:prefix:hunter-s"
@@ -59948,18 +59012,6 @@
   },
   "greatmace": {
     "fixed": {
-      "LESSER_ESSENCE_ABRASION": [
-        "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_FLAMES": [
-        "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ICE": [
-        "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-      ],
       "LESSER_ESSENCE_BATTLE": [
         "crude-bow:prefix:focused"
       ],
@@ -59969,18 +59021,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-wrestler"
       ],
-      "ESSENCE_ABRASION": [
-        "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-      ],
-      "ESSENCE_FLAMES": [
-        "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-      ],
-      "ESSENCE_ICE": [
-        "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-      ],
-      "ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-      ],
       "ESSENCE_BATTLE": [
         "crude-bow:prefix:consistent"
       ],
@@ -59989,18 +59029,6 @@
       ],
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion"
-      ],
-      "GREATER_ESSENCE_ABRASION": [
-        "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_FLAMES": [
-        "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ICE": [
-        "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
       ],
       "GREATER_ESSENCE_BATTLE": [
         "crude-bow:prefix:hunter-s"
@@ -60039,18 +59067,6 @@
   },
   "precise-greathammer": {
     "fixed": {
-      "LESSER_ESSENCE_ABRASION": [
-        "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_FLAMES": [
-        "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ICE": [
-        "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-      ],
       "LESSER_ESSENCE_BATTLE": [
         "crude-bow:prefix:focused"
       ],
@@ -60060,18 +59076,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-wrestler"
       ],
-      "ESSENCE_ABRASION": [
-        "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-      ],
-      "ESSENCE_FLAMES": [
-        "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-      ],
-      "ESSENCE_ICE": [
-        "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-      ],
-      "ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-      ],
       "ESSENCE_BATTLE": [
         "crude-bow:prefix:consistent"
       ],
@@ -60080,18 +59084,6 @@
       ],
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion"
-      ],
-      "GREATER_ESSENCE_ABRASION": [
-        "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_FLAMES": [
-        "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ICE": [
-        "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
       ],
       "GREATER_ESSENCE_BATTLE": [
         "crude-bow:prefix:hunter-s"
@@ -60130,18 +59122,6 @@
   },
   "giant-maul": {
     "fixed": {
-      "LESSER_ESSENCE_ABRASION": [
-        "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_FLAMES": [
-        "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ICE": [
-        "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-      ],
       "LESSER_ESSENCE_BATTLE": [
         "crude-bow:prefix:focused"
       ],
@@ -60151,18 +59131,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-wrestler"
       ],
-      "ESSENCE_ABRASION": [
-        "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-      ],
-      "ESSENCE_FLAMES": [
-        "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-      ],
-      "ESSENCE_ICE": [
-        "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-      ],
-      "ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-      ],
       "ESSENCE_BATTLE": [
         "crude-bow:prefix:consistent"
       ],
@@ -60171,18 +59139,6 @@
       ],
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion"
-      ],
-      "GREATER_ESSENCE_ABRASION": [
-        "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_FLAMES": [
-        "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ICE": [
-        "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
       ],
       "GREATER_ESSENCE_BATTLE": [
         "crude-bow:prefix:hunter-s"
@@ -60221,18 +59177,6 @@
   },
   "solemn-maul": {
     "fixed": {
-      "LESSER_ESSENCE_ABRASION": [
-        "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_FLAMES": [
-        "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ICE": [
-        "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-      ],
       "LESSER_ESSENCE_BATTLE": [
         "crude-bow:prefix:focused"
       ],
@@ -60242,18 +59186,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-wrestler"
       ],
-      "ESSENCE_ABRASION": [
-        "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-      ],
-      "ESSENCE_FLAMES": [
-        "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-      ],
-      "ESSENCE_ICE": [
-        "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-      ],
-      "ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-      ],
       "ESSENCE_BATTLE": [
         "crude-bow:prefix:consistent"
       ],
@@ -60262,18 +59194,6 @@
       ],
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion"
-      ],
-      "GREATER_ESSENCE_ABRASION": [
-        "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_FLAMES": [
-        "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ICE": [
-        "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
       ],
       "GREATER_ESSENCE_BATTLE": [
         "crude-bow:prefix:hunter-s"
@@ -60312,18 +59232,6 @@
   },
   "heavy-greathammer": {
     "fixed": {
-      "LESSER_ESSENCE_ABRASION": [
-        "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_FLAMES": [
-        "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ICE": [
-        "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-      ],
       "LESSER_ESSENCE_BATTLE": [
         "crude-bow:prefix:focused"
       ],
@@ -60333,18 +59241,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-wrestler"
       ],
-      "ESSENCE_ABRASION": [
-        "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-      ],
-      "ESSENCE_FLAMES": [
-        "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-      ],
-      "ESSENCE_ICE": [
-        "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-      ],
-      "ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-      ],
       "ESSENCE_BATTLE": [
         "crude-bow:prefix:consistent"
       ],
@@ -60353,18 +59249,6 @@
       ],
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion"
-      ],
-      "GREATER_ESSENCE_ABRASION": [
-        "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_FLAMES": [
-        "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ICE": [
-        "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
       ],
       "GREATER_ESSENCE_BATTLE": [
         "crude-bow:prefix:hunter-s"
@@ -60403,18 +59287,6 @@
   },
   "sacred-maul": {
     "fixed": {
-      "LESSER_ESSENCE_ABRASION": [
-        "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_FLAMES": [
-        "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ICE": [
-        "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-      ],
       "LESSER_ESSENCE_BATTLE": [
         "crude-bow:prefix:focused"
       ],
@@ -60424,18 +59296,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-wrestler"
       ],
-      "ESSENCE_ABRASION": [
-        "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-      ],
-      "ESSENCE_FLAMES": [
-        "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-      ],
-      "ESSENCE_ICE": [
-        "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-      ],
-      "ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-      ],
       "ESSENCE_BATTLE": [
         "crude-bow:prefix:consistent"
       ],
@@ -60444,18 +59304,6 @@
       ],
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion"
-      ],
-      "GREATER_ESSENCE_ABRASION": [
-        "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_FLAMES": [
-        "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ICE": [
-        "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
       ],
       "GREATER_ESSENCE_BATTLE": [
         "crude-bow:prefix:hunter-s"
@@ -60494,18 +59342,6 @@
   },
   "massive-greathammer": {
     "fixed": {
-      "LESSER_ESSENCE_ABRASION": [
-        "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_FLAMES": [
-        "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ICE": [
-        "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2"
-      ],
-      "LESSER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2"
-      ],
       "LESSER_ESSENCE_BATTLE": [
         "crude-bow:prefix:focused"
       ],
@@ -60515,18 +59351,6 @@
       "LESSER_ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-wrestler"
       ],
-      "ESSENCE_ABRASION": [
-        "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5"
-      ],
-      "ESSENCE_FLAMES": [
-        "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5"
-      ],
-      "ESSENCE_ICE": [
-        "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5"
-      ],
-      "ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5"
-      ],
       "ESSENCE_BATTLE": [
         "crude-bow:prefix:consistent"
       ],
@@ -60535,18 +59359,6 @@
       ],
       "ESSENCE_INFINITE": [
         "stocky-mitts:suffix:of-the-lion"
-      ],
-      "GREATER_ESSENCE_ABRASION": [
-        "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_FLAMES": [
-        "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ICE": [
-        "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7"
-      ],
-      "GREATER_ESSENCE_ELECTRICITY": [
-        "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7"
       ],
       "GREATER_ESSENCE_BATTLE": [
         "crude-bow:prefix:hunter-s"

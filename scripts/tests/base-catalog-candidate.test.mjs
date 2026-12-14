@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict'
-import { readFileSync } from 'node:fs'
+import { readdirSync, readFileSync } from 'node:fs'
 import { test } from 'node:test'
 import { buildCandidate, compareRoster } from '../base-catalog-candidate.mjs'
 import { readBaseCard } from '../base-audit/poe2db-base-card.mjs'
@@ -145,6 +145,27 @@ test('keeps published ordinary weights separate from class pages with placeholde
       assert([1, 2].includes(side) && minimum > 0 && maximum >= minimum, id)
       assert(Number.isSafeInteger(weight) && weight > 1, id)
       assert(families.length && stats.every(([stat]) => stat), id)
+    }
+  }
+})
+
+test('uses every verified ordinary weight in the server catalog and unblocks the exact bases', () => {
+  const { profiles } = read('../../docs/v1.0/verified-ordinary-pools.json')
+  const catalog = '../../backend/src/main/resources/catalog/'
+  const pending = new Set(read(`${catalog}release-availability.json`).pendingPoolBaseIds)
+  const bases = new Map(readdirSync(new URL(catalog, import.meta.url), { withFileTypes: true })
+    .filter(entry => entry.isDirectory())
+    .map(entry => read(`${catalog}${entry.name}/catalog.json`))
+    .map(value => [value.base.id, value]))
+  for (const { baseIds, entries, source } of Object.values(profiles)) {
+    const expected = new Map(entries.map(([, id, weight]) => [id, weight]))
+    for (const id of baseIds) {
+      assert(!pending.has(id), id)
+      const { metadata, modifiers } = bases.get(id)
+      assert.equal(metadata.sourceUrl, source.url, id)
+      assert.equal(metadata.weightPolicy, 'VERIFIED_1_0_ORDINARY_WEIGHTS', id)
+      const actual = new Map(modifiers.filter(d => d.weight > 0).map(d => [d.id, d.weight]))
+      assert.deepEqual(actual, expected, id)
     }
   }
 })

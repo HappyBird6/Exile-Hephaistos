@@ -16,6 +16,7 @@ import com.poe2craft.craftingsupport.testroutes.application.TestRouteService;
 import com.poe2craft.shared.crafting.domain.AbyssCraftingState;
 import com.poe2craft.shared.crafting.domain.WorkbenchCurrency;
 import com.poe2craft.shared.crafting.domain.WorkbenchOmen;
+import com.poe2craft.shared.item.BaseRegistry;
 import com.poe2craft.shared.item.CatalogReleaseAvailability;
 import com.poe2craft.shared.item.ItemState;
 import com.poe2craft.shared.item.ItemStateValidator;
@@ -35,6 +36,48 @@ import org.springframework.test.web.servlet.setup.MockMvcBuilders;
 
 /** 같은 1.0 작업대 아이템을 제작지원 및 기존 탐색 요청 경계로 보내 검증한다. */
 class CatalogReleaseCraftingTest {
+  /** 등록된 베이스마다 새 일반 풀을 실제 엑잘 및 카오스 작업에 사용한다. */
+  @Test
+  void verifiedOrdinaryPoolsAreUsableThroughWorkbench() {
+    var config = new CatalogConfiguration();
+    var solar = config.itemCatalog(config.workbenchDefinitions());
+    var workbench =
+        config.workbenchService(
+            solar, config.workbenchSimulator(solar, config.craftingEngine(solar)));
+    var checked = 0;
+    for (var key : BaseRegistry.registeredKeys()) {
+      var initial = workbench.initial(key, 82);
+      var state = initial.state();
+      if (!initial.metadata().weightPolicy().equals("VERIFIED_1_0_ORDINARY_WEIGHTS")) continue;
+      var item =
+          new ItemState(
+                  state.snapshotId(),
+                  state.baseItemId(),
+                  82,
+                  ItemState.Rarity.RARE,
+                  state.implicits(),
+                  List.of(),
+                  Set.of())
+              .withEquipmentQuality(initial.equipmentQuality());
+      var simulator = workbench.simulator(item);
+      var exalted = simulator.apply(item, WorkbenchCurrency.EXALTED, Set.of(), new Random(139));
+      assertThat(exalted.applied()).as("%s exalted: %s", key, exalted.reason()).isTrue();
+      var chaos =
+          simulator.apply(exalted.state(), WorkbenchCurrency.CHAOS, Set.of(), new Random(164));
+      assertThat(chaos.applied()).as("%s chaos: %s", key, chaos.reason()).isTrue();
+      assertThat(chaos.state().explicits()).hasSize(1);
+      checked++;
+    }
+    var expected =
+        workbench.reviewedCatalogs().stream()
+            .filter(
+                catalog ->
+                    catalog.metadata().weightPolicy().equals("VERIFIED_1_0_ORDINARY_WEIGHTS"))
+            .count();
+    assertThat(expected).isPositive();
+    assertThat(checked).isEqualTo(expected);
+  }
+
   /** 일반 추첨·방향 징조·보관 옵션이 같은 육척봉 카탈로그에서 각각 올바르게 동작한다. */
   @Test
   void quarterstaffUsesVerifiedLevelAndWeightWhileKeepingOldRolls() {

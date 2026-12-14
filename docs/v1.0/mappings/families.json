@@ -2672,6 +2672,21 @@
       "id": "f00eu",
       "sourceKey": "AdditionalChargeChance",
       "retired": false
+    },
+    {
+      "id": "f00ev",
+      "sourceKey": "AftershockChance",
+      "retired": false
+    },
+    {
+      "id": "f00ew",
+      "sourceKey": "FissureChance",
+      "retired": false
+    },
+    {
+      "id": "f00ex",
+      "sourceKey": "MovementVelocityPenalty",
+      "retired": false
     }
   ]
 }

@@ -14947,6 +14947,691 @@
       "id": "x02b1",
       "sourceKey": "release.ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance6",
       "retired": false
+    },
+    {
+      "id": "x02b2",
+      "sourceKey": "release.ordinary:1.0:bows:ChanceForAdditionalFrenzy1",
+      "retired": false
+    },
+    {
+      "id": "x02b3",
+      "sourceKey": "release.ordinary:1.0:bows:DamagingAilmentMagnitude1",
+      "retired": false
+    },
+    {
+      "id": "x02b4",
+      "sourceKey": "release.ordinary:1.0:bows:DamagingAilmentMagnitude2",
+      "retired": false
+    },
+    {
+      "id": "x02b5",
+      "sourceKey": "release.ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance1",
+      "retired": false
+    },
+    {
+      "id": "x02b6",
+      "sourceKey": "release.ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance2",
+      "retired": false
+    },
+    {
+      "id": "x02b7",
+      "sourceKey": "release.ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance3",
+      "retired": false
+    },
+    {
+      "id": "x02b8",
+      "sourceKey": "release.ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance4",
+      "retired": false
+    },
+    {
+      "id": "x02b9",
+      "sourceKey": "release.ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance5",
+      "retired": false
+    },
+    {
+      "id": "x02ba",
+      "sourceKey": "release.ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance6",
+      "retired": false
+    },
+    {
+      "id": "x02bb",
+      "sourceKey": "release.ordinary:1.0:bows:ReducedMovementSpeedPenalty1",
+      "retired": false
+    },
+    {
+      "id": "x02bc",
+      "sourceKey": "release.ordinary:1.0:crossbows:DamagingAilmentMagnitude1",
+      "retired": false
+    },
+    {
+      "id": "x02bd",
+      "sourceKey": "release.ordinary:1.0:crossbows:DamagingAilmentMagnitude2",
+      "retired": false
+    },
+    {
+      "id": "x02be",
+      "sourceKey": "release.ordinary:1.0:crossbows:GrenadeSkillAdditionalCooldownUse1",
+      "retired": false
+    },
+    {
+      "id": "x02bf",
+      "sourceKey": "release.ordinary:1.0:crossbows:GrenadeSkillAdditionalCooldownUse2",
+      "retired": false
+    },
+    {
+      "id": "x02bg",
+      "sourceKey": "release.ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand10",
+      "retired": false
+    },
+    {
+      "id": "x02bh",
+      "sourceKey": "release.ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand2",
+      "retired": false
+    },
+    {
+      "id": "x02bi",
+      "sourceKey": "release.ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand3",
+      "retired": false
+    },
+    {
+      "id": "x02bj",
+      "sourceKey": "release.ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand4",
+      "retired": false
+    },
+    {
+      "id": "x02bk",
+      "sourceKey": "release.ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand5",
+      "retired": false
+    },
+    {
+      "id": "x02bl",
+      "sourceKey": "release.ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand6",
+      "retired": false
+    },
+    {
+      "id": "x02bm",
+      "sourceKey": "release.ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand7",
+      "retired": false
+    },
+    {
+      "id": "x02bn",
+      "sourceKey": "release.ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand8",
+      "retired": false
+    },
+    {
+      "id": "x02bo",
+      "sourceKey": "release.ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand9",
+      "retired": false
+    },
+    {
+      "id": "x02bp",
+      "sourceKey": "release.ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand10",
+      "retired": false
+    },
+    {
+      "id": "x02bq",
+      "sourceKey": "release.ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand2",
+      "retired": false
+    },
+    {
+      "id": "x02br",
+      "sourceKey": "release.ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand3",
+      "retired": false
+    },
+    {
+      "id": "x02bs",
+      "sourceKey": "release.ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand4",
+      "retired": false
+    },
+    {
+      "id": "x02bt",
+      "sourceKey": "release.ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand5",
+      "retired": false
+    },
+    {
+      "id": "x02bu",
+      "sourceKey": "release.ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand6",
+      "retired": false
+    },
+    {
+      "id": "x02bv",
+      "sourceKey": "release.ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand7",
+      "retired": false
+    },
+    {
+      "id": "x02bw",
+      "sourceKey": "release.ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand8_",
+      "retired": false
+    },
+    {
+      "id": "x02bx",
+      "sourceKey": "release.ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand9",
+      "retired": false
+    },
+    {
+      "id": "x02by",
+      "sourceKey": "release.ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand10",
+      "retired": false
+    },
+    {
+      "id": "x02bz",
+      "sourceKey": "release.ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand1_",
+      "retired": false
+    },
+    {
+      "id": "x02c0",
+      "sourceKey": "release.ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand2",
+      "retired": false
+    },
+    {
+      "id": "x02c1",
+      "sourceKey": "release.ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand3",
+      "retired": false
+    },
+    {
+      "id": "x02c2",
+      "sourceKey": "release.ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand4",
+      "retired": false
+    },
+    {
+      "id": "x02c3",
+      "sourceKey": "release.ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand5",
+      "retired": false
+    },
+    {
+      "id": "x02c4",
+      "sourceKey": "release.ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand6",
+      "retired": false
+    },
+    {
+      "id": "x02c5",
+      "sourceKey": "release.ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand7",
+      "retired": false
+    },
+    {
+      "id": "x02c6",
+      "sourceKey": "release.ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand8",
+      "retired": false
+    },
+    {
+      "id": "x02c7",
+      "sourceKey": "release.ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand9",
+      "retired": false
+    },
+    {
+      "id": "x02c8",
+      "sourceKey": "release.ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand2",
+      "retired": false
+    },
+    {
+      "id": "x02c9",
+      "sourceKey": "release.ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand3",
+      "retired": false
+    },
+    {
+      "id": "x02ca",
+      "sourceKey": "release.ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand4",
+      "retired": false
+    },
+    {
+      "id": "x02cb",
+      "sourceKey": "release.ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand5",
+      "retired": false
+    },
+    {
+      "id": "x02cc",
+      "sourceKey": "release.ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand6",
+      "retired": false
+    },
+    {
+      "id": "x02cd",
+      "sourceKey": "release.ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand7",
+      "retired": false
+    },
+    {
+      "id": "x02ce",
+      "sourceKey": "release.ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand8",
+      "retired": false
+    },
+    {
+      "id": "x02cf",
+      "sourceKey": "release.ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand9",
+      "retired": false
+    },
+    {
+      "id": "x02cg",
+      "sourceKey": "release.ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance1",
+      "retired": false
+    },
+    {
+      "id": "x02ch",
+      "sourceKey": "release.ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance2",
+      "retired": false
+    },
+    {
+      "id": "x02ci",
+      "sourceKey": "release.ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance3",
+      "retired": false
+    },
+    {
+      "id": "x02cj",
+      "sourceKey": "release.ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance4",
+      "retired": false
+    },
+    {
+      "id": "x02ck",
+      "sourceKey": "release.ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance5",
+      "retired": false
+    },
+    {
+      "id": "x02cl",
+      "sourceKey": "release.ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance6",
+      "retired": false
+    },
+    {
+      "id": "x02cm",
+      "sourceKey": "release.ordinary:1.0:crossbows:ReducedMovementSpeedPenalty1",
+      "retired": false
+    },
+    {
+      "id": "x02cn",
+      "sourceKey": "release.ordinary:1.0:one-hand-maces:AdditionalFissure1",
+      "retired": false
+    },
+    {
+      "id": "x02co",
+      "sourceKey": "release.ordinary:1.0:one-hand-maces:AftershockChance1",
+      "retired": false
+    },
+    {
+      "id": "x02cp",
+      "sourceKey": "release.ordinary:1.0:one-hand-maces:AftershockChance2",
+      "retired": false
+    },
+    {
+      "id": "x02cq",
+      "sourceKey": "release.ordinary:1.0:one-hand-maces:ArmourBreak1",
+      "retired": false
+    },
+    {
+      "id": "x02cr",
+      "sourceKey": "release.ordinary:1.0:one-hand-maces:ArmourBreak2",
+      "retired": false
+    },
+    {
+      "id": "x02cs",
+      "sourceKey": "release.ordinary:1.0:one-hand-maces:ChanceForAdditionalEndurance1",
+      "retired": false
+    },
+    {
+      "id": "x02ct",
+      "sourceKey": "release.ordinary:1.0:one-hand-maces:GloryOnKill1",
+      "retired": false
+    },
+    {
+      "id": "x02cu",
+      "sourceKey": "release.ordinary:1.0:one-hand-maces:GloryOnKill2",
+      "retired": false
+    },
+    {
+      "id": "x02cv",
+      "sourceKey": "release.ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance1",
+      "retired": false
+    },
+    {
+      "id": "x02cw",
+      "sourceKey": "release.ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance2",
+      "retired": false
+    },
+    {
+      "id": "x02cx",
+      "sourceKey": "release.ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance3",
+      "retired": false
+    },
+    {
+      "id": "x02cy",
+      "sourceKey": "release.ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance4",
+      "retired": false
+    },
+    {
+      "id": "x02cz",
+      "sourceKey": "release.ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance5",
+      "retired": false
+    },
+    {
+      "id": "x02d0",
+      "sourceKey": "release.ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance6",
+      "retired": false
+    },
+    {
+      "id": "x02d1",
+      "sourceKey": "release.ordinary:1.0:one-hand-maces:MaximumRage1",
+      "retired": false
+    },
+    {
+      "id": "x02d2",
+      "sourceKey": "release.ordinary:1.0:one-hand-maces:MaximumRage2",
+      "retired": false
+    },
+    {
+      "id": "x02d3",
+      "sourceKey": "release.ordinary:1.0:one-hand-maces:WarcryEmpowerments1",
+      "retired": false
+    },
+    {
+      "id": "x02d4",
+      "sourceKey": "release.ordinary:1.0:spears:ChanceForAdditionalFrenzy1",
+      "retired": false
+    },
+    {
+      "id": "x02d5",
+      "sourceKey": "release.ordinary:1.0:spears:DamagingAilmentMagnitude1",
+      "retired": false
+    },
+    {
+      "id": "x02d6",
+      "sourceKey": "release.ordinary:1.0:spears:DamagingAilmentMagnitude2",
+      "retired": false
+    },
+    {
+      "id": "x02d7",
+      "sourceKey": "release.ordinary:1.0:spears:LocalIncreasedCriticalStrikeChance1",
+      "retired": false
+    },
+    {
+      "id": "x02d8",
+      "sourceKey": "release.ordinary:1.0:spears:LocalIncreasedCriticalStrikeChance2",
+      "retired": false
+    },
+    {
+      "id": "x02d9",
+      "sourceKey": "release.ordinary:1.0:spears:LocalIncreasedCriticalStrikeChance3",
+      "retired": false
+    },
+    {
+      "id": "x02da",
+      "sourceKey": "release.ordinary:1.0:spears:LocalIncreasedCriticalStrikeChance4",
+      "retired": false
+    },
+    {
+      "id": "x02db",
+      "sourceKey": "release.ordinary:1.0:spears:LocalIncreasedCriticalStrikeChance5",
+      "retired": false
+    },
+    {
+      "id": "x02dc",
+      "sourceKey": "release.ordinary:1.0:spears:LocalIncreasedCriticalStrikeChance6",
+      "retired": false
+    },
+    {
+      "id": "x02dd",
+      "sourceKey": "release.ordinary:1.0:spears:ReducedMovementSpeedPenalty1",
+      "retired": false
+    },
+    {
+      "id": "x02de",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:AdditionalFissure1",
+      "retired": false
+    },
+    {
+      "id": "x02df",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:AftershockChance1",
+      "retired": false
+    },
+    {
+      "id": "x02dg",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:AftershockChance2",
+      "retired": false
+    },
+    {
+      "id": "x02dh",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:ArmourBreak1",
+      "retired": false
+    },
+    {
+      "id": "x02di",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:ArmourBreak2",
+      "retired": false
+    },
+    {
+      "id": "x02dj",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:ChanceForAdditionalEndurance1",
+      "retired": false
+    },
+    {
+      "id": "x02dk",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:GloryOnKill1",
+      "retired": false
+    },
+    {
+      "id": "x02dl",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:GloryOnKill2",
+      "retired": false
+    },
+    {
+      "id": "x02dm",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand10",
+      "retired": false
+    },
+    {
+      "id": "x02dn",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand2",
+      "retired": false
+    },
+    {
+      "id": "x02do",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand3",
+      "retired": false
+    },
+    {
+      "id": "x02dp",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand4",
+      "retired": false
+    },
+    {
+      "id": "x02dq",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand5",
+      "retired": false
+    },
+    {
+      "id": "x02dr",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand6",
+      "retired": false
+    },
+    {
+      "id": "x02ds",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand7",
+      "retired": false
+    },
+    {
+      "id": "x02dt",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand8",
+      "retired": false
+    },
+    {
+      "id": "x02du",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand9",
+      "retired": false
+    },
+    {
+      "id": "x02dv",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand10",
+      "retired": false
+    },
+    {
+      "id": "x02dw",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand2",
+      "retired": false
+    },
+    {
+      "id": "x02dx",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand3",
+      "retired": false
+    },
+    {
+      "id": "x02dy",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand4",
+      "retired": false
+    },
+    {
+      "id": "x02dz",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand5",
+      "retired": false
+    },
+    {
+      "id": "x02e0",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand6",
+      "retired": false
+    },
+    {
+      "id": "x02e1",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand7",
+      "retired": false
+    },
+    {
+      "id": "x02e2",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand8_",
+      "retired": false
+    },
+    {
+      "id": "x02e3",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand9",
+      "retired": false
+    },
+    {
+      "id": "x02e4",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand10",
+      "retired": false
+    },
+    {
+      "id": "x02e5",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand1_",
+      "retired": false
+    },
+    {
+      "id": "x02e6",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand2",
+      "retired": false
+    },
+    {
+      "id": "x02e7",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand3",
+      "retired": false
+    },
+    {
+      "id": "x02e8",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand4",
+      "retired": false
+    },
+    {
+      "id": "x02e9",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand5",
+      "retired": false
+    },
+    {
+      "id": "x02ea",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand6",
+      "retired": false
+    },
+    {
+      "id": "x02eb",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand7",
+      "retired": false
+    },
+    {
+      "id": "x02ec",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand8",
+      "retired": false
+    },
+    {
+      "id": "x02ed",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand9",
+      "retired": false
+    },
+    {
+      "id": "x02ee",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand2",
+      "retired": false
+    },
+    {
+      "id": "x02ef",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand3",
+      "retired": false
+    },
+    {
+      "id": "x02eg",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand4",
+      "retired": false
+    },
+    {
+      "id": "x02eh",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand5",
+      "retired": false
+    },
+    {
+      "id": "x02ei",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand6",
+      "retired": false
+    },
+    {
+      "id": "x02ej",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand7",
+      "retired": false
+    },
+    {
+      "id": "x02ek",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand8",
+      "retired": false
+    },
+    {
+      "id": "x02el",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand9",
+      "retired": false
+    },
+    {
+      "id": "x02em",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance1",
+      "retired": false
+    },
+    {
+      "id": "x02en",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance2",
+      "retired": false
+    },
+    {
+      "id": "x02eo",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance3",
+      "retired": false
+    },
+    {
+      "id": "x02ep",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance4",
+      "retired": false
+    },
+    {
+      "id": "x02eq",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance5",
+      "retired": false
+    },
+    {
+      "id": "x02er",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance6",
+      "retired": false
+    },
+    {
+      "id": "x02es",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:MaximumRageTwoHand1",
+      "retired": false
+    },
+    {
+      "id": "x02et",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:MaximumRageTwoHand2",
+      "retired": false
+    },
+    {
+      "id": "x02eu",
+      "sourceKey": "release.ordinary:1.0:two-hand-maces:WarcryEmpowerments1",
+      "retired": false
     }
   ]
 }

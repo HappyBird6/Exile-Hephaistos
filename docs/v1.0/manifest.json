@@ -11,14 +11,14 @@
     {
       "path": "mappings/modifiers.json",
       "domain": "modifiers",
-      "count": 3622,
-      "sha256": "0cb60ebf3dedf9794559b70f1c4e0c8bffc9302f71a3e55c09207e47387d16d7"
+      "count": 3759,
+      "sha256": "ddc8b6543b151dd0e31ed8f43dad22ed6e80930aff62ba0e0b5a6da8e40d525b"
     },
     {
       "path": "mappings/stats.json",
       "domain": "stats",
-      "count": 341,
-      "sha256": "33901ff51e9bfb52bd4fd2384538d13d7e33aa9479bbe52c9ea386533492a65d"
+      "count": 350,
+      "sha256": "16ed31e48ec3dd916173c306db9d092be605f7c4f6fffe102a97ebfda64dbd5a"
     },
     {
       "path": "mappings/materials.json",
@@ -53,8 +53,8 @@
     {
       "path": "mappings/families.json",
       "domain": "families",
-      "count": 534,
-      "sha256": "b06a6abd2a773d72f6d77ef4cbad175fcb3beb0cb574979db354a55c606e1105"
+      "count": 537,
+      "sha256": "e4629b54bf54a207828adc1897c7a027b2f0d7ebd01198b3708de0e5da2a4a7a"
     },
     {
       "path": "mappings/pseudos.json",
@@ -77,8 +77,8 @@
     {
       "path": "mappings/templates.json",
       "domain": "templates",
-      "count": 2989,
-      "sha256": "66890d47ece757c7a58515c62a57e7d816fa26a2718e0bb66a933fc7be03d35c"
+      "count": 3126,
+      "sha256": "9da86187412e11e1c4edd7fc8a9fe190d202d49b37d46b5e65cffa76b3445e55"
     },
     {
       "path": "mappings/messages.json",
@@ -6398,11 +6398,11 @@
     },
     {
       "path": "ruleset-v1.json",
-      "sha256": "2337bddc5f51928d2294be265f634c6c752b10ba308fd0d9a9d7ac112b3bc5ef"
+      "sha256": "06830f81012f6dda543416875bbf4b4837243b82088a695007335ffb7e2cfcb7"
     },
     {
       "path": "verified-ordinary-pools.json",
-      "sha256": "a95cee171710729b0869acb6b1fc3246e54974a6dafa73fc422ff2314fa7f3d9"
+      "sha256": "16c19a25c53e2c232643ededec9a0d8d886cee0b682ae8327cac51a79d8d2063"
     }
   ],
   "generated": [
@@ -6456,15 +6456,15 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/akoyan-club/catalog.json",
-      "sha256": "3d5518841489a2cd9ceef01798c49e2014917dddacc34f612f0fed3f094d57ca"
+      "sha256": "19e03272193a8f40a324373b29a9af844ce4856d5dd468b045861a1d90a5aa4a"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/akoyan-spear/catalog.json",
-      "sha256": "01ffa9eb22fae5b0900629e0d9ab20baaaf76c5fd6da4f3251a9a4d67bc21e3b"
+      "sha256": "03d4bbbf5561bd7cd4d8ecbe339b3a7ac3bcc8f169f5392b95f77edce0b713b7"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/alloy-crossbow/catalog.json",
-      "sha256": "0310ba6bc4696631e3c316daaa4a48e60767dd3fb06bdceefcfdcca13d840b7c"
+      "sha256": "1beeb303d15ef4d247b89bfc05bc57efc821689d6ae344ee443b37c6a82f277d"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/altar-robe/catalog.json",
@@ -6592,7 +6592,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/bandit-mace/catalog.json",
-      "sha256": "e4128ee3f25cd18a08158bcc1edaf515cd0da2a7e92b1479ed62862ed52c9644"
+      "sha256": "bdc7bcf1264d5c58cb15e2bbb777b5969455c3399283b29a6ebcc223ec5e1c0e"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/bandit-mask/catalog.json",
@@ -6648,7 +6648,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/blackfire-crossbow/catalog.json",
-      "sha256": "268e1fc97e11658c6293fa3f91ca06c4b16477dc6cc462769a6f0dbcf89fe002"
+      "sha256": "5eb209718fc63203e52cbfd50fe6a0c3a9f7388231f723b4bae9fe2f55bf40d0"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/blacksteel-crest-shield/catalog.json",
@@ -6684,7 +6684,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/bleak-crossbow/catalog.json",
-      "sha256": "4243615eb74ab4c0f4728ef6fdb576008be7aba496d572f9ed91544e76e62e74"
+      "sha256": "ec7edb71fd169359415639211fdec6e448bfd71c823818107f0d5d055079bbe0"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/bloodstone-amulet/catalog.json",
@@ -6752,7 +6752,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/brigand-mace/catalog.json",
-      "sha256": "cbb10a3de1a98cdf6d0fb488b60c529c5aa90341e7f2601cadf3e3ffa38f7a94"
+      "sha256": "98d55b7ef16b97486658675f50a0c3f0998643c24c7e91b43752a78e93f92e6c"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/brigand-mask/catalog.json",
@@ -6816,7 +6816,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/cavalry-bow/catalog.json",
-      "sha256": "9e9cef1c4e4c0c579aaec67e8a42a095bc12a4137f48aa0b3c60236c6c3b3598"
+      "sha256": "2271154e1d5bb8117595e35748de934b2fe7f5c0a4df40dca1928d762aed2d9f"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/ceremonial-robe/catalog.json",
@@ -6900,7 +6900,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/composite-bow/catalog.json",
-      "sha256": "000ad333b8384b08a31cb562777883282f1573a401df0605197392fdec976795"
+      "sha256": "0bd49427c7a64d8983f30ad2fba4a8ddb3f15fba242e26265153c15bbe0e6488"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/conjurer-mantle/catalog.json",
@@ -6908,7 +6908,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/construct-crossbow/catalog.json",
-      "sha256": "bfffa860cb8c7e6d371034cf65ca189787a3079f6d01a2fa8330b91160b9ef7c"
+      "sha256": "85287cb25fa0256615dfffbbef758f0b4da3ae160a9e9aba0a2e59793dffee75"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/corona-amulet/catalog.json",
@@ -6960,7 +6960,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/crown-mace/catalog.json",
-      "sha256": "9ca73ab63498b398d4499cf50c94aeb6966f72480107210aebbec6d815d58cda"
+      "sha256": "dca854c5f75245cb3d685b0c3119e0366d06a6cf9d3bcee3dc7449781d16c2d4"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/crucible-tower-shield/catalog.json",
@@ -6968,7 +6968,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/crude-bow/catalog.json",
-      "sha256": "1e37f08adb2ed36cc79881e45cf01903a1a79c64d029a0f1b2e1d6736853b185"
+      "sha256": "1f10c1365cd5daf0c86bfa0b197f3aeb85b28f337287295c6a9c6e7620234380"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/crude-bow/perfect-essences.catalog.json",
@@ -7044,7 +7044,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/dedalian-crossbow/catalog.json",
-      "sha256": "bd5afb43a44923f1ce58b9bcc0fa02dead3d907dde95de644752baf43309435e"
+      "sha256": "ff7d77dc856b274bd2f0263f5a6002cfb20c46d76411f8f4ef594eed23dab177"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/deerstalker-hood/catalog.json",
@@ -7080,7 +7080,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/desolate-crossbow/catalog.json",
-      "sha256": "9b23c90759acf96ae2845247c13b6940e495a7c9e7e633e322128c4fdda91b31"
+      "sha256": "e02753e3f6ce7f5cce8a110d949a2bd12f27dbf2cd6b7398a7cc6e334e23b031"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/detailed-mitts/catalog.json",
@@ -7108,7 +7108,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/double-limb-bow/catalog.json",
-      "sha256": "f845e9da6c7fefdfa2aae5f309de197389fa574094899a47e513b8e77963baa8"
+      "sha256": "30b86499b98daa27334cf726ab7c41c6d1b0bc3464afd0fc3449f6fde242d85a"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/doubled-gauntlets/catalog.json",
@@ -7168,7 +7168,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/elegant-crossbow/catalog.json",
-      "sha256": "6ef76d685f3cdc19ef61542aaa4d5e9c52719d10bf5ccfa2d15f62b516c0ab97"
+      "sha256": "8f2ee4d5def6274a3fb117cc1a32628c9db459845f84fb5fb8881f6556daf763"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/elegant-focus/catalog.json",
@@ -7248,7 +7248,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/engraved-crossbow/catalog.json",
-      "sha256": "c0844102a21580e78c60e71907fd8220cd0aaf9be6e14c1e6db29801f090e936"
+      "sha256": "68c748d8b8a54e87c0f9c57e567021fef1b568cb3f2ec59e95a0d5e43d799b4b"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/engraved-focus/catalog.json",
@@ -7264,7 +7264,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/esoteric-crossbow/catalog.json",
-      "sha256": "869b5fc92cee94ba3b35cffabcab4c82a2ef1cdfabc2ebd89b22536eae137dea"
+      "sha256": "7b906521c1cd69cecdad8adef79579c7d83afeeab35e3995eb330c7a01193fb7"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/evangelist-garb/catalog.json",
@@ -7272,7 +7272,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/execratus-hammer/catalog.json",
-      "sha256": "cc5c71f2ce5b4cb03d180823a0893d95853ea09aa98758e1e871d9d1428cf685"
+      "sha256": "2ea7463cc21da57c5427dc6f281899155a956da970226e748be264133d7d719c"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/explorer-armour/catalog.json",
@@ -7296,11 +7296,11 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/fanatic-bow/catalog.json",
-      "sha256": "90369f4a0875baebb862bc177716d0fcf45899525195f90ea7c2b60efa257da3"
+      "sha256": "7862ab6b4c6f8f02b0713383d30e53c746fe1691ce55bb5bfaa5f8b90718a1fd"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/fanatic-greathammer/catalog.json",
-      "sha256": "1393514e992dc06dad2220bf00fcc0b3bb5735df9bb422e697755c845a3fdbf2"
+      "sha256": "e6887981d188ea1ee4497a0b44db3ca623bb38249027aa578db91f5f33e7995e"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/faridun-mask/catalog.json",
@@ -7332,7 +7332,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/felled-greatclub/catalog.json",
-      "sha256": "3c3087c1e3e45540c9422d6f336ea132acef438e38630b36e88e5ff069bde5d6"
+      "sha256": "5503529dd89664881856fb69ba634c8a1cd1ab301779c2da63b1128a13c88f3d"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/felt-cap/catalog.json",
@@ -7360,7 +7360,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/flanged-mace/catalog.json",
-      "sha256": "e5632afa2745de7e8765468fa10d7a534fff8aa840ddc8b3b8e01e926b1b11aa"
+      "sha256": "09b81a553a74b8047803b7fb076aec91e483c893420614e628f032727fd08c0d"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/flared-boots/catalog.json",
@@ -7368,7 +7368,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/flared-mace/catalog.json",
-      "sha256": "7a6676835b1e86a035c5746a0360d3da712094589994832627032acc1d877b35"
+      "sha256": "f9dcc55e41e804c55f5051bf548f1bbc9526af89e2fbf1faf19931a0d41d09bf"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/flax-sandals/catalog.json",
@@ -7376,7 +7376,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/flexed-crossbow/catalog.json",
-      "sha256": "e72e52e3c291ae4ed0312df5ac4ce0275149d20d9ba1dcd32deb53a525a91309"
+      "sha256": "8a7727c604b6474bc4abe8ba6b5e4855f9c468b78157058466dc6436a60f25d0"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/flexile-sabatons/catalog.json",
@@ -7388,7 +7388,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/flying-spear/catalog.json",
-      "sha256": "fd609ea0a95f19e7819397004eff164e96e135c417aafb8578bc5f1b3bb46642"
+      "sha256": "42f745da43241074796926e3f0e0e0baa7c46f8225275391f274392d322fb010"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/forest-crown/catalog.json",
@@ -7400,7 +7400,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/fortified-hammer/catalog.json",
-      "sha256": "bba22db5e046c5dd088922467ba407ff0043d44dbacb7c42befe355111a826cd"
+      "sha256": "2e1c8715a7aa432aa2519476f7d3fcf39818c4c3451bbfa30c35a9f56d51f85d"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/fortress-sabatons/catalog.json",
@@ -7456,15 +7456,15 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/gemini-bow/catalog.json",
-      "sha256": "6f132d7468aed3ae715b50945e49e60935deeb159abc5c0930e35ecc6dacf349"
+      "sha256": "0a2c4213bffc2b7fe87e7e31d97c591ad8c7103207360b96af6ff35b30a37b6d"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/gemini-crossbow/catalog.json",
-      "sha256": "2fda565b7153c843cebaa2b423a74707b56ac741cc2f2a863ab0196f919a2029"
+      "sha256": "3bf258a31a29af70146aefaa5cecfaf9f0916db96e2ef214acbda2d4b86649fc"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/giant-maul/catalog.json",
-      "sha256": "5b3ad1a34762b718215b40684e99f6b69a3591a87acca1b91a59742ba12fc3c3"
+      "sha256": "02a6b4cf08b8101363fccd89e11c28b9f3a3ad2f910a5951626fd1d967e9e5b8"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/gilded-vestments/catalog.json",
@@ -7560,7 +7560,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/grand-spear/catalog.json",
-      "sha256": "e2f2c6ee0e0d1e244b1abcf1f8e75262bb3ae91ed571df484a24e9451e7692fd"
+      "sha256": "0b330598786522c7fc59f1fa761fb5ff8c365cc9f77a0369168ea05175f9720b"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/grand-targe/catalog.json",
@@ -7572,11 +7572,11 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/greatbow/catalog.json",
-      "sha256": "16f5759a4aa71edc76f65279189ca3913ebebda75e878485b53025c0ffec345f"
+      "sha256": "9961ab86e276dced2f9d4e2fc89f1c9e807143d91e32615d91a93dd4008f6b7a"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/greatmace/catalog.json",
-      "sha256": "c44df793a29c26678d12e229c6643e742d4fc65d9369378a9d11f0db90941b44"
+      "sha256": "ae200e619baf21a875a1df24bdcb020b7cbf6d0c4de933b1dd1748e6ffba1393"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/grim-gloves/catalog.json",
@@ -7592,7 +7592,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/guardian-bow/catalog.json",
-      "sha256": "8cd6a53669cd11ed8aaccc0736089e0fa8e4312fc94ecf24b2961e1eb8ce0cfd"
+      "sha256": "ed2f97f8ca28a8864e9c80cb99979d778fd0d1ca3abd9e99c0110960aaa790a4"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/guardian-greathelm/catalog.json",
@@ -7648,7 +7648,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/heavy-bow/catalog.json",
-      "sha256": "7ba97cdbc76882c169e01125373542686f347463bce6ddf9be781e684afcb63b"
+      "sha256": "6e6befe5f8879b3de75fc4b9fe8aef7f9af37ca6a0bed58f128b22f4e4225fcf"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/heavy-crown/catalog.json",
@@ -7656,7 +7656,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/heavy-greathammer/catalog.json",
-      "sha256": "744c3d112dcec5c34895d48c832b1030fcef77acf23b712960c9dcf532f3f6f9"
+      "sha256": "8f26b7326527417f6e67b2702149909db2741226ae5d726a4dabf3858e450c47"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/heavy-plate/catalog.json",
@@ -7764,7 +7764,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/ironwood-shortbow/catalog.json",
-      "sha256": "02225abae1f9bc4bf235a839984a733a033500602fac02a2fa91953941b5e5b2"
+      "sha256": "b0afd67706c7cc0a6d28b095770efd99884867ac574b4350ecaf6f98563e8b29"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/ironwood-targe/catalog.json",
@@ -7884,7 +7884,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/leaden-greathammer/catalog.json",
-      "sha256": "58c7b0e8688fac0cc08c0100261f9eaf7a761bd372bb0a8c9289337e35d93158"
+      "sha256": "4197f9a50672c5c1a99d7efd5e1bd9ae7570d8cbd08289714318b427b0b562c1"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/leather-buckler/catalog.json",
@@ -7936,7 +7936,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/lumen-mace/catalog.json",
-      "sha256": "f5403b62e673e0f1837759e886546c4005fab9ac87d728e5e2a01a06093b2b53"
+      "sha256": "88b178af336b0758062811293764d51192804bb6429af0f8336378655c664b48"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/lunar-amulet/catalog.json",
@@ -7988,7 +7988,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/makeshift-crossbow/catalog.json",
-      "sha256": "2433b15e60bbe30bfe84361d474eb83ae433a669c3f0ba7d95e17670b502375d"
+      "sha256": "adca379fdd824e1da5ed879a3a333aa3aea3d7c69e33158f823ce0ae2b4e42ec"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/mammoth-targe/catalog.json",
@@ -8012,11 +8012,11 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/marauding-mace/catalog.json",
-      "sha256": "978f8b92087df4082e92de9acbe8cb0fd5ddb94abfd2c9b72dff76fa317355bd"
+      "sha256": "f3bbc04251183390b2ca51086092a087cb8afaf9f91ad07aa16a078b175bf812"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/marching-mace/catalog.json",
-      "sha256": "12f0cd4397b380b86dba1ece754d586cdb2ed2d0a8220b2076b142707acfc55b"
+      "sha256": "faf82b8bf0054418d1024ba454919c617430a79f5603cf68264214b658daca69"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/martyr-crown/catalog.json",
@@ -8028,7 +8028,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/massive-greathammer/catalog.json",
-      "sha256": "e04076535127c2a4349a0760dbd34ae7869aa98e4d694d41d053ec7da7feb106"
+      "sha256": "d03142cb5da684ba0ca99c02906e490c9b7f725f8f7a3aa0b1395ca769a43994"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/massive-mitts/catalog.json",
@@ -8048,7 +8048,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/militant-bow/catalog.json",
-      "sha256": "61e7050e5895860a7304b5bc8338fa70122e87d668edbe9cefeba75435c6d46b"
+      "sha256": "eed56997655fb118165324223f5c5fbc04248ac145f022fa3750c645d9b2dfe2"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/mnemonic-ring/catalog.json",
@@ -8064,7 +8064,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/morning-star/catalog.json",
-      "sha256": "ab1dceef872f520752ea1788c120507f6a2dc6ba6e9a8ba1a5af4db2ebc94a7a"
+      "sha256": "366e8b56fa6f349e927198e2dff3ee321363d49a6d6de64c30c789483781ae1e"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/mosaic-targe/catalog.json",
@@ -8112,7 +8112,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/obliterator-bow/catalog.json",
-      "sha256": "24ffb2ed26c1fb79f9984fdefba8a8436e4e7974a3a2a23dd28dd672b6678363"
+      "sha256": "9b2d259178cc5e632c471415b6627d92bf561b5ceeda8d4cd1ef76b0674f3c7b"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/occultist-mantle/catalog.json",
@@ -8180,7 +8180,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/painted-crossbow/catalog.json",
-      "sha256": "86bfa3806408deca3d9bf163400c4c6b394889684dc210e65c108f133fb15a1d"
+      "sha256": "78f1998fc7337ab33aed51de5006a135d9856e20587b7af99271fe9be6485eef"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/painted-tower-shield/catalog.json",
@@ -8280,7 +8280,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/plated-mace/catalog.json",
-      "sha256": "e00a8b5eec4d6dd1bfc8c17a28018d274e699b5c2cb422334eee64d8486bcbfa"
+      "sha256": "a6f1dcea93b5eb734d6872147b857b5989337454c8ac79a841176310669eed24"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/plated-mitts/catalog.json",
@@ -8300,7 +8300,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/pointed-maul/catalog.json",
-      "sha256": "6c34e804b1991872401539b37e2be2b716095437b491eede71435a4eb0711537"
+      "sha256": "7ea98b0bd0733463e8a23a4def549f8a33707a23aa875560b2eae9ed997f63c7"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/polished-bracers/catalog.json",
@@ -8316,7 +8316,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/precise-greathammer/catalog.json",
-      "sha256": "c861a196cc46694023ff2e76e99b3cc776f7e2a5e376272b5388b4429990bd81"
+      "sha256": "c896246ac371845964e178b0b2a8bb87d816ad4e77adb76eed90e99ac36d9bb6"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/primed-quiver/catalog.json",
@@ -8384,7 +8384,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/recurve-bow/catalog.json",
-      "sha256": "bf0c20403bb394ce8cd6962188b73c29a18bca4267d2d2f56580b82bc24e2175"
+      "sha256": "0e52e9b77ebee1e83c461ebe4160a54e73b72483e5bf69169c272f8c64ee15f5"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/reefsteel-greaves/catalog.json",
@@ -8404,7 +8404,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/release-availability.json",
-      "sha256": "ba954e66b1cf024c9edbdea1851c505a56f11162d7b79ccc35f67518d6bafeea"
+      "sha256": "f86d214badc6756f3f7ac1d0bacff1ab9f9b85b64f563e36f33e28f0c24d3e5d"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/rhoahide-coat/catalog.json",
@@ -8412,7 +8412,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/rider-bow/catalog.json",
-      "sha256": "17754d5ce0c0458b35857397c4435470aeac311c028e3e590f032c4edfe38552"
+      "sha256": "fd92447ae881b1681e2ea332c1ea4f5448aa2aba15ffbd027eeb3dde7781333b"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/ridged-buckler/catalog.json",
@@ -8448,7 +8448,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/robust-crossbow/catalog.json",
-      "sha256": "4780c902201ebeab637807c3e028f680ce14b66d004c744cbfb018489207517c"
+      "sha256": "e3b4de1bfb053a11d4b829dd586e17862f917aac207e019f984fb7628b7d99b6"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/rogue-armour/catalog.json",
@@ -8484,7 +8484,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/ruination-maul/catalog.json",
-      "sha256": "eb1ced4e8ba8ec33c968f9c202fbbd1b8c18d15cbdb5e650b695604f0ac3ae9f"
+      "sha256": "6d0640d171373f1ba43895fac54de1e6b41bfd7ceba32d03d0a27ba3527054ab"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/runed-focus/catalog.json",
@@ -8524,7 +8524,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/sacred-maul/catalog.json",
-      "sha256": "0d94a01ecc9eadc7cd2b53a27110bd7cf75f8e3b43705fdb5fa21666062da3ed"
+      "sha256": "95485fb9ae8a8926934a9be93cfd06ae1a6dd3b40da945597a70bcf0361bd364"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/sacrificial-mantle/catalog.json",
@@ -8648,7 +8648,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/shortbow/catalog.json",
-      "sha256": "97d40c3d4143d498e25778b641093beff7cb909621bc259f6714be7b599b0403"
+      "sha256": "ec29dbddfb02d15f33fb6f8d0778f004cba8380aa605e5bd05f0ac072bbf5574"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/shrine-fire-sceptre/catalog.json",
@@ -8680,7 +8680,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/siege-crossbow/catalog.json",
-      "sha256": "674ae45b3182b52d344f1508a07c3c33dab563e27c897f13bb692a9dffcbe4a1"
+      "sha256": "53a7fe4ccefdb465968988a134303ff19c575a06109a5141fd231f244a1503c3"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/sigil-crest-shield/catalog.json",
@@ -8744,7 +8744,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/slim-mace/catalog.json",
-      "sha256": "29f314dc3c80fb02bfcc2ec56ef38452248028a8f4907b030e236161ea6f78d3"
+      "sha256": "df8acde10c63f60e6e5e3769f6df35c4d8311f2d1a5513b63430eea3bb729838"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/slipstrike-vest/catalog.json",
@@ -8760,7 +8760,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/snakewood-shortbow/catalog.json",
-      "sha256": "f10711fd133d06bfe4308ba9e506c4635f7a2cd80f1583f02fb9969375cd2871"
+      "sha256": "3e8ce3cb4ad40b888b2ce7bbe5b77a20954d4405282ae678b2aa81ef3503b1d7"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/soaring-mask/catalog.json",
@@ -8808,7 +8808,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/solemn-maul/catalog.json",
-      "sha256": "244dadcf4e897fb61302466281729145f409e38b327ed8f125341efcf54954ea"
+      "sha256": "e9f2c2e6e2d76ad080d96cd23f64c1b5b77794f8776079a70b01c357b3e936a2"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/solid-mask/catalog.json",
@@ -8832,7 +8832,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/spiked-club/catalog.json",
-      "sha256": "b65a7929ad39b36855eec12515df12468635cb7a5b936d227f74bddf60a8ce8e"
+      "sha256": "f98f7f8d17d65955c0d8e6fea0c71919c259a9c9c742afaff5b92827853f8029"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/spikeward-buckler/catalog.json",
@@ -8960,7 +8960,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/stout-crossbow/catalog.json",
-      "sha256": "f664afd3216899396448442efe96a84d0e3b313abc37b257c30796edf96f9ded"
+      "sha256": "2d9523930a9c58628ef3f8c0fa93edaef7066d8cf9042a498c4602ffff04ce3f"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/stratified-targe/catalog.json",
@@ -8976,7 +8976,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/strife-pick/catalog.json",
-      "sha256": "2e0b9b1749f7848cad21c982ff59e28e0d5bc407778de52a333e584d9021a8f1"
+      "sha256": "e5dbabdec238ad7cb0b4338580fdefc740ce17421bc8fa9ed070d9373cbeeae8"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/studded-boots/catalog.json",
@@ -8984,7 +8984,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/studded-greatclub/catalog.json",
-      "sha256": "59ad5ceec950eba420d0c0e94c64cdcd667c67b0b2c82ed84b47117404362fe4"
+      "sha256": "8fa52525e5d5c72101a73310146d82d3b289122a409a02c00bb7abb218f4bd1d"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/studded-sandals/catalog.json",
@@ -9000,7 +9000,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/sturdy-crossbow/catalog.json",
-      "sha256": "847e5d427a69c3f8e4295d509071b3a6ce23dd216f121cc8afd68c464ce4a8a7"
+      "sha256": "181d3b880dd7f4c934a5a5b8634492d537332491484d8a16d43389c34508fba5"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/suede-bracers/catalog.json",
@@ -9028,7 +9028,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/tawhoan-greatclub/catalog.json",
-      "sha256": "eb904a9655e84e6a6d5e97782ab5f71e1cf5e15e332195dbd59adc22174a649e"
+      "sha256": "22496f0e20d6141b1d35dfe9c4474ace25274bca8170690b40166df76eff76e5"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/tawhoan-tower-shield/catalog.json",
@@ -9044,7 +9044,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/temple-maul/catalog.json",
-      "sha256": "2debbbc5b85da38d9ba25e7cd9c10e75b033d7fd9801054e092299c74c8b6395"
+      "sha256": "0a2f012e0149b0e3d54910e694828ab9cdce579a37315a9141126a99d206b49f"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/tenebrous-amulet/catalog.json",
@@ -9092,7 +9092,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/top-base-essences.json",
-      "sha256": "8d77337a01de13c4f3fa4d55c553194b385ad440419c01b7dc6e8161f5ec446f"
+      "sha256": "45249095110161dad524566dc4c25b0ae3fbac5a094bbe585fd3ab7f2d551ccb"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/top-bases.json",
@@ -9104,7 +9104,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/torment-club/catalog.json",
-      "sha256": "8abc2fac04f475d496f47a10828f5ec32579bda77281661a1ef31da83955efaf"
+      "sha256": "76acba0903c4e80a5148893a6481a9094eb5300e7c160e4b13d7d589d0491e2d"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/torment-jacket/catalog.json",
@@ -9136,7 +9136,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/tribal-bow/catalog.json",
-      "sha256": "2257ddf4e32c1bffdc9486d44848095b40118a6aef6cb98bf7fe0bf3272306f1"
+      "sha256": "1df5ed743a41b66d0c7680c060ac4cb0a7a48e37324118cda45baf81dd582241"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/tribal-mask/catalog.json",
@@ -9220,7 +9220,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/varnished-crossbow/catalog.json",
-      "sha256": "7627f024bd265da5b9b25d2d7a7d947786ca5078a440a0ed3669aeed2af35ae9"
+      "sha256": "afa058a9b830c061460081273de7f97975f8ba499dfddd2f69b08328663e0f06"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/veiled-mask/catalog.json",
@@ -9312,7 +9312,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/warmonger-bow/catalog.json",
-      "sha256": "ad9274da3521fe7cf889e22b8727756a6e044b0dc0af0b55ffb7f07f6ba482d1"
+      "sha256": "8eea1b3852531445ccff1c70c8be12a6b79753c455af5cdc6e7d962a3b15effa"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/warmonger-greathelm/catalog.json",
@@ -9376,7 +9376,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/wooden-club/catalog.json",
-      "sha256": "24d76dfed8227bc74f816e1eb904fa7e458f1f421f272aac649f3fc7291f2573"
+      "sha256": "1bd9d45c1d08a025ce3fff9dc39ac18772a08887a8f5a888e63a1eb3533f1e61"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/wool-cap/catalog.json",
@@ -9424,7 +9424,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/zealot-bow/catalog.json",
-      "sha256": "1628998319021ef2dbda8c321a6c57032e630005598fde4243ac9977a1313e57"
+      "sha256": "b16ac5c856d1385108fd4e76cca1851e5b79879dcdd6c31719d81f6e4aeadb0f"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/zealot-crown/catalog.json",
@@ -9440,7 +9440,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/chaosrepeat/modifierTemplates.sha256",
-      "sha256": "49e72cfca1565173d6354b1263f151a0864b7c3a49be79ce50dc8b52eb626fba"
+      "sha256": "8e01f60aa8b50d5ebd980d31b251ce515e407d385c3b19308b280c36a165b25a"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/automatic-currency-policy-v1.json",
@@ -9496,7 +9496,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/ruleset-v1.json",
-      "sha256": "2337bddc5f51928d2294be265f634c6c752b10ba308fd0d9a9d7ac112b3bc5ef"
+      "sha256": "06830f81012f6dda543416875bbf4b4837243b82088a695007335ffb7e2cfcb7"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/supported-base-sets-v1.json",
@@ -9504,7 +9504,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/workbench-definitions-v1.json",
-      "sha256": "f98d743a99584586aded2d52b48be8662af60c8ea043b7f50481af21442bbd37"
+      "sha256": "ca99b9f95e65d1f31ffeb0f2559289abee9411ee893fc3367f658ecf15debe86"
     },
     {
       "runtimePath": "frontend/src/features/crafting/base-picker/baseImageSources.json",
@@ -9532,11 +9532,11 @@
     },
     {
       "runtimePath": "frontend/src/features/crafting/materialVerification.json",
-      "sha256": "c6dac76b0be03a242fc41759f362333b1c673c56d2974c66270eb95958f3cd93"
+      "sha256": "2472b8ba9793f0da42f88b254795ab31bc1d4e09ca092b79692172e8f873b0a8"
     },
     {
       "runtimePath": "frontend/src/features/crafting/releaseAvailability.json",
-      "sha256": "ba954e66b1cf024c9edbdea1851c505a56f11162d7b79ccc35f67518d6bafeea"
+      "sha256": "f86d214badc6756f3f7ac1d0bacff1ab9f9b85b64f563e36f33e28f0c24d3e5d"
     },
     {
       "runtimePath": "frontend/src/features/crafting/routeMaterialKinds.json",
@@ -9564,7 +9564,7 @@
     },
     {
       "runtimePath": "frontend/src/shared/i18n/modifierTemplates.json",
-      "sha256": "af85656423d72edab7b38a9f595a9247caee1d5f6cff3c40993e9ad0a01f28db"
+      "sha256": "69bc2e412d8035e4c3e5f6748effceb1bfb4d4d104cedaa373304fbad1e71932"
     }
   ]
 }

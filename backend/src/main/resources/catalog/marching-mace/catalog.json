@@ -1,15 +1,15 @@
 {
   "metadata": {
     "snapshotId": "poe2db-marching-mace-20261204-fe1c14b3edae4553-1.0-implicit",
-    "retrievedAt": "2026-10-05T07:00:13.884Z",
-    "sourceUrl": "https://poe2db.tw/us/One_Hand_Maces",
-    "weightPolicy": "POE2DB_AS_PUBLISHED",
-    "rawSha256": "394925c19bb8eb9beba71e9284ceac57fbef3bbaf558b446564275d851fdeffc",
+    "retrievedAt": "2026-12-14T02:04:10+00:00",
+    "sourceUrl": "https://poe2db.tw/us/One_Hand_Maces#ModifiersCalc",
+    "weightPolicy": "VERIFIED_1_0_ORDINARY_WEIGHTS",
+    "rawSha256": "5b7d494a3b1749c6f134ff6cfa569baa7e26b7a27f5be982c350f54b2683ba87",
     "detailsSha256": "f02d45240bb8c3fcca5823bc27b6faa2ec1ddf3988eb1960a2447c55a18cf24c",
     "prefixCount": 75,
-    "suffixCount": 77,
+    "suffixCount": 100,
     "prefixWeight": 44655,
-    "suffixWeight": 62775
+    "suffixWeight": 66150
   },
   "base": {
     "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace6Cruel",
@@ -3497,7 +3497,7 @@
         "StunDurationIncreasePercent"
       ],
       "requiredItemLevel": 5,
-      "weight": 1000,
+      "weight": 0,
       "tier": 6,
       "text": "(11—13)% increased Stun Duration",
       "stats": [
@@ -3507,7 +3507,9 @@
           "max": 13
         }
       ],
-      "tags": [],
+      "tags": [
+        "retired_1_0"
+      ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/tw/Poe_Data_Mods_hover/b1257933bb8151b70f4d3835e7b51b4bb74886f688f735581dedadb130ae559c"
     },
     {
@@ -3519,7 +3521,7 @@
         "StunDurationIncreasePercent"
       ],
       "requiredItemLevel": 18,
-      "weight": 1000,
+      "weight": 0,
       "tier": 5,
       "text": "(14—16)% increased Stun Duration",
       "stats": [
@@ -3529,7 +3531,9 @@
           "max": 16
         }
       ],
-      "tags": [],
+      "tags": [
+        "retired_1_0"
+      ],
       "sourceUrl": "https://poe2db.tw/kr/hover?s=Data%5CMods%2FStunDuration2"
     },
     {
@@ -3541,7 +3545,7 @@
         "StunDurationIncreasePercent"
       ],
       "requiredItemLevel": 30,
-      "weight": 1000,
+      "weight": 0,
       "tier": 4,
       "text": "(17—19)% increased Stun Duration",
       "stats": [
@@ -3551,7 +3555,9 @@
           "max": 19
         }
       ],
-      "tags": [],
+      "tags": [
+        "retired_1_0"
+      ],
       "sourceUrl": "https://poe2db.tw/jp/hover?s=Data%5CMods%2FStunDuration3"
     },
     {
@@ -3563,7 +3569,7 @@
         "StunDurationIncreasePercent"
       ],
       "requiredItemLevel": 44,
-      "weight": 1000,
+      "weight": 0,
       "tier": 3,
       "text": "(20—22)% increased Stun Duration",
       "stats": [
@@ -3573,7 +3579,9 @@
           "max": 22
         }
       ],
-      "tags": [],
+      "tags": [
+        "retired_1_0"
+      ],
       "sourceUrl": "https://poe2db.tw/jp/hover?s=Data%5CMods%2FStunDuration4"
     },
     {
@@ -3585,7 +3593,7 @@
         "StunDurationIncreasePercent"
       ],
       "requiredItemLevel": 58,
-      "weight": 1000,
+      "weight": 0,
       "tier": 2,
       "text": "(23—26)% increased Stun Duration",
       "stats": [
@@ -3595,7 +3603,9 @@
           "max": 26
         }
       ],
-      "tags": [],
+      "tags": [
+        "retired_1_0"
+      ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/tw/Poe_Data_Mods_hover/24e0a1959ec63e7642826c2a43de1e5cd827860a8e2ae440d0f346e3a08722f2"
     },
     {
@@ -3607,7 +3617,7 @@
         "StunDurationIncreasePercent"
       ],
       "requiredItemLevel": 71,
-      "weight": 1000,
+      "weight": 0,
       "tier": 1,
       "text": "(27—30)% increased Stun Duration",
       "stats": [
@@ -3617,7 +3627,9 @@
           "max": 30
         }
       ],
-      "tags": [],
+      "tags": [
+        "retired_1_0"
+      ],
       "sourceUrl": "https://cdn.poe2db.tw/cache2/tw/Poe_Data_Mods_hover/53da4cba9de19beff63c2cc9e6cece71f7978d29bb570f6154a241b582292a96"
     },
     {
@@ -4114,6 +4126,558 @@
       ],
       "tags": [],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FEssenceAbyssSuffix"
+    },
+    {
+      "id": "crude-bow:suffix:of-menace",
+      "name": "of Menace",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeChanceIncrease"
+      ],
+      "requiredItemLevel": 1,
+      "weight": 0,
+      "tier": 6,
+      "text": "+(1.01—1.5)% to Critical Hit Chance",
+      "stats": [
+        {
+          "id": "local_critical_strike_chance",
+          "min": 101,
+          "max": 150
+        }
+      ],
+      "tags": [
+        "attack",
+        "critical",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalCriticalStrikeChance1"
+    },
+    {
+      "id": "crude-bow:suffix:of-havoc",
+      "name": "of Havoc",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeChanceIncrease"
+      ],
+      "requiredItemLevel": 20,
+      "weight": 0,
+      "tier": 5,
+      "text": "+(1.51—2.1)% to Critical Hit Chance",
+      "stats": [
+        {
+          "id": "local_critical_strike_chance",
+          "min": 151,
+          "max": 210
+        }
+      ],
+      "tags": [
+        "attack",
+        "critical",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalCriticalStrikeChance2"
+    },
+    {
+      "id": "crude-bow:suffix:of-disaster",
+      "name": "of Disaster",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeChanceIncrease"
+      ],
+      "requiredItemLevel": 30,
+      "weight": 0,
+      "tier": 4,
+      "text": "+(2.11—2.7)% to Critical Hit Chance",
+      "stats": [
+        {
+          "id": "local_critical_strike_chance",
+          "min": 211,
+          "max": 270
+        }
+      ],
+      "tags": [
+        "attack",
+        "critical",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalCriticalStrikeChance3"
+    },
+    {
+      "id": "crude-bow:suffix:of-calamity",
+      "name": "of Calamity",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeChanceIncrease"
+      ],
+      "requiredItemLevel": 44,
+      "weight": 0,
+      "tier": 3,
+      "text": "+(3.11—3.8)% to Critical Hit Chance",
+      "stats": [
+        {
+          "id": "local_critical_strike_chance",
+          "min": 311,
+          "max": 380
+        }
+      ],
+      "tags": [
+        "attack",
+        "critical",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalCriticalStrikeChance4"
+    },
+    {
+      "id": "crude-bow:suffix:of-ruin",
+      "name": "of Ruin",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeChanceIncrease"
+      ],
+      "requiredItemLevel": 59,
+      "weight": 0,
+      "tier": 2,
+      "text": "+(3.81—4.4)% to Critical Hit Chance",
+      "stats": [
+        {
+          "id": "local_critical_strike_chance",
+          "min": 381,
+          "max": 440
+        }
+      ],
+      "tags": [
+        "attack",
+        "critical",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalCriticalStrikeChance5"
+    },
+    {
+      "id": "crude-bow:suffix:of-unmaking",
+      "name": "of Unmaking",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeChanceIncrease"
+      ],
+      "requiredItemLevel": 73,
+      "weight": 0,
+      "tier": 1,
+      "text": "+(4.41—5)% to Critical Hit Chance",
+      "stats": [
+        {
+          "id": "local_critical_strike_chance",
+          "min": 441,
+          "max": 500
+        }
+      ],
+      "tags": [
+        "attack",
+        "critical",
+        "retired_1_0"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalCriticalStrikeChance6"
+    },
+    {
+      "id": "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance1",
+      "name": "of Menace",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeChanceIncrease"
+      ],
+      "requiredItemLevel": 1,
+      "tier": 6,
+      "text": "(10—16)% increased Critical Hit Chance",
+      "stats": [
+        {
+          "id": "local_critical_strike_chance_+%",
+          "min": 10,
+          "max": 16
+        }
+      ],
+      "tags": [
+        "attack",
+        "critical"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/One_Hand_Maces#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance2",
+      "name": "of Havoc",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeChanceIncrease"
+      ],
+      "requiredItemLevel": 20,
+      "tier": 5,
+      "text": "(17—26)% increased Critical Hit Chance",
+      "stats": [
+        {
+          "id": "local_critical_strike_chance_+%",
+          "min": 17,
+          "max": 26
+        }
+      ],
+      "tags": [
+        "attack",
+        "critical"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/One_Hand_Maces#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance3",
+      "name": "of Disaster",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeChanceIncrease"
+      ],
+      "requiredItemLevel": 30,
+      "tier": 4,
+      "text": "(27—36)% increased Critical Hit Chance",
+      "stats": [
+        {
+          "id": "local_critical_strike_chance_+%",
+          "min": 27,
+          "max": 36
+        }
+      ],
+      "tags": [
+        "attack",
+        "critical"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/One_Hand_Maces#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance4",
+      "name": "of Calamity",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeChanceIncrease"
+      ],
+      "requiredItemLevel": 44,
+      "tier": 3,
+      "text": "(37—46)% increased Critical Hit Chance",
+      "stats": [
+        {
+          "id": "local_critical_strike_chance_+%",
+          "min": 37,
+          "max": 46
+        }
+      ],
+      "tags": [
+        "attack",
+        "critical"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/One_Hand_Maces#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance5",
+      "name": "of Ruin",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeChanceIncrease"
+      ],
+      "requiredItemLevel": 59,
+      "tier": 2,
+      "text": "(47—56)% increased Critical Hit Chance",
+      "stats": [
+        {
+          "id": "local_critical_strike_chance_+%",
+          "min": 47,
+          "max": 56
+        }
+      ],
+      "tags": [
+        "attack",
+        "critical"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/One_Hand_Maces#ModifiersCalc",
+      "weight": 250
+    },
+    {
+      "id": "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance6",
+      "name": "of Unmaking",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeChanceIncrease"
+      ],
+      "requiredItemLevel": 73,
+      "tier": 1,
+      "text": "(57—66)% increased Critical Hit Chance",
+      "stats": [
+        {
+          "id": "local_critical_strike_chance_+%",
+          "min": 57,
+          "max": 66
+        }
+      ],
+      "tags": [
+        "attack",
+        "critical"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/One_Hand_Maces#ModifiersCalc",
+      "weight": 125
+    },
+    {
+      "id": "ordinary:1.0:one-hand-maces:MaximumRage1",
+      "name": "of Raging",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "MaximumRage"
+      ],
+      "requiredItemLevel": 55,
+      "tier": 2,
+      "text": "+(5—8) to Maximum Rage",
+      "stats": [
+        {
+          "id": "maximum_rage",
+          "min": 5,
+          "max": 8
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/One_Hand_Maces#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:one-hand-maces:MaximumRage2",
+      "name": "of Berserking",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "MaximumRage"
+      ],
+      "requiredItemLevel": 75,
+      "tier": 1,
+      "text": "+(9—12) to Maximum Rage",
+      "stats": [
+        {
+          "id": "maximum_rage",
+          "min": 9,
+          "max": 12
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/One_Hand_Maces#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:one-hand-maces:GloryOnKill1",
+      "name": "of the Arena",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "GloryGeneration"
+      ],
+      "requiredItemLevel": 45,
+      "tier": 2,
+      "text": "Generate 1 Glory when you kill an enemy",
+      "stats": [
+        {
+          "id": "gain_X_glory_when_an_enemy_is_killed",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/One_Hand_Maces#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:one-hand-maces:GloryOnKill2",
+      "name": "of the Champion",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "GloryGeneration"
+      ],
+      "requiredItemLevel": 75,
+      "tier": 1,
+      "text": "Generate 2 Glory when you kill an enemy",
+      "stats": [
+        {
+          "id": "gain_X_glory_when_an_enemy_is_killed",
+          "min": 2,
+          "max": 2
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/One_Hand_Maces#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:one-hand-maces:AdditionalFissure1",
+      "name": "of Earthshattering",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "FissureChance"
+      ],
+      "requiredItemLevel": 55,
+      "tier": 1,
+      "text": "Skills which create Fissures have a (40—60)% chance to create an additional Fissure",
+      "stats": [
+        {
+          "id": "skill_additional_fissure_chance_%",
+          "min": 40,
+          "max": 60
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/One_Hand_Maces#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:one-hand-maces:AftershockChance1",
+      "name": "of Tremors",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "AftershockChance"
+      ],
+      "requiredItemLevel": 50,
+      "tier": 2,
+      "text": "(11—20)% Surpassing chance for Slam Skills you use yourself to cause an Aftershock",
+      "stats": [
+        {
+          "id": "your_slam_aftershock_chance_%",
+          "min": 11,
+          "max": 20
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/One_Hand_Maces#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:one-hand-maces:AftershockChance2",
+      "name": "of the Earthquake",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "AftershockChance"
+      ],
+      "requiredItemLevel": 70,
+      "tier": 1,
+      "text": "(21—30)% Surpassing chance for Slam Skills you use yourself to cause an Aftershock",
+      "stats": [
+        {
+          "id": "your_slam_aftershock_chance_%",
+          "min": 21,
+          "max": 30
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/One_Hand_Maces#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:one-hand-maces:WarcryEmpowerments1",
+      "name": "of Roaring",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "WarcriesExertAnAdditionalAttack"
+      ],
+      "requiredItemLevel": 45,
+      "tier": 1,
+      "text": "Warcries Empower 1 additional Attacks",
+      "stats": [
+        {
+          "id": "warcry_empowers_next_x_melee_attacks",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/One_Hand_Maces#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:one-hand-maces:ArmourBreak1",
+      "name": "of Cracking",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "ArmourBreak"
+      ],
+      "requiredItemLevel": 55,
+      "tier": 2,
+      "text": "Break (50—75)% increased Armour",
+      "stats": [
+        {
+          "id": "armour_break_amount_+%",
+          "min": 50,
+          "max": 75
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/One_Hand_Maces#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:one-hand-maces:ArmourBreak2",
+      "name": "of Shattering",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "ArmourBreak"
+      ],
+      "requiredItemLevel": 70,
+      "tier": 1,
+      "text": "Break (76—100)% increased Armour",
+      "stats": [
+        {
+          "id": "armour_break_amount_+%",
+          "min": 76,
+          "max": 100
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/One_Hand_Maces#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:one-hand-maces:ChanceForAdditionalEndurance1",
+      "name": "of Endurance",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "AdditionalChargeChance"
+      ],
+      "requiredItemLevel": 50,
+      "tier": 1,
+      "text": "(30—50)% chance when you gain an Endurance Charge to gain an additional Endurance Charge",
+      "stats": [
+        {
+          "id": "chance_to_gain_1_more_endurance_charge_%",
+          "min": 30,
+          "max": 50
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/One_Hand_Maces#ModifiersCalc",
+      "weight": 500
     }
   ]
 }

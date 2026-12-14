@@ -1707,6 +1707,51 @@
       "id": "s009h",
       "sourceKey": "local_critical_strike_chance_+%",
       "retired": false
+    },
+    {
+      "id": "s009i",
+      "sourceKey": "armour_break_amount_+%",
+      "retired": false
+    },
+    {
+      "id": "s009j",
+      "sourceKey": "base_damaging_ailment_effect_+%",
+      "retired": false
+    },
+    {
+      "id": "s009k",
+      "sourceKey": "chance_to_gain_1_more_endurance_charge_%",
+      "retired": false
+    },
+    {
+      "id": "s009l",
+      "sourceKey": "chance_to_gain_1_more_frenzy_charge_%",
+      "retired": false
+    },
+    {
+      "id": "s009m",
+      "sourceKey": "gain_X_glory_when_an_enemy_is_killed",
+      "retired": false
+    },
+    {
+      "id": "s009n",
+      "sourceKey": "grenade_skill_cooldown_count_+",
+      "retired": false
+    },
+    {
+      "id": "s009o",
+      "sourceKey": "movement_speed_penalty_+%_while_performing_action",
+      "retired": false
+    },
+    {
+      "id": "s009p",
+      "sourceKey": "skill_additional_fissure_chance_%",
+      "retired": false
+    },
+    {
+      "id": "s009q",
+      "sourceKey": "your_slam_aftershock_chance_%",
+      "retired": false
     }
   ]
 }
