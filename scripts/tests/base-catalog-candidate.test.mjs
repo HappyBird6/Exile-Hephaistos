@@ -149,10 +149,16 @@ test('keeps published ordinary weights separate from class pages with placeholde
   }
 })
 
-test('uses every verified ordinary weight in the server catalog and unblocks the exact bases', () => {
-  const { profiles } = read('../../docs/v1.0/verified-ordinary-pools.json')
+test('uses verified ordinary weights and tags in the server catalog and unblocks the exact bases', () => {
+  const { profiles, tagsBySourceId, definitions } = read('../../docs/v1.0/verified-ordinary-pools.json')
   const catalog = '../../backend/src/main/resources/catalog/'
-  const pending = new Set(read(`${catalog}release-availability.json`).pendingPoolBaseIds)
+  const { pendingPoolBaseIds, ordinaryModifierReplacements } = read(`${catalog}release-availability.json`)
+  const pending = new Set(pendingPoolBaseIds)
+  const expectedReplacements = new Map()
+  for (const [id, { previousId }] of Object.entries(definitions)) {
+    if (previousId) expectedReplacements.set(previousId, [...(expectedReplacements.get(previousId) ?? []), id])
+  }
+  assert.deepEqual(ordinaryModifierReplacements, Object.fromEntries(expectedReplacements))
   const registeredPools = new Map(Object.values(read(`${catalog}top-bases.json`))
     .map(base => [base.id, base.pool]))
   const bases = new Map(readdirSync(new URL(catalog, import.meta.url), { withFileTypes: true })
@@ -160,13 +166,15 @@ test('uses every verified ordinary weight in the server catalog and unblocks the
     .map(entry => read(`${catalog}${entry.name}/catalog.json`))
     .map(value => [value.base.id, value]))
   for (const { baseIds, entries, source } of Object.values(profiles)) {
-    const expected = new Map(entries.map(([, id, weight]) => [id, weight]))
+    const expected = new Map(entries.map(([sourceId, id, weight]) =>
+      [id, { weight, tags: new Set(tagsBySourceId[sourceId]) }]))
     for (const id of baseIds) {
       assert(!pending.has(id), id)
       const { metadata, modifiers } = bases.get(id) ?? read(`${catalog}${registeredPools.get(id)}/catalog.json`)
       assert.equal(metadata.sourceUrl, source.url, id)
       assert.equal(metadata.weightPolicy, 'VERIFIED_1_0_ORDINARY_WEIGHTS', id)
-      const actual = new Map(modifiers.filter(d => d.weight > 0).map(d => [d.id, d.weight]))
+      const actual = new Map(modifiers.filter(d => d.weight > 0).map(d =>
+        [d.id, { weight: d.weight, tags: new Set(d.tags) }]))
       assert.deepEqual(actual, expected, id)
     }
   }

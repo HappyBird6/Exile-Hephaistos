@@ -351,7 +351,8 @@
       "tags": [
         "damage",
         "physical",
-        "attack"
+        "attack",
+        "physical_damage"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalAddedPhysicalDamageTwoHand1"
     },
@@ -639,7 +640,8 @@
         "damage",
         "elemental",
         "fire",
-        "attack"
+        "attack",
+        "elemental_damage"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalAddedFireDamageTwoHand1"
     },
@@ -968,7 +970,8 @@
         "damage",
         "elemental",
         "cold",
-        "attack"
+        "attack",
+        "elemental_damage"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalAddedColdDamageTwoHand1"
     },
@@ -1621,7 +1624,8 @@
       "tags": [
         "damage",
         "physical",
-        "attack"
+        "attack",
+        "physical_damage"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalIncreasedPhysicalDamagePercent1"
     },
@@ -1647,7 +1651,8 @@
       "tags": [
         "damage",
         "physical",
-        "attack"
+        "attack",
+        "physical_damage"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalIncreasedPhysicalDamagePercent2"
     },
@@ -1673,7 +1678,8 @@
       "tags": [
         "damage",
         "physical",
-        "attack"
+        "attack",
+        "physical_damage"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalIncreasedPhysicalDamagePercent3"
     },
@@ -1699,7 +1705,8 @@
       "tags": [
         "damage",
         "physical",
-        "attack"
+        "attack",
+        "physical_damage"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalIncreasedPhysicalDamagePercent4"
     },
@@ -1725,7 +1732,8 @@
       "tags": [
         "damage",
         "physical",
-        "attack"
+        "attack",
+        "physical_damage"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalIncreasedPhysicalDamagePercent5"
     },
@@ -1751,7 +1759,8 @@
       "tags": [
         "damage",
         "physical",
-        "attack"
+        "attack",
+        "physical_damage"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalIncreasedPhysicalDamagePercent6"
     },
@@ -1777,7 +1786,8 @@
       "tags": [
         "damage",
         "physical",
-        "attack"
+        "attack",
+        "physical_damage"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalIncreasedPhysicalDamagePercent7"
     },
@@ -1803,7 +1813,8 @@
       "tags": [
         "damage",
         "physical",
-        "attack"
+        "attack",
+        "physical_damage"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalIncreasedPhysicalDamagePercent8"
     },
@@ -1834,7 +1845,8 @@
       "tags": [
         "damage",
         "physical",
-        "attack"
+        "attack",
+        "physical_damage"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalIncreasedPhysicalDamagePercentAndAccuracyRating1"
     },
@@ -1865,7 +1877,8 @@
       "tags": [
         "damage",
         "physical",
-        "attack"
+        "attack",
+        "physical_damage"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalIncreasedPhysicalDamagePercentAndAccuracyRating2"
     },
@@ -1896,7 +1909,8 @@
       "tags": [
         "damage",
         "physical",
-        "attack"
+        "attack",
+        "physical_damage"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalIncreasedPhysicalDamagePercentAndAccuracyRating3"
     },
@@ -1927,7 +1941,8 @@
       "tags": [
         "damage",
         "physical",
-        "attack"
+        "attack",
+        "physical_damage"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalIncreasedPhysicalDamagePercentAndAccuracyRating4"
     },
@@ -1958,7 +1973,8 @@
       "tags": [
         "damage",
         "physical",
-        "attack"
+        "attack",
+        "physical_damage"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalIncreasedPhysicalDamagePercentAndAccuracyRating5"
     },
@@ -1989,7 +2005,8 @@
       "tags": [
         "damage",
         "physical",
-        "attack"
+        "attack",
+        "physical_damage"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalIncreasedPhysicalDamagePercentAndAccuracyRating6"
     },
@@ -2020,7 +2037,8 @@
       "tags": [
         "damage",
         "physical",
-        "attack"
+        "attack",
+        "physical_damage"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalIncreasedPhysicalDamagePercentAndAccuracyRating7"
     },
@@ -2051,7 +2069,8 @@
       "tags": [
         "damage",
         "physical",
-        "attack"
+        "attack",
+        "physical_damage"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLocalIncreasedPhysicalDamagePercentAndAccuracyRating8"
     },
@@ -2173,7 +2192,8 @@
       "tags": [
         "life",
         "physical",
-        "attack"
+        "attack",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLifeLeechLocal2"
     },
@@ -2199,7 +2219,8 @@
       "tags": [
         "life",
         "physical",
-        "attack"
+        "attack",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLifeLeechLocal3"
     },
@@ -2225,7 +2246,8 @@
       "tags": [
         "life",
         "physical",
-        "attack"
+        "attack",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLifeLeechLocal4"
     },
@@ -2251,7 +2273,8 @@
       "tags": [
         "life",
         "physical",
-        "attack"
+        "attack",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLifeLeechLocal5"
     },
@@ -2277,7 +2300,8 @@
       "tags": [
         "mana",
         "physical",
-        "attack"
+        "attack",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FManaLeechLocal2"
     },
@@ -2303,7 +2327,8 @@
       "tags": [
         "mana",
         "physical",
-        "attack"
+        "attack",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FManaLeechLocal3"
     },
@@ -2329,7 +2354,8 @@
       "tags": [
         "mana",
         "physical",
-        "attack"
+        "attack",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FManaLeechLocal4"
     },
@@ -2355,7 +2381,8 @@
       "tags": [
         "mana",
         "physical",
-        "attack"
+        "attack",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FManaLeechLocal5"
     },
@@ -2379,7 +2406,8 @@
         }
       ],
       "tags": [
-        "life"
+        "life",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLifeGainedFromEnemyDeath1"
     },
@@ -2403,7 +2431,8 @@
         }
       ],
       "tags": [
-        "life"
+        "life",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLifeGainedFromEnemyDeath2"
     },
@@ -2427,7 +2456,8 @@
         }
       ],
       "tags": [
-        "life"
+        "life",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLifeGainedFromEnemyDeath3"
     },
@@ -2451,7 +2481,8 @@
         }
       ],
       "tags": [
-        "life"
+        "life",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLifeGainedFromEnemyDeath4"
     },
@@ -2475,7 +2506,8 @@
         }
       ],
       "tags": [
-        "life"
+        "life",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLifeGainedFromEnemyDeath5"
     },
@@ -2499,7 +2531,8 @@
         }
       ],
       "tags": [
-        "life"
+        "life",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLifeGainedFromEnemyDeath6"
     },
@@ -2523,7 +2556,8 @@
         }
       ],
       "tags": [
-        "life"
+        "life",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLifeGainedFromEnemyDeath7"
     },
@@ -2547,7 +2581,8 @@
         }
       ],
       "tags": [
-        "life"
+        "life",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLifeGainedFromEnemyDeath8"
     },
@@ -2571,7 +2606,8 @@
         }
       ],
       "tags": [
-        "mana"
+        "mana",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FManaGainedFromEnemyDeath1"
     },
@@ -2595,7 +2631,8 @@
         }
       ],
       "tags": [
-        "mana"
+        "mana",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FManaGainedFromEnemyDeath2"
     },
@@ -2619,7 +2656,8 @@
         }
       ],
       "tags": [
-        "mana"
+        "mana",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FManaGainedFromEnemyDeath3"
     },
@@ -2643,7 +2681,8 @@
         }
       ],
       "tags": [
-        "mana"
+        "mana",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FManaGainedFromEnemyDeath4"
     },
@@ -2667,7 +2706,8 @@
         }
       ],
       "tags": [
-        "mana"
+        "mana",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FManaGainedFromEnemyDeath5"
     },
@@ -2691,7 +2731,8 @@
         }
       ],
       "tags": [
-        "mana"
+        "mana",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FManaGainedFromEnemyDeath6"
     },
@@ -2715,7 +2756,8 @@
         }
       ],
       "tags": [
-        "mana"
+        "mana",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FManaGainedFromEnemyDeath7"
     },
@@ -2739,7 +2781,8 @@
         }
       ],
       "tags": [
-        "mana"
+        "mana",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FManaGainedFromEnemyDeath8"
     },
@@ -2764,7 +2807,8 @@
       ],
       "tags": [
         "life",
-        "attack"
+        "attack",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLifeGainPerTargetLocal1"
     },
@@ -2789,7 +2833,8 @@
       ],
       "tags": [
         "life",
-        "attack"
+        "attack",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLifeGainPerTargetLocal2"
     },
@@ -2814,7 +2859,8 @@
       ],
       "tags": [
         "life",
-        "attack"
+        "attack",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLifeGainPerTargetLocal3"
     },
@@ -2839,7 +2885,8 @@
       ],
       "tags": [
         "life",
-        "attack"
+        "attack",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLifeGainPerTargetLocal4"
     },
@@ -3802,7 +3849,9 @@
         "elemental",
         "fire",
         "cold",
-        "lightning"
+        "lightning",
+        "elemental_damage",
+        "has_attack_mod"
       ],
       "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FWeaponElementalDamageOnTwohandWeapon1"
     },
@@ -3830,7 +3879,9 @@
         "elemental",
         "fire",
         "cold",
-        "lightning"
+        "lightning",
+        "elemental_damage",
+        "has_attack_mod"
       ],
       "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FWeaponElementalDamageOnTwohandWeapon2____"
     },
@@ -3858,7 +3909,9 @@
         "elemental",
         "fire",
         "cold",
-        "lightning"
+        "lightning",
+        "elemental_damage",
+        "has_attack_mod"
       ],
       "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FWeaponElementalDamageOnTwohandWeapon3"
     },
@@ -3886,7 +3939,9 @@
         "elemental",
         "fire",
         "cold",
-        "lightning"
+        "lightning",
+        "elemental_damage",
+        "has_attack_mod"
       ],
       "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FWeaponElementalDamageOnTwohandWeapon4"
     },
@@ -3914,7 +3969,9 @@
         "elemental",
         "fire",
         "cold",
-        "lightning"
+        "lightning",
+        "elemental_damage",
+        "has_attack_mod"
       ],
       "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FWeaponElementalDamageOnTwohandWeapon5"
     },
@@ -3942,7 +3999,9 @@
         "elemental",
         "fire",
         "cold",
-        "lightning"
+        "lightning",
+        "elemental_damage",
+        "has_attack_mod"
       ],
       "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FWeaponElementalDamageOnTwohandWeapon6"
     },
@@ -4493,6 +4552,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "fire",
@@ -4525,6 +4585,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "fire",
@@ -4557,6 +4618,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "fire",
@@ -4589,6 +4651,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "fire",
@@ -4621,6 +4684,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "fire",
@@ -4653,6 +4717,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "fire",
@@ -4685,6 +4750,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "fire",
@@ -4717,6 +4783,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "fire",
@@ -4749,6 +4816,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "fire",
@@ -4781,6 +4849,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "cold",
@@ -4813,6 +4882,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "cold",
@@ -4845,6 +4915,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "cold",
@@ -4877,6 +4948,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "cold",
@@ -4909,6 +4981,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "cold",
@@ -4941,6 +5014,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "cold",
@@ -4973,6 +5047,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "cold",
@@ -5005,6 +5080,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "cold",
@@ -5037,6 +5113,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "cold",
@@ -5069,6 +5146,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "lightning",
@@ -5101,6 +5179,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "lightning",
@@ -5133,6 +5212,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "lightning",
@@ -5165,6 +5245,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "lightning",
@@ -5197,6 +5278,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "lightning",
@@ -5229,6 +5311,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "lightning",
@@ -5261,6 +5344,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "lightning",
@@ -5293,6 +5377,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "lightning",
@@ -5325,6 +5410,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "lightning",
@@ -5357,6 +5443,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "lightning",
@@ -5635,6 +5722,7 @@
         }
       ],
       "tags": [
+        "physical_damage",
         "damage",
         "physical",
         "attack"
@@ -5666,6 +5754,7 @@
         }
       ],
       "tags": [
+        "physical_damage",
         "damage",
         "physical",
         "attack"
@@ -5697,6 +5786,7 @@
         }
       ],
       "tags": [
+        "physical_damage",
         "damage",
         "physical",
         "attack"
@@ -5728,6 +5818,7 @@
         }
       ],
       "tags": [
+        "physical_damage",
         "damage",
         "physical",
         "attack"
@@ -5759,6 +5850,7 @@
         }
       ],
       "tags": [
+        "physical_damage",
         "damage",
         "physical",
         "attack"
@@ -5790,6 +5882,7 @@
         }
       ],
       "tags": [
+        "physical_damage",
         "damage",
         "physical",
         "attack"
@@ -5821,6 +5914,7 @@
         }
       ],
       "tags": [
+        "physical_damage",
         "damage",
         "physical",
         "attack"
@@ -5852,6 +5946,7 @@
         }
       ],
       "tags": [
+        "physical_damage",
         "damage",
         "physical",
         "attack"

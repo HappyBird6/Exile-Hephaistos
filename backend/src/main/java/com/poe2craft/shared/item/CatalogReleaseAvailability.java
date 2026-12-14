@@ -6,6 +6,7 @@ import com.poe2craft.shared.ruleset.SealedResources;
 import java.io.IOException;
 import java.util.HashSet;
 import java.util.Set;
+import java.util.stream.Stream;
 
 /** 생성된 활성 카탈로그에서 확인을 기다리는 풀, 재료와 룬을 읽는다. */
 public final class CatalogReleaseAvailability {
@@ -46,6 +47,15 @@ public final class CatalogReleaseAvailability {
   /** 일반 옵션 풀의 확률 분모를 확정할 수 없으면 true를 반환한다. */
   public static boolean poolPending(String baseId) {
     return POOLS.contains(baseId);
+  }
+
+  /** 구버전 옵션과 출처에서 대응시킨 현행 일반 옵션 ID를 반환한다. */
+  static Stream<String> ordinaryModifierReplacements(String previousId) {
+    return RELEASE
+        .path("ordinaryModifierReplacements")
+        .path(previousId)
+        .valueStream()
+        .map(JsonNode::textValue);
   }
 
   /** 해당 재료의 1.0 결과가 확인 대기 중이면 true를 반환한다. */

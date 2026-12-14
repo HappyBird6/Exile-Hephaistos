@@ -2383,5 +2383,1158 @@
     "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace7Endgame": [
       "CELESTIAL_ALLOY"
     ]
+  },
+  "ordinaryModifierReplacements": {
+    "crude-bow:suffix:of-havoc": [
+      "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance2",
+      "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance2",
+      "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance2",
+      "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance2",
+      "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance2",
+      "ordinary:1.0:spears:LocalIncreasedCriticalStrikeChance2"
+    ],
+    "crude-bow:suffix:of-disaster": [
+      "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance3",
+      "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance3",
+      "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance3",
+      "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance3",
+      "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance3",
+      "ordinary:1.0:spears:LocalIncreasedCriticalStrikeChance3"
+    ],
+    "crude-bow:suffix:of-calamity": [
+      "ordinary:1.0:quarterstaves:LocalIncreasedCriticalStrikeChance4",
+      "ordinary:1.0:bows:LocalIncreasedCriticalStrikeChance4",
+      "ordinary:1.0:crossbows:LocalIncreasedCriticalStrikeChance4",
+      "ordinary:1.0:one-hand-maces:LocalIncreasedCriticalStrikeChance4",
+      "ordinary:1.0:two-hand-maces:LocalIncreasedCriticalStrikeChance4",
+      "ordinary:1.0:spears:LocalIncreasedCriticalStrikeChance4"
+    ],
+    "crossbow:prefix:burnished:LocalAddedPhysicalDamageTwoHand2": [
+      "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand2",
+      "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand2",
+      "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand2"
+    ],
+    "crossbow:prefix:polished:LocalAddedPhysicalDamageTwoHand3": [
+      "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand3",
+      "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand3",
+      "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand3"
+    ],
+    "crossbow:prefix:honed:LocalAddedPhysicalDamageTwoHand4": [
+      "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand4",
+      "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand4",
+      "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand4"
+    ],
+    "crossbow:prefix:gleaming:LocalAddedPhysicalDamageTwoHand5": [
+      "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand5",
+      "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand5",
+      "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand5"
+    ],
+    "crossbow:prefix:annealed:LocalAddedPhysicalDamageTwoHand6": [
+      "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand6",
+      "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand6",
+      "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand6"
+    ],
+    "crossbow:prefix:razor-sharp:LocalAddedPhysicalDamageTwoHand7": [
+      "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand7",
+      "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand7",
+      "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand7"
+    ],
+    "crossbow:prefix:tempered:LocalAddedPhysicalDamageTwoHand8": [
+      "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand8",
+      "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand8",
+      "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand8"
+    ],
+    "crossbow:prefix:flaring:LocalAddedPhysicalDamageTwoHand9": [
+      "ordinary:1.0:quarterstaves:LocalAddedPhysicalDamageTwoHand9",
+      "ordinary:1.0:crossbows:LocalAddedPhysicalDamageTwoHand9",
+      "ordinary:1.0:two-hand-maces:LocalAddedPhysicalDamageTwoHand9"
+    ],
+    "crossbow:prefix:smouldering:LocalAddedFireDamageTwoHand2": [
+      "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand2",
+      "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand2",
+      "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand2"
+    ],
+    "crossbow:prefix:smoking:LocalAddedFireDamageTwoHand3": [
+      "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand3",
+      "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand3",
+      "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand3"
+    ],
+    "crossbow:prefix:burning:LocalAddedFireDamageTwoHand4": [
+      "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand4",
+      "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand4",
+      "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand4"
+    ],
+    "crossbow:prefix:flaming:LocalAddedFireDamageTwoHand5": [
+      "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand5",
+      "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand5",
+      "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand5"
+    ],
+    "crossbow:prefix:scorching:LocalAddedFireDamageTwoHand6": [
+      "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand6",
+      "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand6",
+      "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand6"
+    ],
+    "crossbow:prefix:incinerating:LocalAddedFireDamageTwoHand7": [
+      "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand7",
+      "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand7",
+      "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand7"
+    ],
+    "crossbow:prefix:blasting:LocalAddedFireDamageTwoHand8_": [
+      "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand8_",
+      "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand8_",
+      "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand8_"
+    ],
+    "crossbow:prefix:cremating:LocalAddedFireDamageTwoHand9": [
+      "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand9",
+      "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand9",
+      "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand9"
+    ],
+    "crossbow:prefix:carbonising:LocalAddedFireDamageTwoHand10": [
+      "ordinary:1.0:quarterstaves:LocalAddedFireDamageTwoHand10",
+      "ordinary:1.0:crossbows:LocalAddedFireDamageTwoHand10",
+      "ordinary:1.0:two-hand-maces:LocalAddedFireDamageTwoHand10"
+    ],
+    "crossbow:prefix:chilled:LocalAddedColdDamageTwoHand2": [
+      "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand2",
+      "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand2",
+      "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand2"
+    ],
+    "crossbow:prefix:icy:LocalAddedColdDamageTwoHand3": [
+      "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand3",
+      "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand3",
+      "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand3"
+    ],
+    "crossbow:prefix:frigid:LocalAddedColdDamageTwoHand4": [
+      "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand4",
+      "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand4",
+      "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand4"
+    ],
+    "crossbow:prefix:freezing:LocalAddedColdDamageTwoHand5": [
+      "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand5",
+      "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand5",
+      "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand5"
+    ],
+    "crossbow:prefix:frozen:LocalAddedColdDamageTwoHand6": [
+      "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand6",
+      "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand6",
+      "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand6"
+    ],
+    "crossbow:prefix:glaciated:LocalAddedColdDamageTwoHand7": [
+      "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand7",
+      "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand7",
+      "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand7"
+    ],
+    "crossbow:prefix:polar:LocalAddedColdDamageTwoHand8": [
+      "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand8",
+      "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand8",
+      "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand8"
+    ],
+    "crossbow:prefix:entombing:LocalAddedColdDamageTwoHand9": [
+      "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand9",
+      "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand9",
+      "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand9"
+    ],
+    "crossbow:prefix:crystalising:LocalAddedColdDamageTwoHand10": [
+      "ordinary:1.0:quarterstaves:LocalAddedColdDamageTwoHand10",
+      "ordinary:1.0:crossbows:LocalAddedColdDamageTwoHand10",
+      "ordinary:1.0:two-hand-maces:LocalAddedColdDamageTwoHand10"
+    ],
+    "crossbow:prefix:humming:LocalAddedLightningDamageTwoHand1_": [
+      "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand1_",
+      "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand1_",
+      "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand1_"
+    ],
+    "crossbow:prefix:buzzing:LocalAddedLightningDamageTwoHand2": [
+      "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand2",
+      "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand2",
+      "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand2"
+    ],
+    "crossbow:prefix:snapping:LocalAddedLightningDamageTwoHand3": [
+      "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand3",
+      "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand3",
+      "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand3"
+    ],
+    "crossbow:prefix:crackling:LocalAddedLightningDamageTwoHand4": [
+      "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand4",
+      "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand4",
+      "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand4"
+    ],
+    "crossbow:prefix:sparking:LocalAddedLightningDamageTwoHand5": [
+      "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand5",
+      "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand5",
+      "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand5"
+    ],
+    "crossbow:prefix:arcing:LocalAddedLightningDamageTwoHand6": [
+      "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand6",
+      "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand6",
+      "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand6"
+    ],
+    "crossbow:prefix:shocking:LocalAddedLightningDamageTwoHand7": [
+      "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand7",
+      "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand7",
+      "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand7"
+    ],
+    "crossbow:prefix:discharging:LocalAddedLightningDamageTwoHand8": [
+      "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand8",
+      "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand8",
+      "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand8"
+    ],
+    "crossbow:prefix:electrocuting:LocalAddedLightningDamageTwoHand9": [
+      "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand9",
+      "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand9",
+      "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand9"
+    ],
+    "crossbow:prefix:vapourising:LocalAddedLightningDamageTwoHand10": [
+      "ordinary:1.0:quarterstaves:LocalAddedLightningDamageTwoHand10",
+      "ordinary:1.0:crossbows:LocalAddedLightningDamageTwoHand10",
+      "ordinary:1.0:two-hand-maces:LocalAddedLightningDamageTwoHand10"
+    ],
+    "attuned-wand:prefix:apprentice-s": [
+      "ordinary:1.0:wands:MoreSpellDamageOnWeapon1"
+    ],
+    "attuned-wand:prefix:adept-s": [
+      "ordinary:1.0:wands:MoreSpellDamageOnWeapon2"
+    ],
+    "attuned-wand:prefix:scholar-s": [
+      "ordinary:1.0:wands:MoreSpellDamageOnWeapon3"
+    ],
+    "attuned-wand:prefix:professor-s": [
+      "ordinary:1.0:wands:MoreSpellDamageOnWeapon4"
+    ],
+    "attuned-wand:prefix:occultist-s": [
+      "ordinary:1.0:wands:MoreSpellDamageOnWeapon5"
+    ],
+    "attuned-wand:prefix:incanter-s": [
+      "ordinary:1.0:wands:MoreSpellDamageOnWeapon6"
+    ],
+    "attuned-wand:prefix:glyphic": [
+      "ordinary:1.0:wands:MoreSpellDamageOnWeapon7"
+    ],
+    "attuned-wand:prefix:caster-s": [
+      "ordinary:1.0:wands:MoreSpellDamageAndManaOnWeapon1"
+    ],
+    "attuned-wand:prefix:conjuror-s": [
+      "ordinary:1.0:wands:MoreSpellDamageAndManaOnWeapon2"
+    ],
+    "attuned-wand:prefix:wizard-s": [
+      "ordinary:1.0:wands:MoreSpellDamageAndManaOnWeapon3"
+    ],
+    "attuned-wand:prefix:warlock-s": [
+      "ordinary:1.0:wands:MoreSpellDamageAndManaOnWeapon4"
+    ],
+    "attuned-wand:prefix:mage-s": [
+      "ordinary:1.0:wands:MoreSpellDamageAndManaOnWeapon5"
+    ],
+    "attuned-wand:prefix:archmage-s": [
+      "ordinary:1.0:wands:MoreSpellDamageAndManaOnWeapon6"
+    ],
+    "attuned-wand:prefix:lich-s": [
+      "ordinary:1.0:wands:MoreSpellDamageAndManaOnWeapon7"
+    ],
+    "attuned-wand:suffix:of-talent": [
+      "ordinary:1.0:wands:IncreasedCastSpeed1",
+      "ordinary:1.0:foci:IncreasedCastSpeed1"
+    ],
+    "attuned-wand:suffix:of-nimbleness": [
+      "ordinary:1.0:wands:IncreasedCastSpeed2",
+      "ordinary:1.0:foci:IncreasedCastSpeed2"
+    ],
+    "attuned-wand:suffix:of-expertise": [
+      "ordinary:1.0:wands:IncreasedCastSpeed3",
+      "ordinary:1.0:foci:IncreasedCastSpeed3"
+    ],
+    "attuned-wand:suffix:of-sortilege": [
+      "ordinary:1.0:wands:IncreasedCastSpeed4",
+      "ordinary:1.0:foci:IncreasedCastSpeed4"
+    ],
+    "attuned-wand:suffix:of-legerdemain": [
+      "ordinary:1.0:wands:IncreasedCastSpeed5",
+      "ordinary:1.0:foci:IncreasedCastSpeed5"
+    ],
+    "attuned-wand:suffix:of-prestidigitation": [
+      "ordinary:1.0:wands:IncreasedCastSpeed6",
+      "ordinary:1.0:foci:IncreasedCastSpeed6"
+    ],
+    "staves:prefix:apprentice-s:SpellDamageOnTwoHandWeapon1": [
+      "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon1"
+    ],
+    "staves:prefix:adept-s:SpellDamageOnTwoHandWeapon2": [
+      "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon2"
+    ],
+    "staves:prefix:scholar-s:SpellDamageOnTwoHandWeapon3": [
+      "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon3"
+    ],
+    "staves:prefix:professor-s:SpellDamageOnTwoHandWeapon4": [
+      "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon4"
+    ],
+    "staves:prefix:occultist-s:SpellDamageOnTwoHandWeapon5": [
+      "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon5"
+    ],
+    "staves:prefix:incanter-s:SpellDamageOnTwoHandWeapon6": [
+      "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon6"
+    ],
+    "staves:prefix:glyphic:SpellDamageOnTwoHandWeapon7": [
+      "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon7"
+    ],
+    "staves:prefix:runic:SpellDamageOnTwoHandWeapon8": [
+      "ordinary:1.0:staves:MoreSpellDamageOnTwoHandWeapon8"
+    ],
+    "staves:prefix:caster-s:SpellDamageAndManaOnTwoHandWeapon1": [
+      "ordinary:1.0:staves:MoreSpellDamageAndManaOnTwoHandWeapon1"
+    ],
+    "staves:prefix:conjuror-s:SpellDamageAndManaOnTwoHandWeapon2": [
+      "ordinary:1.0:staves:MoreSpellDamageAndManaOnTwoHandWeapon2"
+    ],
+    "staves:prefix:wizard-s:SpellDamageAndManaOnTwoHandWeapon3": [
+      "ordinary:1.0:staves:MoreSpellDamageAndManaOnTwoHandWeapon3"
+    ],
+    "staves:prefix:warlock-s:SpellDamageAndManaOnTwoHandWeapon4": [
+      "ordinary:1.0:staves:MoreSpellDamageAndManaOnTwoHandWeapon4"
+    ],
+    "staves:prefix:mage-s:SpellDamageAndManaOnTwoHandWeapon5": [
+      "ordinary:1.0:staves:MoreSpellDamageAndManaOnTwoHandWeapon5"
+    ],
+    "staves:prefix:archmage-s:SpellDamageAndManaOnTwoHandWeapon6": [
+      "ordinary:1.0:staves:MoreSpellDamageAndManaOnTwoHandWeapon6"
+    ],
+    "staves:prefix:lich-s:SpellDamageAndManaOnTwoHandWeapon7": [
+      "ordinary:1.0:staves:MoreSpellDamageAndManaOnTwoHandWeapon7"
+    ],
+    "staves:suffix:of-talent:IncreasedCastSpeedTwoHand1_": [
+      "ordinary:1.0:staves:IncreasedCastSpeedTwoHand1_"
+    ],
+    "staves:suffix:of-nimbleness:IncreasedCastSpeedTwoHand2": [
+      "ordinary:1.0:staves:IncreasedCastSpeedTwoHand2"
+    ],
+    "staves:suffix:of-expertise:IncreasedCastSpeedTwoHand3": [
+      "ordinary:1.0:staves:IncreasedCastSpeedTwoHand3"
+    ],
+    "staves:suffix:of-sortilege:IncreasedCastSpeedTwoHand4": [
+      "ordinary:1.0:staves:IncreasedCastSpeedTwoHand4"
+    ],
+    "staves:suffix:of-legerdemain:IncreasedCastSpeedTwoHand5": [
+      "ordinary:1.0:staves:IncreasedCastSpeedTwoHand5"
+    ],
+    "staves:suffix:of-prestidigitation:IncreasedCastSpeedTwoHand6": [
+      "ordinary:1.0:staves:IncreasedCastSpeedTwoHand6"
+    ],
+    "rawhide-belt:prefix:stout": [
+      "ordinary:1.0:belts:IncreasedLife5"
+    ],
+    "rawhide-belt:prefix:robust": [
+      "ordinary:1.0:belts:IncreasedLife6"
+    ],
+    "rawhide-belt:prefix:rotund": [
+      "ordinary:1.0:belts:IncreasedLife7"
+    ],
+    "rawhide-belt:prefix:virile": [
+      "ordinary:1.0:belts:IncreasedLife8"
+    ],
+    "rawhide-belt:prefix:athlete-s": [
+      "ordinary:1.0:belts:IncreasedLife9"
+    ],
+    "rawhide-belt:prefix:fecund": [
+      "ordinary:1.0:belts:IncreasedLife10"
+    ],
+    "rawhide-belt:prefix:restoring": [
+      "ordinary:1.0:belts:BeltFlaskLifeRecoveryRate1"
+    ],
+    "rawhide-belt:prefix:recovering": [
+      "ordinary:1.0:belts:BeltFlaskLifeRecoveryRate2"
+    ],
+    "rawhide-belt:prefix:renewing": [
+      "ordinary:1.0:belts:BeltFlaskLifeRecoveryRate3_"
+    ],
+    "rawhide-belt:prefix:refreshing": [
+      "ordinary:1.0:belts:BeltFlaskLifeRecoveryRate4"
+    ],
+    "rawhide-belt:prefix:rejuvenating": [
+      "ordinary:1.0:belts:BeltFlaskLifeRecoveryRate5"
+    ],
+    "rawhide-belt:prefix:affecting": [
+      "ordinary:1.0:belts:BeltFlaskManaRecoveryRate1_"
+    ],
+    "rawhide-belt:prefix:stirring": [
+      "ordinary:1.0:belts:BeltFlaskManaRecoveryRate2"
+    ],
+    "rawhide-belt:prefix:heartening": [
+      "ordinary:1.0:belts:BeltFlaskManaRecoveryRate3_"
+    ],
+    "rawhide-belt:prefix:exciting": [
+      "ordinary:1.0:belts:BeltFlaskManaRecoveryRate4__"
+    ],
+    "rawhide-belt:prefix:inspiring": [
+      "ordinary:1.0:belts:BeltFlaskManaRecoveryRate6"
+    ],
+    "amulet:prefix:stout": [
+      "ordinary:1.0:amulets:IncreasedLife5"
+    ],
+    "amulet:prefix:robust": [
+      "ordinary:1.0:amulets:IncreasedLife6"
+    ],
+    "amulet:prefix:rotund": [
+      "ordinary:1.0:amulets:IncreasedLife7"
+    ],
+    "amulet:prefix:virile": [
+      "ordinary:1.0:amulets:IncreasedLife8"
+    ],
+    "amulet:prefix:athlete-s": [
+      "ordinary:1.0:amulets:IncreasedLife9"
+    ],
+    "amulet:suffix:of-the-taskmaster": [
+      "ordinary:1.0:amulets:GlobalMinionSpellSkillGemLevel1"
+    ],
+    "amulet:suffix:of-combat": [
+      "ordinary:1.0:amulets:GlobalMeleeSkillGemLevel1"
+    ],
+    "amulet:suffix:of-the-archer": [
+      "ordinary:1.0:amulets:GlobalProjectileSkillGemLevel1"
+    ],
+    "amulet:suffix:of-unmaking": [
+      "ordinary:1.0:amulets:CriticalStrikeChance6"
+    ],
+    "amulet:prefix:apprentice-s": [
+      "ordinary:1.0:amulets:SpellDamage1"
+    ],
+    "amulet:prefix:adept-s": [
+      "ordinary:1.0:amulets:SpellDamage2"
+    ],
+    "amulet:prefix:scholar-s": [
+      "ordinary:1.0:amulets:SpellDamage3"
+    ],
+    "amulet:prefix:professor-s": [
+      "ordinary:1.0:amulets:SpellDamage4"
+    ],
+    "amulet:prefix:occultist-s": [
+      "ordinary:1.0:amulets:SpellDamage5"
+    ],
+    "amulet:suffix:of-talent": [
+      "ordinary:1.0:amulets:CastSpeedJewellery1"
+    ],
+    "amulet:suffix:of-nimbleness": [
+      "ordinary:1.0:amulets:CastSpeedJewellery2"
+    ],
+    "amulet:suffix:of-expertise": [
+      "ordinary:1.0:amulets:CastSpeedJewellery3"
+    ],
+    "amulet:suffix:of-sortilege": [
+      "ordinary:1.0:amulets:CastSpeedJewellery4"
+    ],
+    "amulet:suffix:of-legerdemain": [
+      "ordinary:1.0:amulets:CastSpeedJewellery5"
+    ],
+    "iron-ring:prefix:stout": [
+      "ordinary:1.0:rings:IncreasedLife5"
+    ],
+    "iron-ring:prefix:robust": [
+      "ordinary:1.0:rings:IncreasedLife6"
+    ],
+    "iron-ring:prefix:rotund": [
+      "ordinary:1.0:rings:IncreasedLife7"
+    ],
+    "iron-ring:prefix:virile": [
+      "ordinary:1.0:rings:IncreasedLife8"
+    ],
+    "iron-ring:prefix:searing": [
+      "ordinary:1.0:rings:FireDamagePercent1"
+    ],
+    "iron-ring:prefix:sizzling": [
+      "ordinary:1.0:rings:FireDamagePercent2"
+    ],
+    "iron-ring:prefix:blistering": [
+      "ordinary:1.0:rings:FireDamagePercent3"
+    ],
+    "iron-ring:prefix:cauterising": [
+      "ordinary:1.0:rings:FireDamagePercent4"
+    ],
+    "iron-ring:prefix:volcanic": [
+      "ordinary:1.0:rings:FireDamagePercent5"
+    ],
+    "iron-ring:prefix:bitter": [
+      "ordinary:1.0:rings:ColdDamagePercent1"
+    ],
+    "iron-ring:prefix:biting": [
+      "ordinary:1.0:rings:ColdDamagePercent2"
+    ],
+    "iron-ring:prefix:alpine": [
+      "ordinary:1.0:rings:ColdDamagePercent3"
+    ],
+    "iron-ring:prefix:snowy": [
+      "ordinary:1.0:rings:ColdDamagePercent4"
+    ],
+    "iron-ring:prefix:hailing": [
+      "ordinary:1.0:rings:ColdDamagePercent5"
+    ],
+    "iron-ring:prefix:charged": [
+      "ordinary:1.0:rings:LightningDamagePercent1"
+    ],
+    "iron-ring:prefix:hissing": [
+      "ordinary:1.0:rings:LightningDamagePercent2"
+    ],
+    "iron-ring:prefix:bolting": [
+      "ordinary:1.0:rings:LightningDamagePercent3"
+    ],
+    "iron-ring:prefix:coursing": [
+      "ordinary:1.0:rings:LightningDamagePercent4"
+    ],
+    "iron-ring:prefix:striking": [
+      "ordinary:1.0:rings:LightningDamagePercent5"
+    ],
+    "iron-ring:prefix:impure": [
+      "ordinary:1.0:rings:ChaosDamagePercent1"
+    ],
+    "iron-ring:prefix:tainted": [
+      "ordinary:1.0:rings:ChaosDamagePercent2"
+    ],
+    "iron-ring:prefix:clouded": [
+      "ordinary:1.0:rings:ChaosDamagePercent3"
+    ],
+    "iron-ring:prefix:darkened": [
+      "ordinary:1.0:rings:ChaosDamagePercent4"
+    ],
+    "iron-ring:prefix:malignant": [
+      "ordinary:1.0:rings:ChaosDamagePercent5"
+    ],
+    "iron-ring:suffix:of-talent": [
+      "ordinary:1.0:rings:CastSpeedJewellery1"
+    ],
+    "iron-ring:suffix:of-nimbleness": [
+      "ordinary:1.0:rings:CastSpeedJewellery2"
+    ],
+    "iron-ring:suffix:of-expertise": [
+      "ordinary:1.0:rings:CastSpeedJewellery3"
+    ],
+    "iron-ring:suffix:of-sortilege": [
+      "ordinary:1.0:rings:CastSpeedJewellery4"
+    ],
+    "iron-ring:suffix:of-legerdemain": [
+      "ordinary:1.0:rings:CastSpeedJewellery5"
+    ],
+    "stocky-mitts:prefix:heated": [
+      "ordinary:1.0:quivers:AddedFireDamage1"
+    ],
+    "stocky-mitts:prefix:smouldering": [
+      "ordinary:1.0:quivers:AddedFireDamage2"
+    ],
+    "stocky-mitts:prefix:smoking": [
+      "ordinary:1.0:quivers:AddedFireDamage3"
+    ],
+    "stocky-mitts:prefix:burning": [
+      "ordinary:1.0:quivers:AddedFireDamage4"
+    ],
+    "stocky-mitts:prefix:flaming": [
+      "ordinary:1.0:quivers:AddedFireDamage5"
+    ],
+    "stocky-mitts:prefix:scorching": [
+      "ordinary:1.0:quivers:AddedFireDamage6"
+    ],
+    "stocky-mitts:prefix:incinerating": [
+      "ordinary:1.0:quivers:AddedFireDamage7"
+    ],
+    "stocky-mitts:prefix:blasting": [
+      "ordinary:1.0:quivers:AddedFireDamage8"
+    ],
+    "stocky-mitts:prefix:frosted": [
+      "ordinary:1.0:quivers:AddedColdDamage1"
+    ],
+    "stocky-mitts:prefix:chilled": [
+      "ordinary:1.0:quivers:AddedColdDamage2"
+    ],
+    "stocky-mitts:prefix:icy": [
+      "ordinary:1.0:quivers:AddedColdDamage3"
+    ],
+    "stocky-mitts:prefix:frigid": [
+      "ordinary:1.0:quivers:AddedColdDamage4"
+    ],
+    "stocky-mitts:prefix:freezing": [
+      "ordinary:1.0:quivers:AddedColdDamage5"
+    ],
+    "stocky-mitts:prefix:frozen": [
+      "ordinary:1.0:quivers:AddedColdDamage6"
+    ],
+    "stocky-mitts:prefix:glaciated": [
+      "ordinary:1.0:quivers:AddedColdDamage7"
+    ],
+    "stocky-mitts:prefix:polar": [
+      "ordinary:1.0:quivers:AddedColdDamage8"
+    ],
+    "stocky-mitts:prefix:humming": [
+      "ordinary:1.0:quivers:AddedLightningDamage1"
+    ],
+    "stocky-mitts:prefix:buzzing": [
+      "ordinary:1.0:quivers:AddedLightningDamage2"
+    ],
+    "stocky-mitts:prefix:snapping": [
+      "ordinary:1.0:quivers:AddedLightningDamage3"
+    ],
+    "stocky-mitts:prefix:crackling": [
+      "ordinary:1.0:quivers:AddedLightningDamage4"
+    ],
+    "stocky-mitts:prefix:sparking": [
+      "ordinary:1.0:quivers:AddedLightningDamage5"
+    ],
+    "stocky-mitts:prefix:arcing": [
+      "ordinary:1.0:quivers:AddedLightningDamage6"
+    ],
+    "stocky-mitts:prefix:shocking": [
+      "ordinary:1.0:quivers:AddedLightningDamage7"
+    ],
+    "stocky-mitts:prefix:discharging": [
+      "ordinary:1.0:quivers:AddedLightningDamage8"
+    ],
+    "quiver:suffix:of-unmaking:AttackCriticalStrikeChance6": [
+      "ordinary:1.0:quivers:AttackCriticalStrikeChance6"
+    ],
+    "quiver:prefix:darting:ProjectileSpeed1": [
+      "ordinary:1.0:quivers:ProjectileSpeed1"
+    ],
+    "quiver:prefix:brisk:ProjectileSpeed2": [
+      "ordinary:1.0:quivers:ProjectileSpeed2"
+    ],
+    "quiver:prefix:quick:ProjectileSpeed3": [
+      "ordinary:1.0:quivers:ProjectileSpeed3"
+    ],
+    "quiver:prefix:rapid:ProjectileSpeed4": [
+      "ordinary:1.0:quivers:ProjectileSpeed4"
+    ],
+    "quiver:prefix:acute:DamageWithBows1": [
+      "ordinary:1.0:quivers:DamageWithBows1"
+    ],
+    "quiver:prefix:trenchant:DamageWithBows2": [
+      "ordinary:1.0:quivers:DamageWithBows2"
+    ],
+    "quiver:prefix:perforating:DamageWithBows3": [
+      "ordinary:1.0:quivers:DamageWithBows3"
+    ],
+    "quiver:prefix:incisive:DamageWithBows4": [
+      "ordinary:1.0:quivers:DamageWithBows4"
+    ],
+    "quiver:prefix:lacerating:DamageWithBows5": [
+      "ordinary:1.0:quivers:DamageWithBows5"
+    ],
+    "quiver:prefix:impaling:DamageWithBows6": [
+      "ordinary:1.0:quivers:DamageWithBows6"
+    ],
+    "stocky-mitts:prefix:stout": [
+      "ordinary:1.0:gloves-str:IncreasedLife5",
+      "ordinary:1.0:gloves-dex:IncreasedLife5",
+      "ordinary:1.0:gloves-int:IncreasedLife5",
+      "ordinary:1.0:gloves-str-dex:IncreasedLife5",
+      "ordinary:1.0:gloves-str-int:IncreasedLife5",
+      "ordinary:1.0:gloves-dex-int:IncreasedLife5",
+      "ordinary:1.0:body-armours-dex:IncreasedLife5",
+      "ordinary:1.0:body-armours-int:IncreasedLife5",
+      "ordinary:1.0:body-armours-str-dex:IncreasedLife5",
+      "ordinary:1.0:body-armours-str-int:IncreasedLife5",
+      "ordinary:1.0:body-armours-dex-int:IncreasedLife5"
+    ],
+    "stocky-mitts:prefix:robust": [
+      "ordinary:1.0:gloves-str:IncreasedLife6",
+      "ordinary:1.0:gloves-dex:IncreasedLife6",
+      "ordinary:1.0:gloves-int:IncreasedLife6",
+      "ordinary:1.0:gloves-str-dex:IncreasedLife6",
+      "ordinary:1.0:gloves-str-int:IncreasedLife6",
+      "ordinary:1.0:gloves-dex-int:IncreasedLife6",
+      "ordinary:1.0:body-armours-dex:IncreasedLife6",
+      "ordinary:1.0:body-armours-int:IncreasedLife6",
+      "ordinary:1.0:body-armours-str-dex:IncreasedLife6",
+      "ordinary:1.0:body-armours-str-int:IncreasedLife6",
+      "ordinary:1.0:body-armours-dex-int:IncreasedLife6"
+    ],
+    "stocky-mitts:prefix:rotund": [
+      "ordinary:1.0:gloves-str:IncreasedLife7",
+      "ordinary:1.0:gloves-dex:IncreasedLife7",
+      "ordinary:1.0:gloves-int:IncreasedLife7",
+      "ordinary:1.0:gloves-str-dex:IncreasedLife7",
+      "ordinary:1.0:gloves-str-int:IncreasedLife7",
+      "ordinary:1.0:gloves-dex-int:IncreasedLife7",
+      "ordinary:1.0:body-armours-dex:IncreasedLife7",
+      "ordinary:1.0:body-armours-int:IncreasedLife7",
+      "ordinary:1.0:body-armours-str-dex:IncreasedLife7",
+      "ordinary:1.0:body-armours-str-int:IncreasedLife7",
+      "ordinary:1.0:body-armours-dex-int:IncreasedLife7"
+    ],
+    "stocky-mitts:prefix:virile": [
+      "ordinary:1.0:gloves-str:IncreasedLife8",
+      "ordinary:1.0:gloves-dex:IncreasedLife8",
+      "ordinary:1.0:gloves-int:IncreasedLife8",
+      "ordinary:1.0:gloves-str-dex:IncreasedLife8",
+      "ordinary:1.0:gloves-str-int:IncreasedLife8",
+      "ordinary:1.0:gloves-dex-int:IncreasedLife8",
+      "ordinary:1.0:body-armours-dex:IncreasedLife8",
+      "ordinary:1.0:body-armours-int:IncreasedLife8",
+      "ordinary:1.0:body-armours-str-dex:IncreasedLife8",
+      "ordinary:1.0:body-armours-str-int:IncreasedLife8",
+      "ordinary:1.0:body-armours-dex-int:IncreasedLife8"
+    ],
+    "stocky-mitts:prefix:athlete-s": [
+      "ordinary:1.0:gloves-str:IncreasedLife9",
+      "ordinary:1.0:gloves-dex:IncreasedLife9",
+      "ordinary:1.0:gloves-int:IncreasedLife9",
+      "ordinary:1.0:gloves-str-dex:IncreasedLife9",
+      "ordinary:1.0:gloves-str-int:IncreasedLife9",
+      "ordinary:1.0:gloves-dex-int:IncreasedLife9",
+      "ordinary:1.0:body-armours-dex:IncreasedLife9",
+      "ordinary:1.0:body-armours-int:IncreasedLife9",
+      "ordinary:1.0:body-armours-str-dex:IncreasedLife9",
+      "ordinary:1.0:body-armours-str-int:IncreasedLife9",
+      "ordinary:1.0:body-armours-dex-int:IncreasedLife9"
+    ],
+    "stocky-mitts:prefix:hale": [
+      "ordinary:1.0:body-armours-dex:IncreasedLife1",
+      "ordinary:1.0:body-armours-int:IncreasedLife1",
+      "ordinary:1.0:body-armours-str-dex:IncreasedLife1",
+      "ordinary:1.0:body-armours-str-int:IncreasedLife1",
+      "ordinary:1.0:body-armours-dex-int:IncreasedLife1"
+    ],
+    "stocky-mitts:prefix:healthy": [
+      "ordinary:1.0:body-armours-dex:IncreasedLife2",
+      "ordinary:1.0:body-armours-int:IncreasedLife2",
+      "ordinary:1.0:body-armours-str-dex:IncreasedLife2",
+      "ordinary:1.0:body-armours-str-int:IncreasedLife2",
+      "ordinary:1.0:body-armours-dex-int:IncreasedLife2"
+    ],
+    "stocky-mitts:prefix:sanguine": [
+      "ordinary:1.0:body-armours-dex:IncreasedLife3",
+      "ordinary:1.0:body-armours-int:IncreasedLife3",
+      "ordinary:1.0:body-armours-str-dex:IncreasedLife3",
+      "ordinary:1.0:body-armours-str-int:IncreasedLife3",
+      "ordinary:1.0:body-armours-dex-int:IncreasedLife3"
+    ],
+    "stocky-mitts:prefix:stalwart": [
+      "ordinary:1.0:body-armours-dex:IncreasedLife4",
+      "ordinary:1.0:body-armours-int:IncreasedLife4",
+      "ordinary:1.0:body-armours-str-dex:IncreasedLife4",
+      "ordinary:1.0:body-armours-str-int:IncreasedLife4",
+      "ordinary:1.0:body-armours-dex-int:IncreasedLife4"
+    ],
+    "rusted-greathelm:prefix:fecund": [
+      "ordinary:1.0:body-armours-dex:IncreasedLife10",
+      "ordinary:1.0:body-armours-int:IncreasedLife10",
+      "ordinary:1.0:body-armours-str-dex:IncreasedLife10",
+      "ordinary:1.0:body-armours-str-int:IncreasedLife10",
+      "ordinary:1.0:body-armours-dex-int:IncreasedLife10"
+    ],
+    "rusted-cuirass:prefix:vigorous": [
+      "ordinary:1.0:body-armours-dex:IncreasedLife11",
+      "ordinary:1.0:body-armours-int:IncreasedLife11",
+      "ordinary:1.0:body-armours-str-dex:IncreasedLife11",
+      "ordinary:1.0:body-armours-str-int:IncreasedLife11",
+      "ordinary:1.0:body-armours-dex-int:IncreasedLife11",
+      "ordinary:1.0:body-armours-str:IncreasedLife11"
+    ],
+    "rusted-cuirass:prefix:rapturous": [
+      "ordinary:1.0:body-armours-dex:IncreasedLife12",
+      "ordinary:1.0:body-armours-int:IncreasedLife12",
+      "ordinary:1.0:body-armours-str-dex:IncreasedLife12",
+      "ordinary:1.0:body-armours-str-int:IncreasedLife12",
+      "ordinary:1.0:body-armours-dex-int:IncreasedLife12",
+      "ordinary:1.0:body-armours-str:IncreasedLife12"
+    ],
+    "amulet:suffix:of-the-newt": [
+      "ordinary:1.0:body-armours-dex:LifeRegeneration1",
+      "ordinary:1.0:body-armours-int:LifeRegeneration1",
+      "ordinary:1.0:body-armours-str-dex:LifeRegeneration1",
+      "ordinary:1.0:body-armours-str-int:LifeRegeneration1",
+      "ordinary:1.0:body-armours-dex-int:LifeRegeneration1"
+    ],
+    "amulet:suffix:of-the-lizard": [
+      "ordinary:1.0:body-armours-dex:LifeRegeneration2",
+      "ordinary:1.0:body-armours-int:LifeRegeneration2",
+      "ordinary:1.0:body-armours-str-dex:LifeRegeneration2",
+      "ordinary:1.0:body-armours-str-int:LifeRegeneration2",
+      "ordinary:1.0:body-armours-dex-int:LifeRegeneration2"
+    ],
+    "amulet:suffix:of-the-flatworm": [
+      "ordinary:1.0:body-armours-dex:LifeRegeneration3",
+      "ordinary:1.0:body-armours-int:LifeRegeneration3",
+      "ordinary:1.0:body-armours-str-dex:LifeRegeneration3",
+      "ordinary:1.0:body-armours-str-int:LifeRegeneration3",
+      "ordinary:1.0:body-armours-dex-int:LifeRegeneration3"
+    ],
+    "amulet:suffix:of-the-starfish": [
+      "ordinary:1.0:body-armours-dex:LifeRegeneration4",
+      "ordinary:1.0:body-armours-int:LifeRegeneration4",
+      "ordinary:1.0:body-armours-str-dex:LifeRegeneration4",
+      "ordinary:1.0:body-armours-str-int:LifeRegeneration4",
+      "ordinary:1.0:body-armours-dex-int:LifeRegeneration4"
+    ],
+    "amulet:suffix:of-the-hydra": [
+      "ordinary:1.0:body-armours-dex:LifeRegeneration5",
+      "ordinary:1.0:body-armours-int:LifeRegeneration5",
+      "ordinary:1.0:body-armours-str-dex:LifeRegeneration5",
+      "ordinary:1.0:body-armours-str-int:LifeRegeneration5",
+      "ordinary:1.0:body-armours-dex-int:LifeRegeneration5"
+    ],
+    "amulet:suffix:of-the-troll": [
+      "ordinary:1.0:body-armours-dex:LifeRegeneration6",
+      "ordinary:1.0:body-armours-int:LifeRegeneration6",
+      "ordinary:1.0:body-armours-str-dex:LifeRegeneration6",
+      "ordinary:1.0:body-armours-str-int:LifeRegeneration6",
+      "ordinary:1.0:body-armours-dex-int:LifeRegeneration6"
+    ],
+    "amulet:suffix:of-convalescence": [
+      "ordinary:1.0:body-armours-dex:LifeRegeneration7",
+      "ordinary:1.0:body-armours-int:LifeRegeneration7",
+      "ordinary:1.0:body-armours-str-dex:LifeRegeneration7",
+      "ordinary:1.0:body-armours-str-int:LifeRegeneration7",
+      "ordinary:1.0:body-armours-dex-int:LifeRegeneration7"
+    ],
+    "amulet:suffix:of-recuperation": [
+      "ordinary:1.0:body-armours-dex:LifeRegeneration8_",
+      "ordinary:1.0:body-armours-int:LifeRegeneration8_",
+      "ordinary:1.0:body-armours-str-dex:LifeRegeneration8_",
+      "ordinary:1.0:body-armours-str-int:LifeRegeneration8_",
+      "ordinary:1.0:body-armours-dex-int:LifeRegeneration8_"
+    ],
+    "amulet:suffix:of-resurgence": [
+      "ordinary:1.0:body-armours-dex:LifeRegeneration9",
+      "ordinary:1.0:body-armours-int:LifeRegeneration9",
+      "ordinary:1.0:body-armours-str-dex:LifeRegeneration9",
+      "ordinary:1.0:body-armours-str-int:LifeRegeneration9",
+      "ordinary:1.0:body-armours-dex-int:LifeRegeneration9"
+    ],
+    "amulet:suffix:of-immortality": [
+      "ordinary:1.0:body-armours-dex:LifeRegeneration10__",
+      "ordinary:1.0:body-armours-int:LifeRegeneration10__",
+      "ordinary:1.0:body-armours-str-dex:LifeRegeneration10__",
+      "ordinary:1.0:body-armours-str-int:LifeRegeneration10__",
+      "ordinary:1.0:body-armours-dex-int:LifeRegeneration10__"
+    ],
+    "amulet:prefix:lady-s": [
+      "ordinary:1.0:body-armours-dex:IncreasedSpirit1",
+      "ordinary:1.0:body-armours-int:IncreasedSpirit1",
+      "ordinary:1.0:body-armours-str-dex:IncreasedSpirit1",
+      "ordinary:1.0:body-armours-str-int:IncreasedSpirit1",
+      "ordinary:1.0:body-armours-dex-int:IncreasedSpirit1"
+    ],
+    "amulet:prefix:baronness": [
+      "ordinary:1.0:body-armours-dex:IncreasedSpirit2",
+      "ordinary:1.0:body-armours-int:IncreasedSpirit2",
+      "ordinary:1.0:body-armours-str-dex:IncreasedSpirit2",
+      "ordinary:1.0:body-armours-str-int:IncreasedSpirit2",
+      "ordinary:1.0:body-armours-dex-int:IncreasedSpirit2"
+    ],
+    "amulet:prefix:viscountess": [
+      "ordinary:1.0:body-armours-dex:IncreasedSpirit3",
+      "ordinary:1.0:body-armours-int:IncreasedSpirit3",
+      "ordinary:1.0:body-armours-str-dex:IncreasedSpirit3",
+      "ordinary:1.0:body-armours-str-int:IncreasedSpirit3",
+      "ordinary:1.0:body-armours-dex-int:IncreasedSpirit3"
+    ],
+    "amulet:prefix:marchioness": [
+      "ordinary:1.0:body-armours-dex:IncreasedSpirit4",
+      "ordinary:1.0:body-armours-int:IncreasedSpirit4",
+      "ordinary:1.0:body-armours-str-dex:IncreasedSpirit4",
+      "ordinary:1.0:body-armours-str-int:IncreasedSpirit4",
+      "ordinary:1.0:body-armours-dex-int:IncreasedSpirit4"
+    ],
+    "amulet:prefix:countess": [
+      "ordinary:1.0:body-armours-dex:IncreasedSpirit5",
+      "ordinary:1.0:body-armours-int:IncreasedSpirit5",
+      "ordinary:1.0:body-armours-str-dex:IncreasedSpirit5",
+      "ordinary:1.0:body-armours-str-int:IncreasedSpirit5",
+      "ordinary:1.0:body-armours-dex-int:IncreasedSpirit5"
+    ],
+    "stocky-mitts:suffix:of-the-mongoose": [
+      "ordinary:1.0:body-armours-dex:Dexterity1",
+      "ordinary:1.0:body-armours-str-dex:Dexterity1",
+      "ordinary:1.0:body-armours-dex-int:Dexterity1"
+    ],
+    "stocky-mitts:suffix:of-the-lynx": [
+      "ordinary:1.0:body-armours-dex:Dexterity2",
+      "ordinary:1.0:body-armours-str-dex:Dexterity2",
+      "ordinary:1.0:body-armours-dex-int:Dexterity2"
+    ],
+    "stocky-mitts:suffix:of-the-fox": [
+      "ordinary:1.0:body-armours-dex:Dexterity3",
+      "ordinary:1.0:body-armours-str-dex:Dexterity3",
+      "ordinary:1.0:body-armours-dex-int:Dexterity3"
+    ],
+    "stocky-mitts:suffix:of-the-falcon": [
+      "ordinary:1.0:body-armours-dex:Dexterity4",
+      "ordinary:1.0:body-armours-str-dex:Dexterity4",
+      "ordinary:1.0:body-armours-dex-int:Dexterity4"
+    ],
+    "stocky-mitts:suffix:of-the-panther": [
+      "ordinary:1.0:body-armours-dex:Dexterity5",
+      "ordinary:1.0:body-armours-str-dex:Dexterity5",
+      "ordinary:1.0:body-armours-dex-int:Dexterity5"
+    ],
+    "stocky-mitts:suffix:of-the-leopard": [
+      "ordinary:1.0:body-armours-dex:Dexterity6",
+      "ordinary:1.0:body-armours-str-dex:Dexterity6",
+      "ordinary:1.0:body-armours-dex-int:Dexterity6"
+    ],
+    "stocky-mitts:suffix:of-the-jaguar": [
+      "ordinary:1.0:body-armours-dex:Dexterity7",
+      "ordinary:1.0:body-armours-str-dex:Dexterity7",
+      "ordinary:1.0:body-armours-dex-int:Dexterity7"
+    ],
+    "stocky-mitts:suffix:of-the-phantom": [
+      "ordinary:1.0:body-armours-dex:Dexterity8",
+      "ordinary:1.0:body-armours-str-dex:Dexterity8",
+      "ordinary:1.0:body-armours-dex-int:Dexterity8"
+    ],
+    "polished-bracers:prefix:agile": [
+      "ordinary:1.0:body-armours-dex:LocalIncreasedEvasionRating1"
+    ],
+    "polished-bracers:prefix:dancer-s": [
+      "ordinary:1.0:body-armours-dex:LocalIncreasedEvasionRating2"
+    ],
+    "polished-bracers:prefix:acrobat-s": [
+      "ordinary:1.0:body-armours-dex:LocalIncreasedEvasionRating3"
+    ],
+    "polished-bracers:prefix:fleet": [
+      "ordinary:1.0:body-armours-dex:LocalIncreasedEvasionRating4"
+    ],
+    "polished-bracers:prefix:blurred": [
+      "ordinary:1.0:body-armours-dex:LocalIncreasedEvasionRating5"
+    ],
+    "polished-bracers:prefix:phased": [
+      "ordinary:1.0:body-armours-dex:LocalIncreasedEvasionRating6"
+    ],
+    "polished-bracers:prefix:vaporous": [
+      "ordinary:1.0:body-armours-dex:LocalIncreasedEvasionRating7_"
+    ],
+    "freebooter-cap:prefix:elusory": [
+      "ordinary:1.0:body-armours-dex:LocalIncreasedEvasionRating8"
+    ],
+    "polished-bracers:prefix:shade-s": [
+      "ordinary:1.0:body-armours-dex:LocalIncreasedEvasionRatingPercent1"
+    ],
+    "polished-bracers:prefix:ghost-s": [
+      "ordinary:1.0:body-armours-dex:LocalIncreasedEvasionRatingPercent2"
+    ],
+    "polished-bracers:prefix:spectre-s": [
+      "ordinary:1.0:body-armours-dex:LocalIncreasedEvasionRatingPercent3"
+    ],
+    "polished-bracers:prefix:wraith-s": [
+      "ordinary:1.0:body-armours-dex:LocalIncreasedEvasionRatingPercent4"
+    ],
+    "polished-bracers:prefix:phantasm-s": [
+      "ordinary:1.0:body-armours-dex:LocalIncreasedEvasionRatingPercent5"
+    ],
+    "polished-bracers:prefix:nightmare-s": [
+      "ordinary:1.0:body-armours-dex:LocalIncreasedEvasionRatingPercent6"
+    ],
+    "polished-bracers:prefix:mirage-s": [
+      "ordinary:1.0:body-armours-dex:LocalIncreasedEvasionRatingPercent7"
+    ],
+    "polished-bracers:suffix:of-deflecting": [
+      "ordinary:1.0:body-armours-dex:EvasionGrantsDeflection1",
+      "ordinary:1.0:body-armours-str-dex:EvasionGrantsDeflection1",
+      "ordinary:1.0:body-armours-dex-int:EvasionGrantsDeflection1"
+    ],
+    "polished-bracers:suffix:of-bending": [
+      "ordinary:1.0:body-armours-dex:EvasionGrantsDeflection2",
+      "ordinary:1.0:body-armours-str-dex:EvasionGrantsDeflection2",
+      "ordinary:1.0:body-armours-dex-int:EvasionGrantsDeflection2"
+    ],
+    "polished-bracers:suffix:of-curvation": [
+      "ordinary:1.0:body-armours-dex:EvasionGrantsDeflection3",
+      "ordinary:1.0:body-armours-str-dex:EvasionGrantsDeflection3",
+      "ordinary:1.0:body-armours-dex-int:EvasionGrantsDeflection3"
+    ],
+    "polished-bracers:suffix:of-diversion": [
+      "ordinary:1.0:body-armours-dex:EvasionGrantsDeflection4",
+      "ordinary:1.0:body-armours-str-dex:EvasionGrantsDeflection4",
+      "ordinary:1.0:body-armours-dex-int:EvasionGrantsDeflection4"
+    ],
+    "polished-bracers:suffix:of-flexure": [
+      "ordinary:1.0:body-armours-dex:EvasionGrantsDeflection5",
+      "ordinary:1.0:body-armours-str-dex:EvasionGrantsDeflection5",
+      "ordinary:1.0:body-armours-dex-int:EvasionGrantsDeflection5"
+    ],
+    "sirenscale-gloves:prefix:shining": [
+      "ordinary:1.0:body-armours-int:LocalIncreasedEnergyShield1"
+    ],
+    "sirenscale-gloves:prefix:glimmering": [
+      "ordinary:1.0:body-armours-int:LocalIncreasedEnergyShield2"
+    ],
+    "sirenscale-gloves:prefix:glittering": [
+      "ordinary:1.0:body-armours-int:LocalIncreasedEnergyShield3"
+    ],
+    "sirenscale-gloves:prefix:glowing": [
+      "ordinary:1.0:body-armours-int:LocalIncreasedEnergyShield4"
+    ],
+    "sirenscale-gloves:prefix:radiating": [
+      "ordinary:1.0:body-armours-int:LocalIncreasedEnergyShield5"
+    ],
+    "sirenscale-gloves:prefix:pulsing": [
+      "ordinary:1.0:body-armours-int:LocalIncreasedEnergyShield6"
+    ],
+    "sirenscale-gloves:prefix:blazing": [
+      "ordinary:1.0:body-armours-int:LocalIncreasedEnergyShield7"
+    ],
+    "sirenscale-gloves:prefix:protective": [
+      "ordinary:1.0:body-armours-int:LocalIncreasedEnergyShieldPercent1"
+    ],
+    "sirenscale-gloves:prefix:strong-willed": [
+      "ordinary:1.0:body-armours-int:LocalIncreasedEnergyShieldPercent2"
+    ],
+    "sirenscale-gloves:prefix:resolute": [
+      "ordinary:1.0:body-armours-int:LocalIncreasedEnergyShieldPercent3"
+    ],
+    "sirenscale-gloves:prefix:fearless": [
+      "ordinary:1.0:body-armours-int:LocalIncreasedEnergyShieldPercent4"
+    ],
+    "sirenscale-gloves:prefix:dauntless": [
+      "ordinary:1.0:body-armours-int:LocalIncreasedEnergyShieldPercent5"
+    ],
+    "sirenscale-gloves:prefix:indomitable": [
+      "ordinary:1.0:body-armours-int:LocalIncreasedEnergyShieldPercent6"
+    ],
+    "sirenscale-gloves:prefix:unassailable": [
+      "ordinary:1.0:body-armours-int:LocalIncreasedEnergyShieldPercent7_"
+    ],
+    "sirenscale-gloves:suffix:of-buffering": [
+      "ordinary:1.0:body-armours-int:EnergyShieldRechargeRate4",
+      "ordinary:1.0:body-armours-str-int:EnergyShieldRechargeRate4",
+      "ordinary:1.0:body-armours-dex-int:EnergyShieldRechargeRate4"
+    ],
+    "blacksteel-gauntlets:prefix:supple": [
+      "ordinary:1.0:body-armours-str-dex:LocalBaseArmourAndEvasionRating1"
+    ],
+    "blacksteel-gauntlets:prefix:pliant": [
+      "ordinary:1.0:body-armours-str-dex:LocalBaseArmourAndEvasionRating2"
+    ],
+    "blacksteel-gauntlets:prefix:flexible": [
+      "ordinary:1.0:body-armours-str-dex:LocalBaseArmourAndEvasionRating3"
+    ],
+    "blacksteel-gauntlets:prefix:durable": [
+      "ordinary:1.0:body-armours-str-dex:LocalBaseArmourAndEvasionRating4"
+    ],
+    "gladiatorial-helm:prefix:sturdy": [
+      "ordinary:1.0:body-armours-str-dex:LocalBaseArmourAndEvasionRating5"
+    ],
+    "blacksteel-gauntlets:prefix:scrapper-s": [
+      "ordinary:1.0:body-armours-str-dex:LocalIncreasedArmourAndEvasion1"
+    ],
+    "blacksteel-gauntlets:prefix:brawler-s": [
+      "ordinary:1.0:body-armours-str-dex:LocalIncreasedArmourAndEvasion2"
+    ],
+    "blacksteel-gauntlets:prefix:fencer-s": [
+      "ordinary:1.0:body-armours-str-dex:LocalIncreasedArmourAndEvasion3"
+    ],
+    "blacksteel-gauntlets:prefix:gladiator-s": [
+      "ordinary:1.0:body-armours-str-dex:LocalIncreasedArmourAndEvasion4"
+    ],
+    "blacksteel-gauntlets:prefix:duelist-s": [
+      "ordinary:1.0:body-armours-str-dex:LocalIncreasedArmourAndEvasion5"
+    ],
+    "blacksteel-gauntlets:prefix:hero-s": [
+      "ordinary:1.0:body-armours-str-dex:LocalIncreasedArmourAndEvasion6"
+    ],
+    "blacksteel-gauntlets:prefix:legend-s": [
+      "ordinary:1.0:body-armours-str-dex:LocalIncreasedArmourAndEvasion7"
+    ],
+    "stocky-mitts:suffix:of-covering": [
+      "ordinary:1.0:body-armours-str-dex:ArmourAppliesToElementalDamage1",
+      "ordinary:1.0:body-armours-str-int:ArmourAppliesToElementalDamage1"
+    ],
+    "stocky-mitts:suffix:of-sheathing": [
+      "ordinary:1.0:body-armours-str-dex:ArmourAppliesToElementalDamage2",
+      "ordinary:1.0:body-armours-str-int:ArmourAppliesToElementalDamage2"
+    ],
+    "stocky-mitts:suffix:of-lining": [
+      "ordinary:1.0:body-armours-str-dex:ArmourAppliesToElementalDamage3",
+      "ordinary:1.0:body-armours-str-int:ArmourAppliesToElementalDamage3"
+    ],
+    "stocky-mitts:suffix:of-padding": [
+      "ordinary:1.0:body-armours-str-dex:ArmourAppliesToElementalDamage4",
+      "ordinary:1.0:body-armours-str-int:ArmourAppliesToElementalDamage4"
+    ],
+    "stocky-mitts:suffix:of-furring": [
+      "ordinary:1.0:body-armours-str-dex:ArmourAppliesToElementalDamage5",
+      "ordinary:1.0:body-armours-str-int:ArmourAppliesToElementalDamage5"
+    ],
+    "adherent-cuffs:prefix:blessed": [
+      "ordinary:1.0:body-armours-str-int:LocalBaseArmourAndEnergyShield1"
+    ],
+    "adherent-cuffs:prefix:anointed": [
+      "ordinary:1.0:body-armours-str-int:LocalBaseArmourAndEnergyShield2_"
+    ],
+    "adherent-cuffs:prefix:sanctified": [
+      "ordinary:1.0:body-armours-str-int:LocalBaseArmourAndEnergyShield3"
+    ],
+    "adherent-cuffs:prefix:hallowed": [
+      "ordinary:1.0:body-armours-str-int:LocalBaseArmourAndEnergyShield4"
+    ],
+    "adherent-cuffs:prefix:infixed": [
+      "ordinary:1.0:body-armours-str-int:LocalIncreasedArmourAndEnergyShield1"
+    ],
+    "adherent-cuffs:prefix:ingrained": [
+      "ordinary:1.0:body-armours-str-int:LocalIncreasedArmourAndEnergyShield2"
+    ],
+    "adherent-cuffs:prefix:instilled": [
+      "ordinary:1.0:body-armours-str-int:LocalIncreasedArmourAndEnergyShield3"
+    ],
+    "adherent-cuffs:prefix:infused": [
+      "ordinary:1.0:body-armours-str-int:LocalIncreasedArmourAndEnergyShield4"
+    ],
+    "adherent-cuffs:prefix:inculcated": [
+      "ordinary:1.0:body-armours-str-int:LocalIncreasedArmourAndEnergyShield5"
+    ],
+    "adherent-cuffs:prefix:interpolated": [
+      "ordinary:1.0:body-armours-str-int:LocalIncreasedArmourAndEnergyShield6"
+    ],
+    "adherent-cuffs:prefix:inspired": [
+      "ordinary:1.0:body-armours-str-int:LocalIncreasedArmourAndEnergyShield7"
+    ],
+    "war-wraps:prefix:will-o-wisp-s": [
+      "ordinary:1.0:body-armours-dex-int:LocalBaseEvasionRatingAndEnergyShield1"
+    ],
+    "war-wraps:prefix:nymph-s": [
+      "ordinary:1.0:body-armours-dex-int:LocalBaseEvasionRatingAndEnergyShield2"
+    ],
+    "war-wraps:prefix:sylph-s": [
+      "ordinary:1.0:body-armours-dex-int:LocalBaseEvasionRatingAndEnergyShield3"
+    ],
+    "war-wraps:prefix:cherub-s": [
+      "ordinary:1.0:body-armours-dex-int:LocalBaseEvasionRatingAndEnergyShield4"
+    ],
+    "grinning-mask:prefix:spirit-s": [
+      "ordinary:1.0:body-armours-dex-int:LocalBaseEvasionRatingAndEnergyShield5_"
+    ],
+    "war-wraps:prefix:shadowy": [
+      "ordinary:1.0:body-armours-dex-int:LocalIncreasedEvasionAndEnergyShield1"
+    ],
+    "war-wraps:prefix:ethereal": [
+      "ordinary:1.0:body-armours-dex-int:LocalIncreasedEvasionAndEnergyShield2"
+    ],
+    "war-wraps:prefix:unworldly": [
+      "ordinary:1.0:body-armours-dex-int:LocalIncreasedEvasionAndEnergyShield3"
+    ],
+    "war-wraps:prefix:ephemeral": [
+      "ordinary:1.0:body-armours-dex-int:LocalIncreasedEvasionAndEnergyShield4"
+    ],
+    "war-wraps:prefix:evanescent": [
+      "ordinary:1.0:body-armours-dex-int:LocalIncreasedEvasionAndEnergyShield5_"
+    ],
+    "war-wraps:prefix:unreal": [
+      "ordinary:1.0:body-armours-dex-int:LocalIncreasedEvasionAndEnergyShield6"
+    ],
+    "war-wraps:prefix:illusory": [
+      "ordinary:1.0:body-armours-dex-int:LocalIncreasedEvasionAndEnergyShield7"
+    ],
+    "rusted-cuirass:prefix:stout": [
+      "ordinary:1.0:body-armours-str:IncreasedLife5"
+    ],
+    "rusted-cuirass:prefix:robust": [
+      "ordinary:1.0:body-armours-str:IncreasedLife6"
+    ],
+    "rusted-cuirass:prefix:rotund": [
+      "ordinary:1.0:body-armours-str:IncreasedLife7"
+    ],
+    "rusted-cuirass:prefix:virile": [
+      "ordinary:1.0:body-armours-str:IncreasedLife8"
+    ],
+    "rusted-cuirass:prefix:athlete-s": [
+      "ordinary:1.0:body-armours-str:IncreasedLife9"
+    ],
+    "rusted-cuirass:prefix:fecund": [
+      "ordinary:1.0:body-armours-str:IncreasedLife10"
+    ]
   }
 }

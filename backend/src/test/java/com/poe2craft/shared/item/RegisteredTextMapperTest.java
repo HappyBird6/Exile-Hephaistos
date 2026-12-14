@@ -50,6 +50,67 @@ import org.junit.jupiter.api.Test;
 class RegisteredTextMapperTest {
   private final ItemTextService parser = new ItemTextService();
 
+  /** 지팡이 시전 속도는 현행 범위를 우선하고 구버전에만 존재하는 수치도 가져온다. */
+  @Test
+  void mapsCurrentAndLegacyCastSpeedAcrossAllSixStaves() {
+    for (var key :
+        List.of(
+            "dark-staff",
+            "permafrost-staff",
+            "reflecting-staff",
+            "ravenous-staff",
+            "perching-staff",
+            "sanctified-staff")) {
+      var catalog = ItemCatalogLoader.loadTopBase(key);
+      var mapper = new SolarTextMapper(catalog);
+      var text =
+          """
+          Item Class: Staves
+          Rarity: Rare
+          Test Staff
+          %s
+          --------
+          Item Level: 82
+          --------
+          %d%% increased Cast Speed
+          """;
+      var current = mapper.map(parser.parseText(text.formatted(catalog.base().name(), 15)));
+      var boundary = mapper.map(parser.parseText(text.formatted(catalog.base().name(), 19)));
+      var legacy = mapper.map(parser.parseText(text.formatted(catalog.base().name(), 49)));
+      var namedLegacy =
+          mapper.map(
+              parser.parseText(
+                  text.formatted(catalog.base().name(), 19)
+                      .replace(
+                          "19% increased Cast Speed",
+                          "{ Suffix Modifier \"of Talent\" (Tier: 7) }\n19% increased Cast Speed")));
+      assertThat(current.issues()).as(key).isEmpty();
+      assertThat(boundary.issues()).as(key).isEmpty();
+      assertThat(legacy.issues()).as(key).isEmpty();
+      assertThat(namedLegacy.issues()).as(key).isEmpty();
+      assertThat(current.state().explicits())
+          .containsExactly(
+              new ModifierInstance(
+                  "ordinary:1.0:staves:IncreasedCastSpeedTwoHand1_",
+                  Map.of("base_cast_speed_+%", 15L)));
+      assertThat(legacy.state().explicits())
+          .containsExactly(
+              new ModifierInstance(
+                  "staves:suffix:of-prestidigitation:IncreasedCastSpeedTwoHand6",
+                  Map.of("base_cast_speed_+%", 49L)));
+      assertThat(boundary.state().explicits())
+          .containsExactly(
+              new ModifierInstance(
+                  "ordinary:1.0:staves:IncreasedCastSpeedTwoHand2",
+                  Map.of("base_cast_speed_+%", 19L)));
+      assertThat(namedLegacy.state().explicits())
+          .containsExactly(
+              new ModifierInstance(
+                  "staves:suffix:of-talent:IncreasedCastSpeedTwoHand1_",
+                  Map.of("base_cast_speed_+%", 19L)));
+    }
+  }
+
   /** 현재 범위와 과거 범위가 겹치면 현재 옵션을 선택하고 과거에만 있었던 수치는 보존한다. */
   @Test
   void mapsBothCurrentAndLegacyQuarterstaffDamageRolls() {

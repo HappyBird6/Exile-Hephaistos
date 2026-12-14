@@ -330,25 +330,14 @@ public final class SolarTextMapper {
       }
       if (matches.size() > 1) {
         var first = catalog.find(matches.getFirst().modifierId()).orElseThrow();
-        var firstTags = effectTags(first);
+        var firstTags = comparisonTags(catalog, first);
         boolean sameEffect =
             matches.stream()
                 .allMatch(
                     candidate -> {
                       var other = catalog.find(candidate.modifierId()).orElseThrow();
-                      return firstTags.equals(effectTags(other))
-                          && first.familyIds().equals(other.familyIds())
-                          && first.affixType() == other.affixType()
-                          && first.layer() == other.layer()
-                          && first.stats().stream()
-                              .map(ModifierDefinition.StatRange::id)
-                              .sorted()
-                              .toList()
-                              .equals(
-                                  other.stats().stream()
-                                      .map(ModifierDefinition.StatRange::id)
-                                      .sorted()
-                                      .toList());
+                      return sameEffectShape(first, other)
+                          && firstTags.equals(comparisonTags(catalog, other));
                     });
         if (sameEffect) {
           var quality = catalystQuality;
@@ -490,9 +479,28 @@ public final class SolarTextMapper {
     return new Result(issues.isEmpty(), issues.isEmpty() ? state : null, issues);
   }
 
-  /** 은퇴 표식은 새 추첨을 제한하며 복사된 옵션의 효과를 바꾸지 않는다. */
-  private static Set<String> effectTags(ModifierDefinition definition) {
+  /** 두 옵션의 계열, 슬롯, 계층과 스탯 구성이 동일한지 확인한다. */
+  private static boolean sameEffectShape(ModifierDefinition first, ModifierDefinition other) {
+    return first.familyIds().equals(other.familyIds())
+        && first.affixType() == other.affixType()
+        && first.layer() == other.layer()
+        && first.stats().stream()
+            .map(ModifierDefinition.StatRange::id)
+            .sorted()
+            .toList()
+            .equals(other.stats().stream().map(ModifierDefinition.StatRange::id).sorted().toList());
+  }
+
+  /** 구버전 수치와 배율은 유지하고, 효과 비교에는 검증된 현행 대응 옵션의 태그를 쓴다. */
+  private static Set<String> comparisonTags(ItemCatalog catalog, ModifierDefinition definition) {
     if (!definition.tags().contains("retired_1_0")) return definition.tags();
+    var replacement =
+        CatalogReleaseAvailability.ordinaryModifierReplacements(definition.id())
+            .flatMap(id -> catalog.find(id).stream())
+            .filter(current -> current.weight() > 0 && sameEffectShape(definition, current))
+            .findFirst()
+            .orElse(null);
+    if (replacement != null) return replacement.tags();
     var tags = new HashSet<>(definition.tags());
     tags.remove("retired_1_0");
     return tags;

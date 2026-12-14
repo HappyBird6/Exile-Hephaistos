@@ -23,29 +23,41 @@ export function verifiedOrdinaryPools(directory) {
   const byBase = new Map()
   for (const [key, profile] of Object.entries(source.profiles)) {
     const weights = new Map()
+    const tags = new Map()
     const sourceIds = new Set()
     for (const [sourceId, id, weight] of profile.entries) {
       assert(sourceId && id && !sourceIds.has(sourceId) && !weights.has(id), `${key}:${sourceId}`)
       assert(Number.isSafeInteger(weight) && weight > 0, `${key}:${sourceId}: invalid weight`)
+      const publishedTags = source.tagsBySourceId?.[sourceId]
+      assert(Array.isArray(publishedTags) &&
+        publishedTags.every(tag => typeof tag === 'string' && tag && tag !== 'retired_1_0') &&
+        new Set(publishedTags).size === publishedTags.length, `${key}:${sourceId}: invalid tags`)
       sourceIds.add(sourceId)
       weights.set(id, weight)
+      tags.set(id, publishedTags)
     }
     assert(weights.size && profile.baseIds.length, key)
     for (const baseId of profile.baseIds) {
       assert(!byBase.has(baseId), `Duplicate reviewed ordinary pool: ${baseId}`)
-      byBase.set(baseId, { ...profile, weights })
+      byBase.set(baseId, { ...profile, weights, tags })
     }
   }
   return { definitions: source.definitions, byBase }
 }
 
 export function applyVerifiedOrdinaryPool(document, profile, definitions) {
-  const { weights, source } = profile
+  const { weights, tags, source } = profile
   const known = new Set(document.modifiers.map(({ id }) => id))
   document.modifiers = document.modifiers.map((modifier) => {
     if (weights.has(modifier.id)) {
       assert(modifier.layer === 'EXPLICIT' && !modifier.tags.includes('retired_1_0'), modifier.id)
-      return { ...modifier, weight: weights.get(modifier.id) }
+      const published = tags.get(modifier.id)
+      const retained = modifier.tags.filter(tag => published.includes(tag))
+      return {
+        ...modifier,
+        weight: weights.get(modifier.id),
+        tags: [...retained, ...published.filter(tag => !retained.includes(tag))],
+      }
     }
     if (modifier.layer !== 'EXPLICIT' || modifier.weight === 0) return modifier
     return { ...modifier, weight: 0, tags: [...modifier.tags, 'retired_1_0'] }
@@ -53,7 +65,8 @@ export function applyVerifiedOrdinaryPool(document, profile, definitions) {
   for (const [id, weight] of weights) {
     if (known.has(id)) continue
     assert(definitions[id], `Missing verified modifier: ${id}`)
-    document.modifiers.push({ ...definitions[id].definition, weight })
+    const { sourceUrl, ...definition } = definitions[id].definition
+    document.modifiers.push({ ...definition, tags: tags.get(id), sourceUrl, weight })
   }
   const actual = document.modifiers.filter(({ weight }) => weight > 0)
   assert.equal(actual.length, weights.size, document.base.id)

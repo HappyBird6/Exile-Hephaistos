@@ -241,7 +241,8 @@
       "tags": [
         "damage",
         "physical",
-        "attack"
+        "attack",
+        "physical_damage"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAddedPhysicalDamage1"
     },
@@ -272,7 +273,8 @@
       "tags": [
         "damage",
         "physical",
-        "attack"
+        "attack",
+        "physical_damage"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAddedPhysicalDamage2"
     },
@@ -303,7 +305,8 @@
       "tags": [
         "damage",
         "physical",
-        "attack"
+        "attack",
+        "physical_damage"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAddedPhysicalDamage3"
     },
@@ -334,7 +337,8 @@
       "tags": [
         "damage",
         "physical",
-        "attack"
+        "attack",
+        "physical_damage"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAddedPhysicalDamage4"
     },
@@ -365,7 +369,8 @@
       "tags": [
         "damage",
         "physical",
-        "attack"
+        "attack",
+        "physical_damage"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAddedPhysicalDamage5"
     },
@@ -396,7 +401,8 @@
       "tags": [
         "damage",
         "physical",
-        "attack"
+        "attack",
+        "physical_damage"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAddedPhysicalDamage6"
     },
@@ -427,7 +433,8 @@
       "tags": [
         "damage",
         "physical",
-        "attack"
+        "attack",
+        "physical_damage"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAddedPhysicalDamage7"
     },
@@ -458,7 +465,8 @@
       "tags": [
         "damage",
         "physical",
-        "attack"
+        "attack",
+        "physical_damage"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAddedPhysicalDamage8"
     },
@@ -489,7 +497,8 @@
       "tags": [
         "damage",
         "physical",
-        "attack"
+        "attack",
+        "physical_damage"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FAddedPhysicalDamage9"
     },
@@ -1426,7 +1435,8 @@
         }
       ],
       "tags": [
-        "life"
+        "life",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLifeGainedFromEnemyDeath1"
     },
@@ -1450,7 +1460,8 @@
         }
       ],
       "tags": [
-        "life"
+        "life",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLifeGainedFromEnemyDeath2"
     },
@@ -1474,7 +1485,8 @@
         }
       ],
       "tags": [
-        "life"
+        "life",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLifeGainedFromEnemyDeath3"
     },
@@ -1498,7 +1510,8 @@
         }
       ],
       "tags": [
-        "life"
+        "life",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLifeGainedFromEnemyDeath4"
     },
@@ -1522,7 +1535,8 @@
         }
       ],
       "tags": [
-        "life"
+        "life",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLifeGainedFromEnemyDeath5"
     },
@@ -1546,7 +1560,8 @@
         }
       ],
       "tags": [
-        "life"
+        "life",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLifeGainedFromEnemyDeath6"
     },
@@ -1570,7 +1585,8 @@
         }
       ],
       "tags": [
-        "mana"
+        "mana",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FManaGainedFromEnemyDeath1"
     },
@@ -1594,7 +1610,8 @@
         }
       ],
       "tags": [
-        "mana"
+        "mana",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FManaGainedFromEnemyDeath2"
     },
@@ -1618,7 +1635,8 @@
         }
       ],
       "tags": [
-        "mana"
+        "mana",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FManaGainedFromEnemyDeath3"
     },
@@ -1642,7 +1660,8 @@
         }
       ],
       "tags": [
-        "mana"
+        "mana",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FManaGainedFromEnemyDeath4"
     },
@@ -1666,7 +1685,8 @@
         }
       ],
       "tags": [
-        "mana"
+        "mana",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FManaGainedFromEnemyDeath5"
     },
@@ -1690,7 +1710,8 @@
         }
       ],
       "tags": [
-        "mana"
+        "mana",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FManaGainedFromEnemyDeath6"
     },
@@ -2849,6 +2870,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "fire",
@@ -2881,6 +2903,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "fire",
@@ -2913,6 +2936,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "fire",
@@ -2945,6 +2969,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "fire",
@@ -2977,6 +3002,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "fire",
@@ -3009,6 +3035,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "fire",
@@ -3041,6 +3068,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "fire",
@@ -3073,6 +3101,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "fire",
@@ -3105,6 +3134,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "cold",
@@ -3137,6 +3167,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "cold",
@@ -3169,6 +3200,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "cold",
@@ -3201,6 +3233,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "cold",
@@ -3233,6 +3266,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "cold",
@@ -3265,6 +3299,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "cold",
@@ -3297,6 +3332,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "cold",
@@ -3329,6 +3365,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "cold",
@@ -3361,6 +3398,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "lightning",
@@ -3393,6 +3431,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "lightning",
@@ -3425,6 +3464,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "lightning",
@@ -3457,6 +3497,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "lightning",
@@ -3489,6 +3530,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "lightning",
@@ -3521,6 +3563,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "lightning",
@@ -3553,6 +3596,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "lightning",
@@ -3585,6 +3629,7 @@
         }
       ],
       "tags": [
+        "elemental_damage",
         "damage",
         "elemental",
         "lightning",

@@ -108,6 +108,88 @@ class CatalogReleaseCraftingTest {
     assertThat(checked).isEqualTo(expected);
   }
 
+  /** 공개 태그가 일치하는 마나 획득 티어를 실제 동질화 엑잘의 확률 분모에 포함한다. */
+  @Test
+  void homogenisingExaltUsesPublishedQuarterstaffTagsAndWeights() {
+    var config = new CatalogConfiguration();
+    var solar = config.itemCatalog(config.workbenchDefinitions());
+    var workbench =
+        config.workbenchService(
+            solar, config.workbenchSimulator(solar, config.craftingEngine(solar)));
+    var initial = workbench.initial("wrapped-quarterstaff", 82).state();
+    var item =
+        new ItemState(
+            initial.snapshotId(),
+            initial.baseItemId(),
+            82,
+            ItemState.Rarity.RARE,
+            initial.implicits(),
+            List.of(
+                new ModifierInstance(
+                    "crude-bow:suffix:of-the-locust",
+                    Map.of("local_life_leech_from_physical_damage_permyriad", 600L))),
+            Set.of());
+    var simulator = workbench.simulator(item);
+    var omen = Set.of(WorkbenchOmen.HOMOGENISING_EXALTATION.id());
+    var choices = simulator.exaltChoices(item, WorkbenchCurrency.EXALTED, omen);
+    var catalog = simulator.catalog();
+    assertThat(
+            choices.stream()
+                .mapToInt(row -> catalog.find(row.modifierId()).orElseThrow().weight())
+                .sum())
+        .isEqualTo(79305);
+    assertThat(choices)
+        .filteredOn(
+            row ->
+                catalog.find(row.modifierId()).orElseThrow().stats().stream()
+                    .anyMatch(stat -> stat.id().equals("base_mana_gained_on_enemy_death")))
+        .hasSize(8)
+        .allSatisfy(row -> assertThat(row.probability()).isEqualTo(750.0 / 79305.0));
+    var applied =
+        simulator.applyCustomExalt(
+            item,
+            WorkbenchCurrency.EXALTED,
+            omen,
+            new Random(12),
+            "attuned-wand:suffix:of-absorption");
+    assertThat(applied.applied()).isTrue();
+    assertThat(applied.consumedOmens()).containsExactlyElementsOf(omen);
+    assertThat(applied.state().explicits()).hasSize(2).containsAll(item.explicits());
+  }
+
+  /** 은퇴한 옵션에 게임 태그가 없으면 동질화 징조는 빈 태그 규칙을 적용한다. */
+  @Test
+  void homogenisingExaltIgnoresRetiredMarkerOnSavedGreatclub() {
+    var config = new CatalogConfiguration();
+    var solar = config.itemCatalog(config.workbenchDefinitions());
+    var workbench =
+        config.workbenchService(
+            solar, config.workbenchSimulator(solar, config.craftingEngine(solar)));
+    var initial = workbench.initial("felled-greatclub", 82).state();
+    var item =
+        new ItemState(
+            initial.snapshotId(),
+            initial.baseItemId(),
+            82,
+            ItemState.Rarity.RARE,
+            initial.implicits(),
+            List.of(
+                new ModifierInstance(
+                    "one-hand-maces:suffix:of-dazing:StunDuration2",
+                    Map.of("local_base_stun_duration_+%", 15L))),
+            Set.of());
+    var simulator = workbench.simulator(item);
+    var omen = Set.of(WorkbenchOmen.HOMOGENISING_EXALTATION.id());
+    var ordinary = simulator.exaltChoices(item, WorkbenchCurrency.EXALTED, Set.of());
+    assertThat(ordinary).isNotEmpty();
+    assertThat(simulator.exaltChoices(item, WorkbenchCurrency.EXALTED, omen))
+        .containsExactlyElementsOf(ordinary);
+    var applied = simulator.apply(item, WorkbenchCurrency.EXALTED, omen, new Random(12));
+    assertThat(applied.applied()).isTrue();
+    assertThat(applied.consumedOmens()).containsExactlyElementsOf(omen);
+    assertThat(applied.state().explicits()).hasSize(2).containsAll(item.explicits());
+  }
+
   /** 일반 추첨·방향 징조·보관 옵션이 같은 육척봉 카탈로그에서 각각 올바르게 동작한다. */
   @Test
   void quarterstaffUsesVerifiedLevelAndWeightWhileKeepingOldRolls() {

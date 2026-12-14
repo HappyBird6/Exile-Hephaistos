@@ -234,7 +234,8 @@
         }
       ],
       "tags": [
-        "mana"
+        "mana",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FIncreasedManaTwoHandWeapon1"
     },
@@ -258,7 +259,8 @@
         }
       ],
       "tags": [
-        "mana"
+        "mana",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/kr/hover?s=Data%5CMods%2FIncreasedManaTwoHandWeapon2_"
     },
@@ -282,7 +284,8 @@
         }
       ],
       "tags": [
-        "mana"
+        "mana",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/jp/hover?s=Data%5CMods%2FIncreasedManaTwoHandWeapon3_"
     },
@@ -306,7 +309,8 @@
         }
       ],
       "tags": [
-        "mana"
+        "mana",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/tw/hover?s=Data%5CMods%2FIncreasedManaTwoHandWeapon4"
     },
@@ -330,7 +334,8 @@
         }
       ],
       "tags": [
-        "mana"
+        "mana",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/kr/hover?s=Data%5CMods%2FIncreasedManaTwoHandWeapon5"
     },
@@ -354,7 +359,8 @@
         }
       ],
       "tags": [
-        "mana"
+        "mana",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/jp/hover?s=Data%5CMods%2FIncreasedManaTwoHandWeapon6"
     },
@@ -378,7 +384,8 @@
         }
       ],
       "tags": [
-        "mana"
+        "mana",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/tw/hover?s=Data%5CMods%2FIncreasedManaTwoHandWeapon7"
     },
@@ -402,7 +409,8 @@
         }
       ],
       "tags": [
-        "mana"
+        "mana",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/jp/hover?s=Data%5CMods%2FIncreasedManaTwoHandWeapon8_"
     },
@@ -426,7 +434,8 @@
         }
       ],
       "tags": [
-        "mana"
+        "mana",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/tw/hover?s=Data%5CMods%2FIncreasedManaTwoHandWeapon9"
     },
@@ -450,7 +459,8 @@
         }
       ],
       "tags": [
-        "mana"
+        "mana",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/kr/hover?s=Data%5CMods%2FIncreasedManaTwoHandWeapon10"
     },
@@ -474,7 +484,8 @@
         }
       ],
       "tags": [
-        "mana"
+        "mana",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FIncreasedManaTwoHandWeapon11"
     },
@@ -1238,7 +1249,8 @@
         }
       ],
       "tags": [
-        "mana"
+        "mana",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/jp/hover?s=Data%5CMods%2FManaRegenerationTwoHand1"
     },
@@ -1262,7 +1274,8 @@
         }
       ],
       "tags": [
-        "mana"
+        "mana",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/kr/hover?s=Data%5CMods%2FManaRegenerationTwoHand2"
     },
@@ -1286,7 +1299,8 @@
         }
       ],
       "tags": [
-        "mana"
+        "mana",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/kr/hover?s=Data%5CMods%2FManaRegenerationTwoHand3"
     },
@@ -1310,7 +1324,8 @@
         }
       ],
       "tags": [
-        "mana"
+        "mana",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/kr/hover?s=Data%5CMods%2FManaRegenerationTwoHand4"
     },
@@ -1334,7 +1349,8 @@
         }
       ],
       "tags": [
-        "mana"
+        "mana",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/tw/hover?s=Data%5CMods%2FManaRegenerationTwoHand5"
     },
@@ -1358,7 +1374,8 @@
         }
       ],
       "tags": [
-        "mana"
+        "mana",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FManaRegenerationTwoHand6"
     },
@@ -1382,7 +1399,8 @@
         }
       ],
       "tags": [
-        "life"
+        "life",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLifeGainedFromEnemyDeath1"
     },
@@ -1406,7 +1424,8 @@
         }
       ],
       "tags": [
-        "life"
+        "life",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLifeGainedFromEnemyDeath2"
     },
@@ -1430,7 +1449,8 @@
         }
       ],
       "tags": [
-        "life"
+        "life",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLifeGainedFromEnemyDeath3"
     },
@@ -1454,7 +1474,8 @@
         }
       ],
       "tags": [
-        "life"
+        "life",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLifeGainedFromEnemyDeath4"
     },
@@ -1478,7 +1499,8 @@
         }
       ],
       "tags": [
-        "life"
+        "life",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLifeGainedFromEnemyDeath5"
     },
@@ -1502,7 +1524,8 @@
         }
       ],
       "tags": [
-        "life"
+        "life",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLifeGainedFromEnemyDeath6"
     },
@@ -1526,7 +1549,8 @@
         }
       ],
       "tags": [
-        "life"
+        "life",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLifeGainedFromEnemyDeath7"
     },
@@ -1550,7 +1574,8 @@
         }
       ],
       "tags": [
-        "life"
+        "life",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLifeGainedFromEnemyDeath8"
     },
@@ -1574,7 +1599,8 @@
         }
       ],
       "tags": [
-        "mana"
+        "mana",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FManaGainedFromEnemyDeath1"
     },
@@ -1598,7 +1624,8 @@
         }
       ],
       "tags": [
-        "mana"
+        "mana",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FManaGainedFromEnemyDeath2"
     },
@@ -1622,7 +1649,8 @@
         }
       ],
       "tags": [
-        "mana"
+        "mana",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FManaGainedFromEnemyDeath3"
     },
@@ -1646,7 +1674,8 @@
         }
       ],
       "tags": [
-        "mana"
+        "mana",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FManaGainedFromEnemyDeath4"
     },
@@ -1670,7 +1699,8 @@
         }
       ],
       "tags": [
-        "mana"
+        "mana",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FManaGainedFromEnemyDeath5"
     },
@@ -1694,7 +1724,8 @@
         }
       ],
       "tags": [
-        "mana"
+        "mana",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FManaGainedFromEnemyDeath6"
     },
@@ -1718,7 +1749,8 @@
         }
       ],
       "tags": [
-        "mana"
+        "mana",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FManaGainedFromEnemyDeath7"
     },
@@ -1742,7 +1774,8 @@
         }
       ],
       "tags": [
-        "mana"
+        "mana",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FManaGainedFromEnemyDeath8"
     },
@@ -1767,7 +1800,8 @@
       ],
       "tags": [
         "caster",
-        "speed"
+        "speed",
+        "caster_speed"
       ],
       "sourceUrl": "https://pathofexile2.com/community/post/683"
     },
@@ -1792,7 +1826,8 @@
       ],
       "tags": [
         "caster",
-        "critical"
+        "critical",
+        "caster_critical"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FSpellCriticalStrikeChanceTwoHand1"
     },
@@ -1817,7 +1852,8 @@
       ],
       "tags": [
         "caster",
-        "critical"
+        "critical",
+        "caster_critical"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FSpellCriticalStrikeChanceTwoHand2"
     },
@@ -1842,7 +1878,8 @@
       ],
       "tags": [
         "caster",
-        "critical"
+        "critical",
+        "caster_critical"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FSpellCriticalStrikeChanceTwoHand3"
     },
@@ -1867,7 +1904,8 @@
       ],
       "tags": [
         "caster",
-        "critical"
+        "critical",
+        "caster_critical"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FSpellCriticalStrikeChanceTwoHand4"
     },
@@ -1892,7 +1930,8 @@
       ],
       "tags": [
         "caster",
-        "critical"
+        "critical",
+        "caster_critical"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FSpellCriticalStrikeChanceTwoHand5"
     },
@@ -1917,7 +1956,8 @@
       ],
       "tags": [
         "caster",
-        "critical"
+        "critical",
+        "caster_critical"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FSpellCriticalStrikeChanceTwoHand6"
     },
@@ -1942,7 +1982,8 @@
       ],
       "tags": [
         "caster",
-        "critical"
+        "critical",
+        "caster_critical"
       ],
       "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FSpellCriticalStrikeMultiplierTwoHand1"
     },
@@ -1967,7 +2008,8 @@
       ],
       "tags": [
         "caster",
-        "critical"
+        "critical",
+        "caster_critical"
       ],
       "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FSpellCriticalStrikeMultiplierTwoHand2"
     },
@@ -1992,7 +2034,8 @@
       ],
       "tags": [
         "caster",
-        "critical"
+        "critical",
+        "caster_critical"
       ],
       "sourceUrl": "https://poe2db.tw/kr/hover?s=Data%5CMods%2FSpellCriticalStrikeMultiplierTwoHand3"
     },
@@ -2017,7 +2060,8 @@
       ],
       "tags": [
         "caster",
-        "critical"
+        "critical",
+        "caster_critical"
       ],
       "sourceUrl": "https://poe2db.tw/tw/hover?s=Data%5CMods%2FSpellCriticalStrikeMultiplierTwoHand4"
     },
@@ -2042,7 +2086,8 @@
       ],
       "tags": [
         "caster",
-        "critical"
+        "critical",
+        "caster_critical"
       ],
       "sourceUrl": "https://poe2db.tw/kr/hover?s=Data%5CMods%2FSpellCriticalStrikeMultiplierTwoHand5"
     },
@@ -2067,7 +2112,8 @@
       ],
       "tags": [
         "caster",
-        "critical"
+        "critical",
+        "caster_critical"
       ],
       "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FSpellCriticalStrikeMultiplierTwoHand6"
     },
@@ -2096,7 +2142,8 @@
         }
       ],
       "tags": [
-        "mana"
+        "mana",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLightRadiusAndManaRegeneration1"
     },
@@ -2125,7 +2172,8 @@
         }
       ],
       "tags": [
-        "mana"
+        "mana",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLightRadiusAndManaRegeneration2"
     },
@@ -2154,7 +2202,8 @@
         }
       ],
       "tags": [
-        "mana"
+        "mana",
+        "resource"
       ],
       "sourceUrl": "https://poe2db.tw/us/hover?s=Data%5CMods%2FLightRadiusAndManaRegeneration3"
     },
@@ -2570,7 +2619,8 @@
       "tags": [
         "damage",
         "elemental",
-        "fire"
+        "fire",
+        "elemental_damage"
       ],
       "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FSpellDamageGainedAsFireTwoHand1"
     },
@@ -2596,7 +2646,8 @@
       "tags": [
         "damage",
         "elemental",
-        "fire"
+        "fire",
+        "elemental_damage"
       ],
       "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FSpellDamageGainedAsFireTwoHand2"
     },
@@ -2622,7 +2673,8 @@
       "tags": [
         "damage",
         "elemental",
-        "fire"
+        "fire",
+        "elemental_damage"
       ],
       "sourceUrl": "https://poe2db.tw/jp/hover?s=Data%5CMods%2FSpellDamageGainedAsFireTwoHand3"
     },
@@ -2648,7 +2700,8 @@
       "tags": [
         "damage",
         "elemental",
-        "fire"
+        "fire",
+        "elemental_damage"
       ],
       "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FSpellDamageGainedAsFireTwoHand4"
     },
@@ -2674,7 +2727,8 @@
       "tags": [
         "damage",
         "elemental",
-        "fire"
+        "fire",
+        "elemental_damage"
       ],
       "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FSpellDamageGainedAsFireTwoHand5"
     },
@@ -2700,7 +2754,8 @@
       "tags": [
         "damage",
         "elemental",
-        "fire"
+        "fire",
+        "elemental_damage"
       ],
       "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FSpellDamageGainedAsFireTwoHand6"
     },
@@ -2726,7 +2781,8 @@
       "tags": [
         "damage",
         "elemental",
-        "cold"
+        "cold",
+        "elemental_damage"
       ],
       "sourceUrl": "https://poe2db.tw/kr/hover?s=Data%5CMods%2FSpellDamageGainedAsColdTwoHand1"
     },
@@ -2752,7 +2808,8 @@
       "tags": [
         "damage",
         "elemental",
-        "cold"
+        "cold",
+        "elemental_damage"
       ],
       "sourceUrl": "https://poe2db.tw/tw/hover?s=Data%5CMods%2FSpellDamageGainedAsColdTwoHand2"
     },
@@ -2778,7 +2835,8 @@
       "tags": [
         "damage",
         "elemental",
-        "cold"
+        "cold",
+        "elemental_damage"
       ],
       "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FSpellDamageGainedAsColdTwoHand3"
     },
@@ -2804,7 +2862,8 @@
       "tags": [
         "damage",
         "elemental",
-        "cold"
+        "cold",
+        "elemental_damage"
       ],
       "sourceUrl": "https://poe2db.tw/jp/hover?s=Data%5CMods%2FSpellDamageGainedAsColdTwoHand4"
     },
@@ -2830,7 +2889,8 @@
       "tags": [
         "damage",
         "elemental",
-        "cold"
+        "cold",
+        "elemental_damage"
       ],
       "sourceUrl": "https://poe2db.tw/tw/hover?s=Data%5CMods%2FSpellDamageGainedAsColdTwoHand5"
     },
@@ -2856,7 +2916,8 @@
       "tags": [
         "damage",
         "elemental",
-        "cold"
+        "cold",
+        "elemental_damage"
       ],
       "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FSpellDamageGainedAsColdTwoHand6"
     },
@@ -2882,7 +2943,8 @@
       "tags": [
         "damage",
         "elemental",
-        "lightning"
+        "lightning",
+        "elemental_damage"
       ],
       "sourceUrl": "https://poe2db.tw/kr/hover?s=Data%5CMods%2FSpellDamageGainedAsLightningTwoHand1"
     },
@@ -2908,7 +2970,8 @@
       "tags": [
         "damage",
         "elemental",
-        "lightning"
+        "lightning",
+        "elemental_damage"
       ],
       "sourceUrl": "https://poe2db.tw/kr/hover?s=Data%5CMods%2FSpellDamageGainedAsLightningTwoHand2"
     },
@@ -2934,7 +2997,8 @@
       "tags": [
         "damage",
         "elemental",
-        "lightning"
+        "lightning",
+        "elemental_damage"
       ],
       "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FSpellDamageGainedAsLightningTwoHand3"
     },
@@ -2960,7 +3024,8 @@
       "tags": [
         "damage",
         "elemental",
-        "lightning"
+        "lightning",
+        "elemental_damage"
       ],
       "sourceUrl": "https://poe2db.tw/jp/hover?s=Data%5CMods%2FSpellDamageGainedAsLightningTwoHand4"
     },
@@ -2986,7 +3051,8 @@
       "tags": [
         "damage",
         "elemental",
-        "lightning"
+        "lightning",
+        "elemental_damage"
       ],
       "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FSpellDamageGainedAsLightningTwoHand5"
     },
@@ -3012,7 +3078,8 @@
       "tags": [
         "damage",
         "elemental",
-        "lightning"
+        "lightning",
+        "elemental_damage"
       ],
       "sourceUrl": "https://poe2db.tw/sp/hover?s=Data%5CMods%2FSpellDamageGainedAsLightningTwoHand6"
     },

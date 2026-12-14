@@ -211,6 +211,7 @@ public final class AdditionRules {
             state.modifierIds().stream(),
             state.implicits().stream().map(ModifierInstance::modifierId))
         .forEach(id -> tags.addAll(catalog.find(id).orElseThrow().tags()));
+    tags.remove("retired_1_0");
     return Set.copyOf(tags);
   }
 
