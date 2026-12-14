@@ -22,7 +22,15 @@ import {
   QueryClientProvider,
 } from '@tanstack/react-query'
 import { act, fireEvent, render, screen, waitFor } from '@testing-library/react'
-import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
+import {
+  afterEach,
+  beforeAll,
+  beforeEach,
+  describe,
+  expect,
+  it,
+  vi,
+} from 'vitest'
 import { App } from './App'
 import { useItemDraft } from '../features/crafting/draft'
 import { locales, setLocale } from '../shared/i18n/i18n'
@@ -37,6 +45,7 @@ async function show() {
     </QueryClientProvider>,
   )
   // The first route loads its code and locale chunks asynchronously.
+  await act(() => vi.dynamicImportSettled())
   await screen.findByRole(
     'tab',
     { name: 'Crafting Workbench' },
@@ -79,6 +88,10 @@ describe('Admin page', async () => {
 })
 
 describe('Crafting workbench', async () => {
+  // Resolve the workbench bundle once. The route itself still mounts through App and Suspense.
+  beforeAll(async () => {
+    await import('../features/crafting/CraftingPage')
+  })
   beforeEach(() => {
     useItemDraft.getState().setBase()
     window.history.replaceState({}, '', '/')

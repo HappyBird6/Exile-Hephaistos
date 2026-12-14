@@ -156,12 +156,22 @@ describe('experimental basic paths', () => {
           messages.en[key as keyof typeof messages.en].match(/\{\w+\}/g) ?? [],
         )
       }
-      mount()
+      const { client } = mount()
       const details = screen
         .getByText(translate('paths.title'))
         .closest('details')!
       details.open = true
       fireEvent(details, new Event('toggle'))
+      // Await the actual provenance response before polling the rendered controls.
+      await waitFor(() =>
+        expect(
+          client.getQueryData([
+            'basic-paths',
+            'provenance',
+            provenance.rulesetIdentity,
+          ]),
+        ).toEqual(provenance),
+      )
       await waitFor(() =>
         expect(
           screen.getByRole('button', {
