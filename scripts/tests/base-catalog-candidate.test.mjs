@@ -96,3 +96,22 @@ test('records the official hotfix series and ties published range additions to a
     assert.equal(byId.get(row.metadataId), row.name)
   }
 })
+
+test('keeps published ordinary weights separate from class pages with placeholder weights', () => {
+  const pools = read('../../docs/v1.0/ordinary-pool-evidence.json')
+  const roster = read('../../docs/v1.0/external-roster.json')
+  const sizes = { Daggers: 157, 'One Hand Swords': 161, 'Two Hand Swords': 161, Traps: 149, 'Rending Staff': 118 }
+  for (const [name, { ordinaryEntries, matchingNamesLevelsAndSides }] of Object.entries(pools.classes)) {
+    assert.equal(ordinaryEntries.length, sizes[name], name)
+    assert.equal(new Set(ordinaryEntries.map(([id]) => id)).size, ordinaryEntries.length, name)
+    if (roster.modifierPoolEvidence.classes[name]) {
+      assert.equal(roster.modifierPoolEvidence.classes[name].publishedDropChanceCounts.normal['1'], sizes[name])
+      assert.equal(matchingNamesLevelsAndSides, sizes[name], name)
+    }
+    for (const [id, , side, minimum, maximum, weight, families, stats] of ordinaryEntries) {
+      assert([1, 2].includes(side) && minimum > 0 && maximum >= minimum, id)
+      assert(Number.isSafeInteger(weight) && weight > 1, id)
+      assert(families.length && stats.every(([stat]) => stat), id)
+    }
+  }
+})

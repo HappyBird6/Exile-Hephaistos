@@ -178,6 +178,27 @@
       "executionGaps": [
         "This revision predates Hotfix 8. Ordinary rows matching a weight of 1 in both exports do not establish the game’s live draw probabilities."
       ]
+    },
+    "craftOfExileOrdinaryModifiers": {
+      "url": "https://beta.craftofexile.com/json/poe2/1.0.0.1/data.json?v=1797119469",
+      "retrievedAt": "2026-12-14T00:40:34+00:00",
+      "sha256": "645e5eddd46d1f8037bbf25691ec26df94aef1b65dae508b2a5997becdab14be",
+      "sourcePatch": "1.0.0.1",
+      "observed": {
+        "classPoolRowsCrossChecked": 628,
+        "rendingStaffOrdinaryRows": 118,
+        "rendingStaffRequiredLevel": 33,
+        "rendingStaffIntelligence": 60,
+        "rendingStaffSockets": 2,
+        "vizomaMartialStat": "local_accuracy_rating",
+        "vizomaCasterStat": "spell_critical_strike_chance_+%",
+        "vizomaMartialValue": 150,
+        "vizomaCasterValue": 20
+      },
+      "executionGaps": [
+        "Complete base registration and 8-language presentation for the new weapon classes.",
+        "The ordinary pools do not supply verified special influence weights or material costs."
+      ]
     }
   }
 }

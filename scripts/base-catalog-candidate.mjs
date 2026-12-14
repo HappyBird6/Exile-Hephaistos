@@ -105,6 +105,7 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
     read(new URL('../docs/v1.0/base-catalog.json', import.meta.url)),
   )
   const evidence = read(new URL('../docs/v1.0/external-roster.json', import.meta.url))
+  const ordinaryPoolEvidence = read(new URL('../docs/v1.0/ordinary-pool-evidence.json', import.meta.url))
   const registrations = read(new URL('../backend/src/main/resources/catalog/top-bases.json', import.meta.url))
   const rosterComparison = compareRoster(
     evidence.equipment, registrations, evidence.individualBaseEvidence, evidence.newClassBaseEvidence.classes,
@@ -150,7 +151,7 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
       `External listing has fewer entries than the patch announced for ${itemClass}`)
   }
   if (mode === '--write') writeFileSync(output, JSON.stringify({
-    ...candidate, rosterComparison, materialComparison, publishedIdComparison,
+    ...candidate, rosterComparison, materialComparison, publishedIdComparison, ordinaryPoolEvidence,
   }, null, 2) + '\n', { flag: 'wx' })
   const matched = candidate.bases.filter((base) => base.status === 'changed').length
   const unmatched = candidate.pending.filter((base) => base.status === 'unmatched').length
@@ -169,4 +170,6 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
   console.log('External material listing rows by match:', JSON.stringify(materials))
   const published = publishedIdComparison.flatMap(({ entries }) => entries)
   console.log(`Published source IDs: ${published.length}; ${published.filter(({ registeredKey }) => registeredKey).length} in the current registry`)
+  for (const [name, { ordinaryEntries, matchingNamesLevelsAndSides }] of Object.entries(ordinaryPoolEvidence.classes))
+    console.log(`${name}: ${ordinaryEntries.length} ordinary weight rows; cross-source matches: ${matchingNamesLevelsAndSides ?? 'not compared'}`)
 }

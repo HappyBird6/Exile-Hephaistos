@@ -6389,8 +6389,12 @@
       "sha256": "8e4f67cecf75b5c21a297b7faae17c2ae2ba3e9e9ce754176cb32e432637563a"
     },
     {
+      "path": "ordinary-pool-evidence.json",
+      "sha256": "db344dac42bde5a15d5fb88a9db2f1a940e9fa2cea20f7c8b363d8fb61eaeb40"
+    },
+    {
       "path": "patch-evidence.json",
-      "sha256": "e0335184f972c99841fe2f3caa035f03b2d1af778e096e438da9c7e77e47d7ad"
+      "sha256": "46639bf299be890d917eaa96cfa8fae929cfd5df4503ec55626fe446b2386196"
     },
     {
       "path": "ruleset-v1.json",
