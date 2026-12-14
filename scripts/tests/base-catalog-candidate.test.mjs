@@ -171,3 +171,16 @@ test('uses every verified ordinary weight in the server catalog and unblocks the
     }
   }
 })
+
+test('retains the ordinary gate for each Jewel with unresolved game weights', () => {
+  const evidence = read('../../docs/v1.0/ordinary-pool-evidence.json').unresolvedRegisteredPools
+  const { pendingPoolBaseIds } = read('../../backend/src/main/resources/catalog/release-availability.json')
+  const expected = []
+  for (const row of Object.values(evidence)) {
+    assert.deepEqual(row.observedWeights, { poe2db: [1], craftOfExile: [1] })
+    assert(row.confirmedDisplayModifierIds.length > 0)
+    expected.push(...row.baseIds)
+  }
+  assert.equal(expected.length, 8)
+  assert.deepEqual(new Set(pendingPoolBaseIds), new Set(expected))
+})

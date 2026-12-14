@@ -36,6 +36,36 @@ import org.springframework.test.web.servlet.setup.MockMvcBuilders;
 
 /** 같은 1.0 작업대 아이템을 제작지원 및 기존 탐색 요청 경계로 보내 검증한다. */
 class CatalogReleaseCraftingTest {
+  /** 보통 주얼과 시간에 잊힌 주얼은 가중치가 확인될 때까지 일반 추첨을 막는다. */
+  @Test
+  void unverifiedJewelWeightsStillBlockOrdinaryCrafting() {
+    var config = new CatalogConfiguration();
+    var solar = config.itemCatalog(config.workbenchDefinitions());
+    var workbench =
+        config.workbenchService(
+            solar, config.workbenchSimulator(solar, config.craftingEngine(solar)));
+    for (var key : List.of("sapphire", "time-lost-sapphire")) {
+      var initial = workbench.initial(key, 82).state();
+      var item =
+          new ItemState(
+              initial.snapshotId(),
+              initial.baseItemId(),
+              82,
+              ItemState.Rarity.RARE,
+              initial.implicits(),
+              List.of(),
+              Set.of());
+      assertThat(CatalogReleaseAvailability.poolPending(item.baseItemId())).isTrue();
+      var result =
+          workbench
+              .simulator(item)
+              .apply(item, WorkbenchCurrency.EXALTED, Set.of(), new Random(12));
+      assertThat(result.applied()).isFalse();
+      assertThat(result.reason()).contains("1.0 values unconfirmed");
+      assertThat(result.state()).isEqualTo(item);
+    }
+  }
+
   /** 등록된 베이스마다 새 일반 풀을 실제 엑잘 및 카오스 작업에 사용한다. */
   @Test
   void verifiedOrdinaryPoolsAreUsableThroughWorkbench() {
