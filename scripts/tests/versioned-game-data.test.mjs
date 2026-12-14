@@ -78,8 +78,8 @@ test('translation changes preserve IDs and prose needs no generation', t => {
   const { root, load, read, write, baseRoot } = fixture(t)
   const mapping = `${versionRoot}/mappings/bases.json`
   const initial = read(mapping)
-  const texts = `${versionRoot}/i18n/catalog/bases.json`
-  const names = load(`${baseRoot}/i18n/catalog/bases.json`)
+  const texts = `${baseRoot}/i18n/catalog/bases.json`
+  const names = load(texts)
   const id = load('backend/src/main/resources/catalog/top-bases.json').soldier.id
   names[id].name = 'Changed display name'
   write(texts, names)
@@ -140,8 +140,8 @@ test('one CLI command updates seals, stable IDs, both mirrors and public policy'
     fs.cpSync(path.join(repository, file), path.join(root, file), { recursive: true })
   }
   for (const folder of ['frontend/src/shared/contracts', 'infra/docker']) fs.mkdirSync(path.join(root, folder), { recursive: true })
-  const namesFile = `${versionRoot}/i18n/catalog/bases.json`
-  const names = load(`${baseRoot}/i18n/catalog/bases.json`)
+  const namesFile = `${baseRoot}/i18n/catalog/bases.json`
+  const names = load(namesFile)
   names[load('backend/src/main/resources/catalog/top-bases.json').soldier.id].name = 'Workflow test base'
   write(namesFile, names)
   write(`${versionRoot}/game-data/crafting/workflow-test.json`, { modifiers: [{ id: 'workflow:test', affixType: 'PREFIX', stats: [] }] })
@@ -488,8 +488,8 @@ test('a reviewed base authored under 1.0 reaches the registry and both base pick
   write(target + '/base.json', base)
   write(target + '/catalog.json', catalog)
   const names = load(`${baseRoot}/i18n/catalog/bases.json`)
-  names[id] = { ...names[previousId], name }
-  write(`${versionRoot}/i18n/catalog/bases.json`, names)
+  const targetNames = `${versionRoot}/i18n/catalog/bases.json`
+  write(targetNames, { ...load(targetNames), [id]: { ...names[previousId], name } })
 
   const outputs = gameDataOutputs(path.join(root, versionRoot))
   const tops = outputs.get('backend/src/main/resources/catalog/top-bases.json').value

@@ -6998,7 +6998,7 @@
     },
     {
       "path": "ruleset-v1.json",
-      "sha256": "eaadabc8e7d549d4468ec83359a474e3b99e5162159c54a07bbc4c9039dbd275"
+      "sha256": "d71ae2d7abfe78c7292c545958917a47d1c71a29f2db2fb16b40373deb69b5c3"
     },
     {
       "path": "verified-ordinary-pools.json",
@@ -10384,11 +10384,11 @@
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/registry-v2.json",
-      "sha256": "af6dba96fc83295fcb836c09e246380659bdb3ff3b379bfddba9920ca78ece19"
+      "sha256": "08a1c1d5d477e7225ae715ea480ae8982a803bced02f4e14249490563a1d8d63"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/ruleset-v1.json",
-      "sha256": "eaadabc8e7d549d4468ec83359a474e3b99e5162159c54a07bbc4c9039dbd275"
+      "sha256": "d71ae2d7abfe78c7292c545958917a47d1c71a29f2db2fb16b40373deb69b5c3"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/supported-base-sets-v1.json",

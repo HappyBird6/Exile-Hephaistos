@@ -1026,6 +1026,18 @@ export function gameDataOutputs(versionDirectory) {
         entry.name = materialText[entry.id].name
       }
     if (relative === 'registry-v2.json' && release) {
+      const { sets } = read('game-data/crafting/supported-base-sets-v1.json')
+      for (const entry of value.entries) {
+        if (entry.category !== 'ESSENCE' || !entry.action) continue
+        const verified = [...verifiedEssencesByBase.entries()]
+          .filter(([, rows]) => Object.values(rows).some(actions => own(actions, entry.action)))
+          .map(([id]) => baseKeys[id])
+        if (!verified.length) continue
+        const previous = entry.supportedBases ?? sets[entry.supportedBaseSet]
+        if (verified.every(key => previous.includes(key))) continue
+        entry.supportedBases = [...new Set([...previous, ...verified])]
+        delete entry.supportedBaseSet
+      }
       for (const [key, base] of Object.entries(top)) {
         const registered = value.workbenchBases[key]
         if (registered && changeById.has(base.id)) {
