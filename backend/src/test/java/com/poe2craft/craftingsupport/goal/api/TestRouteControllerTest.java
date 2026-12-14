@@ -429,7 +429,9 @@ class TestRouteControllerTest {
             .valueStream()
             .filter(
                 r ->
-                    r.required("steps").size() == 1
+                    r.required("steps")
+                            .findValuesAsText("action")
+                            .equals(List.of("CHAOS", "DIVINE"))
                         && r.at("/steps/0/action").asText().equals("CHAOS")
                         && r.at("/steps/0/omens").toString().contains("Omen_of_Sinistral_Erasure"))
             .findFirst()
@@ -444,7 +446,13 @@ class TestRouteControllerTest {
         ((ObjectNode) route.at("/steps/0"))
             .deepCopy()
             .retain("action", "omens", "acquired", "lost");
-    fixed.putArray("steps").add(step);
+    fixed
+        .putArray("steps")
+        .add(step)
+        .add(
+            ((ObjectNode) route.at("/steps/1"))
+                .deepCopy()
+                .retain("action", "omens", "acquired", "lost"));
     var replay = response(grade(fixed));
     assertThat(replay.required("coverageComplete").booleanValue()).isTrue();
     assertThat(replay.required("routes")).hasSize(1);
@@ -984,44 +992,36 @@ class TestRouteControllerTest {
                 new ModifierInstance(
                     QualityLimitRules.BREACH_ID,
                     Map.of(QualityLimitRules.STAT_ID, 20L),
-                    false,
+                    true,
                     true)));
+
     return input;
   }
 
-  /** 빈 목표 카드에서는 이미 품질 40이어도 남은 접두를 제거하며, 그 전에 끝낸 등급 재생은 성공하지 않는다. */
+  /** 품질만 요구하면 분열된 균열 상한을 보존하고 추가 소멸 단계는 허용하지 않는다. */
   @Test
-  void qualityOnlyAtFortyStillRemovesTheCapInSearchAndGradeReplay() throws Exception {
+  void qualityOnlyAtFortyKeepsTheCapInSearchAndGradeReplay() throws Exception {
+
     var input = alreadyAtFortyWithCap();
     var result = response(request(input));
     assertThat(result.at("/cards/0/options")).isEmpty();
     assertThat(result.required("routes"))
-        .isNotEmpty()
-        .allSatisfy(
+        .singleElement()
+        .satisfies(
             route -> {
-              assertThat(route.required("steps"))
-                  .singleElement()
-                  .satisfies(
-                      step -> assertThat(step.required("action").asText()).isEqualTo("ANNULMENT"));
-              var state =
-                  result.required("states").required(route.at("/stateIndices/0").intValue());
-              assertThat(state.required("explicits")).isEmpty();
-              assertThat(state.path("catalystQuality"))
-                  .isEqualTo(input.at("/item/catalystQuality"));
+              assertThat(route.required("steps")).isEmpty();
+              assertThat(route.required("probability").doubleValue()).isOne();
             });
-
     input.put("cardIndex", 0);
     var steps = input.putArray("steps");
-    grade(input).andExpect(status().isOk()).andExpect(jsonPath("$.routes").isEmpty());
+    grade(input).andExpect(status().isOk()).andExpect(jsonPath("$.routes[0].steps").isEmpty());
+
     var cleanup = steps.addObject();
     cleanup.put("action", "ANNULMENT");
     cleanup.putArray("omens");
     cleanup.putArray("acquired");
     cleanup.putArray("lost");
-    grade(input)
-        .andExpect(status().isOk())
-        .andExpect(jsonPath("$.routes[0].steps[0].action").value("ANNULMENT"))
-        .andExpect(jsonPath("$.routes[0].probability").value(1d));
+    grade(input).andExpect(status().isOk()).andExpect(jsonPath("$.routes").isEmpty());
   }
 
   /** 품질 40과 현재 상한 접두를 모두 유지하도록 요청한다. */
@@ -1069,7 +1069,12 @@ class TestRouteControllerTest {
   @Test
   void repeatedDivineStatesCompleteTheQualityAmuletSearch() throws Exception {
     var input = body.deepCopy();
-    ((ObjectNode) input.required("item")).putArray("explicits");
+    ((ObjectNode) input.required("item"))
+        .putArray("explicits")
+        .add(
+            json.<JsonNode>valueToTree(
+                new ModifierInstance(
+                    "amulet:suffix:of-the-overseer", Map.of("minion_skill_gem_level_+", 3L))));
     ((ObjectNode) input.at("/goal/general")).put("quality", 40);
     input.put("qualityCatalyst", "Necrotic_Catalyst");
     var entries = ((ObjectNode) input.at("/goal/groups/0")).putArray("entries");
@@ -1077,7 +1082,7 @@ class TestRouteControllerTest {
         List.of(
             SolarAmulet.SPIRIT_STAT,
             "minion_skill_gem_level_+",
-            "global_armour_evasion_energy_shield_+%",
+            LIFE,
             "base_chaos_damage_resistance_%")) {
       var row = ((ObjectNode) body.at("/goal/groups/0/entries/0")).deepCopy();
       row.put("id", stat)
@@ -1088,7 +1093,7 @@ class TestRouteControllerTest {
         case SolarAmulet.SPIRIT_STAT -> range.put("min", 47);
         case "minion_skill_gem_level_+" -> range.put("min", 3);
         case "base_chaos_damage_resistance_%" -> range.put("min", 23);
-        default -> range.putNull("min");
+        default -> range.put("min", 149);
       }
       entries.add(row);
     }
@@ -1096,7 +1101,7 @@ class TestRouteControllerTest {
         .andExpect(status().isOk())
         .andExpect(jsonPath("$.coverageComplete").value(true))
         .andExpect(jsonPath("$.diagnostics.search.budgetSkippedStates").value(0))
-        // 이 4목표에서는 마지막 공개·디바인만 남으므로 분열이 후속 제거 위험을 줄일 수 없다.
+        // 분열 균열 상한과 함께 유지할 수 있는 일반 생명력 접두를 사용한다.
         .andExpect(jsonPath("$.routes[?(@.fractureStrategy)]").isEmpty())
         .andExpect(jsonPath("$.routes[0].steps[-1].action").value("DIVINE"))
         .andExpect(jsonPath("$.routes[0].steps[-1].maxUses").value(1000));
@@ -1132,7 +1137,7 @@ class TestRouteControllerTest {
       else range.putNull("min");
       rows.add(row);
     }
-    // 같은 베이스에 품질 40까지 요구하면 기존 목표가 실제 교체 위험에 놓여 분열에 이득이 있다.
+    // 같은 베이스에 품질 40까지 요구하면 분열된 상한과 제작 방어도를 교환할 수 없다.
     var qualitySearch = input.deepCopy();
     ((ObjectNode) qualitySearch.at("/goal/general")).put("quality", 40);
     var searched = response(request(qualitySearch));
@@ -1145,28 +1150,15 @@ class TestRouteControllerTest {
         .isTrue();
     assertThat(verified.at("/diagnostics/search/budgetSkippedStates").intValue()).isZero();
     assertThat(searched.required("cards")).isEqualTo(verified.required("cards"));
-    // Unexamined post-fracture suffixes can change the representative for a probability tie.
-    // The ordinary films and every recommended fracture outcome must agree with a full search.
+    // 기본 예산과 확장 예산에서 동일한 추천을 반환하고 수동 분열을 제안하지 않는다.
+
     assertThat(recommendations(searched)).isEqualTo(recommendations(verified));
     if (searched.at("/diagnostics/search/budgetSkippedStates").intValue() > 0)
       assertThat(searched.path("coverageComplete").asBoolean()).isFalse();
-    assertThat(searched.at("/diagnostics/search/actions/FRACTURING/accepted").intValue())
-        .isPositive();
-    assertThat(searched.required("routes")).anyMatch(route -> route.hasNonNull("fractureStrategy"));
-
-    // 정신력 분열 후 모든 후속 단계가 보장된 완주 이력은 1/3이며, 전략은 다른 분열 결과도 포함한다.
+    assertThat(searched.at("/diagnostics/search/actions/FRACTURING/accepted").intValue()).isZero();
     assertThat(searched.required("routes"))
-        .anyMatch(
-            route -> {
-              var strategy = route.path("fractureStrategy");
-              if (strategy.isMissingNode()) return false;
-              var fracture = route.required("steps").get(strategy.required("stepIndex").intValue());
-              return fracture.path("fracturedModifierId").asText().equals("amulet:prefix:countess")
-                  && Math.abs(fracture.at("/chance/probability").asDouble() - 1.0 / 3) < 1e-10
-                  && Math.abs(route.path("probability").asDouble() - 1.0 / 3) < 1e-10
-                  && strategy.at("/successChance/probability").asDouble()
-                      > route.path("probability").asDouble();
-            });
+        .noneMatch(route -> route.hasNonNull("fractureStrategy"));
+    ((ObjectNode) input.at("/item/explicits/1")).put("fractured", true);
 
     input.put("cardIndex", 0);
     var steps = input.putArray("steps");
@@ -1181,19 +1173,7 @@ class TestRouteControllerTest {
             "lost",
             List.of());
     steps.add(json.<JsonNode>valueToTree(bone));
-    steps.add(
-        json.<JsonNode>valueToTree(
-            Map.of(
-                "action",
-                "FRACTURING",
-                "fracturedModifierId",
-                "amulet:suffix:of-battle",
-                "omens",
-                List.of(),
-                "acquired",
-                List.of(),
-                "lost",
-                List.of())));
+
     steps.add(
         json.<JsonNode>valueToTree(
             Map.of(
@@ -1222,14 +1202,14 @@ class TestRouteControllerTest {
     var result = response(grade(input));
     assertThat(result.required("routes")).hasSize(1);
     assertThat(result.at("/routes/0/probability").asDouble())
-        .isCloseTo(1.0 / 6, org.assertj.core.data.Offset.offset(1e-12));
-    assertThat(result.at("/routes/0/steps/2/consumedDesecratedSlot").asBoolean()).isTrue();
+        .isCloseTo(0.5, org.assertj.core.data.Offset.offset(1e-12));
+    assertThat(result.at("/routes/0/steps/1/consumedDesecratedSlot").asBoolean()).isTrue();
   }
 
-  /** 디바인 소모를 줄이는 분열은 추천에서 제외하되 실제로 지정한 분열 결과와 전후 디바인은 재생할 수 있다. */
+  /** 자동 분열 재생은 거절하며 시작 시 이미 분열된 수치는 신성한 오브와 소멸에서 보호한다. */
   @org.junit.jupiter.params.ParameterizedTest
   @org.junit.jupiter.params.provider.ValueSource(ints = {47, 50})
-  void rejectsDivineOnlyFractureBenefitAndReplaysEachProtectedModifier(int initialSpirit)
+  void rejectsAutomaticFractureAndPreservesEachStartingFractureDuringDivine(int initialSpirit)
       throws Exception {
     var held =
         List.of(
@@ -1277,8 +1257,7 @@ class TestRouteControllerTest {
     assertThat(result.at("/routes/0/probability").doubleValue())
         .isCloseTo(baseline, org.assertj.core.data.Offset.offset(1e-12));
     boolean needsDivine = initialSpirit < 50;
-    double prepared = needsDivine ? 1 - Math.pow(599.0 / 600, 1000) : 1;
-    int fractureIndex = needsDivine ? 2 : 1;
+
     var workbench = new WorkbenchSimulator(catalog, new CraftingEngine(catalog));
     for (var id : denominators.keySet()) {
       var fixed = input.deepCopy();
@@ -1297,33 +1276,24 @@ class TestRouteControllerTest {
         ((ObjectNode) step).withArray("acquired");
         ((ObjectNode) step).withArray("lost");
       }
-      var replay = response(grade(fixed));
-      assertThat(replay.required("routes")).hasSize(1);
-      var route = replay.at("/routes/0");
-      var steps = route.required("steps");
-      assertThat(steps)
-          .extracting(step -> step.required("action").asText())
-          .containsExactlyElementsOf(
-              needsDivine
-                  ? List.of("Preserved_Collarbone", "DIVINE", "FRACTURING", "REVEAL", "DIVINE")
-                  : List.of("Preserved_Collarbone", "FRACTURING", "REVEAL", "DIVINE"));
-      if (needsDivine) {
-        assertThat(steps.get(1).at("/chance/probability").asDouble()).isEqualTo(1.0 / 600);
-        assertThat(steps.get(1).required("expectedUses").asDouble())
-            .isCloseTo(prepared * 600, org.assertj.core.data.Offset.offset(1e-10));
+      rejectFracturing(grade(fixed));
+      var protectedInput = input.deepCopy();
+      var initial = (ObjectNode) protectedInput.required("item");
+      for (var modifier : initial.required("explicits")) {
+        if (modifier.required("modifierId").asText().equals(id)) {
+          ((ObjectNode) modifier).put("fractured", true);
+          if (id.equals("amulet:prefix:countess"))
+            ((ObjectNode) modifier.required("values")).put(SolarAmulet.SPIRIT_STAT, 50);
+        }
       }
-      var fracture = steps.get(fractureIndex);
+      var protectedResult = response(request(protectedInput));
       double conditional = 1 - Math.pow(1 - 1.0 / denominators.get(id), 1000);
-      var tolerance = org.assertj.core.data.Offset.offset(1e-12);
-      assertThat(fracture.at("/chance/probability").doubleValue()).isCloseTo(1.0 / 3, tolerance);
-      assertThat(route.required("probability").doubleValue())
-          .isCloseTo(conditional * prepared / 3, tolerance);
-      assertThat(fracture.required("fracturedModifierId").asText()).isEqualTo(id);
-      var frame =
-          replay
-              .required("states")
-              .required(route.required("stateIndices").get(fractureIndex).asInt());
+      assertThat(protectedResult.at("/routes/0/probability").doubleValue())
+          .isCloseTo(conditional, org.assertj.core.data.Offset.offset(1e-12));
+      var last = protectedResult.at("/routes/0/stateIndices");
+      var frame = protectedResult.required("states").required(last.get(last.size() - 1).intValue());
       var slots = AbyssCraftingState.from(json.treeToValue(frame, ItemState.class), catalog);
+
       var locked =
           slots.slots().stream()
               .filter(slot -> slot.modifier() != null && slot.modifier().fractured())
@@ -1355,7 +1325,7 @@ class TestRouteControllerTest {
     var route = result.at("/routes/0");
     assertThat(route.required("steps"))
         .extracting(step -> step.required("action").textValue())
-        .containsExactly("Preserved_Collarbone", "REVEAL");
+        .containsExactly("EXALTED", "CHAOS");
     var cap = json.treeToValue(input.at("/item/explicits/0"), ModifierInstance.class);
     var frames = route.required("stateIndices");
     for (var frame : frames) {
@@ -1372,7 +1342,17 @@ class TestRouteControllerTest {
     input.set("cardIndex", route.required("cardIndex"));
     var steps = input.putArray("steps");
     for (var step : route.required("steps"))
-      steps.add(((ObjectNode) step).deepCopy().retain("action", "omens", "acquired", "lost"));
+      steps.add(
+          ((ObjectNode) step)
+              .deepCopy()
+              .retain(
+                  "action",
+                  "omens",
+                  "acquired",
+                  "lost",
+                  "repeatUntilHit",
+                  "repeatTarget",
+                  "maxUses"));
     var replay = response(grade(input));
     assertThat(replay.at("/routes/0/probability")).isEqualTo(route.required("probability"));
     var replayFrames = replay.at("/routes/0/stateIndices");
@@ -1545,7 +1525,7 @@ class TestRouteControllerTest {
   }
 
   @Test
-  void findsAndReplaysSingleChaosAfterRequestedFracture() throws Exception {
+  void findsAndReplaysSingleChaosFromAnAlreadyFracturedItem() throws Exception {
     var input = body.deepCopy();
     var explicits = ((ObjectNode) input.required("item")).withArray("explicits");
     for (var id :
@@ -1565,28 +1545,37 @@ class TestRouteControllerTest {
     ((ObjectNode) chaos.required("range")).put("min", 24);
     rows.add(chaos);
 
+    rejectFracturing(request(input));
+    input.remove("fractureModifierId");
+    ((ObjectNode) explicits.get(0)).put("fractured", true);
     var search = response(request(input));
     var selected =
         java.util.stream.StreamSupport.stream(search.required("routes").spliterator(), false)
-            .filter(
-                r ->
-                    r.required("steps")
-                        .findValuesAsText("action")
-                        .equals(List.of("FRACTURING", "CHAOS")))
+            .filter(r -> r.required("steps").findValuesAsText("action").equals(List.of("CHAOS")))
             .findFirst()
             .orElseThrow(
                 () ->
                     new AssertionError(
                         "Missing single Chaos route: " + search.path("diagnostics")));
     var steps = selected.required("steps");
-    assertThat(steps.get(1).required("omens")).isEmpty();
-    assertThat(steps.get(1).has("maxUses")).isFalse();
-    assertThat(steps.get(1).path("repeatUntilHit").asBoolean()).isFalse();
-    assertThat(steps.get(0).at("/chance/probability").asDouble()).isEqualTo(0.25);
-    assertThat(selected.required("probability").asDouble()).isBetween(0.0, 0.25);
-
+    assertThat(steps.get(0).required("omens")).isEmpty();
+    assertThat(steps.get(0).has("maxUses")).isFalse();
+    assertThat(steps.get(0).path("repeatUntilHit").asBoolean()).isFalse();
+    assertThat(selected.required("probability").asDouble())
+        .isGreaterThan(0.0)
+        .isLessThanOrEqualTo(1.0);
+    assertThat(
+            search
+                .required("states")
+                .required(selected.at("/stateIndices/0").intValue())
+                .required("explicits"))
+        .anyMatch(
+            mod ->
+                mod.path("modifierId").asText().equals("amulet:prefix:rotund")
+                    && mod.path("fractured").asBoolean()
+                    && mod.path("values").path(LIFE).asLong() == 90);
     var fixed = input.deepCopy();
-    fixed.remove("fractureModifierId");
+
     fixed.set("cardIndex", selected.required("cardIndex"));
     var fixedSteps = fixed.putArray("steps");
     for (var step : steps)
@@ -1599,14 +1588,14 @@ class TestRouteControllerTest {
     assertThat(replayRoute.required("steps")).isEqualTo(steps);
     assertThat(replayRoute.required("probability")).isEqualTo(selected.required("probability"));
     assertThat(
-            replay.required("states").required(replayRoute.required("stateIndices").get(1).asInt()))
+            replay.required("states").required(replayRoute.required("stateIndices").get(0).asInt()))
         .isEqualTo(
-            search.required("states").required(selected.required("stateIndices").get(1).asInt()));
+            search.required("states").required(selected.required("stateIndices").get(0).asInt()));
   }
 
   @ParameterizedTest
   @ValueSource(strings = {"rare", "magic", "concealed"})
-  void fillsTheFourthAffixBeforeFracturingAnAlreadyHeldTarget(String startType) throws Exception {
+  void rejectsRequestedFracturingForEveryInitialSlotLayout(String startType) throws Exception {
     boolean startsMagic = startType.equals("magic");
     boolean hasConcealedSlot = startType.equals("concealed");
     var input = body.deepCopy();
@@ -1628,54 +1617,21 @@ class TestRouteControllerTest {
     }
     var target = explicits.get(0).required("modifierId").asText();
     input.put("fractureModifierId", target);
-    var search = response(request(input));
-    var expected =
-        startsMagic ? List.of("REGAL", "EXALTED", "FRACTURING") : List.of("EXALTED", "FRACTURING");
-    var route =
-        java.util.stream.StreamSupport.stream(search.required("routes").spliterator(), false)
-            .filter(r -> r.required("steps").findValuesAsText("action").equals(expected))
-            .findFirst()
-            .orElseThrow(() -> new AssertionError("Missing route " + expected));
-    var steps = route.required("steps");
-    var fracture = steps.get(steps.size() - 1);
-    double chance = hasConcealedSlot ? 1.0 / 3 : 0.25;
-    assertThat(fracture.required("fracturedModifierId").asText()).isEqualTo(target);
-    assertThat(fracture.at("/chance/probability").asDouble())
-        .as("route %s, diagnostics %s", route, search.path("diagnostics"))
-        .isEqualTo(chance);
-    assertThat(route.required("probability").asDouble()).isEqualTo(chance);
-    var fixed = input.deepCopy();
-    fixed.remove("fractureModifierId");
-    fixed.set("cardIndex", route.required("cardIndex"));
-    var selected = fixed.putArray("steps");
-    for (var step : steps)
-      selected.add(
-          ((ObjectNode) step)
-              .deepCopy()
-              .retain("action", "omens", "acquired", "lost", "fracturedModifierId"));
-    var replay = response(grade(fixed));
-    var replayRoute = replay.required("routes").required(0);
-    assertThat(replayRoute.required("steps")).isEqualTo(steps);
-    assertThat(replayRoute.required("probability")).isEqualTo(route.required("probability"));
-    var finalState =
-        search
-            .required("states")
-            .required(route.required("stateIndices").get(steps.size() - 1).asInt());
-    assertThat(
-            replay
-                .required("states")
-                .required(replayRoute.required("stateIndices").get(steps.size() - 1).asInt()))
-        .isEqualTo(finalState);
-    assertThat(finalState.required("explicits")).hasSize(hasConcealedSlot ? 3 : 4);
-    if (hasConcealedSlot) {
-      assertThat(json.treeToValue(finalState, ItemState.class).desecrated())
-          .containsExactly(concealedSlot);
-      assertThat(finalState.required("explicits"))
-          .anyMatch(
-              mod ->
-                  mod.path("modifierId").asText().equals(target)
-                      && mod.path("fractured").asBoolean());
-    }
+    rejectFracturing(request(input));
+    input.remove("fractureModifierId");
+    input.put("cardIndex", 0);
+    var fracture = input.putArray("steps").addObject();
+    fracture.put("action", "FRACTURING").put("fracturedModifierId", target);
+    fracture.putArray("omens");
+    fracture.putArray("acquired");
+    fracture.putArray("lost");
+    rejectFracturing(grade(input));
+  }
+
+  private void rejectFracturing(ResultActions call) throws Exception {
+    call.andExpect(status().isUnprocessableEntity())
+        .andExpect(jsonPath("$.issues[0].code").value("UNSUPPORTED_FRACTURE_ROUTE"))
+        .andExpect(jsonPath("$.routes").doesNotExist());
   }
 
   @Test
@@ -1691,7 +1647,8 @@ class TestRouteControllerTest {
     input.put("fractureModifierId", cold);
     request(input)
         .andExpect(status().isUnprocessableEntity())
-        .andExpect(jsonPath("$.issues[0].code").value("INVALID_FRACTURE_TARGET"));
+        .andExpect(jsonPath("$.issues[0].code").value("UNSUPPORTED_FRACTURE_ROUTE"));
+    input.remove("fractureModifierId");
     var entry = (ObjectNode) input.at("/goal/groups/0/entries/0");
     entry.put("statId", GoalCatalogIndex.id("explicit", "base_cold_damage_resistance_%"));
     entry.put("unit", "percent");
