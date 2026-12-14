@@ -242,8 +242,15 @@ class AutomaticTierLawTest {
     var kernel = fixture.kernel(root, goal);
     assertThat(kernel.rollBands(root)).doesNotContainKey(locked.modifierId());
     assertThat(kernel.behaviorKey(root)).isNotEqualTo(kernel.behaviorKey(original));
-    assertThat(kernel.expand(root, fixture.action(WorkbenchCurrency.ANNULMENT), 20000).status())
-        .isEqualTo(AutomaticCraftingKernel.Status.POLICY_REJECTED);
+    var annul = kernel.expand(root, fixture.action(WorkbenchCurrency.ANNULMENT), 20000);
+    assertThat(annul.status()).isEqualTo(AutomaticCraftingKernel.Status.COMPLETE);
+    assertThat(annul.outcomes())
+        .singleElement()
+        .satisfies(
+            outcome -> {
+              assertThat(outcome.item().explicits()).containsExactly(locked);
+              assertThat(outcome.probability()).isEqualTo(Fraction.ONE);
+            });
     // Expand both legal dummy-addition phase laws; planner successor eligibility has separate
     // tests.
     for (var action :

@@ -781,8 +781,9 @@ class GoalDirectedPlannerScenariosTest {
             "amulets", AutomaticCurrencyPolicy.Purpose.GOAL_ACQUISITION, WorkbenchCurrency.CHAOS);
     assertThat(policy.evaluate("CHAOS", context))
         .isEqualTo(AutomaticCurrencyPolicy.Verdict.PERMITTED);
+    // 소멸은 조건부 화폐다. 카오스의 목표 획득 문맥으로는 허용되지 않는다.
     assertThat(policy.evaluate("ANNULMENT", context))
-        .isEqualTo(AutomaticCurrencyPolicy.Verdict.EXCLUDED);
+        .isEqualTo(AutomaticCurrencyPolicy.Verdict.CONDITION_NOT_MET);
     assertThat(policy.evaluate("GREATER_CHAOS", context))
         .isEqualTo(AutomaticCurrencyPolicy.Verdict.EXCLUDED);
   }
