@@ -73,7 +73,7 @@ class RawhideBeltEssenceTest {
         rarity,
         List.of(
             new ModifierInstance(
-                catalog.base().implicitModifierId(), Map.of("flask_life_to_recover_+%", 20L))),
+                catalog.base().implicitModifierId(), Map.of("flask_life_to_recover_+%", 30L))),
         Arrays.stream(ids)
             .map(
                 id -> {
@@ -193,11 +193,11 @@ class RawhideBeltEssenceTest {
 
   @Test
   void completeWeightedPoolNoSpecialSpawnAndNoImplicitLottery() {
-    assertThat(catalog.modifiers()).hasSize(137);
-    assertThat(catalog.modifiers().values().stream().filter(d -> d.weight() > 0)).hasSize(135);
-    assertThat(catalog.metadata().prefixCount()).isEqualTo(53);
+    assertThat(catalog.modifiers()).hasSize(159);
+    assertThat(catalog.modifiers().values().stream().filter(d -> d.weight() > 0)).hasSize(140);
+    assertThat(catalog.metadata().prefixCount()).isEqualTo(75);
     assertThat(catalog.metadata().suffixCount()).isEqualTo(83);
-    assertThat(catalog.metadata().prefixWeight()).isEqualTo(49600);
+    assertThat(catalog.metadata().prefixWeight()).isEqualTo(53600);
     assertThat(catalog.metadata().suffixWeight()).isEqualTo(70700);
     assertThat(catalog.base().hasImplicit()).isTrue();
     assertThat(catalog.modifiers().values().stream().filter(d -> d.stats().size() > 1)).hasSize(7);
@@ -214,7 +214,7 @@ class RawhideBeltEssenceTest {
               m -> assertThat(catalog.find(m.modifierId()).orElseThrow().weight()).isPositive());
       assertThat(new ItemStateValidator(catalog).validate(r.state())).isEmpty();
     }
-    assertThat(simulator.actions(state(82, ItemState.Rarity.NORMAL), Set.of())).hasSize(52);
+    assertThat(simulator.actions(state(82, ItemState.Rarity.NORMAL), Set.of())).hasSize(61);
     assertThat(
             simulator
                 .apply(
@@ -253,7 +253,7 @@ class RawhideBeltEssenceTest {
     assertThat(service.initial("stocky", 82).modifiers())
         .containsAllEntriesOf(StockyCraftingFixture.stocky().modifiers());
     assertThat(service.initial("belt", 82).metadata().sourceUrl())
-        .isEqualTo("https://poe2db.tw/us/Belts");
+        .isEqualTo("https://poe2db.tw/us/Belts#ModifiersCalc");
     assertThat(service.initial("solar", 82).modifiers()).containsAllEntriesOf(solar.modifiers());
     assertThat(
             new WorkbenchSimulator(solar, new CraftingEngine(solar))
@@ -279,7 +279,7 @@ class RawhideBeltEssenceTest {
     assertThat(r.applied()).isTrue();
     assertThat(r.state().explicits()).isEqualTo(before.explicits());
     assertThat(r.state().implicits().getFirst().values().get("flask_life_to_recover_+%"))
-        .isBetween(20L, 30L);
+        .isBetween(30L, 40L);
     assertThat(r.consumedOmens()).containsExactly(WorkbenchOmen.BLESSED.id());
     assertThat(r.remainingOmens()).isEmpty();
     assertThat(QualityLimitRules.describe(before, catalog)).isNull();

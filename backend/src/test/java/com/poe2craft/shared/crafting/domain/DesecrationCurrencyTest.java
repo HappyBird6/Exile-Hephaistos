@@ -407,7 +407,7 @@ class DesecrationCurrencyTest {
           count++;
         }
     }
-    assertThat(count).isEqualTo(162 * 3 * 2);
+    assertThat(count).isEqualTo(788 * 3 * 2);
   }
 
   @Test
@@ -497,7 +497,8 @@ class DesecrationCurrencyTest {
         f.catalog.modifiers().values().stream()
             .filter(
                 m ->
-                    m.affixType() == AffixType.PREFIX
+                    m.weight() > 0
+                        && m.affixType() == AffixType.PREFIX
                         && m.requiredItemLevel() >= 40
                         && m.requiredItemLevel() <= 82)
             .findFirst()
