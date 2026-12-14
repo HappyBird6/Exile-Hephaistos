@@ -100880,6 +100880,27 @@
       "template": "release.equipment:prefix:alloy-accuracy-critical-chance-hybrid1",
       "sourceCode": null
     },
+    "equipment:prefix:alloy-accuracy-critical-chance-hybrid1-v2": {
+      "stats": [
+        {
+          "id": "accuracy_rating",
+          "min": 327,
+          "max": 427
+        },
+        {
+          "id": "local_critical_strike_chance_+%",
+          "min": 5,
+          "max": 8
+        }
+      ],
+      "englishText": "+(327—427) to Accuracy Rating\n(5—8)% increased Critical Hit Chance",
+      "values": [
+        "(327—427)",
+        "(5—8)"
+      ],
+      "template": "release.equipment:prefix:alloy-accuracy-critical-chance-hybrid1-v2",
+      "sourceCode": null
+    },
     "reveal:AbyssModWandUlamanPrefixDamageOverTime": {
       "stats": [
         {
@@ -118262,6 +118283,10 @@
         "name": "Verisium",
         "template": "+{v0} to Accuracy Rating\n{v1}% increased Critical Hit Chance"
       },
+      "release.equipment:prefix:alloy-accuracy-critical-chance-hybrid1-v2": {
+        "name": "Verisium",
+        "template": "+{v0} to Accuracy Rating\n{v1}% increased Critical Hit Chance"
+      },
       "release.reveal:AbyssModWandUlamanPrefixDamageOverTime": {
         "name": "Ulaman's",
         "template": "{v0}% increased Damage over Time"
@@ -135629,6 +135654,10 @@
         "template": "처치 시 접근해 있는 적 위협"
       },
       "release.equipment:prefix:alloy-accuracy-critical-chance-hybrid1": {
+        "name": "Verisium",
+        "template": "정확도 +{v0}\n치명타 확률 {v1}% 증가"
+      },
+      "release.equipment:prefix:alloy-accuracy-critical-chance-hybrid1-v2": {
         "name": "Verisium",
         "template": "정확도 +{v0}\n치명타 확률 {v1}% 증가"
       },
@@ -153002,6 +153031,10 @@
         "name": "Verisium",
         "template": "命中值 +{v0}\n暴击率提高 {v1}%"
       },
+      "release.equipment:prefix:alloy-accuracy-critical-chance-hybrid1-v2": {
+        "name": "Verisium",
+        "template": "命中值 +{v0}\n暴击率提高 {v1}%"
+      },
       "release.reveal:AbyssModWandUlamanPrefixDamageOverTime": {
         "name": "Ulaman's",
         "template": "持续伤害提高 {v0}%"
@@ -170369,6 +170402,10 @@
         "template": "擊殺時威嚇處於你存在範圍中的敵人"
       },
       "release.equipment:prefix:alloy-accuracy-critical-chance-hybrid1": {
+        "name": "Verisium",
+        "template": "+{v0} 命中值\n增加 {v1}% 暴擊率"
+      },
+      "release.equipment:prefix:alloy-accuracy-critical-chance-hybrid1-v2": {
         "name": "Verisium",
         "template": "+{v0} 命中值\n增加 {v1}% 暴擊率"
       },
@@ -187742,6 +187779,10 @@
         "name": "Verisium",
         "template": "命中力 +{v0}\nクリティカルヒット率が{v1}%増加する"
       },
+      "release.equipment:prefix:alloy-accuracy-critical-chance-hybrid1-v2": {
+        "name": "Verisium",
+        "template": "命中力 +{v0}\nクリティカルヒット率が{v1}%増加する"
+      },
       "release.reveal:AbyssModWandUlamanPrefixDamageOverTime": {
         "name": "Ulaman's",
         "template": "継続ダメージが{v0}%増加する"
@@ -205109,6 +205150,10 @@
         "template": "Intimidas a los enemigos que están en tu presencia al morir"
       },
       "release.equipment:prefix:alloy-accuracy-critical-chance-hybrid1": {
+        "name": "Verisium",
+        "template": "+{v0} a la precisión\nProbabilidad de impacto crítico aumentada un {v1}%"
+      },
+      "release.equipment:prefix:alloy-accuracy-critical-chance-hybrid1-v2": {
         "name": "Verisium",
         "template": "+{v0} a la precisión\nProbabilidad de impacto crítico aumentada un {v1}%"
       },
@@ -222482,6 +222527,10 @@
         "name": "Verisium",
         "template": "+{v0} к меткости\nУвеличение шанса критического удара на {v1}%"
       },
+      "release.equipment:prefix:alloy-accuracy-critical-chance-hybrid1-v2": {
+        "name": "Verisium",
+        "template": "+{v0} к меткости\nУвеличение шанса критического удара на {v1}%"
+      },
       "release.reveal:AbyssModWandUlamanPrefixDamageOverTime": {
         "name": "Ulaman's",
         "template": "Увеличение постепенного урона на {v0}%"
@@ -239849,6 +239898,10 @@
         "template": "สร้างสถานะ ข่มขู่ ต่อศัตรูในระยะปรากฏกายของคุณ เมื่อสังหาร"
       },
       "release.equipment:prefix:alloy-accuracy-critical-chance-hybrid1": {
+        "name": "Verisium",
+        "template": "ค่าความแม่นยำ +{v0}\nเพิ่มโอกาสคริติคอล {v1}%"
+      },
+      "release.equipment:prefix:alloy-accuracy-critical-chance-hybrid1-v2": {
         "name": "Verisium",
         "template": "ค่าความแม่นยำ +{v0}\nเพิ่มโอกาสคริติคอล {v1}%"
       },

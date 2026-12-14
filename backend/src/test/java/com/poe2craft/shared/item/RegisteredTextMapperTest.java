@@ -191,6 +191,36 @@ class RegisteredTextMapperTest {
   }
 
   @Test
+  void mapsCelestialAlloyClipboardToTheVerifiedIncreasedCriticalChanceStat() {
+    var catalog = EquipmentCurrencyCatalog.enrich(ItemCatalogLoader.loadTopBase("brigand-mace"));
+    var previousId = "equipment:prefix:alloy-accuracy-critical-chance-hybrid1";
+    assertThat(catalog.find(previousId).orElseThrow().tags()).contains("retired_1_0");
+    var mapper = new SolarTextMapper(catalog);
+    var source =
+        """
+        Item Class: One Hand Maces
+        Rarity: Rare
+        Test Mace
+        Brigand Mace
+        --------
+        Item Level: 82
+        --------
+        Hits Break 20 Armour (implicit)
+        --------
+        { Prefix Modifier "Verisium" (Tier: 1) }
+        +327 to Accuracy Rating
+        5% increased Critical Hit Chance
+        """;
+    var imported = mapper.map(parser.parseText(source));
+    assertThat(imported.issues()).isEmpty();
+    assertThat(imported.state().explicits())
+        .containsExactly(
+            new ModifierInstance(
+                previousId + "-v2",
+                Map.of("accuracy_rating", 327L, "local_critical_strike_chance_+%", 5L)));
+  }
+
+  @Test
   void legacySkillObservationsUseBundledProofAndRetainUnknownLevel() {
     assertThat(
             BaseRegistry.observedGrantedSkill(

@@ -24962,6 +24962,11 @@
       "id": "m03uo",
       "sourceKey": "winged-dagger:implicit:ordinary",
       "retired": false
+    },
+    {
+      "id": "m03up",
+      "sourceKey": "equipment:prefix:alloy-accuracy-critical-chance-hybrid1-v2",
+      "retired": false
     }
   ]
 }

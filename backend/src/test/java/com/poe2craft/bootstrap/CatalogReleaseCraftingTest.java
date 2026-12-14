@@ -445,6 +445,62 @@ class CatalogReleaseCraftingTest {
   }
 
   @Test
+  void appliesCelestialAlloyToTheVerifiedNewWeaponClasses() {
+    var config = new CatalogConfiguration();
+    var solar = config.itemCatalog(config.workbenchDefinitions());
+    var workbench =
+        config.workbenchService(
+            solar, config.workbenchSimulator(solar, config.craftingEngine(solar)));
+
+    var expected =
+        Map.of(
+            "rending-staff", "equipment:prefix:alloy-spell-level-mana-hybrid1",
+            "broadsword", "equipment:prefix:alloy-accuracy-critical-chance-hybrid1-v2",
+            "bastard-sword", "equipment:prefix:alloy-accuracy-critical-chance-hybrid1-v2",
+            "glass-shank", "equipment:prefix:alloy-accuracy-critical-chance-hybrid1-v2");
+    expected.forEach(
+        (base, modifierId) -> {
+          var initial = workbench.initial(base, 82).state();
+          var catalog =
+              workbench.reviewedCatalogs().stream()
+                  .filter(c -> c.base().id().equals(initial.baseItemId()))
+                  .findFirst()
+                  .orElseThrow();
+          var removable =
+              catalog.modifiers().values().stream()
+                  .filter(definition -> definition.weight() > 0)
+                  .findFirst()
+                  .orElseThrow();
+          var values = new java.util.HashMap<String, Long>();
+          removable.stats().forEach(stat -> values.put(stat.id(), stat.min()));
+          var item =
+              new ItemState(
+                  initial.snapshotId(),
+                  initial.baseItemId(),
+                  82,
+                  ItemState.Rarity.RARE,
+                  initial.implicits(),
+                  List.of(new ModifierInstance(removable.id(), values)),
+                  Set.of());
+
+          var simulator = workbench.simulator(item);
+          var alloy =
+              simulator.apply(item, WorkbenchCurrency.CELESTIAL_ALLOY, Set.of(), new Random(7));
+          assertThat(alloy.applied()).as("%s: %s", base, alloy.reason()).isTrue();
+          assertThat(alloy.state().explicits())
+              .extracting(ModifierInstance::modifierId)
+              .containsExactly(modifierId);
+          assertThat(
+                  simulator.recipePlan(item, WorkbenchCurrency.CELESTIAL_ALLOY, Set.of()).reason())
+              .contains("Manual use available");
+        });
+    assertThat(
+            CatalogReleaseAvailability.materialPending(
+                workbench.initial("basket-trap", 82).state().baseItemId(), "CELESTIAL_ALLOY"))
+        .isTrue();
+  }
+
+  @Test
   void appliesCelestialAlloyToMartialWeaponButDeclinesProbabilityCalculation() {
     var config = new CatalogConfiguration();
     var solar = config.itemCatalog(config.workbenchDefinitions());
@@ -494,12 +550,12 @@ class CatalogReleaseCraftingTest {
             option ->
                 option
                     .modifierId()
-                    .equals("equipment:prefix:alloy-accuracy-critical-chance-hybrid1"))
+                    .equals("equipment:prefix:alloy-accuracy-critical-chance-hybrid1-v2"))
         .singleElement()
         .satisfies(
             option -> {
               assertThat(option.values()).doesNotContainKey("local_attack_speed_+%");
-              assertThat(option.values().get("local_critical_strike_chance")).isBetween(5L, 8L);
+              assertThat(option.values().get("local_critical_strike_chance_+%")).isBetween(5L, 8L);
             });
     assertThat(simulator.recipePlan(item, WorkbenchCurrency.CELESTIAL_ALLOY, Set.of()).reason())
         .contains("Manual use available");

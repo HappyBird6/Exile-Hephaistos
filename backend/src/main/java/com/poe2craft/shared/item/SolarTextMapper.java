@@ -333,6 +333,23 @@ public final class SolarTextMapper {
                           && modifier.metadata().raw().contains("Crafted "))));
       }
       if (matches.size() > 1) {
+        var current =
+            matches.stream()
+                .map(candidate -> catalog.find(candidate.modifierId()).orElseThrow())
+                .filter(definition -> !definition.tags().contains("retired_1_0"))
+                .toList();
+        matches.removeIf(
+            candidate -> {
+              var definition = catalog.find(candidate.modifierId()).orElseThrow();
+              return current.stream()
+                  .anyMatch(
+                      replacement ->
+                          EquipmentCurrencyCatalog.directlyReplaces(
+                                  replacement.id(), definition.id())
+                              && replacement.text().equals(definition.text()));
+            });
+      }
+      if (matches.size() > 1) {
         var first = catalog.find(matches.getFirst().modifierId()).orElseThrow();
         var firstTags = comparisonTags(catalog, first);
         boolean sameEffect =

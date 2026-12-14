@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "identity": "game-ids-v1-740f136a88ca0134ec6db0b725074b586b15146ee334ae848057cb0036d0bd74",
+  "identity": "game-ids-v1-60e9734bb6cca921379250e2d9fe706f4b9b9480e32b8b7eb426d67eeba77c2e",
   "domains": {
     "actions": {
       "c0001": "ADAPTIVE_ALLOY",
@@ -7686,7 +7686,8 @@
       "m03ul": "treasured-blade:implicit:ordinary",
       "m03um": "tyrant-blade:implicit:ordinary",
       "m03un": "vampiric-sword:implicit:ordinary",
-      "m03uo": "winged-dagger:implicit:ordinary"
+      "m03uo": "winged-dagger:implicit:ordinary",
+      "m03up": "equipment:prefix:alloy-accuracy-critical-chance-hybrid1-v2"
     },
     "pseudos": {
       "p0001": "total_cold_resistance",

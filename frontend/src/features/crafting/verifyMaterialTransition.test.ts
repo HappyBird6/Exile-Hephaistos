@@ -11,7 +11,7 @@ it.each([2, 3])(
   'verifies the Celestial Alloy removal denominator with %i occupied prefixes',
   (prefixCount) => {
     const prefix = initialFixture.modifiers.p!
-    const target = 'equipment:prefix:alloy-accuracy-critical-chance-hybrid1'
+    const target = 'equipment:prefix:alloy-accuracy-critical-chance-hybrid1-v2'
     const definitions = {
       ...initialFixture.modifiers,
       p2: { ...prefix, id: 'p2' },
@@ -21,7 +21,7 @@ it.each([2, 3])(
         id: target,
         stats: [
           { id: 'accuracy_rating', min: 327, max: 427 },
-          { id: 'local_critical_strike_chance', min: 5, max: 8 },
+          { id: 'local_critical_strike_chance_+%', min: 5, max: 8 },
         ],
       },
     }
@@ -38,7 +38,10 @@ it.each([2, 3])(
       ],
     }
     const candidates = prefixCount === 3 ? prefixes : [...prefixes, 's']
-    const values = { accuracy_rating: 327, local_critical_strike_chance: 5 }
+    const values = {
+      accuracy_rating: 327,
+      'local_critical_strike_chance_+%': 5,
+    }
     const result: AppliedItem = {
       action: 'CELESTIAL_ALLOY',
       applied: true,

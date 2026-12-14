@@ -3373,7 +3373,37 @@
     "Metadata/Items/Jewels/JewelRadiusInt"
   ],
   "confirmedMaterialByBase": {
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand2": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand4": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand5": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand6": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand7": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand8": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand11": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand12": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand13": [
+      "CELESTIAL_ALLOY"
+    ],
     "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow1": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand3": [
       "CELESTIAL_ALLOY"
     ],
     "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8Endgame": [
@@ -3443,6 +3473,24 @@
       "CELESTIAL_ALLOY"
     ],
     "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear10Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique1": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique3": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff13": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff14": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique4": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff12": [
       "CELESTIAL_ALLOY"
     ],
     "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman7Endgame": [
@@ -3680,6 +3728,177 @@
       "CELESTIAL_ALLOY"
     ],
     "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace7Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger1": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger11": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger13": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger4": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger9": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger9Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDaggerUnique1": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword1": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword11": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword13": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword14": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword14Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword1Unique": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword2": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword4": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword4Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword6": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword8": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword1": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword11": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword13": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword15": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword15Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword16": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword2": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword6": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword6Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7Endgame": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword8": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword9": [
+      "CELESTIAL_ALLOY"
+    ],
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSwordUnique2": [
       "CELESTIAL_ALLOY"
     ]
   }

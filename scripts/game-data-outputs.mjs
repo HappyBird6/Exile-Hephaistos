@@ -528,12 +528,39 @@ export function gameDataOutputs(versionDirectory) {
   }
   const alloyBindings = bindings('game-data/crafting/alloys/targets.json')
   const alloyReplacements = new Map()
+  const retainedAlloyDefinitions = []
   const replacedEquipmentIds = {}
   for (const [previous, change] of Object.entries(release?.replacedAlloyModifiers ?? {})) {
     const replacement = releaseReplacement(resolve(previous), change, release.source)
     alloyReplacements.set(previous, { action: change.action, ...replacement })
-    replacedEquipmentIds[replacement.definition.id] = previous
+    let predecessor = previous
+    for (const retained of change.retained ?? []) {
+      const archived = releaseReplacement(resolve(previous), retained, release.source)
+      archived.definition.tags = [...archived.definition.tags, 'retired_1_0']
+      retainedAlloyDefinitions.push(archived.definition)
+      replacementTemplates.set(archived.definition.id, archived)
+      replacedEquipmentIds[archived.definition.id] = predecessor
+      predecessor = archived.definition.id
+    }
+    replacedEquipmentIds[replacement.definition.id] = predecessor
     replacementTemplates.set(replacement.definition.id, replacement)
+  }
+  const confirmedAlloys = new Map()
+  for (const { action, outcomes } of release?.verifiedAlloyTargets ?? []) {
+    for (const { binding, baseIds } of outcomes) {
+      resolve(binding)
+      for (const base of baseIds) {
+        assert(bases.has(base), `Unknown verified alloy base: ${base}`)
+        const bindings = alloyBindings[base] ??= {}
+        const actions = bindings.additional ??= {}
+        if (own(actions, action)) assert.deepEqual(actions[action], [binding], `${base}:${action}`)
+        actions[action] = [binding]
+        const confirmed = confirmedAlloys.get(base) ?? new Set()
+        assert(!confirmed.has(action), `Duplicate verified alloy: ${base}:${action}`)
+        confirmed.add(action)
+        confirmedAlloys.set(base, confirmed)
+      }
+    }
   }
   if (availability) {
     const defaultFixed = read('game-data/crafting/workbench-definitions-v1.json').currencies
@@ -632,8 +659,11 @@ export function gameDataOutputs(versionDirectory) {
   if (availability)
     for (const [base, actions] of Object.entries(equipmentTargets))
       for (const [action, ids] of Object.entries(actions))
-        if (availability.pendingCurrencyIds.includes(action) && ids.every(id => own(replacedEquipmentIds, id)))
-          (availability.confirmedMaterialByBase ??= {})[base] = [action]
+        if (availability.pendingCurrencyIds.includes(action) &&
+            (confirmedAlloys.get(base)?.has(action) || ids.every(id => own(replacedEquipmentIds, id)))) {
+          const confirmed = (availability.confirmedMaterialByBase ??= {})[base] ??= []
+          confirmed.push(action)
+        }
   backend('catalog/equipment-currencies.json', {
     definitions: [...refs([
       ...new Set([
@@ -643,6 +673,7 @@ export function gameDataOutputs(versionDirectory) {
         ),
       ]),
     ]).map(d => alloyReplacements.has(d.id) ? { ...d, tags: [...d.tags, 'retired_1_0'] } : d),
+    ...retainedAlloyDefinitions,
     ...[...alloyReplacements.values()].map(({ definition }) => definition)],
     targets: equipmentTargets,
     previousSnapshots: compatibility.previousEquipmentSnapshots,

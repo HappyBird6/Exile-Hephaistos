@@ -11,8 +11,8 @@
     {
       "path": "mappings/modifiers.json",
       "domain": "modifiers",
-      "count": 4992,
-      "sha256": "dcfcf083ce6f26e75fe6470a49e9cae55b45b810d2d0f7306660dbd047b3f2fe"
+      "count": 4993,
+      "sha256": "6460bce81a18980036795ae3d9bf92e9d53a34c3c836883399eafc1c9a5ffe70"
     },
     {
       "path": "mappings/stats.json",
@@ -77,8 +77,8 @@
     {
       "path": "mappings/templates.json",
       "domain": "templates",
-      "count": 4359,
-      "sha256": "01e69b22e013cff888b0054db6cfc03d4fbf98835c7e67be721ad264733eff7f"
+      "count": 4360,
+      "sha256": "36b6e8ba301c786057a1a8a29048b43aaccbb99e7683b8e8ad81043eaea1732b"
     },
     {
       "path": "mappings/messages.json",
@@ -6382,7 +6382,7 @@
     },
     {
       "path": "crafting-changes.json",
-      "sha256": "f9e18ad7a65552ce7c2a017343ced0989dc2534c5f06a1ebc4142f2e11b5ca24"
+      "sha256": "6d58943788819a694fc92bfc754690b7897511719b44a905dca928454c9aecfa"
     },
     {
       "path": "external-roster.json",
@@ -6998,7 +6998,7 @@
     },
     {
       "path": "ruleset-v1.json",
-      "sha256": "b4e1639ae7d7a65297fc9428db27649e7e3a76f2814b6b978d0f93952d3bd040"
+      "sha256": "78e6aabd6cbf3575184f45bc124b46de5c81c730d3c479edd59a93109c51093e"
     },
     {
       "path": "verified-ordinary-pools.json",
@@ -7948,7 +7948,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/equipment-currencies.json",
-      "sha256": "d660d9e61724864a3261eec5d404d4a56517b4aa6093a709d4c0ff05c93b77cf"
+      "sha256": "684fcb217a72bea48b9992beb18295e2774e65b3b0e728fee390434d04d85f2b"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/esoteric-crossbow/catalog.json",
@@ -9212,7 +9212,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/release-availability.json",
-      "sha256": "b22ae7b2f30541a39ed7043c45a3f43ee6088b650812404a4885dc205eecefd4"
+      "sha256": "09815d4c9212187b5ecd8aee823759ad7fbd268e0d7a8efde2eb3019738758f7"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/rending-staff/catalog.json",
@@ -10332,7 +10332,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/chaosrepeat/modifierTemplates.sha256",
-      "sha256": "c85049c3e505768f079527ab074f07437b631689c1f74e6d8ce595787cc6ca91"
+      "sha256": "8e633871aae00f955c910e1cf01f59f23188841c4f8026c7daba9395e223a703"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/automatic-currency-policy-v1.json",
@@ -10388,7 +10388,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/ruleset-v1.json",
-      "sha256": "b4e1639ae7d7a65297fc9428db27649e7e3a76f2814b6b978d0f93952d3bd040"
+      "sha256": "78e6aabd6cbf3575184f45bc124b46de5c81c730d3c479edd59a93109c51093e"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/supported-base-sets-v1.json",
@@ -10424,11 +10424,11 @@
     },
     {
       "runtimePath": "frontend/src/features/crafting/materialVerification.json",
-      "sha256": "faf55a51ae28cfb1a7f68cbe3450ef58d26086f893c72a264aa4a0859e7f5649"
+      "sha256": "ced13297a2238593ce759fcc082810b23259494e8827c3df256f0f50cb01c359"
     },
     {
       "runtimePath": "frontend/src/features/crafting/releaseAvailability.json",
-      "sha256": "b22ae7b2f30541a39ed7043c45a3f43ee6088b650812404a4885dc205eecefd4"
+      "sha256": "09815d4c9212187b5ecd8aee823759ad7fbd268e0d7a8efde2eb3019738758f7"
     },
     {
       "runtimePath": "frontend/src/features/crafting/routeMaterialKinds.json",
@@ -10456,7 +10456,7 @@
     },
     {
       "runtimePath": "frontend/src/shared/i18n/modifierTemplates.json",
-      "sha256": "7cdb0a7e0087b2cd26119e8c4e20ef0f0540936006bee4a04a2c8a536ce6575e"
+      "sha256": "4cbb1dfc684fb0e853a1ce1b8dfa89e18b3adbfa3fb522cc750ffacce9f8593c"
     }
   ]
 }

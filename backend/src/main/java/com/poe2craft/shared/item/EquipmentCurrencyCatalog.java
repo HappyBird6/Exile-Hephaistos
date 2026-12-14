@@ -133,19 +133,32 @@ public final class EquipmentCurrencyCatalog {
     return DATA.targets().getOrDefault(base, Map.of());
   }
 
+  static boolean directlyReplaces(String currentId, String previousId) {
+    return previousId.equals(DATA.replacedEquipmentIds().get(currentId));
+  }
+
   public static ItemCatalog enrich(ItemCatalog catalog) {
     var ids = new LinkedHashSet<String>();
     targets(catalog.base().id()).values().forEach(ids::addAll);
     ids.removeAll(catalog.modifiers().keySet());
     if (ids.isEmpty()) return AugmentCraftingRules.enrich(catalog);
-    var previousIds = new LinkedHashSet<String>();
-    ids.forEach(id -> previousIds.add(DATA.replacedEquipmentIds().getOrDefault(id, id)));
     var displayIds = new HashSet<>(ids);
-    displayIds.addAll(previousIds);
+    var old = catalog.metadata();
+    var compatible = new ArrayList<>(catalog.compatibleSnapshotIds());
+    compatible.add(old.snapshotId());
+    var versionIds = ids;
+    var seenVersions = new HashSet<Set<String>>();
+    while (seenVersions.add(versionIds)) {
+      var previousIds = new LinkedHashSet<String>();
+      versionIds.forEach(id -> previousIds.add(DATA.replacedEquipmentIds().getOrDefault(id, id)));
+      if (previousIds.equals(versionIds)) break;
+      displayIds.addAll(previousIds);
+      compatible.add(equipmentSnapshot(old.snapshotId(), previousIds));
+      versionIds = previousIds;
+    }
     displayIds.removeAll(catalog.modifiers().keySet());
     var definitions = new ArrayList<>(catalog.modifiers().values());
     DATA.definitions().stream().filter(d -> displayIds.contains(d.id())).forEach(definitions::add);
-    var old = catalog.metadata();
     var metadata =
         new ItemCatalog.Metadata(
             equipmentSnapshot(old.snapshotId(), ids),
@@ -164,9 +177,6 @@ public final class EquipmentCurrencyCatalog {
                     .count(),
             old.prefixWeight(),
             old.suffixWeight());
-    var compatible = new ArrayList<>(catalog.compatibleSnapshotIds());
-    compatible.add(old.snapshotId());
-    if (!ids.equals(previousIds)) compatible.add(equipmentSnapshot(old.snapshotId(), previousIds));
     compatible.addAll(DATA.previousSnapshots().getOrDefault(catalog.base().id(), List.of()));
     return AugmentCraftingRules.enrich(
         new ItemCatalog(metadata, catalog.base(), definitions, compatible));
