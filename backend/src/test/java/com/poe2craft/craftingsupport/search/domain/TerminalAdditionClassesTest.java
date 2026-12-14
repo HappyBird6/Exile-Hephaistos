@@ -331,19 +331,21 @@ class TerminalAdditionClassesTest {
             1000)) {
       finish(graph);
       assertThat(graph.resourceLimited()).isTrue();
+      assertThat(graph.resources().blockers()).contains("STATES", "METHODS");
       try (var restored =
           AutomaticMethodGraph.restore(graph.checkpoint("paused"), "paused", policy, k, both())) {
         assertThat(restored.resourceLimited()).isTrue();
         assertThat(restored.methods()).isEqualTo(graph.methods());
-        graph.increaseLimits(64, 256, 50000, 1000);
-        restored.increaseLimits(64, 256, 50000, 1000);
+        // 넓은 접미 98개 굴림을 위한 상태 한도도 함께 늘려야 중단된 탐색을 끝낼 수 있다.
+        graph.increaseLimits(512, 2048, 50000, 1000);
+        restored.increaseLimits(512, 2048, 50000, 1000);
         try (var enlarged =
             AutomaticMethodGraph.restore(
                 restored.checkpoint("enlarged"), "enlarged", policy, k, both())) {
           finish(graph);
           finish(restored);
           finish(enlarged);
-          assertThat(enlarged.finished()).isTrue();
+          assertThat(enlarged.finished()).as(enlarged.resources().toString()).isTrue();
           assertThat(restored.methods()).isEqualTo(graph.methods());
           assertThat(enlarged.methods()).isEqualTo(graph.methods());
           assertThat(enlarged.nodes()).isEqualTo(graph.nodes());
