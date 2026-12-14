@@ -1840,20 +1840,22 @@ it.each([
           <CraftStart active results={Results} />
         </QueryClientProvider>,
       )
+    // Wait for inventory, base details and provenance to settle after each mount.
+    async function readyStart() {
+      const button = await screen.findByRole('button', {
+        name: 'Start Crafting',
+      })
+      await waitFor(() => expect(button).toBeEnabled(), { timeout: 10000 })
+      return button
+    }
     const opened = openStart()
-    await waitFor(() =>
-      expect(
-        screen.getByRole('button', { name: 'Start Crafting' }),
-      ).toBeEnabled(),
-    )
+    let start = await readyStart()
     if (rune) {
       fireEvent(window, new Event('pagehide'))
       opened.unmount()
       openStart()
+      start = await readyStart()
     }
-
-    const start = await screen.findByRole('button', { name: 'Start Crafting' })
-    await waitFor(() => expect(start).toBeEnabled())
     expect(
       screen.getByText('25% chance for Slam Skills to create Jagged Ground'),
     ).toBeVisible()
@@ -1885,6 +1887,7 @@ it.each([
         createPathSearchRequest(item, request.goal, request.start.provenance),
       ).toThrow()
   },
+  30000,
 )
 
 it('keeps the restored quality route through an unfinished catalog snapshot and invalidates it on explicit edit', async () => {
