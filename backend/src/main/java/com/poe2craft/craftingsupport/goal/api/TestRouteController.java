@@ -53,7 +53,8 @@ public final class TestRouteController {
             .anyMatch(JsonNode::isNull)) throw new MalformedPayload();
     var steps = input.steps().stream().map(GradeRouteRequest.GradeStep::step).toList();
     var finish = input.exaltFinishFrom();
-    if (finish != null && !GoalRequestReader.validExaltFinish(steps, finish)) throw new MalformedPayload();
+    if (finish != null && !GoalRequestReader.validExaltFinish(steps, finish))
+      throw new MalformedPayload();
     return routes.calculate(
         input.item(),
         input.goal(),

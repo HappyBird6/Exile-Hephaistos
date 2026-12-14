@@ -190,14 +190,14 @@ class WandEssenceTest {
 
   @Test
   void completeWeightedPoolNoSpecialSpawnAndNoImplicitLottery() {
-    assertThat(catalog.modifiers()).hasSize(187);
-    assertThat(catalog.modifiers().values().stream().filter(d -> d.weight() > 0)).hasSize(185);
-    assertThat(catalog.metadata().prefixCount()).isEqualTo(84);
-    assertThat(catalog.metadata().suffixCount()).isEqualTo(103);
-    assertThat(catalog.metadata().prefixWeight()).isEqualTo(41400);
-    assertThat(catalog.metadata().suffixWeight()).isEqualTo(73000);
+    assertThat(catalog.modifiers()).hasSize(244);
+    assertThat(catalog.modifiers().values().stream().filter(d -> d.weight() > 0)).hasSize(152);
+    assertThat(catalog.metadata().prefixCount()).isEqualTo(145);
+    assertThat(catalog.metadata().suffixCount()).isEqualTo(99);
+    assertThat(catalog.metadata().prefixWeight()).isEqualTo(41600);
+    assertThat(catalog.metadata().suffixWeight()).isEqualTo(66000);
     assertThat(catalog.base().hasImplicit()).isFalse();
-    assertThat(catalog.modifiers().values().stream().filter(d -> d.stats().size() > 1)).hasSize(10);
+    assertThat(catalog.modifiers().values().stream().filter(d -> d.stats().size() > 1)).hasSize(17);
     for (int i = 0; i < 60; i++) {
       var r =
           simulator.apply(
@@ -212,7 +212,7 @@ class WandEssenceTest {
       assertThat(new ItemStateValidator(catalog).validate(r.state())).isEmpty();
     }
     assertThat(simulator.actions(state(82, ItemState.Rarity.NORMAL), Set.of()))
-        .hasSize(67)
+        .hasSize(69)
         .extracting(WorkbenchSimulator.Availability::action)
         .containsOnlyOnce(
             WorkbenchCurrency.ARCANISTS_ETCHER,
@@ -248,10 +248,10 @@ class WandEssenceTest {
         .isEqualTo(
             "equipment-currency-v1-wand-workbench-essence-v1-homogenising-legacy-v1-legacy-five-v1-omen-composition-v2-fracture-whittling-v3-catalyst-max-v1-refined-sapphire-v1-quality-cap-preserve-v2-sanctification-unfractured-rounded-v3-user-selected-equipment-quality-maximum-v2-quality-infuser-once-plus-ten-v1-essence-full-side-v1-augment-weight-v1-resistance-magnitude-v1");
     assertThat(service.initial("bow", 82).modifiers())
-        .hasSize(163)
+        .hasSize(175)
         .containsKeys(
             "stocky-mitts:prefix:essence-abyssal-mark", "stocky-mitts:suffix:essence-abyssal-mark");
-    assertThat(service.initial("solar", 82).modifiers()).hasSize(219);
+    assertThat(service.initial("solar", 82).modifiers()).hasSize(241);
     assertThat(
             new WorkbenchSimulator(solar, new CraftingEngine(solar))
                 .apply(

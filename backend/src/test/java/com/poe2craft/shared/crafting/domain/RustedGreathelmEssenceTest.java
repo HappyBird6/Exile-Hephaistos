@@ -212,7 +212,7 @@ class RustedGreathelmEssenceTest {
               m -> assertThat(catalog.find(m.modifierId()).orElseThrow().weight()).isPositive());
       assertThat(new ItemStateValidator(catalog).validate(r.state())).isEmpty();
     }
-    assertThat(simulator.actions(state(82, ItemState.Rarity.NORMAL), Set.of())).hasSize(53);
+    assertThat(simulator.actions(state(82, ItemState.Rarity.NORMAL), Set.of())).hasSize(62);
     assertThat(
             simulator
                 .apply(
@@ -245,12 +245,12 @@ class RustedGreathelmEssenceTest {
     assertThat(service.initial("helmet", 82).ruleVersion())
         .isEqualTo(
             "equipment-currency-v1-helmet-workbench-perfect-essence-v1-homogenising-legacy-v1-legacy-five-v1-omen-composition-v2-fracture-whittling-v3-catalyst-max-v1-refined-sapphire-v1-quality-cap-preserve-v2-sanctification-unfractured-rounded-v3-user-selected-equipment-quality-maximum-v2-quality-infuser-once-plus-ten-v1-essence-full-side-v1-augment-weight-v1-resistance-magnitude-v1");
-    assertThat(service.initial("bow", 82).modifiers()).hasSize(163);
-    assertThat(service.initial("wand", 82).modifiers()).hasSize(206);
-    assertThat(service.initial("stocky", 82).modifiers()).hasSize(245);
+    assertThat(service.initial("bow", 82).modifiers()).hasSize(175);
+    assertThat(service.initial("wand", 82).modifiers()).hasSize(263);
+    assertThat(service.initial("stocky", 82).modifiers()).hasSize(255);
     assertThat(service.initial("helmet", 82).metadata().sourceUrl())
         .isEqualTo("https://poe2db.tw/us/Helmets_str");
-    assertThat(service.initial("solar", 82).modifiers()).hasSize(219);
+    assertThat(service.initial("solar", 82).modifiers()).hasSize(241);
     assertThat(
             new WorkbenchSimulator(solar, new CraftingEngine(solar))
                 .apply(

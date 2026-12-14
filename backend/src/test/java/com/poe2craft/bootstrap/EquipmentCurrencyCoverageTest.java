@@ -43,6 +43,7 @@ class EquipmentCurrencyCoverageTest {
   void everySourcedEquipmentOutcomeIsExecutableWithoutChangingOrdinaryWeights() {
     var service = service();
     int checked = 0;
+    int manual = 0;
     for (var catalog : service.reviewedCatalogs()) {
       var targets = EquipmentCurrencyCatalog.targets(catalog.base().id());
       if (targets.isEmpty()) continue;
@@ -83,6 +84,13 @@ class EquipmentCurrencyCoverageTest {
                   + new ItemStateValidator(catalog).validate(state),
               error);
         }
+        if (action == WorkbenchCurrency.CELESTIAL_ALLOY
+            && com.poe2craft.shared.item.CatalogReleaseAvailability.materialProbabilityPending(
+                state.baseItemId(), action.name())) {
+          assertThat(simulator.recipePlan(state, action, Set.of()).reason())
+              .contains("Manual use available");
+          manual++;
+        }
         assertThat(result.applied())
             .as(catalog.base().name() + " " + action + ": " + result.reason())
             .isTrue();
@@ -105,6 +113,7 @@ class EquipmentCurrencyCoverageTest {
         checked++;
       }
     }
+    assertThat(manual).isEqualTo(176);
     assertThat(checked).isGreaterThan(600);
   }
 

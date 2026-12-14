@@ -202,12 +202,12 @@ class IronRingEssenceTest {
 
   @Test
   void completeWeightedPoolNoSpecialSpawnAndNoImplicitLottery() {
-    assertThat(catalog.modifiers()).hasSize(205);
+    assertThat(catalog.modifiers()).hasSize(234);
     assertThat(catalog.modifiers().values().stream().filter(d -> d.weight() > 0)).hasSize(203);
-    assertThat(catalog.metadata().prefixCount()).isEqualTo(101);
-    assertThat(catalog.metadata().suffixCount()).isEqualTo(103);
+    assertThat(catalog.metadata().prefixCount()).isEqualTo(125);
+    assertThat(catalog.metadata().suffixCount()).isEqualTo(108);
     assertThat(catalog.metadata().prefixWeight()).isEqualTo(69500);
-    assertThat(catalog.metadata().suffixWeight()).isEqualTo(87105);
+    assertThat(catalog.metadata().suffixWeight()).isEqualTo(92100);
     assertThat(catalog.base().hasImplicit()).isTrue();
     assertThat(catalog.modifiers().values().stream().filter(d -> d.stats().size() > 1)).hasSize(40);
     for (int i = 0; i < 60; i++) {
@@ -223,7 +223,7 @@ class IronRingEssenceTest {
               m -> assertThat(catalog.find(m.modifierId()).orElseThrow().weight()).isPositive());
       assertThat(new ItemStateValidator(catalog).validate(r.state())).isEmpty();
     }
-    assertThat(simulator.actions(state(82, ItemState.Rarity.NORMAL), Set.of())).hasSize(52);
+    assertThat(simulator.actions(state(82, ItemState.Rarity.NORMAL), Set.of())).hasSize(61);
     assertThat(
             simulator
                 .apply(
@@ -257,12 +257,12 @@ class IronRingEssenceTest {
     assertThat(service.initial("ring", 82).ruleVersion())
         .isEqualTo(
             "equipment-currency-v1-ring-workbench-perfect-essence-v1-homogenising-legacy-v1-legacy-five-v1-omen-composition-v2-fracture-whittling-v3-catalyst-max-v1-refined-sapphire-v1-quality-cap-preserve-v2-sanctification-unfractured-rounded-v3-user-selected-equipment-quality-maximum-v2-quality-infuser-once-plus-ten-v1-essence-full-side-v1-augment-weight-v1-resistance-magnitude-v1");
-    assertThat(service.initial("bow", 82).modifiers()).hasSize(163);
-    assertThat(service.initial("wand", 82).modifiers()).hasSize(206);
-    assertThat(service.initial("stocky", 82).modifiers()).hasSize(245);
+    assertThat(service.initial("bow", 82).modifiers()).hasSize(175);
+    assertThat(service.initial("wand", 82).modifiers()).hasSize(263);
+    assertThat(service.initial("stocky", 82).modifiers()).hasSize(255);
     assertThat(service.initial("ring", 82).metadata().sourceUrl())
-        .isEqualTo("https://poe2db.tw/us/Rings");
-    assertThat(service.initial("solar", 82).modifiers()).hasSize(219);
+        .isEqualTo("https://poe2db.tw/us/Rings#ModifiersCalc");
+    assertThat(service.initial("solar", 82).modifiers()).hasSize(241);
     assertThat(
             new WorkbenchSimulator(solar, new CraftingEngine(solar))
                 .apply(
@@ -298,10 +298,21 @@ class IronRingEssenceTest {
         workbench.apply(breach.state(), WorkbenchCurrency.CATALYST_XOPH, Set.of(), new Random(2));
     assertThat(quality.applied()).isTrue();
     assertThat(quality.state().catalystQuality().amount()).isEqualTo(40);
+    // Breach replaced Hale with a fractured crafted modifier. No removable option remains.
     var removed =
         workbench.apply(quality.state(), WorkbenchCurrency.ANNULMENT, Set.of(), new Random(3));
-    assertThat(removed.state().explicits()).isEmpty();
-    assertThat(removed.qualityLimit().maximumQuality()).isEqualTo(20);
+    assertThat(removed.applied()).isFalse();
+    assertThat(removed.events()).isEmpty();
+    assertThat(removed.state()).isEqualTo(quality.state());
+    assertThat(removed.state().explicits())
+        .singleElement()
+        .satisfies(
+            mod -> {
+              assertThat(mod.modifierId()).isEqualTo(QualityLimitRules.BREACH_ID);
+              assertThat(mod.fractured()).isTrue();
+              assertThat(mod.crafted()).isTrue();
+            });
+    assertThat(removed.qualityLimit().maximumQuality()).isEqualTo(40);
     assertThat(removed.state().catalystQuality()).isEqualTo(quality.state().catalystQuality());
     assertThat(new ItemStateValidator(current).validate(removed.state())).isEmpty();
   }

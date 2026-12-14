@@ -36,8 +36,9 @@ import org.junit.jupiter.api.Test;
  *       실제 결과·보존 상태를 기대값과 비교한다.
  *   <li>{@code unavailableAndInvalidInputsCannotConsumeOrChangeAnItem()}: 이름에 명시한 시나리오의 실제 결과·보존
  *       상태를 기대값과 비교한다.
- *   <li>{@code bundledRollDomainsAreSingleStatsAndOnlyVerifiedEssenceResultsHaveZeroSpawnWeight()}:
- *       이름에 명시한 시나리오의 실제 결과·보존 상태를 기대값과 비교한다.
+ *   <li>{@code
+ *       bundledRollDomainsAreSingleStatsAndOnlySpecialOrRetiredResultsHaveZeroSpawnWeight()}: 이름에
+ *       명시한 시나리오의 실제 결과·보존 상태를 기대값과 비교한다.
  * </ul>
  */
 class WorkbenchSimulatorTest {
@@ -186,7 +187,8 @@ class WorkbenchSimulatorTest {
         .containsExactly("REMOVE", "ADD");
     assertThat(result.assumptions())
         .extracting(WorkbenchSimulator.Assumption::id)
-        .containsExactly("uniform-removal-v1", "uniform-integer-roll-v1");
+        .containsExactly(
+            "uniform-removal-v1", "verified-1.0-ordinary-weights", "uniform-integer-roll-v1");
     assertThat(result.assumptions().getLast().n()).isEqualTo(range.max() - range.min() + 1);
   }
 
@@ -203,12 +205,13 @@ class WorkbenchSimulatorTest {
   }
 
   @Test
-  void bundledRollDomainsAreSingleStatsAndOnlyVerifiedEssenceResultsHaveZeroSpawnWeight() {
+  void bundledRollDomainsAreSingleStatsAndOnlySpecialOrRetiredResultsHaveZeroSpawnWeight() {
     assertThat(catalog.modifiers().values())
         .allSatisfy(
             d -> {
               assertThat(d.stats()).hasSize(1);
-              if (WorkbenchCurrency.PERFECT_ESSENCE_INFINITE
+              if (d.tags().contains("retired_1_0")
+                  || WorkbenchCurrency.PERFECT_ESSENCE_INFINITE
                       .replacementEssenceModifiers()
                       .contains(d.id())
                   || WorkbenchCurrency.PERFECT_ESSENCE_ENHANCEMENT

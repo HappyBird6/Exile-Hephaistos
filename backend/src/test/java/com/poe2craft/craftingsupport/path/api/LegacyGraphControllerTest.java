@@ -101,7 +101,7 @@ class LegacyGraphControllerTest {
                     mapper.writeValueAsBytes(Map.of("state", root, "action", "TRANSMUTATION"))))
         .andExpect(status().isOk())
         .andExpect(jsonPath("$.available").value(true))
-        .andExpect(jsonPath("$.outcomes.length()").value(209));
+        .andExpect(jsonPath("$.outcomes.length()").value(212));
     mvc.perform(
             post("/api/v1/crafting/transitions")
                 .header("X-Crafting-Ruleset", RulesetBoundary.identity())

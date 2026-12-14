@@ -193,9 +193,9 @@ class RustedCuirassEssenceTest {
 
   @Test
   void completeWeightedPoolNoSpecialSpawnAndNoImplicitLottery() {
-    assertThat(catalog.modifiers()).hasSize(147);
+    assertThat(catalog.modifiers()).hasSize(155);
     assertThat(catalog.modifiers().values().stream().filter(d -> d.weight() > 0)).hasSize(144);
-    assertThat(catalog.metadata().prefixCount()).isEqualTo(61);
+    assertThat(catalog.metadata().prefixCount()).isEqualTo(69);
     assertThat(catalog.metadata().suffixCount()).isEqualTo(86);
     assertThat(catalog.metadata().prefixWeight()).isEqualTo(54000);
     assertThat(catalog.metadata().suffixWeight()).isEqualTo(70500);
@@ -215,7 +215,7 @@ class RustedCuirassEssenceTest {
       assertThat(new ItemStateValidator(catalog).validate(r.state())).isEmpty();
     }
     assertThat(simulator.actions(state(82, ItemState.Rarity.NORMAL), Set.of()))
-        .hasSize(56)
+        .hasSize(65)
         .filteredOn(entry -> entry.action() == WorkbenchCurrency.ESSENCE_HYSTERIA)
         .singleElement()
         .satisfies(entry -> assertThat(entry.available()).isFalse());
@@ -250,7 +250,7 @@ class RustedCuirassEssenceTest {
     assertThat(service.initial("body", 82).ruleVersion())
         .isEqualTo(
             "equipment-currency-v1-body-workbench-perfect-essence-v1-homogenising-legacy-v1-legacy-five-v1-omen-composition-v2-fracture-whittling-v3-catalyst-max-v1-refined-sapphire-v1-quality-cap-preserve-v2-sanctification-unfractured-rounded-v3-user-selected-equipment-quality-maximum-v2-quality-infuser-once-plus-ten-v1-essence-full-side-v1-augment-weight-v1-resistance-magnitude-v1");
-    for (var prior : Map.of("bow", 161, "wand", 204).entrySet()) {
+    for (var prior : Map.of("bow", 173, "wand", 261).entrySet()) {
       var modifiers = service.initial(prior.getKey(), 82).modifiers();
       assertThat(modifiers).hasSize(prior.getValue() + 2);
       assertThat(modifiers.values())
@@ -260,10 +260,10 @@ class RustedCuirassEssenceTest {
               tuple(ModifierDefinition.AffixType.PREFIX, 0),
               tuple(ModifierDefinition.AffixType.SUFFIX, 0));
     }
-    assertThat(service.initial("stocky", 82).modifiers()).hasSize(245);
+    assertThat(service.initial("stocky", 82).modifiers()).hasSize(255);
     assertThat(service.initial("body", 82).metadata().sourceUrl())
-        .isEqualTo("https://poe2db.tw/us/Body_Armours_str");
-    assertThat(service.initial("solar", 82).modifiers()).hasSize(219);
+        .isEqualTo("https://poe2db.tw/us/Body_Armours_str#ModifiersCalc");
+    assertThat(service.initial("solar", 82).modifiers()).hasSize(241);
     assertThat(
             new WorkbenchSimulator(solar, new CraftingEngine(solar))
                 .apply(

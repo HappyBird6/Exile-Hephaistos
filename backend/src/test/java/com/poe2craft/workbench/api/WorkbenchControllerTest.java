@@ -357,6 +357,10 @@ class WorkbenchControllerTest {
 
   /** 미확인 증강물과 실제 접미 예약 슬롯이 있는 희귀 목걸이의 브라우저 작업대 상태를 구성한다. */
   private AbyssCraftingState unresolvedSanctificationInput(boolean pendingOffer) {
+    return unresolvedSanctificationInput(pendingOffer, "amulet:prefix:rotund");
+  }
+
+  private AbyssCraftingState unresolvedSanctificationInput(boolean pendingOffer, String lifeId) {
     var root = SolarAmulet.initial(catalog);
     var clean =
         new ItemState(
@@ -366,7 +370,7 @@ class WorkbenchControllerTest {
                 ItemState.Rarity.RARE,
                 root.implicits(),
                 List.of(
-                    new ModifierInstance("amulet:prefix:rotund", Map.of("base_maximum_life", 85L)),
+                    new ModifierInstance(lifeId, Map.of("base_maximum_life", 85L)),
                     new ModifierInstance(
                         "amulet:suffix:of-the-brute", Map.of("additional_strength", 6L), true)),
                 Set.of(),
@@ -445,18 +449,18 @@ class WorkbenchControllerTest {
                 Map.of(
                     "text",
                     """
-                Item Class: Wands
-                Rarity: Rare
-                Imported Wand
-                Dueling Wand
-                --------
-                Item Level: 82
-                Quality: +0%
-                --------
-                Sockets: S
-                --------
-                Grants Skill: Spellslinger
-                """)));
+                    Item Class: Wands
+                    Rarity: Rare
+                    Imported Wand
+                    Dueling Wand
+                    --------
+                    Item Level: 82
+                    Quality: +0%
+                    --------
+                    Sockets: S
+                    --------
+                    Grants Skill: Spellslinger
+                    """)));
     assertThat(mapping.required("mapped").asBoolean()).isTrue();
     var state = (ObjectNode) mapping.required("state");
     var request = Map.of("state", state, "slotIndex", 0, "augmentId", "Lesser_Storm_Rune");
@@ -486,21 +490,21 @@ class WorkbenchControllerTest {
                 Map.of(
                     "text",
                     """
-                Item Class: Wands
-                Rarity: Rare
-                Crafting Preview
-                Dueling Wand
-                --------
-                Item Level: 84
-                Quality: +0%
-                --------
-                Sockets: S
-                --------
-                Gain 12% of Damage as Extra Lightning Damage (rune)
-                --------
-                Grants Skill: Spellslinger
-                --------
-                """)));
+                    Item Class: Wands
+                    Rarity: Rare
+                    Crafting Preview
+                    Dueling Wand
+                    --------
+                    Item Level: 84
+                    Quality: +0%
+                    --------
+                    Sockets: S
+                    --------
+                    Gain 12% of Damage as Extra Lightning Damage (rune)
+                    --------
+                    Grants Skill: Spellslinger
+                    --------
+                    """)));
     assertThat(mapping.required("mapped").asBoolean()).isTrue();
     var state = mapping.required("state");
     assertThat(state.required("itemLevel").asInt()).isEqualTo(84);
@@ -595,7 +599,10 @@ class WorkbenchControllerTest {
     }
     String updated =
         wand.replace("Item Level: 82", "Item Level: 84")
-            + "--------\n{ Rune Modifier }\n+15 to Strength\nGain 12% of Damage as Extra Fire Damage\n";
+            + "--------\n"
+            + "{ Rune Modifier }\n"
+            + "+15 to Strength\n"
+            + "Gain 12% of Damage as Extra Fire Damage\n";
     var result = successBody(workbenchPost("edit-text", Map.of("text", updated, "state", state)));
     assertThat(result.required("issues").isEmpty()).isTrue();
     assertThat(result.at("/state/itemLevel").asInt()).isEqualTo(84);
@@ -881,7 +888,7 @@ class WorkbenchControllerTest {
   /** 미확인 증강물과 미공개 슬롯이 있는 같은 아이템에서 신성화의 가용성·적용·품질 표시·복원을 확인한다. */
   @Test
   void sanctificationAvailabilityMatchesAbyssExecutionWithUnresolvedAugments() throws Exception {
-    var state = unresolvedSanctificationInput(false);
+    var state = unresolvedSanctificationInput(false, "ordinary:1.0:amulets:IncreasedLife6");
     String sanctify = WorkbenchOmen.SANCTIFICATION.id();
     String dormant = WorkbenchOmen.WHITTLING.id();
     JsonNode input = mapper.readTree(mapper.writeValueAsBytes(state));
@@ -937,29 +944,31 @@ class WorkbenchControllerTest {
       assertThat(effects.required("policy").asText()).isEqualTo(QualitySanctification.POLICY);
       assertThat(effects.required("implicits")).isEmpty();
       assertThat(effects.required("explicits").propertyStream().map(Map.Entry::getKey))
-          .containsExactly("amulet:prefix:rotund");
+          .containsExactly("ordinary:1.0:amulets:IncreasedLife6");
       var percent =
-          effects.requiredAt("/explicits/amulet:prefix:rotund/base_maximum_life").intValue();
+          effects
+              .requiredAt("/explicits/ordinary:1.0:amulets:IncreasedLife6/base_maximum_life")
+              .intValue();
       assertThat(percent).isBetween(78, 122);
       assertThat(successBody(workbenchPost("abyss/validate", Map.of("state", after))))
           .isEqualTo(after);
       var stored = mapper.treeToValue(after, AbyssCraftingState.class).storedItem();
       assertThat(successBody(workbenchPost("abyss/import", Map.of("state", stored))))
           .isEqualTo(after);
-      // 신성화 후 반올림한 뒤 기폭제 +30%를 반영한다. 저장된 생명력 85는 보존한다.
-      long rounded = (85 * percent + 50) / 100;
-      long expected = (rounded * 130 + 50) / 100;
+      // 신성화 후 절삭한 뒤 기폭제 +30%를 적용하고 소수점 이하를 버린다. 저장된 생명력 85는 보존한다.
+      long rounded = 85 * percent / 100;
+      long expected = rounded * 130 / 100;
       workbenchPost("quality-display", Map.of("state", stored))
           .andExpect(status().isOk())
           .andExpect(
               jsonPath(
                   "$.modifiers[?(@.modifierId =="
-                      + " 'amulet:prefix:rotund')].originalValues.base_maximum_life",
+                      + " 'ordinary:1.0:amulets:IncreasedLife6')].originalValues.base_maximum_life",
                   org.hamcrest.Matchers.contains(85)))
           .andExpect(
               jsonPath(
                   "$.modifiers[?(@.modifierId =="
-                      + " 'amulet:prefix:rotund')].displayedValues.base_maximum_life",
+                      + " 'ordinary:1.0:amulets:IncreasedLife6')].displayedValues.base_maximum_life",
                   org.hamcrest.Matchers.contains((int) expected)));
       workbenchPost(
               "abyss/currency", Map.of("state", input, "action", "CHAOS", "activeOmens", omens))
@@ -1440,7 +1449,7 @@ class WorkbenchControllerTest {
         .andExpect(jsonPath("$.state.catalystQuality.type").value("FLESH"))
         .andExpect(jsonPath("$.state.explicits[0].values.base_maximum_life").value(29))
         .andExpect(jsonPath("$.state.explicits[0].fractured").value(true))
-        .andExpect(jsonPath("$.modifiers[1].displayedValues.base_maximum_life").value(35));
+        .andExpect(jsonPath("$.modifiers[1].displayedValues.base_maximum_life").value(34));
     mvc.perform(
             post("/api/v1/crafting/workbench/apply")
                 .header("X-Crafting-Ruleset", RulesetBoundary.identity())
@@ -1522,7 +1531,7 @@ class WorkbenchControllerTest {
         .andExpect(status().isOk())
         .andExpect(jsonPath("$.version").value("equipment-crafting-registry-v2"))
         .andExpect(jsonPath("$.inventoryComplete").value(false))
-        .andExpect(jsonPath("$.entries.length()").value(220))
+        .andExpect(jsonPath("$.entries.length()").value(224))
         .andExpect(jsonPath("$.assumptionLedger.length()").value(4));
   }
 
@@ -1597,7 +1606,7 @@ class WorkbenchControllerTest {
                             "activeOmens",
                             java.util.List.of()))))
         .andExpect(status().isOk())
-        .andExpect(jsonPath("$.length()").value(82));
+        .andExpect(jsonPath("$.length()").value(89));
   }
 
   @org.junit.jupiter.params.ParameterizedTest

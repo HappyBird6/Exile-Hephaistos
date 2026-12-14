@@ -120,7 +120,8 @@ class SpecialModifierCatalogTest {
         assertThat(row.get("ModGenerationTypeID").asInt()).isEqualTo(2);
         var matcher =
             java.util.regex.Pattern.compile(
-                    "<li>(.*?) <span class=\"badge bg-primary\">(\\d+) <span class=\"ndash\">[^<]*</span> (\\d+)</span>")
+                    "<li>(.*?) <span class=\"badge bg-primary\">(\\d+) <span"
+                        + " class=\"ndash\">[^<]*</span> (\\d+)</span>")
                 .matcher(proof.get("detailHtml").asText());
         assertThat(matcher.find()).isTrue();
         assertThat(d.stats())
@@ -143,8 +144,8 @@ class SpecialModifierCatalogTest {
             List.of(),
             root.conditions());
     var pool = new ModifierPoolResolver(catalog).resolve(rare);
-    assertThat(pool.candidates()).hasSize(209).allMatch(d -> d.weight() > 0);
-    assertThat(pool.totalWeight()).isEqualTo(170350);
+    assertThat(pool.candidates()).hasSize(212).allMatch(d -> d.weight() > 0);
+    assertThat(pool.totalWeight()).isEqualTo(174500);
     assertThat(catalog.compatibleSnapshotIds())
         .containsExactly(
             "poe2db-amulets-base-2026-09-29-a4f439852790",
