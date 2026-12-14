@@ -32719,26 +32719,26 @@
     },
     "effects": {
       "Two Hand Maces": {
-        "en": "+5% to Critical Hit Chance, Maim on Critical Hit",
-        "ko": "치명타 확률 +5%, 치명타 명중 시 힘줄 절단 유발",
-        "zh-CN": "暴击几率 +5%, 暴击造成瘫痪",
-        "zh-TW": "+5%暴擊率, 暴擊時癱瘓",
-        "ja": "クリティカルヒット率 +5%, クリティカルヒット時に重傷を付与する",
-        "es": "+5% a la probabilidad de impacto crítico, Lisias al infligir un impacto crítico"
+        "en": "+3% to Critical Hit Chance, Maim on Critical Hit",
+        "ko": "치명타 확률 +3%, 치명타 명중 시 힘줄 절단 유발",
+        "zh-CN": "暴击几率 +3%, 暴击造成瘫痪",
+        "zh-TW": "+3%暴擊率, 暴擊時癱瘓",
+        "ja": "クリティカルヒット率 +3%, クリティカルヒット時に重傷を付与する",
+        "es": "+3% a la probabilidad de impacto crítico, Lisias al infligir un impacto crítico"
       }
     },
     "sources": {
       "Two Hand Maces": {
-        "en": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.us.html",
-        "ko": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.kr.html",
-        "zh-CN": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.cn.html",
-        "zh-TW": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.tw.html",
-        "ja": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.jp.html",
-        "es": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.sp.html"
+        "en": "https://poe2db.tw/us/Legacy_of_Hoghunt",
+        "ko": "https://poe2db.tw/us/Legacy_of_Hoghunt",
+        "zh-CN": "https://poe2db.tw/us/Legacy_of_Hoghunt",
+        "zh-TW": "https://poe2db.tw/us/Legacy_of_Hoghunt",
+        "ja": "https://poe2db.tw/us/Legacy_of_Hoghunt",
+        "es": "https://poe2db.tw/us/Legacy_of_Hoghunt"
       }
     },
     "image": "/assets/augments/Legacy_of_Hoghunt.webp",
-    "selectionEnabled": false,
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": [
@@ -34149,26 +34149,26 @@
     },
     "effects": {
       "Body Armours": {
-        "en": "25% of Damage taken from Hits bypasses Energy Shield if Energy Shield is below half",
-        "ko": "에너지 보호막이 절반 미만일 때 명중으로 받는 피해의 25%가 에너지 보호막에 막히지 않음",
-        "zh-CN": "能量护盾低于一半时，受到击中的伤害的 25% 会穿透能量护盾",
-        "zh-TW": "若能量護盾低於一半，承受擊中傷害的25%會穿透能量護盾",
-        "ja": "エナジーシールドが半分以下であればヒットから受けたダメージの25%がエナジーシールドをバイパスする",
-        "es": "El 25% del daño recibido de los impactos atraviesa el escudo de energía si el escudo de energía está por debajo de la mitad"
+        "en": "20% of Damage taken from Hits bypasses Energy Shield if Energy Shield is below half",
+        "ko": "에너지 보호막이 절반 미만일 때 명중으로 받는 피해의 20%가 에너지 보호막에 막히지 않음",
+        "zh-CN": "能量护盾低于一半时，受到击中的伤害的 20% 会穿透能量护盾",
+        "zh-TW": "若能量護盾低於一半，承受擊中傷害的20%會穿透能量護盾",
+        "ja": "エナジーシールドが半分以下であればヒットから受けたダメージの20%がエナジーシールドをバイパスする",
+        "es": "El 20% del daño recibido de los impactos atraviesa el escudo de energía si el escudo de energía está por debajo de la mitad"
       }
     },
     "sources": {
       "Body Armours": {
-        "en": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.us.html",
-        "ko": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.kr.html",
-        "zh-CN": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.cn.html",
-        "zh-TW": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.tw.html",
-        "ja": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.jp.html",
-        "es": "docs/evidence/0.5.5/augment-expansion-20261105/Augment.sp.html"
+        "en": "https://poe2db.tw/us/Legacy_of_The_Unleashed",
+        "ko": "https://poe2db.tw/us/Legacy_of_The_Unleashed",
+        "zh-CN": "https://poe2db.tw/us/Legacy_of_The_Unleashed",
+        "zh-TW": "https://poe2db.tw/us/Legacy_of_The_Unleashed",
+        "ja": "https://poe2db.tw/us/Legacy_of_The_Unleashed",
+        "es": "https://poe2db.tw/us/Legacy_of_The_Unleashed"
       }
     },
     "image": "/assets/augments/Legacy_of_The_Unleashed.webp",
-    "selectionEnabled": false,
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": [
@@ -41174,26 +41174,26 @@
     },
     "effects": {
       "Wands": {
-        "en": "75% increased effect of Socketed Runes",
-        "ko": "장착된 룬의 효과 75% 증가",
-        "zh-CN": "镶嵌的符文效果提高 75%",
-        "zh-TW": "增加75%鑲嵌的符文效果",
-        "ja": "ソケットされているルーンの効果が75%増加する",
-        "es": "Efecto de las runas engarzadas aumentado un 75%"
+        "en": "65% increased effect of Socketed Runes",
+        "ko": "장착된 룬의 효과 65% 증가",
+        "zh-CN": "镶嵌的符文效果提高 65%",
+        "zh-TW": "增加65%鑲嵌的符文效果",
+        "ja": "ソケットされているルーンの効果が65%増加する",
+        "es": "Efecto de las runas engarzadas aumentado un 65%"
       }
     },
     "sources": {
       "Wands": {
         "en": "https://poe2db.tw/us/Legacy_of_Runeseekers_Call",
-        "ko": "https://poe2db.tw/kr/Legacy_of_Runeseekers_Call",
-        "zh-CN": "https://poe2db.tw/cn/Legacy_of_Runeseekers_Call",
-        "zh-TW": "https://poe2db.tw/tw/Legacy_of_Runeseekers_Call",
-        "ja": "https://poe2db.tw/jp/Legacy_of_Runeseekers_Call",
-        "es": "https://poe2db.tw/sp/Legacy_of_Runeseekers_Call"
+        "ko": "https://poe2db.tw/us/Legacy_of_Runeseekers_Call",
+        "zh-CN": "https://poe2db.tw/us/Legacy_of_Runeseekers_Call",
+        "zh-TW": "https://poe2db.tw/us/Legacy_of_Runeseekers_Call",
+        "ja": "https://poe2db.tw/us/Legacy_of_Runeseekers_Call",
+        "es": "https://poe2db.tw/us/Legacy_of_Runeseekers_Call"
       }
     },
     "image": "/assets/augments/Legacy_of_Runeseekers_Call.webp",
-    "selectionEnabled": false,
+    "selectionEnabled": true,
     "kind": "Rune",
     "properties": {
       "en": [

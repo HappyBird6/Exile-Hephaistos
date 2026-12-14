@@ -711,13 +711,16 @@ export function gameDataOutputs(versionDirectory) {
     },
   )
   const augmentTemplates = raw('i18n/augments/effect-templates.json')
+  const priorRunes = release ? Object.fromEntries(
+    [...new Set([...Object.keys(release.runeNumbers), ...Object.keys(release.runeEffectText)])]
+      .map(id => [id, structuredClone(augmentTemplates[id])])) : {}
   const augmentEffectReplacements = release
     ? releaseAugmentText(release, augments, augmentTemplates)
     : new Map()
   const socketTerms = new Map()
   if (release) {
     const previous = applySocketReview(release, augments, augmentTemplates)
-    browser('priorAugmentTemplates.json', previous)
+    browser('priorAugmentTemplates.json', { ...previous, ...priorRunes })
     for (const item of augments) {
       const review = release.socketReview[item.id]
       if (!review?.verified) continue
@@ -755,6 +758,18 @@ export function gameDataOutputs(versionDirectory) {
   const ruleText = raw('i18n/augments/rule-descriptions.en.json')
   augmentRules.modifiers = refs(modifierRefs)
   if (release) {
+    for (const [id, evidence] of Object.entries(release.socketReview)) {
+      if (!evidence.verified || !evidence.socketBound) continue
+      const item = augments.find(row => row.id === id)
+      assert.deepEqual(item.limit, { count: 1, group: evidence.limitGroup }, id)
+      assert(!augmentRules.socketBound.includes(id), id)
+      augmentRules.socketBound.push(id)
+      if (evidence.runeEffectPercent !== undefined) {
+        const effect = augmentRules.effects[id]
+        assert.deepEqual(evidence.changes.Wands, [effect.runeEffectPercent, evidence.runeEffectPercent])
+        effect.runeEffectPercent = evidence.runeEffectPercent
+      }
+    }
     // The inherited pool values are eligibility markers. Store published weights
     // separately so that a marker can never enter a sampling denominator.
     const verified = {}

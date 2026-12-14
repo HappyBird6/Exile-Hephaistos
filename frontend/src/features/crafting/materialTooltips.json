@@ -4633,7 +4633,7 @@
   "Legacy_of_Hoghunt": {
     "name": "Legacy of Hoghunt",
     "lines": [
-      "Two Hand Maces: +5% to Critical Hit Chance, Maim on Critical Hit"
+      "Two Hand Maces: +3% to Critical Hit Chance, Maim on Critical Hit"
     ],
     "sourceUrl": "https://poe2db.tw/us/Legacy_of_Hoghunt"
   },
@@ -4787,7 +4787,7 @@
   "Legacy_of_The_Unleashed": {
     "name": "Legacy of The Unleashed",
     "lines": [
-      "Body Armours: 25% of Damage taken from Hits bypasses Energy Shield if Energy Shield is below half"
+      "Body Armours: 20% of Damage taken from Hits bypasses Energy Shield if Energy Shield is below half"
     ],
     "sourceUrl": "https://poe2db.tw/us/Legacy_of_The_Unleashed"
   },
@@ -5311,7 +5311,7 @@
   "Legacy_of_Runeseekers_Call": {
     "name": "Legacy of Runeseeker's Call",
     "lines": [
-      "Wands: 75% increased effect of Socketed Runes"
+      "Wands: 65% increased effect of Socketed Runes"
     ],
     "sourceUrl": "https://poe2db.tw/us/Legacy_of_Runeseekers_Call"
   },

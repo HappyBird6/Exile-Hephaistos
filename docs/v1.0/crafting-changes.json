@@ -159,10 +159,7 @@
   },
   "pendingRuneIds": [
     "Legacy_of_Bristleboar",
-    "Legacy_of_The_Unleashed",
     "Legacy_of_Wanderlust",
-    "Legacy_of_Hoghunt",
-    "Legacy_of_Runeseekers_Call",
     "Legacy_of_The_Smiling_Knight",
     "Legacy_of_Edyrns_Tusks",
     "Legacy_of_The_Blood_Thorn",
@@ -1449,7 +1446,16 @@
     "Legacy_of_The_Unleashed": {
       "metadataId": "Metadata/Items/SoulCores/RuneOlrothsLegacyTheUnleashed",
       "url": "https://poe2db.tw/us/Legacy_of_The_Unleashed",
-      "sha256": "5257b6b92f1ebd530819900e45324ba51c103bf0a503e0107f8b21220a1bb16c"
+      "sha256": "5257b6b92f1ebd530819900e45324ba51c103bf0a503e0107f8b21220a1bb16c",
+      "verified": true,
+      "socketBound": true,
+      "limitGroup": "Aldur's Legacy",
+      "changes": {
+        "Body Armours": [
+          25,
+          20
+        ]
+      }
     },
     "Legacy_of_Wanderlust": {
       "metadataId": "Metadata/Items/SoulCores/RuneOlrothsLegacyWanderlust",
@@ -1459,12 +1465,31 @@
     "Legacy_of_Hoghunt": {
       "metadataId": "Metadata/Items/SoulCores/RuneOlrothsLegacyHoghunt",
       "url": "https://poe2db.tw/us/Legacy_of_Hoghunt",
-      "sha256": "b418431aef35733aed7ffdb2aa62a1ee3a2dbca5ea1560df8abe733ae4a48734"
+      "sha256": "b418431aef35733aed7ffdb2aa62a1ee3a2dbca5ea1560df8abe733ae4a48734",
+      "verified": true,
+      "socketBound": true,
+      "limitGroup": "Aldur's Legacy",
+      "changes": {
+        "Two Hand Maces": [
+          5,
+          3
+        ]
+      }
     },
     "Legacy_of_Runeseekers_Call": {
       "metadataId": "Metadata/Items/SoulCores/RuneOlrothsLegacyRuneseekersCall",
       "url": "https://poe2db.tw/us/Legacy_of_Runeseekers_Call",
-      "sha256": "27f1844b792bc85e5d8fb096ce3c1376a20aab2630fd20366d08b59c96485b48"
+      "sha256": "27f1844b792bc85e5d8fb096ce3c1376a20aab2630fd20366d08b59c96485b48",
+      "verified": true,
+      "socketBound": true,
+      "limitGroup": "Aldur's Legacy",
+      "changes": {
+        "Wands": [
+          75,
+          65
+        ]
+      },
+      "runeEffectPercent": 65
     },
     "Legacy_of_The_Smiling_Knight": {
       "metadataId": "Metadata/Items/SoulCores/RuneOlrothsLegacyTheSmilingKnight",

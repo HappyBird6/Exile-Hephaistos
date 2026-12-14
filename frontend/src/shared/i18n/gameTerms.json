@@ -6771,7 +6771,7 @@
     "Legacy_of_Hoghunt": {
       "name": "Legacy of Hoghunt",
       "lines": [
-        "Two Hand Maces: +5% to Critical Hit Chance, Maim on Critical Hit"
+        "Two Hand Maces: +3% to Critical Hit Chance, Maim on Critical Hit"
       ],
       "sourceUrl": "https://poe2db.tw/us/Legacy_of_Hoghunt",
       "itemKey": "Legacy_of_Hoghunt"
@@ -6933,7 +6933,7 @@
     "Legacy_of_The_Unleashed": {
       "name": "Legacy of The Unleashed",
       "lines": [
-        "Body Armours: 25% of Damage taken from Hits bypasses Energy Shield if Energy Shield is below half"
+        "Body Armours: 20% of Damage taken from Hits bypasses Energy Shield if Energy Shield is below half"
       ],
       "sourceUrl": "https://poe2db.tw/us/Legacy_of_The_Unleashed",
       "itemKey": "Legacy_of_The_Unleashed"
@@ -7495,7 +7495,9 @@
     },
     "Legacy_of_Runeseekers_Call": {
       "name": "Legacy of Runeseeker's Call",
-      "lines": ["Wands: 75% increased effect of Socketed Runes"],
+      "lines": [
+        "Wands: 65% increased effect of Socketed Runes"
+      ],
       "sourceUrl": "https://poe2db.tw/us/Legacy_of_Runeseekers_Call",
       "itemKey": "Legacy_of_Runeseekers_Call"
     },
@@ -17605,7 +17607,10 @@
     },
     "Legacy_of_Hoghunt": {
       "name": "돼지사냥의 유산",
-      "lines": ["양손 철퇴: 치명타 확률 +5%, 치명타 명중 시 힘줄 절단 유발"],
+      "lines": [
+        "양손 철퇴: 치명타 확률 +5%, 치명타 명중 시 힘줄 절단 유발",
+        "Two Hand Maces: 치명타 확률 +3%, 치명타 명중 시 힘줄 절단 유발"
+      ],
       "sourceUrl": "https://poe2db.tw/kr/Legacy_of_Hoghunt",
       "itemKey": "Legacy_of_Hoghunt"
     },
@@ -17750,7 +17755,8 @@
     "Legacy_of_The_Unleashed": {
       "name": "해방된 자의 유산",
       "lines": [
-        "갑옷: 에너지 보호막이 절반 미만일 때 명중으로 받는 피해의 25%가 에너지 보호막에 막히지 않음"
+        "갑옷: 에너지 보호막이 절반 미만일 때 명중으로 받는 피해의 25%가 에너지 보호막에 막히지 않음",
+        "Body Armours: 에너지 보호막이 절반 미만일 때 명중으로 받는 피해의 20%가 에너지 보호막에 막히지 않음"
       ],
       "sourceUrl": "https://poe2db.tw/kr/Legacy_of_The_Unleashed",
       "itemKey": "Legacy_of_The_Unleashed"
@@ -18280,7 +18286,10 @@
     },
     "Legacy_of_Runeseekers_Call": {
       "name": "룬 탐구자의 소명의 유산",
-      "lines": ["마법봉: 장착된 룬의 효과 75% 증가"],
+      "lines": [
+        "마법봉: 장착된 룬의 효과 75% 증가",
+        "Wands: 장착된 룬의 효과 65% 증가"
+      ],
       "sourceUrl": "https://poe2db.tw/kr/Legacy_of_Runeseekers_Call",
       "itemKey": "Legacy_of_Runeseekers_Call"
     },
@@ -28262,7 +28271,10 @@
     },
     "Legacy_of_Hoghunt": {
       "name": "猎猪大棒之遗产",
-      "lines": ["双手锤: 暴击几率 +5%, 暴击造成瘫痪"],
+      "lines": [
+        "双手锤: 暴击几率 +5%, 暴击造成瘫痪",
+        "Two Hand Maces: 暴击几率 +3%, 暴击造成瘫痪"
+      ],
       "sourceUrl": "https://poe2db.tw/cn/Legacy_of_Hoghunt",
       "itemKey": "Legacy_of_Hoghunt"
     },
@@ -28403,7 +28415,8 @@
     "Legacy_of_The_Unleashed": {
       "name": "破禁者之遗产",
       "lines": [
-        "护甲: 能量护盾低于一半时，受到击中的伤害的 25% 会穿透能量护盾"
+        "护甲: 能量护盾低于一半时，受到击中的伤害的 25% 会穿透能量护盾",
+        "Body Armours: 能量护盾低于一半时，受到击中的伤害的 20% 会穿透能量护盾"
       ],
       "sourceUrl": "https://poe2db.tw/cn/Legacy_of_The_Unleashed",
       "itemKey": "Legacy_of_The_Unleashed"
@@ -28904,7 +28917,10 @@
     },
     "Legacy_of_Runeseekers_Call": {
       "name": "符文猎手的呼唤之遗产",
-      "lines": ["法杖: 镶嵌的符文效果提高 75%"],
+      "lines": [
+        "法杖: 镶嵌的符文效果提高 75%",
+        "Wands: 镶嵌的符文效果提高 65%"
+      ],
       "sourceUrl": "https://poe2db.tw/cn/Legacy_of_Runeseekers_Call",
       "itemKey": "Legacy_of_Runeseekers_Call"
     },
@@ -38869,7 +38885,10 @@
     },
     "Legacy_of_Hoghunt": {
       "name": "傳承．獵豬",
-      "lines": ["雙手錘: +5%暴擊率, 暴擊時癱瘓"],
+      "lines": [
+        "雙手錘: +5%暴擊率, 暴擊時癱瘓",
+        "Two Hand Maces: +3%暴擊率, 暴擊時癱瘓"
+      ],
       "sourceUrl": "https://poe2db.tw/tw/Legacy_of_Hoghunt",
       "itemKey": "Legacy_of_Hoghunt"
     },
@@ -39007,7 +39026,10 @@
     },
     "Legacy_of_The_Unleashed": {
       "name": "傳承．束縛",
-      "lines": ["胸甲: 若能量護盾低於一半，承受擊中傷害的25%會穿透能量護盾"],
+      "lines": [
+        "胸甲: 若能量護盾低於一半，承受擊中傷害的25%會穿透能量護盾",
+        "Body Armours: 若能量護盾低於一半，承受擊中傷害的20%會穿透能量護盾"
+      ],
       "sourceUrl": "https://poe2db.tw/tw/Legacy_of_The_Unleashed",
       "itemKey": "Legacy_of_The_Unleashed"
     },
@@ -39506,7 +39528,10 @@
     },
     "Legacy_of_Runeseekers_Call": {
       "name": "傳承．符文探求者之喚",
-      "lines": ["法杖: 增加75%鑲嵌的符文效果"],
+      "lines": [
+        "法杖: 增加75%鑲嵌的符文效果",
+        "Wands: 增加65%鑲嵌的符文效果"
+      ],
       "sourceUrl": "https://poe2db.tw/tw/Legacy_of_Runeseekers_Call",
       "itemKey": "Legacy_of_Runeseekers_Call"
     },
@@ -49635,7 +49660,8 @@
     "Legacy_of_Hoghunt": {
       "name": "豚狩りの遺産",
       "lines": [
-        "両手メイス: クリティカルヒット率 +5%, クリティカルヒット時に重傷を付与する"
+        "両手メイス: クリティカルヒット率 +5%, クリティカルヒット時に重傷を付与する",
+        "Two Hand Maces: クリティカルヒット率 +3%, クリティカルヒット時に重傷を付与する"
       ],
       "sourceUrl": "https://poe2db.tw/jp/Legacy_of_Hoghunt",
       "itemKey": "Legacy_of_Hoghunt"
@@ -49795,7 +49821,8 @@
     "Legacy_of_The_Unleashed": {
       "name": "解き放たれし者の遺産",
       "lines": [
-        "鎧: エナジーシールドが半分以下であればヒットから受けたダメージの25%がエナジーシールドをバイパスする"
+        "鎧: エナジーシールドが半分以下であればヒットから受けたダメージの25%がエナジーシールドをバイパスする",
+        "Body Armours: エナジーシールドが半分以下であればヒットから受けたダメージの20%がエナジーシールドをバイパスする"
       ],
       "sourceUrl": "https://poe2db.tw/jp/Legacy_of_The_Unleashed",
       "itemKey": "Legacy_of_The_Unleashed"
@@ -50341,7 +50368,10 @@
     },
     "Legacy_of_Runeseekers_Call": {
       "name": "ルーンシーカーの呼び声の遺産",
-      "lines": ["ワンド: ソケットされているルーンの効果が75%増加する"],
+      "lines": [
+        "ワンド: ソケットされているルーンの効果が75%増加する",
+        "Wands: ソケットされているルーンの効果が65%増加する"
+      ],
       "sourceUrl": "https://poe2db.tw/jp/Legacy_of_Runeseekers_Call",
       "itemKey": "Legacy_of_Runeseekers_Call"
     },
@@ -60450,7 +60480,8 @@
     "Legacy_of_Hoghunt": {
       "name": "Legado de La caza del puerco",
       "lines": [
-        "Mazas a dos manos: +5% a la probabilidad de impacto crítico, Lisias al infligir un impacto crítico"
+        "Mazas a dos manos: +5% a la probabilidad de impacto crítico, Lisias al infligir un impacto crítico",
+        "Two Hand Maces: +3% a la probabilidad de impacto crítico, Lisias al infligir un impacto crítico"
       ],
       "sourceUrl": "https://poe2db.tw/sp/Legacy_of_Hoghunt",
       "itemKey": "Legacy_of_Hoghunt"
@@ -60616,7 +60647,8 @@
     "Legacy_of_The_Unleashed": {
       "name": "Legado de El desatado",
       "lines": [
-        "Armaduras corporales: El 25% del daño recibido de los impactos atraviesa el escudo de energía si el escudo de energía está por debajo de la mitad"
+        "Armaduras corporales: El 25% del daño recibido de los impactos atraviesa el escudo de energía si el escudo de energía está por debajo de la mitad",
+        "Body Armours: El 20% del daño recibido de los impactos atraviesa el escudo de energía si el escudo de energía está por debajo de la mitad"
       ],
       "sourceUrl": "https://poe2db.tw/sp/Legacy_of_The_Unleashed",
       "itemKey": "Legacy_of_The_Unleashed"
@@ -61190,7 +61222,10 @@
     },
     "Legacy_of_Runeseekers_Call": {
       "name": "Legado de Llamada del buscador de runas",
-      "lines": ["Varitas: Efecto de las runas engarzadas aumentado un 75%"],
+      "lines": [
+        "Varitas: Efecto de las runas engarzadas aumentado un 75%",
+        "Wands: Efecto de las runas engarzadas aumentado un 65%"
+      ],
       "sourceUrl": "https://poe2db.tw/sp/Legacy_of_Runeseekers_Call",
       "itemKey": "Legacy_of_Runeseekers_Call"
     },
@@ -70845,7 +70880,8 @@
     "Legacy_of_Hoghunt": {
       "name": "Наследие Кабаньего промысла",
       "lines": [
-        "Двуручные булавы: +5% к шансу критического удара, Накладывает увечье при критическом ударе"
+        "Двуручные булавы: +5% к шансу критического удара, Накладывает увечье при критическом ударе",
+        "Two Hand Maces: +3% к шансу критического удара, Накладывает увечье при критическом ударе"
       ],
       "itemKey": "Legacy_of_Hoghunt",
       "sourceUrl": "https://poe2db.tw/ru/Legacy_of_Hoghunt"
@@ -71011,7 +71047,8 @@
     "Legacy_of_The_Unleashed": {
       "name": "Наследие Высвобожденного",
       "lines": [
-        "Нательные доспехи: 25% получаемого урона от ударов обходит энергетический щит, если его осталось меньше половины"
+        "Нательные доспехи: 25% получаемого урона от ударов обходит энергетический щит, если его осталось меньше половины",
+        "Body Armours: 20% получаемого урона от ударов обходит энергетический щит, если его осталось меньше половины"
       ],
       "itemKey": "Legacy_of_The_Unleashed",
       "sourceUrl": "https://poe2db.tw/ru/Legacy_of_The_Unleashed"
@@ -71581,7 +71618,10 @@
     },
     "Legacy_of_Runeseekers_Call": {
       "name": "Наследие Клича искателя рун",
-      "lines": ["Жезлы: 75% усиление эффекта размещенных рун"],
+      "lines": [
+        "Жезлы: 75% усиление эффекта размещенных рун",
+        "Wands: 65% усиление эффекта размещенных рун"
+      ],
       "sourceUrl": "https://poe2db.tw/ru/Legacy_of_Runeseekers_Call",
       "itemKey": "Legacy_of_Runeseekers_Call"
     },
@@ -81174,7 +81214,8 @@
     "Legacy_of_Hoghunt": {
       "name": "มรดกแห่ง Hoghunt",
       "lines": [
-        "กระบองสองมือ: โอกาสปะทะคริติคอล +5%, สร้างสถานะ ขาหัก เมื่อปะทะคริติคอล"
+        "กระบองสองมือ: โอกาสปะทะคริติคอล +5%, สร้างสถานะ ขาหัก เมื่อปะทะคริติคอล",
+        "Two Hand Maces: โอกาสปะทะคริติคอล +3%, สร้างสถานะ ขาหัก เมื่อปะทะคริติคอล"
       ],
       "itemKey": "Legacy_of_Hoghunt",
       "sourceUrl": "https://poe2db.tw/th/Legacy_of_Hoghunt"
@@ -81338,7 +81379,8 @@
     "Legacy_of_The_Unleashed": {
       "name": "มรดกแห่ง The Unleashed",
       "lines": [
-        "เสื้อเกราะ: ความเสียหาย ปะทะ ที่ได้รับ 25% ทะลุ โล่พลังงาน หากโล่พลังงานต่ำกว่าครึ่ง"
+        "เสื้อเกราะ: ความเสียหาย ปะทะ ที่ได้รับ 25% ทะลุ โล่พลังงาน หากโล่พลังงานต่ำกว่าครึ่ง",
+        "Body Armours: ความเสียหาย ปะทะ ที่ได้รับ 20% ทะลุ โล่พลังงาน หากโล่พลังงานต่ำกว่าครึ่ง"
       ],
       "itemKey": "Legacy_of_The_Unleashed",
       "sourceUrl": "https://poe2db.tw/th/Legacy_of_The_Unleashed"
@@ -81906,7 +81948,10 @@
     },
     "Legacy_of_Runeseekers_Call": {
       "name": "มรดกแห่ง Runeseeker's Call",
-      "lines": ["ไม้กายสิทธิ์: เพิ่มผลของ อักขระที่ใส่ 75%"],
+      "lines": [
+        "ไม้กายสิทธิ์: เพิ่มผลของ อักขระที่ใส่ 75%",
+        "Wands: เพิ่มผลของ อักขระที่ใส่ 65%"
+      ],
       "sourceUrl": "https://poe2db.tw/th/Legacy_of_Runeseekers_Call",
       "itemKey": "Legacy_of_Runeseekers_Call"
     },

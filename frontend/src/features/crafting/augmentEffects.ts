@@ -92,10 +92,18 @@ function socketEffectPercent(
   )
 }
 
-function runeEffectPercent(augmentId: string, genericPercent: number): number {
-  return Math.trunc(
-    ((augmentRule(augmentId).runeEffectPercent ?? 0) * genericPercent) / 100,
-  )
+function runeEffectPercent(
+  augmentId: string,
+  genericPercent: number,
+  historical = false,
+): number {
+  const current = augmentRule(augmentId).runeEffectPercent
+  if (!current) return 0
+  const prior = historical
+    ? (priorTemplates as typeof source)[augmentId]?.ordinary[0]?.locales.en?.[0]
+        ?.values[0]
+    : undefined
+  return Math.trunc((Number(prior ?? current) * genericPercent) / 100)
 }
 
 export function installedAugmentEffects(
@@ -126,7 +134,9 @@ export function installedAugmentEffects(
                 !runeEffectPending(a.augmentId, itemClass),
             )
             .reduce(
-              (sum, a) => sum + runeEffectPercent(a.augmentId, genericPercent),
+              (sum, a) =>
+                sum +
+                runeEffectPercent(a.augmentId, genericPercent, historical),
               0,
             )
         : 0

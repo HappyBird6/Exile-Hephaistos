@@ -57,21 +57,29 @@ it('renders the Lifesprig Overgrowth effect consistently across the wand and mat
   expect(tooltips[id].lines).toEqual([`Wands: ${english}`])
 })
 
-it('omits an unconfirmed Rune provider and preserves observed socket effects', () => {
+it('keeps historical Rune amplification separate from the current socket-bound effect', () => {
   const state = item('Wands', [
     'Legacy_of_Runeseekers_Call',
     'Perfect_Desert_Rune',
   ])
   expect(installedAugmentEffects(state, 'en').map((e) => e.english)).toEqual([
-    'Gain 18% of Damage as Extra Fire Damage',
+    '65% increased effect of Socketed Runes',
+    'Gain 29% of Damage as Extra Fire Damage',
+  ])
+  expect(canInstallAugment(state, 'Perfect_Desert_Rune', 0)).toBe(false)
+  expect(
+    installedAugmentEffects(state, 'en', false, {}, true).map((e) => e.english),
+  ).toEqual([
+    '75% increased effect of Socketed Runes',
+    'Gain 21% of Damage as Extra Fire Damage',
   ])
   const observed = {
     ...state,
     observations: {
       socketCount: null,
-      augmentEffects: ['Gain 21% of Damage as Extra Fire Damage'],
+      augmentEffects: ['Gain 29% of Damage as Extra Fire Damage'],
       grantedSkills: [],
-      augmentEffectScale: 1.75,
+      augmentEffectScale: 1.65,
     },
   }
   expect(observedAugmentEffects(observed)).toEqual(
@@ -79,7 +87,7 @@ it('omits an unconfirmed Rune provider and preserves observed socket effects', (
   )
   expect(
     observedAugmentEffects({ ...observed, installedAugments: [] }),
-  ).toEqual(['Gain 12% of Damage as Extra Fire Damage'])
+  ).toEqual(['Gain 17% of Damage as Extra Fire Damage'])
   const precise = {
     ...observed,
     installedAugments: [],
@@ -88,7 +96,7 @@ it('omits an unconfirmed Rune provider and preserves observed socket effects', (
       augmentEffects: ['21 / 20 / -20'],
     },
   }
-  expect(observedAugmentEffects(precise)).toEqual(['12 / 11 / -11'])
+  expect(observedAugmentEffects(precise)).toEqual(['12 / 12 / -12'])
 })
 it('withholds unconfirmed Fox effects and applies the confirmed Rabbit Bonded effect', () => {
   const state = item('Body Armours', ['Fox_Idol'])

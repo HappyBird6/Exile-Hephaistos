@@ -1,4 +1,448 @@
 {
+  "Legacy_of_The_Unleashed": {
+    "ordinary": [
+      {
+        "classes": [
+          "Body Armours"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% of Damage taken from Hits bypasses Energy Shield if Energy Shield is below half",
+              "values": [
+                "25"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "에너지 보호막이 절반 미만일 때 명중으로 받는 피해의 {v0}%가 에너지 보호막에 막히지 않음",
+              "values": [
+                "25"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "能量护盾低于一半时，受到击中的伤害的 {v0}% 会穿透能量护盾",
+              "values": [
+                "25"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "若能量護盾低於一半，承受擊中傷害的{v0}%會穿透能量護盾",
+              "values": [
+                "25"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "エナジーシールドが半分以下であればヒットから受けたダメージの{v0}%がエナジーシールドをバイパスする",
+              "values": [
+                "25"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "El {v0}% del daño recibido de los impactos atraviesa el escudo de energía si el escudo de energía está por debajo de la mitad",
+              "values": [
+                "25"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% получаемого урона от ударов обходит энергетический щит, если его осталось меньше половины",
+              "values": [
+                "25"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "ความเสียหาย ปะทะ ที่ได้รับ {v0}% ทะลุ โล่พลังงาน หากโล่พลังงานต่ำกว่าครึ่ง",
+              "values": [
+                "25"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "bonded": [
+      {
+        "classes": [
+          "Body Armours"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% increased Armour while Shapeshifted",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "형태 변환 상태일 때 방어도 {v0}% 증가",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "变形时护甲提高 {v0}%",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "變形時增加{v0}%護甲",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "シェープシフト状態の間アーマーが{v0}%増加する",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Armadura aumentada un {v0}% mientras estés transformado",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% увеличение брони будучи превращенным",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เพิ่มค่าเกราะ {v0}% ขณะกลายร่าง",
+              "values": [
+                "20"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "Legacy_of_Hoghunt": {
+    "ordinary": [
+      {
+        "classes": [
+          "Two Hand Maces"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% to Critical Hit Chance, Maim on Critical Hit",
+              "values": [
+                "+5"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "치명타 확률 {v0}%, 치명타 명중 시 힘줄 절단 유발",
+              "values": [
+                "+5"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "暴击几率 {v0}%, 暴击造成瘫痪",
+              "values": [
+                "+5"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}%暴擊率, 暴擊時癱瘓",
+              "values": [
+                "+5"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "クリティカルヒット率 {v0}%, クリティカルヒット時に重傷を付与する",
+              "values": [
+                "+5"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0}% a la probabilidad de impacto crítico, Lisias al infligir un impacto crítico",
+              "values": [
+                "+5"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% к шансу критического удара, Накладывает увечье при критическом ударе",
+              "values": [
+                "+5"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "โอกาสปะทะคริติคอล {v0}%, สร้างสถานะ ขาหัก เมื่อปะทะคริติคอล",
+              "values": [
+                "+5"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "bonded": [
+      {
+        "classes": [
+          "Two Hand Maces"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% increased Attack Damage against Maimed Enemies",
+              "values": [
+                "25"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "힘줄 절단된 적에 대한 공격 피해 {v0}% 증가",
+              "values": [
+                "25"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "对抗瘫痪的敌人时，攻击伤害提高 {v0}%",
+              "values": [
+                "25"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "對癱瘓的敵人增加{v0}%攻擊傷害",
+              "values": [
+                "25"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "重傷状態の敵に対するアタックダメージが{v0}%増加する",
+              "values": [
+                "25"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Daño de ataques aumentado un {v0}% contra los enemigos lisiados",
+              "values": [
+                "25"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% увеличение урона от атак по изувеченным врагам",
+              "values": [
+                "25"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เพิ่มความเสียหาย โจมตี {v0}% ต่อศัตรูที่ติดสถานะ ขาหัก",
+              "values": [
+                "25"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "Legacy_of_Runeseekers_Call": {
+    "ordinary": [
+      {
+        "classes": [
+          "Wands"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% increased effect of Socketed Runes",
+              "values": [
+                "75"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "장착된 룬의 효과 {v0}% 증가",
+              "values": [
+                "75"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "镶嵌的符文效果提高 {v0}%",
+              "values": [
+                "75"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "增加{v0}%鑲嵌的符文效果",
+              "values": [
+                "75"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "ソケットされているルーンの効果が{v0}%増加する",
+              "values": [
+                "75"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Efecto de las runas engarzadas aumentado un {v0}%",
+              "values": [
+                "75"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% усиление эффекта размещенных рун",
+              "values": [
+                "75"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เพิ่มผลของ อักขระที่ใส่ {v0}%",
+              "values": [
+                "75"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "bonded": [
+      {
+        "classes": [
+          "Wands"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0} to maximum Mana",
+              "values": [
+                "+100"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "마나 최대치 {v0}",
+              "values": [
+                "+100"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 魔力上限",
+              "values": [
+                "+100"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}最大魔力",
+              "values": [
+                "+100"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大マナ {v0}",
+              "values": [
+                "+100"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} al maná máximo",
+              "values": [
+                "+100"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0} к максимуму маны",
+              "values": [
+                "+100"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "มานาสูงสุด {v0}",
+              "values": [
+                "+100"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
   "Warding_Rune_of_Equinox": {
     "ordinary": [
       {
@@ -5544,5 +5988,4977 @@
       }
     ],
     "bonded": []
+  },
+  "Lesser_Desert_Rune": {
+    "ordinary": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "Adds {v0} to {v1} Fire Damage",
+              "values": [
+                "4",
+                "6"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "화염 피해 {v0}~{v1} 추가",
+              "values": [
+                "4",
+                "6"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "附加 {v0} - {v1} 火焰伤害",
+              "values": [
+                "4",
+                "6"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "附加{v0}至{v1}火焰傷害",
+              "values": [
+                "4",
+                "6"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "{v0}から{v1}の火ダメージを追加する",
+              "values": [
+                "4",
+                "6"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Agrega de {v0} a {v1} de daño de fuego",
+              "values": [
+                "4",
+                "6"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "Добавляет от {v0} до {v1} урона от огня",
+              "values": [
+                "4",
+                "6"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เสริมความเสียหาย ไฟ {v0} ถึง {v1}",
+              "values": [
+                "4",
+                "6"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "Gain {v0}% of Damage as Extra Fire Damage",
+              "values": [
+                "6"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "피해의 {v0}%를 추가 화염 피해로 획득",
+              "values": [
+                "6"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "获得相当于伤害 {v0}% 的额外火焰伤害",
+              "values": [
+                "6"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "獲得等同於傷害{v0}%的額外火焰傷害",
+              "values": [
+                "6"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "ダメージの{v0}%を追加火ダメージとして獲得する",
+              "values": [
+                "6"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Ganas el {v0}% del daño como daño de fuego extra",
+              "values": [
+                "6"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "Наносит {v0}% урона в виде дополнительного урона от огня",
+              "values": [
+                "6"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "นำความเสียหาย {v0}% ไปเสริมเป็น ไฟ",
+              "values": [
+                "6"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% to Fire Resistance",
+              "values": [
+                "+10"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "화염 저항 {v0}%",
+              "values": [
+                "+10"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "火焰抗性 {v0}%",
+              "values": [
+                "+10"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}%火焰抗性",
+              "values": [
+                "+10"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "火耐性 {v0}%",
+              "values": [
+                "+10"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0}% a la resistencia al fuego",
+              "values": [
+                "+10"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% к сопротивлению огню",
+              "values": [
+                "+10"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "ค่าต้านทาน ไฟ {v0}%",
+              "values": [
+                "+10"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "bonded": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans",
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% increased Ignite Magnitude",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "점화 강도 {v0}% 증가",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "点燃强度提高 {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "增加{v0}%點燃幅度",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "発火の強度が{v0}%増加する",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Magnitud de la quemadura aumentada un {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% увеличение силы поджога",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เพิ่มจำนวนค่าของสถานะ ลุกไหม้ {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0} to maximum Life, {v1} to maximum Mana",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "생명력 최대치 {v0}, 마나 최대치 {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 生命上限, {v1} 魔力上限",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}最大生命, {v1}最大魔力",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大ライフ {v0}, 最大マナ {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} a la vida máxima, {v1} al maná máximo",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0} к максимуму здоровья, {v1} к максимуму маны",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "พลังชีวิตสูงสุด {v0}, มานาสูงสุด {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "Desert_Rune": {
+    "ordinary": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "Adds {v0} to {v1} Fire Damage",
+              "values": [
+                "7",
+                "11"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "화염 피해 {v0}~{v1} 추가",
+              "values": [
+                "7",
+                "11"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "附加 {v0} - {v1} 火焰伤害",
+              "values": [
+                "7",
+                "11"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "附加{v0}至{v1}火焰傷害",
+              "values": [
+                "7",
+                "11"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "{v0}から{v1}の火ダメージを追加する",
+              "values": [
+                "7",
+                "11"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Agrega de {v0} a {v1} de daño de fuego",
+              "values": [
+                "7",
+                "11"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "Добавляет от {v0} до {v1} урона от огня",
+              "values": [
+                "7",
+                "11"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เสริมความเสียหาย ไฟ {v0} ถึง {v1}",
+              "values": [
+                "7",
+                "11"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "Gain {v0}% of Damage as Extra Fire Damage",
+              "values": [
+                "8"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "피해의 {v0}%를 추가 화염 피해로 획득",
+              "values": [
+                "8"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "获得相当于伤害 {v0}% 的额外火焰伤害",
+              "values": [
+                "8"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "獲得等同於傷害{v0}%的額外火焰傷害",
+              "values": [
+                "8"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "ダメージの{v0}%を追加火ダメージとして獲得する",
+              "values": [
+                "8"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Ganas el {v0}% del daño como daño de fuego extra",
+              "values": [
+                "8"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "Наносит {v0}% урона в виде дополнительного урона от огня",
+              "values": [
+                "8"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "นำความเสียหาย {v0}% ไปเสริมเป็น ไฟ",
+              "values": [
+                "8"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% to Fire Resistance",
+              "values": [
+                "+14"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "화염 저항 {v0}%",
+              "values": [
+                "+14"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "火焰抗性 {v0}%",
+              "values": [
+                "+14"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}%火焰抗性",
+              "values": [
+                "+14"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "火耐性 {v0}%",
+              "values": [
+                "+14"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0}% a la resistencia al fuego",
+              "values": [
+                "+14"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% к сопротивлению огню",
+              "values": [
+                "+14"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "ค่าต้านทาน ไฟ {v0}%",
+              "values": [
+                "+14"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "bonded": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans",
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% increased Ignite Magnitude",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "점화 강도 {v0}% 증가",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "点燃强度提高 {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "增加{v0}%點燃幅度",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "発火の強度が{v0}%増加する",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Magnitud de la quemadura aumentada un {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% увеличение силы поджога",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เพิ่มจำนวนค่าของสถานะ ลุกไหม้ {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0} to maximum Life, {v1} to maximum Mana",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "생명력 최대치 {v0}, 마나 최대치 {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 生命上限, {v1} 魔力上限",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}最大生命, {v1}最大魔力",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大ライフ {v0}, 最大マナ {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} a la vida máxima, {v1} al maná máximo",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0} к максимуму здоровья, {v1} к максимуму маны",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "พลังชีวิตสูงสุด {v0}, มานาสูงสุด {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "Greater_Desert_Rune": {
+    "ordinary": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "Adds {v0} to {v1} Fire Damage",
+              "values": [
+                "13",
+                "16"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "화염 피해 {v0}~{v1} 추가",
+              "values": [
+                "13",
+                "16"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "附加 {v0} - {v1} 火焰伤害",
+              "values": [
+                "13",
+                "16"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "附加{v0}至{v1}火焰傷害",
+              "values": [
+                "13",
+                "16"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "{v0}から{v1}の火ダメージを追加する",
+              "values": [
+                "13",
+                "16"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Agrega de {v0} a {v1} de daño de fuego",
+              "values": [
+                "13",
+                "16"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "Добавляет от {v0} до {v1} урона от огня",
+              "values": [
+                "13",
+                "16"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เสริมความเสียหาย ไฟ {v0} ถึง {v1}",
+              "values": [
+                "13",
+                "16"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "Gain {v0}% of Damage as Extra Fire Damage",
+              "values": [
+                "10"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "피해의 {v0}%를 추가 화염 피해로 획득",
+              "values": [
+                "10"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "获得相当于伤害 {v0}% 的额外火焰伤害",
+              "values": [
+                "10"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "獲得等同於傷害{v0}%的額外火焰傷害",
+              "values": [
+                "10"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "ダメージの{v0}%を追加火ダメージとして獲得する",
+              "values": [
+                "10"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Ganas el {v0}% del daño como daño de fuego extra",
+              "values": [
+                "10"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "Наносит {v0}% урона в виде дополнительного урона от огня",
+              "values": [
+                "10"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "นำความเสียหาย {v0}% ไปเสริมเป็น ไฟ",
+              "values": [
+                "10"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% to Fire Resistance",
+              "values": [
+                "+18"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "화염 저항 {v0}%",
+              "values": [
+                "+18"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "火焰抗性 {v0}%",
+              "values": [
+                "+18"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}%火焰抗性",
+              "values": [
+                "+18"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "火耐性 {v0}%",
+              "values": [
+                "+18"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0}% a la resistencia al fuego",
+              "values": [
+                "+18"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% к сопротивлению огню",
+              "values": [
+                "+18"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "ค่าต้านทาน ไฟ {v0}%",
+              "values": [
+                "+18"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "bonded": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans",
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% increased Ignite Magnitude",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "점화 강도 {v0}% 증가",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "点燃强度提高 {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "增加{v0}%點燃幅度",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "発火の強度が{v0}%増加する",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Magnitud de la quemadura aumentada un {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% увеличение силы поджога",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เพิ่มจำนวนค่าของสถานะ ลุกไหม้ {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0} to maximum Life, {v1} to maximum Mana",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "생명력 최대치 {v0}, 마나 최대치 {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 生命上限, {v1} 魔力上限",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}最大生命, {v1}最大魔力",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大ライフ {v0}, 最大マナ {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} a la vida máxima, {v1} al maná máximo",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0} к максимуму здоровья, {v1} к максимуму маны",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "พลังชีวิตสูงสุด {v0}, มานาสูงสุด {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "Perfect_Desert_Rune": {
+    "ordinary": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "Adds {v0} to {v1} Fire Damage",
+              "values": [
+                "17",
+                "20"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "화염 피해 {v0}~{v1} 추가",
+              "values": [
+                "17",
+                "20"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "附加 {v0} - {v1} 火焰伤害",
+              "values": [
+                "17",
+                "20"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "附加{v0}至{v1}火焰傷害",
+              "values": [
+                "17",
+                "20"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "{v0}から{v1}の火ダメージを追加する",
+              "values": [
+                "17",
+                "20"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Agrega de {v0} a {v1} de daño de fuego",
+              "values": [
+                "17",
+                "20"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "Добавляет от {v0} до {v1} урона от огня",
+              "values": [
+                "17",
+                "20"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เสริมความเสียหาย ไฟ {v0} ถึง {v1}",
+              "values": [
+                "17",
+                "20"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "Gain {v0}% of Damage as Extra Fire Damage",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "피해의 {v0}%를 추가 화염 피해로 획득",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "获得相当于伤害 {v0}% 的额外火焰伤害",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "獲得等同於傷害{v0}%的額外火焰傷害",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "ダメージの{v0}%を追加火ダメージとして獲得する",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Ganas el {v0}% del daño como daño de fuego extra",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "Наносит {v0}% урона в виде дополнительного урона от огня",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "นำความเสียหาย {v0}% ไปเสริมเป็น ไฟ",
+              "values": [
+                "12"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% to Fire Resistance",
+              "values": [
+                "+22"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "화염 저항 {v0}%",
+              "values": [
+                "+22"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "火焰抗性 {v0}%",
+              "values": [
+                "+22"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}%火焰抗性",
+              "values": [
+                "+22"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "火耐性 {v0}%",
+              "values": [
+                "+22"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0}% a la resistencia al fuego",
+              "values": [
+                "+22"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% к сопротивлению огню",
+              "values": [
+                "+22"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "ค่าต้านทาน ไฟ {v0}%",
+              "values": [
+                "+22"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "bonded": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans",
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% increased Ignite Magnitude",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "점화 강도 {v0}% 증가",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "点燃强度提高 {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "增加{v0}%點燃幅度",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "発火の強度が{v0}%増加する",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Magnitud de la quemadura aumentada un {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% увеличение силы поджога",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เพิ่มจำนวนค่าของสถานะ ลุกไหม้ {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0} to maximum Life, {v1} to maximum Mana",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "생명력 최대치 {v0}, 마나 최대치 {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 生命上限, {v1} 魔力上限",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}最大生命, {v1}最大魔力",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大ライフ {v0}, 最大マナ {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} a la vida máxima, {v1} al maná máximo",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0} к максимуму здоровья, {v1} к максимуму маны",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "พลังชีวิตสูงสุด {v0}, มานาสูงสุด {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "Lesser_Glacial_Rune": {
+    "ordinary": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "Adds {v0} to {v1} Cold Damage",
+              "values": [
+                "3",
+                "5"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "냉기 피해 {v0}~{v1} 추가",
+              "values": [
+                "3",
+                "5"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "附加 {v0} - {v1} 冰霜伤害",
+              "values": [
+                "3",
+                "5"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "附加{v0}至{v1}冰冷傷害",
+              "values": [
+                "3",
+                "5"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "{v0}から{v1}の冷気ダメージを追加する",
+              "values": [
+                "3",
+                "5"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Agrega de {v0} a {v1} de daño de hielo",
+              "values": [
+                "3",
+                "5"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "Добавляет от {v0} до {v1} урона от холода",
+              "values": [
+                "3",
+                "5"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เสริมความเสียหาย น้ำแข็ง {v0} ถึง {v1}",
+              "values": [
+                "3",
+                "5"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "Gain {v0}% of Damage as Extra Cold Damage",
+              "values": [
+                "6"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "피해의 {v0}%를 추가 냉기 피해로 획득",
+              "values": [
+                "6"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "获得相当于伤害 {v0}% 的额外冰霜伤害",
+              "values": [
+                "6"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "獲得等同於傷害{v0}%的額外冰冷傷害",
+              "values": [
+                "6"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "ダメージの{v0}%を追加冷気ダメージとして獲得する",
+              "values": [
+                "6"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Ganas el {v0}% del daño como daño de hielo extra",
+              "values": [
+                "6"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "Наносит {v0}% урона в виде дополнительного урона от холода",
+              "values": [
+                "6"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "นำความเสียหาย {v0}% ไปเสริมเป็น น้ำแข็ง",
+              "values": [
+                "6"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% to Cold Resistance",
+              "values": [
+                "+10"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "냉기 저항 {v0}%",
+              "values": [
+                "+10"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "冰霜抗性 {v0}%",
+              "values": [
+                "+10"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}%冰冷抗性",
+              "values": [
+                "+10"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "冷気耐性 {v0}%",
+              "values": [
+                "+10"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0}% a la resistencia al hielo",
+              "values": [
+                "+10"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% к сопротивлению холоду",
+              "values": [
+                "+10"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "ค่าต้านทาน น้ำแข็ง {v0}%",
+              "values": [
+                "+10"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "bonded": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans",
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% increased Freeze Buildup",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "동결 축적 {v0}% 증가",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "冻结积蓄值提高 {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "增加{v0}%冰凍累積",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "凍結蓄積が{v0}%増加する",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Acumulación de congelamiento aumentada un {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% повышение скорости накопления шкалы заморозки",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เพิ่มการสะสมค่าแช่แข็ง {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0} to maximum Life, {v1} to maximum Mana",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "생명력 최대치 {v0}, 마나 최대치 {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 生命上限, {v1} 魔力上限",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}最大生命, {v1}最大魔力",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大ライフ {v0}, 最大マナ {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} a la vida máxima, {v1} al maná máximo",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0} к максимуму здоровья, {v1} к максимуму маны",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "พลังชีวิตสูงสุด {v0}, มานาสูงสุด {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "Glacial_Rune": {
+    "ordinary": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "Adds {v0} to {v1} Cold Damage",
+              "values": [
+                "6",
+                "10"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "냉기 피해 {v0}~{v1} 추가",
+              "values": [
+                "6",
+                "10"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "附加 {v0} - {v1} 冰霜伤害",
+              "values": [
+                "6",
+                "10"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "附加{v0}至{v1}冰冷傷害",
+              "values": [
+                "6",
+                "10"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "{v0}から{v1}の冷気ダメージを追加する",
+              "values": [
+                "6",
+                "10"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Agrega de {v0} a {v1} de daño de hielo",
+              "values": [
+                "6",
+                "10"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "Добавляет от {v0} до {v1} урона от холода",
+              "values": [
+                "6",
+                "10"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เสริมความเสียหาย น้ำแข็ง {v0} ถึง {v1}",
+              "values": [
+                "6",
+                "10"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "Gain {v0}% of Damage as Extra Cold Damage",
+              "values": [
+                "8"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "피해의 {v0}%를 추가 냉기 피해로 획득",
+              "values": [
+                "8"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "获得相当于伤害 {v0}% 的额外冰霜伤害",
+              "values": [
+                "8"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "獲得等同於傷害{v0}%的額外冰冷傷害",
+              "values": [
+                "8"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "ダメージの{v0}%を追加冷気ダメージとして獲得する",
+              "values": [
+                "8"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Ganas el {v0}% del daño como daño de hielo extra",
+              "values": [
+                "8"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "Наносит {v0}% урона в виде дополнительного урона от холода",
+              "values": [
+                "8"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "นำความเสียหาย {v0}% ไปเสริมเป็น น้ำแข็ง",
+              "values": [
+                "8"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% to Cold Resistance",
+              "values": [
+                "+14"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "냉기 저항 {v0}%",
+              "values": [
+                "+14"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "冰霜抗性 {v0}%",
+              "values": [
+                "+14"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}%冰冷抗性",
+              "values": [
+                "+14"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "冷気耐性 {v0}%",
+              "values": [
+                "+14"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0}% a la resistencia al hielo",
+              "values": [
+                "+14"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% к сопротивлению холоду",
+              "values": [
+                "+14"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "ค่าต้านทาน น้ำแข็ง {v0}%",
+              "values": [
+                "+14"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "bonded": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans",
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% increased Freeze Buildup",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "동결 축적 {v0}% 증가",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "冻结积蓄值提高 {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "增加{v0}%冰凍累積",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "凍結蓄積が{v0}%増加する",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Acumulación de congelamiento aumentada un {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% повышение скорости накопления шкалы заморозки",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เพิ่มการสะสมค่าแช่แข็ง {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0} to maximum Life, {v1} to maximum Mana",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "생명력 최대치 {v0}, 마나 최대치 {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 生命上限, {v1} 魔力上限",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}最大生命, {v1}最大魔力",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大ライフ {v0}, 最大マナ {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} a la vida máxima, {v1} al maná máximo",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0} к максимуму здоровья, {v1} к максимуму маны",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "พลังชีวิตสูงสุด {v0}, มานาสูงสุด {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "Greater_Glacial_Rune": {
+    "ordinary": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "Adds {v0} to {v1} Cold Damage",
+              "values": [
+                "9",
+                "15"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "냉기 피해 {v0}~{v1} 추가",
+              "values": [
+                "9",
+                "15"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "附加 {v0} - {v1} 冰霜伤害",
+              "values": [
+                "9",
+                "15"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "附加{v0}至{v1}冰冷傷害",
+              "values": [
+                "9",
+                "15"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "{v0}から{v1}の冷気ダメージを追加する",
+              "values": [
+                "9",
+                "15"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Agrega de {v0} a {v1} de daño de hielo",
+              "values": [
+                "9",
+                "15"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "Добавляет от {v0} до {v1} урона от холода",
+              "values": [
+                "9",
+                "15"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เสริมความเสียหาย น้ำแข็ง {v0} ถึง {v1}",
+              "values": [
+                "9",
+                "15"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "Gain {v0}% of Damage as Extra Cold Damage",
+              "values": [
+                "10"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "피해의 {v0}%를 추가 냉기 피해로 획득",
+              "values": [
+                "10"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "获得相当于伤害 {v0}% 的额外冰霜伤害",
+              "values": [
+                "10"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "獲得等同於傷害{v0}%的額外冰冷傷害",
+              "values": [
+                "10"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "ダメージの{v0}%を追加冷気ダメージとして獲得する",
+              "values": [
+                "10"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Ganas el {v0}% del daño como daño de hielo extra",
+              "values": [
+                "10"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "Наносит {v0}% урона в виде дополнительного урона от холода",
+              "values": [
+                "10"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "นำความเสียหาย {v0}% ไปเสริมเป็น น้ำแข็ง",
+              "values": [
+                "10"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% to Cold Resistance",
+              "values": [
+                "+18"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "냉기 저항 {v0}%",
+              "values": [
+                "+18"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "冰霜抗性 {v0}%",
+              "values": [
+                "+18"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}%冰冷抗性",
+              "values": [
+                "+18"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "冷気耐性 {v0}%",
+              "values": [
+                "+18"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0}% a la resistencia al hielo",
+              "values": [
+                "+18"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% к сопротивлению холоду",
+              "values": [
+                "+18"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "ค่าต้านทาน น้ำแข็ง {v0}%",
+              "values": [
+                "+18"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "bonded": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans",
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% increased Freeze Buildup",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "동결 축적 {v0}% 증가",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "冻结积蓄值提高 {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "增加{v0}%冰凍累積",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "凍結蓄積が{v0}%増加する",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Acumulación de congelamiento aumentada un {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% повышение скорости накопления шкалы заморозки",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เพิ่มการสะสมค่าแช่แข็ง {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0} to maximum Life, {v1} to maximum Mana",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "생명력 최대치 {v0}, 마나 최대치 {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 生命上限, {v1} 魔力上限",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}最大生命, {v1}最大魔力",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大ライフ {v0}, 最大マナ {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} a la vida máxima, {v1} al maná máximo",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0} к максимуму здоровья, {v1} к максимуму маны",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "พลังชีวิตสูงสุด {v0}, มานาสูงสุด {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "Perfect_Glacial_Rune": {
+    "ordinary": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "Adds {v0} to {v1} Cold Damage",
+              "values": [
+                "16",
+                "20"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "냉기 피해 {v0}~{v1} 추가",
+              "values": [
+                "16",
+                "20"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "附加 {v0} - {v1} 冰霜伤害",
+              "values": [
+                "16",
+                "20"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "附加{v0}至{v1}冰冷傷害",
+              "values": [
+                "16",
+                "20"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "{v0}から{v1}の冷気ダメージを追加する",
+              "values": [
+                "16",
+                "20"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Agrega de {v0} a {v1} de daño de hielo",
+              "values": [
+                "16",
+                "20"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "Добавляет от {v0} до {v1} урона от холода",
+              "values": [
+                "16",
+                "20"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เสริมความเสียหาย น้ำแข็ง {v0} ถึง {v1}",
+              "values": [
+                "16",
+                "20"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "Gain {v0}% of Damage as Extra Cold Damage",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "피해의 {v0}%를 추가 냉기 피해로 획득",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "获得相当于伤害 {v0}% 的额外冰霜伤害",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "獲得等同於傷害{v0}%的額外冰冷傷害",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "ダメージの{v0}%を追加冷気ダメージとして獲得する",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Ganas el {v0}% del daño como daño de hielo extra",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "Наносит {v0}% урона в виде дополнительного урона от холода",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "นำความเสียหาย {v0}% ไปเสริมเป็น น้ำแข็ง",
+              "values": [
+                "12"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% to Cold Resistance",
+              "values": [
+                "+22"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "냉기 저항 {v0}%",
+              "values": [
+                "+22"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "冰霜抗性 {v0}%",
+              "values": [
+                "+22"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}%冰冷抗性",
+              "values": [
+                "+22"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "冷気耐性 {v0}%",
+              "values": [
+                "+22"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0}% a la resistencia al hielo",
+              "values": [
+                "+22"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% к сопротивлению холоду",
+              "values": [
+                "+22"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "ค่าต้านทาน น้ำแข็ง {v0}%",
+              "values": [
+                "+22"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "bonded": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans",
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% increased Freeze Buildup",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "동결 축적 {v0}% 증가",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "冻结积蓄值提高 {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "增加{v0}%冰凍累積",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "凍結蓄積が{v0}%増加する",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Acumulación de congelamiento aumentada un {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% повышение скорости накопления шкалы заморозки",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เพิ่มการสะสมค่าแช่แข็ง {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0} to maximum Life, {v1} to maximum Mana",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "생명력 최대치 {v0}, 마나 최대치 {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 生命上限, {v1} 魔力上限",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}最大生命, {v1}最大魔力",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大ライフ {v0}, 最大マナ {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} a la vida máxima, {v1} al maná máximo",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0} к максимуму здоровья, {v1} к максимуму маны",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "พลังชีวิตสูงสุด {v0}, มานาสูงสุด {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "Lesser_Storm_Rune": {
+    "ordinary": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "Adds {v0} to {v1} Lightning Damage",
+              "values": [
+                "1",
+                "10"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "번개 피해 {v0}~{v1} 추가",
+              "values": [
+                "1",
+                "10"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "附加 {v0} - {v1} 闪电伤害",
+              "values": [
+                "1",
+                "10"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "附加{v0}至{v1}閃電傷害",
+              "values": [
+                "1",
+                "10"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "{v0}から{v1}の雷ダメージを追加する",
+              "values": [
+                "1",
+                "10"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Agrega de {v0} a {v1} de daño de rayo",
+              "values": [
+                "1",
+                "10"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "Добавляет от {v0} до {v1} урона от молнии",
+              "values": [
+                "1",
+                "10"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เสริมความเสียหาย สายฟ้า {v0} ถึง {v1}",
+              "values": [
+                "1",
+                "10"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "Gain {v0}% of Damage as Extra Lightning Damage",
+              "values": [
+                "6"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "피해의 {v0}%를 추가 번개 피해로 획득",
+              "values": [
+                "6"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "获得相当于伤害 {v0}% 的额外闪电伤害",
+              "values": [
+                "6"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "獲得等同於傷害{v0}%的額外閃電傷害",
+              "values": [
+                "6"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "ダメージの{v0}%を追加雷ダメージとして獲得する",
+              "values": [
+                "6"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Ganas el {v0}% del daño como daño de rayo extra",
+              "values": [
+                "6"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "Наносит {v0}% урона в виде дополнительного урона от молнии",
+              "values": [
+                "6"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "นำความเสียหาย {v0}% ไปเสริมเป็น สายฟ้า",
+              "values": [
+                "6"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% to Lightning Resistance",
+              "values": [
+                "+10"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "번개 저항 {v0}%",
+              "values": [
+                "+10"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "闪电抗性 {v0}%",
+              "values": [
+                "+10"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}%閃電抗性",
+              "values": [
+                "+10"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "雷耐性 {v0}%",
+              "values": [
+                "+10"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0}% a la resistencia al rayo",
+              "values": [
+                "+10"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% к сопротивлению молнии",
+              "values": [
+                "+10"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "ค่าต้านทาน สายฟ้า {v0}%",
+              "values": [
+                "+10"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "bonded": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans",
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% increased Magnitude of Shock you inflict",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "플레이어가 유발하는 감전의 강도 {v0}% 증가",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "你造成的感电强度提高 {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "增加{v0}%你所施加之感電的幅度",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "プレイヤーが付与した感電の強度が{v0}%増加する",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Magnitud de la electrocución que aplicas aumentada un {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% увеличение силы накладываемого вами шока",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เพิ่มจำนวนค่าของสถานะ ช็อค ที่คุณสร้าง {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0} to maximum Life, {v1} to maximum Mana",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "생명력 최대치 {v0}, 마나 최대치 {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 生命上限, {v1} 魔力上限",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}最大生命, {v1}最大魔力",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大ライフ {v0}, 最大マナ {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} a la vida máxima, {v1} al maná máximo",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0} к максимуму здоровья, {v1} к максимуму маны",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "พลังชีวิตสูงสุด {v0}, มานาสูงสุด {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "Storm_Rune": {
+    "ordinary": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "Adds {v0} to {v1} Lightning Damage",
+              "values": [
+                "1",
+                "20"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "번개 피해 {v0}~{v1} 추가",
+              "values": [
+                "1",
+                "20"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "附加 {v0} - {v1} 闪电伤害",
+              "values": [
+                "1",
+                "20"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "附加{v0}至{v1}閃電傷害",
+              "values": [
+                "1",
+                "20"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "{v0}から{v1}の雷ダメージを追加する",
+              "values": [
+                "1",
+                "20"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Agrega de {v0} a {v1} de daño de rayo",
+              "values": [
+                "1",
+                "20"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "Добавляет от {v0} до {v1} урона от молнии",
+              "values": [
+                "1",
+                "20"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เสริมความเสียหาย สายฟ้า {v0} ถึง {v1}",
+              "values": [
+                "1",
+                "20"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "Gain {v0}% of Damage as Extra Lightning Damage",
+              "values": [
+                "8"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "피해의 {v0}%를 추가 번개 피해로 획득",
+              "values": [
+                "8"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "获得相当于伤害 {v0}% 的额外闪电伤害",
+              "values": [
+                "8"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "獲得等同於傷害{v0}%的額外閃電傷害",
+              "values": [
+                "8"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "ダメージの{v0}%を追加雷ダメージとして獲得する",
+              "values": [
+                "8"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Ganas el {v0}% del daño como daño de rayo extra",
+              "values": [
+                "8"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "Наносит {v0}% урона в виде дополнительного урона от молнии",
+              "values": [
+                "8"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "นำความเสียหาย {v0}% ไปเสริมเป็น สายฟ้า",
+              "values": [
+                "8"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% to Lightning Resistance",
+              "values": [
+                "+14"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "번개 저항 {v0}%",
+              "values": [
+                "+14"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "闪电抗性 {v0}%",
+              "values": [
+                "+14"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}%閃電抗性",
+              "values": [
+                "+14"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "雷耐性 {v0}%",
+              "values": [
+                "+14"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0}% a la resistencia al rayo",
+              "values": [
+                "+14"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% к сопротивлению молнии",
+              "values": [
+                "+14"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "ค่าต้านทาน สายฟ้า {v0}%",
+              "values": [
+                "+14"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "bonded": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans",
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% increased Magnitude of Shock you inflict",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "플레이어가 유발하는 감전의 강도 {v0}% 증가",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "你造成的感电强度提高 {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "增加{v0}%你所施加之感電的幅度",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "プレイヤーが付与した感電の強度が{v0}%増加する",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Magnitud de la electrocución que aplicas aumentada un {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% увеличение силы накладываемого вами шока",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เพิ่มจำนวนค่าของสถานะ ช็อค ที่คุณสร้าง {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0} to maximum Life, {v1} to maximum Mana",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "생명력 최대치 {v0}, 마나 최대치 {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 生命上限, {v1} 魔力上限",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}最大生命, {v1}最大魔力",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大ライフ {v0}, 最大マナ {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} a la vida máxima, {v1} al maná máximo",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0} к максимуму здоровья, {v1} к максимуму маны",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "พลังชีวิตสูงสุด {v0}, มานาสูงสุด {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "Greater_Storm_Rune": {
+    "ordinary": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "Adds {v0} to {v1} Lightning Damage",
+              "values": [
+                "1",
+                "30"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "번개 피해 {v0}~{v1} 추가",
+              "values": [
+                "1",
+                "30"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "附加 {v0} - {v1} 闪电伤害",
+              "values": [
+                "1",
+                "30"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "附加{v0}至{v1}閃電傷害",
+              "values": [
+                "1",
+                "30"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "{v0}から{v1}の雷ダメージを追加する",
+              "values": [
+                "1",
+                "30"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Agrega de {v0} a {v1} de daño de rayo",
+              "values": [
+                "1",
+                "30"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "Добавляет от {v0} до {v1} урона от молнии",
+              "values": [
+                "1",
+                "30"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เสริมความเสียหาย สายฟ้า {v0} ถึง {v1}",
+              "values": [
+                "1",
+                "30"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "Gain {v0}% of Damage as Extra Lightning Damage",
+              "values": [
+                "10"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "피해의 {v0}%를 추가 번개 피해로 획득",
+              "values": [
+                "10"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "获得相当于伤害 {v0}% 的额外闪电伤害",
+              "values": [
+                "10"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "獲得等同於傷害{v0}%的額外閃電傷害",
+              "values": [
+                "10"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "ダメージの{v0}%を追加雷ダメージとして獲得する",
+              "values": [
+                "10"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Ganas el {v0}% del daño como daño de rayo extra",
+              "values": [
+                "10"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "Наносит {v0}% урона в виде дополнительного урона от молнии",
+              "values": [
+                "10"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "นำความเสียหาย {v0}% ไปเสริมเป็น สายฟ้า",
+              "values": [
+                "10"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% to Lightning Resistance",
+              "values": [
+                "+18"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "번개 저항 {v0}%",
+              "values": [
+                "+18"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "闪电抗性 {v0}%",
+              "values": [
+                "+18"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}%閃電抗性",
+              "values": [
+                "+18"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "雷耐性 {v0}%",
+              "values": [
+                "+18"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0}% a la resistencia al rayo",
+              "values": [
+                "+18"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% к сопротивлению молнии",
+              "values": [
+                "+18"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "ค่าต้านทาน สายฟ้า {v0}%",
+              "values": [
+                "+18"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "bonded": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans",
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% increased Magnitude of Shock you inflict",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "플레이어가 유발하는 감전의 강도 {v0}% 증가",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "你造成的感电强度提高 {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "增加{v0}%你所施加之感電的幅度",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "プレイヤーが付与した感電の強度が{v0}%増加する",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Magnitud de la electrocución que aplicas aumentada un {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% увеличение силы накладываемого вами шока",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เพิ่มจำนวนค่าของสถานะ ช็อค ที่คุณสร้าง {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0} to maximum Life, {v1} to maximum Mana",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "생명력 최대치 {v0}, 마나 최대치 {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 生命上限, {v1} 魔力上限",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}最大生命, {v1}最大魔力",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大ライフ {v0}, 最大マナ {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} a la vida máxima, {v1} al maná máximo",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0} к максимуму здоровья, {v1} к максимуму маны",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "พลังชีวิตสูงสุด {v0}, มานาสูงสุด {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "Perfect_Storm_Rune": {
+    "ordinary": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "Adds {v0} to {v1} Lightning Damage",
+              "values": [
+                "1",
+                "40"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "번개 피해 {v0}~{v1} 추가",
+              "values": [
+                "1",
+                "40"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "附加 {v0} - {v1} 闪电伤害",
+              "values": [
+                "1",
+                "40"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "附加{v0}至{v1}閃電傷害",
+              "values": [
+                "1",
+                "40"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "{v0}から{v1}の雷ダメージを追加する",
+              "values": [
+                "1",
+                "40"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Agrega de {v0} a {v1} de daño de rayo",
+              "values": [
+                "1",
+                "40"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "Добавляет от {v0} до {v1} урона от молнии",
+              "values": [
+                "1",
+                "40"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เสริมความเสียหาย สายฟ้า {v0} ถึง {v1}",
+              "values": [
+                "1",
+                "40"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "Gain {v0}% of Damage as Extra Lightning Damage",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "피해의 {v0}%를 추가 번개 피해로 획득",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "获得相当于伤害 {v0}% 的额外闪电伤害",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "獲得等同於傷害{v0}%的額外閃電傷害",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "ダメージの{v0}%を追加雷ダメージとして獲得する",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Ganas el {v0}% del daño como daño de rayo extra",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "Наносит {v0}% урона в виде дополнительного урона от молнии",
+              "values": [
+                "12"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "นำความเสียหาย {v0}% ไปเสริมเป็น สายฟ้า",
+              "values": [
+                "12"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% to Lightning Resistance",
+              "values": [
+                "+22"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "번개 저항 {v0}%",
+              "values": [
+                "+22"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "闪电抗性 {v0}%",
+              "values": [
+                "+22"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}%閃電抗性",
+              "values": [
+                "+22"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "雷耐性 {v0}%",
+              "values": [
+                "+22"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0}% a la resistencia al rayo",
+              "values": [
+                "+22"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% к сопротивлению молнии",
+              "values": [
+                "+22"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "ค่าต้านทาน สายฟ้า {v0}%",
+              "values": [
+                "+22"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "bonded": [
+      {
+        "classes": [
+          "Bows",
+          "Crossbows",
+          "One Hand Maces",
+          "Two Hand Maces",
+          "Quarterstaves",
+          "Spears",
+          "Talismans",
+          "Wands",
+          "Staves"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0}% increased Magnitude of Shock you inflict",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "플레이어가 유발하는 감전의 강도 {v0}% 증가",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "你造成的感电强度提高 {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "增加{v0}%你所施加之感電的幅度",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "プレイヤーが付与した感電の強度が{v0}%増加する",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Magnitud de la electrocución que aplicas aumentada un {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0}% увеличение силы накладываемого вами шока",
+              "values": [
+                "30"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เพิ่มจำนวนค่าของสถานะ ช็อค ที่คุณสร้าง {v0}%",
+              "values": [
+                "30"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "classes": [
+          "Gloves",
+          "Boots",
+          "Helmets",
+          "Body Armours",
+          "Shields",
+          "Bucklers"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0} to maximum Life, {v1} to maximum Mana",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "생명력 최대치 {v0}, 마나 최대치 {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "{v0} 生命上限, {v1} 魔力上限",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "{v0}最大生命, {v1}最大魔力",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "最大ライフ {v0}, 最大マナ {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} a la vida máxima, {v1} al maná máximo",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0} к максимуму здоровья, {v1} к максимуму маны",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "พลังชีวิตสูงสุด {v0}, มานาสูงสุด {v1}",
+              "values": [
+                "+20",
+                "+20"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "Legacy_of_Lifesprig": {
+    "ordinary": [
+      {
+        "classes": [
+          "Wands"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "{v0} to Level of all Spell Skills",
+              "values": [
+                "+2"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "모든 주문 스킬 레벨 {v0}",
+              "values": [
+                "+2"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "所有法术技能等级 {v0}",
+              "values": [
+                "+2"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "全部法術技能等級{v0}",
+              "values": [
+                "+2"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "全てのスペルスキルのレベル {v0}",
+              "values": [
+                "+2"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "{v0} al nivel de todas las habilidades de hechizos",
+              "values": [
+                "+2"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "{v0} к уровню всех камней умений чар",
+              "values": [
+                "+2"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "เลเวลของ สกิลเวท ทุกสกิล {v0}",
+              "values": [
+                "+2"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "bonded": [
+      {
+        "classes": [
+          "Wands"
+        ],
+        "locales": {
+          "en": [
+            {
+              "template": "Leeches {v0}% of maximum Life when you Cast a Spell",
+              "values": [
+                "1"
+              ]
+            }
+          ],
+          "ko": [
+            {
+              "template": "주문 시전 시 최대 생명력의 {v0}% 흡수",
+              "values": [
+                "1"
+              ]
+            }
+          ],
+          "zh-CN": [
+            {
+              "template": "当你施放法术时，获得生命上限 {v0}% 的生命偷取",
+              "values": [
+                "1"
+              ]
+            }
+          ],
+          "zh-TW": [
+            {
+              "template": "當你施放一個法術時，偷取{v0}%最大生命",
+              "values": [
+                "1"
+              ]
+            }
+          ],
+          "ja": [
+            {
+              "template": "プレイヤーがスペルをキャストした時に最大ライフの{v0}%をライフリーチする",
+              "values": [
+                "1"
+              ]
+            }
+          ],
+          "es": [
+            {
+              "template": "Absorbe el {v0}% de la vida máxima cuando lanzas un hechizo",
+              "values": [
+                "1"
+              ]
+            }
+          ],
+          "ru": [
+            {
+              "template": "Похищает {v0}% от максимума здоровья, когда вы сотворяете чары",
+              "values": [
+                "1"
+              ]
+            }
+          ],
+          "th": [
+            {
+              "template": "ดูดพลังชีวิต เท่ากับ {v0}% ของ พลังชีวิตสูงสุด เมื่อคุณร่ายเวท",
+              "values": [
+                "1"
+              ]
+            }
+          ]
+        }
+      }
+    ]
   }
 }

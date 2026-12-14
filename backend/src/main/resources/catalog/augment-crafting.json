@@ -8,7 +8,10 @@
     "Serles_Triumph",
     "Thruds_Might",
     "Uhtreds_Sidereus",
-    "Voranas_Carnage"
+    "Voranas_Carnage",
+    "Legacy_of_The_Unleashed",
+    "Legacy_of_Hoghunt",
+    "Legacy_of_Runeseekers_Call"
   ],
   "craftedModifierIds": [
     "amulet:prefix:alloy-maximum-runic-ward",
@@ -20617,7 +20620,7 @@
       "maximumQuality": 40
     },
     "Legacy_of_Runeseekers_Call": {
-      "runeEffectPercent": 75
+      "runeEffectPercent": 65
     },
     "Fox_Idol": {
       "idolBonded": true

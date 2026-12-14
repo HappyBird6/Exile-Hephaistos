@@ -55,8 +55,8 @@ class AugmentClipboardRulesTest {
             wand,
             2,
             List.of(
-                "75% increased effect of Socketed Runes (rune)",
-                "Gain 21% of Damage as Extra Fire Damage (rune)"));
+                "65% increased effect of Socketed Runes (rune)",
+                "Gain 29% of Damage as Extra Fire Damage (rune)"));
     assertThat(result.unidentified()).isEmpty();
     assertThat(result.installed())
         .extracting(ItemState.InstalledAugment::augmentId)
@@ -66,8 +66,8 @@ class AugmentClipboardRulesTest {
             wand,
             2,
             List.of(
-                "120% increased effect of Socketed Runes (rune)",
-                "Gain 34% of Damage as Extra Fire Damage (rune)"),
+                "104% increased effect of Socketed Runes (rune)",
+                "Gain 47% of Damage as Extra Fire Damage (rune)"),
             1.6);
     assertThat(scaled.unidentified()).isEmpty();
     assertThat(scaled.installed())
@@ -78,17 +78,28 @@ class AugmentClipboardRulesTest {
   @Test
   void foxRecoversItsIdentityAndConsumesItsAutomaticallyActiveBondedLineOnce() {
     var base = "Metadata/Items/Armours/BodyArmours/FourBodyStr3Endgame";
-    var result =
-        SocketAugmentText.resolve(
-            base,
-            2,
-            List.of(
-                "Idols socketed in this item gain the benefits of their Bonded modifiers (rune)",
-                "+5% to Quality of all Skills (rune)"));
-    assertThat(result.unidentified()).isEmpty();
-    assertThat(result.installed())
-        .extracting(ItemState.InstalledAugment::augmentId)
-        .containsExactly("Fox_Idol");
+    var lines =
+        List.of(
+            "Idols socketed in this item gain the benefits of their Bonded modifiers (rune)",
+            "+5% to Quality of all Skills (rune)");
+    var current = SocketAugmentText.resolve(base, 2, lines);
+    assertThat(current.installed()).isEmpty();
+    assertThat(current.unidentified()).containsExactlyElementsOf(lines);
+
+    // 0.5.5의 동일한 문구를 해석하는 알고리즘만 검사한다. 현행 1.0 후보에는 추가하지 않는다.
+    try (var historical =
+        org.mockito.Mockito.mockStatic(
+            CatalogReleaseAvailability.class, org.mockito.Mockito.CALLS_REAL_METHODS)) {
+      historical
+          .when(() -> CatalogReleaseAvailability.runePending(base, "Fox_Idol"))
+          .thenReturn(false);
+      var result = SocketAugmentText.resolve(base, 2, lines);
+      assertThat(result.unidentified()).isEmpty();
+      assertThat(result.installed())
+          .extracting(ItemState.InstalledAugment::augmentId)
+          .containsExactly("Fox_Idol");
+    }
+    assertThat(CatalogReleaseAvailability.runePending(base, "Fox_Idol")).isTrue();
   }
 
   @Test
