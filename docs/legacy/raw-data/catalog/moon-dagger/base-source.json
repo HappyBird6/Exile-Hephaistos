@@ -1,0 +1,172 @@
+{
+  "url": "https://poe2db.tw/us/Moon_Dagger",
+  "metadataId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5",
+  "retrievedAt": "2026-12-14T04:54:43+00:00",
+  "sha256": "d2c7e4ca354290c20de3605046ace2ff31d6d41a7316976779ecdfe30158547c",
+  "fields": {
+    "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5",
+    "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger05"
+  },
+  "localized": {
+    "en": {
+      "name": "Moon Dagger",
+      "url": "https://poe2db.tw/us/Moon_Dagger",
+      "sha256": "d2c7e4ca354290c20de3605046ace2ff31d6d41a7316976779ecdfe30158547c",
+      "retrievedAt": "2026-12-14T04:54:43+00:00",
+      "requirements": "Requires: Level 20, 25 Dex, 19 Int",
+      "properties": [
+        "Daggers",
+        "Physical Damage: 9-20",
+        "Critical Hit Chance: 15%",
+        "Attacks per Second: 1.8",
+        "Weapon Range: 1.4"
+      ],
+      "implicitText": "Ambushing Strikes are Lunaris Boosted",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger05"
+      }
+    },
+    "ko": {
+      "name": "달의 단검",
+      "url": "https://poe2db.tw/kr/Moon_Dagger",
+      "sha256": "9675c730496d66bcd23e996d7726653ba7fac38b8a53440cbf01e4d0fa0cc69d",
+      "retrievedAt": "2026-12-14T04:54:43+00:00",
+      "requirements": "요구 사항: 레벨 20, 25 민첩, 19 지능",
+      "properties": [
+        "단검",
+        "물리 피해: 9-20",
+        "치명타 명중 확률: 15%",
+        "초당 공격 횟수: 1.8",
+        "무기 범위: 1.4"
+      ],
+      "implicitText": "매복 타격이 루나리스의 힘으로 증폭",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger05"
+      }
+    },
+    "zh-CN": {
+      "name": "月刃匕首",
+      "url": "https://poe2db.tw/cn/Moon_Dagger",
+      "sha256": "fce830636238ba1652b732e2fd1b4eb97d54db1462e79dba40af325d4550bfdc",
+      "retrievedAt": "2026-12-14T04:54:43+00:00",
+      "requirements": "需求： 等级 20, 25 敏捷, 19 智慧",
+      "properties": [
+        "匕首",
+        "物理伤害: 9-20",
+        "暴击率: 15%",
+        "每秒攻击次数: 1.8",
+        "武器范围: 1.4"
+      ],
+      "implicitText": "伏击打击获得月影加持",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger05"
+      }
+    },
+    "zh-TW": {
+      "name": "月之匕首",
+      "url": "https://poe2db.tw/tw/Moon_Dagger",
+      "sha256": "1e54d2ee337d628aecf5e66a33145ed71293a22060cceaff33b4a0391f1c92be",
+      "retrievedAt": "2026-12-14T04:54:43+00:00",
+      "requirements": "需求: 等級 20, 25 敏捷, 19 智慧",
+      "properties": [
+        "匕首",
+        "物理傷害: 9-20",
+        "暴擊率: 15%",
+        "每秒攻擊次數: 1.8",
+        "武器範圍: 1.4"
+      ],
+      "implicitText": "伏擊打擊會受到月影強化",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger05"
+      }
+    },
+    "ja": {
+      "name": "月の短剣",
+      "url": "https://poe2db.tw/jp/Moon_Dagger",
+      "sha256": "72eb553b7214b869fe392ad29227d56108964279bccbe92cf3390f07b194b933",
+      "retrievedAt": "2026-12-14T04:54:43+00:00",
+      "requirements": "装備条件： レベル 20, 25 器用さ, 19 知性",
+      "properties": [
+        "短剣",
+        "物理ダメージ: 9-20",
+        "クリティカルヒット率: 15%",
+        "秒間アタック回数: 1.8",
+        "武器攻撃距離: 1.4"
+      ],
+      "implicitText": "奇襲ストライクはルナリスの加護を受ける",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger05"
+      }
+    },
+    "es": {
+      "name": "Daga de la luna",
+      "url": "https://poe2db.tw/sp/Moon_Dagger",
+      "sha256": "50468c2b1a3713970defd0e515462c7291e30e9b86711fa2a06330f17f3961db",
+      "retrievedAt": "2026-12-14T04:54:43+00:00",
+      "requirements": "Requiere: Nivel 20, 25 Des, 19 Int",
+      "properties": [
+        "Dagas",
+        "Daño físico: 9-20",
+        "Probabilidad de impacto crítico: 15%",
+        "Ataques por segundo: 1.8",
+        "Alcance de arma: 1.4"
+      ],
+      "implicitText": "Los golpes emboscadores están fortalecidos por Lunaris",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger05"
+      }
+    },
+    "ru": {
+      "name": "Лунный кинжал",
+      "url": "https://poe2db.tw/ru/Moon_Dagger",
+      "sha256": "7c556d4b1adebbcdbc36ad4b7092444d49e95d5ae7aab68b9b11b19bbab044ae",
+      "retrievedAt": "2026-12-14T04:54:43+00:00",
+      "requirements": "Требуется: Уровень 20, 25 Ловк., 19 Инт.",
+      "properties": [
+        "Кинжалы",
+        "Физический урон: 9-20",
+        "Шанс крит. попадания: 15%",
+        "Атак в секунду: 1.8",
+        "Дальность оружия: 1.4"
+      ],
+      "implicitText": "Удары из засады подпитываются Лунарис",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger05"
+      }
+    },
+    "th": {
+      "name": "Moon Dagger",
+      "url": "https://poe2db.tw/th/Moon_Dagger",
+      "sha256": "89a866699f155c78839af3d1ce45c4ec1cbcea5908666f13a35fa75f67b52f0e",
+      "retrievedAt": "2026-12-14T04:54:43+00:00",
+      "requirements": "ต้องการ: เลเวล 20, 25 Dex, 19 Int",
+      "properties": [
+        "มีด",
+        "ความเสียหายกายภาพ: 9-20",
+        "โอกาสปะทะคริติคอล: 15%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.8",
+        "ระยะของอาวุธ: 1.4"
+      ],
+      "implicitText": "การฟาดซุ่มโจมตี ได้รับพลังจากลูนาริส",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger05"
+      }
+    }
+  },
+  "implicitSource": {
+    "order": 1910,
+    "stat": "ambushing_strikes_are_lunaris_boosted",
+    "range": [
+      1,
+      1
+    ]
+  }
+}

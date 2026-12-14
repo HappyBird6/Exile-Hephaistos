@@ -1,0 +1,172 @@
+{
+  "url": "https://poe2db.tw/us/Clamping_Trap",
+  "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap3",
+  "retrievedAt": "2026-12-14T04:54:33+00:00",
+  "sha256": "67c95572f2d2ea9fcfbcd557272e7bd3ac085d3b1cfd47d7d3f04a05fdfda0bf",
+  "fields": {
+    "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap3",
+    "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap03"
+  },
+  "localized": {
+    "en": {
+      "name": "Clamping Trap",
+      "url": "https://poe2db.tw/us/Clamping_Trap",
+      "sha256": "67c95572f2d2ea9fcfbcd557272e7bd3ac085d3b1cfd47d7d3f04a05fdfda0bf",
+      "retrievedAt": "2026-12-14T04:54:33+00:00",
+      "requirements": "Requires: Level 11, 14 Dex, 14 Int",
+      "properties": [
+        "Traps",
+        "Physical Damage: 11-20",
+        "Critical Hit Chance: 10%",
+        "Attacks per Second: 1.7",
+        "Grants Skill: Shrapnel Trap"
+      ],
+      "implicitText": "Physical Damage is Pinning",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap3",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap03"
+      }
+    },
+    "ko": {
+      "name": "죔쇠 덫",
+      "url": "https://poe2db.tw/kr/Clamping_Trap",
+      "sha256": "c3c360d016b8f6b50ebe44ab62c4e7cca564fc3fdea2cbd76f7851884646407e",
+      "retrievedAt": "2026-12-14T04:54:33+00:00",
+      "requirements": "요구 사항: 레벨 11, 14 민첩, 14 지능",
+      "properties": [
+        "덫",
+        "물리 피해: 11-20",
+        "치명타 명중 확률: 10%",
+        "초당 공격 횟수: 1.7",
+        "스킬 부여: 파편 덫"
+      ],
+      "implicitText": "물리 피해가 고정 유발",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap3",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap03"
+      }
+    },
+    "zh-CN": {
+      "name": "铁颚陷阱",
+      "url": "https://poe2db.tw/cn/Clamping_Trap",
+      "sha256": "663cafe74ccb4667099564de865510e96fa92ffb3dd21df5c562ac7ccd2a2711",
+      "retrievedAt": "2026-12-14T04:54:33+00:00",
+      "requirements": "需求： 等级 11, 14 敏捷, 14 智慧",
+      "properties": [
+        "陷阱",
+        "物理伤害: 11-20",
+        "暴击率: 10%",
+        "每秒攻击次数: 1.7",
+        "获得技能: 破片陷阱"
+      ],
+      "implicitText": "物理伤害可以造成定身",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap3",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap03"
+      }
+    },
+    "zh-TW": {
+      "name": "鉗咬陷阱",
+      "url": "https://poe2db.tw/tw/Clamping_Trap",
+      "sha256": "d62f454b272fc0c56517f2a1faf2242868d99170029c9bbded0d889a46127548",
+      "retrievedAt": "2026-12-14T04:54:33+00:00",
+      "requirements": "需求: 等級 11, 14 敏捷, 14 智慧",
+      "properties": [
+        "陷阱",
+        "物理傷害: 11-20",
+        "暴擊率: 10%",
+        "每秒攻擊次數: 1.7",
+        "賦予技能: 破片陷阱"
+      ],
+      "implicitText": "物理傷害造成釘身",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap3",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap03"
+      }
+    },
+    "ja": {
+      "name": "締め付けのトラップ",
+      "url": "https://poe2db.tw/jp/Clamping_Trap",
+      "sha256": "333cac27afe1443c100a0577f49b233200a1a7581116b8de4a2edcc2de3a658f",
+      "retrievedAt": "2026-12-14T04:54:33+00:00",
+      "requirements": "装備条件： レベル 11, 14 器用さ, 14 知性",
+      "properties": [
+        "トラップ",
+        "物理ダメージ: 11-20",
+        "クリティカルヒット率: 10%",
+        "秒間アタック回数: 1.7",
+        "スキルを付与: シュラプネルトラップ"
+      ],
+      "implicitText": "物理ダメージは足止めできる",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap3",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap03"
+      }
+    },
+    "es": {
+      "name": "Trampa de sujeción",
+      "url": "https://poe2db.tw/sp/Clamping_Trap",
+      "sha256": "d51636cab0bbd8b38fd0ae2fda48634e85531b7f894f61fef29137fd2c8e7134",
+      "retrievedAt": "2026-12-14T04:54:33+00:00",
+      "requirements": "Requiere: Nivel 11, 14 Des, 14 Int",
+      "properties": [
+        "Trampas",
+        "Daño físico: 11-20",
+        "Probabilidad de impacto crítico: 10%",
+        "Ataques por segundo: 1.7",
+        "Otorga la habilidad: Trampa de metralla"
+      ],
+      "implicitText": "El daño físico retiene",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap3",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap03"
+      }
+    },
+    "ru": {
+      "name": "Ловушка со шрапнелью",
+      "url": "https://poe2db.tw/ru/Clamping_Trap",
+      "sha256": "f08dd95341c45d5dbcd7fb668ea79f74b8cbc13c05b98a272382dcdf8d34ab12",
+      "retrievedAt": "2026-12-14T04:54:33+00:00",
+      "requirements": "Требуется: Уровень 11, 14 Ловк., 14 Инт.",
+      "properties": [
+        "Ловушки",
+        "Физический урон: 11-20",
+        "Шанс крит. попадания: 10%",
+        "Атак в секунду: 1.7",
+        "Дарует умение: Ловушка со шрапнелью"
+      ],
+      "implicitText": "Физический урон может пригвождать",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap3",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap03"
+      }
+    },
+    "th": {
+      "name": "Clamping Trap",
+      "url": "https://poe2db.tw/th/Clamping_Trap",
+      "sha256": "90316955a87ef0900cc93442cb7fba2365044529413fb0ba6f75c2596fef8773",
+      "retrievedAt": "2026-12-14T04:54:33+00:00",
+      "requirements": "ต้องการ: เลเวล 11, 14 Dex, 14 Int",
+      "properties": [
+        "กับดัก",
+        "ความเสียหายกายภาพ: 11-20",
+        "โอกาสปะทะคริติคอล: 10%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.7",
+        "ให้สกิล: {กับดักสะเก็ดระเบิด}"
+      ],
+      "implicitText": "ความเสียหาย กายภาพ สะสมค่าตรึง ได้",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap3",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap03"
+      }
+    }
+  },
+  "implicitSource": {
+    "order": 1921,
+    "stat": "base_physical_damage_can_pin",
+    "range": [
+      1,
+      1
+    ]
+  }
+}

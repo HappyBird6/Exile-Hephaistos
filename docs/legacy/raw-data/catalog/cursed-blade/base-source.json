@@ -1,0 +1,172 @@
+{
+  "url": "https://poe2db.tw/us/Cursed_Blade",
+  "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSwordUnique2",
+  "retrievedAt": "2026-12-14T04:54:35+00:00",
+  "sha256": "d23f00faa6034e5ceb9d3aea7f720526342debd9811803503371388e706503de",
+  "fields": {
+    "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSwordUnique2",
+    "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword15"
+  },
+  "localized": {
+    "en": {
+      "name": "Cursed Blade",
+      "url": "https://poe2db.tw/us/Cursed_Blade",
+      "sha256": "d23f00faa6034e5ceb9d3aea7f720526342debd9811803503371388e706503de",
+      "retrievedAt": "2026-12-14T04:54:35+00:00",
+      "requirements": "Requires: Level 65, 79 Str, 57 Dex",
+      "properties": [
+        "Two Hand Swords",
+        "Physical Damage: 62-104",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.25",
+        "Weapon Range: 1.6"
+      ],
+      "implicitText": "(10—20)% increased Parried Debuff Magnitude",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSwordUnique2",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword15"
+      }
+    },
+    "ko": {
+      "name": "저주받은 칼날",
+      "url": "https://poe2db.tw/kr/Cursed_Blade",
+      "sha256": "fb1e76954c2598e504cad5fd9a2fcdb59cccf17c152185ce86fc6a726f114c87",
+      "retrievedAt": "2026-12-14T04:54:35+00:00",
+      "requirements": "요구 사항: 레벨 65, 79 힘, 57 민첩",
+      "properties": [
+        "양손 검",
+        "물리 피해: 62-104",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.25",
+        "무기 범위: 1.6"
+      ],
+      "implicitText": "흘려보내기 디버프 강도 (10—20)% 증가",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSwordUnique2",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword15"
+      }
+    },
+    "zh-CN": {
+      "name": "诅咒之刃",
+      "url": "https://poe2db.tw/cn/Cursed_Blade",
+      "sha256": "0edeecf968420abc3660308a1961f6fab8d8b1a164d33dd492a92e21da3bfdc1",
+      "retrievedAt": "2026-12-14T04:54:35+00:00",
+      "requirements": "需求： 等级 65, 79 力量, 57 敏捷",
+      "properties": [
+        "双手剑",
+        "物理伤害: 62-104",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.25",
+        "武器范围: 1.6"
+      ],
+      "implicitText": "被招架减益状态强度提高 (10—20)%",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSwordUnique2",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword15"
+      }
+    },
+    "zh-TW": {
+      "name": "詛咒之刃",
+      "url": "https://poe2db.tw/tw/Cursed_Blade",
+      "sha256": "78f7f0316be24839a2ffffca068d11fcbe1e94ebe233e4fae2a3ab00db3ccfd6",
+      "retrievedAt": "2026-12-14T04:54:35+00:00",
+      "requirements": "需求: 等級 65, 79 力量, 57 敏捷",
+      "properties": [
+        "雙手劍",
+        "物理傷害: 62-104",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.25",
+        "武器範圍: 1.6"
+      ],
+      "implicitText": "增加(10—20)%受招架減益效果的幅度",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSwordUnique2",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword15"
+      }
+    },
+    "ja": {
+      "name": "呪いの刃",
+      "url": "https://poe2db.tw/jp/Cursed_Blade",
+      "sha256": "919bca3644a101c238e66474d64b01b161c2eb6856d64f2b13533db351af18fd",
+      "retrievedAt": "2026-12-14T04:54:35+00:00",
+      "requirements": "装備条件： レベル 65, 79 筋力, 57 器用さ",
+      "properties": [
+        "両手剣",
+        "物理ダメージ: 62-104",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.25",
+        "武器攻撃距離: 1.6"
+      ],
+      "implicitText": "パリィのデバフの強度が(10—20)%増加する",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSwordUnique2",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword15"
+      }
+    },
+    "es": {
+      "name": "Hoja maldita",
+      "url": "https://poe2db.tw/sp/Cursed_Blade",
+      "sha256": "a09910635c1be8bd4c739f647a1632f0b42dfa777c260bd6d3c51023219c88e1",
+      "retrievedAt": "2026-12-14T04:54:35+00:00",
+      "requirements": "Requiere: Nivel 65, 79 Fue, 57 Des",
+      "properties": [
+        "Espadas a dos manos",
+        "Daño físico: 62-104",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.25",
+        "Alcance de arma: 1.6"
+      ],
+      "implicitText": "Magnitud del efecto nocivo Parado aumentada un (10—20)%",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSwordUnique2",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword15"
+      }
+    },
+    "ru": {
+      "name": "Проклятый клинок",
+      "url": "https://poe2db.tw/ru/Cursed_Blade",
+      "sha256": "034adec823fc333f963df4bacd188286beaadf0e9a8ac719a1be79db8f33f405",
+      "retrievedAt": "2026-12-14T04:54:35+00:00",
+      "requirements": "Требуется: Уровень 65, 79 Сила, 57 Ловк.",
+      "properties": [
+        "Двуручные мечи",
+        "Физический урон: 62-104",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.25",
+        "Дальность оружия: 1.6"
+      ],
+      "implicitText": "(10—20)% увеличение силы отрицательного эффекта Парирован",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSwordUnique2",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword15"
+      }
+    },
+    "th": {
+      "name": "Cursed Blade",
+      "url": "https://poe2db.tw/th/Cursed_Blade",
+      "sha256": "60d28443c3cdc2de344f5d07779273a9037bd3742046078cd79fcf459628faa8",
+      "retrievedAt": "2026-12-14T04:54:35+00:00",
+      "requirements": "ต้องการ: เลเวล 65, 79 Str, 57 Dex",
+      "properties": [
+        "ดาบสองมือ",
+        "ความเสียหายกายภาพ: 62-104",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.25",
+        "ระยะของอาวุธ: 1.6"
+      ],
+      "implicitText": "เพิ่มจำนวนค่าของดีบัฟ ถูกแพรี่ (10—20)%",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSwordUnique2",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword15"
+      }
+    }
+  },
+  "implicitSource": {
+    "order": 1838,
+    "stat": "parried_magnitude_+%",
+    "range": [
+      10,
+      20
+    ]
+  }
+}

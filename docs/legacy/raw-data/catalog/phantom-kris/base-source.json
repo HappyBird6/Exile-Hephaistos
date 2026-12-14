@@ -1,0 +1,172 @@
+{
+  "url": "https://poe2db.tw/us/Phantom_Kris",
+  "metadataId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10",
+  "retrievedAt": "2026-12-14T04:54:44+00:00",
+  "sha256": "5aa17edf6291603186214ff8d91dcb679f6d90527e579d57156ffc70151a6945",
+  "fields": {
+    "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10",
+    "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger10"
+  },
+  "localized": {
+    "en": {
+      "name": "Phantom Kris",
+      "url": "https://poe2db.tw/us/Phantom_Kris",
+      "sha256": "5aa17edf6291603186214ff8d91dcb679f6d90527e579d57156ffc70151a6945",
+      "retrievedAt": "2026-12-14T04:54:44+00:00",
+      "requirements": "Requires: Level 49, 57 Dex, 40 Int",
+      "properties": [
+        "Daggers",
+        "Physical Damage: 14-43",
+        "Critical Hit Chance: 15%",
+        "Attacks per Second: 1.75",
+        "Weapon Range: 1.4"
+      ],
+      "implicitText": "+(5—7) to Maximum Darkness",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger10"
+      }
+    },
+    "ko": {
+      "name": "혼령 크리스",
+      "url": "https://poe2db.tw/kr/Phantom_Kris",
+      "sha256": "ce075d754691bd3c49b1a7a33dc87a6f3c5ee74551d71edd4890a63d459f4a82",
+      "retrievedAt": "2026-12-14T04:54:44+00:00",
+      "requirements": "요구 사항: 레벨 49, 57 민첩, 40 지능",
+      "properties": [
+        "단검",
+        "물리 피해: 14-43",
+        "치명타 명중 확률: 15%",
+        "초당 공격 횟수: 1.75",
+        "무기 범위: 1.4"
+      ],
+      "implicitText": "어둠 최대치 +(5—7)",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger10"
+      }
+    },
+    "zh-CN": {
+      "name": "幻影短剑",
+      "url": "https://poe2db.tw/cn/Phantom_Kris",
+      "sha256": "2634b88a60408b079b1f057f16d2ab761401b6dc0fd4048e46321ddb94b2a2a5",
+      "retrievedAt": "2026-12-14T04:54:44+00:00",
+      "requirements": "需求： 等级 49, 57 敏捷, 40 智慧",
+      "properties": [
+        "匕首",
+        "物理伤害: 14-43",
+        "暴击率: 15%",
+        "每秒攻击次数: 1.75",
+        "武器范围: 1.4"
+      ],
+      "implicitText": "黑暗上限 +(5—7)",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger10"
+      }
+    },
+    "zh-TW": {
+      "name": "幻影曲刃",
+      "url": "https://poe2db.tw/tw/Phantom_Kris",
+      "sha256": "d1e0dec35fac094d13c327078b6afa421a00d2c39c4d8f3c2107f42a79389231",
+      "retrievedAt": "2026-12-14T04:54:44+00:00",
+      "requirements": "需求: 等級 49, 57 敏捷, 40 智慧",
+      "properties": [
+        "匕首",
+        "物理傷害: 14-43",
+        "暴擊率: 15%",
+        "每秒攻擊次數: 1.75",
+        "武器範圍: 1.4"
+      ],
+      "implicitText": "+(5—7)最大黑暗",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger10"
+      }
+    },
+    "ja": {
+      "name": "ファントムクリス",
+      "url": "https://poe2db.tw/jp/Phantom_Kris",
+      "sha256": "d4bb846930401918a24929918d016a092dde0c13cfa8ee727ced3192fb08e8ce",
+      "retrievedAt": "2026-12-14T04:54:44+00:00",
+      "requirements": "装備条件： レベル 49, 57 器用さ, 40 知性",
+      "properties": [
+        "短剣",
+        "物理ダメージ: 14-43",
+        "クリティカルヒット率: 15%",
+        "秒間アタック回数: 1.75",
+        "武器攻撃距離: 1.4"
+      ],
+      "implicitText": "ダークネスの最大数 +(5—7)",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger10"
+      }
+    },
+    "es": {
+      "name": "Kris fantasmal",
+      "url": "https://poe2db.tw/sp/Phantom_Kris",
+      "sha256": "297bd222ae6adda19cf44e5e9fc531c3773e98f5a8b04382971128f6fd5c0ec1",
+      "retrievedAt": "2026-12-14T04:54:44+00:00",
+      "requirements": "Requiere: Nivel 49, 57 Des, 40 Int",
+      "properties": [
+        "Dagas",
+        "Daño físico: 14-43",
+        "Probabilidad de impacto crítico: 15%",
+        "Ataques por segundo: 1.75",
+        "Alcance de arma: 1.4"
+      ],
+      "implicitText": "+(5—7) al máximo de oscuridad",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger10"
+      }
+    },
+    "ru": {
+      "name": "Фантомный крис",
+      "url": "https://poe2db.tw/ru/Phantom_Kris",
+      "sha256": "fd339eb289b68ec57a4958be32a79afde9d1bd30b9f87e258f496675e0d7fc1a",
+      "retrievedAt": "2026-12-14T04:54:44+00:00",
+      "requirements": "Требуется: Уровень 49, 57 Ловк., 40 Инт.",
+      "properties": [
+        "Кинжалы",
+        "Физический урон: 14-43",
+        "Шанс крит. попадания: 15%",
+        "Атак в секунду: 1.75",
+        "Дальность оружия: 1.4"
+      ],
+      "implicitText": "+(5—7) к максимуму тьмы",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger10"
+      }
+    },
+    "th": {
+      "name": "Phantom Kris",
+      "url": "https://poe2db.tw/th/Phantom_Kris",
+      "sha256": "bb4137baf67a8020977cdbcfb6a0e8e3a77e21306439bcb5b21f511c44b44b69",
+      "retrievedAt": "2026-12-14T04:54:44+00:00",
+      "requirements": "ต้องการ: เลเวล 49, 57 Dex, 40 Int",
+      "properties": [
+        "มีด",
+        "ความเสียหายกายภาพ: 14-43",
+        "โอกาสปะทะคริติคอล: 15%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.75",
+        "ระยะของอาวุธ: 1.4"
+      ],
+      "implicitText": "ความมืดสูงสุด +(5—7)",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger10"
+      }
+    }
+  },
+  "implicitSource": {
+    "order": 1917,
+    "stat": "maximum_darkness",
+    "range": [
+      5,
+      7
+    ]
+  }
+}

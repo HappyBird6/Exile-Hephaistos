@@ -1,0 +1,40 @@
+{
+  "id": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap12Endgame",
+  "sourceRef": "v1.0-mechanised-trap",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "mechanised-trap",
+    "slug": "Mechanised_Trap",
+    "family": "traps",
+    "sourceSha256": "69b776a46b702feeeab66bea4a4fb071fb2206231ad54c23c776adcd2b695cf4",
+    "sourceTags": [
+      "oriath_basetype",
+      "trap",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "armour": 0,
+    "strength": 0,
+    "dexterity": 93,
+    "intelligence": 93,
+    "requiredLevel": 79,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [
+      "trap_skill_added_cooldown_count"
+    ],
+    "implicitLocalities": [
+      "global"
+    ],
+    "ordinarySocketMaximum": 2,
+    "order": 1067
+  }
+}

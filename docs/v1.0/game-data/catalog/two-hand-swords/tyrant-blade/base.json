@@ -1,0 +1,39 @@
+{
+  "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword15Endgame",
+  "sourceRef": "v1.0-tyrant-blade",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "tyrant-blade",
+    "slug": "Tyrant_Blade",
+    "family": "two-hand-swords",
+    "sourceSha256": "f54ca3d2a0acc9399e78babb5d6e96f62a0ce1eb1af1fd16398525272db80a88",
+    "sourceTags": [
+      "thebeast_basetype",
+      "sword",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "armour": 0,
+    "strength": 102,
+    "dexterity": 73,
+    "intelligence": 0,
+    "requiredLevel": 78,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [
+      "chance_to_intimidate_enemies_in_presence_on_killing_blow_%"
+    ],
+    "implicitLocalities": [
+      "global"
+    ],
+    "ordinarySocketMaximum": 2,
+    "order": 1046
+  }
+}

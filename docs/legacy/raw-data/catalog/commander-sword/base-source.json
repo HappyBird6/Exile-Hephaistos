@@ -1,0 +1,180 @@
+{
+  "url": "https://poe2db.tw/us/Commander_Sword",
+  "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12",
+  "retrievedAt": "2026-12-14T04:54:34+00:00",
+  "sha256": "0d60abdac8e8f805d1fdd09358fb06f233a47ab3b462c144e3568aaae3c0a643",
+  "fields": {
+    "Type": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12",
+    "Icon": "Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword12"
+  },
+  "localized": {
+    "en": {
+      "name": "Commander Sword",
+      "url": "https://poe2db.tw/us/Commander_Sword",
+      "sha256": "0d60abdac8e8f805d1fdd09358fb06f233a47ab3b462c144e3568aaae3c0a643",
+      "retrievedAt": "2026-12-14T04:54:34+00:00",
+      "requirements": "Requires: Level 54, 44 Str, 62 Dex",
+      "properties": [
+        "One Hand Swords",
+        "Physical Damage: 40-54",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.45",
+        "Weapon Range: 1.3",
+        "Grants Skill: Parry"
+      ],
+      "implicitText": "Rallies for (10—12)% of Weapon Damage",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword12"
+      }
+    },
+    "ko": {
+      "name": "지휘관 검",
+      "url": "https://poe2db.tw/kr/Commander_Sword",
+      "sha256": "e695315b203675e8450cf41381d65fb2ff002de826d68295a79548159f561d8b",
+      "retrievedAt": "2026-12-14T04:54:34+00:00",
+      "requirements": "요구 사항: 레벨 54, 44 힘, 62 민첩",
+      "properties": [
+        "한손 검",
+        "물리 피해: 40-54",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.45",
+        "무기 범위: 1.3",
+        "스킬 부여: 흘려보내기"
+      ],
+      "implicitText": "무기 피해의 (10—12)% 집결",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword12"
+      }
+    },
+    "zh-CN": {
+      "name": "统帅利剑",
+      "url": "https://poe2db.tw/cn/Commander_Sword",
+      "sha256": "837a5c761a9974133b67faa6155b07d54a612509135fe2e6819df6c3b7253fa3",
+      "retrievedAt": "2026-12-14T04:54:34+00:00",
+      "requirements": "需求： 等级 54, 44 力量, 62 敏捷",
+      "properties": [
+        "单手剑",
+        "物理伤害: 40-54",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.45",
+        "武器范围: 1.3",
+        "获得技能: 招架"
+      ],
+      "implicitText": "获得相当于武器伤害 (10—12)% 的奋威",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword12"
+      }
+    },
+    "zh-TW": {
+      "name": "指揮官劍",
+      "url": "https://poe2db.tw/tw/Commander_Sword",
+      "sha256": "f4abc45c78d430051c568d53ef3de0ef8c9443470af5bf678e38fa280083fea6",
+      "retrievedAt": "2026-12-14T04:54:34+00:00",
+      "requirements": "需求: 等級 54, 44 力量, 62 敏捷",
+      "properties": [
+        "單手劍",
+        "物理傷害: 40-54",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.45",
+        "武器範圍: 1.3",
+        "賦予技能: 招架"
+      ],
+      "implicitText": "號召(10—12)%武器傷害",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword12"
+      }
+    },
+    "ja": {
+      "name": "指揮官の剣",
+      "url": "https://poe2db.tw/jp/Commander_Sword",
+      "sha256": "b14ae87c67d32c613bbbc94ed131c5b3757e7989af869814d0f58124f13f55e7",
+      "retrievedAt": "2026-12-14T04:54:34+00:00",
+      "requirements": "装備条件： レベル 54, 44 筋力, 62 器用さ",
+      "properties": [
+        "片手剣",
+        "物理ダメージ: 40-54",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.45",
+        "武器攻撃距離: 1.3",
+        "スキルを付与: Parry"
+      ],
+      "implicitText": "武器ダメージの(10—12)%のラリィを行う",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword12"
+      }
+    },
+    "es": {
+      "name": "Espada de comandante",
+      "url": "https://poe2db.tw/sp/Commander_Sword",
+      "sha256": "202380325036dd8b3fafe5c33866f16634a7cc700ce3ec66a219339da6ec0da8",
+      "retrievedAt": "2026-12-14T04:54:34+00:00",
+      "requirements": "Requiere: Nivel 54, 44 Fue, 62 Des",
+      "properties": [
+        "Espadas a una mano",
+        "Daño físico: 40-54",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.45",
+        "Alcance de arma: 1.3",
+        "Otorga la habilidad: Parry"
+      ],
+      "implicitText": "Inspira para el (10—12)% del daño del arma",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword12"
+      }
+    },
+    "ru": {
+      "name": "Меч командира",
+      "url": "https://poe2db.tw/ru/Commander_Sword",
+      "sha256": "1b45771f85cf6155c6c898a23968e34c2a41576078538aaa6b3e030ad8a5f0b0",
+      "retrievedAt": "2026-12-14T04:54:34+00:00",
+      "requirements": "Требуется: Уровень 54, 44 Сила, 62 Ловк.",
+      "properties": [
+        "Одноручные мечи",
+        "Физический урон: 40-54",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.45",
+        "Дальность оружия: 1.3",
+        "Дарует умение: Parry"
+      ],
+      "implicitText": "Сплачивает и дарует (10—12)% от урона оружия",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword12"
+      }
+    },
+    "th": {
+      "name": "Commander Sword",
+      "url": "https://poe2db.tw/th/Commander_Sword",
+      "sha256": "421b9e85deefdd56019deb3956f28896d299e34d125c45e8273512a8068fe427",
+      "retrievedAt": "2026-12-14T04:54:34+00:00",
+      "requirements": "ต้องการ: เลเวล 54, 44 Str, 62 Dex",
+      "properties": [
+        "ดาบมือเดียว",
+        "ความเสียหายกายภาพ: 40-54",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.45",
+        "ระยะของอาวุธ: 1.3",
+        "ให้สกิล: Parry"
+      ],
+      "implicitText": "รวมทัพ เท่ากับ (10—12)% ของ ความเสียหายอาวุธ",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword12"
+      }
+    }
+  },
+  "implicitSource": {
+    "order": 1829,
+    "stat": "local_aura_grant_%_base_attack_damage_to_nearby_allies",
+    "range": [
+      10,
+      12
+    ]
+  }
+}

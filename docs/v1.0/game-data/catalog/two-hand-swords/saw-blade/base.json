@@ -1,0 +1,39 @@
+{
+  "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword8",
+  "sourceRef": "v1.0-saw-blade",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "saw-blade",
+    "slug": "Saw_Blade",
+    "family": "two-hand-swords",
+    "sourceSha256": "048fed16cb06656e7bfbbe3bbd9f9e6d33b8c89f751736c5284860fa0ef9e91c",
+    "sourceTags": [
+      "vaal_basetype",
+      "sword",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "armour": 0,
+    "strength": 44,
+    "dexterity": 32,
+    "intelligence": 0,
+    "requiredLevel": 37,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [
+      "skill_area_of_effect_+%_if_used_from_readied"
+    ],
+    "implicitLocalities": [
+      "global"
+    ],
+    "ordinarySocketMaximum": 2,
+    "order": 1045
+  }
+}

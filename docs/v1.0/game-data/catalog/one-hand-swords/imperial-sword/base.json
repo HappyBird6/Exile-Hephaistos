@@ -1,0 +1,38 @@
+{
+  "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12Endgame",
+  "sourceRef": "v1.0-imperial-sword",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "imperial-sword",
+    "slug": "Imperial_Sword",
+    "family": "one-hand-swords",
+    "sourceSha256": "af8033b38f3e7445e7d03a701d2337a6ee0fc8b4405329fbcfb9f49a560d980a",
+    "sourceTags": [
+      "sword",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "armour": 0,
+    "strength": 80,
+    "dexterity": 100,
+    "intelligence": 0,
+    "requiredLevel": 78,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [
+      "local_aura_grant_%_base_attack_damage_to_nearby_allies"
+    ],
+    "implicitLocalities": [
+      "item"
+    ],
+    "ordinarySocketMaximum": 1,
+    "order": 1027
+  }
+}

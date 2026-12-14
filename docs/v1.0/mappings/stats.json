@@ -1802,6 +1802,111 @@
       "id": "s00a0",
       "sourceKey": "placing_traps_cooldown_recovery_+%",
       "retired": false
+    },
+    {
+      "id": "s00a1",
+      "sourceKey": "ambushing_strikes_are_lunaris_boosted",
+      "retired": false
+    },
+    {
+      "id": "s00a2",
+      "sourceKey": "base_physical_damage_can_pin",
+      "retired": false
+    },
+    {
+      "id": "s00a3",
+      "sourceKey": "buried_blade_is_ancestrally_boosted",
+      "retired": false
+    },
+    {
+      "id": "s00a4",
+      "sourceKey": "chance_to_intimidate_enemies_in_presence_on_killing_blow_%",
+      "retired": false
+    },
+    {
+      "id": "s00a5",
+      "sourceKey": "local_ambushing_strikes_inflict_corrupted_blood_%_damage_dealt",
+      "retired": false
+    },
+    {
+      "id": "s00a6",
+      "sourceKey": "local_apply_X_armour_break_on_hit",
+      "retired": false
+    },
+    {
+      "id": "s00a7",
+      "sourceKey": "local_apply_snare_on_hit",
+      "retired": false
+    },
+    {
+      "id": "s00a8",
+      "sourceKey": "local_aura_grant_%_base_attack_damage_to_nearby_allies",
+      "retired": false
+    },
+    {
+      "id": "s00a9",
+      "sourceKey": "local_break_X_armour_with_ambushing_skills",
+      "retired": false
+    },
+    {
+      "id": "s00aa",
+      "sourceKey": "local_chance_to_inflict_bleeding_%_with_ambushing_skills",
+      "retired": false
+    },
+    {
+      "id": "s00ab",
+      "sourceKey": "local_culling_strike_vs_unique_enemy",
+      "retired": false
+    },
+    {
+      "id": "s00ac",
+      "sourceKey": "local_damage_lucky_with_ambushing_skills",
+      "retired": false
+    },
+    {
+      "id": "s00ad",
+      "sourceKey": "local_extract_up_to_X_additional_impale_stacks_on_hit",
+      "retired": false
+    },
+    {
+      "id": "s00ae",
+      "sourceKey": "local_impaling_hits_impales_inflicted_+",
+      "retired": false
+    },
+    {
+      "id": "s00af",
+      "sourceKey": "local_refresh_bleeding_duration_on_hit_%_chance",
+      "retired": false
+    },
+    {
+      "id": "s00ag",
+      "sourceKey": "local_weapon_implicit_strikes_are_vampirically_boosted_once_every_x_ms",
+      "retired": false
+    },
+    {
+      "id": "s00ah",
+      "sourceKey": "local_weapon_purifies_corpse_on_killing_blow_chance_%",
+      "retired": false
+    },
+    {
+      "id": "s00ai",
+      "sourceKey": "parried_magnitude_+%",
+      "retired": false
+    },
+    {
+      "id": "s00aj",
+      "sourceKey": "skill_area_of_effect_+%_if_used_from_readied",
+      "retired": false
+    },
+    {
+      "id": "s00ak",
+      "sourceKey": "skill_speed_+%",
+      "retired": false
+    },
+    {
+      "id": "s00al",
+      "sourceKey": "trap_skill_added_cooldown_count",
+      "retired": false
     }
   ]
 }

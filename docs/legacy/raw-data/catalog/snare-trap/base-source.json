@@ -1,0 +1,172 @@
+{
+  "url": "https://poe2db.tw/us/Snare_Trap",
+  "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap9",
+  "retrievedAt": "2026-12-14T04:54:49+00:00",
+  "sha256": "a6dedefee3306b92a9186487ecc872da21a4d657498e416f1d204fef9e11a63b",
+  "fields": {
+    "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap9",
+    "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap09"
+  },
+  "localized": {
+    "en": {
+      "name": "Snare Trap",
+      "url": "https://poe2db.tw/us/Snare_Trap",
+      "sha256": "a6dedefee3306b92a9186487ecc872da21a4d657498e416f1d204fef9e11a63b",
+      "retrievedAt": "2026-12-14T04:54:49+00:00",
+      "requirements": "Requires: Level 45, 45 Dex, 45 Int",
+      "properties": [
+        "Traps",
+        "Physical Damage: 28-47",
+        "Critical Hit Chance: 10%",
+        "Attacks per Second: 1.7",
+        "Grants Skill: Shrapnel Trap"
+      ],
+      "implicitText": "Snares targets Hit",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap9",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap09"
+      }
+    },
+    "ko": {
+      "name": "올가미 덫",
+      "url": "https://poe2db.tw/kr/Snare_Trap",
+      "sha256": "1d20710cc24cec21063905aa31908a0f4a1e30baaaccca7880cc462a73416691",
+      "retrievedAt": "2026-12-14T04:54:49+00:00",
+      "requirements": "요구 사항: 레벨 45, 45 민첩, 45 지능",
+      "properties": [
+        "덫",
+        "물리 피해: 28-47",
+        "치명타 명중 확률: 10%",
+        "초당 공격 횟수: 1.7",
+        "스킬 부여: 파편 덫"
+      ],
+      "implicitText": "명중하는 대상을 올가미로 묶음",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap9",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap09"
+      }
+    },
+    "zh-CN": {
+      "name": "套索陷阱",
+      "url": "https://poe2db.tw/cn/Snare_Trap",
+      "sha256": "fd89044f2e22d7b53d91cfa2e21c73a9b62138eaafaeaec84726b7bce9cde9f0",
+      "retrievedAt": "2026-12-14T04:54:49+00:00",
+      "requirements": "需求： 等级 45, 45 敏捷, 45 智慧",
+      "properties": [
+        "陷阱",
+        "物理伤害: 28-47",
+        "暴击率: 10%",
+        "每秒攻击次数: 1.7",
+        "获得技能: 破片陷阱"
+      ],
+      "implicitText": "诱捕击中的目标",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap9",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap09"
+      }
+    },
+    "zh-TW": {
+      "name": "絆索陷阱",
+      "url": "https://poe2db.tw/tw/Snare_Trap",
+      "sha256": "0406e5943fde6f08209cd9f4ed81c1b76d8dbb3865fa3d0484686839208190d0",
+      "retrievedAt": "2026-12-14T04:54:49+00:00",
+      "requirements": "需求: 等級 45, 45 敏捷, 45 智慧",
+      "properties": [
+        "陷阱",
+        "物理傷害: 28-47",
+        "暴擊率: 10%",
+        "每秒攻擊次數: 1.7",
+        "賦予技能: 破片陷阱"
+      ],
+      "implicitText": "擊中時誘捕目標",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap9",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap09"
+      }
+    },
+    "ja": {
+      "name": "罠のトラップ",
+      "url": "https://poe2db.tw/jp/Snare_Trap",
+      "sha256": "358ca4b81ae4a57ebba4ca0981aef0842db595421bd62e49154faff9970f21d7",
+      "retrievedAt": "2026-12-14T04:54:49+00:00",
+      "requirements": "装備条件： レベル 45, 45 器用さ, 45 知性",
+      "properties": [
+        "トラップ",
+        "物理ダメージ: 28-47",
+        "クリティカルヒット率: 10%",
+        "秒間アタック回数: 1.7",
+        "スキルを付与: シュラプネルトラップ"
+      ],
+      "implicitText": "ヒットを与えた対象にスネアを付与する",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap9",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap09"
+      }
+    },
+    "es": {
+      "name": "Trampa apresante",
+      "url": "https://poe2db.tw/sp/Snare_Trap",
+      "sha256": "8c3bc8eadb981b9623d494ca6876d8e6a65907ea4bc2c5206db7d1a43f88ae82",
+      "retrievedAt": "2026-12-14T04:54:49+00:00",
+      "requirements": "Requiere: Nivel 45, 45 Des, 45 Int",
+      "properties": [
+        "Trampas",
+        "Daño físico: 28-47",
+        "Probabilidad de impacto crítico: 10%",
+        "Ataques por segundo: 1.7",
+        "Otorga la habilidad: Trampa de metralla"
+      ],
+      "implicitText": "Atrapa a los objetivos impactados",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap9",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap09"
+      }
+    },
+    "ru": {
+      "name": "Ловушка-силок",
+      "url": "https://poe2db.tw/ru/Snare_Trap",
+      "sha256": "2a74e2729b3d1bad99c9823f1eebacce5bd4b88d26d670bcafdfaa6a8b6517d2",
+      "retrievedAt": "2026-12-14T04:54:49+00:00",
+      "requirements": "Требуется: Уровень 45, 45 Ловк., 45 Инт.",
+      "properties": [
+        "Ловушки",
+        "Физический урон: 28-47",
+        "Шанс крит. попадания: 10%",
+        "Атак в секунду: 1.7",
+        "Дарует умение: Ловушка со шрапнелью"
+      ],
+      "implicitText": "Ловит в силки при нанесении удара",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap9",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap09"
+      }
+    },
+    "th": {
+      "name": "Snare Trap",
+      "url": "https://poe2db.tw/th/Snare_Trap",
+      "sha256": "daac9f59d1319471224006abe3c06012ac05a44ab1c0f239fc8655f12663c092",
+      "retrievedAt": "2026-12-14T04:54:49+00:00",
+      "requirements": "ต้องการ: เลเวล 45, 45 Dex, 45 Int",
+      "properties": [
+        "กับดัก",
+        "ความเสียหายกายภาพ: 28-47",
+        "โอกาสปะทะคริติคอล: 10%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.7",
+        "ให้สกิล: {กับดักสะเก็ดระเบิด}"
+      ],
+      "implicitText": "สร้างสถานะ ติดบ่วง ต่อเป้าหมายที่ถูกปะทะ",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap9",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap09"
+      }
+    }
+  },
+  "implicitSource": {
+    "order": 1925,
+    "stat": "local_apply_snare_on_hit",
+    "range": [
+      1,
+      1
+    ]
+  }
+}

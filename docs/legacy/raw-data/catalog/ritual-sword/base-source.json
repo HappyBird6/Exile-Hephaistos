@@ -1,0 +1,172 @@
+{
+  "url": "https://poe2db.tw/us/Ritual_Sword",
+  "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5",
+  "retrievedAt": "2026-12-14T04:54:46+00:00",
+  "sha256": "200c88e7295d413a2d6b0a6cd95ce67a37dad678d26d078b6993013fae9e2320",
+  "fields": {
+    "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5",
+    "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword05"
+  },
+  "localized": {
+    "en": {
+      "name": "Ritual Sword",
+      "url": "https://poe2db.tw/us/Ritual_Sword",
+      "sha256": "200c88e7295d413a2d6b0a6cd95ce67a37dad678d26d078b6993013fae9e2320",
+      "retrievedAt": "2026-12-14T04:54:46+00:00",
+      "requirements": "Requires: Level 23, 29 Str, 21 Dex",
+      "properties": [
+        "Two Hand Swords",
+        "Physical Damage: 26-49",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.2",
+        "Weapon Range: 1.6"
+      ],
+      "implicitText": "Breaks (10—15) Armour on Hit",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword05"
+      }
+    },
+    "ko": {
+      "name": "의식 검",
+      "url": "https://poe2db.tw/kr/Ritual_Sword",
+      "sha256": "86671f980b4099e96955111990cfc6957b898abd1f96a8bfe9a34c6ee3892b09",
+      "retrievedAt": "2026-12-14T04:54:46+00:00",
+      "requirements": "요구 사항: 레벨 23, 29 힘, 21 민첩",
+      "properties": [
+        "양손 검",
+        "물리 피해: 26-49",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.2",
+        "무기 범위: 1.6"
+      ],
+      "implicitText": "명중 시 방어구 (10—15) 파괴",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword05"
+      }
+    },
+    "zh-CN": {
+      "name": "仪式之剑",
+      "url": "https://poe2db.tw/cn/Ritual_Sword",
+      "sha256": "9d01766febb289437516417bff6c8b9e37eb2b04cdd4f1a2f76195f48380ebfe",
+      "retrievedAt": "2026-12-14T04:54:46+00:00",
+      "requirements": "需求： 等级 23, 29 力量, 21 敏捷",
+      "properties": [
+        "双手剑",
+        "物理伤害: 26-49",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.2",
+        "武器范围: 1.6"
+      ],
+      "implicitText": "击中时粉碎敌人 (10—15) 点护甲",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword05"
+      }
+    },
+    "zh-TW": {
+      "name": "祭儀長劍",
+      "url": "https://poe2db.tw/tw/Ritual_Sword",
+      "sha256": "5c46a815963e61c2ce4525af2c4c6a9ce04e7d9e7089b395b02700d3f601f2ff",
+      "retrievedAt": "2026-12-14T04:54:46+00:00",
+      "requirements": "需求: 等級 23, 29 力量, 21 敏捷",
+      "properties": [
+        "雙手劍",
+        "物理傷害: 26-49",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.2",
+        "武器範圍: 1.6"
+      ],
+      "implicitText": "擊中時破壞(10—15)護甲",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword05"
+      }
+    },
+    "ja": {
+      "name": "リチュアルソード",
+      "url": "https://poe2db.tw/jp/Ritual_Sword",
+      "sha256": "767ed19a48437db172d40c90ac366a6d7e51e55ccccd85965bf36a5ab67bf431",
+      "retrievedAt": "2026-12-14T04:54:46+00:00",
+      "requirements": "装備条件： レベル 23, 29 筋力, 21 器用さ",
+      "properties": [
+        "両手剣",
+        "物理ダメージ: 26-49",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.2",
+        "武器攻撃距離: 1.6"
+      ],
+      "implicitText": "ヒットは(10—15)のアーマーを破壊する",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword05"
+      }
+    },
+    "es": {
+      "name": "Espada de ritual",
+      "url": "https://poe2db.tw/sp/Ritual_Sword",
+      "sha256": "d1bce9c22b55eb19c92651c65c5b89588bd3f5af01f8bf9e8e12859a6ae8f3b0",
+      "retrievedAt": "2026-12-14T04:54:46+00:00",
+      "requirements": "Requiere: Nivel 23, 29 Fue, 21 Des",
+      "properties": [
+        "Espadas a dos manos",
+        "Daño físico: 26-49",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.2",
+        "Alcance de arma: 1.6"
+      ],
+      "implicitText": "Rompes (10—15) de armadura al impactar",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword05"
+      }
+    },
+    "ru": {
+      "name": "Ритуальный меч",
+      "url": "https://poe2db.tw/ru/Ritual_Sword",
+      "sha256": "6f23eb951d983ce78aeaa04393fd6a92311578f596b09d78a260f822907daee9",
+      "retrievedAt": "2026-12-14T04:54:46+00:00",
+      "requirements": "Требуется: Уровень 23, 29 Сила, 21 Ловк.",
+      "properties": [
+        "Двуручные мечи",
+        "Физический урон: 26-49",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.2",
+        "Дальность оружия: 1.6"
+      ],
+      "implicitText": "Удары разрушают (10—15) брони",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword05"
+      }
+    },
+    "th": {
+      "name": "Ritual Sword",
+      "url": "https://poe2db.tw/th/Ritual_Sword",
+      "sha256": "f295cefbd31b5218b18caa26c9b59119a58f31c7b58c23b4f243a8bc4ce3afa5",
+      "retrievedAt": "2026-12-14T04:54:46+00:00",
+      "requirements": "ต้องการ: เลเวล 23, 29 Str, 21 Dex",
+      "properties": [
+        "ดาบสองมือ",
+        "ความเสียหายกายภาพ: 26-49",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.2",
+        "ระยะของอาวุธ: 1.6"
+      ],
+      "implicitText": "หักเกราะ (10—15) เมื่อปะทะ",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword05"
+      }
+    }
+  },
+  "implicitSource": {
+    "order": 1841,
+    "stat": "local_apply_X_armour_break_on_hit",
+    "range": [
+      10,
+      15
+    ]
+  }
+}

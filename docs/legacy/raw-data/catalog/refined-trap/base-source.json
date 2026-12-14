@@ -1,0 +1,172 @@
+{
+  "url": "https://poe2db.tw/us/Refined_Trap",
+  "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap13",
+  "retrievedAt": "2026-12-14T04:54:45+00:00",
+  "sha256": "76a0597b5fbc2d83bfceca364e97cb27f8c7c0353824ddb4190cce7702fdb541",
+  "fields": {
+    "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap13",
+    "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap13"
+  },
+  "localized": {
+    "en": {
+      "name": "Refined Trap",
+      "url": "https://poe2db.tw/us/Refined_Trap",
+      "sha256": "76a0597b5fbc2d83bfceca364e97cb27f8c7c0353824ddb4190cce7702fdb541",
+      "retrievedAt": "2026-12-14T04:54:45+00:00",
+      "requirements": "Requires: Level 61, 54 Dex, 64 Int",
+      "properties": [
+        "Traps",
+        "Physical Damage: 36-59",
+        "Critical Hit Chance: 10%",
+        "Attacks per Second: 1.7",
+        "Grants Skill: Shrapnel Trap"
+      ],
+      "implicitText": "+1 to Trap Limit",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap13",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap13"
+      }
+    },
+    "ko": {
+      "name": "제련된 덫",
+      "url": "https://poe2db.tw/kr/Refined_Trap",
+      "sha256": "b5cf04a0ef090bedab251e9a042fe0290bd0b8f58d25d129a81d31e09ff1e0a4",
+      "retrievedAt": "2026-12-14T04:54:45+00:00",
+      "requirements": "요구 사항: 레벨 61, 54 민첩, 64 지능",
+      "properties": [
+        "덫",
+        "물리 피해: 36-59",
+        "치명타 명중 확률: 10%",
+        "초당 공격 횟수: 1.7",
+        "스킬 부여: 파편 덫"
+      ],
+      "implicitText": "덫 제한 +1",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap13",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap13"
+      }
+    },
+    "zh-CN": {
+      "name": "精工陷阱",
+      "url": "https://poe2db.tw/cn/Refined_Trap",
+      "sha256": "a6e37bdd9e1cb38153cac60aee8ed85168422523ad7f2a6dacb9b8e6093ea145",
+      "retrievedAt": "2026-12-14T04:54:45+00:00",
+      "requirements": "需求： 等级 61, 54 敏捷, 64 智慧",
+      "properties": [
+        "陷阱",
+        "物理伤害: 36-59",
+        "暴击率: 10%",
+        "每秒攻击次数: 1.7",
+        "获得技能: 破片陷阱"
+      ],
+      "implicitText": "+1 陷阱上限",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap13",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap13"
+      }
+    },
+    "zh-TW": {
+      "name": "精製陷阱",
+      "url": "https://poe2db.tw/tw/Refined_Trap",
+      "sha256": "b378d05c712f0fe5af7da963ca420168a84b697546b6b589f0731013368b8424",
+      "retrievedAt": "2026-12-14T04:54:45+00:00",
+      "requirements": "需求: 等級 61, 54 敏捷, 64 智慧",
+      "properties": [
+        "陷阱",
+        "物理傷害: 36-59",
+        "暴擊率: 10%",
+        "每秒攻擊次數: 1.7",
+        "賦予技能: 破片陷阱"
+      ],
+      "implicitText": "+1陷阱上限",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap13",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap13"
+      }
+    },
+    "ja": {
+      "name": "洗練されたトラップ",
+      "url": "https://poe2db.tw/jp/Refined_Trap",
+      "sha256": "b9844bb49f7de72eb362eb81b42e5907c841f3010c1664ab1c916d2e0d070404",
+      "retrievedAt": "2026-12-14T04:54:45+00:00",
+      "requirements": "装備条件： レベル 61, 54 器用さ, 64 知性",
+      "properties": [
+        "トラップ",
+        "物理ダメージ: 36-59",
+        "クリティカルヒット率: 10%",
+        "秒間アタック回数: 1.7",
+        "スキルを付与: シュラプネルトラップ"
+      ],
+      "implicitText": "トラップの上限 +1",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap13",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap13"
+      }
+    },
+    "es": {
+      "name": "Trampa refinada",
+      "url": "https://poe2db.tw/sp/Refined_Trap",
+      "sha256": "15f69f262bc7438895a67c71a46e2480add7842623ece159b4640a4376704ea9",
+      "retrievedAt": "2026-12-14T04:54:45+00:00",
+      "requirements": "Requiere: Nivel 61, 54 Des, 64 Int",
+      "properties": [
+        "Trampas",
+        "Daño físico: 36-59",
+        "Probabilidad de impacto crítico: 10%",
+        "Ataques por segundo: 1.7",
+        "Otorga la habilidad: Trampa de metralla"
+      ],
+      "implicitText": "+1 al límite de trampas",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap13",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap13"
+      }
+    },
+    "ru": {
+      "name": "Утончённая ловушка",
+      "url": "https://poe2db.tw/ru/Refined_Trap",
+      "sha256": "7e92eed04bb7da5001f918ee1ea14e061600e1c11fa6ea6c558d87a4093fcb78",
+      "retrievedAt": "2026-12-14T04:54:45+00:00",
+      "requirements": "Требуется: Уровень 61, 54 Ловк., 64 Инт.",
+      "properties": [
+        "Ловушки",
+        "Физический урон: 36-59",
+        "Шанс крит. попадания: 10%",
+        "Атак в секунду: 1.7",
+        "Дарует умение: Ловушка со шрапнелью"
+      ],
+      "implicitText": "+1 к лимиту ловушек",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap13",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap13"
+      }
+    },
+    "th": {
+      "name": "Refined Trap",
+      "url": "https://poe2db.tw/th/Refined_Trap",
+      "sha256": "0d92cabc59c5407c15a2a6ec886fd04aee49e67627acda849eaa9c66564d6c20",
+      "retrievedAt": "2026-12-14T04:54:45+00:00",
+      "requirements": "ต้องการ: เลเวล 61, 54 Dex, 64 Int",
+      "properties": [
+        "กับดัก",
+        "ความเสียหายกายภาพ: 36-59",
+        "โอกาสปะทะคริติคอล: 10%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.7",
+        "ให้สกิล: {กับดักสะเก็ดระเบิด}"
+      ],
+      "implicitText": "กับดัก มีจำนวนจำกัด +1",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap13",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap13"
+      }
+    }
+  },
+  "implicitSource": {
+    "order": 1929,
+    "stat": "base_number_of_traps_allowed",
+    "range": [
+      1,
+      1
+    ]
+  }
+}

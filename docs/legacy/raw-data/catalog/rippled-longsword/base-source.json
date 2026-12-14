@@ -1,0 +1,172 @@
+{
+  "url": "https://poe2db.tw/us/Rippled_Longsword",
+  "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4",
+  "retrievedAt": "2026-12-14T04:54:45+00:00",
+  "sha256": "d89008e7a09778b6f25e83be64acbaec84385db4e653c8bdef06d125ec31473f",
+  "fields": {
+    "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4",
+    "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword04"
+  },
+  "localized": {
+    "en": {
+      "name": "Rippled Longsword",
+      "url": "https://poe2db.tw/us/Rippled_Longsword",
+      "sha256": "d89008e7a09778b6f25e83be64acbaec84385db4e653c8bdef06d125ec31473f",
+      "retrievedAt": "2026-12-14T04:54:45+00:00",
+      "requirements": "Requires: Level 16, 21 Str, 16 Dex",
+      "properties": [
+        "Two Hand Swords",
+        "Physical Damage: 18-38",
+        "Critical Hit Chance: 8%",
+        "Attacks per Second: 1.25",
+        "Weapon Range: 1.6"
+      ],
+      "implicitText": "Hits have (10—15)% chance to refresh Bleeding Duration",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword04"
+      }
+    },
+    "ko": {
+      "name": "파문 장검",
+      "url": "https://poe2db.tw/kr/Rippled_Longsword",
+      "sha256": "953ffb7f11a69b3f5ca28cfc1788673dc3c4bf98038ddc0b7301dd2e1d6f14af",
+      "retrievedAt": "2026-12-14T04:54:46+00:00",
+      "requirements": "요구 사항: 레벨 16, 21 힘, 16 민첩",
+      "properties": [
+        "양손 검",
+        "물리 피해: 18-38",
+        "치명타 명중 확률: 8%",
+        "초당 공격 횟수: 1.25",
+        "무기 범위: 1.6"
+      ],
+      "implicitText": "명중 시 (10—15)%의 확률로 출혈 지속시간 초기화",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword04"
+      }
+    },
+    "zh-CN": {
+      "name": "涟漪长剑",
+      "url": "https://poe2db.tw/cn/Rippled_Longsword",
+      "sha256": "abdb8119834d8adcc4b6f5560135280f079e8226f5371b6d276776bfeb0fe210",
+      "retrievedAt": "2026-12-14T04:54:45+00:00",
+      "requirements": "需求： 等级 16, 21 力量, 16 敏捷",
+      "properties": [
+        "双手剑",
+        "物理伤害: 18-38",
+        "暴击率: 8%",
+        "每秒攻击次数: 1.25",
+        "武器范围: 1.6"
+      ],
+      "implicitText": "击中时有 (10—15)% 的几率刷新流血持续时间",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword04"
+      }
+    },
+    "zh-TW": {
+      "name": "波紋長劍",
+      "url": "https://poe2db.tw/tw/Rippled_Longsword",
+      "sha256": "a4b39d996841156c72411c2fe309f132c4e3f6d5ff48938f19ac9e1889e4d6ef",
+      "retrievedAt": "2026-12-14T04:54:46+00:00",
+      "requirements": "需求: 等級 16, 21 力量, 16 敏捷",
+      "properties": [
+        "雙手劍",
+        "物理傷害: 18-38",
+        "暴擊率: 8%",
+        "每秒攻擊次數: 1.25",
+        "武器範圍: 1.6"
+      ],
+      "implicitText": "擊中有(10—15)% 機率刷新流血持續時間",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword04"
+      }
+    },
+    "ja": {
+      "name": "波紋のロングソード",
+      "url": "https://poe2db.tw/jp/Rippled_Longsword",
+      "sha256": "b9caf0ac2ad915ecb17f90d91a1fb7edb9c761cb17a1d60f2fca33978e858828",
+      "retrievedAt": "2026-12-14T04:54:46+00:00",
+      "requirements": "装備条件： レベル 16, 21 筋力, 16 器用さ",
+      "properties": [
+        "両手剣",
+        "物理ダメージ: 18-38",
+        "クリティカルヒット率: 8%",
+        "秒間アタック回数: 1.25",
+        "武器攻撃距離: 1.6"
+      ],
+      "implicitText": "ヒットは(10—15)%の確率で出血持続時間を更新する",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword04"
+      }
+    },
+    "es": {
+      "name": "Espada larga ondulada",
+      "url": "https://poe2db.tw/sp/Rippled_Longsword",
+      "sha256": "8458d74c55b71f6e7b05f7773740a025d0d30bc23e4bb20d196ae9b112bce03e",
+      "retrievedAt": "2026-12-14T04:54:46+00:00",
+      "requirements": "Requiere: Nivel 16, 21 Fue, 16 Des",
+      "properties": [
+        "Espadas a dos manos",
+        "Daño físico: 18-38",
+        "Probabilidad de impacto crítico: 8%",
+        "Ataques por segundo: 1.25",
+        "Alcance de arma: 1.6"
+      ],
+      "implicitText": "Los impactos tienen un (10—15)% de probabilidad de actualizar la duración del sangrado",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword04"
+      }
+    },
+    "ru": {
+      "name": "Волнообразный длинный меч",
+      "url": "https://poe2db.tw/ru/Rippled_Longsword",
+      "sha256": "ce461515a6336fe679acd63aed9564e801186d441dfc8f065f431b4db04e4853",
+      "retrievedAt": "2026-12-14T04:54:46+00:00",
+      "requirements": "Требуется: Уровень 16, 21 Сила, 16 Ловк.",
+      "properties": [
+        "Двуручные мечи",
+        "Физический урон: 18-38",
+        "Шанс крит. попадания: 8%",
+        "Атак в секунду: 1.25",
+        "Дальность оружия: 1.6"
+      ],
+      "implicitText": "Удары с (10—15)% шансом могут обновить длительность кровотечения",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword04"
+      }
+    },
+    "th": {
+      "name": "Rippled Longsword",
+      "url": "https://poe2db.tw/th/Rippled_Longsword",
+      "sha256": "9f6054ef82787e25a02aa368174fdae03de2bba982e7027a1fc40c55b66df39f",
+      "retrievedAt": "2026-12-14T04:54:46+00:00",
+      "requirements": "ต้องการ: เลเวล 16, 21 Str, 16 Dex",
+      "properties": [
+        "ดาบสองมือ",
+        "ความเสียหายกายภาพ: 18-38",
+        "โอกาสปะทะคริติคอล: 8%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.25",
+        "ระยะของอาวุธ: 1.6"
+      ],
+      "implicitText": "การปะทะ มีโอกาสคืนระยะเวลาของสถานะ เลือดไหล (10—15)%",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword04"
+      }
+    }
+  },
+  "implicitSource": {
+    "order": 1839,
+    "stat": "local_refresh_bleeding_duration_on_hit_%_chance",
+    "range": [
+      10,
+      15
+    ]
+  }
+}

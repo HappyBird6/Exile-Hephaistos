@@ -1,0 +1,172 @@
+{
+  "url": "https://poe2db.tw/us/Cinquedea",
+  "metadataId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger13",
+  "retrievedAt": "2026-12-14T04:54:32+00:00",
+  "sha256": "af53190ed7ee998c4e87fe5b0ac088c3b8d8653f332ff00b5c52e4cfba94c8d3",
+  "fields": {
+    "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger13",
+    "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger13"
+  },
+  "localized": {
+    "en": {
+      "name": "Cinquedea",
+      "url": "https://poe2db.tw/us/Cinquedea",
+      "sha256": "af53190ed7ee998c4e87fe5b0ac088c3b8d8653f332ff00b5c52e4cfba94c8d3",
+      "retrievedAt": "2026-12-14T04:54:32+00:00",
+      "requirements": "Requires: Level 61, 69 Dex, 49 Int",
+      "properties": [
+        "Daggers",
+        "Physical Damage: 15-45",
+        "Critical Hit Chance: 15%",
+        "Attacks per Second: 1.75",
+        "Weapon Range: 1.4"
+      ],
+      "implicitText": "Extracts up to 1 additional Impales on Hit",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger13",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger13"
+      }
+    },
+    "ko": {
+      "name": "친퀘디아",
+      "url": "https://poe2db.tw/kr/Cinquedea",
+      "sha256": "074681690f71bcefd9b72c72c3fb91e069c7172d4fa0d7d40d971ec0f218b6be",
+      "retrievedAt": "2026-12-14T04:54:33+00:00",
+      "requirements": "요구 사항: 레벨 61, 69 민첩, 49 지능",
+      "properties": [
+        "단검",
+        "물리 피해: 15-45",
+        "치명타 명중 확률: 15%",
+        "초당 공격 횟수: 1.75",
+        "무기 범위: 1.4"
+      ],
+      "implicitText": "명중 시 추가 꿰뚫기 최대 1회 추출",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger13",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger13"
+      }
+    },
+    "zh-CN": {
+      "name": "五指短剑",
+      "url": "https://poe2db.tw/cn/Cinquedea",
+      "sha256": "1fae652387ef0531e14e1b9fb5709f0f599cf71814c48c20475c0cde6d7ab875",
+      "retrievedAt": "2026-12-14T04:54:33+00:00",
+      "requirements": "需求： 等级 61, 69 敏捷, 49 智慧",
+      "properties": [
+        "匕首",
+        "物理伤害: 15-45",
+        "暴击率: 15%",
+        "每秒攻击次数: 1.75",
+        "武器范围: 1.4"
+      ],
+      "implicitText": "击中时额外提取最多 1 层穿刺",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger13",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger13"
+      }
+    },
+    "zh-TW": {
+      "name": "五指短劍",
+      "url": "https://poe2db.tw/tw/Cinquedea",
+      "sha256": "61753f40efb340d1bf3559f0bcb79c3bc4e886e6194dfa806839fe425efaddd9",
+      "retrievedAt": "2026-12-14T04:54:33+00:00",
+      "requirements": "需求: 等級 61, 69 敏捷, 49 智慧",
+      "properties": [
+        "匕首",
+        "物理傷害: 15-45",
+        "暴擊率: 15%",
+        "每秒攻擊次數: 1.75",
+        "武器範圍: 1.4"
+      ],
+      "implicitText": "擊中時額外抽取1層穿刺",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger13",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger13"
+      }
+    },
+    "ja": {
+      "name": "チンクエディア",
+      "url": "https://poe2db.tw/jp/Cinquedea",
+      "sha256": "060d4ec20ed36c0633add666521c4f2968de6790db9669de12abf188ee78fa58",
+      "retrievedAt": "2026-12-14T04:54:33+00:00",
+      "requirements": "装備条件： レベル 61, 69 器用さ, 49 知性",
+      "properties": [
+        "短剣",
+        "物理ダメージ: 15-45",
+        "クリティカルヒット率: 15%",
+        "秒間アタック回数: 1.75",
+        "武器攻撃距離: 1.4"
+      ],
+      "implicitText": "ヒット時に串刺しを追加で1回取り出す",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger13",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger13"
+      }
+    },
+    "es": {
+      "name": "Cinquedea",
+      "url": "https://poe2db.tw/sp/Cinquedea",
+      "sha256": "1cc6ebe191881a641a730779b6275e2d612161dd95a890ad83d7ec9034d93231",
+      "retrievedAt": "2026-12-14T04:54:33+00:00",
+      "requirements": "Requiere: Nivel 61, 69 Des, 49 Int",
+      "properties": [
+        "Dagas",
+        "Daño físico: 15-45",
+        "Probabilidad de impacto crítico: 15%",
+        "Ataques por segundo: 1.75",
+        "Alcance de arma: 1.4"
+      ],
+      "implicitText": "Extrae hasta 1 empalamientos adicionales al impactar",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger13",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger13"
+      }
+    },
+    "ru": {
+      "name": "Чинкуэда",
+      "url": "https://poe2db.tw/ru/Cinquedea",
+      "sha256": "d05da3ce3ddeb05888d998116e8d1793415b1d178dfd22aa88e63ac370a81844",
+      "retrievedAt": "2026-12-14T04:54:33+00:00",
+      "requirements": "Требуется: Уровень 61, 69 Ловк., 49 Инт.",
+      "properties": [
+        "Кинжалы",
+        "Физический урон: 15-45",
+        "Шанс крит. попадания: 15%",
+        "Атак в секунду: 1.75",
+        "Дальность оружия: 1.4"
+      ],
+      "implicitText": "Извлекает дополнительных проколов при нанесении удара: 1",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger13",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger13"
+      }
+    },
+    "th": {
+      "name": "Cinquedea",
+      "url": "https://poe2db.tw/th/Cinquedea",
+      "sha256": "2c3b1f0a3555d4a188b0afb726d3108cc31e482641ea9ec9a4d24a5dfaf0ea78",
+      "retrievedAt": "2026-12-14T04:54:33+00:00",
+      "requirements": "ต้องการ: เลเวล 61, 69 Dex, 49 Int",
+      "properties": [
+        "มีด",
+        "ความเสียหายกายภาพ: 15-45",
+        "โอกาสปะทะคริติคอล: 15%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.75",
+        "ระยะของอาวุธ: 1.4"
+      ],
+      "implicitText": "ถอนสถานะ ทิ่มแทง เพิ่มเติม 1 ระดับ เมื่อปะทะ",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger13",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger13"
+      }
+    }
+  },
+  "implicitSource": {
+    "order": 1919,
+    "stat": "local_extract_up_to_X_additional_impale_stacks_on_hit",
+    "range": [
+      1,
+      1
+    ]
+  }
+}

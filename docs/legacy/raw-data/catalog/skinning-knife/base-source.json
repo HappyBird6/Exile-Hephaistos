@@ -1,0 +1,172 @@
+{
+  "url": "https://poe2db.tw/us/Skinning_Knife",
+  "metadataId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger4",
+  "retrievedAt": "2026-12-14T04:54:49+00:00",
+  "sha256": "09ed9dba284e8a9dfa6be6f936dfe3fa510c6fffd20379465a4100ec5878366f",
+  "fields": {
+    "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger4",
+    "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger04"
+  },
+  "localized": {
+    "en": {
+      "name": "Skinning Knife",
+      "url": "https://poe2db.tw/us/Skinning_Knife",
+      "sha256": "09ed9dba284e8a9dfa6be6f936dfe3fa510c6fffd20379465a4100ec5878366f",
+      "retrievedAt": "2026-12-14T04:54:49+00:00",
+      "requirements": "Requires: Level 16, 21 Dex, 16 Int",
+      "properties": [
+        "Daggers",
+        "Physical Damage: 8-21",
+        "Critical Hit Chance: 14%",
+        "Attacks per Second: 1.7",
+        "Weapon Range: 1.4"
+      ],
+      "implicitText": "Gain (8—12) Life per enemy killed",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger4",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger04"
+      }
+    },
+    "ko": {
+      "name": "무두질용 단도",
+      "url": "https://poe2db.tw/kr/Skinning_Knife",
+      "sha256": "948544416b30de62456f305f54a2a9146c2453e7183086d411cddbec6b6ad148",
+      "retrievedAt": "2026-12-14T04:54:48+00:00",
+      "requirements": "요구 사항: 레벨 16, 21 민첩, 16 지능",
+      "properties": [
+        "단검",
+        "물리 피해: 8-21",
+        "치명타 명중 확률: 14%",
+        "초당 공격 횟수: 1.7",
+        "무기 범위: 1.4"
+      ],
+      "implicitText": "처치한 적 하나당 생명력 (8—12) 획득",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger4",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger04"
+      }
+    },
+    "zh-CN": {
+      "name": "剥皮小刀",
+      "url": "https://poe2db.tw/cn/Skinning_Knife",
+      "sha256": "312db5a3e7cb69ebd7001826141b1ac4b092c5012d3e1c028be706ed727f5f11",
+      "retrievedAt": "2026-12-14T04:54:49+00:00",
+      "requirements": "需求： 等级 16, 21 敏捷, 16 智慧",
+      "properties": [
+        "匕首",
+        "物理伤害: 8-21",
+        "暴击率: 14%",
+        "每秒攻击次数: 1.7",
+        "武器范围: 1.4"
+      ],
+      "implicitText": "每击败一名敌人获得 (8—12) 点生命",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger4",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger04"
+      }
+    },
+    "zh-TW": {
+      "name": "剝皮刀",
+      "url": "https://poe2db.tw/tw/Skinning_Knife",
+      "sha256": "1eeb840cf37ed196a74a7671066c1be673973389b2156aec9ba1ba2a20bad14f",
+      "retrievedAt": "2026-12-14T04:54:49+00:00",
+      "requirements": "需求: 等級 16, 21 敏捷, 16 智慧",
+      "properties": [
+        "匕首",
+        "物理傷害: 8-21",
+        "暴擊率: 14%",
+        "每秒攻擊次數: 1.7",
+        "武器範圍: 1.4"
+      ],
+      "implicitText": "每個被擊殺的敵人，獲得(8—12)生命",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger4",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger04"
+      }
+    },
+    "ja": {
+      "name": "剥ぎ取りナイフ",
+      "url": "https://poe2db.tw/jp/Skinning_Knife",
+      "sha256": "1f8e91d7f38bc05f0f04963809e19b586bd21a763985067b2b2536f4f5cda666",
+      "retrievedAt": "2026-12-14T04:54:49+00:00",
+      "requirements": "装備条件： レベル 16, 21 器用さ, 16 知性",
+      "properties": [
+        "短剣",
+        "物理ダメージ: 8-21",
+        "クリティカルヒット率: 14%",
+        "秒間アタック回数: 1.7",
+        "武器攻撃距離: 1.4"
+      ],
+      "implicitText": "倒した敵1体ごとに(8—12)のライフを獲得する",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger4",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger04"
+      }
+    },
+    "es": {
+      "name": "Cuchillo para despellejar",
+      "url": "https://poe2db.tw/sp/Skinning_Knife",
+      "sha256": "cdcf5c2f2ea63b8ed89fe231d321dec5e62ca6cb398d23dbe8663a46c1eebcc9",
+      "retrievedAt": "2026-12-14T04:54:49+00:00",
+      "requirements": "Requiere: Nivel 16, 21 Des, 16 Int",
+      "properties": [
+        "Dagas",
+        "Daño físico: 8-21",
+        "Probabilidad de impacto crítico: 14%",
+        "Ataques por segundo: 1.7",
+        "Alcance de arma: 1.4"
+      ],
+      "implicitText": "Ganas (8—12) de vida por cada enemigo asesinado",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger4",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger04"
+      }
+    },
+    "ru": {
+      "name": "Нож скорняка",
+      "url": "https://poe2db.tw/ru/Skinning_Knife",
+      "sha256": "d23e4a7b6a50d7975ed7702c3ad527acd46f0c3e73ade97f8e36b0cc6271e0c9",
+      "retrievedAt": "2026-12-14T04:54:49+00:00",
+      "requirements": "Требуется: Уровень 16, 21 Ловк., 16 Инт.",
+      "properties": [
+        "Кинжалы",
+        "Физический урон: 8-21",
+        "Шанс крит. попадания: 14%",
+        "Атак в секунду: 1.7",
+        "Дальность оружия: 1.4"
+      ],
+      "implicitText": "Дарует (8—12) здоровья за каждого убитого врага",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger4",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger04"
+      }
+    },
+    "th": {
+      "name": "Skinning Knife",
+      "url": "https://poe2db.tw/th/Skinning_Knife",
+      "sha256": "bdb3ad9666a096ee4d48e82a585b40e73d9ea5f51de6c573d40ba33f96eec71d",
+      "retrievedAt": "2026-12-14T04:54:49+00:00",
+      "requirements": "ต้องการ: เลเวล 16, 21 Dex, 16 Int",
+      "properties": [
+        "มีด",
+        "ความเสียหายกายภาพ: 8-21",
+        "โอกาสปะทะคริติคอล: 14%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.7",
+        "ระยะของอาวุธ: 1.4"
+      ],
+      "implicitText": "ได้รับพลังชีวิต (8—12) ต่อจำนวนศัตรูที่ถูกสังหาร",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger4",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger04"
+      }
+    }
+  },
+  "implicitSource": {
+    "order": 1909,
+    "stat": "base_life_gained_on_enemy_death",
+    "range": [
+      8,
+      12
+    ]
+  }
+}

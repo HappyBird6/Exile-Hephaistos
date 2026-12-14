@@ -20941,6 +20941,236 @@
       "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap4",
       "source": "https://poe2db.tw/us/Urn_Trap",
       "numericModelStatus": "UNVERIFIED"
+    },
+    "commander-sword": {
+      "baseItemId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12",
+      "source": "https://poe2db.tw/us/Commander_Sword",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "gothic-sword": {
+      "baseItemId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword14",
+      "source": "https://poe2db.tw/us/Gothic_Sword",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "imperial-sword": {
+      "baseItemId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12Endgame",
+      "source": "https://poe2db.tw/us/Imperial_Sword",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "sickle-sword": {
+      "baseItemId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword6",
+      "source": "https://poe2db.tw/us/Sickle_Sword",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "temporal-blade": {
+      "baseItemId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword1Unique",
+      "source": "https://poe2db.tw/us/Temporal_Blade",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "treasured-blade": {
+      "baseItemId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword8",
+      "source": "https://poe2db.tw/us/Treasured_Blade",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "vampiric-sword": {
+      "baseItemId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword14Endgame",
+      "source": "https://poe2db.tw/us/Vampiric_Sword",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "ancestral-sword": {
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10Endgame",
+      "source": "https://poe2db.tw/us/Ancestral_Sword",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "chieftain-sword": {
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10",
+      "source": "https://poe2db.tw/us/Chieftain_Sword",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "claymore": {
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword11",
+      "source": "https://poe2db.tw/us/Claymore",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "cursed-blade": {
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSwordUnique2",
+      "source": "https://poe2db.tw/us/Cursed_Blade",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "dread-longsword": {
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword15",
+      "source": "https://poe2db.tw/us/Dread_Longsword",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "flamberge": {
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4Endgame",
+      "source": "https://poe2db.tw/us/Flamberge",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "greatsword": {
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword16",
+      "source": "https://poe2db.tw/us/Greatsword",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "holy-longsword": {
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14Endgame",
+      "source": "https://poe2db.tw/us/Holy_Longsword",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "khanda": {
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5Endgame",
+      "source": "https://poe2db.tw/us/Khanda",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "montante": {
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword13",
+      "source": "https://poe2db.tw/us/Montante",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "regalia-longsword": {
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14",
+      "source": "https://poe2db.tw/us/Regalia_Longsword",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "rippled-longsword": {
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4",
+      "source": "https://poe2db.tw/us/Rippled_Longsword",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "ritual-sword": {
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5",
+      "source": "https://poe2db.tw/us/Ritual_Sword",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "saw-blade": {
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword8",
+      "source": "https://poe2db.tw/us/Saw_Blade",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "tyrant-blade": {
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword15Endgame",
+      "source": "https://poe2db.tw/us/Tyrant_Blade",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "bloodletting-dagger": {
+      "baseItemId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8",
+      "source": "https://poe2db.tw/us/Bloodletting_Dagger",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "cinquedea": {
+      "baseItemId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger13",
+      "source": "https://poe2db.tw/us/Cinquedea",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "crescent-dagger": {
+      "baseItemId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5Endgame",
+      "source": "https://poe2db.tw/us/Crescent_Dagger",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "engraved-knife": {
+      "baseItemId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6",
+      "source": "https://poe2db.tw/us/Engraved_Knife",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "mail-breaker": {
+      "baseItemId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger9",
+      "source": "https://poe2db.tw/us/Mail_Breaker",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "midnight-dirk": {
+      "baseItemId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7Endgame",
+      "source": "https://poe2db.tw/us/Midnight_Dirk",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "moon-dagger": {
+      "baseItemId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5",
+      "source": "https://poe2db.tw/us/Moon_Dagger",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "obsidian-dagger": {
+      "baseItemId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7",
+      "source": "https://poe2db.tw/us/Obsidian_Dagger",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "ornate-knife": {
+      "baseItemId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6Endgame",
+      "source": "https://poe2db.tw/us/Ornate_Knife",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "phantom-kris": {
+      "baseItemId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10",
+      "source": "https://poe2db.tw/us/Phantom_Kris",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "plate-piercer": {
+      "baseItemId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger9Endgame",
+      "source": "https://poe2db.tw/us/Plate_Piercer",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "ritual-dagger": {
+      "baseItemId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8Endgame",
+      "source": "https://poe2db.tw/us/Ritual_Dagger",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "skinning-knife": {
+      "baseItemId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger4",
+      "source": "https://poe2db.tw/us/Skinning_Knife",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "spectral-kris": {
+      "baseItemId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10Endgame",
+      "source": "https://poe2db.tw/us/Spectral_Kris",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "winged-dagger": {
+      "baseItemId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDaggerUnique1",
+      "source": "https://poe2db.tw/us/Winged_Dagger",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "clamping-trap": {
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap3",
+      "source": "https://poe2db.tw/us/Clamping_Trap",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "clockwork-trap": {
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap12",
+      "source": "https://poe2db.tw/us/Clockwork_Trap",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "hook-trap": {
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap9Endgame",
+      "source": "https://poe2db.tw/us/Hook_Trap",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "jaw-trap": {
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap3Endgame",
+      "source": "https://poe2db.tw/us/Jaw_Trap",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "masterwork-trap": {
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap13Endgame",
+      "source": "https://poe2db.tw/us/Masterwork_Trap",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "mechanised-trap": {
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap12Endgame",
+      "source": "https://poe2db.tw/us/Mechanised_Trap",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "refined-trap": {
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap13",
+      "source": "https://poe2db.tw/us/Refined_Trap",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "snare-trap": {
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap9",
+      "source": "https://poe2db.tw/us/Snare_Trap",
+      "numericModelStatus": "UNVERIFIED"
+    },
+    "spike-trap": {
+      "baseItemId": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap7",
+      "source": "https://poe2db.tw/us/Spike_Trap",
+      "numericModelStatus": "UNVERIFIED"
     }
   },
   "serviceScope": {

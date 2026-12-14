@@ -1,0 +1,39 @@
+{
+  "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4",
+  "sourceRef": "v1.0-rippled-longsword",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "rippled-longsword",
+    "slug": "Rippled_Longsword",
+    "family": "two-hand-swords",
+    "sourceSha256": "d89008e7a09778b6f25e83be64acbaec84385db4e653c8bdef06d125ec31473f",
+    "sourceTags": [
+      "maraketh_basetype",
+      "sword",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "armour": 0,
+    "strength": 21,
+    "dexterity": 16,
+    "intelligence": 0,
+    "requiredLevel": 16,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [
+      "local_refresh_bleeding_duration_on_hit_%_chance"
+    ],
+    "implicitLocalities": [
+      "item"
+    ],
+    "ordinarySocketMaximum": 2,
+    "order": 1043
+  }
+}

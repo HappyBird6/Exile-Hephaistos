@@ -64660,5 +64660,189 @@
   "urn-trap": {
     "fixed": {},
     "replacements": {}
+  },
+  "commander-sword": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "gothic-sword": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "imperial-sword": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "sickle-sword": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "temporal-blade": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "treasured-blade": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "vampiric-sword": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "ancestral-sword": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "chieftain-sword": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "claymore": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "cursed-blade": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "dread-longsword": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "flamberge": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "greatsword": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "holy-longsword": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "khanda": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "montante": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "regalia-longsword": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "rippled-longsword": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "ritual-sword": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "saw-blade": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "tyrant-blade": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "bloodletting-dagger": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "cinquedea": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "crescent-dagger": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "engraved-knife": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "mail-breaker": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "midnight-dirk": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "moon-dagger": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "obsidian-dagger": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "ornate-knife": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "phantom-kris": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "plate-piercer": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "ritual-dagger": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "skinning-knife": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "spectral-kris": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "winged-dagger": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "clamping-trap": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "clockwork-trap": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "hook-trap": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "jaw-trap": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "masterwork-trap": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "mechanised-trap": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "refined-trap": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "snare-trap": {
+    "fixed": {},
+    "replacements": {}
+  },
+  "spike-trap": {
+    "fixed": {},
+    "replacements": {}
   }
 }

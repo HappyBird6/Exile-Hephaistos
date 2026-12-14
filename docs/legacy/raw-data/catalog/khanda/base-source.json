@@ -1,0 +1,172 @@
+{
+  "url": "https://poe2db.tw/us/Khanda",
+  "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5Endgame",
+  "retrievedAt": "2026-12-14T04:54:40+00:00",
+  "sha256": "b44cbad1587e432864e38e03d513affc6392ed3c2047e79d93ae4d187fec7072",
+  "fields": {
+    "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5Endgame",
+    "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword05"
+  },
+  "localized": {
+    "en": {
+      "name": "Khanda",
+      "url": "https://poe2db.tw/us/Khanda",
+      "sha256": "b44cbad1587e432864e38e03d513affc6392ed3c2047e79d93ae4d187fec7072",
+      "retrievedAt": "2026-12-14T04:54:40+00:00",
+      "requirements": "Requires: Level 77, 100 Str, 71 Dex",
+      "properties": [
+        "Two Hand Swords",
+        "Physical Damage: 72-133",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.2",
+        "Weapon Range: 1.6"
+      ],
+      "implicitText": "Breaks (100—150) Armour on Hit",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword05"
+      }
+    },
+    "ko": {
+      "name": "칸다",
+      "url": "https://poe2db.tw/kr/Khanda",
+      "sha256": "17c184bd36442724bcd785b0b6955690bc736848a186ffb10bc8f7b46da1561f",
+      "retrievedAt": "2026-12-14T04:54:40+00:00",
+      "requirements": "요구 사항: 레벨 77, 100 힘, 71 민첩",
+      "properties": [
+        "양손 검",
+        "물리 피해: 72-133",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.2",
+        "무기 범위: 1.6"
+      ],
+      "implicitText": "명중 시 방어구 (100—150) 파괴",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword05"
+      }
+    },
+    "zh-CN": {
+      "name": "坎达之剑",
+      "url": "https://poe2db.tw/cn/Khanda",
+      "sha256": "d19320cd380edeb9e2c8cde3c8d9ed9656ec33b78257e583d4d3b7a65e4403f8",
+      "retrievedAt": "2026-12-14T04:54:40+00:00",
+      "requirements": "需求： 等级 77, 100 力量, 71 敏捷",
+      "properties": [
+        "双手剑",
+        "物理伤害: 72-133",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.2",
+        "武器范围: 1.6"
+      ],
+      "implicitText": "击中时粉碎敌人 (100—150) 点护甲",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword05"
+      }
+    },
+    "zh-TW": {
+      "name": "坎達劍",
+      "url": "https://poe2db.tw/tw/Khanda",
+      "sha256": "0f4666f7ec65ea016aaaed812fbf50d11b615326b0cd4c1bfe702067bc0edab5",
+      "retrievedAt": "2026-12-14T04:54:40+00:00",
+      "requirements": "需求: 等級 77, 100 力量, 71 敏捷",
+      "properties": [
+        "雙手劍",
+        "物理傷害: 72-133",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.2",
+        "武器範圍: 1.6"
+      ],
+      "implicitText": "擊中時破壞(100—150)護甲",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword05"
+      }
+    },
+    "ja": {
+      "name": "カンダ",
+      "url": "https://poe2db.tw/jp/Khanda",
+      "sha256": "1b5951cd4a1533631104c59c422319b88de43e342ad78e11e31e7fa09f2af5f9",
+      "retrievedAt": "2026-12-14T04:54:40+00:00",
+      "requirements": "装備条件： レベル 77, 100 筋力, 71 器用さ",
+      "properties": [
+        "両手剣",
+        "物理ダメージ: 72-133",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.2",
+        "武器攻撃距離: 1.6"
+      ],
+      "implicitText": "ヒットは(100—150)のアーマーを破壊する",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword05"
+      }
+    },
+    "es": {
+      "name": "Khanda",
+      "url": "https://poe2db.tw/sp/Khanda",
+      "sha256": "19b1e646b0238ec09d800b597573205a59fc6c0aa99a8e71bdd6ff935199bf92",
+      "retrievedAt": "2026-12-14T04:54:41+00:00",
+      "requirements": "Requiere: Nivel 77, 100 Fue, 71 Des",
+      "properties": [
+        "Espadas a dos manos",
+        "Daño físico: 72-133",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.2",
+        "Alcance de arma: 1.6"
+      ],
+      "implicitText": "Rompes (100—150) de armadura al impactar",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword05"
+      }
+    },
+    "ru": {
+      "name": "Кханда",
+      "url": "https://poe2db.tw/ru/Khanda",
+      "sha256": "c50a9d4b99a2dc5728dd4ca7af4de0ec4acfcb572497a25844bb15d7f83eb4c9",
+      "retrievedAt": "2026-12-14T04:54:41+00:00",
+      "requirements": "Требуется: Уровень 77, 100 Сила, 71 Ловк.",
+      "properties": [
+        "Двуручные мечи",
+        "Физический урон: 72-133",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.2",
+        "Дальность оружия: 1.6"
+      ],
+      "implicitText": "Удары разрушают (100—150) брони",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword05"
+      }
+    },
+    "th": {
+      "name": "Khanda",
+      "url": "https://poe2db.tw/th/Khanda",
+      "sha256": "f9d415288f458470692f102dc97ab7d76700726000a364ecd5b149cb69f06a94",
+      "retrievedAt": "2026-12-14T04:54:41+00:00",
+      "requirements": "ต้องการ: เลเวล 77, 100 Str, 71 Dex",
+      "properties": [
+        "ดาบสองมือ",
+        "ความเสียหายกายภาพ: 72-133",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.2",
+        "ระยะของอาวุธ: 1.6"
+      ],
+      "implicitText": "หักเกราะ (100—150) เมื่อปะทะ",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword05"
+      }
+    }
+  },
+  "implicitSource": {
+    "order": 1842,
+    "stat": "local_apply_X_armour_break_on_hit",
+    "range": [
+      100,
+      150
+    ]
+  }
+}

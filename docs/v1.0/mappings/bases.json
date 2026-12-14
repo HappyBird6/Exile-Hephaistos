@@ -7592,6 +7592,466 @@
       "id": "b0166",
       "sourceKey": "urn-trap",
       "retired": false
+    },
+    {
+      "id": "b0167",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10",
+      "retired": false
+    },
+    {
+      "id": "b0168",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10Endgame",
+      "retired": false
+    },
+    {
+      "id": "b0169",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger13",
+      "retired": false
+    },
+    {
+      "id": "b016a",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger4",
+      "retired": false
+    },
+    {
+      "id": "b016b",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5",
+      "retired": false
+    },
+    {
+      "id": "b016c",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5Endgame",
+      "retired": false
+    },
+    {
+      "id": "b016d",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6",
+      "retired": false
+    },
+    {
+      "id": "b016e",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6Endgame",
+      "retired": false
+    },
+    {
+      "id": "b016f",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7",
+      "retired": false
+    },
+    {
+      "id": "b016g",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7Endgame",
+      "retired": false
+    },
+    {
+      "id": "b016h",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8",
+      "retired": false
+    },
+    {
+      "id": "b016i",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8Endgame",
+      "retired": false
+    },
+    {
+      "id": "b016j",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger9",
+      "retired": false
+    },
+    {
+      "id": "b016k",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger9Endgame",
+      "retired": false
+    },
+    {
+      "id": "b016l",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDaggerUnique1",
+      "retired": false
+    },
+    {
+      "id": "b016m",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12",
+      "retired": false
+    },
+    {
+      "id": "b016n",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12Endgame",
+      "retired": false
+    },
+    {
+      "id": "b016o",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword14",
+      "retired": false
+    },
+    {
+      "id": "b016p",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword14Endgame",
+      "retired": false
+    },
+    {
+      "id": "b016q",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword1Unique",
+      "retired": false
+    },
+    {
+      "id": "b016r",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword6",
+      "retired": false
+    },
+    {
+      "id": "b016s",
+      "sourceKey": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword8",
+      "retired": false
+    },
+    {
+      "id": "b016t",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap12",
+      "retired": false
+    },
+    {
+      "id": "b016u",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap12Endgame",
+      "retired": false
+    },
+    {
+      "id": "b016v",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap13",
+      "retired": false
+    },
+    {
+      "id": "b016w",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap13Endgame",
+      "retired": false
+    },
+    {
+      "id": "b016x",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap3",
+      "retired": false
+    },
+    {
+      "id": "b016y",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap3Endgame",
+      "retired": false
+    },
+    {
+      "id": "b016z",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap7",
+      "retired": false
+    },
+    {
+      "id": "b0170",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap9",
+      "retired": false
+    },
+    {
+      "id": "b0171",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap9Endgame",
+      "retired": false
+    },
+    {
+      "id": "b0172",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10",
+      "retired": false
+    },
+    {
+      "id": "b0173",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10Endgame",
+      "retired": false
+    },
+    {
+      "id": "b0174",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword11",
+      "retired": false
+    },
+    {
+      "id": "b0175",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword13",
+      "retired": false
+    },
+    {
+      "id": "b0176",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14",
+      "retired": false
+    },
+    {
+      "id": "b0177",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14Endgame",
+      "retired": false
+    },
+    {
+      "id": "b0178",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword15",
+      "retired": false
+    },
+    {
+      "id": "b0179",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword15Endgame",
+      "retired": false
+    },
+    {
+      "id": "b017a",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword16",
+      "retired": false
+    },
+    {
+      "id": "b017b",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4",
+      "retired": false
+    },
+    {
+      "id": "b017c",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4Endgame",
+      "retired": false
+    },
+    {
+      "id": "b017d",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5",
+      "retired": false
+    },
+    {
+      "id": "b017e",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5Endgame",
+      "retired": false
+    },
+    {
+      "id": "b017f",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword8",
+      "retired": false
+    },
+    {
+      "id": "b017g",
+      "sourceKey": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSwordUnique2",
+      "retired": false
+    },
+    {
+      "id": "b017h",
+      "sourceKey": "ancestral-sword",
+      "retired": false
+    },
+    {
+      "id": "b017i",
+      "sourceKey": "bloodletting-dagger",
+      "retired": false
+    },
+    {
+      "id": "b017j",
+      "sourceKey": "chieftain-sword",
+      "retired": false
+    },
+    {
+      "id": "b017k",
+      "sourceKey": "cinquedea",
+      "retired": false
+    },
+    {
+      "id": "b017l",
+      "sourceKey": "clamping-trap",
+      "retired": false
+    },
+    {
+      "id": "b017m",
+      "sourceKey": "claymore",
+      "retired": false
+    },
+    {
+      "id": "b017n",
+      "sourceKey": "clockwork-trap",
+      "retired": false
+    },
+    {
+      "id": "b017o",
+      "sourceKey": "commander-sword",
+      "retired": false
+    },
+    {
+      "id": "b017p",
+      "sourceKey": "crescent-dagger",
+      "retired": false
+    },
+    {
+      "id": "b017q",
+      "sourceKey": "cursed-blade",
+      "retired": false
+    },
+    {
+      "id": "b017r",
+      "sourceKey": "dread-longsword",
+      "retired": false
+    },
+    {
+      "id": "b017s",
+      "sourceKey": "engraved-knife",
+      "retired": false
+    },
+    {
+      "id": "b017t",
+      "sourceKey": "flamberge",
+      "retired": false
+    },
+    {
+      "id": "b017u",
+      "sourceKey": "gothic-sword",
+      "retired": false
+    },
+    {
+      "id": "b017v",
+      "sourceKey": "greatsword",
+      "retired": false
+    },
+    {
+      "id": "b017w",
+      "sourceKey": "holy-longsword",
+      "retired": false
+    },
+    {
+      "id": "b017x",
+      "sourceKey": "hook-trap",
+      "retired": false
+    },
+    {
+      "id": "b017y",
+      "sourceKey": "imperial-sword",
+      "retired": false
+    },
+    {
+      "id": "b017z",
+      "sourceKey": "jaw-trap",
+      "retired": false
+    },
+    {
+      "id": "b0180",
+      "sourceKey": "khanda",
+      "retired": false
+    },
+    {
+      "id": "b0181",
+      "sourceKey": "mail-breaker",
+      "retired": false
+    },
+    {
+      "id": "b0182",
+      "sourceKey": "masterwork-trap",
+      "retired": false
+    },
+    {
+      "id": "b0183",
+      "sourceKey": "mechanised-trap",
+      "retired": false
+    },
+    {
+      "id": "b0184",
+      "sourceKey": "midnight-dirk",
+      "retired": false
+    },
+    {
+      "id": "b0185",
+      "sourceKey": "montante",
+      "retired": false
+    },
+    {
+      "id": "b0186",
+      "sourceKey": "moon-dagger",
+      "retired": false
+    },
+    {
+      "id": "b0187",
+      "sourceKey": "obsidian-dagger",
+      "retired": false
+    },
+    {
+      "id": "b0188",
+      "sourceKey": "ornate-knife",
+      "retired": false
+    },
+    {
+      "id": "b0189",
+      "sourceKey": "phantom-kris",
+      "retired": false
+    },
+    {
+      "id": "b018a",
+      "sourceKey": "plate-piercer",
+      "retired": false
+    },
+    {
+      "id": "b018b",
+      "sourceKey": "refined-trap",
+      "retired": false
+    },
+    {
+      "id": "b018c",
+      "sourceKey": "regalia-longsword",
+      "retired": false
+    },
+    {
+      "id": "b018d",
+      "sourceKey": "rippled-longsword",
+      "retired": false
+    },
+    {
+      "id": "b018e",
+      "sourceKey": "ritual-dagger",
+      "retired": false
+    },
+    {
+      "id": "b018f",
+      "sourceKey": "ritual-sword",
+      "retired": false
+    },
+    {
+      "id": "b018g",
+      "sourceKey": "saw-blade",
+      "retired": false
+    },
+    {
+      "id": "b018h",
+      "sourceKey": "sickle-sword",
+      "retired": false
+    },
+    {
+      "id": "b018i",
+      "sourceKey": "skinning-knife",
+      "retired": false
+    },
+    {
+      "id": "b018j",
+      "sourceKey": "snare-trap",
+      "retired": false
+    },
+    {
+      "id": "b018k",
+      "sourceKey": "spectral-kris",
+      "retired": false
+    },
+    {
+      "id": "b018l",
+      "sourceKey": "spike-trap",
+      "retired": false
+    },
+    {
+      "id": "b018m",
+      "sourceKey": "temporal-blade",
+      "retired": false
+    },
+    {
+      "id": "b018n",
+      "sourceKey": "treasured-blade",
+      "retired": false
+    },
+    {
+      "id": "b018o",
+      "sourceKey": "tyrant-blade",
+      "retired": false
+    },
+    {
+      "id": "b018p",
+      "sourceKey": "vampiric-sword",
+      "retired": false
+    },
+    {
+      "id": "b018q",
+      "sourceKey": "winged-dagger",
+      "retired": false
     }
   ]
 }

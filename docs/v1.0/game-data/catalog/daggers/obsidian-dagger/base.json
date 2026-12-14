@@ -1,0 +1,39 @@
+{
+  "id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7",
+  "sourceRef": "v1.0-obsidian-dagger",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "obsidian-dagger",
+    "slug": "Obsidian_Dagger",
+    "family": "daggers",
+    "sourceSha256": "f65dd19ab23a6fd4014c767110b335bcfed4606f4b34c82dafdc2a76300d3f76",
+    "sourceTags": [
+      "vaal_basetype",
+      "dagger",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "armour": 0,
+    "strength": 0,
+    "dexterity": 39,
+    "intelligence": 29,
+    "requiredLevel": 33,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [
+      "local_chance_to_inflict_bleeding_%_with_ambushing_skills"
+    ],
+    "implicitLocalities": [
+      "item"
+    ],
+    "ordinarySocketMaximum": 1,
+    "order": 1054
+  }
+}

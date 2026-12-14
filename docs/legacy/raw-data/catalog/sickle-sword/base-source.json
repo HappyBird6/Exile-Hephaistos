@@ -1,0 +1,180 @@
+{
+  "url": "https://poe2db.tw/us/Sickle_Sword",
+  "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword6",
+  "retrievedAt": "2026-12-14T04:54:48+00:00",
+  "sha256": "5e44a18e388db0c154dff13570094d8db7557497362c003868a7011f7e830554",
+  "fields": {
+    "Type": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword6",
+    "Icon": "Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword06"
+  },
+  "localized": {
+    "en": {
+      "name": "Sickle Sword",
+      "url": "https://poe2db.tw/us/Sickle_Sword",
+      "sha256": "5e44a18e388db0c154dff13570094d8db7557497362c003868a7011f7e830554",
+      "retrievedAt": "2026-12-14T04:54:48+00:00",
+      "requirements": "Requires: Level 27, 24 Str, 33 Dex",
+      "properties": [
+        "One Hand Swords",
+        "Physical Damage: 17-36",
+        "Critical Hit Chance: 7%",
+        "Attacks per Second: 1.4",
+        "Weapon Range: 1.3",
+        "Grants Skill: Parry"
+      ],
+      "implicitText": "25% increased Melee Strike Range with this weapon",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword6",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword06"
+      }
+    },
+    "ko": {
+      "name": "낫 검",
+      "url": "https://poe2db.tw/kr/Sickle_Sword",
+      "sha256": "2a0d2cd36052ffc54aa4508a14681add1333b180476dfd37055a45708acfd945",
+      "retrievedAt": "2026-12-14T04:54:48+00:00",
+      "requirements": "요구 사항: 레벨 27, 24 힘, 33 민첩",
+      "properties": [
+        "한손 검",
+        "물리 피해: 17-36",
+        "치명타 명중 확률: 7%",
+        "초당 공격 횟수: 1.4",
+        "무기 범위: 1.3",
+        "스킬 부여: 흘려보내기"
+      ],
+      "implicitText": "이 무기 사용 시 근접 타격 범위 25% 증가",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword6",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword06"
+      }
+    },
+    "zh-CN": {
+      "name": "镰刃剑",
+      "url": "https://poe2db.tw/cn/Sickle_Sword",
+      "sha256": "13418398ef2f64d49e6e62978f30af479a40a30964a306baad8289c9566fdf56",
+      "retrievedAt": "2026-12-14T04:54:48+00:00",
+      "requirements": "需求： 等级 27, 24 力量, 33 敏捷",
+      "properties": [
+        "单手剑",
+        "物理伤害: 17-36",
+        "暴击率: 7%",
+        "每秒攻击次数: 1.4",
+        "武器范围: 1.3",
+        "获得技能: 招架"
+      ],
+      "implicitText": "此武器的近战打击范围提高 25%",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword6",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword06"
+      }
+    },
+    "zh-TW": {
+      "name": "鐮劍",
+      "url": "https://poe2db.tw/tw/Sickle_Sword",
+      "sha256": "73e50ca757f5856e388d1cb7e6ab2dc9b5f51bebcf0a448ae78dbd81f164c7c6",
+      "retrievedAt": "2026-12-14T04:54:48+00:00",
+      "requirements": "需求: 等級 27, 24 力量, 33 敏捷",
+      "properties": [
+        "單手劍",
+        "物理傷害: 17-36",
+        "暴擊率: 7%",
+        "每秒攻擊次數: 1.4",
+        "武器範圍: 1.3",
+        "賦予技能: 招架"
+      ],
+      "implicitText": "此武器增加25%近戰打擊範圍",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword6",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword06"
+      }
+    },
+    "ja": {
+      "name": "シックルソード",
+      "url": "https://poe2db.tw/jp/Sickle_Sword",
+      "sha256": "b6f61ec78bf2e27f32e653f021f1c9a42896e2ea3d12b1a6121e0bc9920b0cad",
+      "retrievedAt": "2026-12-14T04:54:48+00:00",
+      "requirements": "装備条件： レベル 27, 24 筋力, 33 器用さ",
+      "properties": [
+        "片手剣",
+        "物理ダメージ: 17-36",
+        "クリティカルヒット率: 7%",
+        "秒間アタック回数: 1.4",
+        "武器攻撃距離: 1.3",
+        "スキルを付与: Parry"
+      ],
+      "implicitText": "この武器の近接ストライク距離が25%増加する",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword6",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword06"
+      }
+    },
+    "es": {
+      "name": "Espada segadora",
+      "url": "https://poe2db.tw/sp/Sickle_Sword",
+      "sha256": "c046eb1fd6bb105fc1527778ab378ce9856ceed11a79708bc80ffe96d60d3d8f",
+      "retrievedAt": "2026-12-14T04:54:48+00:00",
+      "requirements": "Requiere: Nivel 27, 24 Fue, 33 Des",
+      "properties": [
+        "Espadas a una mano",
+        "Daño físico: 17-36",
+        "Probabilidad de impacto crítico: 7%",
+        "Ataques por segundo: 1.4",
+        "Alcance de arma: 1.3",
+        "Otorga la habilidad: Parry"
+      ],
+      "implicitText": "Alcance de los golpes cuerpo a cuerpo aumentado un 25% con esta arma",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword6",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword06"
+      }
+    },
+    "ru": {
+      "name": "Хопеш",
+      "url": "https://poe2db.tw/ru/Sickle_Sword",
+      "sha256": "bf8d9e8dc3fefc1b8dcd6caee9764fea6fbc6216cd82e7b7afe6903685a34fb1",
+      "retrievedAt": "2026-12-14T04:54:48+00:00",
+      "requirements": "Требуется: Уровень 27, 24 Сила, 33 Ловк.",
+      "properties": [
+        "Одноручные мечи",
+        "Физический урон: 17-36",
+        "Шанс крит. попадания: 7%",
+        "Атак в секунду: 1.4",
+        "Дальность оружия: 1.3",
+        "Дарует умение: Parry"
+      ],
+      "implicitText": "25% увеличение дальности ударов этим оружием в ближнем бою",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword6",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword06"
+      }
+    },
+    "th": {
+      "name": "Sickle Sword",
+      "url": "https://poe2db.tw/th/Sickle_Sword",
+      "sha256": "20a3dfd386f3033ec53274636eaf95f5744b777f760e17f5a6d076f2e97a6f72",
+      "retrievedAt": "2026-12-14T04:54:49+00:00",
+      "requirements": "ต้องการ: เลเวล 27, 24 Str, 33 Dex",
+      "properties": [
+        "ดาบมือเดียว",
+        "ความเสียหายกายภาพ: 17-36",
+        "โอกาสปะทะคริติคอล: 7%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.4",
+        "ระยะของอาวุธ: 1.3",
+        "ให้สกิล: Parry"
+      ],
+      "implicitText": "เพิ่มระยะการฟาดประชิดด้วย อาวุธนี้ 25%",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword6",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword06"
+      }
+    }
+  },
+  "implicitSource": {
+    "order": 1824,
+    "stat": "local_+%_weapon_range",
+    "range": [
+      25,
+      25
+    ]
+  }
+}

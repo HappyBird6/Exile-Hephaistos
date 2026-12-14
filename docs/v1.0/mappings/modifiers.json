@@ -24732,6 +24732,236 @@
       "id": "m03te",
       "sourceKey": "ordinary:1.0:two-hand-swords:WeaponElementalDamageOnTwohandWeapon6",
       "retired": false
+    },
+    {
+      "id": "m03tf",
+      "sourceKey": "ancestral-sword:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "m03tg",
+      "sourceKey": "bloodletting-dagger:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "m03th",
+      "sourceKey": "chieftain-sword:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "m03ti",
+      "sourceKey": "cinquedea:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "m03tj",
+      "sourceKey": "clamping-trap:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "m03tk",
+      "sourceKey": "claymore:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "m03tl",
+      "sourceKey": "clockwork-trap:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "m03tm",
+      "sourceKey": "commander-sword:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "m03tn",
+      "sourceKey": "crescent-dagger:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "m03to",
+      "sourceKey": "cursed-blade:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "m03tp",
+      "sourceKey": "dread-longsword:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "m03tq",
+      "sourceKey": "engraved-knife:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "m03tr",
+      "sourceKey": "flamberge:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "m03ts",
+      "sourceKey": "gothic-sword:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "m03tt",
+      "sourceKey": "greatsword:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "m03tu",
+      "sourceKey": "holy-longsword:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "m03tv",
+      "sourceKey": "hook-trap:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "m03tw",
+      "sourceKey": "imperial-sword:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "m03tx",
+      "sourceKey": "jaw-trap:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "m03ty",
+      "sourceKey": "khanda:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "m03tz",
+      "sourceKey": "mail-breaker:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "m03u0",
+      "sourceKey": "masterwork-trap:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "m03u1",
+      "sourceKey": "mechanised-trap:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "m03u2",
+      "sourceKey": "midnight-dirk:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "m03u3",
+      "sourceKey": "montante:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "m03u4",
+      "sourceKey": "moon-dagger:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "m03u5",
+      "sourceKey": "obsidian-dagger:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "m03u6",
+      "sourceKey": "ornate-knife:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "m03u7",
+      "sourceKey": "phantom-kris:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "m03u8",
+      "sourceKey": "plate-piercer:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "m03u9",
+      "sourceKey": "refined-trap:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "m03ua",
+      "sourceKey": "regalia-longsword:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "m03ub",
+      "sourceKey": "rippled-longsword:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "m03uc",
+      "sourceKey": "ritual-dagger:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "m03ud",
+      "sourceKey": "ritual-sword:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "m03ue",
+      "sourceKey": "saw-blade:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "m03uf",
+      "sourceKey": "sickle-sword:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "m03ug",
+      "sourceKey": "skinning-knife:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "m03uh",
+      "sourceKey": "snare-trap:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "m03ui",
+      "sourceKey": "spectral-kris:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "m03uj",
+      "sourceKey": "spike-trap:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "m03uk",
+      "sourceKey": "temporal-blade:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "m03ul",
+      "sourceKey": "treasured-blade:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "m03um",
+      "sourceKey": "tyrant-blade:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "m03un",
+      "sourceKey": "vampiric-sword:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "m03uo",
+      "sourceKey": "winged-dagger:implicit:ordinary",
+      "retired": false
     }
   ]
 }

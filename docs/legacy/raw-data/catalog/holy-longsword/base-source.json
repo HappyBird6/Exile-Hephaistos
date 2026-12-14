@@ -1,0 +1,172 @@
+{
+  "url": "https://poe2db.tw/us/Holy_Longsword",
+  "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14Endgame",
+  "retrievedAt": "2026-12-14T04:54:39+00:00",
+  "sha256": "1dfcf4dbdad6dc0480d44af39e959b3aca47d8d29a572aa0bbfb3c2f620eb7c7",
+  "fields": {
+    "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14Endgame",
+    "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword14"
+  },
+  "localized": {
+    "en": {
+      "name": "Holy Longsword",
+      "url": "https://poe2db.tw/us/Holy_Longsword",
+      "sha256": "1dfcf4dbdad6dc0480d44af39e959b3aca47d8d29a572aa0bbfb3c2f620eb7c7",
+      "retrievedAt": "2026-12-14T04:54:39+00:00",
+      "requirements": "Requires: Level 75, 95 Str, 67 Dex",
+      "properties": [
+        "Two Hand Swords",
+        "Physical Damage: 79-131",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.25",
+        "Weapon Range: 1.6"
+      ],
+      "implicitText": "Purifies on Killing Blow",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword14"
+      }
+    },
+    "ko": {
+      "name": "상서로운 장검",
+      "url": "https://poe2db.tw/kr/Holy_Longsword",
+      "sha256": "5af15877c8d5cc77e4b49f08b84c15fb6b80fe480ed5b82aaaa29ac1dac065c4",
+      "retrievedAt": "2026-12-14T04:54:39+00:00",
+      "requirements": "요구 사항: 레벨 75, 95 힘, 67 민첩",
+      "properties": [
+        "양손 검",
+        "물리 피해: 79-131",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.25",
+        "무기 범위: 1.6"
+      ],
+      "implicitText": "최후의 일격 시 정화",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword14"
+      }
+    },
+    "zh-CN": {
+      "name": "神祝长剑",
+      "url": "https://poe2db.tw/cn/Holy_Longsword",
+      "sha256": "25416d271b295890539a2d39ec2ac0a7f4a4194a454dd7a452362e7d128a6ead",
+      "retrievedAt": "2026-12-14T04:54:39+00:00",
+      "requirements": "需求： 等级 75, 95 力量, 67 敏捷",
+      "properties": [
+        "双手剑",
+        "物理伤害: 79-131",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.25",
+        "武器范围: 1.6"
+      ],
+      "implicitText": "造成最后一击时进行净化",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword14"
+      }
+    },
+    "zh-TW": {
+      "name": "神聖長劍",
+      "url": "https://poe2db.tw/tw/Holy_Longsword",
+      "sha256": "5be790a23930a142eefbafb7519ac089e277a128fefad8595080ed4e2c29ceaf",
+      "retrievedAt": "2026-12-14T04:54:39+00:00",
+      "requirements": "需求: 等級 75, 95 力量, 67 敏捷",
+      "properties": [
+        "雙手劍",
+        "物理傷害: 79-131",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.25",
+        "武器範圍: 1.6"
+      ],
+      "implicitText": "致命一擊時淨化",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword14"
+      }
+    },
+    "ja": {
+      "name": "聖なるロングソード",
+      "url": "https://poe2db.tw/jp/Holy_Longsword",
+      "sha256": "00e5cabd73a213c6a0312b8eed0366da1d57f2e5e7d978b3723cefd7074a33bf",
+      "retrievedAt": "2026-12-14T04:54:39+00:00",
+      "requirements": "装備条件： レベル 75, 95 筋力, 67 器用さ",
+      "properties": [
+        "両手剣",
+        "物理ダメージ: 79-131",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.25",
+        "武器攻撃距離: 1.6"
+      ],
+      "implicitText": "キリングブロー時に浄化する",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword14"
+      }
+    },
+    "es": {
+      "name": "Espada larga sagrada",
+      "url": "https://poe2db.tw/sp/Holy_Longsword",
+      "sha256": "cf738abf220407895f11520d260341093eba984a4737098788fdbc0ff111bc84",
+      "retrievedAt": "2026-12-14T04:54:39+00:00",
+      "requirements": "Requiere: Nivel 75, 95 Fue, 67 Des",
+      "properties": [
+        "Espadas a dos manos",
+        "Daño físico: 79-131",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.25",
+        "Alcance de arma: 1.6"
+      ],
+      "implicitText": "Purificas al infligir un impacto mortal",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword14"
+      }
+    },
+    "ru": {
+      "name": "Святой длинный меч",
+      "url": "https://poe2db.tw/ru/Holy_Longsword",
+      "sha256": "66d577ef590bad23cd285daf641172346f1da194f73ca20755e35c1c1bf310fe",
+      "retrievedAt": "2026-12-14T04:54:39+00:00",
+      "requirements": "Требуется: Уровень 75, 95 Сила, 67 Ловк.",
+      "properties": [
+        "Двуручные мечи",
+        "Физический урон: 79-131",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.25",
+        "Дальность оружия: 1.6"
+      ],
+      "implicitText": "Очищает при нанесении смертельного удара",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword14"
+      }
+    },
+    "th": {
+      "name": "Holy Longsword",
+      "url": "https://poe2db.tw/th/Holy_Longsword",
+      "sha256": "6a247033d68a8246a8d35bcd682508b67f73e9f162c658b598725385c4388608",
+      "retrievedAt": "2026-12-14T04:54:39+00:00",
+      "requirements": "ต้องการ: เลเวล 75, 95 Str, 67 Dex",
+      "properties": [
+        "ดาบสองมือ",
+        "ความเสียหายกายภาพ: 79-131",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.25",
+        "ระยะของอาวุธ: 1.6"
+      ],
+      "implicitText": "ชำระล้างเมื่อลงมือสังหาร",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword14"
+      }
+    }
+  },
+  "implicitSource": {
+    "order": 1850,
+    "stat": "local_weapon_purifies_corpse_on_killing_blow_chance_%",
+    "range": [
+      100,
+      100
+    ]
+  }
+}

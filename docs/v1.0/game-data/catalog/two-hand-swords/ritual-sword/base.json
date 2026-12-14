@@ -1,0 +1,39 @@
+{
+  "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5",
+  "sourceRef": "v1.0-ritual-sword",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "ritual-sword",
+    "slug": "Ritual_Sword",
+    "family": "two-hand-swords",
+    "sourceSha256": "200c88e7295d413a2d6b0a6cd95ce67a37dad678d26d078b6993013fae9e2320",
+    "sourceTags": [
+      "maraketh_basetype",
+      "sword",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "armour": 0,
+    "strength": 29,
+    "dexterity": 21,
+    "intelligence": 0,
+    "requiredLevel": 23,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [
+      "local_apply_X_armour_break_on_hit"
+    ],
+    "implicitLocalities": [
+      "item"
+    ],
+    "ordinarySocketMaximum": 2,
+    "order": 1044
+  }
+}

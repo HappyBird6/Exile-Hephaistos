@@ -1,0 +1,172 @@
+{
+  "url": "https://poe2db.tw/us/Midnight_Dirk",
+  "metadataId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7Endgame",
+  "retrievedAt": "2026-12-14T04:54:42+00:00",
+  "sha256": "7a74900e2cca07848e01e5e7f09c5e256c31e47b7defd9678d70b78452d3aef0",
+  "fields": {
+    "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7Endgame",
+    "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger07"
+  },
+  "localized": {
+    "en": {
+      "name": "Midnight Dirk",
+      "url": "https://poe2db.tw/us/Midnight_Dirk",
+      "sha256": "7a74900e2cca07848e01e5e7f09c5e256c31e47b7defd9678d70b78452d3aef0",
+      "retrievedAt": "2026-12-14T04:54:42+00:00",
+      "requirements": "Requires: Level 74, 92 Dex, 72 Int",
+      "properties": [
+        "Daggers",
+        "Physical Damage: 16-49",
+        "Critical Hit Chance: 17%",
+        "Attacks per Second: 1.8",
+        "Weapon Range: 1.4"
+      ],
+      "implicitText": "Ambushing Hits with this weapon inflict Bleeding",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger07"
+      }
+    },
+    "ko": {
+      "name": "심야의 날붙이",
+      "url": "https://poe2db.tw/kr/Midnight_Dirk",
+      "sha256": "7989a8f19198fc1fdcf2938fc8faf0995f7468e89520774c7c05f92c0cc16316",
+      "retrievedAt": "2026-12-14T04:54:42+00:00",
+      "requirements": "요구 사항: 레벨 74, 92 민첩, 72 지능",
+      "properties": [
+        "단검",
+        "물리 피해: 16-49",
+        "치명타 명중 확률: 17%",
+        "초당 공격 횟수: 1.8",
+        "무기 범위: 1.4"
+      ],
+      "implicitText": "이 무기로 매복 명중 시 출혈 유발",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger07"
+      }
+    },
+    "zh-CN": {
+      "name": "午夜短剑",
+      "url": "https://poe2db.tw/cn/Midnight_Dirk",
+      "sha256": "f42367a8141f8aa651c97c88b9efac78b0ad29ad563637e01f5a5e0267e96a5d",
+      "retrievedAt": "2026-12-14T04:54:42+00:00",
+      "requirements": "需求： 等级 74, 92 敏捷, 72 智慧",
+      "properties": [
+        "匕首",
+        "物理伤害: 16-49",
+        "暴击率: 17%",
+        "每秒攻击次数: 1.8",
+        "武器范围: 1.4"
+      ],
+      "implicitText": "伏击使用该武器击中时，施加流血",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger07"
+      }
+    },
+    "zh-TW": {
+      "name": "午夜短劍",
+      "url": "https://poe2db.tw/tw/Midnight_Dirk",
+      "sha256": "24658e62c5fc5f7c0861f0988802d04e9bf233d2c3d398c3229b611721bab80b",
+      "retrievedAt": "2026-12-14T04:54:42+00:00",
+      "requirements": "需求: 等級 74, 92 敏捷, 72 智慧",
+      "properties": [
+        "匕首",
+        "物理傷害: 16-49",
+        "暴擊率: 17%",
+        "每秒攻擊次數: 1.8",
+        "武器範圍: 1.4"
+      ],
+      "implicitText": "以此武器造成的伏擊擊中會施加流血",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger07"
+      }
+    },
+    "ja": {
+      "name": "ミッドナイトダーク",
+      "url": "https://poe2db.tw/jp/Midnight_Dirk",
+      "sha256": "669074dd815fb4ebfc1fa6ac9962783776976ff2496222939460ccf5367aaf74",
+      "retrievedAt": "2026-12-14T04:54:42+00:00",
+      "requirements": "装備条件： レベル 74, 92 器用さ, 72 知性",
+      "properties": [
+        "短剣",
+        "物理ダメージ: 16-49",
+        "クリティカルヒット率: 17%",
+        "秒間アタック回数: 1.8",
+        "武器攻撃距離: 1.4"
+      ],
+      "implicitText": "この武器による奇襲ヒットは出血を付与する",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger07"
+      }
+    },
+    "es": {
+      "name": "Puñal de medianoche",
+      "url": "https://poe2db.tw/sp/Midnight_Dirk",
+      "sha256": "044456a27bba273c7c46c237129ce61c6d100884fbab6a2c1e337a6267a2c6b5",
+      "retrievedAt": "2026-12-14T04:54:42+00:00",
+      "requirements": "Requiere: Nivel 74, 92 Des, 72 Int",
+      "properties": [
+        "Dagas",
+        "Daño físico: 16-49",
+        "Probabilidad de impacto crítico: 17%",
+        "Ataques por segundo: 1.8",
+        "Alcance de arma: 1.4"
+      ],
+      "implicitText": "Los impactos emboscadores de esta arma aplican sangrado",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger07"
+      }
+    },
+    "ru": {
+      "name": "Полуночный кортик",
+      "url": "https://poe2db.tw/ru/Midnight_Dirk",
+      "sha256": "23f71f8e26e8aabf9b7936ba3a1855386a96fdeae7271cabad3bdb9e71ccff7b",
+      "retrievedAt": "2026-12-14T04:54:42+00:00",
+      "requirements": "Требуется: Уровень 74, 92 Ловк., 72 Инт.",
+      "properties": [
+        "Кинжалы",
+        "Физический урон: 16-49",
+        "Шанс крит. попадания: 17%",
+        "Атак в секунду: 1.8",
+        "Дальность оружия: 1.4"
+      ],
+      "implicitText": "Удары этим оружием из засады накладывают кровотечение",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger07"
+      }
+    },
+    "th": {
+      "name": "Midnight Dirk",
+      "url": "https://poe2db.tw/th/Midnight_Dirk",
+      "sha256": "e7a355929a50ad6560b8d8cee529a67be904d87e4ce6b8556856e0dcf6a0ef8d",
+      "retrievedAt": "2026-12-14T04:54:42+00:00",
+      "requirements": "ต้องการ: เลเวล 74, 92 Dex, 72 Int",
+      "properties": [
+        "มีด",
+        "ความเสียหายกายภาพ: 16-49",
+        "โอกาสปะทะคริติคอล: 17%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.8",
+        "ระยะของอาวุธ: 1.4"
+      ],
+      "implicitText": "การปะทะที่ซุ่มโจมตีด้วยอาวุธนี้ สร้างสถานะ เลือดไหล",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger07"
+      }
+    }
+  },
+  "implicitSource": {
+    "order": 1914,
+    "stat": "local_chance_to_inflict_bleeding_%_with_ambushing_skills",
+    "range": [
+      100,
+      100
+    ]
+  }
+}

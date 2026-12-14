@@ -1,0 +1,172 @@
+{
+  "url": "https://poe2db.tw/us/Clockwork_Trap",
+  "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap12",
+  "retrievedAt": "2026-12-14T04:54:33+00:00",
+  "sha256": "8065b959adfb272c6aeb992effe178e8b101c106dedf008f5837d4c8750e3935",
+  "fields": {
+    "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap12",
+    "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap12"
+  },
+  "localized": {
+    "en": {
+      "name": "Clockwork Trap",
+      "url": "https://poe2db.tw/us/Clockwork_Trap",
+      "sha256": "8065b959adfb272c6aeb992effe178e8b101c106dedf008f5837d4c8750e3935",
+      "retrievedAt": "2026-12-14T04:54:33+00:00",
+      "requirements": "Requires: Level 57, 56 Dex, 56 Int",
+      "properties": [
+        "Traps",
+        "Physical Damage: 31-58",
+        "Critical Hit Chance: 10%",
+        "Attacks per Second: 1.8",
+        "Grants Skill: Shrapnel Trap"
+      ],
+      "implicitText": "Skills which Throw Traps have +1 Cooldown Uses",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap12",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap12"
+      }
+    },
+    "ko": {
+      "name": "태엽장치 덫",
+      "url": "https://poe2db.tw/kr/Clockwork_Trap",
+      "sha256": "4c5c28787483d44d42125026200245fd02eb9a8250a46e3cb69f4d2386e35e29",
+      "retrievedAt": "2026-12-14T04:54:34+00:00",
+      "requirements": "요구 사항: 레벨 57, 56 민첩, 56 지능",
+      "properties": [
+        "덫",
+        "물리 피해: 31-58",
+        "치명타 명중 확률: 10%",
+        "초당 공격 횟수: 1.8",
+        "스킬 부여: 파편 덫"
+      ],
+      "implicitText": "덫 투척 스킬의 재사용 횟수 +1회",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap12",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap12"
+      }
+    },
+    "zh-CN": {
+      "name": "发条陷阱",
+      "url": "https://poe2db.tw/cn/Clockwork_Trap",
+      "sha256": "842fa3aa6b8544a15e1542c4b1151156707ae18e08656dffe6c6a2281bcacd27",
+      "retrievedAt": "2026-12-14T04:54:34+00:00",
+      "requirements": "需求： 等级 57, 56 敏捷, 56 智慧",
+      "properties": [
+        "陷阱",
+        "物理伤害: 31-58",
+        "暴击率: 10%",
+        "每秒攻击次数: 1.8",
+        "获得技能: 破片陷阱"
+      ],
+      "implicitText": "陷阱投掷技能 +1 冷却时间次数",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap12",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap12"
+      }
+    },
+    "zh-TW": {
+      "name": "發條陷阱",
+      "url": "https://poe2db.tw/tw/Clockwork_Trap",
+      "sha256": "2aa0d523df3e8d0b83f291f515d6d1be5d0306e6897b57db2f95993665f303d2",
+      "retrievedAt": "2026-12-14T04:54:34+00:00",
+      "requirements": "需求: 等級 57, 56 敏捷, 56 智慧",
+      "properties": [
+        "陷阱",
+        "物理傷害: 31-58",
+        "暴擊率: 10%",
+        "每秒攻擊次數: 1.8",
+        "賦予技能: 破片陷阱"
+      ],
+      "implicitText": "投擲陷阱的技能+1冷卻使用次數",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap12",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap12"
+      }
+    },
+    "ja": {
+      "name": "ぜんまい仕掛けのトラップ",
+      "url": "https://poe2db.tw/jp/Clockwork_Trap",
+      "sha256": "0a184cd39a428cb9c4319180c6c72fb1d87a4fefb00263a016bed90fadb6da91",
+      "retrievedAt": "2026-12-14T04:54:34+00:00",
+      "requirements": "装備条件： レベル 57, 56 器用さ, 56 知性",
+      "properties": [
+        "トラップ",
+        "物理ダメージ: 31-58",
+        "クリティカルヒット率: 10%",
+        "秒間アタック回数: 1.8",
+        "スキルを付与: シュラプネルトラップ"
+      ],
+      "implicitText": "トラップを投げるスキルのクールダウン使用回数 +1回",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap12",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap12"
+      }
+    },
+    "es": {
+      "name": "Trampa de relojería",
+      "url": "https://poe2db.tw/sp/Clockwork_Trap",
+      "sha256": "4ab10323f7a95eb5bfdffc2d426e9ebd4d49bc21d6a972e37feb6e0f1a84bc6b",
+      "retrievedAt": "2026-12-14T04:54:34+00:00",
+      "requirements": "Requiere: Nivel 57, 56 Des, 56 Int",
+      "properties": [
+        "Trampas",
+        "Daño físico: 31-58",
+        "Probabilidad de impacto crítico: 10%",
+        "Ataques por segundo: 1.8",
+        "Otorga la habilidad: Trampa de metralla"
+      ],
+      "implicitText": "Las habilidades que lanzan trampas tienen +1 usos del enfriamiento",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap12",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap12"
+      }
+    },
+    "ru": {
+      "name": "Заводная ловушка",
+      "url": "https://poe2db.tw/ru/Clockwork_Trap",
+      "sha256": "3336f549194db5a44e80639b7f40d7863af6f1247c1f748132148762653309cb",
+      "retrievedAt": "2026-12-14T04:54:34+00:00",
+      "requirements": "Требуется: Уровень 57, 56 Ловк., 56 Инт.",
+      "properties": [
+        "Ловушки",
+        "Физический урон: 31-58",
+        "Шанс крит. попадания: 10%",
+        "Атак в секунду: 1.8",
+        "Дарует умение: Ловушка со шрапнелью"
+      ],
+      "implicitText": "Бросающие ловушки умения имеют +1 к зарядам",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap12",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap12"
+      }
+    },
+    "th": {
+      "name": "Clockwork Trap",
+      "url": "https://poe2db.tw/th/Clockwork_Trap",
+      "sha256": "3cabd526cb17b8ddef6aabe13b19b496a92034c3b2e6aaaf3f9efbedde0b88c8",
+      "retrievedAt": "2026-12-14T04:54:34+00:00",
+      "requirements": "ต้องการ: เลเวล 57, 56 Dex, 56 Int",
+      "properties": [
+        "กับดัก",
+        "ความเสียหายกายภาพ: 31-58",
+        "โอกาสปะทะคริติคอล: 10%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.8",
+        "ให้สกิล: {กับดักสะเก็ดระเบิด}"
+      ],
+      "implicitText": "สกิลที่โยนกับดัก เก็บการใช้งานได้ +1 ครั้ง",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap12",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap12"
+      }
+    }
+  },
+  "implicitSource": {
+    "order": 1928,
+    "stat": "trap_skill_added_cooldown_count",
+    "range": [
+      1,
+      1
+    ]
+  }
+}

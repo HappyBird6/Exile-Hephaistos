@@ -21567,6 +21567,236 @@
       "id": "x03bt",
       "sourceKey": "release.ordinary:1.0:two-hand-swords:WeaponElementalDamageOnTwohandWeapon6",
       "retired": false
+    },
+    {
+      "id": "x03bu",
+      "sourceKey": "release.ancestral-sword:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "x03bv",
+      "sourceKey": "release.bloodletting-dagger:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "x03bw",
+      "sourceKey": "release.chieftain-sword:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "x03bx",
+      "sourceKey": "release.cinquedea:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "x03by",
+      "sourceKey": "release.clamping-trap:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "x03bz",
+      "sourceKey": "release.claymore:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "x03c0",
+      "sourceKey": "release.clockwork-trap:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "x03c1",
+      "sourceKey": "release.commander-sword:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "x03c2",
+      "sourceKey": "release.crescent-dagger:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "x03c3",
+      "sourceKey": "release.cursed-blade:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "x03c4",
+      "sourceKey": "release.dread-longsword:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "x03c5",
+      "sourceKey": "release.engraved-knife:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "x03c6",
+      "sourceKey": "release.flamberge:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "x03c7",
+      "sourceKey": "release.gothic-sword:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "x03c8",
+      "sourceKey": "release.greatsword:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "x03c9",
+      "sourceKey": "release.holy-longsword:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "x03ca",
+      "sourceKey": "release.hook-trap:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "x03cb",
+      "sourceKey": "release.imperial-sword:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "x03cc",
+      "sourceKey": "release.jaw-trap:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "x03cd",
+      "sourceKey": "release.khanda:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "x03ce",
+      "sourceKey": "release.mail-breaker:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "x03cf",
+      "sourceKey": "release.masterwork-trap:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "x03cg",
+      "sourceKey": "release.mechanised-trap:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "x03ch",
+      "sourceKey": "release.midnight-dirk:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "x03ci",
+      "sourceKey": "release.montante:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "x03cj",
+      "sourceKey": "release.moon-dagger:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "x03ck",
+      "sourceKey": "release.obsidian-dagger:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "x03cl",
+      "sourceKey": "release.ornate-knife:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "x03cm",
+      "sourceKey": "release.phantom-kris:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "x03cn",
+      "sourceKey": "release.plate-piercer:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "x03co",
+      "sourceKey": "release.refined-trap:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "x03cp",
+      "sourceKey": "release.regalia-longsword:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "x03cq",
+      "sourceKey": "release.rippled-longsword:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "x03cr",
+      "sourceKey": "release.ritual-dagger:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "x03cs",
+      "sourceKey": "release.ritual-sword:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "x03ct",
+      "sourceKey": "release.saw-blade:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "x03cu",
+      "sourceKey": "release.sickle-sword:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "x03cv",
+      "sourceKey": "release.skinning-knife:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "x03cw",
+      "sourceKey": "release.snare-trap:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "x03cx",
+      "sourceKey": "release.spectral-kris:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "x03cy",
+      "sourceKey": "release.spike-trap:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "x03cz",
+      "sourceKey": "release.temporal-blade:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "x03d0",
+      "sourceKey": "release.treasured-blade:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "x03d1",
+      "sourceKey": "release.tyrant-blade:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "x03d2",
+      "sourceKey": "release.vampiric-sword:implicit:ordinary",
+      "retired": false
+    },
+    {
+      "id": "x03d3",
+      "sourceKey": "release.winged-dagger:implicit:ordinary",
+      "retired": false
     }
   ]
 }

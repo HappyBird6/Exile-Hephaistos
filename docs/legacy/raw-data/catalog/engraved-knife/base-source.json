@@ -1,0 +1,172 @@
+{
+  "url": "https://poe2db.tw/us/Engraved_Knife",
+  "metadataId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6",
+  "retrievedAt": "2026-12-14T04:54:36+00:00",
+  "sha256": "d2b1eaa522197a728312449db0c023801062271e5cdf9c3af6232a7c6d22a158",
+  "fields": {
+    "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6",
+    "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger06"
+  },
+  "localized": {
+    "en": {
+      "name": "Engraved Knife",
+      "url": "https://poe2db.tw/us/Engraved_Knife",
+      "sha256": "d2b1eaa522197a728312449db0c023801062271e5cdf9c3af6232a7c6d22a158",
+      "retrievedAt": "2026-12-14T04:54:36+00:00",
+      "requirements": "Requires: Level 27, 33 Dex, 24 Int",
+      "properties": [
+        "Daggers",
+        "Physical Damage: 8-33",
+        "Critical Hit Chance: 15%",
+        "Attacks per Second: 1.6",
+        "Weapon Range: 1.4"
+      ],
+      "implicitText": "Damage of Ambushing Hits with this weapon is Lucky",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger06"
+      }
+    },
+    "ko": {
+      "name": "아로새긴 단도",
+      "url": "https://poe2db.tw/kr/Engraved_Knife",
+      "sha256": "c10dbe99c52b4a14e2aa7388172a94ca31e5bf0e590a9b553444112c9fc782fb",
+      "retrievedAt": "2026-12-14T04:54:36+00:00",
+      "requirements": "요구 사항: 레벨 27, 33 민첩, 24 지능",
+      "properties": [
+        "단검",
+        "물리 피해: 8-33",
+        "치명타 명중 확률: 15%",
+        "초당 공격 횟수: 1.6",
+        "무기 범위: 1.4"
+      ],
+      "implicitText": "이 무기로 주는 매복 명중 피해에 행운 적용",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger06"
+      }
+    },
+    "zh-CN": {
+      "name": "雕纹小刀",
+      "url": "https://poe2db.tw/cn/Engraved_Knife",
+      "sha256": "de7d904fcc91a516635e9ab543d9bff5fbac24dd7dda2457dc0dae084dc8cf1d",
+      "retrievedAt": "2026-12-14T04:54:36+00:00",
+      "requirements": "需求： 等级 27, 33 敏捷, 24 智慧",
+      "properties": [
+        "匕首",
+        "物理伤害: 8-33",
+        "暴击率: 15%",
+        "每秒攻击次数: 1.6",
+        "武器范围: 1.4"
+      ],
+      "implicitText": "伏击使用该武器击中造成的伤害为幸运",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger06"
+      }
+    },
+    "zh-TW": {
+      "name": "紋刻小刀",
+      "url": "https://poe2db.tw/tw/Engraved_Knife",
+      "sha256": "d1044b2da39825af3e545ae6a570d4adadcc455b5f5a737a1217fadfc461e062",
+      "retrievedAt": "2026-12-14T04:54:36+00:00",
+      "requirements": "需求: 等級 27, 33 敏捷, 24 智慧",
+      "properties": [
+        "匕首",
+        "物理傷害: 8-33",
+        "暴擊率: 15%",
+        "每秒攻擊次數: 1.6",
+        "武器範圍: 1.4"
+      ],
+      "implicitText": "以此武器造成的伏擊擊中傷害很幸運",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger06"
+      }
+    },
+    "ja": {
+      "name": "彫刻のナイフ",
+      "url": "https://poe2db.tw/jp/Engraved_Knife",
+      "sha256": "529711226b06e1ef3ff04784e3e15c2886e8c514b850e13774c7aca40c91f8b0",
+      "retrievedAt": "2026-12-14T04:54:37+00:00",
+      "requirements": "装備条件： レベル 27, 33 器用さ, 24 知性",
+      "properties": [
+        "短剣",
+        "物理ダメージ: 8-33",
+        "クリティカルヒット率: 15%",
+        "秒間アタック回数: 1.6",
+        "武器攻撃距離: 1.4"
+      ],
+      "implicitText": "この武器による奇襲ヒットのダメージは幸運になる",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger06"
+      }
+    },
+    "es": {
+      "name": "Cuchillo grabado",
+      "url": "https://poe2db.tw/sp/Engraved_Knife",
+      "sha256": "9e12f8ea6eb438b8540bc48a3856aad7706b0c5c574cbae9a222c9cc26350fb5",
+      "retrievedAt": "2026-12-14T04:54:36+00:00",
+      "requirements": "Requiere: Nivel 27, 33 Des, 24 Int",
+      "properties": [
+        "Dagas",
+        "Daño físico: 8-33",
+        "Probabilidad de impacto crítico: 15%",
+        "Ataques por segundo: 1.6",
+        "Alcance de arma: 1.4"
+      ],
+      "implicitText": "El daño de los impactos emboscadores de esta arma es afortunado",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger06"
+      }
+    },
+    "ru": {
+      "name": "Нож с гравировкой",
+      "url": "https://poe2db.tw/ru/Engraved_Knife",
+      "sha256": "8a84c82ac62e470a9f686837616347975b3ecec49464d257e40b84f26c391416",
+      "retrievedAt": "2026-12-14T04:54:36+00:00",
+      "requirements": "Требуется: Уровень 27, 33 Ловк., 24 Инт.",
+      "properties": [
+        "Кинжалы",
+        "Физический урон: 8-33",
+        "Шанс крит. попадания: 15%",
+        "Атак в секунду: 1.6",
+        "Дальность оружия: 1.4"
+      ],
+      "implicitText": "Урон от ударов этим оружием из засады удачлив",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger06"
+      }
+    },
+    "th": {
+      "name": "Engraved Knife",
+      "url": "https://poe2db.tw/th/Engraved_Knife",
+      "sha256": "31d87fa2f66009734a0aee38b495c70ba25981627a2fa2cb0c4715f755d81ae6",
+      "retrievedAt": "2026-12-14T04:54:36+00:00",
+      "requirements": "ต้องการ: เลเวล 27, 33 Dex, 24 Int",
+      "properties": [
+        "มีด",
+        "ความเสียหายกายภาพ: 8-33",
+        "โอกาสปะทะคริติคอล: 15%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.6",
+        "ระยะของอาวุธ: 1.4"
+      ],
+      "implicitText": "คุณ โชคดี ในการความเสียหายของการปะทะที่ซุ่มโจมตี",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger06"
+      }
+    }
+  },
+  "implicitSource": {
+    "order": 1911,
+    "stat": "local_damage_lucky_with_ambushing_skills",
+    "range": [
+      1,
+      1
+    ]
+  }
+}

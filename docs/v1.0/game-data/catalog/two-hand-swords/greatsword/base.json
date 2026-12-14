@@ -1,0 +1,39 @@
+{
+  "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword16",
+  "sourceRef": "v1.0-greatsword",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "greatsword",
+    "slug": "Greatsword",
+    "family": "two-hand-swords",
+    "sourceSha256": "c8c21c067412f55f7e40461da3cbe1dead698bfc393aba7f05b718e32309d1d4",
+    "sourceTags": [
+      "thebeast_basetype",
+      "sword",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "armour": 0,
+    "strength": 114,
+    "dexterity": 41,
+    "intelligence": 0,
+    "requiredLevel": 73,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [
+      "local_+%_weapon_range"
+    ],
+    "implicitLocalities": [
+      "item"
+    ],
+    "ordinarySocketMaximum": 2,
+    "order": 1038
+  }
+}

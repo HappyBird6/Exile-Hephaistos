@@ -1,0 +1,180 @@
+{
+  "url": "https://poe2db.tw/us/Treasured_Blade",
+  "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword8",
+  "retrievedAt": "2026-12-14T04:54:51+00:00",
+  "sha256": "1b24960a52739d339b6a33263f699f4c9fa2dabc3713c9ac9ef8932c0da1c39c",
+  "fields": {
+    "Type": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword8",
+    "Icon": "Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword08"
+  },
+  "localized": {
+    "en": {
+      "name": "Treasured Blade",
+      "url": "https://poe2db.tw/us/Treasured_Blade",
+      "sha256": "1b24960a52739d339b6a33263f699f4c9fa2dabc3713c9ac9ef8932c0da1c39c",
+      "retrievedAt": "2026-12-14T04:54:51+00:00",
+      "requirements": "Requires: Level 37, 32 Str, 44 Dex",
+      "properties": [
+        "One Hand Swords",
+        "Physical Damage: 29-39",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.45",
+        "Weapon Range: 1.3",
+        "Grants Skill: Parry"
+      ],
+      "implicitText": "(15—20)% increased Rarity of Items found",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword8",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword08"
+      }
+    },
+    "ko": {
+      "name": "간수해둔 칼날",
+      "url": "https://poe2db.tw/kr/Treasured_Blade",
+      "sha256": "bb0d10baa20fee206267f67813e19409c33b249fb0e84f0e98971b4ace86eab9",
+      "retrievedAt": "2026-12-14T04:54:51+00:00",
+      "requirements": "요구 사항: 레벨 37, 32 힘, 44 민첩",
+      "properties": [
+        "한손 검",
+        "물리 피해: 29-39",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.45",
+        "무기 범위: 1.3",
+        "스킬 부여: 흘려보내기"
+      ],
+      "implicitText": "발견하는 아이템 희귀도 (15—20)% 증가",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword8",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword08"
+      }
+    },
+    "zh-CN": {
+      "name": "珍奇之刃",
+      "url": "https://poe2db.tw/cn/Treasured_Blade",
+      "sha256": "ae8111c7049a3e905d9fb0b15e8760ebbf6406f773eb3bbf7d642c9fa61fc656",
+      "retrievedAt": "2026-12-14T04:54:51+00:00",
+      "requirements": "需求： 等级 37, 32 力量, 44 敏捷",
+      "properties": [
+        "单手剑",
+        "物理伤害: 29-39",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.45",
+        "武器范围: 1.3",
+        "获得技能: 招架"
+      ],
+      "implicitText": "物品稀有度提高 (15—20)%",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword8",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword08"
+      }
+    },
+    "zh-TW": {
+      "name": "貴重刀刃",
+      "url": "https://poe2db.tw/tw/Treasured_Blade",
+      "sha256": "80124681b6ee5684775007324cb3a5423eb05a5d24018203ef60b90d9791bb12",
+      "retrievedAt": "2026-12-14T04:54:51+00:00",
+      "requirements": "需求: 等級 37, 32 力量, 44 敏捷",
+      "properties": [
+        "單手劍",
+        "物理傷害: 29-39",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.45",
+        "武器範圍: 1.3",
+        "賦予技能: 招架"
+      ],
+      "implicitText": "增加(15—20)%找到的物品稀有度",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword8",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword08"
+      }
+    },
+    "ja": {
+      "name": "宝剣",
+      "url": "https://poe2db.tw/jp/Treasured_Blade",
+      "sha256": "0c80eb196490e40872215cac8c32b30db37a4632a8ef2cd2e6f727b9a51ee672",
+      "retrievedAt": "2026-12-14T04:54:51+00:00",
+      "requirements": "装備条件： レベル 37, 32 筋力, 44 器用さ",
+      "properties": [
+        "片手剣",
+        "物理ダメージ: 29-39",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.45",
+        "武器攻撃距離: 1.3",
+        "スキルを付与: Parry"
+      ],
+      "implicitText": "見つかるアイテムのレアリティが(15—20)%増加する",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword8",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword08"
+      }
+    },
+    "es": {
+      "name": "Hoja atesorada",
+      "url": "https://poe2db.tw/sp/Treasured_Blade",
+      "sha256": "d86e812412629ee06509e348f23d3e6664be76c8b5cf0e4d156c197836a5d16d",
+      "retrievedAt": "2026-12-14T04:54:51+00:00",
+      "requirements": "Requiere: Nivel 37, 32 Fue, 44 Des",
+      "properties": [
+        "Espadas a una mano",
+        "Daño físico: 29-39",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.45",
+        "Alcance de arma: 1.3",
+        "Otorga la habilidad: Parry"
+      ],
+      "implicitText": "Rareza de los objetos encontrados aumentada un (15—20)%",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword8",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword08"
+      }
+    },
+    "ru": {
+      "name": "Драгоценный клинок",
+      "url": "https://poe2db.tw/ru/Treasured_Blade",
+      "sha256": "44c3f2052ef07a085e185c0ab709c864ae593adcc10e3abc179c8af163b51b0d",
+      "retrievedAt": "2026-12-14T04:54:51+00:00",
+      "requirements": "Требуется: Уровень 37, 32 Сила, 44 Ловк.",
+      "properties": [
+        "Одноручные мечи",
+        "Физический урон: 29-39",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.45",
+        "Дальность оружия: 1.3",
+        "Дарует умение: Parry"
+      ],
+      "implicitText": "(15—20)% повышение редкости найденных предметов",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword8",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword08"
+      }
+    },
+    "th": {
+      "name": "Treasured Blade",
+      "url": "https://poe2db.tw/th/Treasured_Blade",
+      "sha256": "73b628a08dc6d7af8b30dfe624111c06b87e638d1e1879ea38bc9c2c7eb137c5",
+      "retrievedAt": "2026-12-14T04:54:51+00:00",
+      "requirements": "ต้องการ: เลเวล 37, 32 Str, 44 Dex",
+      "properties": [
+        "ดาบมือเดียว",
+        "ความเสียหายกายภาพ: 29-39",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.45",
+        "ระยะของอาวุธ: 1.3",
+        "ให้สกิล: Parry"
+      ],
+      "implicitText": "เพิ่มระดับความหายากของไอเทมที่พบ (15—20)%",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword8",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword08"
+      }
+    }
+  },
+  "implicitSource": {
+    "order": 1826,
+    "stat": "base_item_found_rarity_+%",
+    "range": [
+      15,
+      20
+    ]
+  }
+}

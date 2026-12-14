@@ -1,0 +1,172 @@
+{
+  "url": "https://poe2db.tw/us/Spectral_Kris",
+  "metadataId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10Endgame",
+  "retrievedAt": "2026-12-14T04:54:49+00:00",
+  "sha256": "38424f49a5f9c4e4e128f924eb37c556a5346cd96bbc989d43023dbc0aca42ab",
+  "fields": {
+    "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10Endgame",
+    "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger10"
+  },
+  "localized": {
+    "en": {
+      "name": "Spectral Kris",
+      "url": "https://poe2db.tw/us/Spectral_Kris",
+      "sha256": "38424f49a5f9c4e4e128f924eb37c556a5346cd96bbc989d43023dbc0aca42ab",
+      "retrievedAt": "2026-12-14T04:54:49+00:00",
+      "requirements": "Requires: Level 76, 96 Dex, 76 Int",
+      "properties": [
+        "Daggers",
+        "Physical Damage: 18-55",
+        "Critical Hit Chance: 15%",
+        "Attacks per Second: 1.75",
+        "Weapon Range: 1.4"
+      ],
+      "implicitText": "+(5—7) to Maximum Darkness",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger10"
+      }
+    },
+    "ko": {
+      "name": "영체 크리스",
+      "url": "https://poe2db.tw/kr/Spectral_Kris",
+      "sha256": "803cbcd7695d0974ee49e69234b9f80109a193058e5f05bab45b80e0d0f673fd",
+      "retrievedAt": "2026-12-14T04:54:50+00:00",
+      "requirements": "요구 사항: 레벨 76, 96 민첩, 76 지능",
+      "properties": [
+        "단검",
+        "물리 피해: 18-55",
+        "치명타 명중 확률: 15%",
+        "초당 공격 횟수: 1.75",
+        "무기 범위: 1.4"
+      ],
+      "implicitText": "어둠 최대치 +(5—7)",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger10"
+      }
+    },
+    "zh-CN": {
+      "name": "灵体短剑",
+      "url": "https://poe2db.tw/cn/Spectral_Kris",
+      "sha256": "6d270b569de1afe7312fbadc101460f7cb2b99179dcdfd6ff55a8b71db513f2a",
+      "retrievedAt": "2026-12-14T04:54:50+00:00",
+      "requirements": "需求： 等级 76, 96 敏捷, 76 智慧",
+      "properties": [
+        "匕首",
+        "物理伤害: 18-55",
+        "暴击率: 15%",
+        "每秒攻击次数: 1.75",
+        "武器范围: 1.4"
+      ],
+      "implicitText": "黑暗上限 +(5—7)",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger10"
+      }
+    },
+    "zh-TW": {
+      "name": "靈體曲刃",
+      "url": "https://poe2db.tw/tw/Spectral_Kris",
+      "sha256": "b87d766c5280ff8cf4a8b181b04dbecf60b19de44948a47262817c8d1acd755b",
+      "retrievedAt": "2026-12-14T04:54:50+00:00",
+      "requirements": "需求: 等級 76, 96 敏捷, 76 智慧",
+      "properties": [
+        "匕首",
+        "物理傷害: 18-55",
+        "暴擊率: 15%",
+        "每秒攻擊次數: 1.75",
+        "武器範圍: 1.4"
+      ],
+      "implicitText": "+(5—7)最大黑暗",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger10"
+      }
+    },
+    "ja": {
+      "name": "幽霊のクリス",
+      "url": "https://poe2db.tw/jp/Spectral_Kris",
+      "sha256": "832f02e5ad5c0ac1bfc70a0b810e415a7be0180e801157e982ede429789301bc",
+      "retrievedAt": "2026-12-14T04:54:50+00:00",
+      "requirements": "装備条件： レベル 76, 96 器用さ, 76 知性",
+      "properties": [
+        "短剣",
+        "物理ダメージ: 18-55",
+        "クリティカルヒット率: 15%",
+        "秒間アタック回数: 1.75",
+        "武器攻撃距離: 1.4"
+      ],
+      "implicitText": "ダークネスの最大数 +(5—7)",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger10"
+      }
+    },
+    "es": {
+      "name": "Kris espectral",
+      "url": "https://poe2db.tw/sp/Spectral_Kris",
+      "sha256": "a7e89f52525001aba0d3da1a8ed36892d4508aebbbc3688676097fb754b84a25",
+      "retrievedAt": "2026-12-14T04:54:50+00:00",
+      "requirements": "Requiere: Nivel 76, 96 Des, 76 Int",
+      "properties": [
+        "Dagas",
+        "Daño físico: 18-55",
+        "Probabilidad de impacto crítico: 15%",
+        "Ataques por segundo: 1.75",
+        "Alcance de arma: 1.4"
+      ],
+      "implicitText": "+(5—7) al máximo de oscuridad",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger10"
+      }
+    },
+    "ru": {
+      "name": "Призрачный крис",
+      "url": "https://poe2db.tw/ru/Spectral_Kris",
+      "sha256": "2840a6e5b0517daace6799229bb42129cf2d4973fe0d4bfc04f21c47131f1f02",
+      "retrievedAt": "2026-12-14T04:54:50+00:00",
+      "requirements": "Требуется: Уровень 76, 96 Ловк., 76 Инт.",
+      "properties": [
+        "Кинжалы",
+        "Физический урон: 18-55",
+        "Шанс крит. попадания: 15%",
+        "Атак в секунду: 1.75",
+        "Дальность оружия: 1.4"
+      ],
+      "implicitText": "+(5—7) к максимуму тьмы",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger10"
+      }
+    },
+    "th": {
+      "name": "Spectral Kris",
+      "url": "https://poe2db.tw/th/Spectral_Kris",
+      "sha256": "1284065a65a89b5e3e37db7690d081bba95b751858267170f949da6ab30a6672",
+      "retrievedAt": "2026-12-14T04:54:50+00:00",
+      "requirements": "ต้องการ: เลเวล 76, 96 Dex, 76 Int",
+      "properties": [
+        "มีด",
+        "ความเสียหายกายภาพ: 18-55",
+        "โอกาสปะทะคริติคอล: 15%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.75",
+        "ระยะของอาวุธ: 1.4"
+      ],
+      "implicitText": "ความมืดสูงสุด +(5—7)",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger10"
+      }
+    }
+  },
+  "implicitSource": {
+    "order": 1917,
+    "stat": "maximum_darkness",
+    "range": [
+      5,
+      7
+    ]
+  }
+}

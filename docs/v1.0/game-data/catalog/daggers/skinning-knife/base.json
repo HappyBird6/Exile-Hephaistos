@@ -1,0 +1,39 @@
+{
+  "id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger4",
+  "sourceRef": "v1.0-skinning-knife",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "skinning-knife",
+    "slug": "Skinning_Knife",
+    "family": "daggers",
+    "sourceSha256": "09ed9dba284e8a9dfa6be6f936dfe3fa510c6fffd20379465a4100ec5878366f",
+    "sourceTags": [
+      "maraketh_basetype",
+      "dagger",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "armour": 0,
+    "strength": 0,
+    "dexterity": 21,
+    "intelligence": 16,
+    "requiredLevel": 16,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [
+      "base_life_gained_on_enemy_death"
+    ],
+    "implicitLocalities": [
+      "global"
+    ],
+    "ordinarySocketMaximum": 1,
+    "order": 1059
+  }
+}

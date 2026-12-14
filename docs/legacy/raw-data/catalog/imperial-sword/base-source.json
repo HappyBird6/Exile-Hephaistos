@@ -1,0 +1,180 @@
+{
+  "url": "https://poe2db.tw/us/Imperial_Sword",
+  "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12Endgame",
+  "retrievedAt": "2026-12-14T04:54:40+00:00",
+  "sha256": "af8033b38f3e7445e7d03a701d2337a6ee0fc8b4405329fbcfb9f49a560d980a",
+  "fields": {
+    "Type": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12Endgame",
+    "Icon": "Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword12"
+  },
+  "localized": {
+    "en": {
+      "name": "Imperial Sword",
+      "url": "https://poe2db.tw/us/Imperial_Sword",
+      "sha256": "af8033b38f3e7445e7d03a701d2337a6ee0fc8b4405329fbcfb9f49a560d980a",
+      "retrievedAt": "2026-12-14T04:54:40+00:00",
+      "requirements": "Requires: Level 78, 80 Str, 100 Dex",
+      "properties": [
+        "One Hand Swords",
+        "Physical Damage: 55-74",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.45",
+        "Weapon Range: 1.3",
+        "Grants Skill: Parry"
+      ],
+      "implicitText": "Rallies for (10—12)% of Weapon Damage",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword12"
+      }
+    },
+    "ko": {
+      "name": "제국 검",
+      "url": "https://poe2db.tw/kr/Imperial_Sword",
+      "sha256": "5a2c5be0c91b91b143f168559081d19e4c569fb4d9b3d7df0be63fa5cacded75",
+      "retrievedAt": "2026-12-14T04:54:40+00:00",
+      "requirements": "요구 사항: 레벨 78, 80 힘, 100 민첩",
+      "properties": [
+        "한손 검",
+        "물리 피해: 55-74",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.45",
+        "무기 범위: 1.3",
+        "스킬 부여: 흘려보내기"
+      ],
+      "implicitText": "무기 피해의 (10—12)% 집결",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword12"
+      }
+    },
+    "zh-CN": {
+      "name": "帝国长剑",
+      "url": "https://poe2db.tw/cn/Imperial_Sword",
+      "sha256": "3b393ec3b8d80dba99d69b722995c471e27749f499d870d26a64e6d85ec3bfa8",
+      "retrievedAt": "2026-12-14T04:54:40+00:00",
+      "requirements": "需求： 等级 78, 80 力量, 100 敏捷",
+      "properties": [
+        "单手剑",
+        "物理伤害: 55-74",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.45",
+        "武器范围: 1.3",
+        "获得技能: 招架"
+      ],
+      "implicitText": "获得相当于武器伤害 (10—12)% 的奋威",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword12"
+      }
+    },
+    "zh-TW": {
+      "name": "帝國之劍",
+      "url": "https://poe2db.tw/tw/Imperial_Sword",
+      "sha256": "8c5604fa4ff43991ca0fa4755b917b4364bca9ff84e33a4b1a732bb31baa6c29",
+      "retrievedAt": "2026-12-14T04:54:40+00:00",
+      "requirements": "需求: 等級 78, 80 力量, 100 敏捷",
+      "properties": [
+        "單手劍",
+        "物理傷害: 55-74",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.45",
+        "武器範圍: 1.3",
+        "賦予技能: 招架"
+      ],
+      "implicitText": "號召(10—12)%武器傷害",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword12"
+      }
+    },
+    "ja": {
+      "name": "インペリアルソード",
+      "url": "https://poe2db.tw/jp/Imperial_Sword",
+      "sha256": "d6d17f4506a935a527cbb87bbd8663268dea407c79514e888243418ae52138c4",
+      "retrievedAt": "2026-12-14T04:54:40+00:00",
+      "requirements": "装備条件： レベル 78, 80 筋力, 100 器用さ",
+      "properties": [
+        "片手剣",
+        "物理ダメージ: 55-74",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.45",
+        "武器攻撃距離: 1.3",
+        "スキルを付与: Parry"
+      ],
+      "implicitText": "武器ダメージの(10—12)%のラリィを行う",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword12"
+      }
+    },
+    "es": {
+      "name": "Espada imperial",
+      "url": "https://poe2db.tw/sp/Imperial_Sword",
+      "sha256": "f4c6b8d51812d36a89ca1771a57f8f0de3643cfa01b78ef929598302e9c55d53",
+      "retrievedAt": "2026-12-14T04:54:40+00:00",
+      "requirements": "Requiere: Nivel 78, 80 Fue, 100 Des",
+      "properties": [
+        "Espadas a una mano",
+        "Daño físico: 55-74",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.45",
+        "Alcance de arma: 1.3",
+        "Otorga la habilidad: Parry"
+      ],
+      "implicitText": "Inspira para el (10—12)% del daño del arma",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword12"
+      }
+    },
+    "ru": {
+      "name": "Имперский меч",
+      "url": "https://poe2db.tw/ru/Imperial_Sword",
+      "sha256": "3b5f4486b94fac26a4ccce6aea151df90e5ffe86208cc834d0132e527278523c",
+      "retrievedAt": "2026-12-14T04:54:40+00:00",
+      "requirements": "Требуется: Уровень 78, 80 Сила, 100 Ловк.",
+      "properties": [
+        "Одноручные мечи",
+        "Физический урон: 55-74",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.45",
+        "Дальность оружия: 1.3",
+        "Дарует умение: Parry"
+      ],
+      "implicitText": "Сплачивает и дарует (10—12)% от урона оружия",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword12"
+      }
+    },
+    "th": {
+      "name": "Imperial Sword",
+      "url": "https://poe2db.tw/th/Imperial_Sword",
+      "sha256": "f391a0942a5bc3380782a81bcab9a05e93ed071d92bae6e70e8f758f8cde6bda",
+      "retrievedAt": "2026-12-14T04:54:40+00:00",
+      "requirements": "ต้องการ: เลเวล 78, 80 Str, 100 Dex",
+      "properties": [
+        "ดาบมือเดียว",
+        "ความเสียหายกายภาพ: 55-74",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.45",
+        "ระยะของอาวุธ: 1.3",
+        "ให้สกิล: Parry"
+      ],
+      "implicitText": "รวมทัพ เท่ากับ (10—12)% ของ ความเสียหายอาวุธ",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword12"
+      }
+    }
+  },
+  "implicitSource": {
+    "order": 1830,
+    "stat": "local_aura_grant_%_base_attack_damage_to_nearby_allies",
+    "range": [
+      10,
+      12
+    ]
+  }
+}

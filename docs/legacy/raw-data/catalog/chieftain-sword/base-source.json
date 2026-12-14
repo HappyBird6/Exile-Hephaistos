@@ -1,0 +1,172 @@
+{
+  "url": "https://poe2db.tw/us/Chieftain_Sword",
+  "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10",
+  "retrievedAt": "2026-12-14T04:54:32+00:00",
+  "sha256": "0cf51f3fbf0328bbdb822d1147df335ebe8cceedd1a53bd405bbdc88cc2b8374",
+  "fields": {
+    "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10",
+    "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword10"
+  },
+  "localized": {
+    "en": {
+      "name": "Chieftain Sword",
+      "url": "https://poe2db.tw/us/Chieftain_Sword",
+      "sha256": "0cf51f3fbf0328bbdb822d1147df335ebe8cceedd1a53bd405bbdc88cc2b8374",
+      "retrievedAt": "2026-12-14T04:54:32+00:00",
+      "requirements": "Requires: Level 47, 54 Str, 39 Dex",
+      "properties": [
+        "Two Hand Swords",
+        "Physical Damage: 39-72",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.25",
+        "Weapon Range: 1.6"
+      ],
+      "implicitText": "Buried Blades are Ancestrally Boosted",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword10"
+      }
+    },
+    "ko": {
+      "name": "부족장 검",
+      "url": "https://poe2db.tw/kr/Chieftain_Sword",
+      "sha256": "5fb6509040b61bb60c373ffa2ac43d42c8d52a53297e51933e91bb1ac6ec27c7",
+      "retrievedAt": "2026-12-14T04:54:32+00:00",
+      "requirements": "요구 사항: 레벨 47, 54 힘, 39 민첩",
+      "properties": [
+        "양손 검",
+        "물리 피해: 39-72",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.25",
+        "무기 범위: 1.6"
+      ],
+      "implicitText": "매장된 칼날이 선대의 힘으로 증폭",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword10"
+      }
+    },
+    "zh-CN": {
+      "name": "酋长之剑",
+      "url": "https://poe2db.tw/cn/Chieftain_Sword",
+      "sha256": "79298588d3654411e707155accbb2b2a3abc18382623e102131fc963cde1450f",
+      "retrievedAt": "2026-12-14T04:54:32+00:00",
+      "requirements": "需求： 等级 47, 54 力量, 39 敏捷",
+      "properties": [
+        "双手剑",
+        "物理伤害: 39-72",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.25",
+        "武器范围: 1.6"
+      ],
+      "implicitText": "埋藏之刃获得先祖加持",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword10"
+      }
+    },
+    "zh-TW": {
+      "name": "酋長長劍",
+      "url": "https://poe2db.tw/tw/Chieftain_Sword",
+      "sha256": "2352c1c8ac66862d920e0d25e5a1afb7306d5b7fe10e54b4c52e8ba5b48fc4c2",
+      "retrievedAt": "2026-12-14T04:54:32+00:00",
+      "requirements": "需求: 等級 47, 54 力量, 39 敏捷",
+      "properties": [
+        "雙手劍",
+        "物理傷害: 39-72",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.25",
+        "武器範圍: 1.6"
+      ],
+      "implicitText": "埋藏之刃會受到先祖強化",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword10"
+      }
+    },
+    "ja": {
+      "name": "チーフテンソード",
+      "url": "https://poe2db.tw/jp/Chieftain_Sword",
+      "sha256": "beaf3ba85986681a38ae0a8272a8db0057f35d5e547ebeac8cdece8717e8fd1b",
+      "retrievedAt": "2026-12-14T04:54:32+00:00",
+      "requirements": "装備条件： レベル 47, 54 筋力, 39 器用さ",
+      "properties": [
+        "両手剣",
+        "物理ダメージ: 39-72",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.25",
+        "武器攻撃距離: 1.6"
+      ],
+      "implicitText": "埋もれし刃は先祖の加護を受ける",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword10"
+      }
+    },
+    "es": {
+      "name": "Espada de Jefe de guerra",
+      "url": "https://poe2db.tw/sp/Chieftain_Sword",
+      "sha256": "e5c3cc97bdb31ccdab51ca7db10b229f2d516964e45d7ea8b06354ef1144064f",
+      "retrievedAt": "2026-12-14T04:54:32+00:00",
+      "requirements": "Requiere: Nivel 47, 54 Fue, 39 Des",
+      "properties": [
+        "Espadas a dos manos",
+        "Daño físico: 39-72",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.25",
+        "Alcance de arma: 1.6"
+      ],
+      "implicitText": "Los filos enterrados están fortalecidos ancestralmente",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword10"
+      }
+    },
+    "ru": {
+      "name": "Меч вождя",
+      "url": "https://poe2db.tw/ru/Chieftain_Sword",
+      "sha256": "cf4c6333365cc384f8919636ce64b5e01f1b22effbf40fe0065a2d72a293dd1c",
+      "retrievedAt": "2026-12-14T04:54:32+00:00",
+      "requirements": "Требуется: Уровень 47, 54 Сила, 39 Ловк.",
+      "properties": [
+        "Двуручные мечи",
+        "Физический урон: 39-72",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.25",
+        "Дальность оружия: 1.6"
+      ],
+      "implicitText": "Вкопанные клинки подпитываются предками",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword10"
+      }
+    },
+    "th": {
+      "name": "Chieftain Sword",
+      "url": "https://poe2db.tw/th/Chieftain_Sword",
+      "sha256": "1f5f09da049762fa8f428c3dc135d9449c0e0478183aa8115c43b022c2a91604",
+      "retrievedAt": "2026-12-14T04:54:32+00:00",
+      "requirements": "ต้องการ: เลเวล 47, 54 Str, 39 Dex",
+      "properties": [
+        "ดาบสองมือ",
+        "ความเสียหายกายภาพ: 39-72",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.25",
+        "ระยะของอาวุธ: 1.6"
+      ],
+      "implicitText": "ดาบฝังดิน ได้รับพลังจากบรรพชน",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword10"
+      }
+    }
+  },
+  "implicitSource": {
+    "order": 1846,
+    "stat": "buried_blade_is_ancestrally_boosted",
+    "range": [
+      1,
+      1
+    ]
+  }
+}

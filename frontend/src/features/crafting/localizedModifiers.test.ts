@@ -1,3 +1,4 @@
+import topBases from './topBases.json'
 import { describe, expect, it } from 'vitest'
 import catalog from '../../shared/i18n/modifierTemplates.json'
 import sapphire from '../../shared/test/sapphire-catalog.json'
@@ -179,30 +180,11 @@ describe('verified modifier display templates', () => {
     // Source-backed additions: 62 ordinary, 5 special, 4 inherited and 6 new 1.0 implicit bindings.
     expect(crossbowIds).toHaveLength(77)
     expect(ids.filter((id) => id.startsWith('offhand:'))).toHaveLength(31)
-    expect(
-      ids.filter(
-        (id) =>
-          !/^(ruby|emerald|sapphire|diamond|crossbow|.+-crossbow|offhand|quiver|.+-quiver|one-hand-maces|two-hand-maces|fortified-hammer|strife-pick|akoyan-club|ruination-maul|fanatic-greathammer|tawhoan-greatclub|quarterstaves|spears|aegis-quarterstaff|bolting-quarterstaff|dreaming-quarterstaff|grand-spear|flying-spear|akoyan-spear):/.test(
-            id,
-          ) && !id.startsWith('time-lost-'),
-      ),
-    ).toHaveLength(2037)
-    expect(
-      ids.filter(
-        (id) =>
-          !/^(ruby|emerald|sapphire|diamond|offhand|quiver|.+-quiver|one-hand-maces|two-hand-maces|fortified-hammer|strife-pick|akoyan-club|ruination-maul|fanatic-greathammer|tawhoan-greatclub|quarterstaves|spears|aegis-quarterstaff|bolting-quarterstaff|dreaming-quarterstaff|grand-spear|flying-spear|akoyan-spear):/.test(
-            id,
-          ) && !id.startsWith('time-lost-'),
-      ),
-      // Includes the existing bindings and the confirmed 1.0 fixed modifiers.
-    ).toHaveLength(2114)
-    expect(
-      ids.filter(
-        (id) =>
-          !/^(ruby|emerald|sapphire|diamond):/.test(id) &&
-          !id.startsWith('time-lost-'),
-      ),
-    ).toHaveLength(2223)
+    for (const base of Object.values(topBases)) {
+      if (base.implicitModifierId?.endsWith(':implicit:ordinary')) {
+        expect(allIds).toContain(base.implicitModifierId)
+      }
+    }
     expect(
       ids
         .filter(

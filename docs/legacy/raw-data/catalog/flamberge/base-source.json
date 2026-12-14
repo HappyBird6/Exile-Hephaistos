@@ -1,0 +1,172 @@
+{
+  "url": "https://poe2db.tw/us/Flamberge",
+  "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4Endgame",
+  "retrievedAt": "2026-12-14T04:54:37+00:00",
+  "sha256": "7e65bf9ef5276227cf6ef81b4ff97386b6a8a30c162f50ffb8876eb524eb5db0",
+  "fields": {
+    "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4Endgame",
+    "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword04"
+  },
+  "localized": {
+    "en": {
+      "name": "Flamberge",
+      "url": "https://poe2db.tw/us/Flamberge",
+      "sha256": "7e65bf9ef5276227cf6ef81b4ff97386b6a8a30c162f50ffb8876eb524eb5db0",
+      "retrievedAt": "2026-12-14T04:54:37+00:00",
+      "requirements": "Requires: Level 71, 87 Str, 62 Dex",
+      "properties": [
+        "Two Hand Swords",
+        "Physical Damage: 57-118",
+        "Critical Hit Chance: 8%",
+        "Attacks per Second: 1.25",
+        "Weapon Range: 1.6"
+      ],
+      "implicitText": "Hits have (10—15)% chance to refresh Bleeding Duration",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword04"
+      }
+    },
+    "ko": {
+      "name": "플랑베르주",
+      "url": "https://poe2db.tw/kr/Flamberge",
+      "sha256": "d7a056e469c010e5b5e4f0095af48a101091caee799f5680640a471eeb475848",
+      "retrievedAt": "2026-12-14T04:54:37+00:00",
+      "requirements": "요구 사항: 레벨 71, 87 힘, 62 민첩",
+      "properties": [
+        "양손 검",
+        "물리 피해: 57-118",
+        "치명타 명중 확률: 8%",
+        "초당 공격 횟수: 1.25",
+        "무기 범위: 1.6"
+      ],
+      "implicitText": "명중 시 (10—15)%의 확률로 출혈 지속시간 초기화",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword04"
+      }
+    },
+    "zh-CN": {
+      "name": "焰形长剑",
+      "url": "https://poe2db.tw/cn/Flamberge",
+      "sha256": "bff2ba3d4cddec71886992dca8472dab9d6b7384d2f645ddba33fcc64497cafb",
+      "retrievedAt": "2026-12-14T04:54:37+00:00",
+      "requirements": "需求： 等级 71, 87 力量, 62 敏捷",
+      "properties": [
+        "双手剑",
+        "物理伤害: 57-118",
+        "暴击率: 8%",
+        "每秒攻击次数: 1.25",
+        "武器范围: 1.6"
+      ],
+      "implicitText": "击中时有 (10—15)% 的几率刷新流血持续时间",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword04"
+      }
+    },
+    "zh-TW": {
+      "name": "焰形巨劍",
+      "url": "https://poe2db.tw/tw/Flamberge",
+      "sha256": "a1d619d7ef110c3306028d28f1aeefaf8e9224b906559be3ceeab57d90bb5c41",
+      "retrievedAt": "2026-12-14T04:54:37+00:00",
+      "requirements": "需求: 等級 71, 87 力量, 62 敏捷",
+      "properties": [
+        "雙手劍",
+        "物理傷害: 57-118",
+        "暴擊率: 8%",
+        "每秒攻擊次數: 1.25",
+        "武器範圍: 1.6"
+      ],
+      "implicitText": "擊中有(10—15)% 機率刷新流血持續時間",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword04"
+      }
+    },
+    "ja": {
+      "name": "フランベルジュ",
+      "url": "https://poe2db.tw/jp/Flamberge",
+      "sha256": "ef5c2e9cc74b282fe7a9019afbf51d8abce2411fc05e107abed15b4fe67d327f",
+      "retrievedAt": "2026-12-14T04:54:37+00:00",
+      "requirements": "装備条件： レベル 71, 87 筋力, 62 器用さ",
+      "properties": [
+        "両手剣",
+        "物理ダメージ: 57-118",
+        "クリティカルヒット率: 8%",
+        "秒間アタック回数: 1.25",
+        "武器攻撃距離: 1.6"
+      ],
+      "implicitText": "ヒットは(10—15)%の確率で出血持続時間を更新する",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword04"
+      }
+    },
+    "es": {
+      "name": "Flamberga",
+      "url": "https://poe2db.tw/sp/Flamberge",
+      "sha256": "d6a352a5b2b2bd42036beb067d26c4e5d5a18bae3f1720b2edbe9643e9d85bab",
+      "retrievedAt": "2026-12-14T04:54:37+00:00",
+      "requirements": "Requiere: Nivel 71, 87 Fue, 62 Des",
+      "properties": [
+        "Espadas a dos manos",
+        "Daño físico: 57-118",
+        "Probabilidad de impacto crítico: 8%",
+        "Ataques por segundo: 1.25",
+        "Alcance de arma: 1.6"
+      ],
+      "implicitText": "Los impactos tienen un (10—15)% de probabilidad de actualizar la duración del sangrado",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword04"
+      }
+    },
+    "ru": {
+      "name": "Фламберг",
+      "url": "https://poe2db.tw/ru/Flamberge",
+      "sha256": "c58857e694d238aaebfe27d2a82a8196bd43db76f1e2c9c2224be9b9658ea0a7",
+      "retrievedAt": "2026-12-14T04:54:37+00:00",
+      "requirements": "Требуется: Уровень 71, 87 Сила, 62 Ловк.",
+      "properties": [
+        "Двуручные мечи",
+        "Физический урон: 57-118",
+        "Шанс крит. попадания: 8%",
+        "Атак в секунду: 1.25",
+        "Дальность оружия: 1.6"
+      ],
+      "implicitText": "Удары с (10—15)% шансом могут обновить длительность кровотечения",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword04"
+      }
+    },
+    "th": {
+      "name": "Flamberge",
+      "url": "https://poe2db.tw/th/Flamberge",
+      "sha256": "bf6671c94fbea301a7f995a183eb01d42021d853214df882695ec194c9dd13de",
+      "retrievedAt": "2026-12-14T04:54:37+00:00",
+      "requirements": "ต้องการ: เลเวล 71, 87 Str, 62 Dex",
+      "properties": [
+        "ดาบสองมือ",
+        "ความเสียหายกายภาพ: 57-118",
+        "โอกาสปะทะคริติคอล: 8%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.25",
+        "ระยะของอาวุธ: 1.6"
+      ],
+      "implicitText": "การปะทะ มีโอกาสคืนระยะเวลาของสถานะ เลือดไหล (10—15)%",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword04"
+      }
+    }
+  },
+  "implicitSource": {
+    "order": 1839,
+    "stat": "local_refresh_bleeding_duration_on_hit_%_chance",
+    "range": [
+      10,
+      15
+    ]
+  }
+}

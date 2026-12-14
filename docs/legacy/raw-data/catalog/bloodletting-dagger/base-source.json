@@ -1,0 +1,172 @@
+{
+  "url": "https://poe2db.tw/us/Bloodletting_Dagger",
+  "metadataId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8",
+  "retrievedAt": "2026-12-14T04:54:31+00:00",
+  "sha256": "e41126ce983855c5af3c54e2ad4789d147b641a54e9834b4be5c522bc35d7b31",
+  "fields": {
+    "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8",
+    "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger08"
+  },
+  "localized": {
+    "en": {
+      "name": "Bloodletting Dagger",
+      "url": "https://poe2db.tw/us/Bloodletting_Dagger",
+      "sha256": "e41126ce983855c5af3c54e2ad4789d147b641a54e9834b4be5c522bc35d7b31",
+      "retrievedAt": "2026-12-14T04:54:31+00:00",
+      "requirements": "Requires: Level 39, 46 Dex, 33 Int",
+      "properties": [
+        "Daggers",
+        "Physical Damage: 13-34",
+        "Critical Hit Chance: 15%",
+        "Attacks per Second: 1.7",
+        "Weapon Range: 1.4"
+      ],
+      "implicitText": "Ambushing Hits with this Weapon inflict Corrupted Blood on Hit equal to (21—37)% of Damage dealt",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger08"
+      }
+    },
+    "ko": {
+      "name": "출혈 과다 단검",
+      "url": "https://poe2db.tw/kr/Bloodletting_Dagger",
+      "sha256": "d7d2ffde09b10ef1074efed4b5e5196d6c3a82854d386fd55afcdd440012b2f7",
+      "retrievedAt": "2026-12-14T04:54:31+00:00",
+      "requirements": "요구 사항: 레벨 39, 46 민첩, 33 지능",
+      "properties": [
+        "단검",
+        "물리 피해: 13-34",
+        "치명타 명중 확률: 15%",
+        "초당 공격 횟수: 1.7",
+        "무기 범위: 1.4"
+      ],
+      "implicitText": "이 무기의 매복 명중이 준 피해의 (21—37)%와 동일한타락한 피를 명중 시 유발",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger08"
+      }
+    },
+    "zh-CN": {
+      "name": "放血匕首",
+      "url": "https://poe2db.tw/cn/Bloodletting_Dagger",
+      "sha256": "a927534f0e73a668d249e53984020cb0a6f94548a73e794c4f8ebe9f66d21716",
+      "retrievedAt": "2026-12-14T04:54:31+00:00",
+      "requirements": "需求： 等级 39, 46 敏捷, 33 智慧",
+      "properties": [
+        "匕首",
+        "物理伤害: 13-34",
+        "暴击率: 15%",
+        "每秒攻击次数: 1.7",
+        "武器范围: 1.4"
+      ],
+      "implicitText": "伏击使用此武器击中会在击中时施加等同于所造成伤害 (21—37)% 的腐化之血",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger08"
+      }
+    },
+    "zh-TW": {
+      "name": "出血匕首",
+      "url": "https://poe2db.tw/tw/Bloodletting_Dagger",
+      "sha256": "5eca68656f30e2aabdf1415b184050e5fc610e773d3dd661d2bc8b481c5eccea",
+      "retrievedAt": "2026-12-14T04:54:31+00:00",
+      "requirements": "需求: 等級 39, 46 敏捷, 33 智慧",
+      "properties": [
+        "匕首",
+        "物理傷害: 13-34",
+        "暴擊率: 15%",
+        "每秒攻擊次數: 1.7",
+        "武器範圍: 1.4"
+      ],
+      "implicitText": "以此武器造成的伏擊擊中會於擊中時施加等同於(21—37)%造成傷害的腐化之血",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger08"
+      }
+    },
+    "ja": {
+      "name": "瀉血の短剣",
+      "url": "https://poe2db.tw/jp/Bloodletting_Dagger",
+      "sha256": "34ae32247beee102f21ce79380b8da63c8db57356a40822dd6b70b1f65487172",
+      "retrievedAt": "2026-12-14T04:54:31+00:00",
+      "requirements": "装備条件： レベル 39, 46 器用さ, 33 知性",
+      "properties": [
+        "短剣",
+        "物理ダメージ: 13-34",
+        "クリティカルヒット率: 15%",
+        "秒間アタック回数: 1.7",
+        "武器攻撃距離: 1.4"
+      ],
+      "implicitText": "この武器による奇襲ヒットはヒット時に与えたダメージの(21—37)%と同量の穢れた血を付与する",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger08"
+      }
+    },
+    "es": {
+      "name": "Daga de sangría",
+      "url": "https://poe2db.tw/sp/Bloodletting_Dagger",
+      "sha256": "3c2e3e393d71c82d82fc597a4d18be16b00839387a4985c0e18861020bf8ce55",
+      "retrievedAt": "2026-12-14T04:54:31+00:00",
+      "requirements": "Requiere: Nivel 39, 46 Des, 33 Int",
+      "properties": [
+        "Dagas",
+        "Daño físico: 13-34",
+        "Probabilidad de impacto crítico: 15%",
+        "Ataques por segundo: 1.7",
+        "Alcance de arma: 1.4"
+      ],
+      "implicitText": "Los impactos emboscadores de esta arma aplican sangre corruptaal impactar equivalente al (21—37)% del daño infligido",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger08"
+      }
+    },
+    "ru": {
+      "name": "Кинжал кровопускателя",
+      "url": "https://poe2db.tw/ru/Bloodletting_Dagger",
+      "sha256": "a7068618190bbdc8db26a6d8edace5d2a9bece16f6ab866bf17eb8d2ef0b1146",
+      "retrievedAt": "2026-12-14T04:54:31+00:00",
+      "requirements": "Требуется: Уровень 39, 46 Ловк., 33 Инт.",
+      "properties": [
+        "Кинжалы",
+        "Физический урон: 13-34",
+        "Шанс крит. попадания: 15%",
+        "Атак в секунду: 1.7",
+        "Дальность оружия: 1.4"
+      ],
+      "implicitText": "Удары этим оружием из засады накладывают оскверненную кровьпри нанесении удара в размере (21—37)% от урона",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger08"
+      }
+    },
+    "th": {
+      "name": "Bloodletting Dagger",
+      "url": "https://poe2db.tw/th/Bloodletting_Dagger",
+      "sha256": "af543ef8849b000e842570f9a9ed50c96eafcc5882250d595f2aa49e1736dfe1",
+      "retrievedAt": "2026-12-14T04:54:31+00:00",
+      "requirements": "ต้องการ: เลเวล 39, 46 Dex, 33 Int",
+      "properties": [
+        "มีด",
+        "ความเสียหายกายภาพ: 13-34",
+        "โอกาสปะทะคริติคอล: 15%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.7",
+        "ระยะของอาวุธ: 1.4"
+      ],
+      "implicitText": "การปะทะที่ซุ่มโจมตีด้วยอาวุธนี้ สร้างโลหิตมลทิน เมื่อปะทะเท่ากับ (21—37)% ของ ความเสียหายที่สร้าง",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger08"
+      }
+    }
+  },
+  "implicitSource": {
+    "order": 1915,
+    "stat": "local_ambushing_strikes_inflict_corrupted_blood_%_damage_dealt",
+    "range": [
+      21,
+      37
+    ]
+  }
+}

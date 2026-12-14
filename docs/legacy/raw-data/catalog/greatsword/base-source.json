@@ -1,0 +1,172 @@
+{
+  "url": "https://poe2db.tw/us/Greatsword",
+  "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword16",
+  "retrievedAt": "2026-12-14T04:54:38+00:00",
+  "sha256": "c8c21c067412f55f7e40461da3cbe1dead698bfc393aba7f05b718e32309d1d4",
+  "fields": {
+    "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword16",
+    "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HGreatSword12"
+  },
+  "localized": {
+    "en": {
+      "name": "Greatsword",
+      "url": "https://poe2db.tw/us/Greatsword",
+      "sha256": "c8c21c067412f55f7e40461da3cbe1dead698bfc393aba7f05b718e32309d1d4",
+      "retrievedAt": "2026-12-14T04:54:38+00:00",
+      "requirements": "Requires: Level 73, 114 Str, 41 Dex",
+      "properties": [
+        "Two Hand Swords",
+        "Physical Damage: 81-190",
+        "Critical Hit Chance: 7.5%",
+        "Attacks per Second: 1",
+        "Weapon Range: 1.6"
+      ],
+      "implicitText": "25% increased Melee Strike Range with this weapon",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword16",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HGreatSword12"
+      }
+    },
+    "ko": {
+      "name": "대검",
+      "url": "https://poe2db.tw/kr/Greatsword",
+      "sha256": "549ff342d634c6cbb2e9c667287579852304f78fd80f7c2db4d733e634dd8d4a",
+      "retrievedAt": "2026-12-14T04:54:38+00:00",
+      "requirements": "요구 사항: 레벨 73, 114 힘, 41 민첩",
+      "properties": [
+        "양손 검",
+        "물리 피해: 81-190",
+        "치명타 명중 확률: 7.5%",
+        "초당 공격 횟수: 1",
+        "무기 범위: 1.6"
+      ],
+      "implicitText": "이 무기 사용 시 근접 타격 범위 25% 증가",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword16",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HGreatSword12"
+      }
+    },
+    "zh-CN": {
+      "name": "巨剑",
+      "url": "https://poe2db.tw/cn/Greatsword",
+      "sha256": "554263173debcd748d47f484c3d6e19c3edffac8bdf86f2a517e0f42eaffe1f5",
+      "retrievedAt": "2026-12-14T04:54:38+00:00",
+      "requirements": "需求： 等级 73, 114 力量, 41 敏捷",
+      "properties": [
+        "双手剑",
+        "物理伤害: 81-190",
+        "暴击率: 7.5%",
+        "每秒攻击次数: 1",
+        "武器范围: 1.6"
+      ],
+      "implicitText": "此武器的近战打击范围提高 25%",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword16",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HGreatSword12"
+      }
+    },
+    "zh-TW": {
+      "name": "宏偉巨劍",
+      "url": "https://poe2db.tw/tw/Greatsword",
+      "sha256": "43c026740e10592e07bc7c995cfee8a079091c9a53724eb9bb908e31ffa710aa",
+      "retrievedAt": "2026-12-14T04:54:38+00:00",
+      "requirements": "需求: 等級 73, 114 力量, 41 敏捷",
+      "properties": [
+        "雙手劍",
+        "物理傷害: 81-190",
+        "暴擊率: 7.5%",
+        "每秒攻擊次數: 1",
+        "武器範圍: 1.6"
+      ],
+      "implicitText": "此武器增加25%近戰打擊範圍",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword16",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HGreatSword12"
+      }
+    },
+    "ja": {
+      "name": "グレートソード",
+      "url": "https://poe2db.tw/jp/Greatsword",
+      "sha256": "0d1c986a577bcf6cac3cb5429fa8d96da6257563a430f0d8d15ddac2ea66c775",
+      "retrievedAt": "2026-12-14T04:54:38+00:00",
+      "requirements": "装備条件： レベル 73, 114 筋力, 41 器用さ",
+      "properties": [
+        "両手剣",
+        "物理ダメージ: 81-190",
+        "クリティカルヒット率: 7.5%",
+        "秒間アタック回数: 1",
+        "武器攻撃距離: 1.6"
+      ],
+      "implicitText": "この武器の近接ストライク距離が25%増加する",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword16",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HGreatSword12"
+      }
+    },
+    "es": {
+      "name": "Mandoble",
+      "url": "https://poe2db.tw/sp/Greatsword",
+      "sha256": "57d51607f75b4dce08ac4298613ae98a780084d5e3d13de3229ca7c90c3771b6",
+      "retrievedAt": "2026-12-14T04:54:38+00:00",
+      "requirements": "Requiere: Nivel 73, 114 Fue, 41 Des",
+      "properties": [
+        "Espadas a dos manos",
+        "Daño físico: 81-190",
+        "Probabilidad de impacto crítico: 7.5%",
+        "Ataques por segundo: 1",
+        "Alcance de arma: 1.6"
+      ],
+      "implicitText": "Alcance de los golpes cuerpo a cuerpo aumentado un 25% con esta arma",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword16",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HGreatSword12"
+      }
+    },
+    "ru": {
+      "name": "Большой меч",
+      "url": "https://poe2db.tw/ru/Greatsword",
+      "sha256": "3662c591e7fa3d5635ee01f485cfd0d1285eff1566956d7ac0b520800f4e151b",
+      "retrievedAt": "2026-12-14T04:54:38+00:00",
+      "requirements": "Требуется: Уровень 73, 114 Сила, 41 Ловк.",
+      "properties": [
+        "Двуручные мечи",
+        "Физический урон: 81-190",
+        "Шанс крит. попадания: 7.5%",
+        "Атак в секунду: 1",
+        "Дальность оружия: 1.6"
+      ],
+      "implicitText": "25% увеличение дальности ударов этим оружием в ближнем бою",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword16",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HGreatSword12"
+      }
+    },
+    "th": {
+      "name": "Greatsword",
+      "url": "https://poe2db.tw/th/Greatsword",
+      "sha256": "2b27e7b76141a7ea1cee2eeb6187e0e2580064997cc4549ba83a0f411efa71ad",
+      "retrievedAt": "2026-12-14T04:54:38+00:00",
+      "requirements": "ต้องการ: เลเวล 73, 114 Str, 41 Dex",
+      "properties": [
+        "ดาบสองมือ",
+        "ความเสียหายกายภาพ: 81-190",
+        "โอกาสปะทะคริติคอล: 7.5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1",
+        "ระยะของอาวุธ: 1.6"
+      ],
+      "implicitText": "เพิ่มระยะการฟาดประชิดด้วย อาวุธนี้ 25%",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword16",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HGreatSword12"
+      }
+    }
+  },
+  "implicitSource": {
+    "order": 1825,
+    "stat": "local_+%_weapon_range",
+    "range": [
+      25,
+      25
+    ]
+  }
+}

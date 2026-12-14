@@ -1280,6 +1280,1478 @@
       "itemClass": "Traps",
       "requiredLevel": 16,
       "modifierPool": "Traps:107"
+    },
+    {
+      "key": "commander-sword",
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12",
+      "status": "added",
+      "name": "Commander Sword",
+      "itemClass": "One Hand Swords",
+      "requiredLevel": 54,
+      "modifierPool": "One_Hand_Swords:54",
+      "implicitText": "Rallies for 10-12% of Weapon Damage",
+      "implicitDefinition": {
+        "id": "commander-sword:implicit:ordinary",
+        "name": "Commander Sword Implicit",
+        "familyId": "ordinary-implicit:1829",
+        "stat": "local_aura_grant_%_base_attack_damage_to_nearby_allies",
+        "range": [
+          10,
+          12
+        ],
+        "templates": {
+          "en": "Rallies for {v0}% of Weapon Damage",
+          "ko": "무기 피해의 {v0}% 집결",
+          "zh-CN": "获得相当于武器伤害 {v0}% 的奋威",
+          "zh-TW": "號召{v0}%武器傷害",
+          "ja": "武器ダメージの{v0}%のラリィを行う",
+          "es": "Inspira para el {v0}% del daño del arma",
+          "ru": "Сплачивает и дарует {v0}% от урона оружия",
+          "th": "รวมทัพ เท่ากับ {v0}% ของ ความเสียหายอาวุธ"
+        },
+        "hideValue": false,
+        "sourceUrl": "https://poe2db.tw/us/Commander_Sword"
+      }
+    },
+    {
+      "key": "gothic-sword",
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword14",
+      "status": "added",
+      "name": "Gothic Sword",
+      "itemClass": "One Hand Swords",
+      "requiredLevel": 61,
+      "modifierPool": "One_Hand_Swords:54",
+      "implicitText": "Your Strikes are Vampirically Boosted once every 6 seconds",
+      "implicitDefinition": {
+        "id": "gothic-sword:implicit:ordinary",
+        "name": "Gothic Sword Implicit",
+        "familyId": "ordinary-implicit:1832",
+        "stat": "local_weapon_implicit_strikes_are_vampirically_boosted_once_every_x_ms",
+        "range": [
+          6,
+          6
+        ],
+        "templates": {
+          "en": "Your Strikes are Vampirically Boosted once every {v0} seconds",
+          "ko": "{v0}초에 1번씩 플레이어의 타격이 흡혈귀의 힘으로 증폭됨",
+          "zh-CN": "你造成的打击每 {v0} 秒受到一次吸血加持",
+          "zh-TW": "你的打擊每{v0}秒會被吸血強化一次",
+          "ja": "ストライクは{v0}秒ごとに吸血の加護を受ける",
+          "es": "Tus golpes se fortalecen vampíricamente una vez cada {v0} segundos",
+          "ru": "Ваши удары подпитываются вампирами раз в {v0} секунд(-ы)",
+          "th": "การฟาดของคุณ ได้รับพลังจากแวมไพร์ 1 ครั้งต่อ {v0} วินาที"
+        },
+        "hideValue": false,
+        "sourceUrl": "https://poe2db.tw/us/Gothic_Sword"
+      }
+    },
+    {
+      "key": "imperial-sword",
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12Endgame",
+      "status": "added",
+      "name": "Imperial Sword",
+      "itemClass": "One Hand Swords",
+      "requiredLevel": 78,
+      "modifierPool": "One_Hand_Swords:54",
+      "implicitText": "Rallies for 10-12% of Weapon Damage",
+      "implicitDefinition": {
+        "id": "imperial-sword:implicit:ordinary",
+        "name": "Imperial Sword Implicit",
+        "familyId": "ordinary-implicit:1830",
+        "stat": "local_aura_grant_%_base_attack_damage_to_nearby_allies",
+        "range": [
+          10,
+          12
+        ],
+        "templates": {
+          "en": "Rallies for {v0}% of Weapon Damage",
+          "ko": "무기 피해의 {v0}% 집결",
+          "zh-CN": "获得相当于武器伤害 {v0}% 的奋威",
+          "zh-TW": "號召{v0}%武器傷害",
+          "ja": "武器ダメージの{v0}%のラリィを行う",
+          "es": "Inspira para el {v0}% del daño del arma",
+          "ru": "Сплачивает и дарует {v0}% от урона оружия",
+          "th": "รวมทัพ เท่ากับ {v0}% ของ ความเสียหายอาวุธ"
+        },
+        "hideValue": false,
+        "sourceUrl": "https://poe2db.tw/us/Imperial_Sword"
+      }
+    },
+    {
+      "key": "sickle-sword",
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword6",
+      "status": "added",
+      "name": "Sickle Sword",
+      "itemClass": "One Hand Swords",
+      "requiredLevel": 27,
+      "modifierPool": "One_Hand_Swords:54",
+      "implicitText": "25% increased Melee Strike Range with this weapon",
+      "implicitDefinition": {
+        "id": "sickle-sword:implicit:ordinary",
+        "name": "Sickle Sword Implicit",
+        "familyId": "ordinary-implicit:1824",
+        "stat": "local_+%_weapon_range",
+        "range": [
+          25,
+          25
+        ],
+        "templates": {
+          "en": "{v0}% increased Melee Strike Range with this weapon",
+          "ko": "이 무기 사용 시 근접 타격 범위 {v0}% 증가",
+          "zh-CN": "此武器的近战打击范围提高 {v0}%",
+          "zh-TW": "此武器增加{v0}%近戰打擊範圍",
+          "ja": "この武器の近接ストライク距離が{v0}%増加する",
+          "es": "Alcance de los golpes cuerpo a cuerpo aumentado un {v0}% con esta arma",
+          "ru": "{v0}% увеличение дальности ударов этим оружием в ближнем бою",
+          "th": "เพิ่มระยะการฟาดประชิดด้วย อาวุธนี้ {v0}%"
+        },
+        "hideValue": false,
+        "sourceUrl": "https://poe2db.tw/us/Sickle_Sword"
+      }
+    },
+    {
+      "key": "temporal-blade",
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword1Unique",
+      "status": "added",
+      "name": "Temporal Blade",
+      "itemClass": "One Hand Swords",
+      "requiredLevel": 76,
+      "modifierPool": "One_Hand_Swords:54",
+      "implicitText": "8-12% increased Skill Speed",
+      "implicitDefinition": {
+        "id": "temporal-blade:implicit:ordinary",
+        "name": "Temporal Blade Implicit",
+        "familyId": "ordinary-implicit:1831",
+        "stat": "skill_speed_+%",
+        "range": [
+          8,
+          12
+        ],
+        "templates": {
+          "en": "{v0}% increased Skill Speed",
+          "ko": "스킬 속도 {v0}% 증가",
+          "zh-CN": "技能速度提高 {v0}%",
+          "zh-TW": "增加{v0}%技能速度",
+          "ja": "スキルスピードが{v0}%増加する",
+          "es": "Velocidad de habilidades aumentada un {v0}%",
+          "ru": "{v0}% повышение скорости умений",
+          "th": "เพิ่มความเร็วในการใช้สกิล {v0}%"
+        },
+        "hideValue": false,
+        "sourceUrl": "https://poe2db.tw/us/Temporal_Blade"
+      }
+    },
+    {
+      "key": "treasured-blade",
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword8",
+      "status": "added",
+      "name": "Treasured Blade",
+      "itemClass": "One Hand Swords",
+      "requiredLevel": 37,
+      "modifierPool": "One_Hand_Swords:54",
+      "implicitText": "15-20% increased Rarity of Items found",
+      "implicitDefinition": {
+        "id": "treasured-blade:implicit:ordinary",
+        "name": "Treasured Blade Implicit",
+        "familyId": "ordinary-implicit:1826",
+        "stat": "base_item_found_rarity_+%",
+        "range": [
+          15,
+          20
+        ],
+        "templates": {
+          "en": "{v0}% increased Rarity of Items found",
+          "ko": "발견하는 아이템 희귀도 {v0}% 증가",
+          "zh-CN": "物品稀有度提高 {v0}%",
+          "zh-TW": "增加{v0}%找到的物品稀有度",
+          "ja": "見つかるアイテムのレアリティが{v0}%増加する",
+          "es": "Rareza de los objetos encontrados aumentada un {v0}%",
+          "ru": "{v0}% повышение редкости найденных предметов",
+          "th": "เพิ่มระดับความหายากของไอเทมที่พบ {v0}%"
+        },
+        "hideValue": false,
+        "sourceUrl": "https://poe2db.tw/us/Treasured_Blade"
+      }
+    },
+    {
+      "key": "vampiric-sword",
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword14Endgame",
+      "status": "added",
+      "name": "Vampiric Sword",
+      "itemClass": "One Hand Swords",
+      "requiredLevel": 76,
+      "modifierPool": "One_Hand_Swords:54",
+      "implicitText": "Your Strikes are Vampirically Boosted once every 6 seconds",
+      "implicitDefinition": {
+        "id": "vampiric-sword:implicit:ordinary",
+        "name": "Vampiric Sword Implicit",
+        "familyId": "ordinary-implicit:1832",
+        "stat": "local_weapon_implicit_strikes_are_vampirically_boosted_once_every_x_ms",
+        "range": [
+          6,
+          6
+        ],
+        "templates": {
+          "en": "Your Strikes are Vampirically Boosted once every {v0} seconds",
+          "ko": "{v0}초에 1번씩 플레이어의 타격이 흡혈귀의 힘으로 증폭됨",
+          "zh-CN": "你造成的打击每 {v0} 秒受到一次吸血加持",
+          "zh-TW": "你的打擊每{v0}秒會被吸血強化一次",
+          "ja": "ストライクは{v0}秒ごとに吸血の加護を受ける",
+          "es": "Tus golpes se fortalecen vampíricamente una vez cada {v0} segundos",
+          "ru": "Ваши удары подпитываются вампирами раз в {v0} секунд(-ы)",
+          "th": "การฟาดของคุณ ได้รับพลังจากแวมไพร์ 1 ครั้งต่อ {v0} วินาที"
+        },
+        "hideValue": false,
+        "sourceUrl": "https://poe2db.tw/us/Vampiric_Sword"
+      }
+    },
+    {
+      "key": "ancestral-sword",
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10Endgame",
+      "status": "added",
+      "name": "Ancestral Sword",
+      "itemClass": "Two Hand Swords",
+      "requiredLevel": 76,
+      "modifierPool": "Two_Hand_Swords:67",
+      "implicitText": "Buried Blades are Ancestrally Boosted",
+      "implicitDefinition": {
+        "id": "ancestral-sword:implicit:ordinary",
+        "name": "Ancestral Sword Implicit",
+        "familyId": "ordinary-implicit:1846",
+        "stat": "buried_blade_is_ancestrally_boosted",
+        "range": [
+          1,
+          1
+        ],
+        "templates": {
+          "en": "Buried Blades are Ancestrally Boosted",
+          "ko": "매장된 칼날이 선대의 힘으로 증폭",
+          "zh-CN": "埋藏之刃获得先祖加持",
+          "zh-TW": "埋藏之刃會受到先祖強化",
+          "ja": "埋もれし刃は先祖の加護を受ける",
+          "es": "Los filos enterrados están fortalecidos ancestralmente",
+          "ru": "Вкопанные клинки подпитываются предками",
+          "th": "ดาบฝังดิน ได้รับพลังจากบรรพชน"
+        },
+        "hideValue": true,
+        "sourceUrl": "https://poe2db.tw/us/Ancestral_Sword"
+      }
+    },
+    {
+      "key": "chieftain-sword",
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10",
+      "status": "added",
+      "name": "Chieftain Sword",
+      "itemClass": "Two Hand Swords",
+      "requiredLevel": 47,
+      "modifierPool": "Two_Hand_Swords:67",
+      "implicitText": "Buried Blades are Ancestrally Boosted",
+      "implicitDefinition": {
+        "id": "chieftain-sword:implicit:ordinary",
+        "name": "Chieftain Sword Implicit",
+        "familyId": "ordinary-implicit:1846",
+        "stat": "buried_blade_is_ancestrally_boosted",
+        "range": [
+          1,
+          1
+        ],
+        "templates": {
+          "en": "Buried Blades are Ancestrally Boosted",
+          "ko": "매장된 칼날이 선대의 힘으로 증폭",
+          "zh-CN": "埋藏之刃获得先祖加持",
+          "zh-TW": "埋藏之刃會受到先祖強化",
+          "ja": "埋もれし刃は先祖の加護を受ける",
+          "es": "Los filos enterrados están fortalecidos ancestralmente",
+          "ru": "Вкопанные клинки подпитываются предками",
+          "th": "ดาบฝังดิน ได้รับพลังจากบรรพชน"
+        },
+        "hideValue": true,
+        "sourceUrl": "https://poe2db.tw/us/Chieftain_Sword"
+      }
+    },
+    {
+      "key": "claymore",
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword11",
+      "status": "added",
+      "name": "Claymore",
+      "itemClass": "Two Hand Swords",
+      "requiredLevel": 51,
+      "modifierPool": "Two_Hand_Swords:67",
+      "implicitText": "Culling Strike against Unique Enemies",
+      "implicitDefinition": {
+        "id": "claymore:implicit:ordinary",
+        "name": "Claymore Implicit",
+        "familyId": "ordinary-implicit:1847",
+        "stat": "local_culling_strike_vs_unique_enemy",
+        "range": [
+          1,
+          1
+        ],
+        "templates": {
+          "en": "Culling Strike against Unique Enemies",
+          "ko": "고유 적에게 마무리 타격 가능",
+          "zh-CN": "对传奇的敌人造成终结打击",
+          "zh-TW": "撲殺傳奇敵人",
+          "ja": "ユニークの敵に対してカリングストライク",
+          "es": "Golpe de gracia contra los enemigos únicos",
+          "ru": "Добивает уникальных врагов",
+          "th": "จู่โจมปลิดชีพ ศัตรูยูนิค"
+        },
+        "hideValue": true,
+        "sourceUrl": "https://poe2db.tw/us/Claymore"
+      }
+    },
+    {
+      "key": "cursed-blade",
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSwordUnique2",
+      "status": "added",
+      "name": "Cursed Blade",
+      "itemClass": "Two Hand Swords",
+      "requiredLevel": 65,
+      "modifierPool": "Two_Hand_Swords:67",
+      "implicitText": "10-20% increased Parried Debuff Magnitude",
+      "implicitDefinition": {
+        "id": "cursed-blade:implicit:ordinary",
+        "name": "Cursed Blade Implicit",
+        "familyId": "ordinary-implicit:1838",
+        "stat": "parried_magnitude_+%",
+        "range": [
+          10,
+          20
+        ],
+        "templates": {
+          "en": "{v0}% increased Parried Debuff Magnitude",
+          "ko": "흘려보내기 디버프 강도 {v0}% 증가",
+          "zh-CN": "被招架减益状态强度提高 {v0}%",
+          "zh-TW": "增加{v0}%受招架減益效果的幅度",
+          "ja": "パリィのデバフの強度が{v0}%増加する",
+          "es": "Magnitud del efecto nocivo Parado aumentada un {v0}%",
+          "ru": "{v0}% увеличение силы отрицательного эффекта Парирован",
+          "th": "เพิ่มจำนวนค่าของดีบัฟ ถูกแพรี่ {v0}%"
+        },
+        "hideValue": false,
+        "sourceUrl": "https://poe2db.tw/us/Cursed_Blade"
+      }
+    },
+    {
+      "key": "dread-longsword",
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword15",
+      "status": "added",
+      "name": "Dread Longsword",
+      "itemClass": "Two Hand Swords",
+      "requiredLevel": 61,
+      "modifierPool": "Two_Hand_Swords:67",
+      "implicitText": "Intimidate enemies in your Presence on kill",
+      "implicitDefinition": {
+        "id": "dread-longsword:implicit:ordinary",
+        "name": "Dread Longsword Implicit",
+        "familyId": "ordinary-implicit:1851",
+        "stat": "chance_to_intimidate_enemies_in_presence_on_killing_blow_%",
+        "range": [
+          100,
+          100
+        ],
+        "templates": {
+          "en": "Intimidate enemies in your Presence on kill",
+          "ko": "처치 시 접근해 있는 적 위협",
+          "zh-CN": "击败敌人时，威吓在场的敌人",
+          "zh-TW": "擊殺時威嚇處於你存在範圍中的敵人",
+          "ja": "キル時にプレイヤーの存在下の敵を威嚇する",
+          "es": "Intimidas a los enemigos que están en tu presencia al morir",
+          "ru": "Устрашает врагов в вашем присутствии при убийстве",
+          "th": "สร้างสถานะ ข่มขู่ ต่อศัตรูในระยะปรากฏกายของคุณ เมื่อสังหาร"
+        },
+        "hideValue": true,
+        "sourceUrl": "https://poe2db.tw/us/Dread_Longsword"
+      }
+    },
+    {
+      "key": "flamberge",
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4Endgame",
+      "status": "added",
+      "name": "Flamberge",
+      "itemClass": "Two Hand Swords",
+      "requiredLevel": 71,
+      "modifierPool": "Two_Hand_Swords:67",
+      "implicitText": "Hits have 10-15% chance to refresh Bleeding Duration",
+      "implicitDefinition": {
+        "id": "flamberge:implicit:ordinary",
+        "name": "Flamberge Implicit",
+        "familyId": "ordinary-implicit:1839",
+        "stat": "local_refresh_bleeding_duration_on_hit_%_chance",
+        "range": [
+          10,
+          15
+        ],
+        "templates": {
+          "en": "Hits have {v0}% chance to refresh Bleeding Duration",
+          "ko": "명중 시 {v0}%의 확률로 출혈 지속시간 초기화",
+          "zh-CN": "击中时有 {v0}% 的几率刷新流血持续时间",
+          "zh-TW": "擊中有{v0}% 機率刷新流血持續時間",
+          "ja": "ヒットは{v0}%の確率で出血持続時間を更新する",
+          "es": "Los impactos tienen un {v0}% de probabilidad de actualizar la duración del sangrado",
+          "ru": "Удары с {v0}% шансом могут обновить длительность кровотечения",
+          "th": "การปะทะ มีโอกาสคืนระยะเวลาของสถานะ เลือดไหล {v0}%"
+        },
+        "hideValue": false,
+        "sourceUrl": "https://poe2db.tw/us/Flamberge"
+      }
+    },
+    {
+      "key": "greatsword",
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword16",
+      "status": "added",
+      "name": "Greatsword",
+      "itemClass": "Two Hand Swords",
+      "requiredLevel": 73,
+      "modifierPool": "Two_Hand_Swords:67",
+      "implicitText": "25% increased Melee Strike Range with this weapon",
+      "implicitDefinition": {
+        "id": "greatsword:implicit:ordinary",
+        "name": "Greatsword Implicit",
+        "familyId": "ordinary-implicit:1825",
+        "stat": "local_+%_weapon_range",
+        "range": [
+          25,
+          25
+        ],
+        "templates": {
+          "en": "{v0}% increased Melee Strike Range with this weapon",
+          "ko": "이 무기 사용 시 근접 타격 범위 {v0}% 증가",
+          "zh-CN": "此武器的近战打击范围提高 {v0}%",
+          "zh-TW": "此武器增加{v0}%近戰打擊範圍",
+          "ja": "この武器の近接ストライク距離が{v0}%増加する",
+          "es": "Alcance de los golpes cuerpo a cuerpo aumentado un {v0}% con esta arma",
+          "ru": "{v0}% увеличение дальности ударов этим оружием в ближнем бою",
+          "th": "เพิ่มระยะการฟาดประชิดด้วย อาวุธนี้ {v0}%"
+        },
+        "hideValue": false,
+        "sourceUrl": "https://poe2db.tw/us/Greatsword"
+      }
+    },
+    {
+      "key": "holy-longsword",
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14Endgame",
+      "status": "added",
+      "name": "Holy Longsword",
+      "itemClass": "Two Hand Swords",
+      "requiredLevel": 75,
+      "modifierPool": "Two_Hand_Swords:67",
+      "implicitText": "Purifies on Killing Blow",
+      "implicitDefinition": {
+        "id": "holy-longsword:implicit:ordinary",
+        "name": "Holy Longsword Implicit",
+        "familyId": "ordinary-implicit:1850",
+        "stat": "local_weapon_purifies_corpse_on_killing_blow_chance_%",
+        "range": [
+          100,
+          100
+        ],
+        "templates": {
+          "en": "Purifies on Killing Blow",
+          "ko": "최후의 일격 시 정화",
+          "zh-CN": "造成最后一击时进行净化",
+          "zh-TW": "致命一擊時淨化",
+          "ja": "キリングブロー時に浄化する",
+          "es": "Purificas al infligir un impacto mortal",
+          "ru": "Очищает при нанесении смертельного удара",
+          "th": "ชำระล้างเมื่อลงมือสังหาร"
+        },
+        "hideValue": true,
+        "sourceUrl": "https://poe2db.tw/us/Holy_Longsword"
+      }
+    },
+    {
+      "key": "khanda",
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5Endgame",
+      "status": "added",
+      "name": "Khanda",
+      "itemClass": "Two Hand Swords",
+      "requiredLevel": 77,
+      "modifierPool": "Two_Hand_Swords:67",
+      "implicitText": "Breaks 100-150 Armour on Hit",
+      "implicitDefinition": {
+        "id": "khanda:implicit:ordinary",
+        "name": "Khanda Implicit",
+        "familyId": "ordinary-implicit:1842",
+        "stat": "local_apply_X_armour_break_on_hit",
+        "range": [
+          100,
+          150
+        ],
+        "templates": {
+          "en": "Breaks {v0} Armour on Hit",
+          "ko": "명중 시 방어구 {v0} 파괴",
+          "zh-CN": "击中时粉碎敌人 {v0} 点护甲",
+          "zh-TW": "擊中時破壞{v0}護甲",
+          "ja": "ヒットは{v0}のアーマーを破壊する",
+          "es": "Rompes {v0} de armadura al impactar",
+          "ru": "Удары разрушают {v0} брони",
+          "th": "หักเกราะ {v0} เมื่อปะทะ"
+        },
+        "hideValue": false,
+        "sourceUrl": "https://poe2db.tw/us/Khanda"
+      }
+    },
+    {
+      "key": "montante",
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword13",
+      "status": "added",
+      "name": "Montante",
+      "itemClass": "Two Hand Swords",
+      "requiredLevel": 56,
+      "modifierPool": "Two_Hand_Swords:67",
+      "implicitText": "15-20% increased Area of Effect for Attacks",
+      "implicitDefinition": {
+        "id": "montante:implicit:ordinary",
+        "name": "Montante Implicit",
+        "familyId": "ordinary-implicit:1849",
+        "stat": "attack_area_of_effect_+%",
+        "range": [
+          15,
+          20
+        ],
+        "templates": {
+          "en": "{v0}% increased Area of Effect for Attacks",
+          "ko": "공격 효과 범위 {v0}% 증가",
+          "zh-CN": "攻击技能的效果区域提高 {v0}%",
+          "zh-TW": "攻擊增加{v0}%範圍效果",
+          "ja": "アタックの効果範囲が{v0}%増加する",
+          "es": "Área de efecto de los ataques aumentada un {v0}%",
+          "ru": "{v0}% увеличение области действия атак",
+          "th": "เพิ่มพื้นที่ส่งผลของ การโจมตี {v0}%"
+        },
+        "hideValue": false,
+        "sourceUrl": "https://poe2db.tw/us/Montante"
+      }
+    },
+    {
+      "key": "regalia-longsword",
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14",
+      "status": "added",
+      "name": "Regalia Longsword",
+      "itemClass": "Two Hand Swords",
+      "requiredLevel": 58,
+      "modifierPool": "Two_Hand_Swords:67",
+      "implicitText": "Purifies on Killing Blow",
+      "implicitDefinition": {
+        "id": "regalia-longsword:implicit:ordinary",
+        "name": "Regalia Longsword Implicit",
+        "familyId": "ordinary-implicit:1850",
+        "stat": "local_weapon_purifies_corpse_on_killing_blow_chance_%",
+        "range": [
+          100,
+          100
+        ],
+        "templates": {
+          "en": "Purifies on Killing Blow",
+          "ko": "최후의 일격 시 정화",
+          "zh-CN": "造成最后一击时进行净化",
+          "zh-TW": "致命一擊時淨化",
+          "ja": "キリングブロー時に浄化する",
+          "es": "Purificas al infligir un impacto mortal",
+          "ru": "Очищает при нанесении смертельного удара",
+          "th": "ชำระล้างเมื่อลงมือสังหาร"
+        },
+        "hideValue": true,
+        "sourceUrl": "https://poe2db.tw/us/Regalia_Longsword"
+      }
+    },
+    {
+      "key": "rippled-longsword",
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4",
+      "status": "added",
+      "name": "Rippled Longsword",
+      "itemClass": "Two Hand Swords",
+      "requiredLevel": 16,
+      "modifierPool": "Two_Hand_Swords:67",
+      "implicitText": "Hits have 10-15% chance to refresh Bleeding Duration",
+      "implicitDefinition": {
+        "id": "rippled-longsword:implicit:ordinary",
+        "name": "Rippled Longsword Implicit",
+        "familyId": "ordinary-implicit:1839",
+        "stat": "local_refresh_bleeding_duration_on_hit_%_chance",
+        "range": [
+          10,
+          15
+        ],
+        "templates": {
+          "en": "Hits have {v0}% chance to refresh Bleeding Duration",
+          "ko": "명중 시 {v0}%의 확률로 출혈 지속시간 초기화",
+          "zh-CN": "击中时有 {v0}% 的几率刷新流血持续时间",
+          "zh-TW": "擊中有{v0}% 機率刷新流血持續時間",
+          "ja": "ヒットは{v0}%の確率で出血持続時間を更新する",
+          "es": "Los impactos tienen un {v0}% de probabilidad de actualizar la duración del sangrado",
+          "ru": "Удары с {v0}% шансом могут обновить длительность кровотечения",
+          "th": "การปะทะ มีโอกาสคืนระยะเวลาของสถานะ เลือดไหล {v0}%"
+        },
+        "hideValue": false,
+        "sourceUrl": "https://poe2db.tw/us/Rippled_Longsword"
+      }
+    },
+    {
+      "key": "ritual-sword",
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5",
+      "status": "added",
+      "name": "Ritual Sword",
+      "itemClass": "Two Hand Swords",
+      "requiredLevel": 23,
+      "modifierPool": "Two_Hand_Swords:67",
+      "implicitText": "Breaks 10-15 Armour on Hit",
+      "implicitDefinition": {
+        "id": "ritual-sword:implicit:ordinary",
+        "name": "Ritual Sword Implicit",
+        "familyId": "ordinary-implicit:1841",
+        "stat": "local_apply_X_armour_break_on_hit",
+        "range": [
+          10,
+          15
+        ],
+        "templates": {
+          "en": "Breaks {v0} Armour on Hit",
+          "ko": "명중 시 방어구 {v0} 파괴",
+          "zh-CN": "击中时粉碎敌人 {v0} 点护甲",
+          "zh-TW": "擊中時破壞{v0}護甲",
+          "ja": "ヒットは{v0}のアーマーを破壊する",
+          "es": "Rompes {v0} de armadura al impactar",
+          "ru": "Удары разрушают {v0} брони",
+          "th": "หักเกราะ {v0} เมื่อปะทะ"
+        },
+        "hideValue": false,
+        "sourceUrl": "https://poe2db.tw/us/Ritual_Sword"
+      }
+    },
+    {
+      "key": "saw-blade",
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword8",
+      "status": "added",
+      "name": "Saw Blade",
+      "itemClass": "Two Hand Swords",
+      "requiredLevel": 37,
+      "modifierPool": "Two_Hand_Swords:67",
+      "implicitText": "Skills used while Readied have 20-25% increased Area of Effect",
+      "implicitDefinition": {
+        "id": "saw-blade:implicit:ordinary",
+        "name": "Saw Blade Implicit",
+        "familyId": "ordinary-implicit:1843",
+        "stat": "skill_area_of_effect_+%_if_used_from_readied",
+        "range": [
+          20,
+          25
+        ],
+        "templates": {
+          "en": "Skills used while Readied have {v0}% increased Area of Effect",
+          "ko": "준비 완료 상태인 동안 사용하는 스킬의 효과 범위 {v0}% 증가",
+          "zh-CN": "蓄势状态下使用的技能效果区域提高 {v0}%",
+          "zh-TW": "增加{v0}%你在準備時所使用技能的範圍效果",
+          "ja": "レディスタンス状態で使用したスキルの効果範囲が{v0}%増加する",
+          "es": "Las habilidades que usas mientras estás preparado tienen el área de efecto aumentada un {v0}%",
+          "ru": "{v0}% увеличение области действия умений, используемых с оружием наизготовку",
+          "th": "สกิลที่ใช้งานขณะที่พร้อมรบ มีพื้นที่ส่งผล เพิ่มขึ้น {v0}%"
+        },
+        "hideValue": false,
+        "sourceUrl": "https://poe2db.tw/us/Saw_Blade"
+      }
+    },
+    {
+      "key": "tyrant-blade",
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword15Endgame",
+      "status": "added",
+      "name": "Tyrant Blade",
+      "itemClass": "Two Hand Swords",
+      "requiredLevel": 78,
+      "modifierPool": "Two_Hand_Swords:67",
+      "implicitText": "Intimidate enemies in your Presence on kill",
+      "implicitDefinition": {
+        "id": "tyrant-blade:implicit:ordinary",
+        "name": "Tyrant Blade Implicit",
+        "familyId": "ordinary-implicit:1851",
+        "stat": "chance_to_intimidate_enemies_in_presence_on_killing_blow_%",
+        "range": [
+          100,
+          100
+        ],
+        "templates": {
+          "en": "Intimidate enemies in your Presence on kill",
+          "ko": "처치 시 접근해 있는 적 위협",
+          "zh-CN": "击败敌人时，威吓在场的敌人",
+          "zh-TW": "擊殺時威嚇處於你存在範圍中的敵人",
+          "ja": "キル時にプレイヤーの存在下の敵を威嚇する",
+          "es": "Intimidas a los enemigos que están en tu presencia al morir",
+          "ru": "Устрашает врагов в вашем присутствии при убийстве",
+          "th": "สร้างสถานะ ข่มขู่ ต่อศัตรูในระยะปรากฏกายของคุณ เมื่อสังหาร"
+        },
+        "hideValue": true,
+        "sourceUrl": "https://poe2db.tw/us/Tyrant_Blade"
+      }
+    },
+    {
+      "key": "bloodletting-dagger",
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8",
+      "status": "added",
+      "name": "Bloodletting Dagger",
+      "itemClass": "Daggers",
+      "requiredLevel": 39,
+      "modifierPool": "Daggers:51",
+      "implicitText": "Ambushing Hits with this Weapon inflict Corrupted Blood on Hit equal to 21-37% of Damage dealt",
+      "implicitDefinition": {
+        "id": "bloodletting-dagger:implicit:ordinary",
+        "name": "Bloodletting Dagger Implicit",
+        "familyId": "ordinary-implicit:1915",
+        "stat": "local_ambushing_strikes_inflict_corrupted_blood_%_damage_dealt",
+        "range": [
+          21,
+          37
+        ],
+        "templates": {
+          "en": "Ambushing Hits with this Weapon inflict Corrupted Blood on Hit equal to {v0}% of Damage dealt",
+          "ko": "이 무기의 매복 명중이 준 피해의 {v0}%와 동일한타락한 피를 명중 시 유발",
+          "zh-CN": "伏击使用此武器击中会在击中时施加等同于所造成伤害 {v0}% 的腐化之血",
+          "zh-TW": "以此武器造成的伏擊擊中會於擊中時施加等同於{v0}%造成傷害的腐化之血",
+          "ja": "この武器による奇襲ヒットはヒット時に与えたダメージの{v0}%と同量の穢れた血を付与する",
+          "es": "Los impactos emboscadores de esta arma aplican sangre corruptaal impactar equivalente al {v0}% del daño infligido",
+          "ru": "Удары этим оружием из засады накладывают оскверненную кровьпри нанесении удара в размере {v0}% от урона",
+          "th": "การปะทะที่ซุ่มโจมตีด้วยอาวุธนี้ สร้างโลหิตมลทิน เมื่อปะทะเท่ากับ {v0}% ของ ความเสียหายที่สร้าง"
+        },
+        "hideValue": false,
+        "sourceUrl": "https://poe2db.tw/us/Bloodletting_Dagger"
+      }
+    },
+    {
+      "key": "cinquedea",
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger13",
+      "status": "added",
+      "name": "Cinquedea",
+      "itemClass": "Daggers",
+      "requiredLevel": 61,
+      "modifierPool": "Daggers:51",
+      "implicitText": "Extracts up to 1 additional Impales on Hit",
+      "implicitDefinition": {
+        "id": "cinquedea:implicit:ordinary",
+        "name": "Cinquedea Implicit",
+        "familyId": "ordinary-implicit:1919",
+        "stat": "local_extract_up_to_X_additional_impale_stacks_on_hit",
+        "range": [
+          1,
+          1
+        ],
+        "templates": {
+          "en": "Extracts up to {v0} additional Impales on Hit",
+          "ko": "명중 시 추가 꿰뚫기 최대 {v0}회 추출",
+          "zh-CN": "击中时额外提取最多 {v0} 层穿刺",
+          "zh-TW": "擊中時額外抽取{v0}層穿刺",
+          "ja": "ヒット時に串刺しを追加で{v0}回取り出す",
+          "es": "Extrae hasta {v0} empalamientos adicionales al impactar",
+          "ru": "Извлекает дополнительных проколов при нанесении удара: {v0}",
+          "th": "ถอนสถานะ ทิ่มแทง เพิ่มเติม {v0} ระดับ เมื่อปะทะ"
+        },
+        "hideValue": false,
+        "sourceUrl": "https://poe2db.tw/us/Cinquedea"
+      }
+    },
+    {
+      "key": "crescent-dagger",
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5Endgame",
+      "status": "added",
+      "name": "Crescent Dagger",
+      "itemClass": "Daggers",
+      "requiredLevel": 79,
+      "modifierPool": "Daggers:51",
+      "implicitText": "Ambushing Strikes are Lunaris Boosted",
+      "implicitDefinition": {
+        "id": "crescent-dagger:implicit:ordinary",
+        "name": "Crescent Dagger Implicit",
+        "familyId": "ordinary-implicit:1910",
+        "stat": "ambushing_strikes_are_lunaris_boosted",
+        "range": [
+          1,
+          1
+        ],
+        "templates": {
+          "en": "Ambushing Strikes are Lunaris Boosted",
+          "ko": "매복 타격이 루나리스의 힘으로 증폭",
+          "zh-CN": "伏击打击获得月影加持",
+          "zh-TW": "伏擊打擊會受到月影強化",
+          "ja": "奇襲ストライクはルナリスの加護を受ける",
+          "es": "Los golpes emboscadores están fortalecidos por Lunaris",
+          "ru": "Удары из засады подпитываются Лунарис",
+          "th": "การฟาดซุ่มโจมตี ได้รับพลังจากลูนาริส"
+        },
+        "hideValue": true,
+        "sourceUrl": "https://poe2db.tw/us/Crescent_Dagger"
+      }
+    },
+    {
+      "key": "engraved-knife",
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6",
+      "status": "added",
+      "name": "Engraved Knife",
+      "itemClass": "Daggers",
+      "requiredLevel": 27,
+      "modifierPool": "Daggers:51",
+      "implicitText": "Damage of Ambushing Hits with this weapon is Lucky",
+      "implicitDefinition": {
+        "id": "engraved-knife:implicit:ordinary",
+        "name": "Engraved Knife Implicit",
+        "familyId": "ordinary-implicit:1911",
+        "stat": "local_damage_lucky_with_ambushing_skills",
+        "range": [
+          1,
+          1
+        ],
+        "templates": {
+          "en": "Damage of Ambushing Hits with this weapon is Lucky",
+          "ko": "이 무기로 주는 매복 명중 피해에 행운 적용",
+          "zh-CN": "伏击使用该武器击中造成的伤害为幸运",
+          "zh-TW": "以此武器造成的伏擊擊中傷害很幸運",
+          "ja": "この武器による奇襲ヒットのダメージは幸運になる",
+          "es": "El daño de los impactos emboscadores de esta arma es afortunado",
+          "ru": "Урон от ударов этим оружием из засады удачлив",
+          "th": "คุณ โชคดี ในการความเสียหายของการปะทะที่ซุ่มโจมตี"
+        },
+        "hideValue": true,
+        "sourceUrl": "https://poe2db.tw/us/Engraved_Knife"
+      }
+    },
+    {
+      "key": "mail-breaker",
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger9",
+      "status": "added",
+      "name": "Mail Breaker",
+      "itemClass": "Daggers",
+      "requiredLevel": 45,
+      "modifierPool": "Daggers:51",
+      "implicitText": "Ambushing Hits with this weapon Break 400-500 Armour",
+      "implicitDefinition": {
+        "id": "mail-breaker:implicit:ordinary",
+        "name": "Mail Breaker Implicit",
+        "familyId": "ordinary-implicit:1912",
+        "stat": "local_break_X_armour_with_ambushing_skills",
+        "range": [
+          400,
+          500
+        ],
+        "templates": {
+          "en": "Ambushing Hits with this weapon Break {v0} Armour",
+          "ko": "이 무기로 매복 명중 시 방어구 {v0} 파괴",
+          "zh-CN": "伏击使用该武器击中时，粉碎 {v0} 点护甲",
+          "zh-TW": "以此武器造成的伏擊擊中會破壞{v0}護甲",
+          "ja": "この武器による奇襲ヒットは{v0}のアーマーを破壊する",
+          "es": "Los impactos emboscadores de esta arma rompen {v0} de armadura",
+          "ru": "Удары этим оружием из засады разрушают {v0} брони",
+          "th": "การปะทะที่ซุ่มโจมตีด้วยอาวุธนี้ หักเกราะ {v0}"
+        },
+        "hideValue": false,
+        "sourceUrl": "https://poe2db.tw/us/Mail_Breaker"
+      }
+    },
+    {
+      "key": "midnight-dirk",
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7Endgame",
+      "status": "added",
+      "name": "Midnight Dirk",
+      "itemClass": "Daggers",
+      "requiredLevel": 74,
+      "modifierPool": "Daggers:51",
+      "implicitText": "Ambushing Hits with this weapon inflict Bleeding",
+      "implicitDefinition": {
+        "id": "midnight-dirk:implicit:ordinary",
+        "name": "Midnight Dirk Implicit",
+        "familyId": "ordinary-implicit:1914",
+        "stat": "local_chance_to_inflict_bleeding_%_with_ambushing_skills",
+        "range": [
+          100,
+          100
+        ],
+        "templates": {
+          "en": "Ambushing Hits with this weapon inflict Bleeding",
+          "ko": "이 무기로 매복 명중 시 출혈 유발",
+          "zh-CN": "伏击使用该武器击中时，施加流血",
+          "zh-TW": "以此武器造成的伏擊擊中會施加流血",
+          "ja": "この武器による奇襲ヒットは出血を付与する",
+          "es": "Los impactos emboscadores de esta arma aplican sangrado",
+          "ru": "Удары этим оружием из засады накладывают кровотечение",
+          "th": "การปะทะที่ซุ่มโจมตีด้วยอาวุธนี้ สร้างสถานะ เลือดไหล"
+        },
+        "hideValue": true,
+        "sourceUrl": "https://poe2db.tw/us/Midnight_Dirk"
+      }
+    },
+    {
+      "key": "moon-dagger",
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5",
+      "status": "added",
+      "name": "Moon Dagger",
+      "itemClass": "Daggers",
+      "requiredLevel": 20,
+      "modifierPool": "Daggers:51",
+      "implicitText": "Ambushing Strikes are Lunaris Boosted",
+      "implicitDefinition": {
+        "id": "moon-dagger:implicit:ordinary",
+        "name": "Moon Dagger Implicit",
+        "familyId": "ordinary-implicit:1910",
+        "stat": "ambushing_strikes_are_lunaris_boosted",
+        "range": [
+          1,
+          1
+        ],
+        "templates": {
+          "en": "Ambushing Strikes are Lunaris Boosted",
+          "ko": "매복 타격이 루나리스의 힘으로 증폭",
+          "zh-CN": "伏击打击获得月影加持",
+          "zh-TW": "伏擊打擊會受到月影強化",
+          "ja": "奇襲ストライクはルナリスの加護を受ける",
+          "es": "Los golpes emboscadores están fortalecidos por Lunaris",
+          "ru": "Удары из засады подпитываются Лунарис",
+          "th": "การฟาดซุ่มโจมตี ได้รับพลังจากลูนาริส"
+        },
+        "hideValue": true,
+        "sourceUrl": "https://poe2db.tw/us/Moon_Dagger"
+      }
+    },
+    {
+      "key": "obsidian-dagger",
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7",
+      "status": "added",
+      "name": "Obsidian Dagger",
+      "itemClass": "Daggers",
+      "requiredLevel": 33,
+      "modifierPool": "Daggers:51",
+      "implicitText": "Ambushing Hits with this weapon inflict Bleeding",
+      "implicitDefinition": {
+        "id": "obsidian-dagger:implicit:ordinary",
+        "name": "Obsidian Dagger Implicit",
+        "familyId": "ordinary-implicit:1914",
+        "stat": "local_chance_to_inflict_bleeding_%_with_ambushing_skills",
+        "range": [
+          100,
+          100
+        ],
+        "templates": {
+          "en": "Ambushing Hits with this weapon inflict Bleeding",
+          "ko": "이 무기로 매복 명중 시 출혈 유발",
+          "zh-CN": "伏击使用该武器击中时，施加流血",
+          "zh-TW": "以此武器造成的伏擊擊中會施加流血",
+          "ja": "この武器による奇襲ヒットは出血を付与する",
+          "es": "Los impactos emboscadores de esta arma aplican sangrado",
+          "ru": "Удары этим оружием из засады накладывают кровотечение",
+          "th": "การปะทะที่ซุ่มโจมตีด้วยอาวุธนี้ สร้างสถานะ เลือดไหล"
+        },
+        "hideValue": true,
+        "sourceUrl": "https://poe2db.tw/us/Obsidian_Dagger"
+      }
+    },
+    {
+      "key": "ornate-knife",
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6Endgame",
+      "status": "added",
+      "name": "Ornate Knife",
+      "itemClass": "Daggers",
+      "requiredLevel": 77,
+      "modifierPool": "Daggers:51",
+      "implicitText": "Damage of Ambushing Hits with this weapon is Lucky",
+      "implicitDefinition": {
+        "id": "ornate-knife:implicit:ordinary",
+        "name": "Ornate Knife Implicit",
+        "familyId": "ordinary-implicit:1911",
+        "stat": "local_damage_lucky_with_ambushing_skills",
+        "range": [
+          1,
+          1
+        ],
+        "templates": {
+          "en": "Damage of Ambushing Hits with this weapon is Lucky",
+          "ko": "이 무기로 주는 매복 명중 피해에 행운 적용",
+          "zh-CN": "伏击使用该武器击中造成的伤害为幸运",
+          "zh-TW": "以此武器造成的伏擊擊中傷害很幸運",
+          "ja": "この武器による奇襲ヒットのダメージは幸運になる",
+          "es": "El daño de los impactos emboscadores de esta arma es afortunado",
+          "ru": "Урон от ударов этим оружием из засады удачлив",
+          "th": "คุณ โชคดี ในการความเสียหายของการปะทะที่ซุ่มโจมตี"
+        },
+        "hideValue": true,
+        "sourceUrl": "https://poe2db.tw/us/Ornate_Knife"
+      }
+    },
+    {
+      "key": "phantom-kris",
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10",
+      "status": "added",
+      "name": "Phantom Kris",
+      "itemClass": "Daggers",
+      "requiredLevel": 49,
+      "modifierPool": "Daggers:51",
+      "implicitText": "+5-7 to Maximum Darkness",
+      "implicitDefinition": {
+        "id": "phantom-kris:implicit:ordinary",
+        "name": "Phantom Kris Implicit",
+        "familyId": "ordinary-implicit:1917",
+        "stat": "maximum_darkness",
+        "range": [
+          5,
+          7
+        ],
+        "templates": {
+          "en": "+{v0} to Maximum Darkness",
+          "ko": "어둠 최대치 +{v0}",
+          "zh-CN": "黑暗上限 +{v0}",
+          "zh-TW": "+{v0}最大黑暗",
+          "ja": "ダークネスの最大数 +{v0}",
+          "es": "+{v0} al máximo de oscuridad",
+          "ru": "+{v0} к максимуму тьмы",
+          "th": "ความมืดสูงสุด +{v0}"
+        },
+        "hideValue": false,
+        "sourceUrl": "https://poe2db.tw/us/Phantom_Kris"
+      }
+    },
+    {
+      "key": "plate-piercer",
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger9Endgame",
+      "status": "added",
+      "name": "Plate Piercer",
+      "itemClass": "Daggers",
+      "requiredLevel": 75,
+      "modifierPool": "Daggers:51",
+      "implicitText": "Ambushing Hits with this weapon Break 1500-2000 Armour",
+      "implicitDefinition": {
+        "id": "plate-piercer:implicit:ordinary",
+        "name": "Plate Piercer Implicit",
+        "familyId": "ordinary-implicit:1913",
+        "stat": "local_break_X_armour_with_ambushing_skills",
+        "range": [
+          1500,
+          2000
+        ],
+        "templates": {
+          "en": "Ambushing Hits with this weapon Break {v0} Armour",
+          "ko": "이 무기로 매복 명중 시 방어구 {v0} 파괴",
+          "zh-CN": "伏击使用该武器击中时，粉碎 {v0} 点护甲",
+          "zh-TW": "以此武器造成的伏擊擊中會破壞{v0}護甲",
+          "ja": "この武器による奇襲ヒットは{v0}のアーマーを破壊する",
+          "es": "Los impactos emboscadores de esta arma rompen {v0} de armadura",
+          "ru": "Удары этим оружием из засады разрушают {v0} брони",
+          "th": "การปะทะที่ซุ่มโจมตีด้วยอาวุธนี้ หักเกราะ {v0}"
+        },
+        "hideValue": false,
+        "sourceUrl": "https://poe2db.tw/us/Plate_Piercer"
+      }
+    },
+    {
+      "key": "ritual-dagger",
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8Endgame",
+      "status": "added",
+      "name": "Ritual Dagger",
+      "itemClass": "Daggers",
+      "requiredLevel": 78,
+      "modifierPool": "Daggers:51",
+      "implicitText": "Ambushing Hits with this Weapon inflict Corrupted Blood on Hit equal to 21-37% of Damage dealt",
+      "implicitDefinition": {
+        "id": "ritual-dagger:implicit:ordinary",
+        "name": "Ritual Dagger Implicit",
+        "familyId": "ordinary-implicit:1915",
+        "stat": "local_ambushing_strikes_inflict_corrupted_blood_%_damage_dealt",
+        "range": [
+          21,
+          37
+        ],
+        "templates": {
+          "en": "Ambushing Hits with this Weapon inflict Corrupted Blood on Hit equal to {v0}% of Damage dealt",
+          "ko": "이 무기의 매복 명중이 준 피해의 {v0}%와 동일한타락한 피를 명중 시 유발",
+          "zh-CN": "伏击使用此武器击中会在击中时施加等同于所造成伤害 {v0}% 的腐化之血",
+          "zh-TW": "以此武器造成的伏擊擊中會於擊中時施加等同於{v0}%造成傷害的腐化之血",
+          "ja": "この武器による奇襲ヒットはヒット時に与えたダメージの{v0}%と同量の穢れた血を付与する",
+          "es": "Los impactos emboscadores de esta arma aplican sangre corruptaal impactar equivalente al {v0}% del daño infligido",
+          "ru": "Удары этим оружием из засады накладывают оскверненную кровьпри нанесении удара в размере {v0}% от урона",
+          "th": "การปะทะที่ซุ่มโจมตีด้วยอาวุธนี้ สร้างโลหิตมลทิน เมื่อปะทะเท่ากับ {v0}% ของ ความเสียหายที่สร้าง"
+        },
+        "hideValue": false,
+        "sourceUrl": "https://poe2db.tw/us/Ritual_Dagger"
+      }
+    },
+    {
+      "key": "skinning-knife",
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger4",
+      "status": "added",
+      "name": "Skinning Knife",
+      "itemClass": "Daggers",
+      "requiredLevel": 16,
+      "modifierPool": "Daggers:51",
+      "implicitText": "Gain 8-12 Life per enemy killed",
+      "implicitDefinition": {
+        "id": "skinning-knife:implicit:ordinary",
+        "name": "Skinning Knife Implicit",
+        "familyId": "ordinary-implicit:1909",
+        "stat": "base_life_gained_on_enemy_death",
+        "range": [
+          8,
+          12
+        ],
+        "templates": {
+          "en": "Gain {v0} Life per enemy killed",
+          "ko": "처치한 적 하나당 생명력 {v0} 획득",
+          "zh-CN": "每击败一名敌人获得 {v0} 点生命",
+          "zh-TW": "每個被擊殺的敵人，獲得{v0}生命",
+          "ja": "倒した敵1体ごとに{v0}のライフを獲得する",
+          "es": "Ganas {v0} de vida por cada enemigo asesinado",
+          "ru": "Дарует {v0} здоровья за каждого убитого врага",
+          "th": "ได้รับพลังชีวิต {v0} ต่อจำนวนศัตรูที่ถูกสังหาร"
+        },
+        "hideValue": false,
+        "sourceUrl": "https://poe2db.tw/us/Skinning_Knife"
+      }
+    },
+    {
+      "key": "spectral-kris",
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10Endgame",
+      "status": "added",
+      "name": "Spectral Kris",
+      "itemClass": "Daggers",
+      "requiredLevel": 76,
+      "modifierPool": "Daggers:51",
+      "implicitText": "+5-7 to Maximum Darkness",
+      "implicitDefinition": {
+        "id": "spectral-kris:implicit:ordinary",
+        "name": "Spectral Kris Implicit",
+        "familyId": "ordinary-implicit:1917",
+        "stat": "maximum_darkness",
+        "range": [
+          5,
+          7
+        ],
+        "templates": {
+          "en": "+{v0} to Maximum Darkness",
+          "ko": "어둠 최대치 +{v0}",
+          "zh-CN": "黑暗上限 +{v0}",
+          "zh-TW": "+{v0}最大黑暗",
+          "ja": "ダークネスの最大数 +{v0}",
+          "es": "+{v0} al máximo de oscuridad",
+          "ru": "+{v0} к максимуму тьмы",
+          "th": "ความมืดสูงสุด +{v0}"
+        },
+        "hideValue": false,
+        "sourceUrl": "https://poe2db.tw/us/Spectral_Kris"
+      }
+    },
+    {
+      "key": "winged-dagger",
+      "metadataId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDaggerUnique1",
+      "status": "added",
+      "name": "Winged Dagger",
+      "itemClass": "Daggers",
+      "requiredLevel": 61,
+      "modifierPool": "Daggers:51",
+      "implicitText": "Projectile Attacks Chain an additional time",
+      "implicitDefinition": {
+        "id": "winged-dagger:implicit:ordinary",
+        "name": "Winged Dagger Implicit",
+        "familyId": "ordinary-implicit:1920",
+        "stat": "local_additional_attack_chain_chance_%",
+        "range": [
+          100,
+          100
+        ],
+        "templates": {
+          "en": "Projectile Attacks Chain an additional time",
+          "ko": "투사체 공격 시 1회 추가 연쇄",
+          "zh-CN": "投射物攻击额外连锁一次",
+          "zh-TW": "投射物攻擊會額外連鎖一次",
+          "ja": "投射物アタックは追加で1回連鎖する",
+          "es": "Los ataques de proyectiles se encadenan una vez adicional",
+          "ru": "Атаки снарядами наносят дополнительный удар по цепи",
+          "th": "การโจมตีโพรเจกไทล์ ชิ่ง 1 ครั้ง"
+        },
+        "hideValue": true,
+        "sourceUrl": "https://poe2db.tw/us/Winged_Dagger"
+      }
+    },
+    {
+      "key": "clamping-trap",
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap3",
+      "status": "added",
+      "name": "Clamping Trap",
+      "itemClass": "Traps",
+      "requiredLevel": 11,
+      "modifierPool": "Traps:107",
+      "implicitText": "Physical Damage is Pinning",
+      "implicitDefinition": {
+        "id": "clamping-trap:implicit:ordinary",
+        "name": "Clamping Trap Implicit",
+        "familyId": "ordinary-implicit:1921",
+        "stat": "base_physical_damage_can_pin",
+        "range": [
+          1,
+          1
+        ],
+        "templates": {
+          "en": "Physical Damage is Pinning",
+          "ko": "물리 피해가 고정 유발",
+          "zh-CN": "物理伤害可以造成定身",
+          "zh-TW": "物理傷害造成釘身",
+          "ja": "物理ダメージは足止めできる",
+          "es": "El daño físico retiene",
+          "ru": "Физический урон может пригвождать",
+          "th": "ความเสียหาย กายภาพ สะสมค่าตรึง ได้"
+        },
+        "hideValue": true,
+        "sourceUrl": "https://poe2db.tw/us/Clamping_Trap"
+      }
+    },
+    {
+      "key": "clockwork-trap",
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap12",
+      "status": "added",
+      "name": "Clockwork Trap",
+      "itemClass": "Traps",
+      "requiredLevel": 57,
+      "modifierPool": "Traps:107",
+      "implicitText": "Skills which Throw Traps have +1 Cooldown Uses",
+      "implicitDefinition": {
+        "id": "clockwork-trap:implicit:ordinary",
+        "name": "Clockwork Trap Implicit",
+        "familyId": "ordinary-implicit:1928",
+        "stat": "trap_skill_added_cooldown_count",
+        "range": [
+          1,
+          1
+        ],
+        "templates": {
+          "en": "Skills which Throw Traps have +{v0} Cooldown Uses",
+          "ko": "덫 투척 스킬의 재사용 횟수 +{v0}회",
+          "zh-CN": "陷阱投掷技能 +{v0} 冷却时间次数",
+          "zh-TW": "投擲陷阱的技能+{v0}冷卻使用次數",
+          "ja": "トラップを投げるスキルのクールダウン使用回数 +{v0}回",
+          "es": "Las habilidades que lanzan trampas tienen +{v0} usos del enfriamiento",
+          "ru": "Бросающие ловушки умения имеют +{v0} к зарядам",
+          "th": "สกิลที่โยนกับดัก เก็บการใช้งานได้ +{v0} ครั้ง"
+        },
+        "hideValue": false,
+        "sourceUrl": "https://poe2db.tw/us/Clockwork_Trap"
+      }
+    },
+    {
+      "key": "hook-trap",
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap9Endgame",
+      "status": "added",
+      "name": "Hook Trap",
+      "itemClass": "Traps",
+      "requiredLevel": 76,
+      "modifierPool": "Traps:107",
+      "implicitText": "Snares targets Hit",
+      "implicitDefinition": {
+        "id": "hook-trap:implicit:ordinary",
+        "name": "Hook Trap Implicit",
+        "familyId": "ordinary-implicit:1925",
+        "stat": "local_apply_snare_on_hit",
+        "range": [
+          1,
+          1
+        ],
+        "templates": {
+          "en": "Snares targets Hit",
+          "ko": "명중하는 대상을 올가미로 묶음",
+          "zh-CN": "诱捕击中的目标",
+          "zh-TW": "擊中時誘捕目標",
+          "ja": "ヒットを与えた対象にスネアを付与する",
+          "es": "Atrapa a los objetivos impactados",
+          "ru": "Ловит в силки при нанесении удара",
+          "th": "สร้างสถานะ ติดบ่วง ต่อเป้าหมายที่ถูกปะทะ"
+        },
+        "hideValue": true,
+        "sourceUrl": "https://poe2db.tw/us/Hook_Trap"
+      }
+    },
+    {
+      "key": "jaw-trap",
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap3Endgame",
+      "status": "added",
+      "name": "Jaw Trap",
+      "itemClass": "Traps",
+      "requiredLevel": 67,
+      "modifierPool": "Traps:107",
+      "implicitText": "Physical Damage is Pinning",
+      "implicitDefinition": {
+        "id": "jaw-trap:implicit:ordinary",
+        "name": "Jaw Trap Implicit",
+        "familyId": "ordinary-implicit:1921",
+        "stat": "base_physical_damage_can_pin",
+        "range": [
+          1,
+          1
+        ],
+        "templates": {
+          "en": "Physical Damage is Pinning",
+          "ko": "물리 피해가 고정 유발",
+          "zh-CN": "物理伤害可以造成定身",
+          "zh-TW": "物理傷害造成釘身",
+          "ja": "物理ダメージは足止めできる",
+          "es": "El daño físico retiene",
+          "ru": "Физический урон может пригвождать",
+          "th": "ความเสียหาย กายภาพ สะสมค่าตรึง ได้"
+        },
+        "hideValue": true,
+        "sourceUrl": "https://poe2db.tw/us/Jaw_Trap"
+      }
+    },
+    {
+      "key": "masterwork-trap",
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap13Endgame",
+      "status": "added",
+      "name": "Masterwork Trap",
+      "itemClass": "Traps",
+      "requiredLevel": 78,
+      "modifierPool": "Traps:107",
+      "implicitText": "+1 to Trap Limit",
+      "implicitDefinition": {
+        "id": "masterwork-trap:implicit:ordinary",
+        "name": "Masterwork Trap Implicit",
+        "familyId": "ordinary-implicit:1929",
+        "stat": "base_number_of_traps_allowed",
+        "range": [
+          1,
+          1
+        ],
+        "templates": {
+          "en": "+{v0} to Trap Limit",
+          "ko": "덫 제한 +{v0}",
+          "zh-CN": "+{v0} 陷阱上限",
+          "zh-TW": "+{v0}陷阱上限",
+          "ja": "トラップの上限 +{v0}",
+          "es": "+{v0} al límite de trampas",
+          "ru": "+{v0} к лимиту ловушек",
+          "th": "กับดัก มีจำนวนจำกัด +{v0}"
+        },
+        "hideValue": false,
+        "sourceUrl": "https://poe2db.tw/us/Masterwork_Trap"
+      }
+    },
+    {
+      "key": "mechanised-trap",
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap12Endgame",
+      "status": "added",
+      "name": "Mechanised Trap",
+      "itemClass": "Traps",
+      "requiredLevel": 79,
+      "modifierPool": "Traps:107",
+      "implicitText": "Skills which Throw Traps have +1 Cooldown Uses",
+      "implicitDefinition": {
+        "id": "mechanised-trap:implicit:ordinary",
+        "name": "Mechanised Trap Implicit",
+        "familyId": "ordinary-implicit:1928",
+        "stat": "trap_skill_added_cooldown_count",
+        "range": [
+          1,
+          1
+        ],
+        "templates": {
+          "en": "Skills which Throw Traps have +{v0} Cooldown Uses",
+          "ko": "덫 투척 스킬의 재사용 횟수 +{v0}회",
+          "zh-CN": "陷阱投掷技能 +{v0} 冷却时间次数",
+          "zh-TW": "投擲陷阱的技能+{v0}冷卻使用次數",
+          "ja": "トラップを投げるスキルのクールダウン使用回数 +{v0}回",
+          "es": "Las habilidades que lanzan trampas tienen +{v0} usos del enfriamiento",
+          "ru": "Бросающие ловушки умения имеют +{v0} к зарядам",
+          "th": "สกิลที่โยนกับดัก เก็บการใช้งานได้ +{v0} ครั้ง"
+        },
+        "hideValue": false,
+        "sourceUrl": "https://poe2db.tw/us/Mechanised_Trap"
+      }
+    },
+    {
+      "key": "refined-trap",
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap13",
+      "status": "added",
+      "name": "Refined Trap",
+      "itemClass": "Traps",
+      "requiredLevel": 61,
+      "modifierPool": "Traps:107",
+      "implicitText": "+1 to Trap Limit",
+      "implicitDefinition": {
+        "id": "refined-trap:implicit:ordinary",
+        "name": "Refined Trap Implicit",
+        "familyId": "ordinary-implicit:1929",
+        "stat": "base_number_of_traps_allowed",
+        "range": [
+          1,
+          1
+        ],
+        "templates": {
+          "en": "+{v0} to Trap Limit",
+          "ko": "덫 제한 +{v0}",
+          "zh-CN": "+{v0} 陷阱上限",
+          "zh-TW": "+{v0}陷阱上限",
+          "ja": "トラップの上限 +{v0}",
+          "es": "+{v0} al límite de trampas",
+          "ru": "+{v0} к лимиту ловушек",
+          "th": "กับดัก มีจำนวนจำกัด +{v0}"
+        },
+        "hideValue": false,
+        "sourceUrl": "https://poe2db.tw/us/Refined_Trap"
+      }
+    },
+    {
+      "key": "snare-trap",
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap9",
+      "status": "added",
+      "name": "Snare Trap",
+      "itemClass": "Traps",
+      "requiredLevel": 45,
+      "modifierPool": "Traps:107",
+      "implicitText": "Snares targets Hit",
+      "implicitDefinition": {
+        "id": "snare-trap:implicit:ordinary",
+        "name": "Snare Trap Implicit",
+        "familyId": "ordinary-implicit:1925",
+        "stat": "local_apply_snare_on_hit",
+        "range": [
+          1,
+          1
+        ],
+        "templates": {
+          "en": "Snares targets Hit",
+          "ko": "명중하는 대상을 올가미로 묶음",
+          "zh-CN": "诱捕击中的目标",
+          "zh-TW": "擊中時誘捕目標",
+          "ja": "ヒットを与えた対象にスネアを付与する",
+          "es": "Atrapa a los objetivos impactados",
+          "ru": "Ловит в силки при нанесении удара",
+          "th": "สร้างสถานะ ติดบ่วง ต่อเป้าหมายที่ถูกปะทะ"
+        },
+        "hideValue": true,
+        "sourceUrl": "https://poe2db.tw/us/Snare_Trap"
+      }
+    },
+    {
+      "key": "spike-trap",
+      "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap7",
+      "status": "added",
+      "name": "Spike Trap",
+      "itemClass": "Traps",
+      "requiredLevel": 33,
+      "modifierPool": "Traps:107",
+      "implicitText": "Impaling Hits with this Weapon Impale +1 times",
+      "implicitDefinition": {
+        "id": "spike-trap:implicit:ordinary",
+        "name": "Spike Trap Implicit",
+        "familyId": "ordinary-implicit:1923",
+        "stat": "local_impaling_hits_impales_inflicted_+",
+        "range": [
+          1,
+          1
+        ],
+        "templates": {
+          "en": "Impaling Hits with this Weapon Impale +{v0} times",
+          "ko": "이 무기로 꿰뚫기를 유발하는 명중의 꿰뚫기 횟수 +{v0}",
+          "zh-CN": "使用此武器进行穿刺的击中，穿刺次数 +{v0}",
+          "zh-TW": "以此武器造成的穿刺擊中會+{v0}穿刺次數",
+          "ja": "この武器による串刺しを与えるヒットは串刺しを+{v0}回付与する",
+          "es": "Los impactos que empalan con esta arma empalan +{v0} veces",
+          "ru": "Накладывающие Прокол удары этим оружием накладывают Прокол +{v0} раз(-а)",
+          "th": "การปะทะที่สร้างสถานะ ทิ่มแทง ด้วยอาวุธนี้ จะสร้างสถานะ ทิ่มแทง +{v0} ครั้ง"
+        },
+        "hideValue": false,
+        "sourceUrl": "https://poe2db.tw/us/Spike_Trap"
+      }
     }
   ],
   "pendingBases": [

@@ -1,0 +1,39 @@
+{
+  "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10Endgame",
+  "sourceRef": "v1.0-ancestral-sword",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "ancestral-sword",
+    "slug": "Ancestral_Sword",
+    "family": "two-hand-swords",
+    "sourceSha256": "19b004e1f9942833a0f973735d36bd832c326c7d69491763db4006f89554ccea",
+    "sourceTags": [
+      "karui_basetype",
+      "sword",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "armour": 0,
+    "strength": 98,
+    "dexterity": 70,
+    "intelligence": 0,
+    "requiredLevel": 76,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [
+      "buried_blade_is_ancestrally_boosted"
+    ],
+    "implicitLocalities": [
+      "global"
+    ],
+    "ordinarySocketMaximum": 2,
+    "order": 1032
+  }
+}

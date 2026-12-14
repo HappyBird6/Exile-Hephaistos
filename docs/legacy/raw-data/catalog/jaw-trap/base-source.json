@@ -1,0 +1,172 @@
+{
+  "url": "https://poe2db.tw/us/Jaw_Trap",
+  "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap3Endgame",
+  "retrievedAt": "2026-12-14T04:54:40+00:00",
+  "sha256": "4630ddec90bc5cdb19e5790d357b2691ed8a36c85ea7a695852cd92a7d80198b",
+  "fields": {
+    "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap3Endgame",
+    "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap03"
+  },
+  "localized": {
+    "en": {
+      "name": "Jaw Trap",
+      "url": "https://poe2db.tw/us/Jaw_Trap",
+      "sha256": "4630ddec90bc5cdb19e5790d357b2691ed8a36c85ea7a695852cd92a7d80198b",
+      "retrievedAt": "2026-12-14T04:54:40+00:00",
+      "requirements": "Requires: Level 67, 67 Dex, 67 Int",
+      "properties": [
+        "Traps",
+        "Physical Damage: 39-73",
+        "Critical Hit Chance: 10%",
+        "Attacks per Second: 1.7",
+        "Grants Skill: Shrapnel Trap"
+      ],
+      "implicitText": "Physical Damage is Pinning",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap3Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap03"
+      }
+    },
+    "ko": {
+      "name": "아가리 덫",
+      "url": "https://poe2db.tw/kr/Jaw_Trap",
+      "sha256": "06e8d444c76a3c8f1a596363027b0c5a8ca9a99d152cc4faf3470dc1cc2c5dd6",
+      "retrievedAt": "2026-12-14T04:54:40+00:00",
+      "requirements": "요구 사항: 레벨 67, 67 민첩, 67 지능",
+      "properties": [
+        "덫",
+        "물리 피해: 39-73",
+        "치명타 명중 확률: 10%",
+        "초당 공격 횟수: 1.7",
+        "스킬 부여: 파편 덫"
+      ],
+      "implicitText": "물리 피해가 고정 유발",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap3Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap03"
+      }
+    },
+    "zh-CN": {
+      "name": "颚式陷阱",
+      "url": "https://poe2db.tw/cn/Jaw_Trap",
+      "sha256": "d2ec93ca096d6de405b147fe6af63beae053b8a658d7123e0877c179aeca587f",
+      "retrievedAt": "2026-12-14T04:54:40+00:00",
+      "requirements": "需求： 等级 67, 67 敏捷, 67 智慧",
+      "properties": [
+        "陷阱",
+        "物理伤害: 39-73",
+        "暴击率: 10%",
+        "每秒攻击次数: 1.7",
+        "获得技能: 破片陷阱"
+      ],
+      "implicitText": "物理伤害可以造成定身",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap3Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap03"
+      }
+    },
+    "zh-TW": {
+      "name": "捕獸陷阱",
+      "url": "https://poe2db.tw/tw/Jaw_Trap",
+      "sha256": "3b540c2e46637e50a61b44febbece5a4f160b277a6325693a1a0127bb3361a66",
+      "retrievedAt": "2026-12-14T04:54:40+00:00",
+      "requirements": "需求: 等級 67, 67 敏捷, 67 智慧",
+      "properties": [
+        "陷阱",
+        "物理傷害: 39-73",
+        "暴擊率: 10%",
+        "每秒攻擊次數: 1.7",
+        "賦予技能: 破片陷阱"
+      ],
+      "implicitText": "物理傷害造成釘身",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap3Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap03"
+      }
+    },
+    "ja": {
+      "name": "ジョートラップ",
+      "url": "https://poe2db.tw/jp/Jaw_Trap",
+      "sha256": "5a297bda451ec2689f4aeb631e31434b76343f2785b9cd6f4de927bde2c56faa",
+      "retrievedAt": "2026-12-14T04:54:40+00:00",
+      "requirements": "装備条件： レベル 67, 67 器用さ, 67 知性",
+      "properties": [
+        "トラップ",
+        "物理ダメージ: 39-73",
+        "クリティカルヒット率: 10%",
+        "秒間アタック回数: 1.7",
+        "スキルを付与: シュラプネルトラップ"
+      ],
+      "implicitText": "物理ダメージは足止めできる",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap3Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap03"
+      }
+    },
+    "es": {
+      "name": "Trampa mandibular",
+      "url": "https://poe2db.tw/sp/Jaw_Trap",
+      "sha256": "8683111a78638797260c0b9d9fa883c4aace4bad6fa05354622b4feb87831703",
+      "retrievedAt": "2026-12-14T04:54:40+00:00",
+      "requirements": "Requiere: Nivel 67, 67 Des, 67 Int",
+      "properties": [
+        "Trampas",
+        "Daño físico: 39-73",
+        "Probabilidad de impacto crítico: 10%",
+        "Ataques por segundo: 1.7",
+        "Otorga la habilidad: Trampa de metralla"
+      ],
+      "implicitText": "El daño físico retiene",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap3Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap03"
+      }
+    },
+    "ru": {
+      "name": "Ловушка-капкан",
+      "url": "https://poe2db.tw/ru/Jaw_Trap",
+      "sha256": "a08ccfec8b7f41784c9fb248c80cf0ea650d10aa77fe54f933a2ccd3b41c0db2",
+      "retrievedAt": "2026-12-14T04:54:40+00:00",
+      "requirements": "Требуется: Уровень 67, 67 Ловк., 67 Инт.",
+      "properties": [
+        "Ловушки",
+        "Физический урон: 39-73",
+        "Шанс крит. попадания: 10%",
+        "Атак в секунду: 1.7",
+        "Дарует умение: Ловушка со шрапнелью"
+      ],
+      "implicitText": "Физический урон может пригвождать",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap3Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap03"
+      }
+    },
+    "th": {
+      "name": "Jaw Trap",
+      "url": "https://poe2db.tw/th/Jaw_Trap",
+      "sha256": "55d995f6e6d38369bec1fdb7693acdb7fcb3bbe444adc2db794b80ccd01caf7d",
+      "retrievedAt": "2026-12-14T04:54:40+00:00",
+      "requirements": "ต้องการ: เลเวล 67, 67 Dex, 67 Int",
+      "properties": [
+        "กับดัก",
+        "ความเสียหายกายภาพ: 39-73",
+        "โอกาสปะทะคริติคอล: 10%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.7",
+        "ให้สกิล: {กับดักสะเก็ดระเบิด}"
+      ],
+      "implicitText": "ความเสียหาย กายภาพ สะสมค่าตรึง ได้",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap3Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap03"
+      }
+    }
+  },
+  "implicitSource": {
+    "order": 1921,
+    "stat": "base_physical_damage_can_pin",
+    "range": [
+      1,
+      1
+    ]
+  }
+}

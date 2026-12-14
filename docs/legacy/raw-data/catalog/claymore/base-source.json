@@ -1,0 +1,172 @@
+{
+  "url": "https://poe2db.tw/us/Claymore",
+  "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword11",
+  "retrievedAt": "2026-12-14T04:54:33+00:00",
+  "sha256": "e57f6ee13cca71fd6dcb63a5db7147bc00424c4da55ecd5df9f22ce27aadf35e",
+  "fields": {
+    "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword11",
+    "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword11"
+  },
+  "localized": {
+    "en": {
+      "name": "Claymore",
+      "url": "https://poe2db.tw/us/Claymore",
+      "sha256": "e57f6ee13cca71fd6dcb63a5db7147bc00424c4da55ecd5df9f22ce27aadf35e",
+      "retrievedAt": "2026-12-14T04:54:33+00:00",
+      "requirements": "Requires: Level 51, 59 Str, 42 Dex",
+      "properties": [
+        "Two Hand Swords",
+        "Physical Damage: 67-91",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.2",
+        "Weapon Range: 1.6"
+      ],
+      "implicitText": "Culling Strike against Unique Enemies",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword11",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword11"
+      }
+    },
+    "ko": {
+      "name": "클레이모어",
+      "url": "https://poe2db.tw/kr/Claymore",
+      "sha256": "2f399579d4e9fc07e2f795162ff541992ae5adff5f4df83092ddac2ceef05b4b",
+      "retrievedAt": "2026-12-14T04:54:33+00:00",
+      "requirements": "요구 사항: 레벨 51, 59 힘, 42 민첩",
+      "properties": [
+        "양손 검",
+        "물리 피해: 67-91",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.2",
+        "무기 범위: 1.6"
+      ],
+      "implicitText": "고유 적에게 마무리 타격 가능",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword11",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword11"
+      }
+    },
+    "zh-CN": {
+      "name": "双刃砍刀",
+      "url": "https://poe2db.tw/cn/Claymore",
+      "sha256": "7765a2a86261c2291fec08243801a5d4a2ecac2d6b1581ef1135127112b4d8ec",
+      "retrievedAt": "2026-12-14T04:54:33+00:00",
+      "requirements": "需求： 等级 51, 59 力量, 42 敏捷",
+      "properties": [
+        "双手剑",
+        "物理伤害: 67-91",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.2",
+        "武器范围: 1.6"
+      ],
+      "implicitText": "对传奇的敌人造成终结打击",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword11",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword11"
+      }
+    },
+    "zh-TW": {
+      "name": "雙手大劍",
+      "url": "https://poe2db.tw/tw/Claymore",
+      "sha256": "d34b0247548c02892463b2ad1471c530fb44ed14165e1945797824850456926a",
+      "retrievedAt": "2026-12-14T04:54:33+00:00",
+      "requirements": "需求: 等級 51, 59 力量, 42 敏捷",
+      "properties": [
+        "雙手劍",
+        "物理傷害: 67-91",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.2",
+        "武器範圍: 1.6"
+      ],
+      "implicitText": "撲殺傳奇敵人",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword11",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword11"
+      }
+    },
+    "ja": {
+      "name": "クレイモア",
+      "url": "https://poe2db.tw/jp/Claymore",
+      "sha256": "cd6987e7d608be70d42f17b944783f3b97f06d75bb11e0176a72cb3945438fcd",
+      "retrievedAt": "2026-12-14T04:54:33+00:00",
+      "requirements": "装備条件： レベル 51, 59 筋力, 42 器用さ",
+      "properties": [
+        "両手剣",
+        "物理ダメージ: 67-91",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.2",
+        "武器攻撃距離: 1.6"
+      ],
+      "implicitText": "ユニークの敵に対してカリングストライク",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword11",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword11"
+      }
+    },
+    "es": {
+      "name": "Espadón",
+      "url": "https://poe2db.tw/sp/Claymore",
+      "sha256": "36a31cc6544d64f966dff4d0629fddb95b17309a71b3969ee15a8ffb208dc5eb",
+      "retrievedAt": "2026-12-14T04:54:33+00:00",
+      "requirements": "Requiere: Nivel 51, 59 Fue, 42 Des",
+      "properties": [
+        "Espadas a dos manos",
+        "Daño físico: 67-91",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.2",
+        "Alcance de arma: 1.6"
+      ],
+      "implicitText": "Golpe de gracia contra los enemigos únicos",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword11",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword11"
+      }
+    },
+    "ru": {
+      "name": "Клеймор",
+      "url": "https://poe2db.tw/ru/Claymore",
+      "sha256": "d461467c24e7ed5fac5aae93ea919e04d1d61ba9252c2ac813ed9e6aefef0522",
+      "retrievedAt": "2026-12-14T04:54:33+00:00",
+      "requirements": "Требуется: Уровень 51, 59 Сила, 42 Ловк.",
+      "properties": [
+        "Двуручные мечи",
+        "Физический урон: 67-91",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.2",
+        "Дальность оружия: 1.6"
+      ],
+      "implicitText": "Добивает уникальных врагов",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword11",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword11"
+      }
+    },
+    "th": {
+      "name": "Claymore",
+      "url": "https://poe2db.tw/th/Claymore",
+      "sha256": "cb79cc8a99ad7b696dccbda86a7c330b5c37b0c1dc262f41b0f49f65cf58e47e",
+      "retrievedAt": "2026-12-14T04:54:34+00:00",
+      "requirements": "ต้องการ: เลเวล 51, 59 Str, 42 Dex",
+      "properties": [
+        "ดาบสองมือ",
+        "ความเสียหายกายภาพ: 67-91",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.2",
+        "ระยะของอาวุธ: 1.6"
+      ],
+      "implicitText": "จู่โจมปลิดชีพ ศัตรูยูนิค",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword11",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword11"
+      }
+    }
+  },
+  "implicitSource": {
+    "order": 1847,
+    "stat": "local_culling_strike_vs_unique_enemy",
+    "range": [
+      1,
+      1
+    ]
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "url": "https://poe2db.tw/us/Ancestral_Sword",
+  "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10Endgame",
+  "retrievedAt": "2026-12-14T04:54:31+00:00",
+  "sha256": "19b004e1f9942833a0f973735d36bd832c326c7d69491763db4006f89554ccea",
+  "fields": {
+    "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10Endgame",
+    "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword10"
+  },
+  "localized": {
+    "en": {
+      "name": "Ancestral Sword",
+      "url": "https://poe2db.tw/us/Ancestral_Sword",
+      "sha256": "19b004e1f9942833a0f973735d36bd832c326c7d69491763db4006f89554ccea",
+      "retrievedAt": "2026-12-14T04:54:31+00:00",
+      "requirements": "Requires: Level 76, 98 Str, 70 Dex",
+      "properties": [
+        "Two Hand Swords",
+        "Physical Damage: 59-110",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.25",
+        "Weapon Range: 1.6"
+      ],
+      "implicitText": "Buried Blades are Ancestrally Boosted",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword10"
+      }
+    },
+    "ko": {
+      "name": "선대의 검",
+      "url": "https://poe2db.tw/kr/Ancestral_Sword",
+      "sha256": "a1e673df2a51309e17ec547c0115c6c372d3f37268a61cd363acd5f15a289545",
+      "retrievedAt": "2026-12-14T04:54:30+00:00",
+      "requirements": "요구 사항: 레벨 76, 98 힘, 70 민첩",
+      "properties": [
+        "양손 검",
+        "물리 피해: 59-110",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.25",
+        "무기 범위: 1.6"
+      ],
+      "implicitText": "매장된 칼날이 선대의 힘으로 증폭",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword10"
+      }
+    },
+    "zh-CN": {
+      "name": "先祖之剑",
+      "url": "https://poe2db.tw/cn/Ancestral_Sword",
+      "sha256": "ef56db40e70eacc86215bf85eb1302f4748149ce4a23bdd9a509538123a9683a",
+      "retrievedAt": "2026-12-14T04:54:31+00:00",
+      "requirements": "需求： 等级 76, 98 力量, 70 敏捷",
+      "properties": [
+        "双手剑",
+        "物理伤害: 59-110",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.25",
+        "武器范围: 1.6"
+      ],
+      "implicitText": "埋藏之刃获得先祖加持",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword10"
+      }
+    },
+    "zh-TW": {
+      "name": "先祖之劍",
+      "url": "https://poe2db.tw/tw/Ancestral_Sword",
+      "sha256": "55ea52960b112b049be334909a7ec5a6de931f24bcfea0af7f6803dd3a3252fe",
+      "retrievedAt": "2026-12-14T04:54:30+00:00",
+      "requirements": "需求: 等級 76, 98 力量, 70 敏捷",
+      "properties": [
+        "雙手劍",
+        "物理傷害: 59-110",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.25",
+        "武器範圍: 1.6"
+      ],
+      "implicitText": "埋藏之刃會受到先祖強化",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword10"
+      }
+    },
+    "ja": {
+      "name": "アンセストラルソード",
+      "url": "https://poe2db.tw/jp/Ancestral_Sword",
+      "sha256": "6ed84de656198a1dd09c8ce55a7fddddbdc2efa858bf297124a224658a03a4f0",
+      "retrievedAt": "2026-12-14T04:54:31+00:00",
+      "requirements": "装備条件： レベル 76, 98 筋力, 70 器用さ",
+      "properties": [
+        "両手剣",
+        "物理ダメージ: 59-110",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.25",
+        "武器攻撃距離: 1.6"
+      ],
+      "implicitText": "埋もれし刃は先祖の加護を受ける",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword10"
+      }
+    },
+    "es": {
+      "name": "Espada ancestral",
+      "url": "https://poe2db.tw/sp/Ancestral_Sword",
+      "sha256": "82cb5143d15a85796e5b8c23da98fc6f93d2ee0bf6803d0501983ffdaad297b6",
+      "retrievedAt": "2026-12-14T04:54:30+00:00",
+      "requirements": "Requiere: Nivel 76, 98 Fue, 70 Des",
+      "properties": [
+        "Espadas a dos manos",
+        "Daño físico: 59-110",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.25",
+        "Alcance de arma: 1.6"
+      ],
+      "implicitText": "Los filos enterrados están fortalecidos ancestralmente",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword10"
+      }
+    },
+    "ru": {
+      "name": "Меч предков",
+      "url": "https://poe2db.tw/ru/Ancestral_Sword",
+      "sha256": "8b4846ed7bf36435799d59e8b20e9c3a92aebe23f8cc8b514ae3dc04fe1af8ea",
+      "retrievedAt": "2026-12-14T04:54:31+00:00",
+      "requirements": "Требуется: Уровень 76, 98 Сила, 70 Ловк.",
+      "properties": [
+        "Двуручные мечи",
+        "Физический урон: 59-110",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.25",
+        "Дальность оружия: 1.6"
+      ],
+      "implicitText": "Вкопанные клинки подпитываются предками",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword10"
+      }
+    },
+    "th": {
+      "name": "Ancestral Sword",
+      "url": "https://poe2db.tw/th/Ancestral_Sword",
+      "sha256": "eff97df5ddc42d7a398ee812a4c658c666539666b35c063c0c6e22ff1e9c9b1b",
+      "retrievedAt": "2026-12-14T04:54:31+00:00",
+      "requirements": "ต้องการ: เลเวล 76, 98 Str, 70 Dex",
+      "properties": [
+        "ดาบสองมือ",
+        "ความเสียหายกายภาพ: 59-110",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.25",
+        "ระยะของอาวุธ: 1.6"
+      ],
+      "implicitText": "ดาบฝังดิน ได้รับพลังจากบรรพชน",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword10"
+      }
+    }
+  },
+  "implicitSource": {
+    "order": 1846,
+    "stat": "buried_blade_is_ancestrally_boosted",
+    "range": [
+      1,
+      1
+    ]
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "url": "https://poe2db.tw/us/Obsidian_Dagger",
+  "metadataId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7",
+  "retrievedAt": "2026-12-14T04:54:43+00:00",
+  "sha256": "f65dd19ab23a6fd4014c767110b335bcfed4606f4b34c82dafdc2a76300d3f76",
+  "fields": {
+    "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7",
+    "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger07"
+  },
+  "localized": {
+    "en": {
+      "name": "Obsidian Dagger",
+      "url": "https://poe2db.tw/us/Obsidian_Dagger",
+      "sha256": "f65dd19ab23a6fd4014c767110b335bcfed4606f4b34c82dafdc2a76300d3f76",
+      "retrievedAt": "2026-12-14T04:54:43+00:00",
+      "requirements": "Requires: Level 33, 39 Dex, 29 Int",
+      "properties": [
+        "Daggers",
+        "Physical Damage: 10-29",
+        "Critical Hit Chance: 16%",
+        "Attacks per Second: 1.8",
+        "Weapon Range: 1.4"
+      ],
+      "implicitText": "Ambushing Hits with this weapon inflict Bleeding",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger07"
+      }
+    },
+    "ko": {
+      "name": "흑요석 단검",
+      "url": "https://poe2db.tw/kr/Obsidian_Dagger",
+      "sha256": "d6414486807b9df5f2fc6d2ff30343f31c64da6f2003eac7e0ae71fd4eebdbd5",
+      "retrievedAt": "2026-12-14T04:54:43+00:00",
+      "requirements": "요구 사항: 레벨 33, 39 민첩, 29 지능",
+      "properties": [
+        "단검",
+        "물리 피해: 10-29",
+        "치명타 명중 확률: 16%",
+        "초당 공격 횟수: 1.8",
+        "무기 범위: 1.4"
+      ],
+      "implicitText": "이 무기로 매복 명중 시 출혈 유발",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger07"
+      }
+    },
+    "zh-CN": {
+      "name": "黑曜石匕首",
+      "url": "https://poe2db.tw/cn/Obsidian_Dagger",
+      "sha256": "d65e0a07318829c39b18ca95ec064ae98f2bcf796473ad021f83b68af3db90b8",
+      "retrievedAt": "2026-12-14T04:54:43+00:00",
+      "requirements": "需求： 等级 33, 39 敏捷, 29 智慧",
+      "properties": [
+        "匕首",
+        "物理伤害: 10-29",
+        "暴击率: 16%",
+        "每秒攻击次数: 1.8",
+        "武器范围: 1.4"
+      ],
+      "implicitText": "伏击使用该武器击中时，施加流血",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger07"
+      }
+    },
+    "zh-TW": {
+      "name": "黑曜石匕首",
+      "url": "https://poe2db.tw/tw/Obsidian_Dagger",
+      "sha256": "f875573557766d880708545ead3aa9ff438ac0a221105187994327aa56d03cdd",
+      "retrievedAt": "2026-12-14T04:54:43+00:00",
+      "requirements": "需求: 等級 33, 39 敏捷, 29 智慧",
+      "properties": [
+        "匕首",
+        "物理傷害: 10-29",
+        "暴擊率: 16%",
+        "每秒攻擊次數: 1.8",
+        "武器範圍: 1.4"
+      ],
+      "implicitText": "以此武器造成的伏擊擊中會施加流血",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger07"
+      }
+    },
+    "ja": {
+      "name": "黒曜石の短剣",
+      "url": "https://poe2db.tw/jp/Obsidian_Dagger",
+      "sha256": "983a215df8488a39c87dd3dfe8bd83f015d246762cacdeac76471c64f9d4257c",
+      "retrievedAt": "2026-12-14T04:54:43+00:00",
+      "requirements": "装備条件： レベル 33, 39 器用さ, 29 知性",
+      "properties": [
+        "短剣",
+        "物理ダメージ: 10-29",
+        "クリティカルヒット率: 16%",
+        "秒間アタック回数: 1.8",
+        "武器攻撃距離: 1.4"
+      ],
+      "implicitText": "この武器による奇襲ヒットは出血を付与する",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger07"
+      }
+    },
+    "es": {
+      "name": "Daga de obsidiana",
+      "url": "https://poe2db.tw/sp/Obsidian_Dagger",
+      "sha256": "ddadbcaf04a0a9381468eba17dbf22da9b2a9655e5153d92cc00bbabc66654fb",
+      "retrievedAt": "2026-12-14T04:54:43+00:00",
+      "requirements": "Requiere: Nivel 33, 39 Des, 29 Int",
+      "properties": [
+        "Dagas",
+        "Daño físico: 10-29",
+        "Probabilidad de impacto crítico: 16%",
+        "Ataques por segundo: 1.8",
+        "Alcance de arma: 1.4"
+      ],
+      "implicitText": "Los impactos emboscadores de esta arma aplican sangrado",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger07"
+      }
+    },
+    "ru": {
+      "name": "Обсидиановый кинжал",
+      "url": "https://poe2db.tw/ru/Obsidian_Dagger",
+      "sha256": "08b91f456f7ff054fe398a943df45f1420eccecf3ccd3b4c99d5cdf0d7a3ee4c",
+      "retrievedAt": "2026-12-14T04:54:43+00:00",
+      "requirements": "Требуется: Уровень 33, 39 Ловк., 29 Инт.",
+      "properties": [
+        "Кинжалы",
+        "Физический урон: 10-29",
+        "Шанс крит. попадания: 16%",
+        "Атак в секунду: 1.8",
+        "Дальность оружия: 1.4"
+      ],
+      "implicitText": "Удары этим оружием из засады накладывают кровотечение",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger07"
+      }
+    },
+    "th": {
+      "name": "Obsidian Dagger",
+      "url": "https://poe2db.tw/th/Obsidian_Dagger",
+      "sha256": "5bdb2f07447063830fbef7b13c67e5d496a3aa3e43b1f7384c35075cb3a6fa7b",
+      "retrievedAt": "2026-12-14T04:54:44+00:00",
+      "requirements": "ต้องการ: เลเวล 33, 39 Dex, 29 Int",
+      "properties": [
+        "มีด",
+        "ความเสียหายกายภาพ: 10-29",
+        "โอกาสปะทะคริติคอล: 16%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.8",
+        "ระยะของอาวุธ: 1.4"
+      ],
+      "implicitText": "การปะทะที่ซุ่มโจมตีด้วยอาวุธนี้ สร้างสถานะ เลือดไหล",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger07"
+      }
+    }
+  },
+  "implicitSource": {
+    "order": 1914,
+    "stat": "local_chance_to_inflict_bleeding_%_with_ambushing_skills",
+    "range": [
+      100,
+      100
+    ]
+  }
+}

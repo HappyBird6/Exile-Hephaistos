@@ -1,0 +1,172 @@
+{
+  "url": "https://poe2db.tw/us/Dread_Longsword",
+  "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword15",
+  "retrievedAt": "2026-12-14T04:54:36+00:00",
+  "sha256": "a91c5e79b4aa0bcd7de4a9a1a696706cac4e2a5be6a6924ba798dc9e81a3171d",
+  "fields": {
+    "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword15",
+    "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword15"
+  },
+  "localized": {
+    "en": {
+      "name": "Dread Longsword",
+      "url": "https://poe2db.tw/us/Dread_Longsword",
+      "sha256": "a91c5e79b4aa0bcd7de4a9a1a696706cac4e2a5be6a6924ba798dc9e81a3171d",
+      "retrievedAt": "2026-12-14T04:54:36+00:00",
+      "requirements": "Requires: Level 61, 75 Str, 53 Dex",
+      "properties": [
+        "Two Hand Swords",
+        "Physical Damage: 54-112",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.2",
+        "Weapon Range: 1.6"
+      ],
+      "implicitText": "Intimidate enemies in your Presence on kill",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword15",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword15"
+      }
+    },
+    "ko": {
+      "name": "공포 장검",
+      "url": "https://poe2db.tw/kr/Dread_Longsword",
+      "sha256": "983c1b4d0cbe96ed65d00a2ba84f491aaa8190d460c883cacd8e9da7085b377c",
+      "retrievedAt": "2026-12-14T04:54:36+00:00",
+      "requirements": "요구 사항: 레벨 61, 75 힘, 53 민첩",
+      "properties": [
+        "양손 검",
+        "물리 피해: 54-112",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.2",
+        "무기 범위: 1.6"
+      ],
+      "implicitText": "처치 시 접근해 있는 적 위협",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword15",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword15"
+      }
+    },
+    "zh-CN": {
+      "name": "恐惧长剑",
+      "url": "https://poe2db.tw/cn/Dread_Longsword",
+      "sha256": "a978063fd12c0dace25ac6701b6cc781daa319817d2e937a5bd4e5ed8627bd38",
+      "retrievedAt": "2026-12-14T04:54:36+00:00",
+      "requirements": "需求： 等级 61, 75 力量, 53 敏捷",
+      "properties": [
+        "双手剑",
+        "物理伤害: 54-112",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.2",
+        "武器范围: 1.6"
+      ],
+      "implicitText": "击败敌人时，威吓在场的敌人",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword15",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword15"
+      }
+    },
+    "zh-TW": {
+      "name": "恐懼長劍",
+      "url": "https://poe2db.tw/tw/Dread_Longsword",
+      "sha256": "1915c27b27652fe24325370ffd2ca5952dca769e7083fa4ee98609dc1425ea9b",
+      "retrievedAt": "2026-12-14T04:54:36+00:00",
+      "requirements": "需求: 等級 61, 75 力量, 53 敏捷",
+      "properties": [
+        "雙手劍",
+        "物理傷害: 54-112",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.2",
+        "武器範圍: 1.6"
+      ],
+      "implicitText": "擊殺時威嚇處於你存在範圍中的敵人",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword15",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword15"
+      }
+    },
+    "ja": {
+      "name": "ドレッドロングソード",
+      "url": "https://poe2db.tw/jp/Dread_Longsword",
+      "sha256": "deb3decb0dfd5d18d2caa128339e5adab79ae8f827343838a620ee12f6d5d215",
+      "retrievedAt": "2026-12-14T04:54:36+00:00",
+      "requirements": "装備条件： レベル 61, 75 筋力, 53 器用さ",
+      "properties": [
+        "両手剣",
+        "物理ダメージ: 54-112",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.2",
+        "武器攻撃距離: 1.6"
+      ],
+      "implicitText": "キル時にプレイヤーの存在下の敵を威嚇する",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword15",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword15"
+      }
+    },
+    "es": {
+      "name": "Espada larga de temor",
+      "url": "https://poe2db.tw/sp/Dread_Longsword",
+      "sha256": "5cc39c5bcada463d0f53de24a075d1c401b92c463242fac7c00554863e0b7ff0",
+      "retrievedAt": "2026-12-14T04:54:36+00:00",
+      "requirements": "Requiere: Nivel 61, 75 Fue, 53 Des",
+      "properties": [
+        "Espadas a dos manos",
+        "Daño físico: 54-112",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.2",
+        "Alcance de arma: 1.6"
+      ],
+      "implicitText": "Intimidas a los enemigos que están en tu presencia al morir",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword15",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword15"
+      }
+    },
+    "ru": {
+      "name": "Жуткий длинный меч",
+      "url": "https://poe2db.tw/ru/Dread_Longsword",
+      "sha256": "1e9e68d27fa61fbdf6bdae17e0c998b0b55dff17bd7a88c807f22898be6afa47",
+      "retrievedAt": "2026-12-14T04:54:36+00:00",
+      "requirements": "Требуется: Уровень 61, 75 Сила, 53 Ловк.",
+      "properties": [
+        "Двуручные мечи",
+        "Физический урон: 54-112",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.2",
+        "Дальность оружия: 1.6"
+      ],
+      "implicitText": "Устрашает врагов в вашем присутствии при убийстве",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword15",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword15"
+      }
+    },
+    "th": {
+      "name": "Dread Longsword",
+      "url": "https://poe2db.tw/th/Dread_Longsword",
+      "sha256": "67546d03e059d7ad5568c2673c8c42e0bc8ade5b3a967767292499283556d27f",
+      "retrievedAt": "2026-12-14T04:54:36+00:00",
+      "requirements": "ต้องการ: เลเวล 61, 75 Str, 53 Dex",
+      "properties": [
+        "ดาบสองมือ",
+        "ความเสียหายกายภาพ: 54-112",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.2",
+        "ระยะของอาวุธ: 1.6"
+      ],
+      "implicitText": "สร้างสถานะ ข่มขู่ ต่อศัตรูในระยะปรากฏกายของคุณ เมื่อสังหาร",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword15",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword15"
+      }
+    }
+  },
+  "implicitSource": {
+    "order": 1851,
+    "stat": "chance_to_intimidate_enemies_in_presence_on_killing_blow_%",
+    "range": [
+      100,
+      100
+    ]
+  }
+}

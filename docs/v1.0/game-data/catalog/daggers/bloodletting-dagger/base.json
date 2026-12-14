@@ -1,0 +1,39 @@
+{
+  "id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8",
+  "sourceRef": "v1.0-bloodletting-dagger",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "bloodletting-dagger",
+    "slug": "Bloodletting_Dagger",
+    "family": "daggers",
+    "sourceSha256": "e41126ce983855c5af3c54e2ad4789d147b641a54e9834b4be5c522bc35d7b31",
+    "sourceTags": [
+      "vaal_basetype",
+      "dagger",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "armour": 0,
+    "strength": 0,
+    "dexterity": 46,
+    "intelligence": 33,
+    "requiredLevel": 39,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [
+      "local_ambushing_strikes_inflict_corrupted_blood_%_damage_dealt"
+    ],
+    "implicitLocalities": [
+      "item"
+    ],
+    "ordinarySocketMaximum": 1,
+    "order": 1047
+  }
+}

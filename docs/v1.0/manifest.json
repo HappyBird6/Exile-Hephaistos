@@ -5,20 +5,20 @@
     {
       "path": "mappings/bases.json",
       "domain": "bases",
-      "count": 1518,
-      "sha256": "96406a24c3006916cec2db8af4f4ddefd7fd2c5a4518ef6b9a17ffc02e45c063"
+      "count": 1610,
+      "sha256": "74903ca5c1e0580f34dbf5f8a96867d82ab45d56758fd170533693002a9d2e95"
     },
     {
       "path": "mappings/modifiers.json",
       "domain": "modifiers",
-      "count": 4946,
-      "sha256": "a9d03631522b812da4825800a64b7dbd15aff355aad55f7b42b5b876f0489bd1"
+      "count": 4992,
+      "sha256": "dcfcf083ce6f26e75fe6470a49e9cae55b45b810d2d0f7306660dbd047b3f2fe"
     },
     {
       "path": "mappings/stats.json",
       "domain": "stats",
-      "count": 360,
-      "sha256": "58980425c6ca3ef9bb6761e92591b606345bd4dc025410a5854e1f21908a9b11"
+      "count": 381,
+      "sha256": "b8c218112308b02419cd1d2c7ff42838885ca7886b08b8680a49f2c2c1c60935"
     },
     {
       "path": "mappings/materials.json",
@@ -53,8 +53,8 @@
     {
       "path": "mappings/families.json",
       "domain": "families",
-      "count": 543,
-      "sha256": "f20174637e9c59b5c2f194b1cd9ca8923b21c20fa3becb5567975786e6203991"
+      "count": 575,
+      "sha256": "fe67a32f12695410b89abd8f81c22b48e3152959b3dd07338cb28550eb639860"
     },
     {
       "path": "mappings/pseudos.json",
@@ -71,14 +71,14 @@
     {
       "path": "mappings/terms.json",
       "domain": "terms",
-      "count": 1283,
-      "sha256": "c42c86d98d2acfd87f0bcf9fa3089490cbd071067510119f179966a129c2c74e"
+      "count": 1329,
+      "sha256": "4832a24f1d6b8d26cf7eb22661f3dfe5cc6a26a7fd43e8bdb3f1f784f13feae2"
     },
     {
       "path": "mappings/templates.json",
       "domain": "templates",
-      "count": 4313,
-      "sha256": "39f65740fe55e9d202fb4ad2ecb3728602a23574150fdd40653410e632209996"
+      "count": 4359,
+      "sha256": "01e69b22e013cff888b0054db6cfc03d4fbf98835c7e67be721ad264733eff7f"
     },
     {
       "path": "mappings/messages.json",
@@ -6378,7 +6378,7 @@
     },
     {
       "path": "base-catalog.json",
-      "sha256": "6b276039b4f884cb5dee2389c925905450e0ed8c91bb3fd763368ae4ba2b6f11"
+      "sha256": "d9aaf07b9dbf28a3be9c000ac2cad662838d34099a5b19dde9bdd35b6f24c0ec"
     },
     {
       "path": "crafting-changes.json",
@@ -6390,11 +6390,43 @@
     },
     {
       "path": "game-data/assets/base-images.json",
-      "sha256": "225a1560cf1edabd6500abe9c68185e5d1f7e0e61de1eee2f5a06822fa20a8bf"
+      "sha256": "8cc51e5d917aed26cd3dafa1f09296ff1405386a5f5ca8e83769635ebc62e924"
     },
     {
       "path": "game-data/catalog/classes.json",
-      "sha256": "18ff0c919992bc4714b65a4c9e37da4b8f675d00e443648c34f0ca7046d7eda5"
+      "sha256": "e0891ccf5cfd9bb0fb50f0166aa2cb11968aaba197362fcf8057217165dfd58a"
+    },
+    {
+      "path": "game-data/catalog/daggers/bloodletting-dagger/base.json",
+      "sha256": "1717e6c0347efcf0970457c5042b079d516e668cf54b7a2c12521ba2a5540b2f"
+    },
+    {
+      "path": "game-data/catalog/daggers/bloodletting-dagger/catalog.json",
+      "sha256": "40351536f826ea6dff8a7f404219df04c34e6b48afe721029c91428e6681ea85"
+    },
+    {
+      "path": "game-data/catalog/daggers/cinquedea/base.json",
+      "sha256": "fb194920b740997f31fffa003eedfa291f214aaf85863a2b73a4ceede6a52759"
+    },
+    {
+      "path": "game-data/catalog/daggers/cinquedea/catalog.json",
+      "sha256": "2ea95068e9a45df92ae4ce8e20231445ea65ad8231b01109a936b095a496cf51"
+    },
+    {
+      "path": "game-data/catalog/daggers/crescent-dagger/base.json",
+      "sha256": "c5610169f265aa9927c571c80ee3313fe0e05c1a58bffd99feab5cb2ddc40038"
+    },
+    {
+      "path": "game-data/catalog/daggers/crescent-dagger/catalog.json",
+      "sha256": "70bd98f89c7e941f140c67a1373db689e494c3354d27f47ba128979a1a77713f"
+    },
+    {
+      "path": "game-data/catalog/daggers/engraved-knife/base.json",
+      "sha256": "fa12bfdadf4a79c09817271d2e27cc32fc416ec6631e27fc1606884cfcedf597"
+    },
+    {
+      "path": "game-data/catalog/daggers/engraved-knife/catalog.json",
+      "sha256": "8858324bc7a5202d56031009d478ef8ae52b5102fd89049029067ce27e5af20d"
     },
     {
       "path": "game-data/catalog/daggers/glass-shank/base.json",
@@ -6413,12 +6445,76 @@
       "sha256": "93bb159c8abcd59820a6737d4001a27c4886f54dc119f44eccdf500080ca1548"
     },
     {
+      "path": "game-data/catalog/daggers/mail-breaker/base.json",
+      "sha256": "40dc991af0c6a75aa6753f1069b5afbc22b4f7095a4851e1f989a5e818199f7d"
+    },
+    {
+      "path": "game-data/catalog/daggers/mail-breaker/catalog.json",
+      "sha256": "572416f06b926d0b7e42f4c24bb4ffe1e27bdcdb39722cd2ef6244b5f0795331"
+    },
+    {
+      "path": "game-data/catalog/daggers/midnight-dirk/base.json",
+      "sha256": "1e470ac68f3f8340044dc587c01373efe785dfc6288abd4c59165522d5ea6321"
+    },
+    {
+      "path": "game-data/catalog/daggers/midnight-dirk/catalog.json",
+      "sha256": "8d25b82c7b6e05ac5f5a4394eb7c64e25740a036b1d14c764c3c66fe2d17d293"
+    },
+    {
+      "path": "game-data/catalog/daggers/moon-dagger/base.json",
+      "sha256": "c287eabc3b5274afd65aadd8361480496f0eb03a3ee31c8c2244722ac7e823c0"
+    },
+    {
+      "path": "game-data/catalog/daggers/moon-dagger/catalog.json",
+      "sha256": "1f437264e5cb6c36e167aac49e2e774e6700b695e55b791b8184aef22383ce07"
+    },
+    {
+      "path": "game-data/catalog/daggers/obsidian-dagger/base.json",
+      "sha256": "54464bc48cd518169e0f9156ff94af5a9d1075378afce93223b80ba6361391ce"
+    },
+    {
+      "path": "game-data/catalog/daggers/obsidian-dagger/catalog.json",
+      "sha256": "8aa885872f644612a7af4e86e2554e889fc8caeae7e9de8785eb13876d125b6b"
+    },
+    {
+      "path": "game-data/catalog/daggers/ornate-knife/base.json",
+      "sha256": "92a4ecdb24fe3217a85ace21e29a4d682fd8eb085eb93294afd415877ff4c6c0"
+    },
+    {
+      "path": "game-data/catalog/daggers/ornate-knife/catalog.json",
+      "sha256": "abe3da30446b95c4a92eaa21f2d79653c212ca451c87d7d7442178ee04c347fb"
+    },
+    {
       "path": "game-data/catalog/daggers/parrying-dagger/base.json",
       "sha256": "7e5f4de5d9502902695a2dddbb85ca7f8b8ad44d3117f79ae470506a7cf94c05"
     },
     {
       "path": "game-data/catalog/daggers/parrying-dagger/catalog.json",
       "sha256": "e9a277819be791574d531675136330741a08b3c6788bbf8ae36a1098b2e53216"
+    },
+    {
+      "path": "game-data/catalog/daggers/phantom-kris/base.json",
+      "sha256": "b5ccd58ea8fbb9fbc19e5d87cbf1754c846c0b9ae77b33149d725f8fb13085f9"
+    },
+    {
+      "path": "game-data/catalog/daggers/phantom-kris/catalog.json",
+      "sha256": "3bcd81627923af8ed44657986e3e782c302fe27391d08ffe4fc4fb165adf68f4"
+    },
+    {
+      "path": "game-data/catalog/daggers/plate-piercer/base.json",
+      "sha256": "798840f1e7c29d7823d974c7f6c7ec20ac9be50be75049424cc26e3f7f62711d"
+    },
+    {
+      "path": "game-data/catalog/daggers/plate-piercer/catalog.json",
+      "sha256": "2666e5112041e091c2620c1421a42eba8ee6a1af496895f8a4f633a840f01695"
+    },
+    {
+      "path": "game-data/catalog/daggers/ritual-dagger/base.json",
+      "sha256": "8e363cf8007121f5ee523f364c83a1e001ce51f5569aab228964b451568ce017"
+    },
+    {
+      "path": "game-data/catalog/daggers/ritual-dagger/catalog.json",
+      "sha256": "7fe1d661344d2eefa98a9774ac3eaf9aa0e93ab699e6de9b54b508ac586c7f3f"
     },
     {
       "path": "game-data/catalog/daggers/simple-dagger/base.json",
@@ -6429,6 +6525,30 @@
       "sha256": "69c3acb6f8dd218c1dcbebb8482bda2c45e5707b8df13d695504dc0355428448"
     },
     {
+      "path": "game-data/catalog/daggers/skinning-knife/base.json",
+      "sha256": "c86106e7f3d58db59946e44c4f00b9541d8c71eccd5fb3ea1e8961166ac5abe6"
+    },
+    {
+      "path": "game-data/catalog/daggers/skinning-knife/catalog.json",
+      "sha256": "a54b0588a8d04ab607ee73484e5952d33b900523fb7cf1c2aaeacf72d9f5a4d6"
+    },
+    {
+      "path": "game-data/catalog/daggers/spectral-kris/base.json",
+      "sha256": "f3047af622b32cc9ca393f6215f3ffac7a582d37f0d7f76956aeb6c4d27a7d36"
+    },
+    {
+      "path": "game-data/catalog/daggers/spectral-kris/catalog.json",
+      "sha256": "4b59c0228f151bd3829c7f741fafb4bfd2da25d54ed998de427b199674a123c3"
+    },
+    {
+      "path": "game-data/catalog/daggers/winged-dagger/base.json",
+      "sha256": "16aecc39bcca51a6b558a7328e80b43fccd4879d20a09d16da2d9b4bac36e0c0"
+    },
+    {
+      "path": "game-data/catalog/daggers/winged-dagger/catalog.json",
+      "sha256": "1040ef1894d0967c529567e125bb4b7b6f0d29d2212bdeffb348d395231fd6ed"
+    },
+    {
       "path": "game-data/catalog/one-hand-swords/broadsword/base.json",
       "sha256": "dcd6ab3597ab4c2ce5672564dcbd8a68b6e95d8fd70c2d605e4fadb2534e9d0b"
     },
@@ -6437,12 +6557,36 @@
       "sha256": "92c887e750828204ab3d335ab65c8cd02ca6743f634f73f12d82e14e9aba5e01"
     },
     {
+      "path": "game-data/catalog/one-hand-swords/commander-sword/base.json",
+      "sha256": "a17ef63d583624dc57cd3e0dd0e3e2e8297172045b9b174f9e81378e39d5cc6e"
+    },
+    {
+      "path": "game-data/catalog/one-hand-swords/commander-sword/catalog.json",
+      "sha256": "f3471fcf4b8c64cb0fe66505a48d669d05496fcdec311f3cc0bfa91ff4f2b970"
+    },
+    {
       "path": "game-data/catalog/one-hand-swords/falchion/base.json",
       "sha256": "bb72bc7b3573d1031495779431dd4c39ead06aa9a4f0620805a913ebea5aa469"
     },
     {
       "path": "game-data/catalog/one-hand-swords/falchion/catalog.json",
       "sha256": "609f8ca19b80f1ecb144107b4ca2166ee8132c7e95151735300c417df917a689"
+    },
+    {
+      "path": "game-data/catalog/one-hand-swords/gothic-sword/base.json",
+      "sha256": "ec72369846a345e2dc18a3c271e71f25c20540fa5d0bd3a38f832beb4a3aa7d2"
+    },
+    {
+      "path": "game-data/catalog/one-hand-swords/gothic-sword/catalog.json",
+      "sha256": "dc25af70c612337fe2c72b7f70cc3a18d0db17dfeaedcfe4bad715c00f65a032"
+    },
+    {
+      "path": "game-data/catalog/one-hand-swords/imperial-sword/base.json",
+      "sha256": "d727b0cad9b1216df188c3ae14702bff93823b46cca08cc59e74eed46a95b11b"
+    },
+    {
+      "path": "game-data/catalog/one-hand-swords/imperial-sword/catalog.json",
+      "sha256": "0f5f6d603b5f667d200579a274eca6d6e82a61d1472e8a642168a7cda272be74"
     },
     {
       "path": "game-data/catalog/one-hand-swords/kopis/base.json",
@@ -6485,12 +6629,44 @@
       "sha256": "365d6a0f0478ced0b5a651753011c8354029c22e4e626b99df7e62f9338605f7"
     },
     {
+      "path": "game-data/catalog/one-hand-swords/sickle-sword/base.json",
+      "sha256": "79a9e743154fbb37be9eeb1196043e29acaa154b0538cff2c9c9204df2bf2fc7"
+    },
+    {
+      "path": "game-data/catalog/one-hand-swords/sickle-sword/catalog.json",
+      "sha256": "5c416efd8c6ba54aa9bd3a55122e424bbe9e05f01a10149321e937fbbd77f569"
+    },
+    {
       "path": "game-data/catalog/one-hand-swords/slaughter-blade/base.json",
       "sha256": "3847b6f730fc24c13ac73f3674e85d01171f5288f98f8e08b6cb3cfd34796f90"
     },
     {
       "path": "game-data/catalog/one-hand-swords/slaughter-blade/catalog.json",
       "sha256": "d10dd05501533e66fc679f520b699162cdae86af8d331273c4cf435936fa7d02"
+    },
+    {
+      "path": "game-data/catalog/one-hand-swords/temporal-blade/base.json",
+      "sha256": "61e30f908cd995a952c6413c1744938cf14cb425c363bb5c627f8ab9bd4ddfb0"
+    },
+    {
+      "path": "game-data/catalog/one-hand-swords/temporal-blade/catalog.json",
+      "sha256": "f94c626cc357e5472cf4f55389b9e6a4b1a2993595c3715fcdc1aaecd61b4077"
+    },
+    {
+      "path": "game-data/catalog/one-hand-swords/treasured-blade/base.json",
+      "sha256": "7498d4fa930f94960c0f820cef0d4b9a286ddc84e27e14bef063434d3cfeb30d"
+    },
+    {
+      "path": "game-data/catalog/one-hand-swords/treasured-blade/catalog.json",
+      "sha256": "83aac80ce65ca3f51c11604012daefd9dfb6cec94345165a48d91c3cde6e5bbc"
+    },
+    {
+      "path": "game-data/catalog/one-hand-swords/vampiric-sword/base.json",
+      "sha256": "48afad61cb698c46a17994f740d26c3793af1c2ace35f14480b33096cd781bf1"
+    },
+    {
+      "path": "game-data/catalog/one-hand-swords/vampiric-sword/catalog.json",
+      "sha256": "8519aade4e36464f094a693e91f1b5cc9ee06fbc78a98f298f6e6afb7c93665a"
     },
     {
       "path": "game-data/catalog/staves/rending-staff/base.json",
@@ -6525,12 +6701,44 @@
       "sha256": "39605b0f13d740d3fe308bc2dd77263dfda64d7b51e44b0e582d56ba0e163dbf"
     },
     {
+      "path": "game-data/catalog/traps/clamping-trap/base.json",
+      "sha256": "3d9aeaee932a0ef27821069914b77bd5c5e8a790ae8e23a9a5f29c1bd8ffba3d"
+    },
+    {
+      "path": "game-data/catalog/traps/clamping-trap/catalog.json",
+      "sha256": "f5ace97b7b58eba09f7308c53002c4c44f72e52d43e9307888a9b3dc33c831af"
+    },
+    {
       "path": "game-data/catalog/traps/clay-trap/base.json",
       "sha256": "d8737f47d0ce8fd7ef03acb8df72cffdb152d5367eec53cc8afc73a5ed0abc2a"
     },
     {
       "path": "game-data/catalog/traps/clay-trap/catalog.json",
       "sha256": "aac9de1e8583764afd1fe9d26a46d8c6821fc7881aa27179a554331d383f857c"
+    },
+    {
+      "path": "game-data/catalog/traps/clockwork-trap/base.json",
+      "sha256": "9a17acfe288b9fd4495d4eba70f32b8d8be93e59da37520090abd42f53a5ed04"
+    },
+    {
+      "path": "game-data/catalog/traps/clockwork-trap/catalog.json",
+      "sha256": "4c67c07faff8639241005394f46ea80886abf320dd9606fbc45016c731eb0a59"
+    },
+    {
+      "path": "game-data/catalog/traps/hook-trap/base.json",
+      "sha256": "d049bca3c8a41ac9efc3544f2f69ca38983b3a20d74b0d47906dfc4c45ddc7d2"
+    },
+    {
+      "path": "game-data/catalog/traps/hook-trap/catalog.json",
+      "sha256": "70dead04e501be81e49b77ef0e082e99843f539a9a74910af79e23e0037fee9a"
+    },
+    {
+      "path": "game-data/catalog/traps/jaw-trap/base.json",
+      "sha256": "6857fb3618f1f98061ec7361b4f5114bdf456843e440b878c5895d59787c135f"
+    },
+    {
+      "path": "game-data/catalog/traps/jaw-trap/catalog.json",
+      "sha256": "3d36ae7e2bd65e29e74d3c5b94b3e4b926a918e27c088d3bfe266a05e7543f8f"
     },
     {
       "path": "game-data/catalog/traps/lethal-trap/base.json",
@@ -6541,12 +6749,60 @@
       "sha256": "a0d30f6434cc1f739cd3a67306fd978ee014b9f68ef3f5b9596632a51154415f"
     },
     {
+      "path": "game-data/catalog/traps/masterwork-trap/base.json",
+      "sha256": "ec75e440888f1b9b7cb6635fa8a8aebb718b78dfb68a422e0613dd4f9d067924"
+    },
+    {
+      "path": "game-data/catalog/traps/masterwork-trap/catalog.json",
+      "sha256": "ddc7b9dfa7ea94d2b7d2057003a8671740e5154ace7fac7ee18554f072106ac8"
+    },
+    {
+      "path": "game-data/catalog/traps/mechanised-trap/base.json",
+      "sha256": "677c838e931e448a5cfa68b9802205bf11e7c78bc161926bb3dbe5f8194fe1d8"
+    },
+    {
+      "path": "game-data/catalog/traps/mechanised-trap/catalog.json",
+      "sha256": "d5e302936af8e045b932d5607b39578a5a4cfd014cdc776fc153c1f64adc7747"
+    },
+    {
+      "path": "game-data/catalog/traps/refined-trap/base.json",
+      "sha256": "ff2b918575abe81fbf04d1b75ecfeb764b4b4b309928aa21337087eaff21cb41"
+    },
+    {
+      "path": "game-data/catalog/traps/refined-trap/catalog.json",
+      "sha256": "19c6453f18ad16ea4f58b5c4e924ccf3c6d36f7357d86e9f5b5bc32c64e184ec"
+    },
+    {
+      "path": "game-data/catalog/traps/snare-trap/base.json",
+      "sha256": "9683ea14517338b79e9a94100d3b9385d2ac970a57bb7fff4699ee96c18fd6fd"
+    },
+    {
+      "path": "game-data/catalog/traps/snare-trap/catalog.json",
+      "sha256": "46cc699e07c6897fb034af25c4605d7d248e9714ec0d7c97d71a36d54b6ff67d"
+    },
+    {
+      "path": "game-data/catalog/traps/spike-trap/base.json",
+      "sha256": "32adbcfd6f48b89198c08c8325fe6b02aeb7ffd49fb13e3a0b8c1f9dc1e94380"
+    },
+    {
+      "path": "game-data/catalog/traps/spike-trap/catalog.json",
+      "sha256": "1320c955b91dca6add1efaee80d969944d464880e98ae1b6951446dff9164b15"
+    },
+    {
       "path": "game-data/catalog/traps/urn-trap/base.json",
       "sha256": "37923035e92cecf2acdc4531b5e3fa55ec02fa7b6c2368b11b4221c5bb271dbf"
     },
     {
       "path": "game-data/catalog/traps/urn-trap/catalog.json",
       "sha256": "880d0b4ae6d9feb38dd9d8c8db1b1877d64968a55f3a61ebad70152e86ee0e11"
+    },
+    {
+      "path": "game-data/catalog/two-hand-swords/ancestral-sword/base.json",
+      "sha256": "216f102af033c15ee670ed82fd2600a173798520864bec2693ad47b5b3d49ed1"
+    },
+    {
+      "path": "game-data/catalog/two-hand-swords/ancestral-sword/catalog.json",
+      "sha256": "1fd2aa62fbf1251b6c5f6fd30a9db37b3c09254a2a47b30edc6039dad03250eb"
     },
     {
       "path": "game-data/catalog/two-hand-swords/arced-blade/base.json",
@@ -6581,12 +6837,52 @@
       "sha256": "bece0ac2e62607d3baa8695cd867e7d0b0e362d8413fa02a6ed596dd2c850100"
     },
     {
+      "path": "game-data/catalog/two-hand-swords/chieftain-sword/base.json",
+      "sha256": "a3e18bb7551e6d0221ed4c13c96ccf75b32a27889adb056da026486e044ed9fd"
+    },
+    {
+      "path": "game-data/catalog/two-hand-swords/chieftain-sword/catalog.json",
+      "sha256": "945b7a356e666a8fc5e3d9a994eaf15d84a39f984a434d2e2098322edfb7977e"
+    },
+    {
+      "path": "game-data/catalog/two-hand-swords/claymore/base.json",
+      "sha256": "b2d5a3dbfaa6ad02edeb070f3515dfdc8076ad6ec0be1b484b16f207cade0818"
+    },
+    {
+      "path": "game-data/catalog/two-hand-swords/claymore/catalog.json",
+      "sha256": "17f0daa74853e504ecc74e8f5e0eb71fbc127638a64be4a37a6f6b30215afeab"
+    },
+    {
       "path": "game-data/catalog/two-hand-swords/corroded-longsword/base.json",
       "sha256": "fb9ea2e491f1de3746be0b847d264f45efa025aa570b3b7bcba1019feb27affe"
     },
     {
       "path": "game-data/catalog/two-hand-swords/corroded-longsword/catalog.json",
       "sha256": "375ffdd890d8721d4695dfd9be4c0a4eaf0d38b684c7b6791501db4d978355bc"
+    },
+    {
+      "path": "game-data/catalog/two-hand-swords/cursed-blade/base.json",
+      "sha256": "0fc052e9df5cf57dd171438b9b713dbb7cbbf47a166b5bec2445d0a6aae7d560"
+    },
+    {
+      "path": "game-data/catalog/two-hand-swords/cursed-blade/catalog.json",
+      "sha256": "3d073d4e5cbf6ffeab6e6edde63d917404bfb392b7b3b3262d4f7219e1292a9d"
+    },
+    {
+      "path": "game-data/catalog/two-hand-swords/dread-longsword/base.json",
+      "sha256": "a888658dcf44a3352da46dcc638d5fa979e99d0a22309523ade3497a5818a259"
+    },
+    {
+      "path": "game-data/catalog/two-hand-swords/dread-longsword/catalog.json",
+      "sha256": "bb31de9d87640588654af826b0a3c1a3bdba3d0f5229d428913b7b72c7126c12"
+    },
+    {
+      "path": "game-data/catalog/two-hand-swords/flamberge/base.json",
+      "sha256": "497fc675d60a39a0f50bed5de5ae9698bcf046c3ac161bab26f2e3df63cc77d9"
+    },
+    {
+      "path": "game-data/catalog/two-hand-swords/flamberge/catalog.json",
+      "sha256": "9dc2d9a86c9f977cf28d66f33ec54050646de07e219ced7efc61bae6eccba847"
     },
     {
       "path": "game-data/catalog/two-hand-swords/flourished-longsword/base.json",
@@ -6597,6 +6893,30 @@
       "sha256": "4b5935d5a84fdab240d985a66661e12e24d128ce17eb95906be4fd0eeddd8241"
     },
     {
+      "path": "game-data/catalog/two-hand-swords/greatsword/base.json",
+      "sha256": "555c6adc2bf3e80ce08c1dc6fab056bfaeea2c9e82336ea32823f4b46895555b"
+    },
+    {
+      "path": "game-data/catalog/two-hand-swords/greatsword/catalog.json",
+      "sha256": "ad8ae4b21f699e83517d130b95b9934eb17656556c2b707df1e3f882a66339a3"
+    },
+    {
+      "path": "game-data/catalog/two-hand-swords/holy-longsword/base.json",
+      "sha256": "2826427b134f43b1f14129c2474bf72cf43965fef1843f0e48e45604dd2db5fd"
+    },
+    {
+      "path": "game-data/catalog/two-hand-swords/holy-longsword/catalog.json",
+      "sha256": "fd5fe9f3fa24fad62d688d66f5bf3e180e56172229f65d46483a5c7bfdeb59af"
+    },
+    {
+      "path": "game-data/catalog/two-hand-swords/khanda/base.json",
+      "sha256": "3d2113013631c37dab043cd9084f630efa17b5364d1a548b29a34989c6de2c34"
+    },
+    {
+      "path": "game-data/catalog/two-hand-swords/khanda/catalog.json",
+      "sha256": "94c554c8bbf400c65f1d08c4af96ab47e3e5fc4f6ceeb6684bacb6fe997139a4"
+    },
+    {
       "path": "game-data/catalog/two-hand-swords/lithe-blade/base.json",
       "sha256": "4c9fcfe1cf51ae7ea196af63c8da44445d9d62204f0307b41a2d16616d675b87"
     },
@@ -6605,16 +6925,64 @@
       "sha256": "444f5570c63221c5639819e05563ac24db8ec88a359f28d064c017807e2d5f7e"
     },
     {
+      "path": "game-data/catalog/two-hand-swords/montante/base.json",
+      "sha256": "00c84403cc7d484f65d67561418e2c189a7537f57b929983db18a28cfc93aff7"
+    },
+    {
+      "path": "game-data/catalog/two-hand-swords/montante/catalog.json",
+      "sha256": "460fe4193aa10283db6633a83c35c4e7ef509ef15581989bb3bf51ce3bf3f907"
+    },
+    {
+      "path": "game-data/catalog/two-hand-swords/regalia-longsword/base.json",
+      "sha256": "435fdf483f5ebf137f86f9e2fd309a1cd1042ced744482de5329d228124a7e40"
+    },
+    {
+      "path": "game-data/catalog/two-hand-swords/regalia-longsword/catalog.json",
+      "sha256": "b16c1f5fb0077e13439286bc292cad0095f5f865b62426523c9851f1e18a44d9"
+    },
+    {
+      "path": "game-data/catalog/two-hand-swords/rippled-longsword/base.json",
+      "sha256": "fd6c00770b55ac7a3dd0b304c0c69cdffe140842e382de1f78ff5b6da0307b3d"
+    },
+    {
+      "path": "game-data/catalog/two-hand-swords/rippled-longsword/catalog.json",
+      "sha256": "d2ffe95e01db76ade468a0d37119ff977cb03bd5cdf20fe6933911b854892e79"
+    },
+    {
+      "path": "game-data/catalog/two-hand-swords/ritual-sword/base.json",
+      "sha256": "9a29ae3ffba10bf0e568bd1905a9776c4b69005c9a03c2d050fbbda68c79e13a"
+    },
+    {
+      "path": "game-data/catalog/two-hand-swords/ritual-sword/catalog.json",
+      "sha256": "a4e906510720eaced5ea198e5c1080a0999e65bd1e53c72932201445a14dc228"
+    },
+    {
+      "path": "game-data/catalog/two-hand-swords/saw-blade/base.json",
+      "sha256": "762f546f183992941f1f8fc12398bd3ac549f598498d523fdfee4957381822d7"
+    },
+    {
+      "path": "game-data/catalog/two-hand-swords/saw-blade/catalog.json",
+      "sha256": "9922f40c0e4c996155e5512c545b0f9bfb8425cea6f04c4cf5d7e953b5518248"
+    },
+    {
+      "path": "game-data/catalog/two-hand-swords/tyrant-blade/base.json",
+      "sha256": "ab131c36092c4da0c057f52c4d48885ec4557d5963e290a841e2719f8c9b9178"
+    },
+    {
+      "path": "game-data/catalog/two-hand-swords/tyrant-blade/catalog.json",
+      "sha256": "e2c902c65e36a5f4a48e264d009c41e7af2f5066a5a69de3122d2ed73fbd3f5b"
+    },
+    {
       "path": "game-data/sources.json",
-      "sha256": "fc565fb33b102bab9df628624ea15107900f17fbbc5532ad410b5b5a012dbbc0"
+      "sha256": "e83a6596b043e8acf160aa795b1ec8bb17afef3168805317e07b346048a76dde"
     },
     {
       "path": "i18n/catalog/base-terms.json",
-      "sha256": "be980d61f40a45f1b63753416fc2ddc862461802fd99ccf60a8b32f67dfdfa4d"
+      "sha256": "2709a6531c4080753289c8dc1693d0742f51689c5d6ce26c4d2035c93cf2d220"
     },
     {
       "path": "i18n/catalog/bases.json",
-      "sha256": "c24d28e6d73bf1ef372831054b9b69933b086e10e05772f821cc486d68f3b40e"
+      "sha256": "a9d5c7ef777d1d4ac05daa7ef8acfc3fe45c64f630c8e52060955bc1f77fd983"
     },
     {
       "path": "ordinary-pool-evidence.json",
@@ -6626,11 +6994,11 @@
     },
     {
       "path": "ruleset-v1.json",
-      "sha256": "0466160022ecd8bdc4674eb60f1f20b422d8e691a43492d9662591d60bb4df5c"
+      "sha256": "f3d71d4bbbba7fb9e2ea6bfff6cf030093f467da98987dbb7f05a0f26fafd03f"
     },
     {
       "path": "verified-ordinary-pools.json",
-      "sha256": "588a86ae32f6dff2a7fd123341166aa03b3b10e2dc5cfb8dcd851a27a76158a8"
+      "sha256": "ff05417978d27c9c2fc35ee3dde50df9b462cc7485ff179cbf71fa8603be804a"
     }
   ],
   "generated": [
@@ -6717,6 +7085,10 @@
     {
       "runtimePath": "backend/src/main/resources/catalog/ancestral-mail/catalog.json",
       "sha256": "83321815c663316d3d803f4644304bd228e5f7d8af18af1609288828b5cd32c2"
+    },
+    {
+      "runtimePath": "backend/src/main/resources/catalog/ancestral-sword/catalog.json",
+      "sha256": "ba87ea82dba549153eda42ab8ffa0146ee396e458fe1e36b15680dd5a80c2bd6"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/ancestral-tiara/catalog.json",
@@ -6872,7 +7244,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/base-policies.json",
-      "sha256": "2f9bfe698a46887145b4a4279e4f08b5fbacf5d802964dfaa29f0175b4fa0f02"
+      "sha256": "4c1da84804c11b561f18e2773d968f300405e333aa23d0ac9dab1c7d1bc33407"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/basket-trap/catalog.json",
@@ -6941,6 +7313,10 @@
     {
       "runtimePath": "backend/src/main/resources/catalog/bleak-crossbow/catalog.json",
       "sha256": "ddc1c91370108ddbd7b125490e23984781c956fa5958fc1f7198ac30903692f9"
+    },
+    {
+      "runtimePath": "backend/src/main/resources/catalog/bloodletting-dagger/catalog.json",
+      "sha256": "9377561df4c239df5f091dff759d810804c17f7f08ca2da227dcfec228346444"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/bloodstone-amulet/catalog.json",
@@ -7115,12 +7491,24 @@
       "sha256": "924d40a912ad5688e16863d5a24fb6b49be5a088f8a1f880d3bdfaa52e99e615"
     },
     {
+      "runtimePath": "backend/src/main/resources/catalog/chieftain-sword/catalog.json",
+      "sha256": "70d2187fb953381414b145dc820a291e79dfab9c705f58d82187328f552ba2bd"
+    },
+    {
       "runtimePath": "backend/src/main/resources/catalog/chiseled-targe/catalog.json",
       "sha256": "147fd2c6cb05c2444a8158639749f314d99f49fdfcf3e4078d2e424fdcd1be72"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/cinched-boots/catalog.json",
       "sha256": "78677654071c22ccc85f44d67b120a24f9efa251c8b61061c52bb6a833e805cb"
+    },
+    {
+      "runtimePath": "backend/src/main/resources/catalog/cinquedea/catalog.json",
+      "sha256": "7bcfb2bad571c1ebec574219c40d39b0b9090dd435da397795af5bf016bb871c"
+    },
+    {
+      "runtimePath": "backend/src/main/resources/catalog/clamping-trap/catalog.json",
+      "sha256": "d1e209e2092ae69f041bc6b1d523e276b2ac43cc61fd8a78de92518e2ead7264"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/clandestine-jacket/catalog.json",
@@ -7135,12 +7523,20 @@
       "sha256": "358c7fb0db7baf7a5b2a26e1ff79cd0be43027da4b9c02d2955593f742ee88a4"
     },
     {
+      "runtimePath": "backend/src/main/resources/catalog/claymore/catalog.json",
+      "sha256": "bdd22df33e6148690a8019b668ab8f8152745cd7d3bfcd0e7fda0defec30e4e8"
+    },
+    {
       "runtimePath": "backend/src/main/resources/catalog/cleric-vestments/catalog.json",
       "sha256": "d66c150a5d703b364d42cca3ca6d574c540bb126acb65b6493f81f6da9c83fb0"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/cloaked-mail/catalog.json",
       "sha256": "183633e9e84c15c9de4c9db1239e9418f16165ebb91f8106be447172db6eaed9"
+    },
+    {
+      "runtimePath": "backend/src/main/resources/catalog/clockwork-trap/catalog.json",
+      "sha256": "b814f3032b460da5c09326a463ca0ca5f986daf2e7d53de2097ce2184ce541d9"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/closed-helm/catalog.json",
@@ -7161,6 +7557,10 @@
     {
       "runtimePath": "backend/src/main/resources/catalog/commander-greathelm/catalog.json",
       "sha256": "645f7b1705d18528b82ac8790f4e203352efdd8f0e330258cffb7cffca1c1159"
+    },
+    {
+      "runtimePath": "backend/src/main/resources/catalog/commander-sword/catalog.json",
+      "sha256": "739efc4690c4333a782429a68e4c1c6535b139f1afdc8a58bfbfcd766f461b14"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/composite-bow/catalog.json",
@@ -7209,6 +7609,10 @@
     {
       "runtimePath": "backend/src/main/resources/catalog/cowled-helm/catalog.json",
       "sha256": "720abdf3e539d08c6c0fc6662b71d9f7fe19d3966cb1a037c47774c41db1ed9b"
+    },
+    {
+      "runtimePath": "backend/src/main/resources/catalog/crescent-dagger/catalog.json",
+      "sha256": "1b187efa1941668aba6f5edd85a3ccba63eb64db332933c462c802c358ec5c2d"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/crescent-quarterstaff/catalog.json",
@@ -7277,6 +7681,10 @@
     {
       "runtimePath": "backend/src/main/resources/catalog/cultist-tower-shield/catalog.json",
       "sha256": "42603dfefcf7ee30ad264de1b2a702486ab5d8502e9eea1f0c8779dab5b81bbd"
+    },
+    {
+      "runtimePath": "backend/src/main/resources/catalog/cursed-blade/catalog.json",
+      "sha256": "b8ef4573435d2fd96d9e628df8e7fdf06d8d6557e4ef95fb058063a9f77a4c9a"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/cursespeakers-robe/catalog.json",
@@ -7389,6 +7797,10 @@
     {
       "runtimePath": "backend/src/main/resources/catalog/drakeskin-boots/catalog.json",
       "sha256": "63734881157c32cd37727c9f8cb73ea164c407ca0d391a78a0970ac777f1c1d6"
+    },
+    {
+      "runtimePath": "backend/src/main/resources/catalog/dread-longsword/catalog.json",
+      "sha256": "adc75eeeca36c85141caf967a05e43e5b55b885ca58e7164177a5f033c366f8d"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/dreaming-quarterstaff/catalog.json",
@@ -7527,6 +7939,10 @@
       "sha256": "8292f11cdea3845b475c5091b0b61121d7f0735ff8738e4a31486f7fd470c826"
     },
     {
+      "runtimePath": "backend/src/main/resources/catalog/engraved-knife/catalog.json",
+      "sha256": "4a9d3fc2bbed21eba9c6cdae05ccfd9da47630e4c891cc1b30d19253b4c7b50f"
+    },
+    {
       "runtimePath": "backend/src/main/resources/catalog/equipment-currencies.json",
       "sha256": "d660d9e61724864a3261eec5d404d4a56517b4aa6093a709d4c0ff05c93b77cf"
     },
@@ -7629,6 +8045,10 @@
     {
       "runtimePath": "backend/src/main/resources/catalog/firm-bracers/catalog.json",
       "sha256": "869ed09f13db83017b84e448521e2a601bd11adae9d68a70be87c9d2a777a74b"
+    },
+    {
+      "runtimePath": "backend/src/main/resources/catalog/flamberge/catalog.json",
+      "sha256": "ce529c6da352c3bfa61c58107098cd716500e73a2cf7bdc045c4b254628f3a9b"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/flanged-mace/catalog.json",
@@ -7827,6 +8247,10 @@
       "sha256": "1424c68046b238e6d3243c6bf37ecbd65f111f03ce3d2a5415cb7afd94199dfc"
     },
     {
+      "runtimePath": "backend/src/main/resources/catalog/gothic-sword/catalog.json",
+      "sha256": "46dbf219a49c70dd6cae767f4702a6b081a5e48622c66bdf7e9641897ac4dea1"
+    },
+    {
       "runtimePath": "backend/src/main/resources/catalog/graceful-quarterstaff/catalog.json",
       "sha256": "d9fee01f5da5a4eaa31192661959c02b4ee5eab6d78ce957c0dfdc8309b111af"
     },
@@ -7857,6 +8281,10 @@
     {
       "runtimePath": "backend/src/main/resources/catalog/greatmace/catalog.json",
       "sha256": "7d6aa86ca169bc450ad1953c438a6f63c2102b594f53788a65b52cea5ee70f2a"
+    },
+    {
+      "runtimePath": "backend/src/main/resources/catalog/greatsword/catalog.json",
+      "sha256": "b6ba712d9214092df894b21e430b39e25f70dcc6425b6657a60638df10b82ada"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/grim-gloves/catalog.json",
@@ -7963,6 +8391,10 @@
       "sha256": "9d58e4dcfa75f34e7bba3303a623ad67fbf006f87c8a94e4a5f2d695cd5cf6fe"
     },
     {
+      "runtimePath": "backend/src/main/resources/catalog/holy-longsword/catalog.json",
+      "sha256": "6de2b96862e2eea2e2000b754f273301464ba5674ad9cd795f941ede56a6a305"
+    },
+    {
       "runtimePath": "backend/src/main/resources/catalog/homeguard-greathelm/catalog.json",
       "sha256": "84cc3edf93ca65eba8bbdbe8230ef5a7628bf6d0026aa57081b9784ac4774d6d"
     },
@@ -7973,6 +8405,10 @@
     {
       "runtimePath": "backend/src/main/resources/catalog/hooded-mask/catalog.json",
       "sha256": "48cc376c2b623b66cde25bdbaa21381ed7d410e9fcd173a2dc9ea45453c7a4aa"
+    },
+    {
+      "runtimePath": "backend/src/main/resources/catalog/hook-trap/catalog.json",
+      "sha256": "162b86bd62e16e5f746f0d7bc0ea02cfb02c2451e426c419fb1115c5d3d49cd0"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/horned-crown/catalog.json",
@@ -7997,6 +8433,10 @@
     {
       "runtimePath": "backend/src/main/resources/catalog/imperial-robe/catalog.json",
       "sha256": "9b4f7f30c7937a17d722cd86a8681826c7dd757d58480fb778950a9726bd4284"
+    },
+    {
+      "runtimePath": "backend/src/main/resources/catalog/imperial-sword/catalog.json",
+      "sha256": "56a116e75eb67ac6e19f36acce3b012210abc1c2c9c1a3f4d4a180849b380e6e"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/inquisitor-crown/catalog.json",
@@ -8071,6 +8511,10 @@
       "sha256": "8287cf36e594b6232c4a85930caee9d6e68492e5eccee057b6b77b08e2d43d50"
     },
     {
+      "runtimePath": "backend/src/main/resources/catalog/jaw-trap/catalog.json",
+      "sha256": "8c3ef7a74113fadb6d1907987a3e87c540ff98022618ba93c4ad48ff10392929"
+    },
+    {
       "runtimePath": "backend/src/main/resources/catalog/jewelled-gloves/catalog.json",
       "sha256": "1184dacf74499f7434a486d56577f80479af33c645b72fe2fa809641bd6cac0c"
     },
@@ -8105,6 +8549,10 @@
     {
       "runtimePath": "backend/src/main/resources/catalog/keth-raiment/catalog.json",
       "sha256": "85e14abbead10cc33e95c1fc8842e1f6b55d8ae426c77b606e3301ce583e6cad"
+    },
+    {
+      "runtimePath": "backend/src/main/resources/catalog/khanda/catalog.json",
+      "sha256": "a51f82466bdf3365c5be431b5d823d654610825782bc7a67df13f997ef1a86e2"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/kinetic-ring/catalog.json",
@@ -8267,6 +8715,10 @@
       "sha256": "49afc5b927b5d6109838e0dc6cde48817e075bb99129479e413715a0f2af019b"
     },
     {
+      "runtimePath": "backend/src/main/resources/catalog/mail-breaker/catalog.json",
+      "sha256": "879a601631478158fa7926ab230b55281d5499bca894777b45d5d3dd4bf589db"
+    },
+    {
       "runtimePath": "backend/src/main/resources/catalog/mail-coat/catalog.json",
       "sha256": "70395eef835a675d86b3de6f85aadf5d2ae45d6fdf6fdb295cfa6ac2c04152fc"
     },
@@ -8335,6 +8787,14 @@
       "sha256": "eb042acf22c8a46d23c0d5fef506d239620af6b99437fabddcd71a9c7d14e17f"
     },
     {
+      "runtimePath": "backend/src/main/resources/catalog/masterwork-trap/catalog.json",
+      "sha256": "5267d3d2936bc58d74e667cbbebb484cf079e19ea23b8844576799f0d08c5316"
+    },
+    {
+      "runtimePath": "backend/src/main/resources/catalog/mechanised-trap/catalog.json",
+      "sha256": "27104dfacfea746f85e45e2e2823f4123807f2e18a5134c4aba70ebcf76b2a4c"
+    },
+    {
       "runtimePath": "backend/src/main/resources/catalog/mercenary-greathelm/catalog.json",
       "sha256": "370394768984028758d594b495c64269096d305079bfc516bf0fa910b921b414"
     },
@@ -8345,6 +8805,10 @@
     {
       "runtimePath": "backend/src/main/resources/catalog/metalworked-tower-shield/catalog.json",
       "sha256": "aa5fec5c723d24dd07c2693f7a7709764b9f4049357d8caccea780902a99e86f"
+    },
+    {
+      "runtimePath": "backend/src/main/resources/catalog/midnight-dirk/catalog.json",
+      "sha256": "277db623594e1cda2da25bf647a0c5689a1bd78920acaa5b4ef176a5db1665e5"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/militant-bow/catalog.json",
@@ -8359,8 +8823,16 @@
       "sha256": "7983903248a3577b3f6e586e99014aca5efc724dc81e7ed2d7251b9f7951de9b"
     },
     {
+      "runtimePath": "backend/src/main/resources/catalog/montante/catalog.json",
+      "sha256": "d1121497c924720e0c7db24321d0864a110ea1153af8b2eb790cbae359da3715"
+    },
+    {
       "runtimePath": "backend/src/main/resources/catalog/monument-greaves/catalog.json",
       "sha256": "3120411829a3f2d7ced933df722cedd17eecd4cc21550a78b322eb5316fbdd91"
+    },
+    {
+      "runtimePath": "backend/src/main/resources/catalog/moon-dagger/catalog.json",
+      "sha256": "b1c96d1bd793197c343f4925c6c4e2e281071065ff2bba5e4051a5e8b677bf63"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/morning-star/catalog.json",
@@ -8415,6 +8887,10 @@
       "sha256": "b5425b69032d8251dc18cb90eb350c4e6f49b9925f8994c54914ad9b007d9200"
     },
     {
+      "runtimePath": "backend/src/main/resources/catalog/obsidian-dagger/catalog.json",
+      "sha256": "94f957c1de12c3bd3920208500cee244d649e38b79c1deac41f966f26dacf69a"
+    },
+    {
       "runtimePath": "backend/src/main/resources/catalog/occultist-mantle/catalog.json",
       "sha256": "3de721199baa732de7260eaf80e3d586d8ce832c870a68cf4b74e8ae9bfb8f6b"
     },
@@ -8465,6 +8941,10 @@
     {
       "runtimePath": "backend/src/main/resources/catalog/ornate-greaves/catalog.json",
       "sha256": "2f456a8c29ddf75edc721af5117bf2baa820a5ef8efe4918b68881b1017f4bad"
+    },
+    {
+      "runtimePath": "backend/src/main/resources/catalog/ornate-knife/catalog.json",
+      "sha256": "9ddad697c26966da117f5d73e99d2e1d562f181789e783145eb9b2826e75b1f8"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/ornate-mitts/catalog.json",
@@ -8563,6 +9043,10 @@
       "sha256": "7d96feda2e16776c865d872354e514d2efde75761628628255cf1012cc413b64"
     },
     {
+      "runtimePath": "backend/src/main/resources/catalog/phantom-kris/catalog.json",
+      "sha256": "35e35278dc2e718616fdc168e21bb0dfbcfe09b4d3acfd18f2409899aef78454"
+    },
+    {
       "runtimePath": "backend/src/main/resources/catalog/pilgrim-vestments/catalog.json",
       "sha256": "e5021141ee3f75fef06af2e449c5bca53b01a69745d37c1b4adb39ccc376ef09"
     },
@@ -8577,6 +9061,10 @@
     {
       "runtimePath": "backend/src/main/resources/catalog/plate-gauntlets/catalog.json",
       "sha256": "9bbc50d2b2778fe34793ff7b0c8f593eeea21a6a3abb93da2419be2d84edbd3c"
+    },
+    {
+      "runtimePath": "backend/src/main/resources/catalog/plate-piercer/catalog.json",
+      "sha256": "476d0b0ac3ac26ed2db96b97f04046d64bc58fbdcf73adfde4b4f6009906d7cf"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/plated-buckler/catalog.json",
@@ -8707,12 +9195,20 @@
       "sha256": "84d33cd1a20c15e0313a5c8765705eaaa1e191b25c7e7a22ac4c59a78daa71b6"
     },
     {
+      "runtimePath": "backend/src/main/resources/catalog/refined-trap/catalog.json",
+      "sha256": "bec0310c5ca48f64afbe8c10ace302671a7ed25066d5d38a89cccd18b0713896"
+    },
+    {
       "runtimePath": "backend/src/main/resources/catalog/reflecting-staff/catalog.json",
       "sha256": "63412e26281b4ea1e6a44297d7604de09ee3dbd5cb33efc10854e6811b01cb79"
     },
     {
+      "runtimePath": "backend/src/main/resources/catalog/regalia-longsword/catalog.json",
+      "sha256": "f72e23c19e27b09b64e6c368ca2047ed69bf2fb555fe35939520850c27a2c01b"
+    },
+    {
       "runtimePath": "backend/src/main/resources/catalog/release-availability.json",
-      "sha256": "61cdd86353db8ecb29e8042d9517f0c88b68670ba16b9f4b082fb6bdd8a1f4dc"
+      "sha256": "b22ae7b2f30541a39ed7043c45a3f43ee6088b650812404a4885dc205eecefd4"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/rending-staff/catalog.json",
@@ -8749,6 +9245,18 @@
     {
       "runtimePath": "backend/src/main/resources/catalog/ringmail-gauntlets/catalog.json",
       "sha256": "da179342c8f218c8e135bfa792795fec351a5b308f46473abdeaf576978a7ffc"
+    },
+    {
+      "runtimePath": "backend/src/main/resources/catalog/rippled-longsword/catalog.json",
+      "sha256": "5e46322e34fd3b41dd019151a46217c76fe1a50c01d9a7edaabb58188c41f930"
+    },
+    {
+      "runtimePath": "backend/src/main/resources/catalog/ritual-dagger/catalog.json",
+      "sha256": "172ce46a8d2ff6fbe53408cbab7d588a41bd1adb4ad2bb1f5febc2743b717225"
+    },
+    {
+      "runtimePath": "backend/src/main/resources/catalog/ritual-sword/catalog.json",
+      "sha256": "4b9bfbe82508f609b7986555422b84556b3044b7b7e3162c7e62e9bfcf4f6d24"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/river-raiment/catalog.json",
@@ -8873,6 +9381,10 @@
     {
       "runtimePath": "backend/src/main/resources/catalog/sapphire/catalog.json",
       "sha256": "bd80bb76dd36aef2dab9ca7cccc8e3520ddcbcfdaa8e5adf51d68425944ae5d3"
+    },
+    {
+      "runtimePath": "backend/src/main/resources/catalog/saw-blade/catalog.json",
+      "sha256": "51bea55862a2537fbca6f41891dc7a06b48007db7ad26517ea916f7aae84803f"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/scale-mail/catalog.json",
@@ -9003,6 +9515,10 @@
       "sha256": "ced3cc7ff51688dca2fd28f18e9c4cca4d42109ef6c318bbeb7d4673bb073dad"
     },
     {
+      "runtimePath": "backend/src/main/resources/catalog/sickle-sword/catalog.json",
+      "sha256": "01e5dee2c9feff053ef4fa87cc95c35fdc69d7063db32fcf93102b8ca73d37ca"
+    },
+    {
       "runtimePath": "backend/src/main/resources/catalog/siege-crossbow/catalog.json",
       "sha256": "7bfe41dbebe575de39f0977a16b9801159c538db6a37f747193d278febc8f02d"
     },
@@ -9045,6 +9561,10 @@
     {
       "runtimePath": "backend/src/main/resources/catalog/sirenscale-gloves/catalog.json",
       "sha256": "605cec5bac43f9a057c0dd237b8e6a38113e9e03e6ebac43d034651caeb985ef"
+    },
+    {
+      "runtimePath": "backend/src/main/resources/catalog/skinning-knife/catalog.json",
+      "sha256": "c45e1d097fe987167a4c2c4d15bcc8bf933df2b8af3a8ad2326a06095a404a49"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/skulking-mask/catalog.json",
@@ -9093,6 +9613,10 @@
     {
       "runtimePath": "backend/src/main/resources/catalog/snakewood-shortbow/catalog.json",
       "sha256": "40a19088ac906dc59079865f6eef7f7f91d7248a8cdcd5172dec1c8b83d7a804"
+    },
+    {
+      "runtimePath": "backend/src/main/resources/catalog/snare-trap/catalog.json",
+      "sha256": "a84673f5fd855147a2289a282dcc5acea6b869826f41cc64ac6e82379d0f2265"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/soaring-mask/catalog.json",
@@ -9153,6 +9677,14 @@
     {
       "runtimePath": "backend/src/main/resources/catalog/sorcerous-tiara/catalog.json",
       "sha256": "7e6fe005948ea1bf8bcbfa012e08cd3be2ca16a227273d504eb009a107f0fb74"
+    },
+    {
+      "runtimePath": "backend/src/main/resources/catalog/spectral-kris/catalog.json",
+      "sha256": "82504034812ea2de1bba427d1ae2698b9af25b0f9b83a6c16effc411e3c0bf67"
+    },
+    {
+      "runtimePath": "backend/src/main/resources/catalog/spike-trap/catalog.json",
+      "sha256": "c379d775984e6b4cb3120d9ab40ae3a8944ab1dc4c443a391c7e88b7295add67"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/spiked-bracers/catalog.json",
@@ -9379,6 +9911,10 @@
       "sha256": "35f3ecd263e20f0b8f5d385bffb6b8b74af0e70102b03e90788d51afafab7de3"
     },
     {
+      "runtimePath": "backend/src/main/resources/catalog/temporal-blade/catalog.json",
+      "sha256": "3c2486286d20980f08ab0d44d323bebe6f95cacc837845f81e3e2c3b6f2a324a"
+    },
+    {
       "runtimePath": "backend/src/main/resources/catalog/tenebrous-amulet/catalog.json",
       "sha256": "71fe6ff06340a87a3837e68351c2501949ae356e4f0e72abf5e2d2faf923fa14"
     },
@@ -9424,11 +9960,11 @@
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/top-base-essences.json",
-      "sha256": "a575f382e9e8993dff97e0bc200417a4d9e3fb356b85b77cf38a2dc85f6709a6"
+      "sha256": "a50b85733e1dbdb43e710b1c8dc67ffa4796bf564277a5fdd90261630a2292d9"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/top-bases.json",
-      "sha256": "65cc1e22124c67887185abe3866c10f76d541f091d1b2f6225777c4b91fac246"
+      "sha256": "c829330d4240b8de3dd875c38660fbf07a0f6d9a2cac1443248cc74a7b2d3813"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/topaz-ring/catalog.json",
@@ -9461,6 +9997,10 @@
     {
       "runtimePath": "backend/src/main/resources/catalog/trapper-hood/catalog.json",
       "sha256": "2b160c4b91c05a599cdcc9779ab63223732f87d609f5f9edc14bf0ed273b9c58"
+    },
+    {
+      "runtimePath": "backend/src/main/resources/catalog/treasured-blade/catalog.json",
+      "sha256": "72eda643066680ec7074674b9ab149fd3c0249c41db8dc5432e67b94a9f3ff76"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/treerunner-shoes/catalog.json",
@@ -9501,6 +10041,10 @@
     {
       "runtimePath": "backend/src/main/resources/catalog/two-stone-fire-cold-ring/catalog.json",
       "sha256": "674b4b65bb125f2398e4d13cfcacb4527a24be4cee47ec633d6aacbd29873487"
+    },
+    {
+      "runtimePath": "backend/src/main/resources/catalog/tyrant-blade/catalog.json",
+      "sha256": "a6bcbecdf69e7884763e170a59f9706ec5ad8ac4e7c3b532fb54072d0773e34d"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/unset-ring/catalog.json",
@@ -9553,6 +10097,10 @@
     {
       "runtimePath": "backend/src/main/resources/catalog/vagabond-armour/catalog.json",
       "sha256": "9589ff259c623ea5c4826b8db733c654d82cbe3c0ab2cde6155aa0dd5bc1768f"
+    },
+    {
+      "runtimePath": "backend/src/main/resources/catalog/vampiric-sword/catalog.json",
+      "sha256": "e6c866c1b6f954ff79bdd96cb3e88c5e931f8c8a5ca228ab4b6f12d54965c724"
     },
     {
       "runtimePath": "backend/src/main/resources/catalog/varnished-crossbow/catalog.json",
@@ -9703,6 +10251,10 @@
       "sha256": "a1499d0b0f47fccf16df30998f84625ceb142bbbb5af1acb8f33812496401bc4"
     },
     {
+      "runtimePath": "backend/src/main/resources/catalog/winged-dagger/catalog.json",
+      "sha256": "79a2fff1493151e583d067e25a09283517b6828a3e619169ecb8a443d8ad1e09"
+    },
+    {
       "runtimePath": "backend/src/main/resources/catalog/wolfskin-mantle/catalog.json",
       "sha256": "6e1503a747df82b88b9e8f03a2c07d43f05b25ec61993d6cd43479109f7d7086"
     },
@@ -9776,7 +10328,7 @@
     },
     {
       "runtimePath": "backend/src/main/resources/chaosrepeat/modifierTemplates.sha256",
-      "sha256": "41af5c81b8703c6cd3a44ab0094195bf5eb4fb5f432f3c67e6172bebdc2f171e"
+      "sha256": "c85049c3e505768f079527ab074f07437b631689c1f74e6d8ce595787cc6ca91"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/automatic-currency-policy-v1.json",
@@ -9828,11 +10380,11 @@
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/registry-v2.json",
-      "sha256": "dac2aaec4f79af1b8dbeabcbb717c696b2bf9c1cd93aef37833a704ce7f871cc"
+      "sha256": "af6dba96fc83295fcb836c09e246380659bdb3ff3b379bfddba9920ca78ece19"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/ruleset-v1.json",
-      "sha256": "0466160022ecd8bdc4674eb60f1f20b422d8e691a43492d9662591d60bb4df5c"
+      "sha256": "f3d71d4bbbba7fb9e2ea6bfff6cf030093f467da98987dbb7f05a0f26fafd03f"
     },
     {
       "runtimePath": "backend/src/main/resources/crafting/supported-base-sets-v1.json",
@@ -9844,7 +10396,7 @@
     },
     {
       "runtimePath": "frontend/src/features/crafting/base-picker/baseImageSources.json",
-      "sha256": "9196e1ba9ef8f11adb3272a61e16357213609c329d27d8ee8391225c6c8a5154"
+      "sha256": "4abe13bdbc96a0e9713d9fa8d3f3441b97a1c65923a6a2e3c1ceee0d5c9094e3"
     },
     {
       "runtimePath": "frontend/src/features/crafting/basicJewelDefinitions.json",
@@ -9868,11 +10420,11 @@
     },
     {
       "runtimePath": "frontend/src/features/crafting/materialVerification.json",
-      "sha256": "e9ab964a16ef1017620722b93928bfdfeab06086c326244f330910e3fdb12452"
+      "sha256": "faf55a51ae28cfb1a7f68cbe3450ef58d26086f893c72a264aa4a0859e7f5649"
     },
     {
       "runtimePath": "frontend/src/features/crafting/releaseAvailability.json",
-      "sha256": "61cdd86353db8ecb29e8042d9517f0c88b68670ba16b9f4b082fb6bdd8a1f4dc"
+      "sha256": "b22ae7b2f30541a39ed7043c45a3f43ee6088b650812404a4885dc205eecefd4"
     },
     {
       "runtimePath": "frontend/src/features/crafting/routeMaterialKinds.json",
@@ -9888,7 +10440,7 @@
     },
     {
       "runtimePath": "frontend/src/shared/i18n/gameTerms.json",
-      "sha256": "e99db656f779a9fe47b65de5919dad515ed5107631e712fbd3320bb02e81e6c6"
+      "sha256": "8144cadb04b0a734bf71d00b10ad24ac490a343cf88357734ebfd119e1670959"
     },
     {
       "runtimePath": "frontend/src/shared/i18n/itemClassNames.json",
@@ -9900,7 +10452,7 @@
     },
     {
       "runtimePath": "frontend/src/shared/i18n/modifierTemplates.json",
-      "sha256": "6cdb9191467162e7b0b0d8b1965613bcdea8a49cfe03f800c9a2d13e4d48e071"
+      "sha256": "7cdb0a7e0087b2cd26119e8c4e20ef0f0540936006bee4a04a2c8a536ce6575e"
     }
   ]
 }

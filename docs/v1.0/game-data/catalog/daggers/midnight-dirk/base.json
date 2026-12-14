@@ -1,0 +1,39 @@
+{
+  "id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7Endgame",
+  "sourceRef": "v1.0-midnight-dirk",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "midnight-dirk",
+    "slug": "Midnight_Dirk",
+    "family": "daggers",
+    "sourceSha256": "7a74900e2cca07848e01e5e7f09c5e256c31e47b7defd9678d70b78452d3aef0",
+    "sourceTags": [
+      "vaal_basetype",
+      "dagger",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "armour": 0,
+    "strength": 0,
+    "dexterity": 92,
+    "intelligence": 72,
+    "requiredLevel": 74,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [
+      "local_chance_to_inflict_bleeding_%_with_ambushing_skills"
+    ],
+    "implicitLocalities": [
+      "item"
+    ],
+    "ordinarySocketMaximum": 1,
+    "order": 1052
+  }
+}

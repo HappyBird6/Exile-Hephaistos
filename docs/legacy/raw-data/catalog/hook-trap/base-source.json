@@ -1,0 +1,172 @@
+{
+  "url": "https://poe2db.tw/us/Hook_Trap",
+  "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap9Endgame",
+  "retrievedAt": "2026-12-14T04:54:39+00:00",
+  "sha256": "19768e12988d36de970fd55bad7fef1c06c63216cacc8c1ff53ba05a9762508b",
+  "fields": {
+    "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap9Endgame",
+    "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap09"
+  },
+  "localized": {
+    "en": {
+      "name": "Hook Trap",
+      "url": "https://poe2db.tw/us/Hook_Trap",
+      "sha256": "19768e12988d36de970fd55bad7fef1c06c63216cacc8c1ff53ba05a9762508b",
+      "retrievedAt": "2026-12-14T04:54:39+00:00",
+      "requirements": "Requires: Level 76, 87 Dex, 87 Int",
+      "properties": [
+        "Traps",
+        "Physical Damage: 40-67",
+        "Critical Hit Chance: 10%",
+        "Attacks per Second: 1.7",
+        "Grants Skill: Shrapnel Trap"
+      ],
+      "implicitText": "Snares targets Hit",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap9Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap09"
+      }
+    },
+    "ko": {
+      "name": "갈고리 덫",
+      "url": "https://poe2db.tw/kr/Hook_Trap",
+      "sha256": "ca63b3e8797c0ff841ffb9e71647e248678808fa7cc1f2ae28738ddd0e1ab607",
+      "retrievedAt": "2026-12-14T04:54:39+00:00",
+      "requirements": "요구 사항: 레벨 76, 87 민첩, 87 지능",
+      "properties": [
+        "덫",
+        "물리 피해: 40-67",
+        "치명타 명중 확률: 10%",
+        "초당 공격 횟수: 1.7",
+        "스킬 부여: 파편 덫"
+      ],
+      "implicitText": "명중하는 대상을 올가미로 묶음",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap9Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap09"
+      }
+    },
+    "zh-CN": {
+      "name": "钩式陷阱",
+      "url": "https://poe2db.tw/cn/Hook_Trap",
+      "sha256": "fbe1066666d6f025788184ae8e698065ff24facb98adddbfae3ec4cf91bee243",
+      "retrievedAt": "2026-12-14T04:54:39+00:00",
+      "requirements": "需求： 等级 76, 87 敏捷, 87 智慧",
+      "properties": [
+        "陷阱",
+        "物理伤害: 40-67",
+        "暴击率: 10%",
+        "每秒攻击次数: 1.7",
+        "获得技能: 破片陷阱"
+      ],
+      "implicitText": "诱捕击中的目标",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap9Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap09"
+      }
+    },
+    "zh-TW": {
+      "name": "鉤索陷阱",
+      "url": "https://poe2db.tw/tw/Hook_Trap",
+      "sha256": "a6e82bc3d04f670f08db0ce1b1f89ad8c4fbd0bb49f9a52dbbf1f2cf8e3f4a87",
+      "retrievedAt": "2026-12-14T04:54:39+00:00",
+      "requirements": "需求: 等級 76, 87 敏捷, 87 智慧",
+      "properties": [
+        "陷阱",
+        "物理傷害: 40-67",
+        "暴擊率: 10%",
+        "每秒攻擊次數: 1.7",
+        "賦予技能: 破片陷阱"
+      ],
+      "implicitText": "擊中時誘捕目標",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap9Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap09"
+      }
+    },
+    "ja": {
+      "name": "フックトラップ",
+      "url": "https://poe2db.tw/jp/Hook_Trap",
+      "sha256": "c959ee03cb54b6c153eeb31bd888c9ad1c8f5ca7bccc150e1702a19c365d2782",
+      "retrievedAt": "2026-12-14T04:54:39+00:00",
+      "requirements": "装備条件： レベル 76, 87 器用さ, 87 知性",
+      "properties": [
+        "トラップ",
+        "物理ダメージ: 40-67",
+        "クリティカルヒット率: 10%",
+        "秒間アタック回数: 1.7",
+        "スキルを付与: シュラプネルトラップ"
+      ],
+      "implicitText": "ヒットを与えた対象にスネアを付与する",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap9Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap09"
+      }
+    },
+    "es": {
+      "name": "Trampa enganchadora",
+      "url": "https://poe2db.tw/sp/Hook_Trap",
+      "sha256": "b35b7133396cf2770e3b75a7ff7c9f0f60d65e09ad489aa922fb301ceca40366",
+      "retrievedAt": "2026-12-14T04:54:39+00:00",
+      "requirements": "Requiere: Nivel 76, 87 Des, 87 Int",
+      "properties": [
+        "Trampas",
+        "Daño físico: 40-67",
+        "Probabilidad de impacto crítico: 10%",
+        "Ataques por segundo: 1.7",
+        "Otorga la habilidad: Trampa de metralla"
+      ],
+      "implicitText": "Atrapa a los objetivos impactados",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap9Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap09"
+      }
+    },
+    "ru": {
+      "name": "Ловушка с крючьями",
+      "url": "https://poe2db.tw/ru/Hook_Trap",
+      "sha256": "94094e92f57a75dd6ca15d8d891fde1c18bc354e202ca7f58ae1e23c6c84943e",
+      "retrievedAt": "2026-12-14T04:54:39+00:00",
+      "requirements": "Требуется: Уровень 76, 87 Ловк., 87 Инт.",
+      "properties": [
+        "Ловушки",
+        "Физический урон: 40-67",
+        "Шанс крит. попадания: 10%",
+        "Атак в секунду: 1.7",
+        "Дарует умение: Ловушка со шрапнелью"
+      ],
+      "implicitText": "Ловит в силки при нанесении удара",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap9Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap09"
+      }
+    },
+    "th": {
+      "name": "Hook Trap",
+      "url": "https://poe2db.tw/th/Hook_Trap",
+      "sha256": "cd87e3959316161adceaa53af5b1ecac07c359b371d6bfd14c07739e3edb1105",
+      "retrievedAt": "2026-12-14T04:54:39+00:00",
+      "requirements": "ต้องการ: เลเวล 76, 87 Dex, 87 Int",
+      "properties": [
+        "กับดัก",
+        "ความเสียหายกายภาพ: 40-67",
+        "โอกาสปะทะคริติคอล: 10%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.7",
+        "ให้สกิล: {กับดักสะเก็ดระเบิด}"
+      ],
+      "implicitText": "สร้างสถานะ ติดบ่วง ต่อเป้าหมายที่ถูกปะทะ",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap9Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap09"
+      }
+    }
+  },
+  "implicitSource": {
+    "order": 1925,
+    "stat": "local_apply_snare_on_hit",
+    "range": [
+      1,
+      1
+    ]
+  }
+}

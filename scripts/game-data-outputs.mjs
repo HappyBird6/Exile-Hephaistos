@@ -198,7 +198,7 @@ export function gameDataOutputs(versionDirectory) {
     const change = changeById.get(identity.id)
     const display = releaseBaseDisplay(original, change, original.sourceProperties?.en)
     const base = ordered({ ...identity, name: display.name }, baseFields)
-    const implicit = releaseImplicit(change, release?.source)
+    const implicit = releaseImplicit(change, change?.implicitDefinition?.sourceUrl ?? release?.source)
     assert(!change?.implicitText || implicit, `Missing 1.0 implicit definition: ${identity.id}`)
     if (implicit) {
       const { definition } = implicit

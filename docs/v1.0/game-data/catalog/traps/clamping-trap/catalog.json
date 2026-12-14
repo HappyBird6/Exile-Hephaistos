@@ -1,0 +1,11 @@
+{
+  "metadata": {
+    "snapshotId": "poe2db-clamping-trap-1.0-67c95572f2d2ea9f",
+    "retrievedAt": "2026-12-14T04:54:33+00:00",
+    "sourceRef": "v1.0-traps-calculator",
+    "weightPolicy": "VERIFIED_1_0_ORDINARY_WEIGHTS",
+    "rawSha256": "e82019b5b4f39b5d64ff7eca1e6a6044f8d1111495e79ba0e9702b1d78e16ed9",
+    "detailsSha256": "67c95572f2d2ea9fcfbcd557272e7bd3ac085d3b1cfd47d7d3f04a05fdfda0bf"
+  },
+  "modifierRefs": []
+}

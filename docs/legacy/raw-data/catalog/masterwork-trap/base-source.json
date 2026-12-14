@@ -1,0 +1,172 @@
+{
+  "url": "https://poe2db.tw/us/Masterwork_Trap",
+  "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap13Endgame",
+  "retrievedAt": "2026-12-14T04:54:41+00:00",
+  "sha256": "4dc70d776232a26a23519e78f9d20cec18142490984e9e8dbdcc902c3d9f906f",
+  "fields": {
+    "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap13Endgame",
+    "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap13"
+  },
+  "localized": {
+    "en": {
+      "name": "Masterwork Trap",
+      "url": "https://poe2db.tw/us/Masterwork_Trap",
+      "sha256": "4dc70d776232a26a23519e78f9d20cec18142490984e9e8dbdcc902c3d9f906f",
+      "retrievedAt": "2026-12-14T04:54:41+00:00",
+      "requirements": "Requires: Level 78, 86 Dex, 100 Int",
+      "properties": [
+        "Traps",
+        "Physical Damage: 43-71",
+        "Critical Hit Chance: 10%",
+        "Attacks per Second: 1.7",
+        "Grants Skill: Shrapnel Trap"
+      ],
+      "implicitText": "+1 to Trap Limit",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap13Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap13"
+      }
+    },
+    "ko": {
+      "name": "걸작 덫",
+      "url": "https://poe2db.tw/kr/Masterwork_Trap",
+      "sha256": "5b7e1c782c66e91d3a7f8bc529dc735234aae7892caa845466d4ff945176f7cb",
+      "retrievedAt": "2026-12-14T04:54:41+00:00",
+      "requirements": "요구 사항: 레벨 78, 86 민첩, 100 지능",
+      "properties": [
+        "덫",
+        "물리 피해: 43-71",
+        "치명타 명중 확률: 10%",
+        "초당 공격 횟수: 1.7",
+        "스킬 부여: 파편 덫"
+      ],
+      "implicitText": "덫 제한 +1",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap13Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap13"
+      }
+    },
+    "zh-CN": {
+      "name": "大师陷阱",
+      "url": "https://poe2db.tw/cn/Masterwork_Trap",
+      "sha256": "cf23711e4fac55b4fa3d9a94b2bbd7bf2763c067d99a5b612dfa354ff2230215",
+      "retrievedAt": "2026-12-14T04:54:41+00:00",
+      "requirements": "需求： 等级 78, 86 敏捷, 100 智慧",
+      "properties": [
+        "陷阱",
+        "物理伤害: 43-71",
+        "暴击率: 10%",
+        "每秒攻击次数: 1.7",
+        "获得技能: 破片陷阱"
+      ],
+      "implicitText": "+1 陷阱上限",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap13Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap13"
+      }
+    },
+    "zh-TW": {
+      "name": "傑作陷阱",
+      "url": "https://poe2db.tw/tw/Masterwork_Trap",
+      "sha256": "958dab928f3349b3842d78ff2f8970ca07d82e5312e16420564d72dccefa70d5",
+      "retrievedAt": "2026-12-14T04:54:41+00:00",
+      "requirements": "需求: 等級 78, 86 敏捷, 100 智慧",
+      "properties": [
+        "陷阱",
+        "物理傷害: 43-71",
+        "暴擊率: 10%",
+        "每秒攻擊次數: 1.7",
+        "賦予技能: 破片陷阱"
+      ],
+      "implicitText": "+1陷阱上限",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap13Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap13"
+      }
+    },
+    "ja": {
+      "name": "傑作のトラップ",
+      "url": "https://poe2db.tw/jp/Masterwork_Trap",
+      "sha256": "8d17f3ed2d6b655854671286623ba8ecf99c0769ed85e933874a30c991b311cb",
+      "retrievedAt": "2026-12-14T04:54:41+00:00",
+      "requirements": "装備条件： レベル 78, 86 器用さ, 100 知性",
+      "properties": [
+        "トラップ",
+        "物理ダメージ: 43-71",
+        "クリティカルヒット率: 10%",
+        "秒間アタック回数: 1.7",
+        "スキルを付与: シュラプネルトラップ"
+      ],
+      "implicitText": "トラップの上限 +1",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap13Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap13"
+      }
+    },
+    "es": {
+      "name": "Trampa maestra",
+      "url": "https://poe2db.tw/sp/Masterwork_Trap",
+      "sha256": "cd6be57bf5965a17bcdcb5beda1de5f5ca53d5f2dd7ef52b23524534e8a526e8",
+      "retrievedAt": "2026-12-14T04:54:41+00:00",
+      "requirements": "Requiere: Nivel 78, 86 Des, 100 Int",
+      "properties": [
+        "Trampas",
+        "Daño físico: 43-71",
+        "Probabilidad de impacto crítico: 10%",
+        "Ataques por segundo: 1.7",
+        "Otorga la habilidad: Trampa de metralla"
+      ],
+      "implicitText": "+1 al límite de trampas",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap13Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap13"
+      }
+    },
+    "ru": {
+      "name": "Мастерская ловушка",
+      "url": "https://poe2db.tw/ru/Masterwork_Trap",
+      "sha256": "cd550ebce60133ad856fb769a4f315827d7027d304ae5ff7ab03de0b74f23705",
+      "retrievedAt": "2026-12-14T04:54:41+00:00",
+      "requirements": "Требуется: Уровень 78, 86 Ловк., 100 Инт.",
+      "properties": [
+        "Ловушки",
+        "Физический урон: 43-71",
+        "Шанс крит. попадания: 10%",
+        "Атак в секунду: 1.7",
+        "Дарует умение: Ловушка со шрапнелью"
+      ],
+      "implicitText": "+1 к лимиту ловушек",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap13Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap13"
+      }
+    },
+    "th": {
+      "name": "Masterwork Trap",
+      "url": "https://poe2db.tw/th/Masterwork_Trap",
+      "sha256": "336089a248542906fc588d5b698160f56c151f938fe6ec32d30a7bceefc3ce7f",
+      "retrievedAt": "2026-12-14T04:54:41+00:00",
+      "requirements": "ต้องการ: เลเวล 78, 86 Dex, 100 Int",
+      "properties": [
+        "กับดัก",
+        "ความเสียหายกายภาพ: 43-71",
+        "โอกาสปะทะคริติคอล: 10%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.7",
+        "ให้สกิล: {กับดักสะเก็ดระเบิด}"
+      ],
+      "implicitText": "กับดัก มีจำนวนจำกัด +1",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap13Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap13"
+      }
+    }
+  },
+  "implicitSource": {
+    "order": 1929,
+    "stat": "base_number_of_traps_allowed",
+    "range": [
+      1,
+      1
+    ]
+  }
+}

@@ -6417,6 +6417,236 @@
       "id": "n00zn",
       "sourceKey": "Urn_Trap",
       "retired": false
+    },
+    {
+      "id": "n00zo",
+      "sourceKey": "Ancestral_Sword",
+      "retired": false
+    },
+    {
+      "id": "n00zp",
+      "sourceKey": "Bloodletting_Dagger",
+      "retired": false
+    },
+    {
+      "id": "n00zq",
+      "sourceKey": "Chieftain_Sword",
+      "retired": false
+    },
+    {
+      "id": "n00zr",
+      "sourceKey": "Cinquedea",
+      "retired": false
+    },
+    {
+      "id": "n00zs",
+      "sourceKey": "Clamping_Trap",
+      "retired": false
+    },
+    {
+      "id": "n00zt",
+      "sourceKey": "Claymore",
+      "retired": false
+    },
+    {
+      "id": "n00zu",
+      "sourceKey": "Clockwork_Trap",
+      "retired": false
+    },
+    {
+      "id": "n00zv",
+      "sourceKey": "Commander_Sword",
+      "retired": false
+    },
+    {
+      "id": "n00zw",
+      "sourceKey": "Crescent_Dagger",
+      "retired": false
+    },
+    {
+      "id": "n00zx",
+      "sourceKey": "Cursed_Blade",
+      "retired": false
+    },
+    {
+      "id": "n00zy",
+      "sourceKey": "Dread_Longsword",
+      "retired": false
+    },
+    {
+      "id": "n00zz",
+      "sourceKey": "Engraved_Knife",
+      "retired": false
+    },
+    {
+      "id": "n0100",
+      "sourceKey": "Flamberge",
+      "retired": false
+    },
+    {
+      "id": "n0101",
+      "sourceKey": "Gothic_Sword",
+      "retired": false
+    },
+    {
+      "id": "n0102",
+      "sourceKey": "Greatsword",
+      "retired": false
+    },
+    {
+      "id": "n0103",
+      "sourceKey": "Holy_Longsword",
+      "retired": false
+    },
+    {
+      "id": "n0104",
+      "sourceKey": "Hook_Trap",
+      "retired": false
+    },
+    {
+      "id": "n0105",
+      "sourceKey": "Imperial_Sword",
+      "retired": false
+    },
+    {
+      "id": "n0106",
+      "sourceKey": "Jaw_Trap",
+      "retired": false
+    },
+    {
+      "id": "n0107",
+      "sourceKey": "Khanda",
+      "retired": false
+    },
+    {
+      "id": "n0108",
+      "sourceKey": "Mail_Breaker",
+      "retired": false
+    },
+    {
+      "id": "n0109",
+      "sourceKey": "Masterwork_Trap",
+      "retired": false
+    },
+    {
+      "id": "n010a",
+      "sourceKey": "Mechanised_Trap",
+      "retired": false
+    },
+    {
+      "id": "n010b",
+      "sourceKey": "Midnight_Dirk",
+      "retired": false
+    },
+    {
+      "id": "n010c",
+      "sourceKey": "Montante",
+      "retired": false
+    },
+    {
+      "id": "n010d",
+      "sourceKey": "Moon_Dagger",
+      "retired": false
+    },
+    {
+      "id": "n010e",
+      "sourceKey": "Obsidian_Dagger",
+      "retired": false
+    },
+    {
+      "id": "n010f",
+      "sourceKey": "Ornate_Knife",
+      "retired": false
+    },
+    {
+      "id": "n010g",
+      "sourceKey": "Phantom_Kris",
+      "retired": false
+    },
+    {
+      "id": "n010h",
+      "sourceKey": "Plate_Piercer",
+      "retired": false
+    },
+    {
+      "id": "n010i",
+      "sourceKey": "Refined_Trap",
+      "retired": false
+    },
+    {
+      "id": "n010j",
+      "sourceKey": "Regalia_Longsword",
+      "retired": false
+    },
+    {
+      "id": "n010k",
+      "sourceKey": "Rippled_Longsword",
+      "retired": false
+    },
+    {
+      "id": "n010l",
+      "sourceKey": "Ritual_Dagger",
+      "retired": false
+    },
+    {
+      "id": "n010m",
+      "sourceKey": "Ritual_Sword",
+      "retired": false
+    },
+    {
+      "id": "n010n",
+      "sourceKey": "Saw_Blade",
+      "retired": false
+    },
+    {
+      "id": "n010o",
+      "sourceKey": "Sickle_Sword",
+      "retired": false
+    },
+    {
+      "id": "n010p",
+      "sourceKey": "Skinning_Knife",
+      "retired": false
+    },
+    {
+      "id": "n010q",
+      "sourceKey": "Snare_Trap",
+      "retired": false
+    },
+    {
+      "id": "n010r",
+      "sourceKey": "Spectral_Kris",
+      "retired": false
+    },
+    {
+      "id": "n010s",
+      "sourceKey": "Spike_Trap",
+      "retired": false
+    },
+    {
+      "id": "n010t",
+      "sourceKey": "Temporal_Blade",
+      "retired": false
+    },
+    {
+      "id": "n010u",
+      "sourceKey": "Treasured_Blade",
+      "retired": false
+    },
+    {
+      "id": "n010v",
+      "sourceKey": "Tyrant_Blade",
+      "retired": false
+    },
+    {
+      "id": "n010w",
+      "sourceKey": "Vampiric_Sword",
+      "retired": false
+    },
+    {
+      "id": "n010x",
+      "sourceKey": "Winged_Dagger",
+      "retired": false
     }
   ]
 }

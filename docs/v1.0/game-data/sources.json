@@ -139,5 +139,143 @@
   },
   "v1.0-urn-trap": {
     "url": "https://poe2db.tw/us/Urn_Trap"
+  },
+  "v1.0-commander-sword": {
+    "url": "https://poe2db.tw/us/Commander_Sword"
+  },
+  "v1.0-gothic-sword": {
+    "url": "https://poe2db.tw/us/Gothic_Sword"
+  },
+  "v1.0-imperial-sword": {
+    "url": "https://poe2db.tw/us/Imperial_Sword"
+  },
+  "v1.0-sickle-sword": {
+    "url": "https://poe2db.tw/us/Sickle_Sword"
+  },
+  "v1.0-temporal-blade": {
+    "url": "https://poe2db.tw/us/Temporal_Blade"
+  },
+  "v1.0-treasured-blade": {
+    "url": "https://poe2db.tw/us/Treasured_Blade"
+  },
+  "v1.0-vampiric-sword": {
+    "url": "https://poe2db.tw/us/Vampiric_Sword"
+  },
+  "v1.0-ancestral-sword": {
+    "url": "https://poe2db.tw/us/Ancestral_Sword"
+  },
+  "v1.0-chieftain-sword": {
+    "url": "https://poe2db.tw/us/Chieftain_Sword"
+  },
+  "v1.0-claymore": {
+    "url": "https://poe2db.tw/us/Claymore"
+  },
+  "v1.0-cursed-blade": {
+    "url": "https://poe2db.tw/us/Cursed_Blade"
+  },
+  "v1.0-dread-longsword": {
+    "url": "https://poe2db.tw/us/Dread_Longsword"
+  },
+  "v1.0-flamberge": {
+    "url": "https://poe2db.tw/us/Flamberge"
+  },
+  "v1.0-greatsword": {
+    "url": "https://poe2db.tw/us/Greatsword"
+  },
+  "v1.0-holy-longsword": {
+    "url": "https://poe2db.tw/us/Holy_Longsword"
+  },
+  "v1.0-khanda": {
+    "url": "https://poe2db.tw/us/Khanda"
+  },
+  "v1.0-montante": {
+    "url": "https://poe2db.tw/us/Montante"
+  },
+  "v1.0-regalia-longsword": {
+    "url": "https://poe2db.tw/us/Regalia_Longsword"
+  },
+  "v1.0-rippled-longsword": {
+    "url": "https://poe2db.tw/us/Rippled_Longsword"
+  },
+  "v1.0-ritual-sword": {
+    "url": "https://poe2db.tw/us/Ritual_Sword"
+  },
+  "v1.0-saw-blade": {
+    "url": "https://poe2db.tw/us/Saw_Blade"
+  },
+  "v1.0-tyrant-blade": {
+    "url": "https://poe2db.tw/us/Tyrant_Blade"
+  },
+  "v1.0-bloodletting-dagger": {
+    "url": "https://poe2db.tw/us/Bloodletting_Dagger"
+  },
+  "v1.0-cinquedea": {
+    "url": "https://poe2db.tw/us/Cinquedea"
+  },
+  "v1.0-crescent-dagger": {
+    "url": "https://poe2db.tw/us/Crescent_Dagger"
+  },
+  "v1.0-engraved-knife": {
+    "url": "https://poe2db.tw/us/Engraved_Knife"
+  },
+  "v1.0-mail-breaker": {
+    "url": "https://poe2db.tw/us/Mail_Breaker"
+  },
+  "v1.0-midnight-dirk": {
+    "url": "https://poe2db.tw/us/Midnight_Dirk"
+  },
+  "v1.0-moon-dagger": {
+    "url": "https://poe2db.tw/us/Moon_Dagger"
+  },
+  "v1.0-obsidian-dagger": {
+    "url": "https://poe2db.tw/us/Obsidian_Dagger"
+  },
+  "v1.0-ornate-knife": {
+    "url": "https://poe2db.tw/us/Ornate_Knife"
+  },
+  "v1.0-phantom-kris": {
+    "url": "https://poe2db.tw/us/Phantom_Kris"
+  },
+  "v1.0-plate-piercer": {
+    "url": "https://poe2db.tw/us/Plate_Piercer"
+  },
+  "v1.0-ritual-dagger": {
+    "url": "https://poe2db.tw/us/Ritual_Dagger"
+  },
+  "v1.0-skinning-knife": {
+    "url": "https://poe2db.tw/us/Skinning_Knife"
+  },
+  "v1.0-spectral-kris": {
+    "url": "https://poe2db.tw/us/Spectral_Kris"
+  },
+  "v1.0-winged-dagger": {
+    "url": "https://poe2db.tw/us/Winged_Dagger"
+  },
+  "v1.0-clamping-trap": {
+    "url": "https://poe2db.tw/us/Clamping_Trap"
+  },
+  "v1.0-clockwork-trap": {
+    "url": "https://poe2db.tw/us/Clockwork_Trap"
+  },
+  "v1.0-hook-trap": {
+    "url": "https://poe2db.tw/us/Hook_Trap"
+  },
+  "v1.0-jaw-trap": {
+    "url": "https://poe2db.tw/us/Jaw_Trap"
+  },
+  "v1.0-masterwork-trap": {
+    "url": "https://poe2db.tw/us/Masterwork_Trap"
+  },
+  "v1.0-mechanised-trap": {
+    "url": "https://poe2db.tw/us/Mechanised_Trap"
+  },
+  "v1.0-refined-trap": {
+    "url": "https://poe2db.tw/us/Refined_Trap"
+  },
+  "v1.0-snare-trap": {
+    "url": "https://poe2db.tw/us/Snare_Trap"
+  },
+  "v1.0-spike-trap": {
+    "url": "https://poe2db.tw/us/Spike_Trap"
   }
 }

@@ -1,0 +1,172 @@
+{
+  "url": "https://poe2db.tw/us/Regalia_Longsword",
+  "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14",
+  "retrievedAt": "2026-12-14T04:54:45+00:00",
+  "sha256": "f39829266921681fdbecc9690acee453c5d88543893fec85054613487a8290d7",
+  "fields": {
+    "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14",
+    "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword14"
+  },
+  "localized": {
+    "en": {
+      "name": "Regalia Longsword",
+      "url": "https://poe2db.tw/us/Regalia_Longsword",
+      "sha256": "f39829266921681fdbecc9690acee453c5d88543893fec85054613487a8290d7",
+      "retrievedAt": "2026-12-14T04:54:45+00:00",
+      "requirements": "Requires: Level 58, 68 Str, 48 Dex",
+      "properties": [
+        "Two Hand Swords",
+        "Physical Damage: 63-104",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.25",
+        "Weapon Range: 1.6"
+      ],
+      "implicitText": "Purifies on Killing Blow",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword14"
+      }
+    },
+    "ko": {
+      "name": "예복 장검",
+      "url": "https://poe2db.tw/kr/Regalia_Longsword",
+      "sha256": "56ac5ba61fcf416ec9d14ee4327ccac0cc05031eeb4b87ec5253a629b332a5ba",
+      "retrievedAt": "2026-12-14T04:54:45+00:00",
+      "requirements": "요구 사항: 레벨 58, 68 힘, 48 민첩",
+      "properties": [
+        "양손 검",
+        "물리 피해: 63-104",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.25",
+        "무기 범위: 1.6"
+      ],
+      "implicitText": "최후의 일격 시 정화",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword14"
+      }
+    },
+    "zh-CN": {
+      "name": "王权长剑",
+      "url": "https://poe2db.tw/cn/Regalia_Longsword",
+      "sha256": "bc1e7e92a81c7c0819e1420e1e6620ea38000757b53df93fcd9333fe18b2ca87",
+      "retrievedAt": "2026-12-14T04:54:45+00:00",
+      "requirements": "需求： 等级 58, 68 力量, 48 敏捷",
+      "properties": [
+        "双手剑",
+        "物理伤害: 63-104",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.25",
+        "武器范围: 1.6"
+      ],
+      "implicitText": "造成最后一击时进行净化",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword14"
+      }
+    },
+    "zh-TW": {
+      "name": "王權長劍",
+      "url": "https://poe2db.tw/tw/Regalia_Longsword",
+      "sha256": "901e7e3c97903f22431581082a6ac87ab99bf25f75d347a15fba1d75d9a6c30b",
+      "retrievedAt": "2026-12-14T04:54:45+00:00",
+      "requirements": "需求: 等級 58, 68 力量, 48 敏捷",
+      "properties": [
+        "雙手劍",
+        "物理傷害: 63-104",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.25",
+        "武器範圍: 1.6"
+      ],
+      "implicitText": "致命一擊時淨化",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword14"
+      }
+    },
+    "ja": {
+      "name": "レガリアロングソード",
+      "url": "https://poe2db.tw/jp/Regalia_Longsword",
+      "sha256": "7b0910d53e8120fd489125e894ae93f5ce35f3f7d1ea0a4be1d1177e73d5c48d",
+      "retrievedAt": "2026-12-14T04:54:45+00:00",
+      "requirements": "装備条件： レベル 58, 68 筋力, 48 器用さ",
+      "properties": [
+        "両手剣",
+        "物理ダメージ: 63-104",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.25",
+        "武器攻撃距離: 1.6"
+      ],
+      "implicitText": "キリングブロー時に浄化する",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword14"
+      }
+    },
+    "es": {
+      "name": "Espada larga ornamental",
+      "url": "https://poe2db.tw/sp/Regalia_Longsword",
+      "sha256": "92930d09475d4cdcae08f4cad13debfbf1df41fad801a4aca118ad5cb02ceb40",
+      "retrievedAt": "2026-12-14T04:54:45+00:00",
+      "requirements": "Requiere: Nivel 58, 68 Fue, 48 Des",
+      "properties": [
+        "Espadas a dos manos",
+        "Daño físico: 63-104",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.25",
+        "Alcance de arma: 1.6"
+      ],
+      "implicitText": "Purificas al infligir un impacto mortal",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword14"
+      }
+    },
+    "ru": {
+      "name": "Богатый длинный меч",
+      "url": "https://poe2db.tw/ru/Regalia_Longsword",
+      "sha256": "3ed8388e4d96a16e86c5a0986dbcf9227b8b8d0eca4cd6cff814192f005dd1b8",
+      "retrievedAt": "2026-12-14T04:54:45+00:00",
+      "requirements": "Требуется: Уровень 58, 68 Сила, 48 Ловк.",
+      "properties": [
+        "Двуручные мечи",
+        "Физический урон: 63-104",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.25",
+        "Дальность оружия: 1.6"
+      ],
+      "implicitText": "Очищает при нанесении смертельного удара",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword14"
+      }
+    },
+    "th": {
+      "name": "Regalia Longsword",
+      "url": "https://poe2db.tw/th/Regalia_Longsword",
+      "sha256": "1e83f3b82e8ddbe6b536b3273bfd98c1d63dd795a93eb8d77ec02e29757ccd6f",
+      "retrievedAt": "2026-12-14T04:54:45+00:00",
+      "requirements": "ต้องการ: เลเวล 58, 68 Str, 48 Dex",
+      "properties": [
+        "ดาบสองมือ",
+        "ความเสียหายกายภาพ: 63-104",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.25",
+        "ระยะของอาวุธ: 1.6"
+      ],
+      "implicitText": "ชำระล้างเมื่อลงมือสังหาร",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword14"
+      }
+    }
+  },
+  "implicitSource": {
+    "order": 1850,
+    "stat": "local_weapon_purifies_corpse_on_killing_blow_chance_%",
+    "range": [
+      100,
+      100
+    ]
+  }
+}

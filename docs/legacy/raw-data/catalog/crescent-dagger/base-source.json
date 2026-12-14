@@ -1,0 +1,172 @@
+{
+  "url": "https://poe2db.tw/us/Crescent_Dagger",
+  "metadataId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5Endgame",
+  "retrievedAt": "2026-12-14T04:54:34+00:00",
+  "sha256": "10cbf608046dddc149b95e9c2c9c6e71e11dbf09d25cea8997a1d300607b7aa2",
+  "fields": {
+    "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5Endgame",
+    "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger05"
+  },
+  "localized": {
+    "en": {
+      "name": "Crescent Dagger",
+      "url": "https://poe2db.tw/us/Crescent_Dagger",
+      "sha256": "10cbf608046dddc149b95e9c2c9c6e71e11dbf09d25cea8997a1d300607b7aa2",
+      "retrievedAt": "2026-12-14T04:54:34+00:00",
+      "requirements": "Requires: Level 79, 102 Dex, 82 Int",
+      "properties": [
+        "Daggers",
+        "Physical Damage: 22-50",
+        "Critical Hit Chance: 15%",
+        "Attacks per Second: 1.8",
+        "Weapon Range: 1.4"
+      ],
+      "implicitText": "Ambushing Strikes are Lunaris Boosted",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger05"
+      }
+    },
+    "ko": {
+      "name": "초승달 단검",
+      "url": "https://poe2db.tw/kr/Crescent_Dagger",
+      "sha256": "2542b58d6aab0898e62f391e7fb6b2d396c875f91452de6abba2077671e62cc0",
+      "retrievedAt": "2026-12-14T04:54:35+00:00",
+      "requirements": "요구 사항: 레벨 79, 102 민첩, 82 지능",
+      "properties": [
+        "단검",
+        "물리 피해: 22-50",
+        "치명타 명중 확률: 15%",
+        "초당 공격 횟수: 1.8",
+        "무기 범위: 1.4"
+      ],
+      "implicitText": "매복 타격이 루나리스의 힘으로 증폭",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger05"
+      }
+    },
+    "zh-CN": {
+      "name": "新月匕首",
+      "url": "https://poe2db.tw/cn/Crescent_Dagger",
+      "sha256": "87bac4476d489e0d97c8d850854eabd6f51cb5baf33c9604d3875628640b14b0",
+      "retrievedAt": "2026-12-14T04:54:35+00:00",
+      "requirements": "需求： 等级 79, 102 敏捷, 82 智慧",
+      "properties": [
+        "匕首",
+        "物理伤害: 22-50",
+        "暴击率: 15%",
+        "每秒攻击次数: 1.8",
+        "武器范围: 1.4"
+      ],
+      "implicitText": "伏击打击获得月影加持",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger05"
+      }
+    },
+    "zh-TW": {
+      "name": "新月匕首",
+      "url": "https://poe2db.tw/tw/Crescent_Dagger",
+      "sha256": "57526232770d2645dd82215dc469ce61bcb068ead31f28f9272f3056d608137a",
+      "retrievedAt": "2026-12-14T04:54:35+00:00",
+      "requirements": "需求: 等級 79, 102 敏捷, 82 智慧",
+      "properties": [
+        "匕首",
+        "物理傷害: 22-50",
+        "暴擊率: 15%",
+        "每秒攻擊次數: 1.8",
+        "武器範圍: 1.4"
+      ],
+      "implicitText": "伏擊打擊會受到月影強化",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger05"
+      }
+    },
+    "ja": {
+      "name": "三日月の短剣",
+      "url": "https://poe2db.tw/jp/Crescent_Dagger",
+      "sha256": "a90b8a498f4a7fc46ea2550a593738b41c32e4981e460281a029d3ab811166ef",
+      "retrievedAt": "2026-12-14T04:54:35+00:00",
+      "requirements": "装備条件： レベル 79, 102 器用さ, 82 知性",
+      "properties": [
+        "短剣",
+        "物理ダメージ: 22-50",
+        "クリティカルヒット率: 15%",
+        "秒間アタック回数: 1.8",
+        "武器攻撃距離: 1.4"
+      ],
+      "implicitText": "奇襲ストライクはルナリスの加護を受ける",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger05"
+      }
+    },
+    "es": {
+      "name": "Daga curva",
+      "url": "https://poe2db.tw/sp/Crescent_Dagger",
+      "sha256": "4f9cf0d12b56fb041c1b6a52f1123a86903fdb7f8287b87744a58b5ed95db827",
+      "retrievedAt": "2026-12-14T04:54:35+00:00",
+      "requirements": "Requiere: Nivel 79, 102 Des, 82 Int",
+      "properties": [
+        "Dagas",
+        "Daño físico: 22-50",
+        "Probabilidad de impacto crítico: 15%",
+        "Ataques por segundo: 1.8",
+        "Alcance de arma: 1.4"
+      ],
+      "implicitText": "Los golpes emboscadores están fortalecidos por Lunaris",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger05"
+      }
+    },
+    "ru": {
+      "name": "Серповидный кинжал",
+      "url": "https://poe2db.tw/ru/Crescent_Dagger",
+      "sha256": "0509184961037c98c6a37ad7c93c966cc499799d0cf37c48f636c36f89fe3f4c",
+      "retrievedAt": "2026-12-14T04:54:35+00:00",
+      "requirements": "Требуется: Уровень 79, 102 Ловк., 82 Инт.",
+      "properties": [
+        "Кинжалы",
+        "Физический урон: 22-50",
+        "Шанс крит. попадания: 15%",
+        "Атак в секунду: 1.8",
+        "Дальность оружия: 1.4"
+      ],
+      "implicitText": "Удары из засады подпитываются Лунарис",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger05"
+      }
+    },
+    "th": {
+      "name": "Crescent Dagger",
+      "url": "https://poe2db.tw/th/Crescent_Dagger",
+      "sha256": "2fe137eb6dbf0e610cebb98d92ee0cedc870ce5e6f6369ad6858a2c4d095a39d",
+      "retrievedAt": "2026-12-14T04:54:35+00:00",
+      "requirements": "ต้องการ: เลเวล 79, 102 Dex, 82 Int",
+      "properties": [
+        "มีด",
+        "ความเสียหายกายภาพ: 22-50",
+        "โอกาสปะทะคริติคอล: 15%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.8",
+        "ระยะของอาวุธ: 1.4"
+      ],
+      "implicitText": "การฟาดซุ่มโจมตี ได้รับพลังจากลูนาริส",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger05"
+      }
+    }
+  },
+  "implicitSource": {
+    "order": 1910,
+    "stat": "ambushing_strikes_are_lunaris_boosted",
+    "range": [
+      1,
+      1
+    ]
+  }
+}

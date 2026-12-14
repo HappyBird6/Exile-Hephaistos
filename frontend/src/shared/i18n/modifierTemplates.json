@@ -100055,6 +100055,217 @@
       "template": "release.gemini-crossbow:implicit:rain-projectile",
       "sourceCode": null
     },
+    "bloodletting-dagger:implicit:ordinary": {
+      "stats": [
+        {
+          "id": "local_ambushing_strikes_inflict_corrupted_blood_%_damage_dealt",
+          "min": 21,
+          "max": 37
+        }
+      ],
+      "englishText": "Ambushing Hits with this Weapon inflict Corrupted Blood on Hit equal to (21—37)% of Damage dealt",
+      "values": [
+        "(21—37)"
+      ],
+      "template": "release.bloodletting-dagger:implicit:ordinary",
+      "sourceCode": null
+    },
+    "cinquedea:implicit:ordinary": {
+      "stats": [
+        {
+          "id": "local_extract_up_to_X_additional_impale_stacks_on_hit",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "englishText": "Extracts up to 1 additional Impales on Hit",
+      "values": [
+        "1"
+      ],
+      "template": "release.cinquedea:implicit:ordinary",
+      "sourceCode": null
+    },
+    "crescent-dagger:implicit:ordinary": {
+      "stats": [
+        {
+          "id": "ambushing_strikes_are_lunaris_boosted",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "englishText": "Ambushing Strikes are Lunaris Boosted",
+      "values": [],
+      "template": "release.crescent-dagger:implicit:ordinary",
+      "sourceCode": null
+    },
+    "engraved-knife:implicit:ordinary": {
+      "stats": [
+        {
+          "id": "local_damage_lucky_with_ambushing_skills",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "englishText": "Damage of Ambushing Hits with this weapon is Lucky",
+      "values": [],
+      "template": "release.engraved-knife:implicit:ordinary",
+      "sourceCode": null
+    },
+    "mail-breaker:implicit:ordinary": {
+      "stats": [
+        {
+          "id": "local_break_X_armour_with_ambushing_skills",
+          "min": 400,
+          "max": 500
+        }
+      ],
+      "englishText": "Ambushing Hits with this weapon Break (400—500) Armour",
+      "values": [
+        "(400—500)"
+      ],
+      "template": "release.mail-breaker:implicit:ordinary",
+      "sourceCode": null
+    },
+    "midnight-dirk:implicit:ordinary": {
+      "stats": [
+        {
+          "id": "local_chance_to_inflict_bleeding_%_with_ambushing_skills",
+          "min": 100,
+          "max": 100
+        }
+      ],
+      "englishText": "Ambushing Hits with this weapon inflict Bleeding",
+      "values": [],
+      "template": "release.midnight-dirk:implicit:ordinary",
+      "sourceCode": null
+    },
+    "moon-dagger:implicit:ordinary": {
+      "stats": [
+        {
+          "id": "ambushing_strikes_are_lunaris_boosted",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "englishText": "Ambushing Strikes are Lunaris Boosted",
+      "values": [],
+      "template": "release.moon-dagger:implicit:ordinary",
+      "sourceCode": null
+    },
+    "obsidian-dagger:implicit:ordinary": {
+      "stats": [
+        {
+          "id": "local_chance_to_inflict_bleeding_%_with_ambushing_skills",
+          "min": 100,
+          "max": 100
+        }
+      ],
+      "englishText": "Ambushing Hits with this weapon inflict Bleeding",
+      "values": [],
+      "template": "release.obsidian-dagger:implicit:ordinary",
+      "sourceCode": null
+    },
+    "ornate-knife:implicit:ordinary": {
+      "stats": [
+        {
+          "id": "local_damage_lucky_with_ambushing_skills",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "englishText": "Damage of Ambushing Hits with this weapon is Lucky",
+      "values": [],
+      "template": "release.ornate-knife:implicit:ordinary",
+      "sourceCode": null
+    },
+    "phantom-kris:implicit:ordinary": {
+      "stats": [
+        {
+          "id": "maximum_darkness",
+          "min": 5,
+          "max": 7
+        }
+      ],
+      "englishText": "+(5—7) to Maximum Darkness",
+      "values": [
+        "(5—7)"
+      ],
+      "template": "release.phantom-kris:implicit:ordinary",
+      "sourceCode": null
+    },
+    "plate-piercer:implicit:ordinary": {
+      "stats": [
+        {
+          "id": "local_break_X_armour_with_ambushing_skills",
+          "min": 1500,
+          "max": 2000
+        }
+      ],
+      "englishText": "Ambushing Hits with this weapon Break (1500—2000) Armour",
+      "values": [
+        "(1500—2000)"
+      ],
+      "template": "release.plate-piercer:implicit:ordinary",
+      "sourceCode": null
+    },
+    "ritual-dagger:implicit:ordinary": {
+      "stats": [
+        {
+          "id": "local_ambushing_strikes_inflict_corrupted_blood_%_damage_dealt",
+          "min": 21,
+          "max": 37
+        }
+      ],
+      "englishText": "Ambushing Hits with this Weapon inflict Corrupted Blood on Hit equal to (21—37)% of Damage dealt",
+      "values": [
+        "(21—37)"
+      ],
+      "template": "release.ritual-dagger:implicit:ordinary",
+      "sourceCode": null
+    },
+    "skinning-knife:implicit:ordinary": {
+      "stats": [
+        {
+          "id": "base_life_gained_on_enemy_death",
+          "min": 8,
+          "max": 12
+        }
+      ],
+      "englishText": "Gain (8—12) Life per enemy killed",
+      "values": [
+        "(8—12)"
+      ],
+      "template": "release.skinning-knife:implicit:ordinary",
+      "sourceCode": null
+    },
+    "spectral-kris:implicit:ordinary": {
+      "stats": [
+        {
+          "id": "maximum_darkness",
+          "min": 5,
+          "max": 7
+        }
+      ],
+      "englishText": "+(5—7) to Maximum Darkness",
+      "values": [
+        "(5—7)"
+      ],
+      "template": "release.spectral-kris:implicit:ordinary",
+      "sourceCode": null
+    },
+    "winged-dagger:implicit:ordinary": {
+      "stats": [
+        {
+          "id": "local_additional_attack_chain_chance_%",
+          "min": 100,
+          "max": 100
+        }
+      ],
+      "englishText": "Projectile Attacks Chain an additional time",
+      "values": [],
+      "template": "release.winged-dagger:implicit:ordinary",
+      "sourceCode": null
+    },
     "akoyan-club:implicit:kill-glory": {
       "stats": [
         {
@@ -100190,6 +100401,111 @@
       "template": "release.spiked-club:implicit:strike-range",
       "sourceCode": null
     },
+    "commander-sword:implicit:ordinary": {
+      "stats": [
+        {
+          "id": "local_aura_grant_%_base_attack_damage_to_nearby_allies",
+          "min": 10,
+          "max": 12
+        }
+      ],
+      "englishText": "Rallies for (10—12)% of Weapon Damage",
+      "values": [
+        "(10—12)"
+      ],
+      "template": "release.commander-sword:implicit:ordinary",
+      "sourceCode": null
+    },
+    "gothic-sword:implicit:ordinary": {
+      "stats": [
+        {
+          "id": "local_weapon_implicit_strikes_are_vampirically_boosted_once_every_x_ms",
+          "min": 6,
+          "max": 6
+        }
+      ],
+      "englishText": "Your Strikes are Vampirically Boosted once every 6 seconds",
+      "values": [
+        "6"
+      ],
+      "template": "release.gothic-sword:implicit:ordinary",
+      "sourceCode": null
+    },
+    "imperial-sword:implicit:ordinary": {
+      "stats": [
+        {
+          "id": "local_aura_grant_%_base_attack_damage_to_nearby_allies",
+          "min": 10,
+          "max": 12
+        }
+      ],
+      "englishText": "Rallies for (10—12)% of Weapon Damage",
+      "values": [
+        "(10—12)"
+      ],
+      "template": "release.imperial-sword:implicit:ordinary",
+      "sourceCode": null
+    },
+    "sickle-sword:implicit:ordinary": {
+      "stats": [
+        {
+          "id": "local_+%_weapon_range",
+          "min": 25,
+          "max": 25
+        }
+      ],
+      "englishText": "25% increased Melee Strike Range with this weapon",
+      "values": [
+        "25"
+      ],
+      "template": "release.sickle-sword:implicit:ordinary",
+      "sourceCode": null
+    },
+    "temporal-blade:implicit:ordinary": {
+      "stats": [
+        {
+          "id": "skill_speed_+%",
+          "min": 8,
+          "max": 12
+        }
+      ],
+      "englishText": "(8—12)% increased Skill Speed",
+      "values": [
+        "(8—12)"
+      ],
+      "template": "release.temporal-blade:implicit:ordinary",
+      "sourceCode": null
+    },
+    "treasured-blade:implicit:ordinary": {
+      "stats": [
+        {
+          "id": "base_item_found_rarity_+%",
+          "min": 15,
+          "max": 20
+        }
+      ],
+      "englishText": "(15—20)% increased Rarity of Items found",
+      "values": [
+        "(15—20)"
+      ],
+      "template": "release.treasured-blade:implicit:ordinary",
+      "sourceCode": null
+    },
+    "vampiric-sword:implicit:ordinary": {
+      "stats": [
+        {
+          "id": "local_weapon_implicit_strikes_are_vampirically_boosted_once_every_x_ms",
+          "min": 6,
+          "max": 6
+        }
+      ],
+      "englishText": "Your Strikes are Vampirically Boosted once every 6 seconds",
+      "values": [
+        "6"
+      ],
+      "template": "release.vampiric-sword:implicit:ordinary",
+      "sourceCode": null
+    },
     "toxic-quiver:implicit:poison-magnitude": {
       "stats": [
         {
@@ -100203,6 +100519,344 @@
         "(15—25)"
       ],
       "template": "release.toxic-quiver:implicit:poison-magnitude",
+      "sourceCode": null
+    },
+    "clamping-trap:implicit:ordinary": {
+      "stats": [
+        {
+          "id": "base_physical_damage_can_pin",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "englishText": "Physical Damage is Pinning",
+      "values": [],
+      "template": "release.clamping-trap:implicit:ordinary",
+      "sourceCode": null
+    },
+    "clockwork-trap:implicit:ordinary": {
+      "stats": [
+        {
+          "id": "trap_skill_added_cooldown_count",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "englishText": "Skills which Throw Traps have +1 Cooldown Uses",
+      "values": [
+        "1"
+      ],
+      "template": "release.clockwork-trap:implicit:ordinary",
+      "sourceCode": null
+    },
+    "hook-trap:implicit:ordinary": {
+      "stats": [
+        {
+          "id": "local_apply_snare_on_hit",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "englishText": "Snares targets Hit",
+      "values": [],
+      "template": "release.hook-trap:implicit:ordinary",
+      "sourceCode": null
+    },
+    "jaw-trap:implicit:ordinary": {
+      "stats": [
+        {
+          "id": "base_physical_damage_can_pin",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "englishText": "Physical Damage is Pinning",
+      "values": [],
+      "template": "release.jaw-trap:implicit:ordinary",
+      "sourceCode": null
+    },
+    "masterwork-trap:implicit:ordinary": {
+      "stats": [
+        {
+          "id": "base_number_of_traps_allowed",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "englishText": "+1 to Trap Limit",
+      "values": [
+        "1"
+      ],
+      "template": "release.masterwork-trap:implicit:ordinary",
+      "sourceCode": null
+    },
+    "mechanised-trap:implicit:ordinary": {
+      "stats": [
+        {
+          "id": "trap_skill_added_cooldown_count",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "englishText": "Skills which Throw Traps have +1 Cooldown Uses",
+      "values": [
+        "1"
+      ],
+      "template": "release.mechanised-trap:implicit:ordinary",
+      "sourceCode": null
+    },
+    "refined-trap:implicit:ordinary": {
+      "stats": [
+        {
+          "id": "base_number_of_traps_allowed",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "englishText": "+1 to Trap Limit",
+      "values": [
+        "1"
+      ],
+      "template": "release.refined-trap:implicit:ordinary",
+      "sourceCode": null
+    },
+    "snare-trap:implicit:ordinary": {
+      "stats": [
+        {
+          "id": "local_apply_snare_on_hit",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "englishText": "Snares targets Hit",
+      "values": [],
+      "template": "release.snare-trap:implicit:ordinary",
+      "sourceCode": null
+    },
+    "spike-trap:implicit:ordinary": {
+      "stats": [
+        {
+          "id": "local_impaling_hits_impales_inflicted_+",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "englishText": "Impaling Hits with this Weapon Impale +1 times",
+      "values": [
+        "1"
+      ],
+      "template": "release.spike-trap:implicit:ordinary",
+      "sourceCode": null
+    },
+    "ancestral-sword:implicit:ordinary": {
+      "stats": [
+        {
+          "id": "buried_blade_is_ancestrally_boosted",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "englishText": "Buried Blades are Ancestrally Boosted",
+      "values": [],
+      "template": "release.ancestral-sword:implicit:ordinary",
+      "sourceCode": null
+    },
+    "chieftain-sword:implicit:ordinary": {
+      "stats": [
+        {
+          "id": "buried_blade_is_ancestrally_boosted",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "englishText": "Buried Blades are Ancestrally Boosted",
+      "values": [],
+      "template": "release.chieftain-sword:implicit:ordinary",
+      "sourceCode": null
+    },
+    "claymore:implicit:ordinary": {
+      "stats": [
+        {
+          "id": "local_culling_strike_vs_unique_enemy",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "englishText": "Culling Strike against Unique Enemies",
+      "values": [],
+      "template": "release.claymore:implicit:ordinary",
+      "sourceCode": null
+    },
+    "cursed-blade:implicit:ordinary": {
+      "stats": [
+        {
+          "id": "parried_magnitude_+%",
+          "min": 10,
+          "max": 20
+        }
+      ],
+      "englishText": "(10—20)% increased Parried Debuff Magnitude",
+      "values": [
+        "(10—20)"
+      ],
+      "template": "release.cursed-blade:implicit:ordinary",
+      "sourceCode": null
+    },
+    "dread-longsword:implicit:ordinary": {
+      "stats": [
+        {
+          "id": "chance_to_intimidate_enemies_in_presence_on_killing_blow_%",
+          "min": 100,
+          "max": 100
+        }
+      ],
+      "englishText": "Intimidate enemies in your Presence on kill",
+      "values": [],
+      "template": "release.dread-longsword:implicit:ordinary",
+      "sourceCode": null
+    },
+    "flamberge:implicit:ordinary": {
+      "stats": [
+        {
+          "id": "local_refresh_bleeding_duration_on_hit_%_chance",
+          "min": 10,
+          "max": 15
+        }
+      ],
+      "englishText": "Hits have (10—15)% chance to refresh Bleeding Duration",
+      "values": [
+        "(10—15)"
+      ],
+      "template": "release.flamberge:implicit:ordinary",
+      "sourceCode": null
+    },
+    "greatsword:implicit:ordinary": {
+      "stats": [
+        {
+          "id": "local_+%_weapon_range",
+          "min": 25,
+          "max": 25
+        }
+      ],
+      "englishText": "25% increased Melee Strike Range with this weapon",
+      "values": [
+        "25"
+      ],
+      "template": "release.greatsword:implicit:ordinary",
+      "sourceCode": null
+    },
+    "holy-longsword:implicit:ordinary": {
+      "stats": [
+        {
+          "id": "local_weapon_purifies_corpse_on_killing_blow_chance_%",
+          "min": 100,
+          "max": 100
+        }
+      ],
+      "englishText": "Purifies on Killing Blow",
+      "values": [],
+      "template": "release.holy-longsword:implicit:ordinary",
+      "sourceCode": null
+    },
+    "khanda:implicit:ordinary": {
+      "stats": [
+        {
+          "id": "local_apply_X_armour_break_on_hit",
+          "min": 100,
+          "max": 150
+        }
+      ],
+      "englishText": "Breaks (100—150) Armour on Hit",
+      "values": [
+        "(100—150)"
+      ],
+      "template": "release.khanda:implicit:ordinary",
+      "sourceCode": null
+    },
+    "montante:implicit:ordinary": {
+      "stats": [
+        {
+          "id": "attack_area_of_effect_+%",
+          "min": 15,
+          "max": 20
+        }
+      ],
+      "englishText": "(15—20)% increased Area of Effect for Attacks",
+      "values": [
+        "(15—20)"
+      ],
+      "template": "release.montante:implicit:ordinary",
+      "sourceCode": null
+    },
+    "regalia-longsword:implicit:ordinary": {
+      "stats": [
+        {
+          "id": "local_weapon_purifies_corpse_on_killing_blow_chance_%",
+          "min": 100,
+          "max": 100
+        }
+      ],
+      "englishText": "Purifies on Killing Blow",
+      "values": [],
+      "template": "release.regalia-longsword:implicit:ordinary",
+      "sourceCode": null
+    },
+    "rippled-longsword:implicit:ordinary": {
+      "stats": [
+        {
+          "id": "local_refresh_bleeding_duration_on_hit_%_chance",
+          "min": 10,
+          "max": 15
+        }
+      ],
+      "englishText": "Hits have (10—15)% chance to refresh Bleeding Duration",
+      "values": [
+        "(10—15)"
+      ],
+      "template": "release.rippled-longsword:implicit:ordinary",
+      "sourceCode": null
+    },
+    "ritual-sword:implicit:ordinary": {
+      "stats": [
+        {
+          "id": "local_apply_X_armour_break_on_hit",
+          "min": 10,
+          "max": 15
+        }
+      ],
+      "englishText": "Breaks (10—15) Armour on Hit",
+      "values": [
+        "(10—15)"
+      ],
+      "template": "release.ritual-sword:implicit:ordinary",
+      "sourceCode": null
+    },
+    "saw-blade:implicit:ordinary": {
+      "stats": [
+        {
+          "id": "skill_area_of_effect_+%_if_used_from_readied",
+          "min": 20,
+          "max": 25
+        }
+      ],
+      "englishText": "Skills used while Readied have (20—25)% increased Area of Effect",
+      "values": [
+        "(20—25)"
+      ],
+      "template": "release.saw-blade:implicit:ordinary",
+      "sourceCode": null
+    },
+    "tyrant-blade:implicit:ordinary": {
+      "stats": [
+        {
+          "id": "chance_to_intimidate_enemies_in_presence_on_killing_blow_%",
+          "min": 100,
+          "max": 100
+        }
+      ],
+      "englishText": "Intimidate enemies in your Presence on kill",
+      "values": [],
+      "template": "release.tyrant-blade:implicit:ordinary",
       "sourceCode": null
     },
     "equipment:prefix:alloy-accuracy-critical-chance-hybrid1": {
@@ -117380,6 +118034,66 @@
         "name": "Additional Rain Projectile",
         "template": "Rain Skills fire an additional Projectile"
       },
+      "release.bloodletting-dagger:implicit:ordinary": {
+        "name": "Bloodletting Dagger Implicit",
+        "template": "Ambushing Hits with this Weapon inflict Corrupted Blood on Hit equal to {v0}% of Damage dealt"
+      },
+      "release.cinquedea:implicit:ordinary": {
+        "name": "Cinquedea Implicit",
+        "template": "Extracts up to {v0} additional Impales on Hit"
+      },
+      "release.crescent-dagger:implicit:ordinary": {
+        "name": "Crescent Dagger Implicit",
+        "template": "Ambushing Strikes are Lunaris Boosted"
+      },
+      "release.engraved-knife:implicit:ordinary": {
+        "name": "Engraved Knife Implicit",
+        "template": "Damage of Ambushing Hits with this weapon is Lucky"
+      },
+      "release.mail-breaker:implicit:ordinary": {
+        "name": "Mail Breaker Implicit",
+        "template": "Ambushing Hits with this weapon Break {v0} Armour"
+      },
+      "release.midnight-dirk:implicit:ordinary": {
+        "name": "Midnight Dirk Implicit",
+        "template": "Ambushing Hits with this weapon inflict Bleeding"
+      },
+      "release.moon-dagger:implicit:ordinary": {
+        "name": "Moon Dagger Implicit",
+        "template": "Ambushing Strikes are Lunaris Boosted"
+      },
+      "release.obsidian-dagger:implicit:ordinary": {
+        "name": "Obsidian Dagger Implicit",
+        "template": "Ambushing Hits with this weapon inflict Bleeding"
+      },
+      "release.ornate-knife:implicit:ordinary": {
+        "name": "Ornate Knife Implicit",
+        "template": "Damage of Ambushing Hits with this weapon is Lucky"
+      },
+      "release.phantom-kris:implicit:ordinary": {
+        "name": "Phantom Kris Implicit",
+        "template": "+{v0} to Maximum Darkness"
+      },
+      "release.plate-piercer:implicit:ordinary": {
+        "name": "Plate Piercer Implicit",
+        "template": "Ambushing Hits with this weapon Break {v0} Armour"
+      },
+      "release.ritual-dagger:implicit:ordinary": {
+        "name": "Ritual Dagger Implicit",
+        "template": "Ambushing Hits with this Weapon inflict Corrupted Blood on Hit equal to {v0}% of Damage dealt"
+      },
+      "release.skinning-knife:implicit:ordinary": {
+        "name": "Skinning Knife Implicit",
+        "template": "Gain {v0} Life per enemy killed"
+      },
+      "release.spectral-kris:implicit:ordinary": {
+        "name": "Spectral Kris Implicit",
+        "template": "+{v0} to Maximum Darkness"
+      },
+      "release.winged-dagger:implicit:ordinary": {
+        "name": "Winged Dagger Implicit",
+        "template": "Projectile Attacks Chain an additional time"
+      },
       "release.akoyan-club:implicit:kill-glory": {
         "name": "Glory on Kill",
         "template": "Generate {v0} Glory when you kill an enemy"
@@ -117416,9 +118130,133 @@
         "name": "Melee Strike Range",
         "template": "{v0}% increased Melee Strike Range with this weapon"
       },
+      "release.commander-sword:implicit:ordinary": {
+        "name": "Commander Sword Implicit",
+        "template": "Rallies for {v0}% of Weapon Damage"
+      },
+      "release.gothic-sword:implicit:ordinary": {
+        "name": "Gothic Sword Implicit",
+        "template": "Your Strikes are Vampirically Boosted once every {v0} seconds"
+      },
+      "release.imperial-sword:implicit:ordinary": {
+        "name": "Imperial Sword Implicit",
+        "template": "Rallies for {v0}% of Weapon Damage"
+      },
+      "release.sickle-sword:implicit:ordinary": {
+        "name": "Sickle Sword Implicit",
+        "template": "{v0}% increased Melee Strike Range with this weapon"
+      },
+      "release.temporal-blade:implicit:ordinary": {
+        "name": "Temporal Blade Implicit",
+        "template": "{v0}% increased Skill Speed"
+      },
+      "release.treasured-blade:implicit:ordinary": {
+        "name": "Treasured Blade Implicit",
+        "template": "{v0}% increased Rarity of Items found"
+      },
+      "release.vampiric-sword:implicit:ordinary": {
+        "name": "Vampiric Sword Implicit",
+        "template": "Your Strikes are Vampirically Boosted once every {v0} seconds"
+      },
       "release.toxic-quiver:implicit:poison-magnitude": {
         "name": "Poison Magnitude",
         "template": "{v0}% increased Magnitude of Poisons you Inflict"
+      },
+      "release.clamping-trap:implicit:ordinary": {
+        "name": "Clamping Trap Implicit",
+        "template": "Physical Damage is Pinning"
+      },
+      "release.clockwork-trap:implicit:ordinary": {
+        "name": "Clockwork Trap Implicit",
+        "template": "Skills which Throw Traps have +{v0} Cooldown Uses"
+      },
+      "release.hook-trap:implicit:ordinary": {
+        "name": "Hook Trap Implicit",
+        "template": "Snares targets Hit"
+      },
+      "release.jaw-trap:implicit:ordinary": {
+        "name": "Jaw Trap Implicit",
+        "template": "Physical Damage is Pinning"
+      },
+      "release.masterwork-trap:implicit:ordinary": {
+        "name": "Masterwork Trap Implicit",
+        "template": "+{v0} to Trap Limit"
+      },
+      "release.mechanised-trap:implicit:ordinary": {
+        "name": "Mechanised Trap Implicit",
+        "template": "Skills which Throw Traps have +{v0} Cooldown Uses"
+      },
+      "release.refined-trap:implicit:ordinary": {
+        "name": "Refined Trap Implicit",
+        "template": "+{v0} to Trap Limit"
+      },
+      "release.snare-trap:implicit:ordinary": {
+        "name": "Snare Trap Implicit",
+        "template": "Snares targets Hit"
+      },
+      "release.spike-trap:implicit:ordinary": {
+        "name": "Spike Trap Implicit",
+        "template": "Impaling Hits with this Weapon Impale +{v0} times"
+      },
+      "release.ancestral-sword:implicit:ordinary": {
+        "name": "Ancestral Sword Implicit",
+        "template": "Buried Blades are Ancestrally Boosted"
+      },
+      "release.chieftain-sword:implicit:ordinary": {
+        "name": "Chieftain Sword Implicit",
+        "template": "Buried Blades are Ancestrally Boosted"
+      },
+      "release.claymore:implicit:ordinary": {
+        "name": "Claymore Implicit",
+        "template": "Culling Strike against Unique Enemies"
+      },
+      "release.cursed-blade:implicit:ordinary": {
+        "name": "Cursed Blade Implicit",
+        "template": "{v0}% increased Parried Debuff Magnitude"
+      },
+      "release.dread-longsword:implicit:ordinary": {
+        "name": "Dread Longsword Implicit",
+        "template": "Intimidate enemies in your Presence on kill"
+      },
+      "release.flamberge:implicit:ordinary": {
+        "name": "Flamberge Implicit",
+        "template": "Hits have {v0}% chance to refresh Bleeding Duration"
+      },
+      "release.greatsword:implicit:ordinary": {
+        "name": "Greatsword Implicit",
+        "template": "{v0}% increased Melee Strike Range with this weapon"
+      },
+      "release.holy-longsword:implicit:ordinary": {
+        "name": "Holy Longsword Implicit",
+        "template": "Purifies on Killing Blow"
+      },
+      "release.khanda:implicit:ordinary": {
+        "name": "Khanda Implicit",
+        "template": "Breaks {v0} Armour on Hit"
+      },
+      "release.montante:implicit:ordinary": {
+        "name": "Montante Implicit",
+        "template": "{v0}% increased Area of Effect for Attacks"
+      },
+      "release.regalia-longsword:implicit:ordinary": {
+        "name": "Regalia Longsword Implicit",
+        "template": "Purifies on Killing Blow"
+      },
+      "release.rippled-longsword:implicit:ordinary": {
+        "name": "Rippled Longsword Implicit",
+        "template": "Hits have {v0}% chance to refresh Bleeding Duration"
+      },
+      "release.ritual-sword:implicit:ordinary": {
+        "name": "Ritual Sword Implicit",
+        "template": "Breaks {v0} Armour on Hit"
+      },
+      "release.saw-blade:implicit:ordinary": {
+        "name": "Saw Blade Implicit",
+        "template": "Skills used while Readied have {v0}% increased Area of Effect"
+      },
+      "release.tyrant-blade:implicit:ordinary": {
+        "name": "Tyrant Blade Implicit",
+        "template": "Intimidate enemies in your Presence on kill"
       },
       "release.equipment:prefix:alloy-accuracy-critical-chance-hybrid1": {
         "name": "Verisium",
@@ -134566,6 +135404,66 @@
         "name": "Additional Rain Projectile",
         "template": "비 스킬이 투사체 하나를 추가로 발사"
       },
+      "release.bloodletting-dagger:implicit:ordinary": {
+        "name": "Bloodletting Dagger Implicit",
+        "template": "이 무기의 매복 명중이 준 피해의 {v0}%와 동일한타락한 피를 명중 시 유발"
+      },
+      "release.cinquedea:implicit:ordinary": {
+        "name": "Cinquedea Implicit",
+        "template": "명중 시 추가 꿰뚫기 최대 {v0}회 추출"
+      },
+      "release.crescent-dagger:implicit:ordinary": {
+        "name": "Crescent Dagger Implicit",
+        "template": "매복 타격이 루나리스의 힘으로 증폭"
+      },
+      "release.engraved-knife:implicit:ordinary": {
+        "name": "Engraved Knife Implicit",
+        "template": "이 무기로 주는 매복 명중 피해에 행운 적용"
+      },
+      "release.mail-breaker:implicit:ordinary": {
+        "name": "Mail Breaker Implicit",
+        "template": "이 무기로 매복 명중 시 방어구 {v0} 파괴"
+      },
+      "release.midnight-dirk:implicit:ordinary": {
+        "name": "Midnight Dirk Implicit",
+        "template": "이 무기로 매복 명중 시 출혈 유발"
+      },
+      "release.moon-dagger:implicit:ordinary": {
+        "name": "Moon Dagger Implicit",
+        "template": "매복 타격이 루나리스의 힘으로 증폭"
+      },
+      "release.obsidian-dagger:implicit:ordinary": {
+        "name": "Obsidian Dagger Implicit",
+        "template": "이 무기로 매복 명중 시 출혈 유발"
+      },
+      "release.ornate-knife:implicit:ordinary": {
+        "name": "Ornate Knife Implicit",
+        "template": "이 무기로 주는 매복 명중 피해에 행운 적용"
+      },
+      "release.phantom-kris:implicit:ordinary": {
+        "name": "Phantom Kris Implicit",
+        "template": "어둠 최대치 +{v0}"
+      },
+      "release.plate-piercer:implicit:ordinary": {
+        "name": "Plate Piercer Implicit",
+        "template": "이 무기로 매복 명중 시 방어구 {v0} 파괴"
+      },
+      "release.ritual-dagger:implicit:ordinary": {
+        "name": "Ritual Dagger Implicit",
+        "template": "이 무기의 매복 명중이 준 피해의 {v0}%와 동일한타락한 피를 명중 시 유발"
+      },
+      "release.skinning-knife:implicit:ordinary": {
+        "name": "Skinning Knife Implicit",
+        "template": "처치한 적 하나당 생명력 {v0} 획득"
+      },
+      "release.spectral-kris:implicit:ordinary": {
+        "name": "Spectral Kris Implicit",
+        "template": "어둠 최대치 +{v0}"
+      },
+      "release.winged-dagger:implicit:ordinary": {
+        "name": "Winged Dagger Implicit",
+        "template": "투사체 공격 시 1회 추가 연쇄"
+      },
       "release.akoyan-club:implicit:kill-glory": {
         "name": "Glory on Kill",
         "template": "적을 처치하면 영광 {v0} 생성"
@@ -134602,9 +135500,133 @@
         "name": "Melee Strike Range",
         "template": "이 무기의 근접 타격 범위 {v0}% 증가"
       },
+      "release.commander-sword:implicit:ordinary": {
+        "name": "Commander Sword Implicit",
+        "template": "무기 피해의 {v0}% 집결"
+      },
+      "release.gothic-sword:implicit:ordinary": {
+        "name": "Gothic Sword Implicit",
+        "template": "{v0}초에 1번씩 플레이어의 타격이 흡혈귀의 힘으로 증폭됨"
+      },
+      "release.imperial-sword:implicit:ordinary": {
+        "name": "Imperial Sword Implicit",
+        "template": "무기 피해의 {v0}% 집결"
+      },
+      "release.sickle-sword:implicit:ordinary": {
+        "name": "Sickle Sword Implicit",
+        "template": "이 무기 사용 시 근접 타격 범위 {v0}% 증가"
+      },
+      "release.temporal-blade:implicit:ordinary": {
+        "name": "Temporal Blade Implicit",
+        "template": "스킬 속도 {v0}% 증가"
+      },
+      "release.treasured-blade:implicit:ordinary": {
+        "name": "Treasured Blade Implicit",
+        "template": "발견하는 아이템 희귀도 {v0}% 증가"
+      },
+      "release.vampiric-sword:implicit:ordinary": {
+        "name": "Vampiric Sword Implicit",
+        "template": "{v0}초에 1번씩 플레이어의 타격이 흡혈귀의 힘으로 증폭됨"
+      },
       "release.toxic-quiver:implicit:poison-magnitude": {
         "name": "Poison Magnitude",
         "template": "유발하는 중독 강도 {v0}% 증가"
+      },
+      "release.clamping-trap:implicit:ordinary": {
+        "name": "Clamping Trap Implicit",
+        "template": "물리 피해가 고정 유발"
+      },
+      "release.clockwork-trap:implicit:ordinary": {
+        "name": "Clockwork Trap Implicit",
+        "template": "덫 투척 스킬의 재사용 횟수 +{v0}회"
+      },
+      "release.hook-trap:implicit:ordinary": {
+        "name": "Hook Trap Implicit",
+        "template": "명중하는 대상을 올가미로 묶음"
+      },
+      "release.jaw-trap:implicit:ordinary": {
+        "name": "Jaw Trap Implicit",
+        "template": "물리 피해가 고정 유발"
+      },
+      "release.masterwork-trap:implicit:ordinary": {
+        "name": "Masterwork Trap Implicit",
+        "template": "덫 제한 +{v0}"
+      },
+      "release.mechanised-trap:implicit:ordinary": {
+        "name": "Mechanised Trap Implicit",
+        "template": "덫 투척 스킬의 재사용 횟수 +{v0}회"
+      },
+      "release.refined-trap:implicit:ordinary": {
+        "name": "Refined Trap Implicit",
+        "template": "덫 제한 +{v0}"
+      },
+      "release.snare-trap:implicit:ordinary": {
+        "name": "Snare Trap Implicit",
+        "template": "명중하는 대상을 올가미로 묶음"
+      },
+      "release.spike-trap:implicit:ordinary": {
+        "name": "Spike Trap Implicit",
+        "template": "이 무기로 꿰뚫기를 유발하는 명중의 꿰뚫기 횟수 +{v0}"
+      },
+      "release.ancestral-sword:implicit:ordinary": {
+        "name": "Ancestral Sword Implicit",
+        "template": "매장된 칼날이 선대의 힘으로 증폭"
+      },
+      "release.chieftain-sword:implicit:ordinary": {
+        "name": "Chieftain Sword Implicit",
+        "template": "매장된 칼날이 선대의 힘으로 증폭"
+      },
+      "release.claymore:implicit:ordinary": {
+        "name": "Claymore Implicit",
+        "template": "고유 적에게 마무리 타격 가능"
+      },
+      "release.cursed-blade:implicit:ordinary": {
+        "name": "Cursed Blade Implicit",
+        "template": "흘려보내기 디버프 강도 {v0}% 증가"
+      },
+      "release.dread-longsword:implicit:ordinary": {
+        "name": "Dread Longsword Implicit",
+        "template": "처치 시 접근해 있는 적 위협"
+      },
+      "release.flamberge:implicit:ordinary": {
+        "name": "Flamberge Implicit",
+        "template": "명중 시 {v0}%의 확률로 출혈 지속시간 초기화"
+      },
+      "release.greatsword:implicit:ordinary": {
+        "name": "Greatsword Implicit",
+        "template": "이 무기 사용 시 근접 타격 범위 {v0}% 증가"
+      },
+      "release.holy-longsword:implicit:ordinary": {
+        "name": "Holy Longsword Implicit",
+        "template": "최후의 일격 시 정화"
+      },
+      "release.khanda:implicit:ordinary": {
+        "name": "Khanda Implicit",
+        "template": "명중 시 방어구 {v0} 파괴"
+      },
+      "release.montante:implicit:ordinary": {
+        "name": "Montante Implicit",
+        "template": "공격 효과 범위 {v0}% 증가"
+      },
+      "release.regalia-longsword:implicit:ordinary": {
+        "name": "Regalia Longsword Implicit",
+        "template": "최후의 일격 시 정화"
+      },
+      "release.rippled-longsword:implicit:ordinary": {
+        "name": "Rippled Longsword Implicit",
+        "template": "명중 시 {v0}%의 확률로 출혈 지속시간 초기화"
+      },
+      "release.ritual-sword:implicit:ordinary": {
+        "name": "Ritual Sword Implicit",
+        "template": "명중 시 방어구 {v0} 파괴"
+      },
+      "release.saw-blade:implicit:ordinary": {
+        "name": "Saw Blade Implicit",
+        "template": "준비 완료 상태인 동안 사용하는 스킬의 효과 범위 {v0}% 증가"
+      },
+      "release.tyrant-blade:implicit:ordinary": {
+        "name": "Tyrant Blade Implicit",
+        "template": "처치 시 접근해 있는 적 위협"
       },
       "release.equipment:prefix:alloy-accuracy-critical-chance-hybrid1": {
         "name": "Verisium",
@@ -151752,6 +152774,66 @@
         "name": "Additional Rain Projectile",
         "template": "箭雨技能额外发射一个投射物"
       },
+      "release.bloodletting-dagger:implicit:ordinary": {
+        "name": "Bloodletting Dagger Implicit",
+        "template": "伏击使用此武器击中会在击中时施加等同于所造成伤害 {v0}% 的腐化之血"
+      },
+      "release.cinquedea:implicit:ordinary": {
+        "name": "Cinquedea Implicit",
+        "template": "击中时额外提取最多 {v0} 层穿刺"
+      },
+      "release.crescent-dagger:implicit:ordinary": {
+        "name": "Crescent Dagger Implicit",
+        "template": "伏击打击获得月影加持"
+      },
+      "release.engraved-knife:implicit:ordinary": {
+        "name": "Engraved Knife Implicit",
+        "template": "伏击使用该武器击中造成的伤害为幸运"
+      },
+      "release.mail-breaker:implicit:ordinary": {
+        "name": "Mail Breaker Implicit",
+        "template": "伏击使用该武器击中时，粉碎 {v0} 点护甲"
+      },
+      "release.midnight-dirk:implicit:ordinary": {
+        "name": "Midnight Dirk Implicit",
+        "template": "伏击使用该武器击中时，施加流血"
+      },
+      "release.moon-dagger:implicit:ordinary": {
+        "name": "Moon Dagger Implicit",
+        "template": "伏击打击获得月影加持"
+      },
+      "release.obsidian-dagger:implicit:ordinary": {
+        "name": "Obsidian Dagger Implicit",
+        "template": "伏击使用该武器击中时，施加流血"
+      },
+      "release.ornate-knife:implicit:ordinary": {
+        "name": "Ornate Knife Implicit",
+        "template": "伏击使用该武器击中造成的伤害为幸运"
+      },
+      "release.phantom-kris:implicit:ordinary": {
+        "name": "Phantom Kris Implicit",
+        "template": "黑暗上限 +{v0}"
+      },
+      "release.plate-piercer:implicit:ordinary": {
+        "name": "Plate Piercer Implicit",
+        "template": "伏击使用该武器击中时，粉碎 {v0} 点护甲"
+      },
+      "release.ritual-dagger:implicit:ordinary": {
+        "name": "Ritual Dagger Implicit",
+        "template": "伏击使用此武器击中会在击中时施加等同于所造成伤害 {v0}% 的腐化之血"
+      },
+      "release.skinning-knife:implicit:ordinary": {
+        "name": "Skinning Knife Implicit",
+        "template": "每击败一名敌人获得 {v0} 点生命"
+      },
+      "release.spectral-kris:implicit:ordinary": {
+        "name": "Spectral Kris Implicit",
+        "template": "黑暗上限 +{v0}"
+      },
+      "release.winged-dagger:implicit:ordinary": {
+        "name": "Winged Dagger Implicit",
+        "template": "投射物攻击额外连锁一次"
+      },
       "release.akoyan-club:implicit:kill-glory": {
         "name": "Glory on Kill",
         "template": "击杀敌人时生成 {v0} 点荣耀"
@@ -151788,9 +152870,133 @@
         "name": "Melee Strike Range",
         "template": "此武器的近战打击范围提高 {v0}%"
       },
+      "release.commander-sword:implicit:ordinary": {
+        "name": "Commander Sword Implicit",
+        "template": "获得相当于武器伤害 {v0}% 的奋威"
+      },
+      "release.gothic-sword:implicit:ordinary": {
+        "name": "Gothic Sword Implicit",
+        "template": "你造成的打击每 {v0} 秒受到一次吸血加持"
+      },
+      "release.imperial-sword:implicit:ordinary": {
+        "name": "Imperial Sword Implicit",
+        "template": "获得相当于武器伤害 {v0}% 的奋威"
+      },
+      "release.sickle-sword:implicit:ordinary": {
+        "name": "Sickle Sword Implicit",
+        "template": "此武器的近战打击范围提高 {v0}%"
+      },
+      "release.temporal-blade:implicit:ordinary": {
+        "name": "Temporal Blade Implicit",
+        "template": "技能速度提高 {v0}%"
+      },
+      "release.treasured-blade:implicit:ordinary": {
+        "name": "Treasured Blade Implicit",
+        "template": "物品稀有度提高 {v0}%"
+      },
+      "release.vampiric-sword:implicit:ordinary": {
+        "name": "Vampiric Sword Implicit",
+        "template": "你造成的打击每 {v0} 秒受到一次吸血加持"
+      },
       "release.toxic-quiver:implicit:poison-magnitude": {
         "name": "Poison Magnitude",
         "template": "你施加的中毒幅度提高 {v0}%"
+      },
+      "release.clamping-trap:implicit:ordinary": {
+        "name": "Clamping Trap Implicit",
+        "template": "物理伤害可以造成定身"
+      },
+      "release.clockwork-trap:implicit:ordinary": {
+        "name": "Clockwork Trap Implicit",
+        "template": "陷阱投掷技能 +{v0} 冷却时间次数"
+      },
+      "release.hook-trap:implicit:ordinary": {
+        "name": "Hook Trap Implicit",
+        "template": "诱捕击中的目标"
+      },
+      "release.jaw-trap:implicit:ordinary": {
+        "name": "Jaw Trap Implicit",
+        "template": "物理伤害可以造成定身"
+      },
+      "release.masterwork-trap:implicit:ordinary": {
+        "name": "Masterwork Trap Implicit",
+        "template": "+{v0} 陷阱上限"
+      },
+      "release.mechanised-trap:implicit:ordinary": {
+        "name": "Mechanised Trap Implicit",
+        "template": "陷阱投掷技能 +{v0} 冷却时间次数"
+      },
+      "release.refined-trap:implicit:ordinary": {
+        "name": "Refined Trap Implicit",
+        "template": "+{v0} 陷阱上限"
+      },
+      "release.snare-trap:implicit:ordinary": {
+        "name": "Snare Trap Implicit",
+        "template": "诱捕击中的目标"
+      },
+      "release.spike-trap:implicit:ordinary": {
+        "name": "Spike Trap Implicit",
+        "template": "使用此武器进行穿刺的击中，穿刺次数 +{v0}"
+      },
+      "release.ancestral-sword:implicit:ordinary": {
+        "name": "Ancestral Sword Implicit",
+        "template": "埋藏之刃获得先祖加持"
+      },
+      "release.chieftain-sword:implicit:ordinary": {
+        "name": "Chieftain Sword Implicit",
+        "template": "埋藏之刃获得先祖加持"
+      },
+      "release.claymore:implicit:ordinary": {
+        "name": "Claymore Implicit",
+        "template": "对传奇的敌人造成终结打击"
+      },
+      "release.cursed-blade:implicit:ordinary": {
+        "name": "Cursed Blade Implicit",
+        "template": "被招架减益状态强度提高 {v0}%"
+      },
+      "release.dread-longsword:implicit:ordinary": {
+        "name": "Dread Longsword Implicit",
+        "template": "击败敌人时，威吓在场的敌人"
+      },
+      "release.flamberge:implicit:ordinary": {
+        "name": "Flamberge Implicit",
+        "template": "击中时有 {v0}% 的几率刷新流血持续时间"
+      },
+      "release.greatsword:implicit:ordinary": {
+        "name": "Greatsword Implicit",
+        "template": "此武器的近战打击范围提高 {v0}%"
+      },
+      "release.holy-longsword:implicit:ordinary": {
+        "name": "Holy Longsword Implicit",
+        "template": "造成最后一击时进行净化"
+      },
+      "release.khanda:implicit:ordinary": {
+        "name": "Khanda Implicit",
+        "template": "击中时粉碎敌人 {v0} 点护甲"
+      },
+      "release.montante:implicit:ordinary": {
+        "name": "Montante Implicit",
+        "template": "攻击技能的效果区域提高 {v0}%"
+      },
+      "release.regalia-longsword:implicit:ordinary": {
+        "name": "Regalia Longsword Implicit",
+        "template": "造成最后一击时进行净化"
+      },
+      "release.rippled-longsword:implicit:ordinary": {
+        "name": "Rippled Longsword Implicit",
+        "template": "击中时有 {v0}% 的几率刷新流血持续时间"
+      },
+      "release.ritual-sword:implicit:ordinary": {
+        "name": "Ritual Sword Implicit",
+        "template": "击中时粉碎敌人 {v0} 点护甲"
+      },
+      "release.saw-blade:implicit:ordinary": {
+        "name": "Saw Blade Implicit",
+        "template": "蓄势状态下使用的技能效果区域提高 {v0}%"
+      },
+      "release.tyrant-blade:implicit:ordinary": {
+        "name": "Tyrant Blade Implicit",
+        "template": "击败敌人时，威吓在场的敌人"
       },
       "release.equipment:prefix:alloy-accuracy-critical-chance-hybrid1": {
         "name": "Verisium",
@@ -168938,6 +170144,66 @@
         "name": "Additional Rain Projectile",
         "template": "箭雨技能額外發射一個投射物"
       },
+      "release.bloodletting-dagger:implicit:ordinary": {
+        "name": "Bloodletting Dagger Implicit",
+        "template": "以此武器造成的伏擊擊中會於擊中時施加等同於{v0}%造成傷害的腐化之血"
+      },
+      "release.cinquedea:implicit:ordinary": {
+        "name": "Cinquedea Implicit",
+        "template": "擊中時額外抽取{v0}層穿刺"
+      },
+      "release.crescent-dagger:implicit:ordinary": {
+        "name": "Crescent Dagger Implicit",
+        "template": "伏擊打擊會受到月影強化"
+      },
+      "release.engraved-knife:implicit:ordinary": {
+        "name": "Engraved Knife Implicit",
+        "template": "以此武器造成的伏擊擊中傷害很幸運"
+      },
+      "release.mail-breaker:implicit:ordinary": {
+        "name": "Mail Breaker Implicit",
+        "template": "以此武器造成的伏擊擊中會破壞{v0}護甲"
+      },
+      "release.midnight-dirk:implicit:ordinary": {
+        "name": "Midnight Dirk Implicit",
+        "template": "以此武器造成的伏擊擊中會施加流血"
+      },
+      "release.moon-dagger:implicit:ordinary": {
+        "name": "Moon Dagger Implicit",
+        "template": "伏擊打擊會受到月影強化"
+      },
+      "release.obsidian-dagger:implicit:ordinary": {
+        "name": "Obsidian Dagger Implicit",
+        "template": "以此武器造成的伏擊擊中會施加流血"
+      },
+      "release.ornate-knife:implicit:ordinary": {
+        "name": "Ornate Knife Implicit",
+        "template": "以此武器造成的伏擊擊中傷害很幸運"
+      },
+      "release.phantom-kris:implicit:ordinary": {
+        "name": "Phantom Kris Implicit",
+        "template": "+{v0}最大黑暗"
+      },
+      "release.plate-piercer:implicit:ordinary": {
+        "name": "Plate Piercer Implicit",
+        "template": "以此武器造成的伏擊擊中會破壞{v0}護甲"
+      },
+      "release.ritual-dagger:implicit:ordinary": {
+        "name": "Ritual Dagger Implicit",
+        "template": "以此武器造成的伏擊擊中會於擊中時施加等同於{v0}%造成傷害的腐化之血"
+      },
+      "release.skinning-knife:implicit:ordinary": {
+        "name": "Skinning Knife Implicit",
+        "template": "每個被擊殺的敵人，獲得{v0}生命"
+      },
+      "release.spectral-kris:implicit:ordinary": {
+        "name": "Spectral Kris Implicit",
+        "template": "+{v0}最大黑暗"
+      },
+      "release.winged-dagger:implicit:ordinary": {
+        "name": "Winged Dagger Implicit",
+        "template": "投射物攻擊會額外連鎖一次"
+      },
       "release.akoyan-club:implicit:kill-glory": {
         "name": "Glory on Kill",
         "template": "擊殺敵人時產生 {v0} 點榮耀"
@@ -168974,9 +170240,133 @@
         "name": "Melee Strike Range",
         "template": "此武器的近戰打擊範圍增加 {v0}%"
       },
+      "release.commander-sword:implicit:ordinary": {
+        "name": "Commander Sword Implicit",
+        "template": "號召{v0}%武器傷害"
+      },
+      "release.gothic-sword:implicit:ordinary": {
+        "name": "Gothic Sword Implicit",
+        "template": "你的打擊每{v0}秒會被吸血強化一次"
+      },
+      "release.imperial-sword:implicit:ordinary": {
+        "name": "Imperial Sword Implicit",
+        "template": "號召{v0}%武器傷害"
+      },
+      "release.sickle-sword:implicit:ordinary": {
+        "name": "Sickle Sword Implicit",
+        "template": "此武器增加{v0}%近戰打擊範圍"
+      },
+      "release.temporal-blade:implicit:ordinary": {
+        "name": "Temporal Blade Implicit",
+        "template": "增加{v0}%技能速度"
+      },
+      "release.treasured-blade:implicit:ordinary": {
+        "name": "Treasured Blade Implicit",
+        "template": "增加{v0}%找到的物品稀有度"
+      },
+      "release.vampiric-sword:implicit:ordinary": {
+        "name": "Vampiric Sword Implicit",
+        "template": "你的打擊每{v0}秒會被吸血強化一次"
+      },
       "release.toxic-quiver:implicit:poison-magnitude": {
         "name": "Poison Magnitude",
         "template": "你造成的中毒強度增加 {v0}%"
+      },
+      "release.clamping-trap:implicit:ordinary": {
+        "name": "Clamping Trap Implicit",
+        "template": "物理傷害造成釘身"
+      },
+      "release.clockwork-trap:implicit:ordinary": {
+        "name": "Clockwork Trap Implicit",
+        "template": "投擲陷阱的技能+{v0}冷卻使用次數"
+      },
+      "release.hook-trap:implicit:ordinary": {
+        "name": "Hook Trap Implicit",
+        "template": "擊中時誘捕目標"
+      },
+      "release.jaw-trap:implicit:ordinary": {
+        "name": "Jaw Trap Implicit",
+        "template": "物理傷害造成釘身"
+      },
+      "release.masterwork-trap:implicit:ordinary": {
+        "name": "Masterwork Trap Implicit",
+        "template": "+{v0}陷阱上限"
+      },
+      "release.mechanised-trap:implicit:ordinary": {
+        "name": "Mechanised Trap Implicit",
+        "template": "投擲陷阱的技能+{v0}冷卻使用次數"
+      },
+      "release.refined-trap:implicit:ordinary": {
+        "name": "Refined Trap Implicit",
+        "template": "+{v0}陷阱上限"
+      },
+      "release.snare-trap:implicit:ordinary": {
+        "name": "Snare Trap Implicit",
+        "template": "擊中時誘捕目標"
+      },
+      "release.spike-trap:implicit:ordinary": {
+        "name": "Spike Trap Implicit",
+        "template": "以此武器造成的穿刺擊中會+{v0}穿刺次數"
+      },
+      "release.ancestral-sword:implicit:ordinary": {
+        "name": "Ancestral Sword Implicit",
+        "template": "埋藏之刃會受到先祖強化"
+      },
+      "release.chieftain-sword:implicit:ordinary": {
+        "name": "Chieftain Sword Implicit",
+        "template": "埋藏之刃會受到先祖強化"
+      },
+      "release.claymore:implicit:ordinary": {
+        "name": "Claymore Implicit",
+        "template": "撲殺傳奇敵人"
+      },
+      "release.cursed-blade:implicit:ordinary": {
+        "name": "Cursed Blade Implicit",
+        "template": "增加{v0}%受招架減益效果的幅度"
+      },
+      "release.dread-longsword:implicit:ordinary": {
+        "name": "Dread Longsword Implicit",
+        "template": "擊殺時威嚇處於你存在範圍中的敵人"
+      },
+      "release.flamberge:implicit:ordinary": {
+        "name": "Flamberge Implicit",
+        "template": "擊中有{v0}% 機率刷新流血持續時間"
+      },
+      "release.greatsword:implicit:ordinary": {
+        "name": "Greatsword Implicit",
+        "template": "此武器增加{v0}%近戰打擊範圍"
+      },
+      "release.holy-longsword:implicit:ordinary": {
+        "name": "Holy Longsword Implicit",
+        "template": "致命一擊時淨化"
+      },
+      "release.khanda:implicit:ordinary": {
+        "name": "Khanda Implicit",
+        "template": "擊中時破壞{v0}護甲"
+      },
+      "release.montante:implicit:ordinary": {
+        "name": "Montante Implicit",
+        "template": "攻擊增加{v0}%範圍效果"
+      },
+      "release.regalia-longsword:implicit:ordinary": {
+        "name": "Regalia Longsword Implicit",
+        "template": "致命一擊時淨化"
+      },
+      "release.rippled-longsword:implicit:ordinary": {
+        "name": "Rippled Longsword Implicit",
+        "template": "擊中有{v0}% 機率刷新流血持續時間"
+      },
+      "release.ritual-sword:implicit:ordinary": {
+        "name": "Ritual Sword Implicit",
+        "template": "擊中時破壞{v0}護甲"
+      },
+      "release.saw-blade:implicit:ordinary": {
+        "name": "Saw Blade Implicit",
+        "template": "增加{v0}%你在準備時所使用技能的範圍效果"
+      },
+      "release.tyrant-blade:implicit:ordinary": {
+        "name": "Tyrant Blade Implicit",
+        "template": "擊殺時威嚇處於你存在範圍中的敵人"
       },
       "release.equipment:prefix:alloy-accuracy-critical-chance-hybrid1": {
         "name": "Verisium",
@@ -186124,6 +187514,66 @@
         "name": "Additional Rain Projectile",
         "template": "雨スキルが投射物を追加で1個放つ"
       },
+      "release.bloodletting-dagger:implicit:ordinary": {
+        "name": "Bloodletting Dagger Implicit",
+        "template": "この武器による奇襲ヒットはヒット時に与えたダメージの{v0}%と同量の穢れた血を付与する"
+      },
+      "release.cinquedea:implicit:ordinary": {
+        "name": "Cinquedea Implicit",
+        "template": "ヒット時に串刺しを追加で{v0}回取り出す"
+      },
+      "release.crescent-dagger:implicit:ordinary": {
+        "name": "Crescent Dagger Implicit",
+        "template": "奇襲ストライクはルナリスの加護を受ける"
+      },
+      "release.engraved-knife:implicit:ordinary": {
+        "name": "Engraved Knife Implicit",
+        "template": "この武器による奇襲ヒットのダメージは幸運になる"
+      },
+      "release.mail-breaker:implicit:ordinary": {
+        "name": "Mail Breaker Implicit",
+        "template": "この武器による奇襲ヒットは{v0}のアーマーを破壊する"
+      },
+      "release.midnight-dirk:implicit:ordinary": {
+        "name": "Midnight Dirk Implicit",
+        "template": "この武器による奇襲ヒットは出血を付与する"
+      },
+      "release.moon-dagger:implicit:ordinary": {
+        "name": "Moon Dagger Implicit",
+        "template": "奇襲ストライクはルナリスの加護を受ける"
+      },
+      "release.obsidian-dagger:implicit:ordinary": {
+        "name": "Obsidian Dagger Implicit",
+        "template": "この武器による奇襲ヒットは出血を付与する"
+      },
+      "release.ornate-knife:implicit:ordinary": {
+        "name": "Ornate Knife Implicit",
+        "template": "この武器による奇襲ヒットのダメージは幸運になる"
+      },
+      "release.phantom-kris:implicit:ordinary": {
+        "name": "Phantom Kris Implicit",
+        "template": "ダークネスの最大数 +{v0}"
+      },
+      "release.plate-piercer:implicit:ordinary": {
+        "name": "Plate Piercer Implicit",
+        "template": "この武器による奇襲ヒットは{v0}のアーマーを破壊する"
+      },
+      "release.ritual-dagger:implicit:ordinary": {
+        "name": "Ritual Dagger Implicit",
+        "template": "この武器による奇襲ヒットはヒット時に与えたダメージの{v0}%と同量の穢れた血を付与する"
+      },
+      "release.skinning-knife:implicit:ordinary": {
+        "name": "Skinning Knife Implicit",
+        "template": "倒した敵1体ごとに{v0}のライフを獲得する"
+      },
+      "release.spectral-kris:implicit:ordinary": {
+        "name": "Spectral Kris Implicit",
+        "template": "ダークネスの最大数 +{v0}"
+      },
+      "release.winged-dagger:implicit:ordinary": {
+        "name": "Winged Dagger Implicit",
+        "template": "投射物アタックは追加で1回連鎖する"
+      },
       "release.akoyan-club:implicit:kill-glory": {
         "name": "Glory on Kill",
         "template": "敵を倒した時に栄光を{v0}生成する"
@@ -186160,9 +187610,133 @@
         "name": "Melee Strike Range",
         "template": "この武器による近接ストライクの範囲が{v0}%増加する"
       },
+      "release.commander-sword:implicit:ordinary": {
+        "name": "Commander Sword Implicit",
+        "template": "武器ダメージの{v0}%のラリィを行う"
+      },
+      "release.gothic-sword:implicit:ordinary": {
+        "name": "Gothic Sword Implicit",
+        "template": "ストライクは{v0}秒ごとに吸血の加護を受ける"
+      },
+      "release.imperial-sword:implicit:ordinary": {
+        "name": "Imperial Sword Implicit",
+        "template": "武器ダメージの{v0}%のラリィを行う"
+      },
+      "release.sickle-sword:implicit:ordinary": {
+        "name": "Sickle Sword Implicit",
+        "template": "この武器の近接ストライク距離が{v0}%増加する"
+      },
+      "release.temporal-blade:implicit:ordinary": {
+        "name": "Temporal Blade Implicit",
+        "template": "スキルスピードが{v0}%増加する"
+      },
+      "release.treasured-blade:implicit:ordinary": {
+        "name": "Treasured Blade Implicit",
+        "template": "見つかるアイテムのレアリティが{v0}%増加する"
+      },
+      "release.vampiric-sword:implicit:ordinary": {
+        "name": "Vampiric Sword Implicit",
+        "template": "ストライクは{v0}秒ごとに吸血の加護を受ける"
+      },
       "release.toxic-quiver:implicit:poison-magnitude": {
         "name": "Poison Magnitude",
         "template": "付与する毒の強度が{v0}%増加する"
+      },
+      "release.clamping-trap:implicit:ordinary": {
+        "name": "Clamping Trap Implicit",
+        "template": "物理ダメージは足止めできる"
+      },
+      "release.clockwork-trap:implicit:ordinary": {
+        "name": "Clockwork Trap Implicit",
+        "template": "トラップを投げるスキルのクールダウン使用回数 +{v0}回"
+      },
+      "release.hook-trap:implicit:ordinary": {
+        "name": "Hook Trap Implicit",
+        "template": "ヒットを与えた対象にスネアを付与する"
+      },
+      "release.jaw-trap:implicit:ordinary": {
+        "name": "Jaw Trap Implicit",
+        "template": "物理ダメージは足止めできる"
+      },
+      "release.masterwork-trap:implicit:ordinary": {
+        "name": "Masterwork Trap Implicit",
+        "template": "トラップの上限 +{v0}"
+      },
+      "release.mechanised-trap:implicit:ordinary": {
+        "name": "Mechanised Trap Implicit",
+        "template": "トラップを投げるスキルのクールダウン使用回数 +{v0}回"
+      },
+      "release.refined-trap:implicit:ordinary": {
+        "name": "Refined Trap Implicit",
+        "template": "トラップの上限 +{v0}"
+      },
+      "release.snare-trap:implicit:ordinary": {
+        "name": "Snare Trap Implicit",
+        "template": "ヒットを与えた対象にスネアを付与する"
+      },
+      "release.spike-trap:implicit:ordinary": {
+        "name": "Spike Trap Implicit",
+        "template": "この武器による串刺しを与えるヒットは串刺しを+{v0}回付与する"
+      },
+      "release.ancestral-sword:implicit:ordinary": {
+        "name": "Ancestral Sword Implicit",
+        "template": "埋もれし刃は先祖の加護を受ける"
+      },
+      "release.chieftain-sword:implicit:ordinary": {
+        "name": "Chieftain Sword Implicit",
+        "template": "埋もれし刃は先祖の加護を受ける"
+      },
+      "release.claymore:implicit:ordinary": {
+        "name": "Claymore Implicit",
+        "template": "ユニークの敵に対してカリングストライク"
+      },
+      "release.cursed-blade:implicit:ordinary": {
+        "name": "Cursed Blade Implicit",
+        "template": "パリィのデバフの強度が{v0}%増加する"
+      },
+      "release.dread-longsword:implicit:ordinary": {
+        "name": "Dread Longsword Implicit",
+        "template": "キル時にプレイヤーの存在下の敵を威嚇する"
+      },
+      "release.flamberge:implicit:ordinary": {
+        "name": "Flamberge Implicit",
+        "template": "ヒットは{v0}%の確率で出血持続時間を更新する"
+      },
+      "release.greatsword:implicit:ordinary": {
+        "name": "Greatsword Implicit",
+        "template": "この武器の近接ストライク距離が{v0}%増加する"
+      },
+      "release.holy-longsword:implicit:ordinary": {
+        "name": "Holy Longsword Implicit",
+        "template": "キリングブロー時に浄化する"
+      },
+      "release.khanda:implicit:ordinary": {
+        "name": "Khanda Implicit",
+        "template": "ヒットは{v0}のアーマーを破壊する"
+      },
+      "release.montante:implicit:ordinary": {
+        "name": "Montante Implicit",
+        "template": "アタックの効果範囲が{v0}%増加する"
+      },
+      "release.regalia-longsword:implicit:ordinary": {
+        "name": "Regalia Longsword Implicit",
+        "template": "キリングブロー時に浄化する"
+      },
+      "release.rippled-longsword:implicit:ordinary": {
+        "name": "Rippled Longsword Implicit",
+        "template": "ヒットは{v0}%の確率で出血持続時間を更新する"
+      },
+      "release.ritual-sword:implicit:ordinary": {
+        "name": "Ritual Sword Implicit",
+        "template": "ヒットは{v0}のアーマーを破壊する"
+      },
+      "release.saw-blade:implicit:ordinary": {
+        "name": "Saw Blade Implicit",
+        "template": "レディスタンス状態で使用したスキルの効果範囲が{v0}%増加する"
+      },
+      "release.tyrant-blade:implicit:ordinary": {
+        "name": "Tyrant Blade Implicit",
+        "template": "キル時にプレイヤーの存在下の敵を威嚇する"
       },
       "release.equipment:prefix:alloy-accuracy-critical-chance-hybrid1": {
         "name": "Verisium",
@@ -203310,6 +204884,66 @@
         "name": "Additional Rain Projectile",
         "template": "Las habilidades de lluvia disparan un proyectil adicional"
       },
+      "release.bloodletting-dagger:implicit:ordinary": {
+        "name": "Bloodletting Dagger Implicit",
+        "template": "Los impactos emboscadores de esta arma aplican sangre corruptaal impactar equivalente al {v0}% del daño infligido"
+      },
+      "release.cinquedea:implicit:ordinary": {
+        "name": "Cinquedea Implicit",
+        "template": "Extrae hasta {v0} empalamientos adicionales al impactar"
+      },
+      "release.crescent-dagger:implicit:ordinary": {
+        "name": "Crescent Dagger Implicit",
+        "template": "Los golpes emboscadores están fortalecidos por Lunaris"
+      },
+      "release.engraved-knife:implicit:ordinary": {
+        "name": "Engraved Knife Implicit",
+        "template": "El daño de los impactos emboscadores de esta arma es afortunado"
+      },
+      "release.mail-breaker:implicit:ordinary": {
+        "name": "Mail Breaker Implicit",
+        "template": "Los impactos emboscadores de esta arma rompen {v0} de armadura"
+      },
+      "release.midnight-dirk:implicit:ordinary": {
+        "name": "Midnight Dirk Implicit",
+        "template": "Los impactos emboscadores de esta arma aplican sangrado"
+      },
+      "release.moon-dagger:implicit:ordinary": {
+        "name": "Moon Dagger Implicit",
+        "template": "Los golpes emboscadores están fortalecidos por Lunaris"
+      },
+      "release.obsidian-dagger:implicit:ordinary": {
+        "name": "Obsidian Dagger Implicit",
+        "template": "Los impactos emboscadores de esta arma aplican sangrado"
+      },
+      "release.ornate-knife:implicit:ordinary": {
+        "name": "Ornate Knife Implicit",
+        "template": "El daño de los impactos emboscadores de esta arma es afortunado"
+      },
+      "release.phantom-kris:implicit:ordinary": {
+        "name": "Phantom Kris Implicit",
+        "template": "+{v0} al máximo de oscuridad"
+      },
+      "release.plate-piercer:implicit:ordinary": {
+        "name": "Plate Piercer Implicit",
+        "template": "Los impactos emboscadores de esta arma rompen {v0} de armadura"
+      },
+      "release.ritual-dagger:implicit:ordinary": {
+        "name": "Ritual Dagger Implicit",
+        "template": "Los impactos emboscadores de esta arma aplican sangre corruptaal impactar equivalente al {v0}% del daño infligido"
+      },
+      "release.skinning-knife:implicit:ordinary": {
+        "name": "Skinning Knife Implicit",
+        "template": "Ganas {v0} de vida por cada enemigo asesinado"
+      },
+      "release.spectral-kris:implicit:ordinary": {
+        "name": "Spectral Kris Implicit",
+        "template": "+{v0} al máximo de oscuridad"
+      },
+      "release.winged-dagger:implicit:ordinary": {
+        "name": "Winged Dagger Implicit",
+        "template": "Los ataques de proyectiles se encadenan una vez adicional"
+      },
       "release.akoyan-club:implicit:kill-glory": {
         "name": "Glory on Kill",
         "template": "Generas {v0} de gloria al matar a un enemigo"
@@ -203346,9 +204980,133 @@
         "name": "Melee Strike Range",
         "template": "Alcance de los golpes cuerpo a cuerpo con esta arma aumentado un {v0}%"
       },
+      "release.commander-sword:implicit:ordinary": {
+        "name": "Commander Sword Implicit",
+        "template": "Inspira para el {v0}% del daño del arma"
+      },
+      "release.gothic-sword:implicit:ordinary": {
+        "name": "Gothic Sword Implicit",
+        "template": "Tus golpes se fortalecen vampíricamente una vez cada {v0} segundos"
+      },
+      "release.imperial-sword:implicit:ordinary": {
+        "name": "Imperial Sword Implicit",
+        "template": "Inspira para el {v0}% del daño del arma"
+      },
+      "release.sickle-sword:implicit:ordinary": {
+        "name": "Sickle Sword Implicit",
+        "template": "Alcance de los golpes cuerpo a cuerpo aumentado un {v0}% con esta arma"
+      },
+      "release.temporal-blade:implicit:ordinary": {
+        "name": "Temporal Blade Implicit",
+        "template": "Velocidad de habilidades aumentada un {v0}%"
+      },
+      "release.treasured-blade:implicit:ordinary": {
+        "name": "Treasured Blade Implicit",
+        "template": "Rareza de los objetos encontrados aumentada un {v0}%"
+      },
+      "release.vampiric-sword:implicit:ordinary": {
+        "name": "Vampiric Sword Implicit",
+        "template": "Tus golpes se fortalecen vampíricamente una vez cada {v0} segundos"
+      },
       "release.toxic-quiver:implicit:poison-magnitude": {
         "name": "Poison Magnitude",
         "template": "Magnitud de los venenos que infliges aumentada un {v0}%"
+      },
+      "release.clamping-trap:implicit:ordinary": {
+        "name": "Clamping Trap Implicit",
+        "template": "El daño físico retiene"
+      },
+      "release.clockwork-trap:implicit:ordinary": {
+        "name": "Clockwork Trap Implicit",
+        "template": "Las habilidades que lanzan trampas tienen +{v0} usos del enfriamiento"
+      },
+      "release.hook-trap:implicit:ordinary": {
+        "name": "Hook Trap Implicit",
+        "template": "Atrapa a los objetivos impactados"
+      },
+      "release.jaw-trap:implicit:ordinary": {
+        "name": "Jaw Trap Implicit",
+        "template": "El daño físico retiene"
+      },
+      "release.masterwork-trap:implicit:ordinary": {
+        "name": "Masterwork Trap Implicit",
+        "template": "+{v0} al límite de trampas"
+      },
+      "release.mechanised-trap:implicit:ordinary": {
+        "name": "Mechanised Trap Implicit",
+        "template": "Las habilidades que lanzan trampas tienen +{v0} usos del enfriamiento"
+      },
+      "release.refined-trap:implicit:ordinary": {
+        "name": "Refined Trap Implicit",
+        "template": "+{v0} al límite de trampas"
+      },
+      "release.snare-trap:implicit:ordinary": {
+        "name": "Snare Trap Implicit",
+        "template": "Atrapa a los objetivos impactados"
+      },
+      "release.spike-trap:implicit:ordinary": {
+        "name": "Spike Trap Implicit",
+        "template": "Los impactos que empalan con esta arma empalan +{v0} veces"
+      },
+      "release.ancestral-sword:implicit:ordinary": {
+        "name": "Ancestral Sword Implicit",
+        "template": "Los filos enterrados están fortalecidos ancestralmente"
+      },
+      "release.chieftain-sword:implicit:ordinary": {
+        "name": "Chieftain Sword Implicit",
+        "template": "Los filos enterrados están fortalecidos ancestralmente"
+      },
+      "release.claymore:implicit:ordinary": {
+        "name": "Claymore Implicit",
+        "template": "Golpe de gracia contra los enemigos únicos"
+      },
+      "release.cursed-blade:implicit:ordinary": {
+        "name": "Cursed Blade Implicit",
+        "template": "Magnitud del efecto nocivo Parado aumentada un {v0}%"
+      },
+      "release.dread-longsword:implicit:ordinary": {
+        "name": "Dread Longsword Implicit",
+        "template": "Intimidas a los enemigos que están en tu presencia al morir"
+      },
+      "release.flamberge:implicit:ordinary": {
+        "name": "Flamberge Implicit",
+        "template": "Los impactos tienen un {v0}% de probabilidad de actualizar la duración del sangrado"
+      },
+      "release.greatsword:implicit:ordinary": {
+        "name": "Greatsword Implicit",
+        "template": "Alcance de los golpes cuerpo a cuerpo aumentado un {v0}% con esta arma"
+      },
+      "release.holy-longsword:implicit:ordinary": {
+        "name": "Holy Longsword Implicit",
+        "template": "Purificas al infligir un impacto mortal"
+      },
+      "release.khanda:implicit:ordinary": {
+        "name": "Khanda Implicit",
+        "template": "Rompes {v0} de armadura al impactar"
+      },
+      "release.montante:implicit:ordinary": {
+        "name": "Montante Implicit",
+        "template": "Área de efecto de los ataques aumentada un {v0}%"
+      },
+      "release.regalia-longsword:implicit:ordinary": {
+        "name": "Regalia Longsword Implicit",
+        "template": "Purificas al infligir un impacto mortal"
+      },
+      "release.rippled-longsword:implicit:ordinary": {
+        "name": "Rippled Longsword Implicit",
+        "template": "Los impactos tienen un {v0}% de probabilidad de actualizar la duración del sangrado"
+      },
+      "release.ritual-sword:implicit:ordinary": {
+        "name": "Ritual Sword Implicit",
+        "template": "Rompes {v0} de armadura al impactar"
+      },
+      "release.saw-blade:implicit:ordinary": {
+        "name": "Saw Blade Implicit",
+        "template": "Las habilidades que usas mientras estás preparado tienen el área de efecto aumentada un {v0}%"
+      },
+      "release.tyrant-blade:implicit:ordinary": {
+        "name": "Tyrant Blade Implicit",
+        "template": "Intimidas a los enemigos que están en tu presencia al morir"
       },
       "release.equipment:prefix:alloy-accuracy-critical-chance-hybrid1": {
         "name": "Verisium",
@@ -220496,6 +222254,66 @@
         "name": "Additional Rain Projectile",
         "template": "Умения дождя выпускают один дополнительный снаряд"
       },
+      "release.bloodletting-dagger:implicit:ordinary": {
+        "name": "Bloodletting Dagger Implicit",
+        "template": "Удары этим оружием из засады накладывают оскверненную кровьпри нанесении удара в размере {v0}% от урона"
+      },
+      "release.cinquedea:implicit:ordinary": {
+        "name": "Cinquedea Implicit",
+        "template": "Извлекает дополнительных проколов при нанесении удара: {v0}"
+      },
+      "release.crescent-dagger:implicit:ordinary": {
+        "name": "Crescent Dagger Implicit",
+        "template": "Удары из засады подпитываются Лунарис"
+      },
+      "release.engraved-knife:implicit:ordinary": {
+        "name": "Engraved Knife Implicit",
+        "template": "Урон от ударов этим оружием из засады удачлив"
+      },
+      "release.mail-breaker:implicit:ordinary": {
+        "name": "Mail Breaker Implicit",
+        "template": "Удары этим оружием из засады разрушают {v0} брони"
+      },
+      "release.midnight-dirk:implicit:ordinary": {
+        "name": "Midnight Dirk Implicit",
+        "template": "Удары этим оружием из засады накладывают кровотечение"
+      },
+      "release.moon-dagger:implicit:ordinary": {
+        "name": "Moon Dagger Implicit",
+        "template": "Удары из засады подпитываются Лунарис"
+      },
+      "release.obsidian-dagger:implicit:ordinary": {
+        "name": "Obsidian Dagger Implicit",
+        "template": "Удары этим оружием из засады накладывают кровотечение"
+      },
+      "release.ornate-knife:implicit:ordinary": {
+        "name": "Ornate Knife Implicit",
+        "template": "Урон от ударов этим оружием из засады удачлив"
+      },
+      "release.phantom-kris:implicit:ordinary": {
+        "name": "Phantom Kris Implicit",
+        "template": "+{v0} к максимуму тьмы"
+      },
+      "release.plate-piercer:implicit:ordinary": {
+        "name": "Plate Piercer Implicit",
+        "template": "Удары этим оружием из засады разрушают {v0} брони"
+      },
+      "release.ritual-dagger:implicit:ordinary": {
+        "name": "Ritual Dagger Implicit",
+        "template": "Удары этим оружием из засады накладывают оскверненную кровьпри нанесении удара в размере {v0}% от урона"
+      },
+      "release.skinning-knife:implicit:ordinary": {
+        "name": "Skinning Knife Implicit",
+        "template": "Дарует {v0} здоровья за каждого убитого врага"
+      },
+      "release.spectral-kris:implicit:ordinary": {
+        "name": "Spectral Kris Implicit",
+        "template": "+{v0} к максимуму тьмы"
+      },
+      "release.winged-dagger:implicit:ordinary": {
+        "name": "Winged Dagger Implicit",
+        "template": "Атаки снарядами наносят дополнительный удар по цепи"
+      },
       "release.akoyan-club:implicit:kill-glory": {
         "name": "Glory on Kill",
         "template": "При убийстве врага вы получаете {v0} славы"
@@ -220532,9 +222350,133 @@
         "name": "Melee Strike Range",
         "template": "Увеличение дальности ударов в ближнем бою этим оружием на {v0}%"
       },
+      "release.commander-sword:implicit:ordinary": {
+        "name": "Commander Sword Implicit",
+        "template": "Сплачивает и дарует {v0}% от урона оружия"
+      },
+      "release.gothic-sword:implicit:ordinary": {
+        "name": "Gothic Sword Implicit",
+        "template": "Ваши удары подпитываются вампирами раз в {v0} секунд(-ы)"
+      },
+      "release.imperial-sword:implicit:ordinary": {
+        "name": "Imperial Sword Implicit",
+        "template": "Сплачивает и дарует {v0}% от урона оружия"
+      },
+      "release.sickle-sword:implicit:ordinary": {
+        "name": "Sickle Sword Implicit",
+        "template": "{v0}% увеличение дальности ударов этим оружием в ближнем бою"
+      },
+      "release.temporal-blade:implicit:ordinary": {
+        "name": "Temporal Blade Implicit",
+        "template": "{v0}% повышение скорости умений"
+      },
+      "release.treasured-blade:implicit:ordinary": {
+        "name": "Treasured Blade Implicit",
+        "template": "{v0}% повышение редкости найденных предметов"
+      },
+      "release.vampiric-sword:implicit:ordinary": {
+        "name": "Vampiric Sword Implicit",
+        "template": "Ваши удары подпитываются вампирами раз в {v0} секунд(-ы)"
+      },
       "release.toxic-quiver:implicit:poison-magnitude": {
         "name": "Poison Magnitude",
         "template": "Увеличение силы накладываемого вами яда на {v0}%"
+      },
+      "release.clamping-trap:implicit:ordinary": {
+        "name": "Clamping Trap Implicit",
+        "template": "Физический урон может пригвождать"
+      },
+      "release.clockwork-trap:implicit:ordinary": {
+        "name": "Clockwork Trap Implicit",
+        "template": "Бросающие ловушки умения имеют +{v0} к зарядам"
+      },
+      "release.hook-trap:implicit:ordinary": {
+        "name": "Hook Trap Implicit",
+        "template": "Ловит в силки при нанесении удара"
+      },
+      "release.jaw-trap:implicit:ordinary": {
+        "name": "Jaw Trap Implicit",
+        "template": "Физический урон может пригвождать"
+      },
+      "release.masterwork-trap:implicit:ordinary": {
+        "name": "Masterwork Trap Implicit",
+        "template": "+{v0} к лимиту ловушек"
+      },
+      "release.mechanised-trap:implicit:ordinary": {
+        "name": "Mechanised Trap Implicit",
+        "template": "Бросающие ловушки умения имеют +{v0} к зарядам"
+      },
+      "release.refined-trap:implicit:ordinary": {
+        "name": "Refined Trap Implicit",
+        "template": "+{v0} к лимиту ловушек"
+      },
+      "release.snare-trap:implicit:ordinary": {
+        "name": "Snare Trap Implicit",
+        "template": "Ловит в силки при нанесении удара"
+      },
+      "release.spike-trap:implicit:ordinary": {
+        "name": "Spike Trap Implicit",
+        "template": "Накладывающие Прокол удары этим оружием накладывают Прокол +{v0} раз(-а)"
+      },
+      "release.ancestral-sword:implicit:ordinary": {
+        "name": "Ancestral Sword Implicit",
+        "template": "Вкопанные клинки подпитываются предками"
+      },
+      "release.chieftain-sword:implicit:ordinary": {
+        "name": "Chieftain Sword Implicit",
+        "template": "Вкопанные клинки подпитываются предками"
+      },
+      "release.claymore:implicit:ordinary": {
+        "name": "Claymore Implicit",
+        "template": "Добивает уникальных врагов"
+      },
+      "release.cursed-blade:implicit:ordinary": {
+        "name": "Cursed Blade Implicit",
+        "template": "{v0}% увеличение силы отрицательного эффекта Парирован"
+      },
+      "release.dread-longsword:implicit:ordinary": {
+        "name": "Dread Longsword Implicit",
+        "template": "Устрашает врагов в вашем присутствии при убийстве"
+      },
+      "release.flamberge:implicit:ordinary": {
+        "name": "Flamberge Implicit",
+        "template": "Удары с {v0}% шансом могут обновить длительность кровотечения"
+      },
+      "release.greatsword:implicit:ordinary": {
+        "name": "Greatsword Implicit",
+        "template": "{v0}% увеличение дальности ударов этим оружием в ближнем бою"
+      },
+      "release.holy-longsword:implicit:ordinary": {
+        "name": "Holy Longsword Implicit",
+        "template": "Очищает при нанесении смертельного удара"
+      },
+      "release.khanda:implicit:ordinary": {
+        "name": "Khanda Implicit",
+        "template": "Удары разрушают {v0} брони"
+      },
+      "release.montante:implicit:ordinary": {
+        "name": "Montante Implicit",
+        "template": "{v0}% увеличение области действия атак"
+      },
+      "release.regalia-longsword:implicit:ordinary": {
+        "name": "Regalia Longsword Implicit",
+        "template": "Очищает при нанесении смертельного удара"
+      },
+      "release.rippled-longsword:implicit:ordinary": {
+        "name": "Rippled Longsword Implicit",
+        "template": "Удары с {v0}% шансом могут обновить длительность кровотечения"
+      },
+      "release.ritual-sword:implicit:ordinary": {
+        "name": "Ritual Sword Implicit",
+        "template": "Удары разрушают {v0} брони"
+      },
+      "release.saw-blade:implicit:ordinary": {
+        "name": "Saw Blade Implicit",
+        "template": "{v0}% увеличение области действия умений, используемых с оружием наизготовку"
+      },
+      "release.tyrant-blade:implicit:ordinary": {
+        "name": "Tyrant Blade Implicit",
+        "template": "Устрашает врагов в вашем присутствии при убийстве"
       },
       "release.equipment:prefix:alloy-accuracy-critical-chance-hybrid1": {
         "name": "Verisium",
@@ -237682,6 +239624,66 @@
         "name": "Additional Rain Projectile",
         "template": "สกิลฝนยิงโพรเจกไทล์เพิ่มอีกหนึ่งลูก"
       },
+      "release.bloodletting-dagger:implicit:ordinary": {
+        "name": "Bloodletting Dagger Implicit",
+        "template": "การปะทะที่ซุ่มโจมตีด้วยอาวุธนี้ สร้างโลหิตมลทิน เมื่อปะทะเท่ากับ {v0}% ของ ความเสียหายที่สร้าง"
+      },
+      "release.cinquedea:implicit:ordinary": {
+        "name": "Cinquedea Implicit",
+        "template": "ถอนสถานะ ทิ่มแทง เพิ่มเติม {v0} ระดับ เมื่อปะทะ"
+      },
+      "release.crescent-dagger:implicit:ordinary": {
+        "name": "Crescent Dagger Implicit",
+        "template": "การฟาดซุ่มโจมตี ได้รับพลังจากลูนาริส"
+      },
+      "release.engraved-knife:implicit:ordinary": {
+        "name": "Engraved Knife Implicit",
+        "template": "คุณ โชคดี ในการความเสียหายของการปะทะที่ซุ่มโจมตี"
+      },
+      "release.mail-breaker:implicit:ordinary": {
+        "name": "Mail Breaker Implicit",
+        "template": "การปะทะที่ซุ่มโจมตีด้วยอาวุธนี้ หักเกราะ {v0}"
+      },
+      "release.midnight-dirk:implicit:ordinary": {
+        "name": "Midnight Dirk Implicit",
+        "template": "การปะทะที่ซุ่มโจมตีด้วยอาวุธนี้ สร้างสถานะ เลือดไหล"
+      },
+      "release.moon-dagger:implicit:ordinary": {
+        "name": "Moon Dagger Implicit",
+        "template": "การฟาดซุ่มโจมตี ได้รับพลังจากลูนาริส"
+      },
+      "release.obsidian-dagger:implicit:ordinary": {
+        "name": "Obsidian Dagger Implicit",
+        "template": "การปะทะที่ซุ่มโจมตีด้วยอาวุธนี้ สร้างสถานะ เลือดไหล"
+      },
+      "release.ornate-knife:implicit:ordinary": {
+        "name": "Ornate Knife Implicit",
+        "template": "คุณ โชคดี ในการความเสียหายของการปะทะที่ซุ่มโจมตี"
+      },
+      "release.phantom-kris:implicit:ordinary": {
+        "name": "Phantom Kris Implicit",
+        "template": "ความมืดสูงสุด +{v0}"
+      },
+      "release.plate-piercer:implicit:ordinary": {
+        "name": "Plate Piercer Implicit",
+        "template": "การปะทะที่ซุ่มโจมตีด้วยอาวุธนี้ หักเกราะ {v0}"
+      },
+      "release.ritual-dagger:implicit:ordinary": {
+        "name": "Ritual Dagger Implicit",
+        "template": "การปะทะที่ซุ่มโจมตีด้วยอาวุธนี้ สร้างโลหิตมลทิน เมื่อปะทะเท่ากับ {v0}% ของ ความเสียหายที่สร้าง"
+      },
+      "release.skinning-knife:implicit:ordinary": {
+        "name": "Skinning Knife Implicit",
+        "template": "ได้รับพลังชีวิต {v0} ต่อจำนวนศัตรูที่ถูกสังหาร"
+      },
+      "release.spectral-kris:implicit:ordinary": {
+        "name": "Spectral Kris Implicit",
+        "template": "ความมืดสูงสุด +{v0}"
+      },
+      "release.winged-dagger:implicit:ordinary": {
+        "name": "Winged Dagger Implicit",
+        "template": "การโจมตีโพรเจกไทล์ ชิ่ง 1 ครั้ง"
+      },
       "release.akoyan-club:implicit:kill-glory": {
         "name": "Glory on Kill",
         "template": "สร้างเกียรติยศ {v0} เมื่อสังหารศัตรู"
@@ -237718,9 +239720,133 @@
         "name": "Melee Strike Range",
         "template": "ระยะการฟาดประชิดด้วยอาวุธนี้เพิ่มขึ้น {v0}%"
       },
+      "release.commander-sword:implicit:ordinary": {
+        "name": "Commander Sword Implicit",
+        "template": "รวมทัพ เท่ากับ {v0}% ของ ความเสียหายอาวุธ"
+      },
+      "release.gothic-sword:implicit:ordinary": {
+        "name": "Gothic Sword Implicit",
+        "template": "การฟาดของคุณ ได้รับพลังจากแวมไพร์ 1 ครั้งต่อ {v0} วินาที"
+      },
+      "release.imperial-sword:implicit:ordinary": {
+        "name": "Imperial Sword Implicit",
+        "template": "รวมทัพ เท่ากับ {v0}% ของ ความเสียหายอาวุธ"
+      },
+      "release.sickle-sword:implicit:ordinary": {
+        "name": "Sickle Sword Implicit",
+        "template": "เพิ่มระยะการฟาดประชิดด้วย อาวุธนี้ {v0}%"
+      },
+      "release.temporal-blade:implicit:ordinary": {
+        "name": "Temporal Blade Implicit",
+        "template": "เพิ่มความเร็วในการใช้สกิล {v0}%"
+      },
+      "release.treasured-blade:implicit:ordinary": {
+        "name": "Treasured Blade Implicit",
+        "template": "เพิ่มระดับความหายากของไอเทมที่พบ {v0}%"
+      },
+      "release.vampiric-sword:implicit:ordinary": {
+        "name": "Vampiric Sword Implicit",
+        "template": "การฟาดของคุณ ได้รับพลังจากแวมไพร์ 1 ครั้งต่อ {v0} วินาที"
+      },
       "release.toxic-quiver:implicit:poison-magnitude": {
         "name": "Poison Magnitude",
         "template": "ขนาดของพิษที่คุณสร้างเพิ่มขึ้น {v0}%"
+      },
+      "release.clamping-trap:implicit:ordinary": {
+        "name": "Clamping Trap Implicit",
+        "template": "ความเสียหาย กายภาพ สะสมค่าตรึง ได้"
+      },
+      "release.clockwork-trap:implicit:ordinary": {
+        "name": "Clockwork Trap Implicit",
+        "template": "สกิลที่โยนกับดัก เก็บการใช้งานได้ +{v0} ครั้ง"
+      },
+      "release.hook-trap:implicit:ordinary": {
+        "name": "Hook Trap Implicit",
+        "template": "สร้างสถานะ ติดบ่วง ต่อเป้าหมายที่ถูกปะทะ"
+      },
+      "release.jaw-trap:implicit:ordinary": {
+        "name": "Jaw Trap Implicit",
+        "template": "ความเสียหาย กายภาพ สะสมค่าตรึง ได้"
+      },
+      "release.masterwork-trap:implicit:ordinary": {
+        "name": "Masterwork Trap Implicit",
+        "template": "กับดัก มีจำนวนจำกัด +{v0}"
+      },
+      "release.mechanised-trap:implicit:ordinary": {
+        "name": "Mechanised Trap Implicit",
+        "template": "สกิลที่โยนกับดัก เก็บการใช้งานได้ +{v0} ครั้ง"
+      },
+      "release.refined-trap:implicit:ordinary": {
+        "name": "Refined Trap Implicit",
+        "template": "กับดัก มีจำนวนจำกัด +{v0}"
+      },
+      "release.snare-trap:implicit:ordinary": {
+        "name": "Snare Trap Implicit",
+        "template": "สร้างสถานะ ติดบ่วง ต่อเป้าหมายที่ถูกปะทะ"
+      },
+      "release.spike-trap:implicit:ordinary": {
+        "name": "Spike Trap Implicit",
+        "template": "การปะทะที่สร้างสถานะ ทิ่มแทง ด้วยอาวุธนี้ จะสร้างสถานะ ทิ่มแทง +{v0} ครั้ง"
+      },
+      "release.ancestral-sword:implicit:ordinary": {
+        "name": "Ancestral Sword Implicit",
+        "template": "ดาบฝังดิน ได้รับพลังจากบรรพชน"
+      },
+      "release.chieftain-sword:implicit:ordinary": {
+        "name": "Chieftain Sword Implicit",
+        "template": "ดาบฝังดิน ได้รับพลังจากบรรพชน"
+      },
+      "release.claymore:implicit:ordinary": {
+        "name": "Claymore Implicit",
+        "template": "จู่โจมปลิดชีพ ศัตรูยูนิค"
+      },
+      "release.cursed-blade:implicit:ordinary": {
+        "name": "Cursed Blade Implicit",
+        "template": "เพิ่มจำนวนค่าของดีบัฟ ถูกแพรี่ {v0}%"
+      },
+      "release.dread-longsword:implicit:ordinary": {
+        "name": "Dread Longsword Implicit",
+        "template": "สร้างสถานะ ข่มขู่ ต่อศัตรูในระยะปรากฏกายของคุณ เมื่อสังหาร"
+      },
+      "release.flamberge:implicit:ordinary": {
+        "name": "Flamberge Implicit",
+        "template": "การปะทะ มีโอกาสคืนระยะเวลาของสถานะ เลือดไหล {v0}%"
+      },
+      "release.greatsword:implicit:ordinary": {
+        "name": "Greatsword Implicit",
+        "template": "เพิ่มระยะการฟาดประชิดด้วย อาวุธนี้ {v0}%"
+      },
+      "release.holy-longsword:implicit:ordinary": {
+        "name": "Holy Longsword Implicit",
+        "template": "ชำระล้างเมื่อลงมือสังหาร"
+      },
+      "release.khanda:implicit:ordinary": {
+        "name": "Khanda Implicit",
+        "template": "หักเกราะ {v0} เมื่อปะทะ"
+      },
+      "release.montante:implicit:ordinary": {
+        "name": "Montante Implicit",
+        "template": "เพิ่มพื้นที่ส่งผลของ การโจมตี {v0}%"
+      },
+      "release.regalia-longsword:implicit:ordinary": {
+        "name": "Regalia Longsword Implicit",
+        "template": "ชำระล้างเมื่อลงมือสังหาร"
+      },
+      "release.rippled-longsword:implicit:ordinary": {
+        "name": "Rippled Longsword Implicit",
+        "template": "การปะทะ มีโอกาสคืนระยะเวลาของสถานะ เลือดไหล {v0}%"
+      },
+      "release.ritual-sword:implicit:ordinary": {
+        "name": "Ritual Sword Implicit",
+        "template": "หักเกราะ {v0} เมื่อปะทะ"
+      },
+      "release.saw-blade:implicit:ordinary": {
+        "name": "Saw Blade Implicit",
+        "template": "สกิลที่ใช้งานขณะที่พร้อมรบ มีพื้นที่ส่งผล เพิ่มขึ้น {v0}%"
+      },
+      "release.tyrant-blade:implicit:ordinary": {
+        "name": "Tyrant Blade Implicit",
+        "template": "สร้างสถานะ ข่มขู่ ต่อศัตรูในระยะปรากฏกายของคุณ เมื่อสังหาร"
       },
       "release.equipment:prefix:alloy-accuracy-critical-chance-hybrid1": {
         "name": "Verisium",

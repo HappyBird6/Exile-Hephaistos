@@ -36,6 +36,38 @@ import org.springframework.test.web.servlet.setup.MockMvcBuilders;
 
 /** 같은 1.0 작업대 아이템을 제작지원 및 기존 탐색 요청 경계로 보내 검증한다. */
 class CatalogReleaseCraftingTest {
+  @Test
+  void newWeaponBasesInitializeTheirVerifiedImplicits() {
+    var config = new CatalogConfiguration();
+    var solar = config.itemCatalog(config.workbenchDefinitions());
+    var workbench =
+        config.workbenchService(
+            solar, config.workbenchSimulator(solar, config.craftingEngine(solar)));
+
+    var expectedValues =
+        Map.of(
+            "treasured-blade", Map.of("base_item_found_rarity_+%", 20L),
+            "flamberge", Map.of("local_refresh_bleeding_duration_on_hit_%_chance", 15L),
+            "phantom-kris", Map.of("maximum_darkness", 7L),
+            "clockwork-trap", Map.of("trap_skill_added_cooldown_count", 1L),
+            "claymore", Map.of("local_culling_strike_vs_unique_enemy", 1L));
+
+    expectedValues.forEach(
+        (base, values) -> {
+          var initial = workbench.initial(base, 82);
+          assertThat(initial.state().implicits())
+              .as(base)
+              .singleElement()
+              .satisfies(
+                  implicit -> {
+                    assertThat(implicit.modifierId()).isEqualTo(base + ":implicit:ordinary");
+                    assertThat(implicit.values()).isEqualTo(values);
+                    assertThat(initial.modifiers().get(implicit.modifierId()).weight()).isZero();
+                  });
+        });
+    assertThat(workbench.initial("broadsword", 82).state().implicits()).isEmpty();
+  }
+
   /** 확인된 고정 에센스 결과가 가용성·실행에 연결되고, 전용 옵션은 일반 추첨에 들어가지 않는다. */
   @Test
   void verifiedHysteriaAndSorceryTargetsApplyWithTheirPublishedRanges() {

@@ -1,0 +1,172 @@
+{
+  "url": "https://poe2db.tw/us/Winged_Dagger",
+  "metadataId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDaggerUnique1",
+  "retrievedAt": "2026-12-14T04:54:53+00:00",
+  "sha256": "ca4731414fc96cc7ad38dbf82879189623a03c20ad7c48d4b5e89fdcd2ba899b",
+  "fields": {
+    "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDaggerUnique1",
+    "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger13"
+  },
+  "localized": {
+    "en": {
+      "name": "Winged Dagger",
+      "url": "https://poe2db.tw/us/Winged_Dagger",
+      "sha256": "ca4731414fc96cc7ad38dbf82879189623a03c20ad7c48d4b5e89fdcd2ba899b",
+      "retrievedAt": "2026-12-14T04:54:53+00:00",
+      "requirements": "Requires: Level 61, 69 Dex, 49 Int",
+      "properties": [
+        "Daggers",
+        "Physical Damage: 23-69",
+        "Critical Hit Chance: 15%",
+        "Attacks per Second: 1.4",
+        "Weapon Range: 1.4"
+      ],
+      "implicitText": "Projectile Attacks Chain an additional time",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDaggerUnique1",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger13"
+      }
+    },
+    "ko": {
+      "name": "날개 달린 단검",
+      "url": "https://poe2db.tw/kr/Winged_Dagger",
+      "sha256": "f97280c2f99cbbc85df81d5d5c220310e5829d4aadb0c5c55083db2da940220d",
+      "retrievedAt": "2026-12-14T04:54:53+00:00",
+      "requirements": "요구 사항: 레벨 61, 69 민첩, 49 지능",
+      "properties": [
+        "단검",
+        "물리 피해: 23-69",
+        "치명타 명중 확률: 15%",
+        "초당 공격 횟수: 1.4",
+        "무기 범위: 1.4"
+      ],
+      "implicitText": "투사체 공격 시 1회 추가 연쇄",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDaggerUnique1",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger13"
+      }
+    },
+    "zh-CN": {
+      "name": "翼形匕首",
+      "url": "https://poe2db.tw/cn/Winged_Dagger",
+      "sha256": "aa9ec2423b3a6894b24d8df6a7c56d051759d7a10adeb5b77350fc174084a271",
+      "retrievedAt": "2026-12-14T04:54:53+00:00",
+      "requirements": "需求： 等级 61, 69 敏捷, 49 智慧",
+      "properties": [
+        "匕首",
+        "物理伤害: 23-69",
+        "暴击率: 15%",
+        "每秒攻击次数: 1.4",
+        "武器范围: 1.4"
+      ],
+      "implicitText": "投射物攻击额外连锁一次",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDaggerUnique1",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger13"
+      }
+    },
+    "zh-TW": {
+      "name": "羽翼匕首",
+      "url": "https://poe2db.tw/tw/Winged_Dagger",
+      "sha256": "fde182d7c503e67d827693948aa1b5bf9e9ae0fe7904b3dfdeeb89d593871a17",
+      "retrievedAt": "2026-12-14T04:54:53+00:00",
+      "requirements": "需求: 等級 61, 69 敏捷, 49 智慧",
+      "properties": [
+        "匕首",
+        "物理傷害: 23-69",
+        "暴擊率: 15%",
+        "每秒攻擊次數: 1.4",
+        "武器範圍: 1.4"
+      ],
+      "implicitText": "投射物攻擊會額外連鎖一次",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDaggerUnique1",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger13"
+      }
+    },
+    "ja": {
+      "name": "翼の短剣",
+      "url": "https://poe2db.tw/jp/Winged_Dagger",
+      "sha256": "9f4031a82397afaaced3b047b481812624d4ab843bd6b04575c548c5c8975d6a",
+      "retrievedAt": "2026-12-14T04:54:53+00:00",
+      "requirements": "装備条件： レベル 61, 69 器用さ, 49 知性",
+      "properties": [
+        "短剣",
+        "物理ダメージ: 23-69",
+        "クリティカルヒット率: 15%",
+        "秒間アタック回数: 1.4",
+        "武器攻撃距離: 1.4"
+      ],
+      "implicitText": "投射物アタックは追加で1回連鎖する",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDaggerUnique1",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger13"
+      }
+    },
+    "es": {
+      "name": "Daga alada",
+      "url": "https://poe2db.tw/sp/Winged_Dagger",
+      "sha256": "2acd2f8e651503904e6a1354c42b2a52f0c8663f74dfdf84c45d1f134de26ab6",
+      "retrievedAt": "2026-12-14T04:54:53+00:00",
+      "requirements": "Requiere: Nivel 61, 69 Des, 49 Int",
+      "properties": [
+        "Dagas",
+        "Daño físico: 23-69",
+        "Probabilidad de impacto crítico: 15%",
+        "Ataques por segundo: 1.4",
+        "Alcance de arma: 1.4"
+      ],
+      "implicitText": "Los ataques de proyectiles se encadenan una vez adicional",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDaggerUnique1",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger13"
+      }
+    },
+    "ru": {
+      "name": "Крылатый кинжал",
+      "url": "https://poe2db.tw/ru/Winged_Dagger",
+      "sha256": "c9898c58cd80ad48200b616e5a680dcf12b3b4b57858ffca1ba9796a2ed07055",
+      "retrievedAt": "2026-12-14T04:54:53+00:00",
+      "requirements": "Требуется: Уровень 61, 69 Ловк., 49 Инт.",
+      "properties": [
+        "Кинжалы",
+        "Физический урон: 23-69",
+        "Шанс крит. попадания: 15%",
+        "Атак в секунду: 1.4",
+        "Дальность оружия: 1.4"
+      ],
+      "implicitText": "Атаки снарядами наносят дополнительный удар по цепи",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDaggerUnique1",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger13"
+      }
+    },
+    "th": {
+      "name": "Winged Dagger",
+      "url": "https://poe2db.tw/th/Winged_Dagger",
+      "sha256": "13d80bea076c01ca04209e3bc894976f31ae2d3735cbecbf7946aba43bcbabeb",
+      "retrievedAt": "2026-12-14T04:54:53+00:00",
+      "requirements": "ต้องการ: เลเวล 61, 69 Dex, 49 Int",
+      "properties": [
+        "มีด",
+        "ความเสียหายกายภาพ: 23-69",
+        "โอกาสปะทะคริติคอล: 15%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.4",
+        "ระยะของอาวุธ: 1.4"
+      ],
+      "implicitText": "การโจมตีโพรเจกไทล์ ชิ่ง 1 ครั้ง",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDaggerUnique1",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger13"
+      }
+    }
+  },
+  "implicitSource": {
+    "order": 1920,
+    "stat": "local_additional_attack_chain_chance_%",
+    "range": [
+      100,
+      100
+    ]
+  }
+}

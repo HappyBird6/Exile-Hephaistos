@@ -1,0 +1,172 @@
+{
+  "url": "https://poe2db.tw/us/Ornate_Knife",
+  "metadataId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6Endgame",
+  "retrievedAt": "2026-12-14T04:54:44+00:00",
+  "sha256": "121d8ab52079393603545e6fac0eabd1cdd104395f1247233d2fc4c70a50126c",
+  "fields": {
+    "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6Endgame",
+    "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger06"
+  },
+  "localized": {
+    "en": {
+      "name": "Ornate Knife",
+      "url": "https://poe2db.tw/us/Ornate_Knife",
+      "sha256": "121d8ab52079393603545e6fac0eabd1cdd104395f1247233d2fc4c70a50126c",
+      "retrievedAt": "2026-12-14T04:54:44+00:00",
+      "requirements": "Requires: Level 77, 98 Dex, 78 Int",
+      "properties": [
+        "Daggers",
+        "Physical Damage: 17-68",
+        "Critical Hit Chance: 15%",
+        "Attacks per Second: 1.6",
+        "Weapon Range: 1.4"
+      ],
+      "implicitText": "Damage of Ambushing Hits with this weapon is Lucky",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger06"
+      }
+    },
+    "ko": {
+      "name": "화려한 단도",
+      "url": "https://poe2db.tw/kr/Ornate_Knife",
+      "sha256": "87ee664a78fa4e68f87db880bce2bcd35cb5d6783499c48e030b7bb2bf192fd0",
+      "retrievedAt": "2026-12-14T04:54:44+00:00",
+      "requirements": "요구 사항: 레벨 77, 98 민첩, 78 지능",
+      "properties": [
+        "단검",
+        "물리 피해: 17-68",
+        "치명타 명중 확률: 15%",
+        "초당 공격 횟수: 1.6",
+        "무기 범위: 1.4"
+      ],
+      "implicitText": "이 무기로 주는 매복 명중 피해에 행운 적용",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger06"
+      }
+    },
+    "zh-CN": {
+      "name": "华丽小刀",
+      "url": "https://poe2db.tw/cn/Ornate_Knife",
+      "sha256": "b17830416fec80e4f39ac599655a5bf6954186b1db5628b4a7ca736c6160393d",
+      "retrievedAt": "2026-12-14T04:54:44+00:00",
+      "requirements": "需求： 等级 77, 98 敏捷, 78 智慧",
+      "properties": [
+        "匕首",
+        "物理伤害: 17-68",
+        "暴击率: 15%",
+        "每秒攻击次数: 1.6",
+        "武器范围: 1.4"
+      ],
+      "implicitText": "伏击使用该武器击中造成的伤害为幸运",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger06"
+      }
+    },
+    "zh-TW": {
+      "name": "華麗獵刀",
+      "url": "https://poe2db.tw/tw/Ornate_Knife",
+      "sha256": "33796c2d0a652b4ed13250028450fd5ea7ee4201e148621bcd9668662bebc7d1",
+      "retrievedAt": "2026-12-14T04:54:44+00:00",
+      "requirements": "需求: 等級 77, 98 敏捷, 78 智慧",
+      "properties": [
+        "匕首",
+        "物理傷害: 17-68",
+        "暴擊率: 15%",
+        "每秒攻擊次數: 1.6",
+        "武器範圍: 1.4"
+      ],
+      "implicitText": "以此武器造成的伏擊擊中傷害很幸運",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger06"
+      }
+    },
+    "ja": {
+      "name": "華美なナイフ",
+      "url": "https://poe2db.tw/jp/Ornate_Knife",
+      "sha256": "8496714127796f7efc0743d78c053fee3725b1efef32815bae44982d3798ccf9",
+      "retrievedAt": "2026-12-14T04:54:44+00:00",
+      "requirements": "装備条件： レベル 77, 98 器用さ, 78 知性",
+      "properties": [
+        "短剣",
+        "物理ダメージ: 17-68",
+        "クリティカルヒット率: 15%",
+        "秒間アタック回数: 1.6",
+        "武器攻撃距離: 1.4"
+      ],
+      "implicitText": "この武器による奇襲ヒットのダメージは幸運になる",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger06"
+      }
+    },
+    "es": {
+      "name": "Cuchillo ornamentado",
+      "url": "https://poe2db.tw/sp/Ornate_Knife",
+      "sha256": "b2989516d5141c1de36e446c61cb524a67cad7998cde3b6a2f3027fdfbc453ca",
+      "retrievedAt": "2026-12-14T04:54:44+00:00",
+      "requirements": "Requiere: Nivel 77, 98 Des, 78 Int",
+      "properties": [
+        "Dagas",
+        "Daño físico: 17-68",
+        "Probabilidad de impacto crítico: 15%",
+        "Ataques por segundo: 1.6",
+        "Alcance de arma: 1.4"
+      ],
+      "implicitText": "El daño de los impactos emboscadores de esta arma es afortunado",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger06"
+      }
+    },
+    "ru": {
+      "name": "Украшенный нож",
+      "url": "https://poe2db.tw/ru/Ornate_Knife",
+      "sha256": "81f0fb7cbcdb5944b4c03e19e7809424d76a12f3699d73992ad2d0acf130c8f8",
+      "retrievedAt": "2026-12-14T04:54:44+00:00",
+      "requirements": "Требуется: Уровень 77, 98 Ловк., 78 Инт.",
+      "properties": [
+        "Кинжалы",
+        "Физический урон: 17-68",
+        "Шанс крит. попадания: 15%",
+        "Атак в секунду: 1.6",
+        "Дальность оружия: 1.4"
+      ],
+      "implicitText": "Урон от ударов этим оружием из засады удачлив",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger06"
+      }
+    },
+    "th": {
+      "name": "Ornate Knife",
+      "url": "https://poe2db.tw/th/Ornate_Knife",
+      "sha256": "43be036ad23e76e774470da046e82fb0a52646d07d27acff63a5476202b7ac0e",
+      "retrievedAt": "2026-12-14T04:54:44+00:00",
+      "requirements": "ต้องการ: เลเวล 77, 98 Dex, 78 Int",
+      "properties": [
+        "มีด",
+        "ความเสียหายกายภาพ: 17-68",
+        "โอกาสปะทะคริติคอล: 15%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.6",
+        "ระยะของอาวุธ: 1.4"
+      ],
+      "implicitText": "คุณ โชคดี ในการความเสียหายของการปะทะที่ซุ่มโจมตี",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger06"
+      }
+    }
+  },
+  "implicitSource": {
+    "order": 1911,
+    "stat": "local_damage_lucky_with_ambushing_skills",
+    "range": [
+      1,
+      1
+    ]
+  }
+}

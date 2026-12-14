@@ -1,0 +1,172 @@
+{
+  "url": "https://poe2db.tw/us/Plate_Piercer",
+  "metadataId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger9Endgame",
+  "retrievedAt": "2026-12-14T04:54:44+00:00",
+  "sha256": "a52aebd12e045c97aa5a619ec40a51ea52e7611cf6d5300ee19d0a1ba9e88ce4",
+  "fields": {
+    "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger9Endgame",
+    "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger09"
+  },
+  "localized": {
+    "en": {
+      "name": "Plate Piercer",
+      "url": "https://poe2db.tw/us/Plate_Piercer",
+      "sha256": "a52aebd12e045c97aa5a619ec40a51ea52e7611cf6d5300ee19d0a1ba9e88ce4",
+      "retrievedAt": "2026-12-14T04:54:44+00:00",
+      "requirements": "Requires: Level 75, 94 Dex, 74 Int",
+      "properties": [
+        "Daggers",
+        "Physical Damage: 24-50",
+        "Critical Hit Chance: 15%",
+        "Attacks per Second: 1.8",
+        "Weapon Range: 1.4"
+      ],
+      "implicitText": "Ambushing Hits with this weapon Break (1500—2000) Armour",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger9Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger09"
+      }
+    },
+    "ko": {
+      "name": "판금 관통검",
+      "url": "https://poe2db.tw/kr/Plate_Piercer",
+      "sha256": "aa75921c23d811a2be806ef76a2162b11e720b69a03d0c9cd2c0653921dcc138",
+      "retrievedAt": "2026-12-14T04:54:45+00:00",
+      "requirements": "요구 사항: 레벨 75, 94 민첩, 74 지능",
+      "properties": [
+        "단검",
+        "물리 피해: 24-50",
+        "치명타 명중 확률: 15%",
+        "초당 공격 횟수: 1.8",
+        "무기 범위: 1.4"
+      ],
+      "implicitText": "이 무기로 매복 명중 시 방어구 (1500—2000) 파괴",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger9Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger09"
+      }
+    },
+    "zh-CN": {
+      "name": "破甲刺刃",
+      "url": "https://poe2db.tw/cn/Plate_Piercer",
+      "sha256": "27996475ca78e67ea37e03180171243f50dd7cd3d23413325fe498ae5937ab44",
+      "retrievedAt": "2026-12-14T04:54:45+00:00",
+      "requirements": "需求： 等级 75, 94 敏捷, 74 智慧",
+      "properties": [
+        "匕首",
+        "物理伤害: 24-50",
+        "暴击率: 15%",
+        "每秒攻击次数: 1.8",
+        "武器范围: 1.4"
+      ],
+      "implicitText": "伏击使用该武器击中时，粉碎 (1500—2000) 点护甲",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger9Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger09"
+      }
+    },
+    "zh-TW": {
+      "name": "穿甲匕首",
+      "url": "https://poe2db.tw/tw/Plate_Piercer",
+      "sha256": "1055ebe9ccaf23e78ea83ee2dd92e658be8f1e467eef79e9f16ba3400271f35b",
+      "retrievedAt": "2026-12-14T04:54:45+00:00",
+      "requirements": "需求: 等級 75, 94 敏捷, 74 智慧",
+      "properties": [
+        "匕首",
+        "物理傷害: 24-50",
+        "暴擊率: 15%",
+        "每秒攻擊次數: 1.8",
+        "武器範圍: 1.4"
+      ],
+      "implicitText": "以此武器造成的伏擊擊中會破壞(1500—2000)護甲",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger9Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger09"
+      }
+    },
+    "ja": {
+      "name": "鎧貫き",
+      "url": "https://poe2db.tw/jp/Plate_Piercer",
+      "sha256": "eebb7f6b5d6efe2354b201db68a6f3824ac96d49c26ad77a596b46e4a27395b1",
+      "retrievedAt": "2026-12-14T04:54:45+00:00",
+      "requirements": "装備条件： レベル 75, 94 器用さ, 74 知性",
+      "properties": [
+        "短剣",
+        "物理ダメージ: 24-50",
+        "クリティカルヒット率: 15%",
+        "秒間アタック回数: 1.8",
+        "武器攻撃距離: 1.4"
+      ],
+      "implicitText": "この武器による奇襲ヒットは(1500—2000)のアーマーを破壊する",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger9Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger09"
+      }
+    },
+    "es": {
+      "name": "Faca laminada",
+      "url": "https://poe2db.tw/sp/Plate_Piercer",
+      "sha256": "c5fe29daf1e44dbeccc03fa9ddc4f5cce868f471146d1ec0808d75a427f162c7",
+      "retrievedAt": "2026-12-14T04:54:45+00:00",
+      "requirements": "Requiere: Nivel 75, 94 Des, 74 Int",
+      "properties": [
+        "Dagas",
+        "Daño físico: 24-50",
+        "Probabilidad de impacto crítico: 15%",
+        "Ataques por segundo: 1.8",
+        "Alcance de arma: 1.4"
+      ],
+      "implicitText": "Los impactos emboscadores de esta arma rompen (1500—2000) de armadura",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger9Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger09"
+      }
+    },
+    "ru": {
+      "name": "Пронзатель доспеха",
+      "url": "https://poe2db.tw/ru/Plate_Piercer",
+      "sha256": "9966b907606e99cc70593af2c44ae4d3280946a3df741b3d5d9f3edd0a40f93d",
+      "retrievedAt": "2026-12-14T04:54:45+00:00",
+      "requirements": "Требуется: Уровень 75, 94 Ловк., 74 Инт.",
+      "properties": [
+        "Кинжалы",
+        "Физический урон: 24-50",
+        "Шанс крит. попадания: 15%",
+        "Атак в секунду: 1.8",
+        "Дальность оружия: 1.4"
+      ],
+      "implicitText": "Удары этим оружием из засады разрушают (1500—2000) брони",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger9Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger09"
+      }
+    },
+    "th": {
+      "name": "Plate Piercer",
+      "url": "https://poe2db.tw/th/Plate_Piercer",
+      "sha256": "12f36935112da90ed3ee4e6707de3689bcc85e4060205cc3be87a8c731e1fc9d",
+      "retrievedAt": "2026-12-14T04:54:45+00:00",
+      "requirements": "ต้องการ: เลเวล 75, 94 Dex, 74 Int",
+      "properties": [
+        "มีด",
+        "ความเสียหายกายภาพ: 24-50",
+        "โอกาสปะทะคริติคอล: 15%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.8",
+        "ระยะของอาวุธ: 1.4"
+      ],
+      "implicitText": "การปะทะที่ซุ่มโจมตีด้วยอาวุธนี้ หักเกราะ (1500—2000)",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger9Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger09"
+      }
+    }
+  },
+  "implicitSource": {
+    "order": 1913,
+    "stat": "local_break_X_armour_with_ambushing_skills",
+    "range": [
+      1500,
+      2000
+    ]
+  }
+}

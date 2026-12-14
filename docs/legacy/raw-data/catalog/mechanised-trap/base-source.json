@@ -1,0 +1,172 @@
+{
+  "url": "https://poe2db.tw/us/Mechanised_Trap",
+  "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap12Endgame",
+  "retrievedAt": "2026-12-14T04:54:41+00:00",
+  "sha256": "69b776a46b702feeeab66bea4a4fb071fb2206231ad54c23c776adcd2b695cf4",
+  "fields": {
+    "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap12Endgame",
+    "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap12"
+  },
+  "localized": {
+    "en": {
+      "name": "Mechanised Trap",
+      "url": "https://poe2db.tw/us/Mechanised_Trap",
+      "sha256": "69b776a46b702feeeab66bea4a4fb071fb2206231ad54c23c776adcd2b695cf4",
+      "retrievedAt": "2026-12-14T04:54:41+00:00",
+      "requirements": "Requires: Level 79, 93 Dex, 93 Int",
+      "properties": [
+        "Traps",
+        "Physical Damage: 41-75",
+        "Critical Hit Chance: 10%",
+        "Attacks per Second: 1.75",
+        "Grants Skill: Shrapnel Trap"
+      ],
+      "implicitText": "Skills which Throw Traps have +1 Cooldown Uses",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap12Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap12"
+      }
+    },
+    "ko": {
+      "name": "기계식 덫",
+      "url": "https://poe2db.tw/kr/Mechanised_Trap",
+      "sha256": "0dea332f9fdf1dffd51941a54719886b60c0a146f13205932c2e8a7958de8e70",
+      "retrievedAt": "2026-12-14T04:54:41+00:00",
+      "requirements": "요구 사항: 레벨 79, 93 민첩, 93 지능",
+      "properties": [
+        "덫",
+        "물리 피해: 41-75",
+        "치명타 명중 확률: 10%",
+        "초당 공격 횟수: 1.75",
+        "스킬 부여: 파편 덫"
+      ],
+      "implicitText": "덫 투척 스킬의 재사용 횟수 +1회",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap12Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap12"
+      }
+    },
+    "zh-CN": {
+      "name": "机械陷阱",
+      "url": "https://poe2db.tw/cn/Mechanised_Trap",
+      "sha256": "e8bec524ca8671e508dd0dcb95f8031f59373d8c3ccb59e17d2552da9a42c87d",
+      "retrievedAt": "2026-12-14T04:54:41+00:00",
+      "requirements": "需求： 等级 79, 93 敏捷, 93 智慧",
+      "properties": [
+        "陷阱",
+        "物理伤害: 41-75",
+        "暴击率: 10%",
+        "每秒攻击次数: 1.75",
+        "获得技能: 破片陷阱"
+      ],
+      "implicitText": "陷阱投掷技能 +1 冷却时间次数",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap12Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap12"
+      }
+    },
+    "zh-TW": {
+      "name": "機械陷阱",
+      "url": "https://poe2db.tw/tw/Mechanised_Trap",
+      "sha256": "7d78dfc3a6e347246dd3847f771c4957482aff6c32b92e82bda3a36dca9338ed",
+      "retrievedAt": "2026-12-14T04:54:41+00:00",
+      "requirements": "需求: 等級 79, 93 敏捷, 93 智慧",
+      "properties": [
+        "陷阱",
+        "物理傷害: 41-75",
+        "暴擊率: 10%",
+        "每秒攻擊次數: 1.75",
+        "賦予技能: 破片陷阱"
+      ],
+      "implicitText": "投擲陷阱的技能+1冷卻使用次數",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap12Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap12"
+      }
+    },
+    "ja": {
+      "name": "メカナイズドトラップ",
+      "url": "https://poe2db.tw/jp/Mechanised_Trap",
+      "sha256": "270388ca157d47ecc41221143332c74b8e4722aa08cb92c6234d2d3ab41d8831",
+      "retrievedAt": "2026-12-14T04:54:41+00:00",
+      "requirements": "装備条件： レベル 79, 93 器用さ, 93 知性",
+      "properties": [
+        "トラップ",
+        "物理ダメージ: 41-75",
+        "クリティカルヒット率: 10%",
+        "秒間アタック回数: 1.75",
+        "スキルを付与: シュラプネルトラップ"
+      ],
+      "implicitText": "トラップを投げるスキルのクールダウン使用回数 +1回",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap12Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap12"
+      }
+    },
+    "es": {
+      "name": "Trampa mecanizada",
+      "url": "https://poe2db.tw/sp/Mechanised_Trap",
+      "sha256": "677ae1fa596ebd5a2caa4721ad0acefe3e463f0df74fb769471c2c9c33087fd0",
+      "retrievedAt": "2026-12-14T04:54:41+00:00",
+      "requirements": "Requiere: Nivel 79, 93 Des, 93 Int",
+      "properties": [
+        "Trampas",
+        "Daño físico: 41-75",
+        "Probabilidad de impacto crítico: 10%",
+        "Ataques por segundo: 1.75",
+        "Otorga la habilidad: Trampa de metralla"
+      ],
+      "implicitText": "Las habilidades que lanzan trampas tienen +1 usos del enfriamiento",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap12Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap12"
+      }
+    },
+    "ru": {
+      "name": "Механизированная ловушка",
+      "url": "https://poe2db.tw/ru/Mechanised_Trap",
+      "sha256": "704000d0f7dda4e7debfdb3805a748fc20ca0679768d77b141df6a5db260f771",
+      "retrievedAt": "2026-12-14T04:54:41+00:00",
+      "requirements": "Требуется: Уровень 79, 93 Ловк., 93 Инт.",
+      "properties": [
+        "Ловушки",
+        "Физический урон: 41-75",
+        "Шанс крит. попадания: 10%",
+        "Атак в секунду: 1.75",
+        "Дарует умение: Ловушка со шрапнелью"
+      ],
+      "implicitText": "Бросающие ловушки умения имеют +1 к зарядам",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap12Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap12"
+      }
+    },
+    "th": {
+      "name": "Mechanised Trap",
+      "url": "https://poe2db.tw/th/Mechanised_Trap",
+      "sha256": "cea96494c22ccb0e2bebcf4f5a836352c2d4fd4d5bd431728033d4f8c357a794",
+      "retrievedAt": "2026-12-14T04:54:42+00:00",
+      "requirements": "ต้องการ: เลเวล 79, 93 Dex, 93 Int",
+      "properties": [
+        "กับดัก",
+        "ความเสียหายกายภาพ: 41-75",
+        "โอกาสปะทะคริติคอล: 10%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.75",
+        "ให้สกิล: {กับดักสะเก็ดระเบิด}"
+      ],
+      "implicitText": "สกิลที่โยนกับดัก เก็บการใช้งานได้ +1 ครั้ง",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap12Endgame",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap12"
+      }
+    }
+  },
+  "implicitSource": {
+    "order": 1928,
+    "stat": "trap_skill_added_cooldown_count",
+    "range": [
+      1,
+      1
+    ]
+  }
+}

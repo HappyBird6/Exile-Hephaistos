@@ -1,0 +1,172 @@
+{
+  "url": "https://poe2db.tw/us/Montante",
+  "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword13",
+  "retrievedAt": "2026-12-14T04:54:43+00:00",
+  "sha256": "1950e39b0e8d054d121d34e07c29500651a5fbced6f9238396e21c5c9aa3f829",
+  "fields": {
+    "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword13",
+    "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword13"
+  },
+  "localized": {
+    "en": {
+      "name": "Montante",
+      "url": "https://poe2db.tw/us/Montante",
+      "sha256": "1950e39b0e8d054d121d34e07c29500651a5fbced6f9238396e21c5c9aa3f829",
+      "retrievedAt": "2026-12-14T04:54:43+00:00",
+      "requirements": "Requires: Level 56, 64 Str, 46 Dex",
+      "properties": [
+        "Two Hand Swords",
+        "Physical Damage: 67-100",
+        "Critical Hit Chance: 6.5%",
+        "Attacks per Second: 1.15",
+        "Weapon Range: 1.6"
+      ],
+      "implicitText": "(15—20)% increased Area of Effect for Attacks",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword13",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword13"
+      }
+    },
+    "ko": {
+      "name": "몬탄테",
+      "url": "https://poe2db.tw/kr/Montante",
+      "sha256": "4cd535abbcdb675bc6b5c5c3e4d3c771f309f1838d018df043837d62b2b3dae4",
+      "retrievedAt": "2026-12-14T04:54:43+00:00",
+      "requirements": "요구 사항: 레벨 56, 64 힘, 46 민첩",
+      "properties": [
+        "양손 검",
+        "물리 피해: 67-100",
+        "치명타 명중 확률: 6.5%",
+        "초당 공격 횟수: 1.15",
+        "무기 범위: 1.6"
+      ],
+      "implicitText": "공격 효과 범위 (15—20)% 증가",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword13",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword13"
+      }
+    },
+    "zh-CN": {
+      "name": "蒙坦特剑",
+      "url": "https://poe2db.tw/cn/Montante",
+      "sha256": "dc9e23d402bcdda7546471730d69a1322590761d1317e55d5ad7a6ee0dcaa800",
+      "retrievedAt": "2026-12-14T04:54:43+00:00",
+      "requirements": "需求： 等级 56, 64 力量, 46 敏捷",
+      "properties": [
+        "双手剑",
+        "物理伤害: 67-100",
+        "暴击率: 6.5%",
+        "每秒攻击次数: 1.15",
+        "武器范围: 1.6"
+      ],
+      "implicitText": "攻击技能的效果区域提高 (15—20)%",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword13",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword13"
+      }
+    },
+    "zh-TW": {
+      "name": "蒙坦特大劍",
+      "url": "https://poe2db.tw/tw/Montante",
+      "sha256": "df6b644f7d634ba14ce6c5e20f52ec51dffc3a3e5c51b6489c5d9a112b09f0f2",
+      "retrievedAt": "2026-12-14T04:54:43+00:00",
+      "requirements": "需求: 等級 56, 64 力量, 46 敏捷",
+      "properties": [
+        "雙手劍",
+        "物理傷害: 67-100",
+        "暴擊率: 6.5%",
+        "每秒攻擊次數: 1.15",
+        "武器範圍: 1.6"
+      ],
+      "implicitText": "攻擊增加(15—20)%範圍效果",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword13",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword13"
+      }
+    },
+    "ja": {
+      "name": "モンタンテ",
+      "url": "https://poe2db.tw/jp/Montante",
+      "sha256": "92441e11ffeeaa015a01fa3c43502159e24580cde46317eda9f2cdfd9d44173d",
+      "retrievedAt": "2026-12-14T04:54:43+00:00",
+      "requirements": "装備条件： レベル 56, 64 筋力, 46 器用さ",
+      "properties": [
+        "両手剣",
+        "物理ダメージ: 67-100",
+        "クリティカルヒット率: 6.5%",
+        "秒間アタック回数: 1.15",
+        "武器攻撃距離: 1.6"
+      ],
+      "implicitText": "アタックの効果範囲が(15—20)%増加する",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword13",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword13"
+      }
+    },
+    "es": {
+      "name": "Montante",
+      "url": "https://poe2db.tw/sp/Montante",
+      "sha256": "f56390528161162c0ce866e26b16a29371cb55e1c3305bdd42339ccf59da6f41",
+      "retrievedAt": "2026-12-14T04:54:43+00:00",
+      "requirements": "Requiere: Nivel 56, 64 Fue, 46 Des",
+      "properties": [
+        "Espadas a dos manos",
+        "Daño físico: 67-100",
+        "Probabilidad de impacto crítico: 6.5%",
+        "Ataques por segundo: 1.15",
+        "Alcance de arma: 1.6"
+      ],
+      "implicitText": "Área de efecto de los ataques aumentada un (15—20)%",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword13",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword13"
+      }
+    },
+    "ru": {
+      "name": "Монтанте",
+      "url": "https://poe2db.tw/ru/Montante",
+      "sha256": "fc60681f9fb909ea1aef7c2126e13cea5626c65432cd6ef4fd8a1cbc62e4f3c4",
+      "retrievedAt": "2026-12-14T04:54:43+00:00",
+      "requirements": "Требуется: Уровень 56, 64 Сила, 46 Ловк.",
+      "properties": [
+        "Двуручные мечи",
+        "Физический урон: 67-100",
+        "Шанс крит. попадания: 6.5%",
+        "Атак в секунду: 1.15",
+        "Дальность оружия: 1.6"
+      ],
+      "implicitText": "(15—20)% увеличение области действия атак",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword13",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword13"
+      }
+    },
+    "th": {
+      "name": "Montante",
+      "url": "https://poe2db.tw/th/Montante",
+      "sha256": "d3cab1231567c4fd64fbaf24d4521bcf50458107c48ee0c9a5a4c04d7f46308d",
+      "retrievedAt": "2026-12-14T04:54:43+00:00",
+      "requirements": "ต้องการ: เลเวล 56, 64 Str, 46 Dex",
+      "properties": [
+        "ดาบสองมือ",
+        "ความเสียหายกายภาพ: 67-100",
+        "โอกาสปะทะคริติคอล: 6.5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.15",
+        "ระยะของอาวุธ: 1.6"
+      ],
+      "implicitText": "เพิ่มพื้นที่ส่งผลของ การโจมตี (15—20)%",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword13",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword13"
+      }
+    }
+  },
+  "implicitSource": {
+    "order": 1849,
+    "stat": "attack_area_of_effect_+%",
+    "range": [
+      15,
+      20
+    ]
+  }
+}

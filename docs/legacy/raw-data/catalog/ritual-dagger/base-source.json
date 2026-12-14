@@ -1,0 +1,172 @@
+{
+  "url": "https://poe2db.tw/us/Ritual_Dagger",
+  "metadataId": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8Endgame",
+  "retrievedAt": "2026-12-14T04:54:46+00:00",
+  "sha256": "e73a940aac25c80b13026125389a2a5ef905cf6d9d1dd3c75965b5585bea70f4",
+  "fields": {
+    "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8Endgame",
+    "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger08"
+  },
+  "localized": {
+    "en": {
+      "name": "Ritual Dagger",
+      "url": "https://poe2db.tw/us/Ritual_Dagger",
+      "sha256": "e73a940aac25c80b13026125389a2a5ef905cf6d9d1dd3c75965b5585bea70f4",
+      "retrievedAt": "2026-12-14T04:54:46+00:00",
+      "requirements": "Requires: Level 78, 100 Dex, 80 Int",
+      "properties": [
+        "Daggers",
+        "Physical Damage: 20-53",
+        "Critical Hit Chance: 16%",
+        "Attacks per Second: 1.7",
+        "Weapon Range: 1.4"
+      ],
+      "implicitText": "Ambushing Hits with this Weapon inflict Corrupted Blood on Hit equal to (21—37)% of Damage dealt",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger08"
+      }
+    },
+    "ko": {
+      "name": "의식 단검",
+      "url": "https://poe2db.tw/kr/Ritual_Dagger",
+      "sha256": "e92b548da6b9af3a71a54b4296ba471c14524ce4d6f2fac3a180cf019da086ff",
+      "retrievedAt": "2026-12-14T04:54:46+00:00",
+      "requirements": "요구 사항: 레벨 78, 100 민첩, 80 지능",
+      "properties": [
+        "단검",
+        "물리 피해: 20-53",
+        "치명타 명중 확률: 16%",
+        "초당 공격 횟수: 1.7",
+        "무기 범위: 1.4"
+      ],
+      "implicitText": "이 무기의 매복 명중이 준 피해의 (21—37)%와 동일한타락한 피를 명중 시 유발",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger08"
+      }
+    },
+    "zh-CN": {
+      "name": "仪式匕首",
+      "url": "https://poe2db.tw/cn/Ritual_Dagger",
+      "sha256": "6a6dcd20c66b8b102d471afa9c437aba990202926f5cc0ff3493bbcbeb8b1eb3",
+      "retrievedAt": "2026-12-14T04:54:46+00:00",
+      "requirements": "需求： 等级 78, 100 敏捷, 80 智慧",
+      "properties": [
+        "匕首",
+        "物理伤害: 20-53",
+        "暴击率: 16%",
+        "每秒攻击次数: 1.7",
+        "武器范围: 1.4"
+      ],
+      "implicitText": "伏击使用此武器击中会在击中时施加等同于所造成伤害 (21—37)% 的腐化之血",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger08"
+      }
+    },
+    "zh-TW": {
+      "name": "儀式匕首",
+      "url": "https://poe2db.tw/tw/Ritual_Dagger",
+      "sha256": "f959ebdfcbfaa46c5d4121f2abbe4359d2e3ada7da4612016a0db1687cfeb541",
+      "retrievedAt": "2026-12-14T04:54:46+00:00",
+      "requirements": "需求: 等級 78, 100 敏捷, 80 智慧",
+      "properties": [
+        "匕首",
+        "物理傷害: 20-53",
+        "暴擊率: 16%",
+        "每秒攻擊次數: 1.7",
+        "武器範圍: 1.4"
+      ],
+      "implicitText": "以此武器造成的伏擊擊中會於擊中時施加等同於(21—37)%造成傷害的腐化之血",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger08"
+      }
+    },
+    "ja": {
+      "name": "儀式の短剣",
+      "url": "https://poe2db.tw/jp/Ritual_Dagger",
+      "sha256": "c8041a8db8e19f8d01070d9c570cefbd7b6163058b1f304fd98e558578920b02",
+      "retrievedAt": "2026-12-14T04:54:46+00:00",
+      "requirements": "装備条件： レベル 78, 100 器用さ, 80 知性",
+      "properties": [
+        "短剣",
+        "物理ダメージ: 20-53",
+        "クリティカルヒット率: 16%",
+        "秒間アタック回数: 1.7",
+        "武器攻撃距離: 1.4"
+      ],
+      "implicitText": "この武器による奇襲ヒットはヒット時に与えたダメージの(21—37)%と同量の穢れた血を付与する",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger08"
+      }
+    },
+    "es": {
+      "name": "Daga de ritual",
+      "url": "https://poe2db.tw/sp/Ritual_Dagger",
+      "sha256": "c7435c9014087c47abc36c130c59e7bce931a6f6452d2e26fcb51cbf08c129c8",
+      "retrievedAt": "2026-12-14T04:54:46+00:00",
+      "requirements": "Requiere: Nivel 78, 100 Des, 80 Int",
+      "properties": [
+        "Dagas",
+        "Daño físico: 20-53",
+        "Probabilidad de impacto crítico: 16%",
+        "Ataques por segundo: 1.7",
+        "Alcance de arma: 1.4"
+      ],
+      "implicitText": "Los impactos emboscadores de esta arma aplican sangre corruptaal impactar equivalente al (21—37)% del daño infligido",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger08"
+      }
+    },
+    "ru": {
+      "name": "Ритуальный кинжал",
+      "url": "https://poe2db.tw/ru/Ritual_Dagger",
+      "sha256": "57be5c6727fc7270348b9b43d8eab0bee2c6c58e66e55fe5fe8247824104734d",
+      "retrievedAt": "2026-12-14T04:54:46+00:00",
+      "requirements": "Требуется: Уровень 78, 100 Ловк., 80 Инт.",
+      "properties": [
+        "Кинжалы",
+        "Физический урон: 20-53",
+        "Шанс крит. попадания: 16%",
+        "Атак в секунду: 1.7",
+        "Дальность оружия: 1.4"
+      ],
+      "implicitText": "Удары этим оружием из засады накладывают оскверненную кровьпри нанесении удара в размере (21—37)% от урона",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger08"
+      }
+    },
+    "th": {
+      "name": "Ritual Dagger",
+      "url": "https://poe2db.tw/th/Ritual_Dagger",
+      "sha256": "f76d0d415330c176dd71e0f2365b2c6b94ab27865220a91840be2e448676b1f5",
+      "retrievedAt": "2026-12-14T04:54:46+00:00",
+      "requirements": "ต้องการ: เลเวล 78, 100 Dex, 80 Int",
+      "properties": [
+        "มีด",
+        "ความเสียหายกายภาพ: 20-53",
+        "โอกาสปะทะคริติคอล: 16%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.7",
+        "ระยะของอาวุธ: 1.4"
+      ],
+      "implicitText": "การปะทะที่ซุ่มโจมตีด้วยอาวุธนี้ สร้างโลหิตมลทิน เมื่อปะทะเท่ากับ (21—37)% ของ ความเสียหายที่สร้าง",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8Endgame",
+        "Icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger08"
+      }
+    }
+  },
+  "implicitSource": {
+    "order": 1915,
+    "stat": "local_ambushing_strikes_inflict_corrupted_blood_%_damage_dealt",
+    "range": [
+      21,
+      37
+    ]
+  }
+}

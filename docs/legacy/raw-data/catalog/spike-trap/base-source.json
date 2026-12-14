@@ -1,0 +1,172 @@
+{
+  "url": "https://poe2db.tw/us/Spike_Trap",
+  "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap7",
+  "retrievedAt": "2026-12-14T04:54:50+00:00",
+  "sha256": "81aa753ae413339676331b42281ff15502f007f51e32a216b1d8904cf8ffb1b3",
+  "fields": {
+    "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap7",
+    "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap07"
+  },
+  "localized": {
+    "en": {
+      "name": "Spike Trap",
+      "url": "https://poe2db.tw/us/Spike_Trap",
+      "sha256": "81aa753ae413339676331b42281ff15502f007f51e32a216b1d8904cf8ffb1b3",
+      "retrievedAt": "2026-12-14T04:54:50+00:00",
+      "requirements": "Requires: Level 33, 34 Dex, 34 Int",
+      "properties": [
+        "Traps",
+        "Physical Damage: 21-43",
+        "Critical Hit Chance: 10%",
+        "Attacks per Second: 1.7",
+        "Grants Skill: Shrapnel Trap"
+      ],
+      "implicitText": "Impaling Hits with this Weapon Impale +1 times",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap7",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap07"
+      }
+    },
+    "ko": {
+      "name": "가시 덫",
+      "url": "https://poe2db.tw/kr/Spike_Trap",
+      "sha256": "0cdec05e9f4c42ef84a8af1b9f841f07002efc4e0794fd30011b12625a61a81d",
+      "retrievedAt": "2026-12-14T04:54:50+00:00",
+      "requirements": "요구 사항: 레벨 33, 34 민첩, 34 지능",
+      "properties": [
+        "덫",
+        "물리 피해: 21-43",
+        "치명타 명중 확률: 10%",
+        "초당 공격 횟수: 1.7",
+        "스킬 부여: 파편 덫"
+      ],
+      "implicitText": "이 무기로 꿰뚫기를 유발하는 명중의 꿰뚫기 횟수 +1",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap7",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap07"
+      }
+    },
+    "zh-CN": {
+      "name": "尖刺陷阱",
+      "url": "https://poe2db.tw/cn/Spike_Trap",
+      "sha256": "80212597f5885404c2d36e6c839fdd25dce046fdef441163a0ca9e4be41a14e5",
+      "retrievedAt": "2026-12-14T04:54:50+00:00",
+      "requirements": "需求： 等级 33, 34 敏捷, 34 智慧",
+      "properties": [
+        "陷阱",
+        "物理伤害: 21-43",
+        "暴击率: 10%",
+        "每秒攻击次数: 1.7",
+        "获得技能: 破片陷阱"
+      ],
+      "implicitText": "使用此武器进行穿刺的击中，穿刺次数 +1",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap7",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap07"
+      }
+    },
+    "zh-TW": {
+      "name": "尖刺陷阱",
+      "url": "https://poe2db.tw/tw/Spike_Trap",
+      "sha256": "21edc49f140365aceed5cb2538b025e55c278ccb16635d6a5d184b32c0050627",
+      "retrievedAt": "2026-12-14T04:54:50+00:00",
+      "requirements": "需求: 等級 33, 34 敏捷, 34 智慧",
+      "properties": [
+        "陷阱",
+        "物理傷害: 21-43",
+        "暴擊率: 10%",
+        "每秒攻擊次數: 1.7",
+        "賦予技能: 破片陷阱"
+      ],
+      "implicitText": "以此武器造成的穿刺擊中會+1穿刺次數",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap7",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap07"
+      }
+    },
+    "ja": {
+      "name": "棘のトラップ",
+      "url": "https://poe2db.tw/jp/Spike_Trap",
+      "sha256": "3bf5fe91c8030c16d95dfcb944d1edc80f6fd3989ad3d58f5c356456669ed11e",
+      "retrievedAt": "2026-12-14T04:54:50+00:00",
+      "requirements": "装備条件： レベル 33, 34 器用さ, 34 知性",
+      "properties": [
+        "トラップ",
+        "物理ダメージ: 21-43",
+        "クリティカルヒット率: 10%",
+        "秒間アタック回数: 1.7",
+        "スキルを付与: シュラプネルトラップ"
+      ],
+      "implicitText": "この武器による串刺しを与えるヒットは串刺しを+1回付与する",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap7",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap07"
+      }
+    },
+    "es": {
+      "name": "Trampa de pinchos",
+      "url": "https://poe2db.tw/sp/Spike_Trap",
+      "sha256": "5dbec5519b649cb6e53f003a474508217291bed0aa32bf8aa698f3e1d93a62bf",
+      "retrievedAt": "2026-12-14T04:54:50+00:00",
+      "requirements": "Requiere: Nivel 33, 34 Des, 34 Int",
+      "properties": [
+        "Trampas",
+        "Daño físico: 21-43",
+        "Probabilidad de impacto crítico: 10%",
+        "Ataques por segundo: 1.7",
+        "Otorga la habilidad: Trampa de metralla"
+      ],
+      "implicitText": "Los impactos que empalan con esta arma empalan +1 veces",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap7",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap07"
+      }
+    },
+    "ru": {
+      "name": "Ловушка с шипами",
+      "url": "https://poe2db.tw/ru/Spike_Trap",
+      "sha256": "3297c5c0d857c3eed7af8ac1028d3f40ff142bc9beda41fa457ff884ae011715",
+      "retrievedAt": "2026-12-14T04:54:50+00:00",
+      "requirements": "Требуется: Уровень 33, 34 Ловк., 34 Инт.",
+      "properties": [
+        "Ловушки",
+        "Физический урон: 21-43",
+        "Шанс крит. попадания: 10%",
+        "Атак в секунду: 1.7",
+        "Дарует умение: Ловушка со шрапнелью"
+      ],
+      "implicitText": "Накладывающие Прокол удары этим оружием накладывают Прокол +1 раз(-а)",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap7",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap07"
+      }
+    },
+    "th": {
+      "name": "Spike Trap",
+      "url": "https://poe2db.tw/th/Spike_Trap",
+      "sha256": "65e17890abd6d3d3830208155674bc3c7b4eab194a73394a19f7065b12c612d4",
+      "retrievedAt": "2026-12-14T04:54:50+00:00",
+      "requirements": "ต้องการ: เลเวล 33, 34 Dex, 34 Int",
+      "properties": [
+        "กับดัก",
+        "ความเสียหายกายภาพ: 21-43",
+        "โอกาสปะทะคริติคอล: 10%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.7",
+        "ให้สกิล: {กับดักสะเก็ดระเบิด}"
+      ],
+      "implicitText": "การปะทะที่สร้างสถานะ ทิ่มแทง ด้วยอาวุธนี้ จะสร้างสถานะ ทิ่มแทง +1 ครั้ง",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap7",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap07"
+      }
+    }
+  },
+  "implicitSource": {
+    "order": 1923,
+    "stat": "local_impaling_hits_impales_inflicted_+",
+    "range": [
+      1,
+      1
+    ]
+  }
+}

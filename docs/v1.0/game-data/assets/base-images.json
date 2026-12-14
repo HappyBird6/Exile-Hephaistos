@@ -206,5 +206,373 @@
     "file": "93875783653e6b5096e8.webp",
     "sha256": "93875783653e6b5096e8530e68e57e2e644298b0eaf883c37ffaa11581cc5c76",
     "size": 9212
+  },
+  "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword12.webp",
+    "source": "docs/legacy/raw-data/catalog/commander-sword/base-source.json",
+    "sourceSha256": "0d60abdac8e8f805d1fdd09358fb06f233a47ab3b462c144e3568aaae3c0a643",
+    "file": "b447eb50ffb36c974365.webp",
+    "sha256": "b447eb50ffb36c9743653ea59a43db0d7b74ba0d93d67cd6a8e55685125eb1f1",
+    "size": 11982
+  },
+  "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword14": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword14.webp",
+    "source": "docs/legacy/raw-data/catalog/gothic-sword/base-source.json",
+    "sourceSha256": "deee5695c5e6b69d5ea6341d6150ed08a7994102a536fdb94bded59ecce63dad",
+    "file": "e2a0c4775b5163851b4e.webp",
+    "sha256": "e2a0c4775b5163851b4e975ae39aee73b11b4045d149682ad75ed93cd6ee6a6c",
+    "size": 10120
+  },
+  "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12Endgame": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword12.webp",
+    "source": "docs/legacy/raw-data/catalog/imperial-sword/base-source.json",
+    "sourceSha256": "af8033b38f3e7445e7d03a701d2337a6ee0fc8b4405329fbcfb9f49a560d980a",
+    "file": "b447eb50ffb36c974365.webp",
+    "sha256": "b447eb50ffb36c9743653ea59a43db0d7b74ba0d93d67cd6a8e55685125eb1f1",
+    "size": 11982
+  },
+  "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword6": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword06.webp",
+    "source": "docs/legacy/raw-data/catalog/sickle-sword/base-source.json",
+    "sourceSha256": "5e44a18e388db0c154dff13570094d8db7557497362c003868a7011f7e830554",
+    "file": "4f6a7d51e0daf1efaa6b.webp",
+    "sha256": "4f6a7d51e0daf1efaa6b86476bce48ff4fa37ae658c0116b514d8521d3b9c060",
+    "size": 14468
+  },
+  "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword1Unique": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword04.webp",
+    "source": "docs/legacy/raw-data/catalog/temporal-blade/base-source.json",
+    "sourceSha256": "89b7d8fb5119a746302deb62bb14e95177ebb67b50b408266b8d4180d82ed47d",
+    "file": "d71fa4e77b01b9cc9c20.webp",
+    "sha256": "d71fa4e77b01b9cc9c20361b3da154d9f07c7e0955868037f7675cd3631ed9f3",
+    "size": 12254
+  },
+  "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword8": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword08.webp",
+    "source": "docs/legacy/raw-data/catalog/treasured-blade/base-source.json",
+    "sourceSha256": "1b24960a52739d339b6a33263f699f4c9fa2dabc3713c9ac9ef8932c0da1c39c",
+    "file": "ef2b3fa32535acc4dfa5.webp",
+    "sha256": "ef2b3fa32535acc4dfa5f361ab60ae748dc13cbcb5bea6207910358efc316e97",
+    "size": 15538
+  },
+  "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword14Endgame": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/Basetypes/1HSword14.webp",
+    "source": "docs/legacy/raw-data/catalog/vampiric-sword/base-source.json",
+    "sourceSha256": "af10228eb62b5be5832bf7f59f3117c1cbfe68725d2a3329abfa289fdd036578",
+    "file": "e2a0c4775b5163851b4e.webp",
+    "sha256": "e2a0c4775b5163851b4e975ae39aee73b11b4045d149682ad75ed93cd6ee6a6c",
+    "size": 10120
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10Endgame": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword10.webp",
+    "source": "docs/legacy/raw-data/catalog/ancestral-sword/base-source.json",
+    "sourceSha256": "19b004e1f9942833a0f973735d36bd832c326c7d69491763db4006f89554ccea",
+    "file": "d2ef77a2e722e6b2f535.webp",
+    "sha256": "d2ef77a2e722e6b2f5355965d1bfec1093c8f3ca877af4eed96f08454b33f4e2",
+    "size": 11740
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword10.webp",
+    "source": "docs/legacy/raw-data/catalog/chieftain-sword/base-source.json",
+    "sourceSha256": "0cf51f3fbf0328bbdb822d1147df335ebe8cceedd1a53bd405bbdc88cc2b8374",
+    "file": "d2ef77a2e722e6b2f535.webp",
+    "sha256": "d2ef77a2e722e6b2f5355965d1bfec1093c8f3ca877af4eed96f08454b33f4e2",
+    "size": 11740
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword11": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword11.webp",
+    "source": "docs/legacy/raw-data/catalog/claymore/base-source.json",
+    "sourceSha256": "e57f6ee13cca71fd6dcb63a5db7147bc00424c4da55ecd5df9f22ce27aadf35e",
+    "file": "a74b70671f8535fb00ea.webp",
+    "sha256": "a74b70671f8535fb00eab5fa78ae14e16d541d39471abe19058502bd63eb8d64",
+    "size": 9974
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSwordUnique2": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword15.webp",
+    "source": "docs/legacy/raw-data/catalog/cursed-blade/base-source.json",
+    "sourceSha256": "d23f00faa6034e5ceb9d3aea7f720526342debd9811803503371388e706503de",
+    "file": "4ab507f1e5feb39e94b9.webp",
+    "sha256": "4ab507f1e5feb39e94b9d6d7231edbbebe85c4e2058991aaac1a4db2ed985408",
+    "size": 10244
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword15": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword15.webp",
+    "source": "docs/legacy/raw-data/catalog/dread-longsword/base-source.json",
+    "sourceSha256": "a91c5e79b4aa0bcd7de4a9a1a696706cac4e2a5be6a6924ba798dc9e81a3171d",
+    "file": "4ab507f1e5feb39e94b9.webp",
+    "sha256": "4ab507f1e5feb39e94b9d6d7231edbbebe85c4e2058991aaac1a4db2ed985408",
+    "size": 10244
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4Endgame": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword04.webp",
+    "source": "docs/legacy/raw-data/catalog/flamberge/base-source.json",
+    "sourceSha256": "7e65bf9ef5276227cf6ef81b4ff97386b6a8a30c162f50ffb8876eb524eb5db0",
+    "file": "92fc56b0361e42c5381e.webp",
+    "sha256": "92fc56b0361e42c5381e3508a74d4578464b8aa8d56e123b50fbc4a48e992c99",
+    "size": 13972
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword16": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HGreatSword12.webp",
+    "source": "docs/legacy/raw-data/catalog/greatsword/base-source.json",
+    "sourceSha256": "c8c21c067412f55f7e40461da3cbe1dead698bfc393aba7f05b718e32309d1d4",
+    "file": "5feab90b795415b01232.webp",
+    "sha256": "5feab90b795415b012323523d3a03b837caf0dfbc086b496f0891ad46e33768a",
+    "size": 10326
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14Endgame": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword14.webp",
+    "source": "docs/legacy/raw-data/catalog/holy-longsword/base-source.json",
+    "sourceSha256": "1dfcf4dbdad6dc0480d44af39e959b3aca47d8d29a572aa0bbfb3c2f620eb7c7",
+    "file": "4173cc13a444e5a87574.webp",
+    "sha256": "4173cc13a444e5a875747ec78d0f9d4190e8e9a7c621b4ac96d8755df2fae73d",
+    "size": 10024
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5Endgame": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword05.webp",
+    "source": "docs/legacy/raw-data/catalog/khanda/base-source.json",
+    "sourceSha256": "b44cbad1587e432864e38e03d513affc6392ed3c2047e79d93ae4d187fec7072",
+    "file": "9104c2150f9e4b165a50.webp",
+    "sha256": "9104c2150f9e4b165a50b72d5d82a44e034c3a4a749852bb442592b49b3241d8",
+    "size": 8960
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword13": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword13.webp",
+    "source": "docs/legacy/raw-data/catalog/montante/base-source.json",
+    "sourceSha256": "1950e39b0e8d054d121d34e07c29500651a5fbced6f9238396e21c5c9aa3f829",
+    "file": "9456d3f0fb6d884ad1f4.webp",
+    "sha256": "9456d3f0fb6d884ad1f4f74b5c416ef381e3b640a924055700d2c128d13e7208",
+    "size": 10612
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword14.webp",
+    "source": "docs/legacy/raw-data/catalog/regalia-longsword/base-source.json",
+    "sourceSha256": "f39829266921681fdbecc9690acee453c5d88543893fec85054613487a8290d7",
+    "file": "4173cc13a444e5a87574.webp",
+    "sha256": "4173cc13a444e5a875747ec78d0f9d4190e8e9a7c621b4ac96d8755df2fae73d",
+    "size": 10024
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword04.webp",
+    "source": "docs/legacy/raw-data/catalog/rippled-longsword/base-source.json",
+    "sourceSha256": "d89008e7a09778b6f25e83be64acbaec84385db4e653c8bdef06d125ec31473f",
+    "file": "92fc56b0361e42c5381e.webp",
+    "sha256": "92fc56b0361e42c5381e3508a74d4578464b8aa8d56e123b50fbc4a48e992c99",
+    "size": 13972
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword05.webp",
+    "source": "docs/legacy/raw-data/catalog/ritual-sword/base-source.json",
+    "sourceSha256": "200c88e7295d413a2d6b0a6cd95ce67a37dad678d26d078b6993013fae9e2320",
+    "file": "9104c2150f9e4b165a50.webp",
+    "sha256": "9104c2150f9e4b165a50b72d5d82a44e034c3a4a749852bb442592b49b3241d8",
+    "size": 8960
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword8": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword08.webp",
+    "source": "docs/legacy/raw-data/catalog/saw-blade/base-source.json",
+    "sourceSha256": "048fed16cb06656e7bfbbe3bbd9f9e6d33b8c89f751736c5284860fa0ef9e91c",
+    "file": "6dff2b1c1afeb8a90212.webp",
+    "sha256": "6dff2b1c1afeb8a90212762a294fdf0981c829b52f5f1ee0f6b94d46028cda75",
+    "size": 12598
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword15Endgame": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword15.webp",
+    "source": "docs/legacy/raw-data/catalog/tyrant-blade/base-source.json",
+    "sourceSha256": "f54ca3d2a0acc9399e78babb5d6e96f62a0ce1eb1af1fd16398525272db80a88",
+    "file": "4ab507f1e5feb39e94b9.webp",
+    "sha256": "4ab507f1e5feb39e94b9d6d7231edbbebe85c4e2058991aaac1a4db2ed985408",
+    "size": 10244
+  },
+  "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger08.webp",
+    "source": "docs/legacy/raw-data/catalog/bloodletting-dagger/base-source.json",
+    "sourceSha256": "e41126ce983855c5af3c54e2ad4789d147b641a54e9834b4be5c522bc35d7b31",
+    "file": "5f5de82000632488c14d.webp",
+    "sha256": "5f5de82000632488c14d36b35c24f0f1f636c2ee4c3dd5c692e6719869603608",
+    "size": 9574
+  },
+  "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger13": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger13.webp",
+    "source": "docs/legacy/raw-data/catalog/cinquedea/base-source.json",
+    "sourceSha256": "af53190ed7ee998c4e87fe5b0ac088c3b8d8653f332ff00b5c52e4cfba94c8d3",
+    "file": "32969fd31c2d31b9ddb5.webp",
+    "sha256": "32969fd31c2d31b9ddb5c0beaabaa947e23372c9a8fc9de9e81a4cc39ab591f5",
+    "size": 8690
+  },
+  "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5Endgame": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger05.webp",
+    "source": "docs/legacy/raw-data/catalog/crescent-dagger/base-source.json",
+    "sourceSha256": "10cbf608046dddc149b95e9c2c9c6e71e11dbf09d25cea8997a1d300607b7aa2",
+    "file": "a8c8a4c9dc609361bf6a.webp",
+    "sha256": "a8c8a4c9dc609361bf6a42adaf65ecf43a3f54f05c6a54414eea49906141a50f",
+    "size": 6368
+  },
+  "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger06.webp",
+    "source": "docs/legacy/raw-data/catalog/engraved-knife/base-source.json",
+    "sourceSha256": "d2b1eaa522197a728312449db0c023801062271e5cdf9c3af6232a7c6d22a158",
+    "file": "d8bbec5090339fbe6a84.webp",
+    "sha256": "d8bbec5090339fbe6a840f3b143f337f9315df88107bc4fa7b6cf2c03a4ba143",
+    "size": 7284
+  },
+  "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger9": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger09.webp",
+    "source": "docs/legacy/raw-data/catalog/mail-breaker/base-source.json",
+    "sourceSha256": "298a838358c0b8d6492b5dccd8b873c08f1145ce4cbe6ee980b03920bc973234",
+    "file": "c8c19b3657b91b5ef296.webp",
+    "sha256": "c8c19b3657b91b5ef296f93a792edf706e180f9e24400bb36828b8595bd24326",
+    "size": 8704
+  },
+  "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7Endgame": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger07.webp",
+    "source": "docs/legacy/raw-data/catalog/midnight-dirk/base-source.json",
+    "sourceSha256": "7a74900e2cca07848e01e5e7f09c5e256c31e47b7defd9678d70b78452d3aef0",
+    "file": "6c5ad9ec6652f4584502.webp",
+    "sha256": "6c5ad9ec6652f458450263dd69971d24be26db1dec171b5d18ac04e79c8fe192",
+    "size": 8134
+  },
+  "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger05.webp",
+    "source": "docs/legacy/raw-data/catalog/moon-dagger/base-source.json",
+    "sourceSha256": "d2c7e4ca354290c20de3605046ace2ff31d6d41a7316976779ecdfe30158547c",
+    "file": "a8c8a4c9dc609361bf6a.webp",
+    "sha256": "a8c8a4c9dc609361bf6a42adaf65ecf43a3f54f05c6a54414eea49906141a50f",
+    "size": 6368
+  },
+  "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger07.webp",
+    "source": "docs/legacy/raw-data/catalog/obsidian-dagger/base-source.json",
+    "sourceSha256": "f65dd19ab23a6fd4014c767110b335bcfed4606f4b34c82dafdc2a76300d3f76",
+    "file": "6c5ad9ec6652f4584502.webp",
+    "sha256": "6c5ad9ec6652f458450263dd69971d24be26db1dec171b5d18ac04e79c8fe192",
+    "size": 8134
+  },
+  "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6Endgame": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger06.webp",
+    "source": "docs/legacy/raw-data/catalog/ornate-knife/base-source.json",
+    "sourceSha256": "121d8ab52079393603545e6fac0eabd1cdd104395f1247233d2fc4c70a50126c",
+    "file": "d8bbec5090339fbe6a84.webp",
+    "sha256": "d8bbec5090339fbe6a840f3b143f337f9315df88107bc4fa7b6cf2c03a4ba143",
+    "size": 7284
+  },
+  "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger10.webp",
+    "source": "docs/legacy/raw-data/catalog/phantom-kris/base-source.json",
+    "sourceSha256": "5aa17edf6291603186214ff8d91dcb679f6d90527e579d57156ffc70151a6945",
+    "file": "42474fd14768c00b1833.webp",
+    "sha256": "42474fd14768c00b1833e0ef1cedc889407d1369b494e8bf754c302b01b356a6",
+    "size": 6300
+  },
+  "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger9Endgame": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger09.webp",
+    "source": "docs/legacy/raw-data/catalog/plate-piercer/base-source.json",
+    "sourceSha256": "a52aebd12e045c97aa5a619ec40a51ea52e7611cf6d5300ee19d0a1ba9e88ce4",
+    "file": "c8c19b3657b91b5ef296.webp",
+    "sha256": "c8c19b3657b91b5ef296f93a792edf706e180f9e24400bb36828b8595bd24326",
+    "size": 8704
+  },
+  "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8Endgame": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger08.webp",
+    "source": "docs/legacy/raw-data/catalog/ritual-dagger/base-source.json",
+    "sourceSha256": "e73a940aac25c80b13026125389a2a5ef905cf6d9d1dd3c75965b5585bea70f4",
+    "file": "5f5de82000632488c14d.webp",
+    "sha256": "5f5de82000632488c14d36b35c24f0f1f636c2ee4c3dd5c692e6719869603608",
+    "size": 9574
+  },
+  "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger4": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger04.webp",
+    "source": "docs/legacy/raw-data/catalog/skinning-knife/base-source.json",
+    "sourceSha256": "09ed9dba284e8a9dfa6be6f936dfe3fa510c6fffd20379465a4100ec5878366f",
+    "file": "cf9063847a1a6da33a64.webp",
+    "sha256": "cf9063847a1a6da33a64d04847693fc9841b498a73123a1c19d199722b2516aa",
+    "size": 6694
+  },
+  "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10Endgame": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger10.webp",
+    "source": "docs/legacy/raw-data/catalog/spectral-kris/base-source.json",
+    "sourceSha256": "38424f49a5f9c4e4e128f924eb37c556a5346cd96bbc989d43023dbc0aca42ab",
+    "file": "42474fd14768c00b1833.webp",
+    "sha256": "42474fd14768c00b1833e0ef1cedc889407d1369b494e8bf754c302b01b356a6",
+    "size": 6300
+  },
+  "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDaggerUnique1": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger13.webp",
+    "source": "docs/legacy/raw-data/catalog/winged-dagger/base-source.json",
+    "sourceSha256": "ca4731414fc96cc7ad38dbf82879189623a03c20ad7c48d4b5e89fdcd2ba899b",
+    "file": "32969fd31c2d31b9ddb5.webp",
+    "sha256": "32969fd31c2d31b9ddb5c0beaabaa947e23372c9a8fc9de9e81a4cc39ab591f5",
+    "size": 8690
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap3": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap03.webp",
+    "source": "docs/legacy/raw-data/catalog/clamping-trap/base-source.json",
+    "sourceSha256": "67c95572f2d2ea9fcfbcd557272e7bd3ac085d3b1cfd47d7d3f04a05fdfda0bf",
+    "file": "8f2868594d7478e6a86b.webp",
+    "sha256": "8f2868594d7478e6a86b7989a103fd4b30a6e878b7cb57f67a403c3ddbe0282d",
+    "size": 10496
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap12": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap12.webp",
+    "source": "docs/legacy/raw-data/catalog/clockwork-trap/base-source.json",
+    "sourceSha256": "8065b959adfb272c6aeb992effe178e8b101c106dedf008f5837d4c8750e3935",
+    "file": "52709db06b50d5074d09.webp",
+    "sha256": "52709db06b50d5074d09f60d96bd897dc1558e351ac4172c37d4caa2e8a6caf5",
+    "size": 10304
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap9Endgame": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap09.webp",
+    "source": "docs/legacy/raw-data/catalog/hook-trap/base-source.json",
+    "sourceSha256": "19768e12988d36de970fd55bad7fef1c06c63216cacc8c1ff53ba05a9762508b",
+    "file": "93122f80217ee01bbe9d.webp",
+    "sha256": "93122f80217ee01bbe9d1e2e7dd0ed72ff45b98ad140f3817d01ca455c7cc86c",
+    "size": 13374
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap3Endgame": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap03.webp",
+    "source": "docs/legacy/raw-data/catalog/jaw-trap/base-source.json",
+    "sourceSha256": "4630ddec90bc5cdb19e5790d357b2691ed8a36c85ea7a695852cd92a7d80198b",
+    "file": "8f2868594d7478e6a86b.webp",
+    "sha256": "8f2868594d7478e6a86b7989a103fd4b30a6e878b7cb57f67a403c3ddbe0282d",
+    "size": 10496
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap13Endgame": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap13.webp",
+    "source": "docs/legacy/raw-data/catalog/masterwork-trap/base-source.json",
+    "sourceSha256": "4dc70d776232a26a23519e78f9d20cec18142490984e9e8dbdcc902c3d9f906f",
+    "file": "d1a83f91804ae8592a9e.webp",
+    "sha256": "d1a83f91804ae8592a9e4cfaf1c9d989a4f7a2df3c91fc754255af7b2c680823",
+    "size": 13698
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap12Endgame": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap12.webp",
+    "source": "docs/legacy/raw-data/catalog/mechanised-trap/base-source.json",
+    "sourceSha256": "69b776a46b702feeeab66bea4a4fb071fb2206231ad54c23c776adcd2b695cf4",
+    "file": "52709db06b50d5074d09.webp",
+    "sha256": "52709db06b50d5074d09f60d96bd897dc1558e351ac4172c37d4caa2e8a6caf5",
+    "size": 10304
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap13": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap13.webp",
+    "source": "docs/legacy/raw-data/catalog/refined-trap/base-source.json",
+    "sourceSha256": "76a0597b5fbc2d83bfceca364e97cb27f8c7c0353824ddb4190cce7702fdb541",
+    "file": "d1a83f91804ae8592a9e.webp",
+    "sha256": "d1a83f91804ae8592a9e4cfaf1c9d989a4f7a2df3c91fc754255af7b2c680823",
+    "size": 13698
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap9": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap09.webp",
+    "source": "docs/legacy/raw-data/catalog/snare-trap/base-source.json",
+    "sourceSha256": "a6dedefee3306b92a9186487ecc872da21a4d657498e416f1d204fef9e11a63b",
+    "file": "93122f80217ee01bbe9d.webp",
+    "sha256": "93122f80217ee01bbe9d1e2e7dd0ed72ff45b98ad140f3817d01ca455c7cc86c",
+    "size": 13374
+  },
+  "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap7": {
+    "image": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Traps/Trap07.webp",
+    "source": "docs/legacy/raw-data/catalog/spike-trap/base-source.json",
+    "sourceSha256": "81aa753ae413339676331b42281ff15502f007f51e32a216b1d8904cf8ffb1b3",
+    "file": "7af29d679c0b67450008.webp",
+    "sha256": "7af29d679c0b6745000866b70c4affe9d4a404a77cf55a0a8670f2988794d326",
+    "size": 10724
   }
 }

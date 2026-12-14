@@ -1,0 +1,39 @@
+{
+  "id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5Endgame",
+  "sourceRef": "v1.0-crescent-dagger",
+  "implicitModifierId": "",
+  "magicPrefixes": 1,
+  "magicSuffixes": 1,
+  "rarePrefixes": 3,
+  "rareSuffixes": 3,
+  "registration": {
+    "key": "crescent-dagger",
+    "slug": "Crescent_Dagger",
+    "family": "daggers",
+    "sourceSha256": "10cbf608046dddc149b95e9c2c9c6e71e11dbf09d25cea8997a1d300607b7aa2",
+    "sourceTags": [
+      "maraketh_basetype",
+      "dagger",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "armour": 0,
+    "strength": 0,
+    "dexterity": 102,
+    "intelligence": 82,
+    "requiredLevel": 79,
+    "maximumQuality": 20,
+    "implicitModifierId": {
+      "fromBase": true
+    },
+    "implicitStats": [
+      "ambushing_strikes_are_lunaris_boosted"
+    ],
+    "implicitLocalities": [
+      "global"
+    ],
+    "ordinarySocketMaximum": 1,
+    "order": 1049
+  }
+}

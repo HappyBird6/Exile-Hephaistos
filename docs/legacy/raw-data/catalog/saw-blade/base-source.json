@@ -1,0 +1,172 @@
+{
+  "url": "https://poe2db.tw/us/Saw_Blade",
+  "metadataId": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword8",
+  "retrievedAt": "2026-12-14T04:54:48+00:00",
+  "sha256": "048fed16cb06656e7bfbbe3bbd9f9e6d33b8c89f751736c5284860fa0ef9e91c",
+  "fields": {
+    "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword8",
+    "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword08"
+  },
+  "localized": {
+    "en": {
+      "name": "Saw Blade",
+      "url": "https://poe2db.tw/us/Saw_Blade",
+      "sha256": "048fed16cb06656e7bfbbe3bbd9f9e6d33b8c89f751736c5284860fa0ef9e91c",
+      "retrievedAt": "2026-12-14T04:54:48+00:00",
+      "requirements": "Requires: Level 37, 44 Str, 32 Dex",
+      "properties": [
+        "Two Hand Swords",
+        "Physical Damage: 49-73",
+        "Critical Hit Chance: 5%",
+        "Attacks per Second: 1.15",
+        "Weapon Range: 1.6"
+      ],
+      "implicitText": "Skills used while Readied have (20—25)% increased Area of Effect",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword8",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword08"
+      }
+    },
+    "ko": {
+      "name": "톱날",
+      "url": "https://poe2db.tw/kr/Saw_Blade",
+      "sha256": "b5c401d4fc795544e7d6ad4928b204675e4fdd814de725aaeda3c57ef7ca3ed5",
+      "retrievedAt": "2026-12-14T04:54:48+00:00",
+      "requirements": "요구 사항: 레벨 37, 44 힘, 32 민첩",
+      "properties": [
+        "양손 검",
+        "물리 피해: 49-73",
+        "치명타 명중 확률: 5%",
+        "초당 공격 횟수: 1.15",
+        "무기 범위: 1.6"
+      ],
+      "implicitText": "준비 완료 상태인 동안 사용하는 스킬의 효과 범위 (20—25)% 증가",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword8",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword08"
+      }
+    },
+    "zh-CN": {
+      "name": "锯刃长剑",
+      "url": "https://poe2db.tw/cn/Saw_Blade",
+      "sha256": "efff046b17be94b9ae082da4a06fdf20a9c7ef0744667d298ac6dd30be108252",
+      "retrievedAt": "2026-12-14T04:54:48+00:00",
+      "requirements": "需求： 等级 37, 44 力量, 32 敏捷",
+      "properties": [
+        "双手剑",
+        "物理伤害: 49-73",
+        "暴击率: 5%",
+        "每秒攻击次数: 1.15",
+        "武器范围: 1.6"
+      ],
+      "implicitText": "蓄势状态下使用的技能效果区域提高 (20—25)%",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword8",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword08"
+      }
+    },
+    "zh-TW": {
+      "name": "鋸齒大劍",
+      "url": "https://poe2db.tw/tw/Saw_Blade",
+      "sha256": "b5a9672f06c1cb40ca930b910148d626adfb62aedfc191d9bd259328011f8343",
+      "retrievedAt": "2026-12-14T04:54:48+00:00",
+      "requirements": "需求: 等級 37, 44 力量, 32 敏捷",
+      "properties": [
+        "雙手劍",
+        "物理傷害: 49-73",
+        "暴擊率: 5%",
+        "每秒攻擊次數: 1.15",
+        "武器範圍: 1.6"
+      ],
+      "implicitText": "增加(20—25)%你在準備時所使用技能的範圍效果",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword8",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword08"
+      }
+    },
+    "ja": {
+      "name": "ソーブレード",
+      "url": "https://poe2db.tw/jp/Saw_Blade",
+      "sha256": "469ee81b347bae140a696e7702599fe22e14db9270a0ce833e14aba358338fe1",
+      "retrievedAt": "2026-12-14T04:54:48+00:00",
+      "requirements": "装備条件： レベル 37, 44 筋力, 32 器用さ",
+      "properties": [
+        "両手剣",
+        "物理ダメージ: 49-73",
+        "クリティカルヒット率: 5%",
+        "秒間アタック回数: 1.15",
+        "武器攻撃距離: 1.6"
+      ],
+      "implicitText": "レディスタンス状態で使用したスキルの効果範囲が(20—25)%増加する",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword8",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword08"
+      }
+    },
+    "es": {
+      "name": "Hoja serrada",
+      "url": "https://poe2db.tw/sp/Saw_Blade",
+      "sha256": "af5e5deb6308eaa14dd00d65e10994c74d7e7b9c1c6025f32b0c9bf37c7aec2a",
+      "retrievedAt": "2026-12-14T04:54:48+00:00",
+      "requirements": "Requiere: Nivel 37, 44 Fue, 32 Des",
+      "properties": [
+        "Espadas a dos manos",
+        "Daño físico: 49-73",
+        "Probabilidad de impacto crítico: 5%",
+        "Ataques por segundo: 1.15",
+        "Alcance de arma: 1.6"
+      ],
+      "implicitText": "Las habilidades que usas mientras estás preparado tienen el área de efecto aumentada un (20—25)%",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword8",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword08"
+      }
+    },
+    "ru": {
+      "name": "Зазубренный клинок",
+      "url": "https://poe2db.tw/ru/Saw_Blade",
+      "sha256": "c906dd660b71c1af2d60e036c1d05a77d0f8961c6ad297b96174d5e399f309d0",
+      "retrievedAt": "2026-12-14T04:54:48+00:00",
+      "requirements": "Требуется: Уровень 37, 44 Сила, 32 Ловк.",
+      "properties": [
+        "Двуручные мечи",
+        "Физический урон: 49-73",
+        "Шанс крит. попадания: 5%",
+        "Атак в секунду: 1.15",
+        "Дальность оружия: 1.6"
+      ],
+      "implicitText": "(20—25)% увеличение области действия умений, используемых с оружием наизготовку",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword8",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword08"
+      }
+    },
+    "th": {
+      "name": "Saw Blade",
+      "url": "https://poe2db.tw/th/Saw_Blade",
+      "sha256": "dd1c01aa79c8ed0a79a5d112bd96977c8d5b6cb16b99500a5793a61c26e72845",
+      "retrievedAt": "2026-12-14T04:54:48+00:00",
+      "requirements": "ต้องการ: เลเวล 37, 44 Str, 32 Dex",
+      "properties": [
+        "ดาบสองมือ",
+        "ความเสียหายกายภาพ: 49-73",
+        "โอกาสปะทะคริติคอล: 5%",
+        "จำนวนครั้งการโจมตีต่อวินาที: 1.15",
+        "ระยะของอาวุธ: 1.6"
+      ],
+      "implicitText": "สกิลที่ใช้งานขณะที่พร้อมรบ มีพื้นที่ส่งผล เพิ่มขึ้น (20—25)%",
+      "fields": {
+        "Type": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword8",
+        "Icon": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Basetypes/2HSword08"
+      }
+    }
+  },
+  "implicitSource": {
+    "order": 1843,
+    "stat": "skill_area_of_effect_+%_if_used_from_readied",
+    "range": [
+      20,
+      25
+    ]
+  }
+}

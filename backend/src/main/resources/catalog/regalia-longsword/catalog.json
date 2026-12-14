@@ -1,0 +1,4431 @@
+{
+  "metadata": {
+    "snapshotId": "poe2db-regalia-longsword-1.0-f39829266921681f-1.0-implicit",
+    "retrievedAt": "2026-12-14T04:54:45+00:00",
+    "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+    "weightPolicy": "VERIFIED_1_0_ORDINARY_WEIGHTS",
+    "rawSha256": "498df4259c090ca7fa55eebec4e41ddbc9c9f4dd9f8ff98ba7c6ea81bab9a59a",
+    "detailsSha256": "f39829266921681fdbecc9690acee453c5d88543893fec85054613487a8290d7",
+    "prefixCount": 70,
+    "suffixCount": 91,
+    "prefixWeight": 44555,
+    "suffixWeight": 65150
+  },
+  "base": {
+    "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14",
+    "name": "Regalia Longsword",
+    "sourceUrl": "https://poe2db.tw/us/Regalia_Longsword",
+    "implicitModifierId": "regalia-longsword:implicit:ordinary",
+    "magicPrefixes": 1,
+    "magicSuffixes": 1,
+    "rarePrefixes": 3,
+    "rareSuffixes": 3
+  },
+  "modifiers": [
+    {
+      "id": "regalia-longsword:implicit:ordinary",
+      "name": "Regalia Longsword Implicit",
+      "layer": "IMPLICIT",
+      "affixType": "NONE",
+      "familyIds": [
+        "ordinary-implicit:1850"
+      ],
+      "requiredItemLevel": 1,
+      "weight": 0,
+      "tier": 0,
+      "text": "Purifies on Killing Blow",
+      "stats": [
+        {
+          "id": "local_weapon_purifies_corpse_on_killing_blow_chance_%",
+          "min": 100,
+          "max": 100
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Regalia_Longsword"
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:ReducedLocalAttributeRequirements1",
+      "name": "of the Worthy",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "LocalAttributeRequirements"
+      ],
+      "requiredItemLevel": 24,
+      "tier": 5,
+      "text": "15% reduced Attribute Requirements",
+      "stats": [
+        {
+          "id": "local_attribute_requirements_+%",
+          "min": -15,
+          "max": -15
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:ReducedLocalAttributeRequirements2",
+      "name": "of the Apt",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "LocalAttributeRequirements"
+      ],
+      "requiredItemLevel": 32,
+      "tier": 4,
+      "text": "20% reduced Attribute Requirements",
+      "stats": [
+        {
+          "id": "local_attribute_requirements_+%",
+          "min": -20,
+          "max": -20
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:ReducedLocalAttributeRequirements3",
+      "name": "of the Talented",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "LocalAttributeRequirements"
+      ],
+      "requiredItemLevel": 40,
+      "tier": 3,
+      "text": "25% reduced Attribute Requirements",
+      "stats": [
+        {
+          "id": "local_attribute_requirements_+%",
+          "min": -25,
+          "max": -25
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:ReducedLocalAttributeRequirements4",
+      "name": "of the Skilled",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "LocalAttributeRequirements"
+      ],
+      "requiredItemLevel": 52,
+      "tier": 2,
+      "text": "30% reduced Attribute Requirements",
+      "stats": [
+        {
+          "id": "local_attribute_requirements_+%",
+          "min": -30,
+          "max": -30
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:ReducedLocalAttributeRequirements5",
+      "name": "of the Proficient",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "LocalAttributeRequirements"
+      ],
+      "requiredItemLevel": 60,
+      "tier": 1,
+      "text": "35% reduced Attribute Requirements",
+      "stats": [
+        {
+          "id": "local_attribute_requirements_+%",
+          "min": -35,
+          "max": -35
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercent1",
+      "name": "Heavy",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LocalPhysicalDamagePercent"
+      ],
+      "requiredItemLevel": 1,
+      "tier": 8,
+      "text": "(40—49)% increased Physical Damage",
+      "stats": [
+        {
+          "id": "local_physical_damage_+%",
+          "min": 40,
+          "max": 49
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercent2",
+      "name": "Serrated",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LocalPhysicalDamagePercent"
+      ],
+      "requiredItemLevel": 8,
+      "tier": 7,
+      "text": "(50—64)% increased Physical Damage",
+      "stats": [
+        {
+          "id": "local_physical_damage_+%",
+          "min": 50,
+          "max": 64
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercent3",
+      "name": "Wicked",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LocalPhysicalDamagePercent"
+      ],
+      "requiredItemLevel": 16,
+      "tier": 6,
+      "text": "(65—84)% increased Physical Damage",
+      "stats": [
+        {
+          "id": "local_physical_damage_+%",
+          "min": 65,
+          "max": 84
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercent4",
+      "name": "Vicious",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LocalPhysicalDamagePercent"
+      ],
+      "requiredItemLevel": 33,
+      "tier": 5,
+      "text": "(85—109)% increased Physical Damage",
+      "stats": [
+        {
+          "id": "local_physical_damage_+%",
+          "min": 85,
+          "max": 109
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 400
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercent5",
+      "name": "Bloodthirsty",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LocalPhysicalDamagePercent"
+      ],
+      "requiredItemLevel": 46,
+      "tier": 4,
+      "text": "(110—134)% increased Physical Damage",
+      "stats": [
+        {
+          "id": "local_physical_damage_+%",
+          "min": 110,
+          "max": 134
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 200
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercent6",
+      "name": "Cruel",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LocalPhysicalDamagePercent"
+      ],
+      "requiredItemLevel": 60,
+      "tier": 3,
+      "text": "(135—154)% increased Physical Damage",
+      "stats": [
+        {
+          "id": "local_physical_damage_+%",
+          "min": 135,
+          "max": 154
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 100
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercent7",
+      "name": "Tyrannical",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LocalPhysicalDamagePercent"
+      ],
+      "requiredItemLevel": 75,
+      "tier": 2,
+      "text": "(155—169)% increased Physical Damage",
+      "stats": [
+        {
+          "id": "local_physical_damage_+%",
+          "min": 155,
+          "max": 169
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 50
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercent8",
+      "name": "Merciless",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LocalPhysicalDamagePercent"
+      ],
+      "requiredItemLevel": 82,
+      "tier": 1,
+      "text": "(170—179)% increased Physical Damage",
+      "stats": [
+        {
+          "id": "local_physical_damage_+%",
+          "min": 170,
+          "max": 179
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 25
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercentAndAccuracyRating1",
+      "name": "Squire's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LocalIncreasedPhysicalDamagePercentAndAccuracyRating"
+      ],
+      "requiredItemLevel": 8,
+      "tier": 8,
+      "text": "(15—19)% increased Physical Damage\n+(16—20) to Accuracy Rating",
+      "stats": [
+        {
+          "id": "local_physical_damage_+%",
+          "min": 15,
+          "max": 19
+        },
+        {
+          "id": "local_accuracy_rating",
+          "min": 16,
+          "max": 20
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercentAndAccuracyRating2",
+      "name": "Journeyman's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LocalIncreasedPhysicalDamagePercentAndAccuracyRating"
+      ],
+      "requiredItemLevel": 14,
+      "tier": 7,
+      "text": "(20—24)% increased Physical Damage\n+(21—46) to Accuracy Rating",
+      "stats": [
+        {
+          "id": "local_physical_damage_+%",
+          "min": 20,
+          "max": 24
+        },
+        {
+          "id": "local_accuracy_rating",
+          "min": 21,
+          "max": 46
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercentAndAccuracyRating3",
+      "name": "Reaver's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LocalIncreasedPhysicalDamagePercentAndAccuracyRating"
+      ],
+      "requiredItemLevel": 23,
+      "tier": 6,
+      "text": "(25—34)% increased Physical Damage\n+(47—72) to Accuracy Rating",
+      "stats": [
+        {
+          "id": "local_physical_damage_+%",
+          "min": 25,
+          "max": 34
+        },
+        {
+          "id": "local_accuracy_rating",
+          "min": 47,
+          "max": 72
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercentAndAccuracyRating4",
+      "name": "Mercenary's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LocalIncreasedPhysicalDamagePercentAndAccuracyRating"
+      ],
+      "requiredItemLevel": 38,
+      "tier": 5,
+      "text": "(35—44)% increased Physical Damage\n+(73—97) to Accuracy Rating",
+      "stats": [
+        {
+          "id": "local_physical_damage_+%",
+          "min": 35,
+          "max": 44
+        },
+        {
+          "id": "local_accuracy_rating",
+          "min": 73,
+          "max": 97
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercentAndAccuracyRating5",
+      "name": "Champion's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LocalIncreasedPhysicalDamagePercentAndAccuracyRating"
+      ],
+      "requiredItemLevel": 54,
+      "tier": 4,
+      "text": "(45—54)% increased Physical Damage\n+(98—123) to Accuracy Rating",
+      "stats": [
+        {
+          "id": "local_physical_damage_+%",
+          "min": 45,
+          "max": 54
+        },
+        {
+          "id": "local_accuracy_rating",
+          "min": 98,
+          "max": 123
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 600
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercentAndAccuracyRating6",
+      "name": "Conqueror's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LocalIncreasedPhysicalDamagePercentAndAccuracyRating"
+      ],
+      "requiredItemLevel": 65,
+      "tier": 3,
+      "text": "(55—64)% increased Physical Damage\n+(124—149) to Accuracy Rating",
+      "stats": [
+        {
+          "id": "local_physical_damage_+%",
+          "min": 55,
+          "max": 64
+        },
+        {
+          "id": "local_accuracy_rating",
+          "min": 124,
+          "max": 149
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 400
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercentAndAccuracyRating7",
+      "name": "Emperor's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LocalIncreasedPhysicalDamagePercentAndAccuracyRating"
+      ],
+      "requiredItemLevel": 70,
+      "tier": 2,
+      "text": "(65—74)% increased Physical Damage\n+(150—174) to Accuracy Rating",
+      "stats": [
+        {
+          "id": "local_physical_damage_+%",
+          "min": 65,
+          "max": 74
+        },
+        {
+          "id": "local_accuracy_rating",
+          "min": 150,
+          "max": 174
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 200
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalIncreasedPhysicalDamagePercentAndAccuracyRating8",
+      "name": "Dictator's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LocalIncreasedPhysicalDamagePercentAndAccuracyRating"
+      ],
+      "requiredItemLevel": 81,
+      "tier": 1,
+      "text": "(75—79)% increased Physical Damage\n+(175—200) to Accuracy Rating",
+      "stats": [
+        {
+          "id": "local_physical_damage_+%",
+          "min": 75,
+          "max": 79
+        },
+        {
+          "id": "local_accuracy_rating",
+          "min": 175,
+          "max": 200
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 100
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LifeLeechLocal2",
+      "name": "of the Locust",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "LifeLeech"
+      ],
+      "requiredItemLevel": 21,
+      "tier": 4,
+      "text": "Leeches (6—6.9)% of Physical Damage as Life",
+      "stats": [
+        {
+          "id": "local_life_leech_from_physical_damage_permyriad",
+          "min": 600,
+          "max": 690
+        }
+      ],
+      "tags": [
+        "resource",
+        "life",
+        "physical",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LifeLeechLocal3",
+      "name": "of the Remora",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "LifeLeech"
+      ],
+      "requiredItemLevel": 38,
+      "tier": 3,
+      "text": "Leeches (7—7.9)% of Physical Damage as Life",
+      "stats": [
+        {
+          "id": "local_life_leech_from_physical_damage_permyriad",
+          "min": 700,
+          "max": 790
+        }
+      ],
+      "tags": [
+        "resource",
+        "life",
+        "physical",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LifeLeechLocal4",
+      "name": "of the Lamprey",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "LifeLeech"
+      ],
+      "requiredItemLevel": 54,
+      "tier": 2,
+      "text": "Leeches (8—8.9)% of Physical Damage as Life",
+      "stats": [
+        {
+          "id": "local_life_leech_from_physical_damage_permyriad",
+          "min": 800,
+          "max": 890
+        }
+      ],
+      "tags": [
+        "resource",
+        "life",
+        "physical",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LifeLeechLocal5",
+      "name": "of the Vampire",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "LifeLeech"
+      ],
+      "requiredItemLevel": 65,
+      "tier": 1,
+      "text": "Leeches (9—9.9)% of Physical Damage as Life",
+      "stats": [
+        {
+          "id": "local_life_leech_from_physical_damage_permyriad",
+          "min": 900,
+          "max": 990
+        }
+      ],
+      "tags": [
+        "resource",
+        "life",
+        "physical",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:ManaLeechLocal2",
+      "name": "of the Parched",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "ManaLeech"
+      ],
+      "requiredItemLevel": 21,
+      "tier": 4,
+      "text": "Leeches (5—5.9)% of Physical Damage as Mana",
+      "stats": [
+        {
+          "id": "local_mana_leech_from_physical_damage_permyriad",
+          "min": 500,
+          "max": 590
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana",
+        "physical",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:ManaLeechLocal3",
+      "name": "of the Arid",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "ManaLeech"
+      ],
+      "requiredItemLevel": 38,
+      "tier": 3,
+      "text": "Leeches (6—6.9)% of Physical Damage as Mana",
+      "stats": [
+        {
+          "id": "local_mana_leech_from_physical_damage_permyriad",
+          "min": 600,
+          "max": 690
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana",
+        "physical",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:ManaLeechLocal4",
+      "name": "of the Drought",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "ManaLeech"
+      ],
+      "requiredItemLevel": 54,
+      "tier": 2,
+      "text": "Leeches (7—7.9)% of Physical Damage as Mana",
+      "stats": [
+        {
+          "id": "local_mana_leech_from_physical_damage_permyriad",
+          "min": 700,
+          "max": 790
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana",
+        "physical",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:ManaLeechLocal5",
+      "name": "of the Desperate",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "ManaLeech"
+      ],
+      "requiredItemLevel": 65,
+      "tier": 1,
+      "text": "Leeches (8—8.9)% of Physical Damage as Mana",
+      "stats": [
+        {
+          "id": "local_mana_leech_from_physical_damage_permyriad",
+          "min": 800,
+          "max": 890
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana",
+        "physical",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LifeGainedFromEnemyDeath1",
+      "name": "of Success",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "LifeGainedFromEnemyDeath"
+      ],
+      "requiredItemLevel": 1,
+      "tier": 8,
+      "text": "Gain (4—6) Life per enemy killed",
+      "stats": [
+        {
+          "id": "base_life_gained_on_enemy_death",
+          "min": 4,
+          "max": 6
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 750
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LifeGainedFromEnemyDeath2",
+      "name": "of Victory",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "LifeGainedFromEnemyDeath"
+      ],
+      "requiredItemLevel": 11,
+      "tier": 7,
+      "text": "Gain (7—9) Life per enemy killed",
+      "stats": [
+        {
+          "id": "base_life_gained_on_enemy_death",
+          "min": 7,
+          "max": 9
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 750
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LifeGainedFromEnemyDeath3",
+      "name": "of Triumph",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "LifeGainedFromEnemyDeath"
+      ],
+      "requiredItemLevel": 22,
+      "tier": 6,
+      "text": "Gain (10—18) Life per enemy killed",
+      "stats": [
+        {
+          "id": "base_life_gained_on_enemy_death",
+          "min": 10,
+          "max": 18
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 750
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LifeGainedFromEnemyDeath4",
+      "name": "of Conquest",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "LifeGainedFromEnemyDeath"
+      ],
+      "requiredItemLevel": 33,
+      "tier": 5,
+      "text": "Gain (19—28) Life per enemy killed",
+      "stats": [
+        {
+          "id": "base_life_gained_on_enemy_death",
+          "min": 19,
+          "max": 28
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 750
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LifeGainedFromEnemyDeath5",
+      "name": "of Vanquishing",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "LifeGainedFromEnemyDeath"
+      ],
+      "requiredItemLevel": 44,
+      "tier": 4,
+      "text": "Gain (29—40) Life per enemy killed",
+      "stats": [
+        {
+          "id": "base_life_gained_on_enemy_death",
+          "min": 29,
+          "max": 40
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 750
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LifeGainedFromEnemyDeath6",
+      "name": "of Valour",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "LifeGainedFromEnemyDeath"
+      ],
+      "requiredItemLevel": 55,
+      "tier": 3,
+      "text": "Gain (41—53) Life per enemy killed",
+      "stats": [
+        {
+          "id": "base_life_gained_on_enemy_death",
+          "min": 41,
+          "max": 53
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 750
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LifeGainedFromEnemyDeath7",
+      "name": "of Glory",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "LifeGainedFromEnemyDeath"
+      ],
+      "requiredItemLevel": 66,
+      "tier": 2,
+      "text": "Gain (54—68) Life per enemy killed",
+      "stats": [
+        {
+          "id": "base_life_gained_on_enemy_death",
+          "min": 54,
+          "max": 68
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 750
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LifeGainedFromEnemyDeath8",
+      "name": "of Legend",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "LifeGainedFromEnemyDeath"
+      ],
+      "requiredItemLevel": 77,
+      "tier": 1,
+      "text": "Gain (69—84) Life per enemy killed",
+      "stats": [
+        {
+          "id": "base_life_gained_on_enemy_death",
+          "min": 69,
+          "max": 84
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 750
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:ManaGainedFromEnemyDeath1",
+      "name": "of Absorption",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "ManaGainedFromEnemyDeath"
+      ],
+      "requiredItemLevel": 1,
+      "tier": 8,
+      "text": "Gain (2—3) Mana per enemy killed",
+      "stats": [
+        {
+          "id": "base_mana_gained_on_enemy_death",
+          "min": 2,
+          "max": 3
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 750
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:ManaGainedFromEnemyDeath2",
+      "name": "of Osmosis",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "ManaGainedFromEnemyDeath"
+      ],
+      "requiredItemLevel": 12,
+      "tier": 7,
+      "text": "Gain (4—5) Mana per enemy killed",
+      "stats": [
+        {
+          "id": "base_mana_gained_on_enemy_death",
+          "min": 4,
+          "max": 5
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 750
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:ManaGainedFromEnemyDeath3",
+      "name": "of Infusion",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "ManaGainedFromEnemyDeath"
+      ],
+      "requiredItemLevel": 23,
+      "tier": 6,
+      "text": "Gain (6—9) Mana per enemy killed",
+      "stats": [
+        {
+          "id": "base_mana_gained_on_enemy_death",
+          "min": 6,
+          "max": 9
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 750
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:ManaGainedFromEnemyDeath4",
+      "name": "of Enveloping",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "ManaGainedFromEnemyDeath"
+      ],
+      "requiredItemLevel": 34,
+      "tier": 5,
+      "text": "Gain (10—14) Mana per enemy killed",
+      "stats": [
+        {
+          "id": "base_mana_gained_on_enemy_death",
+          "min": 10,
+          "max": 14
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 750
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:ManaGainedFromEnemyDeath5",
+      "name": "of Consumption",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "ManaGainedFromEnemyDeath"
+      ],
+      "requiredItemLevel": 45,
+      "tier": 4,
+      "text": "Gain (15—20) Mana per enemy killed",
+      "stats": [
+        {
+          "id": "base_mana_gained_on_enemy_death",
+          "min": 15,
+          "max": 20
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 750
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:ManaGainedFromEnemyDeath6",
+      "name": "of Siphoning",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "ManaGainedFromEnemyDeath"
+      ],
+      "requiredItemLevel": 56,
+      "tier": 3,
+      "text": "Gain (21—27) Mana per enemy killed",
+      "stats": [
+        {
+          "id": "base_mana_gained_on_enemy_death",
+          "min": 21,
+          "max": 27
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 750
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:ManaGainedFromEnemyDeath7",
+      "name": "of Devouring",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "ManaGainedFromEnemyDeath"
+      ],
+      "requiredItemLevel": 67,
+      "tier": 2,
+      "text": "Gain (28—35) Mana per enemy killed",
+      "stats": [
+        {
+          "id": "base_mana_gained_on_enemy_death",
+          "min": 28,
+          "max": 35
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 750
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:ManaGainedFromEnemyDeath8",
+      "name": "of Assimilation",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "ManaGainedFromEnemyDeath"
+      ],
+      "requiredItemLevel": 78,
+      "tier": 1,
+      "text": "Gain (36—45) Mana per enemy killed",
+      "stats": [
+        {
+          "id": "base_mana_gained_on_enemy_death",
+          "min": 36,
+          "max": 45
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 750
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LifeGainPerTargetLocal1",
+      "name": "of Rejuvenation",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "LifeGainPerTarget"
+      ],
+      "requiredItemLevel": 8,
+      "tier": 4,
+      "text": "Grants 2 Life per Enemy Hit",
+      "stats": [
+        {
+          "id": "local_life_gain_per_target",
+          "min": 2,
+          "max": 2
+        }
+      ],
+      "tags": [
+        "resource",
+        "life",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LifeGainPerTargetLocal2",
+      "name": "of Restoration",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "LifeGainPerTarget"
+      ],
+      "requiredItemLevel": 20,
+      "tier": 3,
+      "text": "Grants 3 Life per Enemy Hit",
+      "stats": [
+        {
+          "id": "local_life_gain_per_target",
+          "min": 3,
+          "max": 3
+        }
+      ],
+      "tags": [
+        "resource",
+        "life",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LifeGainPerTargetLocal3",
+      "name": "of Regrowth",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "LifeGainPerTarget"
+      ],
+      "requiredItemLevel": 30,
+      "tier": 2,
+      "text": "Grants 4 Life per Enemy Hit",
+      "stats": [
+        {
+          "id": "local_life_gain_per_target",
+          "min": 4,
+          "max": 4
+        }
+      ],
+      "tags": [
+        "resource",
+        "life",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LifeGainPerTargetLocal4",
+      "name": "of Nourishment",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "LifeGainPerTarget"
+      ],
+      "requiredItemLevel": 40,
+      "tier": 1,
+      "text": "Grants 5 Life per Enemy Hit",
+      "stats": [
+        {
+          "id": "local_life_gain_per_target",
+          "min": 5,
+          "max": 5
+        }
+      ],
+      "tags": [
+        "resource",
+        "life",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalIncreasedAttackSpeed1",
+      "name": "of Skill",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreasedAttackSpeed"
+      ],
+      "requiredItemLevel": 1,
+      "tier": 8,
+      "text": "(5—7)% increased Attack Speed",
+      "stats": [
+        {
+          "id": "local_attack_speed_+%",
+          "min": 5,
+          "max": 7
+        }
+      ],
+      "tags": [
+        "attack",
+        "speed"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalIncreasedAttackSpeed2",
+      "name": "of Ease",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreasedAttackSpeed"
+      ],
+      "requiredItemLevel": 11,
+      "tier": 7,
+      "text": "(8—10)% increased Attack Speed",
+      "stats": [
+        {
+          "id": "local_attack_speed_+%",
+          "min": 8,
+          "max": 10
+        }
+      ],
+      "tags": [
+        "attack",
+        "speed"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalIncreasedAttackSpeed3",
+      "name": "of Mastery",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreasedAttackSpeed"
+      ],
+      "requiredItemLevel": 22,
+      "tier": 6,
+      "text": "(11—13)% increased Attack Speed",
+      "stats": [
+        {
+          "id": "local_attack_speed_+%",
+          "min": 11,
+          "max": 13
+        }
+      ],
+      "tags": [
+        "attack",
+        "speed"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalIncreasedAttackSpeed4",
+      "name": "of Renown",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreasedAttackSpeed"
+      ],
+      "requiredItemLevel": 30,
+      "tier": 5,
+      "text": "(14—16)% increased Attack Speed",
+      "stats": [
+        {
+          "id": "local_attack_speed_+%",
+          "min": 14,
+          "max": 16
+        }
+      ],
+      "tags": [
+        "attack",
+        "speed"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalIncreasedAttackSpeed5",
+      "name": "of Acclaim",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreasedAttackSpeed"
+      ],
+      "requiredItemLevel": 37,
+      "tier": 4,
+      "text": "(17—19)% increased Attack Speed",
+      "stats": [
+        {
+          "id": "local_attack_speed_+%",
+          "min": 17,
+          "max": 19
+        }
+      ],
+      "tags": [
+        "attack",
+        "speed"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalIncreasedAttackSpeed6",
+      "name": "of Fame",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreasedAttackSpeed"
+      ],
+      "requiredItemLevel": 45,
+      "tier": 3,
+      "text": "(20—22)% increased Attack Speed",
+      "stats": [
+        {
+          "id": "local_attack_speed_+%",
+          "min": 20,
+          "max": 22
+        }
+      ],
+      "tags": [
+        "attack",
+        "speed"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalIncreasedAttackSpeed7",
+      "name": "of Infamy",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreasedAttackSpeed"
+      ],
+      "requiredItemLevel": 60,
+      "tier": 2,
+      "text": "(23—25)% increased Attack Speed",
+      "stats": [
+        {
+          "id": "local_attack_speed_+%",
+          "min": 23,
+          "max": 25
+        }
+      ],
+      "tags": [
+        "attack",
+        "speed"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 200
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalIncreasedAttackSpeed8",
+      "name": "of Celebration",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreasedAttackSpeed"
+      ],
+      "requiredItemLevel": 77,
+      "tier": 1,
+      "text": "(26—28)% increased Attack Speed",
+      "stats": [
+        {
+          "id": "local_attack_speed_+%",
+          "min": 26,
+          "max": 28
+        }
+      ],
+      "tags": [
+        "attack",
+        "speed"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 100
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalIncreasedAccuracy1",
+      "name": "Precise",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedAccuracy"
+      ],
+      "requiredItemLevel": 8,
+      "tier": 9,
+      "text": "+(11—32) to Accuracy Rating",
+      "stats": [
+        {
+          "id": "local_accuracy_rating",
+          "min": 11,
+          "max": 32
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 800
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalIncreasedAccuracy2",
+      "name": "Reliable",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedAccuracy"
+      ],
+      "requiredItemLevel": 13,
+      "tier": 8,
+      "text": "+(33—60) to Accuracy Rating",
+      "stats": [
+        {
+          "id": "local_accuracy_rating",
+          "min": 33,
+          "max": 60
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 800
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalIncreasedAccuracy3",
+      "name": "Focused",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedAccuracy"
+      ],
+      "requiredItemLevel": 18,
+      "tier": 7,
+      "text": "+(61—84) to Accuracy Rating",
+      "stats": [
+        {
+          "id": "local_accuracy_rating",
+          "min": 61,
+          "max": 84
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 800
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalIncreasedAccuracy4",
+      "name": "Deliberate",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedAccuracy"
+      ],
+      "requiredItemLevel": 26,
+      "tier": 6,
+      "text": "+(85—123) to Accuracy Rating",
+      "stats": [
+        {
+          "id": "local_accuracy_rating",
+          "min": 85,
+          "max": 123
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 800
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalIncreasedAccuracy5",
+      "name": "Consistent",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedAccuracy"
+      ],
+      "requiredItemLevel": 36,
+      "tier": 5,
+      "text": "+(124—167) to Accuracy Rating",
+      "stats": [
+        {
+          "id": "local_accuracy_rating",
+          "min": 124,
+          "max": 167
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 800
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalIncreasedAccuracy6",
+      "name": "Steady",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedAccuracy"
+      ],
+      "requiredItemLevel": 48,
+      "tier": 4,
+      "text": "+(168—236) to Accuracy Rating",
+      "stats": [
+        {
+          "id": "local_accuracy_rating",
+          "min": 168,
+          "max": 236
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 600
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalIncreasedAccuracy7",
+      "name": "Hunter's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedAccuracy"
+      ],
+      "requiredItemLevel": 58,
+      "tier": 3,
+      "text": "+(237—346) to Accuracy Rating",
+      "stats": [
+        {
+          "id": "local_accuracy_rating",
+          "min": 237,
+          "max": 346
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 600
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalIncreasedAccuracy8",
+      "name": "Ranger's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedAccuracy"
+      ],
+      "requiredItemLevel": 67,
+      "tier": 2,
+      "text": "+(347—450) to Accuracy Rating",
+      "stats": [
+        {
+          "id": "local_accuracy_rating",
+          "min": 347,
+          "max": 450
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 300
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalIncreasedAccuracy9_",
+      "name": "Amazon's",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedAccuracy"
+      ],
+      "requiredItemLevel": 76,
+      "tier": 1,
+      "text": "+(451—550) to Accuracy Rating",
+      "stats": [
+        {
+          "id": "local_accuracy_rating",
+          "min": 451,
+          "max": 550
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 200
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalIncreasedCriticalStrikeChance1",
+      "name": "of Menace",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeChanceIncrease"
+      ],
+      "requiredItemLevel": 1,
+      "tier": 6,
+      "text": "(10—16)% increased Critical Hit Chance",
+      "stats": [
+        {
+          "id": "local_critical_strike_chance_+%",
+          "min": 10,
+          "max": 16
+        }
+      ],
+      "tags": [
+        "attack",
+        "critical"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalIncreasedCriticalStrikeChance2",
+      "name": "of Havoc",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeChanceIncrease"
+      ],
+      "requiredItemLevel": 20,
+      "tier": 5,
+      "text": "(17—26)% increased Critical Hit Chance",
+      "stats": [
+        {
+          "id": "local_critical_strike_chance_+%",
+          "min": 17,
+          "max": 26
+        }
+      ],
+      "tags": [
+        "attack",
+        "critical"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalIncreasedCriticalStrikeChance3",
+      "name": "of Disaster",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeChanceIncrease"
+      ],
+      "requiredItemLevel": 30,
+      "tier": 4,
+      "text": "(27—36)% increased Critical Hit Chance",
+      "stats": [
+        {
+          "id": "local_critical_strike_chance_+%",
+          "min": 27,
+          "max": 36
+        }
+      ],
+      "tags": [
+        "attack",
+        "critical"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalIncreasedCriticalStrikeChance4",
+      "name": "of Calamity",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeChanceIncrease"
+      ],
+      "requiredItemLevel": 44,
+      "tier": 3,
+      "text": "(37—46)% increased Critical Hit Chance",
+      "stats": [
+        {
+          "id": "local_critical_strike_chance_+%",
+          "min": 37,
+          "max": 46
+        }
+      ],
+      "tags": [
+        "attack",
+        "critical"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalIncreasedCriticalStrikeChance5",
+      "name": "of Ruin",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeChanceIncrease"
+      ],
+      "requiredItemLevel": 59,
+      "tier": 2,
+      "text": "(47—56)% increased Critical Hit Chance",
+      "stats": [
+        {
+          "id": "local_critical_strike_chance_+%",
+          "min": 47,
+          "max": 56
+        }
+      ],
+      "tags": [
+        "attack",
+        "critical"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 250
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalIncreasedCriticalStrikeChance6",
+      "name": "of Unmaking",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeChanceIncrease"
+      ],
+      "requiredItemLevel": 73,
+      "tier": 1,
+      "text": "(57—66)% increased Critical Hit Chance",
+      "stats": [
+        {
+          "id": "local_critical_strike_chance_+%",
+          "min": 57,
+          "max": 66
+        }
+      ],
+      "tags": [
+        "attack",
+        "critical"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 125
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalCriticalMultiplier1",
+      "name": "of Ire",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeMultiplier"
+      ],
+      "requiredItemLevel": 8,
+      "tier": 6,
+      "text": "+(10—11)% to Critical Damage Bonus",
+      "stats": [
+        {
+          "id": "local_critical_strike_multiplier_+",
+          "min": 10,
+          "max": 11
+        }
+      ],
+      "tags": [
+        "damage",
+        "attack",
+        "critical"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalCriticalMultiplier2",
+      "name": "of Anger",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeMultiplier"
+      ],
+      "requiredItemLevel": 21,
+      "tier": 5,
+      "text": "+(12—13)% to Critical Damage Bonus",
+      "stats": [
+        {
+          "id": "local_critical_strike_multiplier_+",
+          "min": 12,
+          "max": 13
+        }
+      ],
+      "tags": [
+        "damage",
+        "attack",
+        "critical"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalCriticalMultiplier3",
+      "name": "of Rage",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeMultiplier"
+      ],
+      "requiredItemLevel": 30,
+      "tier": 4,
+      "text": "+(14—16)% to Critical Damage Bonus",
+      "stats": [
+        {
+          "id": "local_critical_strike_multiplier_+",
+          "min": 14,
+          "max": 16
+        }
+      ],
+      "tags": [
+        "damage",
+        "attack",
+        "critical"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalCriticalMultiplier4",
+      "name": "of Fury",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeMultiplier"
+      ],
+      "requiredItemLevel": 44,
+      "tier": 3,
+      "text": "+(17—19)% to Critical Damage Bonus",
+      "stats": [
+        {
+          "id": "local_critical_strike_multiplier_+",
+          "min": 17,
+          "max": 19
+        }
+      ],
+      "tags": [
+        "damage",
+        "attack",
+        "critical"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalCriticalMultiplier5",
+      "name": "of Ferocity",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeMultiplier"
+      ],
+      "requiredItemLevel": 59,
+      "tier": 2,
+      "text": "+(20—22)% to Critical Damage Bonus",
+      "stats": [
+        {
+          "id": "local_critical_strike_multiplier_+",
+          "min": 20,
+          "max": 22
+        }
+      ],
+      "tags": [
+        "damage",
+        "attack",
+        "critical"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 250
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalCriticalMultiplier6",
+      "name": "of Destruction",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "CriticalStrikeMultiplier"
+      ],
+      "requiredItemLevel": 73,
+      "tier": 1,
+      "text": "+(23—25)% to Critical Damage Bonus",
+      "stats": [
+        {
+          "id": "local_critical_strike_multiplier_+",
+          "min": 23,
+          "max": 25
+        }
+      ],
+      "tags": [
+        "damage",
+        "attack",
+        "critical"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 125
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalLightRadiusAndAccuracy1",
+      "name": "of Shining",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "LightRadiusAndAccuracy"
+      ],
+      "requiredItemLevel": 8,
+      "tier": 3,
+      "text": "+(10—20) to Accuracy Rating\n5% increased Light Radius",
+      "stats": [
+        {
+          "id": "light_radius_+%",
+          "min": 5,
+          "max": 5
+        },
+        {
+          "id": "local_accuracy_rating",
+          "min": 10,
+          "max": 20
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalLightRadiusAndAccuracy2",
+      "name": "of Light",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "LightRadiusAndAccuracy"
+      ],
+      "requiredItemLevel": 15,
+      "tier": 2,
+      "text": "+(21—40) to Accuracy Rating\n10% increased Light Radius",
+      "stats": [
+        {
+          "id": "light_radius_+%",
+          "min": 10,
+          "max": 10
+        },
+        {
+          "id": "local_accuracy_rating",
+          "min": 21,
+          "max": 40
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalLightRadiusAndAccuracy3",
+      "name": "of Radiance",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "LightRadiusAndAccuracy"
+      ],
+      "requiredItemLevel": 30,
+      "tier": 1,
+      "text": "+(41—60) to Accuracy Rating\n15% increased Light Radius",
+      "stats": [
+        {
+          "id": "light_radius_+%",
+          "min": 15,
+          "max": 15
+        },
+        {
+          "id": "local_accuracy_rating",
+          "min": 41,
+          "max": 60
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:StunDamageIncrease1",
+      "name": "of the Pugilist",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "StunDamageIncrease"
+      ],
+      "requiredItemLevel": 5,
+      "tier": 6,
+      "text": "Causes (21—30)% increased Stun Buildup",
+      "stats": [
+        {
+          "id": "local_hit_damage_stun_multiplier_+%",
+          "min": 21,
+          "max": 30
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:StunDamageIncrease2",
+      "name": "of the Brawler",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "StunDamageIncrease"
+      ],
+      "requiredItemLevel": 20,
+      "tier": 5,
+      "text": "Causes (31—40)% increased Stun Buildup",
+      "stats": [
+        {
+          "id": "local_hit_damage_stun_multiplier_+%",
+          "min": 31,
+          "max": 40
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:StunDamageIncrease3",
+      "name": "of the Boxer",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "StunDamageIncrease"
+      ],
+      "requiredItemLevel": 30,
+      "tier": 4,
+      "text": "Causes (41—50)% increased Stun Buildup",
+      "stats": [
+        {
+          "id": "local_hit_damage_stun_multiplier_+%",
+          "min": 41,
+          "max": 50
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:StunDamageIncrease4",
+      "name": "of the Combatant",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "StunDamageIncrease"
+      ],
+      "requiredItemLevel": 44,
+      "tier": 3,
+      "text": "Causes (51—60)% increased Stun Buildup",
+      "stats": [
+        {
+          "id": "local_hit_damage_stun_multiplier_+%",
+          "min": 51,
+          "max": 60
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:StunDamageIncrease5",
+      "name": "of the Gladiator",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "StunDamageIncrease"
+      ],
+      "requiredItemLevel": 58,
+      "tier": 2,
+      "text": "Causes (61—70)% increased Stun Buildup",
+      "stats": [
+        {
+          "id": "local_hit_damage_stun_multiplier_+%",
+          "min": 61,
+          "max": 70
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:StunDamageIncrease6",
+      "name": "of the Champion",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "StunDamageIncrease"
+      ],
+      "requiredItemLevel": 74,
+      "tier": 1,
+      "text": "Causes (71—80)% increased Stun Buildup",
+      "stats": [
+        {
+          "id": "local_hit_damage_stun_multiplier_+%",
+          "min": 71,
+          "max": 80
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:Strength1",
+      "name": "of the Brute",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "Strength"
+      ],
+      "requiredItemLevel": 1,
+      "tier": 8,
+      "text": "+(5—8) to Strength",
+      "stats": [
+        {
+          "id": "additional_strength",
+          "min": 5,
+          "max": 8
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:Strength2",
+      "name": "of the Wrestler",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "Strength"
+      ],
+      "requiredItemLevel": 11,
+      "tier": 7,
+      "text": "+(9—12) to Strength",
+      "stats": [
+        {
+          "id": "additional_strength",
+          "min": 9,
+          "max": 12
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:Strength3",
+      "name": "of the Bear",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "Strength"
+      ],
+      "requiredItemLevel": 22,
+      "tier": 6,
+      "text": "+(13—16) to Strength",
+      "stats": [
+        {
+          "id": "additional_strength",
+          "min": 13,
+          "max": 16
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:Strength4",
+      "name": "of the Lion",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "Strength"
+      ],
+      "requiredItemLevel": 33,
+      "tier": 5,
+      "text": "+(17—20) to Strength",
+      "stats": [
+        {
+          "id": "additional_strength",
+          "min": 17,
+          "max": 20
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:Strength5",
+      "name": "of the Gorilla",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "Strength"
+      ],
+      "requiredItemLevel": 44,
+      "tier": 4,
+      "text": "+(21—24) to Strength",
+      "stats": [
+        {
+          "id": "additional_strength",
+          "min": 21,
+          "max": 24
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:Strength6",
+      "name": "of the Goliath",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "Strength"
+      ],
+      "requiredItemLevel": 55,
+      "tier": 3,
+      "text": "+(25—27) to Strength",
+      "stats": [
+        {
+          "id": "additional_strength",
+          "min": 25,
+          "max": 27
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:Strength7",
+      "name": "of the Leviathan",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "Strength"
+      ],
+      "requiredItemLevel": 66,
+      "tier": 2,
+      "text": "+(28—30) to Strength",
+      "stats": [
+        {
+          "id": "additional_strength",
+          "min": 28,
+          "max": 30
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:Strength8",
+      "name": "of the Titan",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "Strength"
+      ],
+      "requiredItemLevel": 74,
+      "tier": 1,
+      "text": "+(31—33) to Strength",
+      "stats": [
+        {
+          "id": "additional_strength",
+          "min": 31,
+          "max": 33
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:Dexterity1",
+      "name": "of the Mongoose",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "Dexterity"
+      ],
+      "requiredItemLevel": 1,
+      "tier": 8,
+      "text": "+(5—8) to Dexterity",
+      "stats": [
+        {
+          "id": "additional_dexterity",
+          "min": 5,
+          "max": 8
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:Dexterity2",
+      "name": "of the Lynx",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "Dexterity"
+      ],
+      "requiredItemLevel": 11,
+      "tier": 7,
+      "text": "+(9—12) to Dexterity",
+      "stats": [
+        {
+          "id": "additional_dexterity",
+          "min": 9,
+          "max": 12
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:Dexterity3",
+      "name": "of the Fox",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "Dexterity"
+      ],
+      "requiredItemLevel": 22,
+      "tier": 6,
+      "text": "+(13—16) to Dexterity",
+      "stats": [
+        {
+          "id": "additional_dexterity",
+          "min": 13,
+          "max": 16
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:Dexterity4",
+      "name": "of the Falcon",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "Dexterity"
+      ],
+      "requiredItemLevel": 33,
+      "tier": 5,
+      "text": "+(17—20) to Dexterity",
+      "stats": [
+        {
+          "id": "additional_dexterity",
+          "min": 17,
+          "max": 20
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:Dexterity5",
+      "name": "of the Panther",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "Dexterity"
+      ],
+      "requiredItemLevel": 44,
+      "tier": 4,
+      "text": "+(21—24) to Dexterity",
+      "stats": [
+        {
+          "id": "additional_dexterity",
+          "min": 21,
+          "max": 24
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:Dexterity6",
+      "name": "of the Leopard",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "Dexterity"
+      ],
+      "requiredItemLevel": 55,
+      "tier": 3,
+      "text": "+(25—27) to Dexterity",
+      "stats": [
+        {
+          "id": "additional_dexterity",
+          "min": 25,
+          "max": 27
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:Dexterity7",
+      "name": "of the Jaguar",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "Dexterity"
+      ],
+      "requiredItemLevel": 66,
+      "tier": 2,
+      "text": "+(28—30) to Dexterity",
+      "stats": [
+        {
+          "id": "additional_dexterity",
+          "min": 28,
+          "max": 30
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:Dexterity8",
+      "name": "of the Phantom",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "Dexterity"
+      ],
+      "requiredItemLevel": 74,
+      "tier": 1,
+      "text": "+(31—33) to Dexterity",
+      "stats": [
+        {
+          "id": "additional_dexterity",
+          "min": 31,
+          "max": 33
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalAddedFireDamageTwoHand1",
+      "name": "Heated",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "FireDamage"
+      ],
+      "requiredItemLevel": 1,
+      "tier": 10,
+      "text": "Adds (2—4) to (5—7) Fire Damage",
+      "stats": [
+        {
+          "id": "local_minimum_added_fire_damage",
+          "min": 2,
+          "max": 4
+        },
+        {
+          "id": "local_maximum_added_fire_damage",
+          "min": 5,
+          "max": 7
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalAddedFireDamageTwoHand2",
+      "name": "Smouldering",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "FireDamage"
+      ],
+      "requiredItemLevel": 8,
+      "tier": 9,
+      "text": "Adds (5—9) to (9—15) Fire Damage",
+      "stats": [
+        {
+          "id": "local_minimum_added_fire_damage",
+          "min": 5,
+          "max": 9
+        },
+        {
+          "id": "local_maximum_added_fire_damage",
+          "min": 9,
+          "max": 15
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalAddedFireDamageTwoHand3",
+      "name": "Smoking",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "FireDamage"
+      ],
+      "requiredItemLevel": 16,
+      "tier": 8,
+      "text": "Adds (10—16) to (17—26) Fire Damage",
+      "stats": [
+        {
+          "id": "local_minimum_added_fire_damage",
+          "min": 10,
+          "max": 16
+        },
+        {
+          "id": "local_maximum_added_fire_damage",
+          "min": 17,
+          "max": 26
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalAddedFireDamageTwoHand4",
+      "name": "Burning",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "FireDamage"
+      ],
+      "requiredItemLevel": 33,
+      "tier": 7,
+      "text": "Adds (17—25) to (27—39) Fire Damage",
+      "stats": [
+        {
+          "id": "local_minimum_added_fire_damage",
+          "min": 17,
+          "max": 25
+        },
+        {
+          "id": "local_maximum_added_fire_damage",
+          "min": 27,
+          "max": 39
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalAddedFireDamageTwoHand5",
+      "name": "Flaming",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "FireDamage"
+      ],
+      "requiredItemLevel": 46,
+      "tier": 6,
+      "text": "Adds (27—34) to (41—52) Fire Damage",
+      "stats": [
+        {
+          "id": "local_minimum_added_fire_damage",
+          "min": 27,
+          "max": 34
+        },
+        {
+          "id": "local_maximum_added_fire_damage",
+          "min": 41,
+          "max": 52
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalAddedFireDamageTwoHand6",
+      "name": "Scorching",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "FireDamage"
+      ],
+      "requiredItemLevel": 54,
+      "tier": 5,
+      "text": "Adds (36—49) to (54—74) Fire Damage",
+      "stats": [
+        {
+          "id": "local_minimum_added_fire_damage",
+          "min": 36,
+          "max": 49
+        },
+        {
+          "id": "local_maximum_added_fire_damage",
+          "min": 54,
+          "max": 74
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalAddedFireDamageTwoHand7",
+      "name": "Incinerating",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "FireDamage"
+      ],
+      "requiredItemLevel": 60,
+      "tier": 4,
+      "text": "Adds (51—64) to (77—98) Fire Damage",
+      "stats": [
+        {
+          "id": "local_minimum_added_fire_damage",
+          "min": 51,
+          "max": 64
+        },
+        {
+          "id": "local_maximum_added_fire_damage",
+          "min": 77,
+          "max": 98
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 600
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalAddedFireDamageTwoHand8_",
+      "name": "Blasting",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "FireDamage"
+      ],
+      "requiredItemLevel": 65,
+      "tier": 3,
+      "text": "Adds (67—89) to (102—137) Fire Damage",
+      "stats": [
+        {
+          "id": "local_minimum_added_fire_damage",
+          "min": 67,
+          "max": 89
+        },
+        {
+          "id": "local_maximum_added_fire_damage",
+          "min": 102,
+          "max": 137
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 400
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalAddedFireDamageTwoHand9",
+      "name": "Cremating",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "FireDamage"
+      ],
+      "requiredItemLevel": 75,
+      "tier": 2,
+      "text": "Adds (93—119) to (142—182) Fire Damage",
+      "stats": [
+        {
+          "id": "local_minimum_added_fire_damage",
+          "min": 93,
+          "max": 119
+        },
+        {
+          "id": "local_maximum_added_fire_damage",
+          "min": 142,
+          "max": 182
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 200
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalAddedFireDamageTwoHand10",
+      "name": "Carbonising",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "FireDamage"
+      ],
+      "requiredItemLevel": 81,
+      "tier": 1,
+      "text": "Adds (123—143) to (187—216) Fire Damage",
+      "stats": [
+        {
+          "id": "local_minimum_added_fire_damage",
+          "min": 123,
+          "max": 143
+        },
+        {
+          "id": "local_maximum_added_fire_damage",
+          "min": 187,
+          "max": 216
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 100
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalAddedColdDamageTwoHand1",
+      "name": "Frosted",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ColdDamage"
+      ],
+      "requiredItemLevel": 1,
+      "tier": 10,
+      "text": "Adds (2—3) to (4—6) Cold Damage",
+      "stats": [
+        {
+          "id": "local_minimum_added_cold_damage",
+          "min": 2,
+          "max": 3
+        },
+        {
+          "id": "local_maximum_added_cold_damage",
+          "min": 4,
+          "max": 6
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 800
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalAddedColdDamageTwoHand2",
+      "name": "Chilled",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ColdDamage"
+      ],
+      "requiredItemLevel": 8,
+      "tier": 9,
+      "text": "Adds (5—8) to (8—13) Cold Damage",
+      "stats": [
+        {
+          "id": "local_minimum_added_cold_damage",
+          "min": 5,
+          "max": 8
+        },
+        {
+          "id": "local_maximum_added_cold_damage",
+          "min": 8,
+          "max": 13
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 800
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalAddedColdDamageTwoHand3",
+      "name": "Icy",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ColdDamage"
+      ],
+      "requiredItemLevel": 16,
+      "tier": 8,
+      "text": "Adds (9—13) to (14—22) Cold Damage",
+      "stats": [
+        {
+          "id": "local_minimum_added_cold_damage",
+          "min": 9,
+          "max": 13
+        },
+        {
+          "id": "local_maximum_added_cold_damage",
+          "min": 14,
+          "max": 22
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 800
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalAddedColdDamageTwoHand4",
+      "name": "Frigid",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ColdDamage"
+      ],
+      "requiredItemLevel": 33,
+      "tier": 7,
+      "text": "Adds (15—22) to (23—32) Cold Damage",
+      "stats": [
+        {
+          "id": "local_minimum_added_cold_damage",
+          "min": 15,
+          "max": 22
+        },
+        {
+          "id": "local_maximum_added_cold_damage",
+          "min": 23,
+          "max": 32
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 800
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalAddedColdDamageTwoHand5",
+      "name": "Freezing",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ColdDamage"
+      ],
+      "requiredItemLevel": 46,
+      "tier": 6,
+      "text": "Adds (23—28) to (35—43) Cold Damage",
+      "stats": [
+        {
+          "id": "local_minimum_added_cold_damage",
+          "min": 23,
+          "max": 28
+        },
+        {
+          "id": "local_maximum_added_cold_damage",
+          "min": 35,
+          "max": 43
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 800
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalAddedColdDamageTwoHand6",
+      "name": "Frozen",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ColdDamage"
+      ],
+      "requiredItemLevel": 54,
+      "tier": 5,
+      "text": "Adds (29—40) to (45—61) Cold Damage",
+      "stats": [
+        {
+          "id": "local_minimum_added_cold_damage",
+          "min": 29,
+          "max": 40
+        },
+        {
+          "id": "local_maximum_added_cold_damage",
+          "min": 45,
+          "max": 61
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 800
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalAddedColdDamageTwoHand7",
+      "name": "Glaciated",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ColdDamage"
+      ],
+      "requiredItemLevel": 60,
+      "tier": 4,
+      "text": "Adds (42—53) to (64—81) Cold Damage",
+      "stats": [
+        {
+          "id": "local_minimum_added_cold_damage",
+          "min": 42,
+          "max": 53
+        },
+        {
+          "id": "local_maximum_added_cold_damage",
+          "min": 64,
+          "max": 81
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 480
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalAddedColdDamageTwoHand8",
+      "name": "Polar",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ColdDamage"
+      ],
+      "requiredItemLevel": 65,
+      "tier": 3,
+      "text": "Adds (55—74) to (84—111) Cold Damage",
+      "stats": [
+        {
+          "id": "local_minimum_added_cold_damage",
+          "min": 55,
+          "max": 74
+        },
+        {
+          "id": "local_maximum_added_cold_damage",
+          "min": 84,
+          "max": 111
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 320
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalAddedColdDamageTwoHand9",
+      "name": "Entombing",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ColdDamage"
+      ],
+      "requiredItemLevel": 75,
+      "tier": 2,
+      "text": "Adds (77—98) to (115—148) Cold Damage",
+      "stats": [
+        {
+          "id": "local_minimum_added_cold_damage",
+          "min": 77,
+          "max": 98
+        },
+        {
+          "id": "local_maximum_added_cold_damage",
+          "min": 115,
+          "max": 148
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 200
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalAddedColdDamageTwoHand10",
+      "name": "Crystalising",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "ColdDamage"
+      ],
+      "requiredItemLevel": 81,
+      "tier": 1,
+      "text": "Adds (102—114) to (154—173) Cold Damage",
+      "stats": [
+        {
+          "id": "local_minimum_added_cold_damage",
+          "min": 102,
+          "max": 114
+        },
+        {
+          "id": "local_maximum_added_cold_damage",
+          "min": 154,
+          "max": 173
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 80
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalAddedLightningDamageTwoHand1_",
+      "name": "Humming",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LightningDamage"
+      ],
+      "requiredItemLevel": 1,
+      "tier": 10,
+      "text": "Adds 1 to (6—10) Lightning Damage",
+      "stats": [
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 1
+        },
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "min": 6,
+          "max": 10
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalAddedLightningDamageTwoHand2",
+      "name": "Buzzing",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LightningDamage"
+      ],
+      "requiredItemLevel": 8,
+      "tier": 9,
+      "text": "Adds (1—2) to (17—25) Lightning Damage",
+      "stats": [
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 2
+        },
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "min": 17,
+          "max": 25
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalAddedLightningDamageTwoHand3",
+      "name": "Snapping",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LightningDamage"
+      ],
+      "requiredItemLevel": 16,
+      "tier": 8,
+      "text": "Adds (1—3) to (28—40) Lightning Damage",
+      "stats": [
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 3
+        },
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "min": 28,
+          "max": 40
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalAddedLightningDamageTwoHand4",
+      "name": "Crackling",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LightningDamage"
+      ],
+      "requiredItemLevel": 33,
+      "tier": 7,
+      "text": "Adds (1—4) to (48—70) Lightning Damage",
+      "stats": [
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 4
+        },
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "min": 48,
+          "max": 70
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalAddedLightningDamageTwoHand5",
+      "name": "Sparking",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LightningDamage"
+      ],
+      "requiredItemLevel": 46,
+      "tier": 6,
+      "text": "Adds (1—4) to (73—81) Lightning Damage",
+      "stats": [
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 4
+        },
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "min": 73,
+          "max": 81
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalAddedLightningDamageTwoHand6",
+      "name": "Arcing",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LightningDamage"
+      ],
+      "requiredItemLevel": 54,
+      "tier": 5,
+      "text": "Adds (1—6) to (85—112) Lightning Damage",
+      "stats": [
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 6
+        },
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "min": 85,
+          "max": 112
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalAddedLightningDamageTwoHand7",
+      "name": "Shocking",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LightningDamage"
+      ],
+      "requiredItemLevel": 60,
+      "tier": 4,
+      "text": "Adds (1—8) to (117—149) Lightning Damage",
+      "stats": [
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 8
+        },
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "min": 117,
+          "max": 149
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 600
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalAddedLightningDamageTwoHand8",
+      "name": "Discharging",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LightningDamage"
+      ],
+      "requiredItemLevel": 65,
+      "tier": 3,
+      "text": "Adds (1—12) to (154—212) Lightning Damage",
+      "stats": [
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 12
+        },
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "min": 154,
+          "max": 212
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 400
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalAddedLightningDamageTwoHand9",
+      "name": "Electrocuting",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LightningDamage"
+      ],
+      "requiredItemLevel": 75,
+      "tier": 2,
+      "text": "Adds (1—15) to (219—275) Lightning Damage",
+      "stats": [
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 15
+        },
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "min": 219,
+          "max": 275
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 200
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalAddedLightningDamageTwoHand10",
+      "name": "Vapourising",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "LightningDamage"
+      ],
+      "requiredItemLevel": 81,
+      "tier": 1,
+      "text": "Adds (1—18) to (283—328) Lightning Damage",
+      "stats": [
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 18
+        },
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "min": 283,
+          "max": 328
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 100
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:MaximumRageTwoHand1",
+      "name": "of Raging",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "MaximumRage"
+      ],
+      "requiredItemLevel": 55,
+      "tier": 2,
+      "text": "+(8—12) to Maximum Rage",
+      "stats": [
+        {
+          "id": "maximum_rage",
+          "min": 8,
+          "max": 12
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:MaximumRageTwoHand2",
+      "name": "of Berserking",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "MaximumRage"
+      ],
+      "requiredItemLevel": 75,
+      "tier": 1,
+      "text": "+(13—18) to Maximum Rage",
+      "stats": [
+        {
+          "id": "maximum_rage",
+          "min": 13,
+          "max": 18
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:GloryOnKill1",
+      "name": "of the Arena",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "GloryGeneration"
+      ],
+      "requiredItemLevel": 45,
+      "tier": 2,
+      "text": "Generate 1 Glory when you kill an enemy",
+      "stats": [
+        {
+          "id": "gain_X_glory_when_an_enemy_is_killed",
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:GloryOnKill2",
+      "name": "of the Champion",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "GloryGeneration"
+      ],
+      "requiredItemLevel": 75,
+      "tier": 1,
+      "text": "Generate 2 Glory when you kill an enemy",
+      "stats": [
+        {
+          "id": "gain_X_glory_when_an_enemy_is_killed",
+          "min": 2,
+          "max": 2
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:ArmourBreak1",
+      "name": "of Cracking",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "ArmourBreak"
+      ],
+      "requiredItemLevel": 55,
+      "tier": 2,
+      "text": "Break (50—75)% increased Armour",
+      "stats": [
+        {
+          "id": "armour_break_amount_+%",
+          "min": 50,
+          "max": 75
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:ArmourBreak2",
+      "name": "of Shattering",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "ArmourBreak"
+      ],
+      "requiredItemLevel": 70,
+      "tier": 1,
+      "text": "Break (76—100)% increased Armour",
+      "stats": [
+        {
+          "id": "armour_break_amount_+%",
+          "min": 76,
+          "max": 100
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:ChanceForAdditionalFrenzy1",
+      "name": "of Frenzy",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "AdditionalChargeChance"
+      ],
+      "requiredItemLevel": 50,
+      "tier": 1,
+      "text": "(30—50)% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge",
+      "stats": [
+        {
+          "id": "chance_to_gain_1_more_frenzy_charge_%",
+          "min": 30,
+          "max": 50
+        }
+      ],
+      "tags": [],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:DamagingAilmentMagnitude1",
+      "name": "of Slow Demise",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "AilmentEffect"
+      ],
+      "requiredItemLevel": 55,
+      "tier": 2,
+      "text": "(20—30)% increased Magnitude of Damaging Ailments you inflict",
+      "stats": [
+        {
+          "id": "base_damaging_ailment_effect_+%",
+          "min": 20,
+          "max": 30
+        }
+      ],
+      "tags": [
+        "ailment"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:DamagingAilmentMagnitude2",
+      "name": "of Degeneration",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "AilmentEffect"
+      ],
+      "requiredItemLevel": 70,
+      "tier": 1,
+      "text": "(31—45)% increased Magnitude of Damaging Ailments you inflict",
+      "stats": [
+        {
+          "id": "base_damaging_ailment_effect_+%",
+          "min": 31,
+          "max": 45
+        }
+      ],
+      "tags": [
+        "ailment"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalAddedPhysicalDamageTwoHand1",
+      "name": "Glinting",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "PhysicalDamage"
+      ],
+      "requiredItemLevel": 1,
+      "tier": 9,
+      "text": "Adds (2—3) to (5—7) Physical Damage",
+      "stats": [
+        {
+          "id": "local_minimum_added_physical_damage",
+          "min": 2,
+          "max": 3
+        },
+        {
+          "id": "local_maximum_added_physical_damage",
+          "min": 5,
+          "max": 7
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalAddedPhysicalDamageTwoHand2",
+      "name": "Burnished",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "PhysicalDamage"
+      ],
+      "requiredItemLevel": 8,
+      "tier": 8,
+      "text": "Adds (5—8) to (9—14) Physical Damage",
+      "stats": [
+        {
+          "id": "local_minimum_added_physical_damage",
+          "min": 5,
+          "max": 8
+        },
+        {
+          "id": "local_maximum_added_physical_damage",
+          "min": 9,
+          "max": 14
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalAddedPhysicalDamageTwoHand3",
+      "name": "Polished",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "PhysicalDamage"
+      ],
+      "requiredItemLevel": 16,
+      "tier": 7,
+      "text": "Adds (7—11) to (14—21) Physical Damage",
+      "stats": [
+        {
+          "id": "local_minimum_added_physical_damage",
+          "min": 7,
+          "max": 11
+        },
+        {
+          "id": "local_maximum_added_physical_damage",
+          "min": 14,
+          "max": 21
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalAddedPhysicalDamageTwoHand4",
+      "name": "Honed",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "PhysicalDamage"
+      ],
+      "requiredItemLevel": 33,
+      "tier": 6,
+      "text": "Adds (10—16) to (18—28) Physical Damage",
+      "stats": [
+        {
+          "id": "local_minimum_added_physical_damage",
+          "min": 10,
+          "max": 16
+        },
+        {
+          "id": "local_maximum_added_physical_damage",
+          "min": 18,
+          "max": 28
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalAddedPhysicalDamageTwoHand5",
+      "name": "Gleaming",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "PhysicalDamage"
+      ],
+      "requiredItemLevel": 46,
+      "tier": 5,
+      "text": "Adds (13—20) to (23—34) Physical Damage",
+      "stats": [
+        {
+          "id": "local_minimum_added_physical_damage",
+          "min": 13,
+          "max": 20
+        },
+        {
+          "id": "local_maximum_added_physical_damage",
+          "min": 23,
+          "max": 34
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 1000
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalAddedPhysicalDamageTwoHand6",
+      "name": "Annealed",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "PhysicalDamage"
+      ],
+      "requiredItemLevel": 54,
+      "tier": 4,
+      "text": "Adds (17—27) to (30—45) Physical Damage",
+      "stats": [
+        {
+          "id": "local_minimum_added_physical_damage",
+          "min": 17,
+          "max": 27
+        },
+        {
+          "id": "local_maximum_added_physical_damage",
+          "min": 30,
+          "max": 45
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 600
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalAddedPhysicalDamageTwoHand7",
+      "name": "Razor-sharp",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "PhysicalDamage"
+      ],
+      "requiredItemLevel": 60,
+      "tier": 3,
+      "text": "Adds (21—32) to (36—54) Physical Damage",
+      "stats": [
+        {
+          "id": "local_minimum_added_physical_damage",
+          "min": 21,
+          "max": 32
+        },
+        {
+          "id": "local_maximum_added_physical_damage",
+          "min": 36,
+          "max": 54
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 400
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalAddedPhysicalDamageTwoHand8",
+      "name": "Tempered",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "PhysicalDamage"
+      ],
+      "requiredItemLevel": 65,
+      "tier": 2,
+      "text": "Adds (27—41) to (46—69) Physical Damage",
+      "stats": [
+        {
+          "id": "local_minimum_added_physical_damage",
+          "min": 27,
+          "max": 41
+        },
+        {
+          "id": "local_maximum_added_physical_damage",
+          "min": 46,
+          "max": 69
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 200
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:LocalAddedPhysicalDamageTwoHand9",
+      "name": "Flaring",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "PhysicalDamage"
+      ],
+      "requiredItemLevel": 75,
+      "tier": 1,
+      "text": "Adds (34—51) to (58—86) Physical Damage",
+      "stats": [
+        {
+          "id": "local_minimum_added_physical_damage",
+          "min": 34,
+          "max": 51
+        },
+        {
+          "id": "local_maximum_added_physical_damage",
+          "min": 58,
+          "max": 86
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 100
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:GlobalMeleeSkillGemLevelTwoHandWeapon2",
+      "name": "of Dueling",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreaseSocketedGemLevel"
+      ],
+      "requiredItemLevel": 18,
+      "tier": 4,
+      "text": "+2 to Level of all Melee Skills",
+      "stats": [
+        {
+          "id": "melee_skill_gem_level_+",
+          "min": 2,
+          "max": 2
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 750
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:GlobalMeleeSkillGemLevelTwoHandWeapon3",
+      "name": "of Conflict",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreaseSocketedGemLevel"
+      ],
+      "requiredItemLevel": 36,
+      "tier": 3,
+      "text": "+3 to Level of all Melee Skills",
+      "stats": [
+        {
+          "id": "melee_skill_gem_level_+",
+          "min": 3,
+          "max": 3
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:GlobalMeleeSkillGemLevelTwoHandWeapon4",
+      "name": "of Battle",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreaseSocketedGemLevel"
+      ],
+      "requiredItemLevel": 55,
+      "tier": 2,
+      "text": "+4 to Level of all Melee Skills",
+      "stats": [
+        {
+          "id": "melee_skill_gem_level_+",
+          "min": 4,
+          "max": 4
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 250
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:GlobalMeleeSkillGemLevelTwoHandWeapon5",
+      "name": "of War",
+      "layer": "EXPLICIT",
+      "affixType": "SUFFIX",
+      "familyIds": [
+        "IncreaseSocketedGemLevel"
+      ],
+      "requiredItemLevel": 81,
+      "tier": 1,
+      "text": "+5 to Level of all Melee Skills",
+      "stats": [
+        {
+          "id": "melee_skill_gem_level_+",
+          "min": 5,
+          "max": 5
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 100
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:WeaponElementalDamageOnTwohandWeapon1",
+      "name": "Catalysing",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedWeaponElementalDamagePercent"
+      ],
+      "requiredItemLevel": 4,
+      "tier": 6,
+      "text": "(34—47)% increased Elemental Damage with Attacks",
+      "stats": [
+        {
+          "id": "elemental_damage_with_attack_skills_+%",
+          "min": 34,
+          "max": 47
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "has_attack_mod",
+        "damage",
+        "elemental",
+        "fire",
+        "cold",
+        "lightning"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:WeaponElementalDamageOnTwohandWeapon2____",
+      "name": "Infusing",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedWeaponElementalDamagePercent"
+      ],
+      "requiredItemLevel": 16,
+      "tier": 5,
+      "text": "(48—71)% increased Elemental Damage with Attacks",
+      "stats": [
+        {
+          "id": "elemental_damage_with_attack_skills_+%",
+          "min": 48,
+          "max": 71
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "has_attack_mod",
+        "damage",
+        "elemental",
+        "fire",
+        "cold",
+        "lightning"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:WeaponElementalDamageOnTwohandWeapon3",
+      "name": "Empowering",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedWeaponElementalDamagePercent"
+      ],
+      "requiredItemLevel": 33,
+      "tier": 4,
+      "text": "(72—85)% increased Elemental Damage with Attacks",
+      "stats": [
+        {
+          "id": "elemental_damage_with_attack_skills_+%",
+          "min": 72,
+          "max": 85
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "has_attack_mod",
+        "damage",
+        "elemental",
+        "fire",
+        "cold",
+        "lightning"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:WeaponElementalDamageOnTwohandWeapon4",
+      "name": "Unleashed",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedWeaponElementalDamagePercent"
+      ],
+      "requiredItemLevel": 46,
+      "tier": 3,
+      "text": "(86—99)% increased Elemental Damage with Attacks",
+      "stats": [
+        {
+          "id": "elemental_damage_with_attack_skills_+%",
+          "min": 86,
+          "max": 99
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "has_attack_mod",
+        "damage",
+        "elemental",
+        "fire",
+        "cold",
+        "lightning"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:WeaponElementalDamageOnTwohandWeapon5",
+      "name": "Overpowering",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedWeaponElementalDamagePercent"
+      ],
+      "requiredItemLevel": 60,
+      "tier": 2,
+      "text": "(100—119)% increased Elemental Damage with Attacks",
+      "stats": [
+        {
+          "id": "elemental_damage_with_attack_skills_+%",
+          "min": 100,
+          "max": 119
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "has_attack_mod",
+        "damage",
+        "elemental",
+        "fire",
+        "cold",
+        "lightning"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 500
+    },
+    {
+      "id": "ordinary:1.0:two-hand-swords:WeaponElementalDamageOnTwohandWeapon6",
+      "name": "Devastating",
+      "layer": "EXPLICIT",
+      "affixType": "PREFIX",
+      "familyIds": [
+        "IncreasedWeaponElementalDamagePercent"
+      ],
+      "requiredItemLevel": 81,
+      "tier": 1,
+      "text": "(120—139)% increased Elemental Damage with Attacks",
+      "stats": [
+        {
+          "id": "elemental_damage_with_attack_skills_+%",
+          "min": 120,
+          "max": 139
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "has_attack_mod",
+        "damage",
+        "elemental",
+        "fire",
+        "cold",
+        "lightning"
+      ],
+      "sourceUrl": "https://poe2db.tw/us/Two_Hand_Swords#ModifiersCalc",
+      "weight": 500
+    }
+  ]
+}
